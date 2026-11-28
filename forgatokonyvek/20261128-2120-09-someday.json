@@ -18,6 +18,46 @@
   "scenes": [
    {
     "type": "cine",
+    "set": "hospital_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "THEY ALWAYS SAID",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*SOMEDAY.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 620,
+      "glass": [
+       0.08,
+       0.0
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 360
+     }
+    ],
+    "narration": "They always said someday. Then someday ran out."
+   },
+   {
+    "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,
     "cam": "zoom_in",

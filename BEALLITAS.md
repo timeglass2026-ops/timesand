@@ -60,9 +60,9 @@ A TikTok ingyen csak privát videót enged feltölteni, amíg egy hosszadalmas e
 3. TikTok app → **+** → válaszd ki a videót → illeszd be a szöveget → kapcsold be az **AI által generált tartalom** kapcsolót → **Közzététel**.
 
 ## 5. GitHub (itt fut minden, és itt van az irányítópult, ingyen)
-1. Regisztrálj: https://github.com
-2. Jobb felül **+ → New repository**, név: `timesand`, **Public**. Nyilvános tárolónál a 10 percenkénti futás és az irányítópult korlátlanul ingyenes, a kulcsaid pedig így is titkosak maradnak.
-3. Töltsd fel ennek a mappának a tartalmát (**Add file → Upload files**, és húzd be az összes fájlt és mappát). Figyelj rá, hogy a rejtett `.github` mappa is felmenjen. Egyszerűbb, ha a 7. lépés után rám bízod: akkor feltöltöm én.
+1. ✅ Kész: a tároló megvan (`timeglass2026-ops/timesand`, nyilvános), és a fájlokat Claude feltöltötte.
+2. A tároló beállításai: https://github.com/timeglass2026-ops/timesand/settings
+3. Ha nem tudod, hol van valami: a tároló oldalán fent a **Settings** fül (fogaskerék).
 4. **Settings → Secrets and variables → Actions → Secrets** fül, *New repository secret*:
    - `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
    - `META_PAGE_TOKEN`
@@ -70,7 +70,7 @@ A TikTok ingyen csak privát videót enged feltölteni, amíg egy hosszadalmas e
    Ugyanott a **Variables** fülön, *New repository variable*: `FB_PAGE_ID`, `IG_USER_ID`
 5. **Settings → Actions → General → Workflow permissions**: válaszd a **Read and write permissions** lehetőséget → Save.
 6. **Actions** fül → kapcsold be a workflow-kat, ha kéri.
-7. **Az irányítópult bekapcsolása:** **Settings → Pages → Build and deployment → Source: Deploy from a branch**, Branch: `main`, mappa: `/docs` → Save. Pár perc múlva a pult itt lesz: `https://FELHASZNÁLÓNEVED.github.io/timesand/` Ezt mentsd el a telefonod kezdőképernyőjére (Megosztás → Főképernyőhöz adás).
+7. **Az irányítópult bekapcsolása:** https://github.com/timeglass2026-ops/timesand/settings/pages → **Build and deployment → Source: Deploy from a branch**, Branch: `main`, mappa: **`/docs`** (nem `/(root)`!) → Save. 2–5 perc múlva a pult itt lesz: https://timeglass2026-ops.github.io/timesand/ Ezt mentsd el a telefonod kezdőképernyőjére (Megosztás → Főképernyőhöz adás).
 
 Amelyik platform kulcsát nem adod meg, oda egyszerűen nem tölt fel. Így akár egy platformmal is el lehet indulni.
 
@@ -83,10 +83,10 @@ Amelyik platform kulcsát nem adod meg, oda egyszerűen nem tölt fel. Így aká
 2. **Értesítés a telefonodra:** telepítsd a **GitHub** appot, lépj be, és a tárolódnál nyomd meg a **Watch → All Activity** gombot. Az app beállításainál engedélyezd az értesítéseket. A rendszer minden fontos eseménynél ír egy megjegyzést a „Timesand Studio értesítések” bejegyzéshez, és erről push-értesítést kapsz.
 
 ## 7. Claude összekötése (új történetek és módosítások)
-1. Kösd össze a GitHubot a Claude-dal: https://claude.ai/connect-github
-2. Szólj nekem a szálban. Ezután beállítom a napi kétszeri **Claude-feladatot**, ami a `CLAUDE_FELADAT.md` alapján:
+✅ Kész. A GitHub össze van kötve a Claude-dal, és be van állítva a napi kétszeri **Claude-feladat** (3:43 és 15:43). A `CLAUDE_FELADAT.md` alapján:
    - elvégzi a pulton kért módosításokat
    - a tartalékot mindig feltölti 21 történetre (napi 3 videónál ez 1 hétre elég)
+   - minden futása egy új szálként látszik a Claude-projektben
 
 Az induló 9 történet (3 nap) már benne van a `forgatokonyvek` mappában, így az automata a Claude-feladat nélkül is azonnal tud indulni.
 
@@ -95,9 +95,15 @@ Az induló 9 történet (3 nap) már benne van a `forgatokonyvek` mappában, íg
 2. Kb. 15–30 perc múlva megjelennek a videók a **Jóváhagyásra vár** fülön. Az első futás tovább tart, mert letölti az ingyenes hangot.
 3. Nyomd meg a ✅ **Mehet** gombot. Pár percen belül megkapja az időpontot, és akkor ki is kerül.
 
+## Ha valami nem megy
+- **„Nincs pultom” / 404 a pult címén:** a Pages nincs bekapcsolva, vagy a mappa `/(root)` maradt `/docs` helyett (5/7. lépés). Bekapcsolás után 2–5 perc.
+- **A belépésnél hibát ír:** a tároló mezőbe írhatod így is: `timeglass2026-ops/timesand` vagy a teljes GitHub-linket. A kulcsnál ellenőrizd, hogy a timesand tárolóhoz szól, és Contents + Actions joga *Read and write*.
+- **Egy gomb után nem frissül azonnal:** a gombnyomás azonnal mentődik, a háttérfolyamat 1–10 percen belül dolgozza fel. Ha a kulcsnak nincs Actions joga, max. 10 perc.
+- **Nem jöttek reggel videók:** nézd meg a GitHub appban az ⚠️ értesítést, vagy a tároló **Actions** fülét. Ha üres a tartalék, a Claude-feladat a következő futásnál pótolja.
+- **Hiba esetén** a GitHub appban értesítést kapsz egy linkkel. Másold be ide a szálba, és kijavítom.
+
 ## Hasznos tudnivalók
 - **Ha nem nyomsz gombot:** a videó vár, nem megy ki magától. A Beállításokban bekapcsolhatod az automatikus jóváhagyást.
-- **Hiba esetén** a GitHub appban ⚠️ értesítést kapsz, és a videónál a pulton is látszik. Másold be ide a szálba, és kijavítom.
 - **AI-jelölés:** a rendszer YouTube-on és Instagramon AI-tartalomként jelöli a videókat. TikTokon kapcsold be kézzel.
 - **A stílus követi a videógyártót:** a Claude-feladat mindig az aktuális stílusleírás szerint ír (`engine/SCRIPT_FORMAT.md`, „STANDARD CONCEPT”), így ha stílust váltasz, az új történetek magától igazodnak.
 - **A régi videófájlok** 21 nap után törlődnek a tárolóból. A platformokon természetesen megmaradnak.

@@ -18,6 +18,48 @@
   "scenes": [
    {
     "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HIS PHONE WAS",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*COUNTING DOWN.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 600,
+      "glass": [
+       0.2,
+       0.05
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 330,
+      "glass": 0.3,
+      "glass_color": "red"
+     }
+    ],
+    "narration": "His phone was counting down. Not the battery."
+   },
+   {
+    "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,
     "cam": "zoom_in",

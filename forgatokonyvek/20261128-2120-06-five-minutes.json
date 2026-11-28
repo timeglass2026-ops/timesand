@@ -18,6 +18,40 @@
   "scenes": [
    {
     "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "FIVE MINUTES",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*GAVE IT BACK.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 540,
+      "glass": [
+       0.05,
+       0.6
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Five minutes gave him back his evenings."
+   },
+   {
+    "type": "cine",
     "set": "bedroom_dawn",
     "duration": 2.5,
     "cam": "zoom_in",

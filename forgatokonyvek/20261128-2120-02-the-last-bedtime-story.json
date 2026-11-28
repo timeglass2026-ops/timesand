@@ -19,6 +19,46 @@
    {
     "type": "cine",
     "set": "bedroom_dawn",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "THE LAST STORY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*HE DIDN'T KNOW.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 600
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 330,
+      "glass": [
+       0.1,
+       0.0
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "This was the last bedtime story. He didn't know."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
     "duration": 2.5,
     "cam": "zoom_in",
     "lines": [
@@ -202,7 +242,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "living_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [

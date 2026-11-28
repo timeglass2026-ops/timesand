@@ -155,8 +155,16 @@ def publish_due():
         mp4 = str(OUT / f"{it['key']}-v{it['version']}.mp4")
         if not os.path.exists(mp4):
             OUT.mkdir(exist_ok=True)
-            import github
-            github.download(it["video_url"], mp4)
+            try:
+                import github
+                github.download(it["video_url"], mp4)
+            except Exception as e:
+                er = it.setdefault("errors", {}).setdefault("letöltés", {"tries": 0}); er["tries"] += 1; er["last"] = str(e)[:300]
+                save_item(it)
+                if er["tries"] == 3:
+                    notify(f"⚠️ **{it['title']}**: a videófájl nem tölthető le a tárolóból.\n\n`{er['last']}`")
+                continue
+            it.get("errors", {}).pop("letöltés", None)
         done = it.setdefault("published", {})
         errors = it.setdefault("errors", {})
         for p in enabled():
@@ -180,22 +188,33 @@ def publish_due():
 
 # ---------------------------------------------------------------- commands
 def take_scripts(n):
-    """Next n scripts from forgatokonyvek/ (oldest first); the files are removed once used."""
+    """Next n scripts from forgatokonyvek/ (oldest first) as (path, video). A file is deleted only after its
+    video is made (see gyart), so a failed run loses nothing. Broken files are moved to forgatokonyvek/hibas/."""
     import grandpa_engine as ge
     out = []
     for p in sorted(SCRIPTS.glob("*.json")):
         if len(out) >= n:
             break
-        v = load_json(p, None)
-        p.unlink()
         try:
-            ge.validate(v["script"]); out.append(v)
+            v = json.loads(p.read_text(encoding="utf-8"))
+            for k in ("title", "caption", "hashtags", "script"):
+                if k not in v:
+                    raise ValueError(f"missing {k}")
+            ge.validate(v["script"]); out.append((p, v))
+            try:
+                from minoseg import problems
+                for x in problems(v):
+                    print("minőség:", p.name, x)
+            except Exception:
+                pass
         except Exception as e:
-            print("hibás forgatókönyv kihagyva:", p.name, e)
+            print("hibás forgatókönyv félretéve:", p.name, e)
+            (SCRIPTS / "hibas").mkdir(exist_ok=True); p.rename(SCRIPTS / "hibas" / p.name)
+            notify(f"⚠️ Hibás forgatókönyv félretéve: `{p.name}` ({str(e)[:200]}). A Claude-feladat pótolja.")
     if len(out) < n and API:
         from forgatokonyv import write_stories
-        out += write_stories(n - len(out), [h["title"] for h in load_json(HISTORY, [])])
-    left = len(list(SCRIPTS.glob("*.json")))
+        out += [(None, v) for v in write_stories(n - len(out), [h["title"] for h in load_json(HISTORY, [])])]
+    left = len(list(SCRIPTS.glob("*.json"))) - sum(1 for p, _ in out if p)
     if left < 2 * n:
         notify(f"ℹ️ Már csak {left} történet van tartalékban. A Claude-feladat a következő futáskor újakat ír."
                if left else "⚠️ Elfogytak a történetek. Szólj Claude-nak, vagy várd meg a Claude-feladat következő futását.")
@@ -206,26 +225,39 @@ def gyart(test=False):
     today = now().date().isoformat()
     if test:
         examples = [load_json(p, {}) for p in sorted((ROOT / "engine" / "examples").glob("hourglass*.json"))]
-        videos = [{"title": e.get("title", "Example"), "caption": "Test caption.", "hashtags": ["test"], "script": e} for e in examples][:COUNT]
+        videos = [(None, {"title": e.get("title", "Example"), "caption": "Test caption.", "hashtags": ["test"], "script": e}) for e in examples][:COUNT]
     else:
         videos = take_scripts(COUNT)
-    made = []
-    for i, v in enumerate(videos):
-        key = f"{today}-{i+1}"
+    made, n = [], 0
+    for src, v in videos:
+        n += 1
+        key = f"{today}-{n}"
         while (QUEUE / f"{key}.json").exists():  # second run on the same day
-            key += "b"
-        mp4 = make_video(v, f"{key}-v1", test)
-        print("kész:", key, v["title"], mp4)
-        if test:
+            n += 1; key = f"{today}-{n}"
+        try:
+            mp4 = make_video(v, f"{key}-v1", test)
+            print("kész:", key, v["title"], mp4)
+            if test:
+                continue
+            it = dict(v, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
+            offer(it, mp4)
+        except Exception as e:
+            print("hiba:", key, e)
+            if not test:
+                (QUEUE / f"{key}.json").unlink(missing_ok=True)
+                notify(f"⚠️ Nem sikerült legyártani: **{v.get('title')}**. A történet a tartalékban marad, a következő futás újra próbálja.\n\n`{str(e)[:300]}`")
             continue
-        it = dict(v, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
-        save_item(it); add_history(v["title"])
-        offer(it, mp4); made.append(it["title"])
+        add_history(v["title"]); made.append(it["title"])
+        if src:
+            src.unlink(missing_ok=True)
     if made and not test:
         notify(("✅ Automatikusan beütemezve" if AUTO else "🎬 Jóváhagyásra vár") + f" ({len(made)}): " + ", ".join(f"**{t}**" for t in made))
         if ON_GITHUB:
             import github
-            github.cleanup()
+            try:
+                github.cleanup(keep={f"{i['key']}-v{i.get('version', 1)}.mp4" for i in items() if i.get("status") not in ("posted", "rejected")})
+            except Exception as e:
+                print("takarítás kihagyva:", e)
     if not test:
         write_status()
 
@@ -261,10 +293,23 @@ def modosit():
                 continue
         if st != "rerender":
             continue
-        it["version"] += 1
-        it["last_feedback"] = it.pop("feedback", None)
-        mp4 = make_video(it, f"{it['key']}-v{it['version']}")
-        offer(it, mp4)
+        try:
+            nxt = dict(it, version=it["version"] + 1, last_feedback=it.get("feedback"))
+            nxt.pop("feedback", None); nxt.pop("render_tries", None)
+            mp4 = make_video(nxt, f"{nxt['key']}-v{nxt['version']}")
+            offer(nxt, mp4)
+            it = nxt
+        except Exception as e:
+            tries = it.get("render_tries", 0) + 1
+            print("újragyártás hiba:", it["key"], e)
+            if tries >= 3:  # give up: back to the dashboard with the old video
+                it.update(status="pending", note=f"Az új változatot 3 próbálkozás után sem sikerült elkészíteni: {str(e)[:200]}")
+                it.pop("render_tries", None)
+                notify(f"⚠️ **{it['title']}**: az új változat nem készült el, a régi vár jóváhagyásra.\n\n`{str(e)[:300]}`")
+            else:
+                it["render_tries"] = tries
+            save_item(it)
+            continue
         add_history(it["title"])
         notify(f"✏️ Elkészült az új változat: **{it['title']}** (v{it['version']})")
         print("új változat:", it["key"], it["version"])

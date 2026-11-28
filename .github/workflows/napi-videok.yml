@@ -56,7 +56,7 @@ jobs:
       - name: Hangmodell telepítése
         if: success() && steps.voice.outputs.on == 'true' && env.HAS_ELEVENLABS != 'true'
         run: |
-          pip install kokoro-onnx soundfile
+          pip install kokoro-onnx==0.6.1 soundfile==0.14.0
           mkdir -p kokoro
           base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
           [ -f kokoro/kokoro-v1.0.onnx ] || curl -fL -o kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
@@ -70,4 +70,13 @@ jobs:
           git config user.email "nagypapa-bot@users.noreply.github.com"
           git add varolista/ tortenetek/ forgatokonyvek/ || true
           git commit -m "Nagypapa állapot $(date +%F\ %H:%M)" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i * 5))
+          done
+          echo "Nem sikerült menteni az állapotot"; exit 1
+      - name: Értesítés hibáról
+        if: failure()
+        run: |
+          pip install -q requests || true
+          python -c "import sys; sys.path.insert(0, 'pipeline'); import github; github.notify('⚠️ A napi gyártás hibával leállt. Részletek: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}  Másold be a hibát Claude-nak, és kijavítja.')"

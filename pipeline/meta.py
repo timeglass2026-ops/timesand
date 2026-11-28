@@ -37,8 +37,14 @@ def instagram(mp4, caption):
         if st.get("status_code") == "ERROR":
             raise RuntimeError(f"Instagram processing failed: {st.get('status')}")
         time.sleep(10)
+    else:
+        raise RuntimeError("Instagram processing timed out (10 min); the next run tries again")
     p = _check(requests.post(f"{G}/{ig}/media_publish", data={"creation_id": c["id"], "access_token": _tok()}, timeout=60), "Instagram publish")
-    return f"https://www.instagram.com/ (media {p['id']})"
+    try:
+        link = requests.get(f"{G}/{p['id']}", params={"fields": "permalink", "access_token": _tok()}, timeout=60).json().get("permalink")
+    except Exception:
+        link = None
+    return link or f"https://www.instagram.com/ (media {p['id']})"
 
 
 def facebook(mp4, description, title):

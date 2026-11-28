@@ -24,12 +24,26 @@ Count `forgatokonyvek/*.json`. If there are fewer than 21, write new ones until 
 Style: always follow the sections of `engine/SCRIPT_FORMAT.md` headed **"STANDARD CONCEPT"** and **"CURRENT DEFAULT"**
 (the producer's latest choice; it changes from time to time), plus every format rule it relies on. Use its example
 file and the newest files in `forgatokonyvek/` as models. At the time of writing that means: a third-person narrator,
-fast pace, 8-11 `cine` scenes with 5-14 words of narration each and `duration` 2.5, 30-45 s, a "What if..." hook in
-big top `lines`, few or no numbers (show time with the hourglass `glass` instead), the young protagonist is `dad`
+fast pace, 9-12 `cine` scenes (hook included) with 5-14 words of narration each and `duration` 2.5, 30-45 s, a "What if..." question in
+big top `lines` as scene 2, few or no numbers (show time with the hourglass `glass` instead), the young protagonist is `dad`
 and his old self is `grandpa` ("Today, X is old."), and top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`.
+**Every video opens with a HOOK scene (scene 1, `"hook": true`, `duration` 2.0, `cam` `zoom_in`)** that stops the scroll:
+the most dramatic moment of the story shown first (a flash-forward), the hourglass already on screen (almost empty, `red`,
+or filling `green` for a good-news story), 2 big top `lines` that appear at `"at": 0.0` (max 22 characters each, the second
+one in `*accent*`), and a 4-10 word shock or curiosity narration that is NOT a question (e.g. "This was the last bedtime
+story. He didn't know."). The "What if..." question comes right after it as scene 2. The ending should answer the hook,
+so the viewer feels the loop close. Look at the `"hook": true` scenes in `forgatokonyvek/` for models.
 Light follows emotion: happy moments (together, playing, showing up) in the bright day sets (park_day, beach_day, garden_day, living_day); sad, phone and work beats in the dark/dusk sets.
 Themes: work and phone vs. family, regrets and what he does NOT regret, how a little planning gives back time.
 Warm, simple so everyone understands, never preachy, never selling.
+
+## 2b. Viewer panel review (before you keep a story)
+Imagine a panel of 100 viewers scrolling Shorts/Reels/TikTok: 30 parents aged 25-45, 20 busy office workers,
+15 grandparents, 15 teens and students, 10 people who don't speak English well, 10 people who hate preachy videos.
+For each new or revised story, score it 1-10 as this panel on: stops the scroll in the first second (hook), wants to
+know what happens (curiosity), easy to understand, emotion, satisfying ending that answers the hook, would share or
+rewatch. If the average is below 8, rewrite the weakest beat and score again. Never keep a story the panel finds
+preachy, confusing or too slow.
 
 ## 3. Validate everything you wrote
 ```bash
@@ -43,8 +57,9 @@ for p in sorted(glob.glob('forgatokonyvek/*.json')) + sorted(glob.glob('varolist
     try: ge.validate(v['script'])
     except ValueError as e: bad += 1; print(p, e)
 print('hibás:', bad)"
+python3 pipeline/minoseg.py forgatokonyvek/*.json
 ```
-Fix every error and run it again until it prints `hibás: 0`.
+Fix every error and run both again until they print `hibás: 0` and `minőség hibás: 0`.
 
 ## 4. Commit
 `git add forgatokonyvek varolista && git commit -m "Claude: új történetek / módosítások" && git pull --rebase && git push`.

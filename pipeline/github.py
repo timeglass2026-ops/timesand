@@ -1,7 +1,7 @@
 """GitHub helpers for the workflows (GITHUB_TOKEN + GITHUB_REPOSITORY are set by GitHub Actions).
 Videos are stored as assets of one release ("videok"), so the dashboard can play them and the
 publisher can download them. Notifications are comments on one issue: the GitHub app pushes them to your phone."""
-import datetime as dt, os, requests
+import datetime as dt, os, time, requests
 
 API = os.environ.get("GH_API", "https://api.github.com")
 TAG = "videok"
@@ -24,6 +24,23 @@ def _h(extra=None):
     return h
 
 
+def _req(method, url, **kw):
+    """GitHub call with 4 tries on network errors, 5xx and rate limits (uploads rewind their file)."""
+    for i in range(4):
+        try:
+            if hasattr(kw.get("data"), "seek"):
+                kw["data"].seek(0)
+            r = getattr(requests, method)(url, **kw)
+            if r.status_code < 500 and r.status_code != 429:
+                return r
+        except requests.RequestException as e:
+            if i == 3:
+                raise
+        if i < 3:
+            time.sleep(3 * (i + 1) ** 2)
+    return r
+
+
 def _ok(r, what):
     if r.status_code >= 300:
         raise RuntimeError(f"GitHub {what} {r.status_code}: {r.text[:300]}")
@@ -36,35 +53,52 @@ def panel_url():
 
 
 def _release():
-    r = requests.get(f"{API}/repos/{repo()}/releases/tags/{TAG}", headers=_h(), timeout=60)
-    if r.status_code == 200:
-        return r.json()
-    return _ok(requests.post(f"{API}/repos/{repo()}/releases", headers=_h(), timeout=60, json={
+    r = _req("get", f"{API}/repos/{repo()}/releases/tags/{TAG}", headers=_h(), timeout=60)
+    if r.status_code != 404:
+        return _ok(r, "release")
+    return _ok(_req("post", f"{API}/repos/{repo()}/releases", headers=_h(), timeout=60, json={
         "tag_name": TAG, "name": "Videók (automatikus tároló)", "body": "A napi videók tárolója. Ne töröld.",
         "prerelease": True}), "create release")
 
 
+def _assets(rid):
+    out, page = [], 1
+    while True:
+        r = _req("get", f"{API}/repos/{repo()}/releases/{rid}/assets", headers=_h(), params={"per_page": 100, "page": page}, timeout=60)
+        got = _ok(r, "list assets")
+        out += got
+        if len(got) < 100:
+            return out
+        page += 1
+
+
 def upload_video(path, name):
     rel = _release()
-    for a in rel.get("assets", []):  # same name again (re-run): replace
+    for a in _assets(rel["id"]):  # same name again (re-run): replace
         if a["name"] == name:
-            requests.delete(f"{API}/repos/{repo()}/releases/assets/{a['id']}", headers=_h(), timeout=60)
+            _req("delete", f"{API}/repos/{repo()}/releases/assets/{a['id']}", headers=_h(), timeout=60)
     up = rel["upload_url"].split("{")[0]
-    with open(path, "rb") as f:
-        a = _ok(requests.post(up, params={"name": name}, headers=_h({"Content-Type": "video/mp4"}), data=f, timeout=600), "upload")
-    return a["browser_download_url"]
+    for attempt in range(2):
+        with open(path, "rb") as f:
+            r = _req("post", up, params={"name": name}, headers=_h({"Content-Type": "video/mp4"}), data=f, timeout=600)
+        if r.status_code == 422 and attempt == 0:  # a retried upload already arrived: replace it
+            for a in _assets(rel["id"]):
+                if a["name"] == name:
+                    _req("delete", f"{API}/repos/{repo()}/releases/assets/{a['id']}", headers=_h(), timeout=60)
+            continue
+        return _ok(r, "upload")["browser_download_url"]
 
 
-def cleanup(days=21):
-    """Delete video files older than `days` (posted ones are already on the platforms)."""
-    rel = _release(); limit = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+def cleanup(days=21, keep=()):
+    """Delete video files older than `days`, except the ones still waiting to be posted (`keep`)."""
+    rel = dict(_release()); rel["assets"] = _assets(rel["id"]); limit = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
     for a in rel.get("assets", []):
-        if dt.datetime.fromisoformat(a["created_at"].replace("Z", "+00:00")) < limit:
-            requests.delete(f"{API}/repos/{repo()}/releases/assets/{a['id']}", headers=_h(), timeout=60)
+        if a["name"] not in keep and dt.datetime.fromisoformat(a["created_at"].replace("Z", "+00:00")) < limit:
+            _req("delete", f"{API}/repos/{repo()}/releases/assets/{a['id']}", headers=_h(), timeout=60)
 
 
 def download(url, path):
-    r = requests.get(url, timeout=600, allow_redirects=True)
+    r = _req("get", url, timeout=600, allow_redirects=True)
     r.raise_for_status()
     with open(path, "wb") as f:
         f.write(r.content)
@@ -74,15 +108,15 @@ def download(url, path):
 def notify(text):
     """Comment on the notification issue (created on first use). Never fails the run."""
     try:
-        r = requests.get(f"{API}/repos/{repo()}/issues", headers=_h(), params={"state": "open", "labels": "ertesites"}, timeout=60)
-        issues = [i for i in (r.json() if r.status_code == 200 else []) if i.get("title") == ISSUE_TITLE]
+        r = _req("get", f"{API}/repos/{repo()}/issues", headers=_h(), params={"state": "open", "labels": "ertesites"}, timeout=60)
+        issues = [i for i in _ok(r, "issues") if i.get("title") == ISSUE_TITLE]  # on error: skip, never a second issue
         if issues:
             num = issues[0]["number"]
         else:
-            num = _ok(requests.post(f"{API}/repos/{repo()}/issues", headers=_h(), timeout=60, json={
+            num = _ok(_req("post", f"{API}/repos/{repo()}/issues", headers=_h(), timeout=60, json={
                 "title": ISSUE_TITLE, "labels": ["ertesites"],
                 "body": f"Ide jönnek az értesítések. Irányítópult: {panel_url()}"}), "create issue")["number"]
-        _ok(requests.post(f"{API}/repos/{repo()}/issues/{num}/comments", headers=_h(), timeout=60,
+        _ok(_req("post", f"{API}/repos/{repo()}/issues/{num}/comments", headers=_h(), timeout=60,
                           json={"body": text + f"\n\n👉 [Irányítópult]({panel_url()})"}), "comment")
     except Exception as e:
         print("értesítés nem ment ki:", e)

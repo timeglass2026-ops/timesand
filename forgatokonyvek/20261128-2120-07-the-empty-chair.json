@@ -19,6 +19,46 @@
    {
     "type": "cine",
     "set": "kitchen_morning",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "ONE CHAIR",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*STAYED EMPTY.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Every night, one chair at this table stayed empty."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
     "duration": 2.5,
     "cam": "zoom_in",
     "lines": [
@@ -196,7 +236,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "living_day",
     "duration": 2.5,
     "cam": "auto",
     "label": "TODAY",

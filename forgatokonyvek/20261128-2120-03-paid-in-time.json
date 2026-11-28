@@ -19,6 +19,39 @@
    {
     "type": "cine",
     "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HIS BOSS PAID HIM",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*IN TIME.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 540,
+      "glass": [
+       0.3,
+       0.95
+      ]
+     }
+    ],
+    "narration": "He got paid in time. His family paid for it."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
     "duration": 2.5,
     "cam": "zoom_in",
     "lines": [

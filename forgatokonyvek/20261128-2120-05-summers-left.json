@@ -18,6 +18,46 @@
   "scenes": [
    {
     "type": "cine",
+    "set": "beach_day",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HE THOUGHT HE HAD",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*MORE SUMMERS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "He thought there would always be next summer."
+   },
+   {
+    "type": "cine",
     "set": "beach_sunset",
     "duration": 2.5,
     "cam": "zoom_in",

@@ -101,13 +101,25 @@ function guessRepo(){
   const p = location.pathname.split("/").filter(Boolean)[0];
   return m && p ? `${m[1]}/${p}` : "";
 }
-let REPO = store.get("hs_repo") || guessRepo();
+// accepts "owner/repo", "https://github.com/owner/repo(.git)" or the Pages address
+function normRepo(v){
+  v = String(v||"").trim().replace(/\.git$/,"").replace(/\/+$/,"");
+  let m = v.match(/github\.com\/([^\/\s]+)\/([^\/\s?#]+)/); if (m) return `${m[1]}/${m[2]}`;
+  m = v.match(/([^\/\s.]+)\.github\.io\/([^\/\s?#]+)/); if (m) return `${m[1]}/${m[2]}`;
+  return v.replace(/^\/+/,"");
+}
+let REPO = normRepo(store.get("hs_repo") || guessRepo());
 let TOKEN = store.get("hs_token") || "";
 let BRANCH = "main";
 const GH = "https://api.github.com";
 async function gh(path, opt={}){
+  if (!navigator.onLine) { const e = new Error("nincs internetkapcsolat"); e.status = 0; throw e }
   const r = await fetch(GH + path, {...opt, headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opt.body?{"Content-Type":"application/json"}:{}) }, cache:"no-store"});
-  if (!r.ok) { const t = await r.text(); const e = new Error(`${r.status}: ${t.slice(0,200)}`); e.status=r.status; throw e }
+  if (!r.ok) {
+    const t = await r.text().catch(()=>"");
+    const why = { 401:"a kulcs érvénytelen vagy lejárt", 403:"a kulcsnak nincs ehhez joga (Contents és Actions: Read and write kell)",
+                  404:"nem találom a tárolót vagy a fájlt", 409:"ütközés", 422:"ütközés" }[r.status];
+    const e = new Error(why ? `${why} (${r.status})` : `${r.status}: ${t.slice(0,160)}`); e.status=r.status; throw e }
   return r.status === 204 ? null : (opt.accept && opt.accept.includes("raw") ? r.text() : r.json());
 }
 const b64 = s => btoa(unescape(encodeURIComponent(s)));
@@ -126,7 +138,23 @@ async function runWorkflow(file){ await gh(`/repos/${REPO}/actions/workflows/${f
 
 // ---- state
 let IDX = { videos: [], stock: 0, platforms: [] }, CFG = null, TAB = store.get("hs_tab") || "pending";
-const nowIso = () => new Date().toISOString();
+// clicks are saved at once, but the summary file is rewritten by the next background run (1-10 min):
+// until then show the clicked state, not the old one
+let LOCAL = {}; try { LOCAL = JSON.parse(store.get("hs_local") || "{}") } catch(e){ LOCAL = {} }
+function remember(x){ LOCAL[x.key] = {...x, _at: Date.now()}; store.set("hs_local", JSON.stringify(LOCAL)) }
+function overlay(){
+  const vids = IDX.videos || (IDX.videos = []);
+  for (const [k, loc] of Object.entries(LOCAL)){
+    const i = vids.findIndex(v=>v.key===k);
+    const old = Date.now() - loc._at > 30*60*1000;
+    if (old || (i >= 0 && (vids[i].updated||"") >= (loc.updated||""))) { delete LOCAL[k]; continue }
+    if (i >= 0) vids[i] = {...vids[i], ...loc};
+  }
+  store.set("hs_local", JSON.stringify(LOCAL));
+}
+// same clock as the pipeline: local time of the configured time zone, "YYYY-MM-DDTHH:MM:SS"
+const safeUrl = u => /^(https?:\/\/|[\w.-]+\.mp4$)/.test(String(u||"")) ? u : "";
+const nowIso = () => { try { return new Date().toLocaleString("sv-SE", { timeZone: (CFG && CFG.timezone) || "Europe/Budapest", hour12:false }).replace(" ","T") } catch(e){ return new Date().toISOString().slice(0,19) } };
 const fmt = iso => iso ? iso.replace("T"," ").slice(0,16) : "";
 const GROUPS = {
   pending: { name:"Jóváhagyásra vár", st:["pending"] },
@@ -142,7 +170,7 @@ async function load(){
   try {
     const repo = await gh(`/repos/${REPO}`); BRANCH = repo.default_branch;
     const [ix, cf] = await Promise.all([ readFile("varolista/_index.json").catch(()=>({data:{videos:[],stock:0,platforms:[]}})), readFile("config.json") ]);
-    IDX = ix.data; CFG = cf.data; applyName();
+    IDX = ix.data; CFG = cf.data; applyName(); overlay();
     $("#sub").textContent = `Frissítve: ${fmt(IDX.checked) || "még nem futott"}`;
     render();
   } catch(e){
@@ -182,23 +210,24 @@ function videoCard(x){
       <textarea id="fb-${x.key}" placeholder="pl. legyen boldogabb a vége, és a park legyen nappali"></textarea>
       <div class="row"><button class="edit" data-act="edit" data-key="${x.key}">Küldés Claude-nak</button></div>
     </div>`;
-  if (x.status==="revise") extra = `<div class="note">✏️ Kérésed: „${esc(x.feedback)}”<br>Claude a következő futásakor átírja (${esc(CFG?.claude_runs||"")}), utána itt jelenik meg az új változat.</div>`;
+  if (x.status==="revise") extra = `<div class="note">✏️ Kérésed: „${esc(x.feedback)}”<br>Claude a következő futásakor átírja (${esc(CFG?.claude_runs||"")}), utána itt jelenik meg az új változat.</div>
+    <div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégse, maradjon az eredeti</button></div>`;
   if (x.status==="rerender") extra = `<div class="note">🎬 Claude átírta, most készül az új változat.</div>`;
   if (x.status==="ok_req") extra = `<div class="note">⏳ Pár percen belül megkapja a következő szabad időpontot.</div>`;
   if (x.status==="approved") extra = `<div class="note">📅 Kikerül: <b>${fmt(x.when)}</b></div><div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Visszavonás</button></div>`;
   if (x.status==="rejected") extra = `<div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégis megnézem újra</button></div>`;
   if (x.status==="posted" || x.status==="approved") {
-    const links = Object.entries(x.published||{}).map(([p,u])=>`<div>✔ ${esc(p)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></div>`).join("");
+    const links = Object.entries(x.published||{}).map(([p,u])=>`<div>✔ ${esc(p)}: ${/^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>` : esc(u)}</div>`).join("");
     if (x.status==="posted") extra += `<div class="links" style="margin-top:8px">${links || "<div class='hint'>Egy platform sincs még beállítva.</div>"}</div>`;
   }
   if (["posted","approved"].includes(x.status)) extra += `
-    <div class="row"><a href="${esc(x.video_url)}" download><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>
+    <div class="row"><a href="${esc(safeUrl(x.video_url))}" download target="_blank" rel="noopener"><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>
     <button class="ghost small" data-act="copy" data-key="${x.key}">📋 Szöveg másolása</button></div>`;
   const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">⚠️ ${esc(p)} (${e.tries}. próbálkozás): ${esc(e.last)}</div>`).join("");
   const note = x.note ? `<div class="note">ℹ️ ${esc(x.note)}</div>` : "";
   const last = x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : "";
   return `<article class="card"><div class="vid">
-      <div class="player"><video src="${esc(x.video_url)}" controls playsinline preload="metadata"></video></div>
+      <div class="player"><video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video></div>
       <div class="body">
         <div class="meta"><span class="badge ${badge[1]}">${badge[0]}</span> · v${x.version||1} · ${esc(x.key)}${x.duration?` · ${x.duration} mp`:""}</div>
         <p class="title">${esc(x.title)}</p>
@@ -217,7 +246,7 @@ function settings(){
     <select id="s-count">${[1,2,3,4,5,6].map(n=>`<option ${n==CFG.videos_per_day?"selected":""}>${n}</option>`).join("")}</select>
     <label>Posztolási időpontok (magyar idő)</label>
     <div class="times" id="s-times">${[0,1,2,3,4,5].map(i=>`<input type="time" value="${t[i]||""}">`).join("")}</div>
-    <div class="hint">Az üresen hagyott mezők nem számítanak.</div>
+    <div class="hint">Az üresen hagyott mezők nem számítanak. Ha több videó készül naponta, mint ahány időpont van, a videók a következő napokra csúsznak.</div>
     <div class="switch"><input type="checkbox" id="s-auto" ${CFG.auto_approve?"checked":""}><span>Automatikus jóváhagyás (kérdezés nélkül beütemez)</span></div>
     <div class="switch"><input type="checkbox" id="s-voice" ${CFG.voice!==false?"checked":""}><span>Narrátorhang a videókban</span></div>
     <div class="row"><button class="ok" id="s-save">Mentés</button></div>
@@ -235,27 +264,32 @@ function render(){
   let list = (IDX.videos||[]).filter(x=>g.st.includes(x.status));
   list.sort((a,b)=> TAB==="approved" ? (a.when||"").localeCompare(b.when||"") : (b.updated||b.key).localeCompare(a.updated||a.key));
   if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 30);
+  // keep half-written change requests when the list is redrawn
+  const drafts = {}; document.querySelectorAll("[id^=ed-]").forEach(e=>{ const k=e.id.slice(3), t=document.getElementById("fb-"+k); if (!e.hidden || (t && t.value)) drafts[k] = t ? t.value : "" });
+  const focused = document.activeElement && document.activeElement.id;
   $("#main").innerHTML = list.length ? list.map(videoCard).join("") : `<div class="empty">${{pending:"Most nincs jóváhagyásra váró videó. 🎉",edit:"Nincs folyamatban módosítás.",approved:"Nincs beütemezett videó.",posted:"Még nem került ki videó.",rejected:"Nincs elutasított videó."}[TAB]}</div>`;
   document.querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>act(b.dataset.act, b.dataset.key, b));
+  for (const [k, v] of Object.entries(drafts)){ const e=document.getElementById("ed-"+k), t=document.getElementById("fb-"+k); if (e && t){ e.hidden=false; t.value=v } }
+  if (focused && focused.startsWith("fb-")) { const t = document.getElementById(focused); if (t) t.focus() }
 }
 
 async function act(a, key, btn){
   const x = (IDX.videos||[]).find(v=>v.key===key);
   if (a==="showedit"){ const e=$("#ed-"+key); e.hidden=!e.hidden; if(!e.hidden) $("#fb-"+key).focus(); return }
-  if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>"#"+h).join(" "); try { await navigator.clipboard.writeText(`${x.caption}\n\n${tags}`); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
+  if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"").replace(/\s+/g,"")).join(" "); try { await navigator.clipboard.writeText(`${x.caption}\n\n${tags}`); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
     ok:   d => d.status==="pending" ? {...d, status:"ok_req"} : null,
     no:   d => d.status==="pending" ? {...d, status:"rejected"} : null,
     edit: d => { const f=$("#fb-"+key).value.trim(); if(!f){ toast("Írd be, mit változtassak."); return null } return d.status==="pending" ? {...d, status:"revise", feedback:f} : null },
-    undo: d => ["approved","rejected"].includes(d.status) ? (()=>{ const n={...d, status:"pending"}; delete n.when; return n })() : null,
+    undo: d => ["approved","rejected","revise"].includes(d.status) ? (()=>{ const n={...d, status:"pending"}; delete n.when; delete n.feedback; return n })() : null,
   }[a];
   if (!change) return;
   btn.disabled = true;
   try {
     const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
     if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
-    Object.assign(x, res);
-    runWorkflow("feldolgozo.yml").catch(()=>{});
+    Object.assign(x, res); remember(x);
+    runWorkflow("feldolgozo.yml").catch(e=>{ if (!store.get("hs_dispwarn")) { store.set("hs_dispwarn","1"); setTimeout(()=>toast("Mentve. Az azonnali indításhoz a kulcsnak Actions: Read and write jog kell, így most max. 10 perc."), 3400) } });
     toast({ok:"✅ Jóváhagyva, pár percen belül beütemezem.", no:"❌ Rendben, ez nem kerül ki.", edit:"✏️ Elküldve, Claude átírja.", undo:"↩ Visszavonva, újra jóváhagyásra vár."}[a]);
     render();
   } catch(e){ toast("Hiba: " + e.message); btn.disabled=false }
@@ -291,14 +325,15 @@ function showLogin(msg){
     <label>Kulcs (token)</label><input id="l-token" type="password" placeholder="github_pat_…">
     <div class="row"><button class="ok" id="l-go">Belépés</button></div>
   </div></div>`;
-  $("#l-go").onclick = () => { REPO=$("#l-repo").value.trim(); TOKEN=$("#l-token").value.trim(); if(!REPO||!TOKEN) return toast("Mindkét mező kell."); store.set("hs_repo",REPO); store.set("hs_token",TOKEN); load() };
+  $("#l-go").onclick = () => { REPO=normRepo($("#l-repo").value); TOKEN=$("#l-token").value.trim(); if(!REPO||!TOKEN) return toast("Mindkét mező kell."); store.set("hs_repo",REPO); store.set("hs_token",TOKEN); load() };
 }
 
 $("#refresh").onclick = load;
 $("#make").onclick = async e => { if (!confirmMake()) return; e.target.disabled=true; try { await runWorkflow("napi-videok.yml"); toast("▶ Elindítottam. Kb. 15–30 perc múlva itt lesznek az új videók.") } catch(err){ toast("Hiba: "+err.message) } finally { e.target.disabled=false } };
 function confirmMake(){ const b=$("#make"); if (b.dataset.sure) { delete b.dataset.sure; b.textContent="▶ Gyártás"; return true } b.dataset.sure=1; b.textContent="Biztos? Még egyszer"; setTimeout(()=>{ delete b.dataset.sure; b.textContent="▶ Gyártás" }, 4000); return false }
 const th = store.get("hs_theme"); if (th) document.documentElement.dataset.theme = th;
-setInterval(()=>{ if (TOKEN && document.visibilityState==="visible" && TAB!=="settings") load() }, 120000);
+const typing = () => [...document.querySelectorAll("textarea")].some(t=>t.value.trim() || t===document.activeElement);
+setInterval(()=>{ if (TOKEN && document.visibilityState==="visible" && TAB!=="settings" && !typing()) load() }, 120000);
 if (new URLSearchParams(location.search).has("demo")) demo(); else TOKEN && REPO ? load() : showLogin();
 function demo(){
   const V = "data:video/mp4;base64,";

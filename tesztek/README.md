@@ -1,0 +1,9 @@
+# Tesztek (100 szimulált felhasználó)
+
+- `python3 tesztek/sim100.py . 100` — 100 különböző beállítású és szokású producer 7–10 napja hamis órával,
+  hamis GitHub/YouTube/Meta szerverrel, véletlen hálózati hibákkal és gyártási hibákkal. Ellenőrzi: nincs dupla időpont,
+  nincs posztolás jóváhagyás nélkül, elutasított nem megy ki, nincs dupla feltöltés, nem vész el történet, az
+  esedékes videók kikerülnek, az összesítő egyezik. (Kell hozzá: `pip install requests numpy pycairo pillow`.)
+- `node tesztek/dash100.js docs 100` — 100 felhasználó kattintgat a pulton telefonon, tableten és gépen, lassú,
+  ütköző és hibás GitHub-kapcsolattal. Ellenőrzi: nincs JS-hiba, nincs vízszintes görgetés, nincs XSS, csak
+  szabályos állapotváltások mennek ki, frissítés után nem ugrik vissza a kártya. (Kell hozzá: Playwright.)

@@ -19,6 +19,46 @@
    {
     "type": "cine",
     "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HIS DAD'S SAND",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*WAS ALMOST GONE.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 600,
+      "glass": [
+       0.12,
+       0.04
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 340
+     }
+    ],
+    "narration": "Above his dad, the sand was almost gone."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
     "duration": 2.5,
     "cam": "zoom_in",
     "lines": [
