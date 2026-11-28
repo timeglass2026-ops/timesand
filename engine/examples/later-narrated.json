@@ -1,0 +1,108 @@
+{
+  "title": "Later",
+  "narrator": {
+    "who": "grandpa"
+  },
+  "scenes": [
+    {
+      "type": "room",
+      "duration": 5.0,
+      "label": "AGE 35",
+      "props": [
+        "door_open",
+        "window"
+      ],
+      "actors": [
+        {
+          "who": "dad",
+          "action": "sit_desk",
+          "x": 560,
+          "dir": 1
+        },
+        {
+          "who": "child",
+          "action": "walk_in",
+          "from": 160,
+          "to": 390,
+          "dir": 1,
+          "hold": "ball",
+          "walk_time": 1.4
+        }
+      ],
+      "bubbles": [
+        {
+          "actor": 1,
+          "text": "DAD, PLAY WITH ME?",
+          "at": 1.5,
+          "until": 3.0
+        },
+        {
+          "actor": 0,
+          "text": "LATER, BUDDY.",
+          "at": 3.1
+        }
+      ],
+      "narration": "Every evening, my son asked me to play. And every evening... I said: later.",
+      "mood": "nostalgic"
+    },
+    {
+      "type": "room",
+      "duration": 4.0,
+      "label": "AGE 50",
+      "props": [
+        "door_open",
+        "window",
+        "ball"
+      ],
+      "ball_x": 330,
+      "actors": [
+        {
+          "who": "dad",
+          "action": "sit_phone",
+          "x": 620,
+          "dir": -1
+        },
+        {
+          "who": "teen",
+          "action": "walk_out",
+          "x": 380,
+          "to": -160,
+          "dir": -1,
+          "walk_time": 1.6
+        }
+      ],
+      "bubbles": [
+        {
+          "actor": 1,
+          "text": "LATER, DAD.",
+          "at": 0.5,
+          "until": 2.4
+        }
+      ],
+      "narration": "Then one day... he said it to me.",
+      "mood": "sad"
+    },
+    {
+      "type": "text",
+      "duration": 5.0,
+      "lines": [
+        {
+          "text": "1 HOUR A DAY",
+          "at": 0.2
+        },
+        {
+          "text": "= *15 DAYS* A YEAR",
+          "at": 1.0
+        },
+        {
+          "text": "SPEND IT WITH *THEM.*",
+          "at": 2.2,
+          "size": 56
+        }
+      ],
+      "cta": "FOLLOW FOR MORE OF GRANDPA'S STORIES",
+      "narration": "One hour a day is fifteen days a year. Spend it with them.",
+      "mood": "warm"
+    }
+  ]
+}

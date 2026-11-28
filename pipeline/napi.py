@@ -1,0 +1,275 @@
+"""Grandpa Says - 0 Ft daily pipeline, controlled from the dashboard (docs/index.html on GitHub Pages).
+
+  python pipeline/napi.py gyart      # daily: take the next scripts from forgatokonyvek/, voice, render, store, wait for approval
+  python pipeline/napi.py feldolgoz  # every ~10 min (and right after a dashboard click): book approved videos,
+                                     # publish the ones whose time has come
+  python pipeline/napi.py modosit    # render the rewritten videos (status "rerender") again
+  python pipeline/napi.py proba      # test run: example scripts, nothing stored
+
+Video states (varolista/<key>.json, the dashboard changes them):
+  pending -> ok_req (✅) -> approved (time booked) -> posted
+  pending -> rejected (❌)      pending -> revise (✏️ + feedback) -> rerender (Claude task) -> pending (new version)
+  approved -> pending (↩ undo on the dashboard)
+
+Scripts are written by a scheduled Claude task (subscription, see CLAUDE_FELADAT.md) into forgatokonyvek/,
+and change requests are rewritten by the same task. If ANTHROPIC_API_KEY is set, the paid API is used instead.
+Settings: config.json (edited on the dashboard), then env vars.
+"""
+import datetime as dt, glob, json, os, pathlib, random, sys
+from zoneinfo import ZoneInfo
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "engine"))
+sys.path.insert(0, str(ROOT / "pipeline"))
+OUT = ROOT / "out"
+QUEUE = ROOT / "varolista"
+HISTORY = ROOT / "tortenetek" / "elozmenyek.json"
+SCRIPTS = ROOT / "forgatokonyvek"
+API = bool(os.environ.get("ANTHROPIC_API_KEY"))
+ON_GITHUB = bool(os.environ.get("GITHUB_REPOSITORY") and os.environ.get("GITHUB_TOKEN"))
+
+
+def load_json(p, default):
+    try:
+        return json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+
+CFG = load_json(ROOT / "config.json", {})
+TZ = CFG.get("timezone") or os.environ.get("TIMEZONE", "Europe/Budapest")
+SLOTS = CFG.get("post_times") or [s.strip() for s in os.environ.get("POST_TIMES", "08:00,13:00,19:30").split(",") if s.strip()]
+COUNT = int(CFG.get("videos_per_day") or os.environ.get("VIDEOS_PER_DAY", len(SLOTS)))
+AUTO = bool(CFG.get("auto_approve", os.environ.get("AUTO_APPROVE", "").lower() in ("1", "true", "igen", "yes")))
+VOICE = bool(CFG.get("voice", os.environ.get("VOICE", "on").lower() not in ("off", "false", "nem", "no")))
+CLAUDE_RUNS = CFG.get("claude_runs") or os.environ.get("CLAUDE_RUNS", "reggel 4 és délután 4 körül")
+
+
+# ---------------------------------------------------------------- state
+def save_json(p, obj):
+    p = pathlib.Path(p); p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def items():
+    return [load_json(p, {}) for p in sorted(glob.glob(str(QUEUE / "20*.json")))]
+
+
+def save_item(it):
+    it["updated"] = now().strftime("%Y-%m-%dT%H:%M:%S")
+    save_json(QUEUE / f"{it['key']}.json", it)
+
+
+def now():
+    return dt.datetime.now(ZoneInfo(TZ))
+
+
+def add_history(title):
+    h = load_json(HISTORY, [])
+    h.append({"date": now().date().isoformat(), "title": title})
+    save_json(HISTORY, h)
+
+
+def notify(text):
+    print("ÉRTESÍTÉS:", text)
+    if ON_GITHUB:
+        import github
+        github.notify(text)
+
+
+INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "when", "published", "errors",
+                "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration")
+
+
+def write_status():
+    """One summary file the dashboard reads in a single request (it writes the per-video files itself)."""
+    from posztolo import enabled
+    limit = (now() - dt.timedelta(days=45)).date().isoformat()
+    vids = [{k: i[k] for k in INDEX_FIELDS if k in i} for i in items() if i.get("key", "") >= limit]
+    new = {"stock": len(list(SCRIPTS.glob("*.json"))), "checked": now().strftime("%Y-%m-%dT%H:%M:%S"),
+           "platforms": enabled(), "videos": vids}
+    old = load_json(QUEUE / "_index.json", {})
+    same = {k: v for k, v in old.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}
+    if same and old.get("checked", "") > (now() - dt.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%S"):
+        return  # nothing changed: no commit every 10 minutes
+    save_json(QUEUE / "_index.json", new)
+
+
+# ---------------------------------------------------------------- making a video
+def make_video(v: dict, name: str, test=False) -> str:
+    import grandpa_engine as ge
+    OUT.mkdir(exist_ok=True)
+    ge.validate(v["script"])  # before spending time on the voice
+    audio = None
+    if not test and VOICE:
+        from hang import speak_scenes
+        audio = speak_scenes([s.get("narration", "") for s in v["script"]["scenes"]], str(OUT), name)
+    mp4 = str(OUT / f"{name}.mp4")
+    info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6))
+    v["duration"] = round(info.get("duration", 0), 1)
+    return mp4
+
+
+def offer(it, mp4):
+    """Store the video and put it on the dashboard for approval (or book it right away with auto-approve)."""
+    name = f"{it['key']}-v{it['version']}.mp4"
+    if ON_GITHUB:
+        import github
+        it["video_url"] = github.upload_video(mp4, name)
+    else:
+        it["video_url"] = mp4  # local test
+    it["status"] = "pending"
+    it.pop("when", None)
+    save_item(it)
+    if AUTO:
+        approve(it)
+
+
+# ---------------------------------------------------------------- scheduling and publishing
+def next_slot():
+    n = now()
+    used = {i.get("when") for i in items() if i.get("status") in ("approved", "posted")}
+    for day in range(0, 30):
+        for sl in SLOTS:
+            h, m = map(int, sl.split(":"))
+            t = (n + dt.timedelta(days=day)).replace(hour=h, minute=m, second=0, microsecond=0)
+            iso = t.strftime("%Y-%m-%dT%H:%M:%S")
+            if t >= n + dt.timedelta(minutes=5) and iso not in used:
+                return iso
+    raise RuntimeError("no free slot in the next 30 days")
+
+
+def approve(it):
+    """Book the next free time slot. feldolgoz publishes it when that time comes."""
+    it["status"], it["when"] = "approved", next_slot()
+    save_item(it)
+    return it["when"]
+
+
+def publish_due():
+    from posztolo import enabled, publish
+    n = now().strftime("%Y-%m-%dT%H:%M:%S")
+    for it in items():
+        if it.get("status") != "approved" or it.get("when", "9") > n:
+            continue
+        mp4 = str(OUT / f"{it['key']}-v{it['version']}.mp4")
+        if not os.path.exists(mp4):
+            OUT.mkdir(exist_ok=True)
+            import github
+            github.download(it["video_url"], mp4)
+        done = it.setdefault("published", {})
+        errors = it.setdefault("errors", {})
+        for p in enabled():
+            if p in done or errors.get(p, {}).get("tries", 0) >= 3:
+                continue
+            try:
+                done[p] = publish(it, mp4, p)
+                errors.pop(p, None)
+            except Exception as e:
+                er = errors.setdefault(p, {"tries": 0}); er["tries"] += 1; er["last"] = str(e)[:300]
+                if er["tries"] >= 3:
+                    notify(f"⚠️ **{it['title']}**: {p} feltöltés 3 próbálkozás után sem sikerült.\n\n`{er['last']}`")
+            save_item(it)
+        if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in enabled()):
+            continue  # try the rest on the next run
+        it["status"] = "posted"; it["posted_at"] = n; save_item(it)
+        write_status()
+        links = "\n".join(f"- {p}: {u}" for p, u in done.items()) or "- (egy platform sincs még beállítva)"
+        notify(f"🚀 Kint van: **{it['title']}**\n{links}\n- TikTok: töltsd le a pultról, és tedd fel kézzel")
+
+
+# ---------------------------------------------------------------- commands
+def take_scripts(n):
+    """Next n scripts from forgatokonyvek/ (oldest first); the files are removed once used."""
+    import grandpa_engine as ge
+    out = []
+    for p in sorted(SCRIPTS.glob("*.json")):
+        if len(out) >= n:
+            break
+        v = load_json(p, None)
+        p.unlink()
+        try:
+            ge.validate(v["script"]); out.append(v)
+        except Exception as e:
+            print("hibás forgatókönyv kihagyva:", p.name, e)
+    if len(out) < n and API:
+        from forgatokonyv import write_stories
+        out += write_stories(n - len(out), [h["title"] for h in load_json(HISTORY, [])])
+    left = len(list(SCRIPTS.glob("*.json")))
+    if left < 2 * n:
+        notify(f"ℹ️ Már csak {left} történet van tartalékban. A Claude-feladat a következő futáskor újakat ír."
+               if left else "⚠️ Elfogytak a történetek. Szólj Claude-nak, vagy várd meg a Claude-feladat következő futását.")
+    return out
+
+
+def gyart(test=False):
+    today = now().date().isoformat()
+    if test:
+        examples = [load_json(p, {}) for p in sorted((ROOT / "engine" / "examples").glob("hourglass*.json"))]
+        videos = [{"title": e.get("title", "Example"), "caption": "Test caption.", "hashtags": ["test"], "script": e} for e in examples][:COUNT]
+    else:
+        videos = take_scripts(COUNT)
+    made = []
+    for i, v in enumerate(videos):
+        key = f"{today}-{i+1}"
+        while (QUEUE / f"{key}.json").exists():  # second run on the same day
+            key += "b"
+        mp4 = make_video(v, f"{key}-v1", test)
+        print("kész:", key, v["title"], mp4)
+        if test:
+            continue
+        it = dict(v, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
+        save_item(it); add_history(v["title"])
+        offer(it, mp4); made.append(it["title"])
+    if made and not test:
+        notify(("✅ Automatikusan beütemezve" if AUTO else "🎬 Jóváhagyásra vár") + f" ({len(made)}): " + ", ".join(f"**{t}**" for t in made))
+        if ON_GITHUB:
+            import github
+            github.cleanup()
+    if not test:
+        write_status()
+
+
+def feldolgoz():
+    """Applies the dashboard's clicks and publishes what is due. Light: needs only `requests`."""
+    for it in items():
+        if it.get("status") == "ok_req":
+            approve(it)
+            print("beütemezve:", it["key"], it["when"])
+    try:
+        publish_due()
+    except Exception as e:
+        notify(f"⚠️ Közzétételi hiba: `{str(e)[:300]}`")
+    write_status()
+    need = any(i.get("status") == "rerender" or (API and i.get("status") == "revise") for i in items())
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"need_render={'true' if need else 'false'}\n")
+    print("módosítandó:", need)
+
+
+def modosit():
+    for it in items():
+        st = it.get("status")
+        if st == "revise" and API:
+            from forgatokonyv import revise_story
+            base = {k: it[k] for k in ("title", "caption", "hashtags", "script")}
+            try:
+                it.update(revise_story(base, it["feedback"])); st = "rerender"
+            except Exception as e:
+                it["status"] = "pending"; it["note"] = f"Nem sikerült átírni: {e}"; save_item(it)
+                continue
+        if st != "rerender":
+            continue
+        it["version"] += 1
+        it["last_feedback"] = it.pop("feedback", None)
+        mp4 = make_video(it, f"{it['key']}-v{it['version']}")
+        offer(it, mp4)
+        add_history(it["title"])
+        notify(f"✏️ Elkészült az új változat: **{it['title']}** (v{it['version']})")
+        print("új változat:", it["key"], it["version"])
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "proba"
+    {"gyart": gyart, "feldolgoz": feldolgoz, "figyel": feldolgoz, "modosit": modosit, "proba": lambda: gyart(test=True)}[cmd]()

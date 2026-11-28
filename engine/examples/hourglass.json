@@ -1,0 +1,274 @@
+{
+ "title": "The Hourglass",
+ "slogan": [
+  "YOU ONLY HAVE ONE LIFE.",
+  "*DON'T MISS IT.*"
+ ],
+ "scenes": [
+  {
+   "type": "cine",
+   "set": "city_dusk",
+   "duration": 2.5,
+   "cam": "zoom_in",
+   "lines": [
+    {
+     "text": "WHAT IF YOU COULD SEE",
+     "at": 0.1,
+     "size": 52
+    },
+    {
+     "text": "HOW MUCH TIME",
+     "at": 0.4,
+     "size": 52
+    },
+    {
+     "text": "*YOU HAVE LEFT?*",
+     "at": 0.7,
+     "size": 64
+    }
+   ],
+   "lines_y": 330,
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "stand_cane",
+     "x": 540,
+     "dir": 1
+    }
+   ],
+   "narration": "What if you could see how much time you have left with the people you love?"
+  },
+  {
+   "type": "cine",
+   "set": "bedroom_dawn",
+   "duration": 2.5,
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 420,
+     "dir": 1,
+     "glass": 0.8
+    }
+   ],
+   "narration": "One morning, Tom woke up and saw an hourglass above his head."
+  },
+  {
+   "type": "cine",
+   "set": "kitchen_morning",
+   "duration": 2.5,
+   "cam": "pan_right",
+   "actors": [
+    {
+     "who": "mom",
+     "action": "stand",
+     "x": 260,
+     "dir": 1,
+     "glass": [
+      0.7,
+      0.62
+     ]
+    },
+    {
+     "who": "child",
+     "action": "hold_ball",
+     "x": 520,
+     "dir": 1,
+     "glass": [
+      0.5,
+      0.42
+     ]
+    },
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 800,
+     "dir": -1
+    }
+   ],
+   "narration": "Then above everyone he loved. All slowly running out."
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "duration": 2.5,
+   "cam": "zoom_out",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "sit_desk",
+     "x": 330,
+     "dir": 1,
+     "glass": [
+      0.7,
+      0.45
+     ]
+    }
+   ],
+   "narration": "At work, the sand kept falling."
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "duration": 2.5,
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "sit_phone",
+     "x": 560,
+     "dir": -1,
+     "glass": [
+      0.45,
+      0.15
+     ],
+     "glass_color": "red"
+    }
+   ],
+   "narration": "On his phone, even faster."
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "label": "MOM",
+   "duration": 2.5,
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "grandma",
+     "action": "sit_armchair",
+     "x": 330,
+     "dir": 1,
+     "glass": 0.1,
+     "glass_color": "red"
+    },
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 760,
+     "dir": -1
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": 0,
+     "text": "YOU CAME!",
+     "at": 1.6
+    }
+   ],
+   "narration": "Then he visited his mother. Her hourglass was almost empty."
+  },
+  {
+   "type": "cine",
+   "set": "park_day",
+   "duration": 2.5,
+   "cam": "pan_right",
+   "actors": [
+    {
+     "who": "grandma",
+     "action": "walk_in",
+     "from": -150,
+     "to": 380,
+     "dir": 1,
+     "walk_time": 2.2,
+     "glass": [
+      0.1,
+      0.45
+     ],
+     "glass_color": "green"
+    },
+    {
+     "who": "dad",
+     "action": "walk_in",
+     "from": -330,
+     "to": 560,
+     "dir": 1,
+     "walk_time": 2.2
+    }
+   ],
+   "narration": "So he put the phone down and started showing up."
+  },
+  {
+   "type": "cine",
+   "set": "beach_day",
+   "duration": 2.5,
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "mom",
+     "action": "stand",
+     "x": 340,
+     "dir": 1,
+     "glass": [
+      0.6,
+      0.9
+     ],
+     "glass_color": "green"
+    },
+    {
+     "who": "child",
+     "action": "hold_ball",
+     "x": 540,
+     "dir": 1,
+     "glass": [
+      0.4,
+      0.8
+     ],
+     "glass_color": "green"
+    },
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 740,
+     "dir": -1
+    }
+   ],
+   "narration": "The hourglasses weren't counting down. They were waiting to be filled."
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "label": "TODAY",
+   "duration": 2.5,
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "sit_armchair",
+     "x": 560,
+     "dir": -1
+    }
+   ],
+   "narration": "Today, Tom is old. And he regrets nothing."
+  },
+  {
+   "type": "cine",
+   "set": "park_sunset",
+   "duration": 2.5,
+   "cam": "zoom_out",
+   "lines": [
+    {
+     "text": "NOBODY SEES THEIR",
+     "at": 0.3,
+     "size": 56
+    },
+    {
+     "text": "*HOURGLASS.*",
+     "at": 0.8,
+     "size": 72
+    }
+   ],
+   "lines_y": 330,
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "stand_cane",
+     "x": 400,
+     "dir": 1
+    }
+   ],
+   "narration": "You can't see yours. But it's there. So don't wait."
+  }
+ ]
+}

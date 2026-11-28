@@ -1,0 +1,66 @@
+"""Offline 'old grandpa' voice: Kokoro TTS (open source, Apache-2.0) + pitch/age processing.
+
+    from grandpa_voice import speak
+    speak("Every evening my son asked me to play.", "line.wav")
+
+Needs: pip install kokoro-onnx soundfile; ffmpeg; model files (about 350 MB) from
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+(kokoro-v1.0.onnx, voices-v1.0.bin). Set KOKORO_DIR or put them next to this file.
+This is a free stand-in. A cloned or designed ElevenLabs voice sounds more human.
+"""
+import os, subprocess, tempfile
+import numpy as np
+
+_K = None
+VOICE = "am_onyx"      # deepest built-in male voice (median pitch about 87 Hz)
+SPEED = 0.84           # slower, like an old man
+PITCH = 0.93           # about 1.25 semitones lower
+
+def _model():
+    global _K
+    if _K is None:
+        from kokoro_onnx import Kokoro
+        d = os.environ.get("KOKORO_DIR", os.path.dirname(os.path.abspath(__file__)))
+        _K = Kokoro(os.path.join(d, "kokoro-v1.0.onnx"), os.path.join(d, "voices-v1.0.bin"))
+    return _K
+
+def speak(text, out_wav, voice=VOICE, speed=SPEED, pitch=PITCH, seed=0):
+    import soundfile as sf
+    a, sr = _model().create(text, voice=voice, speed=speed, lang="en-us")
+    a = a.astype(np.float32)
+    # light breath/gravel: band-limited noise that follows the voice loudness
+    rng = np.random.default_rng(seed)
+    env = np.convolve(np.abs(a), np.ones(240) / 240, "same")
+    noise = np.convolve(rng.normal(0, 1, len(a)), np.ones(3) / 3, "same")
+    a = a + noise * env * 0.18
+    a = np.tanh(a * 1.6) / np.tanh(1.6)          # soft saturation = a little rasp
+    tmp = tempfile.mktemp(suffix=".wav")
+    sf.write(tmp, a, sr)
+    af = (f"asetrate={int(sr * pitch)},aresample={sr},atempo={1 / pitch:.4f},"
+          "vibrato=f=5.2:d=0.05,"                        # slight old-age tremor
+          "equalizer=f=110:t=q:w=1.2:g=5,equalizer=f=250:t=q:w=1:g=2,"
+          "equalizer=f=3200:t=q:w=1.5:g=-3,highpass=f=60,"
+          "acompressor=threshold=0.1:ratio=3:attack=10:release=200,"
+          "aecho=0.85:0.5:35|70:0.10|0.05,"              # small warm room
+          "apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
+    os.remove(tmp)
+    return out_wav
+
+if __name__ == "__main__":
+    import sys
+    speak(sys.argv[1], sys.argv[2])
+
+
+def narrate(text, out_wav, voice="am_michael", speed=1.15):
+    """Pleasant, clear male narrator (no ageing effects), slightly brisk."""
+    import soundfile as sf
+    a, sr = _model().create(text, voice=voice, speed=speed, lang="en-us")
+    tmp = tempfile.mktemp(suffix=".wav")
+    sf.write(tmp, a.astype(np.float32), sr)
+    af = ("equalizer=f=140:t=q:w=1.2:g=3,equalizer=f=4500:t=q:w=1.5:g=1.5,highpass=f=70,"
+          "acompressor=threshold=0.12:ratio=2.5:attack=10:release=180,"
+          "aecho=0.88:0.4:28:0.06,apad=pad_dur=0.1,loudnorm=I=-15:TP=-1.5")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
+    os.remove(tmp)
+    return out_wav

@@ -1,0 +1,1148 @@
+"""Grandpa Says - faceless white-figure story video renderer.
+
+Usage as a library:
+    from grandpa_engine import render
+    render(script_dict, "out.mp4", scene_audio=["s1.mp3", None, ...], seed=3)
+
+Command line:
+    python3 grandpa_engine.py script.json out.mp4 [--seed N] [--audio a.mp3,,c.mp3]
+
+Script format: see SCRIPT_FORMAT.md next to this file.
+Dependencies: pycairo, numpy, ffmpeg on PATH.
+"""
+import json, math, os, subprocess, sys, tempfile, wave, random
+import numpy as np
+import cairo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import front_grandpa as FG
+import cine as CINE
+
+W, H, FPS = 1080, 1920, 30
+FLOOR = 1240
+MONO = "DejaVu Sans Mono"
+SANS = "DejaVu Sans"
+SR = 44100
+
+ACTIONS = {"narrate", "stand", "stand_cane", "sit_armchair", "sit_phone", "sit_desk", "walk_in", "walk_out", "look_up", "hold_ball"}
+WHO = {"grandpa", "dad", "mom", "child", "grandma", "teen"}
+PROPS = {"lamp", "window", "door", "door_open", "ball", "rug", "photo", "clock_wall", "empty_chair"}
+LIMITS = dict(max_scenes=16, max_actors=3, max_bubbles=3, max_bubble_chars=28, max_label_chars=24,
+              max_line_chars=22, max_lines=4, max_narration_chars=140, min_duration=2.0, max_duration=12.0)
+
+# ---------------------------------------------------------------- helpers
+def ease(t):
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
+
+def lerp(a, b, t):
+    return a + (b - a) * t
+
+def hexrgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+
+class Style:
+    def __init__(self, seed):
+        r = random.Random(seed)
+        lamps = ["#ffb35c", "#ffc27a", "#ffa94d", "#ffd08f", "#ff9f6b"]
+        walls = [("#201a16", "#0b0908"), ("#1a1a1f", "#09090b"), ("#1e1812", "#0a0806"), ("#16191c", "#08090a")]
+        self.lamp = hexrgb(r.choice(lamps))
+        self.wall_top, self.wall_bot = map(hexrgb, r.choice(walls))
+        self.accent = hexrgb(r.choice(["#f2aa4c", "#ffc46b", "#ff9e5e"]))
+        self.jitter = r.uniform(-40, 40)
+        self.window_side = r.choice([-1, 1])
+        self.key = r.choice([0, 2, -3, 5, -2])
+        self.prog = r.choice([[0, -4, 3, -2], [0, 5, -4, -2], [0, -2, -4, -5]])
+        self.rng = r
+
+# ---------------------------------------------------------------- figure
+BASE = dict(T=150, N=18, R=34, Th=105, Sh=105, U=85, F=80, w=26)
+
+def vec(a, L, d):
+    r = math.radians(a)
+    return (d * math.sin(r) * L, math.cos(r) * L)
+
+def walk_pose(ph):
+    s = math.sin(ph)
+    return dict(torso=178, head=0,
+                lth=24 * s, rth=-24 * s,
+                lsh=24 * s - 22 * max(0, -math.cos(ph)), rsh=-24 * s - 22 * max(0, math.cos(ph)),
+                lua=-18 * s, rua=18 * s, lfa=-18 * s + 18, rfa=18 * s + 18)
+
+POSES = {
+    "stand": dict(torso=180, head=0, lth=3, rth=-3, lsh=3, rsh=-3, lua=6, rua=-4, lfa=12, rfa=4),
+    "stand_cane": dict(torso=172, head=-6, lth=6, rth=-4, lsh=4, rsh=-4, lua=-4, rua=28, lfa=6, rfa=40),
+    "sit": dict(torso=176, head=-4, lth=90, rth=86, lsh=2, rsh=-4, lua=22, rua=16, lfa=82, rfa=76),
+    "sit_hunch": dict(torso=170, head=-14, lth=90, rth=86, lsh=2, rsh=-4, lua=24, rua=18, lfa=84, rfa=78),
+    "sit_phone": dict(torso=172, head=-22, lth=90, rth=86, lsh=2, rsh=-4, lua=22, rua=18, lfa=140, rfa=132),
+    "sit_up": dict(torso=180, head=6, lth=90, rth=86, lsh=2, rsh=-4, lua=20, rua=14, lfa=80, rfa=74),
+    "sit_desk": dict(torso=166, head=-10, lth=90, rth=86, lsh=2, rsh=-4, lua=36, rua=32, lfa=96, rfa=92),
+    "hold_ball": dict(torso=180, head=-4, lth=3, rth=-3, lsh=3, rsh=-3, lua=8, rua=24, lfa=12, rfa=70),
+}
+
+def mix_pose(a, b, t):
+    return {k: lerp(a[k], b[k], t) for k in a}
+
+def look(who):
+    if who == "child":
+        return dict(s=0.6, head_k=1.25)
+    if who == "teen":
+        return dict(s=0.85, head_k=1.05)
+    return dict(s=1.0, head_k=1.0)
+
+def figure_points(pose, hip, d, s, head_k):
+    B = {k: v * s for k, v in BASE.items()}
+    B["R"] *= head_k
+    hx, hy = hip
+    def add(p, v):
+        return (p[0] + v[0], p[1] + v[1])
+    neck = add(hip, vec(pose["torso"], B["T"], d))
+    head = add(neck, vec(pose["torso"] + pose["head"], B["N"] + B["R"], d))
+    sh = add(hip, vec(pose["torso"], B["T"] * 0.9, d))
+    P = dict(hip=hip, neck=neck, head=head, sh=sh, B=B)
+    for side in "lr":
+        k = add(hip, vec(pose[side + "th"], B["Th"], d))
+        P[side + "knee"] = k
+        P[side + "foot"] = add(k, vec(pose[side + "sh"], B["Sh"], d))
+        e = add(sh, vec(pose[side + "ua"], B["U"], d))
+        P[side + "elb"] = e
+        P[side + "hand"] = add(e, vec(pose[side + "fa"], B["F"], d))
+    return P
+
+def limb(ctx, pts, w, col, hi=None, d=1):
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    ctx.set_source_rgba(*col)
+    ctx.set_line_width(w)
+    ctx.move_to(*pts[0])
+    for p in pts[1:]:
+        ctx.line_to(*p)
+    ctx.stroke()
+    if hi:
+        ctx.set_source_rgba(*hi)
+        ctx.set_line_width(w * 0.38)
+        off = -w * 0.18
+        ctx.move_to(pts[0][0] + off, pts[0][1] + off * 0.3)
+        for p in pts[1:]:
+            ctx.line_to(p[0] + off, p[1] + off * 0.3)
+        ctx.stroke()
+
+def draw_figure(ctx, f, mode, style):
+    """mode: 'glow' | 'main'"""
+    P = figure_points(f["pose"], f["hip"], f["dir"], f["s"], f["head_k"])
+    B = P["B"]; w = B["w"]; d = f["dir"]
+    who = f["who"]
+    if mode == "glow":
+        lr, lg, lb = style.lamp
+        for extra, a in ((34, 0.035), (20, 0.05), (10, 0.07)):
+            for chain in (("hip", "neck"), ("lhand", "lelb", "sh", "relb", "rhand"),
+                          ("lfoot", "lknee", "hip", "rknee", "rfoot")):
+                limb(ctx, [P[c] for c in chain], w + extra * f["s"], (lr, lg, lb, a))
+            ctx.set_source_rgba(lr, lg, lb, a)
+            ctx.arc(*P["head"], B["R"] + extra * 0.5 * f["s"], 0, 2 * math.pi); ctx.fill()
+        return
+    back = (0.66, 0.64, 0.61, 1); backhi = (0.76, 0.74, 0.71, 1)
+    main = (0.86, 0.84, 0.81, 1); mainhi = (1, 0.99, 0.97, 1)
+    # back limbs (left side is far side)
+    limb(ctx, [P["lhip"] if "lhip" in P else P["hip"], P["lknee"], P["lfoot"]], w, back, backhi)
+    limb(ctx, [P["sh"], P["lelb"], P["lhand"]], w * 0.92, back, backhi)
+    # torso
+    limb(ctx, [P["hip"], P["neck"]], w * 1.5, main, mainhi)
+    if who in ("dad",):
+        ctx.set_source_rgba(0.78, 0.16, 0.14, 1); ctx.set_line_width(7 * f["s"])
+        nx, ny = P["neck"]; hx, hy = P["hip"]
+        fx = d * w * 0.45
+        ctx.move_to(nx + fx, ny + 12 * f["s"]); ctx.line_to(lerp(nx, hx, 0.55) + fx, lerp(ny, hy, 0.55)); ctx.stroke()
+    if who in ("mom", "grandma"):
+        # simple skirt silhouette
+        hx, hy = P["hip"]
+        ctx.set_source_rgba(*main)
+        ctx.move_to(hx - 30 * f["s"], hy - 30 * f["s"]); ctx.line_to(hx + 30 * f["s"], hy - 30 * f["s"])
+        ctx.line_to(hx + 48 * f["s"], hy + 40 * f["s"]); ctx.line_to(hx - 48 * f["s"], hy + 40 * f["s"]); ctx.close_path(); ctx.fill()
+    limb(ctx, [P["hip"], P["rknee"], P["rfoot"]], w, main, mainhi)
+    # head (sphere shading)
+    hx, hy = P["head"]; R = B["R"]
+    g = cairo.RadialGradient(hx - R * 0.35 * -d, hy - R * 0.4, R * 0.1, hx, hy, R * 1.05)
+    g.add_color_stop_rgb(0, 1, 0.99, 0.97); g.add_color_stop_rgb(1, 0.72, 0.70, 0.67)
+    ctx.set_source(g); ctx.arc(hx, hy, R, 0, 2 * math.pi); ctx.fill()
+    if who in ("grandpa",):
+        # fluffy full beard: overlapping puffs on the lower front of the face, hanging below the chin
+        puffs = [(0.55, 0.45, 0.42), (0.25, 0.7, 0.45), (-0.1, 0.62, 0.4), (0.45, 0.85, 0.4),
+                 (0.12, 1.02, 0.42), (0.35, 1.25, 0.32), (0.75, 0.62, 0.3)]
+        for pass_, col, grow in ((0, (0.52, 0.49, 0.45, 0.9), 3.5), (1, None, 0)):
+            for px, py, pr in puffs:
+                cx, cy, rr = hx + d * R * px, hy + R * py, R * pr + grow
+                if col:
+                    ctx.set_source_rgba(*col)
+                else:
+                    bg = cairo.RadialGradient(cx - d * rr * 0.3, cy - rr * 0.4, rr * 0.1, cx, cy, rr)
+                    bg.add_color_stop_rgb(0, 0.99, 0.98, 0.95); bg.add_color_stop_rgb(1, 0.84, 0.82, 0.78)
+                    ctx.set_source(bg)
+                ctx.arc(cx, cy, rr, 0, 2 * math.pi); ctx.fill()
+        if f.get("talk", 0) > 0.03:
+            mo = f["talk"]
+            ctx.save(); ctx.translate(hx + d * R * 0.7, hy + R * 0.52); ctx.scale(R * 0.2, R * (0.05 + 0.16 * mo))
+            ctx.set_source_rgba(0.18, 0.12, 0.1, 0.9); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+        # moustache
+        ctx.set_source_rgba(0.6, 0.57, 0.53, 1); ctx.set_line_width(3)
+        ctx.move_to(hx + d * R * 0.4, hy + R * 0.3); ctx.curve_to(hx + d * R * 0.65, hy + R * 0.22, hx + d * R * 0.85, hy + R * 0.3, hx + d * R * 0.98, hy + R * 0.42)
+        ctx.stroke()
+        # glasses
+        ctx.set_source_rgba(0.25, 0.22, 0.2, 1); ctx.set_line_width(3)
+        ctx.arc(hx + d * R * 0.62, hy - R * 0.08, R * 0.2, 0, 2 * math.pi); ctx.stroke()
+        ctx.move_to(hx + d * R * 0.42, hy - R * 0.1); ctx.line_to(hx - d * R * 0.2, hy - R * 0.16); ctx.stroke()
+    if who in ("grandma", "mom"):
+        ctx.set_source_rgba(0.9, 0.88, 0.85, 1)
+        ctx.arc(hx - d * R * 0.55, hy - R * 0.55, R * 0.42, 0, 2 * math.pi); ctx.fill()
+    if who == "teen":
+        # headphones
+        ctx.set_source_rgba(0.2, 0.2, 0.22, 1); ctx.set_line_width(5)
+        ctx.arc(hx, hy, R * 1.08, math.pi * 1.05, math.pi * 1.95); ctx.stroke()
+    # front arm
+    limb(ctx, [P["sh"], P["relb"], P["rhand"]], w * 0.92, main, mainhi)
+    # items in hand
+    if f.get("cane"):
+        x, y = P["rhand"]
+        ctx.set_source_rgba(0.45, 0.3, 0.18, 1); ctx.set_line_width(9)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.move_to(x, y); ctx.line_to(x + d * 18, FLOOR - 4); ctx.stroke()
+        ctx.arc(x - d * 10, y, 12, math.pi, 2 * math.pi if d > 0 else math.pi); ctx.stroke()
+    if f.get("phone"):
+        x, y = P["rhand"]
+        ctx.set_source_rgba(0.1, 0.1, 0.12, 1)
+        ctx.rectangle(x - 10, y - 26, 20, 34); ctx.fill()
+        g = cairo.RadialGradient(x, y - 10, 2, x, y - 10, 160 * f["s"])
+        g.add_color_stop_rgba(0, 0.55, 0.75, 1, 0.55); g.add_color_stop_rgba(1, 0.55, 0.75, 1, 0)
+        ctx.set_source(g); ctx.arc(x, y - 10, 160 * f["s"], 0, 2 * math.pi); ctx.fill()
+    if f.get("ball_hand"):
+        x, y = P["rhand"]
+        ball(ctx, x + d * 14 * f["s"], y - 10 * f["s"], 22 * f["s"])
+    return P
+
+# ---------------------------------------------------------------- props
+def ball(ctx, x, y, r=22):
+    g = cairo.RadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r)
+    g.add_color_stop_rgb(0, 1, 0.45, 0.4); g.add_color_stop_rgb(1, 0.6, 0.06, 0.06)
+    ctx.set_source(g); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(1, 0.9, 0.85, 0.6); ctx.set_line_width(2)
+    ctx.arc(x, y, r * 0.75, -0.3, 1.2); ctx.stroke()
+
+def rounded(ctx, x, y, w, h, r):
+    ctx.new_sub_path()
+    ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0)
+    ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi)
+    ctx.arc(x + r, y + r, r, math.pi, 3 * math.pi / 2)
+    ctx.close_path()
+
+WOOD = (0.24, 0.17, 0.12, 1); WOOD_HI = (0.33, 0.24, 0.17, 1)
+FABRIC = (0.2, 0.22, 0.26, 1)
+
+def armchair(ctx, hipx, hipy, d):
+    bx = hipx - d * 58
+    # legs
+    ctx.set_source_rgba(*WOOD)
+    for lx in (bx, hipx + d * 92):
+        ctx.rectangle(lx - 6, hipy + 40, 12, FLOOR - hipy - 40); ctx.fill()
+    # back
+    ctx.set_source_rgba(*FABRIC)
+    rounded(ctx, min(bx - d * 18, bx + d * 18) - 14, hipy - 240, 56, 290, 18); ctx.fill()
+    # seat
+    rounded(ctx, min(bx, hipx + d * 110) - 10, hipy + 8, 168 + 20, 46, 12); ctx.fill()
+    # arm rest frame
+    ctx.set_source_rgba(*WOOD_HI)
+    ctx.set_line_width(14); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.move_to(bx, hipy - 58); ctx.line_to(hipx + d * 88, hipy - 58); ctx.stroke()
+    ctx.move_to(hipx + d * 88, hipy - 58); ctx.line_to(hipx + d * 92, hipy + 40); ctx.stroke()
+
+def office_chair(ctx, hipx, hipy, d):
+    ctx.set_source_rgba(*WOOD)
+    ctx.rectangle(hipx - 50, hipy + 14, 100, 16); ctx.fill()
+    for lx in (hipx - 44, hipx + 38):
+        ctx.rectangle(lx, hipy + 28, 9, FLOOR - hipy - 28); ctx.fill()
+    ctx.rectangle(hipx - d * 52 - 5, hipy - 170, 11, 190); ctx.fill()
+
+def desk(ctx, hipx, hipy, d, t, style):
+    top = hipy - 62
+    x0 = hipx + d * 70; x1 = hipx + d * 330
+    xa, xb = min(x0, x1), max(x0, x1)
+    ctx.set_source_rgba(*WOOD_HI); ctx.rectangle(xa, top, xb - xa, 16); ctx.fill()
+    ctx.set_source_rgba(*WOOD)
+    for lx in (xa + 14, xb - 26):
+        ctx.rectangle(lx, top + 16, 12, FLOOR - top - 16); ctx.fill()
+    # laptop
+    lx = hipx + d * 150
+    ctx.set_source_rgba(0.55, 0.56, 0.6, 1); ctx.rectangle(min(lx, lx + d * 110), top - 7, 110, 7); ctx.fill()
+    ctx.set_line_width(7); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    sx, sy = lx + d * 110, top - 7
+    ex, ey = sx - d * 26, top - 100
+    ctx.move_to(sx, sy); ctx.line_to(ex, ey); ctx.stroke()
+    flick = 0.5 + 0.08 * math.sin(t * 9) + 0.05 * math.sin(t * 23)
+    g = cairo.RadialGradient(ex, ey + 40, 5, ex, ey + 40, 260)
+    g.add_color_stop_rgba(0, 0.45, 0.65, 1, flick); g.add_color_stop_rgba(1, 0.45, 0.65, 1, 0)
+    ctx.set_source(g); ctx.arc(ex, ey + 40, 260, 0, 2 * math.pi); ctx.fill()
+    # papers
+    ctx.set_source_rgba(0.85, 0.83, 0.78, 1)
+    ctx.rectangle(hipx + d * 280 - 25, top - 4, 50, 4); ctx.fill()
+
+def lamp(ctx, x, style, t, on=True, h=560):
+    top = FLOOR - h
+    ctx.set_source_rgba(0.2, 0.18, 0.16, 1)
+    ctx.rectangle(x - 4, top, 8, FLOOR - top); ctx.fill()
+    ctx.rectangle(x - 40, FLOOR - 10, 80, 10); ctx.fill()
+    lr, lg, lb = style.lamp
+    ctx.move_to(x - 48, top); ctx.line_to(x + 48, top); ctx.line_to(x + 70, top + 80); ctx.line_to(x - 70, top + 80); ctx.close_path()
+    if on:
+        ctx.set_source_rgba(min(1, lr + 0.1), min(1, lg + 0.15), min(1, lb + 0.25), 1); ctx.fill()
+    else:
+        ctx.set_source_rgba(0.3, 0.27, 0.24, 1); ctx.fill()
+
+def lamp_light(ctx, x, style, t, strength=1.0, h=560):
+    top = FLOOR - h
+    lr, lg, lb = style.lamp
+    fl = strength * (0.95 + 0.04 * math.sin(t * 2.3) + 0.02 * math.sin(t * 7.1))
+    g = cairo.RadialGradient(x, top + 60, 20, x, top + 300, 900)
+    g.add_color_stop_rgba(0, lr, lg, lb, 0.42 * fl); g.add_color_stop_rgba(0.5, lr, lg, lb, 0.12 * fl); g.add_color_stop_rgba(1, lr, lg, lb, 0)
+    ctx.set_source(g); ctx.rectangle(0, 0, W, H); ctx.fill()
+    # light cone downward
+    ctx.move_to(x - 70, top + 80); ctx.line_to(x + 70, top + 80); ctx.line_to(x + 330, FLOOR); ctx.line_to(x - 330, FLOOR); ctx.close_path()
+    g2 = cairo.LinearGradient(0, top + 80, 0, FLOOR)
+    g2.add_color_stop_rgba(0, lr, lg, lb, 0.16 * fl); g2.add_color_stop_rgba(1, lr, lg, lb, 0.03 * fl)
+    ctx.set_source(g2); ctx.fill()
+
+def window(ctx, x, y, t):
+    w, h = 220, 250
+    ctx.set_source_rgba(0.04, 0.06, 0.12, 1); ctx.rectangle(x, y, w, h); ctx.fill()
+    rng = random.Random(4)
+    for _ in range(18):
+        sx, sy = x + rng.uniform(8, w - 8), y + rng.uniform(8, h - 8)
+        a = 0.4 + 0.4 * math.sin(t * rng.uniform(1, 3) + rng.uniform(0, 6))
+        ctx.set_source_rgba(1, 1, 1, a); ctx.arc(sx, sy, rng.uniform(1, 2.2), 0, 2 * math.pi); ctx.fill()
+    mx, my = x + w * 0.68, y + h * 0.3
+    ctx.set_source_rgba(1, 0.97, 0.85, 1); ctx.arc(mx, my, 20, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(0.04, 0.06, 0.12, 1); ctx.arc(mx + 9, my - 6, 18, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(0.22, 0.18, 0.15, 1); ctx.set_line_width(10)
+    ctx.rectangle(x, y, w, h); ctx.stroke()
+    ctx.set_line_width(6)
+    ctx.move_to(x + w / 2, y); ctx.line_to(x + w / 2, y + h); ctx.move_to(x, y + h / 2); ctx.line_to(x + w, y + h / 2); ctx.stroke()
+
+def door(ctx, x, style, open_=False):
+    w, h = 180, 430
+    y = FLOOR - h
+    ctx.set_source_rgba(0.16, 0.13, 0.11, 1); ctx.rectangle(x - 10, y - 10, w + 20, h + 10); ctx.fill()
+    if open_:
+        lr, lg, lb = style.lamp
+        dg = cairo.LinearGradient(x, 0, x + w, 0); dg.add_color_stop_rgba(0, lr * 0.8, lg * 0.7, lb * 0.55, 0.75); dg.add_color_stop_rgba(1, lr * 0.5, lg * 0.42, lb * 0.32, 0.6)
+        ctx.set_source(dg); ctx.rectangle(x, y, w, h); ctx.fill()
+        ctx.set_source_rgba(0.2, 0.17, 0.14, 1)
+        ctx.move_to(x, y); ctx.line_to(x + 60, y + 30); ctx.line_to(x + 60, FLOOR - 10); ctx.line_to(x, FLOOR); ctx.close_path(); ctx.fill()
+    else:
+        ctx.set_source_rgba(0.24, 0.2, 0.17, 1); ctx.rectangle(x, y, w, h); ctx.fill()
+        ctx.set_source_rgba(0.3, 0.26, 0.22, 1); ctx.set_line_width(3)
+        ctx.rectangle(x + 20, y + 24, w - 40, h * 0.4); ctx.stroke()
+        ctx.rectangle(x + 20, y + h * 0.5, w - 40, h * 0.42); ctx.stroke()
+        ctx.set_source_rgba(0.7, 0.6, 0.4, 1); ctx.arc(x + w - 24, y + h * 0.52, 6, 0, 2 * math.pi); ctx.fill()
+
+def rug(ctx, x):
+    ctx.set_source_rgba(0.18, 0.12, 0.1, 0.9)
+    ctx.save(); ctx.translate(x, FLOOR + 14); ctx.scale(320, 26); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.fill()
+
+def photo(ctx, x, y):
+    ctx.set_source_rgba(0.3, 0.24, 0.18, 1); ctx.rectangle(x, y, 110, 130); ctx.fill()
+    ctx.set_source_rgba(0.75, 0.7, 0.6, 1); ctx.rectangle(x + 10, y + 10, 90, 110); ctx.fill()
+    ctx.set_source_rgba(0.5, 0.45, 0.4, 1)
+    for cx, r in ((x + 38, 13), (x + 70, 10)):
+        ctx.arc(cx, y + 50, r, 0, 2 * math.pi); ctx.fill()
+        ctx.rectangle(cx - r * 0.8, y + 50 + r, r * 1.6, 45); ctx.fill()
+
+def wall_clock(ctx, x, y, t, speed=1.0):
+    r = 60
+    ctx.set_source_rgba(0.85, 0.8, 0.7, 1); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(0.25, 0.2, 0.16, 1); ctx.set_line_width(6); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.stroke()
+    for frac, L, wd in (((t * speed) / 720, r * 0.5, 6), ((t * speed) / 60, r * 0.78, 4)):
+        a = frac * 2 * math.pi
+        ctx.set_line_width(wd); ctx.move_to(x, y); ctx.line_to(x + L * math.sin(a), y - L * math.cos(a)); ctx.stroke()
+
+def empty_chair(ctx, x, style, t):
+    ctx.set_source_rgba(*WOOD_HI)
+    ctx.rectangle(x - 45, FLOOR - 150, 90, 14); ctx.fill()
+    ctx.rectangle(x - 45, FLOOR - 136, 10, 136); ctx.fill(); ctx.rectangle(x + 35, FLOOR - 136, 10, 136); ctx.fill()
+    ctx.rectangle(x - 45, FLOOR - 320, 10, 180); ctx.fill()
+    ctx.rectangle(x - 45, FLOOR - 320, 70, 12); ctx.fill()
+
+# ---------------------------------------------------------------- text
+def spaced_text(ctx, text, cx, y, size, color, bold=True, spacing=0.18, font=MONO, alpha=1.0):
+    ctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
+    ctx.set_font_size(size)
+    sp = size * spacing
+    widths = [ctx.text_extents(ch).x_advance for ch in text]
+    total = sum(widths) + sp * (len(text) - 1)
+    x = cx - total / 2
+    for ch, wd in zip(text, widths):
+        ctx.set_source_rgba(0, 0, 0, 0.55 * alpha); ctx.move_to(x + 2, y + 3); ctx.show_text(ch)
+        ctx.set_source_rgba(*color, alpha); ctx.move_to(x, y); ctx.show_text(ch)
+        x += wd + sp
+    return total
+
+def rich_line(ctx, line, cx, y, size, base, accent, alpha, spacing=0.12):
+    """*word* parts in accent colour."""
+    parts = []
+    hl = False
+    for i, seg in enumerate(line.split("*")):
+        if seg:
+            parts.append((seg, i % 2 == 1))
+    ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(size)
+    sp = size * spacing
+    chars = [(ch, h) for seg, h in parts for ch in seg]
+    widths = [ctx.text_extents(ch).x_advance for ch, _ in chars]
+    total = sum(widths) + sp * (len(chars) - 1)
+    x = cx - total / 2
+    for (ch, h), wd in zip(chars, widths):
+        ctx.set_source_rgba(0, 0, 0, 0.6 * alpha); ctx.move_to(x + 2, y + 3); ctx.show_text(ch)
+        ctx.set_source_rgba(*(accent if h else base), alpha); ctx.move_to(x, y); ctx.show_text(ch)
+        x += wd + sp
+    return total
+
+def wrap(ctx, text, maxw):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if ctx.text_extents(t).x_advance > maxw and cur:
+            lines.append(cur); cur = w
+        else:
+            cur = t
+    if cur:
+        lines.append(cur)
+    return lines
+
+def subtitle(ctx, text, alpha, t_in_scene, dur, y0=1530):
+    if not text:
+        return
+    ctx.select_font_face(SANS, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(44)
+    lines = wrap(ctx, text, 900)
+    words_total = len(text.split())
+    # karaoke-style: words light up across the first 85% of the scene
+    lit = int(words_total * min(1, (t_in_scene / max(0.1, dur * 0.85)))) + 1
+    y = y0
+    k = 0
+    for ln in lines:
+        ws = ln.split()
+        widths = [ctx.text_extents(w + " ").x_advance for w in ws]
+        x = W / 2 - sum(widths) / 2
+        for w, wd in zip(ws, widths):
+            on = k < lit
+            ctx.set_source_rgba(0, 0, 0, 0.7 * alpha); ctx.move_to(x + 2, y + 3); ctx.show_text(w)
+            ctx.set_source_rgba(1, 1, 1, (1.0 if on else 0.38) * alpha); ctx.move_to(x, y); ctx.show_text(w)
+            x += wd; k += 1
+        y += 58
+
+def bubble(ctx, text, hx, hy, alpha, pop):
+    ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    size = 34
+    ctx.set_font_size(size)
+    tw = ctx.text_extents(text).x_advance + len(text) * 2
+    bw, bh = tw + 48, 70
+    bx = max(30, min(W - 30 - bw, hx - bw / 2))
+    by = hy - 150
+    ctx.save()
+    cx, cy = bx + bw / 2, by + bh / 2
+    sc = 0.6 + 0.4 * pop
+    ctx.translate(cx, cy); ctx.scale(sc, sc); ctx.translate(-cx, -cy)
+    ctx.set_source_rgba(0.98, 0.97, 0.94, alpha)
+    rounded(ctx, bx, by, bw, bh, 22); ctx.fill()
+    tx = max(bx + 30, min(bx + bw - 30, hx))
+    ctx.move_to(tx - 14, by + bh - 2); ctx.line_to(tx + 14, by + bh - 2); ctx.line_to(tx + 4, by + bh + 26); ctx.close_path(); ctx.fill()
+    x = bx + 24
+    for ch in text:
+        ctx.set_source_rgba(0.08, 0.07, 0.07, alpha); ctx.move_to(x, by + 47); ctx.show_text(ch)
+        x += ctx.text_extents(ch).x_advance + 2
+    ctx.restore()
+
+# ---------------------------------------------------------------- scene logic
+def default_x(i, n):
+    return {1: [560], 2: [380, 720], 3: [260, 560, 840]}[n][i]
+
+def actor_state(a, i, n, t, dur, style):
+    who = a.get("who", "grandpa")
+    act = a.get("action", "stand")
+    d = a.get("dir", 1 if i == 0 and n > 1 else -1)
+    lk = look(who)
+    s = lk["s"]
+    x = a.get("x", default_x(i, n) + style.jitter * 0.5)
+    stand_y = FLOOR - (BASE["Th"] + BASE["Sh"]) * s - BASE["w"] * s * 0.5
+    sit_y = FLOOR - BASE["Sh"] * s - BASE["w"] * s * 0.5 - 4
+    st = dict(who=who, dir=d, s=s, head_k=lk["head_k"], furniture=None)
+    if who == "grandpa" and act in ("stand", "stand_cane", "walk_in", "walk_out"):
+        st["cane"] = True
+    if act in ("walk_in", "walk_out"):
+        frm = a.get("from", -150 if d > 0 else W + 150)
+        to = a.get("to", x)
+        if act == "walk_out":
+            frm, to = a.get("from", x), a.get("to", W + 150 if d > 0 else -150)
+        wt = a.get("walk_time", min(2.2, dur * 0.6))
+        p = ease(t / wt) if act == "walk_in" else ease((t - (dur - wt)) / wt)
+        cx = lerp(frm, to, p)
+        moving = 0 < p < 1
+        ph = (cx / (70 * s))
+        pose = walk_pose(ph) if moving else dict(POSES["stand"])
+        if not moving and a.get("hold") == "ball":
+            pose = dict(POSES["hold_ball"])
+        if moving and a.get("hold") == "ball":
+            pose["rua"], pose["rfa"] = 24, 70
+        bob = -5 * abs(math.cos(ph)) * s if moving else 0
+        if who == "grandpa":
+            pose["torso"] = 172
+        st.update(hip=(cx, stand_y + bob), pose=pose)
+        st["ball_hand"] = a.get("hold") == "ball"
+        return st
+    if act in ("stand", "stand_cane", "hold_ball"):
+        pose = dict(POSES["stand_cane" if (who == "grandpa" or act == "stand_cane") else ("hold_ball" if act == "hold_ball" else "stand")])
+        pose["torso"] += 1.2 * math.sin(t * 1.3 + i)
+        st.update(hip=(x, stand_y + 1.5 * math.sin(t * 1.3 + i)), pose=pose)
+        st["ball_hand"] = act == "hold_ball" or a.get("hold") == "ball"
+        return st
+    if act in ("sit_armchair", "sit_phone", "look_up"):
+        if act == "sit_phone":
+            pose = dict(POSES["sit_phone"]); st["phone"] = True
+        elif act == "look_up":
+            k = ease((t - a.get("at", dur * 0.5)) / 0.8)
+            pose = mix_pose(POSES["sit_phone"], POSES["sit_up"], k)
+            st["phone"] = k < 0.5
+        else:
+            pose = dict(POSES["sit_hunch" if who == "grandpa" else "sit"])
+        pose["torso"] += 1.5 * math.sin(t * 1.1 + i)  # breathing / rocking
+        st.update(hip=(x, sit_y), pose=pose, furniture="armchair")
+        return st
+    if act == "narrate":
+        amp = getattr(style, "amp", 0.0)
+        gest = getattr(style, "gesture", 0.0)
+        pose = dict(POSES["sit_up"])
+        pose["torso"] = 176 + 1.5 * math.sin(t * 1.1) + 2 * gest
+        pose["head"] = 4 + 4 * amp + 2 * math.sin(t * 0.7)
+        pose["rua"] = lerp(16, 40, gest); pose["rfa"] = lerp(74, 120 + 10 * math.sin(t * 3), gest)
+        st.update(hip=(x, sit_y), pose=pose, furniture="armchair", talk=amp)
+        return st
+    if act == "sit_desk":
+        pose = dict(POSES["sit_desk"])
+        typing = math.sin(t * 18) * 6
+        pose["rfa"] += typing; pose["lfa"] -= typing
+        st.update(hip=(x, sit_y), pose=pose, furniture="desk")
+        return st
+    raise ValueError("unknown action " + act)
+
+def validate(script):
+    errs = []
+    sc = script.get("scenes", [])
+    if not 1 <= len(sc) <= LIMITS["max_scenes"]:
+        errs.append("scene count must be 1-%d" % LIMITS["max_scenes"])
+    for k, s in enumerate(sc):
+        p = "scene %d: " % k
+        if s.get("type", "room") not in ("room", "text", "cine"):
+            errs.append(p + "type must be room, text or cine")
+        if s.get("type") == "cine" and s.get("set") not in CINE.SETS:
+            errs.append(p + "cine scene needs set, one of " + ", ".join(CINE.SETS))
+        if s.get("cam", "auto") not in ("auto", "still", "zoom_in", "zoom_out", "pan_left", "pan_right"):
+            errs.append(p + "bad cam")
+        for a in s.get("actors", []):
+            if len(str(a.get("tag", ""))) > 14: errs.append(p + "tag too long")
+        for a in s.get("actors", []):
+            if a.get("who", "grandpa") not in WHO: errs.append(p + "bad who " + str(a.get("who")))
+            if a.get("action", "stand") not in ACTIONS: errs.append(p + "bad action " + str(a.get("action")))
+        if len(s.get("actors", [])) > LIMITS["max_actors"]: errs.append(p + "too many actors")
+        for pr in s.get("props", []):
+            if pr not in PROPS: errs.append(p + "bad prop " + pr)
+        for b in s.get("bubbles", []):
+            if len(b.get("text", "")) > LIMITS["max_bubble_chars"]: errs.append(p + "bubble too long")
+        if "mood" in s and s["mood"] not in FG.MOODS: errs.append(p + "bad mood " + str(s["mood"]))
+        if len(s.get("label", "")) > LIMITS["max_label_chars"]: errs.append(p + "label too long")
+        if len(s.get("narration", "")) > LIMITS["max_narration_chars"]: errs.append(p + "narration too long")
+        lines = s.get("lines", [])
+        if len(lines) > LIMITS["max_lines"]: errs.append(p + "too many lines")
+        for ln in lines:
+            if len(ln.get("text", "").replace("*", "")) > LIMITS["max_line_chars"]: errs.append(p + "line too long: " + ln.get("text", ""))
+        dur = s.get("duration", 4)
+        if not LIMITS["min_duration"] <= dur <= LIMITS["max_duration"]: errs.append(p + "duration out of range")
+    if errs:
+        raise ValueError("; ".join(errs))
+
+# ---------------------------------------------------------------- background
+def make_background(style, scene):
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(surf)
+    g = cairo.LinearGradient(0, 0, 0, FLOOR)
+    g.add_color_stop_rgb(0, *[c * 0.6 for c in style.wall_bot]); g.add_color_stop_rgb(0.55, *style.wall_top); g.add_color_stop_rgb(1, *style.wall_top)
+    ctx.set_source(g); ctx.rectangle(0, 0, W, FLOOR); ctx.fill()
+    g = cairo.LinearGradient(0, FLOOR, 0, H)
+    g.add_color_stop_rgb(0, *[c * 0.8 for c in style.wall_top]); g.add_color_stop_rgb(0.4, *style.wall_bot); g.add_color_stop_rgb(1, 0, 0, 0)
+    ctx.set_source(g); ctx.rectangle(0, FLOOR, W, H - FLOOR); ctx.fill()
+    if scene.get("type", "room") == "room":
+        # baseboard + floor line
+        ctx.set_source_rgba(0.5, 0.45, 0.4, 0.25); ctx.set_line_width(2)
+        ctx.move_to(0, FLOOR); ctx.line_to(W, FLOOR); ctx.stroke()
+    else:
+        lr, lg, lb = style.lamp
+        ctx.set_source_rgba(lr, lg, lb, 0.35); ctx.set_line_width(2)
+        ctx.move_to(90, FLOOR); ctx.line_to(W - 90, FLOOR); ctx.stroke()
+    return surf
+
+def shifted_bg(bg):
+    """Room background with the floor line moved down to the narrator's floor."""
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(surf)
+    ctx.set_source_surface(bg, 0, NARR_SHIFT); ctx.paint()
+    ctx.set_source_surface(bg, 0, 0); ctx.rectangle(0, 0, W, NARR_SHIFT + 10); ctx.fill()
+    return surf
+
+def vignette():
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(surf)
+    g = cairo.RadialGradient(W / 2, H * 0.5, H * 0.25, W / 2, H * 0.5, H * 0.75)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.75)
+    ctx.set_source(g); ctx.paint()
+    return surf
+
+# ---------------------------------------------------------------- frame
+def draw_scene_content(ctx, scene, t, dur, style, mirror=False):
+    """Everything that stands on the floor (also drawn mirrored for the reflection)."""
+    props = scene.get("props", [])
+    actors = scene.get("actors", [])
+    n = max(1, len(actors))
+    states = [actor_state(a, i, n, t, dur, style) for i, a in enumerate(actors)]
+    lamp_x = scene.get("lamp_x", None)
+    if "lamp" in props:
+        lamp_x = lamp_x or (900 if style.window_side > 0 else 170)
+        lamp(ctx, lamp_x, style, t, h=scene.get("lamp_h", 560))
+    if "door" in props or "door_open" in props:
+        door(ctx, 70 if style.window_side > 0 else W - 250, style, "door_open" in props)
+    if "empty_chair" in props:
+        empty_chair(ctx, scene.get("chair_x", 820 if style.window_side < 0 else 260), style, t)
+    for st in states:
+        if st["furniture"] == "armchair":
+            armchair(ctx, st["hip"][0], st["hip"][1], st["dir"])
+        if st["furniture"] == "desk":
+            office_chair(ctx, st["hip"][0], st["hip"][1], st["dir"])
+    for st in states:
+        draw_figure(ctx, st, "glow", style)
+    pts = []
+    for st in states:
+        pts.append(draw_figure(ctx, st, "main", style))
+    for st in states:
+        if st["furniture"] == "desk":
+            desk(ctx, st["hip"][0], st["hip"][1], st["dir"], t, style)
+    if "ball" in props:
+        bx = scene.get("ball_x", 440)
+        ball(ctx, bx, FLOOR - 20, 20)
+    return states, pts
+
+NARR_SHIFT = 230          # narrator's floor sits this much lower than FLOOR
+PANEL = (70, 280, 940, 600)   # memory panel x, y, w, h
+PANEL_SRC_Y = 600        # top of the room area shown inside the panel
+
+def draw_room(ctx, bg, scene, t, dur, style, gt, room_bg=True):
+    """Room scene at full size in its own coordinates; returns figure points."""
+    if room_bg:
+        ctx.set_source_surface(bg); ctx.paint()
+    props = scene.get("props", [])
+    if scene.get("type", "room") == "room":
+        if "window" in props:
+            window(ctx, 640 if style.window_side > 0 else 230, 560, t)
+        if "photo" in props:
+            photo(ctx, 300 if style.window_side > 0 else 650, 640)
+        if "clock_wall" in props:
+            wall_clock(ctx, 540, 520, gt, scene.get("clock_speed", 60))
+        if "rug" in props:
+            rug(ctx, 560)
+        if "lamp" in props:
+            lx = scene.get("lamp_x") or (900 if style.window_side > 0 else 170)
+            lamp_light(ctx, lx, style, t, h=scene.get("lamp_h", 560))
+    ctx.save()
+    ctx.rectangle(0, FLOOR, W, H - FLOOR); ctx.clip()
+    ctx.push_group()
+    ctx.translate(0, 2 * FLOOR); ctx.scale(1, -1)
+    draw_scene_content(ctx, scene, t, dur, style)
+    ctx.pop_group_to_source()
+    m = cairo.LinearGradient(0, FLOOR, 0, FLOOR + 380)
+    m.add_color_stop_rgba(0, 0, 0, 0, 0.22); m.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.mask(m)
+    ctx.restore()
+    states, pts = draw_scene_content(ctx, scene, t, dur, style)
+    for bb in scene.get("bubbles", []):
+        at, until = bb.get("at", 0.5), bb.get("until", dur)
+        if at <= t <= until and bb.get("actor", 0) < len(pts):
+            P = pts[bb.get("actor", 0)]
+            pop = ease((t - at) / 0.25)
+            al = min(pop, ease((until - t) / 0.2)) if until < dur else pop
+            bubble(ctx, bb["text"], P["head"][0], P["head"][1] - P["B"]["R"], al, pop)
+    return pts
+
+def narrator_scene(script, style):
+    n = script.get("narrator")
+    if not n:
+        return None
+    who = n.get("who", "grandpa") if isinstance(n, dict) else "grandpa"
+    return {"type": "room", "props": ["lamp", "rug"], "lamp_x": 920 if style.window_side > 0 else 160, "lamp_h": 420,
+            "actors": [], "front": who}
+
+CLOUD_C = (540, 575)
+CLOUD_R = (440, 270)
+INTRO = 1.4   # seconds of "grandpa pops in" before the first scene (narrator mode)
+
+def cloud_path(ctx, grow=0.0, sc=1.0):
+    """Thought cloud = central ellipse + bumps around the rim (union by nonzero winding)."""
+    cx, cy = CLOUD_C
+    rx, ry = CLOUD_R[0] * sc, CLOUD_R[1] * sc
+    ctx.new_path()
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(rx * 0.92 + grow, ry * 0.88 + grow); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
+    n = 16
+    for i in range(n):
+        a = i / n * 2 * math.pi
+        r = (70 + 22 * math.sin(i * 2.3)) * sc + grow
+        ctx.new_sub_path()
+        ctx.arc(cx + math.cos(a) * rx * 0.9, cy + math.sin(a) * ry * 0.88, r, 0, 2 * math.pi)
+
+def thought_dots(ctx, k, style):
+    # little bubbles rising from grandpa's head to the cloud (k: 0..1 how many are visible)
+    dots = [(690, 905, 13), (745, 858, 20), (800, 805, 28)]
+    for i, (x, y, r) in enumerate(dots):
+        a = ease((k * 3) - i)
+        if a <= 0:
+            continue
+        rr = r * (0.4 + 0.6 * a) * (1 + 0.15 * math.sin((1 - a) * 9))
+        ctx.set_source_rgba(0.95, 0.92, 0.86, a); ctx.arc(x, y, rr + 5, 0, 2 * math.pi); ctx.fill()
+        ctx.set_source_rgba(0.12, 0.1, 0.09, a); ctx.arc(x, y, rr, 0, 2 * math.pi); ctx.fill()
+
+def elastic(x):
+    if x <= 0:
+        return 0.0
+    return 1 - math.exp(-6.5 * x) * math.cos(11 * x)
+
+def draw_narrator(ctx, base_bg, narr, scene, t, style, gt, look=0.0):
+    stype = scene.get("type", "room")
+    ctx.set_source_surface(base_bg); ctx.paint()
+    ctx.save(); ctx.translate(0, NARR_SHIFT)
+    draw_room(ctx, None, narr, gt, 999, style, gt, room_bg=False)
+    mood = scene.get("mood", {"room": "nostalgic", "intro": "smile"}.get(stype, "warm"))
+    gest = getattr(style, "gesture", 0.0)
+    if stype == "intro":
+        gest = ease((t - 0.45) / 0.3) * (1 - ease((t - 1.1) / 0.3))   # a little wave hello
+    face = FG.face_state(gt, getattr(style, "amp", 0.0), gest, mood,
+                         getattr(style, "prev_mood", None), t / 0.7, look_panel=look)
+    pop = elastic((gt - 0.1) / 1.0) if gt < 1.6 else 1.0
+    ctx.save()
+    ctx.translate(W / 2, FLOOR); ctx.scale(max(0.001, pop), max(0.001, pop)); ctx.translate(-W / 2, -FLOOR)
+    ctx.save(); ctx.rectangle(0, FLOOR, W, H); ctx.clip(); ctx.push_group()
+    ctx.translate(0, 2 * FLOOR); ctx.scale(1, -1)
+    FG.draw_front_grandpa(ctx, W / 2, FLOOR, gt, face)
+    ctx.pop_group_to_source()
+    m = cairo.LinearGradient(0, FLOOR, 0, FLOOR + 300)
+    m.add_color_stop_rgba(0, 0, 0, 0, 0.2); m.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.mask(m); ctx.restore()
+    FG.draw_front_grandpa(ctx, W / 2, FLOOR, gt, face, glow=style.lamp)
+    ctx.restore()
+    if 0.05 < gt < 0.9:   # sparkles when he pops in
+        lr, lg, lb = style.lamp
+        u = (gt - 0.05) / 0.85
+        for i in range(10):
+            a = i / 10 * 2 * math.pi
+            rr = 140 + 260 * ease(u)
+            x, y = W / 2 + math.cos(a) * rr, FLOOR - 230 + math.sin(a) * rr * 0.8
+            ctx.set_source_rgba(min(1, lr + .2), min(1, lg + .2), min(1, lb + .3), (1 - u) * 0.9)
+            ctx.arc(x, y, 7 * (1 - u) + 2, 0, 2 * math.pi); ctx.fill()
+    ctx.restore()
+
+DENIM = (0.17, 0.24, 0.38)
+
+def fmt_num(n):
+    return "{:,}".format(int(round(n)))
+
+def cam_transform(ctx, scene, t, dur, idx):
+    cam = scene.get("cam", "auto")
+    if cam == "auto":
+        cam = ["zoom_in", "pan_left", "zoom_out", "pan_right"][idx % 4]
+    p = ease(t / max(dur, 0.1))
+    z, dx = 1.0, 0.0
+    if cam == "zoom_in": z = 1.0 + 0.09 * p
+    elif cam == "zoom_out": z = 1.09 - 0.09 * p
+    elif cam == "pan_left": z, dx = 1.08, 35 - 70 * p
+    elif cam == "pan_right": z, dx = 1.08, -35 + 70 * p
+    ctx.translate(W / 2 + dx, H * 0.55); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
+
+def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
+    name = scene["set"]
+    seed = getattr(style, "seed", 0)
+    rim = CINE.LIGHT.get(name, (1, 0.8, 0.6))
+    ctx.save()
+    cam_transform(ctx, scene, t, dur, idx)
+    CINE.draw_back(ctx, name, t, seed)
+    content = {"actors": scene.get("actors", []), "props": [p for p in scene.get("props", []) if p in ("ball", "empty_chair")]}
+    for k in ("ball_x", "chair_x"):
+        if k in scene: content[k] = scene[k]
+    def group():
+        ctx.push_group()
+        st, pts = draw_scene_content(ctx, content, t, dur, style)
+        return ctx.pop_group(), st, pts
+    pat, states, pts = group()
+    # reflection on the floor
+    ctx.save(); ctx.rectangle(-200, FLOOR, W + 400, H); ctx.clip()
+    ctx.translate(0, 2 * FLOOR); ctx.scale(1, -1)
+    ctx.set_source_rgba(*((0.1, 0.12, 0.18) if name in CINE.DAY_SETS else rim), 0.18 if name in CINE.DAY_SETS else 0.10); ctx.mask(pat)
+    ctx.restore()
+    # rim light (offset copy) + silhouette
+    side = -1 if name in ("living_evening", "hospital_night", "office_night") else 1
+    ctx.save(); ctx.translate(side * -3.5, -2); ctx.set_source_rgba(*rim, 0.9); ctx.mask(pat); ctx.restore()
+    ctx.set_source_rgb(*((0.13, 0.15, 0.22) if name in CINE.DAY_SETS else CINE.SIL)); ctx.mask(pat)
+    # glows that belong on top of silhouettes (phones, laptops) + grandpa details
+    for st, P in zip(states, pts):
+        if st.get("phone"):
+            x, y = P["rhand"]; rr = 170 * st["s"]
+            g = cairo.RadialGradient(x, y - 10, 2, x, y - 10, rr)
+            g.add_color_stop_rgba(0, 0.6, 0.8, 1, 0.75); g.add_color_stop_rgba(1, 0.6, 0.8, 1, 0)
+            ctx.set_source(g); ctx.arc(x, y - 10, rr, 0, 2 * math.pi); ctx.fill()
+            ctx.set_source_rgb(0.75, 0.88, 1); ctx.rectangle(x - 9, y - 25, 18, 30); ctx.fill()
+        if st.get("furniture") == "desk":
+            hx, hy = st["hip"]; ex = hx + st["dir"] * 236; ey = hy - 62 - 100
+            g = cairo.RadialGradient(ex, ey + 40, 4, ex, ey + 40, 300)
+            g.add_color_stop_rgba(0, 0.5, 0.7, 1, 0.55 + 0.06 * math.sin(t * 9)); g.add_color_stop_rgba(1, 0.5, 0.7, 1, 0)
+            ctx.set_source(g); ctx.arc(ex, ey + 40, 300, 0, 2 * math.pi); ctx.fill()
+        if st["who"] == "grandpa":
+            B = P["B"]; w = B["w"]
+            # bib overalls: denim legs + bib + straps
+            limb(ctx, [P["hip"], P["lknee"], P["lfoot"]], w * 0.92, DENIM + (1,))
+            limb(ctx, [P["hip"], P["rknee"], P["rfoot"]], w * 0.92, DENIM + (1,))
+            nx, ny = P["neck"]; hx, hy = P["hip"]
+            bx, by = lerp(hx, nx, 0.62), lerp(hy, ny, 0.62)
+            limb(ctx, [(hx, hy), (bx, by)], w * 1.38, DENIM + (1,))
+            ctx.set_source_rgba(*DENIM, 1); ctx.set_line_width(6)
+            ctx.move_to(bx, by); ctx.line_to(*P["sh"]); ctx.stroke()
+            ctx.set_source_rgb(0.85, 0.7, 0.35); ctx.arc(bx, by + 4, 4.5, 0, 2 * math.pi); ctx.fill()
+            # white beard
+            hx2, hy2 = P["head"]; R = B["R"]; d = st["dir"]
+            for px, py, pr in ((0.55, 0.45, 0.42), (0.25, 0.7, 0.45), (-0.1, 0.62, 0.4), (0.45, 0.85, 0.4), (0.12, 1.02, 0.42), (0.35, 1.25, 0.32)):
+                cx_, cy_ = hx2 + d * R * px, hy2 + R * py
+                g = cairo.RadialGradient(cx_ - d * 3, cy_ - 4, 1, cx_, cy_, R * pr)
+                g.add_color_stop_rgb(0, 0.97, 0.96, 0.93); g.add_color_stop_rgb(1, 0.72, 0.7, 0.68)
+                ctx.set_source(g); ctx.arc(cx_, cy_, R * pr, 0, 2 * math.pi); ctx.fill()
+    # hourglasses / number tags floating above heads
+    for a, st, P in zip(scene.get("actors", []), states, pts):
+        if "glass" in a:
+            gv = a["glass"]
+            lvl = lerp(gv[0], gv[1], ease((t - 0.3) / max(0.5, dur * 0.7))) if isinstance(gv, list) else float(gv)
+            col = {"red": (1, 0.4, 0.32), "green": (0.5, 1, 0.62), "gold": (1, 0.8, 0.4)}.get(a.get("glass_color", "gold"))
+            hx, hy = P["head"]; R = P["B"]["R"]
+            hourglass(ctx, hx, hy - R - 75 + 4 * math.sin(t * 2), max(0.0, min(1.0, lvl)), col, t, ease((t - 0.15) / 0.4),
+                      pulse=a.get("glass_color") == "red")
+        txt = None
+        if "count" in a:
+            c0, c1 = a["count"]
+            txt = fmt_num(lerp(c0, c1, ease((t - 0.3) / max(0.5, dur * 0.6)))) + a.get("tag_suffix", " H")
+        elif "tag" in a:
+            txt = str(a["tag"])
+        if txt:
+            hx, hy = P["head"]; R = P["B"]["R"]
+            col = {"red": (1, 0.35, 0.3), "green": (0.45, 1, 0.6), "gold": (1, 0.8, 0.35)}.get(a.get("tag_color", "gold"))
+            pulse = 1 + (0.06 * math.sin(t * 6) if a.get("tag_color") == "red" else 0)
+            al = ease((t - 0.2) / 0.4)
+            ctx.save(); ctx.translate(hx, hy - R - 70 + 4 * math.sin(t * 2)); ctx.scale(pulse, pulse)
+            CINE._rad(ctx, 0, -10, 110, col, 0.25 * al)
+            spaced_text(ctx, txt, 0, 0, 40, col, alpha=al, spacing=0.08)
+            ctx.restore()
+    for bb in scene.get("bubbles", []):
+        at, until = bb.get("at", 0.5), bb.get("until", dur)
+        if at <= t <= until and bb.get("actor", 0) < len(pts):
+            P = pts[bb.get("actor", 0)]
+            pop = ease((t - at) / 0.25)
+            al = min(pop, ease((until - t) / 0.2)) if until < dur else pop
+            bubble(ctx, bb["text"], P["head"][0], P["head"][1] - P["B"]["R"] - (60 if any("tag" in x or "count" in x or "glass" in x for x in scene.get("actors", [])) else 0), al, pop)
+    CINE.draw_front(ctx, name, t, seed)
+    ctx.restore()
+
+def hourglass(ctx, x, y, level, col, t, alpha, pulse=False):
+    """level 1 = top bulb full (lots of time left), 0 = empty"""
+    sc = 1 + (0.05 * math.sin(t * 6) if pulse else 0)
+    ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc)
+    CINE._rad(ctx, 0, 0, 90, col, 0.22 * alpha)
+    w, h = 26, 40
+    def bulb(top):
+        s_ = -1 if top else 1
+        ctx.move_to(-w, s_ * h); ctx.curve_to(-w, s_ * h * 0.35, -4, s_ * 6, 0, 0)
+        ctx.curve_to(4, s_ * 6, w, s_ * h * 0.35, w, s_ * h); ctx.close_path()
+    ctx.set_source_rgba(1, 1, 1, 0.12 * alpha); bulb(True); bulb(False); ctx.fill()
+    # sand: top bulb holds `level`, bottom holds the rest
+    ctx.save(); bulb(True); ctx.clip()
+    ctx.set_source_rgba(*col, alpha); ctx.rectangle(-w, -h * level, 2 * w, h * level); ctx.fill(); ctx.restore()
+    ctx.save(); bulb(False); ctx.clip()
+    lo = 1 - level
+    ctx.set_source_rgba(*col, alpha)
+    ctx.move_to(-w, h); ctx.line_to(w, h); ctx.line_to(w, h - h * lo * 0.8); ctx.line_to(0, h - h * lo * 1.1); ctx.line_to(-w, h - h * lo * 0.8); ctx.close_path(); ctx.fill()
+    ctx.restore()
+    if 0.01 < level < 0.99:   # falling stream
+        ctx.set_source_rgba(*col, alpha * (0.6 + 0.4 * math.sin(t * 20))); ctx.rectangle(-1.5, 0, 3, h * 0.9); ctx.fill()
+    ctx.set_source_rgba(0.92, 0.88, 0.8, alpha); ctx.set_line_width(3)
+    bulb(True); bulb(False); ctx.stroke()
+    ctx.set_line_width(6); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.move_to(-w - 6, -h - 3); ctx.line_to(w + 6, -h - 3); ctx.move_to(-w - 6, h + 3); ctx.line_to(w + 6, h + 3); ctx.stroke()
+    ctx.restore()
+
+def draw_end(ctx, scene, t, dur, style, gt):
+    CINE.draw_back(ctx, "space_time", gt, getattr(style, "seed", 0))
+    ctx.set_source_rgba(0, 0, 0, 0.55); ctx.paint()
+    lines = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
+    y = 1380
+    for i, ln in enumerate(lines):
+        a = ease((t - 0.2 - i * 0.7) / 0.5)
+        if a > 0:
+            rich_line(ctx, ln, W / 2, y + (1 - a) * 16, 60 if i == 0 else 76, (0.97, 0.94, 0.88), style.accent, a, spacing=0.1)
+        y += 110
+
+def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, base_bg=None):
+    stype = scene.get("type", "room")
+    if stype == "cine" and narr is None:
+        draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
+    elif stype == "end":
+        draw_end(ctx, scene, t, dur, style, gt)
+    elif narr is None:
+        draw_room(ctx, bg, scene, t, dur, style, gt)
+    else:
+        prev_room = getattr(style, "prev_type", "") == "room"
+        next_room = getattr(style, "next_type", "") == "room"
+        if stype == "room":
+            op = 1.0 if prev_room else ease((t - 0.45) / 0.85)
+            cl = 1.0 if next_room else ease((dur - t) / 0.7)
+            c = min(op, cl)
+            if c >= 1:
+                draw_room(ctx, bg, scene, t, dur, style, gt)
+            else:
+                draw_narrator(ctx, base_bg, narr, scene, t, style, gt, look=1.0 if t < dur / 2 else 0.4)
+                if not prev_room and t < dur / 2:
+                    thought_dots(ctx, min(1.0, t / 0.4), style)
+                if c > 0.002:
+                    k = c if t < dur / 2 else c
+                    cx = lerp(800, 540, k); cy = lerp(805, 960, k)
+                    sc = lerp(0.04, 4.6, k ** 1.6)
+                    ctx.save()
+                    ctx.translate(cx, cy); ctx.scale(sc, sc); ctx.translate(-CLOUD_C[0], -CLOUD_C[1])
+                    ctx.set_source_rgba(0.95, 0.92, 0.86, 1); cloud_path(ctx, grow=12); ctx.fill()
+                    cloud_path(ctx, grow=0)
+                    ctx.restore()
+                    ctx.save(); ctx.clip()
+                    draw_room(ctx, bg, scene, t, dur, style, gt)
+                    ctx.restore()
+            narr_view = False
+        else:
+            draw_narrator(ctx, base_bg, narr, scene, t, style, gt, look=0.0)
+            if prev_room and t < 0.6:   # last wisps of the cloud leaving
+                thought_dots(ctx, 1 - t / 0.6, style)
+            narr_view = True
+    if stype == "text" and narr is None and scene.get("bg"):
+        pass
+    if stype == "text" or (stype == "cine" and scene.get("lines")):
+        if stype == "text":
+            clock_icon(ctx, W / 2, 330 if narr is None else 300, gt, style)
+        y = scene.get("lines_y", 480 if narr is None else 430)
+        for ln in scene.get("lines", []):
+            at = ln.get("at", 0)
+            a = ease((t - at) / 0.4)
+            if a <= 0:
+                y += 100; continue
+            if narr is not None:
+                a *= fade
+            rich_line(ctx, ln["text"], W / 2, y + (1 - a) * 18, ln.get("size", 70), (0.97, 0.94, 0.88), style.accent, a)
+            y += 100
+    if scene.get("label"):
+        a = ease(t / 0.4)
+        ly = 300 if stype == "room" else (200 if narr is None else 190)
+        spaced_text(ctx, scene["label"], W / 2, ly, 54, (0.96, 0.93, 0.87), alpha=a * (fade if narr is not None and stype != "room" else 1))
+    if scene.get("sublabel"):
+        a = ease((t - 0.3) / 0.4)
+        spaced_text(ctx, scene["sublabel"], W / 2, 370, 34, style.accent, alpha=a)
+    if scene.get("cta"):
+        ca = ease((t - (dur - 2.0)) / 0.4)
+        if ca > 0:
+            spaced_text(ctx, scene["cta"], W / 2, 1420 if narr is None else 830, 32, style.accent, alpha=ca, spacing=0.1)
+    ctx.set_source_surface(vig); ctx.paint()
+    subtitle(ctx, scene.get("narration", ""), ease(t / 0.3), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
+    if getattr(style, "brand", ""):
+        spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
+    room_cut = stype == "room" and (getattr(style, "prev_type", "") == "room" and t < dur / 2 or getattr(style, "next_type", "") == "room" and t >= dur / 2)
+    if fade < 1 and (narr is None or (getattr(style, "is_last", False) and t > dur / 2) or room_cut):
+        ctx.set_source_rgba(0, 0, 0, 1 - fade); ctx.paint()
+
+def clock_icon(ctx, cx, cy, t, style):
+    r = 56
+    ctx.set_source_rgba(0.85, 0.78, 0.66, 0.9); ctx.set_line_width(4); ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.stroke()
+    for i in range(12):
+        a = i / 12 * 2 * math.pi
+        ctx.move_to(cx + r * 0.8 * math.sin(a), cy - r * 0.8 * math.cos(a)); ctx.line_to(cx + r * 0.92 * math.sin(a), cy - r * 0.92 * math.cos(a))
+    ctx.stroke()
+    for frac, L, wd, col in ((t / 40, r * 0.5, 6, (0.85, 0.78, 0.66)), (t / 4, r * 0.75, 4, (0.85, 0.78, 0.66)), (math.floor(t) / 60, r * 0.85, 2, style.accent)):
+        a = frac * 2 * math.pi
+        ctx.set_source_rgba(*col, 1); ctx.set_line_width(wd)
+        ctx.move_to(cx, cy); ctx.line_to(cx + L * math.sin(a), cy - L * math.cos(a)); ctx.stroke()
+
+# ---------------------------------------------------------------- audio
+def decode_audio(path):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+def make_music(total, style, rng):
+    t = np.arange(int(total * SR)) / SR
+    out = np.zeros_like(t)
+    A3 = 220.0 * 2 ** (style.key / 12)
+    hz = lambda s: A3 * 2 ** (s / 12)
+    triads = {0: [0, 3, 7], -4: [-4, 0, 3], 3: [3, 7, 10], -2: [-2, 2, 5], 5: [5, 8, 12], -5: [-5, -1, 2]}
+    cl = 3.0
+    for k in range(int(total / cl) + 2):
+        root = style.prog[k % 4]
+        st = k * cl - 0.5
+        env = np.clip((t - st) / 1.0, 0, 1) * np.clip((st + cl + 1.0 - t) / 1.0, 0, 1)
+        env = np.sin(env * math.pi / 2) ** 2
+        for s in triads[root] + [triads[root][0] + 12]:
+            f0 = hz(s)
+            for det in (-0.5, 0.5):
+                out += env * (np.sin(2 * math.pi * (f0 + det) * t) + 0.2 * np.sin(4 * math.pi * (f0 + det) * t)) * 0.045
+        out += env * np.sin(2 * math.pi * hz(root - 12) * t) * 0.08
+        for j, off in enumerate((0.3, 1.1, 1.9)):
+            pt = st + 0.5 + off
+            m = (t >= pt) & (t < pt + 2.5)
+            note = hz(triads[root][(j * 2) % 3] + 12 + (12 if j == 2 else 0))
+            out[m] += np.sin(2 * math.pi * note * (t[m] - pt)) * np.exp(-(t[m] - pt) * 2.6) * 0.1
+    fade = np.clip(t / 1.0, 0, 1) * np.clip((total - t) / 1.5, 0, 1)
+    out *= fade
+    return out / (np.abs(out).max() + 1e-9) * 0.3
+
+def write_wav(path, x):
+    pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
+    with wave.open(path, "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes(pcm.tobytes())
+
+def srt_time(s):
+    ms = int(round(s * 1000))
+    return "%02d:%02d:%02d,%03d" % (ms // 3600000, ms // 60000 % 60, ms // 1000 % 60, ms % 1000)
+
+def mirror_scene(sc):
+    """Seed variation: flip the room left/right, keeping explicit coordinates consistent."""
+    sc = json.loads(json.dumps(sc))
+    for k in ("ball_x", "chair_x", "lamp_x"):
+        if k in sc: sc[k] = W - sc[k]
+    for a in sc.get("actors", []):
+        for k in ("x", "from", "to"):
+            if k in a: a[k] = W - a[k]
+        if "dir" in a: a["dir"] = -a["dir"]
+    return sc
+
+# ---------------------------------------------------------------- main API
+def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
+    validate(script)
+    style = Style(seed)
+    scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
+    voices = []
+    for i, s in enumerate(scenes):
+        p = scene_audio[i] if scene_audio and i < len(scene_audio) else None
+        voices.append(decode_audio(p) if p else None)
+    style.seed = seed
+    style.brand = script.get("brand", "")
+    if script.get("narrator"):
+        scenes = [{"type": "intro", "duration": INTRO}] + scenes
+        voices = [None] + voices
+    if script.get("end_card", True):
+        scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
+        voices = voices + [None]
+    durs = []
+    for s, v in zip(scenes, voices):
+        d = float(s.get("duration", 4))
+        if s.get("narration") and v is None:   # silent captions: leave time to read
+            d = max(d, len(s["narration"].split()) * 0.28 + 1.1)
+        if v is not None:
+            d = max(d, len(v) / SR + 0.2 + 0.25)
+        durs.append(d)
+    starts = np.cumsum([0] + durs[:-1])
+    total = float(sum(durs))
+    # audio
+    music = make_music(total, style, style.rng)
+    mix = music.copy()
+    voice_track = None
+    if any(v is not None for v in voices):
+        voice_track = np.zeros_like(mix)
+        for st, v in zip(starts, voices):
+            if v is None: continue
+            i0 = int((st + 0.25) * SR)
+            n = min(len(v), len(voice_track) - i0)
+            voice_track[i0:i0 + n] += v[:n]
+        env = np.convolve(np.abs(voice_track) > 0.01, np.ones(SR // 4) / (SR // 4), "same")
+        duck = 1 - 0.65 * np.clip(env * 3, 0, 1)
+        mix = music * duck * 0.8 + voice_track * 0.95
+    tmpd = tempfile.mkdtemp()
+    wav = os.path.join(tmpd, "a.wav")
+    write_wav(wav, mix)
+    # subtitles file
+    with open(os.path.splitext(out_mp4)[0] + ".srt", "w") as f:
+        k = 1
+        for st, d, s in zip(starts, durs, scenes):
+            if s.get("narration"):
+                f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), s["narration"])); k += 1
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "%dx%d" % (W, H),
+                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_mp4],
+                            stdin=subprocess.PIPE)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(surf)
+    vig = vignette()
+    bgs = [make_background(style, s) for s in scenes]
+    nfr = int(total * fps)
+    narr = narrator_scene(script, style)
+    base_bg = make_background(style, {"type": "room"}) if narr else None
+    if narr:
+        base_bg = shifted_bg(base_bg)
+    # mouth / gesture envelope per frame
+    amp = np.zeros(nfr)
+    if voice_track is not None:
+        hop = SR // fps
+        for fi in range(nfr):
+            seg = voice_track[fi * hop:(fi + 1) * hop]
+            amp[fi] = np.sqrt((seg ** 2).mean()) if len(seg) else 0
+        amp = np.clip(amp / (np.percentile(amp[amp > 0.005], 90) + 1e-6 if (amp > 0.005).any() else 1), 0, 1)
+    elif script.get("lipsync_without_audio"):
+        rr = np.random.default_rng(seed)
+        for st, d, s in zip(starts, durs, scenes):
+            if not s.get("narration"): continue
+            f0, f1 = int((st + 0.25) * fps), int((st + d * 0.85) * fps)
+            amp[f0:f1] = np.clip(0.55 + 0.45 * np.sin(np.arange(f1 - f0) * 1.7) * rr.uniform(0.4, 1, f1 - f0), 0, 1)
+    gesture = np.convolve(amp, np.ones(int(fps * 1.2)) / int(fps * 1.2), "same")
+    gesture = np.clip((gesture - 0.25) * 2.5, 0, 1) * (0.5 + 0.5 * np.sin(np.arange(nfr) / fps * 0.9) ** 2)
+    for fi in range(nfr):
+        gt = fi / fps
+        k = int(np.searchsorted(starts, gt, side="right") - 1)
+        t = gt - starts[k]; d = durs[k]
+        fade = min(1, ease(t / 0.3) if k > 0 else 1, ease((d - t) / 0.3) if k < len(scenes) - 1 else ease((d - t) / 0.6))
+        style.amp = float(amp[fi]); style.gesture = float(gesture[fi]); style.scene_idx = k
+        def _m(j):
+            sj = scenes[j]
+            return sj.get("mood", {"room": "nostalgic", "intro": "smile"}.get(sj.get("type", "room"), "warm"))
+        style.prev_mood = _m(k - 1) if k > 0 else None
+        style.prev_type = scenes[k - 1].get("type", "room") if k > 0 else ""
+        style.is_last = k == len(scenes) - 1
+        style.next_type = scenes[k + 1].get("type", "room") if k + 1 < len(scenes) else ""
+        draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
+        surf.flush()
+        proc.stdin.write(bytes(surf.get_data()))
+    proc.stdin.close(); proc.wait()
+    os.remove(wav); os.rmdir(tmpd)
+    intro = durs[0] if script.get("narrator") else 0.0
+    a0 = 1 if script.get("narrator") else 0
+    a1 = len(durs) - (1 if script.get("end_card", True) else 0)
+    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1],
+                end_card=durs[-1] if script.get("end_card", True) else 0.0)
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("script"); ap.add_argument("out")
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--audio", default="")
+    a = ap.parse_args()
+    sc = json.load(open(a.script))
+    aud = [x or None for x in a.audio.split(",")] if a.audio else None
+    print(render(sc, a.out, aud, a.seed))

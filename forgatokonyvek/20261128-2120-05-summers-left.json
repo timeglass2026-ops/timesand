@@ -1,0 +1,233 @@
+{
+ "title": "Summers left",
+ "caption": "What if you could see how many summers you have left with them?",
+ "hashtags": [
+  "whatif",
+  "summer",
+  "kids",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "Summers left",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOU SAW",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "HOW MANY SUMMERS",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*YOU HAVE LEFT?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if you could see how many summers you have left with them?"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 560,
+      "glass": 1.0
+     }
+    ],
+    "narration": "The day Lily was born, her hourglass was full."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Her dad said: next summer we'll go to the sea."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Next summer, he had a big project."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 400,
+      "glass": [
+       0.8,
+       0.4
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 700
+     }
+    ],
+    "narration": "And the summer after that. And after that."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "walk_out",
+      "dir": 1,
+      "x": 540,
+      "to": 1300,
+      "walk_time": 2.4,
+      "glass": 0.1,
+      "glass_color": "red"
+     }
+    ],
+    "narration": "One day, Lily packed her bags for college."
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 420
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 620,
+      "glass": [
+       0.1,
+       0.6
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "That last summer, he finally took her to the sea."
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 300
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 520
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": -1,
+      "x": 720
+     }
+    ],
+    "narration": "Now Lily brings her kids here. Every summer."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "DON'T WAIT FOR",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*NEXT SUMMER.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Don't wait for next summer. Go this one."
+   }
+  ]
+ }
+}

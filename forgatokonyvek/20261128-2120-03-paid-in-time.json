@@ -1,0 +1,232 @@
+{
+ "title": "Paid in time",
+ "caption": "What if overtime was paid in time, not money?",
+ "hashtags": [
+  "whatif",
+  "overtime",
+  "work",
+  "worklifebalance",
+  "family"
+ ],
+ "script": {
+  "title": "Paid in time",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF OVERTIME",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "WAS PAID IN TIME",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*NOT MONEY?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if overtime was paid in time, not money?"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "label": "8 PM",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "David always stayed late. He called it building a future."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330,
+      "glass": 0.2
+     }
+    ],
+    "narration": "One night, an hourglass appeared on his desk."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330,
+      "glass": [
+       0.2,
+       0.8
+      ]
+     }
+    ],
+    "narration": "Every late hour filled it up a little more."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 340,
+      "glass": [
+       0.7,
+       0.4
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "But at home, his wife's hourglass was emptying."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 400,
+      "glass": [
+       0.6,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "And so was his daughter's."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "to": 620,
+      "walk_time": 2.4,
+      "from": 1200
+     }
+    ],
+    "narration": "The time wasn't new. It was taken from them."
+   },
+   {
+    "type": "cine",
+    "set": "school_stage",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 540,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 820
+     }
+    ],
+    "narration": "So David left at five. Just in time for her school play."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "Today, David is old. Nobody remembers his overtime."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "GO HOME",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*ON TIME.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "But she still remembers that he came."
+   }
+  ]
+ }
+}

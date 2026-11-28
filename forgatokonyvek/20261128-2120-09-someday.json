@@ -1,0 +1,220 @@
+{
+ "title": "Someday",
+ "caption": "What if someday had an expiry date?",
+ "hashtags": [
+  "whatif",
+  "someday",
+  "retirement",
+  "love",
+  "regret"
+ ],
+ "script": {
+  "title": "Someday",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF *SOMEDAY*",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "HAD AN",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*EXPIRY DATE?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if someday had an expiry date?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 600
+     }
+    ],
+    "narration": "Paul and Mary had a list. Things they'd do someday."
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 400,
+      "glass": 0.8
+     }
+    ],
+    "narration": "See the sea in Portugal. Learn to dance."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Every year Paul said: after this project."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 400,
+      "glass": [
+       0.6,
+       0.3
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 660
+     }
+    ],
+    "narration": "Mary's hourglass kept falling quietly."
+   },
+   {
+    "type": "cine",
+    "set": "hospital_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_armchair",
+      "dir": 1,
+      "x": 380,
+      "glass": 0.1,
+      "glass_color": "red"
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": -1,
+      "x": 720
+     }
+    ],
+    "narration": "They retired at last. Then Mary got sick."
+   },
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "dir": 1,
+      "x": 420
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": -1,
+      "x": 620
+     }
+    ],
+    "narration": "They saw the sea once. She held his hand the whole time."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "Today, Paul is alone. He wishes they had danced at forty."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "SOMEDAY IS",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*NOT A DATE.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Someday is not a date. Do it now."
+   }
+  ]
+ }
+}

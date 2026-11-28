@@ -1,0 +1,294 @@
+{
+ "title": "The Hours Left",
+ "slogan": [
+  "YOU ONLY HAVE ONE LIFE.",
+  "*DON'T MISS IT.*"
+ ],
+ "scenes": [
+  {
+   "type": "cine",
+   "set": "city_dusk",
+   "duration": 3.2,
+   "cam": "zoom_in",
+   "lines": [
+    {
+     "text": "WHAT IF YOU COULD SEE",
+     "at": 0.1,
+     "size": 52
+    },
+    {
+     "text": "THE HOURS YOU HAVE",
+     "at": 0.5,
+     "size": 52
+    },
+    {
+     "text": "*LEFT WITH THEM?*",
+     "at": 0.9,
+     "size": 64
+    }
+   ],
+   "lines_y": 330,
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "stand_cane",
+     "x": 540,
+     "dir": 1
+    }
+   ]
+  },
+  {
+   "type": "cine",
+   "set": "bedroom_dawn",
+   "label": "AGE 35",
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 420,
+     "dir": 1,
+     "tag": "???"
+    }
+   ],
+   "narration": "At 35, I woke up and saw a number floating above my own head."
+  },
+  {
+   "type": "cine",
+   "set": "kitchen_morning",
+   "cam": "pan_right",
+   "actors": [
+    {
+     "who": "mom",
+     "action": "stand",
+     "x": 260,
+     "dir": 1,
+     "tag": "2,190 H"
+    },
+    {
+     "who": "child",
+     "action": "hold_ball",
+     "x": 520,
+     "dir": 1,
+     "tag": "1,460 H"
+    },
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 800,
+     "dir": -1
+    }
+   ],
+   "narration": "Then above everyone I loved. My wife: 2,190 hours. My son: 1,460, until he leaves home."
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "cam": "zoom_out",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "sit_desk",
+     "x": 330,
+     "dir": 1,
+     "count": [
+      16000,
+      18000
+     ]
+    }
+   ],
+   "narration": "My job had 18,000 hours. And it was still counting up."
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "sit_phone",
+     "x": 560,
+     "dir": -1,
+     "count": [
+      24000,
+      26280
+     ],
+     "tag_color": "red"
+    }
+   ],
+   "narration": "My phone had 26,280. More than my whole family combined."
+  },
+  {
+   "type": "cine",
+   "set": "city_rain",
+   "cam": "pan_left",
+   "actors": [
+    {
+     "who": "dad",
+     "action": "walk_in",
+     "from": 1200,
+     "to": 600,
+     "dir": -1,
+     "walk_time": 3.0
+    }
+   ],
+   "narration": "That night I walked home in the rain and did the math."
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "label": "MOM",
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "grandma",
+     "action": "sit_armchair",
+     "x": 330,
+     "dir": 1,
+     "tag": "312 H",
+     "tag_color": "red"
+    },
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 760,
+     "dir": -1
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": 0,
+     "text": "YOU CAME!",
+     "at": 2.4
+    }
+   ],
+   "narration": "Then I visited my mother. Above her head: 312 hours. That was all."
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "cam": "zoom_out",
+   "lines": [
+    {
+     "text": "2 VISITS A YEAR",
+     "at": 0.2,
+     "size": 60
+    },
+    {
+     "text": "x 6 HOURS",
+     "at": 0.9,
+     "size": 60
+    },
+    {
+     "text": "x 26 YEARS",
+     "at": 1.6,
+     "size": 60
+    },
+    {
+     "text": "= *312 HOURS*",
+     "at": 2.4,
+     "size": 76
+    }
+   ],
+   "lines_y": 1200,
+   "duration": 4.2
+  },
+  {
+   "type": "cine",
+   "set": "park_sunset",
+   "cam": "pan_right",
+   "actors": [
+    {
+     "who": "grandma",
+     "action": "walk_in",
+     "from": -150,
+     "to": 380,
+     "dir": 1,
+     "walk_time": 2.4,
+     "count": [
+      312,
+      1248
+     ],
+     "tag_color": "green"
+    },
+    {
+     "who": "dad",
+     "action": "walk_in",
+     "from": -330,
+     "to": 560,
+     "dir": 1,
+     "walk_time": 2.4
+    }
+   ],
+   "narration": "So I put the phone away and started showing up. Her number began to grow."
+  },
+  {
+   "type": "cine",
+   "set": "beach_sunset",
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "mom",
+     "action": "stand",
+     "x": 340,
+     "dir": 1
+    },
+    {
+     "who": "child",
+     "action": "hold_ball",
+     "x": 540,
+     "dir": 1
+    },
+    {
+     "who": "dad",
+     "action": "stand",
+     "x": 740,
+     "dir": -1
+    }
+   ],
+   "narration": "The numbers were never a prophecy. They were a schedule. And I could change it."
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "label": "AGE 82",
+   "cam": "zoom_in",
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "sit_armchair",
+     "x": 560,
+     "dir": -1
+    }
+   ],
+   "narration": "I'm 82 now. I stopped seeing the numbers years ago."
+  },
+  {
+   "type": "cine",
+   "set": "park_sunset",
+   "cam": "zoom_out",
+   "lines": [
+    {
+     "text": "NOBODY SEES THEIR",
+     "at": 0.3,
+     "size": 56
+    },
+    {
+     "text": "*NUMBER.*",
+     "at": 1.0,
+     "size": 76
+    }
+   ],
+   "lines_y": 330,
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "stand_cane",
+     "x": 400,
+     "dir": 1
+    }
+   ],
+   "narration": "But trust me. Yours is already counting down."
+  }
+ ]
+}

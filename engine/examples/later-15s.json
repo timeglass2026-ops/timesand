@@ -1,0 +1,44 @@
+{
+  "title": "Later",
+  "scenes": [
+    {
+      "type": "room",
+      "duration": 5.5,
+      "label": "AGE 35",
+      "props": ["door_open", "window"],
+      "actors": [
+        {"who": "dad", "action": "sit_desk", "x": 560, "dir": 1},
+        {"who": "child", "action": "walk_in", "from": 160, "to": 390, "dir": 1, "hold": "ball", "walk_time": 1.6}
+      ],
+      "bubbles": [
+        {"actor": 1, "text": "DAD, PLAY WITH ME?", "at": 1.7, "until": 3.3},
+        {"actor": 0, "text": "LATER, BUDDY.", "at": 3.4}
+      ],
+      "narration": "Every evening my son asked me to play. Every evening I said: later."
+    },
+    {
+      "type": "room",
+      "duration": 5.0,
+      "label": "AGE 82",
+      "props": ["lamp", "window", "ball", "rug", "photo"],
+      "ball_x": 300,
+      "actors": [
+        {"who": "grandpa", "action": "sit_armchair", "x": 600, "dir": -1}
+      ],
+      "narration": "Now I have all the time in the world. And no one to play with."
+    },
+    {
+      "type": "text",
+      "duration": 5.0,
+      "lines": [
+        {"text": "1 HOUR A DAY", "at": 0.2},
+        {"text": "= *15 DAYS* A YEAR", "at": 1.0},
+        {"text": "SPEND IT WITH", "at": 2.0, "size": 56},
+        {"text": "*THEM.*", "at": 2.4, "size": 56}
+      ],
+      "actors": [{"who": "grandpa", "action": "stand_cane", "x": 800, "dir": -1}],
+      "cta": "FOLLOW FOR MORE OF GRANDPA'S STORIES",
+      "narration": "One hour a day is fifteen days a year. Spend it with them."
+    }
+  ]
+}

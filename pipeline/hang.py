@@ -1,0 +1,44 @@
+"""Grandpa voice, one file per scene so scene length follows the voice.
+ElevenLabs when ELEVENLABS_API_KEY is set, otherwise the free offline narrator voice (grandpa_voice.narrate, Kokoro)."""
+import os, requests
+
+API = os.environ.get("EL_BASE","https://api.elevenlabs.io") + "/v1/text-to-speech/{voice}"
+
+
+def speak(text: str, out_mp3: str) -> str:
+    voice = os.environ["ELEVENLABS_VOICE_ID"]
+    r = requests.post(
+        API.format(voice=voice),
+        headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "accept": "audio/mpeg"},
+        json={
+            "text": text,
+            "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2"),
+            # slower, steadier delivery for an old storyteller
+            "voice_settings": {"stability": 0.55, "similarity_boost": 0.8, "style": 0.35, "speed": 0.9},
+        },
+        params={"output_format": "mp3_44100_128"},
+        timeout=120,
+    )
+    if r.status_code != 200:
+        raise RuntimeError(f"ElevenLabs error {r.status_code}: {r.text[:300]}")
+    with open(out_mp3, "wb") as f:
+        f.write(r.content)
+    return out_mp3
+
+
+def speak_scenes(narrations: list[str], folder: str, key: str) -> list[str | None]:
+    eleven = bool(os.environ.get("ELEVENLABS_API_KEY"))
+    if not eleven:
+        import grandpa_voice
+    out = []
+    for i, t in enumerate(narrations):
+        t = (t or "").strip()
+        if not t:
+            out.append(None); continue
+        base = os.path.join(folder, f"{key}-s{i:02d}")
+        if eleven:
+            out.append(speak(t, base + ".mp3"))
+        else:
+            grandpa_voice.narrate(t, base + ".wav")
+            out.append(base + ".wav")
+    return out

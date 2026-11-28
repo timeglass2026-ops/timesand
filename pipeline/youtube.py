@@ -1,0 +1,32 @@
+"""YouTube Shorts upload with the free YouTube Data API v3 (your own Google Cloud project).
+Needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (see BEALLITAS.md)."""
+import json, os, requests
+
+
+def _token():
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"YouTube login error {r.status_code}: {r.text[:300]}")
+    return r.json()["access_token"]
+
+
+def upload(mp4, title, description, tags):
+    tok = _token()
+    meta = {"snippet": {"title": title[:100], "description": description[:5000], "tags": tags[:15], "categoryId": "22"},
+            "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": True}}
+    size = os.path.getsize(mp4)
+    r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+                               "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
+                      data=json.dumps(meta), timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"YouTube start error {r.status_code}: {r.text[:300]}")
+    with open(mp4, "rb") as f:
+        r2 = requests.put(r.headers["Location"], headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"},
+                          data=f, timeout=900)
+    if r2.status_code not in (200, 201):
+        raise RuntimeError(f"YouTube upload error {r2.status_code}: {r2.text[:300]}")
+    return "https://youtube.com/shorts/" + r2.json()["id"]

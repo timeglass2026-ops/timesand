@@ -1,0 +1,243 @@
+{
+ "title": "The empty chair",
+ "caption": "Dinner was always waiting. He wasn't.",
+ "hashtags": [
+  "whatif",
+  "dinner",
+  "family",
+  "regret",
+  "time"
+ ],
+ "script": {
+  "title": "The empty chair",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOUR",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "EMPTY CHAIR",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*COULD TALK?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if your empty chair at dinner could talk?"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 560
+     }
+    ],
+    "narration": "Every evening, Sarah set the table for four."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "FIVE MORE MINUTES!",
+      "at": 0.5
+     }
+    ],
+    "narration": "And every evening, Mike called: five more minutes."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 300,
+      "glass": [
+       0.6,
+       0.4
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 520,
+      "glass": [
+       0.6,
+       0.4
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "The kids learned to eat without him."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "to": 600,
+      "walk_time": 2.4,
+      "from": 1200
+     }
+    ],
+    "narration": "One night, he came home to a cold plate."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "WE SAVED YOU A SEAT.",
+      "at": 0.5
+     }
+    ],
+    "narration": "And a note from his son: we saved you a seat."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 300
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 560,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 780
+     }
+    ],
+    "narration": "The next day, he closed the laptop at six."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "Today, Mike is old. Every Sunday, the table is full."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "SIT DOWN.",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*EAT WITH THEM.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Sit down. Eat with them. Tonight."
+   }
+  ]
+ }
+}

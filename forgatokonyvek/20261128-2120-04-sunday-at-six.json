@@ -1,0 +1,222 @@
+{
+ "title": "Sunday at six",
+ "caption": "His mother called every Sunday at six.",
+ "hashtags": [
+  "whatif",
+  "mom",
+  "phonecall",
+  "family",
+  "regret"
+ ],
+ "script": {
+  "title": "Sunday at six",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF EVERY",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "MISSED CALL",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*COST SOMETHING?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_phone",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if every missed call cost something?"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "label": "SUNDAY 6 PM",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560,
+      "glass": 0.7
+     }
+    ],
+    "narration": "Every Sunday at six, Peter's mother called."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Peter was always busy. He let it ring."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560,
+      "glass": [
+       0.7,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "On her side, a little sand fell each time."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "to": 600,
+      "walk_time": 2.4,
+      "from": 1200
+     }
+    ],
+    "narration": "Week after week. Year after year."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "One Sunday, the phone didn't ring at all."
+   },
+   {
+    "type": "cine",
+    "set": "hospital_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_armchair",
+      "dir": 1,
+      "x": 360,
+      "glass": 0.05,
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 720
+     }
+    ],
+    "narration": "He called her. From a hospital hallway."
+   },
+   {
+    "type": "cine",
+    "set": "hospital_night",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 600
+     }
+    ],
+    "narration": "He would have given anything for those calls back."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560,
+      "glass": 0.9,
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Today, Peter is old. His son calls every Sunday at six."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "PICK UP",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*THE PHONE.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "And he always picks up."
+   }
+  ]
+ }
+}

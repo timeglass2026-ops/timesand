@@ -1,0 +1,254 @@
+{
+ "title": "The last bedtime story",
+ "caption": "Nobody tells you which story is the last one.",
+ "hashtags": [
+  "whatif",
+  "parenting",
+  "kids",
+  "bedtime",
+  "lasttime"
+ ],
+ "script": {
+  "title": "The last bedtime story",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOU KNEW",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "IT WAS",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*THE LAST TIME?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if you knew it was the last time?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 320,
+      "glass": 0.9
+     }
+    ],
+    "narration": "Every night, Anna's dad read her a story."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "But work got busier. Some nights he came home too late."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 380,
+      "glass": [
+       0.8,
+       0.4
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Anna's hourglass kept falling anyway."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": 1,
+      "x": 360,
+      "glass": 0.1,
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 660
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "TOO OLD FOR STORIES.",
+      "at": 0.6
+     }
+    ],
+    "narration": "One night she said: I'm too old for stories, Dad."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "to": 600,
+      "walk_time": 2.4,
+      "from": 1200
+     }
+    ],
+    "narration": "He never knew the last story was the last one."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 600
+     }
+    ],
+    "narration": "Years later, Anna had a daughter of her own."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 320,
+      "glass": [
+       0.2,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "And Grandpa asked: can I read her a story tonight?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 320
+     }
+    ],
+    "narration": "This time, he finished every single one."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "READ THE STORY.",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*FINISH IT.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Read the story tonight. And finish it."
+   }
+  ]
+ }
+}

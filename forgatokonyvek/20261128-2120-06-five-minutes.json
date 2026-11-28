@@ -1,0 +1,219 @@
+{
+ "title": "Five minutes",
+ "caption": "The smallest habit that gives back the most time.",
+ "hashtags": [
+  "whatif",
+  "planning",
+  "productivity",
+  "habits",
+  "family"
+ ],
+ "script": {
+  "title": "Five minutes",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF 5 MINUTES",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "COULD GIVE YOU",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*YOUR EVENINGS BACK?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if five minutes could give you your evenings back?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 480
+     }
+    ],
+    "narration": "For years, John's days just happened to him."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Every task took longer. Every evening disappeared."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 720
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "PLAN TOMORROW TONIGHT.",
+      "at": 0.6
+     }
+    ],
+    "narration": "One night, his old father gave him one tip."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "So John wrote tomorrow on paper. Five minutes."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330,
+      "glass": [
+       0.2,
+       0.6
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "The next day, he finished early. And the next."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": 1,
+      "to": 560,
+      "walk_time": 2.2,
+      "from": -200
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 360
+     }
+    ],
+    "narration": "Suddenly he had evenings again. For them."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "Today, John is old. He still plans every night."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "PLAN TOMORROW",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*TONIGHT.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Plan tomorrow tonight. Live it with them."
+   }
+  ]
+ }
+}

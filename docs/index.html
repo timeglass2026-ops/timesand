@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110f">
+<title>Timesand Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
+<style>
+:root{
+  --bg:#f6f1ea;--card:#fffdf9;--ink:#221c16;--muted:#7a6f63;--line:#e7ddd0;
+  --gold:#c98a2b;--gold-soft:#f5e6cc;--green:#2f8a57;--green-soft:#dff1e6;--red:#c4453a;--red-soft:#f8e0dd;
+  --blue:#3a6ea5;--blue-soft:#e0ebf6;--shadow:0 1px 2px rgba(60,40,20,.06),0 6px 20px rgba(60,40,20,.06);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14110f;--card:#1f1a16;--ink:#f3ece3;--muted:#a3978a;--line:#342c25;
+  --gold:#e0a94e;--gold-soft:#3a2d18;--green:#5cc28a;--green-soft:#183324;--red:#ef7a6f;--red-soft:#3b1d1a;
+  --blue:#7fb0e6;--blue-soft:#1a2836;--shadow:none}}
+:root[data-theme="dark"]{
+  --bg:#14110f;--card:#1f1a16;--ink:#f3ece3;--muted:#a3978a;--line:#342c25;
+  --gold:#e0a94e;--gold-soft:#3a2d18;--green:#5cc28a;--green-soft:#183324;--red:#ef7a6f;--red-soft:#3b1d1a;
+  --blue:#7fb0e6;--blue-soft:#1a2836;--shadow:none}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:10px;padding:12px 0}
+.logo{font-size:26px}
+h1{font-size:18px;margin:0;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{color:var(--muted);font-size:12px}
+.grow{min-width:0}
+.grow{flex:1}
+button{font:inherit;border:0;border-radius:12px;padding:10px 14px;cursor:pointer;background:var(--gold-soft);color:var(--ink);font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+button.ok{background:var(--green);color:#fff}
+button.no{background:var(--red-soft);color:var(--red)}
+button.edit{background:var(--blue-soft);color:var(--blue)}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);font-weight:500}
+button.small{padding:6px 10px;font-size:14px;border-radius:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 12px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--muted)}
+.chip b{color:var(--ink)}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav button{background:transparent;color:var(--muted);font-weight:600;padding:8px 12px;white-space:nowrap}
+nav button.on{background:var(--ink);color:var(--bg)}
+nav .n{display:inline-block;min-width:20px;padding:0 6px;border-radius:999px;background:var(--gold);color:#fff;font-size:12px;margin-left:4px}
+main{padding:16px 0 80px}
+.empty{color:var(--muted);text-align:center;padding:40px 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
+.card .body{padding:14px 16px 16px}
+.vid{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:0}
+@media (max-width:620px){.vid{grid-template-columns:1fr}}
+.vid .player{background:#000;display:flex;justify-content:center}
+video{height:min(62vh,560px);aspect-ratio:9/16;max-width:100%;background:#000;display:block}
+.title{font-size:18px;font-weight:700;margin:0 0 4px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+.cap{white-space:pre-wrap;margin:6px 0}
+.tags{color:var(--blue);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px}
+.b-pend{background:var(--gold-soft);color:var(--gold)}.b-ok{background:var(--green-soft);color:var(--green)}
+.b-no{background:var(--red-soft);color:var(--red)}.b-edit{background:var(--blue-soft);color:var(--blue)}
+textarea,input,select{font:inherit;width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+textarea{min-height:80px;resize:vertical}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+.hint{color:var(--muted);font-size:13px;margin-top:4px}
+.note{background:var(--blue-soft);color:var(--blue);border-radius:12px;padding:8px 12px;font-size:14px;margin-top:8px}
+.err{background:var(--red-soft);color:var(--red);border-radius:12px;padding:8px 12px;font-size:14px;margin-top:8px;word-break:break-word}
+.links a{color:var(--blue);word-break:break-all}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;max-width:calc(100% - 32px)}
+.toast.show{opacity:1}
+.login{max-width:520px;margin:40px auto}
+.login ol{padding-left:20px}.login li{margin:6px 0}
+code{background:var(--gold-soft);padding:1px 6px;border-radius:6px;font-size:13px}
+.times{display:flex;gap:8px;flex-wrap:wrap}.times input{width:140px}
+.switch{display:flex;align-items:center;gap:10px;margin-top:10px}.switch input{width:auto;transform:scale(1.3)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><span class="logo">⏳</span>
+    <div class="grow"><h1 id="appname">Timesand Studio</h1><div class="sub" id="sub">Irányítópult</div></div>
+    <button class="ghost small" id="refresh" title="Frissítés">↻</button>
+    <button class="small" id="make" title="Gyárts most új videókat">▶ Gyártás</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <nav id="tabs"></nav>
+</div></header>
+<main class="wrap" id="main"></main>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = { get(k){ try { return localStorage.getItem(k) } catch(e){ return null } }, set(k,v){ try { localStorage.setItem(k,v) } catch(e){} }, del(k){ try { localStorage.removeItem(k) } catch(e){} } };
+function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("show"); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove("show"),3200) }
+
+// ---- repo + token
+function guessRepo(){
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+  const p = location.pathname.split("/").filter(Boolean)[0];
+  return m && p ? `${m[1]}/${p}` : "";
+}
+let REPO = store.get("hs_repo") || guessRepo();
+let TOKEN = store.get("hs_token") || "";
+let BRANCH = "main";
+const GH = "https://api.github.com";
+async function gh(path, opt={}){
+  const r = await fetch(GH + path, {...opt, headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opt.body?{"Content-Type":"application/json"}:{}) }, cache:"no-store"});
+  if (!r.ok) { const t = await r.text(); const e = new Error(`${r.status}: ${t.slice(0,200)}`); e.status=r.status; throw e }
+  return r.status === 204 ? null : (opt.accept && opt.accept.includes("raw") ? r.text() : r.json());
+}
+const b64 = s => btoa(unescape(encodeURIComponent(s)));
+const unb64 = s => decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
+async function readFile(path){ const f = await gh(`/repos/${REPO}/contents/${path}?ref=${BRANCH}`); return { sha:f.sha, data: JSON.parse(unb64(f.content)) } }
+async function writeFile(path, mutate, msg){
+  for (let i=0;i<4;i++){
+    const { sha, data } = await readFile(path);
+    const next = mutate(data); if (!next) return null;
+    try { await gh(`/repos/${REPO}/contents/${path}`, { method:"PUT", body: JSON.stringify({ message: msg, content: b64(JSON.stringify(next, null, 1)), sha, branch: BRANCH }) }); return next }
+    catch(e){ if (e.status !== 409 && e.status !== 422) throw e; await new Promise(r=>setTimeout(r, 800)) }
+  }
+  throw new Error("Ütközés: próbáld újra pár másodperc múlva.");
+}
+async function runWorkflow(file){ await gh(`/repos/${REPO}/actions/workflows/${file}/dispatches`, { method:"POST", body: JSON.stringify({ ref: BRANCH }) }) }
+
+// ---- state
+let IDX = { videos: [], stock: 0, platforms: [] }, CFG = null, TAB = store.get("hs_tab") || "pending";
+const nowIso = () => new Date().toISOString();
+const fmt = iso => iso ? iso.replace("T"," ").slice(0,16) : "";
+const GROUPS = {
+  pending: { name:"Jóváhagyásra vár", st:["pending"] },
+  edit: { name:"Módosítás alatt", st:["revise","rerender"] },
+  approved: { name:"Beütemezve", st:["ok_req","approved"] },
+  posted: { name:"Kikerült", st:["posted"] },
+  rejected: { name:"Elutasítva", st:["rejected"] },
+  settings: { name:"⚙ Beállítások", st:[] },
+};
+
+async function load(){
+  $("#sub").textContent = "Betöltés…";
+  try {
+    const repo = await gh(`/repos/${REPO}`); BRANCH = repo.default_branch;
+    const [ix, cf] = await Promise.all([ readFile("varolista/_index.json").catch(()=>({data:{videos:[],stock:0,platforms:[]}})), readFile("config.json") ]);
+    IDX = ix.data; CFG = cf.data; applyName();
+    $("#sub").textContent = `Frissítve: ${fmt(IDX.checked) || "még nem futott"}`;
+    render();
+  } catch(e){
+    if (e.status === 401 || e.status === 404) { store.del("hs_token"); TOKEN=""; showLogin("A belépés nem sikerült: ellenőrizd a tárolót és a kulcsot.") }
+    else { $("#sub").textContent = "Hiba a betöltéskor"; toast(e.message) }
+  }
+}
+
+function applyName(){ if (CFG && CFG.app_name){ $("#appname").textContent = CFG.app_name; document.title = CFG.app_name } }
+function chips(){
+  const v = IDX.videos || [];
+  const next = v.filter(x=>x.status==="approved").map(x=>x.when).sort()[0];
+  const plats = (IDX.platforms||[]).length ? IDX.platforms.join(", ") : "még nincs beállítva";
+  $("#chips").innerHTML = `
+    <span class="chip">Tartalék történet: <b>${IDX.stock ?? "?"}</b></span>
+    <span class="chip">Következő poszt: <b>${next ? fmt(next) : "nincs"}</b></span>
+    <span class="chip">Platformok: <b>${esc(plats)}</b> + TikTok kézzel</span>`;
+  $("#tabs").innerHTML = Object.entries(GROUPS).map(([k,g])=>{
+    const n = v.filter(x=>g.st.includes(x.status)).length;
+    return `<button class="${k===TAB?"on":""}" data-tab="${k}">${g.name}${n && k!=="posted" && k!=="rejected" ? `<span class="n">${n}</span>`:""}</button>` }).join("");
+  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{ TAB=b.dataset.tab; store.set("hs_tab",TAB); render() });
+}
+
+function videoCard(x){
+  const tags = (x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"")).join(" ");
+  const badge = { pending:["Vár","b-pend"], ok_req:["Beütemezés folyamatban","b-ok"], approved:["Beütemezve","b-ok"], posted:["Kint van","b-ok"],
+                  rejected:["Elutasítva","b-no"], revise:["Claude átírja","b-edit"], rerender:["Újragyártás","b-edit"] }[x.status] || [x.status,"b-pend"];
+  let extra = "";
+  if (x.status==="pending") extra = `
+    <div class="row">
+      <button class="ok" data-act="ok" data-key="${x.key}">✅ Mehet</button>
+      <button class="edit" data-act="showedit" data-key="${x.key}">✏️ Módosítás</button>
+      <button class="no" data-act="no" data-key="${x.key}">❌ Ne</button>
+    </div>
+    <div id="ed-${x.key}" hidden>
+      <label>Mit változtassak? (írhatod magyarul)</label>
+      <textarea id="fb-${x.key}" placeholder="pl. legyen boldogabb a vége, és a park legyen nappali"></textarea>
+      <div class="row"><button class="edit" data-act="edit" data-key="${x.key}">Küldés Claude-nak</button></div>
+    </div>`;
+  if (x.status==="revise") extra = `<div class="note">✏️ Kérésed: „${esc(x.feedback)}”<br>Claude a következő futásakor átírja (${esc(CFG?.claude_runs||"")}), utána itt jelenik meg az új változat.</div>`;
+  if (x.status==="rerender") extra = `<div class="note">🎬 Claude átírta, most készül az új változat.</div>`;
+  if (x.status==="ok_req") extra = `<div class="note">⏳ Pár percen belül megkapja a következő szabad időpontot.</div>`;
+  if (x.status==="approved") extra = `<div class="note">📅 Kikerül: <b>${fmt(x.when)}</b></div><div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Visszavonás</button></div>`;
+  if (x.status==="rejected") extra = `<div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégis megnézem újra</button></div>`;
+  if (x.status==="posted" || x.status==="approved") {
+    const links = Object.entries(x.published||{}).map(([p,u])=>`<div>✔ ${esc(p)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></div>`).join("");
+    if (x.status==="posted") extra += `<div class="links" style="margin-top:8px">${links || "<div class='hint'>Egy platform sincs még beállítva.</div>"}</div>`;
+  }
+  if (["posted","approved"].includes(x.status)) extra += `
+    <div class="row"><a href="${esc(x.video_url)}" download><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>
+    <button class="ghost small" data-act="copy" data-key="${x.key}">📋 Szöveg másolása</button></div>`;
+  const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">⚠️ ${esc(p)} (${e.tries}. próbálkozás): ${esc(e.last)}</div>`).join("");
+  const note = x.note ? `<div class="note">ℹ️ ${esc(x.note)}</div>` : "";
+  const last = x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : "";
+  return `<article class="card"><div class="vid">
+      <div class="player"><video src="${esc(x.video_url)}" controls playsinline preload="metadata"></video></div>
+      <div class="body">
+        <div class="meta"><span class="badge ${badge[1]}">${badge[0]}</span> · v${x.version||1} · ${esc(x.key)}${x.duration?` · ${x.duration} mp`:""}</div>
+        <p class="title">${esc(x.title)}</p>
+        <div class="cap">${esc(x.caption)}</div><div class="tags">${esc(tags)}</div>
+        ${last}${note}${errs}${extra}
+      </div></div></article>`;
+}
+
+function settings(){
+  if (!CFG) return "";
+  const t = CFG.post_times || [];
+  return `<article class="card"><div class="body">
+    <p class="title">Beállítások</p>
+    <label>Az alkalmazás neve</label><input id="s-name" value="${esc(CFG.app_name||"")}">
+    <label>Hány videó készüljön naponta?</label>
+    <select id="s-count">${[1,2,3,4,5,6].map(n=>`<option ${n==CFG.videos_per_day?"selected":""}>${n}</option>`).join("")}</select>
+    <label>Posztolási időpontok (magyar idő)</label>
+    <div class="times" id="s-times">${[0,1,2,3,4,5].map(i=>`<input type="time" value="${t[i]||""}">`).join("")}</div>
+    <div class="hint">Az üresen hagyott mezők nem számítanak.</div>
+    <div class="switch"><input type="checkbox" id="s-auto" ${CFG.auto_approve?"checked":""}><span>Automatikus jóváhagyás (kérdezés nélkül beütemez)</span></div>
+    <div class="switch"><input type="checkbox" id="s-voice" ${CFG.voice!==false?"checked":""}><span>Narrátorhang a videókban</span></div>
+    <div class="row"><button class="ok" id="s-save">Mentés</button></div>
+    <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+    <div class="hint">Tároló: <code>${esc(REPO)}</code></div>
+    <div class="row"><button class="ghost small" id="logout">Kijelentkezés ezen az eszközön</button>
+    <button class="ghost small" id="theme">Világos / sötét</button></div>
+  </div></article>`;
+}
+
+function render(){
+  chips();
+  const g = GROUPS[TAB];
+  if (TAB==="settings"){ $("#main").innerHTML = settings(); bindSettings(); return }
+  let list = (IDX.videos||[]).filter(x=>g.st.includes(x.status));
+  list.sort((a,b)=> TAB==="approved" ? (a.when||"").localeCompare(b.when||"") : (b.updated||b.key).localeCompare(a.updated||a.key));
+  if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 30);
+  $("#main").innerHTML = list.length ? list.map(videoCard).join("") : `<div class="empty">${{pending:"Most nincs jóváhagyásra váró videó. 🎉",edit:"Nincs folyamatban módosítás.",approved:"Nincs beütemezett videó.",posted:"Még nem került ki videó.",rejected:"Nincs elutasított videó."}[TAB]}</div>`;
+  document.querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>act(b.dataset.act, b.dataset.key, b));
+}
+
+async function act(a, key, btn){
+  const x = (IDX.videos||[]).find(v=>v.key===key);
+  if (a==="showedit"){ const e=$("#ed-"+key); e.hidden=!e.hidden; if(!e.hidden) $("#fb-"+key).focus(); return }
+  if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>"#"+h).join(" "); try { await navigator.clipboard.writeText(`${x.caption}\n\n${tags}`); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
+  const change = {
+    ok:   d => d.status==="pending" ? {...d, status:"ok_req"} : null,
+    no:   d => d.status==="pending" ? {...d, status:"rejected"} : null,
+    edit: d => { const f=$("#fb-"+key).value.trim(); if(!f){ toast("Írd be, mit változtassak."); return null } return d.status==="pending" ? {...d, status:"revise", feedback:f} : null },
+    undo: d => ["approved","rejected"].includes(d.status) ? (()=>{ const n={...d, status:"pending"}; delete n.when; return n })() : null,
+  }[a];
+  if (!change) return;
+  btn.disabled = true;
+  try {
+    const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
+    if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
+    Object.assign(x, res);
+    runWorkflow("feldolgozo.yml").catch(()=>{});
+    toast({ok:"✅ Jóváhagyva, pár percen belül beütemezem.", no:"❌ Rendben, ez nem kerül ki.", edit:"✏️ Elküldve, Claude átírja.", undo:"↩ Visszavonva, újra jóváhagyásra vár."}[a]);
+    render();
+  } catch(e){ toast("Hiba: " + e.message); btn.disabled=false }
+}
+
+function bindSettings(){
+  $("#s-save").onclick = async e => {
+    const times = [...document.querySelectorAll("#s-times input")].map(i=>i.value).filter(Boolean).sort();
+    if (!times.length) return toast("Adj meg legalább egy időpontot.");
+    e.target.disabled = true;
+    try {
+      CFG = await writeFile("config.json", d => ({...d, app_name: $("#s-name").value.trim() || d.app_name, videos_per_day: +$("#s-count").value, post_times: times, auto_approve: $("#s-auto").checked, voice: $("#s-voice").checked}), "Pult: beállítások");
+      applyName(); toast("Mentve. A következő futástól érvényes.");
+    } catch(err){ toast("Hiba: " + err.message) } finally { e.target.disabled = false }
+  };
+  $("#logout").onclick = () => { store.del("hs_token"); location.reload() };
+  $("#theme").onclick = () => { const r=document.documentElement; const d = r.dataset.theme==="dark" || (!r.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches); r.dataset.theme = d?"light":"dark"; store.set("hs_theme", r.dataset.theme) };
+}
+
+function showLogin(msg){
+  $("#chips").innerHTML = ""; $("#tabs").innerHTML = ""; $("#sub").textContent = "Belépés";
+  $("#main").innerHTML = `<div class="card login"><div class="body">
+    <p class="title">Belépés az irányítópultba</p>
+    ${msg?`<div class="err">${esc(msg)}</div>`:""}
+    <p>Egyszer kell megadnod ezen az eszközön. A kulcs csak a böngésződben marad.</p>
+    <ol>
+      <li>GitHubon: <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</b></li>
+      <li><b>Repository access:</b> Only select repositories → a videós tárolód</li>
+      <li><b>Permissions:</b> Contents → <i>Read and write</i>, Actions → <i>Read and write</i></li>
+      <li>Expiration: 1 év. Másold ide a kapott kulcsot.</li>
+    </ol>
+    <label>Tároló (felhasználónév/tárolónév)</label><input id="l-repo" value="${esc(REPO)}" placeholder="pl. erik/hourglass-tales">
+    <label>Kulcs (token)</label><input id="l-token" type="password" placeholder="github_pat_…">
+    <div class="row"><button class="ok" id="l-go">Belépés</button></div>
+  </div></div>`;
+  $("#l-go").onclick = () => { REPO=$("#l-repo").value.trim(); TOKEN=$("#l-token").value.trim(); if(!REPO||!TOKEN) return toast("Mindkét mező kell."); store.set("hs_repo",REPO); store.set("hs_token",TOKEN); load() };
+}
+
+$("#refresh").onclick = load;
+$("#make").onclick = async e => { if (!confirmMake()) return; e.target.disabled=true; try { await runWorkflow("napi-videok.yml"); toast("▶ Elindítottam. Kb. 15–30 perc múlva itt lesznek az új videók.") } catch(err){ toast("Hiba: "+err.message) } finally { e.target.disabled=false } };
+function confirmMake(){ const b=$("#make"); if (b.dataset.sure) { delete b.dataset.sure; b.textContent="▶ Gyártás"; return true } b.dataset.sure=1; b.textContent="Biztos? Még egyszer"; setTimeout(()=>{ delete b.dataset.sure; b.textContent="▶ Gyártás" }, 4000); return false }
+const th = store.get("hs_theme"); if (th) document.documentElement.dataset.theme = th;
+setInterval(()=>{ if (TOKEN && document.visibilityState==="visible" && TAB!=="settings") load() }, 120000);
+if (new URLSearchParams(location.search).has("demo")) demo(); else TOKEN && REPO ? load() : showLogin();
+function demo(){
+  const V = "data:video/mp4;base64,";
+  const mk = (key, status, title, extra={}) => ({ key, status, title, version:1, duration:36.5, video_url:"demo.mp4", caption:"What if your phone showed the time it takes from you?", hashtags:["whatif","family","time"], updated:key, ...extra });
+  IDX = { stock: 7, checked: "2026-11-29T07:50:00", platforms:["youtube","instagram","facebook"], videos:[
+    mk("2026-11-29-1","pending","The phone hourglass"), mk("2026-11-29-2","pending","The last bedtime story"),
+    mk("2026-11-29-3","revise","Paid in time",{feedback:"legyen boldogabb a vége"}),
+    mk("2026-11-28-1","approved","Sunday at six",{when:"2026-11-29T13:00:00"}),
+    mk("2026-11-28-2","posted","Summers left",{when:"2026-11-28T19:30:00",published:{youtube:"https://youtube.com/shorts/demo",instagram:"https://www.instagram.com/",facebook:"https://www.facebook.com/reel/demo"}}) ]};
+  CFG = { app_name:"Timesand Studio", videos_per_day:3, post_times:["08:00","13:00","19:30"], auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
+  REPO = "demo/timesand"; applyName(); $("#sub").textContent = "Bemutató mód (próbaadatok)";
+  writeFile = async (path, mutate) => { const key = path.split("/").pop().replace(".json",""); const x = IDX.videos.find(v=>v.key===key) || CFG; return mutate({...x}) };
+  runWorkflow = async () => {};
+  load = async () => render();
+  render();
+}
+</script>
+</body>
+</html>

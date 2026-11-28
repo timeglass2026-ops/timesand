@@ -1,0 +1,267 @@
+{
+ "title": "The phone hourglass",
+ "caption": "What if your phone showed the time it takes from you?",
+ "hashtags": [
+  "whatif",
+  "phone",
+  "screentime",
+  "family",
+  "life"
+ ],
+ "script": {
+  "title": "The phone hourglass",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOUR PHONE",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "SHOWED THE TIME",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*IT TAKES FROM YOU?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if your phone showed the time it was taking from you?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560,
+      "glass": 0.9
+     }
+    ],
+    "narration": "One morning, Mark's phone had a tiny hourglass on it."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.9,
+       0.7
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 320
+     }
+    ],
+    "narration": "Every time he scrolled, the sand fell."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 320
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.7,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "PLAY WITH ME?",
+      "at": 0.6
+     }
+    ],
+    "narration": "His son asked him to play. Mark said: one minute."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330,
+      "glass": [
+       0.5,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "One minute became the whole evening."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 360,
+      "glass": [
+       0.6,
+       0.5
+      ]
+     },
+     {
+      "who": "dad",
+      "action": "look_up",
+      "dir": -1,
+      "x": 680,
+      "at": 1.0
+     }
+    ],
+    "narration": "Then he noticed his son had an hourglass too."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 400,
+      "glass": [
+       0.5,
+       0.35
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "And it was falling just as fast."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": 1,
+      "to": 560,
+      "walk_time": 2.2,
+      "from": -200
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 360,
+      "glass": [
+       0.35,
+       0.7
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Mark put the phone in a drawer and went outside."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "Today, Mark is old. He kept the drawer closed."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "THEY ARE",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*RIGHT HERE.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Look up. They are right here."
+   }
+  ]
+ }
+}

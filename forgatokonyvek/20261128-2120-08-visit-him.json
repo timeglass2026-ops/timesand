@@ -1,0 +1,234 @@
+{
+ "title": "Visit him",
+ "caption": "His father lived just two hours away.",
+ "hashtags": [
+  "whatif",
+  "father",
+  "dad",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "Visit him",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOU SAW",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "THE TIME LEFT",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*WITH YOUR DAD?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if you could see the time left with your dad?"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 760
+     }
+    ],
+    "narration": "Ben's father lived two hours away. Ben visited twice a year."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": 1,
+      "x": 400,
+      "glass": 0.2,
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 760
+     }
+    ],
+    "narration": "One visit, he saw an hourglass above his dad."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "to": 600,
+      "walk_time": 2.4,
+      "from": 1200
+     }
+    ],
+    "narration": "It was almost empty."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Ben looked at his calendar. Full of meetings."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "walk_in",
+      "dir": 1,
+      "to": 380,
+      "walk_time": 2.2,
+      "glass": [
+       0.2,
+       0.6
+      ],
+      "glass_color": "green",
+      "from": -150
+     },
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": 1,
+      "to": 560,
+      "walk_time": 2.2,
+      "from": -330
+     }
+    ],
+    "narration": "So he started driving there every Sunday."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 600
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "SAME TIME NEXT WEEK?",
+      "at": 0.8
+     }
+    ],
+    "narration": "They fished. They argued about football. They laughed."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "label": "TODAY",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 560,
+      "glass": 0.9,
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Today, Ben is the old father. His son visits every Sunday."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "VISIT HIM.",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*THIS SUNDAY.*",
+      "at": 0.4,
+      "size": 72
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Visit him this Sunday. Don't wait."
+   }
+  ]
+ }
+}

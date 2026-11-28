@@ -1,0 +1,5 @@
+requests
+numpy
+pillow
+pycairo
+# only if you use the paid Claude API instead of the subscription task: anthropic>=1.0
