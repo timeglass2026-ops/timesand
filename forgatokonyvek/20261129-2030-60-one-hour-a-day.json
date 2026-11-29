@@ -125,7 +125,27 @@
       "red"
      ]
     ],
-    "note": "365 H = 15.2 DAYS"
+    "note": "365 H = 15.2 DAYS",
+    "bg_set": "park_day",
+    "bg_era": "then",
+    "bg_actors": [
+     {
+      "who": "dad",
+      "action": "throw",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "catch",
+      "x": 760,
+      "dir": -1
+     }
+    ],
+    "bg_toss": [
+     0,
+     1
+    ]
    }
   ]
  }

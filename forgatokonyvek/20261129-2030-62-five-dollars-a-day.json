@@ -129,7 +129,23 @@
       "gold"
      ]
     ],
-    "note": "$5 x 365 DAYS"
+    "note": "$5 x 365 DAYS",
+    "bg_set": "garden_day",
+    "bg_era": "then",
+    "bg_actors": [
+     {
+      "who": "mom",
+      "action": "dance",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "dance",
+      "x": 700,
+      "dir": -1
+     }
+    ]
    }
   ]
  }

@@ -80,7 +80,7 @@ visits to Grandma, friends). The look (paper-diorama sets, captions, colours) is
 fact the viewer feels at once ("1 hour a day = 15 days a year", "you get 18 summers with them", "$5 a day = $1,825 a
 year"). Top-level `"format": "summary"` (also inside `script`), `end_card` false. Scenes: cine hook (`"hook": true`,
 2 big lines at 0.0, red hourglass) -> 1-2 cine beats (duration 3, 1-2 big lines each, at least one bright moving
-`"era": "then"` picture of the good choice) -> `result` (1-2 rows, title, `note` with the simple math). Check the
+`"era": "then"` picture of the good choice) -> `result` (1-2 rows, title, `note` with the simple math, and a living scene behind it: `bg_set`, `bg_era` "then", `bg_actors`, optional `bg_toss`). Check the
 math. Models: `forgatokonyvek/*-one-hour-a-day.json`, `*-eighteen-summers.json`, `*-five-dollars-a-day.json`.
 
 **EMOTION (owner 2026-11-29 20:30):** time stories are very touching but end HAPPY and GRATEFUL (a "THANK YOU" or

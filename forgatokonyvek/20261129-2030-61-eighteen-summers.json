@@ -131,7 +131,23 @@
       "gold"
      ]
     ],
-    "note": "PLAN THIS ONE"
+    "note": "PLAN THIS ONE",
+    "bg_set": "beach_day",
+    "bg_era": "then",
+    "bg_actors": [
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ]
    }
   ]
  }

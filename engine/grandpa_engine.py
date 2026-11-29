@@ -1639,8 +1639,17 @@ def draw_result(ctx, scene, t, dur, style, gt):
     g = cairo.LinearGradient(0, 0, 0, H)
     g.add_color_stop_rgb(0, 0.12, 0.06, 0.18); g.add_color_stop_rgb(0.6, 0.45, 0.16, 0.22); g.add_color_stop_rgb(1, 0.95, 0.5, 0.25)
     ctx.set_source(g); ctx.paint()
+    if scene.get("bg_set") and scene["bg_set"] in CINE.SETS:      # a living scene behind the number, dimmed
+        bg = dict(type="cine", set=scene["bg_set"], era=scene.get("bg_era", "then"), cam="still",
+                  actors=scene.get("bg_actors", []), toss=scene.get("bg_toss")) if scene.get("bg_toss") else \
+             dict(type="cine", set=scene["bg_set"], era=scene.get("bg_era", "then"), cam="still", actors=scene.get("bg_actors", []))
+        draw_cine(ctx, bg, t, dur, style, gt, 0)
+        d = cairo.LinearGradient(0, 0, 0, H)
+        d.add_color_stop_rgba(0, 0.06, 0.03, 0.08, 0.78); d.add_color_stop_rgba(0.5, 0.08, 0.03, 0.08, 0.55); d.add_color_stop_rgba(1, 0.05, 0.02, 0.05, 0.85)
+        ctx.set_source(d); ctx.paint()
     PAPER.glow(ctx, W / 2, 1500, 900, (1, 0.75, 0.4), 0.45)
     a0 = ease(t / 0.3)
+    one = len(scene["rows"]) == 1
     if scene.get("title"):
         _big_text(ctx, scene["title"], W / 2, 330, 74, (1, 1, 1), a0)
     y = 620
@@ -1650,12 +1659,17 @@ def draw_result(ctx, scene, t, dur, style, gt):
         if a <= 0:
             y += 330; continue
         col = SPLIT_COL.get(colname, (1, 0.8, 0.3))
-        _pill(ctx, W / 2, y - 60, label, col, 44, a, align="center")
+        if one: y = 640
+        _pill(ctx, W / 2, y - 60, label, col, 52 if one else 44, a, align="center")
         pop = 1 + 0.15 * math.sin(min(1.0, (t - 0.25 - i * 0.45) / 0.3) * math.pi)
-        ctx.save(); ctx.translate(W / 2, y + 90); ctx.scale(pop, pop); ctx.translate(-W / 2, -(y + 90))
-        _big_text(ctx, value, W / 2, y + 140, 170, (1, 1, 1) if colname == "red" else (1.0, 0.85, 0.35), a)
+        vy = y + (230 if one else 90)
+        ctx.save(); ctx.translate(W / 2, vy); ctx.scale(pop, pop); ctx.translate(-W / 2, -vy)
+        fs = 170
+        if one: fs = 340 if len(str(value)) <= 4 else 260 if len(str(value)) <= 7 else 200
+        _big_text(ctx, value, W / 2, vy + (fs * 0.35 if one else 50), fs, (1, 1, 1) if colname == "red" else (1.0, 0.85, 0.35), a)
         ctx.restore()
         y += 330
+    if one: y = 1220
     if scene.get("note"):
         _pill(ctx, W / 2, y - 40, scene["note"], (0.10, 0.06, 0.12), 42, ease((t - 1.3) / 0.4) * 0.92, align="center")
     sl = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
@@ -1953,7 +1967,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if ca > 0:
             spaced_text(ctx, scene["cta"], W / 2, 1420 if narr is None else 830, 32, style.accent, alpha=ca, spacing=0.1)
     ctx.set_source_surface(vig); ctx.paint()
-    subtitle(ctx, scene.get("narration", ""), ease(t / 0.3), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
+    subtitle(ctx, scene.get("narration", ""), ease((t + 0.06) / 0.12), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
     if getattr(style, "brand", ""):
         spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
     if KINETIC:
