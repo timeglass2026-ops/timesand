@@ -10,7 +10,7 @@ Command line:
 Script format: see SCRIPT_FORMAT.md next to this file.
 Dependencies: pycairo, numpy, ffmpeg on PATH.
 """
-import json, math, os, subprocess, sys, tempfile, wave, random
+import json, math, os, subprocess, sys, tempfile, time, wave, random
 import numpy as np
 import cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -883,6 +883,9 @@ def cam_transform(ctx, scene, t, dur, idx):
     ctx.translate(W / 2 + dx + 3 * math.sin(t * 1.7 + idx), H * 0.55 + dy); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
 
 def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
+    f3 = getattr(style, "frames3d", {}).get(idx)
+    if f3:
+        return draw_cine3d(ctx, scene, t, dur, style, gt, idx, f3)
     name = scene["set"]
     seed = getattr(style, "seed", 0)
     rim = CINE.LIGHT.get(name, (1, 0.8, 0.6))
@@ -953,8 +956,14 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
             ctx.set_source_rgba(*rim, 0.25 * (1 - k / 4)); ctx.arc(tx, ty, 18 - k * 2, 0, 2 * math.pi); ctx.fill()
         ctx.set_source_rgba(*rim, 0.95); ctx.arc(bx - 2, by - 2, 19, 0, 2 * math.pi); ctx.fill()
         ctx.set_source_rgb(*((0.13, 0.15, 0.22) if name in CINE.DAY_SETS else CINE.SIL)); ctx.arc(bx, by, 18, 0, 2 * math.pi); ctx.fill()
+    cine_overlays(ctx, scene, t, dur, pts)
+    CINE.draw_front(ctx, name, t, seed)
+    ctx.restore()
+
+def cine_overlays(ctx, scene, t, dur, pts):
+    """hourglasses, tags and speech bubbles above the actors (pts: per actor {"head": (x, y), "B": {"R": r}})"""
     # hourglasses / number tags floating above heads
-    for a, st, P in zip(scene.get("actors", []), states, pts):
+    for a, P in zip(scene.get("actors", []), pts):
         if "glass" in a:
             gv = a["glass"]
             lvl = lerp(gv[0], gv[1], ease((t - 0.3) / max(0.5, dur * 0.7))) if isinstance(gv, list) else float(gv)
@@ -988,8 +997,6 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
             pop = ease((t - at) / 0.25)
             al = min(pop, ease((until - t) / 0.2)) if until < dur else pop
             bubble(ctx, bb["text"], P["head"][0], P["head"][1] - P["B"]["R"] - (60 if any("tag" in x or "count" in x or "glass" in x for x in scene.get("actors", [])) else 0), al, pop)
-    CINE.draw_front(ctx, name, t, seed)
-    ctx.restore()
 
 def glass_number(ctx, a, x, y, t, dur, col):
     """number next to the hourglass, counting from glass_count[0] to [1] (e.g. hours won a year: "+365 H"),
@@ -1378,6 +1385,89 @@ def mirror_scene(sc):
     return sc
 
 # ---------------------------------------------------------------- main API
+# ---------------------------------------------------------------- 3D story scenes (Blender, engine/stage3d.py)
+NO3D = {"space_time"}
+_F3_CACHE = {}
+
+def _f3_surface(path):
+    if path in _F3_CACHE:
+        return _F3_CACHE[path]
+    if len(_F3_CACHE) > 6:
+        _F3_CACHE.clear()
+    s = cairo.ImageSurface.create_from_png(path)
+    _F3_CACHE[path] = s
+    return s
+
+def draw_cine3d(ctx, scene, t, dur, style, gt, idx, f3):
+    """paints the Blender frame for time t, then the 2D overlays (tags, hourglasses, bubbles) at the projected heads"""
+    d, meta = f3
+    n = meta["frames"]; fi = max(0, min(n - 1, int(round(t * meta["fps"]))))
+    img = _f3_surface(os.path.join(d, "f_%04d.png" % (fi + 1)))
+    ctx.save()
+    z = 1.0 + 0.05 * (1 - ease(t / 0.35))            # small punch-in on the cut
+    ctx.translate(W / 2, H * 0.55); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
+    ctx.scale(W / img.get_width(), H / img.get_height())
+    ctx.set_source_surface(img, 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint()
+    ctx.restore()
+    if scene.get("set") == "city_rain":                 # rain streaks
+        rr = random.Random(int(t * 30))
+        ctx.set_source_rgba(0.75, 0.85, 1, 0.22); ctx.set_line_width(2)
+        for _ in range(140):
+            x = rr.uniform(-100, W); y = rr.uniform(0, H)
+            ctx.move_to(x, y); ctx.line_to(x + 14, y + 58)
+        ctx.stroke()
+    pts = []
+    for A in meta["actors"]:
+        hx, hy = A["head"][fi]; R = max(14.0, A["R"][fi])
+        pts.append({"head": (hx, hy + R), "B": {"R": R}, "rhand": tuple(A["rhand"][fi])})
+    cine_overlays(ctx, scene, t, dur, pts)
+
+def _stage_cmd(job_path):
+    stage = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stage3d.py")
+    if os.environ.get("TG_BLENDER"):
+        return [os.environ["TG_BLENDER"], "-b", "--factory-startup", "--python", stage, "--", job_path]
+    py = os.environ.get("TG_BPY_PYTHON", sys.executable)
+    try:
+        ok = subprocess.run([py, "-c", "import bpy"], capture_output=True, timeout=120).returncode == 0
+    except Exception:
+        ok = False
+    return [py, stage, job_path] if ok else None
+
+def prepare_3d(scenes, durs, seed, fps=FPS):
+    """renders every cine story scene in Blender (cached); returns {scene index: (frame dir, meta)}.
+    TG_3D=0 turns it off; without Blender/bpy the classic 2D drawing is used."""
+    if os.environ.get("TG_3D", "1") == "0":
+        return {}
+    import hashlib
+    cache = os.environ.get("TG_3D_CACHE", os.path.expanduser("~/.cache/timeglass3d"))
+    os.makedirs(cache, exist_ok=True)
+    stage = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stage3d.py")
+    ver = hashlib.sha1(open(stage, "rb").read()).hexdigest()[:10]
+    res = float(os.environ.get("TG_3D_RES", "0.5")); samples = int(os.environ.get("TG_3D_SAMPLES", "8"))
+    out = {}
+    cmd0 = None
+    for k, (s, d) in enumerate(zip(scenes, durs)):
+        if s.get("type") != "cine" or s.get("set") in NO3D:
+            continue
+        job = {"scene": s, "dur": round(float(d), 3), "fps": fps, "res": res, "samples": samples, "seed": seed % 1000,
+               "idx": k, "device": os.environ.get("TG_DEVICE", "CPU"), "engine": os.environ.get("TG_3D_ENGINE", "CYCLES"), "v": ver}
+        h = hashlib.sha1(json.dumps(job, sort_keys=True).encode()).hexdigest()[:16]
+        dd = os.path.join(cache, h); mp = os.path.join(dd, "meta.json")
+        if not os.path.exists(mp):
+            if cmd0 is None:
+                cmd0 = _stage_cmd("x") or False
+            if not cmd0:
+                print("3D: no Blender/bpy, using 2D scenes"); return {}
+            job["out"] = dd
+            jp = os.path.join(cache, h + ".json"); json.dump(job, open(jp, "w"))
+            t0 = time.time()
+            r = subprocess.run(_stage_cmd(jp), capture_output=True, text=True)
+            if r.returncode != 0 or not os.path.exists(mp):
+                print("3D scene %d failed, 2D fallback:" % k, (r.stdout + r.stderr)[-800:]); continue
+            print("3D scene %d (%s) rendered in %.0fs" % (k, s.get("set"), time.time() - t0), flush=True)
+        out[k] = (dd, json.load(open(mp)))
+    return out
+
 def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     validate(script)
     style = Style(seed)
@@ -1404,6 +1494,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         durs.append(d)
     starts = np.cumsum([0] + durs[:-1])
     total = float(sum(durs))
+    style.frames3d = prepare_3d(scenes, durs, seed, fps)
     # audio
     music = make_music(total, style, style.rng)
     mix = music.copy()
