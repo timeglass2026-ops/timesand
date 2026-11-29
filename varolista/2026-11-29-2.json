@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "city_dusk",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -41,12 +41,12 @@
     "lines": [
      {
       "text": "HOME AT NINE.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*EVERY NIGHT.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -56,7 +56,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Mia texted Dad goodnight. Grandpa told her how it was back then."
    },
@@ -333,10 +333,10 @@
  "duration": 46.4,
  "key": "2026-11-29-2",
  "version": 4,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-29T06:05:51",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v4.mp4",
- "updated": "2026-11-29T08:39:39",
+ "updated": "2026-11-29T16:57:43",
  "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
  "last_feedback": null,
  "video_sha": "2e0cf94eae45e1e6226251b368014df6bd145517"
