@@ -1,6 +1,6 @@
 {
- "stock": 46,
- "checked": "2026-11-29T16:46:12",
+ "stock": 43,
+ "checked": "2026-11-29T16:56:59",
  "platforms": [],
  "videos": [
   {
@@ -125,6 +125,66 @@
    "created": "2026-11-29T16:46:12",
    "updated": "2026-11-29T16:46:12",
    "duration": 26.4
+  },
+  {
+   "key": "2026-11-29-7",
+   "status": "pending",
+   "title": "She shouted: did you see?",
+   "caption": "She let go of his hand and shouted back. He almost missed it.",
+   "hashtags": [
+    "dad",
+    "daughter",
+    "firsttime",
+    "phonedown",
+    "memories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-7-v1.mp4",
+   "video_sha": "d86fd8b87b92512dde472a4ca8e33c2ebbf586f6",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T16:56:59",
+   "updated": "2026-11-29T16:56:59",
+   "duration": 47.9
+  },
+  {
+   "key": "2026-11-29-8",
+   "status": "pending",
+   "title": "A coffee a day. Or $89,000.",
+   "caption": "Grandpa made his coffee at home and invested the difference. Small, boring, every month.",
+   "hashtags": [
+    "money",
+    "saving",
+    "investing",
+    "coffee",
+    "smallhabits"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-8-v1.mp4",
+   "video_sha": "0f6b62cb392439bcd5805fc54bda65cb31ba8ef4",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T16:56:59",
+   "updated": "2026-11-29T16:56:59",
+   "duration": 47.4
+  },
+  {
+   "key": "2026-11-29-9",
+   "status": "pending",
+   "title": "The recipe was only in her head",
+   "caption": "Grandma's soup recipe was never written down. One Sunday a month changed that.",
+   "hashtags": [
+    "grandma",
+    "family",
+    "recipe",
+    "sunday",
+    "grateful"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v1.mp4",
+   "video_sha": "e48d005877b5bd779d2b9b07d8a95bdf74f1f2c8",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T16:56:59",
+   "updated": "2026-11-29T16:56:59",
+   "duration": 49.3
   }
  ]
 }
