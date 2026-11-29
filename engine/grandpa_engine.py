@@ -20,7 +20,10 @@ import hill as HILL
 import tellroom as ROOM
 import paper as PAPER
 import allegory as ALLEG
+import stage as STAGE
+import motion as MO
 PAPER_LOOK = True
+STAGE_LOOK = os.environ.get("TG_LOOK", "stage") == "stage"   # owner 2026-11-29 19:17: glowing figures on a dark stage
 
 W, H, FPS = 1080, 1920, 30
 FLOOR = 1240
@@ -297,6 +300,17 @@ def sil_figure(ctx, f, P, style):
 def draw_figure(ctx, f, mode, style):
     """mode: 'glow' | 'main'"""
     P = figure_points(f["pose"], f["hip"], f["dir"], f["s"], f["head_k"])
+    if getattr(style, "stage_look", False):
+        if mode == "glow":
+            return
+        c = style.stage_c
+        P2 = STAGE.glow_figure(ctx, P, f, c, dark=f["who"] == "grandpa")
+        if f.get("cane"):
+            x, y = P2["rhand"]
+            ctx.set_source_rgba(*c["glow"], 0.9); ctx.set_line_width(9); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.move_to(x, y); ctx.line_to(x + f["dir"] * 18, FLOOR - 4); ctx.stroke()
+        STAGE.props_in_hand(ctx, f, P2, c)
+        return P2
     B = P["B"]; w = B["w"]; d = f["dir"]
     who = f["who"]
     ref = getattr(style, "ref_look", False) and who == "grandpa"
@@ -730,6 +744,101 @@ def default_x(i, n):
     return {1: [560], 2: [380, 720], 3: [260, 560, 840]}[n][i]
 
 def actor_state(a, i, n, t, dur, style):
+    if getattr(style, "stage_look", False):
+        r = actor_state_stage(a, i, n, t, dur, style)
+        if r is not None:
+            return r
+    return actor_state_classic(a, i, n, t, dur, style)
+
+def actor_state_stage(a, i, n, t, dur, style):
+    """pose-to-pose motion (motion.py) for the stage look; None = use the classic code"""
+    who = a.get("who", "grandpa")
+    act = a.get("action", "stand")
+    d = a.get("dir", 1 if i == 0 and n > 1 else -1)
+    lk = look(who); s = lk["s"]
+    x = a.get("x", default_x(i, n) + style.jitter * 0.5)
+    stand_y = FLOOR - (BASE["Th"] + BASE["Sh"]) * s - BASE["w"] * s * 0.5
+    sit_y = FLOOR - BASE["Sh"] * s - BASE["w"] * s * 0.5 - 4
+    seed = MO.person_seed(i, who)
+    spd = a.get("speed", 1.0) * (0.93 + 0.14 * seed)
+    st = dict(who=who, dir=d, s=s, head_k=lk["head_k"], furniture=None)
+    tt = t + seed * 3.7
+    if act in ("walk_in", "walk_out"):
+        frm = a.get("from", -150 if d > 0 else W + 150); to = a.get("to", x)
+        if act == "walk_out":
+            frm, to = a.get("from", x), a.get("to", W + 150 if d > 0 else -150)
+        wt = a.get("walk_time", min(2.2, dur * 0.6))
+        u = (t / wt) if act == "walk_in" else ((t - (dur - wt)) / wt)
+        p = MO.smooth(u) if act == "walk_in" else MO.ease_in(u) * 0.4 + MO.smooth(u) * 0.6
+        cx = lerp(frm, to, p)
+        moving = 0 < u < 1
+        ph = abs(cx - frm) / (62 * s)
+        if moving:
+            pose, bob = MO.walk(ph, s, heavy=0.5 if who == "grandpa" else 0.0)
+            amt = min(1.0, min(u, 1 - u) * 6)              # start/stop the stride smoothly
+            pose = MO.mix(MO.STAND, pose, MO.smooth(amt)); bob *= amt
+        else:
+            pose, bob, _ = MO.idle(tt, s, seed)
+            if act == "walk_in" and u >= 1:              # arrive: a little settle
+                pose = MO.mix(MO.P(torso=172, head=6, lth=10, rth=-12, lsh=0, rsh=-14), pose, MO.clamp(MO.spring((u - 1) * wt * 2.2)))
+        if a.get("hold") == "ball":
+            pose["rua"], pose["rfa"] = 24, 70
+        st.update(hip=(cx, stand_y + bob), pose=pose)
+        st["ball_hand"] = a.get("hold") == "ball"
+        if who == "grandpa": st["cane"] = True
+        return st
+    if act == "run":
+        frm = a.get("from", -150 if d > 0 else W + 150); to = a.get("to", W + 150 if d > 0 else -150)
+        wt = a.get("walk_time", dur * 0.9)
+        u = (t - a.get("at", 0.0)) / wt
+        p = MO.clamp(u)
+        cx = lerp(frm, to, p * 0.85 + MO.smooth(p) * 0.15)
+        ph = abs(cx - frm) / (48 * s)
+        pose, bob = MO.run(ph, s)
+        if u >= 1:
+            pose, bob, _ = MO.idle(tt, s, seed, MO.P(torso=170, head=8, lua=20, rua=-10, lfa=60, rfa=30))
+        st.update(hip=(cx, stand_y + bob), pose=pose)
+        st["ball_hand"] = a.get("hold") == "ball"
+        return st
+    fbinfo = getattr(style, "football", None)
+    if act in ("throw", "catch") and fbinfo and fbinfo[1] and fbinfo[0] and i in fbinfo[0]:
+        return None                                      # football kicks keep their keyed code
+    dx = 0.0
+    if act == "jump":
+        pose, y = MO.jump(tt, s, seed, spd)
+    elif act == "cheer":
+        pose, y = MO.cheer(t, s, seed, spd)
+    elif act == "dance":
+        pose, y, dx = MO.dance(t, s, seed, spd)
+    elif act == "laugh":
+        pose, y = MO.laugh(tt, s, seed)
+    elif act in ("throw", "catch"):
+        pose = MO.throw(t, s, seed, act == "catch", spd); y = 0.0
+    elif act in ("stand", "stand_cane", "hold_ball"):
+        base = MO.P(torso=172, head=-6, lth=6, rth=-4, lsh=4, rsh=-4, lua=-4, rua=28, lfa=6, rfa=40) if who == "grandpa" else \
+            (MO.P(lua=8, rua=24, lfa=12, rfa=70) if act == "hold_ball" else MO.STAND)
+        pose, y, dx = MO.idle(tt, s, seed, base)
+        if who == "grandpa": st["cane"] = True
+        st["ball_hand"] = act == "hold_ball" or a.get("hold") == "ball"
+    elif act in ("sit_armchair", "sit_phone", "look_up"):
+        if act == "sit_phone":
+            base = dict(POSES["sit_phone"]); st["phone"] = True
+            base["rfa"] += 4 * max(0.0, math.sin(tt * 5.0)) ** 8      # thumb flicks, not a robot wobble
+            base["head"] += 2 * MO.noise(tt * 0.5, seed)
+        elif act == "look_up":
+            k = MO.clamp(MO.spring((t - a.get("at", dur * 0.5)) / 0.9, 6, 8))
+            base = MO.mix(POSES["sit_phone"], POSES["sit_up"], k); st["phone"] = k < 0.5
+        else:
+            base = dict(POSES["sit_hunch" if who == "grandpa" else "sit"])
+        base["torso"] += 1.4 * math.sin(tt * 1.6) + 1.0 * MO.noise(tt * 0.4, seed)
+        st.update(hip=(x, sit_y), pose=base, furniture="armchair")
+        return st
+    else:
+        return None
+    st.update(hip=(x + dx, stand_y + y), pose=pose)
+    return st
+
+def actor_state_classic(a, i, n, t, dur, style):
     who = a.get("who", "grandpa")
     act = a.get("action", "stand")
     d = a.get("dir", 1 if i == 0 and n > 1 else -1)
@@ -975,6 +1084,9 @@ def draw_scene_content(ctx, scene, t, dur, style, mirror=False):
     if "empty_chair" in props:
         empty_chair(ctx, scene.get("chair_x", 820 if style.window_side < 0 else 260), style, t)
     for st in states:
+        if getattr(style, "stage_look", False):
+            if st["furniture"]: STAGE.furniture(ctx, st, style.stage_c, t)
+            continue
         if st["furniture"] == "armchair":
             armchair(ctx, st["hip"][0], st["hip"][1], st["dir"])
         if st["furniture"] == "desk":
@@ -985,7 +1097,7 @@ def draw_scene_content(ctx, scene, t, dur, style, mirror=False):
     for st in states:
         pts.append(draw_figure(ctx, st, "main", style))
     for st in states:
-        if st["furniture"] == "desk":
+        if st["furniture"] == "desk" and not getattr(style, "stage_look", False):
             desk(ctx, st["hip"][0], st["hip"][1], st["dir"], t, style)
     if "ball" in props:
         bx = scene.get("ball_x", 440)
@@ -1199,6 +1311,73 @@ def draw_cine_paper(ctx, scene, t, dur, style, gt, idx):
     cine_overlays(ctx, scene, t, dur, spts)
     style.last_paper = True
 
+def draw_cine_stage(ctx, scene, t, dur, style, gt, idx):
+    """TimeGlass stage look: dark minimal set, glossy mirror floor, glowing pose-animated figures"""
+    seed = getattr(style, "seed", 0)
+    fb = is_football(scene)
+    PAPER.Z = 1.16                      # stage look: a bit smaller, so the whole action reads like the references
+    cam = PAPER.camera(scene, t, dur, idx)
+    c = STAGE.pal(scene)
+    style.stage_c = c
+    cam.layer(ctx, 0.5)
+    STAGE.background(ctx, scene, t, dur, idx, seed, football=fb)
+    ctx.restore()
+    content = {"actors": scene.get("actors", []), "props": [p for p in scene.get("props", []) if p in ("ball", "empty_chair")]}
+    for k in ("ball_x", "chair_x"):
+        if k in scene: content[k] = scene[k]
+    style.football = (scene.get("toss"), fb)
+    subs = (-1 / 120, 0.0, 1 / 120)
+    ctx.push_group()
+    states = pts = None
+    for dt in subs:
+        ctx.push_group()
+        PAPER.figure_transform(ctx, cam)
+        style.stage_look = True; style.frame_t = t + dt
+        try:
+            st_, pt_ = draw_scene_content(ctx, content, max(0.0, t + dt), dur, style)
+        finally:
+            style.stage_look = False
+        ctx.restore()
+        if dt == 0.0:
+            states, pts = st_, pt_
+        ctx.pop_group_to_source(); ctx.set_operator(cairo.OPERATOR_ADD); ctx.paint_with_alpha(1 / len(subs)); ctx.set_operator(cairo.OPERATOR_OVER)
+    pat = ctx.pop_group()
+    # mirror on the glossy floor (screen space, about the stage floor line)
+    gy = PAPER.GY + cam.dy * 0.82
+    ctx.save()
+    ctx.rectangle(0, gy, W, H - gy); ctx.clip()
+    ctx.translate(0, 2 * gy); ctx.scale(1, -1)
+    g = cairo.LinearGradient(0, gy, 0, gy - 460)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.30); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(pat); ctx.mask(g)
+    ctx.restore()
+    ctx.set_source(pat); ctx.paint()
+    tossinfo = scene.get("toss")
+    if tossinfo and pts and len(pts) > max(tossinfo):
+        bx, by, r = ball_pos(scene, states, pts, t, fb)
+        PAPER.figure_transform(ctx, cam)
+        ctx.save(); ctx.translate(bx, FLOOR - 2); ctx.scale(r * 1.2, r * 0.3)
+        ctx.set_source_rgba(0, 0, 0, 0.35); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+        STAGE.glow(ctx, bx, by, r * 3, c["glow"], 0.4)
+        g = cairo.RadialGradient(bx - r * 0.35, by - r * 0.4, r * 0.1, bx, by, r)
+        g.add_color_stop_rgb(0, 1, 1, 1); g.add_color_stop_rgb(1, 0.78, 0.76, 0.8)
+        ctx.set_source(g); ctx.arc(bx, by, r, 0, 2 * math.pi); ctx.fill()
+        if fb:
+            ang = t * 9; ctx.set_source_rgb(0.1, 0.08, 0.12)
+            for kk in range(3):
+                a_ = ang + kk * 2.1
+                ctx.arc(bx + math.cos(a_) * r * 0.5, by + math.sin(a_) * r * 0.5, r * 0.26, 0, 2 * math.pi); ctx.fill()
+        ctx.restore()
+    style.football = None
+    STAGE.motes(ctx, c, t, seed + idx)
+    STAGE.vignette(ctx, 0.7)
+    spts = []
+    for P in pts:
+        (hx, hy), k = PAPER.to_screen(cam, *P["head"])
+        spts.append({"head": (hx, hy), "B": {"R": P["B"]["R"] * k}, "rhand": PAPER.to_screen(cam, *P["rhand"])[0]})
+    cine_overlays(ctx, scene, t, dur, spts)
+    style.last_paper = True
+
 def ball_pos(scene, states, pts, t, fb):
     i0, i1 = scene["toss"]
     per = 1.05 if fb else 1.3
@@ -1221,6 +1400,8 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
     f3 = getattr(style, "frames3d", {}).get(idx)
     if f3:
         return draw_cine3d(ctx, scene, t, dur, style, gt, idx, f3)
+    if STAGE_LOOK and PAPER.supported(scene.get("set", "")):
+        return draw_cine_stage(ctx, scene, t, dur, style, gt, idx)
     if PAPER_LOOK and PAPER.supported(scene.get("set", "")):
         return draw_cine_paper(ctx, scene, t, dur, style, gt, idx)
     style.last_paper = False

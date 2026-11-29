@@ -85,8 +85,8 @@ def wrap(ctx, text, maxw):
 def _stroke_fig(ctx, segs, head, col, glow, s, alpha=1.0):
     """segs: list of point lists (polylines) in figure units; head: (x, y, r)."""
     hx, hy, hr = head
-    passes = [(13 + 34, 0.07), (13 + 18, 0.16), (13 + 7, 0.35)] if glow else []
-    for extra, a in passes + [(13 + 7, -1), (13, 1.0)]:
+    passes = [(20 + 34, 0.07), (20 + 18, 0.16), (20 + 7, 0.35)] if glow else [(20 + 22, 0.05), (20 + 10, 0.08)]
+    for extra, a in passes + [(20 + 6, -1), (20, 1.0)]:
         if a == -1:                                      # dark outline under the core
             ctx.set_source_rgba(*INK, 0.85 * alpha)
         else:
@@ -96,7 +96,7 @@ def _stroke_fig(ctx, segs, head, col, glow, s, alpha=1.0):
             ctx.move_to(seg[0][0] * s, seg[0][1] * s)
             for px, py in seg[1:]: ctx.line_to(px * s, py * s)
             ctx.stroke()
-        ctx.arc(hx * s, hy * s, (hr + (extra - 13) / 2) * s, 0, 2 * math.pi)
+        ctx.arc(hx * s, hy * s, (hr * 1.25 + (extra - 20) / 2) * s, 0, 2 * math.pi)
         if a == 1.0:
             ctx.fill()
         else:
