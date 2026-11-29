@@ -1,11 +1,11 @@
 {
  "stock": 18,
- "checked": "2026-11-29T11:36:06",
+ "checked": "2026-11-29T06:21:02",
  "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
-   "status": "rerender",
+   "status": "pending",
    "title": "The phone hourglass",
    "caption": "What if your phone showed the time it takes from you?",
    "hashtags": [
@@ -15,17 +15,18 @@
     "family",
     "life"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v1.mp4",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v2.mp4",
+   "video_sha": "4ad7b8704fc967bedf846acfe4e6571af1e82a09",
+   "last_feedback": null,
    "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
    "created": "2026-11-29T06:03:54",
-   "updated": "2026-11-29T06:03:57",
-   "duration": 36.9,
-   "video_sha": "4ad7b8704fc967bedf846acfe4e6571af1e82a09"
+   "updated": "2026-11-29T11:37:38",
+   "duration": 37.6
   },
   {
    "key": "2026-11-29-2",
-   "status": "rerender",
+   "status": "pending",
    "title": "The last bedtime story",
    "caption": "Nobody tells you which story is the last one.",
    "hashtags": [
@@ -35,17 +36,18 @@
     "bedtime",
     "lasttime"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v1.mp4",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v2.mp4",
+   "video_sha": "5aaa724e0f5b968ea92e4c140fbc6ea8dfbb222d",
+   "last_feedback": null,
    "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
    "created": "2026-11-29T06:05:51",
-   "updated": "2026-11-29T06:05:53",
-   "duration": 38.5,
-   "video_sha": "5aaa724e0f5b968ea92e4c140fbc6ea8dfbb222d"
+   "updated": "2026-11-29T11:38:48",
+   "duration": 39.3
   },
   {
    "key": "2026-11-29-3",
-   "status": "rerender",
+   "status": "pending",
    "title": "Paid in time",
    "caption": "What if overtime was paid in time, not money?",
    "hashtags": [
@@ -55,13 +57,14 @@
     "worklifebalance",
     "family"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v1.mp4",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v2.mp4",
+   "video_sha": "31850d272045aad30138249d7e15436f40e9775a",
+   "last_feedback": null,
    "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
    "created": "2026-11-29T06:07:54",
-   "updated": "2026-11-29T06:07:55",
-   "duration": 39.6,
-   "video_sha": "31850d272045aad30138249d7e15436f40e9775a"
+   "updated": "2026-11-29T11:39:59",
+   "duration": 39.5
   }
  ]
 }

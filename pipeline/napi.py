@@ -325,6 +325,7 @@ def modosit():
         add_history(it["title"])
         notify(f"✏️ Elkészült az új változat: **{it['title']}** (v{it['version']})")
         print("új változat:", it["key"], it["version"])
+    write_status()  # the dashboard must see the new versions now, not after the next run
 
 
 if __name__ == "__main__":
