@@ -1,6 +1,6 @@
 {
- "stock": 41,
- "checked": "2026-11-29T17:05:10",
+ "stock": 43,
+ "checked": "2026-11-29T17:05:30",
  "platforms": [
   "youtube"
  ],
@@ -25,44 +25,6 @@
    "created": "2026-11-29T06:03:54",
    "updated": "2026-11-29T16:57:48",
    "duration": 50.1
-  },
-  {
-   "key": "2026-11-29-10",
-   "status": "pending",
-   "title": "Five dollars a day",
-   "caption": "Grandpa made his coffee at home. And put the rest aside.",
-   "hashtags": [
-    "whatif",
-    "money",
-    "saving",
-    "investing",
-    "time"
-   ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-10-v1.mp4",
-   "video_sha": "e2fd2b73c0773f3cbabd2b1cc2ddd2e5d5e42a9e",
-   "created": "2026-11-29T17:01:37",
-   "updated": "2026-11-29T17:01:50",
-   "duration": 44.3
-  },
-  {
-   "key": "2026-11-29-11",
-   "status": "pending",
-   "title": "Four people, four screens",
-   "caption": "Grandpa's family dinners had no screens. Just stories.",
-   "hashtags": [
-    "whatif",
-    "familydinner",
-    "screentime",
-    "family",
-    "time"
-   ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-11-v1.mp4",
-   "video_sha": "285149cf4df34f207bd79a97ccaec51ec0773a12",
-   "created": "2026-11-29T17:04:58",
-   "updated": "2026-11-29T17:05:09",
-   "duration": 46.5
   },
   {
    "key": "2026-11-29-2",
@@ -168,7 +130,7 @@
   },
   {
    "key": "2026-11-29-7",
-   "status": "pending",
+   "status": "approved",
    "title": "She shouted: did you see?",
    "caption": "She let go of his hand and shouted back. He almost missed it.",
    "hashtags": [
@@ -181,14 +143,15 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-7-v1.mp4",
    "video_sha": "d86fd8b87b92512dde472a4ca8e33c2ebbf586f6",
+   "when": "2026-11-29T19:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-29T16:56:59",
-   "updated": "2026-11-29T16:56:59",
+   "updated": "2026-11-29T17:05:30",
    "duration": 47.9
   },
   {
    "key": "2026-11-29-8",
-   "status": "pending",
+   "status": "approved",
    "title": "A coffee a day. Or $89,000.",
    "caption": "Grandpa made his coffee at home and invested the difference. Small, boring, every month.",
    "hashtags": [
@@ -201,9 +164,10 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-8-v1.mp4",
    "video_sha": "0f6b62cb392439bcd5805fc54bda65cb31ba8ef4",
+   "when": "2026-11-30T12:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-29T16:56:59",
-   "updated": "2026-11-29T16:56:59",
+   "updated": "2026-11-29T17:05:30",
    "duration": 47.4
   },
   {
