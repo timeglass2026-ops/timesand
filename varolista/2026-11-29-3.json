@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "living_evening",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -39,12 +39,12 @@
     "lines": [
      {
       "text": "300 FRIENDS ONLINE.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*NOBODY CAME.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -54,7 +54,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Ben chatted with friends. Grandpa told him how it was back then."
    },
@@ -321,10 +321,10 @@
  "duration": 46.9,
  "key": "2026-11-29-3",
  "version": 4,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-29T06:07:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v4.mp4",
- "updated": "2026-11-29T08:45:13",
+ "updated": "2026-11-29T16:57:31",
  "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
  "last_feedback": null,
  "video_sha": "7f4e99d84ca4ca80449334f6efd5fbe3c5b5b04b"
