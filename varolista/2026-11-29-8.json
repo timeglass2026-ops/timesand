@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "city_dusk",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -42,12 +42,12 @@
     "lines": [
      {
       "text": "$4 A DAY.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*GONE BY NOON.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -56,7 +56,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Ben bought a coffee. Grandpa told him about back then."
    },
@@ -331,11 +331,11 @@
  },
  "key": "2026-11-29-8",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-29T16:56:59",
  "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
  "video_sha": "0f6b62cb392439bcd5805fc54bda65cb31ba8ef4",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-8-v1.mp4",
  "duration": 47.4,
- "updated": "2026-11-29T16:56:59"
+ "updated": "2026-11-29T17:00:18"
 }
