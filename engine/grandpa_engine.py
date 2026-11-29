@@ -996,6 +996,30 @@ def draw_end(ctx, scene, t, dur, style, gt):
             rich_line(ctx, ln, W / 2, y + (1 - a) * 16, 60 if i == 0 else 76, (0.97, 0.94, 0.88), style.accent, a, spacing=0.1)
         y += 110
 
+def draw_calc(ctx, c, t, dur, style):
+    """the one big, easy calculation at the end, e.g. 3 HOURS A DAY / ON THE PHONE / = 45 DAYS / EVERY YEAR"""
+    t0 = 1.0
+    g = cairo.LinearGradient(0, 160, 0, 900)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.0); g.add_color_stop_rgba(0.2, 0, 0, 0, 0.55); g.add_color_stop_rgba(0.85, 0, 0, 0, 0.55); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.paint_with_alpha(ease((t - t0 + 0.3) / 0.4))
+    y = 300
+    for i, ln in enumerate(c.get("text", [])[:2]):
+        a = ease((t - t0 - i * 0.35) / 0.35)
+        if a > 0:
+            rich_line(ctx, ln, W / 2, y + (1 - a) * 14, 62, (0.97, 0.94, 0.88), style.accent, a, spacing=0.08)
+        y += 86
+    t1 = t0 + 0.9
+    a = ease((t - t1) / 0.3)
+    if a > 0:
+        k = ease((t - t1) / max(0.8, (dur - t1) * 0.6))
+        n = lerp(c.get("from", 0), c["to"], k)
+        txt = "= " + fmt_num(n) + c.get("suffix", " DAYS")
+        hourglass(ctx, W / 2, y + 90, max(0.0, 1 - k), (1, 0.4, 0.32), t, a, pulse=True)
+        CINE._rad(ctx, W / 2, y + 250, 300, (1, 0.55, 0.3), 0.25 * a)
+        spaced_text(ctx, txt, W / 2, y + 290, 104, (1, 0.62, 0.32), alpha=a, spacing=0.04)
+        if c.get("note"):
+            spaced_text(ctx, c["note"], W / 2, y + 380, 40, (0.97, 0.94, 0.88), alpha=ease((t - t1 - 0.6) / 0.4), spacing=0.12)
+
 def draw_tell(ctx, scene, t, dur, style, gt):
     """TimeGlass storytelling room: all-black grandpa rocks in his chair and tells, the grandchild listens.
     Opening ("part": "open", default): near the end a thought cloud rises from his head and grows until the next
@@ -1008,10 +1032,15 @@ def draw_tell(ctx, scene, t, dur, style, gt):
     understand = ease((t - 1.1) / 0.9) if end else 0.0
     z = 1.0 + 0.05 * ease(t / max(dur, 0.1))
     ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
-    hx, hy = ROOM.draw(ctx, style.room_bg, gt, talk, understand)
+    phone = 0.0
+    if not end and scene.get("child_phone"):
+        phone = 1.0 - ease((t - max(0.0, dur - 1.9)) / 0.5)      # he looks up from the phone when grandpa starts
+    hx, hy = ROOM.draw(ctx, style.room_bg, gt, talk, understand, phone, end and scene.get("phone_down", False))
     hx, hy = ctx.user_to_device(hx, hy) if False else (hx, hy)
     ctx.restore()
     hx = W / 2 + (hx - W / 2) * z; hy = 1150 + (hy - 1150) * z
+    if end and scene.get("calc"):
+        draw_calc(ctx, scene["calc"], t, dur, style)
     if end:
         prv = getattr(style, "prev_scene", None)
         k = 1 - ease(t / 1.0)              # cloud shrinking back into his head

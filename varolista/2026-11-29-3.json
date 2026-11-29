@@ -1,15 +1,15 @@
 {
- "title": "Paid in time",
- "caption": "What if overtime was paid in time, not money?",
+ "title": "300 friends, nobody came",
+ "caption": "Grandpa's friends just knocked on the door.",
  "hashtags": [
   "whatif",
-  "overtime",
-  "work",
-  "worklifebalance",
-  "family"
+  "friendship",
+  "socialmedia",
+  "lonely",
+  "time"
  ],
  "script": {
-  "title": "Paid in time",
+  "title": "300 friends, nobody came",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -18,158 +18,149 @@
   "scenes": [
    {
     "type": "cine",
-    "set": "office_night",
+    "set": "living_evening",
     "duration": 2.0,
     "cam": "zoom_in",
-    "hook": true,
-    "lines": [
-     {
-      "text": "HIS BOSS PAID HIM",
-      "at": 0.0,
-      "size": 60
-     },
-     {
-      "text": "*IN TIME.*",
-      "at": 0.0,
-      "size": 70
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
-      "who": "dad",
-      "action": "sit_desk",
-      "dir": 1,
+      "who": "teen",
+      "action": "stand",
       "x": 540,
-      "glass": [
-       0.3,
-       0.95
-      ]
-     }
-    ],
-    "narration": "He got paid in time. His family paid for it."
-   },
-   {
-    "type": "tell",
-    "duration": 3.0,
-    "narration": "Grandpa David told his grandson about young David and overtime.",
-    "part": "open"
-   },
-   {
-    "type": "cine",
-    "set": "office_night",
-    "duration": 2.5,
-    "cam": "zoom_in",
-    "lines": [
-     {
-      "text": "WHAT IF OVERTIME",
-      "at": 0.1,
-      "size": 52
-     },
-     {
-      "text": "WAS PAID IN TIME",
-      "at": 0.4,
-      "size": 52
-     },
-     {
-      "text": "*NOT MONEY?*",
-      "at": 0.7,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "dad",
-      "action": "sit_desk",
       "dir": 1,
-      "x": 540
-     }
-    ],
-    "narration": "What if overtime was paid in time, not money?"
-   },
-   {
-    "type": "cine",
-    "set": "office_night",
-    "duration": 2.5,
-    "cam": "auto",
-    "label": "8 PM",
-    "actors": [
-     {
-      "who": "dad",
-      "action": "sit_desk",
-      "dir": 1,
-      "x": 330
-     }
-    ],
-    "narration": "David always stayed late. He called it building a future."
-   },
-   {
-    "type": "cine",
-    "set": "office_night",
-    "duration": 2.5,
-    "cam": "zoom_in",
-    "actors": [
-     {
-      "who": "dad",
-      "action": "sit_desk",
-      "dir": 1,
-      "x": 330,
-      "glass": 0.2
-     }
-    ],
-    "narration": "One night, an hourglass appeared on his desk."
-   },
-   {
-    "type": "cine",
-    "set": "office_night",
-    "duration": 2.5,
-    "cam": "auto",
-    "actors": [
-     {
-      "who": "dad",
-      "action": "sit_desk",
-      "dir": 1,
-      "x": 330,
       "glass": [
        0.2,
-       0.8
-      ]
-     }
-    ],
-    "narration": "Every late hour filled it up a little more."
-   },
-   {
-    "type": "cine",
-    "set": "kitchen_morning",
-    "duration": 2.5,
-    "cam": "zoom_in",
-    "actors": [
-     {
-      "who": "mom",
-      "action": "stand",
-      "dir": 1,
-      "x": 340,
-      "glass": [
-       0.7,
-       0.4
+       0.05
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "But at home, his wife's hourglass was emptying."
+    "narration": "Three hundred friends online. Nobody came to his birthday.",
+    "hook": true,
+    "lines": [
+     {
+      "text": "300 FRIENDS ONLINE.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*NOBODY CAME.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Ben chatted with friends. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your friends were only a knock away?",
+    "lines": [
+     {
+      "text": "WHAT IF FRIENDS",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*WERE A KNOCK AWAY?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "walk_in",
+      "x": 420,
+      "dir": 1,
+      "from": -150,
+      "to": 420
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, friends just knocked on the door."
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "hold_ball",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "They swam, built rafts, and laughed until the sun went down."
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "Nobody needed a screen to feel close."
    },
    {
     "type": "cine",
     "set": "living_evening",
     "duration": 2.5,
-    "cam": "zoom_in",
+    "cam": "auto",
     "actors": [
      {
-      "who": "child",
-      "action": "hold_ball",
+      "who": "teen",
+      "action": "sit_phone",
+      "x": 480,
       "dir": 1,
-      "x": 400,
       "glass": [
        0.6,
        0.3
@@ -177,120 +168,122 @@
       "glass_color": "red"
      }
     ],
-    "narration": "And so was his daughter's."
+    "narration": "Today, Ben has three hundred friends. All in his phone."
    },
    {
     "type": "cine",
-    "set": "city_dusk",
-    "duration": 2.5,
-    "cam": "pan_left",
-    "actors": [
-     {
-      "who": "dad",
-      "action": "walk_in",
-      "dir": -1,
-      "to": 620,
-      "walk_time": 2.4,
-      "from": 1200
-     }
-    ],
-    "narration": "The time wasn't new. It was taken from them."
-   },
-   {
-    "type": "cine",
-    "set": "school_stage",
+    "set": "city_rain",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
-      "who": "child",
+      "who": "teen",
       "action": "stand",
-      "dir": 1,
       "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "They like his photos. But nobody comes over."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "sit_phone",
+      "x": 500,
+      "dir": 1
+     }
+    ],
+    "narration": "He scrolls until midnight. Alone."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 420,
+      "dir": 1,
+      "tag": "SAT: FRIENDS",
+      "tag_color": "green"
+     },
+     {
+      "who": "teen",
+      "action": "walk_in",
+      "x": 680,
+      "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.8
       ],
-      "glass_color": "green",
-      "glass_count": [
-       0,
-       2
-      ],
-      "glass_suffix": " H",
-      "glass_note": "TONIGHT"
-     },
-     {
-      "who": "dad",
-      "action": "stand",
-      "dir": -1,
-      "x": 820,
-      "tag": "5PM: HER PLAY",
-      "tag_color": "green"
+      "glass_color": "green"
      }
     ],
-    "narration": "So David put her play in his calendar. And left at five.",
+    "narration": "So Ben put it in the calendar: Saturday, park, real friends.",
     "turn": true
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "beach_day",
     "duration": 2.5,
-    "cam": "zoom_in",
-    "label": "TODAY",
+    "cam": "auto",
     "actors": [
      {
-      "who": "grandpa",
-      "action": "sit_armchair",
-      "dir": -1,
-      "x": 560
-     }
-    ],
-    "narration": "Today, David is old. Nobody remembers his overtime."
-   },
-   {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
-    "actors": [
+      "who": "teen",
+      "action": "hold_ball",
+      "x": 400,
+      "dir": 1
+     },
      {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
+      "who": "teen",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 820,
+      "dir": -1
      }
     ],
-    "narration": "But she still remembers that he came."
+    "narration": "Five of them came. They played until dark."
    },
    {
     "type": "tell",
     "part": "end",
-    "duration": 3.5,
-    "narration": "His grandson understood: plan to go home on time.",
-    "lines": [
-     {
-      "text": "GO HOME",
-      "at": 1.0,
-      "size": 56
-     },
-     {
-      "text": "*ON TIME.*",
-      "at": 1.5,
-      "size": 72
-     }
-    ],
-    "lines_y": 400
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Ben understood: friends need time. And time needs a plan.",
+    "calc": {
+     "text": [
+      "4 HOURS A DAY",
+      "*SCROLLING*"
+     ],
+     "to": 60,
+     "suffix": " DAYS",
+     "note": "EVERY YEAR"
+    }
    }
   ]
  },
  "duration": 48.0,
  "key": "2026-11-29-3",
  "version": 3,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:07:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v3.mp4",
  "updated": "2026-11-29T08:05:56",
- "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
+ "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
  "last_feedback": null,
  "video_sha": "40a36ddb2aa4a8e3c9bbeb9a4fbbd7a273a59fd5"
 }

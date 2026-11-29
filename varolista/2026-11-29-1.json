@@ -1,15 +1,15 @@
 {
- "title": "The phone hourglass",
- "caption": "What if your phone showed the time it takes from you?",
+ "title": "Three hours a day",
+ "caption": "Grandpa never had a phone. He had time.",
  "hashtags": [
   "whatif",
-  "phone",
   "screentime",
+  "grandpa",
   "family",
-  "life"
+  "time"
  ],
  "script": {
-  "title": "The phone hourglass",
+  "title": "Three hours a day",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -21,123 +21,136 @@
     "set": "living_evening",
     "duration": 2.0,
     "cam": "zoom_in",
-    "hook": true,
-    "lines": [
-     {
-      "text": "HIS PHONE WAS",
-      "at": 0.0,
-      "size": 60
-     },
-     {
-      "text": "*COUNTING DOWN.*",
-      "at": 0.0,
-      "size": 70
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "dad",
       "action": "sit_phone",
-      "dir": -1,
       "x": 600,
+      "dir": -1,
       "glass": [
        0.2,
        0.05
       ],
       "glass_color": "red"
-     },
-     {
-      "who": "child",
-      "action": "hold_ball",
-      "dir": 1,
-      "x": 330,
-      "glass": 0.3,
-      "glass_color": "red"
      }
     ],
-    "narration": "His phone was counting down. Not the battery."
+    "narration": "Three hours a day. Gone into a screen.",
+    "hook": true,
+    "lines": [
+     {
+      "text": "3 HOURS A DAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*GONE.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
    },
    {
     "type": "tell",
+    "part": "open",
     "duration": 3.0,
-    "narration": "Grandpa Mark told his grandson about young Mark and his phone.",
-    "part": "open"
+    "child_phone": true,
+    "narration": "Leo scrolled. Grandpa smiled and told him how it was back then."
    },
    {
     "type": "cine",
-    "set": "city_dusk",
+    "set": "space_time",
     "duration": 2.5,
-    "cam": "zoom_in",
-    "lines": [
-     {
-      "text": "WHAT IF YOUR PHONE",
-      "at": 0.1,
-      "size": 52
-     },
-     {
-      "text": "SHOWED THE TIME",
-      "at": 0.4,
-      "size": 52
-     },
-     {
-      "text": "*IT TAKES FROM YOU?*",
-      "at": 0.7,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
+    "cam": "auto",
     "actors": [
      {
       "who": "grandpa",
       "action": "stand_cane",
-      "dir": 1,
-      "x": 540
+      "x": 540,
+      "dir": 1
      }
     ],
-    "narration": "What if your phone showed the time it was taking from you?"
+    "narration": "What if you could see where your hours really go?",
+    "lines": [
+     {
+      "text": "WHAT IF YOU SAW",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*WHERE YOUR HOURS GO?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "park_day",
     "duration": 2.5,
-    "cam": "zoom_in",
+    "cam": "auto",
     "actors": [
      {
-      "who": "dad",
-      "action": "sit_phone",
-      "dir": -1,
-      "x": 560,
-      "glass": 0.9
+      "who": "teen",
+      "action": "hold_ball",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 700,
+      "dir": -1
      }
     ],
-    "narration": "One morning, Mark's phone had a tiny hourglass on it."
+    "narration": "When Grandpa was young, evenings meant football with his friends."
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "Dinner with his mother. Every night. Nobody looked at a screen."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "sit_phone",
-      "dir": -1,
-      "x": 640,
-      "glass": [
-       0.9,
-       0.7
-      ],
-      "glass_color": "red"
+      "action": "walk_in",
+      "x": 480,
+      "dir": 1,
+      "from": -150,
+      "to": 480
      },
      {
-      "who": "child",
-      "action": "stand",
+      "who": "mom",
+      "action": "walk_in",
+      "x": 640,
       "dir": 1,
-      "x": 320
+      "from": -50,
+      "to": 640
      }
     ],
-    "narration": "Every time he scrolled, the sand fell."
+    "narration": "Sundays, he walked with Grandma for hours. Just talking."
    },
    {
     "type": "cine",
@@ -146,31 +159,50 @@
     "cam": "auto",
     "actors": [
      {
-      "who": "child",
-      "action": "hold_ball",
-      "dir": 1,
-      "x": 320
-     },
-     {
       "who": "dad",
       "action": "sit_phone",
+      "x": 300,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "sit_phone",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 800,
       "dir": -1,
-      "x": 640,
       "glass": [
-       0.7,
-       0.5
+       0.6,
+       0.3
       ],
       "glass_color": "red"
      }
     ],
-    "bubbles": [
+    "narration": "Today, his son's family sits together. Each one on a phone."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
      {
-      "actor": 0,
-      "text": "PLAY WITH ME?",
-      "at": 0.6
+      "who": "teen",
+      "action": "stand",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.5,
+       0.3
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "His son asked him to play. Mark said: one minute."
+    "narration": "Friends send likes instead of knocking on the door."
    },
    {
     "type": "cine",
@@ -181,145 +213,88 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "dir": 1,
-      "x": 330,
-      "glass": [
-       0.5,
-       0.3
-      ],
-      "glass_color": "red"
+      "x": 420,
+      "dir": 1
      }
     ],
-    "narration": "One minute became the whole evening."
-   },
-   {
-    "type": "cine",
-    "set": "living_evening",
-    "duration": 2.5,
-    "cam": "zoom_in",
-    "actors": [
-     {
-      "who": "child",
-      "action": "hold_ball",
-      "dir": 1,
-      "x": 360,
-      "glass": [
-       0.6,
-       0.5
-      ]
-     },
-     {
-      "who": "dad",
-      "action": "look_up",
-      "dir": -1,
-      "x": 680,
-      "at": 1.0
-     }
-    ],
-    "narration": "Then he noticed his son had an hourglass too."
-   },
-   {
-    "type": "cine",
-    "set": "living_evening",
-    "duration": 2.5,
-    "cam": "zoom_in",
-    "actors": [
-     {
-      "who": "child",
-      "action": "hold_ball",
-      "dir": 1,
-      "x": 400,
-      "glass": [
-       0.5,
-       0.35
-      ],
-      "glass_color": "red"
-     }
-    ],
-    "narration": "And it was falling just as fast."
+    "narration": "And work follows them home, late into the night."
    },
    {
     "type": "cine",
     "set": "park_day",
     "duration": 2.5,
-    "cam": "pan_right",
+    "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "walk_in",
+      "action": "stand",
+      "x": 420,
       "dir": 1,
-      "to": 560,
-      "walk_time": 2.2,
-      "from": -200
+      "tag": "7PM: NO PHONE",
+      "tag_color": "green"
      },
      {
       "who": "child",
       "action": "hold_ball",
-      "dir": 1,
-      "x": 360,
+      "x": 680,
+      "dir": -1,
       "glass": [
-       0.35,
-       0.7
+       0.3,
+       0.8
       ],
-      "glass_color": "green",
-      "tag": "6-8PM: PLAY",
-      "tag_color": "green",
-      "glass_count": [
-       0,
-       730
-      ],
-      "glass_suffix": " H",
-      "glass_note": "A YEAR"
+      "glass_color": "green"
      }
     ],
-    "narration": "Mark wrote it in his calendar: six to eight, phone off.",
+    "narration": "So Leo's dad blocked it in the calendar: evenings, phones off.",
     "turn": true
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "garden_day",
     "duration": 2.5,
-    "cam": "zoom_in",
-    "label": "TODAY",
+    "cam": "auto",
     "actors": [
      {
-      "who": "grandpa",
-      "action": "sit_armchair",
-      "dir": -1,
-      "x": 560
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "x": 680,
+      "dir": -1
      }
     ],
-    "narration": "Today, Mark is old. He kept the drawer closed."
+    "narration": "That evening, they played ball until the sun went down."
    },
    {
     "type": "tell",
     "part": "end",
-    "duration": 3.5,
-    "narration": "His grandson understood: plan phone-free time. They are right here.",
-    "lines": [
-     {
-      "text": "THEY ARE",
-      "at": 1.0,
-      "size": 56
-     },
-     {
-      "text": "*RIGHT HERE.*",
-      "at": 1.5,
-      "size": 72
-     }
-    ],
-    "lines_y": 400
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Leo understood and put the phone down. Time is what you plan for.",
+    "calc": {
+     "text": [
+      "3 HOURS A DAY",
+      "*ON THE PHONE*"
+     ],
+     "to": 45,
+     "suffix": " DAYS",
+     "note": "EVERY SINGLE YEAR"
+    }
    }
   ]
  },
  "duration": 43.8,
  "key": "2026-11-29-1",
  "version": 3,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:03:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v3.mp4",
  "updated": "2026-11-29T08:00:54",
- "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
+ "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
  "last_feedback": null,
  "video_sha": "975d7929cb97fcad834868ec08936617646e1341"
 }

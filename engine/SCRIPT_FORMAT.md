@@ -27,6 +27,12 @@ info = render(script: dict, out_mp4: str, scene_audio: list[str | None] | None =
 4. Last: `{"type": "tell", "part": "end", "duration": 3.5, "narration": "His grandson understood: ...", "lines": [...], "lines_y": 400}`:
    the previous scene shrinks back into the cloud over his head, then a warm light appears over the grandchild (he got it).
    The end card is also drawn in the room.
+   Extra fields: open tell `"child_phone": true` (the grandchild looks at a glowing phone and looks up when the cloud
+   starts); end tell `"phone_down": true` (the phone lies dark on the floor) and `"calc": {"text": [line1, line2],
+   "to": N, "from": 0, "suffix": " DAYS", "note": "EVERY YEAR"}` (the one big calculation: two lines, then a red
+   hourglass running out and "= N DAYS" counting up, with the note under it).
+   Actor `glass_count: [from, to]` (+ `glass_suffix`, `glass_note`) puts a number next to an hourglass; not used in the
+   current concept (one calculation per video, at the end).
 
 Look: grandpa in `cine` scenes is the reference silhouette (side view, flat cap, big nose, beard, slight hunch, cane) when
 standing or walking, and gets the cap, nose and beard when sitting (`REF_LOOK`). Every `cine` frame gets the purple-to-orange

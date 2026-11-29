@@ -141,9 +141,11 @@ def _rot(p, a, origin):
     return origin[0] + x * c - y * s, origin[1] + x * s + y * c
 
 
-def child_listening(ctx, t, understand=0.0):
+def child_listening(ctx, t, understand=0.0, phone=0.0, phone_down=False):
     """grandchild sitting on the floor, hugging the knees, looking up at grandpa (facing -x). All black.
-    understand 0..1: he sits up, lifts his head and a warm light appears over him (he got the lesson)."""
+    understand 0..1: he sits up, lifts his head and a warm light appears over him (he got the lesson).
+    phone 0..1: he is looking down at a glowing phone in his hands instead (today's kid); phone_down: the phone lies
+    dark on the floor next to him."""
     k = CH
     ctx.save(); ctx.translate(CX, FLOOR); ctx.scale(-k, k)        # facing left
     ctx.set_source_rgb(*SIL); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
@@ -158,7 +160,7 @@ def child_listening(ctx, t, understand=0.0):
     ctx.curve_to(44, -140, 42, -70, 34, 0); ctx.close_path(); ctx.fill()
     ctx.rectangle(-8, -190 + breathe, 24, 30); ctx.fill()
     # head tilted up towards grandpa
-    tilt = math.radians(-14 - 6 * up + 3 * math.sin(t * 1.1))
+    tilt = math.radians((-14 - 6 * up) * (1 - phone) + 24 * phone + 3 * math.sin(t * 1.1))
     ctx.save(); ctx.translate(4, -190 + breathe); ctx.rotate(tilt)
     ctx.arc(6, -44, 50, 0, 2 * math.pi); ctx.fill()
     ctx.move_to(52, -48); ctx.line_to(62, -36); ctx.line_to(50, -32); ctx.close_path(); ctx.fill()     # little nose
@@ -166,11 +168,24 @@ def child_listening(ctx, t, understand=0.0):
         ctx.move_to(dx - 10, dy + 10); ctx.curve_to(dx - 4, dy - 8, dx + 6, dy - 10, dx + 10, dy + 8); ctx.close_path(); ctx.fill()
     head = ctx.user_to_device(6, -44)
     ctx.restore()
-    # arms around the knees (or open when he understands)
+    # arms around the knees (or open when he understands, or holding the phone)
     ctx.set_line_width(22)
-    ctx.move_to(10, -140); ctx.line_to(60 + 20 * up, -95 - 40 * up); ctx.line_to(95 + 15 * up, -110 - 70 * up); ctx.stroke()
+    if phone > 0.5:
+        ctx.move_to(10, -140); ctx.line_to(48, -92); ctx.line_to(88, -128); ctx.stroke()
+        ph = ctx.user_to_device(96, -134)
+    else:
+        ctx.move_to(10, -140); ctx.line_to(60 + 20 * up, -95 - 40 * up); ctx.line_to(95 + 15 * up, -110 - 70 * up); ctx.stroke()
+        ph = None
     ctx.restore()
     ctx.restore()
+    if ph:
+        x, y = ph
+        _glow(ctx, x, y - 20, 260, (0.55, 0.75, 1.0), 0.55 * phone)
+        ctx.save(); ctx.translate(x, y); ctx.rotate(math.radians(-30))
+        ctx.set_source_rgba(0.78, 0.9, 1, phone); ctx.rectangle(-12, -22, 24, 40); ctx.fill(); ctx.restore()
+    if phone_down:
+        ctx.set_source_rgb(*SIL); ctx.save(); ctx.translate(CX + 150, FLOOR - 6); ctx.scale(1, 0.35)
+        ctx.rectangle(-26, -14, 52, 28); ctx.fill(); ctx.restore()
     if up > 0.01:
         _glow(ctx, head[0], head[1] - 120, 140, (1, 0.85, 0.5), 0.55 * up)
         ctx.set_source_rgba(1, 0.92, 0.7, up)
@@ -181,8 +196,8 @@ def child_listening(ctx, t, understand=0.0):
     return head
 
 
-def draw(ctx, bg, t, talk=0.0, understand=0.0):
+def draw(ctx, bg, t, talk=0.0, understand=0.0, phone=0.0, phone_down=False):
     ctx.set_source_surface(bg); ctx.paint()
     head = grandpa_rocking(ctx, t, talk)
-    child_listening(ctx, t, understand)
+    child_listening(ctx, t, understand, phone, phone_down)
     return head

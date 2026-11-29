@@ -1,15 +1,15 @@
 {
- "title": "The last bedtime story",
- "caption": "Nobody tells you which story is the last one.",
+ "title": "Home at five",
+ "caption": "Grandpa's father was home at five. Every single day.",
  "hashtags": [
   "whatif",
-  "parenting",
-  "kids",
-  "bedtime",
-  "lasttime"
+  "worklifebalance",
+  "dad",
+  "family",
+  "time"
  ],
  "script": {
-  "title": "The last bedtime story",
+  "title": "Home at five",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -18,104 +18,145 @@
   "scenes": [
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "city_dusk",
     "duration": 2.0,
     "cam": "zoom_in",
-    "hook": true,
-    "lines": [
-     {
-      "text": "THE LAST STORY.",
-      "at": 0.0,
-      "size": 60
-     },
-     {
-      "text": "*HE DIDN'T KNOW.*",
-      "at": 0.0,
-      "size": 70
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "dad",
-      "action": "sit_armchair",
-      "dir": -1,
-      "x": 600
-     },
-     {
-      "who": "child",
-      "action": "stand",
+      "action": "walk_in",
+      "x": 540,
       "dir": 1,
-      "x": 330,
+      "from": -150,
+      "to": 540,
       "glass": [
-       0.1,
-       0.0
+       0.3,
+       0.1
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "This was the last bedtime story. He didn't know."
+    "narration": "Home at nine. Every night. The kids already asleep.",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HOME AT NINE.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*EVERY NIGHT.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
    },
    {
     "type": "tell",
+    "part": "open",
     "duration": 3.0,
-    "narration": "Grandpa told his granddaughter about his younger self and the last story.",
-    "part": "open"
+    "child_phone": true,
+    "narration": "Mia texted Dad goodnight. Grandpa told her how it was back then."
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "space_time",
     "duration": 2.5,
-    "cam": "zoom_in",
-    "lines": [
-     {
-      "text": "WHAT IF YOU KNEW",
-      "at": 0.1,
-      "size": 52
-     },
-     {
-      "text": "IT WAS",
-      "at": 0.4,
-      "size": 52
-     },
-     {
-      "text": "*THE LAST TIME?*",
-      "at": 0.7,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
+    "cam": "auto",
     "actors": [
      {
       "who": "grandpa",
       "action": "stand_cane",
-      "dir": 1,
-      "x": 540
+      "x": 540,
+      "dir": 1
      }
     ],
-    "narration": "What if you knew it was the last time?"
+    "narration": "What if you counted the evenings you never get back?",
+    "lines": [
+     {
+      "text": "WHAT IF YOU COUNTED",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*THE LOST EVENINGS?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 420,
+      "dir": 1,
+      "from": -150,
+      "to": 420
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his father was home by five."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "They fixed bikes, played cards, and talked until dark."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
       "action": "sit_armchair",
-      "dir": -1,
-      "x": 560
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 620,
+      "dir": -1
      },
      {
       "who": "child",
       "action": "stand",
-      "dir": 1,
-      "x": 320,
-      "glass": 0.9
+      "x": 820,
+      "dir": -1
      }
     ],
-    "narration": "Every night, Anna's dad read her a story."
+    "narration": "Work stayed at work. Evenings belonged to the family."
    },
    {
     "type": "cine",
@@ -126,31 +167,36 @@
      {
       "who": "dad",
       "action": "sit_desk",
+      "x": 420,
       "dir": 1,
-      "x": 330
+      "glass": [
+       0.6,
+       0.3
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "But work got busier. Some nights he came home too late."
+    "narration": "Today, Mia's dad answers emails until nine."
    },
    {
     "type": "cine",
     "set": "bedroom_dawn",
     "duration": 2.5,
-    "cam": "zoom_in",
+    "cam": "auto",
     "actors": [
      {
       "who": "child",
       "action": "stand",
+      "x": 540,
       "dir": 1,
-      "x": 380,
       "glass": [
-       0.8,
-       0.4
+       0.5,
+       0.3
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "Anna's hourglass kept falling anyway."
+    "narration": "Mia waits up for him. Then falls asleep alone."
    },
    {
     "type": "cine",
@@ -158,93 +204,14 @@
     "duration": 2.5,
     "cam": "auto",
     "actors": [
-     {
-      "who": "teen",
-      "action": "stand",
-      "dir": 1,
-      "x": 360,
-      "glass": 0.1,
-      "glass_color": "red"
-     },
      {
       "who": "dad",
       "action": "sit_phone",
-      "dir": -1,
-      "x": 660
+      "x": 480,
+      "dir": 1
      }
     ],
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "TOO OLD FOR STORIES.",
-      "at": 0.6
-     }
-    ],
-    "narration": "One night she said: I'm too old for stories, Dad."
-   },
-   {
-    "type": "cine",
-    "set": "city_rain",
-    "duration": 2.5,
-    "cam": "pan_left",
-    "actors": [
-     {
-      "who": "dad",
-      "action": "walk_in",
-      "dir": -1,
-      "to": 600,
-      "walk_time": 2.4,
-      "from": 1200
-     }
-    ],
-    "narration": "He never knew the last story was the last one."
-   },
-   {
-    "type": "cine",
-    "set": "living_evening",
-    "duration": 2.5,
-    "cam": "auto",
-    "actors": [
-     {
-      "who": "mom",
-      "action": "stand",
-      "dir": 1,
-      "x": 380
-     },
-     {
-      "who": "child",
-      "action": "stand",
-      "dir": -1,
-      "x": 600
-     }
-    ],
-    "narration": "Years later, Anna had a daughter of her own."
-   },
-   {
-    "type": "cine",
-    "set": "bedroom_dawn",
-    "duration": 2.5,
-    "cam": "zoom_in",
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "sit_armchair",
-      "dir": -1,
-      "x": 560
-     },
-     {
-      "who": "child",
-      "action": "stand",
-      "dir": 1,
-      "x": 320,
-      "glass": [
-       0.2,
-       0.9
-      ],
-      "glass_color": "green"
-     }
-    ],
-    "narration": "And Grandpa asked: can I read her a story tonight?"
+    "narration": "Even at home, his phone keeps buzzing with work."
    },
    {
     "type": "cine",
@@ -253,63 +220,79 @@
     "cam": "auto",
     "actors": [
      {
-      "who": "grandpa",
-      "action": "sit_armchair",
-      "dir": -1,
-      "x": 560,
-      "glass": [
-       0.3,
-       0.9
-      ],
-      "glass_color": "green",
-      "glass_count": [
-       0,
-       122
-      ],
-      "glass_suffix": " H",
-      "glass_note": "A YEAR"
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1,
+      "tag": "5PM: HOME",
+      "tag_color": "green"
      },
      {
       "who": "child",
       "action": "stand",
-      "dir": 1,
-      "x": 320,
-      "tag": "8PM: STORY",
-      "tag_color": "green"
+      "x": 680,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
      }
     ],
-    "narration": "This time it went in his calendar. Eight o'clock: story.",
+    "narration": "So he put it in the calendar: out at five, family until bedtime.",
     "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 420,
+      "dir": 1,
+      "from": -150,
+      "to": 420
+     },
+     {
+      "who": "child",
+      "action": "walk_in",
+      "x": 640,
+      "dir": 1,
+      "from": -40,
+      "to": 640
+     }
+    ],
+    "narration": "Now they ride bikes after school. Just like Grandpa did."
    },
    {
     "type": "tell",
     "part": "end",
-    "duration": 3.5,
-    "narration": "His granddaughter understood: plan story time. Then finish the story.",
-    "lines": [
-     {
-      "text": "READ THE STORY.",
-      "at": 1.0,
-      "size": 56
-     },
-     {
-      "text": "*FINISH IT.*",
-      "at": 1.5,
-      "size": 72
-     }
-    ],
-    "lines_y": 400
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Mia understood. Home at five is a plan, not luck.",
+    "calc": {
+     "text": [
+      "4 LATE HOURS A DAY",
+      "*AT WORK*"
+     ],
+     "to": 41,
+     "suffix": " DAYS",
+     "note": "EVERY YEAR, GONE"
+    }
    }
   ]
  },
  "duration": 45.9,
  "key": "2026-11-29-2",
  "version": 3,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:05:51",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v3.mp4",
  "updated": "2026-11-29T08:03:19",
- "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
+ "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
  "last_feedback": null,
  "video_sha": "50b2c24bef8bd091f460c2075fbb2b090c95e67e"
 }

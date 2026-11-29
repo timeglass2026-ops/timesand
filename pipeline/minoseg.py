@@ -1,4 +1,6 @@
-"""Quality rules for every story, so each video stops the scroll and is watched to the end.
+"""Quality rules for every story (concept from 2026-11-29 14:01: grandpa tells how it was BACK THEN, when he had time
+for his mother, Grandma, family and friends, against TODAY, when phones and work eat the time; ONE big, easy calculation
+at the end that the viewer can feel)., so each video stops the scroll and is watched to the end.
 Used by the scheduled Claude task (CLAUDE_FELADAT.md step 3) and logged by the daily run.
 
     python3 pipeline/minoseg.py forgatokonyvek/*.json     # prints the problems, exit 1 if any
@@ -16,8 +18,6 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 4. Fast: every scene short, 11-14 scenes, 30-55 s in total.
 5. One TURNING POINT ("turn": true) in the second half: a small planning act (a calendar entry, blocked time,
    tomorrow planned in five minutes) changes everything, shown as a green tag over his head ("SUN: DAD").
-   The green hourglass there shows a NUMBER counting up: the hours the plan wins (e.g. "+365 H / A YEAR"), so the
-   viewer sees how much a little planning gives back. The numbers must add up (1 h every evening = 365 h a year).
    This is what the future time-planner/calendar app will offer, so the videos prepare the audience for it,
    without ever naming or selling an app.
 6. One happy bright-day scene, and a final scene with big lines (the lesson).
@@ -61,8 +61,15 @@ def problems(v):
         n1 = (sc[1].get("narration") or "").lower()
         if not 6 <= nt <= 12 or "grandpa" not in n1:
             out.append(f"tell scene: narration 6-12 words about Grandpa telling his grandchild (now {nt})")
-        if not re.search(r"young|younger self|when he was", n1):
-            out.append("tell scene: Grandpa tells about HIS OWN younger self (e.g. 'about young Mark and his phone')")
+        if not re.search(r"back then|when he was young|young days", n1):
+            out.append("tell scene: say that Grandpa tells how it was BACK THEN (e.g. 'Leo scrolled. Grandpa told him how it was back then.')")
+        if not sc[1].get("child_phone"):
+            out.append("tell scene: the grandchild starts on his phone (\"child_phone\": true)")
+    allnar = " ".join((x.get("narration") or "") for x in sc).lower()
+    if "when grandpa was young" not in allnar:
+        out.append("story: show Grandpa's youth ('When Grandpa was young, ...'): time with his mother, Grandma, family, friends")
+    if not re.search(r"\btoday\b", allnar):
+        out.append("story: contrast it with TODAY ('Today, ...'): phones, work, time that isn't quality time")
     if len(sc) > 2 and not (sc[2].get("narration") or "").lower().startswith("what if"):
         out.append("scene 3 should be the 'What if...' question")
     if sum(1 for x in sc if x.get("type") == "tell") != 2:
@@ -94,12 +101,13 @@ def problems(v):
             out.append("turning point comes too early (put it in the second half)")
         if not re.search(r"calendar|plan|schedul|block|wrote it|write it|put it", (t.get("narration") or "").lower()):
             out.append("turning point: the change must come from a small planning act (calendar, plan, blocked time)")
-        if not any(a.get("glass_count") and a.get("glass_color") == "green" for a in t.get("actors", [])):
-            out.append("turning point: the green hourglass shows the hours the plan wins, e.g. \"glass_count\": [0, 365], \"glass_note\": \"A YEAR\"")
         if not any(a.get("tag") and a.get("tag_color") == "green" for a in t.get("actors", [])):
             out.append("turning point: show the calendar entry as a green actor tag, e.g. \"SUN: DAD\"")
-    if not sc[-1].get("lines"):
-        out.append("last scene: put the lesson in big lines")
+    c = sc[-1].get("calc") or {}
+    if not (c.get("text") and len(c["text"]) == 2 and c.get("to") and c.get("suffix") and c.get("note")):
+        out.append("last scene: ONE big, easy calculation: \"calc\": {\"text\": [\"3 HOURS A DAY\", \"*ON THE PHONE*\"], \"to\": 45, \"suffix\": \" DAYS\", \"note\": \"EVERY SINGLE YEAR\"}")
+    if any(a.get("glass_count") or a.get("count") for x in sc for a in x.get("actors", [])):
+        out.append("only ONE calculation per video: the one in the last scene (no counters on the hourglasses)")
     if not 4 <= len(v.get("hashtags", [])) <= 6:
         out.append("hashtags: 4-6")
     if len(v.get("title", "")) > 60:

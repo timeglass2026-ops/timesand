@@ -21,41 +21,38 @@ Count `forgatokonyvek/*.json`. If there are fewer than 21, write new ones until 
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in
   `forgatokonyvek/`. Vary the relationship, object, metaphor and structure.
 
-Style: always follow the sections of `engine/SCRIPT_FORMAT.md` headed **"STANDARD CONCEPT"** and **"CURRENT DEFAULT"**
-(the producer's latest choice; it changes from time to time), plus every format rule it relies on. Use its example
-file and the newest files in `forgatokonyvek/` as models. At the time of writing that means: a third-person narrator,
-fast pace, 10-13 scenes (hook and tell included) with 5-14 words of narration each and `duration` 2.5, 30-50 s, a "What if..." question in
-big top `lines` as scene 3, few or no numbers (show time with the hourglass `glass` instead), the young protagonist is `dad`
-and his old self is `grandpa` ("Today, X is old."), and top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`.
-**Every video opens with a HOOK scene (scene 1, `"hook": true`, `duration` 2.0, `cam` `zoom_in`)** that stops the scroll:
-the most dramatic moment of the story shown first (a flash-forward), the hourglass already on screen (almost empty, `red`,
-or filling `green` for a good-news story), 2 big top `lines` that appear at `"at": 0.0` (max 22 characters each, the second
-one in `*accent*`), and a 4-10 word shock or curiosity narration that is NOT a question (e.g. "This was the last bedtime
-story. He didn't know."). The hook is the PUNCHLINE / twist of the story, told first, clickbait style.
-**Scene 2 is always the TELLING scene** `{"type": "tell", "part": "open", "duration": 3.0, "narration": "Grandpa Mark
-told his grandson what his phone almost cost him."}`: grandpa (an all-black silhouette: clothes, beard, everything) rocks
-in his rocking chair by a big sunset window and tells his grandchild, who sits on the floor and looks up at him. A thought
-cloud rises from his head and grows into the story. The engine draws all of it; give only a 6-12 word narration that
-names Grandpa and the grandchild and makes clear the story is about his own younger self. The "What if..." question comes right after it as scene 3, the first scene inside the
-cloud. **The LAST scene is always the closing telling scene** `{"type": "tell", "part": "end", "duration": 3.5,
-"narration": "His grandson understood: plan time to play. They won't ask forever.", "lines": [{"text": "THEY WON'T",
-"at": 1.0}, {"text": "*ASK FOREVER.*", "at": 1.5}], "lines_y": 400}`: the story shrinks back into the cloud, we are back
-with grandpa and the grandchild, and the grandchild understands and draws the lesson. The lesson is always about planning
-time for what matters (this is what the future app will help with; never name it). The ending should answer the hook,
-so the viewer feels the loop close. Look at the `"hook": true` scenes in `forgatokonyvek/` for models.
-**Every story has one TURNING POINT** in its second half, marked `"turn": true`: the moment a small planning act changes
-everything (he writes it in his calendar, blocks the time, plans tomorrow in five minutes, puts "Sunday: Dad" in the
-calendar). Show the calendar entry as a green actor `tag` over his head (`"tag": "SUN: DAD", "tag_color": "green"`, max 14
-characters), and let the hourglass start filling `green` from there. **The green hourglass in the turn scene shows a
-number counting up: the hours the plan wins** (`"glass": [0.3, 0.9], "glass_color": "green", "glass_count": [0, 365],
-"glass_suffix": " H", "glass_note": "A YEAR"`), so viewers see how effective a little planning is. The numbers must add
-up (dinner 1 h every night = 365 h a year; a 2 h Sunday visit = 104 h a year). The young protagonist is ALWAYS grandpa
-himself when he was young: the telling scene says so ("Grandpa Mark told his grandson about young Mark and his phone."). The series prepares the audience for a future
-time-saving planner and calendar app, so planning must look easy and rewarding, but NEVER name, show or sell an app.
+Style (owner's concept, 2026-11-29 14:01, ALWAYS): **Grandpa tells his grandchild how it was BACK THEN, when he was
+young: lots of real, quality time with Grandma, his mother, his family and his friends (football in the park, dinners,
+Sunday walks, friends knocking on the door). Against that, TODAY: phones, work and time that is not quality time steal
+it all.** The turning point shows how a little planning brings that quality time back. Models: the newest files in
+`forgatokonyvek/` (e.g. `*-four-screens.json`, `*-one-call-a-month.json`) and `varolista/2026-11-29-1..3.json`.
+Format: third-person narrator, fast pace, 11-14 scenes with 5-14 words of narration each and `duration` 2.5, 30-55 s,
+top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`. Scene by scene:
+1. **HOOK** (`"hook": true`, `duration` 2.0, `cam` `zoom_in`): today's shocking truth first, clickbait style ("Three
+   hours a day. Gone into a screen."), a `red` hourglass on screen, 2 big top `lines` at `"at": 0.0` (max 22
+   characters each, the second one in `*accent*`), a 4-10 word narration that is NOT a question.
+2. **TELLING** `{"type": "tell", "part": "open", "duration": 3.0, "child_phone": true, "narration": "Leo scrolled.
+   Grandpa smiled and told him how it was back then."}`: the all-black grandpa rocks in his rocking chair, the grandchild
+   sits on the floor looking at a glowing phone, then looks up; a thought cloud grows into the story. 6-12 words.
+3. **"What if..."** question in big top `lines` (`space_time` set with grandpa is fine).
+4. **BACK THEN** (2-3 scenes, bright day sets): "When Grandpa was young, ..." quality time with Grandma, his mother,
+   family, friends. Young grandpa is `teen` or `dad`, his mother is `grandma`, Grandma when young is `mom`.
+5. **TODAY** (2-3 scenes, dark sets): "Today, ..." the grandchild's family or friends lost in phones, work, empty time.
+6. **TURNING POINT** (`"turn": true`, second half): a small planning act brings the quality time back (calendar entry as
+   a green actor `tag`, max 14 characters, e.g. `"tag": "6PM: DINNER", "tag_color": "green"`; a hourglass filling
+   `green`). Then one happy bright-day scene.
+7. **LAST: closing telling scene** `{"type": "tell", "part": "end", "duration": 4.5, "phone_down": true, "narration":
+   "Leo understood and put the phone down. Time is what you plan for.", "calc": {"text": ["3 HOURS A DAY", "*ON THE
+   PHONE*"], "to": 45, "suffix": " DAYS", "note": "EVERY SINGLE YEAR"}}`: back with grandpa, the phone lies on the floor,
+   the grandchild understands (say "understood") and the lesson is about planning time for what matters.
+   **ONE calculation per video, only here**, simple and felt, and it must add up (3 h x 365 = 1095 h = 45 days;
+   1 visit a month for 20 years = 240 visits). No other counters in the video.
+The series prepares the audience for a future time-planner and calendar app, so planning must look easy and rewarding,
+but NEVER name, show or sell an app. The ending should answer the hook.
 Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the
 viewer feels, and a twist they did not see coming.
 Light follows emotion: happy moments (together, playing, showing up) in the bright day sets (park_day, beach_day, garden_day, living_day); sad, phone and work beats in the dark/dusk sets.
-Themes: work and phone vs. family, regrets and what he does NOT regret, how a little planning gives back time.
+Themes: back then (quality time with family and friends) vs. today (phones, work, empty time), and how a little planning gives the time back.
 Warm, simple so everyone understands, never preachy, never selling.
 
 ## 2b. Viewer panel review (before you keep a story)
