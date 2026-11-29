@@ -107,7 +107,7 @@
     "a": 0,
     "b": 1,
     "title": "FROM AGE 15 TO 75",
-    "label": "YEARS OF LIFE BACK"
+    "diff_label": "YEARS OF LIFE BACK"
    },
    {
     "type": "m_end",

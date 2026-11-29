@@ -13,7 +13,7 @@ item curves: linear (from -> to), compound (monthly saving with interest, ends e
 
 Scene types (the metaphor is copied into each):
   m_world {"p": [a, b], "title": [..], "caption": [{"text", "at", "accent"}]}   the metaphor grows from a to b
-  m_diff  {"a": 2, "b": 1, "label": "THE DIFFERENCE"}                         bars + the difference, huge
+  m_diff  {"a": 2, "b": 1, "diff_label": "THE DIFFERENCE"}                         bars + the difference, huge
   m_end   {"punch": [..], "slogan": [..]}                                       final state, lit, slogan
 (plus "big" and "define" from allegory.py)
 """
@@ -485,7 +485,7 @@ def draw_diff(ctx, scene, t, dur, style, gt):
     """the difference, huge: bars race to their final size, then the gap between two of them pops"""
     m = scene["metaphor"]; its = m["items"]; mx = vmax(m)
     world(ctx, m, 1.0, t, gt, lit=0.3)
-    ctx.set_source_rgba(0.03, 0.02, 0.05, 0.92 * ease(t / 0.3)); ctx.paint()
+    ctx.set_source_rgba(0.03, 0.02, 0.05, 0.97 * ease(t / 0.25)); ctx.paint()
     text(ctx, scene.get("title", "AFTER %d YEARS" % round(m.get("months", 360) / 12)), W / 2, 300, 80, (1, 1, 1), ease(t / 0.3))
     y = 470; bw = 820
     for k, it in enumerate(its):
@@ -510,7 +510,7 @@ def draw_diff(ctx, scene, t, dur, style, gt):
             ctx.save(); ctx.translate(W / 2, yy); ctx.scale(sc, sc)
             rr(ctx, -470, -150, 940, 300, 40); ctx.set_source_rgba(*GOLD, k); ctx.fill()
             text(ctx, ("+" if d >= 0 else "") + fmt(m, abs(d), its[a]), 0, 40, 170, INK, k, outline=False, maxw=880)
-            text(ctx, scene.get("label", "THE DIFFERENCE"), 0, 118, 46, INK, k, fam=F["label"], outline=False)
+            text(ctx, scene.get("diff_label", "THE DIFFERENCE"), 0, 118, 46, INK, k, fam=F["label"], outline=False)
             ctx.restore()
     note(ctx, m)
 

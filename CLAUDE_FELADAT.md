@@ -82,7 +82,7 @@ and the difference clearly visible"): about 1 new item in 4.** 20-40 s, NO narra
 snowball, towers, buckets, calendar, lanterns, marbles; 1-3 `items` with label (max 16), `to`, `curve`
 (linear / compound / zero / drain), exactly one `hero`; `clock` (AGE 25 -> 55); money: `prefix` "$", `rate`, `months`,
 `note` "EXAMPLE: 7% A YEAR, NOT PROMISED. NOT ADVICE." and the investor is always the hero. Scenes: m_world with
-`title` -> m_world with 2 `caption`s -> `big` -> m_world -> `m_diff` (a = hero index, b = runner-up, `label`) ->
+`title` -> m_world with 2 `caption`s -> `big` -> m_world -> `m_diff` (a = hero index, b = runner-up, `diff_label`) ->
 `m_end` (`punch`, slogan). CHECK THE MATH (compound: pm*((1+r/12)^n-1)/(r/12)). Vary the kind; models
 `forgatokonyvek/20261129-2200-7*.json`. Invent new pairings (the same kinds work for time: hours, Saturdays, years).
 
