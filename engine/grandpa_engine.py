@@ -18,11 +18,34 @@ import front_grandpa as FG
 import cine as CINE
 import hill as HILL
 import tellroom as ROOM
+import paper as PAPER
+PAPER_LOOK = True
 
 W, H, FPS = 1080, 1920, 30
 FLOOR = 1240
-MONO = "DejaVu Sans Mono"
-SANS = "DejaVu Sans"
+def _ensure_fonts():
+    """TimeGlass type: Inter Display (OFL, bundled in engine/fonts). Installs it for this user if missing."""
+    import glob, shutil
+    try:
+        out = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True, timeout=20).stdout
+    except Exception:
+        out = ""
+    if "Inter Display" in out:
+        return
+    src = glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "*.otf"))
+    for d in ("~/.local/share/fonts", "~/.fonts", "~/Library/Fonts"):
+        d = os.path.expanduser(d)
+        try:
+            os.makedirs(d, exist_ok=True)
+            for f in src: shutil.copy(f, d)
+        except Exception:
+            pass
+    try: subprocess.run(["fc-cache", "-f"], capture_output=True, timeout=120)
+    except Exception: pass
+_ensure_fonts()
+MONO = "Inter Display ExtraBold"
+SANS = "Inter Display"
+CAPTION = "Inter Display Black"
 SR = 44100
 
 ACTIONS = {"narrate", "stand", "stand_cane", "sit_armchair", "sit_phone", "sit_desk", "walk_in", "walk_out", "look_up", "hold_ball",
@@ -172,6 +195,103 @@ def ref_head_details(ctx, P, d):
     ctx.move_to(-28, -520); ctx.curve_to(-20, -560, 50, -565, 62, -530); ctx.line_to(82, -524); ctx.line_to(60, -515); ctx.line_to(-28, -512); ctx.close_path(); ctx.fill()
     ctx.restore()
 
+# ---------------------------------------------------------------- cinematic silhouette body (cine scenes)
+def _seg(ctx, a, b, r0, r1):
+    """tapered rounded limb segment from a (radius r0) to b (radius r1), added to the current path"""
+    dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1e-6
+    nx, ny = -dy / L, dx / L
+    ang = math.atan2(dy, dx)
+    ctx.new_sub_path()
+    ctx.arc(b[0], b[1], r1, ang - math.pi / 2, ang + math.pi / 2)
+    ctx.arc(a[0], a[1], r0, ang + math.pi / 2, ang + 3 * math.pi / 2)
+    ctx.close_path()
+
+def _smooth_closed(ctx, pts):
+    """closed Catmull-Rom curve through pts"""
+    n = len(pts)
+    ctx.move_to(*pts[0])
+    for i in range(n):
+        p0, p1, p2, p3 = pts[i - 1], pts[i], pts[(i + 1) % n], pts[(i + 2) % n]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        ctx.curve_to(c1[0], c1[1], c2[0], c2[1], p2[0], p2[1])
+    ctx.close_path()
+
+BODY = {   # (front, back) half-widths along the torso, hip -> neck, in BASE units
+    "m": [(0.0, 21, 23), (0.32, 19, 20), (0.66, 25, 21), (0.88, 21, 23), (1.0, 9, 10)],
+    "f": [(0.0, 21, 26), (0.34, 16, 17), (0.64, 24, 18), (0.88, 18, 20), (1.0, 8, 9)],
+    "c": [(0.0, 19, 20), (0.35, 19, 18), (0.68, 21, 19), (0.9, 18, 19), (1.0, 9, 9)],
+}
+
+def sil_figure(ctx, f, P, style):
+    """smooth, well-proportioned silhouette person (tapered limbs, shaped torso, hair per role).
+    Only the shape matters: draw_cine turns everything into a backlit silhouette."""
+    d = f["dir"]; s = f["s"]; who = f["who"]; B = P["B"]; R = B["R"] * 1.1
+    k = s * (1.18 if who == "child" else 1.0)
+    fem = who in ("mom", "grandma")
+    ctx.set_source_rgba(0.9, 0.88, 0.85, 1)
+    ctx.new_path()
+    # legs: thigh, shin, shoe
+    for sd in "lr":
+        hip = P["hip"]; kn = P[sd + "knee"]; ft = P[sd + "foot"]
+        _seg(ctx, hip, kn, 21 * k, 15 * k); _seg(ctx, kn, ft, 14.5 * k, 9 * k)
+        ctx.new_sub_path(); ctx.save(); ctx.translate(ft[0] + d * 10 * k, ft[1] + 1 * k); ctx.scale(22 * k, 9 * k)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
+    ctx.fill()
+    # torso
+    hx, hy = P["hip"]; nx_, ny_ = P["neck"]
+    ux, uy = nx_ - hx, ny_ - hy; L = math.hypot(ux, uy) or 1; ux, uy = ux / L, uy / L
+    fx, fy = d * -uy, d * ux                    # towards the front
+    prof = BODY["f" if fem else ("c" if who == "child" else "m")]
+    front = []; back = []
+    for p_, fr, bk in prof:
+        cx, cy = hx + (nx_ - hx) * p_, hy + (ny_ - hy) * p_
+        front.append((cx + fx * fr * k, cy + fy * fr * k)); back.append((cx - fx * bk * k, cy - fy * bk * k))
+    _smooth_closed(ctx, front + back[::-1]); ctx.fill()
+    if fem:   # A-line skirt / dress down to the knees
+        wy = lambda p_: (hx + (nx_ - hx) * p_, hy + (ny_ - hy) * p_)
+        w0 = wy(0.3)
+        kx = [P["lknee"][0], P["rknee"][0]]; ky = max(P["lknee"][1], P["rknee"][1])
+        ctx.move_to(w0[0] + fx * 15 * k, w0[1] + fy * 15 * k)
+        ctx.curve_to(max(kx) + d * 0 + 30 * k * (1 if d > 0 else 0), ky - 40 * k, max(kx) + 26 * k, ky - 10 * k, max(kx) + 26 * k, ky + 14 * k)
+        ctx.line_to(min(kx) - 26 * k, ky + 14 * k)
+        ctx.curve_to(min(kx) - 26 * k, ky - 10 * k, min(kx) - 20 * k, ky - 40 * k, w0[0] - fx * 16 * k, w0[1] - fy * 16 * k)
+        ctx.close_path(); ctx.fill()
+    # neck + head
+    hdx, hdy = P["head"]
+    _seg(ctx, (nx_, ny_), (lerp(nx_, hdx, 0.55), lerp(ny_, hdy, 0.55)), 8.5 * k, 8 * k); ctx.fill()
+    ctx.arc(hdx, hdy, R, 0, 2 * math.pi); ctx.fill()
+    # face profile: nose and chin towards the front
+    ctx.move_to(hdx + d * R * 0.82, hdy - R * 0.25); ctx.line_to(hdx + d * R * 1.2, hdy + R * 0.1)
+    ctx.line_to(hdx + d * R * 0.86, hdy + R * 0.28); ctx.close_path(); ctx.fill()
+    ctx.save(); ctx.translate(hdx + d * R * 0.35, hdy + R * 0.62); ctx.scale(R * 0.55, R * 0.42); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.fill()
+    # hair
+    if who == "mom":
+        ctx.save(); ctx.translate(hdx - d * R * 1.05, hdy + R * 0.15); ctx.rotate(d * 0.35); ctx.scale(R * 0.38, R * 0.85)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.fill()
+        ctx.arc(hdx - d * R * 0.1, hdy - R * 0.12, R * 1.08, math.pi, 2 * math.pi); ctx.fill()
+    elif who == "grandma":
+        ctx.arc(hdx - d * R * 0.55, hdy - R * 0.78, R * 0.48, 0, 2 * math.pi); ctx.fill()
+    elif who == "teen":
+        ctx.arc(hdx - d * R * 0.05, hdy - R * 0.1, R * 1.12, math.pi * 0.95, math.pi * 2.05); ctx.fill()
+        ctx.move_to(hdx + d * R * 0.6, hdy - R * 0.9); ctx.line_to(hdx + d * R * 1.15, hdy - R * 0.35); ctx.line_to(hdx + d * R * 0.5, hdy - R * 0.45); ctx.close_path(); ctx.fill()
+    elif who == "child":
+        ctx.move_to(hdx - d * R * 0.2, hdy - R * 0.9); ctx.curve_to(hdx + d * R * 0.1, hdy - R * 1.6, hdx + d * R * 0.6, hdy - R * 1.4, hdx + d * R * 0.4, hdy - R * 0.85)
+        ctx.close_path(); ctx.fill()
+    elif who == "dad":
+        ctx.arc(hdx - d * R * 0.08, hdy - R * 0.05, R * 1.06, math.pi * 1.0, math.pi * 1.9); ctx.fill()
+    elif who == "grandpa":
+        ref_head_details(ctx, P, d)
+    # arms: upper arm, forearm, hand
+    sh = P["sh"]
+    for sd in "lr":
+        e = P[sd + "elb"]; hn = P[sd + "hand"]
+        _seg(ctx, sh, e, 14 * k, 11 * k); _seg(ctx, e, hn, 11 * k, 8.5 * k)
+        ctx.new_sub_path(); ctx.arc(hn[0], hn[1], 10 * k, 0, 2 * math.pi)
+    ctx.fill()
+    P = dict(P); P["B"] = dict(B); P["B"]["R"] = R
+    return P
+
 def draw_figure(ctx, f, mode, style):
     """mode: 'glow' | 'main'"""
     P = figure_points(f["pose"], f["hip"], f["dir"], f["s"], f["head_k"])
@@ -187,6 +307,15 @@ def draw_figure(ctx, f, mode, style):
         head, R, hand = ref_grandpa(ctx, f["hip"][0], base, h, d, getattr(style, "frame_t", 0.0), f.get("walk_ph"))
         P = dict(P); P["head"] = head; P["B"] = dict(B); P["B"]["R"] = R; P["rhand"] = hand; P["ref"] = True
         return P
+    if getattr(style, "ref_look", False):
+        if mode == "glow":
+            return
+        P2 = sil_figure(ctx, f, P, style)
+        if f.get("phone"):
+            x, y = P2["rhand"]; ctx.set_source_rgba(0.9, 0.88, 0.85, 1); ctx.rectangle(x - 10, y - 26, 20, 34); ctx.fill()
+        if f.get("ball_hand"):
+            x, y = P2["rhand"]; ctx.arc(x + d * 14 * f["s"], y - 10 * f["s"], 22 * f["s"], 0, 2 * math.pi); ctx.fill()
+        return P2
     if mode == "glow":
         lr, lg, lb = style.lamp
         for extra, a in ((34, 0.035), (20, 0.05), (10, 0.07)):
@@ -448,6 +577,22 @@ def rich_line(ctx, line, cx, y, size, base, accent, alpha, spacing=0.12):
     for i, seg in enumerate(line.split("*")):
         if seg:
             parts.append((seg, i % 2 == 1))
+    if KINETIC:   # big punchy headline: Inter Black, dark outline, accent words in gold
+        ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        size = size * 1.55
+        ctx.set_font_size(size)
+        tw = sum(ctx.text_extents(seg).x_advance for seg, _ in parts)
+        if tw > 1000:
+            size *= 1000 / tw; ctx.set_font_size(size); tw = 1000
+        x = cx - tw / 2
+        for seg, h in parts:
+            ctx.move_to(x, y + 7); ctx.text_path(seg); ctx.set_source_rgba(0, 0, 0, 0.35 * alpha); ctx.fill()
+            ctx.move_to(x, y); ctx.text_path(seg)
+            ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.15)
+            ctx.set_source_rgba(0.04, 0.02, 0.05, 0.9 * alpha); ctx.stroke_preserve()
+            ctx.set_source_rgba(*((1.0, 0.8, 0.25) if h else (1, 1, 1)), alpha); ctx.fill()
+            x += ctx.text_extents(seg).x_advance
+        return tw
     ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     ctx.set_font_size(size)
     sp = size * spacing
@@ -473,9 +618,67 @@ def wrap(ctx, text, maxw):
         lines.append(cur)
     return lines
 
+KEYWORDS = {"today", "never", "now", "gone", "every", "always", "alone", "together", "plan", "planned", "time", "life",
+            "grandpa", "grandma", "mom", "dad", "phone", "phones", "work", "money", "free", "first", "laughed", "laughing"}
+
+STOP = {"a", "an", "the", "to", "with", "his", "her", "of", "on", "in", "and", "at", "for", "by", "their", "my", "your", "each", "so", "he", "she", "they", "it", "was", "were", "is", "into", "from", "than", "every"}
+
+def _chunks(text):
+    words = text.split(); out = []; cur = []
+    for w in words:
+        cur.append(w)
+        weak = w.lower().strip(".,!?:;") in STOP
+        if not weak and (len(cur) >= 3 or w[-1:] in ".,!?:;" or (len(cur) == 2 and len(" ".join(cur)) > 16)) or len(cur) >= 4:
+            out.append(cur); cur = []
+    if cur: out.append(cur)
+    return out
+
+def kinetic_caption(ctx, text, alpha, t, dur, y0=1600):
+    """big, bold, 1-3 words at a time, popping in; keywords and numbers in gold (the Shorts style that holds attention)"""
+    if not text or alpha <= 0:
+        return
+    ch = _chunks(text)
+    lens = [max(4, len(" ".join(c))) for c in ch]
+    t0, t1 = 0.12, max(0.6, dur - 0.15)
+    tot = sum(lens); acc = 0; k = len(ch) - 1; st = t0
+    for i, L in enumerate(lens):
+        a0 = t0 + (t1 - t0) * acc / tot; a1 = t0 + (t1 - t0) * (acc + L) / tot
+        if t < a1 or i == len(ch) - 1:
+            k = i; st = a0; break
+        acc += L
+    words = [w.upper() for w in ch[k]]
+    ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    size = 92
+    ctx.set_font_size(size)
+    sp = ctx.text_extents(" ").x_advance
+    widths = [ctx.text_extents(w).x_advance for w in words]
+    total = sum(widths) + sp * (len(words) - 1)
+    if total > 1000:
+        size = size * 1000 / total; ctx.set_font_size(size)
+        sp = ctx.text_extents(" ").x_advance; widths = [ctx.text_extents(w).x_advance for w in words]; total = sum(widths) + sp * (len(words) - 1)
+    u = max(0.0, min(1.0, (t - st) / 0.18))
+    pop = 1 + 0.12 * math.sin(u * math.pi) if u < 1 else 1.0
+    sc = (0.78 + 0.22 * ease(u)) * pop
+    ctx.save(); ctx.translate(W / 2, y0); ctx.scale(sc, sc); ctx.translate(-W / 2, -y0)
+    x = W / 2 - total / 2
+    for w, wd in zip(words, widths):
+        key = any(c.isdigit() for c in w) or w.strip(".,!?:;'\"").lower() in KEYWORDS
+        ctx.move_to(x, y0 + 8); ctx.text_path(w)
+        ctx.set_source_rgba(0, 0, 0, 0.35 * alpha); ctx.fill()
+        ctx.move_to(x, y0); ctx.text_path(w)
+        ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.16)
+        ctx.set_source_rgba(0.04, 0.02, 0.05, 0.92 * alpha); ctx.stroke_preserve()
+        ctx.set_source_rgba(*((1.0, 0.8, 0.25) if key else (1, 1, 1)), alpha); ctx.fill()
+        x += wd + sp
+    ctx.restore()
+
+KINETIC = True
+
 def subtitle(ctx, text, alpha, t_in_scene, dur, y0=1530):
     if not text:
         return
+    if KINETIC:
+        return kinetic_caption(ctx, text, alpha, t_in_scene, dur, y0=y0 + 70)
     ctx.select_font_face(SANS, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     ctx.set_font_size(44)
     lines = wrap(ctx, text, 900)
@@ -496,13 +699,13 @@ def subtitle(ctx, text, alpha, t_in_scene, dur, y0=1530):
         y += 58
 
 def bubble(ctx, text, hx, hy, alpha, pop):
-    ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    size = 34
+    ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    size = 46
     ctx.set_font_size(size)
     tw = ctx.text_extents(text).x_advance + len(text) * 2
-    bw, bh = tw + 48, 70
+    bw, bh = tw + 56, 88
     bx = max(30, min(W - 30 - bw, hx - bw / 2))
-    by = hy - 150
+    by = hy - 175
     ctx.save()
     cx, cy = bx + bw / 2, by + bh / 2
     sc = 0.6 + 0.4 * pop
@@ -511,9 +714,9 @@ def bubble(ctx, text, hx, hy, alpha, pop):
     rounded(ctx, bx, by, bw, bh, 22); ctx.fill()
     tx = max(bx + 30, min(bx + bw - 30, hx))
     ctx.move_to(tx - 14, by + bh - 2); ctx.line_to(tx + 14, by + bh - 2); ctx.line_to(tx + 4, by + bh + 26); ctx.close_path(); ctx.fill()
-    x = bx + 24
+    x = bx + 28
     for ch in text:
-        ctx.set_source_rgba(0.08, 0.07, 0.07, alpha); ctx.move_to(x, by + 47); ctx.show_text(ch)
+        ctx.set_source_rgba(0.08, 0.07, 0.07, alpha); ctx.move_to(x, by + 61); ctx.show_text(ch)
         x += ctx.text_extents(ch).x_advance + 2
     ctx.restore()
 
@@ -570,6 +773,30 @@ def actor_state(a, i, n, t, dur, style):
         bob = -10 * abs(math.cos(ph)) * s
         st.update(hip=(cx, stand_y + bob), pose=pose)
         st["ball_hand"] = a.get("hold") == "ball"
+        return st
+    fbinfo = getattr(style, "football", None)
+    if act in ("throw", "catch") and fbinfo and fbinfo[1] and fbinfo[0] and i in fbinfo[0]:
+        toss = fbinfo[0]; per = 1.05
+        u = (t % per) / per; fwd = int(t // per) % 2 == 0
+        kicker = toss[0] if fwd else toss[1]
+        y = stand_y
+        if i == kicker:
+            sw = min(1.0, u / 0.2); back = math.sin(sw * math.pi)
+            rec = ease((u - 0.25) / 0.35)
+            rth = lerp(lerp(-38, 78, ease(sw)), 4, rec)
+            pose = dict(torso=lerp(172, 186, ease(sw)) * (1 - rec) + 178 * rec, head=-6,
+                        lth=6, rth=rth, lsh=4, rsh=rth - 70 * back - 10 * (1 - rec),
+                        lua=lerp(10, 55, back), rua=lerp(-10, -45, back), lfa=lerp(20, 90, back), rfa=lerp(-10, -60, back))
+            y -= 4 * s * back
+        else:
+            ph = t * 10 + i
+            sn = math.sin(ph)
+            trap = ease((u - 0.7) / 0.25) * (1 - ease((u - 0.96) / 0.04))
+            pose = dict(torso=172, head=-4, lth=16 * sn, rth=lerp(-16 * sn, 35, trap), lsh=16 * sn - 30 * max(0, -math.cos(ph)),
+                        rsh=lerp(-16 * sn - 30 * max(0, math.cos(ph)), 20, trap),
+                        lua=-25 * sn, rua=25 * sn, lfa=-25 * sn + 70, rfa=25 * sn + 70)
+            y -= 7 * s * abs(math.cos(ph))
+        st.update(hip=(x, y), pose=pose)
         return st
     if act in ("jump", "cheer", "dance", "laugh", "throw", "catch"):
         ph = t * a.get("speed", 1.0) + i * 0.7
@@ -882,10 +1109,102 @@ def cam_transform(ctx, scene, t, dur, idx):
     dy = 4 * math.sin(t * 2.3 + idx) + 2 * math.sin(t * 5.1)   # light handheld feel
     ctx.translate(W / 2 + dx + 3 * math.sin(t * 1.7 + idx), H * 0.55 + dy); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
 
+def is_football(scene):
+    n = (scene.get("narration", "") or "").lower()
+    return bool(scene.get("toss")) and (scene.get("set") in ("park_day", "park_sunset", "garden_day") or "football" in n or "soccer" in n)
+
+def draw_cine_paper(ctx, scene, t, dur, style, gt, idx):
+    """TimeGlass paper-diorama story scene: layered paper set, big smooth silhouettes with motion blur, rim light"""
+    name = scene["set"]; seed = getattr(style, "seed", 0)
+    fb = is_football(scene)
+    cam, c = PAPER.background(ctx, name, scene, t, dur, idx, seed, football=fb)
+    content = {"actors": scene.get("actors", []), "props": [p for p in scene.get("props", []) if p in ("ball", "empty_chair")]}
+    for k in ("ball_x", "chair_x"):
+        if k in scene: content[k] = scene[k]
+    style.football = (scene.get("toss"), fb)
+    subs = (-1 / 90, -1 / 180, 0.0, 1 / 180, 1 / 90)
+    ctx.push_group()
+    states = pts = None
+    for dt in subs:
+        ctx.push_group()
+        PAPER.figure_transform(ctx, cam)
+        style.ref_look = True; style.frame_t = t + dt
+        try:
+            st_, pt_ = draw_scene_content(ctx, content, max(0.0, t + dt), dur, style)
+        finally:
+            style.ref_look = False
+        ctx.restore()
+        if dt == 0.0:
+            states, pts = st_, pt_
+        ctx.pop_group_to_source(); ctx.set_operator(cairo.OPERATOR_ADD); ctx.paint_with_alpha(1 / len(subs)); ctx.set_operator(cairo.OPERATOR_OVER)
+    pat = ctx.pop_group()
+    style.football = None
+    sil, rim = c[8], c[9]
+    ctx.save(); ctx.translate(0, -5); ctx.set_source_rgba(*rim, 0.95); ctx.mask(pat); ctx.restore()
+    ctx.save(); ctx.translate(3, -2); ctx.set_source_rgba(*rim, 0.5); ctx.mask(pat); ctx.restore()
+    ctx.set_source_rgb(*sil); ctx.mask(pat)
+    # the ball (bright paper ball) and screen glows
+    PAPER.figure_transform(ctx, cam)
+    tossinfo = scene.get("toss")
+    if tossinfo and len(pts) > max(tossinfo):
+        bx, by, r = ball_pos(scene, states, pts, t, fb)
+        ctx.set_source_rgba(0, 0, 0, 0.25); ctx.save(); ctx.translate(bx, FLOOR - 2); ctx.scale(r * 1.1, r * 0.3); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); ctx.fill()
+        g = cairo.RadialGradient(bx - r * 0.35, by - r * 0.4, r * 0.1, bx, by, r)
+        g.add_color_stop_rgb(0, 1, 1, 1); g.add_color_stop_rgb(1, *((0.8, 0.8, 0.82) if fb else (1.0, 0.45, 0.3)))
+        ctx.set_source(g); ctx.arc(bx, by, r, 0, 2 * math.pi); ctx.fill()
+        if fb:
+            ang = t * 9
+            ctx.set_source_rgb(0.08, 0.08, 0.1)
+            for kk in range(3):
+                a = ang + kk * 2.1
+                ctx.arc(bx + math.cos(a) * r * 0.5, by + math.sin(a) * r * 0.5, r * 0.28, 0, 2 * math.pi); ctx.fill()
+    for st, P in zip(states, pts):
+        if st.get("phone"):
+            x, y = P["rhand"]; rr = 190 * st["s"]
+            g = cairo.RadialGradient(x, y - 10, 2, x, y - 10, rr)
+            g.add_color_stop_rgba(0, 0.6, 0.85, 1, 0.8); g.add_color_stop_rgba(1, 0.6, 0.85, 1, 0)
+            ctx.set_source(g); ctx.arc(x, y - 10, rr, 0, 2 * math.pi); ctx.fill()
+            ctx.set_source_rgb(0.8, 0.93, 1); ctx.rectangle(x - 9, y - 25, 18, 30); ctx.fill()
+        if st.get("furniture") == "desk":
+            hx, hy = st["hip"]; ex = hx + st["dir"] * 236; ey = hy - 62 - 100
+            g = cairo.RadialGradient(ex, ey + 40, 4, ex, ey + 40, 320)
+            g.add_color_stop_rgba(0, 0.5, 0.75, 1, 0.6 + 0.06 * math.sin(t * 9)); g.add_color_stop_rgba(1, 0.5, 0.75, 1, 0)
+            ctx.set_source(g); ctx.arc(ex, ey + 40, 320, 0, 2 * math.pi); ctx.fill()
+    ctx.restore()
+    PAPER.foreground(ctx, name, t, cam, random.Random(seed), c)
+    # overlays at screen positions
+    spts = []
+    for P in pts:
+        (hx, hy), k = PAPER.to_screen(cam, *P["head"])
+        spts.append({"head": (hx, hy), "B": {"R": P["B"]["R"] * k}, "rhand": PAPER.to_screen(cam, *P["rhand"])[0]})
+    cine_overlays(ctx, scene, t, dur, spts)
+    style.last_paper = True
+
+def ball_pos(scene, states, pts, t, fb):
+    i0, i1 = scene["toss"]
+    per = 1.05 if fb else 1.3
+    u = (t % per) / per; fwd = int(t // per) % 2 == 0
+    a_, b_ = (i0, i1) if fwd else (i1, i0)
+    if fb:
+        fa = pts[a_]["rfoot"] if states[a_]["dir"] * (pts[b_]["hip"][0] - pts[a_]["hip"][0]) > 0 else pts[a_]["lfoot"]
+        fa = (pts[a_]["hip"][0] + states[a_]["dir"] * 40, FLOOR)
+        fb_ = (pts[b_]["hip"][0] + states[b_]["dir"] * 40, FLOOR)
+        uu = ease(max(0.0, min(1.0, (u - 0.12) / 0.8)))
+        loft = 160 if int(t // per) % 3 == 1 else 0
+        r = 20
+        x = lerp(fa[0], fb_[0], uu); y = FLOOR - r - loft * 4 * uu * (1 - uu) - abs(math.sin(uu * math.pi * 3)) * 18 * (1 - uu) * (loft == 0)
+        return x, y, r
+    A, B = pts[a_]["rhand"], pts[b_]["rhand"]
+    uu = ease(max(0.0, min(1.0, (u - 0.15) / 0.75)))
+    return lerp(A[0], B[0], uu), lerp(A[1], B[1], uu) - 280 * 4 * uu * (1 - uu), 22
+
 def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
     f3 = getattr(style, "frames3d", {}).get(idx)
     if f3:
         return draw_cine3d(ctx, scene, t, dur, style, gt, idx, f3)
+    if PAPER_LOOK and PAPER.supported(scene.get("set", "")):
+        return draw_cine_paper(ctx, scene, t, dur, style, gt, idx)
+    style.last_paper = False
     name = scene["set"]
     seed = getattr(style, "seed", 0)
     rim = CINE.LIGHT.get(name, (1, 0.8, 0.6))
@@ -987,8 +1306,12 @@ def cine_overlays(ctx, scene, t, dur, pts):
             al = ease((t - 0.2) / 0.4)
             lift = 120 if "glass" in a else 0     # tag sits above the hourglass, not on it
             ctx.save(); ctx.translate(hx, hy - R - 70 - lift + 4 * math.sin(t * 2)); ctx.scale(pulse, pulse)
-            CINE._rad(ctx, 0, -10, 110, col, 0.25 * al)
-            spaced_text(ctx, txt, 0, 0, 40, col, alpha=al, spacing=0.08)
+            ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(50)
+            tw = ctx.text_extents(txt).x_advance
+            CINE._rad(ctx, 0, -14, tw * 0.8, col, 0.3 * al)
+            ctx.set_source_rgba(0.04, 0.06, 0.05, 0.86 * al); rounded(ctx, -tw / 2 - 26, -58, tw + 52, 76, 38); ctx.fill_preserve()
+            ctx.set_source_rgba(*col, al); ctx.set_line_width(4); ctx.stroke()
+            ctx.move_to(-tw / 2, -2); ctx.set_source_rgba(*col, al); ctx.show_text(txt)
             ctx.restore()
     for bb in scene.get("bubbles", []):
         at, until = bb.get("at", 0.5), bb.get("until", dur)
@@ -1148,7 +1471,7 @@ def _cloud_with(ctx, sc, st, k, hx, hy, style, gt, idx):
     ctx.save(); ctx.clip()
     if sc.get("type") == "cine":
         draw_cine(ctx, sc, st, float(sc.get("duration", 4)), style, gt, idx)
-        if GRADE: grade_scene(ctx, sc)
+        if GRADE and not getattr(style, "last_paper", False): grade_scene(ctx, sc)
     else:
         ctx.set_source_rgb(0.95, 0.92, 0.86); ctx.paint()
     ctx.restore()
@@ -1243,8 +1566,9 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
     stype = scene.get("type", "room")
     if stype == "cine" and narr is None:
         draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
-        if GRADE:
+        if GRADE and not getattr(style, "last_paper", False):
             grade_scene(ctx, scene)
+        if GRADE:
             atmosphere(ctx, scene, gt)
         if getattr(style, "prev_type", "") == "cine" and t < 0.16:     # quick light flash on the cut
             ctx.set_source_rgba(1, 0.9, 0.75, 0.32 * (1 - t / 0.16)); ctx.paint()
@@ -1300,7 +1624,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
             if narr is not None:
                 a *= fade
             rich_line(ctx, ln["text"], W / 2, y + (1 - a) * 18, ln.get("size", 70), (0.97, 0.94, 0.88), style.accent, a)
-            y += 100
+            y += 100 if not KINETIC else 128
     if scene.get("label"):
         a = ease(t / 0.4)
         ly = 300 if stype == "room" else (200 if narr is None else 190)
@@ -1455,7 +1779,7 @@ def _stage_cmd(job_path):
 def prepare_3d(scenes, durs, seed, fps=FPS):
     """renders every cine story scene in Blender (cached); returns {scene index: (frame dir, meta)}.
     TG_3D=0 turns it off; without Blender/bpy the classic 2D drawing is used."""
-    if os.environ.get("TG_3D", "1") == "0":
+    if os.environ.get("TG_3D", "0") != "1":   # 3D is off (user 2026-11-29: stay 2D)
         return {}
     import hashlib
     cache = os.environ.get("TG_3D_CACHE", os.path.expanduser("~/.cache/timeglass3d"))
