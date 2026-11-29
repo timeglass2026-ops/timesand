@@ -116,7 +116,7 @@ class Person:
         sphere((0, 0, 0), 0.5, M, scale=(0.2 * k, 2 * b["sh"] + 0.05 * k, 0.14 * k), parent=s.chest)          # shoulders
         s.neck = empty(name + "_nk", (0, 0, 0.04 * k), s.chest)
         cyl((0, 0, 0.04 * k), 0.045 * k, 0.1 * k, M, parent=s.neck, verts=16)
-        hr = b["head"] * (1.0 if who != "child" else 1.02)
+        hr = b["head"] * (1.18 if who != "child" else 1.2)
         s.head = empty(name + "_hd", (0, 0, 0.1 * k + hr * 0.95), s.neck)
         s.head_r = hr
         sphere((0, 0, 0), hr, M, scale=(1.05, 0.92, 1.08), parent=s.head)
@@ -222,7 +222,7 @@ NIGHT = {"living_evening", "office_night", "city_rain", "hospital_night", "bedro
 OUTDOOR = {"park_day", "park_sunset", "beach_day", "beach_sunset", "garden_day", "city_dusk", "city_rain"}
 
 SKIES = {   # bottom (horizon) -> top
-    "day": [(0.0, (1.0, 0.86, 0.62)), (0.06, (0.75, 0.85, 1.0)), (0.22, (0.32, 0.58, 0.98)), (0.5, (0.12, 0.32, 0.85))],
+    "day": [(0.0, (1.0, 0.85, 0.6)), (0.05, (1.0, 0.9, 0.75)), (0.14, (0.68, 0.82, 1.0)), (0.32, (0.4, 0.62, 0.98)), (0.5, (0.3, 0.5, 0.92))],
     "sunset": [(0.0, (1.0, 0.62, 0.18)), (0.05, (1.0, 0.42, 0.16)), (0.13, (0.88, 0.26, 0.32)), (0.26, (0.42, 0.16, 0.45)), (0.5, (0.12, 0.07, 0.28))],
     "dusk": [(0.0, (0.95, 0.45, 0.35)), (0.07, (0.55, 0.28, 0.45)), (0.2, (0.18, 0.14, 0.35)), (0.5, (0.05, 0.05, 0.14))],
     "night": [(0.0, (0.12, 0.16, 0.26)), (0.12, (0.05, 0.07, 0.15)), (0.5, (0.01, 0.015, 0.04))],
@@ -266,6 +266,28 @@ def tree(x, y, s, M_trunk, M_leaf, rng):
     for j in range(4):
         sphere((x + rng.uniform(-0.9, 0.9) * s, y + rng.uniform(-0.6, 0.6) * s, (3.2 + rng.uniform(0, 1.1)) * s),
                rng.uniform(1.0, 1.5) * s, M_leaf, scale=(1, 1, 0.85), seg=14)
+
+def clouds(rng, col, emit, n=7):
+    m = mat("cloud", col, emit=emit, rough=1.0)
+    for i in range(n):
+        x = rng.uniform(-40, 40); y = rng.uniform(60, 110); z = rng.uniform(16, 34)
+        for j in range(5):
+            sphere((x + j * 2.6 - 5, y + rng.uniform(-1, 1), z + rng.uniform(-0.6, 1.4) - abs(j - 2) * 0.6), rng.uniform(2.2, 3.4), m, scale=(1.3, 1, 0.8), seg=14)
+
+def fairy_lights(x0, x1, y, z, sag, M=None, n=18, col=(1.0, 0.75, 0.4), light=True):
+    bulb = mat("fairy", col, emit=14)
+    wire = mat("wire", (0.02, 0.02, 0.02))
+    for i in range(n + 1):
+        u = i / n; x = lerp(x0, x1, u); zz = z - sag * 4 * u * (1 - u)
+        sphere((x, y, zz - 0.05), 0.035, bulb, seg=8)
+    if light:
+        point(((x0 + x1) / 2, y - 0.3, z - sag), 25, col, 1.0)
+
+def flowers(rng, x0, x1, y0, y1, n=80):
+    cols = [(1.0, 0.35, 0.45), (1.0, 0.8, 0.25), (0.75, 0.5, 1.0), (1, 1, 1), (1.0, 0.55, 0.2)]
+    ms = [mat("fl%d" % i, c, rough=0.6, emit=0.15) for i, c in enumerate(cols)]
+    for i in range(n):
+        sphere((rng.uniform(x0, x1), rng.uniform(y0, y1), rng.uniform(0.06, 0.16)), rng.uniform(0.05, 0.08), rng.choice(ms), seg=8)
 
 def bush(x, y, s, M, rng):
     for j in range(3):
@@ -373,21 +395,23 @@ class Stage:
 def build_set(name, era, rng, football=False):
     st = Stage(); st.seat_h = 0.45; st.seat = "chair"; st.floor_items = []
     then = era == "then"
-    SIL_DAY = (0.035, 0.04, 0.06)
-    st.sil = mat("sil", SIL_DAY if name in DAY else (0.006, 0.005, 0.01), rough=0.75, spec=0.25)
+    SIL_DAY = (0.07, 0.04, 0.05)          # warm plum-brown storybook silhouettes
+    st.sil = mat("sil", SIL_DAY if name in DAY else (0.012, 0.007, 0.012), rough=0.85, spec=0.2)
     dark = mat("dark", (0.02, 0.02, 0.025), rough=0.8)
     if name in ("park_day", "park_sunset", "garden_day"):
         sunset = name == "park_sunset"
         world("sunset" if sunset else "day", 1.3 if sunset else 1.0)
-        g_col = (0.05, 0.09, 0.02) if sunset else (0.12, 0.32, 0.05)
+        g_col = (0.07, 0.08, 0.02) if sunset else (0.2, 0.4, 0.06)
         ground(g_col)
-        leaf = mat("leaf", (0.03, 0.05, 0.03) if sunset else (0.09, 0.25, 0.05), rough=0.9)
+        leaf = mat("leaf", (0.04, 0.04, 0.04) if sunset else (0.16, 0.4, 0.07), rough=0.9)
         trunk = mat("trunk", (0.04, 0.03, 0.02) if sunset else (0.18, 0.11, 0.06), rough=0.9)
+        if not sunset:
+            sun((math.radians(-78), 0, math.radians(12)), 2.2, (1, 0.72, 0.45), 4)      # warm rim light from behind
         if sunset:
             sphere((3, 160, 7), 10, mat("sunm", (1.0, 0.72, 0.35), emit=22))
             sun((math.radians(-84), 0, math.radians(-4)), 4.5, (1, 0.6, 0.32), 3)
         else:
-            sun((math.radians(-52), 0, math.radians(-35)), 4.0, (1, 0.93, 0.8), 2)
+            sun((math.radians(-66), 0, math.radians(-35)), 4.2, (1, 0.82, 0.6), 3)
         if name == "garden_day":
             wall = mat("wall", (0.85, 0.72, 0.55), rough=0.8)
             house_wall(-9, 1.5, 7.5, 5.5, wall, mat("glass", (0.55, 0.7, 0.85), rough=0.1, spec=0.8),
@@ -424,8 +448,13 @@ def build_set(name, era, rng, football=False):
             hill = mat("hill", (0.08, 0.2, 0.06) if not sunset else (0.08, 0.04, 0.08), rough=1)
             for i in range(5):
                 sphere((-60 + i * 30, 120, -18), 32, hill, scale=(1.6, 1, 1), seg=24)
+            flowers(rng, -6, 6, 3.0, 9, n=90)
+            fairy_lights(-6.5, -2.0, 7.6, 2.9, 0.5, light=sunset)
             if football:
                 goal(2.3, 2.2, mat("white", (0.95, 0.95, 0.95), rough=0.4) if not sunset else dark)
+        clouds(rng, (1.0, 0.97, 0.93) if not sunset else (1.0, 0.55, 0.55), 0.6 if not sunset else 0.8)
+        if name == "garden_day":
+            fairy_lights(1.8, 7.5, 5.9, 2.4, 0.5, light=False)
         st.outdoor = True
     elif name in ("beach_day", "beach_sunset"):
         sunset = name == "beach_sunset"
@@ -438,7 +467,8 @@ def build_set(name, era, rng, football=False):
             sphere((-4, 170, 5), 11, mat("sunm", (1.0, 0.7, 0.32), emit=25))
             sun((math.radians(-85), 0, math.radians(4)), 4.5, (1, 0.58, 0.3), 3)
         else:
-            sun((math.radians(-55), 0, math.radians(30)), 4.2, (1, 0.95, 0.85), 2)
+            sun((math.radians(-66), 0, math.radians(30)), 4.2, (1, 0.84, 0.62), 3)
+            sun((math.radians(-78), 0, math.radians(-12)), 2.2, (1, 0.72, 0.45), 4)
         isl = mat("isl", (0.15, 0.3, 0.25) if not sunset else (0.1, 0.04, 0.1), rough=1)
         sphere((-35, 140, -6), 14, isl, scale=(2.2, 1, 0.9)); sphere((40, 150, -8), 12, isl, scale=(2.5, 1, 0.9))
         pole = mat("pole", (0.9, 0.9, 0.9))
@@ -454,6 +484,7 @@ def build_set(name, era, rng, football=False):
             ang = a / 7 * 2 * math.pi
             o = sphere((8.1 + 1.0 * math.cos(ang), 6.0 + 1.0 * math.sin(ang), 6.1), 0.5, lf, scale=(2.6, 0.5, 0.12), seg=12)
             o.rotation_euler = (0, math.radians(18), ang)
+        clouds(rng, (1.0, 0.97, 0.93) if not sunset else (1.0, 0.55, 0.55), 0.6 if not sunset else 0.8)
         st.outdoor = True
     elif name in ("city_dusk", "city_rain"):
         rain = name == "city_rain"
@@ -492,6 +523,7 @@ def build_set(name, era, rng, football=False):
             sun((math.radians(-62), 0, math.radians(-160)), 5.0, (1, 0.88, 0.7), 1.5)
             area((1.2, BY - 0.4, 1.6), (math.radians(90), 0, 0), 90, (1, 0.9, 0.75), 2.6)
             area((0, -2, 2.6), (0, 0, 0), 120, (1, 0.9, 0.75), 4)
+            fairy_lights(-4.2, 4.2, BY - 0.15, HT - 0.15, 0.35, n=26)
             if name == "living_day":
                 sofa(-2.4, 2.4, mat("sofa", (0.75, 0.25, 0.2), rough=0.9), w=2.2)
                 box((2.9, 2.9, 0.45), (0.9, 0.4, 0.9), mat("shelf", (0.5, 0.3, 0.15)))
@@ -529,6 +561,7 @@ def build_set(name, era, rng, football=False):
             if dawn:
                 plane((1.6, BY + 40, 2), (120, 40), mat("dawnsky", (0.9, 0.6, 0.5), emit=1.2), rot=(math.radians(90), 0, 0))
             area((1.6, BY - 0.4, 1.6), (math.radians(90), 0, 0), 40 if dawn else 18, (0.55, 0.65, 1.0) if not dawn else (1, 0.7, 0.55), 2.4)
+            point((-3.0, 2.6, 2.0), 12, (1, 0.62, 0.35), 0.4)     # a little warm light remains
             if name == "living_evening":
                 sofa(-1.0, 2.5, mat("sofa", (0.08, 0.08, 0.1), rough=0.9), w=2.6)
                 box((3.1, 1.5, 0.3), (0.5, 1.6, 0.6), dark)

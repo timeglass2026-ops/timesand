@@ -1390,24 +1390,43 @@ NO3D = {"space_time"}
 _F3_CACHE = {}
 
 def _f3_surface(path):
+    """frame + its soft storybook glow (blurred highlights), cached"""
     if path in _F3_CACHE:
         return _F3_CACHE[path]
     if len(_F3_CACHE) > 6:
         _F3_CACHE.clear()
     s = cairo.ImageSurface.create_from_png(path)
-    _F3_CACHE[path] = s
-    return s
+    glow = None
+    try:
+        import io
+        from PIL import Image, ImageFilter, ImageEnhance
+        im = Image.open(path).convert("RGB")
+        sm_ = im.resize((max(1, im.width // 6), max(1, im.height // 6)))
+        sm_ = ImageEnhance.Brightness(sm_.point(lambda v: max(0, v - 90) * 2)).enhance(1.0).filter(ImageFilter.GaussianBlur(5))
+        buf = io.BytesIO(); sm_.save(buf, "PNG"); buf.seek(0)
+        glow = cairo.ImageSurface.create_from_png(buf)
+    except Exception:
+        glow = None
+    _F3_CACHE[path] = (s, glow)
+    return _F3_CACHE[path]
 
 def draw_cine3d(ctx, scene, t, dur, style, gt, idx, f3):
     """paints the Blender frame for time t, then the 2D overlays (tags, hourglasses, bubbles) at the projected heads"""
     d, meta = f3
     n = meta["frames"]; fi = max(0, min(n - 1, int(round(t * meta["fps"]))))
-    img = _f3_surface(os.path.join(d, "f_%04d.png" % (fi + 1)))
+    img, glow = _f3_surface(os.path.join(d, "f_%04d.png" % (fi + 1)))
     ctx.save()
     z = 1.0 + 0.05 * (1 - ease(t / 0.35))            # small punch-in on the cut
     ctx.translate(W / 2, H * 0.55); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
+    ctx.save()
     ctx.scale(W / img.get_width(), H / img.get_height())
     ctx.set_source_surface(img, 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint()
+    ctx.restore()
+    if glow is not None:                               # soft dreamy glow, stronger in the happy past
+        ctx.save(); ctx.scale(W / glow.get_width(), H / glow.get_height())
+        ctx.set_source_surface(glow, 0, 0); ctx.get_source().set_filter(cairo.FILTER_BILINEAR)
+        ctx.set_operator(cairo.OPERATOR_SCREEN); ctx.paint_with_alpha(0.55 if era_of(scene) == "then" else 0.35)
+        ctx.restore()
     ctx.restore()
     if scene.get("set") == "city_rain":                 # rain streaks
         rr = random.Random(int(t * 30))
