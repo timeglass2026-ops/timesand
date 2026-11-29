@@ -91,10 +91,37 @@ def compare_problems(v):
     return out
 
 
+def allegory_problems(v):
+    """~30 s allegory without narrator (user 2026-11-29 17:48 references): labelled traits race to what matters,
+    one by one they stop for a distraction, only the glowing hero (PLAN / STARTED EARLY) reaches the reward."""
+    out = []
+    s = v.get("script", {}); sc = s.get("scenes", [])
+    if s.get("format") != "allegory": out.append("allegory: script format must be allegory")
+    if s.get("end_card", True): out.append("allegory: end_card must be false (slogan is in the goal scene)")
+    race = s.get("race") or {}
+    rs = race.get("runners", [])
+    if not 3 <= len(rs) <= 4: out.append("allegory: 3-4 runners")
+    if sum(1 for r in rs if r.get("hero")) != 1: out.append("allegory: exactly one hero")
+    if not sc or sc[0].get("type") != "race" or not sc[0].get("title"): out.append("allegory: first scene is a race with a title hook")
+    if not sc or sc[-1].get("type") != "goal" or not sc[-1].get("slogan"): out.append("allegory: last scene is the goal with the slogan")
+    if not any(x.get("type") == "race" and x.get("tapes") for x in sc): out.append("allegory: needs a race scene with doubt tapes")
+    if any(x.get("narration") for x in sc): out.append("allegory: no narration")
+    tot = sum(float(x.get("duration", 4)) for x in sc)
+    if not 24 <= tot <= 40: out.append(f"allegory: {tot:.1f} s (want 24-40)")
+    ps = [x["p"] for x in sc if x.get("type") == "race"]
+    if any(b[0] < a[1] - 1e-6 for a, b in zip(ps, ps[1:])): out.append("allegory: race progress must only go forward")
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("allegory: 4-6 hashtags")
+    if len(v.get("title", "")) > 60: out.append("allegory: title max 60")
+    if not v.get("caption"): out.append("allegory: caption missing")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
     sc = s.get("scenes", [])
+    if s.get("format") == "allegory" or v.get("format") == "allegory":
+        return allegory_problems(v)
     if v.get("format") == "compare" or any(x.get("type") == "split" for x in sc):
         return compare_problems(v)
     if not 12 <= len(sc) <= 16:

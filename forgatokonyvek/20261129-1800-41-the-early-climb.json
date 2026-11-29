@@ -1,0 +1,27 @@
+{"title": "Same mountain. Same pay. Only one started at 25.",
+ "caption": "Nobody climbs faster. Some just start earlier, and keep going a little every month.",
+ "hashtags": ["timeglass", "money", "investing", "saving", "motivation"],
+ "format": "allegory",
+ "script": {
+  "format": "allegory", "end_card": false,
+  "race": {"dir": "up", "family": ["FAMILY", "KIDS", "FREEDOM"],
+           "runners": [{"label": "NEVER STARTED", "stop": 0.03, "distraction": "phone"},
+                       {"label": "SPENT IT ALL", "stop": 0.26, "distraction": "bags"},
+                       {"label": "STARTED AT 25", "hero": true},
+                       {"label": "STARTED AT 45", "lag": 0.35, "stop": 0.6, "distraction": "tired"}]},
+  "scenes": [
+   {"type": "race", "duration": 3.2, "p": [0.0, 0.08], "title": ["SAME MOUNTAIN.", "*SAME PAY.*"],
+    "caption": [{"text": "WHO GETS TO STOP WORKING?", "at": 1.2, "y": 600}]},
+   {"type": "race", "duration": 5.0, "p": [0.08, 0.4],
+    "caption": [{"text": "SPENT IT ALL STOPPED FIRST.", "at": 1.4, "y": 300}, {"text": "45 HAD NOT EVEN STARTED.", "at": 3.4, "y": 300}]},
+   {"type": "race", "duration": 3.8, "p": [0.4, 0.52],
+    "tapes": [{"text": "I'LL START LATER", "at": 0.3}, {"text": "IT'S ONLY $5", "at": 1.2}, {"text": "TOO SMALL TO MATTER", "at": 2.1}]},
+   {"type": "define", "duration": 4.6, "word": "compound", "phon": "/ˈkɒm.paʊnd/", "kind": "verb",
+    "text": "When what you saved starts earning, and what it earns starts earning too. It needs one thing: time.",
+    "line": "TIME IS THE REAL INGREDIENT."},
+   {"type": "big", "duration": 2.4, "words": ["A LITTLE.", "EVERY", "*MONTH.*"]},
+   {"type": "race", "duration": 5.4, "p": [0.52, 0.97], "zoom": [1.0, 0.5],
+    "caption": [{"text": "45 RAN OUT OF ROAD.", "at": 1.6, "y": 300}, {"text": "25 KEPT CLIMBING.", "at": 3.4, "y": 300, "accent": true}]},
+   {"type": "goal", "duration": 6.0, "punch": ["IT WAS NEVER ABOUT", "*HOW MUCH. IT WAS WHEN.*"],
+    "slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]}
+  ]}}

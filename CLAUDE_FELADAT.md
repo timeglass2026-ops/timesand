@@ -76,6 +76,18 @@ card (2 rows, each value = that half's count end x `days`, `days` defaults to 36
 = 1,095 H). The numbers MUST add up; minoseg checks this. Models: `forgatokonyvek/*-two-evenings.json`,
 `*-two-weekends.json`, `*-two-sundays.json`. Never copy them; vary the moment (mornings, holidays, school run, bedtime,
 visits to Grandma, friends). The look (paper-diorama sets, captions, colours) is automatic; you only write the JSON.
+**ALLEGORY videos (owner 2026-11-29 17:48, sent reference TikToks): about 1 new item in 5.** ~30 s, NO narrator,
+music only. The characters are labelled TRAITS or CHOICES (PHONE, BUSY, SOMEDAY, PLAN; or STARTED AT 25, STARTED AT
+45, SPENT IT ALL) racing on ladders towards what matters (`"dir": "down"`: a family dinner under a giant hourglass;
+`"dir": "up"`: a sunrise summit). One by one they stop for a distraction (`phone`, `desk`, `sleep`, `tired`, `bags`);
+only the glowing hero keeps going. Top-level `"format": "allegory"` (also inside `script`), `end_card` false, a
+`race` block (3-4 runners, labels max 16 characters, exactly one `"hero": true`, every other runner has a `stop` < 1,
+optional `lag` for a late starter, `family` = 3 short labels at the goal). Scenes: race with `title` hook -> races
+(`p` progress only goes forward) with typewriter `caption`s and one race with 2-3 doubt `tapes` ("I'M TOO TIRED")
+-> `define` (a dictionary word, phonetic, short definition, one accent `line`) -> `big` (2-3 huge words) -> a race
+with `"zoom": [1.0, 0.5]` ("THEY ALL STOPPED.") -> `goal` with 2 `punch` lines and the slogan. 24-40 s. Models:
+`forgatokonyvek/*-four-ladders.json` and `*-the-early-climb.json`; vary the traits, the goal and the punchline.
+Money allegories follow the money rules above (no numbers needed, no promises, no products).
 The series prepares the audience for a future time-planner and calendar app, so planning must look easy and rewarding,
 but NEVER name, show or sell an app. The ending should answer the hook.
 Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the

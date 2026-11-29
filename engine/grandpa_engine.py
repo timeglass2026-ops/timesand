@@ -19,6 +19,7 @@ import cine as CINE
 import hill as HILL
 import tellroom as ROOM
 import paper as PAPER
+import allegory as ALLEG
 PAPER_LOOK = True
 
 W, H, FPS = 1080, 1920, 30
@@ -30,9 +31,10 @@ def _ensure_fonts():
         out = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True, timeout=20).stdout
     except Exception:
         out = ""
-    if "Inter Display" in out:
+    if "Inter Display" in out and "JetBrains Mono" in out and "Liberation Serif" in out:
         return
-    src = glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "*.otf"))
+    fd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
+    src = glob.glob(os.path.join(fd, "*.otf")) + glob.glob(os.path.join(fd, "*.ttf"))
     for d in ("~/.local/share/fonts", "~/.fonts", "~/Library/Fonts"):
         d = os.path.expanduser(d)
         try:
@@ -879,8 +881,8 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result"):
-            errs.append(p + "type must be room, text, cine, tell, split or result")
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result") + tuple(ALLEG.TYPES):
+            errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
                 h = s.get(half) or {}
@@ -916,6 +918,8 @@ def validate(script):
             if len(ln.get("text", "").replace("*", "")) > LIMITS["max_line_chars"]: errs.append(p + "line too long: " + ln.get("text", ""))
         dur = s.get("duration", 4)
         if not LIMITS["min_duration"] <= dur <= LIMITS["max_duration"]: errs.append(p + "duration out of range")
+    if script.get("format") == "allegory":
+        ALLEG.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
 
@@ -1692,6 +1696,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
             atmosphere(ctx, scene, gt)
         if getattr(style, "prev_type", "") == "cine" and t < 0.16:     # quick light flash on the cut
             ctx.set_source_rgba(1, 0.9, 0.75, 0.32 * (1 - t / 0.16)); ctx.paint()
+    elif stype in ALLEG.TYPES:
+        ALLEG.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
         draw_split(ctx, scene, t, dur, style, gt)
     elif stype == "result":
@@ -1815,6 +1821,16 @@ def make_music(total, style, rng):
             m = (t >= pt) & (t < pt + 2.5)
             note = hz(triads[root][(j * 2) % 3] + 12 + (12 if j == 2 else 0))
             out[m] += np.sin(2 * math.pi * note * (t[m] - pt)) * np.exp(-(t[m] - pt) * 2.6) * 0.1
+    if getattr(style, "pulse", False):                      # allegory: a heartbeat that speeds up, then a swell
+        bt = 0.0; bpm = 64.0
+        while bt < total - 2.0:
+            for off, amp_ in ((0.0, 0.5), (0.2, 0.3)):
+                pt = bt + off; m = (t >= pt) & (t < pt + 0.35)
+                tt = t[m] - pt
+                out[m] += np.sin(2 * math.pi * (52 + 40 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 11) * amp_
+            bpm = min(118.0, bpm * 1.018); bt += 60.0 / bpm
+        sw = np.clip((t - (total - 6.0)) / 3.0, 0, 1) * np.clip((total - t) / 1.5, 0, 1)
+        out += sw * 0.12 * (np.sin(2 * math.pi * hz(12) * t) + np.sin(2 * math.pi * hz(19) * t) + 0.6 * np.sin(2 * math.pi * hz(24) * t))
     fade = np.clip(t / 1.0, 0, 1) * np.clip((total - t) / 1.5, 0, 1)
     out *= fade
     return out / (np.abs(out).max() + 1e-9) * 0.3
@@ -1944,7 +1960,11 @@ def prepare_3d(scenes, durs, seed, fps=FPS):
 
 def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     validate(script)
+    if script.get("race"):
+        script = dict(script, scenes=[dict(s, race=script["race"]) if s.get("type") in ("race", "goal") else s
+                                      for s in script["scenes"]])
     style = Style(seed)
+    style.pulse = script.get("format") == "allegory"
     scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
     voices = []
     for i, s in enumerate(scenes):
@@ -2030,7 +2050,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result")
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in

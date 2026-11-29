@@ -1,0 +1,163 @@
+{
+ "title": "Four people. Same 24 hours. Only one made it home.",
+ "caption": "Everyone wants more time with the people they love. Only one of them put it on the calendar.",
+ "hashtags": [
+  "timeglass",
+  "family",
+  "timemanagement",
+  "phonefree",
+  "motivation"
+ ],
+ "script": {
+  "format": "allegory",
+  "end_card": false,
+  "race": {
+   "dir": "down",
+   "family": [
+    "MOM",
+    "KID",
+    "GRANDMA"
+   ],
+   "runners": [
+    {
+     "label": "PHONE",
+     "stop": 0.2,
+     "distraction": "phone"
+    },
+    {
+     "label": "BUSY",
+     "stop": 0.36,
+     "distraction": "desk"
+    },
+    {
+     "label": "PLAN",
+     "hero": true
+    },
+    {
+     "label": "SOMEDAY",
+     "stop": 0.68,
+     "distraction": "sleep"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "race",
+    "duration": 3.2,
+    "p": [
+     0.0,
+     0.07
+    ],
+    "title": [
+     "4 PEOPLE.",
+     "*SAME 24 HOURS.*"
+    ],
+    "caption": [
+     {
+      "text": "WHO MAKES IT HOME FOR DINNER?",
+      "at": 1.2,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.0,
+    "p": [
+     0.07,
+     0.4
+    ],
+    "caption": [
+     {
+      "text": "PHONE STOPPED FIRST.",
+      "at": 1.0,
+      "y": 300
+     },
+     {
+      "text": "THEN BUSY.",
+      "at": 3.2,
+      "y": 300
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 3.8,
+    "p": [
+     0.4,
+     0.52
+    ],
+    "tapes": [
+     {
+      "text": "I'M TOO TIRED",
+      "at": 0.3
+     },
+     {
+      "text": "NEXT WEEK, MAYBE",
+      "at": 1.2
+     },
+     {
+      "text": "WORK FIRST",
+      "at": 2.1
+     }
+    ]
+   },
+   {
+    "type": "define",
+    "duration": 4.6,
+    "word": "plan",
+    "phon": "/plæn/",
+    "kind": "noun",
+    "text": "Deciding today where your time will go, before something else decides it for you.",
+    "line": "A WISH WITH A TIME ON IT."
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "ONE",
+     "EVENING.",
+     "*BOOKED.*"
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.4,
+    "p": [
+     0.52,
+     0.97
+    ],
+    "zoom": [
+     1.0,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "THEY ALL STOPPED.",
+      "at": 1.6,
+      "y": 300
+     },
+     {
+      "text": "PLAN KEPT GOING.",
+      "at": 3.4,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "goal",
+    "duration": 6.0,
+    "punch": [
+     "THE TIME WAS",
+     "*ALWAYS THERE.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "format": "allegory"
+}
