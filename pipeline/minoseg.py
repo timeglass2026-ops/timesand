@@ -25,6 +25,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 import json, re, sys
 
 DAY = {"park_day", "beach_day", "garden_day", "living_day", "school_stage"}
+ACTIVE = {"walk_in", "walk_out", "run", "jump", "dance", "laugh", "cheer", "throw", "catch", "look_up", "sit_desk"}
 
 
 def words(t):
@@ -35,8 +36,8 @@ def problems(v):
     out = []
     s = v.get("script", {})
     sc = s.get("scenes", [])
-    if not 11 <= len(sc) <= 14:
-        out.append(f"{len(sc)} scenes (want 11-14)")
+    if not 12 <= len(sc) <= 16:
+        out.append(f"{len(sc)} scenes (want 12-16: more happening, less talking)")
     if not sc:
         return out + ["no scenes"]
     h = sc[0]
@@ -95,11 +96,20 @@ def problems(v):
             out.append("end scene: the lesson must be about planning time for what matters")
     for i, x in enumerate(sc[1:], 2):
         nw = words(x.get("narration"))
-        if nw > 14:
-            out.append(f"scene {i}: narration {nw} words (max 14)")
+        lim = 12 if x.get("type") == "tell" else 10
+        if nw > lim:
+            out.append(f"scene {i}: narration {nw} words (max {lim}: let the picture tell it)")
+    story = [x for x in sc[3:] if x.get("type") == "cine"]
+    moving = [x for x in story if any(a.get("action") in ACTIVE for a in x.get("actors", [])) or "toss" in x]
+    if story and len(moving) < 0.7 * len(story):
+        out.append(f"only {len(moving)}/{len(story)} story scenes have action: run, jump, dance, laugh, cheer, throw/catch + toss, walk_in/out")
+    for x in story:
+        if x.get("era") == "then" and x not in moving:
+            out.append("every BACK THEN scene needs movement (run, jump, dance, laugh, throw/catch with toss...)")
+            break
     total = sum(words(x.get("narration")) for x in sc)
-    if not 70 <= total <= 145:
-        out.append(f"{total} narration words in total (want 70-145, about 30-55 s)")
+    if not 60 <= total <= 130:
+        out.append(f"{total} narration words in total (want 60-130, about 30-55 s)")
     if not any(x.get("set") in DAY for x in sc):
         out.append("no bright day scene for the happy turn")
     turns = [x for x in sc if x.get("turn")]
@@ -114,8 +124,14 @@ def problems(v):
         if not any(a.get("tag") and a.get("tag_color") == "green" for a in t.get("actors", [])):
             out.append("turning point: show the calendar entry as a green actor tag, e.g. \"SUN: DAD\"")
     c = sc[-1].get("calc") or {}
-    if not (c.get("text") and len(c["text"]) == 2 and c.get("to") and c.get("suffix") and c.get("note")):
+    if not (c.get("text") and len(c["text"]) == 2 and c.get("to") and "suffix" in c and c.get("note")):
         out.append("last scene: ONE big, easy calculation: \"calc\": {\"text\": [\"3 HOURS A DAY\", \"*ON THE PHONE*\"], \"to\": 45, \"suffix\": \" DAYS\", \"note\": \"EVERY SINGLE YEAR\"}")
+    if "$" in str(c.get("prefix", "")):
+        note = str(c.get("note", "")).upper()
+        if not ("%" in note and "EXAMPLE" in note) and "SAVED" not in note:
+            out.append("money calc: the note must say \"JUST SAVED\" (no growth) or give the example rate (\"AT 5% A YEAR, EXAMPLE\")")
+    if re.search(r"guarantee", " ".join((x.get("narration") or "") for x in sc).lower()):
+        out.append("never promise or guarantee returns")
     if any(a.get("glass_count") or a.get("count") for x in sc for a in x.get("actors", [])):
         out.append("only ONE calculation per video: the one in the last scene (no counters on the hourglasses)")
     if not 4 <= len(v.get("hashtags", [])) <= 6:

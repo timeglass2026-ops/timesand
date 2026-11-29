@@ -106,19 +106,19 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
       "dir": -1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
@@ -127,7 +127,7 @@
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
+      "actor": 1,
       "text": "HA HA!",
       "at": 0.6
      }
@@ -141,13 +141,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "dance",
       "x": 680,
       "dir": -1
      }
@@ -157,7 +157,7 @@
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
     ]
@@ -170,22 +170,18 @@
     "actors": [
      {
       "who": "dad",
-      "action": "walk_in",
-      "x": 480,
-      "dir": 1,
-      "from": -150,
-      "to": 480
+      "action": "dance",
+      "x": 420,
+      "dir": 1
      },
      {
       "who": "mom",
-      "action": "walk_in",
-      "x": 640,
-      "dir": 1,
-      "from": -50,
-      "to": 640
+      "action": "dance",
+      "x": 660,
+      "dir": -1
      }
     ],
-    "narration": "Nobody rushed. That hour belonged to them.",
+    "narration": "After dinner, they danced in the yard.",
     "era": "then"
    },
    {
@@ -239,13 +235,29 @@
    },
    {
     "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 520,
+      "dir": 1
+     }
+    ],
+    "narration": "Anna eats alone in her room, eyes on a screen.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
     "set": "living_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
+      "action": "cheer",
       "x": 360,
       "dir": 1,
       "tag": "6PM: DINNER",
@@ -253,13 +265,15 @@
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "walk_in",
       "x": 600,
-      "dir": -1
+      "dir": -1,
+      "from": 1230,
+      "to": 600
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 820,
       "dir": -1,
       "glass": [
@@ -269,7 +283,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Mom put it in the calendar: dinner at six, phones in a basket.",
+    "narration": "So Mom put it in the calendar: dinner at six.",
     "turn": true,
     "era": "then"
    },
@@ -281,25 +295,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 360,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 600,
       "dir": -1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 820,
       "dir": -1
      }
     ],
     "narration": "That night, Dad told a story. Everyone laughed.",
-    "era": "then"
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 2,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "tell",

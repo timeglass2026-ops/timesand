@@ -13,7 +13,9 @@ For every file `varolista/20*.json` whose `"status"` is `"revise"`:
   in a field `"note"`, and still set `"rerender"`.
 
 ## 2. Keep the story stock full
-Count `forgatokonyvek/*.json`. If there are fewer than 21, write new ones until there are 21.
+First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing story it flags must be REWRITTEN in
+place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
+If there are fewer than 21, write new ones until there are 21.
 - One file per video, named `YYYYMMDD-HHMM-NN-short-slug.json` (time of writing, so they sort oldest first).
 - Content: `{"title": ..., "caption": ..., "hashtags": [...], "script": {...}}`
   - `title`: max 60 chars. `caption`: 1-2 warm sentences, no hashtags. `hashtags`: 4-6 words without `#`.
@@ -27,7 +29,11 @@ young: lots of real, quality time with Grandma, his mother, his family and his f
 Sunday walks, friends knocking on the door). Against that, TODAY: phones, work and time that is not quality time steal
 it all.** The turning point shows how a little planning brings that quality time back. Models: the newest files in
 `forgatokonyvek/` (e.g. `*-four-screens.json`, `*-one-call-a-month.json`) and `varolista/2026-11-29-1..3.json`.
-Format: third-person narrator, fast pace, 11-14 scenes with 5-14 words of narration each and `duration` 2.5, 30-55 s,
+Format: third-person narrator, fast and ACTION-PACKED (owner 2026-11-29 14:19: more happening on screen, less text):
+12-16 scenes, story scenes max 10 words of narration and `duration` 2.0-2.5, 30-55 s. Let the picture tell it: most
+scenes need movement, and every BACK THEN scene must move: `run` (from/to across the screen), `jump`, `dance`,
+`laugh`, `cheer`, `throw` + `catch` with scene `"toss": [i, j]` (a ball flying between actors i and j), `walk_in/out`.
+Today scenes can be still (that is the point: people frozen on phones),
 top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`. Scene by scene:
 1. **HOOK** (`"hook": true`, `duration` 2.0, `cam` `zoom_in`): today's shocking truth first, clickbait style ("Three
    hours a day. Gone into a screen."), a `red` hourglass on screen, 2 big top `lines` at `"at": 0.0` (max 22
@@ -51,6 +57,15 @@ top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`. Scene by 
    the grandchild understands (say "understood") and the lesson is about planning time for what matters.
    **ONE calculation per video, only here**, simple and felt, and it must add up (3 h x 365 = 1095 h = 45 days;
    1 visit a month for 20 years = 240 visits). No other counters in the video.
+**MONEY AND TIME stories (owner 2026-11-29 14:25): about 1 story in 4.** Grandpa is financially independent, because he
+started early and did not spend on useless things. Same structure (back then vs today, turn, one calc), but the theme is
+time and money: starting to invest early vs late (government bonds, stocks, index funds in general words), or what the
+small daily spending adds up to if you put it aside instead. The turn is still a small planning act (a monthly calendar
+entry: "1ST: INVEST"). The ONE calc shows the money, with `"prefix": "$"` and `"suffix": ""`, e.g. `{"text": ["$5 A DAY",
+"*ON COFFEE TO GO*"], "prefix": "$", "to": 1825, "suffix": "", "note": "A YEAR, JUST SAVED"}` (5 x 365). If growth is
+shown, the note must state the example rate ("AT 5% A YEAR, EXAMPLE") and the maths must be right for that rate. Never
+promise returns, never name a specific stock, fund, bank or broker, never say "guaranteed"; it is a story, not advice
+(a course about this will come later on the website; do not mention it yet).
 The series prepares the audience for a future time-planner and calendar app, so planning must look easy and rewarding,
 but NEVER name, show or sell an app. The ending should answer the hook.
 Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the

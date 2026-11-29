@@ -96,18 +96,18 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 660,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, he baked bread with his mother every Sunday.",
+    "narration": "When Grandpa was young, he baked bread with his mother.",
     "era": "then",
     "bubbles": [
      {
@@ -125,13 +125,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "dance",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "dance",
       "x": 660,
       "dir": -1
      }
@@ -147,21 +147,28 @@
     "actors": [
      {
       "who": "dad",
-      "action": "walk_in",
-      "x": 640,
+      "action": "run",
+      "x": 0,
       "dir": -1,
       "from": 1230,
-      "to": 640
+      "to": 660
      },
      {
       "who": "grandma",
-      "action": "sit_armchair",
+      "action": "cheer",
       "x": 360,
       "dir": 1
      }
     ],
-    "narration": "Even grown up, he visited her every week.",
-    "era": "then"
+    "narration": "Even grown up, he ran to visit her every week.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "MY BOY!",
+      "at": 1.2
+     }
+    ]
    },
    {
     "type": "cine",
@@ -176,7 +183,7 @@
       "dir": 1
      }
     ],
-    "narration": "Today, Tom's dad calls his mother once a month. Between meetings.",
+    "narration": "Today, Tom's dad calls his mother once a month.",
     "era": "today"
    },
    {
@@ -202,22 +209,40 @@
    },
    {
     "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Another Sunday. Another meeting.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
     "set": "garden_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "walk_in",
       "x": 420,
       "dir": 1,
+      "from": -150,
+      "to": 420,
       "tag": "SUN: MOM",
       "tag_color": "green"
      },
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 680,
+      "action": "cheer",
+      "x": 700,
       "dir": -1,
       "glass": [
        0.3,
@@ -238,19 +263,19 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
       "dir": -1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
@@ -259,7 +284,7 @@
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
+      "actor": 2,
       "text": "HA HA!",
       "at": 0.6
      }

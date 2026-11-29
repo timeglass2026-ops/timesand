@@ -97,25 +97,27 @@
      {
       "who": "dad",
       "action": "walk_in",
-      "x": 420,
+      "x": 380,
       "dir": 1,
       "from": -150,
-      "to": 420
+      "to": 380
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 700,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": -1,
+      "from": 1230,
+      "to": 640
      }
     ],
     "narration": "When Grandpa was young, his father was home by five.",
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
-      "text": "HA HA!",
-      "at": 0.6
+      "actor": 1,
+      "text": "DAD!",
+      "at": 1.2
      }
     ]
    },
@@ -127,24 +129,28 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -350,
+      "to": 1000
      },
      {
       "who": "child",
-      "action": "hold_ball",
-      "x": 680,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1200
      }
     ],
-    "narration": "They fixed bikes, played cards, and talked until dark.",
+    "narration": "They raced bikes and played until dark.",
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
-      "text": "HA HA HA!",
-      "at": 0.6
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.8
      }
     ]
    },
@@ -156,25 +162,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "sit_armchair",
-      "x": 360,
+      "action": "laugh",
+      "x": 340,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 620,
+      "action": "laugh",
+      "x": 600,
       "dir": -1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 820,
       "dir": -1
      }
     ],
-    "narration": "Work stayed at work. Evenings belonged to the family.",
-    "era": "then"
+    "narration": "Work stayed at work. Evenings were for laughing together.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 2,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -215,7 +228,7 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Mia waits up for him. Then falls asleep alone.",
+    "narration": "Mia waits up. Then falls asleep alone.",
     "era": "today"
    },
    {
@@ -231,7 +244,7 @@
       "dir": 1
      }
     ],
-    "narration": "Even at home, his phone keeps buzzing with work.",
+    "narration": "Even at home, work keeps buzzing in his pocket.",
     "era": "today"
    },
    {
@@ -242,16 +255,18 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "walk_in",
       "x": 420,
       "dir": 1,
+      "from": -150,
+      "to": 420,
       "tag": "5PM: HOME",
       "tag_color": "green"
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 680,
+      "action": "jump",
+      "x": 700,
       "dir": -1,
       "glass": [
        0.3,
@@ -260,7 +275,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So he put it in the calendar: out at five, family until bedtime.",
+    "narration": "So he put it in the calendar: out at five.",
     "turn": true,
     "era": "then"
    },
@@ -272,28 +287,28 @@
     "actors": [
      {
       "who": "dad",
-      "action": "walk_in",
-      "x": 420,
+      "action": "run",
+      "x": 0,
       "dir": 1,
-      "from": -150,
-      "to": 420
+      "from": -350,
+      "to": 1000
      },
      {
       "who": "child",
-      "action": "walk_in",
-      "x": 640,
+      "action": "run",
+      "x": 0,
       "dir": 1,
-      "from": -40,
-      "to": 640
+      "from": -150,
+      "to": 1200
      }
     ],
-    "narration": "Now they ride bikes after school. Just like Grandpa did.",
+    "narration": "Now they race bikes after school. Like Grandpa did.",
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
-      "text": "HA HA HA!",
-      "at": 0.6
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.8
      }
     ]
    },

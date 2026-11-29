@@ -25,7 +25,8 @@ MONO = "DejaVu Sans Mono"
 SANS = "DejaVu Sans"
 SR = 44100
 
-ACTIONS = {"narrate", "stand", "stand_cane", "sit_armchair", "sit_phone", "sit_desk", "walk_in", "walk_out", "look_up", "hold_ball"}
+ACTIONS = {"narrate", "stand", "stand_cane", "sit_armchair", "sit_phone", "sit_desk", "walk_in", "walk_out", "look_up", "hold_ball",
+           "run", "jump", "dance", "laugh", "cheer", "throw", "catch"}
 WHO = {"grandpa", "dad", "mom", "child", "grandma", "teen"}
 PROPS = {"lamp", "window", "door", "door_open", "ball", "rug", "photo", "clock_wall", "empty_chair"}
 LIMITS = dict(max_scenes=16, max_actors=3, max_bubbles=3, max_bubble_chars=28, max_label_chars=24,
@@ -555,6 +556,51 @@ def actor_state(a, i, n, t, dur, style):
         st.update(hip=(cx, stand_y + bob), pose=pose)
         st["ball_hand"] = a.get("hold") == "ball"
         return st
+    if act == "run":
+        # runs across the screen (from -> to), fast strides, leaning forward
+        frm = a.get("from", -150 if d > 0 else W + 150); to = a.get("to", W + 150 if d > 0 else -150)
+        wt = a.get("walk_time", dur * 0.9)
+        p = min(1.0, max(0.0, (t - a.get("at", 0.0)) / wt))
+        cx = lerp(frm, to, p)
+        ph = cx / (55 * s) * d
+        sn = math.sin(ph)
+        pose = dict(torso=166, head=6, lth=40 * sn, rth=-40 * sn,
+                    lsh=40 * sn - 50 * max(0, -math.cos(ph)), rsh=-40 * sn - 50 * max(0, math.cos(ph)),
+                    lua=-45 * sn, rua=45 * sn, lfa=-45 * sn + 70, rfa=45 * sn + 70)
+        bob = -10 * abs(math.cos(ph)) * s
+        st.update(hip=(cx, stand_y + bob), pose=pose)
+        st["ball_hand"] = a.get("hold") == "ball"
+        return st
+    if act in ("jump", "cheer", "dance", "laugh", "throw", "catch"):
+        ph = t * a.get("speed", 1.0) + i * 0.7
+        pose = dict(POSES["stand"]); y = stand_y
+        if act == "jump":
+            # happy hops, arms up in the air
+            hop = abs(math.sin(ph * 4.2))
+            y -= 80 * s * hop
+            k = hop
+            pose.update(torso=180 - 6 * k, lth=lerp(3, 25, k), rth=lerp(-3, 10, k), lsh=lerp(3, -25, k), rsh=lerp(-3, -40, k),
+                        lua=lerp(40, 150, k), rua=lerp(-40, -150, k), lfa=lerp(60, 165, k), rfa=lerp(-60, -165, k))
+        elif act == "cheer":
+            k = 0.5 + 0.5 * math.sin(ph * 6)
+            pose.update(lua=lerp(130, 170, k), rua=lerp(-130, -170, k), lfa=lerp(150, 180, k), rfa=lerp(-150, -180, k))
+            y -= 12 * s * k
+        elif act == "dance":
+            sw = math.sin(ph * 4)
+            pose.update(torso=180 + 8 * sw, head=8 * sw, lth=10 + 14 * sw, rth=-10 + 14 * sw, lsh=10, rsh=-10,
+                        lua=60 + 70 * sw, rua=-60 + 70 * sw, lfa=120 + 50 * sw, rfa=-120 + 50 * sw)
+            y -= 14 * s * abs(math.sin(ph * 8))
+        elif act == "laugh":
+            k = abs(math.sin(ph * 9))
+            pose.update(torso=172 - 5 * k, head=-18 - 10 * k, lua=14, rua=10, lfa=70, rfa=62)
+            y -= 6 * s * k
+        elif act in ("throw", "catch"):
+            # arm swings for the ball toss (scene "toss": [i, j] draws the flying ball)
+            k = 0.5 + 0.5 * math.sin(ph * 3.2 + (math.pi if act == "catch" else 0))
+            pose.update(torso=176 + 6 * k, rua=lerp(-10, 150, k), rfa=lerp(30, 170, k), lua=lerp(20, 60, k), lfa=lerp(40, 100, k),
+                        lth=8, rth=-12)
+        st.update(hip=(x, y), pose=pose)
+        return st
     if act in ("stand", "stand_cane", "hold_ball"):
         pose = dict(POSES["stand_cane" if (who == "grandpa" or act == "stand_cane") else ("hold_ball" if act == "hold_ball" else "stand")])
         pose["torso"] += 1.2 * math.sin(t * 1.3 + i)
@@ -597,6 +643,8 @@ def validate(script):
         errs.append("scene count must be 1-%d" % LIMITS["max_scenes"])
     for k, s in enumerate(sc):
         p = "scene %d: " % k
+        if "toss" in s and (len(s["toss"]) != 2 or max(s["toss"]) >= len(s.get("actors", []))):
+            errs.append(p + "toss needs two actor indexes")
         if s.get("era", "then") not in ("then", "today"):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
@@ -826,11 +874,13 @@ def cam_transform(ctx, scene, t, dur, idx):
         cam = ["zoom_in", "pan_left", "zoom_out", "pan_right"][idx % 4]
     p = ease(t / max(dur, 0.1))
     z, dx = 1.0, 0.0
-    if cam == "zoom_in": z = 1.0 + 0.09 * p
-    elif cam == "zoom_out": z = 1.09 - 0.09 * p
-    elif cam == "pan_left": z, dx = 1.08, 35 - 70 * p
-    elif cam == "pan_right": z, dx = 1.08, -35 + 70 * p
-    ctx.translate(W / 2 + dx, H * 0.55); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
+    if cam == "zoom_in": z = 1.0 + 0.16 * p
+    elif cam == "zoom_out": z = 1.16 - 0.16 * p
+    elif cam == "pan_left": z, dx = 1.12, 70 - 140 * p
+    elif cam == "pan_right": z, dx = 1.12, -70 + 140 * p
+    z += 0.07 * (1 - ease(t / 0.35))          # punch-in on every cut
+    dy = 4 * math.sin(t * 2.3 + idx) + 2 * math.sin(t * 5.1)   # light handheld feel
+    ctx.translate(W / 2 + dx + 3 * math.sin(t * 1.7 + idx), H * 0.55 + dy); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.55)
 
 def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
     name = scene["set"]
@@ -891,6 +941,18 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
                 g = cairo.RadialGradient(cx_ - d * 3, cy_ - 4, 1, cx_, cy_, R * pr)
                 g.add_color_stop_rgb(0, 0.97, 0.96, 0.93); g.add_color_stop_rgb(1, 0.72, 0.7, 0.68)
                 ctx.set_source(g); ctx.arc(cx_, cy_, R * pr, 0, 2 * math.pi); ctx.fill()
+    if "toss" in scene and len(pts) > max(scene["toss"]):
+        i0, i1 = scene["toss"]
+        per = 1.3
+        u = (t % per) / per; fwd = int(t // per) % 2 == 0
+        a_, b_ = (pts[i0]["rhand"], pts[i1]["rhand"]) if fwd else (pts[i1]["rhand"], pts[i0]["rhand"])
+        bx = lerp(a_[0], b_[0], u); by = lerp(a_[1], b_[1], u) - 260 * 4 * u * (1 - u)
+        for k in range(4):          # motion trail
+            uu = max(0.0, u - k * 0.04)
+            tx = lerp(a_[0], b_[0], uu); ty = lerp(a_[1], b_[1], uu) - 260 * 4 * uu * (1 - uu)
+            ctx.set_source_rgba(*rim, 0.25 * (1 - k / 4)); ctx.arc(tx, ty, 18 - k * 2, 0, 2 * math.pi); ctx.fill()
+        ctx.set_source_rgba(*rim, 0.95); ctx.arc(bx - 2, by - 2, 19, 0, 2 * math.pi); ctx.fill()
+        ctx.set_source_rgb(*((0.13, 0.15, 0.22) if name in CINE.DAY_SETS else CINE.SIL)); ctx.arc(bx, by, 18, 0, 2 * math.pi); ctx.fill()
     # hourglasses / number tags floating above heads
     for a, st, P in zip(scene.get("actors", []), states, pts):
         if "glass" in a:
@@ -1015,7 +1077,7 @@ def draw_calc(ctx, c, t, dur, style):
     if a > 0:
         k = ease((t - t1) / max(0.8, (dur - t1) * 0.6))
         n = lerp(c.get("from", 0), c["to"], k)
-        txt = "= " + fmt_num(n) + c.get("suffix", " DAYS")
+        txt = "= " + c.get("prefix", "") + fmt_num(n) + c.get("suffix", " DAYS")
         hourglass(ctx, W / 2, y + 90, max(0.0, 1 - k), (1, 0.4, 0.32), t, a, pulse=True)
         CINE._rad(ctx, W / 2, y + 250, 300, (1, 0.55, 0.3), 0.25 * a)
         spaced_text(ctx, txt, W / 2, y + 290, 104, (1, 0.62, 0.32), alpha=a, spacing=0.04)
@@ -1105,6 +1167,52 @@ def era_of(sc):
         return e
     return "then" if sc.get("set") in WARM_SETS else None
 
+_GRAIN = []
+def _grain_tiles():
+    if not _GRAIN:
+        rng = np.random.default_rng(7)
+        for _ in range(4):
+            a = (rng.random((H // 4, W // 4)) * 255).astype(np.uint8)
+            img = np.dstack([a, a, a, np.full_like(a, 255)]).copy()
+            surf = cairo.ImageSurface.create_for_data(memoryview(img), cairo.FORMAT_ARGB32, W // 4, H // 4)
+            _GRAIN.append((surf, img))
+    return _GRAIN
+
+def atmosphere(ctx, sc, gt):
+    """life in the frame: sun rays and golden motes back then, dust and a cold flicker today, film grain always"""
+    e = era_of(sc)
+    if e == "then":
+        ctx.save(); ctx.set_operator(cairo.OPERATOR_ADD)
+        ox, oy = W * 0.85, -120
+        for i in range(6):
+            a = math.radians(105 + i * 9 + 3 * math.sin(gt * 0.4 + i))
+            w_ = math.radians(2.2 + 1.2 * math.sin(gt * 0.7 + i * 2))
+            g = cairo.RadialGradient(ox, oy, 0, ox, oy, H * 1.1)
+            g.add_color_stop_rgba(0, 1, 0.9, 0.65, 0.10); g.add_color_stop_rgba(1, 1, 0.9, 0.65, 0)
+            ctx.set_source(g); ctx.move_to(ox, oy)
+            ctx.line_to(ox + math.cos(a - w_) * 3000, oy + math.sin(a - w_) * 3000)
+            ctx.line_to(ox + math.cos(a + w_) * 3000, oy + math.sin(a + w_) * 3000); ctx.close_path(); ctx.fill()
+        rr = random.Random(11)
+        for i in range(34):
+            x0, y0, sp, sz = rr.uniform(0, W), rr.uniform(0, H), rr.uniform(20, 60), rr.uniform(2, 5)
+            x = (x0 + 25 * math.sin(gt * 0.8 + i)) % W; y = (y0 - gt * sp) % H
+            al = 0.35 + 0.35 * math.sin(gt * 3 + i)
+            ctx.set_source_rgba(1, 0.85, 0.5, al); ctx.arc(x, y, sz, 0, 2 * math.pi); ctx.fill()
+        ctx.restore()
+    elif e == "today":
+        rr = random.Random(5)
+        for i in range(22):
+            x0, y0, sp = rr.uniform(0, W), rr.uniform(0, H), rr.uniform(6, 18)
+            x = (x0 + 10 * math.sin(gt * 0.5 + i)) % W; y = (y0 + gt * sp) % H
+            ctx.set_source_rgba(0.8, 0.85, 1, 0.12); ctx.arc(x, y, 2, 0, 2 * math.pi); ctx.fill()
+        fl = 0.04 * (0.5 + 0.5 * math.sin(gt * 13) * math.sin(gt * 7.3))
+        ctx.set_source_rgba(0.5, 0.65, 1, fl); ctx.paint()
+    tiles = _grain_tiles()
+    surf, _ = tiles[int(gt * 24) % 4]
+    ctx.save(); ctx.scale(4, 4); ctx.set_operator(cairo.OPERATOR_OVERLAY)
+    ctx.set_source_surface(surf, 0, 0); ctx.get_source().set_filter(cairo.FILTER_NEAREST); ctx.paint_with_alpha(0.07)
+    ctx.restore()
+
 def grade_scene(ctx, sc):
     """TimeGlass look per scene. BACK THEN (era "then", or a bright set): vivid, warm, happy colours.
     TODAY (era "today"): darker, colder, washed out (phones and work). Everything gets the sunset grade on top."""
@@ -1128,7 +1236,11 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
     stype = scene.get("type", "room")
     if stype == "cine" and narr is None:
         draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
-        if GRADE: grade_scene(ctx, scene)
+        if GRADE:
+            grade_scene(ctx, scene)
+            atmosphere(ctx, scene, gt)
+        if getattr(style, "prev_type", "") == "cine" and t < 0.16:     # quick light flash on the cut
+            ctx.set_source_rgba(1, 0.9, 0.75, 0.32 * (1 - t / 0.16)); ctx.paint()
     elif stype == "end":
         draw_end(ctx, scene, t, dur, style, gt)
         if GRADE: grade(ctx)
@@ -1353,6 +1465,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
+        cine_cut_in = k > 0 and scenes[k].get("type") == "cine" and scenes[k - 1].get("type") == "cine"
+        cine_cut_out = scenes[k].get("type") == "cine" and nxt_t == "cine"
+        from_cloud = from_cloud or cine_cut_in
+        into_cloud = into_cloud or cine_cut_out
         fade = min(1, ease(t / 0.3) if k > 0 and not from_cloud else 1,
                    1 if into_cloud else (ease((d - t) / 0.3) if k < len(scenes) - 1 else ease((d - t) / 0.6)))
         style.amp = float(amp[fi]); style.gesture = float(gesture[fi]); style.scene_idx = k

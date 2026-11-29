@@ -1,0 +1,308 @@
+{
+ "title": "Five dollars a day",
+ "caption": "Grandpa made his coffee at home. And put the rest aside.",
+ "hashtags": [
+  "whatif",
+  "money",
+  "saving",
+  "investing",
+  "time"
+ ],
+ "script": {
+  "title": "Five dollars a day",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "from": -150,
+      "to": 540,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Five dollars a day. Gone before noon.",
+    "hook": true,
+    "lines": [
+     {
+      "text": "$5 A DAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*GONE BY NOON.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "era": "today"
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Max ordered another coffee. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your small spending had a price tag?",
+    "lines": [
+     {
+      "text": "WHAT IF SMALL MONEY",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*HAD A PRICE TAG?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "laugh",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, coffee was made at home.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Every payday, he put a little money aside first.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -350,
+      "to": 1000
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1200
+     }
+    ],
+    "narration": "It grew slowly. So did his free time.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "from": -150,
+      "to": 540,
+      "glass": [
+       0.6,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Today, Max spends five dollars a day without thinking.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "He works late to pay for things he barely uses.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "sit_phone",
+      "x": 480,
+      "dir": 1
+     }
+    ],
+    "narration": "Tired, he orders food again. Scrolling.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "cheer",
+      "x": 420,
+      "dir": 1,
+      "tag": "1ST: INVEST",
+      "tag_color": "green"
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Max put it in his calendar: the first, invest.",
+    "turn": true,
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Coffee at home with Grandpa. Laughing.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Max understood: small money and time grow together. Plan it.",
+    "calc": {
+     "text": [
+      "$5 A DAY",
+      "*ON COFFEE TO GO*"
+     ],
+     "prefix": "$",
+     "to": 1825,
+     "suffix": "",
+     "note": "A YEAR, JUST SAVED"
+    }
+   }
+  ]
+ }
+}

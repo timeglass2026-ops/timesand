@@ -95,14 +95,14 @@
      {
       "who": "teen",
       "action": "walk_in",
-      "x": 420,
+      "x": 400,
       "dir": 1,
       "from": -150,
-      "to": 420
+      "to": 400
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "jump",
       "x": 700,
       "dir": -1
      }
@@ -111,8 +111,8 @@
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
-      "text": "HA HA!",
+      "actor": 1,
+      "text": "COME OUT!",
       "at": 0.6
      }
     ]
@@ -125,24 +125,28 @@
     "actors": [
      {
       "who": "teen",
-      "action": "hold_ball",
-      "x": 400,
-      "dir": 1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1200
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 680,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 980
      }
     ],
-    "narration": "They swam, built rafts, and laughed until the sun went down.",
+    "narration": "They swam, built rafts, and laughed until sunset.",
     "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
-      "at": 0.6
+      "text": "HA HA!",
+      "at": 0.8
      }
     ]
    },
@@ -154,18 +158,22 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
-      "x": 420,
+      "action": "throw",
+      "x": 330,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 660,
+      "action": "catch",
+      "x": 760,
       "dir": -1
      }
     ],
-    "narration": "Nobody needed a screen to feel close.",
+    "narration": "Football every day. Nobody needed a screen.",
+    "toss": [
+     0,
+     1
+    ],
     "era": "then"
    },
    {
@@ -197,12 +205,12 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
+      "action": "walk_out",
       "x": 540,
       "dir": 1
      }
     ],
-    "narration": "They like his photos. But nobody comes over.",
+    "narration": "They like his photos. Nobody comes over.",
     "era": "today"
    },
    {
@@ -229,7 +237,7 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
+      "action": "cheer",
       "x": 420,
       "dir": 1,
       "tag": "SAT: FRIENDS",
@@ -238,10 +246,10 @@
      {
       "who": "teen",
       "action": "walk_in",
-      "x": 680,
+      "x": 700,
       "dir": -1,
       "from": 1230,
-      "to": 680,
+      "to": 700,
       "glass": [
        0.3,
        0.8
@@ -249,7 +257,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Ben put it in the calendar: Saturday, park, real friends.",
+    "narration": "So Ben put it in the calendar: Saturday, park, friends.",
     "turn": true,
     "era": "then"
    },
@@ -261,29 +269,33 @@
     "actors": [
      {
       "who": "teen",
-      "action": "hold_ball",
-      "x": 400,
+      "action": "throw",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "catch",
       "x": 640,
       "dir": -1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 820,
+      "action": "jump",
+      "x": 860,
       "dir": -1
      }
     ],
     "narration": "Five of them came. They played until dark.",
+    "toss": [
+     0,
+     1
+    ],
     "era": "then",
     "bubbles": [
      {
-      "actor": 0,
-      "text": "HA HA HA!",
+      "actor": 2,
+      "text": "HA HA!",
       "at": 0.6
      }
     ]
