@@ -199,12 +199,49 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
+KINDS = ("long", "short", "compare")      # owner 2026-11-29: always mixed: long story, then short, then comparison
+
+
+def kind_of(v):
+    f = v.get("format") or v.get("script", {}).get("format") or ""
+    if f == "summary": return "short"
+    if f in ("compare", "allegory", "metaphor"): return "compare"
+    return "long"
+
+
+def is_money(v):
+    t = json.dumps(v).lower()
+    return '"prefix": "$"' in t or "investing" in " ".join(v.get("hashtags", [])).lower() or '"money"' in t
+
+
+def mix_order(paths, n):
+    """Order the stock so the dashboard always gets a mix (owner 2026-11-29 22:58): long story -> short -> comparison,
+    repeating, and mostly TIME videos (at most 1 money video in every 4)."""
+    vids = []
+    for p in paths:
+        try: vids.append((p, json.loads(p.read_text(encoding="utf-8"))))
+        except Exception: vids.append((p, {}))
+    recent = sorted(items(), key=lambda i: i.get("created", ""))[-8:]
+    last = kind_of(recent[-1]) if recent else "compare"
+    money_recent = sum(1 for i in recent[-3:] if is_money(i))
+    out, left = [], list(vids)
+    while left:
+        want = KINDS[(KINDS.index(last) + 1) % 3]
+        pool = [x for x in left if kind_of(x[1]) == want] or left
+        time_pool = [x for x in pool if not is_money(x[1])]
+        pick = (time_pool or pool)[0] if money_recent >= 1 or len(time_pool) else pool[0]
+        if is_money(pick[1]): money_recent = 3          # next three: time videos
+        else: money_recent = max(0, money_recent - 1)
+        out.append(pick[0]); left.remove(pick); last = kind_of(pick[1])
+    return out
+
+
 def take_scripts(n):
     """Next n scripts from forgatokonyvek/ (oldest first) as (path, video). A file is deleted only after its
     video is made (see gyart), so a failed run loses nothing. Broken files are moved to forgatokonyvek/hibas/."""
     import grandpa_engine as ge
     out = []
-    for p in sorted(SCRIPTS.glob("*.json")):
+    for p in mix_order(sorted(SCRIPTS.glob("*.json")), n):
         if len(out) >= n:
             break
         try:

@@ -23,6 +23,12 @@ If there are fewer than 21, write new ones until there are 21.
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in
   `forgatokonyvek/`. Vary the relationship, object, metaphor and structure.
 
+**MIX (owner, 2026-11-29 22:58, ALWAYS):** the studio queue must always be mixed and mostly about TIME. Rotate
+long story -> short summary -> comparison (allegory/metaphor/compare), then again. Money videos at most ~1 in 4, and
+after a money video the next three are time videos. `pipeline/napi.py` `mix_order()` picks in this order; when you
+refill the stock, write first whichever of the three kinds (long / short / comparison) has the fewest scripts, and
+keep each kind at 5+ scripts.
+
 Style (owner's FINAL concept, 2026-11-29 14:12, ALWAYS; `forgatokonyvek/regi-koncepcio/` holds old-concept stories:
 never use them as models and never move them back): **Grandpa tells his grandchild how it was BACK THEN, when he was
 young: lots of real, quality time with Grandma, his mother, his family and his friends (football in the park, dinners,
