@@ -1,9 +1,7 @@
 {
- "stock": 43,
- "checked": "2026-11-29T17:05:30",
- "platforms": [
-  "youtube"
- ],
+ "stock": 38,
+ "checked": "2026-11-29T17:07:24",
+ "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -25,6 +23,104 @@
    "created": "2026-11-29T06:03:54",
    "updated": "2026-11-29T16:57:48",
    "duration": 50.1
+  },
+  {
+   "key": "2026-11-29-10",
+   "status": "pending",
+   "title": "Five dollars a day",
+   "caption": "Grandpa made his coffee at home. And put the rest aside.",
+   "hashtags": [
+    "whatif",
+    "money",
+    "saving",
+    "investing",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-10-v1.mp4",
+   "video_sha": "e2fd2b73c0773f3cbabd2b1cc2ddd2e5d5e42a9e",
+   "created": "2026-11-29T17:01:37",
+   "updated": "2026-11-29T17:01:50",
+   "duration": 44.3
+  },
+  {
+   "key": "2026-11-29-11",
+   "status": "pending",
+   "title": "Four people, four screens",
+   "caption": "Grandpa's family dinners had no screens. Just stories.",
+   "hashtags": [
+    "whatif",
+    "familydinner",
+    "screentime",
+    "family",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-11-v1.mp4",
+   "video_sha": "285149cf4df34f207bd79a97ccaec51ec0773a12",
+   "created": "2026-11-29T17:04:58",
+   "updated": "2026-11-29T17:05:09",
+   "duration": 46.5
+  },
+  {
+   "key": "2026-11-29-12",
+   "status": "pending",
+   "title": "You get 18 summers with them",
+   "caption": "18 summers with your kid at home. How many are left?",
+   "hashtags": [
+    "parenting",
+    "kids",
+    "summer",
+    "family",
+    "shorts"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-10-v1.mp4",
+   "video_sha": "9bd56aaa84fa39539f76890330088badcd3afb3c",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T17:06:50",
+   "updated": "2026-11-29T17:06:50",
+   "duration": 12.0
+  },
+  {
+   "key": "2026-11-29-13",
+   "status": "pending",
+   "title": "She drew the family. Dad wasn't in it.",
+   "caption": "In her drawing, Dad's chair was empty. Then he wrote one line in his calendar.",
+   "hashtags": [
+    "family",
+    "dinner",
+    "dad",
+    "worklifebalance",
+    "kidsdrawing"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v1.mp4",
+   "video_sha": "d7f604278c3896bb59aa9c07b4236cb908a8e4bc",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T17:06:50",
+   "updated": "2026-11-29T17:06:50",
+   "duration": 46.9
+  },
+  {
+   "key": "2026-11-29-14",
+   "status": "pending",
+   "title": "He paid himself first. For 40 years.",
+   "caption": "On every payday, the first $200 went to his future. Then he lived on the rest.",
+   "hashtags": [
+    "money",
+    "investing",
+    "payyourselffirst",
+    "retirement",
+    "habits"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-12-v1.mp4",
+   "video_sha": "40024f8c997a16af34f80f73d831f35ca44d2024",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T17:06:50",
+   "updated": "2026-11-29T17:06:51",
+   "duration": 48.7
   },
   {
    "key": "2026-11-29-2",
