@@ -21,7 +21,8 @@ Count `forgatokonyvek/*.json`. If there are fewer than 21, write new ones until 
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in
   `forgatokonyvek/`. Vary the relationship, object, metaphor and structure.
 
-Style (owner's concept, 2026-11-29 14:01, ALWAYS): **Grandpa tells his grandchild how it was BACK THEN, when he was
+Style (owner's FINAL concept, 2026-11-29 14:12, ALWAYS; `forgatokonyvek/regi-koncepcio/` holds old-concept stories:
+never use them as models and never move them back): **Grandpa tells his grandchild how it was BACK THEN, when he was
 young: lots of real, quality time with Grandma, his mother, his family and his friends (football in the park, dinners,
 Sunday walks, friends knocking on the door). Against that, TODAY: phones, work and time that is not quality time steal
 it all.** The turning point shows how a little planning brings that quality time back. Models: the newest files in
