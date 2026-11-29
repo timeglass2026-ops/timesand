@@ -438,7 +438,7 @@ def camera(scene, t, dur, idx, focus_x=540.0, focus_y=None):
     shot = shots[si]
     p = st / max(sd, 0.1)
     e = p * p * (3 - 2 * p)
-    fy = GY - 330 if focus_y is None else focus_y           # chest height of a standing figure
+    fy = GY - 400 if focus_y is None else focus_y           # upper chest of a standing figure
     def frame(k, fx_k=1.0):
         # zoom k around (focus_x, fy): keeps the subject in the frame
         dx = -(focus_x - W / 2) * (k - 1) * fx_k
@@ -448,9 +448,9 @@ def camera(scene, t, dur, idx, focus_x=540.0, focus_y=None):
     if shot == "wide":
         k = 0.94 + 0.05 * e; dx, dy = frame(k, 0.5)
     elif shot == "close":
-        k = 1.62 + 0.08 * e; dx, dy = frame(k)
+        k = 1.36 + 0.06 * e; dx, dy = frame(k)
     elif shot == "close_low":
-        k = 1.45 + 0.06 * e; dx, dy = frame(k); dy -= 120
+        k = 1.28 + 0.05 * e; dx, dy = frame(k); dy -= 90
     elif shot == "medium_push":
         k = 1.12 + 0.2 * e; dx, dy = frame(k)
     elif shot == "dutch":

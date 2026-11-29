@@ -1320,7 +1320,7 @@ def draw_cine_stage(ctx, scene, t, dur, style, gt, idx):
     xs = [a.get("x", default_x(i, len(acts))) for i, a in enumerate(acts)] or [W / 2]
     fx = (sum(xs) / len(xs) - W / 2) * PAPER.Z + W / 2
     sits = any(a.get("action", "") in ("sit_armchair", "sit_phone", "look_up", "sit_desk", "narrate") for a in acts)
-    cam, shot_i = STAGE.camera(scene, t, dur, idx, fx, PAPER.GY - (230 if sits else 330))
+    cam, shot_i = STAGE.camera(scene, t, dur, idx, fx, PAPER.GY - (300 if sits else 400))
     c = dict(STAGE.pal(scene))
     c["ls"] = -1 if (idx + shot_i) % 3 else 1
     style.stage_c = c
