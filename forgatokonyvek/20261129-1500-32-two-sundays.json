@@ -1,0 +1,199 @@
+{
+ "title": "Same grandson. Two Sundays.",
+ "caption": "She will not be there forever. Sunday is a good day to go.",
+ "hashtags": [
+  "grandma",
+  "family",
+  "visit",
+  "timetogether",
+  "shorts"
+ ],
+ "format": "compare",
+ "script": {
+  "title": "Same grandson. Two Sundays.",
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "era": "today",
+    "hook": true,
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "SAME GRANDSON.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*TWO SUNDAYS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_armchair",
+      "x": 400,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "duration": 8.0,
+    "top": {
+     "label": "TOO BUSY",
+     "color": "red",
+     "count": [
+      0,
+      0
+     ],
+     "unit": " H",
+     "clock": true,
+     "moments": [
+      {
+       "set": "bedroom_dawn",
+       "era": "today",
+       "clock": "10 AM",
+       "actors": [
+        {
+         "who": "teen",
+         "action": "sit_phone",
+         "x": 540,
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "set": "living_evening",
+       "era": "today",
+       "clock": "2 PM",
+       "actors": [
+        {
+         "who": "grandma",
+         "action": "sit_armchair",
+         "x": 420,
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "set": "city_rain",
+       "era": "today",
+       "clock": "6 PM",
+       "actors": [
+        {
+         "who": "teen",
+         "action": "walk_out",
+         "x": 540,
+         "dir": 1
+        }
+       ]
+      }
+     ]
+    },
+    "bottom": {
+     "label": "WENT TO GRANDMA",
+     "color": "green",
+     "count": [
+      0,
+      4
+     ],
+     "unit": " H",
+     "clock": true,
+     "moments": [
+      {
+       "set": "kitchen_morning",
+       "era": "then",
+       "clock": "10 AM",
+       "actors": [
+        {
+         "who": "grandma",
+         "action": "laugh",
+         "x": 380,
+         "dir": 1
+        },
+        {
+         "who": "teen",
+         "action": "jump",
+         "x": 700,
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "set": "garden_day",
+       "era": "then",
+       "clock": "2 PM",
+       "actors": [
+        {
+         "who": "grandma",
+         "action": "dance",
+         "x": 400,
+         "dir": 1
+        },
+        {
+         "who": "teen",
+         "action": "dance",
+         "x": 680,
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "set": "park_day",
+       "era": "then",
+       "clock": "6 PM",
+       "actors": [
+        {
+         "who": "teen",
+         "action": "throw",
+         "x": 330,
+         "dir": 1
+        },
+        {
+         "who": "grandma",
+         "action": "catch",
+         "x": 760,
+         "dir": -1
+        }
+       ],
+       "toss": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "result",
+    "duration": 4.0,
+    "title": "TIME TOGETHER, PER YEAR",
+    "days": 52,
+    "rows": [
+     [
+      "TOO BUSY",
+      "0 H",
+      "red"
+     ],
+     [
+      "WENT TO GRANDMA",
+      "208 H",
+      "green"
+     ]
+    ],
+    "note": "4 HOURS EVERY SUNDAY x 52"
+   }
+  ]
+ }
+}

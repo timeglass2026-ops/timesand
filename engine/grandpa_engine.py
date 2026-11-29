@@ -631,6 +631,8 @@ def _chunks(text):
         if not weak and (len(cur) >= 3 or w[-1:] in ".,!?:;" or (len(cur) == 2 and len(" ".join(cur)) > 16)) or len(cur) >= 4:
             out.append(cur); cur = []
     if cur: out.append(cur)
+    if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) <= 3:
+        out[-2] = out[-2] + out.pop()
     return out
 
 def kinetic_caption(ctx, text, alpha, t, dur, y0=1600):
@@ -668,11 +670,12 @@ def kinetic_caption(ctx, text, alpha, t, dur, y0=1600):
         ctx.move_to(x, y0); ctx.text_path(w)
         ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.16)
         ctx.set_source_rgba(0.04, 0.02, 0.05, 0.92 * alpha); ctx.stroke_preserve()
-        ctx.set_source_rgba(*((1.0, 0.8, 0.25) if key else (1, 1, 1)), alpha); ctx.fill()
+        ctx.set_source_rgba(*(HILITE if key else (1, 1, 1)), alpha); ctx.fill()
         x += wd + sp
     ctx.restore()
 
 KINETIC = True
+HILITE = (1.0, 0.8, 0.25)    # keyword colour, set per scene: amber back then, ice blue today, red in the hook
 
 def subtitle(ctx, text, alpha, t_in_scene, dur, y0=1530):
     if not text:
@@ -876,8 +879,20 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell"):
-            errs.append(p + "type must be room, text, cine or tell")
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result"):
+            errs.append(p + "type must be room, text, cine, tell, split or result")
+        if s.get("type") == "split":
+            for half in ("top", "bottom"):
+                h = s.get(half) or {}
+                if not h.get("moments"): errs.append(p + half + " needs moments (cine scenes)")
+                if len(h.get("label", "")) > 16: errs.append(p + half + " label max 16 chars")
+                for m in h.get("moments", []):
+                    if m.get("set") not in CINE.SETS: errs.append(p + half + " moment needs a set")
+                    for a in m.get("actors", []):
+                        if a.get("who", "grandpa") not in WHO: errs.append(p + "bad who " + str(a.get("who")))
+                        if a.get("action", "stand") not in ACTIONS: errs.append(p + "bad action " + str(a.get("action")))
+        if s.get("type") == "result" and not s.get("rows"):
+            errs.append(p + "result needs rows")
         if s.get("type") == "cine" and s.get("set") not in CINE.SETS:
             errs.append(p + "cine scene needs set, one of " + ", ".join(CINE.SETS))
         if s.get("cam", "auto") not in ("auto", "still", "zoom_in", "zoom_out", "pan_left", "pan_right"):
@@ -1372,6 +1387,95 @@ def hourglass(ctx, x, y, level, col, t, alpha, pulse=False):
     ctx.move_to(-w - 6, -h - 3); ctx.line_to(w + 6, -h - 3); ctx.move_to(-w - 6, h + 3); ctx.line_to(w + 6, h + 3); ctx.stroke()
     ctx.restore()
 
+# ---------------------------------------------------------------- comparison format (no narrator, 10-15 s)
+def _pill(ctx, x, y, text, col, size=40, alpha=1.0, align="left"):
+    ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    tw = ctx.text_extents(text).x_advance; ph = size * 1.55
+    bx = x if align == "left" else (x - tw - size if align == "right" else x - (tw + size) / 2)
+    ctx.set_source_rgba(*col, 0.95 * alpha); rounded(ctx, bx, y - ph / 2, tw + size, ph, ph / 2); ctx.fill()
+    ctx.set_source_rgba(1, 1, 1, alpha); ctx.move_to(bx + size / 2, y + size * 0.36); ctx.show_text(text)
+    return tw + size
+
+def _big_text(ctx, text, cx, y, size, col, alpha=1.0, maxw=1000):
+    ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    tw = ctx.text_extents(text).x_advance
+    if tw > maxw: size *= maxw / tw; ctx.set_font_size(size); tw = maxw
+    ctx.move_to(cx - tw / 2, y + size * 0.06); ctx.text_path(text); ctx.set_source_rgba(0, 0, 0, 0.35 * alpha); ctx.fill()
+    ctx.move_to(cx - tw / 2, y); ctx.text_path(text)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.14)
+    ctx.set_source_rgba(0.04, 0.02, 0.05, 0.92 * alpha); ctx.stroke_preserve()
+    ctx.set_source_rgba(*col, alpha); ctx.fill()
+
+SPLIT_COL = {"red": (0.92, 0.25, 0.28), "green": (0.2, 0.72, 0.45), "gold": (0.95, 0.62, 0.15), "blue": (0.2, 0.55, 0.95)}
+
+def draw_split(ctx, scene, t, dur, style, gt):
+    """two lives side by side (top / bottom): the same day with the phone and without it. Each half plays its
+    moments (short cine scenes) and counts the hours spent together."""
+    HH = H / 2
+    for hi, half in enumerate(("top", "bottom")):
+        h = scene[half]; ms = h["moments"]
+        md = dur / len(ms); mi = min(len(ms) - 1, int(t / md)); mt = t - mi * md
+        m = dict(ms[mi]); m.setdefault("type", "cine"); m.setdefault("cam", ["zoom_in", "pan_left", "pan_right"][mi % 3])
+        ctx.save()
+        ctx.rectangle(0, hi * HH, W, HH); ctx.clip()
+        ctx.translate(W / 2, hi * HH + HH * 0.86); ctx.scale(0.82, 0.82); ctx.translate(-W / 2, -(PAPER.GY + 60))
+        draw_cine(ctx, m, mt, md, style, gt, 40 + hi * 10 + mi)
+        if GRADE: atmosphere(ctx, m, gt)
+        ctx.restore()
+        col = SPLIT_COL.get(h.get("color", "red" if hi == 0 else "green"))
+        top = hi * HH
+        # label pill + clock of the day
+        a = ease(t / 0.3)
+        _pill(ctx, 40, top + 70, h.get("label", ""), col, 42, a)
+        if h.get("clock"):
+            _pill(ctx, W - 40, top + 70, ms[mi].get("clock", ""), (0.08, 0.08, 0.1), 36, a, align="right")
+        # hours together counter
+        if "count" in h:
+            c0, c1 = h["count"]
+            v = lerp(c0, c1, ease(t / max(0.5, dur * 0.95)))
+            txt = (fmt_num(v) if c1 >= 10 else "%.1f" % v) + h.get("unit", " H")
+            _big_text(ctx, txt, W - 190, top + HH - 70, 92, (1, 1, 1) if hi == 0 else (1.0, 0.85, 0.35), a, maxw=330)
+            spaced_text(ctx, h.get("count_label", "TOGETHER"), W - 190, top + HH - 175, 26, (1, 1, 1), alpha=0.9 * a, spacing=0.12)
+    # divider with an hourglass
+    ctx.set_source_rgba(1, 1, 1, 0.95); ctx.rectangle(0, HH - 5, W, 10); ctx.fill()
+    ctx.set_source_rgba(0.07, 0.06, 0.08, 1); ctx.arc(W / 2, HH, 52, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(1, 1, 1, 1); ctx.set_line_width(6); ctx.arc(W / 2, HH, 52, 0, 2 * math.pi); ctx.stroke()
+    hourglass(ctx, W / 2, HH, (t * 0.35) % 1.0, (1, 0.8, 0.4), t, 1.0)
+    if scene.get("vs", True):
+        pass
+
+def draw_result(ctx, scene, t, dur, style, gt):
+    """the payoff card: the two yearly numbers next to each other, then the slogan"""
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgb(0, 0.12, 0.06, 0.18); g.add_color_stop_rgb(0.6, 0.45, 0.16, 0.22); g.add_color_stop_rgb(1, 0.95, 0.5, 0.25)
+    ctx.set_source(g); ctx.paint()
+    PAPER.glow(ctx, W / 2, 1500, 900, (1, 0.75, 0.4), 0.45)
+    a0 = ease(t / 0.3)
+    if scene.get("title"):
+        _big_text(ctx, scene["title"], W / 2, 330, 74, (1, 1, 1), a0)
+    y = 620
+    for i, row in enumerate(scene["rows"][:3]):
+        label, value, colname = (list(row) + ["gold"])[:3]
+        a = ease((t - 0.25 - i * 0.45) / 0.3)
+        if a <= 0:
+            y += 330; continue
+        col = SPLIT_COL.get(colname, (1, 0.8, 0.3))
+        _pill(ctx, W / 2, y - 60, label, col, 44, a, align="center")
+        pop = 1 + 0.15 * math.sin(min(1.0, (t - 0.25 - i * 0.45) / 0.3) * math.pi)
+        ctx.save(); ctx.translate(W / 2, y + 90); ctx.scale(pop, pop); ctx.translate(-W / 2, -(y + 90))
+        _big_text(ctx, value, W / 2, y + 140, 170, (1, 1, 1) if colname == "red" else (1.0, 0.85, 0.35), a)
+        ctx.restore()
+        y += 330
+    if scene.get("note"):
+        spaced_text(ctx, scene["note"], W / 2, y - 40, 40, (1, 0.95, 0.88), alpha=ease((t - 1.3) / 0.4), spacing=0.12)
+    sl = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
+    yy = 1560
+    for i, ln in enumerate(sl):
+        a = ease((t - 1.8 - i * 0.4) / 0.4)
+        if a > 0:
+            rich_line(ctx, ln, W / 2, yy, 52 if i == 0 else 64, (1, 1, 1), style.accent, a)
+        yy += 120
+
 def draw_end(ctx, scene, t, dur, style, gt):
     if getattr(style, "room_bg", None) is None:
         style.room_bg = ROOM.background()
@@ -1410,9 +1514,22 @@ def draw_calc(ctx, c, t, dur, style):
         txt = "= " + c.get("prefix", "") + fmt_num(n) + c.get("suffix", " DAYS")
         hourglass(ctx, W / 2, y + 90, max(0.0, 1 - k), (1, 0.4, 0.32), t, a, pulse=True)
         CINE._rad(ctx, W / 2, y + 250, 300, (1, 0.55, 0.3), 0.25 * a)
-        spaced_text(ctx, txt, W / 2, y + 290, 104, (1, 0.62, 0.32), alpha=a, spacing=0.04)
+        if KINETIC:
+            pop = 1 + 0.18 * math.sin(min(1.0, (t - t1) / 0.3) * math.pi)
+            ctx.save(); ctx.translate(W / 2, y + 300); ctx.scale(pop, pop); ctx.translate(-W / 2, -(y + 300))
+            ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); size = 170
+            ctx.set_font_size(size); tw = ctx.text_extents(txt).x_advance
+            if tw > 1010: size *= 1010 / tw; ctx.set_font_size(size); tw = 1010
+            CINE._rad(ctx, W / 2, y + 250, 520, (1, 0.5, 0.25), 0.4 * a)
+            ctx.move_to(W / 2 - tw / 2, y + 330); ctx.text_path(txt)
+            ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.13)
+            ctx.set_source_rgba(0.06, 0.02, 0.02, 0.9 * a); ctx.stroke_preserve()
+            ctx.set_source_rgba(1, 0.66, 0.25, a); ctx.fill()
+            ctx.restore()
+        else:
+            spaced_text(ctx, txt, W / 2, y + 290, 104, (1, 0.62, 0.32), alpha=a, spacing=0.04)
         if c.get("note"):
-            spaced_text(ctx, c["note"], W / 2, y + 380, 40, (0.97, 0.94, 0.88), alpha=ease((t - t1 - 0.6) / 0.4), spacing=0.12)
+            spaced_text(ctx, c["note"], W / 2, y + (430 if KINETIC else 380), 46 if KINETIC else 40, (0.97, 0.94, 0.88), alpha=ease((t - t1 - 0.6) / 0.4), spacing=0.12)
 
 def draw_tell(ctx, scene, t, dur, style, gt):
     """TimeGlass storytelling room: all-black grandpa rocks in his chair and tells, the grandchild listens.
@@ -1563,7 +1680,10 @@ def grade_scene(ctx, sc):
         grade(ctx)
 
 def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, base_bg=None):
+    global HILITE
     stype = scene.get("type", "room")
+    e_ = era_of(scene) if stype == "cine" else None
+    HILITE = (1.0, 0.36, 0.3) if scene.get("hook") else ((0.55, 0.86, 1.0) if e_ == "today" else (1.0, 0.78, 0.25))
     if stype == "cine" and narr is None:
         draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
         if GRADE and not getattr(style, "last_paper", False):
@@ -1572,6 +1692,10 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
             atmosphere(ctx, scene, gt)
         if getattr(style, "prev_type", "") == "cine" and t < 0.16:     # quick light flash on the cut
             ctx.set_source_rgba(1, 0.9, 0.75, 0.32 * (1 - t / 0.16)); ctx.paint()
+    elif stype == "split":
+        draw_split(ctx, scene, t, dur, style, gt)
+    elif stype == "result":
+        draw_result(ctx, scene, t, dur, style, gt)
     elif stype == "end":
         draw_end(ctx, scene, t, dur, style, gt)
         if GRADE: grade(ctx)
@@ -1640,6 +1764,13 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
     subtitle(ctx, scene.get("narration", ""), ease(t / 0.3), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
     if getattr(style, "brand", ""):
         spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
+    if KINETIC:
+        # sand-coloured progress line on top: viewers stay when they see it is short
+        ctx.set_source_rgba(0, 0, 0, 0.35); ctx.rectangle(0, 0, W, 9); ctx.fill()
+        g = cairo.LinearGradient(0, 0, W, 0); g.add_color_stop_rgb(0, 1.0, 0.72, 0.35); g.add_color_stop_rgb(1, 1.0, 0.86, 0.55)
+        ctx.set_source(g); ctx.rectangle(0, 0, W * min(1.0, gt / max(total, 0.1)), 9); ctx.fill()
+        if gt < 0.22:      # white flash on the very first frames: stops the scroll
+            ctx.set_source_rgba(1, 0.97, 0.9, 0.55 * (1 - gt / 0.22)); ctx.paint()
     room_cut = stype == "room" and (getattr(style, "prev_type", "") == "room" and t < dur / 2 or getattr(style, "next_type", "") == "room" and t >= dur / 2)
     if fade < 1 and (narr is None or (getattr(style, "is_last", False) and t > dur / 2) or room_cut):
         ctx.set_source_rgba(0, 0, 0, 1 - fade); ctx.paint()
@@ -1899,8 +2030,9 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        cine_cut_in = k > 0 and scenes[k].get("type") == "cine" and scenes[k - 1].get("type") == "cine"
-        cine_cut_out = scenes[k].get("type") == "cine" and nxt_t == "cine"
+        CUT = ("cine", "split", "result")
+        cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
+        cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in
         into_cloud = into_cloud or cine_cut_out
         fade = min(1, ease(t / 0.3) if k > 0 and not from_cloud else 1,

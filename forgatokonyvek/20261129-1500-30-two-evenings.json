@@ -1,0 +1,211 @@
+{
+ "title": "Same family. Two evenings.",
+ "caption": "Same 24 hours. One family plays, one family scrolls.",
+ "hashtags": [
+  "family",
+  "screentime",
+  "timetogether",
+  "parenting",
+  "shorts"
+ ],
+ "format": "compare",
+ "script": {
+  "title": "Same family. Two evenings.",
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "era": "today",
+    "hook": true,
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "SAME FAMILY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*TWO EVENINGS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 720,
+      "dir": -1,
+      "glass": [
+       0.9,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "duration": 8.0,
+    "top": {
+     "label": "PHONE IN HAND",
+     "color": "red",
+     "count": [
+      0,
+      0.5
+     ],
+     "unit": " H",
+     "clock": true,
+     "moments": [
+      {
+       "set": "living_evening",
+       "era": "today",
+       "clock": "6 PM",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "sit_phone",
+         "x": 330,
+         "dir": 1
+        },
+        {
+         "who": "child",
+         "action": "stand",
+         "x": 720,
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "set": "office_night",
+       "era": "today",
+       "clock": "8 PM",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "sit_desk",
+         "x": 420,
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "set": "bedroom_dawn",
+       "era": "today",
+       "clock": "10 PM",
+       "actors": [
+        {
+         "who": "child",
+         "action": "sit_phone",
+         "x": 540,
+         "dir": 1
+        }
+       ]
+      }
+     ]
+    },
+    "bottom": {
+     "label": "PHONE DOWN",
+     "color": "green",
+     "count": [
+      0,
+      3
+     ],
+     "unit": " H",
+     "clock": true,
+     "moments": [
+      {
+       "set": "park_day",
+       "era": "then",
+       "clock": "6 PM",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "throw",
+         "x": 330,
+         "dir": 1
+        },
+        {
+         "who": "child",
+         "action": "catch",
+         "x": 760,
+         "dir": -1
+        }
+       ],
+       "toss": [
+        0,
+        1
+       ]
+      },
+      {
+       "set": "kitchen_morning",
+       "era": "then",
+       "clock": "8 PM",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "laugh",
+         "x": 380,
+         "dir": 1
+        },
+        {
+         "who": "child",
+         "action": "jump",
+         "x": 700,
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "set": "park_sunset",
+       "era": "then",
+       "clock": "10 PM",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "dance",
+         "x": 400,
+         "dir": 1
+        },
+        {
+         "who": "child",
+         "action": "dance",
+         "x": 680,
+         "dir": -1
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "result",
+    "duration": 4.0,
+    "title": "TIME TOGETHER, PER YEAR",
+    "days": 365,
+    "rows": [
+     [
+      "PHONE IN HAND",
+      "183 H",
+      "red"
+     ],
+     [
+      "PHONE DOWN",
+      "1,095 H",
+      "green"
+     ]
+    ],
+    "note": "3 HOURS A DAY x 365"
+   }
+  ]
+ }
+}

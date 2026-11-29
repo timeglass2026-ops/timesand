@@ -32,10 +32,71 @@ def words(t):
     return len(re.findall(r"[A-Za-z0-9']+", t or ""))
 
 
+def num(txt):
+    m = re.search(r"[\d,.]+", str(txt).replace(",", ""))
+    return float(m.group(0)) if m else None
+
+
+def compare_problems(v):
+    """10-15 s comparison video without narrator (user 2026-11-29 16:03): the same people, two choices side by side
+    (top: phone / work wins, bottom: phone down, time together), hours together counting up, then the yearly result."""
+    out = []
+    s = v.get("script", {}); sc = s.get("scenes", [])
+    if len(sc) != 3 or [x.get("type") for x in sc] != ["cine", "split", "result"]:
+        return ["compare: scenes must be exactly [cine hook, split, result]"]
+    total = sum(float(x.get("duration", 0)) for x in sc)
+    if not 10 <= total <= 15:
+        out.append(f"compare: {total:.1f} s (want 10-15)")
+    if s.get("end_card", True):
+        out.append('compare: set "end_card": false (the result card carries the slogan)')
+    h = sc[0]
+    ls = h.get("lines") or []
+    if not h.get("hook") or not ls or min(l.get("at", 0) for l in ls) > 0.05 or len(ls) > 2:
+        out.append("compare hook: \"hook\": true with 1-2 big lines at 0.0")
+    if any(len(l.get("text", "").replace("*", "")) > 22 for l in ls):
+        out.append("compare hook: max 22 characters per line")
+    for x in sc:
+        if x.get("narration"):
+            out.append("compare: no narration (music only, the picture tells it)")
+            break
+    sp = sc[1]
+    for half in ("top", "bottom"):
+        hh = sp.get(half) or {}
+        ms = hh.get("moments") or []
+        if not 2 <= len(ms) <= 4:
+            out.append(f"compare {half}: 2-4 moments")
+        if "count" not in hh:
+            out.append(f"compare {half}: count [0, hours per day]")
+        if half == "bottom":
+            for m in ms:
+                if m.get("era") != "then" or not any(a.get("action") in ACTIVE for a in m.get("actors", [])):
+                    out.append("compare bottom: every moment is bright (era then) and moving (play, laugh, dance...)")
+                    break
+        else:
+            if any(m.get("era") != "today" for m in ms):
+                out.append("compare top: every moment is era today (dark)")
+    rows = sc[2].get("rows") or []
+    if len(rows) != 2:
+        out.append("compare result: exactly 2 rows (top, bottom)")
+    else:
+        days = sc[2].get("days", 365)
+        for row, half in zip(rows, ("top", "bottom")):
+            c = (sp.get(half) or {}).get("count", [0, 0])[1]
+            want = round(c * days); got = num(row[1])
+            if got is None or abs(got - want) > max(1, want * 0.01):
+                out.append(f"compare result: {row[1]} should be {want:,} ({c} h a day x {days})")
+    if words(v.get("caption", "")) < 4: out.append("caption missing")
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("4-6 hashtags")
+    if len(v.get("title", "")) > 60: out.append("title max 60 characters")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
     sc = s.get("scenes", [])
+    if v.get("format") == "compare" or any(x.get("type") == "split" for x in sc):
+        return compare_problems(v)
     if not 12 <= len(sc) <= 16:
         out.append(f"{len(sc)} scenes (want 12-16: more happening, less talking)")
     if not sc:

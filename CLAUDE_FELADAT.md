@@ -66,6 +66,16 @@ entry: "1ST: INVEST"). The ONE calc shows the money, with `"prefix": "$"` and `"
 shown, the note must state the example rate ("AT 5% A YEAR, EXAMPLE") and the maths must be right for that rate. Never
 promise returns, never name a specific stock, fund, bank or broker, never say "guaranteed"; it is a story, not advice
 (a course about this will come later on the website; do not mention it yet).
+**COMPARE videos (owner 2026-11-29 15:00): about 1 new item in 3.** Short 10-15 s visual comparisons with NO
+narrator: "same family, two evenings": the top half is TODAY (phone in hand), the bottom half is the SAME moments with
+the phone down (football, dinner, games). Top-level `"format": "compare"`, `end_card` false, no narration anywhere.
+Exactly 3 scenes: a `cine` hook (`"hook": true`, 1-2 big `lines` at 0.0, max 22 characters), a `split` scene
+(`top`/`bottom` halves, each with a 16-character max `label`, a `count` [start, end] in hours, and 2-4 `moments` with
+a `set`, a `clock` and actors; top moments `"era": "today"`, bottom moments `"era": "then"` and moving) and a `result`
+card (2 rows, each value = that half's count end x `days`, `days` defaults to 365, e.g. 0.5 h x 365 = 183 H, 3 h x 365
+= 1,095 H). The numbers MUST add up; minoseg checks this. Models: `forgatokonyvek/*-two-evenings.json`,
+`*-two-weekends.json`, `*-two-sundays.json`. Never copy them; vary the moment (mornings, holidays, school run, bedtime,
+visits to Grandma, friends). The look (paper-diorama sets, captions, colours) is automatic; you only write the JSON.
 The series prepares the audience for a future time-planner and calendar app, so planning must look easy and rewarding,
 but NEVER name, show or sell an app. The ending should answer the hook.
 Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the

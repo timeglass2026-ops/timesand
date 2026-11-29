@@ -1,0 +1,211 @@
+{
+ "title": "Same couple. Two weekends.",
+ "caption": "Every weekend is a choice. Scroll past each other, or go and live it.",
+ "hashtags": [
+  "couple",
+  "relationship",
+  "weekend",
+  "screentime",
+  "shorts"
+ ],
+ "format": "compare",
+ "script": {
+  "title": "Same couple. Two weekends.",
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "era": "today",
+    "hook": true,
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "SAME COUPLE.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*TWO WEEKENDS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "sit_phone",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.8,
+       0.4
+      ],
+      "glass_color": "red"
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "duration": 8.0,
+    "top": {
+     "label": "PHONES ON",
+     "color": "red",
+     "count": [
+      0,
+      2
+     ],
+     "unit": " H",
+     "clock": true,
+     "moments": [
+      {
+       "set": "living_evening",
+       "era": "today",
+       "clock": "SAT",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "sit_phone",
+         "x": 330,
+         "dir": 1
+        },
+        {
+         "who": "mom",
+         "action": "sit_phone",
+         "x": 700,
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "set": "city_rain",
+       "era": "today",
+       "clock": "SAT PM",
+       "actors": [
+        {
+         "who": "mom",
+         "action": "walk_out",
+         "x": 540,
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "set": "office_night",
+       "era": "today",
+       "clock": "SUN",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "sit_desk",
+         "x": 420,
+         "dir": 1
+        }
+       ]
+      }
+     ]
+    },
+    "bottom": {
+     "label": "PHONES OFF",
+     "color": "green",
+     "count": [
+      0,
+      12
+     ],
+     "unit": " H",
+     "clock": true,
+     "moments": [
+      {
+       "set": "beach_day",
+       "era": "then",
+       "clock": "SAT",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "run",
+         "x": 0,
+         "dir": 1,
+         "from": -150,
+         "to": 1200
+        },
+        {
+         "who": "mom",
+         "action": "run",
+         "x": 0,
+         "dir": 1,
+         "from": -380,
+         "to": 980
+        }
+       ]
+      },
+      {
+       "set": "park_sunset",
+       "era": "then",
+       "clock": "SAT PM",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "dance",
+         "x": 420,
+         "dir": 1
+        },
+        {
+         "who": "mom",
+         "action": "dance",
+         "x": 660,
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "set": "garden_day",
+       "era": "then",
+       "clock": "SUN",
+       "actors": [
+        {
+         "who": "dad",
+         "action": "laugh",
+         "x": 400,
+         "dir": 1
+        },
+        {
+         "who": "mom",
+         "action": "laugh",
+         "x": 680,
+         "dir": -1
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "result",
+    "duration": 4.0,
+    "title": "TIME TOGETHER, PER YEAR",
+    "days": 52,
+    "rows": [
+     [
+      "PHONES ON",
+      "104 H",
+      "red"
+     ],
+     [
+      "PHONES OFF",
+      "624 H",
+      "green"
+     ]
+    ],
+    "note": "12 HOURS A WEEKEND x 52"
+   }
+  ]
+ }
+}
