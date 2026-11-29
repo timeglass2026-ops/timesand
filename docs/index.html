@@ -162,6 +162,19 @@ function overlay(){
 const safeUrl = u => /^(https?:\/\/|[\w.-]+\.mp4$)/.test(String(u||"")) ? u : "";
 const nowIso = () => { try { return new Date().toLocaleString("sv-SE", { timeZone: (CFG && CFG.timezone) || "Europe/Budapest", hour12:false }).replace(" ","T") } catch(e){ return new Date().toISOString().slice(0,19) } };
 const fmt = iso => iso ? iso.replace("T"," ").slice(0,16) : "";
+// posting times are wall-clock times in the configured zone (e.g. New York); show the Hungarian time too
+const TZN = { "America/New_York":"New York", "America/Chicago":"Chicago", "America/Los_Angeles":"Los Angeles", "Europe/Budapest":"magyar", "Europe/London":"London" };
+function zoneOffset(ms, tz){ const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(new Date(ms)).map(x=>[x.type,x.value])); return Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second) - ms }
+function hu(iso, tz){
+  try { const [d,t] = iso.split("T"); const [Y,M,D] = d.split("-").map(Number); const [h,m] = t.split(":").map(Number);
+    let ms = Date.UTC(Y,M-1,D,h,m); ms -= zoneOffset(ms, tz); ms = Date.UTC(Y,M-1,D,h,m) - zoneOffset(ms, tz);
+    return new Date(ms).toLocaleString("sv-SE",{timeZone:"Europe/Budapest",hour12:false}).slice(0,16) } catch(e){ return "" }
+}
+function fmtWhen(iso){
+  const tz = (CFG && CFG.timezone) || "Europe/Budapest"; if (!iso) return "";
+  if (tz === "Europe/Budapest") return fmt(iso);
+  const h = hu(iso, tz); return `${fmt(iso)} (${TZN[tz]||tz}) · magyar idő: ${h.slice(5).replace("-",".")}`;
+}
 const GROUPS = {
   pending: { name:"Jóváhagyásra vár", st:["pending"] },
   edit: { name:"Módosítás alatt", st:["revise","rerender"] },
@@ -192,7 +205,7 @@ function chips(){
   const plats = (IDX.platforms||[]).length ? IDX.platforms.join(", ") : "még nincs beállítva";
   $("#chips").innerHTML = `
     <span class="chip">Tartalék történet: <b>${IDX.stock ?? "?"}</b></span>
-    <span class="chip">Következő poszt: <b>${next ? fmt(next) : "nincs"}</b></span>
+    <span class="chip">Következő poszt: <b>${next ? fmtWhen(next) : "nincs"}</b></span>
     <span class="chip">Platformok: <b>${esc(plats)}</b> + TikTok kézzel</span>`;
   $("#tabs").innerHTML = Object.entries(GROUPS).map(([k,g])=>{
     const n = v.filter(x=>g.st.includes(x.status)).length;
@@ -220,7 +233,7 @@ function videoCard(x){
     <div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégse, maradjon az eredeti</button></div>`;
   if (x.status==="rerender") extra = `<div class="note">🎬 Claude átírta, most készül az új változat.</div>`;
   if (x.status==="ok_req") extra = `<div class="note">⏳ Pár percen belül megkapja a következő szabad időpontot.</div>`;
-  if (x.status==="approved") extra = `<div class="note">📅 Kikerül: <b>${fmt(x.when)}</b></div><div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Visszavonás</button></div>`;
+  if (x.status==="approved") extra = `<div class="note">📅 Kikerül: <b>${fmtWhen(x.when)}</b></div><div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Visszavonás</button></div>`;
   if (x.status==="rejected") extra = `<div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégis megnézem újra</button></div>`;
   if (x.status==="posted" || x.status==="approved") {
     const links = Object.entries(x.published||{}).map(([p,u])=>`<div>✔ ${esc(p)}: ${/^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>` : esc(u)}</div>`).join("");
@@ -250,9 +263,9 @@ function settings(){
     <label>Az alkalmazás neve</label><input id="s-name" value="${esc(CFG.app_name||"")}">
     <label>Hány videó készüljön naponta?</label>
     <select id="s-count">${[1,2,3,4,5,6].map(n=>`<option ${n==CFG.videos_per_day?"selected":""}>${n}</option>`).join("")}</select>
-    <label>Posztolási időpontok (magyar idő)</label>
+    <label>Posztolási időpontok (${esc(TZN[CFG.timezone]||CFG.timezone||"magyar")} idő szerint)</label>
     <div class="times" id="s-times">${[0,1,2,3,4,5].map(i=>`<input type="time" value="${t[i]||""}">`).join("")}</div>
-    <div class="hint">Az üresen hagyott mezők nem számítanak. Ha több videó készül naponta, mint ahány időpont van, a videók a következő napokra csúsznak.</div>
+    <div class="hint">${CFG.timezone && CFG.timezone!=="Europe/Budapest" ? `Magyar idő szerint: ${t.filter(Boolean).map(x=>hu(new Date().toISOString().slice(0,10)+"T"+x, CFG.timezone).slice(11)).join(", ")}. ` : ""}Az üresen hagyott mezők nem számítanak. Ha több videó készül naponta, mint ahány időpont van, a videók a következő napokra csúsznak.</div>
     <div class="switch"><input type="checkbox" id="s-auto" ${CFG.auto_approve?"checked":""}><span>Automatikus jóváhagyás (kérdezés nélkül beütemez)</span></div>
     <div class="switch"><input type="checkbox" id="s-voice" ${CFG.voice!==false?"checked":""}><span>Narrátorhang a videókban</span></div>
     <div class="row"><button class="ok" id="s-save">Mentés</button></div>

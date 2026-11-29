@@ -28,7 +28,7 @@ function world() {
     vids.push(v);
   }
   const cfg = { app_name: rnd() < 0.9 ? 'Timesand Studio' : '<i>Timesand</i>', channel_name: 'Timesand', videos_per_day: 3, post_times: ['08:00', '13:00', '19:30'],
-    auto_approve: false, voice: true, timezone: 'Europe/Budapest', claude_runs: 'reggel 4 és délután 4 körül' };
+    auto_approve: false, voice: true, timezone: pick(['Europe/Budapest', 'America/New_York']), claude_runs: 'reggel 4 és délután 4 körül' };
   const files = { 'config.json': cfg };
   vids.forEach(v => files[`varolista/${v.key}.json`] = JSON.parse(JSON.stringify(v)));
   files['varolista/_index.json'] = rnd() < 0.08 ? null : { stock: Math.floor(rnd() * 25), checked: '2026-11-28T22:40:00', platforms: pick([[], ['youtube'], ['youtube', 'instagram', 'facebook']]), videos: vids };
