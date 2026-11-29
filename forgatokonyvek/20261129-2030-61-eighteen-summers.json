@@ -1,0 +1,138 @@
+{
+ "title": "You get 18 summers with them",
+ "caption": "18 summers with your kid at home. How many are left?",
+ "hashtags": [
+  "parenting",
+  "kids",
+  "summer",
+  "family",
+  "shorts"
+ ],
+ "format": "summary",
+ "script": {
+  "title": "You get 18 summers with them",
+  "format": "summary",
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.4,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "YOU GET",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*18 SUMMERS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "era": "then",
+    "duration": 3.0,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 600
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": 100,
+      "to": 1000
+     }
+    ],
+    "lines": [
+     {
+      "text": "WITH YOUR KID",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*AT HOME.*",
+      "at": 0.4,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "lake_day",
+    "era": "then",
+    "duration": 3.0,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "lines": [
+     {
+      "text": "SHE IS 8 NOW.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*HOW MANY LEFT?*",
+      "at": 0.4,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "result",
+    "duration": 4.0,
+    "title": "UNTIL SHE IS 18",
+    "rows": [
+     [
+      "SUMMERS LEFT",
+      "10",
+      "gold"
+     ]
+    ],
+    "note": "PLAN THIS ONE"
+   }
+  ]
+ }
+}

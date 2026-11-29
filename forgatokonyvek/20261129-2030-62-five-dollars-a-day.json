@@ -1,0 +1,136 @@
+{
+ "title": "$5 a day = $1,825 a year",
+ "caption": "Five dollars a day, just saved. No tricks.",
+ "hashtags": [
+  "money",
+  "saving",
+  "smallhabits",
+  "budget",
+  "shorts"
+ ],
+ "format": "summary",
+ "script": {
+  "title": "$5 a day = $1,825 a year",
+  "format": "summary",
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red",
+      "from": 1230,
+      "to": 540
+     }
+    ],
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "JUST $5",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*A DAY.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "cafe_evening",
+    "era": "then",
+    "duration": 3.0,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "lines": [
+     {
+      "text": "SKIP ONE SNACK.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*SAVE IT.*",
+      "at": 0.4,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "era": "then",
+    "duration": 3.0,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "lines": [
+     {
+      "text": "EVERY DAY",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*FOR ONE YEAR.*",
+      "at": 0.4,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "result",
+    "duration": 4.0,
+    "title": "JUST SAVED, IN ONE YEAR",
+    "rows": [
+     [
+      "$5 A DAY",
+      "$1,825",
+      "gold"
+     ]
+    ],
+    "note": "$5 x 365 DAYS"
+   }
+  ]
+ }
+}

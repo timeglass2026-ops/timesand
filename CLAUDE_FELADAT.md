@@ -76,6 +76,19 @@ card (2 rows, each value = that half's count end x `days`, `days` defaults to 36
 = 1,095 H). The numbers MUST add up; minoseg checks this. Models: `forgatokonyvek/*-two-evenings.json`,
 `*-two-weekends.json`, `*-two-sundays.json`. Never copy them; vary the moment (mornings, holidays, school run, bedtime,
 visits to Grandma, friends). The look (paper-diorama sets, captions, colours) is automatic; you only write the JSON.
+**SUMMARY videos (owner 2026-11-29 20:30): about 1 new item in 5.** 10-16 s, NO narrator, music only: ONE simple
+fact the viewer feels at once ("1 hour a day = 15 days a year", "you get 18 summers with them", "$5 a day = $1,825 a
+year"). Top-level `"format": "summary"` (also inside `script`), `end_card` false. Scenes: cine hook (`"hook": true`,
+2 big lines at 0.0, red hourglass) -> 1-2 cine beats (duration 3, 1-2 big lines each, at least one bright moving
+`"era": "then"` picture of the good choice) -> `result` (1-2 rows, title, `note` with the simple math). Check the
+math. Models: `forgatokonyvek/*-one-hour-a-day.json`, `*-eighteen-summers.json`, `*-five-dollars-a-day.json`.
+
+**EMOTION (owner 2026-11-29 20:30):** time stories are very touching but end HAPPY and GRATEFUL (a "THANK YOU" or
+"DID YOU SEE?!" bubble in the happy scene, someone grateful for the time they planned). Money stories are exemplary:
+the hero shows the good habit (home coffee, pay yourself first, wait 24 hours), example rate in the note.
+Models: `*-did-you-see.json`, `*-grandmas-soup.json`, `*-the-empty-chair.json`, `*-the-home-coffee.json`,
+`*-pay-yourself-first.json`.
+
 **ALLEGORY videos (owner 2026-11-29 17:48, sent reference TikToks): about 1 new item in 5.** ~30 s, NO narrator,
 music only. The characters are labelled TRAITS or CHOICES (PHONE, BUSY, SOMEDAY, PLAN; or STARTED AT 25, STARTED AT
 45, SPENT IT ALL) racing on ladders towards what matters (`"dir": "down"`: a family dinner under a giant hourglass;

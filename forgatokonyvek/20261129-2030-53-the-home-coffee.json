@@ -1,0 +1,332 @@
+{
+ "title": "A coffee a day. Or $89,000.",
+ "caption": "Grandpa made his coffee at home and invested the difference. Small, boring, every month.",
+ "hashtags": [
+  "money",
+  "saving",
+  "investing",
+  "coffee",
+  "smallhabits"
+ ],
+ "script": {
+  "title": "A coffee a day. Or $89,000.",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red",
+      "from": 1230,
+      "to": 540
+     }
+    ],
+    "narration": "Four dollars a day. Gone by noon.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "$4 A DAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*GONE BY NOON.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Ben bought a coffee. Grandpa told him about back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your morning coffee paid for your freedom?",
+    "lines": [
+     {
+      "text": "WHAT IF YOUR COFFEE",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*BOUGHT FREEDOM?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, he made coffee at home.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "throw",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "catch",
+      "x": 760,
+      "dir": -1
+     }
+    ],
+    "narration": "The money he saved went into a small jar.",
+    "era": "then",
+    "toss": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "cafe_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "cheer",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Once a month, the jar went into investments.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "ANOTHER MONTH!",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Ben's dad buys coffee, lunch, and snacks.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Every month the card is empty before payday.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "There is never anything left to save.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 360,
+      "dir": 1,
+      "tag": "PAYDAY: $73",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad put it in the calendar: payday, invest first.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "mountain_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 400,
+      "dir": 1,
+      "from": -150,
+      "to": 400
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -100,
+      "to": 760
+     }
+    ],
+    "narration": "Home coffee. Same taste. Then a hike with Ben.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "lake_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Grandpa still drinks it at home. Grateful every sip.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Ben understood: plan the small things, and time gets bigger.",
+    "calc": {
+     "text": [
+      "$73 A MONTH",
+      "*FOR 30 YEARS*"
+     ],
+     "to": 89058,
+     "suffix": "",
+     "note": "AT 7% A YEAR, EXAMPLE",
+     "prefix": "$"
+    }
+   }
+  ]
+ }
+}

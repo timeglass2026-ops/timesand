@@ -1,0 +1,344 @@
+{
+ "title": "She shouted: did you see?",
+ "caption": "She let go of his hand and shouted back. He almost missed it.",
+ "hashtags": [
+  "dad",
+  "daughter",
+  "firsttime",
+  "phonedown",
+  "memories"
+ ],
+ "script": {
+  "title": "She shouted: did you see?",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 740,
+      "dir": -1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Her first ride alone. He watched a screen.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "SHE RODE ALONE.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*HE MISSED IT.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Lily scrolled. Grandpa told her how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if the moment you miss never comes back?",
+    "lines": [
+     {
+      "text": "WHAT IF IT NEVER",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*COMES BACK?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "playground_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 640
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": 50,
+      "to": 840
+     }
+    ],
+    "narration": "When Grandpa was young, his dad ran behind his bike.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": 300,
+      "to": 1230
+     }
+    ],
+    "narration": "He let go. Grandpa wobbled, and rode alone.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "GO, GO!",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Did you see? Did you see? His dad saw everything.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "DID YOU SEE?!",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Lily's dad answers emails until dark.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "street_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Her bike waits by the door. Again.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "She asked twice. Then she stopped asking.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "playground_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 360,
+      "dir": 1,
+      "tag": "6PM: BIKE",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad wrote it in his calendar: six PM, bike.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "lake_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 600
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": 100,
+      "to": 1230
+     }
+    ],
+    "narration": "Three evenings later, she let go of his hand.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "DID YOU SEE?!",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "dance",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "He saw it. He will be grateful forever.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "I SAW IT!",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Lily understood: plan time for the moments that happen once.",
+    "calc": {
+     "text": [
+      "1 HOUR A DAY",
+      "*PHONE DOWN AT SIX*"
+     ],
+     "to": 365,
+     "suffix": " HOURS",
+     "note": "WITH HER, EVERY YEAR"
+    }
+   }
+  ]
+ }
+}

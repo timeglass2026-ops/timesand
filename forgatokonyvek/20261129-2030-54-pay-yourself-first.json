@@ -1,0 +1,330 @@
+{
+ "title": "He paid himself first. For 40 years.",
+ "caption": "On every payday, the first $200 went to his future. Then he lived on the rest.",
+ "hashtags": [
+  "money",
+  "investing",
+  "payyourselffirst",
+  "retirement",
+  "habits"
+ ],
+ "script": {
+  "title": "He paid himself first. For 40 years.",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red",
+      "from": 1230,
+      "to": 540
+     }
+    ],
+    "narration": "Payday. By Friday, nothing was left.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "PAYDAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*BROKE BY FRIDAY.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Mia spent her pocket money. Grandpa told her about back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if you paid yourself first, every time?",
+    "lines": [
+     {
+      "text": "WHAT IF YOU PAID",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*YOURSELF FIRST?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "cheer",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, he got his first paycheck.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "MY FIRST PAY!",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "laugh",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother said: the first part is for you.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "throw",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "catch",
+      "x": 760,
+      "dir": -1
+     }
+    ],
+    "narration": "Two hundred, every month. Then he lived on the rest.",
+    "era": "then",
+    "toss": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Mia's mom saves what is left. Nothing is.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "street_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "She works extra hours just to keep up.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "No time for Mia. No money saved.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "cheer",
+      "x": 360,
+      "dir": 1,
+      "tag": "1ST: SAVE $200",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Mom set the calendar: payday, pay me first.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "playground_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Automatic. Boring. And Saturdays free for Mia.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
+     }
+    ],
+    "narration": "Grandpa retired early. Grateful to that first paycheck.",
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Mia understood: plan your money first, and your time follows.",
+    "calc": {
+     "text": [
+      "$200 A MONTH",
+      "*FROM AGE 25 TO 65*"
+     ],
+     "to": 524963,
+     "suffix": "",
+     "note": "AT 7% A YEAR, EXAMPLE",
+     "prefix": "$"
+    }
+   }
+  ]
+ }
+}

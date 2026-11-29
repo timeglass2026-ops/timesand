@@ -1,0 +1,132 @@
+{
+ "title": "1 hour a day = 15 days a year",
+ "caption": "One hour a day on the phone. Do the math.",
+ "hashtags": [
+  "screentime",
+  "time",
+  "phone",
+  "math",
+  "shorts"
+ ],
+ "format": "summary",
+ "script": {
+  "title": "1 hour a day = 15 days a year",
+  "format": "summary",
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "JUST ONE HOUR",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*A DAY.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "era": "today",
+    "duration": 3.0,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "lines": [
+     {
+      "text": "365 HOURS",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*A YEAR.*",
+      "at": 0.4,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "era": "then",
+    "duration": 3.0,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "throw",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "catch",
+      "x": 760,
+      "dir": -1
+     }
+    ],
+    "lines": [
+     {
+      "text": "THAT'S 15 FULL DAYS",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*OF YOUR LIFE.*",
+      "at": 0.4,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "toss": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "result",
+    "duration": 4.0,
+    "title": "EVERY SINGLE YEAR",
+    "rows": [
+     [
+      "1 HOUR A DAY",
+      "15 DAYS",
+      "red"
+     ]
+    ],
+    "note": "365 H = 15.2 DAYS"
+   }
+  ]
+ }
+}

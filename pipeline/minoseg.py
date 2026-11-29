@@ -116,12 +116,43 @@ def allegory_problems(v):
     return out
 
 
+def summary_problems(v):
+    """10-16 s summary video without narrator (user 2026-11-29 20:30): one simple fact in big words over 2-3 moving
+    pictures, then one result card with the number and the slogan."""
+    out = []
+    s = v.get("script", {}); sc = s.get("scenes", [])
+    if not 3 <= len(sc) <= 4 or sc[0].get("type") != "cine" or sc[-1].get("type") != "result" or any(x.get("type") != "cine" for x in sc[:-1]):
+        return ["summary: scenes must be [cine hook, 1-2 cine beats, result]"]
+    tot = sum(float(x.get("duration", 0)) for x in sc)
+    if not 10 <= tot <= 16: out.append(f"summary: {tot:.1f} s (want 10-16)")
+    if s.get("end_card", True): out.append('summary: set "end_card": false (the result card carries the slogan)')
+    h = sc[0]; ls = h.get("lines") or []
+    if not h.get("hook") or not ls or min(l.get("at", 0) for l in ls) > 0.05: out.append("summary hook: \"hook\": true with big lines at 0.0")
+    for x in sc[:-1]:
+        ls = x.get("lines") or []
+        if not 1 <= len(ls) <= 2 or any(len(l.get("text", "").replace("*", "")) > 22 for l in ls):
+            out.append("summary: every picture carries 1-2 big lines, max 22 characters"); break
+    if any(x.get("narration") for x in sc): out.append("summary: no narration (music only)")
+    if not any(x.get("era") == "then" and any(a.get("action") in ACTIVE for a in x.get("actors", [])) for x in sc):
+        out.append("summary: one bright, moving picture (era then) of the good choice")
+    rows = sc[-1].get("rows") or []
+    if not 1 <= len(rows) <= 2: out.append("summary result: 1-2 rows")
+    if not sc[-1].get("note"): out.append("summary result: note with the simple math (e.g. 365 H = 15.2 DAYS)")
+    if re.search(r"guarantee", json.dumps(v).lower()): out.append("never promise or guarantee returns")
+    if words(v.get("caption", "")) < 4: out.append("caption missing")
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("4-6 hashtags")
+    if len(v.get("title", "")) > 60: out.append("title max 60 characters")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
     sc = s.get("scenes", [])
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
+    if s.get("format") == "summary" or v.get("format") == "summary":
+        return summary_problems(v)
     if v.get("format") == "compare" or any(x.get("type") == "split" for x in sc):
         return compare_problems(v)
     if not 12 <= len(sc) <= 16:

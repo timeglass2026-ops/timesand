@@ -1,0 +1,334 @@
+{
+ "title": "She drew the family. Dad wasn't in it.",
+ "caption": "In her drawing, Dad's chair was empty. Then he wrote one line in his calendar.",
+ "hashtags": [
+  "family",
+  "dinner",
+  "dad",
+  "worklifebalance",
+  "kidsdrawing"
+ ],
+ "script": {
+  "title": "She drew the family. Dad wasn't in it.",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "She drew the family. Dad was missing.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "SHE DREW THE FAMILY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*DAD WASN'T IN IT.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Ava scrolled. Grandpa told her how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your chair at dinner stayed empty?",
+    "lines": [
+     {
+      "text": "WHAT IF YOUR CHAIR",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*STAYED EMPTY?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, dinner was at six. Everyone came.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "campfire_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "His father told stories until the fire went low.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "dance",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "dance",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "After dinner, they danced in the living room.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Ava's dad works late. Every single night.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "street_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red",
+      "from": 1230,
+      "to": 540
+     }
+    ],
+    "narration": "He gets home when she is already asleep.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "On the fridge: Mom, Ava, the cat. No Dad.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 360,
+      "dir": 1,
+      "tag": "6PM: DINNER",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So he blocked it in his calendar: six PM, dinner.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "throw",
+      "x": 330,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "catch",
+      "x": 760,
+      "dir": -1
+     }
+    ],
+    "narration": "He came home. He laughed. He stayed.",
+    "era": "then",
+    "toss": [
+     0,
+     1
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "dance",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "dance",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "New drawing on the fridge: four at the table.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "THANK YOU, DAD!",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Ava understood: plan time for the people at your table.",
+    "calc": {
+     "text": [
+      "DINNER AT SIX",
+      "*5 NIGHTS A WEEK*"
+     ],
+     "to": 260,
+     "suffix": " DINNERS",
+     "note": "TOGETHER, EVERY YEAR"
+    }
+   }
+  ]
+ }
+}
