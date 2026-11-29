@@ -36,6 +36,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
+      - name: Közösségi kulcsok ellenőrzése (nem posztol)
+        continue-on-error: true
+        run: python pipeline/kulcsteszt.py
       - name: Gombnyomások és esedékes közzétételek
         id: feldolgoz
         run: python pipeline/napi.py feldolgoz
