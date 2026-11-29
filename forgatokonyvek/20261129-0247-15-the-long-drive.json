@@ -1,0 +1,288 @@
+{
+ "title": "The long drive",
+ "caption": "Hours in traffic every day. One small plan gave him his evenings back.",
+ "hashtags": [
+  "whatif",
+  "commute",
+  "planning",
+  "family",
+  "worklifebalance"
+ ],
+ "script": {
+  "title": "The long drive",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HE SPENT HIS LIFE",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*IN TRAFFIC.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 540,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "He almost spent his whole life in traffic."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF TRAFFIC",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "WAS STEALING",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*YOUR KIDS?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if traffic was stealing time from your kids?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_out",
+      "dir": 1,
+      "walk_time": 2.4,
+      "from": 540,
+      "to": 1200
+     }
+    ],
+    "narration": "Nick left home before his kids woke up."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "Hours on the road. Every single day."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 600
+     }
+    ],
+    "narration": "He got home when they were already asleep."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 500,
+      "glass": [
+       0.8,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Their hourglass kept falling while he sat in traffic."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "One night, he did something simple. He made a plan."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "FROM HOME?",
+      "at": 0.6
+     }
+    ],
+    "narration": "He asked his boss: can I work from home some days?"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 620
+     }
+    ],
+    "narration": "Now he made breakfast. He walked them to school."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Hours on the road became hours in the park."
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Today, Nick is old. His kids remember breakfasts, not traffic."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "PLAN YOUR TIME.",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "*OR SOMEONE ELSE WILL.*",
+      "at": 0.4,
+      "size": 52
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "A little plan gave him back his family. Make one tonight."
+   }
+  ]
+ }
+}

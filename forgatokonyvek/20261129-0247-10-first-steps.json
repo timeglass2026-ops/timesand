@@ -1,0 +1,290 @@
+{
+ "title": "Her first steps",
+ "caption": "He heard her first steps on a work call. He made sure he never missed the next ones.",
+ "hashtags": [
+  "whatif",
+  "parenting",
+  "firststeps",
+  "worklifebalance",
+  "dad"
+ ],
+ "script": {
+  "title": "Her first steps",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "SHE TOOK HER FIRST",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*STEPS. HE MISSED IT.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 820,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Her first steps. He heard them on a call."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOU COULD",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "SEE THE MOMENTS",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*YOU'RE MISSING?*",
+      "at": 0.7,
+      "size": 52
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if you could see the moments you were missing?"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 620,
+      "glass": 1.0
+     }
+    ],
+    "narration": "When Mia was born, her hourglass was full of sand."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Her dad, Tom, worked late. Calls, emails, one more meeting."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 500,
+      "glass": [
+       0.9,
+       0.6
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "At home, Mia tried to stand. Her sand kept falling."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "SHE WALKED?",
+      "at": 0.6
+     }
+    ],
+    "narration": "Then Mom called. Mia just walked! Tom was in a meeting."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "walk_time": 2.4,
+      "from": 1200,
+      "to": 600
+     }
+    ],
+    "narration": "He drove home fast. But first steps happen only once."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 420
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "That night, he made a promise. No more missed firsts."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": -1,
+      "x": 640,
+      "glass": 0.7,
+      "glass_color": "green"
+     }
+    ],
+    "narration": "First bike. First word. First goal. He was there for all of them."
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "walk_in",
+      "dir": -1,
+      "walk_time": 2.4,
+      "from": 1000,
+      "to": 640,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Today, Tom is old. His granddaughter just took her first steps."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "SOME MOMENTS",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*HAPPEN ONCE.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "And this time, he saw every single step."
+   }
+  ]
+ }
+}

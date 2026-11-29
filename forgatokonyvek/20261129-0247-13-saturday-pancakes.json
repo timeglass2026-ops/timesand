@@ -1,0 +1,288 @@
+{
+ "title": "Saturday pancakes",
+ "caption": "Some of the best hours of his life smelled like pancakes.",
+ "hashtags": [
+  "whatif",
+  "noregrets",
+  "family",
+  "weekend",
+  "dad"
+ ],
+ "script": {
+  "title": "Saturday pancakes",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HIS BEST HOURS",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*SMELLED LIKE PANCAKES*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 650,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "His best hours smelled like pancakes. Every Saturday."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOUR",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "HAPPIEST HOURS",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*WERE THE SIMPLEST?*",
+      "at": 0.7,
+      "size": 52
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if your happiest hours were the simplest ones?"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Leo worked hard all week. Long days, late trains."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "But Saturday morning was his. No phone. No emails."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 620,
+      "glass": 0.9,
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Just pancakes with his daughter Ella. Flour everywhere."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 620
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "OOPS!",
+      "at": 0.6
+     }
+    ],
+    "narration": "She burned the first one. They laughed anyway."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "His boss offered weekend shifts. Good money. He said no."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Years passed. Ella grew taller. Saturdays stayed the same."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "walk_out",
+      "dir": -1,
+      "walk_time": 2.4,
+      "from": 540,
+      "to": -200
+     }
+    ],
+    "narration": "Then Ella moved far away for work."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": -1,
+      "x": 620,
+      "glass": [
+       0.4,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Today, Leo is old. Ella came home. She made the pancakes."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "SMALL MOMENTS.",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*BIG MEMORIES.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand",
+      "dir": 1,
+      "x": 420
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": -1,
+      "x": 660
+     }
+    ],
+    "narration": "He doesn't regret one single Saturday."
+   }
+  ]
+ }
+}

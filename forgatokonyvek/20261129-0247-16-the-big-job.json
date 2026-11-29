@@ -1,0 +1,291 @@
+{
+ "title": "The big job he said no to",
+ "caption": "He turned down the big job. He would do it again.",
+ "hashtags": [
+  "whatif",
+  "career",
+  "noregrets",
+  "dad",
+  "family"
+ ],
+ "script": {
+  "title": "The big job he said no to",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HE SAID NO",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*TO THE BIG JOB.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 820,
+      "glass": [
+       0.4,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "He said no to the big job. Best choice ever."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF SAYING NO",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "GAVE YOU",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*MORE THAN YES?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if saying no gave you more than saying yes?"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Eric's boss offered him the corner office. More money. More travel."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "That night, his daughter Lucy showed him a drawing."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "THAT'S YOU, DAD.",
+      "at": 0.6
+     }
+    ],
+    "narration": "It was the family. And Dad, very small, in a plane."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "He thought about all the nights he would be gone."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "NO, THANK YOU.",
+      "at": 0.6
+     }
+    ],
+    "narration": "The next morning, he said no. His boss was shocked."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.5,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Bike rides. Birthday cakes. Bedtime stories. He was there."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 600
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     }
+    ],
+    "narration": "Others got bigger titles. He got the best seat at home."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 600
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     }
+    ],
+    "narration": "Today, Eric is old. Lucy drew him a new picture."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "THIS TIME HE IS",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "*IN THE MIDDLE.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "In this one, he is right in the middle. Holding their hands."
+   }
+  ]
+ }
+}

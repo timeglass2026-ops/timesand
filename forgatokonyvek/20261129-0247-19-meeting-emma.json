@@ -1,0 +1,292 @@
+{
+ "title": "Meeting: Emma",
+ "caption": "His calendar was full of meetings. So he booked the most important one.",
+ "hashtags": [
+  "whatif",
+  "planning",
+  "timemanagement",
+  "dad",
+  "family"
+ ],
+ "script": {
+  "title": "Meeting: Emma",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HIS MOST IMPORTANT",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*MEETING: EMMA.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 820,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "His most important meeting had a new name."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOU",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "PLANNED FAMILY",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*LIKE A MEETING?*",
+      "at": 0.7,
+      "size": 52
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if you planned your family time like a meeting?"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Daniel's calendar was full. Meetings from morning to night."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 360,
+      "glass": [
+       0.8,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "His family got whatever time was left. Usually none."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "MORE THAN ME?",
+      "at": 0.6
+     }
+    ],
+    "narration": "Emma asked: why are your meetings more important than me?"
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "walk_time": 2.4,
+      "from": 1200,
+      "to": 600
+     }
+    ],
+    "narration": "He had no answer. Not all the way home."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "The next morning, he opened his calendar and typed: Emma."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "DO NOT MOVE.",
+      "at": 0.6
+     }
+    ],
+    "narration": "Every Tuesday evening. Nobody was allowed to move it."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Some Tuesdays they played. Some Tuesdays they just talked."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 600
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     }
+    ],
+    "narration": "Today, Daniel is old. Emma still calls him every Tuesday."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "PUT THEM IN",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*YOUR CALENDAR.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "If it matters, put it in the calendar. Then show up."
+   }
+  ]
+ }
+}

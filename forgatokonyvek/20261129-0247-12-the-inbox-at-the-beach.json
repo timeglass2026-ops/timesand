@@ -1,0 +1,282 @@
+{
+ "title": "The inbox at the beach",
+ "caption": "He took his family to the sea. Most of him stayed at the office.",
+ "hashtags": [
+  "whatif",
+  "vacation",
+  "phonefree",
+  "family",
+  "worklife"
+ ],
+ "script": {
+  "title": "The inbox at the beach",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HE WAS AT THE SEA.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*HIS MIND WASN'T.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 330,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 620
+     }
+    ],
+    "narration": "He was at the beach. His mind was at work."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOUR",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "HOLIDAY WAS",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*STOLEN?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if your holiday was stolen and you didn't notice?"
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 340
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": -1,
+      "x": 560
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 760
+     }
+    ],
+    "narration": "Once a year, Chris took his family to the sea."
+   },
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "But his phone came too. Just one email, he said."
+   },
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 480,
+      "glass": [
+       0.8,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Zoe built sandcastles alone. Her hourglass kept falling."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Back home, she showed him the holiday photos."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 540
+     }
+    ],
+    "narration": "In every photo, he was looking down at his phone."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "A year later, not one of those emails mattered."
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.8
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Next summer, the phone stayed in the hotel. He built castles."
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Today, Chris is old. Zoe still keeps one photo."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "THE EMAIL",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*CAN WAIT.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "The one where he's laughing in the sand. The email can wait."
+   }
+  ]
+ }
+}

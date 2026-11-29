@@ -1,0 +1,295 @@
+{
+ "title": "The wave from the window",
+ "caption": "Every morning his son waved from the window. He never looked up.",
+ "hashtags": [
+  "whatif",
+  "phoneaddiction",
+  "dad",
+  "goodbye",
+  "family"
+ ],
+ "script": {
+  "title": "The wave from the window",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "ONE MORNING THE",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*WINDOW WAS EMPTY.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 540,
+      "glass": [
+       0.1,
+       0.0
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "One morning, nobody waved from the window."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF YOU",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "MISSED A GOODBYE",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*EVERY DAY?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if you missed a goodbye every single day?"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "BYE, DAD!",
+      "at": 0.6
+     }
+    ],
+    "narration": "Every morning, little Jack waved from the window."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_out",
+      "dir": 1,
+      "walk_time": 2.4,
+      "from": 400,
+      "to": 1200
+     }
+    ],
+    "narration": "His dad, Luke, walked to the car, eyes on his phone."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 520,
+      "glass": [
+       0.8,
+       0.5
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Jack waved. Every day. His dad never looked up."
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 540
+     }
+    ],
+    "narration": "Years went by. Jack grew up. The waving stopped."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 540
+     }
+    ],
+    "narration": "One morning, Luke finally looked up. The window was empty."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 540
+     }
+    ],
+    "narration": "Jack was upstairs with his headphones. Busy. Grown."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "BREAKFAST?",
+      "at": 0.6
+     }
+    ],
+    "narration": "So Luke knocked on his door: breakfast together tomorrow?"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.8
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "From then on, they ate breakfast together every morning."
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Today, Luke is old. His grandson waves. He always waves back."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "LOOK UP.",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*WAVE BACK.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Look up. Someone is waving at you."
+   }
+  ]
+ }
+}

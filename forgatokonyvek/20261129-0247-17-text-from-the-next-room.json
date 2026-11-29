@@ -1,0 +1,285 @@
+{
+ "title": "A text from the next room",
+ "caption": "His daughter was a few steps away. She still had to text him.",
+ "hashtags": [
+  "whatif",
+  "phoneaddiction",
+  "parenting",
+  "teens",
+  "family"
+ ],
+ "script": {
+  "title": "A text from the next room",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "SHE TEXTED HIM",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*FROM THE NEXT ROOM.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": 1,
+      "x": 340,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "She texted him. From the next room."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF THE ONLY",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "WAY TO REACH YOU",
+      "at": 0.4,
+      "size": 52
+     },
+     {
+      "text": "*WAS A SCREEN?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if the only way to reach you was a screen?"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     },
+     {
+      "who": "child",
+      "action": "walk_in",
+      "dir": 1,
+      "walk_time": 2.4,
+      "from": -100,
+      "to": 380
+     }
+    ],
+    "narration": "When Ivy was little, she ran to Robert every evening."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 560
+     }
+    ],
+    "narration": "Then his phone got louder than her voice."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "She talked. He nodded. He didn't hear a word."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": 1,
+      "x": 500,
+      "glass": [
+       0.7,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Her hourglass kept falling while he scrolled."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 540
+     }
+    ],
+    "narration": "One night, his phone buzzed. A message from Ivy, upstairs."
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 540
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "I MISS YOU, DAD.",
+      "at": 0.6
+     }
+    ],
+    "narration": "Can you come up? I miss you, Dad."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": 1,
+      "x": 360
+     },
+     {
+      "who": "dad",
+      "action": "sit_armchair",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "He left the phone downstairs. They talked for hours."
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Today, Robert is old. When Ivy visits, phones stay in a basket."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "DON'T MAKE THEM",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "*TEXT YOU.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "She shouldn't have to text you. Be in the room."
+   }
+  ]
+ }
+}

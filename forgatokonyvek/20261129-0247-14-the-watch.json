@@ -1,0 +1,281 @@
+{
+ "title": "His father's watch",
+ "caption": "His father gave him a watch and one piece of advice. It took him years to understand it.",
+ "hashtags": [
+  "whatif",
+  "father",
+  "timeisprecious",
+  "regret",
+  "family"
+ ],
+ "script": {
+  "title": "His father's watch",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "hospital_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "THE WATCH KEPT TICKING",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*HIS DAD DIDN'T.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 560,
+      "glass": [
+       0.1,
+       0.0
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "His father's watch kept ticking. His father didn't."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF A WATCH",
+      "at": 0.1,
+      "size": 52
+     },
+     {
+      "text": "COULD WARN YOU",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*IN TIME?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if a watch could warn you before it's too late?"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "On his wedding day, Adam's father gave him a watch."
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "ONLY ONE WAY, SON.",
+      "at": 0.6
+     }
+    ],
+    "narration": "He said: this only goes one way, son. Forward."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Adam wore it to work every day. And late every night."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "NO TIME, DAD.",
+      "at": 0.6
+     }
+    ],
+    "narration": "His father called: come fishing? Adam checked the watch. No time."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "pan_left",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "dir": -1,
+      "walk_time": 2.4,
+      "from": 1200,
+      "to": 600
+     }
+    ],
+    "narration": "No time, again and again. The watch kept going."
+   },
+   {
+    "type": "cine",
+    "set": "hospital_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "And then, one night, the call came from the hospital."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "Now, every Sunday, Adam takes his own son fishing."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Today, Adam is old. He gave the watch to his son."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "IT ONLY GOES",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*ONE WAY.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Time only goes one way. Go fishing while you can."
+   }
+  ]
+ }
+}

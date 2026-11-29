@@ -1,0 +1,290 @@
+{
+ "title": "The red ball by the door",
+ "caption": "A red ball waited by the door for years. One day he finally picked it up.",
+ "hashtags": [
+  "whatif",
+  "dadlife",
+  "playtime",
+  "family",
+  "regret"
+ ],
+ "script": {
+  "title": "The red ball by the door",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "THE BALL WAITED",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*FOR YEARS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 340,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 660
+     }
+    ],
+    "narration": "This red ball waited by the door for years."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF EVERY",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "\"LATER\" HAD",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*A PRICE?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if every 'later' had a price?"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Max loved one thing: playing catch with his dad, Sam."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "But Sam got busier. Work came home with him."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": 1,
+      "x": 340
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 660
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "LATER, BUDDY.",
+      "at": 0.6
+     }
+    ],
+    "narration": "Max held up the ball. Sam said: later, buddy."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 520,
+      "glass": [
+       0.7,
+       0.4
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Every later, Max's sand fell a little more."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 420
+     }
+    ],
+    "narration": "Then Max stopped asking. The ball stayed by the door."
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "Years later, Sam found it there. Covered in dust."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380,
+      "hold": "ball"
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "dir": -1,
+      "x": 660,
+      "glass": [
+       0.3,
+       0.7
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "He took the ball to his son's room and asked: catch?"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 300
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "dir": -1,
+      "x": 780
+     }
+    ],
+    "narration": "Today, Sam is old. Max throws the ball to his son."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "THEY WON'T",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*ASK FOREVER.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Pick up the ball. They won't ask forever."
+   }
+  ]
+ }
+}

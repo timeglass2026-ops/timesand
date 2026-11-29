@@ -1,0 +1,290 @@
+{
+ "title": "The kite in the box",
+ "caption": "A kite waited in its box for the perfect windy day.",
+ "hashtags": [
+  "whatif",
+  "dadlife",
+  "kids",
+  "dontwait",
+  "family"
+ ],
+ "script": {
+  "title": "The kite in the box",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "hook": true,
+    "lines": [
+     {
+      "text": "THE KITE NEVER",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*LEFT THE BOX.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 540,
+      "glass": [
+       0.15,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "The kite never left its box. Until one day."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "lines": [
+     {
+      "text": "WHAT IF THE",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "PERFECT DAY",
+      "at": 0.4,
+      "size": 56
+     },
+     {
+      "text": "*NEVER COMES?*",
+      "at": 0.7,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "What if the perfect day never comes?"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "For his birthday, Noah got a big red kite."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 400
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "ON A WINDY DAY.",
+      "at": 0.6
+     }
+    ],
+    "narration": "His dad Oliver said: let's fly it on a windy day."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "dir": 1,
+      "x": 330
+     }
+    ],
+    "narration": "Windy days came and went. Oliver was always at work."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": 1,
+      "x": 520,
+      "glass": [
+       0.7,
+       0.4
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "The kite waited in its box. So did Noah."
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 540
+     }
+    ],
+    "narration": "One day Oliver looked outside. Wind. Clouds. Not perfect."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 420
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 660
+     }
+    ],
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "LET'S GO!",
+      "at": 0.6
+     }
+    ],
+    "narration": "He took the box down anyway and called: Noah, let's go!"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "pan_right",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640,
+      "glass": [
+       0.4,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "The kite flew. Crooked, wild and wonderful."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 380
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "dir": -1,
+      "x": 640
+     }
+    ],
+    "narration": "Today, Oliver is old. Noah's kids fly that same kite."
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "zoom_out",
+    "lines": [
+     {
+      "text": "DON'T WAIT",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*FOR PERFECT.*",
+      "at": 0.4,
+      "size": 64
+     }
+    ],
+    "lines_y": 330,
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "dir": 1,
+      "x": 400
+     }
+    ],
+    "narration": "Don't wait for the perfect day. Go fly the kite."
+   }
+  ]
+ }
+}
