@@ -1,6 +1,6 @@
 {
- "stock": 38,
- "checked": "2026-11-29T17:07:24",
+ "stock": 36,
+ "checked": "2026-11-29T17:09:04",
  "platforms": [],
  "videos": [
   {
@@ -121,6 +121,46 @@
    "created": "2026-11-29T17:06:50",
    "updated": "2026-11-29T17:06:51",
    "duration": 48.7
+  },
+  {
+   "key": "2026-11-29-15",
+   "status": "pending",
+   "title": "Same evening. Four choices.",
+   "caption": "Everyone gets the same evening. Only one of them planned it.",
+   "hashtags": [
+    "timeglass",
+    "time",
+    "family",
+    "screentime",
+    "planning"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-15-v1.mp4",
+   "video_sha": "1b83e20beaa2a846a475173aa99629a30b63b41b",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T17:09:04",
+   "updated": "2026-11-29T17:09:04",
+   "duration": 30.4
+  },
+  {
+   "key": "2026-11-29-16",
+   "status": "pending",
+   "title": "1 hour a day = 15 days a year",
+   "caption": "One hour a day on the phone. Do the math.",
+   "hashtags": [
+    "screentime",
+    "time",
+    "phone",
+    "math",
+    "shorts"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-16-v1.mp4",
+   "video_sha": "e676a3d8cada03ef8828becd16cd095093bf3d1d",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T17:09:04",
+   "updated": "2026-11-29T17:09:04",
+   "duration": 12.0
   },
   {
    "key": "2026-11-29-2",
