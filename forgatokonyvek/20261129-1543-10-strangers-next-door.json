@@ -1,0 +1,320 @@
+{
+ "title": "Strangers next door",
+ "caption": "Grandpa knew every neighbor's name. Today we don't know who lives next door.",
+ "hashtags": [
+  "whatif",
+  "neighbors",
+  "community",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "Strangers next door",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Eight years next door. Never said hello.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "8 YEARS NEXT DOOR.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*NEVER SAID HELLO.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Lily watched a video. Grandpa told her how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your neighbors became your friends?",
+    "lines": [
+     {
+      "text": "WHAT IF NEIGHBORS",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*BECAME FRIENDS?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 300,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, the whole street ate together on Sundays.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "hold_ball",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "Kids ran between gardens. Nobody locked a door.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "CATCH!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother traded soup for jokes with the lady next door.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "Today, Lily's family lives behind a closed door. Screens on.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "The neighbor waves. Dad looks down at his phone.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 380,
+      "dir": 1,
+      "tag": "SUN: BBQ",
+      "tag_color": "green"
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Lily's dad put a date in the calendar and knocked next door.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 320,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "The old neighbor told stories. Lily laughed all evening.",
+    "bubbles": [
+     {
+      "actor": 2,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Lily understood: friends can be next door, if you plan time for them.",
+    "calc": {
+     "text": [
+      "1 BBQ A MONTH",
+      "*FOR 10 YEARS*"
+     ],
+     "to": 120,
+     "suffix": " EVENINGS",
+     "note": "WITH THE PEOPLE NEXT DOOR"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "title": "Lunch at the desk",
+ "caption": "Grandpa's lunch breaks were full of laughter. Today's are full of emails.",
+ "hashtags": [
+  "whatif",
+  "worklife",
+  "lunchbreak",
+  "burnout",
+  "time"
+ ],
+ "script": {
+  "title": "Lunch at the desk",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Lunch in six minutes. Eyes on emails.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "LUNCH: 6 MINUTES.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*ONE HAND ON THE MOUSE.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Ben scrolled. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if lunch was the best meeting of the day?",
+    "lines": [
+     {
+      "text": "WHAT IF LUNCH WAS",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*THE BEST MEETING?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 600,
+      "dir": -1
+     },
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 820,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, the whole workshop ate lunch in the park.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "Sandwiches, terrible jokes, and his best friend Joe.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "He came home happy. His mother always asked: who laughed today?",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Ben's dad eats at his desk. Every single day.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 540,
+      "dir": 1,
+      "from": -150,
+      "to": 540,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "He comes home tired, and doesn't know why.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 380,
+      "dir": 1,
+      "tag": "12PM: LUNCH",
+      "tag_color": "green"
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So he blocked his calendar: twelve to twelve thirty, lunch outside.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 320,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "Day three, two coworkers joined. Day ten, the whole team.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Ben understood: a good day starts with time you planned to enjoy.",
+    "calc": {
+     "text": [
+      "30 MINUTES",
+      "*EVERY WORK DAY*"
+     ],
+     "to": 125,
+     "suffix": " HOURS",
+     "note": "OF REAL BREAKS, EVERY YEAR"
+    }
+   }
+  ]
+ }
+}

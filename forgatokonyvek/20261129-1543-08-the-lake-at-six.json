@@ -1,0 +1,290 @@
+{
+ "title": "The lake at six",
+ "caption": "Grandpa's father woke him at six to go fishing. Those mornings shaped his whole life.",
+ "hashtags": [
+  "whatif",
+  "fatherandson",
+  "fishing",
+  "dad",
+  "time"
+ ],
+ "script": {
+  "title": "The lake at six",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Max catches a hundred fish a day. Online.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "HE FISHES EVERY DAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*ON A SCREEN.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Max played games. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your best memory was one early morning?",
+    "lines": [
+     {
+      "text": "WHAT IF ONE MORNING",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*BECAME A MEMORY?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his father took him fishing at six.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "A BIG ONE!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "They caught nothing. They laughed about it all the way home.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother cooked breakfast anyway, and asked for the fish story.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Max's dad promises the lake. Then a call comes.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "The fishing rods are still in the box. Two summers now.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "tag": "SAT 6AM: LAKE",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad put it in the calendar: first Saturday, six o'clock, lake.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "They caught nothing. Max says it was the best day ever.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Max understood: the best memories are planned on purpose.",
+    "calc": {
+     "text": [
+      "1 SATURDAY A MONTH",
+      "*UNTIL HE'S 18*"
+     ],
+     "to": 144,
+     "suffix": " MORNINGS",
+     "note": "STARTING AT AGE 6"
+    }
+   }
+  ]
+ }
+}

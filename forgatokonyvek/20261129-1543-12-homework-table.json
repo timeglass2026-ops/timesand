@@ -1,0 +1,289 @@
+{
+ "title": "The homework table",
+ "caption": "Grandpa's mother sat with him every afternoon. Twenty minutes changed his life.",
+ "hashtags": [
+  "whatif",
+  "parenting",
+  "homework",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "The homework table",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 760,
+      "dir": -1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "He asked for help. He asked a chatbot.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "\"DAD, CAN YOU HELP?\"",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*\"ONE SEC.\"*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Finn asked his phone. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if twenty minutes could change a whole life?",
+    "lines": [
+     {
+      "text": "WHAT IF 20 MINUTES",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*CHANGED A LIFE?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his mother sat with him at the kitchen table.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "YOU CAN DO IT!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "She was terrible at maths. They laughed and learned together.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "school_stage",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 540,
+      "dir": 1
+     },
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "Years later, he won the school prize. She cried the loudest.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Finn's dad works from home. Five feet away. Always busy.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Finn stopped asking. Now he just asks the screen.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "tag": "5PM: HOMEWORK",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad blocked his calendar: five o'clock, homework with Finn.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "Dad was terrible at fractions. Finn taught him. They laughed.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Finn understood: being there works best when you plan it.",
+    "calc": {
+     "text": [
+      "20 MINUTES A DAY",
+      "*AT THE TABLE*"
+     ],
+     "to": 122,
+     "suffix": " HOURS",
+     "note": "TOGETHER, EVERY YEAR"
+    }
+   }
+  ]
+ }
+}

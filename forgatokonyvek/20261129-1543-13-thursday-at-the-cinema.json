@@ -1,0 +1,293 @@
+{
+ "title": "Thursday at the cinema",
+ "caption": "For fifty years, Thursday belonged to Grandma. It was his best decision.",
+ "hashtags": [
+  "whatif",
+  "datenight",
+  "marriage",
+  "love",
+  "time"
+ ],
+ "script": {
+  "title": "Thursday at the cinema",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Married twelve years. Last date, years ago.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "MARRIED 12 YEARS.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*LAST DATE: 2019.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Ruby watched a movie. Grandpa told her how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if one evening a week kept love young?",
+    "lines": [
+     {
+      "text": "WHAT IF ONE EVENING",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*KEPT LOVE YOUNG?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 440,
+      "dir": 1,
+      "from": -150,
+      "to": 440
+     },
+     {
+      "who": "mom",
+      "action": "walk_in",
+      "x": 640,
+      "dir": 1,
+      "from": -50,
+      "to": 640
+     }
+    ],
+    "narration": "When Grandpa was young, he took Grandma to the cinema every Thursday.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "They laughed at the same silly films for fifty years.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother watched the kids. 'Go,' she said. 'Thursdays are yours.'",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Ruby's parents both work late. Different rooms, same Wi-Fi.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "sit_phone",
+      "x": 680,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "They talk about bills, school runs and nothing else.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "tag": "THU: DATE",
+      "tag_color": "green"
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Ruby wrote it in their calendar herself: Thursday, date night.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "Thursday came. They came home late, still laughing.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Ruby understood: love needs a plan, not just a promise.",
+    "calc": {
+     "text": [
+      "1 DATE A WEEK",
+      "*FOR 50 YEARS*"
+     ],
+     "to": 2600,
+     "suffix": " DATES",
+     "note": "THAT'S WHAT GRANDPA HAD"
+    }
+   }
+  ]
+ }
+}

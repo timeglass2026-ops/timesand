@@ -1,0 +1,302 @@
+{
+ "title": "The kitchen radio",
+ "caption": "Sunday mornings, Grandpa's family sang in the kitchen. Now everyone has earbuds in.",
+ "hashtags": [
+  "whatif",
+  "sundaymorning",
+  "cooking",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "The kitchen radio",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "sit_phone",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Same kitchen. Four earbuds. Four different songs.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "SAME KITCHEN.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*FOUR PLAYLISTS.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Ivy wore earbuds. Grandpa told her how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if Sunday morning sounded like a family again?",
+    "lines": [
+     {
+      "text": "WHAT IF SUNDAYS",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*SOUNDED LIKE HOME?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his mother turned up the radio every Sunday.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "LA LA LA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 300,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "Everyone cooked. Everyone sang. Flour on every face.",
+    "bubbles": [
+     {
+      "actor": 2,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "Lunch took three hours. Nobody wanted it shorter.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "sit_phone",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Ivy's family eats Sunday lunch in four different rooms.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Mom answers work messages. It's Sunday. It's always Monday now.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "tag": "SUN: COOKING",
+      "tag_color": "green"
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Mom put it in the family calendar: Sunday ten, radio on.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 340,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "Dad sang the wrong words. Ivy took her earbuds out to laugh.",
+    "bubbles": [
+     {
+      "actor": 2,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Ivy understood: Sundays count when you plan them together.",
+    "calc": {
+     "text": [
+      "52 SUNDAYS A YEAR",
+      "*FOR 18 YEARS*"
+     ],
+     "to": 936,
+     "suffix": " SUNDAYS",
+     "note": "THEN THE KIDS MOVE OUT"
+    }
+   }
+  ]
+ }
+}

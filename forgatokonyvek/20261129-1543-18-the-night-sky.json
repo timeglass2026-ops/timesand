@@ -1,0 +1,295 @@
+{
+ "title": "Nobody looks up",
+ "caption": "Grandpa counted stars with his father. Tonight, nobody looks up.",
+ "hashtags": [
+  "whatif",
+  "stars",
+  "fatherandson",
+  "screentime",
+  "time"
+ ],
+ "script": {
+  "title": "Nobody looks up",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Brightest stars in years. Nobody looked up.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "A SKY FULL OF STARS.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*NOBODY LOOKS UP.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Jack watched space videos. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if the best show was right above you?",
+    "lines": [
+     {
+      "text": "WHAT IF THE BEST SHOW",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*WAS ABOVE YOU?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, he lay on the grass with his father at night.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "They named the stars after people they loved. Silly names.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 300,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 560,
+      "dir": -1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother brought blankets and the worst jokes in town.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Jack watches galaxies on a tiny screen. In bed.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "His dad is still answering emails at eleven.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "tag": "FRI: STARS",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad put it in the calendar: Friday night, phones in the drawer, stars.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "beach_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "They named a star after Grandpa. Jack laughed until he fell asleep.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Jack understood: the best moments need time in your plan.",
+    "calc": {
+     "text": [
+      "30 MINUTES A NIGHT",
+      "*PHONE IN A DRAWER*"
+     ],
+     "to": 183,
+     "suffix": " HOURS",
+     "note": "OF REAL TIME, EVERY YEAR"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "title": "The Sunday walk",
+ "caption": "Grandpa walked with his mother every Sunday. His daughter forgot hers for a year.",
+ "hashtags": [
+  "whatif",
+  "mother",
+  "sunday",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "The Sunday walk",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "His grandma asked for a walk. A year ago.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "SHE ASKED FOR A WALK.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*12 MONTHS AGO.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Sam watched a video. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if the walk was the best part of the week?",
+    "lines": [
+     {
+      "text": "WHAT IF THE WALK",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*WAS THE BEST PART?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, he walked with his mother every Sunday.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "She knew every flower's name. He pretended he didn't.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "WHAT'S THAT ONE?",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "walk_in",
+      "x": 440,
+      "dir": 1,
+      "from": -150,
+      "to": 440
+     },
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 640,
+      "dir": 1,
+      "from": -50,
+      "to": 640
+     }
+    ],
+    "narration": "They laughed all the way home. Same path, fifty years.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Sam's mom works Sundays too. Just one more email.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "sit_armchair",
+      "x": 540,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Her own mother waits by the window. Shoes on. Every Sunday.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 380,
+      "dir": 1,
+      "tag": "SUN: WALK MOM",
+      "tag_color": "green"
+     },
+     {
+      "who": "grandma",
+      "action": "stand_cane",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Sam's mom blocked it in her calendar: Sunday, ten o'clock, Mom.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand_cane",
+      "x": 320,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 560,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 800,
+      "dir": -1
+     }
+    ],
+    "narration": "Three generations on one path. Grandma named every flower.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Sam understood: the people who wait for you need time in your plan.",
+    "calc": {
+     "text": [
+      "1 WALK A WEEK",
+      "*FOR 10 YEARS*"
+     ],
+     "to": 520,
+     "suffix": " WALKS",
+     "note": "WITH THE ONE WHO RAISED YOU"
+    }
+   }
+  ]
+ }
+}

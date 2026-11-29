@@ -1,0 +1,302 @@
+{
+ "title": "\"One sec\"",
+ "caption": "Twelve times a day he heard 'one sec'. Grandpa's father never said it once.",
+ "hashtags": [
+  "whatif",
+  "parenting",
+  "phoneaddiction",
+  "family",
+  "time"
+ ],
+ "script": {
+  "title": "\"One sec\"",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 720,
+      "dir": -1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Twelve times today. Always 'one sec'.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "\"DAD, LOOK!\"",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*\"ONE SEC.\"*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Eli waited. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if 'one sec' became 'show me'?",
+    "lines": [
+     {
+      "text": "WHAT IF 'ONE SEC'",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*BECAME 'SHOW ME'?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his father put down his tools when he called.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "DAD, LOOK!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "A frog, a rock, a drawing. Every time, a big laugh.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother said: 'Your father always has time for you.'",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 720,
+      "dir": -1
+     }
+    ],
+    "narration": "Today, Eli says 'Dad, look' twelve times a day.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 540,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Tonight he stopped asking. Dad didn't notice.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 400,
+      "dir": 1,
+      "tag": "8PM: ELI TIME",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad planned it: eight to nine, phone off, all Eli's.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "A frog, a rock, a drawing. Every time, Dad looked.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Eli understood: real time with Dad is time he plans.",
+    "calc": {
+     "text": [
+      "1 HOUR A DAY",
+      "*SAYING 'ONE SEC'*"
+     ],
+     "to": 15,
+     "suffix": " DAYS",
+     "note": "EVERY SINGLE YEAR"
+    }
+   }
+  ]
+ }
+}

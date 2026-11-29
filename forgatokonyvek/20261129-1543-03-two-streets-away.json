@@ -1,0 +1,290 @@
+{
+ "title": "Two streets away",
+ "caption": "Noah's best friends lived two streets away. They only met online, until Saturday.",
+ "hashtags": [
+  "whatif",
+  "football",
+  "childhood",
+  "screentime",
+  "friends"
+ ],
+ "script": {
+  "title": "Two streets away",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.25,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "A sunny Saturday. Not one kid outside.",
+    "era": "today",
+    "hook": true,
+    "lines": [
+     {
+      "text": "A SUNNY SATURDAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*ZERO KIDS OUTSIDE.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Noah played online. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if the best game had no screen?",
+    "lines": [
+     {
+      "text": "WHAT IF THE BEST GAME",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*HAD NO SCREEN?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "hold_ball",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, the whole street played football in the park.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "GOAL!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "stand",
+      "x": 300,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "hold_ball",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "His mother called him for dinner three times. Nobody wanted to stop.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 640,
+      "dir": -1
+     }
+    ],
+    "narration": "Muddy knees, best friends, and laughing until dark.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Noah's friends live two streets away. They only meet online.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 540,
+      "dir": -1,
+      "glass": [
+       0.4,
+       0.15
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "His new football sits in the corner. Never kicked once.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 360,
+      "dir": 1,
+      "tag": "SAT: FOOTBALL",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "x": 660,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad texted the parents and put it in the calendar: Saturday football.",
+    "era": "then",
+    "turn": true
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "hold_ball",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "Eight kids showed up. Nobody wanted to go home.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ],
+    "era": "then"
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Noah understood: the best games happen when someone plans them.",
+    "calc": {
+     "text": [
+      "1 HOUR A DAY",
+      "*OUTSIDE*"
+     ],
+     "to": 365,
+     "suffix": " HOURS",
+     "note": "OF PLAY, EVERY YEAR"
+    }
+   }
+  ]
+ }
+}
