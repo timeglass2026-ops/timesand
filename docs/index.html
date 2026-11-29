@@ -352,6 +352,9 @@ $("#make").onclick = async e => { if (!confirmMake()) return; e.target.disabled=
 function confirmMake(){ const b=$("#make"); if (b.dataset.sure) { delete b.dataset.sure; b.textContent="▶ Gyártás"; return true } b.dataset.sure=1; b.textContent="Biztos? Még egyszer"; setTimeout(()=>{ delete b.dataset.sure; b.textContent="▶ Gyártás" }, 4000); return false }
 const th = store.get("hs_theme"); if (th) document.documentElement.dataset.theme = th;
 const typing = () => [...document.querySelectorAll("textarea")].some(t=>t.value.trim() || t===document.activeElement);
+// coming back to the app (phone unlock, app switch): fetch fresh data, the installed app is never reloaded otherwise
+let LAST_LOAD = Date.now();
+document.addEventListener("visibilitychange", ()=>{ if (document.visibilityState==="visible" && TOKEN && Date.now()-LAST_LOAD > 30000 && !typing()) { LAST_LOAD = Date.now(); load() } });
 setInterval(()=>{ if (TOKEN && document.visibilityState==="visible" && TAB!=="settings" && !typing()) load() }, 120000);
 if (new URLSearchParams(location.search).has("demo")) demo(); else TOKEN && REPO ? load() : showLogin();
 function demo(){
