@@ -1,11 +1,11 @@
 {
  "stock": 18,
- "checked": "2026-11-29T06:07:57",
+ "checked": "2026-11-29T11:36:06",
  "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
-   "status": "pending",
+   "status": "rerender",
    "title": "The phone hourglass",
    "caption": "What if your phone showed the time it takes from you?",
    "hashtags": [
@@ -17,13 +17,14 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v1.mp4",
+   "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
    "created": "2026-11-29T06:03:54",
    "updated": "2026-11-29T06:03:57",
    "duration": 36.9
   },
   {
    "key": "2026-11-29-2",
-   "status": "pending",
+   "status": "rerender",
    "title": "The last bedtime story",
    "caption": "Nobody tells you which story is the last one.",
    "hashtags": [
@@ -35,13 +36,14 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v1.mp4",
+   "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
    "created": "2026-11-29T06:05:51",
    "updated": "2026-11-29T06:05:53",
    "duration": 38.5
   },
   {
    "key": "2026-11-29-3",
-   "status": "pending",
+   "status": "rerender",
    "title": "Paid in time",
    "caption": "What if overtime was paid in time, not money?",
    "hashtags": [
@@ -53,6 +55,7 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v1.mp4",
+   "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
    "created": "2026-11-29T06:07:54",
    "updated": "2026-11-29T06:07:55",
    "duration": 39.6

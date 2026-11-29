@@ -294,12 +294,13 @@
    }
   ]
  },
- "duration": 38.5,
+ "duration": 39.3,
  "key": "2026-11-29-2",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-11-29T06:05:51",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v1.mp4",
- "updated": "2026-11-29T06:05:53",
- "note": "Új változat: a fordulópont most egy naptárbejegyzés."
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v2.mp4",
+ "updated": "2026-11-29T11:38:48",
+ "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
+ "last_feedback": null
 }
