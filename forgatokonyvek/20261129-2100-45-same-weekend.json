@@ -1,0 +1,163 @@
+{
+ "title": "Same weekend. Who used it?",
+ "caption": "Two free days every week. Most of us lose them to the couch and the phone.",
+ "hashtags": [
+  "timeglass",
+  "time",
+  "weekend",
+  "productivity",
+  "family"
+ ],
+ "format": "allegory",
+ "script": {
+  "format": "allegory",
+  "end_card": false,
+  "race": {
+   "dir": "up",
+   "family": [
+    "FRIENDS",
+    "FAMILY",
+    "MEMORIES"
+   ],
+   "runners": [
+    {
+     "label": "SLEPT IN",
+     "stop": 0.06,
+     "distraction": "sleep"
+    },
+    {
+     "label": "BINGE WATCHED",
+     "stop": 0.3,
+     "distraction": "phone"
+    },
+    {
+     "label": "WORK EMAILS",
+     "stop": 0.55,
+     "distraction": "desk"
+    },
+    {
+     "label": "PLANNED SAT",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "race",
+    "duration": 3.2,
+    "p": [
+     0.0,
+     0.08
+    ],
+    "title": [
+     "SAME WEEKEND.",
+     "*WHO USED IT?*"
+    ],
+    "caption": [
+     {
+      "text": "104 FREE DAYS A YEAR.",
+      "at": 1.2,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.0,
+    "p": [
+     0.08,
+     0.4
+    ],
+    "caption": [
+     {
+      "text": "SLEPT IN NEVER GOT UP.",
+      "at": 1.2,
+      "y": 300
+     },
+     {
+      "text": "ONE MORE EPISODE. THEN 6.",
+      "at": 3.2,
+      "y": 300
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 3.8,
+    "p": [
+     0.4,
+     0.55
+    ],
+    "tapes": [
+     {
+      "text": "I DESERVE A BREAK",
+      "at": 0.3
+     },
+     {
+      "text": "JUST ONE EMAIL",
+      "at": 1.2
+     },
+     {
+      "text": "NEXT WEEKEND",
+      "at": 2.1
+     }
+    ]
+   },
+   {
+    "type": "define",
+    "duration": 4.6,
+    "word": "weekend",
+    "phon": "/ˈwiːk.end/",
+    "kind": "noun",
+    "text": "Two free days you get 52 times a year. Gone by Monday, unless you plan them.",
+    "line": "ONE PLAN. ONE GREAT SATURDAY."
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "PLAN",
+     "THE",
+     "*SATURDAY.*"
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.4,
+    "p": [
+     0.55,
+     0.97
+    ],
+    "zoom": [
+     1.0,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "MONDAY CAME FOR THEM ALL.",
+      "at": 1.6,
+      "y": 300
+     },
+     {
+      "text": "PLANNED SAT MADE A MEMORY.",
+      "at": 3.4,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "goal",
+    "duration": 6.0,
+    "punch": [
+     "YOU DON'T HAVE MORE TIME.",
+     "*YOU HAVE A PLAN.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

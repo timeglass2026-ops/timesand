@@ -1,0 +1,158 @@
+{
+ "title": "Same paycheck. Three choices.",
+ "caption": "One spent it. One saved it. One invested it. Same pay, very different life.",
+ "hashtags": [
+  "timeglass",
+  "money",
+  "investing",
+  "saving",
+  "personalfinance"
+ ],
+ "format": "allegory",
+ "script": {
+  "format": "allegory",
+  "end_card": false,
+  "race": {
+   "dir": "up",
+   "family": [
+    "FREEDOM",
+    "FAMILY",
+    "TIME"
+   ],
+   "runners": [
+    {
+     "label": "SPENT IT",
+     "stop": 0.18,
+     "distraction": "bags"
+    },
+    {
+     "label": "SAVED IT",
+     "stop": 0.62,
+     "distraction": "tired"
+    },
+    {
+     "label": "INVESTED IT",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "race",
+    "duration": 3.2,
+    "p": [
+     0.0,
+     0.08
+    ],
+    "title": [
+     "SAME PAYCHECK.",
+     "*THREE CHOICES.*"
+    ],
+    "caption": [
+     {
+      "text": "$200 A MONTH. 30 YEARS.",
+      "at": 1.2,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.0,
+    "p": [
+     0.08,
+     0.4
+    ],
+    "caption": [
+     {
+      "text": "SPENT IT STOPPED FIRST.",
+      "at": 1.2,
+      "y": 300
+     },
+     {
+      "text": "NEW SHOES. EMPTY ACCOUNT.",
+      "at": 3.2,
+      "y": 300
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 3.8,
+    "p": [
+     0.4,
+     0.55
+    ],
+    "tapes": [
+     {
+      "text": "IT'S TOO RISKY",
+      "at": 0.3
+     },
+     {
+      "text": "I'LL DO IT LATER",
+      "at": 1.2
+     },
+     {
+      "text": "SAVING IS ENOUGH",
+      "at": 2.1
+     }
+    ]
+   },
+   {
+    "type": "define",
+    "duration": 4.6,
+    "word": "invest",
+    "phon": "/ɪnˈvest/",
+    "kind": "verb",
+    "text": "To put your money to work, so it can grow while you live your life. Slowly. Over years.",
+    "line": "EXAMPLE: 7% A YEAR, NOT PROMISED."
+   },
+   {
+    "type": "big",
+    "duration": 3.0,
+    "words": [
+     "$0.",
+     "$72,000.",
+     "*$244,000.*"
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.4,
+    "p": [
+     0.55,
+     0.97
+    ],
+    "zoom": [
+     1.0,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "SAVED IT: $72,000.",
+      "at": 1.6,
+      "y": 300
+     },
+     {
+      "text": "INVESTED IT: ~$244,000.",
+      "at": 3.4,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "goal",
+    "duration": 6.0,
+    "punch": [
+     "TIME IS THE INVESTOR'S",
+     "*BEST FRIEND.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

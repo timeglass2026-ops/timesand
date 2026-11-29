@@ -100,6 +100,9 @@ optional `lag` for a late starter, `family` = 3 short labels at the goal). Scene
 -> `define` (a dictionary word, phonetic, short definition, one accent `line`) -> `big` (2-3 huge words) -> a race
 with `"zoom": [1.0, 0.5]` ("THEY ALL STOPPED.") -> `goal` with 2 `punch` lines and the slogan. 24-40 s. Models:
 `forgatokonyvek/*-four-ladders.json` and `*-the-early-climb.json`; vary the traits, the goal and the punchline.
+Owner 2026-11-29 20:51: allegories are also the COMPARISON videos: time (who uses the same evening/weekend well vs
+who doesn't, hero PLANNED IT) and money (SPENT IT / SAVED IT / INVESTED IT, hero is always the investor: we recommend
+investing; numbers must be checked, example rate stated, e.g. `*-spend-save-invest.json`).
 Money allegories follow the money rules above (no numbers needed, no promises, no products).
 The series prepares the audience for a future time-planner and calendar app, so planning must look easy and rewarding,
 but NEVER name, show or sell an app. The ending should answer the hook.

@@ -1,0 +1,163 @@
+{
+ "title": "$300 a month. Three people.",
+ "caption": "Three friends. The same $300 every month. Twenty years later only one is free.",
+ "hashtags": [
+  "timeglass",
+  "money",
+  "investing",
+  "startearly",
+  "wealth"
+ ],
+ "format": "allegory",
+ "script": {
+  "format": "allegory",
+  "end_card": false,
+  "race": {
+   "dir": "up",
+   "family": [
+    "FREEDOM",
+    "HOME",
+    "TIME"
+   ],
+   "runners": [
+    {
+     "label": "SPENT IT ALL",
+     "stop": 0.12,
+     "distraction": "bags"
+    },
+    {
+     "label": "UNDER THE BED",
+     "stop": 0.5,
+     "distraction": "sleep"
+    },
+    {
+     "label": "INVESTED $300",
+     "hero": true
+    },
+    {
+     "label": "MAYBE NEXT YEAR",
+     "stop": 0.04,
+     "distraction": "phone"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "race",
+    "duration": 3.2,
+    "p": [
+     0.0,
+     0.08
+    ],
+    "title": [
+     "$300 A MONTH.",
+     "*THREE FRIENDS.*"
+    ],
+    "caption": [
+     {
+      "text": "ONLY ONE GOT FREE.",
+      "at": 1.2,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.0,
+    "p": [
+     0.08,
+     0.38
+    ],
+    "caption": [
+     {
+      "text": "MAYBE NEXT YEAR NEVER LEFT.",
+      "at": 1.0,
+      "y": 300
+     },
+     {
+      "text": "SPENT IT ALL WENT SHOPPING.",
+      "at": 3.0,
+      "y": 300
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 3.8,
+    "p": [
+     0.38,
+     0.52
+    ],
+    "tapes": [
+     {
+      "text": "CASH IS SAFER",
+      "at": 0.3
+     },
+     {
+      "text": "I DON'T GET IT",
+      "at": 1.2
+     },
+     {
+      "text": "IT'S ONLY $300",
+      "at": 2.1
+     }
+    ]
+   },
+   {
+    "type": "define",
+    "duration": 4.6,
+    "word": "time in the market",
+    "phon": "/taɪm/",
+    "kind": "noun",
+    "text": "The years your money stays invested. The longer it stays, the more it can grow.",
+    "line": "START SMALL. START EARLY."
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "EVERY",
+     "SINGLE",
+     "*MONTH.*"
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.4,
+    "p": [
+     0.52,
+     0.97
+    ],
+    "zoom": [
+     1.0,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "THE BED MONEY FELL ASLEEP.",
+      "at": 1.6,
+      "y": 300
+     },
+     {
+      "text": "$300 KEPT CLIMBING.",
+      "at": 3.4,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "goal",
+    "duration": 6.0,
+    "punch": [
+     "SAME MONEY.",
+     "*DIFFERENT CHOICE.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}
