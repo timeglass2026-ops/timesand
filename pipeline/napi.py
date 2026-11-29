@@ -77,7 +77,7 @@ def notify(text):
         github.notify(text)
 
 
-INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "when", "published", "errors",
+INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
                 "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration")
 
 
@@ -116,6 +116,11 @@ def offer(it, mp4):
     if ON_GITHUB:
         import github
         it["video_url"] = github.upload_video(mp4, name)
+        try:  # playable copy for the dashboard (iPhone); posting does not depend on it
+            it["video_sha"] = github.store_for_player(mp4, name, keep=player_keep() | {name})
+        except Exception as e:
+            print("lejátszható másolat kihagyva:", e)
+            it.pop("video_sha", None)
     else:
         it["video_url"] = mp4  # local test
     it["status"] = "pending"
@@ -123,6 +128,13 @@ def offer(it, mp4):
     save_item(it)
     if AUTO:
         approve(it)
+
+
+def player_keep():
+    """Video files the dashboard still shows: everything not rejected from the last 21 days."""
+    limit = (now() - dt.timedelta(days=21)).date().isoformat()
+    return {f"{i['key']}-v{i.get('version', 1)}.mp4" for i in items()
+            if i.get("status") != "rejected" and i.get("key", "") >= limit}
 
 
 # ---------------------------------------------------------------- scheduling and publishing

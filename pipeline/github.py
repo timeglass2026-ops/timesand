@@ -89,6 +89,37 @@ def upload_video(path, name):
         return _ok(r, "upload")["browser_download_url"]
 
 
+FILES_BRANCH = "videofajlok"
+
+
+def store_for_player(path, name, keep=()):
+    """Also store the MP4 as a git blob on a separate branch that holds only the videos still needed.
+    Release downloads are 'application/octet-stream' attachments, which iPhones refuse to play; the dashboard
+    loads this blob through the GitHub API instead and plays it as video/mp4. Returns the blob sha.
+    The branch always gets one parentless commit, so old videos don't pile up in the history."""
+    import base64
+    with open(path, "rb") as f:
+        b = _ok(_req("post", f"{API}/repos/{repo()}/git/blobs", headers=_h(), timeout=600,
+                     json={"content": base64.b64encode(f.read()).decode(), "encoding": "base64"}), "blob")["sha"]
+    entries = []
+    r = _req("get", f"{API}/repos/{repo()}/git/ref/heads/{FILES_BRANCH}", headers=_h(), timeout=60)
+    exists = r.status_code == 200
+    if exists:
+        commit = _ok(_req("get", r.json()["object"]["url"], headers=_h(), timeout=60), "commit")
+        tree = _ok(_req("get", commit["tree"]["url"], headers=_h(), timeout=60), "tree")
+        entries = [{"path": e["path"], "mode": "100644", "type": "blob", "sha": e["sha"]}
+                   for e in tree.get("tree", []) if e["type"] == "blob" and e["path"] in set(keep) and e["path"] != name]
+    entries.append({"path": name, "mode": "100644", "type": "blob", "sha": b})
+    t = _ok(_req("post", f"{API}/repos/{repo()}/git/trees", headers=_h(), timeout=60, json={"tree": entries}), "tree")["sha"]
+    c = _ok(_req("post", f"{API}/repos/{repo()}/git/commits", headers=_h(), timeout=60,
+                 json={"message": f"Videófájlok a pulthoz ({len(entries)} db)", "tree": t, "parents": []}), "commit")["sha"]
+    if exists:
+        _ok(_req("patch", f"{API}/repos/{repo()}/git/refs/heads/{FILES_BRANCH}", headers=_h(), timeout=60, json={"sha": c, "force": True}), "ref")
+    else:
+        _ok(_req("post", f"{API}/repos/{repo()}/git/refs", headers=_h(), timeout=60, json={"ref": f"refs/heads/{FILES_BRANCH}", "sha": c}), "ref")
+    return b
+
+
 def cleanup(days=21, keep=()):
     """Delete video files older than `days`, except the ones still waiting to be posted (`keep`)."""
     rel = dict(_release()); rel["assets"] = _assets(rel["id"]); limit = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)

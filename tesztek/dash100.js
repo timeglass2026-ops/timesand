@@ -19,6 +19,7 @@ function world() {
     const v = { key, status: st, title: pick(NASTY), caption: rnd() < 0.1 ? '' : 'What if your phone showed the time it takes from you? <script>window.__xss=2</script>',
       hashtags: rnd() < 0.1 ? [] : ['whatif', '#family', 'time left'], version: 1 + Math.floor(rnd() * 3), video_url: 'http://site.test/v.mp4',
       updated: `2026-11-28T0${Math.floor(rnd() * 9)}:00:00`, duration: 34.2 };
+    if (rnd() < 0.7) v.video_sha = 'abc' + i;
     if (st === 'approved' || st === 'posted') v.when = `2026-11-${20 + i}T08:00:00`;
     if (st === 'posted') v.published = rnd() < 0.5 ? {} : { youtube: 'https://youtube.com/shorts/x', instagram: 'javascript:window.__xss=3' };
     if (st === 'revise') v.feedback = 'legyen <b>boldogabb</b>';
@@ -62,6 +63,7 @@ async function persona(browser, i) {
       puts.push({ path: cm[1], prev, next }); files[cm[1]] = next; sha++;
       return r.fulfill({ json: { content: { sha: 'S' + sha } } });
     }
+    if (u.pathname.includes('/git/blobs/')) return r.fulfill({ status: 200, contentType: 'application/vnd.github.raw+json', body: Buffer.alloc(2000) });
     if (u.pathname.endsWith('/dispatches')) return net.noActions ? r.fulfill({ status: 403, json: { message: 'Resource not accessible by personal access token' } }) : r.fulfill({ status: 204, body: '' });
     r.fulfill({ status: 404, json: { message: 'Not Found' } });
   });
@@ -76,7 +78,7 @@ async function persona(browser, i) {
   try { await p.waitForSelector('#tabs button', { timeout: 15000 }) } catch (e) { if (!net.fail) problems.push('dashboard did not load'); await ctx.close(); return { problems, puts, dev, net } }
   const steps = 6 + Math.floor(rnd() * 10);
   for (let s = 0; s < steps; s++) {
-    const a = pick(['tab', 'tab', 'ok', 'ok', 'no', 'edit', 'edit', 'undo', 'copy', 'settings', 'theme', 'refresh', 'make', 'emptyedit']);
+    const a = pick(['tab', 'tab', 'ok', 'ok', 'no', 'edit', 'edit', 'undo', 'copy', 'settings', 'theme', 'refresh', 'make', 'emptyedit', 'play', 'save']);
     try {
       if (a === 'tab') await p.click(`[data-tab=${pick(['pending', 'edit', 'approved', 'posted', 'rejected', 'settings'])}]`, { timeout: 3000 });
       else if (a === 'refresh') await p.click('#refresh');
@@ -88,7 +90,7 @@ async function persona(browser, i) {
         await p.selectOption('#s-count', String(1 + Math.floor(rnd() * 6))); if (rnd() < 0.3) await p.click('#s-auto');
         await p.click('#s-save');
       } else {
-        const tab = { ok: 'pending', no: 'pending', edit: 'pending', emptyedit: 'pending', copy: pick(['approved', 'posted']), undo: pick(['approved', 'rejected', 'edit']) }[a];
+        const tab = { ok: 'pending', no: 'pending', edit: 'pending', emptyedit: 'pending', play: 'pending', save: pick(['approved', 'posted']), copy: pick(['approved', 'posted']), undo: pick(['approved', 'rejected', 'edit']) }[a];
         await p.click(`[data-tab=${tab}]`);
         const btns = await p.$$(a === 'emptyedit' || a === 'edit' ? '[data-act=showedit]' : `[data-act=${a}]`);
         if (!btns.length) continue;
