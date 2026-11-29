@@ -33,6 +33,13 @@ or filling `green` for a good-news story), 2 big top `lines` that appear at `"at
 one in `*accent*`), and a 4-10 word shock or curiosity narration that is NOT a question (e.g. "This was the last bedtime
 story. He didn't know."). The "What if..." question comes right after it as scene 2. The ending should answer the hook,
 so the viewer feels the loop close. Look at the `"hook": true` scenes in `forgatokonyvek/` for models.
+**Every story has one TURNING POINT** in its second half, marked `"turn": true`: the moment a small planning act changes
+everything (he writes it in his calendar, blocks the time, plans tomorrow in five minutes, puts "Sunday: Dad" in the
+calendar). Show the calendar entry as a green actor `tag` over his head (`"tag": "SUN: DAD", "tag_color": "green"`, max 14
+characters), and let the hourglass start filling `green` from there. The series prepares the audience for a future
+time-saving planner and calendar app, so planning must look easy and rewarding, but NEVER name, show or sell an app.
+Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the
+viewer feels, and a twist they did not see coming.
 Light follows emotion: happy moments (together, playing, showing up) in the bright day sets (park_day, beach_day, garden_day, living_day); sad, phone and work beats in the dark/dusk sets.
 Themes: work and phone vs. family, regrets and what he does NOT regret, how a little planning gives back time.
 Warm, simple so everyone understands, never preachy, never selling.

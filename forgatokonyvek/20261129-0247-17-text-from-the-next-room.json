@@ -226,10 +226,13 @@
        0.3,
        0.8
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "tag": "8PM: NO PHONE",
+      "tag_color": "green"
      }
     ],
-    "narration": "He left the phone downstairs. They talked for hours."
+    "narration": "He left the phone downstairs and blocked their evenings: phone-free.",
+    "turn": true
    },
    {
     "type": "cine",

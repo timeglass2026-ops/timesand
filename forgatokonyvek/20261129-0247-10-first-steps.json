@@ -195,7 +195,9 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 420
+      "x": 420,
+      "tag": "6PM: HOME",
+      "tag_color": "green"
      },
      {
       "who": "child",
@@ -204,7 +206,8 @@
       "x": 640
      }
     ],
-    "narration": "That night, he made a promise. No more missed firsts."
+    "narration": "That night, he blocked every evening in his calendar: home by six.",
+    "turn": true
    },
    {
     "type": "cine",

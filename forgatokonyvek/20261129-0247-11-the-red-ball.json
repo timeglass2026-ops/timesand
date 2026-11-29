@@ -214,7 +214,9 @@
       "action": "stand",
       "dir": 1,
       "x": 380,
-      "hold": "ball"
+      "hold": "ball",
+      "tag": "SUN: CATCH",
+      "tag_color": "green"
      },
      {
       "who": "teen",
@@ -228,7 +230,8 @@
       "glass_color": "green"
      }
     ],
-    "narration": "He took the ball to his son's room and asked: catch?"
+    "narration": "He wrote one line in his calendar: Sunday, catch with Max.",
+    "turn": true
    },
    {
     "type": "cine",

@@ -180,10 +180,13 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 540
+      "x": 540,
+      "tag": "SAT: ELLA",
+      "tag_color": "green"
      }
     ],
-    "narration": "His boss offered weekend shifts. Good money. He said no."
+    "narration": "His boss offered weekend shifts. His calendar said: Saturday, Ella.",
+    "turn": true
    },
    {
     "type": "cine",

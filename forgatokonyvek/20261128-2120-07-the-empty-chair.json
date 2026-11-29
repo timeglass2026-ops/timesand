@@ -223,7 +223,9 @@
        0.3,
        0.8
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "tag": "6PM: DINNER",
+      "tag_color": "green"
      },
      {
       "who": "child",
@@ -232,7 +234,8 @@
       "x": 780
      }
     ],
-    "narration": "The next day, he closed the laptop at six."
+    "narration": "The next day, he put dinner in his calendar. Six, every night.",
+    "turn": true
    },
    {
     "type": "cine",

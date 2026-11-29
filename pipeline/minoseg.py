@@ -8,7 +8,11 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
    already visible (almost empty, red), the narration is a short shock/curiosity line, not a question yet.
 2. The "What if..." question comes right after, as scene 2.
 3. Fast: every scene short, 9-12 scenes, 30-45 s in total.
-4. One happy bright-day scene (the turn), and a final scene with big lines (the lesson).
+4. One TURNING POINT ("turn": true) in the second half: a small planning act (a calendar entry, blocked time,
+   tomorrow planned in five minutes) changes everything, shown as a green tag over his head ("SUN: DAD").
+   This is what the future time-planner/calendar app will offer, so the videos prepare the audience for it,
+   without ever naming or selling an app.
+5. One happy bright-day scene, and a final scene with big lines (the lesson).
 """
 import json, re, sys
 
@@ -53,6 +57,17 @@ def problems(v):
         out.append(f"{total} narration words in total (want 60-125, about 30-45 s)")
     if not any(x.get("set") in DAY for x in sc):
         out.append("no bright day scene for the happy turn")
+    turns = [x for x in sc if x.get("turn")]
+    if len(turns) != 1:
+        out.append(f"mark exactly one turning point scene with \"turn\": true (found {len(turns)})")
+    else:
+        t = turns[0]
+        if sc.index(t) < len(sc) // 2 - 1:
+            out.append("turning point comes too early (put it in the second half)")
+        if not re.search(r"calendar|plan|schedul|block|wrote it|write it|put it", (t.get("narration") or "").lower()):
+            out.append("turning point: the change must come from a small planning act (calendar, plan, blocked time)")
+        if not any(a.get("tag") and a.get("tag_color") == "green" for a in t.get("actors", [])):
+            out.append("turning point: show the calendar entry as a green actor tag, e.g. \"SUN: DAD\"")
     if not sc[-1].get("lines"):
         out.append("last scene: put the lesson in big lines")
     if not 4 <= len(v.get("hashtags", [])) <= 6:

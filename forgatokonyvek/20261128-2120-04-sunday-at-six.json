@@ -221,10 +221,13 @@
       "dir": -1,
       "x": 560,
       "glass": 0.9,
-      "glass_color": "green"
+      "glass_color": "green",
+      "tag": "SUN 6PM: DAD",
+      "tag_color": "green"
      }
     ],
-    "narration": "Today, Peter is old. His son calls every Sunday at six."
+    "narration": "Today, Peter is old. Sunday at six is in his son's calendar.",
+    "turn": true
    },
    {
     "type": "cine",

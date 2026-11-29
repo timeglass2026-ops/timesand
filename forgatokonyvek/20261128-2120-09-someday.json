@@ -250,10 +250,13 @@
       "who": "grandpa",
       "action": "stand_cane",
       "dir": 1,
-      "x": 400
+      "x": 400,
+      "tag": "TODAY: DANCE",
+      "tag_color": "green"
      }
     ],
-    "narration": "Someday is not a date. Do it now."
+    "narration": "Someday is not a date. Put it in the calendar. Today.",
+    "turn": true
    }
   ]
  }

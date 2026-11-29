@@ -190,10 +190,13 @@
       "dir": 1,
       "to": 560,
       "walk_time": 2.2,
-      "from": -330
+      "from": -330,
+      "tag": "SUN: DAD",
+      "tag_color": "green"
      }
     ],
-    "narration": "So he started driving there every Sunday."
+    "narration": "So Ben put his dad in his calendar. Every single Sunday.",
+    "turn": true
    },
    {
     "type": "cine",

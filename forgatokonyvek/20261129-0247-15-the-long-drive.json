@@ -160,10 +160,13 @@
       "who": "dad",
       "action": "sit_desk",
       "dir": 1,
-      "x": 330
+      "x": 330,
+      "tag": "HOME: TUE, THU",
+      "tag_color": "green"
      }
     ],
-    "narration": "One night, he did something simple. He made a plan."
+    "narration": "One night, he planned his week in the calendar. Differently.",
+    "turn": true
    },
    {
     "type": "cine",

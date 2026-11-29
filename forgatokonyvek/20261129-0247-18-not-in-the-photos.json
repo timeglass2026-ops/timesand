@@ -203,7 +203,9 @@
       "who": "grandpa",
       "action": "stand_cane",
       "dir": 1,
-      "x": 400
+      "x": 400,
+      "tag": "SAT: PHOTOS",
+      "tag_color": "green"
      },
      {
       "who": "child",
@@ -212,7 +214,8 @@
       "x": 640
      }
     ],
-    "narration": "So Henry called his grandkids: come on Saturday. Bring a camera."
+    "narration": "So Henry put it in the calendar: Saturday, grandkids, camera.",
+    "turn": true
    },
    {
     "type": "cine",

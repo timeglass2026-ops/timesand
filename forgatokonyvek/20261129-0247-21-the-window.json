@@ -197,7 +197,9 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 380
+      "x": 380,
+      "tag": "7AM: JACK",
+      "tag_color": "green"
      },
      {
       "who": "teen",
@@ -213,7 +215,8 @@
       "at": 0.6
      }
     ],
-    "narration": "So Luke knocked on his door: breakfast together tomorrow?"
+    "narration": "So Luke put it in his calendar: breakfast with Jack, seven.",
+    "turn": true
    },
    {
     "type": "cine",

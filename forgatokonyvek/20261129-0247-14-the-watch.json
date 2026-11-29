@@ -211,7 +211,9 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 380
+      "x": 380,
+      "tag": "SUN: FISHING",
+      "tag_color": "green"
      },
      {
       "who": "child",
@@ -225,7 +227,8 @@
       "glass_color": "green"
      }
     ],
-    "narration": "Now, every Sunday, Adam takes his own son fishing."
+    "narration": "Now Sunday mornings are in Adam's calendar: fishing with his son.",
+    "turn": true
    },
    {
     "type": "cine",

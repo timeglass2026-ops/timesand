@@ -156,10 +156,13 @@
       "who": "dad",
       "action": "sit_armchair",
       "dir": -1,
-      "x": 560
+      "x": 560,
+      "tag": "PLAN: 5 MIN",
+      "tag_color": "green"
      }
     ],
-    "narration": "So John wrote tomorrow on paper. Five minutes."
+    "narration": "So John planned tomorrow in his calendar. Just five minutes.",
+    "turn": true
    },
    {
     "type": "cine",

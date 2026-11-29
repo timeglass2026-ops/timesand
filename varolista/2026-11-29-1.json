@@ -255,10 +255,13 @@
        0.35,
        0.7
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "tag": "6-8PM: PLAY",
+      "tag_color": "green"
      }
     ],
-    "narration": "Mark put the phone in a drawer and went outside."
+    "narration": "Mark wrote it in his calendar: six to eight, phone off.",
+    "turn": true
    },
    {
     "type": "cine",
@@ -309,8 +312,9 @@
  "duration": 36.9,
  "key": "2026-11-29-1",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:03:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v1.mp4",
- "updated": "2026-11-29T06:03:57"
+ "updated": "2026-11-29T06:03:57",
+ "note": "Új változat: a fordulópont most egy naptárbejegyzés."
 }

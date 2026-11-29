@@ -200,7 +200,9 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 380
+      "x": 380,
+      "tag": "FAMILY FIRST",
+      "tag_color": "green"
      },
      {
       "who": "child",
@@ -214,7 +216,8 @@
       "glass_color": "green"
      }
     ],
-    "narration": "Bike rides. Birthday cakes. Bedtime stories. He was there."
+    "narration": "His calendar filled up with bike rides, birthdays and bedtime stories.",
+    "turn": true
    },
    {
     "type": "cine",

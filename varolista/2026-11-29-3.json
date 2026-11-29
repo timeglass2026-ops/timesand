@@ -211,10 +211,13 @@
       "who": "dad",
       "action": "stand",
       "dir": -1,
-      "x": 820
+      "x": 820,
+      "tag": "5PM: HER PLAY",
+      "tag_color": "green"
      }
     ],
-    "narration": "So David left at five. Just in time for her school play."
+    "narration": "So David put her play in his calendar. And left at five.",
+    "turn": true
    },
    {
     "type": "cine",
@@ -265,8 +268,9 @@
  "duration": 39.6,
  "key": "2026-11-29-3",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:07:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v1.mp4",
- "updated": "2026-11-29T06:07:55"
+ "updated": "2026-11-29T06:07:55",
+ "note": "Új változat: a fordulópont most egy naptárbejegyzés."
 }

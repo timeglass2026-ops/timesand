@@ -256,10 +256,13 @@
       "who": "child",
       "action": "stand",
       "dir": 1,
-      "x": 320
+      "x": 320,
+      "tag": "8PM: STORY",
+      "tag_color": "green"
      }
     ],
-    "narration": "This time, he finished every single one."
+    "narration": "This time it went in his calendar. Eight o'clock: story.",
+    "turn": true
    },
    {
     "type": "cine",
@@ -294,8 +297,9 @@
  "duration": 38.5,
  "key": "2026-11-29-2",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:05:51",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v1.mp4",
- "updated": "2026-11-29T06:05:53"
+ "updated": "2026-11-29T06:05:53",
+ "note": "Új változat: a fordulópont most egy naptárbejegyzés."
 }

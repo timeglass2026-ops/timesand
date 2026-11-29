@@ -196,7 +196,9 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 420
+      "x": 420,
+      "tag": "JULY: THE SEA",
+      "tag_color": "green"
      },
      {
       "who": "teen",
@@ -210,7 +212,8 @@
       "glass_color": "green"
      }
     ],
-    "narration": "That last summer, he finally took her to the sea."
+    "narration": "That year, he wrote it in his calendar first: the sea.",
+    "turn": true
    },
    {
     "type": "cine",

@@ -192,7 +192,9 @@
       "who": "dad",
       "action": "stand",
       "dir": 1,
-      "x": 420
+      "x": 420,
+      "tag": "TODAY: KITE",
+      "tag_color": "green"
      },
      {
       "who": "child",
@@ -208,7 +210,8 @@
       "at": 0.6
      }
     ],
-    "narration": "He took the box down anyway and called: Noah, let's go!"
+    "narration": "He cleared his afternoon in the calendar and called: Noah, let's go!",
+    "turn": true
    },
    {
     "type": "cine",

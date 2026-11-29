@@ -185,10 +185,13 @@
       "who": "dad",
       "action": "sit_desk",
       "dir": 1,
-      "x": 330
+      "x": 330,
+      "tag": "TUE: EMMA",
+      "tag_color": "green"
      }
     ],
-    "narration": "The next morning, he opened his calendar and typed: Emma."
+    "narration": "The next morning, he opened his calendar and typed: Emma.",
+    "turn": true
    },
    {
     "type": "cine",
