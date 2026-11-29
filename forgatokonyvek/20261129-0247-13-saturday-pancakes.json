@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Leo told his grandson why Saturdays smell like pancakes.",
+    "narration": "Grandpa Leo told his grandson why young Leo loved Saturday pancakes.",
     "part": "open"
    },
    {
@@ -188,7 +188,18 @@
       "dir": 1,
       "x": 540,
       "tag": "SAT: ELLA",
-      "tag_color": "green"
+      "tag_color": "green",
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       156
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "His boss offered weekend shifts. His calendar said: Saturday, Ella.",

@@ -36,7 +36,7 @@ story. He didn't know."). The hook is the PUNCHLINE / twist of the story, told f
 told his grandson what his phone almost cost him."}`: grandpa (an all-black silhouette: clothes, beard, everything) rocks
 in his rocking chair by a big sunset window and tells his grandchild, who sits on the floor and looks up at him. A thought
 cloud rises from his head and grows into the story. The engine draws all of it; give only a 6-12 word narration that
-names Grandpa and the grandchild. The "What if..." question comes right after it as scene 3, the first scene inside the
+names Grandpa and the grandchild and makes clear the story is about his own younger self. The "What if..." question comes right after it as scene 3, the first scene inside the
 cloud. **The LAST scene is always the closing telling scene** `{"type": "tell", "part": "end", "duration": 3.5,
 "narration": "His grandson understood: plan time to play. They won't ask forever.", "lines": [{"text": "THEY WON'T",
 "at": 1.0}, {"text": "*ASK FOREVER.*", "at": 1.5}], "lines_y": 400}`: the story shrinks back into the cloud, we are back
@@ -46,7 +46,11 @@ so the viewer feels the loop close. Look at the `"hook": true` scenes in `forgat
 **Every story has one TURNING POINT** in its second half, marked `"turn": true`: the moment a small planning act changes
 everything (he writes it in his calendar, blocks the time, plans tomorrow in five minutes, puts "Sunday: Dad" in the
 calendar). Show the calendar entry as a green actor `tag` over his head (`"tag": "SUN: DAD", "tag_color": "green"`, max 14
-characters), and let the hourglass start filling `green` from there. The series prepares the audience for a future
+characters), and let the hourglass start filling `green` from there. **The green hourglass in the turn scene shows a
+number counting up: the hours the plan wins** (`"glass": [0.3, 0.9], "glass_color": "green", "glass_count": [0, 365],
+"glass_suffix": " H", "glass_note": "A YEAR"`), so viewers see how effective a little planning is. The numbers must add
+up (dinner 1 h every night = 365 h a year; a 2 h Sunday visit = 104 h a year). The young protagonist is ALWAYS grandpa
+himself when he was young: the telling scene says so ("Grandpa Mark told his grandson about young Mark and his phone."). The series prepares the audience for a future
 time-saving planner and calendar app, so planning must look easy and rewarding, but NEVER name, show or sell an app.
 Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the
 viewer feels, and a twist they did not see coming.

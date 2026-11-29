@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Eric told his grandson about the job he turned down.",
+    "narration": "Grandpa Eric told his grandson about the job young Eric turned down.",
     "part": "open"
    },
    {
@@ -219,7 +219,13 @@
        0.5,
        0.9
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       500
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "His calendar filled up with bike rides, birthdays and bedtime stories.",

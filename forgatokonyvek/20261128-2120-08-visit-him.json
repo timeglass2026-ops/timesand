@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Ben told his grandson about his own dad.",
+    "narration": "Grandpa Ben told his grandson about young Ben and his own dad.",
     "part": "open"
    },
    {
@@ -188,7 +188,13 @@
        0.6
       ],
       "glass_color": "green",
-      "from": -150
+      "from": -150,
+      "glass_count": [
+       0,
+       208
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      },
      {
       "who": "dad",

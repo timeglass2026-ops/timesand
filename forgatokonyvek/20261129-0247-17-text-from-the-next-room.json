@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Robert told his grandson about a text from the next room.",
+    "narration": "Grandpa Robert told his grandson about young Robert and a text.",
     "part": "open"
    },
    {
@@ -234,7 +234,13 @@
       ],
       "glass_color": "green",
       "tag": "8PM: NO PHONE",
-      "tag_color": "green"
+      "tag_color": "green",
+      "glass_count": [
+       0,
+       730
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "He left the phone downstairs and blocked their evenings: phone-free.",

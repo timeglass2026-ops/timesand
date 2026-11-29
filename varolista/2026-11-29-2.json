@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his granddaughter about the last bedtime story.",
+    "narration": "Grandpa told his granddaughter about his younger self and the last story.",
     "part": "open"
    },
    {
@@ -256,7 +256,18 @@
       "who": "grandpa",
       "action": "sit_armchair",
       "dir": -1,
-      "x": 560
+      "x": 560,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       122
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      },
      {
       "who": "child",

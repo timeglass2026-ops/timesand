@@ -39,6 +39,7 @@ def script_schema() -> dict:
         "from": _num(), "to": _num(), "walk_time": _num(), "at": _num(),
         "hold": {"type": "string", "enum": ["ball"]},
         "tag": _str(), "count": {"type": "array", "items": _num()}, "tag_suffix": _str(),
+        "glass_count": {"type": "array", "items": _num()}, "glass_suffix": _str(), "glass_note": _str(),
         "tag_color": {"type": "string", "enum": ["gold", "red", "green"]},
     }}
     bubble = {"type": "object", "additionalProperties": False, "required": ["actor", "text", "at"], "properties": {

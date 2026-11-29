@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his granddaughter about Lily's summers.",
+    "narration": "Grandpa told his granddaughter about his younger self, and Lily's summers.",
     "part": "open"
    },
    {
@@ -215,7 +215,13 @@
        0.1,
        0.6
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       168
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "That year, he wrote it in his calendar first: the sea.",

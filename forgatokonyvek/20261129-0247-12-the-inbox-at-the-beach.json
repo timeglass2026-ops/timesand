@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Chris told his grandson about one summer at the sea.",
+    "narration": "Grandpa Chris told his grandson about young Chris at the sea.",
     "part": "open"
    },
    {
@@ -231,7 +231,13 @@
        0.4,
        0.8
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       140
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "Next summer, his calendar said: out of office. He built castles.",

@@ -53,7 +53,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Adam told his grandson about his father's watch.",
+    "narration": "Grandpa Adam told his grandson about young Adam and his father's watch.",
     "part": "open"
    },
    {
@@ -230,7 +230,13 @@
        0.4,
        0.9
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       156
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "Now Sunday mornings are in Adam's calendar: fishing with his son.",

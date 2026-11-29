@@ -16,6 +16,8 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 4. Fast: every scene short, 11-14 scenes, 30-55 s in total.
 5. One TURNING POINT ("turn": true) in the second half: a small planning act (a calendar entry, blocked time,
    tomorrow planned in five minutes) changes everything, shown as a green tag over his head ("SUN: DAD").
+   The green hourglass there shows a NUMBER counting up: the hours the plan wins (e.g. "+365 H / A YEAR"), so the
+   viewer sees how much a little planning gives back. The numbers must add up (1 h every evening = 365 h a year).
    This is what the future time-planner/calendar app will offer, so the videos prepare the audience for it,
    without ever naming or selling an app.
 6. One happy bright-day scene, and a final scene with big lines (the lesson).
@@ -56,8 +58,11 @@ def problems(v):
         out.append("scene 2 must be the hilltop telling scene: {\"type\": \"tell\", \"duration\": 3.0, \"narration\": \"Grandpa ... told his grandson ...\"}")
     elif len(sc) > 1:
         nt = words(sc[1].get("narration"))
-        if not 6 <= nt <= 12 or "grandpa" not in (sc[1].get("narration") or "").lower():
+        n1 = (sc[1].get("narration") or "").lower()
+        if not 6 <= nt <= 12 or "grandpa" not in n1:
             out.append(f"tell scene: narration 6-12 words about Grandpa telling his grandchild (now {nt})")
+        if not re.search(r"young|younger self|when he was", n1):
+            out.append("tell scene: Grandpa tells about HIS OWN younger self (e.g. 'about young Mark and his phone')")
     if len(sc) > 2 and not (sc[2].get("narration") or "").lower().startswith("what if"):
         out.append("scene 3 should be the 'What if...' question")
     if sum(1 for x in sc if x.get("type") == "tell") != 2:
@@ -89,6 +94,8 @@ def problems(v):
             out.append("turning point comes too early (put it in the second half)")
         if not re.search(r"calendar|plan|schedul|block|wrote it|write it|put it", (t.get("narration") or "").lower()):
             out.append("turning point: the change must come from a small planning act (calendar, plan, blocked time)")
+        if not any(a.get("glass_count") and a.get("glass_color") == "green" for a in t.get("actors", [])):
+            out.append("turning point: the green hourglass shows the hours the plan wins, e.g. \"glass_count\": [0, 365], \"glass_note\": \"A YEAR\"")
         if not any(a.get("tag") and a.get("tag_color") == "green" for a in t.get("actors", [])):
             out.append("turning point: show the calendar entry as a green actor tag, e.g. \"SUN: DAD\"")
     if not sc[-1].get("lines"):

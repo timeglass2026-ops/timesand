@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his granddaughter about Mia's first steps.",
+    "narration": "Grandpa told his granddaughter about his younger self and Mia's first steps.",
     "part": "open"
    },
    {
@@ -209,7 +209,18 @@
       "who": "child",
       "action": "stand",
       "dir": -1,
-      "x": 640
+      "x": 640,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       500
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "That night, he blocked every evening in his calendar: home by six.",

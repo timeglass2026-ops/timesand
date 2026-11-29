@@ -52,7 +52,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa David told his grandson what overtime really cost.",
+    "narration": "Grandpa David told his grandson about young David and overtime.",
     "part": "open"
    },
    {
@@ -211,7 +211,13 @@
        0.3,
        0.8
       ],
-      "glass_color": "green"
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       2
+      ],
+      "glass_suffix": " H",
+      "glass_note": "TONIGHT"
      },
      {
       "who": "dad",

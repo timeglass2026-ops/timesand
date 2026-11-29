@@ -53,7 +53,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Henry told his grandson why he wasn't in the photos.",
+    "narration": "Grandpa Henry told his grandson why young Henry wasn't in the photos.",
     "part": "open"
    },
    {
@@ -217,7 +217,18 @@
       "who": "child",
       "action": "stand",
       "dir": -1,
-      "x": 640
+      "x": 640,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       156
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "So Henry put it in the calendar: Saturday, grandkids, camera.",

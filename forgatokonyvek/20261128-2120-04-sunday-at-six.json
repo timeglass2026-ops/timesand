@@ -56,7 +56,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Peter told his grandson about the Sunday calls.",
+    "narration": "Grandpa Peter told his grandson about young Peter and the Sunday calls.",
     "part": "open"
    },
    {
@@ -229,7 +229,13 @@
       "glass": 0.9,
       "glass_color": "green",
       "tag": "SUN 6PM: DAD",
-      "tag_color": "green"
+      "tag_color": "green",
+      "glass_count": [
+       0,
+       52
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "Today, Peter is old. Sunday at six is in his son's calendar.",

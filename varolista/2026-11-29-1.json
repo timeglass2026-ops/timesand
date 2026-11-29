@@ -61,7 +61,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Mark told his grandson what his phone almost cost him.",
+    "narration": "Grandpa Mark told his grandson about young Mark and his phone.",
     "part": "open"
    },
    {
@@ -263,7 +263,13 @@
       ],
       "glass_color": "green",
       "tag": "6-8PM: PLAY",
-      "tag_color": "green"
+      "tag_color": "green",
+      "glass_count": [
+       0,
+       730
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "Mark wrote it in his calendar: six to eight, phone off.",

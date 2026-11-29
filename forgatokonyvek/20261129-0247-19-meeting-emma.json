@@ -59,7 +59,7 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Daniel told his granddaughter about his most important meeting.",
+    "narration": "Grandpa Daniel told his granddaughter about young Daniel's most important meeting.",
     "part": "open"
    },
    {
@@ -193,7 +193,18 @@
       "dir": 1,
       "x": 330,
       "tag": "TUE: EMMA",
-      "tag_color": "green"
+      "tag_color": "green",
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green",
+      "glass_count": [
+       0,
+       104
+      ],
+      "glass_suffix": " H",
+      "glass_note": "A YEAR"
      }
     ],
     "narration": "The next morning, he opened his calendar and typed: Emma.",

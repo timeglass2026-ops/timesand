@@ -896,8 +896,11 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
             lvl = lerp(gv[0], gv[1], ease((t - 0.3) / max(0.5, dur * 0.7))) if isinstance(gv, list) else float(gv)
             col = {"red": (1, 0.4, 0.32), "green": (0.5, 1, 0.62), "gold": (1, 0.8, 0.4)}.get(a.get("glass_color", "gold"))
             hx, hy = P["head"]; R = P["B"]["R"]
-            hourglass(ctx, hx, hy - R - 75 + 4 * math.sin(t * 2), max(0.0, min(1.0, lvl)), col, t, ease((t - 0.15) / 0.4),
+            gy = hy - R - 75 + 4 * math.sin(t * 2)
+            hourglass(ctx, hx, gy, max(0.0, min(1.0, lvl)), col, t, ease((t - 0.15) / 0.4),
                       pulse=a.get("glass_color") == "red")
+            if "glass_count" in a:
+                glass_number(ctx, a, hx, gy, t, dur, col)
         txt = None
         if "count" in a:
             c0, c1 = a["count"]
@@ -909,7 +912,8 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
             col = {"red": (1, 0.35, 0.3), "green": (0.45, 1, 0.6), "gold": (1, 0.8, 0.35)}.get(a.get("tag_color", "gold"))
             pulse = 1 + (0.06 * math.sin(t * 6) if a.get("tag_color") == "red" else 0)
             al = ease((t - 0.2) / 0.4)
-            ctx.save(); ctx.translate(hx, hy - R - 70 + 4 * math.sin(t * 2)); ctx.scale(pulse, pulse)
+            lift = 120 if "glass" in a else 0     # tag sits above the hourglass, not on it
+            ctx.save(); ctx.translate(hx, hy - R - 70 - lift + 4 * math.sin(t * 2)); ctx.scale(pulse, pulse)
             CINE._rad(ctx, 0, -10, 110, col, 0.25 * al)
             spaced_text(ctx, txt, 0, 0, 40, col, alpha=al, spacing=0.08)
             ctx.restore()
@@ -921,6 +925,30 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
             al = min(pop, ease((until - t) / 0.2)) if until < dur else pop
             bubble(ctx, bb["text"], P["head"][0], P["head"][1] - P["B"]["R"] - (60 if any("tag" in x or "count" in x or "glass" in x for x in scene.get("actors", [])) else 0), al, pop)
     CINE.draw_front(ctx, name, t, seed)
+    ctx.restore()
+
+def glass_number(ctx, a, x, y, t, dur, col):
+    """number next to the hourglass, counting from glass_count[0] to [1] (e.g. hours won a year: "+365 H"),
+    with an optional small note under it ("A YEAR")"""
+    c0, c1 = a["glass_count"]
+    k = ease((t - 0.4) / max(0.6, dur * 0.6))
+    n = lerp(c0, c1, k)
+    sign = "+" if a.get("glass_sign", "+" if c1 > c0 else "") == "+" else ""
+    txt = sign + fmt_num(n) + a.get("glass_suffix", " H")
+    al = ease((t - 0.25) / 0.4)
+    side = -1 if x > W - 300 else 1
+    ctx.save()
+    ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(46)
+    e = ctx.text_extents(txt)
+    tx = x + 44 if side > 0 else x - 44 - e.x_advance
+    CINE._rad(ctx, tx + e.x_advance / 2, y - 6, 120, col, 0.18 * al)
+    ctx.set_source_rgba(0, 0, 0, 0.55 * al); ctx.move_to(tx + 2, y + 10); ctx.show_text(txt)
+    ctx.set_source_rgba(*col, al); ctx.move_to(tx, y + 8); ctx.show_text(txt)
+    note = a.get("glass_note")
+    if note:
+        ctx.set_font_size(22); en = ctx.text_extents(note)
+        nx = tx if side > 0 else tx + e.x_advance - en.x_advance
+        ctx.set_source_rgba(0.95, 0.92, 0.86, 0.85 * al); ctx.move_to(nx, y + 40); ctx.show_text(note)
     ctx.restore()
 
 def hourglass(ctx, x, y, level, col, t, alpha, pulse=False):
