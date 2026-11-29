@@ -1,6 +1,6 @@
 {
- "stock": 2,
- "checked": "2026-11-29T08:27:16",
+ "stock": 22,
+ "checked": "2026-11-29T08:45:14",
  "platforms": [],
  "videos": [
   {
@@ -15,14 +15,14 @@
     "family",
     "time"
    ],
-   "version": 4,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v4.mp4",
-   "video_sha": "d5201b879c5c16233a42cb3f15ae0abda33be46e",
+   "version": 5,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v5.mp4",
+   "video_sha": "dfd16a49ca7888480fb1764eab4e692d5811f780",
    "last_feedback": null,
    "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
    "created": "2026-11-29T06:03:54",
-   "updated": "2026-11-29T08:19:33",
-   "duration": 49.3
+   "updated": "2026-11-29T08:34:17",
+   "duration": 50.1
   },
   {
    "key": "2026-11-29-2",
@@ -38,12 +38,12 @@
    ],
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v4.mp4",
-   "video_sha": "11a603b882d9a20a49b1b4abfdd12e10b43e9ef6",
+   "video_sha": "2e0cf94eae45e1e6226251b368014df6bd145517",
    "last_feedback": null,
    "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
    "created": "2026-11-29T06:05:51",
-   "updated": "2026-11-29T08:23:30",
-   "duration": 49.3
+   "updated": "2026-11-29T08:39:39",
+   "duration": 46.4
   },
   {
    "key": "2026-11-29-3",
@@ -59,12 +59,12 @@
    ],
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v4.mp4",
-   "video_sha": "1b866a5597f00a71d595a4714db0c554c6e01919",
+   "video_sha": "7f4e99d84ca4ca80449334f6efd5fbe3c5b5b04b",
    "last_feedback": null,
    "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
    "created": "2026-11-29T06:07:54",
-   "updated": "2026-11-29T08:27:15",
-   "duration": 47.3
+   "updated": "2026-11-29T08:45:13",
+   "duration": 46.9
   }
  ]
 }
