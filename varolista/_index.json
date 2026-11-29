@@ -1,7 +1,9 @@
 {
  "stock": 49,
- "checked": "2026-11-29T16:10:30",
- "platforms": [],
+ "checked": "2026-11-29T16:34:02",
+ "platforms": [
+  "youtube"
+ ],
  "videos": [
   {
    "key": "2026-11-29-1",
