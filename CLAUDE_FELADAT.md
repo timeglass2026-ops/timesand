@@ -92,6 +92,12 @@ The series prepares the audience for a future time-planner and calendar app, so 
 but NEVER name, show or sell an app. The ending should answer the hook.
 Make every story genuinely interesting: a surprising, specific situation (not generic "he worked a lot"), stakes the
 viewer feels, and a twist they did not see coming.
+LOOK AND PACE (owner 2026-11-29 20:05): every figure is solid black with rim light on a dark stage (automatic).
+Make every video fast and varied: at least 6 DIFFERENT sets per story and plenty of different activities. Besides the
+classic sets use the new ones: `campfire_night`, `lake_day`, `mountain_day`, `playground_day`, `cafe_evening` (then),
+`street_night` (today). Leave `cam` out (auto): the engine then cuts each scene into two camera shots (wide, close-up,
+push-in, dutch angle, whip pan, crane, tracking). Set `cam` only to force one shot: `wide`, `close`, `close_low`,
+`medium_push`, `dutch`, `whip`, `crane`, `track`.
 Light follows emotion: happy moments (together, playing, showing up) in the bright day sets (park_day, beach_day, garden_day, living_day); sad, phone and work beats in the dark/dusk sets.
 Themes: back then (quality time with family and friends) vs. today (phones, work, empty time), and how a little planning gives the time back.
 Warm, simple so everyone understands, never preachy, never selling.

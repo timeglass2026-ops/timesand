@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys
 
-DAY = {"park_day", "beach_day", "garden_day", "living_day", "school_stage"}
+DAY = {"park_day", "beach_day", "garden_day", "living_day", "school_stage", "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening"}
 ACTIVE = {"walk_in", "walk_out", "run", "jump", "dance", "laugh", "cheer", "throw", "catch", "look_up", "sit_desk"}
 
 
@@ -126,6 +126,9 @@ def problems(v):
         return compare_problems(v)
     if not 12 <= len(sc) <= 16:
         out.append(f"{len(sc)} scenes (want 12-16: more happening, less talking)")
+    nsets = len({x.get("set") for x in sc if x.get("type") == "cine"})
+    if sc and nsets < 6:
+        out.append(f"only {nsets} different sets (want 6+: many locations, owner 2026-11-29)")
     if not sc:
         return out + ["no scenes"]
     h = sc[0]

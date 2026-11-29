@@ -68,7 +68,7 @@ Scene `"type": "cine"`:
 | field | notes |
 | --- | --- |
 | `type` | `cine` (default story scene) or `tell` (hilltop telling scene, only narration + duration) |
-| `set` | one of `bedroom_dawn`, `kitchen_morning`, `office_night`, `living_evening`, `city_rain`, `city_dusk`, `park_sunset`, `beach_sunset`, `hospital_night`, `park_day`, `beach_day`, `garden_day`, `living_day` (bright daytime, for happy moments), `space_time` (abstract clock + flying calendar pages, good for numbers), `school_stage` |
+| `set` | one of `bedroom_dawn`, `kitchen_morning`, `office_night`, `living_evening`, `city_rain`, `city_dusk`, `park_sunset`, `beach_sunset`, `hospital_night`, `park_day`, `beach_day`, `garden_day`, `living_day` (bright daytime, for happy moments), `space_time` (abstract clock + flying calendar pages, good for numbers), `school_stage`, `campfire_night`, `lake_day`, `mountain_day`, `playground_day`, `cafe_evening`, `street_night` |
 | `cam` | `auto` (default, rotates per scene), `still`, `zoom_in`, `zoom_out`, `pan_left`, `pan_right` |
 | `actors` | same `who`/`action` as room scenes, drawn as dark silhouettes with a rim light. `grandpa` gets a white beard and denim bib overalls |
 | actor `tag` | short text floating over the head (max 14 chars), e.g. `"312 H"` |

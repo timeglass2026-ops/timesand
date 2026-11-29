@@ -16,7 +16,7 @@ TODAY = dict(top=(0.015, 0.02, 0.045), mid=(0.035, 0.05, 0.10), hor=(0.10, 0.16,
              lamp=(0.62, 0.8, 1.0), floor=(0.012, 0.016, 0.03), body=(0.86, 0.89, 0.95), glow=(0.5, 0.72, 1.0),
              line=(0.62, 0.74, 0.95))
 INTERIOR = {"living_day", "kitchen_morning", "living_evening", "bedroom_dawn", "office_night", "hospital_night", "school_stage"}
-DARK_SETS = {"living_evening", "office_night", "hospital_night", "city_rain", "city_dusk"}
+DARK_SETS = {"living_evening", "office_night", "hospital_night", "city_rain", "city_dusk", "street_night"}
 
 
 def clamp(x, a=0.0, b=1.0):
@@ -149,6 +149,10 @@ def outdoor(ctx, name, scene, t, rng, c, football):
     sky(ctx, c, t, rng, sun=True, stars=True, sun_xy=(540 + (rng.uniform(-200, 200)), GY - 60), sun_r=130)
     hills(ctx, c, rng, GY - 210, 90, mixc(c["mid"], c["top"], 0.4), 0.18)
     hills(ctx, c, rng, GY - 110, 60, mixc(c["top"], (0, 0, 0), 0.3), 0.28)
+    if name in NEW_SETS:
+        extra_outdoor(ctx, name, t, rng, c)
+        if name in ("campfire_night", "street_night", "lake_day", "mountain_day"):
+            return
     if name.startswith("beach"):
         ctx.set_source_rgb(*mixc(c["hor"], c["top"], 0.5)); ctx.rectangle(-200, GY - 120, W + 400, 120); ctx.fill()
         for k in range(26):
@@ -241,7 +245,9 @@ def background(ctx, scene, t, dur, idx, seed, football=False):
     name = scene.get("set", "park_day")
     c = pal(scene)
     rng = random.Random(seed * 131 + sum(map(ord, name)))
-    if name in INTERIOR:
+    if name == "cafe_evening":
+        cafe(ctx, t, rng, c)
+    elif name in INTERIOR:
         interior(ctx, name, scene, t, rng, c)
     else:
         outdoor(ctx, name, scene, t, rng, c, football)
@@ -281,59 +287,77 @@ def _stroke(ctx, pts, w, col, a=1.0):
     ctx.stroke()
 
 
-def glow_figure(ctx, P, f, c, dark=False):
-    """soft, glowing, slightly 3D stick person (or the dark grandpa with a gold rim)"""
+def _rimfill(ctx, body, rim):
+    ctx.set_source_rgb(*body); ctx.fill_preserve()
+    ctx.set_source_rgba(*rim, 0.55); ctx.set_line_width(2.4); ctx.stroke()
+
+
+def glow_figure(ctx, P, f, c, dark=True):
+    """owner 2026-11-29 20:05: every figure SOLID BLACK like grandpa, in the same nice style: thick rounded limbs,
+    a bright rim light on the lit edge, a softer one on the other, a glossy edge line, a halo and a floor shadow."""
     d = f["dir"]; who = f["who"]; s = f["s"]
     k = s * (1.12 if who == "child" else 1.0)
     R = P["B"]["R"] * 1.42
     hx, hy = P["head"]
     parts = body_paths(ctx, P, who, d, k)
-    body = (0.09, 0.06, 0.1) if dark else c["body"]
-    back = (0.06, 0.04, 0.07) if dark else mixc(c["body"], c["mid"], 0.28)
-    gl = c["glow"]
-    # glow halo (vector, cheap)
-    for extra, a in ((44, 0.05), (26, 0.08), (12, 0.13)):
+    body = (0.035, 0.025, 0.045)
+    back = (0.11, 0.08, 0.12)
+    gl = c["glow"]; ls = c.get("ls", -1)             # side the main light comes from
+    rim = mixc(gl, (1, 1, 1), 0.35)
+    # floor shadow: contact + a long soft one away from the light
+    FLOOR = 1240
+    fx = (P["lfoot"][0] + P["rfoot"][0]) / 2
+    lift = max(0.0, FLOOR - max(P["lfoot"][1], P["rfoot"][1]) - 12 * k)
+    sh_a = max(0.15, 0.6 - lift / 300)
+    ctx.save(); ctx.translate(fx, FLOOR + 2); ctx.scale(80 * k * (1 + lift / 400), 11 * k)
+    g = cairo.RadialGradient(0, 0, 0, 0, 0, 1); g.add_color_stop_rgba(0, 0, 0, 0, sh_a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+    ctx.save(); ctx.translate(fx - ls * 150 * k, FLOOR + 6); ctx.scale(190 * k, 12 * k)
+    g = cairo.RadialGradient(0, 0, 0, 0, 0, 1); g.add_color_stop_rgba(0, 0, 0, 0, sh_a * 0.45); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+    # halo
+    for extra, a in ((40, 0.045), (22, 0.07), (10, 0.11)):
         for kind, pts, w in parts:
-            _stroke(ctx, pts, w + extra * k, gl, a * (1.4 if dark else 1.0))
-        ctx.set_source_rgba(*gl, a * (1.4 if dark else 1.0)); ctx.arc(hx, hy, R + extra * 0.5 * k, 0, 2 * math.pi); ctx.fill()
-    if dark:                                              # gold rim on the dark grandpa
+            _stroke(ctx, pts, w + extra * k, gl, a)
+        ctx.set_source_rgba(*gl, a); ctx.arc(hx, hy, R + extra * 0.5 * k, 0, 2 * math.pi); ctx.fill()
+    # rim lights: strong on the lit side, soft on the other
+    for ox, oy, a, grow in ((ls * 3.2, -3.0, 0.95, 5.5), (-ls * 2.2, -1.0, 0.45, 3.5)):
         for kind, pts, w in parts:
-            _stroke(ctx, [(x - d * 2.5, y - 3) for x, y in pts], w + 5 * k, gl, 0.85)
-        ctx.set_source_rgba(*gl, 0.9); ctx.arc(hx - d * 2.5, hy - 3, R + 2.5 * k, 0, 2 * math.pi); ctx.fill()
+            _stroke(ctx, [(x + ox * k, y + oy * k) for x, y in pts], w + grow * k, rim, a * (0.7 if kind == "back" else 1.0))
+        ctx.set_source_rgba(*rim, a); ctx.arc(hx + ox * k, hy + oy * k, R + grow * 0.5 * k, 0, 2 * math.pi); ctx.fill()
     for kind, pts, w in parts:
         _stroke(ctx, pts, w, back if kind == "back" else body)
-        if not dark:                                      # soft highlight along the lit side
-            _stroke(ctx, [(x - d * w * 0.16, y - w * 0.12) for x, y in pts], w * 0.36, (1, 1, 1), 0.45 if kind != "back" else 0.18)
-    if who in ("mom", "grandma") and not dark:            # dress
+        # glossy edge: a thin light line just inside the lit edge
+        _stroke(ctx, [(x + ls * w * 0.3, y - w * 0.22) for x, y in pts], max(1.5, w * 0.08), rim, 0.35 if kind != "back" else 0.15)
+    if who in ("mom", "grandma"):                         # dress
         hx0, hy0 = P["hip"]; nx, ny = P["neck"]
         wx, wy = lerp(hx0, nx, 0.35), lerp(hy0, ny, 0.35)
         ky = max(P["lknee"][1], P["rknee"][1])
         ctx.move_to(wx - 22 * k, wy); ctx.line_to(wx + 22 * k, wy)
         ctx.line_to(hx0 + 50 * k, ky + 6 * k); ctx.line_to(hx0 - 50 * k, ky + 6 * k); ctx.close_path()
-        ctx.set_source_rgb(*body); ctx.fill()
+        _rimfill(ctx, body, rim)
     # head: sphere shading
-    g = cairo.RadialGradient(hx - d * R * 0.35, hy - R * 0.4, R * 0.1, hx, hy, R * 1.05)
-    if dark:
-        g.add_color_stop_rgb(0, 0.16, 0.12, 0.16); g.add_color_stop_rgb(1, 0.06, 0.04, 0.07)
-    else:
-        g.add_color_stop_rgb(0, 1, 1, 1); g.add_color_stop_rgb(1, *mixc(c["body"], c["mid"], 0.25))
+    g = cairo.RadialGradient(hx + ls * R * 0.45, hy - R * 0.45, R * 0.05, hx, hy, R * 1.05)
+    g.add_color_stop_rgb(0, 0.2, 0.15, 0.2); g.add_color_stop_rgb(0.5, 0.06, 0.045, 0.07); g.add_color_stop_rgb(1, *body)
     ctx.set_source(g); ctx.arc(hx, hy, R, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(*rim, 0.5); ctx.set_line_width(2.2)
+    ctx.arc(hx, hy, R - 3, math.pi * (1.0 if ls < 0 else 1.5) - 0.3, math.pi * (1.5 if ls < 0 else 2.0) + 0.3); ctx.stroke()
     hair = body
     ctx.set_source_rgb(*hair)
     if who == "mom":
-        ctx.arc(hx - d * R * 0.85, hy - R * 0.2, R * 0.5, 0, 2 * math.pi); ctx.fill()
+        ctx.arc(hx - d * R * 0.85, hy - R * 0.2, R * 0.5, 0, 2 * math.pi); _rimfill(ctx, body, rim)
     elif who == "grandma":
-        ctx.arc(hx - d * R * 0.5, hy - R * 0.85, R * 0.45, 0, 2 * math.pi); ctx.fill()
+        ctx.arc(hx - d * R * 0.5, hy - R * 0.85, R * 0.45, 0, 2 * math.pi); _rimfill(ctx, body, rim)
     elif who == "child":
         ctx.move_to(hx - d * R * 0.2, hy - R * 0.9); ctx.curve_to(hx + d * R * 0.1, hy - R * 1.6, hx + d * R * 0.6, hy - R * 1.4, hx + d * R * 0.4, hy - R * 0.85)
-        ctx.close_path(); ctx.fill()
+        ctx.close_path(); _rimfill(ctx, body, rim)
     elif who == "grandpa":
         # flat cap + beard
         ctx.set_source_rgb(*body)
         ctx.move_to(hx - R * 1.05 * d, hy - R * 0.25); ctx.curve_to(hx - R * 0.9 * d, hy - R * 1.35, hx + R * 0.9 * d, hy - R * 1.35, hx + R * 1.0 * d, hy - R * 0.45)
-        ctx.line_to(hx + R * 1.55 * d, hy - R * 0.3); ctx.line_to(hx + R * 0.9 * d, hy - R * 0.15); ctx.close_path(); ctx.fill()
+        ctx.line_to(hx + R * 1.55 * d, hy - R * 0.3); ctx.line_to(hx + R * 0.9 * d, hy - R * 0.15); ctx.close_path(); _rimfill(ctx, body, rim)
         ctx.move_to(hx + R * 0.95 * d, hy + R * 0.05); ctx.curve_to(hx + R * 1.1 * d, hy + R * 0.9, hx + R * 0.3 * d, hy + R * 1.45, hx - R * 0.1 * d, hy + R * 0.85)
-        ctx.close_path(); ctx.fill()
+        ctx.close_path(); _rimfill(ctx, body, rim)
     P = dict(P); P["B"] = dict(P["B"]); P["B"]["R"] = R
     return P
 
@@ -374,3 +398,178 @@ def furniture(ctx, st, c, t):
         glow(ctx, mx, top - 70, 300, (0.5, 0.75, 1.0), 0.45)
         ctx.set_source_rgb(*col); ctx.rectangle(hx - 50, hy + 14, 100, 14); ctx.fill()
         ctx.rectangle(hx - d * 52 - 5, hy - 160, 10, 180); ctx.fill()
+
+
+# ------------------------------------------------------------------ camera: many shots, fast cuts
+SHOTS = ["wide", "close", "medium_push", "dutch", "whip", "crane", "track", "close_low"]
+
+
+class Cam:
+    def __init__(self, dx=0.0, zoom=1.0, dy=0.0, rot=0.0):
+        self.dx, self.zoom, self.dy, self.rot = dx, zoom, dy, rot
+
+    def layer(self, ctx, z):
+        ctx.save()
+        k = 1 + (self.zoom - 1) * (0.25 + 0.75 * z)
+        ctx.translate(W / 2 + self.dx * (0.1 + 0.9 * z), GY + self.dy * z)
+        if self.rot: ctx.rotate(self.rot * (0.4 + 0.6 * z))
+        ctx.scale(k, k)
+        ctx.translate(-W / 2, -GY)
+
+
+def shot_list(scene, dur, idx):
+    """auto camera: scenes of 2.2 s or more get two shots with a hard cut in the middle"""
+    cam = scene.get("cam", "auto")
+    if cam not in ("auto",) and cam not in SHOTS:
+        legacy = {"zoom_in": "medium_push", "zoom_out": "wide", "pan_left": "track", "pan_right": "track", "still": "wide"}
+        return [legacy.get(cam, "wide")]
+    if cam in SHOTS:
+        return [cam]
+    a = SHOTS[(idx * 3) % len(SHOTS)]
+    b = SHOTS[(idx * 3 + 5) % len(SHOTS)]
+    if b == a: b = "close"
+    return [a, b] if dur >= 2.2 else [a]
+
+
+def camera(scene, t, dur, idx, focus_x=540.0, focus_y=None):
+    shots = shot_list(scene, dur, idx)
+    n = len(shots); sd = dur / n
+    si = min(n - 1, int(t / sd)); st = t - si * sd
+    shot = shots[si]
+    p = st / max(sd, 0.1)
+    e = p * p * (3 - 2 * p)
+    fy = GY - 330 if focus_y is None else focus_y           # chest height of a standing figure
+    def frame(k, fx_k=1.0):
+        # zoom k around (focus_x, fy): keeps the subject in the frame
+        dx = -(focus_x - W / 2) * (k - 1) * fx_k
+        dy = (GY - fy) * (k - 1) / 0.82
+        return dx, dy
+    rot = 0.0
+    if shot == "wide":
+        k = 0.94 + 0.05 * e; dx, dy = frame(k, 0.5)
+    elif shot == "close":
+        k = 1.62 + 0.08 * e; dx, dy = frame(k)
+    elif shot == "close_low":
+        k = 1.45 + 0.06 * e; dx, dy = frame(k); dy -= 120
+    elif shot == "medium_push":
+        k = 1.12 + 0.2 * e; dx, dy = frame(k)
+    elif shot == "dutch":
+        k = 1.22 + 0.06 * e; dx, dy = frame(k); rot = math.radians(4.5 if idx % 2 else -4.5)
+    elif shot == "whip":
+        k = 1.18; dx, dy = frame(k)
+        w = 1 - min(1.0, st / 0.28); w = w * w
+        dx += (900 if idx % 2 else -900) * w
+    elif shot == "crane":
+        k = 1.08 + 0.1 * e; dx, dy = frame(k); dy += 260 * (1 - e)
+    else:                                                   # track: glide sideways with the action
+        k = 1.25; dx, dy = frame(k); dx += (120 - 240 * e) * (1 if idx % 2 else -1)
+    k += 0.07 * max(0.0, 1 - st / 0.3) ** 2                  # punch-in on every cut
+    dy += 3 * math.sin(t * 2.3 + idx); dx += 5 * math.sin(t * 1.7 + idx)   # hand-held breath
+    return Cam(dx, k, dy, rot), si
+
+
+# ------------------------------------------------------------------ more places (owner: many locations)
+NEW_SETS = ["campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening", "street_night"]
+
+
+def flame(ctx, x, y, s, t, k):
+    for j, (col, sc) in enumerate((((1.0, 0.45, 0.15), 1.0), ((1.0, 0.72, 0.25), 0.68), ((1.0, 0.95, 0.7), 0.36))):
+        h = 150 * s * sc * (1 + 0.12 * math.sin(t * 11 + k + j))
+        w = 46 * s * sc
+        sw = 10 * s * math.sin(t * 7 + k * 2 + j)
+        ctx.move_to(x - w, y); ctx.curve_to(x - w, y - h * 0.5, x + sw, y - h * 0.7, x + sw * 1.5, y - h)
+        ctx.curve_to(x + w * 0.4, y - h * 0.6, x + w, y - h * 0.4, x + w, y); ctx.close_path()
+        ctx.set_source_rgba(*col, 0.92); ctx.fill()
+
+
+def extra_outdoor(ctx, name, t, rng, c):
+    if name == "campfire_night":
+        for i in range(9):
+            px = i * 140 - 40 + rng.uniform(-30, 30); h = rng.uniform(300, 520)
+            ctx.move_to(px, GY - 40); ctx.line_to(px + 60, GY - 40 - h); ctx.line_to(px + 120, GY - 40); ctx.close_path()
+            ctx.set_source_rgb(0.03, 0.02, 0.05); ctx.fill()
+        fx = 540
+        glow(ctx, fx, GY - 60, 900, (1.0, 0.55, 0.25), 0.35 + 0.05 * math.sin(t * 9))
+        ctx.set_source_rgb(0.12, 0.06, 0.04)
+        for a in (-0.25, 0.25):
+            ctx.save(); ctx.translate(fx, GY - 12); ctx.rotate(a); ctx.rectangle(-90, -10, 180, 20); ctx.restore(); ctx.fill()
+        for k in range(3): flame(ctx, fx - 30 + k * 30, GY - 16, 0.9 + 0.2 * (k == 1), t, k)
+        for k in range(16):
+            u = (t * 0.6 + k / 16) % 1
+            ctx.set_source_rgba(1, 0.7, 0.3, 1 - u); ctx.arc(fx + 60 * math.sin(k * 3 + u * 5), GY - 120 - u * 700, 3, 0, 2 * math.pi); ctx.fill()
+    elif name == "lake_day":
+        ctx.set_source_rgb(*mixc(c["hor"], c["top"], 0.55)); ctx.rectangle(-200, GY - 150, W + 400, 150); ctx.fill()
+        for k in range(30):
+            y = GY - 146 + k * 5
+            ctx.set_source_rgba(*c["sun"], 0.55 * (1 - k / 30)); ctx.rectangle(470 - k * 5 + 10 * math.sin(t * 2.2 + k), y, 140 + k * 10, 2.2); ctx.fill()
+        ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.rectangle(760, GY - 60, 400, 18); ctx.fill()
+        for px in range(780, 1100, 70): ctx.rectangle(px, GY - 60, 10, 60); ctx.fill()
+        bx = 260 + 20 * math.sin(t * 0.6); by = GY - 110 + 4 * math.sin(t * 1.8)
+        ctx.move_to(bx - 70, by); ctx.line_to(bx + 70, by); ctx.line_to(bx + 50, by + 22); ctx.line_to(bx - 50, by + 22); ctx.close_path(); ctx.fill()
+        for k in range(14):
+            rx = 40 + k * 11; ctx.set_line_width(3); ctx.move_to(rx, GY); ctx.line_to(rx + 6 * math.sin(t + k), GY - 70 - (k % 4) * 18); ctx.stroke()
+    elif name == "mountain_day":
+        for j, (base, amp, col) in enumerate(((GY - 260, 520, mixc(c["mid"], c["top"], 0.5)), (GY - 120, 380, mixc(c["top"], (0, 0, 0), 0.35)))):
+            pk = [(-100, base), (180 + j * 90, base - amp), (420, base - amp * 0.55), (700 - j * 60, base - amp * 0.95), (1000, base - amp * 0.4), (1200, base)]
+            ctx.move_to(-100, GY + 10)
+            for p in pk: ctx.line_to(*p)
+            ctx.line_to(1200, GY + 10); ctx.close_path(); ctx.set_source_rgb(*col); ctx.fill()
+            ctx.move_to(*pk[0])
+            for p in pk[1:]: ctx.line_to(*p)
+            outline(ctx, c["line"], 0.45 - j * 0.15, 2.5)
+        ctx.set_source_rgb(0.9, 0.3, 0.3); ctx.move_to(700, GY - 120 - 380 * 0.95); ctx.line_to(740, GY - 120 - 380 * 0.95 - 20 + 4 * math.sin(t * 6)); ctx.line_to(700, GY - 120 - 380 * 0.95 - 36); ctx.close_path(); ctx.fill()
+    elif name == "playground_day":
+        tree(ctx, 120, c, t, 1.0)
+        sx = 760
+        ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.set_line_width(12)
+        ctx.move_to(sx - 170, GY); ctx.line_to(sx - 120, GY - 430); ctx.line_to(sx + 120, GY - 430); ctx.line_to(sx + 170, GY); ctx.stroke()
+        ctx.move_to(sx - 120, GY - 430); ctx.line_to(sx + 120, GY - 430); outline(ctx, c["line"], 0.4, 3)
+        for k, ph in ((-1, 0.0), (1, 1.4)):
+            a = 0.5 * math.sin(t * 2.4 + ph)
+            ax, ay = sx + k * 60, GY - 430
+            ex, ey = ax + math.sin(a) * 320, ay + math.cos(a) * 320
+            ctx.set_source_rgba(*c["line"], 0.6); ctx.set_line_width(3); ctx.move_to(ax - 22, ay); ctx.line_to(ex - 22, ey); ctx.move_to(ax + 22, ay); ctx.line_to(ex + 22, ey); ctx.stroke()
+            ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.rectangle(ex - 34, ey, 68, 12); ctx.fill()
+        ctx.move_to(300, GY - 300); ctx.line_to(520, GY); ctx.set_line_width(16); ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.stroke()
+        ctx.move_to(300, GY - 300); ctx.line_to(520, GY); outline(ctx, c["line"], 0.35, 2.5)
+    elif name == "street_night":
+        for k in range(4): lamp_post(ctx, 80 + k * 300, c, t, 0.9)
+        cx = (t * 520) % (W + 900) - 450
+        ctx.set_source_rgb(0.04, 0.03, 0.05)
+        ctx.move_to(cx - 170, GY - 20); ctx.line_to(cx - 160, GY - 80); ctx.line_to(cx - 70, GY - 135); ctx.line_to(cx + 80, GY - 135)
+        ctx.line_to(cx + 150, GY - 80); ctx.line_to(cx + 175, GY - 20); ctx.close_path(); ctx.fill()
+        ctx.move_to(cx - 170, GY - 20); ctx.line_to(cx - 160, GY - 80); ctx.line_to(cx - 70, GY - 135); ctx.line_to(cx + 80, GY - 135); ctx.line_to(cx + 150, GY - 80); ctx.line_to(cx + 175, GY - 20)
+        outline(ctx, c["line"], 0.5, 2.5)
+        for wx in (cx - 115, cx + 115):
+            ctx.set_source_rgb(0.03, 0.02, 0.04); ctx.arc(wx, GY - 18, 30, 0, 2 * math.pi); ctx.fill()
+        cone(ctx, cx + 210, GY - 70, 30, 260, GY - 60, (1, 0.95, 0.8), 0.0)
+        ctx.move_to(cx + 175, GY - 70); ctx.line_to(cx + 620, GY - 150); ctx.line_to(cx + 620, GY + 10); ctx.close_path()
+        g = cairo.LinearGradient(cx + 175, 0, cx + 620, 0); g.add_color_stop_rgba(0, 1, 0.95, 0.8, 0.45); g.add_color_stop_rgba(1, 1, 0.95, 0.8, 0)
+        ctx.set_source(g); ctx.fill()
+        ctx.set_source_rgba(1, 0.4, 0.3, 0.9); ctx.arc(cx - 168, GY - 60, 7, 0, 2 * math.pi); ctx.fill()
+
+
+def cafe(ctx, t, rng, c):
+    g = cairo.LinearGradient(0, 0, 0, GY)
+    g.add_color_stop_rgb(0, *mixc(c["top"], (0, 0, 0), 0.1)); g.add_color_stop_rgb(1, *c["mid"])
+    ctx.set_source(g); ctx.paint()
+    ctx.set_source_rgb(*c["hor"]); ctx.rectangle(60, 420, 960, 560); ctx.fill()
+    for i in range(14):
+        glow(ctx, 90 + i * 70, 900 - (i % 3) * 30, 50, c["lamp"], 0.5)
+    ctx.set_source_rgb(*mixc(c["mid"], (0, 0, 0), 0.5)); ctx.set_line_width(14); ctx.rectangle(60, 420, 960, 560); ctx.stroke()
+    for lx in (270, 810):
+        ctx.set_source_rgb(0.03, 0.02, 0.04); ctx.set_line_width(3); ctx.move_to(lx, 0); ctx.line_to(lx, GY - 760); ctx.stroke()
+        ctx.move_to(lx - 60, GY - 700); ctx.line_to(lx + 60, GY - 700); ctx.line_to(lx + 30, GY - 760); ctx.line_to(lx - 30, GY - 760); ctx.close_path(); ctx.fill()
+        cone(ctx, lx, GY - 700, 110, 520, GY, c["lamp"], 0.14, 0.97 + 0.03 * math.sin(t * 8 + lx))
+        glow(ctx, lx, GY - 700, 200, c["lamp"], 0.6)
+        ctx.set_source_rgb(0.04, 0.03, 0.05); ctx.rectangle(lx - 110, GY - 250, 220, 14); ctx.fill(); ctx.rectangle(lx - 7, GY - 236, 14, 236); ctx.fill()
+        ctx.rectangle(lx - 110, GY - 250, 220, 14); outline(ctx, c["line"], 0.4, 2)
+        ctx.set_source_rgb(1, 0.97, 0.92); ctx.rectangle(lx - 20, GY - 286, 34, 36); ctx.fill()
+        for k in range(3):
+            u = (t * 0.5 + k / 3) % 1
+            ctx.set_source_rgba(1, 1, 1, 0.35 * (1 - u)); ctx.set_line_width(3)
+            ctx.move_to(lx - 4 + 8 * math.sin(u * 8 + k), GY - 292 - u * 90); ctx.line_to(lx - 4 + 8 * math.sin(u * 8 + k + 1), GY - 300 - u * 90); ctx.stroke()
+
+
+def supported(name):
+    return name in INTERIOR or name in NEW_SETS or name in ("park_day", "park_sunset", "garden_day", "beach_day", "beach_sunset", "city_dusk", "city_rain")

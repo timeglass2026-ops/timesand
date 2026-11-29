@@ -1316,8 +1316,13 @@ def draw_cine_stage(ctx, scene, t, dur, style, gt, idx):
     seed = getattr(style, "seed", 0)
     fb = is_football(scene)
     PAPER.Z = 1.16                      # stage look: a bit smaller, so the whole action reads like the references
-    cam = PAPER.camera(scene, t, dur, idx)
-    c = STAGE.pal(scene)
+    acts = scene.get("actors", [])
+    xs = [a.get("x", default_x(i, len(acts))) for i, a in enumerate(acts)] or [W / 2]
+    fx = (sum(xs) / len(xs) - W / 2) * PAPER.Z + W / 2
+    sits = any(a.get("action", "") in ("sit_armchair", "sit_phone", "look_up", "sit_desk", "narrate") for a in acts)
+    cam, shot_i = STAGE.camera(scene, t, dur, idx, fx, PAPER.GY - (230 if sits else 330))
+    c = dict(STAGE.pal(scene))
+    c["ls"] = -1 if (idx + shot_i) % 3 else 1
     style.stage_c = c
     cam.layer(ctx, 0.5)
     STAGE.background(ctx, scene, t, dur, idx, seed, football=fb)
@@ -1400,7 +1405,7 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
     f3 = getattr(style, "frames3d", {}).get(idx)
     if f3:
         return draw_cine3d(ctx, scene, t, dur, style, gt, idx, f3)
-    if STAGE_LOOK and PAPER.supported(scene.get("set", "")):
+    if STAGE_LOOK and STAGE.supported(scene.get("set", "")):
         return draw_cine_stage(ctx, scene, t, dur, style, gt, idx)
     if PAPER_LOOK and PAPER.supported(scene.get("set", "")):
         return draw_cine_paper(ctx, scene, t, dur, style, gt, idx)

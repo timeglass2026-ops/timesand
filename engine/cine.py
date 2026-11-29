@@ -10,7 +10,8 @@ W, H, FLOOR = 1080, 1920, 1240
 
 SETS = ["bedroom_dawn", "kitchen_morning", "office_night", "living_evening", "city_rain",
         "park_sunset", "beach_sunset", "hospital_night", "city_dusk", "space_time", "school_stage",
-        "park_day", "beach_day", "garden_day", "living_day"]
+        "park_day", "beach_day", "garden_day", "living_day",
+        "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening", "street_night"]
 
 # rim-light colour and silhouette colour per set
 LIGHT = {
