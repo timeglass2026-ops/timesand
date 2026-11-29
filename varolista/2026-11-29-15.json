@@ -46,7 +46,7 @@
     "type": "race",
     "duration": 3.2,
     "p": [
-     0.0,
+     0,
      0.08
     ],
     "title": [
@@ -63,7 +63,7 @@
    },
    {
     "type": "race",
-    "duration": 5.0,
+    "duration": 5,
     "p": [
      0.08,
      0.4
@@ -128,7 +128,7 @@
      0.97
     ],
     "zoom": [
-     1.0,
+     1,
      0.5
     ],
     "caption": [
@@ -147,7 +147,7 @@
    },
    {
     "type": "goal",
-    "duration": 6.0,
+    "duration": 6,
     "punch": [
      "THE SAME 24 HOURS.",
      "*ONLY ONE PLANNED THEM.*"
@@ -161,11 +161,11 @@
  },
  "key": "2026-11-29-15",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-29T17:09:04",
  "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
  "video_sha": "1b83e20beaa2a846a475173aa99629a30b63b41b",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-15-v1.mp4",
  "duration": 30.4,
- "updated": "2026-11-29T17:09:04"
+ "updated": "2026-11-29T17:24:38"
 }
