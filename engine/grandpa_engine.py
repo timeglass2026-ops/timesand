@@ -1467,7 +1467,7 @@ def draw_result(ctx, scene, t, dur, style, gt):
         ctx.restore()
         y += 330
     if scene.get("note"):
-        spaced_text(ctx, scene["note"], W / 2, y - 40, 40, (1, 0.95, 0.88), alpha=ease((t - 1.3) / 0.4), spacing=0.12)
+        _pill(ctx, W / 2, y - 40, scene["note"], (0.10, 0.06, 0.12), 42, ease((t - 1.3) / 0.4) * 0.92, align="center")
     sl = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
     yy = 1560
     for i, ln in enumerate(sl):
