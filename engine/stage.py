@@ -9,12 +9,12 @@ import cairo
 W, H = 1080, 1920
 GY = 1450
 
-THEN = dict(top=(0.07, 0.035, 0.11), mid=(0.17, 0.07, 0.20), hor=(0.62, 0.25, 0.22), sun=(1.0, 0.72, 0.38),
-            lamp=(1.0, 0.78, 0.45), floor=(0.06, 0.03, 0.07), body=(0.99, 0.95, 0.88), glow=(1.0, 0.72, 0.4),
-            line=(1.0, 0.82, 0.62))
-TODAY = dict(top=(0.015, 0.02, 0.045), mid=(0.035, 0.05, 0.10), hor=(0.10, 0.16, 0.30), sun=(0.78, 0.86, 1.0),
-             lamp=(0.62, 0.8, 1.0), floor=(0.012, 0.016, 0.03), body=(0.86, 0.89, 0.95), glow=(0.5, 0.72, 1.0),
-             line=(0.62, 0.74, 0.95))
+THEN = dict(top=(0.16, 0.07, 0.20), mid=(0.36, 0.14, 0.30), hor=(0.95, 0.48, 0.30), sun=(1.0, 0.80, 0.48),
+            lamp=(1.0, 0.80, 0.50), floor=(0.13, 0.06, 0.10), body=(0.99, 0.95, 0.88), glow=(1.0, 0.74, 0.42),
+            line=(1.0, 0.85, 0.65), warm=1.0)
+TODAY = dict(top=(0.05, 0.04, 0.10), mid=(0.10, 0.09, 0.19), hor=(0.30, 0.22, 0.36), sun=(0.95, 0.85, 0.80),
+             lamp=(1.0, 0.74, 0.46), floor=(0.04, 0.03, 0.06), body=(0.86, 0.89, 0.95), glow=(0.95, 0.70, 0.50),
+             line=(0.85, 0.75, 0.80), warm=0.45)
 INTERIOR = {"living_day", "kitchen_morning", "living_evening", "bedroom_dawn", "office_night", "hospital_night", "school_stage"}
 DARK_SETS = {"living_evening", "office_night", "hospital_night", "city_rain", "city_dusk", "street_night"}
 
@@ -251,8 +251,18 @@ def background(ctx, scene, t, dur, idx, seed, football=False):
         interior(ctx, name, scene, t, rng, c)
     else:
         outdoor(ctx, name, scene, t, rng, c, football)
+    decor(ctx, name, t, random.Random(seed * 7 + 3), c)
     floor(ctx, c)
+    warmth(ctx, c)
     return c
+
+
+def warmth(ctx, c):
+    """friendly warm light rising from the bottom of every set"""
+    g = cairo.LinearGradient(0, GY - 700, 0, GY + 200)
+    g.add_color_stop_rgba(0, 1.0, 0.62, 0.35, 0); g.add_color_stop_rgba(0.75, 1.0, 0.62, 0.35, 0.16 * c.get("warm", 1.0))
+    g.add_color_stop_rgba(1, 1.0, 0.62, 0.35, 0)
+    ctx.save(); ctx.set_operator(cairo.OPERATOR_ADD); ctx.set_source(g); ctx.paint(); ctx.restore()
 
 
 def motes(ctx, c, t, seed):
@@ -573,3 +583,245 @@ def cafe(ctx, t, rng, c):
 
 def supported(name):
     return name in INTERIOR or name in NEW_SETS or name in ("park_day", "park_sunset", "garden_day", "beach_day", "beach_sunset", "city_dusk", "city_rain")
+
+
+# ------------------------------------------------------------------ decor (owner 2026-11-29 20:18: much richer, warmer)
+INK = (0.045, 0.03, 0.05)
+
+
+def quad(ctx, cx, cy, x, y):
+    x0, y0 = ctx.get_current_point()
+    ctx.curve_to(x0 + 2 / 3 * (cx - x0), y0 + 2 / 3 * (cy - y0), x + 2 / 3 * (cx - x), y + 2 / 3 * (cy - y), x, y)
+
+
+def sil(ctx, c, a=0.45, w=2.2, col=INK):
+    ctx.set_source_rgb(*col); ctx.fill_preserve(); outline(ctx, c["line"], a, w)
+
+
+def string_lights(ctx, x0, y0, x1, y1, sag, c, t, n=14):
+    ctx.move_to(x0, y0)
+    pts = []
+    for k in range(n + 1):
+        u = k / n
+        x = lerp(x0, x1, u); y = lerp(y0, y1, u) + sag * 4 * u * (1 - u)
+        pts.append((x, y)); ctx.line_to(x, y)
+    ctx.set_source_rgba(0.05, 0.03, 0.05, 1); ctx.set_line_width(2); ctx.stroke()
+    cols = [(1.0, 0.78, 0.4), (1.0, 0.55, 0.45), (1.0, 0.9, 0.6), (0.95, 0.6, 0.75)]
+    for k, (x, y) in enumerate(pts[1:-1]):
+        col = cols[k % 4]; a = 0.75 + 0.25 * math.sin(t * 2.2 + k * 1.7)
+        glow(ctx, x, y + 8, 30, col, 0.45 * a)
+        ctx.set_source_rgba(*col, a); ctx.arc(x, y + 8, 5.5, 0, 2 * math.pi); ctx.fill()
+
+
+def bench(ctx, x, c):
+    ctx.rectangle(x - 110, GY - 92, 220, 14); ctx.rectangle(x - 110, GY - 150, 220, 12)
+    ctx.rectangle(x - 96, GY - 150, 10, 150); ctx.rectangle(x + 86, GY - 150, 10, 150); sil(ctx, c, 0.35)
+
+
+def fence(ctx, x0, x1, c, h=150):
+    x = x0
+    while x < x1:
+        ctx.move_to(x, GY); ctx.line_to(x, GY - h); ctx.line_to(x + 12, GY - h - 16); ctx.line_to(x + 24, GY - h); ctx.line_to(x + 24, GY); ctx.close_path()
+        x += 44
+    ctx.rectangle(x0 - 6, GY - h * 0.75, x1 - x0 + 12, 10); ctx.rectangle(x0 - 6, GY - h * 0.3, x1 - x0 + 12, 10)
+    sil(ctx, c, 0.3, 1.6)
+
+
+def flower_pot(ctx, x, c, t, s=1.0, k=0):
+    ctx.move_to(x - 30 * s, GY - 60 * s); ctx.line_to(x + 30 * s, GY - 60 * s); ctx.line_to(x + 22 * s, GY); ctx.line_to(x - 22 * s, GY); ctx.close_path()
+    sil(ctx, c, 0.4)
+    cols = [(1.0, 0.45, 0.5), (1.0, 0.78, 0.35), (0.95, 0.55, 0.85), (1.0, 0.62, 0.3)]
+    for j in range(5):
+        a = -0.9 + j * 0.45; sw = 0.06 * math.sin(t * 1.6 + j + k)
+        ex, ey = x + math.sin(a + sw) * 70 * s, GY - 60 * s - math.cos(a + sw) * 80 * s
+        ctx.move_to(x, GY - 60 * s); ctx.curve_to(x, GY - 90 * s, ex, ey + 30 * s, ex, ey)
+        ctx.set_source_rgb(*INK); ctx.set_line_width(4 * s); ctx.stroke()
+        col = cols[(j + k) % 4]
+        glow(ctx, ex, ey, 26 * s, col, 0.35)
+        for q in range(5):
+            qa = q * 2 * math.pi / 5 + t * 0.2
+            ctx.set_source_rgb(*col); ctx.arc(ex + math.cos(qa) * 8 * s, ey + math.sin(qa) * 8 * s, 6 * s, 0, 2 * math.pi); ctx.fill()
+        ctx.set_source_rgb(1, 0.95, 0.7); ctx.arc(ex, ey, 4.5 * s, 0, 2 * math.pi); ctx.fill()
+
+
+def bush(ctx, x, c, t, s=1.0):
+    for k, (dx, dy, r) in enumerate(((-60, -50, 60), (0, -80, 75), (60, -50, 60), (-25, -40, 50), (30, -35, 50))):
+        ctx.arc(x + dx * s, GY + dy * s, r * s, 0, 2 * math.pi)
+    sil(ctx, c, 0.28)
+    rng = random.Random(int(x))
+    for k in range(7):
+        bx = x + rng.uniform(-90, 90) * s; by = GY - rng.uniform(30, 140) * s
+        ctx.set_source_rgba(1.0, 0.6, 0.6, 0.85); ctx.arc(bx, by, 5 * s, 0, 2 * math.pi); ctx.fill()
+
+
+def mailbox(ctx, x, c):
+    ctx.rectangle(x - 6, GY - 170, 12, 170); ctx.move_to(x - 40, GY - 170); ctx.line_to(x + 40, GY - 170); ctx.line_to(x + 40, GY - 220)
+    ctx.curve_to(x + 40, GY - 245, x - 40, GY - 245, x - 40, GY - 220); ctx.close_path(); sil(ctx, c, 0.4)
+    ctx.set_source_rgb(1.0, 0.4, 0.35); ctx.rectangle(x + 34, GY - 240, 6, 34); ctx.fill(); ctx.rectangle(x + 34, GY - 240, 20, 10); ctx.fill()
+
+
+def bicycle(ctx, x, c):
+    ctx.set_line_width(6)
+    for wx in (x - 70, x + 70):
+        ctx.new_sub_path(); ctx.arc(wx, GY - 52, 50, 0, 2 * math.pi)
+    ctx.move_to(x - 70, GY - 52); ctx.line_to(x - 10, GY - 52); ctx.line_to(x + 30, GY - 130); ctx.line_to(x - 30, GY - 130); ctx.line_to(x - 10, GY - 52)
+    ctx.move_to(x + 30, GY - 130); ctx.line_to(x + 70, GY - 52); ctx.move_to(x + 30, GY - 130); ctx.line_to(x + 40, GY - 160); ctx.line_to(x + 62, GY - 160)
+    ctx.move_to(x - 30, GY - 130); ctx.line_to(x - 36, GY - 150)
+    ctx.set_source_rgb(*INK); ctx.stroke_preserve(); outline(ctx, c["line"], 0.5, 1.8)
+    ctx.set_source_rgba(*c["lamp"], 0.9); ctx.arc(x + 66, GY - 152, 5, 0, 2 * math.pi); ctx.fill()
+
+
+def cat(ctx, x, y, c, t, d=1):
+    ctx.save(); ctx.translate(x, y); ctx.scale(d, 1)
+    ctx.move_to(-30, 0); ctx.curve_to(-40, -40, -10, -60, 10, -50); ctx.curve_to(30, -45, 34, -20, 30, 0); ctx.close_path()
+    ctx.new_sub_path(); ctx.arc(22, -62, 17, 0, 2 * math.pi)
+    ctx.move_to(10, -72); ctx.line_to(13, -92); ctx.line_to(22, -76); ctx.move_to(26, -76); ctx.line_to(34, -92); ctx.line_to(37, -70)
+    sil(ctx, c, 0.55, 2)
+    sw = math.sin(t * 2.1) * 18
+    ctx.move_to(-28, -6); ctx.curve_to(-60, -6, -70 + sw, -30, -56 + sw, -56)
+    ctx.set_source_rgb(*INK); ctx.set_line_width(9); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
+    blink = 1 if (t % 3.1) > 0.15 else 0.15
+    ctx.set_source_rgba(1.0, 0.85, 0.35, 0.95)
+    ctx.save(); ctx.translate(18, -64); ctx.scale(1, blink); ctx.arc(0, 0, 3, 0, 2 * math.pi); ctx.restore(); ctx.fill()
+    ctx.save(); ctx.translate(29, -64); ctx.scale(1, blink); ctx.arc(0, 0, 3, 0, 2 * math.pi); ctx.restore(); ctx.fill()
+    ctx.restore()
+
+
+def birds(ctx, t, c, n=5, y0=380):
+    for k in range(n):
+        x = (k * 230 + t * (60 + k * 9)) % (W + 300) - 150
+        y = y0 + 40 * math.sin(k * 2.3) + 10 * math.sin(t * 1.3 + k)
+        f = math.sin(t * 9 + k * 1.3) * 10
+        ctx.move_to(x - 18, y - f); quad(ctx, x - 8, y - 6, x, y); quad(ctx, x + 8, y - 6, x + 18, y - f)
+        ctx.set_source_rgba(*INK, 0.9); ctx.set_line_width(3.5); ctx.stroke()
+
+
+def kite(ctx, x, y, t, c):
+    x += 30 * math.sin(t * 0.8); y += 20 * math.sin(t * 1.1)
+    ctx.move_to(x, y - 60); ctx.line_to(x + 40, y); ctx.line_to(x, y + 60); ctx.line_to(x - 40, y); ctx.close_path()
+    ctx.set_source_rgb(1.0, 0.45, 0.4); ctx.fill_preserve(); outline(ctx, (1, 0.9, 0.8), 0.6, 2)
+    ctx.move_to(x, y + 60)
+    for k in range(6): ctx.line_to(x - 20 + 18 * math.sin(t * 3 + k), y + 60 + k * 40)
+    ctx.set_source_rgba(1, 0.9, 0.8, 0.6); ctx.set_line_width(2); ctx.stroke()
+
+
+def picnic(ctx, x, c, t):
+    ctx.save(); ctx.translate(x, GY + 4); ctx.scale(1, 0.22)
+    ctx.rectangle(-150, -150, 300, 300); ctx.set_source_rgb(0.85, 0.35, 0.35); ctx.fill()
+    ctx.set_source_rgba(1, 0.92, 0.85, 0.7)
+    for k in range(-150, 150, 50): ctx.rectangle(k, -150, 22, 300); ctx.rectangle(-150, k, 300, 22)
+    ctx.fill(); ctx.restore()
+    ctx.move_to(x - 50, GY - 10); ctx.line_to(x + 50, GY - 10); ctx.line_to(x + 40, GY - 70); ctx.line_to(x - 40, GY - 70); ctx.close_path(); sil(ctx, c, 0.45)
+    ctx.arc(x, GY - 70, 36, math.pi, 2 * math.pi); outline(ctx, c["line"], 0.5, 5)
+
+
+def lanterns(ctx, x0, x1, y, c, t):
+    string_lights(ctx, x0, y, x1, y + 10, 90, c, t, 9)
+
+
+def bookshelf(ctx, x, c, t):
+    ctx.rectangle(x - 110, GY - 620, 220, 620); sil(ctx, c, 0.35)
+    rng = random.Random(7)
+    cols = [(0.72, 0.32, 0.3), (0.85, 0.6, 0.3), (0.45, 0.35, 0.55), (0.8, 0.5, 0.45), (0.55, 0.42, 0.3)]
+    for row in range(4):
+        y = GY - 590 + row * 150
+        ctx.set_source_rgb(0.12, 0.08, 0.1); ctx.rectangle(x - 100, y + 120, 200, 8); ctx.fill()
+        bx = x - 96
+        while bx < x + 90:
+            bw = rng.uniform(14, 26); bh = rng.uniform(70, 115)
+            ctx.set_source_rgb(*mixc(cols[rng.randrange(5)], (0, 0, 0), 0.35)); ctx.rectangle(bx, y + 120 - bh, bw, bh); ctx.fill()
+            bx += bw + 2
+    glow(ctx, x - 30, GY - 360, 160, c["lamp"], 0.15)
+
+
+def candle(ctx, x, y, c, t, k=0):
+    ctx.rectangle(x - 9, y - 40, 18, 40); ctx.set_source_rgb(0.95, 0.9, 0.82); ctx.fill()
+    fl = 1 + 0.15 * math.sin(t * 17 + k * 3)
+    glow(ctx, x, y - 52, 60 * fl, (1.0, 0.7, 0.35), 0.55)
+    ctx.move_to(x, y - 44); ctx.curve_to(x - 7, y - 52, x - 2, y - 62 * fl, x, y - 68 * fl); ctx.curve_to(x + 2, y - 62 * fl, x + 7, y - 52, x, y - 44)
+    ctx.set_source_rgb(1, 0.85, 0.45); ctx.fill()
+
+
+def plant(ctx, x, c, t, s=1.0):
+    ctx.move_to(x - 34 * s, GY - 80 * s); ctx.line_to(x + 34 * s, GY - 80 * s); ctx.line_to(x + 26 * s, GY); ctx.line_to(x - 26 * s, GY); ctx.close_path()
+    sil(ctx, c, 0.4)
+    for j in range(7):
+        a = -1.2 + j * 0.4 + 0.05 * math.sin(t * 1.2 + j)
+        L = (150 + 40 * math.sin(j * 2)) * s
+        ex, ey = x + math.sin(a) * L, GY - 80 * s - math.cos(a) * L
+        ctx.move_to(x, GY - 80 * s); quad(ctx, x + math.sin(a) * L * 0.3, GY - 80 * s - L * 0.6, ex, ey)
+        quad(ctx, ex - 30 * s * math.cos(a), ey + 40 * s, x, GY - 80 * s)
+        sil(ctx, c, 0.3, 1.5)
+
+
+def sofa(ctx, x, c):
+    ctx.move_to(x - 200, GY - 40); ctx.line_to(x - 200, GY - 230); ctx.curve_to(x - 200, GY - 260, x + 200, GY - 260, x + 200, GY - 230)
+    ctx.line_to(x + 200, GY - 40); ctx.close_path(); sil(ctx, c, 0.35)
+    ctx.rectangle(x - 230, GY - 160, 50, 160); ctx.rectangle(x + 180, GY - 160, 50, 160); sil(ctx, c, 0.4)
+    for k, col in enumerate(((0.85, 0.45, 0.4), (0.9, 0.7, 0.4))):
+        ctx.save(); ctx.translate(x - 110 + k * 200, GY - 175); ctx.rotate(0.15 * (1 - 2 * k)); rr = 46
+        ctx.rectangle(-rr, -rr * 0.8, rr * 2, rr * 1.6); ctx.set_source_rgb(*mixc(col, (0, 0, 0), 0.45)); ctx.fill(); ctx.restore()
+
+
+def side_table(ctx, x, c, t):
+    ctx.rectangle(x - 60, GY - 190, 120, 12); ctx.rectangle(x - 6, GY - 178, 12, 178); ctx.rectangle(x - 40, GY - 8, 80, 8); sil(ctx, c, 0.4)
+    ctx.rectangle(x - 14, GY - 230, 28, 40); ctx.set_source_rgb(0.95, 0.9, 0.85); ctx.fill()
+    for k in range(3):
+        u = (t * 0.45 + k / 3) % 1
+        ctx.set_source_rgba(1, 1, 1, 0.3 * (1 - u)); ctx.set_line_width(3)
+        ctx.move_to(x + 6 * math.sin(u * 9 + k), GY - 236 - u * 80); ctx.line_to(x + 6 * math.sin(u * 9 + k + 1), GY - 244 - u * 80); ctx.stroke()
+
+
+def wall_clock(ctx, x, y, c, t):
+    ctx.arc(x, y, 46, 0, 2 * math.pi); sil(ctx, c, 0.5, 3)
+    ctx.set_source_rgba(*c["line"], 0.8); ctx.set_line_width(4)
+    for a, L in ((t * 0.5, 30), (t * 0.05, 20)):
+        ctx.move_to(x, y); ctx.line_to(x + math.sin(a) * L, y - math.cos(a) * L); ctx.stroke()
+
+
+def decor(ctx, name, t, rng, c):
+    """lots of small, lovingly lit things in every place"""
+    if name in ("park_day", "park_sunset"):
+        string_lights(ctx, -20, 760, 1100, 780, 120, c, t)
+        bench(ctx, 820, c); bush(ctx, 380, c, t, 0.8); flower_pot(ctx, 640, c, t, 0.9, 1)
+        kite(ctx, 780, 420, t, c); birds(ctx, t, c); picnic(ctx, 520, c, t); cat(ctx, 760, GY - 92, c, t, -1)
+    elif name == "garden_day":
+        fence(ctx, -20, 420, c); string_lights(ctx, 330, 860, 1100, 820, 90, c, t)
+        for k, x in enumerate((360, 440, 660)): flower_pot(ctx, x, c, t, 0.8 + 0.1 * k, k)
+        mailbox(ctx, 980, c); bicycle(ctx, 560, c); birds(ctx, t, c, 4, 330); cat(ctx, 120, GY - 150, c, t)
+    elif name in ("beach_day", "beach_sunset"):
+        picnic(ctx, 300, c, t); birds(ctx, t, c, 6, 300); lanterns(ctx, 520, 1100, 820, c, t)
+        ctx.move_to(860, GY); ctx.line_to(860, GY - 360); sil(ctx, c, 0.4, 6)
+        ctx.move_to(700, GY - 360); ctx.curve_to(760, GY - 470, 960, GY - 470, 1020, GY - 360); ctx.close_path()
+        ctx.set_source_rgb(0.95, 0.45, 0.4); ctx.fill_preserve(); outline(ctx, (1, 0.9, 0.8), 0.5, 2)
+    elif name == "playground_day":
+        string_lights(ctx, -20, 700, 600, 760, 80, c, t, 10); bench(ctx, 220, c); flower_pot(ctx, 980, c, t, 0.9, 2); birds(ctx, t, c, 4)
+    elif name == "lake_day":
+        birds(ctx, t, c, 6, 340); picnic(ctx, 520, c, t); lanterns(ctx, 760, 1100, 880, c, t); bush(ctx, 60, c, t, 0.7)
+    elif name == "mountain_day":
+        birds(ctx, t, c, 5, 300); bench(ctx, 200, c); bush(ctx, 980, c, t, 0.8)
+        ctx.move_to(420, GY); ctx.line_to(470, GY - 150); ctx.line_to(520, GY); ctx.close_path(); sil(ctx, c, 0.4)
+        ctx.move_to(470, GY - 150); ctx.line_to(470, GY - 200); outline(ctx, c["line"], 0.6, 3)
+    elif name == "campfire_night":
+        string_lights(ctx, -20, 820, 1100, 860, 110, c, t)
+        for x in (300, 790):
+            ctx.save(); ctx.translate(x, GY - 26); ctx.scale(70, 26); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore(); sil(ctx, c, 0.4)
+        ctx.move_to(900, GY); ctx.line_to(1000, GY - 260); ctx.line_to(1100, GY); ctx.close_path(); sil(ctx, c, 0.45)
+        glow(ctx, 1000, GY - 120, 140, (1.0, 0.7, 0.4), 0.3)
+    elif name in ("city_dusk", "city_rain", "street_night"):
+        string_lights(ctx, -20, 900, 1100, 930, 70, c, t, 12); bench(ctx, 300, c); bicycle(ctx, 700, c); cat(ctx, 300, GY - 92, c, t)
+        for x in (120, 960): flower_pot(ctx, x, c, t, 0.8, x)
+    elif name in ("living_day", "living_evening", "bedroom_dawn", "kitchen_morning"):
+        string_lights(ctx, -20, 470, 1100, 470, 60, c, t, 16)
+        if name in ("living_day", "living_evening"):
+            sofa(ctx, 300, c); side_table(ctx, 560, c, t); cat(ctx, 220, GY - 255, c, t)
+        bookshelf(ctx, 1000, c, t) if name != "kitchen_morning" else None
+        plant(ctx, 690, c, t, 0.9); wall_clock(ctx, 650, 420, c, t)
+        for k, x in enumerate((470, 520, 570)): candle(ctx, x, 980, c, t, k)
+        ctx.rectangle(440, 980, 160, 10); sil(ctx, c, 0.4)
+    elif name in ("office_night", "hospital_night", "school_stage"):
+        plant(ctx, 980, c, t, 0.9); wall_clock(ctx, 540, 330, c, t); string_lights(ctx, -20, 260, 1100, 260, 50, c, t, 14)
+    elif name == "cafe_evening":
+        plant(ctx, 60, c, t, 1.0); plant(ctx, 1020, c, t, 0.9); cat(ctx, 540, GY - 2, c, t)
+        string_lights(ctx, -20, 380, 1100, 380, 70, c, t, 16)
+        for x in (470, 540, 610): candle(ctx, x, GY - 250, c, t, x)
