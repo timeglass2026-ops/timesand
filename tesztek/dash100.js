@@ -1,4 +1,4 @@
-// 100 simulated users click through the Timesand Studio dashboard on different devices,
+// 100 simulated users click through the TimeGlass Studio dashboard on different devices,
 // against a fake GitHub API that is sometimes slow, conflicting or failing.
 // usage: node dash100.js DOCS_DIR [n] [seed]
 const { chromium, devices } = require('playwright');
@@ -28,7 +28,7 @@ function world() {
     if (rnd() < 0.05) { delete v.title; delete v.hashtags; delete v.version }
     vids.push(v);
   }
-  const cfg = { app_name: rnd() < 0.9 ? 'Timesand Studio' : '<i>Timesand</i>', channel_name: 'Timesand', videos_per_day: 3, post_times: ['08:00', '13:00', '19:30'],
+  const cfg = { app_name: rnd() < 0.9 ? 'TimeGlass Studio' : '<i>TimeGlass</i>', channel_name: 'TimeGlass', videos_per_day: 3, post_times: ['08:00', '13:00', '19:30'],
     auto_approve: false, voice: true, timezone: pick(['Europe/Budapest', 'America/New_York']), claude_runs: 'reggel 4 és délután 4 körül' };
   const files = { 'config.json': cfg };
   vids.forEach(v => files[`varolista/${v.key}.json`] = JSON.parse(JSON.stringify(v)));
@@ -43,6 +43,7 @@ async function persona(browser, i) {
   const p = await ctx.newPage();
   p.on('pageerror', e => problems.push('JS error: ' + e.message));
   p.on('dialog', d => { problems.push('dialog: ' + d.message()); d.dismiss() });
+  await p.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
   await p.route('http://site.test/**', r => { const f = new URL(r.request().url()).pathname.slice(1) || 'index.html';
     if (f.endsWith('.mp4')) return r.fulfill({ status: 200, contentType: 'video/mp4', body: Buffer.alloc(10) });
     r.fulfill({ path: path.join(DOCS, f) }) });
@@ -76,39 +77,42 @@ async function persona(browser, i) {
     await ctx.close(); return { problems, puts, dev, net };
   }
   try { await p.waitForSelector('#tabs button', { timeout: 15000 }) } catch (e) { if (!net.fail) problems.push('dashboard did not load'); await ctx.close(); return { problems, puts, dev, net } }
+  // a real thumb scrolls the button above the bottom tab bar first
+  const clk = async (sel, o) => { try { await p.locator(sel).first().evaluate(e => e.scrollIntoView({ block: 'center' }), null, { timeout: 2000 }) } catch (e) {} return p.click(sel, o) };
   const steps = 6 + Math.floor(rnd() * 10);
   for (let s = 0; s < steps; s++) {
     const a = pick(['tab', 'tab', 'ok', 'ok', 'no', 'edit', 'edit', 'undo', 'copy', 'settings', 'theme', 'refresh', 'make', 'emptyedit', 'play', 'save']);
+    if (process.env.DEBUG) console.log('  step', i, s, a);
     try {
-      if (a === 'tab') await p.click(`[data-tab=${pick(['pending', 'edit', 'approved', 'posted', 'rejected', 'settings'])}]`, { timeout: 3000 });
-      else if (a === 'refresh') await p.click('#refresh');
-      else if (a === 'theme') { await p.click('[data-tab=settings]'); await p.click('#theme') }
-      else if (a === 'make') { await p.click('#make'); if (rnd() < 0.7) await p.click('#make') }
+      if (a === 'tab') await clk(`[data-tab=${pick(['pending', 'edit', 'approved', 'posted', 'rejected', 'settings'])}]`, { timeout: 3000 });
+      else if (a === 'refresh') await clk('#refresh');
+      else if (a === 'theme') { await clk('[data-tab=settings]'); await clk('#theme') }
+      else if (a === 'make') { await clk('#make'); if (rnd() < 0.7) await clk('#make') }
       else if (a === 'settings') {
-        await p.click('[data-tab=settings]'); const ins = await p.$$('#s-times input');
+        await clk('[data-tab=settings]'); const ins = await p.$$('#s-times input');
         for (const inp of ins) if (rnd() < 0.3) await inp.fill(rnd() < 0.2 ? '' : `${String(Math.floor(rnd() * 24)).padStart(2, '0')}:${pick(['00', '15', '30', '45'])}`);
-        await p.selectOption('#s-count', String(1 + Math.floor(rnd() * 6))); if (rnd() < 0.3) await p.click('#s-auto');
-        await p.click('#s-save');
+        await p.selectOption('#s-count', String(1 + Math.floor(rnd() * 6))); if (rnd() < 0.3) await clk('#s-auto');
+        await clk('#s-save');
       } else {
         const tab = { ok: 'pending', no: 'pending', edit: 'pending', emptyedit: 'pending', play: 'pending', save: pick(['approved', 'posted']), copy: pick(['approved', 'posted']), undo: pick(['approved', 'rejected', 'edit']) }[a];
-        await p.click(`[data-tab=${tab}]`);
+        await clk(`[data-tab=${tab}]`);
         const btns = await p.$$(a === 'emptyedit' || a === 'edit' ? '[data-act=showedit]' : `[data-act=${a}]`);
         if (!btns.length) continue;
         const b = pick(btns); const key = await b.getAttribute('data-key');
         const sel = (a === 'edit' || a === 'emptyedit') ? `[data-act=showedit][data-key="${key}"]` : `[data-act=${a}][data-key="${key}"]`;
         const open = (a === 'edit' || a === 'emptyedit') && await p.evaluate(k => { const e = document.getElementById('ed-' + k); return e && !e.hidden }, key);
-        if (!open) await p.click(sel, { timeout: 5000 });  // locator click re-finds the button after a redraw
+        if (!open) await clk(sel, { timeout: 5000 });  // locator click re-finds the button after a redraw
         if (a === 'edit' || a === 'emptyedit') {
           await p.fill(`#fb-${key}`, a === 'edit' ? pick(['legyen boldogabb a vége', 'rövidebb 😀', 'más "zene"\nés új sor', '<script>x</script>']) : '');
-          await p.click(`[data-act=edit][data-key="${key}"]`);
+          await clk(`[data-act=edit][data-key="${key}"]`);
         }
       }
       await p.waitForTimeout(200 + net.slow * 2.5);
-    } catch (e) { problems.push(`step ${a}: ${e.message.split('\n')[0]}`) }
+    } catch (e) { problems.push(`step ${a}: ${e.message.split('\n')[0]}`); if (process.env.DEBUG) console.log(e.message) }
   }
   await p.waitForTimeout(1200 + net.slow * 3);
   // checks
-  try { await p.click('[data-tab=posted]'); await p.waitForTimeout(200) } catch (e) {}
+  try { await clk('[data-tab=posted]'); await p.waitForTimeout(200) } catch (e) {}
   const xss = await p.evaluate(() => window.__xss); if (xss) problems.push('XSS ran: ' + xss);
   const jsLinks = await p.$$eval('a[href^="javascript:"]', a => a.length); if (jsLinks) problems.push('javascript: link rendered');
   const over = await p.evaluate(() => document.scrollingElement.scrollWidth - innerWidth); if (over > 1) problems.push(`horizontal scroll ${over}px`);
@@ -130,7 +134,7 @@ async function persona(browser, i) {
   // stale summary: after a reload the clicked cards must not jump back
   const changed = puts.filter(u => u.path !== 'config.json').map(u => u.next);
   if (changed.length) {
-    await p.click('#refresh'); await p.waitForTimeout(500 + net.slow * 3);
+    await clk('#refresh'); await p.waitForTimeout(500 + net.slow * 3);
     const last = {}; changed.forEach(x => last[x.key] = x.status);
     const shown = await p.evaluate(() => (typeof IDX !== 'undefined' ? IDX.videos : []).map(v => [v.key, v.status]));
     for (const [k, s] of shown) if (last[k] && last[k] !== s) problems.push(`after refresh ${k} shows ${s}, saved ${last[k]}`);

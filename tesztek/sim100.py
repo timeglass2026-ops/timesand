@@ -1,4 +1,4 @@
-"""100 simulated producers use Timesand for 7-10 days each (fake clock, fake GitHub/YouTube/Meta with failures).
+"""100 simulated producers use TimeGlass for 7-10 days each (fake clock, fake GitHub/YouTube/Meta with failures).
 Each persona has its own settings and habits. After every run the invariants are checked.
 usage: python sim100.py AUTOMATA_DIR [n_personas] [seed]"""
 import contextlib, io, copy, datetime as dt, glob, importlib, json, os, pathlib, random, shutil, sys, traceback, types
@@ -138,7 +138,7 @@ class Persona:
         n = r.choice([1, 2, 3, 3, 3, 4, 5, 6])
         slots = sorted({f"{r.randint(6, 22):02d}:{r.choice(['00', '15', '30', '45'])}" for _ in range(r.randint(1, 6))})
         if r.random() < 0.1: slots = sorted(set(slots + ["02:30"]))  # inside the spring DST gap in Europe
-        s.cfg = {"app_name": "Timesand Studio", "channel_name": "Timesand", "videos_per_day": n, "post_times": slots,
+        s.cfg = {"app_name": "TimeGlass Studio", "channel_name": "TimeGlass", "videos_per_day": n, "post_times": slots,
                  "auto_approve": r.random() < 0.2, "voice": r.random() < 0.8, "timezone": s.tz, "claude_runs": "x"}
         s.platform_keys = r.choice([{}, {"yt"}, {"yt", "meta"}, {"yt", "meta"}, {"yt", "meta"}, {"meta"}])
         s.fail = {k: r.choice([0, 0, 0.02, 0.05, 0.15, 0.4]) for k in ("github", "download", "youtube", "instagram", "facebook", "meta_upload")}

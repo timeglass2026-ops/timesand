@@ -1,10 +1,10 @@
-# Timesand Studio: 0 Ft-os napi videóautomata, beállítás lépésről lépésre
+# TimeGlass Studio: 0 Ft-os napi videóautomata, beállítás lépésről lépésre
 
 **Költség: 0 Ft.** Csak a meglévő Claude-előfizetésed kell. Minden más ingyenes: a GitHub (itt fut és itt van az irányítópultod), a YouTube és a Meta saját felülete, és a beépített narrátorhang.
 
 ## Mit csinál minden nap, magától
 1. **Reggel 5–6 óra körül** a rendszer kivesz a tartalékból 3 kész angol „What if…” történetet, és legyártja a 3 gyors, filmszerű videót kellemes férfi narrátorhanggal és felirattal, a végén a „YOU ONLY HAVE ONE LIFE. DON'T MISS IT.” zárókártyával.
-2. A videók megjelennek a **saját irányítópultodon (Timesand Studio)**, amit telefonon és gépen is megnyithatsz. Mindegyik videó alatt 3 gomb van:
+2. A videók megjelennek a **saját irányítópultodon (TimeGlass Studio)**, amit telefonon és gépen is megnyithatsz. Mindegyik videó alatt 3 gomb van:
    - ✅ **Mehet**: lefoglalja a következő szabad időpontot (alapból 8:00, 13:00 vagy 19:30)
    - ✏️ **Módosítás**: beírod, mit változtasson (akár magyarul)
    - ❌ **Ne**: az a videó nem megy ki
@@ -80,7 +80,7 @@ Amelyik platform kulcsát nem adod meg, oda egyszerűen nem tölt fel. Így aká
    - Repository access: **Only select repositories** → `timesand`
    - Permissions: **Contents: Read and write**, **Actions: Read and write**
    - Expiration: 1 év → Generate → másold ki, és illeszd be a pult belépő oldalán.
-2. **Értesítés a telefonodra:** telepítsd a **GitHub** appot, lépj be, és a tárolódnál nyomd meg a **Watch → All Activity** gombot. Az app beállításainál engedélyezd az értesítéseket. A rendszer minden fontos eseménynél ír egy megjegyzést a „Timesand Studio értesítések” bejegyzéshez, és erről push-értesítést kapsz.
+2. **Értesítés a telefonodra:** telepítsd a **GitHub** appot, lépj be, és a tárolódnál nyomd meg a **Watch → All Activity** gombot. Az app beállításainál engedélyezd az értesítéseket. A rendszer minden fontos eseménynél ír egy megjegyzést a „TimeGlass Studio értesítések” bejegyzéshez, és erről push-értesítést kapsz.
 
 ## 7. Claude összekötése (új történetek és módosítások)
 ✅ Kész. A GitHub össze van kötve a Claude-dal, és be van állítva a napi kétszeri **Claude-feladat** (3:43 és 15:43). A `CLAUDE_FELADAT.md` alapján:

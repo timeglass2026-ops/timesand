@@ -1,4 +1,4 @@
-# Timesand Studio: 0 Ft daily video pipeline
+# TimeGlass Studio: 0 Ft daily video pipeline
 forgatokonyvek/ (scripts written by a scheduled Claude task, see CLAUDE_FELADAT.md) -> free Kokoro narrator (or ElevenLabs if a key is set) -> engine/grandpa_engine.py render -> video stored as a release asset -> approval on the dashboard (docs/index.html on GitHub Pages: ✅/✏️/❌, schedule, settings, "make now") -> feldolgozo.yml publishes at the booked slot via the free YouTube Data API and Meta Graph API (IG Reels + FB Page Reels); TikTok by hand (download + copy on the dashboard). Notifications: comments on one GitHub issue (GitHub app push).
 State: varolista/*.json (+ _index.json for the dashboard), settings: config.json. engine/ is synced from /mnt/project-files/nagypapa-videok/engine/.
 Setup guide (Hungarian): BEALLITAS.md. Test without keys: `python pipeline/napi.py proba`. Dashboard demo: docs/index.html?demo

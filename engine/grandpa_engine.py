@@ -16,6 +16,7 @@ import cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import front_grandpa as FG
 import cine as CINE
+import hill as HILL
 
 W, H, FPS = 1080, 1920, 30
 FLOOR = 1240
@@ -539,8 +540,8 @@ def validate(script):
         errs.append("scene count must be 1-%d" % LIMITS["max_scenes"])
     for k, s in enumerate(sc):
         p = "scene %d: " % k
-        if s.get("type", "room") not in ("room", "text", "cine"):
-            errs.append(p + "type must be room, text or cine")
+        if s.get("type", "room") not in ("room", "text", "cine", "tell"):
+            errs.append(p + "type must be room, text, cine or tell")
         if s.get("type") == "cine" and s.get("set") not in CINE.SETS:
             errs.append(p + "cine scene needs set, one of " + ", ".join(CINE.SETS))
         if s.get("cam", "auto") not in ("auto", "still", "zoom_in", "zoom_out", "pan_left", "pan_right"):
@@ -896,12 +897,55 @@ def draw_end(ctx, scene, t, dur, style, gt):
             rich_line(ctx, ln, W / 2, y + (1 - a) * 16, 60 if i == 0 else 76, (0.97, 0.94, 0.88), style.accent, a, spacing=0.1)
         y += 110
 
+def draw_tell(ctx, scene, t, dur, style, gt):
+    """Grandpa and grandchild on the hilltop (from behind). Near the end a thought cloud rises from
+    grandpa's head and grows until the next (story) scene fills the screen."""
+    if getattr(style, "hill_bg", None) is None:
+        style.hill_bg = HILL.background(W, H)
+    hx, hy = HILL.head_pos()
+    z = 1.0 + 0.06 * ease(t / max(dur, 0.1))
+    ctx.save(); ctx.translate(hx, hy); ctx.scale(z, z); ctx.translate(-hx, -hy)
+    ctx.set_source_surface(style.hill_bg); ctx.paint()
+    HILL.birds(ctx, gt)
+    ctx.restore()
+    nxt = getattr(style, "next_scene", None)
+    if not nxt or nxt.get("type") == "end":
+        return
+    # thought dots rising from his head
+    d0 = max(0.0, dur - 2.0)
+    dots = [(hx + 60, hy - 120, 12), (hx + 115, hy - 205, 19), (hx + 180, hy - 300, 27)]
+    for i, (x, y, r) in enumerate(dots):
+        a = ease((t - d0 - i * 0.22) / 0.3)
+        if a <= 0:
+            continue
+        rr = r * (0.4 + 0.6 * a)
+        ctx.set_source_rgba(1, 0.95, 0.86, a); ctx.arc(x, y, rr, 0, 2 * math.pi); ctx.fill()
+    # the cloud grows and the story appears inside it
+    k = ease((t - (dur - 1.15)) / 1.15)
+    if k <= 0:
+        return
+    cx = lerp(hx + 260, W / 2, k); cy = lerp(hy - 440, H / 2, k)
+    sc = lerp(0.12, 5.6, k ** 1.7)
+    ctx.save()
+    ctx.translate(cx, cy); ctx.scale(sc, sc); ctx.translate(-CLOUD_C[0], -CLOUD_C[1])
+    ctx.set_source_rgba(1, 0.95, 0.86, 1); cloud_path(ctx, grow=12); ctx.fill()
+    cloud_path(ctx, grow=0)
+    ctx.restore()
+    ctx.save(); ctx.clip()
+    if nxt.get("type") == "cine":
+        draw_cine(ctx, nxt, 0.0, float(nxt.get("duration", 4)), style, gt, getattr(style, "scene_idx", 0) + 1)
+    else:
+        ctx.set_source_rgb(0.95, 0.92, 0.86); ctx.paint()
+    ctx.restore()
+
 def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, base_bg=None):
     stype = scene.get("type", "room")
     if stype == "cine" and narr is None:
         draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
     elif stype == "end":
         draw_end(ctx, scene, t, dur, style, gt)
+    elif stype == "tell":
+        draw_tell(ctx, scene, t, dur, style, gt)
     elif narr is None:
         draw_room(ctx, bg, scene, t, dur, style, gt)
     else:
@@ -937,7 +981,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
             narr_view = True
     if stype == "text" and narr is None and scene.get("bg"):
         pass
-    if stype == "text" or (stype == "cine" and scene.get("lines")):
+    if stype == "text" or (stype in ("cine", "tell") and scene.get("lines")):
         if stype == "text":
             clock_icon(ctx, W / 2, 330 if narr is None else 300, gt, style)
         y = scene.get("lines_y", 480 if narr is None else 430)
@@ -1116,7 +1160,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         gt = fi / fps
         k = int(np.searchsorted(starts, gt, side="right") - 1)
         t = gt - starts[k]; d = durs[k]
-        fade = min(1, ease(t / 0.3) if k > 0 else 1, ease((d - t) / 0.3) if k < len(scenes) - 1 else ease((d - t) / 0.6))
+        into_cloud = scenes[k].get("type") == "tell" and k + 1 < len(scenes) and scenes[k + 1].get("type") != "end"
+        from_cloud = k > 0 and scenes[k - 1].get("type") == "tell"
+        fade = min(1, ease(t / 0.3) if k > 0 and not from_cloud else 1,
+                   1 if into_cloud else (ease((d - t) / 0.3) if k < len(scenes) - 1 else ease((d - t) / 0.6)))
         style.amp = float(amp[fi]); style.gesture = float(gesture[fi]); style.scene_idx = k
         def _m(j):
             sj = scenes[j]
@@ -1125,6 +1172,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         style.prev_type = scenes[k - 1].get("type", "room") if k > 0 else ""
         style.is_last = k == len(scenes) - 1
         style.next_type = scenes[k + 1].get("type", "room") if k + 1 < len(scenes) else ""
+        style.next_scene = scenes[k + 1] if k + 1 < len(scenes) else None
         draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
         surf.flush()
         proc.stdin.write(bytes(surf.get_data()))

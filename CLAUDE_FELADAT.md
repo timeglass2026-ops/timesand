@@ -1,7 +1,7 @@
-# Scheduled Claude task: Timesand script writer
+# Scheduled Claude task: TimeGlass script writer
 
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
-"Timesand" (Timesand Studio). Do these steps, then commit and push to the default branch.
+"TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:

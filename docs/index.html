@@ -3,96 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14110f">
-<title>Timesand Studio</title>
+<meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
+<title>TimeGlass Studio</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Timesand">
+<meta name="apple-mobile-web-app-title" content="TimeGlass">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
-  --bg:#f6f1ea;--card:#fffdf9;--ink:#221c16;--muted:#7a6f63;--line:#e7ddd0;
-  --gold:#c98a2b;--gold-soft:#f5e6cc;--green:#2f8a57;--green-soft:#dff1e6;--red:#c4453a;--red-soft:#f8e0dd;
-  --blue:#3a6ea5;--blue-soft:#e0ebf6;--shadow:0 1px 2px rgba(60,40,20,.06),0 6px 20px rgba(60,40,20,.06);
+  --bg:#f7f7f5;--surface:#ffffff;--surface-2:#f1f0ed;--ink:#17171a;--muted:#6e6e76;--faint:#a1a1a8;--line:#e6e5e1;
+  --accent:#d4892a;--accent-ink:#ffffff;--accent-soft:#fbefdc;
+  --ok:#1f9d5c;--ok-soft:#e3f5eb;--no:#d6453b;--no-soft:#fbe7e5;--info:#3b6fd8;--info-soft:#e8eefc;
+  --shadow:0 1px 2px rgba(16,16,20,.04),0 8px 24px rgba(16,16,20,.06);--r:20px;
+  color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#14110f;--card:#1f1a16;--ink:#f3ece3;--muted:#a3978a;--line:#342c25;
-  --gold:#e0a94e;--gold-soft:#3a2d18;--green:#5cc28a;--green-soft:#183324;--red:#ef7a6f;--red-soft:#3b1d1a;
-  --blue:#7fb0e6;--blue-soft:#1a2836;--shadow:none}}
+  --bg:#0e0e10;--surface:#18181b;--surface-2:#222226;--ink:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--line:#2a2a2f;
+  --accent:#f0a23f;--accent-ink:#1a1206;--accent-soft:#2e2414;
+  --ok:#34c77b;--ok-soft:#10291c;--no:#f2685e;--no-soft:#33171a;--info:#7aa2ff;--info-soft:#18203a;
+  --shadow:0 1px 0 rgba(255,255,255,.03);color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#14110f;--card:#1f1a16;--ink:#f3ece3;--muted:#a3978a;--line:#342c25;
-  --gold:#e0a94e;--gold-soft:#3a2d18;--green:#5cc28a;--green-soft:#183324;--red:#ef7a6f;--red-soft:#3b1d1a;
-  --blue:#7fb0e6;--blue-soft:#1a2836;--shadow:none}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.wrap{max-width:880px;margin:0 auto;padding:0 16px}
-.top{display:flex;align-items:center;gap:10px;padding:12px 0}
-.logo{font-size:26px}
-h1{font-size:18px;margin:0;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sub{color:var(--muted);font-size:12px}
-.grow{min-width:0}
-.grow{flex:1}
-button{font:inherit;border:0;border-radius:12px;padding:10px 14px;cursor:pointer;background:var(--gold-soft);color:var(--ink);font-weight:600}
-button:disabled{opacity:.5;cursor:default}
-button.ok{background:var(--green);color:#fff}
-button.no{background:var(--red-soft);color:var(--red)}
-button.edit{background:var(--blue-soft);color:var(--blue)}
-button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);font-weight:500}
-button.small{padding:6px 10px;font-size:14px;border-radius:10px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 12px}
-.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--muted)}
-.chip b{color:var(--ink)}
-nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
-nav button{background:transparent;color:var(--muted);font-weight:600;padding:8px 12px;white-space:nowrap}
-nav button.on{background:var(--ink);color:var(--bg)}
-nav .n{display:inline-block;min-width:20px;padding:0 6px;border-radius:999px;background:var(--gold);color:#fff;font-size:12px;margin-left:4px}
-main{padding:16px 0 80px}
-.empty{color:var(--muted);text-align:center;padding:40px 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
-.card .body{padding:14px 16px 16px}
-.vid{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:0}
-@media (max-width:620px){.vid{grid-template-columns:1fr}}
-.vid .player{background:#000;display:flex;justify-content:center;position:relative}
-.vid .player .play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
-.vid .player .play[disabled]{font-size:14px;width:auto;height:auto;padding:10px 16px;border-radius:20px}
-video{height:min(62vh,560px);aspect-ratio:9/16;max-width:100%;background:#000;display:block}
-.title{font-size:18px;font-weight:700;margin:0 0 4px}
-.meta{color:var(--muted);font-size:13px;margin-bottom:8px}
-.cap{white-space:pre-wrap;margin:6px 0}
-.tags{color:var(--blue);font-size:14px}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px}
-.b-pend{background:var(--gold-soft);color:var(--gold)}.b-ok{background:var(--green-soft);color:var(--green)}
-.b-no{background:var(--red-soft);color:var(--red)}.b-edit{background:var(--blue-soft);color:var(--blue)}
-textarea,input,select{font:inherit;width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);color:var(--ink)}
-textarea{min-height:80px;resize:vertical}
-label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
-.hint{color:var(--muted);font-size:13px;margin-top:4px}
-.note{background:var(--blue-soft);color:var(--blue);border-radius:12px;padding:8px 12px;font-size:14px;margin-top:8px}
-.err{background:var(--red-soft);color:var(--red);border-radius:12px;padding:8px 12px;font-size:14px;margin-top:8px;word-break:break-word}
-.links a{color:var(--blue);word-break:break-all}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;max-width:calc(100% - 32px)}
-.toast.show{opacity:1}
-.login{max-width:520px;margin:40px auto}
-.login ol{padding-left:20px}.login li{margin:6px 0}
-code{background:var(--gold-soft);padding:1px 6px;border-radius:6px;font-size:13px}
-.times{display:flex;gap:8px;flex-wrap:wrap}.times input{width:140px}
-.switch{display:flex;align-items:center;gap:10px;margin-top:10px}.switch input{width:auto;transform:scale(1.3)}
+  --bg:#0e0e10;--surface:#18181b;--surface-2:#222226;--ink:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--line:#2a2a2f;
+  --accent:#f0a23f;--accent-ink:#1a1206;--accent-soft:#2e2414;
+  --ok:#34c77b;--ok-soft:#10291c;--no:#f2685e;--no-soft:#33171a;--info:#7aa2ff;--info-soft:#18203a;
+  --shadow:0 1px 0 rgba(255,255,255,.03);color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.005em}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);padding-top:env(safe-area-inset-top)}
+.top{display:flex;align-items:center;gap:12px;padding:16px 0 12px}
+.logo{width:38px;height:38px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex:none}
+.logo svg{width:20px;height:20px}
+h1{font-size:17px;font-weight:650;margin:0;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{color:var(--faint);font-size:12px;margin-top:1px}
+.grow{flex:1;min-width:0}
+button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;background:var(--surface-2);color:var(--ink);transition:transform .08s ease,background .15s ease,opacity .15s}
+button:active{transform:scale(.97)}
+button:disabled{opacity:.45;cursor:default;transform:none}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.ok{background:var(--ink);color:var(--bg)}
+button.no{background:transparent;color:var(--no);box-shadow:inset 0 0 0 1px var(--line)}
+button.edit{background:var(--surface-2);color:var(--ink)}
+button.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);font-weight:550}
+button.small{padding:7px 12px;font-size:13px;border-radius:10px}
+#refresh{width:38px;height:38px;padding:0;border-radius:11px;font-size:17px}
+#make{background:var(--accent);color:var(--accent-ink);border-radius:11px;height:38px;padding:0 14px;font-size:14px}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:4px 0 14px}
+.chip{background:var(--surface);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);border:1px solid var(--line);min-width:0}
+.chip small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--faint);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.chip b{display:block;font-size:15px;font-weight:650;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip span{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{display:flex;gap:4px;padding:4px;margin-bottom:12px;background:var(--surface-2);border-radius:14px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:transparent;color:var(--muted);font-size:13px;padding:8px 10px;border-radius:10px;white-space:nowrap}
+nav button svg{width:17px;height:17px;flex:none}
+nav button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+nav .n{min-width:18px;height:18px;line-height:18px;padding:0 5px;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-size:11px;font-weight:700;text-align:center}
+main{padding:8px 0 40px}
+.empty{color:var(--muted);text-align:center;padding:72px 16px;font-size:15px}
+.empty:before{content:"";display:block;width:44px;height:44px;margin:0 auto 14px;border-radius:50%;background:var(--surface-2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
+.card .body{padding:18px 20px 20px;min-width:0}
+.vid{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.vid .player{background:#000;display:flex;justify-content:center;align-items:center;position:relative}
+.vid .player .play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;padding:0;background:rgba(255,255,255,.92);color:#111;font-size:26px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.vid .player .play[disabled]{font-size:13px;width:auto;height:auto;padding:10px 16px;border-radius:20px}
+video{width:100%;aspect-ratio:9/16;max-height:72vh;background:#000;display:block;object-fit:contain}
+.title{font-size:19px;font-weight:650;margin:0 0 6px;letter-spacing:-.015em;line-height:1.3}
+.meta{color:var(--faint);font-size:12px;margin-bottom:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cap{white-space:pre-wrap;margin:4px 0 6px;color:var(--ink)}
+.tags{color:var(--muted);font-size:13px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.row > button{flex:0 0 auto}
+.vid .body > .row:first-of-type button.ok{flex:1 1 120px}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase;letter-spacing:.05em}
+.badge:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.b-pend{background:var(--accent-soft);color:var(--accent)}.b-ok{background:var(--ok-soft);color:var(--ok)}
+.b-no{background:var(--no-soft);color:var(--no)}.b-edit{background:var(--info-soft);color:var(--info)}
+textarea,input,select{font:inherit;width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:16px 0 6px}
+.hint{color:var(--faint);font-size:12px;margin-top:6px}
+.note{background:var(--info-soft);color:var(--info);border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px}
+.err{background:var(--no-soft);color:var(--no);border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px;word-break:break-word}
+.links{font-size:13px}.links a{color:var(--info);word-break:break-all;text-decoration:none}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,8px);background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:14px;font-size:14px;font-weight:550;opacity:0;transition:.2s;pointer-events:none;max-width:calc(100% - 32px);z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.login{max-width:520px;margin:32px auto}
+.login ol{padding-left:20px;color:var(--muted);font-size:14px}.login li{margin:6px 0}
+code{background:var(--surface-2);padding:2px 6px;border-radius:6px;font-size:12px}
+.times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.times input{width:100%}
+.switch{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:14px}.switch input{width:20px;height:20px;accent-color:var(--accent);flex:none}
+@media (max-width:700px){
+  .wrap{padding:0 14px}
+  header{position:static;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
+  .top{padding:12px 0 10px}
+  .chips{gap:8px}.chip{padding:10px 11px;border-radius:14px}.chip b{font-size:14px}
+  .vid{grid-template-columns:1fr}
+  video{max-height:64vh}
+  .card .body{padding:16px}
+  /* app-like bottom tab bar */
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;border-radius:0;gap:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);border-top:1px solid var(--line);overflow:visible}
+  nav button{flex-direction:column;gap:3px;font-size:10px;font-weight:600;padding:6px 2px;position:relative;min-width:0}
+  nav button.on{background:transparent;box-shadow:none;color:var(--accent)}
+  nav button .lbl-long{display:none}
+  nav .n{position:absolute;top:1px;left:calc(50% + 6px);height:16px;line-height:16px;min-width:16px;font-size:10px}
+  main.wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  html{scroll-padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+@media (min-width:701px){ nav button .lbl-short{display:none} }
+@media (max-width:360px){ .chip span{display:none} #make .lbl{display:none} }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <div class="top"><span class="logo">⏳</span>
-    <div class="grow"><h1 id="appname">Timesand Studio</h1><div class="sub" id="sub">Irányítópult</div></div>
-    <button class="ghost small" id="refresh" title="Frissítés">↻</button>
-    <button class="small" id="make" title="Gyárts most új videókat">▶ Gyártás</button>
+  <div class="top"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f0a23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg></span>
+    <div class="grow"><h1 id="appname">TimeGlass Studio</h1><div class="sub" id="sub">Irányítópult</div></div>
+    <button id="refresh" title="Frissítés" aria-label="Frissítés">↻</button>
+    <button id="make" title="Gyárts most új videókat">＋<span class="lbl"> Gyártás</span></button>
   </div>
   <div class="chips" id="chips"></div>
-  <nav id="tabs"></nav>
+  <nav id="tabs" aria-label="Nézetek"></nav>
 </div></header>
 <main class="wrap" id="main"></main>
 <div class="toast" id="toast"></div>
@@ -186,13 +225,14 @@ function fmtWhen(iso){
   if (tz === "Europe/Budapest") return fmt(iso);
   const h = hu(iso, tz); return `${fmt(iso)} (${TZN[tz]||tz}) · magyar idő: ${h.slice(5).replace("-",".")}`;
 }
+const ICON = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const GROUPS = {
-  pending: { name:"Jóváhagyásra vár", st:["pending"] },
-  edit: { name:"Módosítás alatt", st:["revise","rerender"] },
-  approved: { name:"Beütemezve", st:["ok_req","approved"] },
-  posted: { name:"Kikerült", st:["posted"] },
-  rejected: { name:"Elutasítva", st:["rejected"] },
-  settings: { name:"⚙ Beállítások", st:[] },
+  pending: { name:"Jóváhagyásra vár", short:"Vár", st:["pending"], icon:ICON('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>') },
+  edit: { name:"Módosítás alatt", short:"Módosul", st:["revise","rerender"], icon:ICON('<path d="M4 20h4L19 9l-4-4L4 16z"/>') },
+  approved: { name:"Beütemezve", short:"Ütemezve", st:["ok_req","approved"], icon:ICON('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>') },
+  posted: { name:"Kikerült", short:"Kint", st:["posted"], icon:ICON('<path d="M5 12l5 5L20 7"/>') },
+  rejected: { name:"Elutasítva", short:"Nem", st:["rejected"], icon:ICON('<path d="M6 6l12 12M18 6L6 18"/>') },
+  settings: { name:"Beállítások", short:"Beállítás", st:[], icon:ICON('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>') },
 };
 
 async function load(){
@@ -215,12 +255,12 @@ function chips(){
   const next = v.filter(x=>x.status==="approved").map(x=>x.when).sort()[0];
   const plats = (IDX.platforms||[]).length ? IDX.platforms.join(", ") : "még nincs beállítva";
   $("#chips").innerHTML = `
-    <span class="chip">Tartalék történet: <b>${IDX.stock ?? "?"}</b></span>
-    <span class="chip">Következő poszt: <b>${next ? fmtWhen(next) : "nincs"}</b></span>
-    <span class="chip">Platformok: <b>${esc(plats)}</b> + TikTok kézzel</span>`;
+    <div class="chip"><small>Tartalék</small><b>${IDX.stock ?? "?"} történet</b><span>kb. ${Math.floor((IDX.stock||0)/Math.max(1,(CFG&&CFG.videos_per_day)||1))} napra</span></div>
+    <div class="chip"><small>Következő</small><b>${next ? (CFG && CFG.timezone && CFG.timezone!=="Europe/Budapest" ? hu(next, CFG.timezone).slice(5).replace("-",".") : fmt(next).slice(5)) : "nincs"}</b><span>${next ? "magyar idő" : "nincs beütemezve"}</span></div>
+    <div class="chip"><small>Platformok</small><b>${(IDX.platforms||[]).length ? (IDX.platforms||[]).length + " + TikTok" : "még nincs"}</b><span>${esc((IDX.platforms||[]).length ? plats : "kulcsok hiányoznak")}</span></div>`;
   $("#tabs").innerHTML = Object.entries(GROUPS).map(([k,g])=>{
     const n = v.filter(x=>g.st.includes(x.status)).length;
-    return `<button class="${k===TAB?"on":""}" data-tab="${k}">${g.name}${n && k!=="posted" && k!=="rejected" ? `<span class="n">${n}</span>`:""}</button>` }).join("");
+    return `<button class="${k===TAB?"on":""}" data-tab="${k}" aria-label="${g.name}">${g.icon}<span class="lbl-long">${g.name}</span><span class="lbl-short">${g.short}</span>${n && k!=="posted" && k!=="rejected" ? `<span class="n">${n}</span>`:""}</button>` }).join("");
   document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{ TAB=b.dataset.tab; store.set("hs_tab",TAB); render() });
 }
 
@@ -375,7 +415,7 @@ function showLogin(msg){
 
 $("#refresh").onclick = load;
 $("#make").onclick = async e => { if (!confirmMake()) return; e.target.disabled=true; try { await runWorkflow("napi-videok.yml"); toast("▶ Elindítottam. Kb. 15–30 perc múlva itt lesznek az új videók.") } catch(err){ toast("Hiba: "+err.message) } finally { e.target.disabled=false } };
-function confirmMake(){ const b=$("#make"); if (b.dataset.sure) { delete b.dataset.sure; b.textContent="▶ Gyártás"; return true } b.dataset.sure=1; b.textContent="Biztos? Még egyszer"; setTimeout(()=>{ delete b.dataset.sure; b.textContent="▶ Gyártás" }, 4000); return false }
+function confirmMake(){ const b=$("#make"); if (b.dataset.sure) { delete b.dataset.sure; b.innerHTML='＋<span class="lbl"> Gyártás</span>'; return true } b.dataset.sure=1; b.textContent="Biztos? Még egyszer"; setTimeout(()=>{ delete b.dataset.sure; b.innerHTML='＋<span class="lbl"> Gyártás</span>' }, 4000); return false }
 const th = store.get("hs_theme"); if (th) document.documentElement.dataset.theme = th;
 const typing = () => [...document.querySelectorAll("textarea")].some(t=>t.value.trim() || t===document.activeElement);
 // coming back to the app (phone unlock, app switch): fetch fresh data, the installed app is never reloaded otherwise
@@ -391,7 +431,7 @@ function demo(){
     mk("2026-11-29-3","revise","Paid in time",{feedback:"legyen boldogabb a vége"}),
     mk("2026-11-28-1","approved","Sunday at six",{when:"2026-11-29T13:00:00"}),
     mk("2026-11-28-2","posted","Summers left",{when:"2026-11-28T19:30:00",published:{youtube:"https://youtube.com/shorts/demo",instagram:"https://www.instagram.com/",facebook:"https://www.facebook.com/reel/demo"}}) ]};
-  CFG = { app_name:"Timesand Studio", videos_per_day:3, post_times:["08:00","13:00","19:30"], auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
+  CFG = { app_name:"TimeGlass Studio", videos_per_day:3, post_times:["08:00","13:00","19:30"], auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
   REPO = "demo/timesand"; applyName(); $("#sub").textContent = "Bemutató mód (próbaadatok)";
   writeFile = async (path, mutate) => { const key = path.split("/").pop().replace(".json",""); const x = IDX.videos.find(v=>v.key===key) || CFG; return mutate({...x}) };
   runWorkflow = async () => {};
