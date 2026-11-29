@@ -1,11 +1,11 @@
 {
  "stock": 18,
- "checked": "2026-11-29T06:21:02",
+ "checked": "2026-11-29T08:05:57",
  "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
-   "status": "rerender",
+   "status": "pending",
    "title": "The phone hourglass",
    "caption": "What if your phone showed the time it takes from you?",
    "hashtags": [
@@ -15,18 +15,18 @@
     "family",
     "life"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v2.mp4",
-   "video_sha": "4ad7b8704fc967bedf846acfe4e6571af1e82a09",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v3.mp4",
+   "video_sha": "975d7929cb97fcad834868ec08936617646e1341",
    "last_feedback": null,
    "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
    "created": "2026-11-29T06:03:54",
-   "updated": "2026-11-29T11:37:38",
-   "duration": 37.6
+   "updated": "2026-11-29T08:00:54",
+   "duration": 43.8
   },
   {
    "key": "2026-11-29-2",
-   "status": "rerender",
+   "status": "pending",
    "title": "The last bedtime story",
    "caption": "Nobody tells you which story is the last one.",
    "hashtags": [
@@ -36,18 +36,18 @@
     "bedtime",
     "lasttime"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v2.mp4",
-   "video_sha": "5aaa724e0f5b968ea92e4c140fbc6ea8dfbb222d",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v3.mp4",
+   "video_sha": "50b2c24bef8bd091f460c2075fbb2b090c95e67e",
    "last_feedback": null,
    "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
    "created": "2026-11-29T06:05:51",
-   "updated": "2026-11-29T11:38:48",
-   "duration": 39.3
+   "updated": "2026-11-29T08:03:19",
+   "duration": 45.9
   },
   {
    "key": "2026-11-29-3",
-   "status": "rerender",
+   "status": "pending",
    "title": "Paid in time",
    "caption": "What if overtime was paid in time, not money?",
    "hashtags": [
@@ -57,14 +57,14 @@
     "worklifebalance",
     "family"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v2.mp4",
-   "video_sha": "31850d272045aad30138249d7e15436f40e9775a",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v3.mp4",
+   "video_sha": "40a36ddb2aa4a8e3c9bbeb9a4fbbd7a273a59fd5",
    "last_feedback": null,
    "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
    "created": "2026-11-29T06:07:54",
-   "updated": "2026-11-29T11:39:59",
-   "duration": 39.5
+   "updated": "2026-11-29T08:05:56",
+   "duration": 48.0
   }
  ]
 }
