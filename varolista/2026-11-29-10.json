@@ -304,5 +304,13 @@
     }
    }
   ]
- }
+ },
+ "duration": 44.3,
+ "key": "2026-11-29-10",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-29T17:01:37",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-10-v1.mp4",
+ "video_sha": "e2fd2b73c0773f3cbabd2b1cc2ddd2e5d5e42a9e",
+ "updated": "2026-11-29T17:01:50"
 }
