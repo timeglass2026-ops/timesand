@@ -201,7 +201,7 @@ async function load(){
     const repo = await gh(`/repos/${REPO}`); BRANCH = repo.default_branch;
     const [ix, cf] = await Promise.all([ readFile("varolista/_index.json").catch(()=>({data:{videos:[],stock:0,platforms:[]}})), readFile("config.json") ]);
     IDX = ix.data; CFG = cf.data; applyName(); overlay();
-    $("#sub").textContent = `Frissítve: ${fmt(IDX.checked) || "még nem futott"}`;
+    $("#sub").textContent = `Frissítve: ${IDX.checked ? (CFG.timezone && CFG.timezone!=="Europe/Budapest" ? hu(IDX.checked, CFG.timezone) : fmt(IDX.checked)) : "még nem futott"}`;
     render();
   } catch(e){
     if (e.status === 401 || e.status === 404) { store.del("hs_token"); TOKEN=""; showLogin("A belépés nem sikerült: ellenőrizd a tárolót és a kulcsot.") }
