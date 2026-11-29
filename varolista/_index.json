@@ -1,9 +1,7 @@
 {
- "stock": 49,
- "checked": "2026-11-29T16:34:02",
- "platforms": [
-  "youtube"
- ],
+ "stock": 46,
+ "checked": "2026-11-29T16:46:12",
+ "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -67,6 +65,66 @@
    "created": "2026-11-29T06:07:54",
    "updated": "2026-11-29T08:45:13",
    "duration": 46.9
+  },
+  {
+   "key": "2026-11-29-4",
+   "status": "pending",
+   "title": "Same $200. Three snowballs.",
+   "caption": "Spend it, save it, or let it roll. Same $200 a month for 30 years.",
+   "hashtags": [
+    "money",
+    "investing",
+    "compoundinterest",
+    "saving",
+    "timeglass"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-4-v1.mp4",
+   "video_sha": "3a61387aca7fb2371706f0b8b59626a67d5c0a73",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T16:46:12",
+   "updated": "2026-11-29T16:46:12",
+   "duration": 26.4
+  },
+  {
+   "key": "2026-11-29-5",
+   "status": "pending",
+   "title": "936 Saturdays. How many are left?",
+   "caption": "Between birth and 18 you get about 936 Saturdays with your kid. One marble each.",
+   "hashtags": [
+    "parenting",
+    "kids",
+    "family",
+    "time",
+    "timeglass"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-5-v1.mp4",
+   "video_sha": "4e144b5f411058a398c736ba87cfb3ca59d5bba6",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T16:46:12",
+   "updated": "2026-11-29T16:46:12",
+   "duration": 21.6
+  },
+  {
+   "key": "2026-11-29-6",
+   "status": "pending",
+   "title": "3 hours a day = 7.5 years",
+   "caption": "3 hours a day on a screen from 15 to 75 is 7.5 years. One hour is 2.5.",
+   "hashtags": [
+    "screentime",
+    "phone",
+    "time",
+    "life",
+    "timeglass"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-6-v1.mp4",
+   "video_sha": "42ccf7c4bde6ece9918e148e716cfb39247788b4",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T16:46:12",
+   "updated": "2026-11-29T16:46:12",
+   "duration": 26.4
   }
  ]
 }
