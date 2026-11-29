@@ -94,25 +94,22 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "walk_in",
       "x": 400,
-      "dir": 1
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 760
      }
     ],
-    "narration": "When Grandpa was young, his father took him fishing at six.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "A BIG ONE!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, his father took him fishing.",
     "era": "then"
    },
    {
@@ -123,26 +120,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "They caught nothing. They laughed about it all the way home.",
+    "narration": "They caught nothing. They laughed all the way home.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -152,26 +149,26 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother cooked breakfast anyway, and asked for the fish story.",
+    "narration": "His mother cooked anyway and begged for the fish story.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -182,7 +179,7 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
       "dir": 1
      }
     ],
@@ -199,15 +196,31 @@
       "who": "child",
       "action": "sit_phone",
       "x": 540,
-      "dir": -1,
+      "dir": 1,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "The fishing rods are still in the box. Two summers now.",
+    "narration": "The fishing rods are still in the box.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Two summers now. Max stopped asking.",
     "era": "today"
    },
    {
@@ -218,7 +231,7 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "SAT 6AM: LAKE",
@@ -226,8 +239,8 @@
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -236,7 +249,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Dad put it in the calendar: first Saturday, six o'clock, lake.",
+    "narration": "So Dad put it in the calendar: Saturday, six, lake.",
     "era": "then",
     "turn": true
    },
@@ -248,26 +261,28 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
      }
     ],
-    "narration": "They caught nothing. Max says it was the best day ever.",
+    "narration": "They caught nothing. Max says it was the best day.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

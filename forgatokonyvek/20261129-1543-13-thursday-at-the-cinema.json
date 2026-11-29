@@ -95,21 +95,21 @@
      {
       "who": "dad",
       "action": "walk_in",
-      "x": 440,
-      "dir": 1,
-      "from": -150,
-      "to": 440
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "mom",
-      "action": "walk_in",
-      "x": 640,
+      "action": "run",
+      "x": 0,
       "dir": 1,
-      "from": -50,
-      "to": 640
+      "from": -150,
+      "to": 460
      }
     ],
-    "narration": "When Grandpa was young, he took Grandma to the cinema every Thursday.",
+    "narration": "When Grandpa was young, Thursday meant cinema with Grandma.",
     "era": "then"
    },
    {
@@ -120,26 +120,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 640,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "They laughed at the same silly films for fifty years.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -149,25 +149,18 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother watched the kids. 'Go,' she said. 'Thursdays are yours.'",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "HA HA HA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "His mother watched the kids. 'Go. Thursdays are yours.'",
     "era": "then"
    },
    {
@@ -179,11 +172,11 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
       "dir": 1
      }
     ],
-    "narration": "Today, Ruby's parents both work late. Different rooms, same Wi-Fi.",
+    "narration": "Today, Ruby's parents both work late.",
     "era": "today"
    },
    {
@@ -195,7 +188,7 @@
      {
       "who": "dad",
       "action": "sit_phone",
-      "x": 360,
+      "x": 400,
       "dir": 1
      },
      {
@@ -204,13 +197,29 @@
       "x": 680,
       "dir": -1,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "They talk about bills, school runs and nothing else.",
+    "narration": "Different rooms. Same Wi-Fi.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "They only talk about bills and school runs.",
     "era": "today"
    },
    {
@@ -221,7 +230,7 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "THU: DATE",
@@ -229,8 +238,8 @@
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -239,7 +248,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Ruby wrote it in their calendar herself: Thursday, date night.",
+    "narration": "So Ruby wrote it in their calendar: Thursday, date night.",
     "era": "then",
     "turn": true
    },
@@ -251,26 +260,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "dance",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 640,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "Thursday came. They came home late, still laughing.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

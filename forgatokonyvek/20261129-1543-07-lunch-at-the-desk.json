@@ -94,32 +94,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 360,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 600,
-      "dir": -1
+      "action": "laugh",
+      "x": 560,
+      "dir": 1
      },
      {
       "who": "grandpa",
       "action": "stand_cane",
-      "x": 820,
+      "x": 800,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, the whole workshop ate lunch in the park.",
+    "narration": "When Grandpa was young, the whole workshop lunched outside.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -129,26 +129,30 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "throw",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 660,
+      "action": "catch",
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "Sandwiches, terrible jokes, and his best friend Joe.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
     ],
-    "era": "then"
+    "toss": [
+     0,
+     1
+    ]
    },
    {
     "type": "cine",
@@ -158,18 +162,20 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 660,
-      "dir": -1
+      "action": "walk_in",
+      "x": 680,
+      "dir": -1,
+      "from": 1230,
+      "to": 680
      }
     ],
-    "narration": "He came home happy. His mother always asked: who laughed today?",
+    "narration": "At home, his mother asked: who laughed today?",
     "era": "then"
    },
    {
@@ -181,11 +187,11 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
       "dir": 1
      }
     ],
-    "narration": "Today, Ben's dad eats at his desk. Every single day.",
+    "narration": "Today, Ben's dad eats at his desk. Every day.",
     "era": "today"
    },
    {
@@ -198,17 +204,33 @@
       "who": "dad",
       "action": "walk_in",
       "x": 540,
+      "dir": -1,
+      "from": 1230,
+      "to": 540
+     }
+    ],
+    "narration": "He comes home tired, and doesn't know why.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 540,
       "dir": 1,
-      "from": -150,
-      "to": 540,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "He comes home tired, and doesn't know why.",
+    "narration": "Too tired to play. Phone in his hand.",
     "era": "today"
    },
    {
@@ -219,17 +241,19 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 380,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "12PM: LUNCH",
       "tag_color": "green"
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -237,7 +261,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So he blocked his calendar: twelve to twelve thirty, lunch outside.",
+    "narration": "So he blocked his calendar: twelve o'clock, lunch outside.",
     "era": "then",
     "turn": true
    },
@@ -249,32 +273,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 320,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Day three, two coworkers joined. Day ten, the whole team.",
+    "narration": "Day three, two coworkers joined. Day ten, the team.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

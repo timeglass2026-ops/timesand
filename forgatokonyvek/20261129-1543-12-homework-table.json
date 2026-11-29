@@ -100,25 +100,18 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, his mother sat with him at the kitchen table.",
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "YOU CAN DO IT!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, his mother sat with him.",
     "era": "then"
    },
    {
@@ -129,26 +122,26 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "She was terrible at maths. They laughed and learned together.",
+    "narration": "She was terrible at maths. They laughed and learned.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -158,18 +151,18 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 540,
+      "action": "cheer",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 800,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Years later, he won the school prize. She cried the loudest.",
+    "narration": "Years later, he won the school prize. She cried loudest.",
     "era": "then"
    },
    {
@@ -181,11 +174,32 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
       "dir": 1
      }
     ],
-    "narration": "Today, Finn's dad works from home. Five feet away. Always busy.",
+    "narration": "Today, Finn's dad works from home. Always busy.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Five feet away. 'One sec, buddy.'",
     "era": "today"
    },
    {
@@ -198,15 +212,10 @@
       "who": "child",
       "action": "sit_phone",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1
      }
     ],
-    "narration": "Finn stopped asking. Now he just asks the screen.",
+    "narration": "Finn stopped asking. Now he asks the screen.",
     "era": "today"
    },
    {
@@ -217,7 +226,7 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "5PM: HOMEWORK",
@@ -225,9 +234,11 @@
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -235,7 +246,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Dad blocked his calendar: five o'clock, homework with Finn.",
+    "narration": "So Dad blocked his calendar: five o'clock, homework.",
     "era": "then",
     "turn": true
    },
@@ -247,26 +258,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Dad was terrible at fractions. Finn taught him. They laughed.",
+    "narration": "Dad was terrible at fractions. Finn taught him.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

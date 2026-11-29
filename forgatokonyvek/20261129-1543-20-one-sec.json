@@ -100,25 +100,20 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
+      "action": "walk_in",
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, his father put down his tools when he called.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "DAD, LOOK!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, his father dropped his tools instantly.",
     "era": "then"
    },
    {
@@ -129,26 +124,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "A frog, a rock, a drawing. Every time, a big laugh.",
+    "narration": "A frog, a rock, a drawing. Every time, a laugh.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -158,25 +153,18 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother said: 'Your father always has time for you.'",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "HA HA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "His mother said: 'Your father always has time.'",
     "era": "then"
    },
    {
@@ -187,18 +175,39 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 420,
+      "action": "jump",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
       "action": "sit_phone",
-      "x": 720,
-      "dir": -1
+      "x": 680,
+      "dir": -1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
     "narration": "Today, Eli says 'Dad, look' twelve times a day.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Dad is always one more email away.",
     "era": "today"
    },
    {
@@ -211,15 +220,10 @@
       "who": "child",
       "action": "stand",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1
      }
     ],
-    "narration": "Tonight he stopped asking. Dad didn't notice.",
+    "narration": "Tonight Eli stopped asking. Dad didn't notice.",
     "era": "today"
    },
    {
@@ -230,7 +234,7 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "8PM: ELI TIME",
@@ -238,8 +242,8 @@
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -248,7 +252,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Dad planned it: eight to nine, phone off, all Eli's.",
+    "narration": "So Dad planned it: eight o'clock, phone off, Eli time.",
     "era": "then",
     "turn": true
    },
@@ -260,26 +264,28 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 760
      }
     ],
     "narration": "A frog, a rock, a drawing. Every time, Dad looked.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

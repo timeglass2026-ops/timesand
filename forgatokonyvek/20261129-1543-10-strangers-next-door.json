@@ -100,32 +100,32 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, the whole street ate together on Sundays.",
+    "narration": "When Grandpa was young, the whole street ate together.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -135,25 +135,22 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 400,
-      "dir": 1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
      },
      {
       "who": "teen",
-      "action": "hold_ball",
-      "x": 660,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 1000
      }
     ],
     "narration": "Kids ran between gardens. Nobody locked a door.",
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "CATCH!",
-      "at": 0.6
-     }
-    ],
     "era": "then"
    },
    {
@@ -164,26 +161,26 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 660,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother traded soup for jokes with the lady next door.",
+    "narration": "His mother traded soup for jokes next door.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -194,17 +191,22 @@
      {
       "who": "dad",
       "action": "sit_phone",
-      "x": 380,
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
       "action": "sit_phone",
       "x": 680,
-      "dir": -1
+      "dir": -1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Lily's family lives behind a closed door. Screens on.",
+    "narration": "Today, Lily's family lives behind a closed door.",
     "era": "today"
    },
    {
@@ -217,21 +219,34 @@
       "who": "dad",
       "action": "stand",
       "x": 400,
-      "dir": 1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1
      },
      {
       "who": "grandpa",
       "action": "stand_cane",
-      "x": 700,
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "The neighbor waves. Dad looks down at his phone.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_in",
+      "x": 540,
+      "dir": -1,
+      "from": 1230,
+      "to": 540
+     }
+    ],
+    "narration": "Eight years. They still don't know his name.",
     "era": "today"
    },
    {
@@ -242,17 +257,19 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 380,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "SUN: BBQ",
       "tag_color": "green"
      },
      {
       "who": "grandpa",
-      "action": "stand_cane",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -260,7 +277,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Lily's dad put a date in the calendar and knocked next door.",
+    "narration": "So Dad put a date in the calendar and knocked.",
     "era": "then",
     "turn": true
    },
@@ -272,39 +289,39 @@
     "actors": [
      {
       "who": "grandpa",
-      "action": "stand_cane",
-      "x": 320,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
     "narration": "The old neighbor told stories. Lily laughed all evening.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",
     "part": "end",
     "duration": 4.5,
     "phone_down": true,
-    "narration": "Lily understood: friends can be next door, if you plan time for them.",
+    "narration": "Lily understood: friends live next door, if you plan time for them.",
     "calc": {
      "text": [
       "1 BBQ A MONTH",

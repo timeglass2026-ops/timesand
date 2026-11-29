@@ -94,31 +94,30 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "walk_in",
       "x": 300,
-      "dir": 1
+      "dir": -1,
+      "from": 1230,
+      "to": 300
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 560,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 1000
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 800,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -610,
+      "to": 770
      }
     ],
     "narration": "When Grandpa was young, weekends meant picnics by the sea.",
-    "bubbles": [
-     {
-      "actor": 2,
-      "text": "WHEEE!",
-      "at": 0.6
-     }
-    ],
     "era": "then"
    },
    {
@@ -129,26 +128,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "jump",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 660,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother packed too much food. His father fell in the water.",
+    "narration": "His mother packed too much. His father fell in.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -158,19 +157,15 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "walk_in",
-      "x": 440,
-      "dir": 1,
-      "from": -150,
-      "to": 440
+      "action": "dance",
+      "x": 400,
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "walk_in",
-      "x": 640,
-      "dir": 1,
-      "from": -50,
-      "to": 640
+      "action": "dance",
+      "x": 680,
+      "dir": -1
      }
     ],
     "narration": "Two whole days. No work. Just them.",
@@ -186,12 +181,28 @@
       "who": "mom",
       "action": "walk_in",
       "x": 540,
-      "dir": 1,
-      "from": -150,
+      "dir": -1,
+      "from": 1230,
       "to": 540
      }
     ],
-    "narration": "Today, Rosa's mom checks her email before she says good morning.",
+    "narration": "Today, Rosa's mom checks email before good morning.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Saturday, nine o'clock. Still at work.",
     "era": "today"
    },
    {
@@ -204,15 +215,15 @@
       "who": "child",
       "action": "sit_phone",
       "x": 540,
-      "dir": -1,
+      "dir": 1,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "Their picnic basket has been in the closet for three summers.",
+    "narration": "The picnic basket waits in the closet. Three summers.",
     "era": "today"
    },
    {
@@ -223,7 +234,7 @@
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "SAT: NO EMAIL",
@@ -231,8 +242,8 @@
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -241,7 +252,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Mom blocked her calendar: Saturday and Sunday, out of office. Family.",
+    "narration": "So Mom blocked her calendar: weekend, out of office.",
     "era": "then",
     "turn": true
    },
@@ -253,32 +264,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 340,
+      "action": "jump",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Mom packed too much food. Dad fell in the water. Again.",
+    "narration": "Mom packed too much. Dad fell in the water. Again.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

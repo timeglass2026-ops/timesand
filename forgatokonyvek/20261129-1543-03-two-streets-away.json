@@ -94,26 +94,30 @@
     "actors": [
      {
       "who": "teen",
-      "action": "hold_ball",
-      "x": 380,
+      "action": "throw",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "catch",
       "x": 680,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, the whole street played football in the park.",
+    "narration": "When Grandpa was young, the whole street played football.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "GOAL!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
     ],
-    "era": "then"
+    "toss": [
+     0,
+     1
+    ]
    },
    {
     "type": "cine",
@@ -122,26 +126,23 @@
     "cam": "auto",
     "actors": [
      {
-      "who": "grandma",
-      "action": "stand",
-      "x": 300,
-      "dir": 1
+      "who": "teen",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
      },
      {
-      "who": "teen",
-      "action": "hold_ball",
-      "x": 640,
-      "dir": -1
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 1000
      }
     ],
-    "narration": "His mother called him for dinner three times. Nobody wanted to stop.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "HA HA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "Twenty kids, one ball, and his best friend Pete.",
     "era": "then"
    },
    {
@@ -151,27 +152,27 @@
     "cam": "auto",
     "actors": [
      {
-      "who": "teen",
-      "action": "stand",
-      "x": 380,
+      "who": "grandma",
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
-      "who": "child",
-      "action": "stand",
-      "x": 640,
+      "who": "teen",
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Muddy knees, best friends, and laughing until dark.",
+    "narration": "His mother called him three times. Nobody stopped.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -182,11 +183,33 @@
      {
       "who": "child",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Noah's friends live two streets away. They only meet online.",
+    "narration": "Today, Noah's friends live two streets away.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "look_up",
+      "x": 540,
+      "dir": 1,
+      "at": 1.2
+     }
+    ],
+    "narration": "They only meet online. Every single night.",
     "era": "today"
    },
    {
@@ -199,15 +222,10 @@
       "who": "child",
       "action": "stand",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.4,
-       0.15
-      ],
-      "glass_color": "red"
+      "dir": 1
      }
     ],
-    "narration": "His new football sits in the corner. Never kicked once.",
+    "narration": "His new football sits in the corner. Never kicked.",
     "era": "today"
    },
    {
@@ -218,16 +236,16 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 360,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "SAT: FOOTBALL",
       "tag_color": "green"
      },
      {
       "who": "child",
-      "action": "hold_ball",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -236,7 +254,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Dad texted the parents and put it in the calendar: Saturday football.",
+    "narration": "So Dad put it in the calendar: Saturday football.",
     "era": "then",
     "turn": true
    },
@@ -248,18 +266,19 @@
     "actors": [
      {
       "who": "child",
-      "action": "hold_ball",
-      "x": 380,
+      "action": "throw",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "catch",
       "x": 680,
       "dir": -1
      }
     ],
     "narration": "Eight kids showed up. Nobody wanted to go home.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
@@ -267,7 +286,10 @@
       "at": 0.6
      }
     ],
-    "era": "then"
+    "toss": [
+     0,
+     1
+    ]
    },
    {
     "type": "tell",

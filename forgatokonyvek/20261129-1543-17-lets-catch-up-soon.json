@@ -94,25 +94,22 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
+      "action": "walk_in",
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 400
      }
     ],
-    "narration": "When Grandpa was young, he played chess with his friend every Wednesday.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "CHECKMATE!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, Wednesday meant chess with Tom.",
     "era": "then"
    },
    {
@@ -123,26 +120,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 640,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Tom always cheated. Grandpa always let him. They laughed every week.",
+    "narration": "Tom always cheated. Grandpa always let him.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -152,18 +149,20 @@
     "actors": [
      {
       "who": "grandpa",
-      "action": "stand_cane",
-      "x": 440,
-      "dir": 1
+      "action": "walk_in",
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 660,
+      "action": "cheer",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Sixty years of Wednesdays. Never once 'let's catch up soon'.",
+    "narration": "Sixty years of Wednesdays. Never once 'soon'.",
     "era": "then"
    },
    {
@@ -175,11 +174,16 @@
      {
       "who": "dad",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Owen's dad has a best friend he hasn't seen in years.",
+    "narration": "Today, Owen's dad hasn't seen his best friend in years.",
     "era": "today"
    },
    {
@@ -191,16 +195,27 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
-      "dir": 1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "x": 540,
+      "dir": 1
      }
     ],
-    "narration": "Every message ends the same: 'we should catch up soon'.",
+    "narration": "Every message ends the same: 'catch up soon'.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "stand",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Three years of 'soon'. Zero games.",
     "era": "today"
    },
    {
@@ -211,7 +226,7 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "WED: CHESS",
@@ -219,9 +234,11 @@
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -229,7 +246,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Dad stopped typing 'soon' and sent a calendar invite: Wednesday.",
+    "narration": "So Dad sent a calendar invite instead: Wednesday, chess.",
     "era": "then",
     "turn": true
    },
@@ -241,26 +258,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His friend cheated at chess. Dad let him. They laughed like boys.",
+    "narration": "His friend cheated. Dad let him. They laughed like boys.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

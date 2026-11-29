@@ -94,27 +94,20 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
-      "x": 360,
+      "action": "cheer",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
       "action": "walk_in",
-      "x": 640,
+      "x": 680,
       "dir": -1,
-      "from": 1100,
-      "to": 640
+      "from": 1230,
+      "to": 680
      }
     ],
-    "narration": "When Grandpa was young, friends knocked on the door every Friday.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "KNOCK KNOCK!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, friends knocked every Friday.",
     "era": "then"
    },
    {
@@ -125,32 +118,32 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "dance",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Cards on the table, his mother's cake, stories all night.",
+    "narration": "Cards, his mother's cake, and stories all night.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -160,26 +153,30 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
-      "x": 400,
-      "dir": 1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 680,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 1000
      }
     ],
-    "narration": "Nobody looked at a clock. They were too busy laughing.",
+    "narration": "Nobody looked at a clock. Too busy laughing.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -190,11 +187,16 @@
      {
       "who": "teen",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Mia's friends send hearts. They haven't met in months.",
+    "narration": "Today, Mia's friends send hearts. Never visits.",
     "era": "today"
    },
    {
@@ -205,17 +207,29 @@
     "actors": [
      {
       "who": "teen",
-      "action": "sit_phone",
+      "action": "look_up",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.4,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1,
+      "at": 1.2
      }
     ],
     "narration": "Friday night. Two hundred messages. Nobody in the room.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_dusk",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "stand",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Her best friend waits outside. In the car.",
     "era": "today"
    },
    {
@@ -226,17 +240,19 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
-      "x": 360,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "FRI: GAMES",
       "tag_color": "green"
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -244,7 +260,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Mia put it in her calendar and invited them: Friday, game night.",
+    "narration": "So Mia put it in her calendar: Friday, game night.",
     "era": "then",
     "turn": true
    },
@@ -256,32 +272,32 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
-      "x": 340,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "dance",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Friday came. Knock knock. Five friends and one terrible card trick.",
+    "narration": "Knock knock. Five friends and one terrible card trick.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

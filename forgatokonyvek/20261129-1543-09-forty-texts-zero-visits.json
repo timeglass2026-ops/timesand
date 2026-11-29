@@ -94,32 +94,32 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "jump",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "cheer",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, his birthday was a garden full of people.",
+    "narration": "When Grandpa was young, birthdays filled the whole garden.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "SURPRISE!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -129,26 +129,26 @@
     "actors": [
      {
       "who": "teen",
-      "action": "stand",
+      "action": "dance",
       "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 660,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother baked. His friends sang. Badly, and very loudly.",
+    "narration": "His mother baked. His friends sang. Badly and loudly.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -158,18 +158,18 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "dance",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 640,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Grandma came too. That's the night he asked her to dance.",
+    "narration": "Grandma came too. He asked her to dance.",
     "era": "then"
    },
    {
@@ -181,8 +181,13 @@
      {
       "who": "mom",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
     "narration": "Today, Ava's mom spent her birthday answering hearts.",
@@ -198,15 +203,27 @@
       "who": "mom",
       "action": "stand",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1
      }
     ],
-    "narration": "Her friends say 'let's celebrate soon'. Soon never comes.",
+    "narration": "Her friends say 'let's celebrate soon'.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "look_up",
+      "x": 540,
+      "dir": 1,
+      "at": 1.2
+     }
+    ],
+    "narration": "Soon never comes. The cake stays in the fridge.",
     "era": "today"
    },
    {
@@ -217,16 +234,16 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 380,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "SAT: PARTY",
       "tag_color": "green"
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -235,7 +252,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Ava picked a date and put it in everyone's calendar.",
+    "narration": "So Ava put a date in everyone's calendar.",
     "era": "then",
     "turn": true
    },
@@ -247,32 +264,32 @@
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
-      "x": 320,
+      "action": "dance",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
     "narration": "Saturday, the garden was full. Mom laughed like a girl.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

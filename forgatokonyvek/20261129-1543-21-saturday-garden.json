@@ -94,25 +94,20 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
+      "action": "walk_in",
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 640,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, he planted tomatoes with Grandma every Saturday.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "HA HA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, he planted tomatoes with Grandma.",
     "era": "then"
    },
    {
@@ -123,26 +118,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 640,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Her tomatoes were huge. His were tiny. He never heard the end of it.",
+    "narration": "Hers were huge. His were tiny. She never forgot.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -152,26 +147,26 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother turned them into soup and told everyone who won.",
+    "narration": "His mother made soup and announced the winner.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "SHE WON!",
+      "text": "SHE WINS!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -182,11 +177,11 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
       "dir": 1
      }
     ],
-    "narration": "Today, Leo's parents spend Saturday mornings catching up on work.",
+    "narration": "Today, Leo's parents spend Saturdays catching up on work.",
     "era": "today"
    },
    {
@@ -199,12 +194,28 @@
       "who": "child",
       "action": "sit_phone",
       "x": 540,
-      "dir": -1,
+      "dir": 1,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
+     }
+    ],
+    "narration": "Leo scrolls alone on the sofa.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "stand",
+      "x": 540,
+      "dir": 1
      }
     ],
     "narration": "Grandpa's old seeds sit in a drawer. Unopened.",
@@ -218,7 +229,7 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "SAT: GARDEN",
@@ -226,8 +237,8 @@
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -236,7 +247,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Leo put it on the family calendar: Saturday morning, garden.",
+    "narration": "So Leo put it on the family calendar: Saturday, garden.",
     "era": "then",
     "turn": true
    },
@@ -248,32 +259,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 340,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
     "narration": "Mom's tomatoes were huge. Dad's were tiny. Everyone laughed.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

@@ -94,25 +94,18 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "dance",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, his mother turned up the radio every Sunday.",
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "LA LA LA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, Sunday meant the radio on loud.",
     "era": "then"
    },
    {
@@ -123,32 +116,32 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "dance",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
     "narration": "Everyone cooked. Everyone sang. Flour on every face.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -158,26 +151,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 660,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "Lunch took three hours. Nobody wanted it shorter.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -188,11 +181,16 @@
      {
       "who": "teen",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Ivy's family eats Sunday lunch in four different rooms.",
+    "narration": "Today, Ivy's family eats in four different rooms.",
     "era": "today"
    },
    {
@@ -204,16 +202,27 @@
      {
       "who": "mom",
       "action": "sit_desk",
-      "x": 420,
-      "dir": 1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "x": 540,
+      "dir": 1
      }
     ],
-    "narration": "Mom answers work messages. It's Sunday. It's always Monday now.",
+    "narration": "Mom answers work messages. On a Sunday.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Four earbuds. Four playlists. No family song.",
     "era": "today"
    },
    {
@@ -224,7 +233,7 @@
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "SUN: COOKING",
@@ -232,8 +241,8 @@
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 660,
+      "action": "dance",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -242,7 +251,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Mom put it in the family calendar: Sunday ten, radio on.",
+    "narration": "So Mom put it in the calendar: Sunday, radio on.",
     "era": "then",
     "turn": true
    },
@@ -254,32 +263,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 340,
+      "action": "dance",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Dad sang the wrong words. Ivy took her earbuds out to laugh.",
+    "narration": "Dad sang the wrong words. Ivy took her earbuds out.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

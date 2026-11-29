@@ -94,61 +94,54 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
-    "duration": 2.5,
-    "cam": "auto",
-    "actors": [
-     {
-      "who": "dad",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
-     },
-     {
-      "who": "mom",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
-     }
-    ],
-    "narration": "When Grandpa was young, he danced with Grandma in the kitchen.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "HA HA!",
-      "at": 0.6
-     }
-    ],
-    "era": "then"
-   },
-   {
-    "type": "cine",
     "set": "kitchen_morning",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "dance",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
-      "x": 640,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "No music player. He just sang, badly, every single night.",
+    "narration": "When Grandpa was young, he danced with Grandma nightly.",
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "dance",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "laugh",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "No music player. He just sang. Badly.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "LA LA LA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -158,32 +151,26 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 320,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 600,
-      "dir": 1
-     },
-     {
-      "who": "mom",
-      "action": "stand",
-      "x": 780,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother watched from the door and laughed every time.",
+    "narration": "His mother watched from the door and laughed.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "HA HA HA!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -194,17 +181,22 @@
      {
       "who": "dad",
       "action": "sit_phone",
-      "x": 360,
+      "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
       "action": "sit_phone",
       "x": 680,
-      "dir": -1
+      "dir": -1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Ella's parents sit side by side. Scrolling. Every night.",
+    "narration": "Today, Ella's parents sit side by side. Scrolling.",
     "era": "today"
    },
    {
@@ -217,15 +209,26 @@
       "who": "mom",
       "action": "sit_phone",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1
      }
     ],
-    "narration": "They say goodnight to their screens, not to each other.",
+    "narration": "They say goodnight to their screens.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Dad answers one more email at eleven.",
     "era": "today"
    },
    {
@@ -236,7 +239,7 @@
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "9PM: ONE SONG",
@@ -244,9 +247,11 @@
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -254,7 +259,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Mom put a reminder in her calendar: nine o'clock, one song.",
+    "narration": "So Mom put it in her calendar: nine, one song.",
     "era": "then",
     "turn": true
    },
@@ -266,32 +271,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 340,
+      "action": "dance",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "dance",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Dad sang. Badly. Ella laughed so hard she cried.",
+    "narration": "Dad sang. Badly. Ella laughed until she cried.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

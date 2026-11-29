@@ -94,25 +94,18 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 540,
+      "action": "dance",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 800,
+      "action": "cheer",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, he played a tree in the school play.",
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "I'M A TREE!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, he played a tree on stage.",
     "era": "then"
    },
    {
@@ -123,26 +116,26 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 480,
+      "action": "jump",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 760,
+      "action": "cheer",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His mother sat in the front row and clapped the loudest.",
+    "narration": "His mother sat in front and clapped the loudest.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "BRAVO!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -152,25 +145,18 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "He still remembers her face. Not a video. Her face.",
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "HA HA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "He still remembers her face. Not a video.",
     "era": "then"
    },
    {
@@ -182,11 +168,16 @@
      {
       "who": "dad",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Nora's dad came straight from work. Phone up the whole time.",
+    "narration": "Today, Nora's dad came straight from work.",
     "era": "today"
    },
    {
@@ -199,15 +190,26 @@
       "who": "child",
       "action": "stand",
       "x": 540,
-      "dir": -1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "dir": 1
      }
     ],
     "narration": "Nora waved from the stage. Dad was checking the zoom.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "He watched it later. On a laptop. Alone.",
     "era": "today"
    },
    {
@@ -218,17 +220,17 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 760,
-      "dir": -1,
+      "action": "cheer",
+      "x": 400,
+      "dir": 1,
       "tag": "THU 6PM: PLAY",
       "tag_color": "green"
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 420,
-      "dir": 1,
+      "action": "dance",
+      "x": 680,
+      "dir": -1,
       "glass": [
        0.3,
        0.9
@@ -236,7 +238,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "Next time, Dad planned ahead: phone off, front row, left early from work.",
+    "narration": "Next time, Dad planned ahead: phone off, front row.",
     "era": "then",
     "turn": true
    },
@@ -248,26 +250,26 @@
     "actors": [
      {
       "who": "child",
-      "action": "stand",
-      "x": 420,
+      "action": "jump",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
-      "x": 760,
+      "action": "cheer",
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "Nora saw him clapping. She stood taller than the trees.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "BRAVO!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

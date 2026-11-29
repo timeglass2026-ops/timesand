@@ -71,7 +71,7 @@
       "dir": 1
      }
     ],
-    "narration": "What if the walk was the best part of the week?",
+    "narration": "What if the walk was the best part?",
     "lines": [
      {
       "text": "WHAT IF THE WALK",
@@ -94,25 +94,22 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
+      "action": "walk_in",
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 1000
      }
     ],
-    "narration": "When Grandpa was young, he walked with his mother every Sunday.",
-    "bubbles": [
-     {
-      "actor": 0,
-      "text": "HA HA!",
-      "at": 0.6
-     }
-    ],
+    "narration": "When Grandpa was young, he walked with his mother Sundays.",
     "era": "then"
    },
    {
@@ -123,26 +120,26 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
     "narration": "She knew every flower's name. He pretended he didn't.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "WHAT'S THAT ONE?",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -153,22 +150,29 @@
      {
       "who": "grandma",
       "action": "walk_in",
-      "x": 440,
-      "dir": 1,
-      "from": -150,
-      "to": 440
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "dad",
       "action": "walk_in",
-      "x": 640,
-      "dir": 1,
-      "from": -50,
-      "to": 640
+      "x": 680,
+      "dir": -1,
+      "from": 1230,
+      "to": 680
      }
     ],
-    "narration": "They laughed all the way home. Same path, fifty years.",
-    "era": "then"
+    "narration": "They laughed all the way home.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -179,11 +183,11 @@
      {
       "who": "mom",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
       "dir": 1
      }
     ],
-    "narration": "Today, Sam's mom works Sundays too. Just one more email.",
+    "narration": "Today, Sam's mom works Sundays too.",
     "era": "today"
    },
    {
@@ -196,15 +200,33 @@
       "who": "grandma",
       "action": "sit_armchair",
       "x": 540,
-      "dir": -1,
+      "dir": 1,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "Her own mother waits by the window. Shoes on. Every Sunday.",
+    "narration": "Her own mother waits by the window. Shoes on.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1,
+      "from": 540,
+      "to": 1230
+     }
+    ],
+    "narration": "Another Sunday goes by. Just one more email.",
     "era": "today"
    },
    {
@@ -215,17 +237,19 @@
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
-      "x": 380,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "SUN: WALK MOM",
       "tag_color": "green"
      },
      {
       "who": "grandma",
-      "action": "stand_cane",
-      "x": 660,
+      "action": "walk_in",
+      "x": 680,
       "dir": -1,
+      "from": 1230,
+      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -233,7 +257,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Sam's mom blocked it in her calendar: Sunday, ten o'clock, Mom.",
+    "narration": "So she blocked her calendar: Sunday, ten o'clock, Mom.",
     "era": "then",
     "turn": true
    },
@@ -245,39 +269,41 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand_cane",
-      "x": 320,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 800,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
      }
     ],
     "narration": "Three generations on one path. Grandma named every flower.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",
     "part": "end",
     "duration": 4.5,
     "phone_down": true,
-    "narration": "Sam understood: the people who wait for you need time in your plan.",
+    "narration": "Sam understood: the people who wait for you need planned time.",
     "calc": {
      "text": [
       "1 WALK A WEEK",

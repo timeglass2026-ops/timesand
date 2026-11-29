@@ -100,18 +100,22 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
-      "dir": 1
+      "action": "walk_in",
+      "x": 400,
+      "dir": -1,
+      "from": 1230,
+      "to": 400
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
-      "dir": -1
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 680
      }
     ],
-    "narration": "When Grandpa was young, he lay on the grass with his father at night.",
+    "narration": "When Grandpa was young, he watched stars with his father.",
     "era": "then"
    },
    {
@@ -122,26 +126,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "jump",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "They named the stars after people they loved. Silly names.",
+    "narration": "They named the stars after people they loved.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -151,32 +155,32 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "dance",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "His mother brought blankets and the worst jokes in town.",
+    "narration": "His mother brought blankets and the worst jokes.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -187,11 +191,16 @@
      {
       "who": "child",
       "action": "sit_phone",
-      "x": 420,
-      "dir": 1
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.2
+      ],
+      "glass_color": "red"
      }
     ],
-    "narration": "Today, Jack watches galaxies on a tiny screen. In bed.",
+    "narration": "Today, Jack watches galaxies on a tiny screen.",
     "era": "today"
    },
    {
@@ -203,16 +212,27 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
-      "dir": 1,
-      "glass": [
-       0.3,
-       0.1
-      ],
-      "glass_color": "red"
+      "x": 540,
+      "dir": 1
      }
     ],
     "narration": "His dad is still answering emails at eleven.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "The brightest sky in years. Curtains closed.",
     "era": "today"
    },
    {
@@ -223,7 +243,7 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "cheer",
       "x": 400,
       "dir": 1,
       "tag": "FRI: STARS",
@@ -231,8 +251,8 @@
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -241,7 +261,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Dad put it in the calendar: Friday night, phones in the drawer, stars.",
+    "narration": "So Dad put it in the calendar: Friday night, stars.",
     "era": "then",
     "turn": true
    },
@@ -253,26 +273,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 420,
+      "action": "laugh",
+      "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 640,
+      "action": "dance",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "They named a star after Grandpa. Jack laughed until he fell asleep.",
+    "narration": "They named a star after Grandpa. Jack laughed.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",

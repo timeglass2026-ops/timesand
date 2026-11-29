@@ -71,7 +71,7 @@
       "dir": 1
      }
     ],
-    "narration": "What if the morning was the best part of the day?",
+    "narration": "What if mornings were the best part of the day?",
     "lines": [
      {
       "text": "WHAT IF MORNINGS",
@@ -94,32 +94,32 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "stand",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "jump",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, everyone had breakfast together at seven.",
+    "narration": "When Grandpa was young, everyone had breakfast together.",
+    "era": "then",
     "bubbles": [
      {
       "actor": 0,
-      "text": "GOOD MORNING!",
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -129,26 +129,26 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "laugh",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "His father read the funny pages out loud. Everyone laughed.",
+    "narration": "His father read the funny pages out loud.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 1,
-      "text": "HA HA HA!",
+      "actor": 0,
+      "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "cine",
@@ -157,26 +157,21 @@
     "cam": "auto",
     "actors": [
      {
-      "who": "grandma",
-      "action": "stand",
-      "x": 400,
-      "dir": 1
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1230
      },
      {
-      "who": "child",
-      "action": "stand",
-      "x": 660,
+      "who": "grandma",
+      "action": "cheer",
+      "x": 680,
       "dir": -1
      }
     ],
-    "narration": "Then he ran to school with a full belly and a smile.",
-    "bubbles": [
-     {
-      "actor": 1,
-      "text": "BYE MOM!",
-      "at": 0.6
-     }
-    ],
+    "narration": "Then he ran to school with a smile.",
     "era": "then"
    },
    {
@@ -189,8 +184,8 @@
       "who": "mom",
       "action": "walk_in",
       "x": 540,
-      "dir": 1,
-      "from": -150,
+      "dir": -1,
+      "from": 1230,
       "to": 540
      }
     ],
@@ -206,16 +201,32 @@
      {
       "who": "dad",
       "action": "sit_desk",
-      "x": 420,
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "By eight, Dad has read forty emails.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone",
+      "x": 540,
       "dir": 1,
       "glass": [
-       0.3,
-       0.1
+       0.6,
+       0.2
       ],
       "glass_color": "red"
      }
     ],
-    "narration": "By eight, Dad has read forty emails, but not his daughter's face.",
+    "narration": "But not his daughter's face.",
     "era": "today"
    },
    {
@@ -226,16 +237,16 @@
     "actors": [
      {
       "who": "mom",
-      "action": "stand",
-      "x": 380,
+      "action": "cheer",
+      "x": 400,
       "dir": 1,
       "tag": "7AM: BREAKFAST",
       "tag_color": "green"
      },
      {
       "who": "child",
-      "action": "stand",
-      "x": 660,
+      "action": "jump",
+      "x": 680,
       "dir": -1,
       "glass": [
        0.3,
@@ -244,7 +255,7 @@
       "glass_color": "green"
      }
     ],
-    "narration": "So Mom planned it: alarm fifteen minutes earlier, breakfast together.",
+    "narration": "So Mom planned it: alarm fifteen minutes earlier. Breakfast.",
     "era": "then",
     "turn": true
    },
@@ -256,32 +267,32 @@
     "actors": [
      {
       "who": "dad",
-      "action": "stand",
-      "x": 340,
+      "action": "laugh",
+      "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "stand",
+      "action": "laugh",
       "x": 560,
-      "dir": -1
+      "dir": 1
      },
      {
       "who": "child",
-      "action": "stand",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }
     ],
-    "narration": "Dad read the funny pages out loud. Zoe snorted her juice.",
+    "narration": "Dad read the funny pages. Zoe snorted her juice.",
+    "era": "then",
     "bubbles": [
      {
-      "actor": 2,
+      "actor": 0,
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "era": "then"
+    ]
    },
    {
     "type": "tell",
