@@ -30,9 +30,9 @@ Az első beállítás kb. 1,5 óra, és gép kell hozzá. Utána csak a pultot h
 
 ## 2. YouTube (ingyenes Google API)
 Ehhez számítógép kell (böngésző), és egyszer kell megcsinálni.
-1. Nyisd meg: https://console.cloud.google.com → fent **Projekt kiválasztása → Új projekt**, név: `grandpa-says`.
+1. Nyisd meg: https://console.cloud.google.com → fent **Projekt kiválasztása → Új projekt**, név: `timeglass`.
 2. Bal menü → **API-k és szolgáltatások → Könyvtár** → keresd: **YouTube Data API v3** → **Engedélyezés**.
-3. **OAuth hozzájárulási képernyő** (OAuth consent screen): típus **External**, alkalmazásnév `Grandpa Says`, e-mail a sajátod. A **Test users** közé add hozzá a saját Google-fiókodat. A végén nyomd meg a **Publish app / Közzététel** gombot („In production”). Ez azért kell, mert teszt módban a kulcs 7 nap után lejár. Ellenőrzést nem kell kérned, mert csak te használod.
+3. **OAuth hozzájárulási képernyő** (OAuth consent screen): típus **External**, alkalmazásnév `TimeGlass`, e-mail a sajátod. A **Test users** közé add hozzá a saját Google-fiókodat. A végén nyomd meg a **Publish app / Közzététel** gombot („In production”). Ez azért kell, mert teszt módban a kulcs 7 nap után lejár. Ellenőrzést nem kell kérned, mert csak te használod.
 4. **Hitelesítő adatok → Hitelesítő adatok létrehozása → OAuth-ügyfélazonosító**, típus: **Webalkalmazás**. Az *Engedélyezett átirányítási URI* legyen: `https://developers.google.com/oauthplayground`. Mentés után kapsz egy **Client ID**-t és egy **Client secret**-et: ez a `YT_CLIENT_ID` és a `YT_CLIENT_SECRET`.
 5. Nyisd meg: https://developers.google.com/oauthplayground → jobb felül a ⚙️ fogaskerék → pipáld be: **Use your own OAuth credentials** → írd be a Client ID-t és a secretet.
 6. Bal oldalt a mezőbe írd be: `https://www.googleapis.com/auth/youtube.upload` → **Authorize APIs** → válaszd ki a YouTube-csatornád fiókját. Ha azt írja, hogy *nem ellenőrzött alkalmazás*: **Speciális → Tovább** (ez a saját alkalmazásod).
@@ -41,10 +41,10 @@ Ehhez számítógép kell (böngésző), és egyszer kell megcsinálni.
 ⚠️ **Korlát:** a Google szabálya szerint egy új, még nem ellenőrzött API-projektből feltöltött videók **privátként** jelennek meg. Hogy nyilvánosak legyenek, ki kell tölteni az ingyenes YouTube API-ellenőrzési (audit) űrlapot: https://support.google.com/youtube/contact/yt_api_form. Ez pár hétig is eltarthat. Addig a videók privátként kerülnek fel, és a YouTube Studióban egy kattintással nyilvánossá teheted őket.
 
 ## 3. Instagram + Facebook (saját Meta-alkalmazás, ingyenes)
-1. Nyisd meg: https://developers.facebook.com → **Saját alkalmazások → Alkalmazás létrehozása**. Típusnak válaszd a **Vállalati (Business)** típust, név: `Grandpa Says`.
+1. Nyisd meg: https://developers.facebook.com → **Saját alkalmazások → Alkalmazás létrehozása**. Típusnak válaszd a **Vállalati (Business)** típust, név: `TimeGlass`.
 2. Az alkalmazás maradhat **fejlesztői módban**. Mivel te vagy az adminja, és a saját oldaladra posztolsz, nem kell Meta-ellenőrzés.
 3. Nyisd meg az **Eszközök → Graph API Explorer** oldalt: https://developers.facebook.com/tools/explorer
-   - Jobb oldalt válaszd ki a `Grandpa Says` alkalmazást.
+   - Jobb oldalt válaszd ki a `TimeGlass` alkalmazást.
    - **Add permissions**: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`, `instagram_content_publish`, `business_management`
    - **Generate Access Token** → engedélyezd az oldaladat és az Instagram-fiókodat.
 4. Tedd hosszú lejáratúvá: kattints a token melletti ⓘ ikonra → **Open in Access Token Tool** → **Extend Access Token**. Másold ki az új tokent, és tedd vissza az Explorerbe.
