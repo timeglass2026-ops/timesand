@@ -54,6 +54,11 @@
     "narration": "One Sunday, his mother's phone went quiet."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Peter told his grandson about the Sunday calls."
+   },
+   {
     "type": "cine",
     "set": "living_evening",
     "duration": 2.5,

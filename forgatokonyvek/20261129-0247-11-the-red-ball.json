@@ -57,6 +57,11 @@
     "narration": "This red ball waited by the door for years."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Sam told his grandson about a red ball."
+   },
+   {
     "type": "cine",
     "set": "living_evening",
     "duration": 2.5,

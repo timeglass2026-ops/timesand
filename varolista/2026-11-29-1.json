@@ -59,6 +59,11 @@
     "narration": "His phone was counting down. Not the battery."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Mark told his grandson what his phone almost cost him."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,
@@ -312,11 +317,11 @@
  "duration": 37.6,
  "key": "2026-11-29-1",
  "version": 2,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:03:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v2.mp4",
  "updated": "2026-11-29T11:37:38",
- "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
+ "note": "Új szerkezet: elöl a csattanó, utána a papa meséli az unokának a dombon, gondolatfelhővel át a történetbe. Új színvilág és új papa.",
  "last_feedback": null,
  "video_sha": "4ad7b8704fc967bedf846acfe4e6571af1e82a09"
 }

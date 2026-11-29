@@ -51,6 +51,11 @@
     "narration": "He wasn't in a single family photo."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Henry told his grandson why he wasn't in the photos."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

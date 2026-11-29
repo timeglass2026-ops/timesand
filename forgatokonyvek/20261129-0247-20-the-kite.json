@@ -51,6 +51,11 @@
     "narration": "The kite never left its box. Until one day."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Noah told his grandson about a kite in a box."
+   },
+   {
     "type": "cine",
     "set": "living_evening",
     "duration": 2.5,

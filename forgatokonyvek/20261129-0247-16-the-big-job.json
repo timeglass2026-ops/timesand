@@ -57,6 +57,11 @@
     "narration": "He said no to the big job. Best choice ever."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Eric told his grandson about the job he turned down."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

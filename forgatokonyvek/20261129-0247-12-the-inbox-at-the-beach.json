@@ -57,6 +57,11 @@
     "narration": "He was at the beach. His mind was at work."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Chris told his grandson about one summer at the sea."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

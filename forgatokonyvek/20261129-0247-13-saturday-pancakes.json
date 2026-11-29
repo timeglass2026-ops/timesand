@@ -57,6 +57,11 @@
     "narration": "His best hours smelled like pancakes. Every Saturday."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Leo told his grandson why Saturdays smell like pancakes."
+   },
+   {
     "type": "cine",
     "set": "living_day",
     "duration": 2.5,

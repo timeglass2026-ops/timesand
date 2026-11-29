@@ -51,6 +51,11 @@
     "narration": "He almost spent his whole life in traffic."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Nick told his grandson about the long drive."
+   },
+   {
     "type": "cine",
     "set": "city_rain",
     "duration": 2.5,

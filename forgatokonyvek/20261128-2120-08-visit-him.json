@@ -57,6 +57,11 @@
     "narration": "Above his dad, the sand was almost gone."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Ben told his grandson about his own dad."
+   },
+   {
     "type": "cine",
     "set": "living_evening",
     "duration": 2.5,

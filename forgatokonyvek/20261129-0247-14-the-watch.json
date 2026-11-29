@@ -51,6 +51,11 @@
     "narration": "His father's watch kept ticking. His father didn't."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Adam told his grandson about his father's watch."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

@@ -50,6 +50,11 @@
     "narration": "He got paid in time. His family paid for it."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa David told his grandson what overtime really cost."
+   },
+   {
     "type": "cine",
     "set": "office_night",
     "duration": 2.5,
@@ -268,11 +273,11 @@
  "duration": 39.5,
  "key": "2026-11-29-3",
  "version": 2,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:07:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v2.mp4",
  "updated": "2026-11-29T11:39:59",
- "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
+ "note": "Új szerkezet: elöl a csattanó, utána a papa meséli az unokának a dombon, gondolatfelhővel át a történetbe. Új színvilág és új papa.",
  "last_feedback": null,
  "video_sha": "31850d272045aad30138249d7e15436f40e9775a"
 }

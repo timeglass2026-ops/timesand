@@ -57,6 +57,11 @@
     "narration": "Her first steps. He heard them on a call."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa told his granddaughter about Mia's first steps."
+   },
+   {
     "type": "cine",
     "set": "living_evening",
     "duration": 2.5,

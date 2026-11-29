@@ -57,6 +57,11 @@
     "narration": "He thought there would always be next summer."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa told his granddaughter about Lily's summers."
+   },
+   {
     "type": "cine",
     "set": "beach_sunset",
     "duration": 2.5,

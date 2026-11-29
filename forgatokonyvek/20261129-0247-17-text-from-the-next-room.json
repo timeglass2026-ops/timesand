@@ -57,6 +57,11 @@
     "narration": "She texted him. From the next room."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Robert told his grandson about a text from the next room."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

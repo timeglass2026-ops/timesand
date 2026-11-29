@@ -24,14 +24,19 @@ Count `forgatokonyvek/*.json`. If there are fewer than 21, write new ones until 
 Style: always follow the sections of `engine/SCRIPT_FORMAT.md` headed **"STANDARD CONCEPT"** and **"CURRENT DEFAULT"**
 (the producer's latest choice; it changes from time to time), plus every format rule it relies on. Use its example
 file and the newest files in `forgatokonyvek/` as models. At the time of writing that means: a third-person narrator,
-fast pace, 9-12 `cine` scenes (hook included) with 5-14 words of narration each and `duration` 2.5, 30-45 s, a "What if..." question in
-big top `lines` as scene 2, few or no numbers (show time with the hourglass `glass` instead), the young protagonist is `dad`
+fast pace, 10-13 scenes (hook and tell included) with 5-14 words of narration each and `duration` 2.5, 30-50 s, a "What if..." question in
+big top `lines` as scene 3, few or no numbers (show time with the hourglass `glass` instead), the young protagonist is `dad`
 and his old self is `grandpa` ("Today, X is old."), and top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`.
 **Every video opens with a HOOK scene (scene 1, `"hook": true`, `duration` 2.0, `cam` `zoom_in`)** that stops the scroll:
 the most dramatic moment of the story shown first (a flash-forward), the hourglass already on screen (almost empty, `red`,
 or filling `green` for a good-news story), 2 big top `lines` that appear at `"at": 0.0` (max 22 characters each, the second
 one in `*accent*`), and a 4-10 word shock or curiosity narration that is NOT a question (e.g. "This was the last bedtime
-story. He didn't know."). The "What if..." question comes right after it as scene 2. The ending should answer the hook,
+story. He didn't know."). The hook is the PUNCHLINE / twist of the story, told first, clickbait style.
+**Scene 2 is always the hilltop TELLING scene** `{"type": "tell", "duration": 3.0, "narration": "Grandpa Mark told his
+grandson what his phone almost cost him."}`: grandpa and his grandchild sit on a hill at sunset (seen from behind, his arm
+around the child), he starts telling, and a thought cloud rises from his head and grows into the story. The engine draws
+all of it; give only a 6-12 word narration that names Grandpa and the grandchild. The "What if..." question comes right
+after it as scene 3, the first scene inside the cloud. The ending should answer the hook,
 so the viewer feels the loop close. Look at the `"hook": true` scenes in `forgatokonyvek/` for models.
 **Every story has one TURNING POINT** in its second half, marked `"turn": true`: the moment a small planning act changes
 everything (he writes it in his calendar, blocks the time, plans tomorrow in five minutes, puts "Sunday: Dad" in the

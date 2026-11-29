@@ -51,6 +51,11 @@
     "narration": "One morning, nobody waved from the window."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa told his grandson about the wave from the window."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

@@ -57,6 +57,11 @@
     "narration": "His most important meeting had a new name."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Daniel told his granddaughter about his most important meeting."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

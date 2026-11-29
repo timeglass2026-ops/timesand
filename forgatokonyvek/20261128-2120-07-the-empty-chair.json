@@ -57,6 +57,11 @@
     "narration": "Every night, one chair at this table stayed empty."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa told his grandson about the empty chair."
+   },
+   {
     "type": "cine",
     "set": "kitchen_morning",
     "duration": 2.5,

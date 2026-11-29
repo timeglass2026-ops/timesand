@@ -16,6 +16,18 @@ info = render(script: dict, out_mp4: str, scene_audio: list[str | None] | None =
 - `validate(script)` raises `ValueError` listing every problem. Run it before TTS so a bad script costs nothing.
 
 
+## TIMEGLASS STRUCTURE AND LOOK (user decision 2026-11-29)
+
+1. Hook (scene 1): the punchline / twist first, hourglass on screen, big lines from frame 0.
+2. `{"type": "tell", "duration": 3.0, "narration": "Grandpa ... told his grandson ..."}`: grandpa and grandchild on the hilltop at
+   sunset from behind (same figures as the TimeGlass profile picture, `hill.py`). Thought dots rise from his head, then a
+   thought cloud grows over the last 1.15 s and the next scene appears inside it (no fade to black).
+3. "What if..." scene, then the story in `cine` scenes.
+
+Look: grandpa in `cine` scenes is the reference silhouette (side view, flat cap, big nose, beard, slight hunch, cane) when
+standing or walking, and gets the cap, nose and beard when sitting (`REF_LOOK`). Every `cine` frame gets the purple-to-orange
+sunset colour grade (`GRADE`), bright sets become golden hour (`WARM_SETS`), and the end card sits on the dimmed hilltop.
+
 ## STANDARD CONCEPT FOR EVERY VIDEO (user decision 2026-11-28 22:13 Budapest)
 
 Every video follows the `examples/hourglass.json` concept: narrated `cine` scenes, a "What if..." hook, a simple big-picture message, the hourglass `glass` visual, a twist, and the slogan end card.
@@ -45,6 +57,7 @@ Scene `"type": "cine"`:
 
 | field | notes |
 | --- | --- |
+| `type` | `cine` (default story scene) or `tell` (hilltop telling scene, only narration + duration) |
 | `set` | one of `bedroom_dawn`, `kitchen_morning`, `office_night`, `living_evening`, `city_rain`, `city_dusk`, `park_sunset`, `beach_sunset`, `hospital_night`, `park_day`, `beach_day`, `garden_day`, `living_day` (bright daytime, for happy moments), `space_time` (abstract clock + flying calendar pages, good for numbers), `school_stage` |
 | `cam` | `auto` (default, rotates per scene), `still`, `zoom_in`, `zoom_out`, `pan_left`, `pan_right` |
 | `actors` | same `who`/`action` as room scenes, drawn as dark silhouettes with a rim light. `grandpa` gets a white beard and denim bib overalls |

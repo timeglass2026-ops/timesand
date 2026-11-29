@@ -57,6 +57,11 @@
     "narration": "They always said someday. Then someday ran out."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa Paul told his granddaughter about their someday list."
+   },
+   {
     "type": "cine",
     "set": "city_dusk",
     "duration": 2.5,

@@ -51,6 +51,11 @@
     "narration": "Five minutes gave him back his evenings."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa John told his grandson how five minutes changed everything."
+   },
+   {
     "type": "cine",
     "set": "bedroom_dawn",
     "duration": 2.5,

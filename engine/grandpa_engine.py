@@ -128,11 +128,63 @@ def limb(ctx, pts, w, col, hi=None, d=1):
             ctx.line_to(p[0] + off, p[1] + off * 0.3)
         ctx.stroke()
 
+def ref_grandpa(ctx, x, base, h, d, t=0.0, walk_ph=None):
+    """TimeGlass grandpa (the reference look): side-view silhouette, flat cap, big nose, beard,
+    slightly hunched, walking cane. Drawn in the current source colour. Returns head point + radius."""
+    k = h / 565.0
+    ctx.save(); ctx.translate(x, base); ctx.scale(k * d, k)
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    sw = math.sin(walk_ph) if walk_ph is not None else 0.0
+    # legs (two, so he can walk) + shoes
+    for side, sgn in ((0, 1), (1, -1)):
+        a = math.radians(4 * sgn + 16 * sw * sgn)
+        hx, hy = -6 + 14 * sgn, -255
+        fx, fy = hx + math.sin(a) * 250, hy + math.cos(a) * 250
+        ctx.set_line_width(34); ctx.move_to(hx, hy); ctx.line_to(fx, fy - 6); ctx.stroke()
+        ctx.rectangle(fx - 20, fy - 14, 52, 14); ctx.fill()
+    # torso slightly hunched
+    ctx.move_to(-40, -250); ctx.curve_to(-55, -340, -50, -420, -20, -455); ctx.line_to(30, -460)
+    ctx.curve_to(55, -420, 50, -330, 38, -250); ctx.close_path(); ctx.fill()
+    nod = 2 * math.sin(t * 1.3)
+    ctx.save(); ctx.translate(15, -465); ctx.rotate(math.radians(nod)); ctx.translate(-15, 465)
+    ctx.arc(18, -500, 44, 0, 2 * math.pi); ctx.fill()
+    ctx.rectangle(0, -470, 30, 25); ctx.fill()
+    ctx.move_to(58, -505); ctx.line_to(72, -485); ctx.line_to(56, -480); ctx.close_path(); ctx.fill()
+    ctx.move_to(20, -490); ctx.curve_to(70, -480, 72, -440, 50, -410); ctx.curve_to(30, -395, 10, -420, 0, -455); ctx.close_path(); ctx.fill()
+    ctx.move_to(-28, -520); ctx.curve_to(-20, -560, 50, -565, 62, -530); ctx.line_to(82, -524); ctx.line_to(60, -515); ctx.line_to(-28, -512); ctx.close_path(); ctx.fill()
+    ctx.restore()
+    # arm to the cane
+    cb = 6 * sw
+    ctx.set_line_width(30); ctx.move_to(20, -430); ctx.line_to(60, -330); ctx.line_to(95 + cb, -290); ctx.stroke()
+    ctx.set_line_width(12); ctx.move_to(100 + cb, -295); ctx.line_to(112 + cb * 2, 0); ctx.stroke()
+    ctx.move_to(85 + cb, -300); ctx.curve_to(90 + cb, -325, 115 + cb, -325, 108 + cb, -292); ctx.stroke()
+    ctx.restore()
+    return (x + d * 18 * k, base - 500 * k), 44 * k, (x + d * 100 * k, base - 295 * k)
+
+def ref_head_details(ctx, P, d):
+    """flat cap, nose and beard on the articulated (sitting) grandpa, so he matches the reference look."""
+    hx, hy = P["head"]; R = P["B"]["R"]; k = R / 44.0
+    ctx.save(); ctx.translate(hx - d * 18 * k, hy + 500 * k); ctx.scale(k * d, k)
+    ctx.move_to(58, -505); ctx.line_to(72, -485); ctx.line_to(56, -480); ctx.close_path(); ctx.fill()
+    ctx.move_to(20, -490); ctx.curve_to(70, -480, 72, -440, 50, -410); ctx.curve_to(30, -395, 10, -420, 0, -455); ctx.close_path(); ctx.fill()
+    ctx.move_to(-28, -520); ctx.curve_to(-20, -560, 50, -565, 62, -530); ctx.line_to(82, -524); ctx.line_to(60, -515); ctx.line_to(-28, -512); ctx.close_path(); ctx.fill()
+    ctx.restore()
+
 def draw_figure(ctx, f, mode, style):
     """mode: 'glow' | 'main'"""
     P = figure_points(f["pose"], f["hip"], f["dir"], f["s"], f["head_k"])
     B = P["B"]; w = B["w"]; d = f["dir"]
     who = f["who"]
+    ref = getattr(style, "ref_look", False) and who == "grandpa"
+    if ref and f.get("cane"):
+        if mode == "glow":
+            return
+        s_ = f["s"]; h = 460 * s_
+        base = f["hip"][1] + (BASE["Th"] + BASE["Sh"]) * s_ + BASE["w"] * s_ * 0.5
+        ctx.set_source_rgba(0.86, 0.84, 0.81, 1)
+        head, R, hand = ref_grandpa(ctx, f["hip"][0], base, h, d, getattr(style, "frame_t", 0.0), f.get("walk_ph"))
+        P = dict(P); P["head"] = head; P["B"] = dict(B); P["B"]["R"] = R; P["rhand"] = hand; P["ref"] = True
+        return P
     if mode == "glow":
         lr, lg, lb = style.lamp
         for extra, a in ((34, 0.035), (20, 0.05), (10, 0.07)):
@@ -166,7 +218,9 @@ def draw_figure(ctx, f, mode, style):
     g = cairo.RadialGradient(hx - R * 0.35 * -d, hy - R * 0.4, R * 0.1, hx, hy, R * 1.05)
     g.add_color_stop_rgb(0, 1, 0.99, 0.97); g.add_color_stop_rgb(1, 0.72, 0.70, 0.67)
     ctx.set_source(g); ctx.arc(hx, hy, R, 0, 2 * math.pi); ctx.fill()
-    if who in ("grandpa",):
+    if ref:
+        ctx.set_source_rgba(0.86, 0.84, 0.81, 1); ref_head_details(ctx, P, d)
+    elif who in ("grandpa",):
         # fluffy full beard: overlapping puffs on the lower front of the face, hanging below the chin
         puffs = [(0.55, 0.45, 0.42), (0.25, 0.7, 0.45), (-0.1, 0.62, 0.4), (0.45, 0.85, 0.4),
                  (0.12, 1.02, 0.42), (0.35, 1.25, 0.32), (0.75, 0.62, 0.3)]
@@ -495,6 +549,8 @@ def actor_state(a, i, n, t, dur, style):
         bob = -5 * abs(math.cos(ph)) * s if moving else 0
         if who == "grandpa":
             pose["torso"] = 172
+            if moving:
+                st["walk_ph"] = ph
         st.update(hip=(cx, stand_y + bob), pose=pose)
         st["ball_hand"] = a.get("hold") == "ball"
         return st
@@ -754,6 +810,7 @@ def draw_narrator(ctx, base_bg, narr, scene, t, style, gt, look=0.0):
     ctx.restore()
 
 DENIM = (0.17, 0.24, 0.38)
+REF_LOOK = True   # TimeGlass look (user 2026-11-29): black side-view grandpa with cap, beard and cane
 
 def fmt_num(n):
     return "{:,}".format(int(round(n)))
@@ -782,7 +839,11 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
         if k in scene: content[k] = scene[k]
     def group():
         ctx.push_group()
-        st, pts = draw_scene_content(ctx, content, t, dur, style)
+        style.ref_look = True; style.frame_t = t
+        try:
+            st, pts = draw_scene_content(ctx, content, t, dur, style)
+        finally:
+            style.ref_look = False
         return ctx.pop_group(), st, pts
     pat, states, pts = group()
     # reflection on the floor
@@ -807,7 +868,7 @@ def draw_cine(ctx, scene, t, dur, style, gt, idx=0):
             g = cairo.RadialGradient(ex, ey + 40, 4, ex, ey + 40, 300)
             g.add_color_stop_rgba(0, 0.5, 0.7, 1, 0.55 + 0.06 * math.sin(t * 9)); g.add_color_stop_rgba(1, 0.5, 0.7, 1, 0)
             ctx.set_source(g); ctx.arc(ex, ey + 40, 300, 0, 2 * math.pi); ctx.fill()
-        if st["who"] == "grandpa":
+        if st["who"] == "grandpa" and not REF_LOOK:
             B = P["B"]; w = B["w"]
             # bib overalls: denim legs + bib + straps
             limb(ctx, [P["hip"], P["lknee"], P["lfoot"]], w * 0.92, DENIM + (1,))
@@ -887,8 +948,15 @@ def hourglass(ctx, x, y, level, col, t, alpha, pulse=False):
     ctx.restore()
 
 def draw_end(ctx, scene, t, dur, style, gt):
-    CINE.draw_back(ctx, "space_time", gt, getattr(style, "seed", 0))
-    ctx.set_source_rgba(0, 0, 0, 0.55); ctx.paint()
+    if getattr(style, "hill_bg", None) is None:
+        style.hill_bg = HILL.background(W, H)
+    z = 1.04 - 0.04 * ease(t / max(dur, 0.1))
+    ctx.save(); ctx.translate(W / 2, H * 0.6); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.6)
+    ctx.set_source_surface(style.hill_bg); ctx.paint(); HILL.birds(ctx, gt)
+    ctx.restore()
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.15); g.add_color_stop_rgba(0.55, 0, 0, 0, 0.35); g.add_color_stop_rgba(0.72, 0, 0, 0, 0.75); g.add_color_stop_rgba(1, 0, 0, 0, 0.85)
+    ctx.set_source(g); ctx.paint()
     lines = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
     y = 1380
     for i, ln in enumerate(lines):
@@ -934,16 +1002,38 @@ def draw_tell(ctx, scene, t, dur, style, gt):
     ctx.save(); ctx.clip()
     if nxt.get("type") == "cine":
         draw_cine(ctx, nxt, 0.0, float(nxt.get("duration", 4)), style, gt, getattr(style, "scene_idx", 0) + 1)
+        if GRADE:
+            if nxt.get("set") in WARM_SETS: warm_day(ctx)
+            grade(ctx)
     else:
         ctx.set_source_rgb(0.95, 0.92, 0.86); ctx.paint()
     ctx.restore()
+
+WARM_SETS = {"park_day", "beach_day", "garden_day", "living_day", "kitchen_morning", "school_stage"}
+GRADE = True   # TimeGlass colour concept (user 2026-11-29): purple night sky -> orange sunset glow
+
+def warm_day(ctx):
+    """bright sets become golden hour in the TimeGlass palette (lavender sky, peach light)"""
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgb(0, 0.78, 0.62, 0.86); g.add_color_stop_rgb(0.5, 1.0, 0.78, 0.66); g.add_color_stop_rgb(1, 0.92, 0.62, 0.55)
+    ctx.save(); ctx.set_operator(cairo.OPERATOR_MULTIPLY); ctx.set_source(g); ctx.paint_with_alpha(0.75); ctx.restore()
+
+def grade(ctx, strength=0.6):
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgb(0, 0.16, 0.08, 0.26); g.add_color_stop_rgb(0.45, 0.42, 0.16, 0.34)
+    g.add_color_stop_rgb(0.75, 0.95, 0.45, 0.25); g.add_color_stop_rgb(1, 0.55, 0.22, 0.20)
+    ctx.save(); ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.set_source(g); ctx.paint_with_alpha(strength); ctx.restore()
 
 def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, base_bg=None):
     stype = scene.get("type", "room")
     if stype == "cine" and narr is None:
         draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
+        if GRADE:
+            if scene.get("set") in WARM_SETS: warm_day(ctx)
+            grade(ctx)
     elif stype == "end":
         draw_end(ctx, scene, t, dur, style, gt)
+        if GRADE: grade(ctx)
     elif stype == "tell":
         draw_tell(ctx, scene, t, dur, style, gt)
     elif narr is None:

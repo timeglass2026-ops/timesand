@@ -57,6 +57,11 @@
     "narration": "This was the last bedtime story. He didn't know."
    },
    {
+    "type": "tell",
+    "duration": 3.0,
+    "narration": "Grandpa told his granddaughter about the last bedtime story."
+   },
+   {
     "type": "cine",
     "set": "bedroom_dawn",
     "duration": 2.5,
@@ -297,11 +302,11 @@
  "duration": 39.3,
  "key": "2026-11-29-2",
  "version": 2,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-11-29T06:05:51",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-2-v2.mp4",
  "updated": "2026-11-29T11:38:48",
- "note": "Új változat: a fordulópont most egy naptárbejegyzés.",
+ "note": "Új szerkezet: elöl a csattanó, utána a papa meséli az unokának a dombon, gondolatfelhővel át a történetbe. Új színvilág és új papa.",
  "last_feedback": null,
  "video_sha": "5aaa724e0f5b968ea92e4c140fbc6ea8dfbb222d"
 }

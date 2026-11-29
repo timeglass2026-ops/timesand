@@ -46,7 +46,7 @@ def script_schema() -> dict:
     line = {"type": "object", "additionalProperties": False, "required": ["text", "at"], "properties": {
         "text": _str(), "at": _num(), "size": _num()}}
     scene = {"type": "object", "additionalProperties": False, "required": ["type"], "properties": {
-        "type": {"type": "string", "enum": ["cine", "room", "text"]},
+        "type": {"type": "string", "enum": ["cine", "room", "text", "tell"]},
         "set": {"type": "string", "enum": list(ge.CINE.SETS)},
         "cam": {"type": "string", "enum": ["auto", "still", "zoom_in", "zoom_out", "pan_left", "pan_right"]},
         "duration": _num(), "label": _str(), "sublabel": _str(), "narration": _str(),
