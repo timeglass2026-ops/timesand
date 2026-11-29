@@ -160,7 +160,7 @@ if ENG=="CYCLES" and os.environ.get("TG_DEVICE","CPU")!="CPU":
     for d in pr.devices: d.use=True
     print("devices",[(d.name,d.type) for d in pr.devices])
 if ENG=="CYCLES":
-    sc.cycles.samples=SAMP; sc.cycles.use_denoising=True; sc.cycles.device=os.environ.get("TG_DEVICE","CPU"); sc.cycles.max_bounces=3
+    sc.cycles.samples=SAMP; sc.cycles.use_denoising=True; sc.cycles.device=("CPU" if os.environ.get("TG_DEVICE","CPU")=="CPU" else "GPU"); sc.cycles.max_bounces=3
 r.use_motion_blur=True
 try: sc.view_settings.view_transform="AgX"; sc.view_settings.look="AgX - Medium High Contrast"
 except Exception: pass
