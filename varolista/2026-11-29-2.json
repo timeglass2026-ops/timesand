@@ -50,7 +50,8 @@
       "size": 70
      }
     ],
-    "lines_y": 330
+    "lines_y": 330,
+    "era": "today"
    },
    {
     "type": "tell",
@@ -108,7 +109,15 @@
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, his father was home by five."
+    "narration": "When Grandpa was young, his father was home by five.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -129,7 +138,15 @@
       "dir": -1
      }
     ],
-    "narration": "They fixed bikes, played cards, and talked until dark."
+    "narration": "They fixed bikes, played cards, and talked until dark.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -156,7 +173,8 @@
       "dir": -1
      }
     ],
-    "narration": "Work stayed at work. Evenings belonged to the family."
+    "narration": "Work stayed at work. Evenings belonged to the family.",
+    "era": "then"
    },
    {
     "type": "cine",
@@ -176,7 +194,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Today, Mia's dad answers emails until nine."
+    "narration": "Today, Mia's dad answers emails until nine.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -196,7 +215,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Mia waits up for him. Then falls asleep alone."
+    "narration": "Mia waits up for him. Then falls asleep alone.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -211,7 +231,8 @@
       "dir": 1
      }
     ],
-    "narration": "Even at home, his phone keeps buzzing with work."
+    "narration": "Even at home, his phone keeps buzzing with work.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -240,7 +261,8 @@
      }
     ],
     "narration": "So he put it in the calendar: out at five, family until bedtime.",
-    "turn": true
+    "turn": true,
+    "era": "then"
    },
    {
     "type": "cine",
@@ -265,7 +287,15 @@
       "to": 640
      }
     ],
-    "narration": "Now they ride bikes after school. Just like Grandpa did."
+    "narration": "Now they ride bikes after school. Just like Grandpa did.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "tell",

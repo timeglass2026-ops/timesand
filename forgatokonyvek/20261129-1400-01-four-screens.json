@@ -60,7 +60,8 @@
       "size": 70
      }
     ],
-    "lines_y": 330
+    "lines_y": 330,
+    "era": "today"
    },
    {
     "type": "tell",
@@ -122,7 +123,15 @@
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, the whole family ate together."
+    "narration": "When Grandpa was young, the whole family ate together.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -143,7 +152,15 @@
       "dir": -1
      }
     ],
-    "narration": "His mother told stories. His father made everyone laugh."
+    "narration": "His mother told stories. His father made everyone laugh.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -168,7 +185,8 @@
       "to": 640
      }
     ],
-    "narration": "Nobody rushed. That hour belonged to them."
+    "narration": "Nobody rushed. That hour belonged to them.",
+    "era": "then"
    },
    {
     "type": "cine",
@@ -200,7 +218,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Today, Anna's family eats in silence. Phones on the table."
+    "narration": "Today, Anna's family eats in silence. Phones on the table.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -215,7 +234,8 @@
       "dir": 1
      }
     ],
-    "narration": "Dad answers one more email. The food gets cold."
+    "narration": "Dad answers one more email. The food gets cold.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -250,7 +270,8 @@
      }
     ],
     "narration": "So Mom put it in the calendar: dinner at six, phones in a basket.",
-    "turn": true
+    "turn": true,
+    "era": "then"
    },
    {
     "type": "cine",
@@ -277,7 +298,8 @@
       "dir": -1
      }
     ],
-    "narration": "That night, Dad told a story. Everyone laughed."
+    "narration": "That night, Dad told a story. Everyone laughed.",
+    "era": "then"
    },
    {
     "type": "tell",

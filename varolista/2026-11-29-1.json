@@ -48,7 +48,8 @@
       "size": 70
      }
     ],
-    "lines_y": 330
+    "lines_y": 330,
+    "era": "today"
    },
    {
     "type": "tell",
@@ -104,7 +105,15 @@
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, evenings meant football with his friends."
+    "narration": "When Grandpa was young, evenings meant football with his friends.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -125,7 +134,15 @@
       "dir": -1
      }
     ],
-    "narration": "Dinner with his mother. Every night. Nobody looked at a screen."
+    "narration": "Dinner with his mother. Every night. Nobody looked at a screen.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -150,7 +167,15 @@
       "to": 640
      }
     ],
-    "narration": "Sundays, he walked with Grandma for hours. Just talking."
+    "narration": "Sundays, he walked with Grandma for hours. Just talking.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -182,7 +207,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Today, his son's family sits together. Each one on a phone."
+    "narration": "Today, his son's family sits together. Each one on a phone.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -202,7 +228,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Friends send likes instead of knocking on the door."
+    "narration": "Friends send likes instead of knocking on the door.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -217,7 +244,8 @@
       "dir": 1
      }
     ],
-    "narration": "And work follows them home, late into the night."
+    "narration": "And work follows them home, late into the night.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -246,7 +274,8 @@
      }
     ],
     "narration": "So Leo's dad blocked it in the calendar: evenings, phones off.",
-    "turn": true
+    "turn": true,
+    "era": "then"
    },
    {
     "type": "cine",
@@ -267,7 +296,15 @@
       "dir": -1
      }
     ],
-    "narration": "That evening, they played ball until the sun went down."
+    "narration": "That evening, they played ball until the sun went down.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "tell",

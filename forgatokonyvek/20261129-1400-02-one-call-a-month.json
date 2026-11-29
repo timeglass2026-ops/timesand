@@ -50,7 +50,8 @@
       "size": 70
      }
     ],
-    "lines_y": 330
+    "lines_y": 330,
+    "era": "today"
    },
    {
     "type": "tell",
@@ -106,7 +107,15 @@
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, he baked bread with his mother every Sunday."
+    "narration": "When Grandpa was young, he baked bread with his mother every Sunday.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -127,7 +136,8 @@
       "dir": -1
      }
     ],
-    "narration": "She taught him songs, and how to plant tomatoes."
+    "narration": "She taught him songs, and how to plant tomatoes.",
+    "era": "then"
    },
    {
     "type": "cine",
@@ -150,7 +160,8 @@
       "dir": 1
      }
     ],
-    "narration": "Even grown up, he visited her every week."
+    "narration": "Even grown up, he visited her every week.",
+    "era": "then"
    },
    {
     "type": "cine",
@@ -165,7 +176,8 @@
       "dir": 1
      }
     ],
-    "narration": "Today, Tom's dad calls his mother once a month. Between meetings."
+    "narration": "Today, Tom's dad calls his mother once a month. Between meetings.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -185,7 +197,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "She waits by the phone. He is always busy."
+    "narration": "She waits by the phone. He is always busy.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -214,7 +227,8 @@
      }
     ],
     "narration": "So he put it in the calendar: every Sunday, Mom.",
-    "turn": true
+    "turn": true,
+    "era": "then"
    },
    {
     "type": "cine",
@@ -241,7 +255,15 @@
       "dir": -1
      }
     ],
-    "narration": "Now they bake bread together again. With Tom."
+    "narration": "Now they bake bread together again. With Tom.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "tell",

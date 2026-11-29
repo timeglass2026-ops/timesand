@@ -48,7 +48,8 @@
       "size": 70
      }
     ],
-    "lines_y": 330
+    "lines_y": 330,
+    "era": "today"
    },
    {
     "type": "tell",
@@ -106,7 +107,15 @@
       "dir": -1
      }
     ],
-    "narration": "When Grandpa was young, friends just knocked on the door."
+    "narration": "When Grandpa was young, friends just knocked on the door.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -127,7 +136,15 @@
       "dir": -1
      }
     ],
-    "narration": "They swam, built rafts, and laughed until the sun went down."
+    "narration": "They swam, built rafts, and laughed until the sun went down.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "cine",
@@ -148,7 +165,8 @@
       "dir": -1
      }
     ],
-    "narration": "Nobody needed a screen to feel close."
+    "narration": "Nobody needed a screen to feel close.",
+    "era": "then"
    },
    {
     "type": "cine",
@@ -168,7 +186,8 @@
       "glass_color": "red"
      }
     ],
-    "narration": "Today, Ben has three hundred friends. All in his phone."
+    "narration": "Today, Ben has three hundred friends. All in his phone.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -183,7 +202,8 @@
       "dir": 1
      }
     ],
-    "narration": "They like his photos. But nobody comes over."
+    "narration": "They like his photos. But nobody comes over.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -198,7 +218,8 @@
       "dir": 1
      }
     ],
-    "narration": "He scrolls until midnight. Alone."
+    "narration": "He scrolls until midnight. Alone.",
+    "era": "today"
    },
    {
     "type": "cine",
@@ -229,7 +250,8 @@
      }
     ],
     "narration": "So Ben put it in the calendar: Saturday, park, real friends.",
-    "turn": true
+    "turn": true,
+    "era": "then"
    },
    {
     "type": "cine",
@@ -256,7 +278,15 @@
       "dir": -1
      }
     ],
-    "narration": "Five of them came. They played until dark."
+    "narration": "Five of them came. They played until dark.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA HA!",
+      "at": 0.6
+     }
+    ]
    },
    {
     "type": "tell",

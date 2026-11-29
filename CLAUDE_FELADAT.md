@@ -35,12 +35,15 @@ top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`. Scene by 
    Grandpa smiled and told him how it was back then."}`: the all-black grandpa rocks in his rocking chair, the grandchild
    sits on the floor looking at a glowing phone, then looks up; a thought cloud grows into the story. 6-12 words.
 3. **"What if..."** question in big top `lines` (`space_time` set with grandpa is fine).
-4. **BACK THEN** (2-3 scenes, bright day sets): "When Grandpa was young, ..." quality time with Grandma, his mother,
-   family, friends. Young grandpa is `teen` or `dad`, his mother is `grandma`, Grandma when young is `mom`.
-5. **TODAY** (2-3 scenes, dark sets): "Today, ..." the grandchild's family or friends lost in phones, work, empty time.
+4. **BACK THEN** (2-3 scenes, `"era": "then"`, bright day sets): "When Grandpa was young, ..." quality time with
+   Grandma, his mother, family, friends. They were HAPPY: laughing, playing, having fun (bubbles like "HA HA!"); the
+   engine paints "then" scenes in vivid, warm, colourful tones. Young grandpa is `teen` or `dad`, his mother is
+   `grandma`, Grandma when young is `mom`.
+5. **TODAY** (2-3 scenes, `"era": "today"`, dark sets): "Today, ..." people who cannot put the phone down or work too
+   much; the engine paints "today" scenes darker, colder and washed out. The hook is `"era": "today"` too.
 6. **TURNING POINT** (`"turn": true`, second half): a small planning act brings the quality time back (calendar entry as
    a green actor `tag`, max 14 characters, e.g. `"tag": "6PM: DINNER", "tag_color": "green"`; a hourglass filling
-   `green`). Then one happy bright-day scene.
+   `green`, `"era": "then"`: the colour comes back). Then one happy bright-day scene (`"era": "then"`).
 7. **LAST: closing telling scene** `{"type": "tell", "part": "end", "duration": 4.5, "phone_down": true, "narration":
    "Leo understood and put the phone down. Time is what you plan for.", "calc": {"text": ["3 HOURS A DAY", "*ON THE
    PHONE*"], "to": 45, "suffix": " DAYS", "note": "EVERY SINGLE YEAR"}}`: back with grandpa, the phone lies on the floor,

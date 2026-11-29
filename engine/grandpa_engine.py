@@ -597,6 +597,8 @@ def validate(script):
         errs.append("scene count must be 1-%d" % LIMITS["max_scenes"])
     for k, s in enumerate(sc):
         p = "scene %d: " % k
+        if s.get("era", "then") not in ("then", "today"):
+            errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
         if s.get("type", "room") not in ("room", "text", "cine", "tell"):
@@ -1077,9 +1079,7 @@ def _cloud_with(ctx, sc, st, k, hx, hy, style, gt, idx):
     ctx.save(); ctx.clip()
     if sc.get("type") == "cine":
         draw_cine(ctx, sc, st, float(sc.get("duration", 4)), style, gt, idx)
-        if GRADE:
-            if sc.get("set") in WARM_SETS: warm_day(ctx)
-            grade(ctx)
+        if GRADE: grade_scene(ctx, sc)
     else:
         ctx.set_source_rgb(0.95, 0.92, 0.86); ctx.paint()
     ctx.restore()
@@ -1099,13 +1099,36 @@ def grade(ctx, strength=0.6):
     g.add_color_stop_rgb(0.75, 0.95, 0.45, 0.25); g.add_color_stop_rgb(1, 0.55, 0.22, 0.20)
     ctx.save(); ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.set_source(g); ctx.paint_with_alpha(strength); ctx.restore()
 
+def era_of(sc):
+    e = sc.get("era")
+    if e in ("then", "today"):
+        return e
+    return "then" if sc.get("set") in WARM_SETS else None
+
+def grade_scene(ctx, sc):
+    """TimeGlass look per scene. BACK THEN (era "then", or a bright set): vivid, warm, happy colours.
+    TODAY (era "today"): darker, colder, washed out (phones and work). Everything gets the sunset grade on top."""
+    e = era_of(sc)
+    if e == "then":
+        g = cairo.LinearGradient(0, 0, 0, H)
+        g.add_color_stop_rgb(0, 0.95, 0.85, 1.0); g.add_color_stop_rgb(1, 1.0, 0.88, 0.72)
+        ctx.save(); ctx.set_operator(cairo.OPERATOR_MULTIPLY); ctx.set_source(g); ctx.paint_with_alpha(0.35)
+        ctx.set_operator(cairo.OPERATOR_HSL_SATURATION); ctx.set_source_rgb(1.0, 0.45, 0.0); ctx.paint_with_alpha(0.22)
+        ctx.restore()
+        grade(ctx, 0.35)
+    elif e == "today":
+        ctx.save(); ctx.set_operator(cairo.OPERATOR_HSL_SATURATION); ctx.set_source_rgb(0.5, 0.5, 0.5); ctx.paint_with_alpha(0.5)
+        ctx.set_operator(cairo.OPERATOR_MULTIPLY); ctx.set_source_rgb(0.62, 0.64, 0.78); ctx.paint_with_alpha(0.7)
+        ctx.restore()
+        grade(ctx, 0.35)
+    else:
+        grade(ctx)
+
 def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, base_bg=None):
     stype = scene.get("type", "room")
     if stype == "cine" and narr is None:
         draw_cine(ctx, scene, t, dur, style, gt, getattr(style, "scene_idx", 0))
-        if GRADE:
-            if scene.get("set") in WARM_SETS: warm_day(ctx)
-            grade(ctx)
+        if GRADE: grade_scene(ctx, scene)
     elif stype == "end":
         draw_end(ctx, scene, t, dur, style, gt)
         if GRADE: grade(ctx)

@@ -68,6 +68,16 @@ def problems(v):
     allnar = " ".join((x.get("narration") or "") for x in sc).lower()
     if "when grandpa was young" not in allnar:
         out.append("story: show Grandpa's youth ('When Grandpa was young, ...'): time with his mother, Grandma, family, friends")
+    eras = [x.get("era") for x in sc if x.get("type") == "cine"]
+    if eras.count("then") < 3 or eras.count("today") < 2:
+        out.append("mark the cine scenes with \"era\": \"then\" (back then: happy, laughing, bright vivid day sets) or \"today\" (dark sets, phones, work); want >= 3 then (incl. turn + happy end) and >= 2 today")
+    for x in sc:
+        if x.get("era") == "then" and x.get("set") not in DAY | {"park_sunset", "beach_sunset", "kitchen_morning"}:
+            out.append(f"era then scene uses dark set {x.get('set')}: back then is bright and colourful")
+        if x.get("era") == "today" and x.get("set") in DAY:
+            out.append(f"era today scene uses bright set {x.get('set')}: today is darker")
+    if not any(b.get("text") for x in sc if x.get("era") == "then" for b in x.get("bubbles", [])):
+        out.append("back then they laugh: give a then-scene a bubble like \"HA HA!\"")
     if not re.search(r"\btoday\b", allnar):
         out.append("story: contrast it with TODAY ('Today, ...'): phones, work, time that isn't quality time")
     if len(sc) > 2 and not (sc[2].get("narration") or "").lower().startswith("what if"):
