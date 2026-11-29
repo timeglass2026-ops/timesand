@@ -53,7 +53,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Noah told his grandson about a kite in a box."
+    "narration": "Grandpa Noah told his grandson about a kite in a box.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -266,32 +267,23 @@
     "narration": "Today, Oliver is old. Noah's kids fly that same kite."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: don't wait for perfect. Plan the day and go.",
     "lines": [
      {
       "text": "DON'T WAIT",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*FOR PERFECT.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 64
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Don't wait for the perfect day. Go fly the kite."
+    "lines_y": 400
    }
   ]
  }

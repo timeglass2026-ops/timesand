@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Robert told his grandson about a text from the next room."
+    "narration": "Grandpa Robert told his grandson about a text from the next room.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -261,32 +262,23 @@
     "narration": "Today, Robert is old. When Ivy visits, phones stay in a basket."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan time to be in the room.",
     "lines": [
      {
       "text": "DON'T MAKE THEM",
-      "at": 0.1,
+      "at": 1.0,
       "size": 52
      },
      {
       "text": "*TEXT YOU.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 64
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "She shouldn't have to text you. Be in the room."
+    "lines_y": 400
    }
   ]
  }

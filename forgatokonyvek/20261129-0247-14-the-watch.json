@@ -53,7 +53,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Adam told his grandson about his father's watch."
+    "narration": "Grandpa Adam told his grandson about his father's watch.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -257,32 +258,23 @@
     "narration": "Today, Adam is old. He gave the watch to his son."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: time only goes one way. Plan the fishing trip.",
     "lines": [
      {
       "text": "IT ONLY GOES",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*ONE WAY.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 64
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Time only goes one way. Go fishing while you can."
+    "lines_y": 400
    }
   ]
  }

@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Paul told his granddaughter about their someday list."
+    "narration": "Grandpa Paul told his granddaughter about their someday list.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -262,6 +263,23 @@
     ],
     "narration": "Someday is not a date. Put it in the calendar. Today.",
     "turn": true
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His granddaughter understood: someday only happens if you plan it.",
+    "lines": [
+     {
+      "text": "PUT SOMEDAY",
+      "at": 1.0
+     },
+     {
+      "text": "*IN THE CALENDAR.*",
+      "at": 1.5
+     }
+    ],
+    "lines_y": 400
    }
   ]
  }

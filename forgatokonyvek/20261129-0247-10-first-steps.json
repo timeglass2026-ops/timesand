@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his granddaughter about Mia's first steps."
+    "narration": "Grandpa told his granddaughter about Mia's first steps.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -270,19 +271,6 @@
     "set": "park_sunset",
     "duration": 2.5,
     "cam": "zoom_out",
-    "lines": [
-     {
-      "text": "SOME MOMENTS",
-      "at": 0.1,
-      "size": 56
-     },
-     {
-      "text": "*HAPPEN ONCE.*",
-      "at": 0.4,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "grandpa",
@@ -292,6 +280,25 @@
      }
     ],
     "narration": "And this time, he saw every single step."
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His granddaughter understood: plan around the moments that happen once.",
+    "lines": [
+     {
+      "text": "SOME MOMENTS",
+      "at": 1.0,
+      "size": 56
+     },
+     {
+      "text": "*HAPPEN ONCE.*",
+      "at": 1.5,
+      "size": 64
+     }
+    ],
+    "lines_y": 400
    }
   ]
  }

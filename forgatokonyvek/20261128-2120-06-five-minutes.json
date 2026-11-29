@@ -53,7 +53,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa John told his grandson how five minutes changed everything."
+    "narration": "Grandpa John told his grandson how five minutes changed everything.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -229,32 +230,23 @@
     "narration": "Today, John is old. He still plans every night."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: five minutes of planning gives you the evening.",
     "lines": [
      {
       "text": "PLAN TOMORROW",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*TONIGHT.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 72
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Plan tomorrow tonight. Live it with them."
+    "lines_y": 400
    }
   ]
  }

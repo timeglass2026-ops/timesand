@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Leo told his grandson why Saturdays smell like pancakes."
+    "narration": "Grandpa Leo told his grandson why Saturdays smell like pancakes.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -262,19 +263,6 @@
     "set": "living_day",
     "duration": 2.5,
     "cam": "zoom_out",
-    "lines": [
-     {
-      "text": "SMALL MOMENTS.",
-      "at": 0.1,
-      "size": 56
-     },
-     {
-      "text": "*BIG MEMORIES.*",
-      "at": 0.4,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "grandpa",
@@ -290,6 +278,25 @@
      }
     ],
     "narration": "He doesn't regret one single Saturday."
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: protect the small moments. Plan them first.",
+    "lines": [
+     {
+      "text": "SMALL MOMENTS.",
+      "at": 1.0,
+      "size": 56
+     },
+     {
+      "text": "*BIG MEMORIES.*",
+      "at": 1.5,
+      "size": 64
+     }
+    ],
+    "lines_y": 400
    }
   ]
  }

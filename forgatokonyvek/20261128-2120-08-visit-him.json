@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Ben told his grandson about his own dad."
+    "narration": "Grandpa Ben told his grandson about his own dad.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -250,32 +251,23 @@
     "narration": "Today, Ben is the old father. His son visits every Sunday."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: put the visit in the calendar. Then go.",
     "lines": [
      {
       "text": "VISIT HIM.",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*THIS SUNDAY.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 72
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Visit him this Sunday. Don't wait."
+    "lines_y": 400
    }
   ]
  }

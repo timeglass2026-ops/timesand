@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Sam told his grandson about a red ball."
+    "narration": "Grandpa Sam told his grandson about a red ball.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -266,32 +267,23 @@
     "narration": "Today, Sam is old. Max throws the ball to his son."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan time to play. They won't ask forever.",
     "lines": [
      {
       "text": "THEY WON'T",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*ASK FOREVER.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 64
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Pick up the ball. They won't ask forever."
+    "lines_y": 400
    }
   ]
  }

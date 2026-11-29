@@ -53,7 +53,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his grandson about the wave from the window."
+    "narration": "Grandpa told his grandson about the wave from the window.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -271,32 +272,23 @@
     "narration": "Today, Luke is old. His grandson waves. He always waves back."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan your mornings. Look up and wave back.",
     "lines": [
      {
       "text": "LOOK UP.",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*WAVE BACK.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 64
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Look up. Someone is waving at you."
+    "lines_y": 400
    }
   ]
  }

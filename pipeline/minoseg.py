@@ -6,11 +6,14 @@ Used by the scheduled Claude task (CLAUDE_FELADAT.md step 3) and logged by the d
 The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 1. HOOK (scene 1, the first 2 seconds): text is on screen from the very first frame, the hourglass is
    already visible (almost empty, red), the narration is a short shock/curiosity line, not a question yet.
-2. TELLING (scene 2, "type": "tell"): grandpa and his grandchild on the hilltop at sunset, he starts telling
-   (e.g. "Grandpa Mark told his grandson what his phone almost cost him."). A thought cloud rises from his head
-   and grows into the story. The engine draws all of it, the scene needs only narration (6-12 words) and duration 3.
+2. TELLING (scene 2, "type": "tell", "part": "open"): the all-black grandpa rocks in his rocking chair and tells his
+   grandchild, who sits on the floor in front of him (e.g. "Grandpa Mark told his grandson what his phone almost cost
+   him."). A thought cloud rises from his head and grows into the story. Needs only narration (6-12 words) + duration 3.
+   LAST scene ("type": "tell", "part": "end"): back with grandpa and the grandchild; the grandchild UNDERSTANDS and
+   draws the lesson, which is about planning time for what matters ("His grandson understood: plan time to play.
+   They won't ask forever."), with the lesson in 2 big lines. This is what the future app helps with (never name it).
 3. The "What if..." question comes right after, as scene 3 (the first scene inside the cloud).
-4. Fast: every scene short, 10-13 scenes, 30-50 s in total.
+4. Fast: every scene short, 11-14 scenes, 30-55 s in total.
 5. One TURNING POINT ("turn": true) in the second half: a small planning act (a calendar entry, blocked time,
    tomorrow planned in five minutes) changes everything, shown as a green tag over his head ("SUN: DAD").
    This is what the future time-planner/calendar app will offer, so the videos prepare the audience for it,
@@ -30,8 +33,8 @@ def problems(v):
     out = []
     s = v.get("script", {})
     sc = s.get("scenes", [])
-    if not 10 <= len(sc) <= 13:
-        out.append(f"{len(sc)} scenes (want 10-13)")
+    if not 11 <= len(sc) <= 14:
+        out.append(f"{len(sc)} scenes (want 11-14)")
     if not sc:
         return out + ["no scenes"]
     h = sc[0]
@@ -49,7 +52,7 @@ def problems(v):
         out.append(f"hook: narration {n0} words (want 4-10)")
     if (h.get("narration") or "").strip().lower().startswith("what if"):
         out.append("hook: start with the shock/curiosity line, the 'What if' question goes in scene 2")
-    if len(sc) > 1 and sc[1].get("type") != "tell":
+    if len(sc) > 1 and (sc[1].get("type") != "tell" or sc[1].get("part", "open") != "open"):
         out.append("scene 2 must be the hilltop telling scene: {\"type\": \"tell\", \"duration\": 3.0, \"narration\": \"Grandpa ... told his grandson ...\"}")
     elif len(sc) > 1:
         nt = words(sc[1].get("narration"))
@@ -57,15 +60,24 @@ def problems(v):
             out.append(f"tell scene: narration 6-12 words about Grandpa telling his grandchild (now {nt})")
     if len(sc) > 2 and not (sc[2].get("narration") or "").lower().startswith("what if"):
         out.append("scene 3 should be the 'What if...' question")
-    if sum(1 for x in sc if x.get("type") == "tell") > 1:
-        out.append("only one tell scene")
+    if sum(1 for x in sc if x.get("type") == "tell") != 2:
+        out.append("exactly two tell scenes: scene 2 (part open) and the last scene (part end)")
+    e = sc[-1]
+    if e.get("type") != "tell" or e.get("part") != "end":
+        out.append("last scene must be {\"type\": \"tell\", \"part\": \"end\"}: the grandchild understands the lesson")
+    else:
+        en = (e.get("narration") or "").lower()
+        if "understood" not in en and "understands" not in en:
+            out.append("end scene: say that the grandchild understood the lesson (\"His grandson understood: ...\")")
+        if not re.search(r"plan|calendar|schedul|block|time", en):
+            out.append("end scene: the lesson must be about planning time for what matters")
     for i, x in enumerate(sc[1:], 2):
         nw = words(x.get("narration"))
         if nw > 14:
             out.append(f"scene {i}: narration {nw} words (max 14)")
     total = sum(words(x.get("narration")) for x in sc)
-    if not 65 <= total <= 135:
-        out.append(f"{total} narration words in total (want 65-135, about 30-50 s)")
+    if not 70 <= total <= 145:
+        out.append(f"{total} narration words in total (want 70-145, about 30-55 s)")
     if not any(x.get("set") in DAY for x in sc):
         out.append("no bright day scene for the happy turn")
     turns = [x for x in sc if x.get("turn")]

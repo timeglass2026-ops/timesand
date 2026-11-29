@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his granddaughter about Lily's summers."
+    "narration": "Grandpa told his granddaughter about Lily's summers.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -249,32 +250,23 @@
     "narration": "Now Lily brings her kids here. Every summer."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His granddaughter understood: plan this summer now. Don't wait for next.",
     "lines": [
      {
       "text": "DON'T WAIT FOR",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*NEXT SUMMER.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 72
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Don't wait for next summer. Go this one."
+    "lines_y": 400
    }
   ]
  }

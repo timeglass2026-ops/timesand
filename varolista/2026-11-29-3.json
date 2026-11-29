@@ -52,7 +52,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa David told his grandson what overtime really cost."
+    "narration": "Grandpa David told his grandson what overtime really cost.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -245,19 +246,6 @@
     "set": "park_sunset",
     "duration": 2.5,
     "cam": "zoom_out",
-    "lines": [
-     {
-      "text": "GO HOME",
-      "at": 0.1,
-      "size": 56
-     },
-     {
-      "text": "*ON TIME.*",
-      "at": 0.4,
-      "size": 72
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "grandpa",
@@ -267,6 +255,25 @@
      }
     ],
     "narration": "But she still remembers that he came."
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan to go home on time.",
+    "lines": [
+     {
+      "text": "GO HOME",
+      "at": 1.0,
+      "size": 56
+     },
+     {
+      "text": "*ON TIME.*",
+      "at": 1.5,
+      "size": 72
+     }
+    ],
+    "lines_y": 400
    }
   ]
  },
@@ -277,7 +284,7 @@
  "created": "2026-11-29T06:07:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v2.mp4",
  "updated": "2026-11-29T11:39:59",
- "note": "Új szerkezet: elöl a csattanó, utána a papa meséli az unokának a dombon, gondolatfelhővel át a történetbe. Új színvilág és új papa.",
+ "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
  "last_feedback": null,
  "video_sha": "31850d272045aad30138249d7e15436f40e9775a"
 }

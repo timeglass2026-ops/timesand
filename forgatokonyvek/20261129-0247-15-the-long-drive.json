@@ -53,7 +53,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Nick told his grandson about the long drive."
+    "narration": "Grandpa Nick told his grandson about the long drive.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -264,32 +265,23 @@
     "narration": "Today, Nick is old. His kids remember breakfasts, not traffic."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan your time, or someone else will.",
     "lines": [
      {
       "text": "PLAN YOUR TIME.",
-      "at": 0.1,
+      "at": 1.0,
       "size": 52
      },
      {
       "text": "*OR SOMEONE ELSE WILL.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 52
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "A little plan gave him back his family. Make one tonight."
+    "lines_y": 400
    }
   ]
  }

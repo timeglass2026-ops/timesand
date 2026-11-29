@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Eric told his grandson about the job he turned down."
+    "narration": "Grandpa Eric told his grandson about the job he turned down.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -271,19 +272,6 @@
     "set": "park_sunset",
     "duration": 2.5,
     "cam": "zoom_out",
-    "lines": [
-     {
-      "text": "THIS TIME HE IS",
-      "at": 0.1,
-      "size": 52
-     },
-     {
-      "text": "*IN THE MIDDLE.*",
-      "at": 0.4,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "grandpa",
@@ -293,6 +281,25 @@
      }
     ],
     "narration": "In this one, he is right in the middle. Holding their hands."
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan your life around people, not the job.",
+    "lines": [
+     {
+      "text": "THIS TIME HE IS",
+      "at": 1.0,
+      "size": 52
+     },
+     {
+      "text": "*IN THE MIDDLE.*",
+      "at": 1.5,
+      "size": 64
+     }
+    ],
+    "lines_y": 400
    }
   ]
  }

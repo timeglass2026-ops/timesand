@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import front_grandpa as FG
 import cine as CINE
 import hill as HILL
+import tellroom as ROOM
 
 W, H, FPS = 1080, 1920, 30
 FLOOR = 1240
@@ -596,6 +597,8 @@ def validate(script):
         errs.append("scene count must be 1-%d" % LIMITS["max_scenes"])
     for k, s in enumerate(sc):
         p = "scene %d: " % k
+        if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
+            errs.append(p + "tell part must be open or end")
         if s.get("type", "room") not in ("room", "text", "cine", "tell"):
             errs.append(p + "type must be room, text, cine or tell")
         if s.get("type") == "cine" and s.get("set") not in CINE.SETS:
@@ -948,14 +951,14 @@ def hourglass(ctx, x, y, level, col, t, alpha, pulse=False):
     ctx.restore()
 
 def draw_end(ctx, scene, t, dur, style, gt):
-    if getattr(style, "hill_bg", None) is None:
-        style.hill_bg = HILL.background(W, H)
-    z = 1.04 - 0.04 * ease(t / max(dur, 0.1))
-    ctx.save(); ctx.translate(W / 2, H * 0.6); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.6)
-    ctx.set_source_surface(style.hill_bg); ctx.paint(); HILL.birds(ctx, gt)
+    if getattr(style, "room_bg", None) is None:
+        style.room_bg = ROOM.background()
+    z = 1.05 - 0.05 * ease(t / max(dur, 0.1))
+    ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
+    ROOM.draw(ctx, style.room_bg, gt, 0.0, 1.0)
     ctx.restore()
     g = cairo.LinearGradient(0, 0, 0, H)
-    g.add_color_stop_rgba(0, 0, 0, 0, 0.15); g.add_color_stop_rgba(0.55, 0, 0, 0, 0.35); g.add_color_stop_rgba(0.72, 0, 0, 0, 0.75); g.add_color_stop_rgba(1, 0, 0, 0, 0.85)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.2); g.add_color_stop_rgba(0.55, 0, 0, 0, 0.35); g.add_color_stop_rgba(0.72, 0, 0, 0, 0.8); g.add_color_stop_rgba(1, 0, 0, 0, 0.9)
     ctx.set_source(g); ctx.paint()
     lines = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
     y = 1380
@@ -966,44 +969,59 @@ def draw_end(ctx, scene, t, dur, style, gt):
         y += 110
 
 def draw_tell(ctx, scene, t, dur, style, gt):
-    """Grandpa and grandchild on the hilltop (from behind). Near the end a thought cloud rises from
-    grandpa's head and grows until the next (story) scene fills the screen."""
-    if getattr(style, "hill_bg", None) is None:
-        style.hill_bg = HILL.background(W, H)
-    hx, hy = HILL.head_pos()
-    z = 1.0 + 0.06 * ease(t / max(dur, 0.1))
-    ctx.save(); ctx.translate(hx, hy); ctx.scale(z, z); ctx.translate(-hx, -hy)
-    ctx.set_source_surface(style.hill_bg); ctx.paint()
-    HILL.birds(ctx, gt)
+    """TimeGlass storytelling room: all-black grandpa rocks in his chair and tells, the grandchild listens.
+    Opening ("part": "open", default): near the end a thought cloud rises from his head and grows until the next
+    (story) scene fills the screen. Closing ("part": "end"): the story shrinks back into the cloud, and the
+    grandchild understands the lesson (warm light over him)."""
+    if getattr(style, "room_bg", None) is None:
+        style.room_bg = ROOM.background()
+    end = scene.get("part") == "end"
+    talk = min(1.0, getattr(style, "amp", 0.0)) if not end else 0.25 * (1 - ease((t - 1.0) / 0.5))
+    understand = ease((t - 1.1) / 0.9) if end else 0.0
+    z = 1.0 + 0.05 * ease(t / max(dur, 0.1))
+    ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
+    hx, hy = ROOM.draw(ctx, style.room_bg, gt, talk, understand)
+    hx, hy = ctx.user_to_device(hx, hy) if False else (hx, hy)
     ctx.restore()
+    hx = W / 2 + (hx - W / 2) * z; hy = 1150 + (hy - 1150) * z
+    if end:
+        prv = getattr(style, "prev_scene", None)
+        k = 1 - ease(t / 1.0)              # cloud shrinking back into his head
+        if prv and prv.get("type") == "cine" and k > 0:
+            _cloud_with(ctx, prv, float(prv.get("duration", 4)), k, hx, hy, style, gt, getattr(style, "scene_idx", 1) - 1)
+        if k > 0.02 or t < 1.3:
+            _dots(ctx, hx, hy, 1 - ease((t - 0.9) / 0.4))
+        return
     nxt = getattr(style, "next_scene", None)
     if not nxt or nxt.get("type") == "end":
         return
-    # thought dots rising from his head
     d0 = max(0.0, dur - 2.0)
-    dots = [(hx + 60, hy - 120, 12), (hx + 115, hy - 205, 19), (hx + 180, hy - 300, 27)]
-    for i, (x, y, r) in enumerate(dots):
-        a = ease((t - d0 - i * 0.22) / 0.3)
+    _dots(ctx, hx, hy, ease((t - d0) / 0.8))
+    k = ease((t - (dur - 1.15)) / 1.15)
+    if k > 0:
+        _cloud_with(ctx, nxt, 0.0, k, hx, hy, style, gt, getattr(style, "scene_idx", 0) + 1)
+
+def _dots(ctx, hx, hy, k):
+    for i, (dx, dy, r) in enumerate(((70, -95, 12), (125, -175, 19), (190, -265, 27))):
+        a = ease(k * 3 - i)
         if a <= 0:
             continue
-        rr = r * (0.4 + 0.6 * a)
-        ctx.set_source_rgba(1, 0.95, 0.86, a); ctx.arc(x, y, rr, 0, 2 * math.pi); ctx.fill()
-    # the cloud grows and the story appears inside it
-    k = ease((t - (dur - 1.15)) / 1.15)
-    if k <= 0:
-        return
-    cx = lerp(hx + 260, W / 2, k); cy = lerp(hy - 440, H / 2, k)
-    sc = lerp(0.12, 5.6, k ** 1.7)
+        ctx.set_source_rgba(1, 0.95, 0.86, a); ctx.arc(hx + dx, hy + dy, r * (0.4 + 0.6 * a), 0, 2 * math.pi); ctx.fill()
+
+def _cloud_with(ctx, sc, st, k, hx, hy, style, gt, idx):
+    """thought cloud at size k (0 = tiny over his head, 1 = fills the screen) showing scene sc at time st"""
+    cx = lerp(hx + 300, W / 2, k); cy = lerp(hy - 470, H / 2, k)
+    scl = lerp(0.12, 5.6, k ** 1.7)
     ctx.save()
-    ctx.translate(cx, cy); ctx.scale(sc, sc); ctx.translate(-CLOUD_C[0], -CLOUD_C[1])
+    ctx.translate(cx, cy); ctx.scale(scl, scl); ctx.translate(-CLOUD_C[0], -CLOUD_C[1])
     ctx.set_source_rgba(1, 0.95, 0.86, 1); cloud_path(ctx, grow=12); ctx.fill()
     cloud_path(ctx, grow=0)
     ctx.restore()
     ctx.save(); ctx.clip()
-    if nxt.get("type") == "cine":
-        draw_cine(ctx, nxt, 0.0, float(nxt.get("duration", 4)), style, gt, getattr(style, "scene_idx", 0) + 1)
+    if sc.get("type") == "cine":
+        draw_cine(ctx, sc, st, float(sc.get("duration", 4)), style, gt, idx)
         if GRADE:
-            if nxt.get("set") in WARM_SETS: warm_day(ctx)
+            if sc.get("set") in WARM_SETS: warm_day(ctx)
             grade(ctx)
     else:
         ctx.set_source_rgb(0.95, 0.92, 0.86); ctx.paint()
@@ -1250,8 +1268,11 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         gt = fi / fps
         k = int(np.searchsorted(starts, gt, side="right") - 1)
         t = gt - starts[k]; d = durs[k]
-        into_cloud = scenes[k].get("type") == "tell" and k + 1 < len(scenes) and scenes[k + 1].get("type") != "end"
-        from_cloud = k > 0 and scenes[k - 1].get("type") == "tell"
+        nxt_t = scenes[k + 1].get("type") if k + 1 < len(scenes) else ""
+        into_cloud = (scenes[k].get("type") == "tell" and scenes[k].get("part") != "end" and nxt_t not in ("", "end")) or \
+                     (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
+        from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
+                                (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
         fade = min(1, ease(t / 0.3) if k > 0 and not from_cloud else 1,
                    1 if into_cloud else (ease((d - t) / 0.3) if k < len(scenes) - 1 else ease((d - t) / 0.6)))
         style.amp = float(amp[fi]); style.gesture = float(gesture[fi]); style.scene_idx = k
@@ -1263,6 +1284,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         style.is_last = k == len(scenes) - 1
         style.next_type = scenes[k + 1].get("type", "room") if k + 1 < len(scenes) else ""
         style.next_scene = scenes[k + 1] if k + 1 < len(scenes) else None
+        style.prev_scene = scenes[k - 1] if k > 0 else None
         draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
         surf.flush()
         proc.stdin.write(bytes(surf.get_data()))

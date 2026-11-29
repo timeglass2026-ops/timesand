@@ -32,11 +32,16 @@ the most dramatic moment of the story shown first (a flash-forward), the hourgla
 or filling `green` for a good-news story), 2 big top `lines` that appear at `"at": 0.0` (max 22 characters each, the second
 one in `*accent*`), and a 4-10 word shock or curiosity narration that is NOT a question (e.g. "This was the last bedtime
 story. He didn't know."). The hook is the PUNCHLINE / twist of the story, told first, clickbait style.
-**Scene 2 is always the hilltop TELLING scene** `{"type": "tell", "duration": 3.0, "narration": "Grandpa Mark told his
-grandson what his phone almost cost him."}`: grandpa and his grandchild sit on a hill at sunset (seen from behind, his arm
-around the child), he starts telling, and a thought cloud rises from his head and grows into the story. The engine draws
-all of it; give only a 6-12 word narration that names Grandpa and the grandchild. The "What if..." question comes right
-after it as scene 3, the first scene inside the cloud. The ending should answer the hook,
+**Scene 2 is always the TELLING scene** `{"type": "tell", "part": "open", "duration": 3.0, "narration": "Grandpa Mark
+told his grandson what his phone almost cost him."}`: grandpa (an all-black silhouette: clothes, beard, everything) rocks
+in his rocking chair by a big sunset window and tells his grandchild, who sits on the floor and looks up at him. A thought
+cloud rises from his head and grows into the story. The engine draws all of it; give only a 6-12 word narration that
+names Grandpa and the grandchild. The "What if..." question comes right after it as scene 3, the first scene inside the
+cloud. **The LAST scene is always the closing telling scene** `{"type": "tell", "part": "end", "duration": 3.5,
+"narration": "His grandson understood: plan time to play. They won't ask forever.", "lines": [{"text": "THEY WON'T",
+"at": 1.0}, {"text": "*ASK FOREVER.*", "at": 1.5}], "lines_y": 400}`: the story shrinks back into the cloud, we are back
+with grandpa and the grandchild, and the grandchild understands and draws the lesson. The lesson is always about planning
+time for what matters (this is what the future app will help with; never name it). The ending should answer the hook,
 so the viewer feels the loop close. Look at the `"hook": true` scenes in `forgatokonyvek/` for models.
 **Every story has one TURNING POINT** in its second half, marked `"turn": true`: the moment a small planning act changes
 everything (he writes it in his calendar, blocks the time, plans tomorrow in five minutes, puts "Sunday: Dad" in the

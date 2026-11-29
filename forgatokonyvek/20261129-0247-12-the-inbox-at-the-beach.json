@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Chris told his grandson about one summer at the sea."
+    "narration": "Grandpa Chris told his grandson about one summer at the sea.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -262,19 +263,6 @@
     "set": "park_sunset",
     "duration": 2.5,
     "cam": "zoom_out",
-    "lines": [
-     {
-      "text": "THE EMAIL",
-      "at": 0.1,
-      "size": 56
-     },
-     {
-      "text": "*CAN WAIT.*",
-      "at": 0.4,
-      "size": 64
-     }
-    ],
-    "lines_y": 330,
     "actors": [
      {
       "who": "grandpa",
@@ -284,6 +272,25 @@
      }
     ],
     "narration": "The one where he's laughing in the sand. The email can wait."
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan work time, so the beach stays the beach.",
+    "lines": [
+     {
+      "text": "THE EMAIL",
+      "at": 1.0,
+      "size": 56
+     },
+     {
+      "text": "*CAN WAIT.*",
+      "at": 1.5,
+      "size": 64
+     }
+    ],
+    "lines_y": 400
    }
   ]
  }

@@ -61,7 +61,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Mark told his grandson what his phone almost cost him."
+    "narration": "Grandpa Mark told his grandson what his phone almost cost him.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -285,32 +286,23 @@
     "narration": "Today, Mark is old. He kept the drawer closed."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan phone-free time. They are right here.",
     "lines": [
      {
       "text": "THEY ARE",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*RIGHT HERE.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 72
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Look up. They are right here."
+    "lines_y": 400
    }
   ]
  },
@@ -321,7 +313,7 @@
  "created": "2026-11-29T06:03:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-1-v2.mp4",
  "updated": "2026-11-29T11:37:38",
- "note": "Új szerkezet: elöl a csattanó, utána a papa meséli az unokának a dombon, gondolatfelhővel át a történetbe. Új színvilág és új papa.",
+ "note": "Új koncepció: a fekete papa a hintaszékben meséli az unokának, gondolatfelhővel át a történetbe, a végén vissza hozzájuk, és az unoka levonja a tanulságot.",
  "last_feedback": null,
  "video_sha": "4ad7b8704fc967bedf846acfe4e6571af1e82a09"
 }

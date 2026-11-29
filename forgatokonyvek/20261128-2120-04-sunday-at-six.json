@@ -56,7 +56,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Peter told his grandson about the Sunday calls."
+    "narration": "Grandpa Peter told his grandson about the Sunday calls.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -235,32 +236,23 @@
     "turn": true
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood. Put the calls in the calendar. Then pick up.",
     "lines": [
      {
       "text": "PICK UP",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*THE PHONE.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 72
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "And he always picks up."
+    "lines_y": 400
    }
   ]
  }

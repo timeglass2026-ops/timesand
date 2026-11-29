@@ -57,6 +57,7 @@ def script_schema() -> dict:
         "lines": {"type": "array", "items": line},
         "lines_y": _num(), "cta": _str(),
         "mood": {"type": "string", "enum": sorted(ge.FG.MOODS)},
+        "part": {"type": "string", "enum": ["open", "end"]}, "hook": {"type": "boolean"}, "turn": {"type": "boolean"},
     }}
     return {"type": "object", "additionalProperties": False, "required": ["title", "slogan", "scenes"],
             "properties": {"title": _str(), "slogan": {"type": "array", "items": _str()}, "end_card": {"type": "boolean"},

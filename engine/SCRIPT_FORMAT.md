@@ -19,10 +19,14 @@ info = render(script: dict, out_mp4: str, scene_audio: list[str | None] | None =
 ## TIMEGLASS STRUCTURE AND LOOK (user decision 2026-11-29)
 
 1. Hook (scene 1): the punchline / twist first, hourglass on screen, big lines from frame 0.
-2. `{"type": "tell", "duration": 3.0, "narration": "Grandpa ... told his grandson ..."}`: grandpa and grandchild on the hilltop at
-   sunset from behind (same figures as the TimeGlass profile picture, `hill.py`). Thought dots rise from his head, then a
-   thought cloud grows over the last 1.15 s and the next scene appears inside it (no fade to black).
+2. `{"type": "tell", "part": "open", "duration": 3.0, "narration": "Grandpa ... told his grandson ..."}`: the storytelling
+   room (`tellroom.py`): all-black grandpa (cap, nose, beard, all black) rocks in a rocking chair by a big sunset window,
+   the grandchild sits on the floor and looks up. Thought dots rise from his head, then a thought cloud grows over the
+   last 1.15 s and the next scene appears inside it (no fade to black).
 3. "What if..." scene, then the story in `cine` scenes.
+4. Last: `{"type": "tell", "part": "end", "duration": 3.5, "narration": "His grandson understood: ...", "lines": [...], "lines_y": 400}`:
+   the previous scene shrinks back into the cloud over his head, then a warm light appears over the grandchild (he got it).
+   The end card is also drawn in the room.
 
 Look: grandpa in `cine` scenes is the reference silhouette (side view, flat cap, big nose, beard, slight hunch, cane) when
 standing or walking, and gets the cap, nose and beard when sitting (`REF_LOOK`). Every `cine` frame gets the purple-to-orange

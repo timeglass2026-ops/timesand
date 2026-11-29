@@ -59,7 +59,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa told his grandson about the empty chair."
+    "narration": "Grandpa told his grandson about the empty chair.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -259,32 +260,23 @@
     "narration": "Today, Mike is old. Every Sunday, the table is full."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan dinner time first. Then sit down with them.",
     "lines": [
      {
       "text": "SIT DOWN.",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*EAT WITH THEM.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 72
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Sit down. Eat with them. Tonight."
+    "lines_y": 400
    }
   ]
  }

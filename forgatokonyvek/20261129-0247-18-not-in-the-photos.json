@@ -53,7 +53,8 @@
    {
     "type": "tell",
     "duration": 3.0,
-    "narration": "Grandpa Henry told his grandson why he wasn't in the photos."
+    "narration": "Grandpa Henry told his grandson why he wasn't in the photos.",
+    "part": "open"
    },
    {
     "type": "cine",
@@ -255,32 +256,23 @@
     "narration": "Now Henry is in every new photo. Right in the middle."
    },
    {
-    "type": "cine",
-    "set": "park_sunset",
-    "duration": 2.5,
-    "cam": "zoom_out",
+    "type": "tell",
+    "part": "end",
+    "duration": 3.5,
+    "narration": "His grandson understood: plan the moments. Then get in the picture.",
     "lines": [
      {
       "text": "GET IN",
-      "at": 0.1,
+      "at": 1.0,
       "size": 56
      },
      {
       "text": "*THE PICTURE.*",
-      "at": 0.4,
+      "at": 1.5,
       "size": 64
      }
     ],
-    "lines_y": 330,
-    "actors": [
-     {
-      "who": "grandpa",
-      "action": "stand_cane",
-      "dir": 1,
-      "x": 400
-     }
-    ],
-    "narration": "Be there. Get in the picture."
+    "lines_y": 400
    }
   ]
  }
