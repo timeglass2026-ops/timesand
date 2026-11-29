@@ -1,0 +1,133 @@
+{
+ "title": "Three jars. Same $300.",
+ "caption": "Three friends, three jars, the same $300 every month. Only one jar overflows.",
+ "hashtags": [
+  "money",
+  "investing",
+  "saving",
+  "personalfinance",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "Three jars. Same $300.",
+  "metaphor": {
+   "kind": "jars",
+   "prefix": "$",
+   "rate": 0.07,
+   "months": 240,
+   "clock": {
+    "label": "YEAR",
+    "from": 1,
+    "to": 20
+   },
+   "note": "EXAMPLE: 7% A YEAR, NOT PROMISED. NOT ADVICE.",
+   "items": [
+    {
+     "label": "SPENT IT",
+     "to": 0,
+     "curve": "zero",
+     "color": "red",
+     "spent": 72000
+    },
+    {
+     "label": "UNDER THE BED",
+     "to": 72000,
+     "curve": "linear",
+     "color": "blue"
+    },
+    {
+     "label": "INVESTED IT",
+     "to": 156278,
+     "curve": "compound",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.0,
+    "p": [
+     0.0,
+     0.04
+    ],
+    "title": [
+     "THREE JARS.",
+     "*SAME $300.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.0,
+    "p": [
+     0.04,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "ONE JAR HAS A HOLE.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "ONE JAR FILLS. COIN BY COIN.",
+      "at": 2.6,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "$300.",
+     "EVERY",
+     "*MONTH.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.5,
+    "p": [
+     0.5,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "THE THIRD JAR STARTS EARNING.",
+      "at": 0.4,
+      "y": 330
+     },
+     {
+      "text": "AND IT OVERFLOWS.",
+      "at": 2.8,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_diff",
+    "duration": 5.0,
+    "a": 2,
+    "b": 1,
+    "label": "MORE, JUST FROM TIME"
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "SAVING IS GOOD.",
+     "*INVESTING IS BETTER.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

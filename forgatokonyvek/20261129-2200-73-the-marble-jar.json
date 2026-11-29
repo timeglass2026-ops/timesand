@@ -1,0 +1,111 @@
+{
+ "title": "936 Saturdays. How many are left?",
+ "caption": "Between birth and 18 you get about 936 Saturdays with your kid. One marble each.",
+ "hashtags": [
+  "parenting",
+  "kids",
+  "family",
+  "time",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "936 Saturdays. How many are left?",
+  "metaphor": {
+   "kind": "marbles",
+   "clock": {
+    "label": "AGE",
+    "from": 0,
+    "to": 8
+   },
+   "items": [
+    {
+     "label": "SATURDAYS LEFT",
+     "from": 936,
+     "to": 520,
+     "curve": "drain",
+     "hero": true,
+     "unit_line": "UNTIL SHE IS 18"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.2,
+    "p": [
+     0.0,
+     0.0
+    ],
+    "title": [
+     "936 SATURDAYS.",
+     "*ONE JAR.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 6.0,
+    "p": [
+     0.0,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "1 MARBLE = 1 SATURDAY.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "SHE IS 8 NOW.",
+      "at": 3.0,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "416",
+     "*GONE.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 4.5,
+    "p": [
+     1.0,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "520 LEFT.",
+      "at": 0.2,
+      "y": 330,
+      "accent": true
+     },
+     {
+      "text": "PLAN THE NEXT ONE.",
+      "at": 2.2,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "DON'T SPEND THEM",
+     "*ON A SCREEN.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

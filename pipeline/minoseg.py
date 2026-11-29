@@ -116,6 +116,34 @@ def allegory_problems(v):
     return out
 
 
+def metaphor_problems(v):
+    """~25-35 s metaphor video without narrator (owner 2026-11-29 21:56): one spectacular visual metaphor (jars,
+    snowball, towers, buckets, calendar, lanterns, marbles), live numbers, and the DIFFERENCE shown huge."""
+    out = []
+    s = v.get("script", {}); sc = s.get("scenes", []); m = s.get("metaphor") or {}
+    its = m.get("items", [])
+    if s.get("format") != "metaphor": out.append("metaphor: script format must be metaphor")
+    if s.get("end_card", True): out.append("metaphor: end_card false (the m_end scene has the slogan)")
+    if not sc or sc[0].get("type") != "m_world" or not sc[0].get("title"): out.append("metaphor: first scene is m_world with a title hook")
+    if not sc or sc[-1].get("type") != "m_end" or not sc[-1].get("punch"): out.append("metaphor: last scene is m_end with punch lines")
+    if len(its) >= 2:
+        if sum(1 for i in its if i.get("hero")) != 1: out.append("metaphor: exactly one hero item")
+        if not any(x.get("type") == "m_diff" for x in sc) and m.get("kind") != "lanterns":
+            out.append("metaphor: show the difference with an m_diff scene")
+    if any(x.get("narration") for x in sc): out.append("metaphor: no narration")
+    tot = sum(float(x.get("duration", 4)) for x in sc)
+    if not 20 <= tot <= 40: out.append(f"metaphor: {tot:.1f} s (want 20-40)")
+    if any(i.get("curve") == "compound" for i in its):
+        n = str(m.get("note", "")).upper()
+        if "%" not in n or "EXAMPLE" not in n: out.append("metaphor money: note must give the example rate (EXAMPLE: 7% A YEAR, NOT PROMISED)")
+        if not any(i.get("hero") and i.get("curve") == "compound" for i in its): out.append("metaphor money: the investor is the hero (we recommend investing)")
+    if re.search(r"guarantee", json.dumps(v).lower()): out.append("never promise or guarantee returns")
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("metaphor: 4-6 hashtags")
+    if len(v.get("title", "")) > 60: out.append("metaphor: title max 60")
+    if not v.get("caption"): out.append("metaphor: caption missing")
+    return out
+
+
 def summary_problems(v):
     """10-16 s summary video without narrator (user 2026-11-29 20:30): one simple fact in big words over 2-3 moving
     pictures, then one result card with the number and the slogan."""
@@ -151,6 +179,8 @@ def problems(v):
     sc = s.get("scenes", [])
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
+    if s.get("format") == "metaphor" or v.get("format") == "metaphor":
+        return metaphor_problems(v)
     if s.get("format") == "summary" or v.get("format") == "summary":
         return summary_problems(v)
     if v.get("format") == "compare" or any(x.get("type") == "split" for x in sc):

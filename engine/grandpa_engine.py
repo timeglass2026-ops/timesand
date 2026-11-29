@@ -21,6 +21,8 @@ import tellroom as ROOM
 import paper as PAPER
 import allegory as ALLEG
 import stage as STAGE
+import metaphor as META
+import typo as TYPO
 import motion as MO
 PAPER_LOOK = True
 STAGE_LOOK = os.environ.get("TG_LOOK", "stage") == "stage"   # owner 2026-11-29 19:17: glowing figures on a dark stage
@@ -34,7 +36,7 @@ def _ensure_fonts():
         out = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True, timeout=20).stdout
     except Exception:
         out = ""
-    if "Inter Display" in out and "JetBrains Mono" in out and "Liberation Serif" in out:
+    if all(f in out for f in ("Inter Display", "JetBrains Mono", "Liberation Serif", "Anton", "Bebas Neue", "Luckiest Guy", "DM Serif Display")):
         return
     fd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
     src = glob.glob(os.path.join(fd, "*.otf")) + glob.glob(os.path.join(fd, "*.ttf"))
@@ -990,7 +992,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result") + tuple(ALLEG.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1029,6 +1031,8 @@ def validate(script):
         if not LIMITS["min_duration"] <= dur <= LIMITS["max_duration"]: errs.append(p + "duration out of range")
     if script.get("format") == "allegory":
         ALLEG.validate(script, errs)
+    if script.get("format") == "metaphor":
+        META.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
 
@@ -1898,6 +1902,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
             ctx.set_source_rgba(1, 0.9, 0.75, 0.32 * (1 - t / 0.16)); ctx.paint()
     elif stype in ALLEG.TYPES:
         ALLEG.draw(ctx, scene, t, dur, style, gt)
+    elif stype in META.TYPES:
+        META.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
         draw_split(ctx, scene, t, dur, style, gt)
     elif stype == "result":
@@ -2163,8 +2169,13 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     if script.get("race"):
         script = dict(script, scenes=[dict(s, race=script["race"]) if s.get("type") in ("race", "goal") else s
                                       for s in script["scenes"]])
+    if script.get("metaphor"):
+        script = dict(script, scenes=[dict(s, metaphor=script["metaphor"]) if s.get("type") in META.TYPES else s
+                                      for s in script["scenes"]])
     style = Style(seed)
-    style.pulse = script.get("format") == "allegory"
+    style.font_theme = TYPO.pick(script)
+    TYPO.apply(style.font_theme, sys.modules[__name__], ALLEG, META)
+    style.pulse = script.get("format") in ("allegory", "metaphor")
     scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
     voices = []
     for i, s in enumerate(scenes):
@@ -2250,7 +2261,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in

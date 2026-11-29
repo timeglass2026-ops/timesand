@@ -16,6 +16,7 @@ import cairo
 W, H = 1080, 1920
 MONOF = "JetBrains Mono"
 SERIF = "Liberation Serif"
+DISPLAY = "Inter Display Black"
 L = 6400.0                       # world length in px (scale 1)
 S = 1.55                         # figure scale
 HERO = (1.0, 0.70, 0.22)         # sand-gold neon
@@ -464,10 +465,10 @@ def title(ctx, lines, t):
         if a <= 0: continue
         acc = ln.startswith("*")
         txt = ln.strip("*")
-        font(ctx, "Inter Display Black", 96)
+        font(ctx, DISPLAY, 96)
         tw = ctx.text_extents(txt).x_advance
         size = 96 * min(1.0, 960 / tw)
-        font(ctx, "Inter Display Black", size); tw = ctx.text_extents(txt).x_advance
+        font(ctx, DISPLAY, size); tw = ctx.text_extents(txt).x_advance
         yy = y + (1 - a) * 40
         ctx.move_to(W / 2 - tw / 2, yy); ctx.text_path(txt)
         ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.14)
@@ -589,7 +590,7 @@ def draw_goal(ctx, scene, t, dur, style, gt):
         a = ease_out((t - dur * 0.72) / 0.5)
         for k, ln in enumerate(sl):
             spaced(ctx, ln.strip("*"), W / 2, H * 0.86 + k * 62, 40, HERO if ln.startswith("*") else (1, 1, 1),
-                   alpha=a, sp=0.1, fam="Inter Display Black")
+                   alpha=a, sp=0.1, fam=DISPLAY)
     grain(ctx, gt)
 
 

@@ -1,0 +1,117 @@
+{
+ "title": "52 Fridays. Light them up.",
+ "caption": "Every planned Friday lights one more lantern. Scrolled Fridays just burn down.",
+ "hashtags": [
+  "time",
+  "family",
+  "friday",
+  "planning",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "52 Fridays. Light them up.",
+  "metaphor": {
+   "kind": "lanterns",
+   "clock": {
+    "label": "WEEK",
+    "from": 1,
+    "to": 52
+   },
+   "items": [
+    {
+     "label": "SCREEN HOURS",
+     "to": 156,
+     "curve": "linear",
+     "color": "blue",
+     "suffix": " H"
+    },
+    {
+     "label": "FRIDAYS TOGETHER",
+     "to": 52,
+     "curve": "linear",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.0,
+    "p": [
+     0.0,
+     0.02
+    ],
+    "title": [
+     "52 FRIDAYS.",
+     "*LIGHT THEM UP.*"
+    ],
+    "title_y": 1250
+   },
+   {
+    "type": "m_world",
+    "duration": 5.5,
+    "p": [
+     0.02,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "ONE CANDLE BURNS ALONE.",
+      "at": 0.3,
+      "y": 300
+     },
+     {
+      "text": "ONE PLAN, ONE LANTERN.",
+      "at": 2.8,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "EVERY",
+     "*FRIDAY.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.0,
+    "p": [
+     0.5,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "THE CANDLE IS GONE.",
+      "at": 0.3,
+      "y": 300
+     },
+     {
+      "text": "THE STREET IS GLOWING.",
+      "at": 2.4,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "52 EVENINGS",
+     "*YOU WILL REMEMBER.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

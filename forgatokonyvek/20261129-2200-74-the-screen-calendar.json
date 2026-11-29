@@ -1,0 +1,126 @@
+{
+ "title": "3 hours a day = 7.5 years",
+ "caption": "3 hours a day on a screen from 15 to 75 is 7.5 years. One hour is 2.5.",
+ "hashtags": [
+  "screentime",
+  "phone",
+  "time",
+  "life",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "3 hours a day = 7.5 years",
+  "metaphor": {
+   "kind": "calendar",
+   "suffix": " YRS",
+   "decimals": 1,
+   "clock": {
+    "label": "AGE",
+    "from": 15,
+    "to": 75
+   },
+   "items": [
+    {
+     "label": "3 H A DAY",
+     "to": 7.5,
+     "curve": "linear",
+     "color": "red",
+     "unit_line": "ON A SCREEN"
+    },
+    {
+     "label": "1 H A DAY",
+     "to": 2.5,
+     "curve": "linear",
+     "hero": true,
+     "unit_line": "ON A SCREEN"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.0,
+    "p": [
+     0.0,
+     0.03
+    ],
+    "title": [
+     "YOUR LIFE",
+     "*ON A SCREEN.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.5,
+    "p": [
+     0.03,
+     0.55
+    ],
+    "caption": [
+     {
+      "text": "SAME PHONE. TWO HABITS.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "THE PAGES KEEP FLYING.",
+      "at": 2.8,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "65,700",
+     "*HOURS.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.0,
+    "p": [
+     0.55,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "FROM 15 TO 75.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "7.5 YEARS ON A SCREEN.",
+      "at": 2.4,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_diff",
+    "duration": 5.0,
+    "a": 0,
+    "b": 1,
+    "title": "FROM AGE 15 TO 75",
+    "label": "YEARS OF LIFE BACK"
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "2 HOURS LESS A DAY.",
+     "*5 YEARS MORE LIFE.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

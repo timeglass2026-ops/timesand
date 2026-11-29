@@ -1,0 +1,126 @@
+{
+ "title": "Your day has a phone-shaped hole",
+ "caption": "3 hours a day leak through the phone. 1 planned hour a day fills a bucket with gold.",
+ "hashtags": [
+  "time",
+  "phone",
+  "family",
+  "planning",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "Your day has a phone-shaped hole",
+  "metaphor": {
+   "kind": "buckets",
+   "suffix": " H",
+   "clock": {
+    "label": "MONTH",
+    "from": 1,
+    "to": 12
+   },
+   "items": [
+    {
+     "label": "HOURS LEAKED",
+     "to": 1095,
+     "curve": "linear",
+     "color": "blue",
+     "leak": true
+    },
+    {
+     "label": "GOLDEN HOURS",
+     "to": 365,
+     "curve": "linear",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.0,
+    "p": [
+     0.0,
+     0.03
+    ],
+    "title": [
+     "YOUR DAY HAS",
+     "*A HOLE IN IT.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.5,
+    "p": [
+     0.03,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "3 HOURS A DAY, DRIP BY DRIP.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "1 PLANNED HOUR WITH THEM.",
+      "at": 2.8,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "PLUG",
+     "THE",
+     "*HOLE.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.0,
+    "p": [
+     0.5,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "1,095 HOURS LEAKED.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "365 GOLDEN HOURS SAVED.",
+      "at": 2.4,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_diff",
+    "duration": 5.0,
+    "a": 0,
+    "b": 1,
+    "title": "IN ONE YEAR",
+    "label": "HOURS = 30 FULL DAYS"
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "THE HOURS GO ANYWAY.",
+     "*CHOOSE WHERE.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

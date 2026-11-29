@@ -1,0 +1,132 @@
+{
+ "title": "Same $200. Three snowballs.",
+ "caption": "Spend it, save it, or let it roll. Same $200 a month for 30 years.",
+ "hashtags": [
+  "money",
+  "investing",
+  "compoundinterest",
+  "saving",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "Same $200. Three snowballs.",
+  "metaphor": {
+   "kind": "snowball",
+   "prefix": "$",
+   "rate": 0.07,
+   "months": 360,
+   "clock": {
+    "label": "AGE",
+    "from": 25,
+    "to": 55
+   },
+   "note": "EXAMPLE: 7% A YEAR, NOT PROMISED. NOT ADVICE.",
+   "items": [
+    {
+     "label": "SPENT IT",
+     "to": 0,
+     "curve": "zero",
+     "color": "red"
+    },
+    {
+     "label": "SAVED IT",
+     "to": 72000,
+     "curve": "linear",
+     "color": "blue"
+    },
+    {
+     "label": "INVESTED IT",
+     "to": 243994,
+     "curve": "compound",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.0,
+    "p": [
+     0.0,
+     0.04
+    ],
+    "title": [
+     "$200 A MONTH.",
+     "*THREE SNOWBALLS.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.0,
+    "p": [
+     0.04,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "SPENT IT MELTED AWAY.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "SAVED IT GROWS. SLOWLY.",
+      "at": 2.6,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "ROLL,",
+     "*ROLL,*",
+     "*ROLL.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.5,
+    "p": [
+     0.5,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "YEAR 20: IT SPEEDS UP.",
+      "at": 0.4,
+      "y": 330
+     },
+     {
+      "text": "THE SNOWBALL TAKES OVER.",
+      "at": 2.8,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_diff",
+    "duration": 5.0,
+    "a": 2,
+    "b": 1,
+    "label": "MORE, JUST FROM TIME"
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "SAME $200.",
+     "*TIME DID THE REST.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "title": "Your coffee could build a tower",
+ "caption": "$73 a month of coffee money. Bought, saved or invested for 30 years.",
+ "hashtags": [
+  "money",
+  "coffee",
+  "investing",
+  "smallhabits",
+  "timeglass"
+ ],
+ "format": "metaphor",
+ "script": {
+  "format": "metaphor",
+  "end_card": false,
+  "title": "Your coffee could build a tower",
+  "metaphor": {
+   "kind": "towers",
+   "prefix": "$",
+   "rate": 0.07,
+   "months": 360,
+   "clock": {
+    "label": "AGE",
+    "from": 30,
+    "to": 60
+   },
+   "note": "EXAMPLE: 7% A YEAR, NOT PROMISED. NOT ADVICE.",
+   "items": [
+    {
+     "label": "BOUGHT COFFEE",
+     "to": 0,
+     "curve": "zero",
+     "color": "red"
+    },
+    {
+     "label": "SAVED IT",
+     "to": 26280,
+     "curve": "linear",
+     "color": "blue"
+    },
+    {
+     "label": "INVESTED IT",
+     "to": 89058,
+     "curve": "compound",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "m_world",
+    "duration": 3.0,
+    "p": [
+     0.0,
+     0.04
+    ],
+    "title": [
+     "$73 A MONTH",
+     "*OF COFFEE.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.0,
+    "p": [
+     0.04,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "BOUGHT COFFEE: GONE BY NOON.",
+      "at": 0.3,
+      "y": 330
+     },
+     {
+      "text": "SAVED IT: A SMALL TOWER.",
+      "at": 2.6,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "SAME",
+     "COFFEE.",
+     "*AT HOME.*"
+    ]
+   },
+   {
+    "type": "m_world",
+    "duration": 5.5,
+    "p": [
+     0.5,
+     1.0
+    ],
+    "caption": [
+     {
+      "text": "INVESTED IT KEEPS STACKING.",
+      "at": 0.4,
+      "y": 330
+     },
+     {
+      "text": "THEN IT SHOOTS UP.",
+      "at": 2.8,
+      "y": 330,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "m_diff",
+    "duration": 5.0,
+    "a": 2,
+    "b": 1,
+    "label": "MORE, JUST FROM TIME"
+   },
+   {
+    "type": "m_end",
+    "duration": 5.5,
+    "punch": [
+     "SMALL HABIT.",
+     "*BIG TOWER.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

@@ -76,6 +76,20 @@ card (2 rows, each value = that half's count end x `days`, `days` defaults to 36
 = 1,095 H). The numbers MUST add up; minoseg checks this. Models: `forgatokonyvek/*-two-evenings.json`,
 `*-two-weekends.json`, `*-two-sundays.json`. Never copy them; vary the moment (mornings, holidays, school run, bedtime,
 visits to Grandma, friends). The look (paper-diorama sets, captions, colours) is automatic; you only write the JSON.
+**METAPHOR videos (owner 2026-11-29 21:56: "not only ladders, many metaphors you invent, spectacular, the numbers
+and the difference clearly visible"): about 1 new item in 4.** 20-40 s, NO narrator. Top-level `"format": "metaphor"`
+(also in `script`), `end_card` false, a `metaphor` block (see engine/metaphor.py docstring): `kind` one of jars,
+snowball, towers, buckets, calendar, lanterns, marbles; 1-3 `items` with label (max 16), `to`, `curve`
+(linear / compound / zero / drain), exactly one `hero`; `clock` (AGE 25 -> 55); money: `prefix` "$", `rate`, `months`,
+`note` "EXAMPLE: 7% A YEAR, NOT PROMISED. NOT ADVICE." and the investor is always the hero. Scenes: m_world with
+`title` -> m_world with 2 `caption`s -> `big` -> m_world -> `m_diff` (a = hero index, b = runner-up, `label`) ->
+`m_end` (`punch`, slogan). CHECK THE MATH (compound: pm*((1+r/12)^n-1)/(r/12)). Vary the kind; models
+`forgatokonyvek/20261129-2200-7*.json`. Invent new pairings (the same kinds work for time: hours, Saturdays, years).
+
+**TYPE:** every video gets its own typeface automatically (engine/typo.py, picked from the title); a script may force
+one with `"font": "poster" | "bold" | "warm" | "elegant" | "retro" | "comic" | "street" | "marker" | "slab" |
+"friendly" | "tall" | "brush"` (e.g. elegant for the most touching stories).
+
 **SUMMARY videos (owner 2026-11-29 20:30): about 1 new item in 5.** 10-16 s, NO narrator, music only: ONE simple
 fact the viewer feels at once ("1 hour a day = 15 days a year", "you get 18 summers with them", "$5 a day = $1,825 a
 year"). Top-level `"format": "summary"` (also inside `script`), `end_card` false. Scenes: cine hook (`"hook": true`,
