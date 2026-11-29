@@ -514,7 +514,8 @@ def draw_race(ctx, scene, t, dur, style, gt):
         if t >= at:
             side = -1 if k % 2 == 0 else 1
             tape(ctx, tp["text"], W / 2 + side * 170, anc - 330 + k * 120, side * 0.05 - 0.02, t - at)
-    if scene.get("title"): title(ctx, scene["title"], t)
+    # first scene of the video: the hook title is already there on frame 0 (thumbnail + clean loop)
+    if scene.get("title"): title(ctx, scene["title"], t + (0.8 if abs(gt - t) < 1e-6 else 0.0))
     captions(ctx, scene.get("caption", []), t)
     grain(ctx, gt)
 

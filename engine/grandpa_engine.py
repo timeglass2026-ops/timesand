@@ -56,7 +56,9 @@ CAPTION = "Inter Display Black"
 SR = 44100
 
 ACTIONS = {"narrate", "stand", "stand_cane", "sit_armchair", "sit_phone", "sit_desk", "walk_in", "walk_out", "look_up", "hold_ball",
-           "run", "jump", "dance", "laugh", "cheer", "throw", "catch"}
+           "run", "jump", "dance", "laugh", "cheer", "throw", "catch",
+           "wave", "clap", "hug", "point", "read", "fish", "guitar", "kite", "dig", "cook", "paint", "sit_ground",
+           "blow_candles", "skate", "bike"}
 WHO = {"grandpa", "dad", "mom", "child", "grandma", "teen"}
 PROPS = {"lamp", "window", "door", "door_open", "ball", "rug", "photo", "clock_wall", "empty_chair"}
 LIMITS = dict(max_scenes=16, max_actors=3, max_bubbles=3, max_bubble_chars=28, max_label_chars=24,
@@ -801,6 +803,29 @@ def actor_state_stage(a, i, n, t, dur, style):
             pose, bob, _ = MO.idle(tt, s, seed, MO.P(torso=170, head=8, lua=20, rua=-10, lfa=60, rfa=30))
         st.update(hip=(cx, stand_y + bob), pose=pose)
         st["ball_hand"] = a.get("hold") == "ball"
+        return st
+    if act in ("skate", "bike"):                          # travelling activities, like run
+        frm = a.get("from", -200 if d > 0 else W + 200); to = a.get("to", W + 200 if d > 0 else -200)
+        wt = a.get("walk_time", dur * 0.95)
+        u = MO.clamp((t - a.get("at", 0.0)) / wt)
+        cx = lerp(frm, to, u)
+        if act == "skate":
+            pose, bob = MO.skate(abs(cx - frm) / (120 * s), s); hy = stand_y + bob
+        else:
+            pose, bob = MO.bike(abs(cx - frm) / (70 * s), s); hy = stand_y - 40 * s
+        st.update(hip=(cx, hy), pose=pose, prop=act, ph=abs(cx - frm))
+        return st
+    MORE = {"wave": MO.wave, "clap": MO.clap, "hug": MO.hug, "point": MO.point, "read": MO.read, "fish": MO.fish,
+            "guitar": MO.guitar, "kite": MO.kite_fly, "dig": MO.dig, "cook": MO.cook, "paint": MO.paint,
+            "sit_ground": MO.sit_ground, "blow_candles": MO.blow}
+    if act in MORE:
+        pose, y = MORE[act](tt if act not in ("wave", "hug", "point") else t, s, seed, spd)
+        if act in ("wave", "hug", "point"):
+            pose = MO.mix(pose, MO.idle(tt, s, seed, pose)[0], 0.5)
+        hy = stand_y + y
+        if act == "sit_ground":
+            hy = FLOOR - 47 * s - BASE["w"] * s * 0.5
+        st.update(hip=(x, hy), pose=pose, prop=act, t=t)
         return st
     fbinfo = getattr(style, "football", None)
     if act in ("throw", "catch") and fbinfo and fbinfo[1] and fbinfo[0] and i in fbinfo[0]:
@@ -1638,6 +1663,27 @@ def draw_split(ctx, scene, t, dur, style, gt):
     if scene.get("vs", True):
         pass
 
+def scribble_circle(ctx, cx, cy, rx, ry, prog, col=(1.0, 0.3, 0.25), alpha=1.0, width=13, seed=3):
+    """hand-drawn marker circle that draws itself around the key number (the viral 'red circle' emphasis)"""
+    if prog <= 0 or alpha <= 0:
+        return
+    rx = min(rx, W / 2 - 30)
+    rr = random.Random(seed)
+    j = [rr.uniform(-1, 1) for _ in range(6)]
+    turns = 1.12; n = 90; end = max(2, int(n * min(1.0, prog)))
+    a0 = -2.2 + j[0] * 0.2
+    ctx.save(); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    for pas, (lw, ca) in enumerate(((width * 1.9, 0.35), (width, 1.0))):
+        ctx.new_path()
+        for i in range(end):
+            u = i / (n - 1); ang = a0 + u * turns * 2 * math.pi
+            wob = 1 + 0.035 * math.sin(ang * 2 + j[1] * 3) + 0.05 * u * j[2]
+            x = cx + rx * wob * math.cos(ang); y = cy + ry * wob * math.sin(ang) + 6 * u * j[3]
+            (ctx.move_to if i == 0 else ctx.line_to)(x, y)
+        ctx.set_line_width(lw)
+        ctx.set_source_rgba(*(col if pas else (0.05, 0.02, 0.03)), alpha * ca); ctx.stroke()
+    ctx.restore()
+
 def draw_result(ctx, scene, t, dur, style, gt):
     """the payoff card: the two yearly numbers next to each other, then the slogan"""
     g = cairo.LinearGradient(0, 0, 0, H)
@@ -1672,6 +1718,11 @@ def draw_result(ctx, scene, t, dur, style, gt):
         if one: fs = 340 if len(str(value)) <= 4 else 260 if len(str(value)) <= 7 else 200
         _big_text(ctx, value, W / 2, vy + (fs * 0.35 if one else 50), fs, (1, 1, 1) if colname == "red" else (1.0, 0.85, 0.35), a)
         ctx.restore()
+        if (one or i == len(scene["rows"][:3]) - 1) and scene.get("circle", True):
+            ctx.select_font_face(CAPTION, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(fs)
+            tw = min(1000, ctx.text_extents(str(value)).x_advance * pop)
+            cyv = vy + (fs * 0.35 if one else 50) - fs * 0.36
+            scribble_circle(ctx, W / 2, cyv, tw / 2 + 60, fs * 0.62 + 10, ease((t - 0.85 - i * 0.45) / 0.55), alpha=a, seed=i + 7)
         y += 330
     if one: y = 1220
     if scene.get("note"):
@@ -1734,6 +1785,7 @@ def draw_calc(ctx, c, t, dur, style):
             ctx.set_source_rgba(0.06, 0.02, 0.02, 0.9 * a); ctx.stroke_preserve()
             ctx.set_source_rgba(1, 0.66, 0.25, a); ctx.fill()
             ctx.restore()
+            scribble_circle(ctx, W / 2, y + 330 - size * 0.36, tw / 2 + 55, size * 0.62 + 10, ease((t - t1 - max(0.8, (dur - t1) * 0.6)) / 0.5), alpha=a)
         else:
             spaced_text(ctx, txt, W / 2, y + 290, 104, (1, 0.62, 0.32), alpha=a, spacing=0.04)
         if c.get("note"):
@@ -1954,7 +2006,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         y = scene.get("lines_y", 480 if narr is None else 430)
         for ln in scene.get("lines", []):
             at = ln.get("at", 0)
-            a = ease((t - at) / 0.4)
+            a = 1.0 if (scene.get("hook") and at <= 0) else ease((t - at) / 0.4)   # hook text readable on frame 0 (= feed thumbnail, clean loop)
             if a <= 0:
                 y += 100; continue
             if narr is not None:
@@ -1981,8 +2033,6 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         ctx.set_source_rgba(0, 0, 0, 0.35); ctx.rectangle(0, 0, W, 9); ctx.fill()
         g = cairo.LinearGradient(0, 0, W, 0); g.add_color_stop_rgb(0, 1.0, 0.72, 0.35); g.add_color_stop_rgb(1, 1.0, 0.86, 0.55)
         ctx.set_source(g); ctx.rectangle(0, 0, W * min(1.0, gt / max(total, 0.1)), 9); ctx.fill()
-        if gt < 0.22:      # white flash on the very first frames: stops the scroll
-            ctx.set_source_rgba(1, 0.97, 0.9, 0.55 * (1 - gt / 0.22)); ctx.paint()
     room_cut = stype == "room" and (getattr(style, "prev_type", "") == "room" and t < dur / 2 or getattr(style, "next_type", "") == "room" and t >= dur / 2)
     if fade < 1 and (narr is None or (getattr(style, "is_last", False) and t > dur / 2) or room_cut):
         ctx.set_source_rgba(0, 0, 0, 1 - fade); ctx.paint()
@@ -2217,6 +2267,13 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     tmpd = tempfile.mkdtemp()
     wav = os.path.join(tmpd, "a.wav")
     write_wav(wav, mix)
+    try:   # platforms play at about -14 LUFS: match it so the voice is neither quiet nor turned down
+        nw = os.path.join(tmpd, "n.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", nw],
+                       check=True, timeout=300)
+        os.replace(nw, wav)
+    except Exception as e:
+        print("loudnorm kihagyva:", e)
     # subtitles file
     with open(os.path.splitext(out_mp4)[0] + ".srt", "w") as f:
         k = 1
@@ -2224,8 +2281,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
             if s.get("narration"):
                 f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), s["narration"])); k += 1
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "%dx%d" % (W, H),
-                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "21",
-                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_mp4],
+                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-tune", "animation",
+                             "-profile:v", "high", "-g", str(fps * 2), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
+                             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
+                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out_mp4],
                             stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     ctx = cairo.Context(surf)
@@ -2267,7 +2326,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         from_cloud = from_cloud or cine_cut_in
         into_cloud = into_cloud or cine_cut_out
         fade = min(1, ease(t / 0.3) if k > 0 and not from_cloud else 1,
-                   1 if into_cloud else (ease((d - t) / 0.3) if k < len(scenes) - 1 else ease((d - t) / 0.6)))
+                   1 if into_cloud else (ease((d - t) / 0.3) if k < len(scenes) - 1 else 1))
         style.amp = float(amp[fi]); style.gesture = float(gesture[fi]); style.scene_idx = k
         def _m(j):
             sj = scenes[j]

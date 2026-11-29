@@ -16,7 +16,8 @@ TODAY = dict(top=(0.05, 0.04, 0.10), mid=(0.10, 0.09, 0.19), hor=(0.30, 0.22, 0.
              lamp=(1.0, 0.74, 0.46), floor=(0.04, 0.03, 0.06), body=(0.86, 0.89, 0.95), glow=(0.95, 0.70, 0.50),
              line=(0.85, 0.75, 0.80), warm=0.45)
 INTERIOR = {"living_day", "kitchen_morning", "living_evening", "bedroom_dawn", "office_night", "hospital_night", "school_stage"}
-DARK_SETS = {"living_evening", "office_night", "hospital_night", "city_rain", "city_dusk", "street_night"}
+DARK_SETS = {"living_evening", "office_night", "hospital_night", "city_rain", "city_dusk", "street_night",
+             "fairground_night", "rooftop_night", "stadium_night", "cinema_night"}
 
 
 def clamp(x, a=0.0, b=1.0):
@@ -245,6 +246,15 @@ def background(ctx, scene, t, dur, idx, seed, football=False):
     name = scene.get("set", "park_day")
     c = pal(scene)
     rng = random.Random(seed * 131 + sum(map(ord, name)))
+    import places as PL
+    if name in PL.SETS:
+        ct = PL.tinted(name, c)
+        PL.draw(ctx, name, t, rng, ct)
+        floor(ctx, ct)
+        PL.after_floor(ctx, name, t, ct)
+        warmth(ctx, ct)
+        PL.front(ctx, name, t)
+        return c
     if name == "cafe_evening":
         cafe(ctx, t, rng, c)
     elif name in INTERIOR:
@@ -372,7 +382,121 @@ def glow_figure(ctx, P, f, c, dark=True):
     return P
 
 
+def activity_props(ctx, st, P, c):
+    """objects that belong to an activity: book, rod, guitar, kite, shovel, pot, easel, skates, bicycle, cake"""
+    pr = st.get("prop"); d = st["dir"]; k = st["s"]; t = st.get("t", 0.0)
+    if not pr:
+        return
+    rx, ry = P["rhand"]; lx, ly = P["lhand"]
+    ctx.save(); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    if pr == "read":
+        mx, my = (rx + lx) / 2, (ry + ly) / 2 - 6 * k
+        for sgn in (-1, 1):
+            ctx.move_to(mx, my + 4 * k); ctx.line_to(mx + sgn * 46 * k, my - 6 * k); ctx.line_to(mx + sgn * 46 * k, my - 64 * k); ctx.line_to(mx, my - 56 * k); ctx.close_path()
+            ctx.set_source_rgb(*mixc(c["lamp"], (1, 1, 1), 0.55)); ctx.fill_preserve(); outline(ctx, (0.1, 0.05, 0.08), 0.8, 3)
+        glow(ctx, mx, my - 30 * k, 120 * k, c["lamp"], 0.35)
+    elif pr == "fish":
+        tip = (rx + d * 330 * k, ry - 300 * k)
+        ctx.move_to(rx - d * 30 * k, ry + 30 * k); ctx.line_to(*tip); ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.set_line_width(7 * k); ctx.stroke()
+        bob = 1240 - 6 + 6 * math.sin(t * 3)
+        ctx.move_to(*tip); ctx.curve_to(tip[0] + d * 60 * k, tip[1] + 120 * k, tip[0] + d * 90 * k, bob - 60, tip[0] + d * 100 * k, bob)
+        ctx.set_source_rgba(*c["line"], 0.75); ctx.set_line_width(2); ctx.stroke()
+        ctx.set_source_rgb(1, 0.4, 0.3); ctx.arc(tip[0] + d * 100 * k, bob, 7 * k, 0, 2 * math.pi); ctx.fill()
+    elif pr == "guitar":
+        hx, hy = P["hip"]; bx, by = hx + d * 30 * k, hy - 40 * k
+        ctx.save(); ctx.translate(bx, by); ctx.rotate(-d * 0.5)
+        ctx.set_source_rgb(0.08, 0.04, 0.05)
+        ctx.arc(0, 18 * k, 48 * k, 0, 2 * math.pi); ctx.fill(); ctx.arc(0, -36 * k, 36 * k, 0, 2 * math.pi); ctx.fill()
+        ctx.rectangle(-7 * k, -200 * k, 14 * k, 170 * k); ctx.fill()
+        ctx.arc(0, 0, 14 * k, 0, 2 * math.pi); ctx.set_source_rgba(*c["glow"], 0.7); ctx.fill()
+        ctx.arc(0, 18 * k, 48 * k, 0, 2 * math.pi); outline(ctx, c["glow"], 0.6, 2.5)
+        ctx.restore()
+        for j in range(3):                                   # little notes floating up
+            u = (t * 0.45 + j / 3) % 1
+            nx, ny = bx + d * (60 + 80 * u) * k, by - (120 + 300 * u) * k
+            ctx.set_source_rgba(*c["glow"], 1 - u); ctx.arc(nx, ny, 9 * k, 0, 2 * math.pi); ctx.fill()
+            ctx.set_line_width(3); ctx.move_to(nx + 8 * k, ny); ctx.line_to(nx + 8 * k, ny - 34 * k); ctx.stroke()
+    elif pr == "kite":
+        kx, ky = rx + d * (260 + 30 * math.sin(t * 1.3)) * k, ry - 560 * k + 30 * math.sin(t * 1.9)
+        ctx.move_to(rx, ry); ctx.curve_to(rx + d * 90 * k, ry - 160 * k, kx - d * 80 * k, ky + 220 * k, kx, ky + 50 * k)
+        ctx.set_source_rgba(*c["line"], 0.7); ctx.set_line_width(2); ctx.stroke()
+        ctx.save(); ctx.translate(kx, ky); ctx.rotate(0.15 * math.sin(t * 2))
+        ctx.move_to(0, -70 * k); ctx.line_to(48 * k, 0); ctx.line_to(0, 70 * k); ctx.line_to(-48 * k, 0); ctx.close_path()
+        ctx.set_source_rgb(1.0, 0.42, 0.35); ctx.fill_preserve(); outline(ctx, (1, 0.9, 0.8), 0.7, 2.5)
+        ctx.move_to(0, 70 * k)
+        for j in range(1, 6):
+            ctx.line_to(14 * k * math.sin(t * 4 + j), 70 * k + j * 28 * k)
+        ctx.set_source_rgba(1, 0.8, 0.5, 0.8); ctx.set_line_width(3); ctx.stroke(); ctx.restore()
+    elif pr == "dig":
+        ctx.move_to(rx, ry - 40 * k); ctx.line_to(rx + d * 40 * k, 1240 - 30 * k)
+        ctx.set_source_rgb(0.06, 0.03, 0.05); ctx.set_line_width(8 * k); ctx.stroke()
+        ctx.save(); ctx.translate(rx + d * 40 * k, 1240 - 20 * k)
+        ctx.move_to(-18 * k, -12 * k); ctx.line_to(18 * k, -12 * k); ctx.line_to(12 * k, 22 * k); ctx.line_to(-12 * k, 22 * k); ctx.close_path()
+        ctx.set_source_rgb(*mixc(c["glow"], (0.4, 0.4, 0.4), 0.5)); ctx.fill(); ctx.restore()
+        for j in range(4):                                   # a row of little plants
+            px = st["hip"][0] + d * (120 + j * 70) * k
+            ctx.set_source_rgb(0.35, 0.75, 0.4); ctx.move_to(px, 1240); ctx.curve_to(px - 20 * k, 1210, px - 30 * k, 1196, px - 34 * k, 1190); ctx.curve_to(px - 10 * k, 1196, px, 1215, px, 1240); ctx.fill()
+            ctx.move_to(px, 1240); ctx.curve_to(px + 20 * k, 1206, px + 30 * k, 1192, px + 34 * k, 1186); ctx.curve_to(px + 10 * k, 1194, px, 1214, px, 1240); ctx.fill()
+    elif pr == "cook":
+        px, py = st["hip"][0] + d * 150 * k, P["hip"][1] - 10 * k
+        ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.rectangle(px - 120 * k, py, 240 * k, 1240 - py); ctx.fill_preserve(); outline(ctx, c["line"], 0.4, 2.5)
+        ctx.rectangle(px - 70 * k, py - 70 * k, 140 * k, 70 * k); ctx.set_source_rgb(0.12, 0.06, 0.07); ctx.fill_preserve(); outline(ctx, c["glow"], 0.6, 3)
+        ctx.move_to(rx, ry); ctx.line_to(px - d * 10 * k, py - 60 * k); ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.set_line_width(6 * k); ctx.stroke()
+        glow(ctx, px, py + 4, 90 * k, (1, 0.5, 0.2), 0.6)
+        for j in range(4):
+            u = (t * 0.4 + j / 4) % 1
+            ctx.set_source_rgba(1, 1, 1, 0.4 * (1 - u)); ctx.set_line_width(5 * k)
+            ctx.move_to(px - 40 * k + j * 26 * k + 12 * math.sin(u * 7 + j), py - 80 * k - u * 260 * k)
+            ctx.line_to(px - 40 * k + j * 26 * k + 12 * math.sin(u * 7 + j + 1), py - 110 * k - u * 260 * k); ctx.stroke()
+    elif pr == "paint":
+        ex = st["hip"][0] + d * 190 * k; top = 1240 - 520 * k
+        ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.set_line_width(8 * k)
+        ctx.move_to(ex - 70 * k, 1240); ctx.line_to(ex, top); ctx.line_to(ex + 70 * k, 1240); ctx.stroke()
+        ctx.rectangle(ex - 110 * k, top + 60 * k, 220 * k, 200 * k); ctx.set_source_rgb(*mixc(c["lamp"], (1, 1, 1), 0.6)); ctx.fill()
+        rr = random.Random(5)
+        for j in range(6):
+            ctx.set_source_rgba(*rr.choice(((1, 0.5, 0.3), (0.4, 0.7, 1), (1, 0.85, 0.3), (0.5, 0.85, 0.5))), 0.9)
+            ctx.arc(ex + rr.uniform(-80, 80) * k, top + rr.uniform(90, 230) * k, rr.uniform(12, 30) * k * min(1, t / 3 + j * 0.1), 0, 2 * math.pi); ctx.fill()
+        ctx.move_to(rx, ry); ctx.line_to(rx + d * 30 * k, ry - 30 * k); ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.set_line_width(5 * k); ctx.stroke()
+    elif pr == "blow_candles":
+        tx = st["hip"][0] + d * 170 * k; ty = 1240 - 300 * k
+        ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.rectangle(tx - 150 * k, ty, 300 * k, 14 * k); ctx.fill()
+        ctx.rectangle(tx - 130 * k, ty + 14 * k, 12 * k, 1240 - ty); ctx.fill(); ctx.rectangle(tx + 118 * k, ty + 14 * k, 12 * k, 1240 - ty); ctx.fill()
+        ctx.rectangle(tx - 70 * k, ty - 80 * k, 140 * k, 80 * k); ctx.set_source_rgb(1.0, 0.85, 0.85); ctx.fill_preserve(); outline(ctx, (0.6, 0.3, 0.4), 0.8, 3)
+        ctx.rectangle(tx - 70 * k, ty - 52 * k, 140 * k, 12 * k); ctx.set_source_rgb(1, 0.5, 0.55); ctx.fill()
+        per = 2.6; u = ((t + st.get("seed", 0)) % per) / per; out = 0.45 < u < 0.9
+        for j in range(4):
+            cxj = tx - 45 * k + j * 30 * k
+            ctx.set_source_rgb(0.9, 0.9, 1); ctx.rectangle(cxj - 3 * k, ty - 112 * k, 6 * k, 32 * k); ctx.fill()
+            if not out:
+                glow(ctx, cxj, ty - 124 * k, 40 * k, (1, 0.75, 0.3), 0.7); ctx.set_source_rgb(1, 0.9, 0.5); ctx.arc(cxj, ty - 122 * k, 6 * k, 0, 2 * math.pi); ctx.fill()
+            else:
+                ctx.set_source_rgba(1, 1, 1, 0.4 * (0.9 - u) * 2); ctx.set_line_width(3); ctx.move_to(cxj, ty - 116 * k); ctx.curve_to(cxj - 10, ty - 150 * k, cxj + 10, ty - 170 * k, cxj, ty - 200 * k); ctx.stroke()
+    elif pr == "skate":
+        for f in ("lfoot", "rfoot"):
+            fx, fy = P[f]
+            ctx.set_source_rgb(0.75, 0.85, 1.0); ctx.set_line_width(4)
+            ctx.move_to(fx - 28 * k, fy + 12 * k); ctx.line_to(fx + 30 * k, fy + 12 * k); ctx.stroke()
+    elif pr == "bike":
+        hx, hy = P["hip"]; r = 72 * k; wy = 1240 - r
+        w1, w2 = hx - d * 100 * k, hx + d * 120 * k
+        ctx.set_source_rgba(0.05, 0.03, 0.06, 1); ctx.set_line_width(7 * k)
+        for wx in (w1, w2):
+            ctx.arc(wx, wy, r, 0, 2 * math.pi); ctx.stroke()
+            for j in range(4):
+                a = st.get("ph", 0) / r + j * math.pi / 4
+                ctx.move_to(wx - math.cos(a) * r, wy - math.sin(a) * r); ctx.line_to(wx + math.cos(a) * r, wy + math.sin(a) * r)
+            ctx.set_line_width(2); ctx.stroke(); ctx.set_line_width(7 * k)
+            ctx.arc(wx, wy, r + 3, 0, 2 * math.pi); outline(ctx, c["line"], 0.45, 2)
+        ctx.set_source_rgb(0.05, 0.03, 0.06); ctx.set_line_width(8 * k)
+        ctx.move_to(w1, wy); ctx.line_to(hx, hy + 20 * k); ctx.line_to(hx + d * 90 * k, hy - 30 * k); ctx.line_to(w2, wy)
+        ctx.move_to(hx, hy + 20 * k); ctx.line_to(hx + d * 10 * k, wy); ctx.line_to(w2, wy); ctx.stroke()
+        ctx.move_to(hx + d * 90 * k, hy - 30 * k); ctx.line_to(hx + d * 100 * k, hy - 70 * k); ctx.stroke()
+    ctx.restore()
+
+
 def props_in_hand(ctx, st, P, c):
+    activity_props(ctx, st, P, c)
     if st.get("phone"):
         x, y = P["rhand"]; rr = 170 * st["s"]
         glow(ctx, x, y - 10, rr, (0.55, 0.78, 1.0), 0.75)
@@ -582,7 +706,8 @@ def cafe(ctx, t, rng, c):
 
 
 def supported(name):
-    return name in INTERIOR or name in NEW_SETS or name in ("park_day", "park_sunset", "garden_day", "beach_day", "beach_sunset", "city_dusk", "city_rain")
+    import places as PL
+    return name in PL.SETS or name in INTERIOR or name in NEW_SETS or name in ("park_day", "park_sunset", "garden_day", "beach_day", "beach_sunset", "city_dusk", "city_rain")
 
 
 # ------------------------------------------------------------------ decor (owner 2026-11-29 20:18: much richer, warmer)

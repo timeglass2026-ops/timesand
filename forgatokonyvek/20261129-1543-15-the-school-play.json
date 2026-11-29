@@ -88,19 +88,19 @@
    },
    {
     "type": "cine",
-    "set": "school_stage",
+    "set": "lake_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "child",
-      "action": "dance",
+      "action": "fish",
       "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -110,19 +110,19 @@
    },
    {
     "type": "cine",
-    "set": "school_stage",
+    "set": "orchard_autumn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "dig",
       "x": 680,
       "dir": -1
      }
@@ -139,13 +139,13 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "beach_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "kite",
       "x": 400,
       "dir": 1
      },
@@ -161,7 +161,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "cinema_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -182,7 +182,7 @@
    },
    {
     "type": "cine",
-    "set": "city_dusk",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -214,7 +214,7 @@
    },
    {
     "type": "cine",
-    "set": "school_stage",
+    "set": "campfire_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -228,7 +228,7 @@
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "clap",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -244,19 +244,19 @@
    },
    {
     "type": "cine",
-    "set": "school_stage",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "child",
-      "action": "jump",
+      "action": "fish",
       "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "cheer",
+      "action": "wave",
       "x": 680,
       "dir": -1
      }

@@ -88,19 +88,19 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "campfire_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "dance",
+      "action": "guitar",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "clap",
       "x": 680,
       "dir": -1
      }
@@ -110,25 +110,25 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "forest_trail",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "point",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "dance",
+      "action": "laugh",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "point",
       "x": 800,
       "dir": -1
      }
@@ -145,19 +145,19 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "dig",
       "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "wave",
       "x": 680,
       "dir": -1
      }
@@ -174,7 +174,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -211,7 +211,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "cinema_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -227,7 +227,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "mountain_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -241,7 +241,7 @@
      },
      {
       "who": "teen",
-      "action": "dance",
+      "action": "cheer",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -257,25 +257,25 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "dance",
+      "action": "point",
       "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "clap",
       "x": 560,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "laugh",
+      "action": "point",
       "x": 800,
       "dir": -1
      }

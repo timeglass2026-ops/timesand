@@ -24,8 +24,52 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys
 
-DAY = {"park_day", "beach_day", "garden_day", "living_day", "school_stage", "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening"}
-ACTIVE = {"walk_in", "walk_out", "run", "jump", "dance", "laugh", "cheer", "throw", "catch", "look_up", "sit_desk"}
+DAY = {"park_day", "beach_day", "garden_day", "living_day", "school_stage", "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening",
+       # owner 2026-11-29 23:26: every video somewhere else -> many more warm BACK THEN places
+       "winter_snow", "fairground_night", "train_station", "harbour_sunset", "forest_trail", "farm_day", "rooftop_night",
+       "stadium_night", "roadside_sunset", "market_day", "wedding_garden", "orchard_autumn", "birthday_party", "library_day",
+       "classroom_day", "workshop_evening", "dinner_table"}
+ACTIVE = {"walk_in", "walk_out", "run", "jump", "dance", "laugh", "cheer", "throw", "catch", "look_up", "sit_desk",
+          "wave", "clap", "hug", "point", "read", "fish", "guitar", "kite", "dig", "cook", "paint", "sit_ground",
+          "blow_candles", "skate", "bike"}
+SUNNY = {"park_day", "beach_day", "garden_day", "living_day", "farm_day", "orchard_autumn", "wedding_garden", "market_day",
+         "harbour_sunset", "forest_trail", "winter_snow", "playground_day", "lake_day", "mountain_day", "roadside_sunset",
+         "birthday_party", "classroom_day", "library_day"}
+OLD_PLACES = {"park_day", "garden_day", "living_day", "beach_day", "kitchen_morning", "living_evening"}   # used to death
+OLD_ACTS = {"laugh", "jump", "cheer", "run", "dance", "throw", "catch", "walk_in", "walk_out", "stand", "stand_cane"}
+
+
+def then_signature(v):
+    sc = v.get("script", {}).get("scenes", [])
+    return {x.get("set") for x in sc if x.get("type") == "cine" and x.get("era") == "then"}
+
+
+def variety_problems(v, others):
+    """owner 2026-11-29 23:26: "every video: different events, different places" """
+    sc = v.get("script", {}).get("scenes", [])
+    then = [x for x in sc if x.get("type") == "cine" and x.get("era") == "then"]
+    if len(then) < 3:
+        return []
+    out = []
+    sets = [x.get("set") for x in then]
+    if len(set(sets)) < len(sets):
+        out.append("variety: every BACK THEN scene in its own place (a set is used twice)")
+    if sum(1 for s in set(sets) if s not in OLD_PLACES) < 2:
+        out.append("variety: use at least 2 of the newer places (winter_snow, harbour_sunset, forest_trail, farm_day, market_day, "
+                   "orchard_autumn, wedding_garden, fairground_night, train_station, library_day, birthday_party, ...)")
+    acts = {a.get("action") for x in sc if x.get("type") == "cine" for a in x.get("actors", [])}
+    if len(acts) < 5 or len(acts - OLD_ACTS - {"sit_phone", "sit_desk", "sit_armchair", "look_up"}) < 2:
+        out.append("variety: at least 5 different actions, 2+ of them real activities (cook, dig, fish, read, guitar, kite, "
+                   "paint, hug, wave, clap, bike, skate, blow_candles, sit_ground)")
+    mine = then_signature(v)
+    for o in others:
+        if o is v or o.get("title") == v.get("title"):
+            continue
+        same = mine & then_signature(o)
+        if len(same) >= 4:
+            out.append(f"variety: shares {len(same)} BACK THEN places with \"{o.get('title')}\" ({', '.join(sorted(same))}): pick other places")
+            break
+    return out
 
 
 def words(t):
@@ -225,9 +269,9 @@ def problems(v):
     if eras.count("then") < 3 or eras.count("today") < 2:
         out.append("mark the cine scenes with \"era\": \"then\" (back then: happy, laughing, bright vivid day sets) or \"today\" (dark sets, phones, work); want >= 3 then (incl. turn + happy end) and >= 2 today")
     for x in sc:
-        if x.get("era") == "then" and x.get("set") not in DAY | {"park_sunset", "beach_sunset", "kitchen_morning"}:
+        if x.get("era") == "then" and x.get("set") not in DAY | {"park_sunset", "beach_sunset", "kitchen_morning", "cinema_night"}:
             out.append(f"era then scene uses dark set {x.get('set')}: back then is bright and colourful")
-        if x.get("era") == "today" and x.get("set") in DAY:
+        if x.get("era") == "today" and x.get("set") in SUNNY:
             out.append(f"era today scene uses bright set {x.get('set')}: today is darker")
     if not any(b.get("text") for x in sc if x.get("era") == "then" for b in x.get("bubbles", [])):
         out.append("back then they laugh: give a then-scene a bubble like \"HA HA!\"")
@@ -295,9 +339,15 @@ def problems(v):
 
 if __name__ == "__main__":
     bad = 0
+    allv = []
     for p in sys.argv[1:]:
         try:
-            pr = problems(json.load(open(p, encoding="utf-8")))
+            allv.append(json.load(open(p, encoding="utf-8")))
+        except Exception:
+            allv.append(None)
+    for p, v in zip(sys.argv[1:], allv):
+        try:
+            pr = problems(v) + variety_problems(v, [o for o in allv if o])
         except Exception as e:
             pr = [f"unreadable: {e}"]
         if pr:

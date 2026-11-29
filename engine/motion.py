@@ -188,3 +188,122 @@ def idle(t, s, seed, base=None):
 def settle_in(t, pose_from, pose_to, dur=0.45):
     """first moments of a shot: arrive in the pose with a spring, not already frozen in it"""
     return mix(pose_from, pose_to, clamp(spring(t / dur * 0.9, 6, 9)))
+
+
+# ------------------------------------------------------------------ more activities (owner 2026-11-29 23:26:
+# "every video: different events, different places")
+def _sway(t, seed, a=1.0):
+    return a * math.sin(t * 1.6 + seed * 6) + 0.6 * a * noise(t * 0.5, seed)
+
+
+def wave(t, s, seed, speed=1.0):
+    up = spring(t * 2.2)
+    w = math.sin(t * 9 * speed + seed * 3)
+    p = mix(STAND, P(torso=182, head=4, lua=4, rua=150, lfa=10, rfa=170), up)
+    p["rfa"] += 26 * w * up
+    p["torso"] += _sway(t, seed)
+    return p, -4 * s * max(0.0, w) * up
+
+
+def clap(t, s, seed, speed=1.0):
+    per = 0.42 / speed
+    u = ((t + seed * per) % per) / per
+    hit = math.exp(-u * 8)
+    p = P(torso=184, head=6, lua=70, rua=70, lfa=110 - 34 * hit, rfa=150 + 34 * hit)
+    return p, -10 * s * hit
+
+
+def hug(t, s, seed, speed=1.0):
+    k = spring(t * 1.6)
+    p = mix(STAND, P(torso=172, head=-10, lth=8, rth=-6, lua=80, rua=96, lfa=150, rfa=160), k)
+    p["torso"] += 2.5 * math.sin(t * 2.0 + seed) * k               # rocking together
+    return p, 0.0
+
+
+def point(t, s, seed, speed=1.0):
+    k = spring(t * 2.0)
+    p = mix(STAND, P(torso=176, head=8, lua=4, rua=112, lfa=10, rfa=118), k)
+    p["rua"] += 3 * math.sin(t * 2.5 + seed)
+    return p, 0.0
+
+
+def read(t, s, seed, speed=1.0):
+    p = P(torso=176, head=-20, lua=34, rua=30, lfa=118, rfa=112)
+    flip = max(0.0, math.sin(t * 0.9 + seed * 4)) ** 12           # now and then a page turns
+    p["rfa"] += 30 * flip; p["head"] += 2 * noise(t * 0.4, seed)
+    return p, 0.0
+
+
+def fish(t, s, seed, speed=1.0):
+    bite = max(0.0, math.sin(t * 0.8 + seed * 2)) ** 10
+    p = P(torso=176, head=-2, lua=60, rua=66, lfa=118 + 18 * bite, rfa=124 + 18 * bite)
+    p["torso"] += _sway(t, seed, 1.2)
+    return p, 0.0
+
+
+def guitar(t, s, seed, speed=1.0):
+    strum = math.sin(t * 8 * speed + seed * 5)
+    p = P(torso=178, head=-8 + 4 * math.sin(t * 2), lua=40, rua=22, lfa=104, rfa=70 + 20 * strum)
+    return p, -3 * s * abs(math.sin(t * 4 * speed))
+
+
+def kite_fly(t, s, seed, speed=1.0):
+    tug = math.sin(t * 2.1 + seed * 3)
+    p = P(torso=186, head=18, lth=8, rth=-10, lua=20, rua=146 + 8 * tug, lfa=40, rfa=160 + 10 * tug)
+    return p, 0.0
+
+
+def dig(t, s, seed, speed=1.0):
+    per = 1.4 / speed
+    u = ((t + seed * per) % per) / per
+    pose, _ = keyed(u, [(0.0, P(torso=176, head=-10, lua=40, rua=60, lfa=40, rfa=60), {}),
+                        (0.35, P(torso=150, head=-24, lth=24, rth=-4, lua=30, rua=40, lfa=20, rfa=30), {}),
+                        (0.6, P(torso=166, head=-14, lth=10, rth=-4, lua=70, rua=90, lfa=100, rfa=110), {}),
+                        (1.0, P(torso=176, head=-10, lua=40, rua=60, lfa=40, rfa=60), {})])
+    return pose, 0.0
+
+
+def cook(t, s, seed, speed=1.0):
+    st = math.sin(t * 5 * speed + seed)
+    p = P(torso=172, head=-16, lua=40, rua=54 + 6 * st, lfa=90, rfa=100 + 14 * math.cos(t * 5 * speed + seed))
+    p["torso"] += _sway(t, seed, 0.8)
+    return p, 0.0
+
+
+def paint(t, s, seed, speed=1.0):
+    br = math.sin(t * 3.2 * speed + seed * 2)
+    p = P(torso=178, head=-4, lua=10, rua=84 + 16 * br, lfa=40, rfa=120 + 20 * br)
+    return p, 0.0
+
+
+def skate(ph, s=1.0):
+    g = math.sin(ph)
+    p = P(torso=166, head=-6, lth=18 + 20 * g, rth=-8 - 20 * g, lsh=10 + 14 * g, rsh=-20 - 10 * g,
+          lua=-30 + 50 * g, rua=30 - 50 * g, lfa=-10 + 60 * g, rfa=50 - 60 * g)
+    return p, -8 * s * abs(math.cos(ph))
+
+
+def bike(ph, s=1.0):
+    a = math.sin(ph); b = math.cos(ph)
+    p = P(torso=158, head=-8, lth=70 + 30 * a, rth=70 - 30 * a, lsh=10 + 30 * b, rsh=10 - 30 * b,
+          lua=58, rua=58, lfa=88, rfa=88)
+    return p, 0.0
+
+
+SIT_GROUND = P(torso=172, head=-2, lth=84, rth=80, lsh=70, rsh=66, lua=-20, rua=24, lfa=-6, rfa=70)
+
+
+def sit_ground(t, s, seed, speed=1.0):
+    p = dict(SIT_GROUND)
+    p["torso"] += _sway(t, seed, 1.2)
+    p["head"] += 6 * noise(t * 0.4, seed)
+    return p, 0.0
+
+
+def blow(t, s, seed, speed=1.0):
+    """leans in and blows out the candles"""
+    per = 2.6
+    u = ((t + seed) % per) / per
+    k = math.sin(clamp(u / 0.7) * math.pi)
+    p = P(torso=176 - 22 * k, head=-12 * k, lua=10, rua=-10, lfa=60, rfa=40)
+    return p, 0.0

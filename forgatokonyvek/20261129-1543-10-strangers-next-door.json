@@ -94,7 +94,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -106,13 +106,13 @@
      },
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "clap",
       "x": 560,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }
@@ -129,7 +129,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "garden_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -155,13 +155,13 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "kitchen_morning",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "cook",
       "x": 400,
       "dir": 1
      },
@@ -184,7 +184,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "cinema_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -211,7 +211,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "living_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -233,7 +233,7 @@
    },
    {
     "type": "cine",
-    "set": "city_dusk",
+    "set": "street_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -251,7 +251,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "mountain_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -283,25 +283,25 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "classroom_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandpa",
-      "action": "laugh",
+      "action": "point",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "read",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "point",
       "x": 800,
       "dir": -1
      }

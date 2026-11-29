@@ -11,7 +11,11 @@ W, H, FLOOR = 1080, 1920, 1240
 SETS = ["bedroom_dawn", "kitchen_morning", "office_night", "living_evening", "city_rain",
         "park_sunset", "beach_sunset", "hospital_night", "city_dusk", "space_time", "school_stage",
         "park_day", "beach_day", "garden_day", "living_day",
-        "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening", "street_night"]
+        "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening", "street_night",
+        # owner 2026-11-29 23:26: every video somewhere else (drawn by places.py in the stage look)
+        "winter_snow", "fairground_night", "train_station", "harbour_sunset", "forest_trail", "farm_day",
+        "rooftop_night", "stadium_night", "roadside_sunset", "market_day", "wedding_garden", "orchard_autumn",
+        "birthday_party", "library_day", "cinema_night", "classroom_day", "workshop_evening", "dinner_table"]
 
 # rim-light colour and silhouette colour per set
 LIGHT = {

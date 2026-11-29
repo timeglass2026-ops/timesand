@@ -52,14 +52,14 @@
    },
    {
     "type": "cine",
-    "set": "cafe_evening",
+    "set": "lake_day",
     "era": "then",
     "duration": 3.0,
     "cam": "auto",
     "actors": [
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "fish",
       "x": 380,
       "dir": 1
      },
@@ -86,20 +86,20 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "playground_day",
     "era": "then",
     "duration": 3.0,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "cheer",
+      "action": "jump",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 700,
       "dir": -1
      }

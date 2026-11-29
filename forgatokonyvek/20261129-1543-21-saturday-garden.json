@@ -102,7 +102,7 @@
      },
      {
       "who": "mom",
-      "action": "dance",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -112,7 +112,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "winter_snow",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -124,7 +124,7 @@
      },
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "jump",
       "x": 680,
       "dir": -1
      }
@@ -147,13 +147,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "cook",
       "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "jump",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -207,7 +207,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "train_station",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -223,7 +223,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "mountain_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -237,7 +237,7 @@
      },
      {
       "who": "mom",
-      "action": "jump",
+      "action": "cheer",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -253,25 +253,25 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "dig",
       "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "wave",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "dig",
       "x": 800,
       "dir": -1
      }

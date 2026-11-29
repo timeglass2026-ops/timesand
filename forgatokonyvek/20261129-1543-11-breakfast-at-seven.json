@@ -88,25 +88,25 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "wedding_garden",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "dance",
       "x": 300,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "dance",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "dance",
       "x": 800,
       "dir": -1
      }
@@ -123,19 +123,19 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "library_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "read",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "laugh",
+      "action": "point",
       "x": 680,
       "dir": -1
      }
@@ -152,7 +152,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "classroom_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -166,7 +166,7 @@
      },
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "read",
       "x": 680,
       "dir": -1
      }
@@ -210,7 +210,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -231,7 +231,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "fairground_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -245,7 +245,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "dance",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -261,25 +261,25 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "point",
       "x": 300,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "clap",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "laugh",
+      "action": "point",
       "x": 800,
       "dir": -1
      }

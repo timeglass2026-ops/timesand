@@ -88,7 +88,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "stadium_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -121,7 +121,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "playground_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -147,7 +147,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -159,7 +159,7 @@
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "clap",
       "x": 680,
       "dir": -1
      }
@@ -176,7 +176,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -214,7 +214,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "cinema_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -230,7 +230,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "mountain_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -244,7 +244,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "cheer",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -260,19 +260,19 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "library_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "child",
-      "action": "throw",
+      "action": "read",
       "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "catch",
+      "action": "point",
       "x": 680,
       "dir": -1
      }
@@ -285,10 +285,6 @@
       "text": "HA HA!",
       "at": 0.6
      }
-    ],
-    "toss": [
-     0,
-     1
     ]
    },
    {

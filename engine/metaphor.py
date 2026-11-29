@@ -476,7 +476,8 @@ def draw_world(ctx, scene, t, dur, style, gt):
     u = t / dur; p = p0 + (p1 - p0) * (ease(u) * 0.3 + u * 0.7)
     world(ctx, m, p, t, gt)
     if p1 - p0 > 0.01: clock(ctx, m, p)
-    if scene.get("title"): title(ctx, scene["title"], t, y=scene.get("title_y", 360))
+    # first scene of the video: the hook title is already there on frame 0 (thumbnail + clean loop)
+    if scene.get("title"): title(ctx, scene["title"], t + (0.8 if abs(gt - t) < 1e-6 else 0.0), y=scene.get("title_y", 360))
     captions(ctx, scene.get("caption", []), t)
     note(ctx, m)
 

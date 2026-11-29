@@ -94,19 +94,19 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "dig",
       "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "laugh",
       "x": 560,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "cheer",
+      "action": "dig",
       "x": 800,
       "dir": -1
      }
@@ -123,19 +123,19 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "kitchen_morning",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "teen",
-      "action": "dance",
+      "action": "cook",
       "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "dance",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -174,7 +174,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "living_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -195,7 +195,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -211,7 +211,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "train_station",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -228,7 +228,7 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -242,7 +242,7 @@
      },
      {
       "who": "mom",
-      "action": "jump",
+      "action": "wave",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -258,25 +258,25 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "mom",
-      "action": "dance",
+      "action": "dig",
       "x": 300,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "laugh",
+      "action": "wave",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "dig",
       "x": 800,
       "dir": -1
      }

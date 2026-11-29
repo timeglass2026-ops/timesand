@@ -88,7 +88,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "forest_trail",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -120,13 +120,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "point",
       "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -143,25 +143,21 @@
    },
    {
     "type": "cine",
-    "set": "park_sunset",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "walk_in",
+      "action": "hug",
       "x": 400,
-      "dir": -1,
-      "from": 1230,
-      "to": 400
+      "dir": -1
      },
      {
       "who": "dad",
-      "action": "walk_in",
+      "action": "wave",
       "x": 680,
-      "dir": -1,
-      "from": 1230,
-      "to": 680
+      "dir": -1
      }
     ],
     "narration": "They laughed all the way home.",
@@ -192,7 +188,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -213,7 +209,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "street_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -231,7 +227,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "lake_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -245,11 +241,9 @@
      },
      {
       "who": "grandma",
-      "action": "walk_in",
+      "action": "wave",
       "x": 680,
       "dir": -1,
-      "from": 1230,
-      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -263,13 +257,13 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "mountain_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "point",
       "x": 300,
       "dir": 1
      },
@@ -281,11 +275,9 @@
      },
      {
       "who": "child",
-      "action": "run",
+      "action": "kite",
       "x": 0,
-      "dir": 1,
-      "from": -150,
-      "to": 1230
+      "dir": 1
      }
     ],
     "narration": "Three generations on one path. Grandma named every flower.",

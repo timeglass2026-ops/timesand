@@ -88,7 +88,7 @@
    },
    {
     "type": "cine",
-    "set": "beach_day",
+    "set": "lake_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -120,7 +120,7 @@
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "kite",
       "x": 400,
       "dir": 1
      },
@@ -149,13 +149,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "cook",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -188,7 +188,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "cinema_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -209,7 +209,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -225,7 +225,7 @@
    },
    {
     "type": "cine",
-    "set": "beach_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -239,7 +239,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "wave",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -255,13 +255,13 @@
    },
    {
     "type": "cine",
-    "set": "beach_day",
+    "set": "campfire_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "guitar",
       "x": 400,
       "dir": 1
      },

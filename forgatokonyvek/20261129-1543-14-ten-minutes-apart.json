@@ -94,7 +94,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "campfire_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -120,7 +120,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -132,7 +132,7 @@
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "clap",
       "x": 560,
       "dir": 1
      },
@@ -155,13 +155,13 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "point",
       "x": 400,
       "dir": 1
      },
@@ -202,7 +202,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -223,7 +223,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "train_station",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -239,7 +239,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "mountain_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -271,7 +271,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "winter_snow",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -293,7 +293,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }

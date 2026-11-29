@@ -88,7 +88,7 @@
    },
    {
     "type": "cine",
-    "set": "park_sunset",
+    "set": "wedding_garden",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -150,19 +150,19 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "teen",
-      "action": "jump",
+      "action": "point",
       "x": 420,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "clap",
       "x": 700,
       "dir": -1
      }
@@ -179,7 +179,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -232,7 +232,7 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -246,7 +246,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "wave",
       "x": 700,
       "dir": -1,
       "glass": [
@@ -262,7 +262,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "fairground_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [

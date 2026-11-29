@@ -94,7 +94,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "park_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -116,19 +116,19 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "campfire_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "dance",
+      "action": "guitar",
       "x": 400,
       "dir": 1
      },
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "clap",
       "x": 680,
       "dir": -1
      }
@@ -145,19 +145,19 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "playground_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "jump",
       "x": 400,
       "dir": 1
      },
      {
       "who": "dad",
-      "action": "jump",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -174,7 +174,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -233,7 +233,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -265,13 +265,13 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "fairground_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "dance",
+      "action": "laugh",
       "x": 300,
       "dir": 1
      },

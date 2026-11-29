@@ -123,19 +123,19 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "teen",
-      "action": "cheer",
+      "action": "point",
       "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "clap",
       "x": 680,
       "dir": -1
      }
@@ -152,7 +152,7 @@
    },
    {
     "type": "cine",
-    "set": "beach_day",
+    "set": "playground_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -206,7 +206,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "bedroom_dawn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -238,7 +238,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "forest_trail",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -252,7 +252,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 700,
       "dir": -1,
       "glass": [
@@ -268,7 +268,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "stadium_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [

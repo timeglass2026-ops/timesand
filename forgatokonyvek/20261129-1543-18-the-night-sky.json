@@ -94,7 +94,7 @@
    },
    {
     "type": "cine",
-    "set": "beach_sunset",
+    "set": "playground_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -120,19 +120,19 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "library_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "read",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "point",
       "x": 680,
       "dir": -1
      }
@@ -149,7 +149,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "orchard_autumn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -161,13 +161,13 @@
      },
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "dig",
       "x": 560,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }
@@ -184,7 +184,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -221,7 +221,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "train_station",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -237,7 +237,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -251,7 +251,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "wave",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -267,19 +267,19 @@
    },
    {
     "type": "cine",
-    "set": "beach_sunset",
+    "set": "beach_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "kite",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "jump",
       "x": 680,
       "dir": -1
      }

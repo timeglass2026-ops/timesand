@@ -29,6 +29,32 @@ after a money video the next three are time videos. `pipeline/napi.py` `mix_orde
 refill the stock, write first whichever of the three kinds (long / short / comparison) has the fewest scripts, and
 keep each kind at 5+ scripts.
 
+**TRENDS (owner asked 2026-11-29 23:20: copy what the most-viewed Shorts do, in OUR style, own art only):**
+- Frame 0 is the thumbnail and the loop point: the hook text is on screen from the very first frame (the engine
+  does this for `"hook": true` lines at 0.0). The hook is a SPECIFIC NUMBER ("40 BIRTHDAY TEXTS. 0 VISITS."), a
+  contrast ("HE EARNED MORE. HE ENDED WITH LESS.") or a social comparison ("THE AVERAGE PARENT: 3 MINUTES A DAY").
+  Never a vague mood line.
+- Open on a relatable moment the viewer is living right now (scrolling the phone in the dark, laptop on a Saturday).
+- One idea per video, under 60 s; summaries 10-16 s (they get replayed).
+- Titles carry the number or the contrast (e.g. "$73 a month = $89,058", "18 summers. That's all you get.").
+- Loop: the last line answers or echoes the hook so a replay feels like the start of the same story.
+- The key number is circled by a hand-drawn marker in result and calculation cards (engine does it; `"circle": false`
+  on a result scene turns it off). Keep the number big and alone.
+- Same grandpa, same voice, same slogan in every video: consistency builds the channel.
+
+**VARIETY (owner, 2026-11-29 23:26, ALWAYS): "every video must have different events and a different place; until now
+the same thing happened in the same place."** Every story is its own little world:
+- Every BACK THEN scene in its own place, at least 2 of the newer places (winter_snow, harbour_sunset, forest_trail,
+  farm_day, market_day, orchard_autumn, wedding_garden, fairground_night, train_station, library_day, birthday_party,
+  classroom_day, workshop_evening, dinner_table, cinema_night, roadside_sunset, rooftop_night, stadium_night ...), and
+  never 4+ of the same back-then places as another story in stock or in the last 10 queue items.
+- Real activities, not just laugh/jump/cheer: at least 5 different actions per video, 2+ of them activities (cook, dig,
+  fish, read, guitar, kite, paint, hug, wave, clap, bike, skate, blow_candles, sit_ground). Let the narration name the
+  activity that is on screen (baking bread -> kitchen_morning + cook; fishing with his father -> lake_day + fish).
+- Vary the TODAY places too (office_night, living_evening, train_station, cafe_evening, dinner_table with phones,
+  bedroom_dawn, street_night, rooftop_night, cinema_night) and the people (mom, dad, grandma, teen, child).
+- `pipeline/minoseg.py` checks all of this across the whole stock (variety: ...): fix every flag.
+
 Style (owner's FINAL concept, 2026-11-29 14:12, ALWAYS; `forgatokonyvek/regi-koncepcio/` holds old-concept stories:
 never use them as models and never move them back): **Grandpa tells his grandchild how it was BACK THEN, when he was
 young: lots of real, quality time with Grandma, his mother, his family and his friends (football in the park, dinners,

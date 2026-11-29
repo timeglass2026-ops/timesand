@@ -94,7 +94,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "workshop_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -108,7 +108,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -118,19 +118,19 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "garden_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "dig",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -147,13 +147,13 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "wedding_garden",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "dance",
       "x": 400,
       "dir": 1
      },
@@ -169,7 +169,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "bedroom_dawn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -212,7 +212,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -228,7 +228,7 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "fairground_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -242,7 +242,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "dance",
       "x": 680,
       "dir": -1,
       "glass": [
@@ -258,13 +258,13 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "classroom_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "point",
       "x": 400,
       "dir": 1
      },

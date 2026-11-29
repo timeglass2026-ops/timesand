@@ -96,13 +96,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "cook",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 660,
       "dir": -1
      }
@@ -125,13 +125,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "dance",
+      "action": "dig",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "laugh",
       "x": 660,
       "dir": -1
      }
@@ -141,7 +141,7 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "train_station",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -155,7 +155,7 @@
      },
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "wave",
       "x": 360,
       "dir": 1
      }
@@ -209,7 +209,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "street_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -225,7 +225,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -241,7 +241,7 @@
      },
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "wave",
       "x": 700,
       "dir": -1,
       "glass": [
@@ -257,7 +257,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "orchard_autumn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -269,13 +269,13 @@
      },
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "dig",
       "x": 560,
       "dir": -1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 800,
       "dir": -1
      }

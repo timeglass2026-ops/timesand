@@ -94,19 +94,19 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "fish",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "wave",
       "x": 680,
       "dir": -1
      }
@@ -116,19 +116,19 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "library_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "read",
       "x": 400,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "laugh",
+      "action": "point",
       "x": 680,
       "dir": -1
      }
@@ -145,19 +145,19 @@
    },
    {
     "type": "cine",
-    "set": "school_stage",
+    "set": "classroom_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "child",
-      "action": "cheer",
+      "action": "point",
       "x": 400,
       "dir": 1
      },
      {
       "who": "grandma",
-      "action": "jump",
+      "action": "read",
       "x": 680,
       "dir": -1
      }
@@ -183,7 +183,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -204,7 +204,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "cafe_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -220,7 +220,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "winter_snow",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -252,13 +252,13 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "beach_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "kite",
       "x": 400,
       "dir": 1
      },

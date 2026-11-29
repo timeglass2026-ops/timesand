@@ -94,13 +94,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "cook",
       "x": 380,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "laugh",
       "x": 680,
       "dir": -1
      }
@@ -117,34 +117,30 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "lake_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "teen",
-      "action": "laugh",
+      "action": "fish",
       "x": 360,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "throw",
+      "action": "laugh",
       "x": 640,
       "dir": -1
      },
      {
       "who": "teen",
-      "action": "catch",
+      "action": "fish",
       "x": 880,
       "dir": -1
      }
     ],
     "narration": "He ate it on the grass, with friends. Laughing.",
-    "toss": [
-     1,
-     2
-    ],
     "era": "then",
     "bubbles": [
      {
@@ -156,19 +152,19 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "dig",
       "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "dance",
+      "action": "wave",
       "x": 680,
       "dir": -1
      }
@@ -206,7 +202,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "city_dusk",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -222,7 +218,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -238,7 +234,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "orchard_autumn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -252,7 +248,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "dig",
       "x": 700,
       "dir": -1,
       "glass": [
@@ -268,7 +264,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "winter_snow",
     "duration": 2.5,
     "cam": "auto",
     "actors": [

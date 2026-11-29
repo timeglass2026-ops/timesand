@@ -88,25 +88,21 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "library_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "walk_in",
+      "action": "read",
       "x": 400,
-      "dir": -1,
-      "from": 1230,
-      "to": 400
+      "dir": -1
      },
      {
       "who": "teen",
-      "action": "run",
+      "action": "point",
       "x": 0,
-      "dir": 1,
-      "from": -150,
-      "to": 400
+      "dir": 1
      }
     ],
     "narration": "When Grandpa was young, Wednesday meant chess with Tom.",
@@ -114,7 +110,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -126,7 +122,7 @@
      },
      {
       "who": "teen",
-      "action": "laugh",
+      "action": "clap",
       "x": 680,
       "dir": -1
      }
@@ -143,7 +139,7 @@
    },
    {
     "type": "cine",
-    "set": "park_sunset",
+    "set": "winter_snow",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -157,7 +153,7 @@
      },
      {
       "who": "dad",
-      "action": "cheer",
+      "action": "wave",
       "x": 680,
       "dir": -1
      }
@@ -204,7 +200,7 @@
    },
    {
     "type": "cine",
-    "set": "city_dusk",
+    "set": "rooftop_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -220,7 +216,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "lake_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -234,11 +230,9 @@
      },
      {
       "who": "teen",
-      "action": "walk_in",
+      "action": "wave",
       "x": 680,
       "dir": -1,
-      "from": 1230,
-      "to": 680,
       "glass": [
        0.3,
        0.9
@@ -252,19 +246,19 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "campfire_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "laugh",
+      "action": "guitar",
       "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "clap",
       "x": 680,
       "dir": -1
      }
