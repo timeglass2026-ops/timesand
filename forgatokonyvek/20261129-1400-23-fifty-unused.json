@@ -1,0 +1,315 @@
+{
+ "title": "Paying for a life he never used",
+ "caption": "Grandpa paid only for what he really used.",
+ "hashtags": [
+  "whatif",
+  "money",
+  "saving",
+  "subscriptions",
+  "time"
+ ],
+ "script": {
+  "title": "Paying for a life he never used",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.2,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Fifty dollars a month. For things he never opens.",
+    "hook": true,
+    "lines": [
+     {
+      "text": "$50 A MONTH.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*FOR NOTHING.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "era": "today"
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Lily bought an app. Grandpa told her about back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if you paid only for the life you live?",
+    "lines": [
+     {
+      "text": "WHAT IF YOU PAID",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*ONLY FOR YOUR LIFE?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "dance",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "action": "dance",
+      "x": 660,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, dancing with Grandma cost nothing.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1200
+     },
+     {
+      "who": "teen",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -380,
+      "to": 980
+     }
+    ],
+    "narration": "Football with friends was free. Every single evening.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "jump",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "What he saved went to a jar. Then to bonds.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_phone",
+      "x": 480,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Today, Lily's mom pays for a gym. Never goes.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1
+     }
+    ],
+    "narration": "Five apps, three streams. She works late to pay.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "bedroom_dawn",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "stand",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Too tired to use any of them.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "cheer",
+      "x": 400,
+      "dir": 1,
+      "tag": "1ST: BILLS",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Mom put one date in the calendar: check bills.",
+    "turn": true,
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "mom",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -350,
+      "to": 1000
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1200
+     }
+    ],
+    "narration": "She cancelled four. And went running with Lily.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Lily understood: plan your money, and you plan your time.",
+    "calc": {
+     "text": [
+      "$50 A MONTH",
+      "*UNUSED SUBSCRIPTIONS*"
+     ],
+     "prefix": "$",
+     "to": 600,
+     "suffix": "",
+     "note": "A YEAR, JUST SAVED"
+    }
+   }
+  ]
+ }
+}

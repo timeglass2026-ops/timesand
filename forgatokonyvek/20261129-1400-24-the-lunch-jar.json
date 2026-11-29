@@ -1,0 +1,321 @@
+{
+ "title": "The jar that bought a house",
+ "caption": "Grandpa's mother packed lunch and kept the coins in a jar.",
+ "hashtags": [
+  "whatif",
+  "money",
+  "saving",
+  "bonds",
+  "time"
+ ],
+ "script": {
+  "title": "The jar that bought a house",
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.0,
+    "cam": "zoom_in",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 480,
+      "dir": 1,
+      "glass": [
+       0.3,
+       0.1
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Ten dollars a day. Eaten alone at a desk.",
+    "hook": true,
+    "lines": [
+     {
+      "text": "$10 A DAY.",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*EATEN AT THE DESK.*",
+      "at": 0.0,
+      "size": 70
+     }
+    ],
+    "lines_y": 330,
+    "era": "today"
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Sam ordered lunch online. Grandpa told him how it was back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if your lunch could buy a house?",
+    "lines": [
+     {
+      "text": "WHAT IF LUNCH",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*COULD BUY A HOUSE?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "kitchen_morning",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "jump",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his mother packed his lunch.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "teen",
+      "action": "laugh",
+      "x": 360,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "throw",
+      "x": 640,
+      "dir": -1
+     },
+     {
+      "who": "teen",
+      "action": "catch",
+      "x": 880,
+      "dir": -1
+     }
+    ],
+    "narration": "He ate it on the grass, with friends. Laughing.",
+    "toss": [
+     1,
+     2
+    ],
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "HA HA!",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "garden_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandma",
+      "action": "cheer",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "action": "dance",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "The coins went in a jar. Every year, a bond.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "ONE MORE!",
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 420,
+      "dir": 1,
+      "glass": [
+       0.6,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "Today, Sam's dad orders lunch to his desk. Every day.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "city_rain",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "No friends, no sun. Just one more meeting.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 480,
+      "dir": 1
+     }
+    ],
+    "narration": "\"No money left,\" he sighs. Again.",
+    "era": "today"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 420,
+      "dir": 1,
+      "tag": "12PM: PARK",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.8
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad put it in the calendar: lunch outside, packed.",
+    "turn": true,
+    "era": "then"
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -350,
+      "to": 1000
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 0,
+      "dir": 1,
+      "from": -150,
+      "to": 1200
+     }
+    ],
+    "narration": "Now Sam brings lunch to Dad. They race back.",
+    "era": "then",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HA HA!",
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Sam understood: Grandpa's house started with a planned lunch.",
+    "calc": {
+     "text": [
+      "$10 A DAY",
+      "*ON TAKEOUT LUNCH*"
+     ],
+     "prefix": "$",
+     "to": 3650,
+     "suffix": "",
+     "note": "A YEAR, JUST SAVED"
+    }
+   }
+  ]
+ }
+}
