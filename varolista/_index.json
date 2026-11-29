@@ -1,9 +1,7 @@
 {
  "stock": 36,
- "checked": "2026-11-29T17:24:50",
- "platforms": [
-  "youtube"
- ],
+ "checked": "2026-11-29T18:11:30",
+ "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -38,11 +36,12 @@
     "investing",
     "time"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-10-v1.mp4",
-   "video_sha": "e2fd2b73c0773f3cbabd2b1cc2ddd2e5d5e42a9e",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-10-v2.mp4",
+   "video_sha": "c3f3741d7cef7207954f060446312e1d371d2ece",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T17:01:37",
-   "updated": "2026-11-29T17:01:50",
+   "updated": "2026-11-29T18:11:30",
    "duration": 44.3
   },
   {
@@ -57,11 +56,12 @@
     "family",
     "time"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-11-v1.mp4",
-   "video_sha": "285149cf4df34f207bd79a97ccaec51ec0773a12",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v2.mp4",
+   "video_sha": "1813530361c91e32cb9176c7b82348637e48a27a",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T17:04:58",
-   "updated": "2026-11-29T17:05:09",
+   "updated": "2026-11-29T18:11:30",
    "duration": 46.5
   },
   {
@@ -76,12 +76,12 @@
     "family",
     "shorts"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-10-v1.mp4",
-   "video_sha": "9bd56aaa84fa39539f76890330088badcd3afb3c",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-12-v2.mp4",
+   "video_sha": "b4e4806bf063378d642d6a831712bbefc706aaf0",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T17:06:50",
-   "updated": "2026-11-29T17:06:50",
+   "updated": "2026-11-29T18:11:30",
    "duration": 12.0
   },
   {
@@ -96,12 +96,12 @@
     "worklifebalance",
     "kidsdrawing"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v1.mp4",
-   "video_sha": "d7f604278c3896bb59aa9c07b4236cb908a8e4bc",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-13-v2.mp4",
+   "video_sha": "347256fa8b91d9dfd33851b7ae8605b3ec20f5c5",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T17:06:50",
-   "updated": "2026-11-29T17:06:50",
+   "updated": "2026-11-29T18:11:30",
    "duration": 46.9
   },
   {
@@ -116,12 +116,12 @@
     "retirement",
     "habits"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-12-v1.mp4",
-   "video_sha": "40024f8c997a16af34f80f73d831f35ca44d2024",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-14-v2.mp4",
+   "video_sha": "1c9f3235715ab37ab319435e9531dddff76264da",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T17:06:50",
-   "updated": "2026-11-29T17:06:51",
+   "updated": "2026-11-29T18:11:30",
    "duration": 48.7
   },
   {
@@ -157,12 +157,12 @@
     "math",
     "shorts"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-16-v1.mp4",
-   "video_sha": "e676a3d8cada03ef8828becd16cd095093bf3d1d",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-16-v2.mp4",
+   "video_sha": "106a1c417af1a870aa8c3f15ae3adbcda2f5e769",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T17:09:04",
-   "updated": "2026-11-29T17:09:04",
+   "updated": "2026-11-29T18:11:30",
    "duration": 12.0
   },
   {
@@ -219,12 +219,12 @@
     "saving",
     "timeglass"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-4-v1.mp4",
-   "video_sha": "3a61387aca7fb2371706f0b8b59626a67d5c0a73",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-4-v2.mp4",
+   "video_sha": "869c1448d1187ac53d97f393bcd165ae85a9b445",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T16:46:12",
-   "updated": "2026-11-29T16:46:12",
+   "updated": "2026-11-29T18:11:30",
    "duration": 26.4
   },
   {
@@ -239,12 +239,12 @@
     "time",
     "timeglass"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-5-v1.mp4",
-   "video_sha": "4e144b5f411058a398c736ba87cfb3ca59d5bba6",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-5-v2.mp4",
+   "video_sha": "a21a66693087caec670e9847e8410f57149df1dd",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T16:46:12",
-   "updated": "2026-11-29T16:46:12",
+   "updated": "2026-11-29T18:11:30",
    "duration": 21.6
   },
   {
@@ -259,12 +259,12 @@
     "life",
     "timeglass"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-6-v1.mp4",
-   "video_sha": "42ccf7c4bde6ece9918e148e716cfb39247788b4",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-6-v2.mp4",
+   "video_sha": "5b0a0d00e9c4b705f8e7bf32138533f23d9831d6",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T16:46:12",
-   "updated": "2026-11-29T16:46:12",
+   "updated": "2026-11-29T18:11:30",
    "duration": 26.4
   },
   {
@@ -321,12 +321,12 @@
     "sunday",
     "grateful"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v1.mp4",
-   "video_sha": "e48d005877b5bd779d2b9b07d8a95bdf74f1f2c8",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v2.mp4",
+   "video_sha": "fe15ffdb73678d39ec33c4b971d39311d6a036ac",
+   "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
    "created": "2026-11-29T16:56:59",
-   "updated": "2026-11-29T16:56:59",
+   "updated": "2026-11-29T18:11:30",
    "duration": 49.3
   }
  ]

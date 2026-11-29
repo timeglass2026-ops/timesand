@@ -96,7 +96,7 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "cook",
       "x": 400,
       "dir": 1
      },
@@ -119,19 +119,19 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "cheer",
+      "action": "point",
       "x": 420,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "clap",
       "x": 700,
       "dir": -1
      }
@@ -141,7 +141,7 @@
    },
    {
     "type": "cine",
-    "set": "beach_day",
+    "set": "harbour_sunset",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -174,7 +174,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "street_night",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -213,7 +213,7 @@
    },
    {
     "type": "cine",
-    "set": "living_evening",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -229,7 +229,7 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -243,7 +243,7 @@
      },
      {
       "who": "grandpa",
-      "action": "stand_cane",
+      "action": "wave",
       "x": 700,
       "dir": -1,
       "glass": [
@@ -259,7 +259,7 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -271,7 +271,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "clap",
       "x": 700,
       "dir": -1
      }
@@ -307,10 +307,11 @@
  },
  "duration": 44.3,
  "key": "2026-11-29-10",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-11-29T17:01:37",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-10-v1.mp4",
- "video_sha": "e2fd2b73c0773f3cbabd2b1cc2ddd2e5d5e42a9e",
- "updated": "2026-11-29T17:01:50"
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-10-v2.mp4",
+ "video_sha": "c3f3741d7cef7207954f060446312e1d371d2ece",
+ "updated": "2026-11-29T18:11:30",
+ "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang."
 }

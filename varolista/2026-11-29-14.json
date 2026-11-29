@@ -90,19 +90,19 @@
    },
    {
     "type": "cine",
-    "set": "park_day",
+    "set": "market_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "teen",
-      "action": "cheer",
+      "action": "point",
       "x": 400,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "jump",
+      "action": "clap",
       "x": 700,
       "dir": -1
      }
@@ -119,7 +119,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "orchard_autumn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -131,7 +131,7 @@
      },
      {
       "who": "teen",
-      "action": "laugh",
+      "action": "dig",
       "x": 700,
       "dir": -1
      }
@@ -148,29 +148,25 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "lake_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "teen",
-      "action": "throw",
+      "action": "fish",
       "x": 330,
       "dir": 1
      },
      {
       "who": "teen",
-      "action": "catch",
+      "action": "laugh",
       "x": 760,
       "dir": -1
      }
     ],
     "narration": "Two hundred, every month. Then he lived on the rest.",
-    "era": "then",
-    "toss": [
-     0,
-     1
-    ]
+    "era": "then"
    },
    {
     "type": "cine",
@@ -227,7 +223,7 @@
    },
    {
     "type": "cine",
-    "set": "living_day",
+    "set": "farm_day",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -241,7 +237,7 @@
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "wave",
       "x": 700,
       "dir": -1,
       "glass": [
@@ -263,13 +259,13 @@
     "actors": [
      {
       "who": "mom",
-      "action": "laugh",
+      "action": "jump",
       "x": 380,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 700,
       "dir": -1
      }
@@ -286,7 +282,7 @@
    },
    {
     "type": "cine",
-    "set": "beach_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -298,11 +294,9 @@
      },
      {
       "who": "child",
-      "action": "run",
+      "action": "clap",
       "x": 0,
-      "dir": 1,
-      "from": -150,
-      "to": 1230
+      "dir": 1
      }
     ],
     "narration": "Grandpa retired early. Grateful to that first paycheck.",
@@ -328,12 +322,12 @@
   ]
  },
  "key": "2026-11-29-14",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-11-29T17:06:50",
- "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
- "video_sha": "40024f8c997a16af34f80f73d831f35ca44d2024",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-12-v1.mp4",
+ "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
+ "video_sha": "1c9f3235715ab37ab319435e9531dddff76264da",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-14-v2.mp4",
  "duration": 48.7,
- "updated": "2026-11-29T17:06:51"
+ "updated": "2026-11-29T18:11:30"
 }

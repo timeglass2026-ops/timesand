@@ -96,13 +96,13 @@
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "cook",
       "x": 380,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "jump",
+      "action": "laugh",
       "x": 700,
       "dir": -1
      }
@@ -119,29 +119,25 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "wedding_garden",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "dad",
-      "action": "throw",
+      "action": "laugh",
       "x": 330,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "catch",
+      "action": "clap",
       "x": 760,
       "dir": -1
      }
     ],
     "narration": "The whole family came. Uncles, cousins, the dog.",
-    "era": "then",
-    "toss": [
-     0,
-     1
-    ]
+    "era": "then"
    },
    {
     "type": "cine",
@@ -190,7 +186,7 @@
    },
    {
     "type": "cine",
-    "set": "city_rain",
+    "set": "living_evening",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -211,7 +207,7 @@
    },
    {
     "type": "cine",
-    "set": "bedroom_dawn",
+    "set": "train_station",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -227,7 +223,7 @@
    },
    {
     "type": "cine",
-    "set": "kitchen_morning",
+    "set": "forest_trail",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
@@ -257,13 +253,13 @@
    },
    {
     "type": "cine",
-    "set": "cafe_evening",
+    "set": "orchard_autumn",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "laugh",
+      "action": "point",
       "x": 380,
       "dir": 1
      },
@@ -286,19 +282,19 @@
    },
    {
     "type": "cine",
-    "set": "garden_day",
+    "set": "dinner_table",
     "duration": 2.5,
     "cam": "auto",
     "actors": [
      {
       "who": "grandma",
-      "action": "cheer",
+      "action": "laugh",
       "x": 380,
       "dir": 1
      },
      {
       "who": "child",
-      "action": "dance",
+      "action": "hug",
       "x": 700,
       "dir": -1
      }
@@ -332,12 +328,12 @@
   ]
  },
  "key": "2026-11-29-9",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-11-29T16:56:59",
- "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
- "video_sha": "e48d005877b5bd779d2b9b07d8a95bdf74f1f2c8",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v1.mp4",
+ "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
+ "video_sha": "fe15ffdb73678d39ec33c4b971d39311d6a036ac",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v2.mp4",
  "duration": 49.3,
- "updated": "2026-11-29T16:56:59"
+ "updated": "2026-11-29T18:11:30"
 }
