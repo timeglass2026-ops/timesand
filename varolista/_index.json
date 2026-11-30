@@ -1,9 +1,7 @@
 {
  "stock": 32,
- "checked": "2026-11-30T15:28:26",
- "platforms": [
-  "youtube"
- ],
+ "checked": "2026-11-30T15:36:52",
+ "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -516,12 +514,12 @@
     "eveningroutine",
     "grandpastories"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v1.mp4",
-   "video_sha": "242a523a39d2856564e5ee0ffb01c13681c7a598",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v2.mp4",
+   "video_sha": "f6fd0d1ae1de8bc9100ec63e37bfd1d932fdce76",
+   "note": "Fekete figurák, Grandpa vezet",
    "created": "2026-11-30T15:21:44",
-   "updated": "2026-11-30T15:21:44",
+   "updated": "2026-11-30T15:36:52",
    "duration": 24.8
   }
  ]
