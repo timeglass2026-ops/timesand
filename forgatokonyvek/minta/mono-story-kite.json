@@ -22,7 +22,8 @@
    {
     "type": "mono",
     "hook": true,
-    "duration": 2.4,
+    "duration": 2.6,
+    "place": "living",
     "title": [
      "HE SAID",
      "*NEXT WEEKEND.*"
@@ -30,24 +31,26 @@
     "figures": [
      {
       "who": "pawn",
-      "x": 440,
+      "x": 470,
       "act": "phone",
-      "label": "DAD",
-      "spot": true
+      "label": "DAD"
      },
      {
       "who": "child",
-      "x": 720,
-      "act": "idle",
+      "from": 980,
+      "to": 740,
+      "move_at": 0.2,
+      "move_dur": 1.4,
       "spot": false
      }
     ],
     "cards": [
      {
       "icon": "kite",
-      "x": 820,
-      "y": 820,
-      "at": 0.0
+      "x": 850,
+      "y": 860,
+      "at": 0.9,
+      "badge": "x"
      }
     ],
     "narration": "He promised the kite. Next weekend."
@@ -55,10 +58,11 @@
    {
     "type": "mono",
     "duration": 3.4,
+    "place": "living",
     "figures": [
      {
       "who": "grandpa",
-      "x": 420,
+      "x": 440,
       "act": "point",
       "label": "GRANDPA",
       "hero": true,
@@ -66,16 +70,26 @@
      },
      {
       "who": "child",
-      "x": 700,
+      "x": 720,
       "act": "phone",
       "spot": false
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 600,
+      "y": 1100,
+      "at": 1.4,
+      "n": 3
      }
     ],
     "narration": "Mia waited. Grandpa told her how it was back then."
    },
    {
     "type": "mono",
-    "duration": 2.8,
+    "duration": 3.0,
     "title": [
      "WHAT IF NEXT WEEKEND",
      "*NEVER COMES?*"
@@ -83,139 +97,175 @@
     "cards": [
      {
       "icon": "calendar",
-      "x": 440,
-      "y": 800,
+      "x": 480,
+      "y": 1150,
       "at": 0.2,
       "badge": "x"
-     },
-     {
-      "icon": "clock",
-      "x": 700,
-      "y": 800,
-      "at": 0.4
      }
     ],
-    "narration": "What if next weekend never comes?"
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 760,
+      "y": 1050,
+      "r": 110,
+      "at": 0.3,
+      "dur": 2.6,
+      "speed": 9
+     }
+    ],
+    "say": "Weekends don't wait.",
+    "narration": "What if next weekend never comes?",
+    "place": "kitchen"
    },
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3.2,
+    "place": "park",
     "figures": [
      {
       "who": "pawn",
-      "x": 500,
-      "act": "cheer",
-      "label": "HIS DAD",
-      "spot": true
+      "from": 380,
+      "to": 600,
+      "move_at": 0.1,
+      "move_dur": 2.2,
+      "act": "run",
+      "label": "HIS DAD"
      },
      {
       "who": "child",
-      "x": 720,
-      "act": "cheer",
+      "from": 520,
+      "to": 760,
+      "move_at": 0.1,
+      "move_dur": 2.2,
+      "act": "run",
       "spot": false
      }
     ],
-    "cards": [
+    "fx": [
      {
-      "icon": "kite",
-      "x": 820,
-      "y": 620,
-      "at": 0.2
+      "kind": "kite",
+      "at": 0.3,
+      "x": 860,
+      "y": 640,
+      "hand": [
+       760,
+       1230
+      ]
      }
     ],
     "narration": "When Grandpa was young, his dad flew kites every Sunday."
    },
    {
     "type": "mono",
-    "duration": 2.8,
+    "duration": 3.0,
+    "place": "park",
     "figures": [
      {
       "who": "pawn",
-      "x": 480,
-      "act": "cheer",
-      "spot": true
+      "x": 520,
+      "act": "jump"
      },
      {
       "who": "child",
-      "x": 720,
+      "x": 740,
       "act": "cheer",
       "spot": false
      }
     ],
-    "cards": [
+    "fx": [
      {
-      "icon": "music",
-      "x": 420,
-      "y": 760,
-      "at": 0.2,
-      "badge": "check"
+      "kind": "kite",
+      "at": 0.0,
+      "x": 800,
+      "y": 600,
+      "hand": [
+       740,
+       1220
+      ]
      },
      {
+      "kind": "float",
       "icon": "heart",
-      "x": 700,
-      "y": 700,
-      "at": 0.4,
-      "badge": "check"
+      "x": 620,
+      "y": 1080,
+      "at": 0.5,
+      "n": 5
+     },
+     {
+      "kind": "burst",
+      "x": 800,
+      "y": 640,
+      "at": 1.6
      }
     ],
     "narration": "They laughed until the string snapped."
    },
    {
     "type": "mono",
-    "duration": 2.8,
+    "duration": 3.0,
+    "place": "office",
     "figures": [
      {
       "who": "pawn",
       "x": 560,
-      "act": "slump",
-      "label": "MIA'S DAD",
-      "spot": true
+      "act": "work",
+      "label": "MIA'S DAD"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 420,
+      "y": 760,
+      "r": 56,
+      "at": 0.0,
+      "dur": 3,
+      "speed": 14
      }
     ],
     "cards": [
      {
-      "icon": "briefcase",
-      "x": 420,
-      "y": 760,
-      "at": 0.2
-     },
-     {
       "icon": "phone",
-      "x": 700,
-      "y": 700,
-      "at": 0.4
+      "x": 880,
+      "y": 900,
+      "at": 0.8,
+      "badge": "x"
      }
     ],
     "narration": "Today, Mia's dad works through Saturdays."
    },
    {
     "type": "mono",
-    "duration": 2.8,
+    "duration": 3.0,
+    "place": "bedroom",
     "figures": [
      {
       "who": "child",
-      "x": 600,
-      "act": "slump",
-      "spot": true
+      "x": 460,
+      "act": "slump"
      }
     ],
     "cards": [
      {
       "icon": "kite",
-      "x": 780,
-      "y": 800,
-      "at": 0.2,
-      "badge": "x"
+      "x": 760,
+      "y": 1080,
+      "at": 0.4,
+      "badge": "x",
+      "dim": true
      }
     ],
+    "say": "That box hurt to see.",
     "narration": "The kite stays in its box."
    },
    {
     "type": "mono",
-    "duration": 3.4,
+    "duration": 3.6,
+    "place": "kitchen",
     "grid": {
      "y": 640,
-     "at": 0.3,
+     "at": 0.4,
      "rows": [
       {
        "label": "DAD'S NEW WEEK",
@@ -237,22 +287,77 @@
      {
       "who": "pawn",
       "x": 600,
-      "act": "idle",
-      "label": "DAD",
-      "spot": true
+      "act": "point",
+      "label": "DAD"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 850,
+      "y": 700,
+      "at": 1.5
      }
     ],
     "narration": "So Dad wrote it in the calendar: Saturday, kite."
    },
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3.4,
+    "place": "park",
     "figures": [
      {
       "who": "pawn",
-      "x": 480,
-      "act": "cheer",
+      "from": 360,
+      "to": 560,
+      "move_at": 0.0,
+      "move_dur": 1.6,
+      "act": "run",
       "label": "DAD",
+      "hero": true
+     },
+     {
+      "who": "child",
+      "from": 560,
+      "to": 780,
+      "move_at": 0.0,
+      "move_dur": 1.6,
+      "act": "run",
+      "spot": false
+     }
+    ],
+    "fx": [
+     {
+      "kind": "kite",
+      "at": 0.4,
+      "x": 820,
+      "y": 560,
+      "hand": [
+       780,
+       1230
+      ]
+     },
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 650,
+      "y": 1060,
+      "at": 1.6,
+      "n": 5
+     }
+    ],
+    "narration": "The wind was perfect. Mia screamed with joy."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 440,
+      "act": "idle",
+      "label": "GRANDPA",
       "hero": true,
       "spot": true
      },
@@ -263,52 +368,24 @@
       "spot": false
      }
     ],
-    "cards": [
-     {
-      "icon": "kite",
-      "x": 640,
-      "y": 560,
-      "at": 0.1
-     },
-     {
-      "icon": "heart",
-      "x": 860,
-      "y": 760,
-      "at": 0.5,
-      "badge": "check"
-     }
-    ],
-    "narration": "The wind was perfect. Mia screamed with joy."
-   },
-   {
-    "type": "mono",
-    "duration": 4.2,
-    "figures": [
-     {
-      "who": "grandpa",
-      "x": 420,
-      "act": "idle",
-      "label": "GRANDPA",
-      "hero": true,
-      "spot": true
-     },
-     {
-      "who": "child",
-      "x": 700,
-      "act": "cheer",
-      "spot": false
-     }
-    ],
     "counters": [
      {
       "label": "SATURDAYS UNTIL SHE'S 12",
       "to": 624,
       "x": 540,
-      "y": 520,
+      "y": 560,
       "at": 0.4,
       "dur": 2.0,
       "size": 150,
       "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 500,
+      "at": 2.3
      }
     ],
     "note": "12 YEARS X 52 WEEKS",
@@ -316,7 +393,8 @@
    },
    {
     "type": "mono",
-    "duration": 3.6,
+    "duration": 3.8,
+    "place": "park",
     "title": [
      "SOMEDAY IS NOT A DAY,",
      "*KIDDO.*"
@@ -325,7 +403,7 @@
     "figures": [
      {
       "who": "grandpa",
-      "x": 470,
+      "x": 440,
       "act": "idle",
       "label": "GRANDPA",
       "hero": true,
@@ -333,9 +411,21 @@
      },
      {
       "who": "child",
-      "x": 730,
+      "x": 720,
       "act": "cheer",
       "spot": false
+     }
+    ],
+    "fx": [
+     {
+      "kind": "kite",
+      "at": 0.0,
+      "x": 840,
+      "y": 700,
+      "hand": [
+       720,
+       1220
+      ]
      }
     ],
     "slogan": [

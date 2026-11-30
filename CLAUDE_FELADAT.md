@@ -182,6 +182,13 @@ frame 0) -> the bad choice (icons + a counter) -> the good choice (check icons +
 that makes the difference (week grid or calendar) -> the result in big numbers -> LAST scene: Grandpa (`who`
 grandpa, label GRANDPA, hero) with his line as `title` and the `slogan`. Numbers MUST add up. Money: `note`
 "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."; the investor/planner is always the hero. MONO STORIES (owner 2026-11-30 21:41: "show story videos in this style too"): the same look with Grandpa narrating: 8-14 mono scenes with `narration` (same story rules as long stories: hook, Grandpa tells it, What if, then/today, a calendar turn, the grandchild understood, one calculation as a gold counter in the last scene with Grandpa + slogan); put Grandpa in `figures` of scene 2 and the last scene. Model: `forgatokonyvek/minta/mono-story-kite.json`. Model:
+
+**MONO = A RICH EXPERIENCE (owner 2026-11-30 22:22: "many locations, many animated pictures, sound effects like a money sound, every sentence animated so you can SEE what happens, lots of action").**
+- Every scene gets a `"place"` (kitchen, office, park, living, street, bedroom, cafe, bank, playground, beach) that fits the sentence; use at least 3 different places per video (money: bank/street; work: office; family: living/kitchen/park; bedtime: bedroom). A chart scene may stay empty.
+- Every sentence is ACTED OUT, never just stated: people walk or run in (`"from": 1000, "to": 760, "move_at": 0, "move_dur": 1.3`, act "run" to run), wave, type at a laptop (act "work"), jump, cheer, check the phone; and things happen with `"fx"`: coins `rain` down or `fly` from a person to a shop/bank, a coin `stack` grows (investing) or `drain`s away (spending), hearts `float` up (love, family), a `burst` sparkles on the good choice, a `clock` spins (time passing), a `kite` flies. At most ONE scene in a video where nothing moves.
+- Sound effects are automatic from what is on screen (money counters ring the till, coins clink, cards pop, check = ding, x = buzz, chart rises, phone buzzes, birds in the park, the hook hits with a boom, the slogan chimes). Extra ones: `"sfx": [["cash", 1.2]]` (names in engine/sfx.py). Story videos get their sounds automatically too.
+- Keep figures and fx at x >= 330 (Grandpa the guide stands bottom-left).
+
 `forgatokonyvek/minta/mono-same-2-hours.json` (a model only: never copy it, invent new pairings).
 
 **SUMMARY videos (owner 2026-11-29 20:30): about 1 new item in 5.** 10-16 s, NO narrator, music only: ONE simple

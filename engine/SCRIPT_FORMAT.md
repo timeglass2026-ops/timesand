@@ -178,3 +178,13 @@ Example: `examples/ages-finn.json` (7 years, 35 s).
 pawn figures under spotlights, Poppins type in white + gold). No automatic host/end card: the last scene shows Grandpa
 (`figures: [{"who": "grandpa"}]`) with `title` + `slogan`. Fields are documented in the mono.py docstring; model
 script forgatokonyvek/minta/mono-same-2-hours.json. All comparison-type formats use the fixed "mono" type theme.
+
+
+### MONO: places, motion, fx, sound (2026-11-30 22:22)
+- `"place"`: kitchen | office | park | living | street | bedroom | cafe | bank | playground | beach (faint animated line-art behind the figures; dimmed when a grid/chart/counter is on screen).
+- figure motion: `"from": x0, "to": x1, "move_at": s, "move_dur": s` (walks; act "run" runs). New acts: run, jump, wave, work (laptop).
+- `"fx"`: list of `{"kind": "rain"|"fly"|"float"|"stack"|"drain"|"burst"|"clock"|"kite", "at": s, ...}`
+  rain {icon, n, dur, x0, x1} · fly {icon, from:[x,y], to:[x,y], n, gap, dur, arc} · float {icon, x, y, n} ·
+  stack/drain {x, y, n, dur} · burst {x, y} · clock {x, y, r, dur, speed} · kite {x, y, hand:[x,y]}.
+- `"push"`: slow camera push per scene (default 0.045).
+- Sound effects are added automatically (engine/sfx.py, `scene_sfx` in grandpa_engine.py); extra: `"sfx": [[name, time, gain]]`; whole video off: script `"sfx": false`.

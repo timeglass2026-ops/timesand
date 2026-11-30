@@ -241,6 +241,14 @@ def mono_problems(v):
         out.append("mono: the difference comes from a plan (a week grid or a planning caption)")
     total = sum(x.get("duration", 4) for x in sc)
     if not 16 <= total <= (55 if story else 36): out.append(f"mono: {total:.0f} s (want 16-{55 if story else 36})")
+    # owner 2026-11-30 22:22: many locations, every sentence acted out, lots of action (sounds are automatic)
+    places = {x.get("place") for x in sc if x.get("place")}
+    if len(places) < 3: out.append("mono: use at least 3 different \"place\" values (kitchen, office, park, living, street, bedroom, cafe, bank, playground, beach)")
+    if any(not x.get("place") for x in sc if not x.get("chart")): out.append("mono: every scene (except a chart scene) needs a \"place\"")
+    moving = lambda x: x.get("fx") or any(("from" in f and "to" in f) or f.get("act") in ("run", "jump", "wave", "work", "cheer", "walk", "phone")
+                                         for f in x.get("figures", []))
+    still = sum(1 for x in sc if not moving(x) and not x.get("chart") and not x.get("grid") and not x.get("counters"))
+    if still > 1: out.append(f"mono: {still} scenes where nothing moves: give each one action (figures walking/running in with from/to, act run/jump/wave/work, or an fx: rain, fly, float, stack, drain, burst, clock, kite)")
     return out
 
 

@@ -35,10 +35,13 @@
      },
      {
       "who": "pawn",
-      "x": 820,
       "act": "idle",
       "label": "PLANNER",
-      "hero": true
+      "hero": true,
+      "from": 1000,
+      "to": 820,
+      "move_at": 0.0,
+      "move_dur": 1.2
      }
     ],
     "counters": [
@@ -56,7 +59,8 @@
      }
     ],
     "say": "Two people. Same evening.",
-    "say_at": 0.0
+    "say_at": 0.0,
+    "place": "living"
    },
    {
     "type": "mono",
@@ -109,7 +113,19 @@
     ],
     "caption": "Every evening. *Gone.*",
     "caption_at": 1.6,
-    "say": "Watch where it goes."
+    "say": "Watch where it goes.",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 880,
+      "y": 1150,
+      "r": 70,
+      "at": 0.3,
+      "dur": 3.5,
+      "speed": 12
+     }
+    ],
+    "place": "living"
    },
    {
     "type": "mono",
@@ -174,7 +190,18 @@
     ],
     "caption": "Same hours. *Spent on them.*",
     "caption_at": 1.6,
-    "say": "Now look at this one."
+    "say": "Now look at this one.",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 700,
+      "y": 1080,
+      "at": 1.4,
+      "n": 5
+     }
+    ],
+    "place": "park"
    },
    {
     "type": "mono",
@@ -226,7 +253,16 @@
     ],
     "caption": "Evenings *blocked* in the calendar.",
     "caption_at": 2.2,
-    "say": "The secret? A plan."
+    "say": "The secret? A plan.",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 700,
+      "y": 1050,
+      "at": 2.4
+     }
+    ],
+    "place": "kitchen"
    },
    {
     "type": "mono",
@@ -278,7 +314,18 @@
     ],
     "caption": "*Same hours.* Different life.",
     "caption_at": 2.4,
-    "say": "Ten years later..."
+    "say": "Ten years later...",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 840,
+      "y": 1060,
+      "at": 2.0,
+      "n": 5
+     }
+    ],
+    "place": "living"
    },
    {
     "type": "mono",
@@ -307,7 +354,20 @@
      "THE EVENINGS ARE THE LIFE.",
      "*PLAN THEM.*"
     ],
-    "slogan_at": 1.4
+    "slogan_at": 1.4,
+    "fx": [
+     {
+      "kind": "kite",
+      "at": 0.2,
+      "x": 860,
+      "y": 720,
+      "hand": [
+       730,
+       1220
+      ]
+     }
+    ],
+    "place": "park"
    }
   ]
  }
