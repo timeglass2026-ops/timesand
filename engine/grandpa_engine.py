@@ -22,6 +22,7 @@ import paper as PAPER
 import allegory as ALLEG
 import ages as AGES
 import mono as MONOLOOK
+import sfx as SFX
 import stage as STAGE
 import metaphor as META
 import typo as TYPO
@@ -2359,6 +2360,33 @@ def prepare_3d(scenes, durs, seed, fps=FPS):
         out[k] = (dd, json.load(open(mp)))
     return out
 
+def scene_sfx(sc, d, first, money):
+    """sound effects for every scene (owner 2026-11-30 22:22: money sounds, effects, a rich experience)."""
+    if sc.get("type") in MONOLOOK.TYPES:
+        return MONOLOOK.sfx_events(sc, d, first)
+    j = json.dumps(sc)
+    ev = [(0.02, "boom", 0.5)] if sc.get("hook") else ([] if first else [(0.0, "swish", 0.18)])
+    if sc.get("type") == "end" or sc.get("slogan"):
+        ev.append((0.6, "chime", 0.36))
+    if sc.get("turn") or sc.get("tag"):
+        ev.append((float(sc.get("tag_at", 1.0)), "ding", 0.32))
+    if sc.get("phone") or sc.get("phone_at") is not None or '"phone"' in j:
+        ev.append((float(sc.get("phone_at", 0.6) or 0.6), "phone", 0.18))
+    if sc.get("phone_down"):
+        ev.append((float(sc.get("down_at", 0.5)), "pop", 0.22))
+    if sc.get("laugh"):
+        ev.append((float(sc.get("laugh_at", 1.0)), "sparkle", 0.22))
+    if sc.get("calc") or sc.get("glass_count") or '"to":' in j:
+        for i in range(14):
+            ev.append((0.5 + i * 0.09, "tick", 0.09))
+        ev.append((1.8, "cash" if ('"prefix": "$"' in j or money and "$" in j) else "ding", 0.36))
+    if sc.get("caption"):
+        ev.append((float(sc.get("caption_at", 0.8)), "pop", 0.12))
+    if any(w in j for w in ('"run"', '"jump"', '"dance"', '"walk"')):
+        ev.append((0.4, "step", 0.14))
+    return [(t, n, g) for t, n, g in ev if t < d]
+
+
 def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     validate(script)
     if script.get("race"):
@@ -2418,6 +2446,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         env = np.convolve(np.abs(voice_track) > 0.01, np.ones(SR // 4) / (SR // 4), "same")
         duck = 1 - 0.65 * np.clip(env * 3, 0, 1)
         mix = music * duck * 0.8 + voice_track * 0.95
+    if script.get("sfx", True):
+        fx_track = np.zeros_like(mix)
+        for k_, (st, d, sc) in enumerate(zip(starts, durs, scenes)):
+            for t_, name, g in scene_sfx(sc, d, k_ == 0, style.money):
+                SFX.play(fx_track, st + t_, name, g)
+        mix = mix + fx_track * (0.55 if voice_track is not None else 0.8)
     tmpd = tempfile.mkdtemp()
     wav = os.path.join(tmpd, "a.wav")
     write_wav(wav, mix)

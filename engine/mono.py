@@ -32,6 +32,7 @@ ACCENT = (1.0, 0.80, 0.38)           # the one warm accent, same in every video
 DISPLAY = "Poppins Black"
 LABEL = "Poppins"
 TYPES = ("mono",)
+ACTS = ("idle", "cheer", "slump", "walk", "phone", "point", "run", "jump", "wave", "work")
 ICONS = ("phone", "cup", "shirt", "plant", "house", "calendar", "clock", "coin", "briefcase", "heart", "book", "tv",
          "game", "ball", "cart", "gift", "plane", "chart", "fork", "car", "bed", "music", "gear", "piggy", "kite")
 
@@ -168,9 +169,13 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
     bob = math.sin(gt * 2.2 + x) * 3 * k
     col = (0.42, 0.42, 0.44) if dim else WHITE
     slump = 1.0 if act == "slump" else 0.0
-    cheer = 1.0 if act == "cheer" else 0.0
+    cheer = 1.0 if act in ("cheer", "jump") else 0.0
     hop = abs(math.sin(gt * 5.5)) * 16 * k if act == "cheer" else 0.0
     walk = math.sin(gt * 7) * 5 if act == "walk" else 0.0
+    if act == "jump":
+        hop = abs(math.sin(gt * 4.2)) * 46 * k
+    if act == "run":
+        walk = math.sin(gt * 15) * 7; hop = abs(math.sin(gt * 15)) * 12 * k
     hx = x + walk
     hy = FLOOR - 205 * k - bob - hop + slump * 26 * k
     # dashed ring on the floor
@@ -195,6 +200,14 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
         for sgn in (-1, 1):
             lines.append((lambda c, sg=sgn: (c.move_to(hx + sg * 34 * k, hy + 78 * k),
                                              c.line_to(hx + sg * 72 * k, hy - 10 * k - abs(math.sin(gt * 5.5)) * 10 * k)), 15 * k))
+    if act == "wave":                        # one arm up, waving
+        ang = math.sin(gt * 9) * 0.45
+        lines.append((lambda c: (c.move_to(hx + 32 * k, hy + 80 * k),
+                                 c.line_to(hx + 70 * k + math.sin(ang) * 40 * k, hy - 20 * k - math.cos(ang) * 30 * k)), 14 * k))
+    if act == "work":                        # arms forward to a glowing laptop, typing
+        ty = math.sin(gt * 22) * 3 * k
+        lines.append((lambda c: (c.move_to(hx + 26 * k, hy + 82 * k), c.line_to(hx + 74 * k, hy + 118 * k + ty)), 13 * k))
+        lines.append((lambda c: (c.move_to(hx - 10 * k, hy + 86 * k), c.line_to(hx + 62 * k, hy + 124 * k - ty)), 13 * k))
     if act == "point":                       # Grandpa explains: arm out towards the scene
         sw = math.sin(gt * 2.4) * 6 * k
         lines.append((lambda c: (c.move_to(hx + 30 * k, hy + 80 * k), c.line_to(hx + 70 * k, hy + 60 * k + sw),
@@ -239,6 +252,13 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
         ctx.save(); ctx.set_source_rgba(0.75, 0.75, 0.78, 0.55 * a * rim); ctx.set_line_width(2.2 * k); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
         ctx.new_path(); ctx.move_to(gx - 40 * k, hy - 3 * k); ctx.line_to(gx + 62 * k, hy - 1 * k); ctx.stroke()
         ctx.restore()
+    if act == "work":
+        lx, ly = hx + 70 * k, hy + 128 * k
+        glow_stroke(ctx, lambda c: (c.move_to(lx - 40 * k, ly), c.line_to(lx + 60 * k, ly), c.line_to(lx + 74 * k, ly - 62 * k)), a * 0.9, 3.2 * k)
+        g = cairo.RadialGradient(lx + 50 * k, ly - 40 * k, 2, lx + 50 * k, ly - 40 * k, 110 * k)
+        fl = 0.8 + 0.2 * math.sin(gt * 13)
+        g.add_color_stop_rgba(0, 0.7, 0.85, 1, 0.30 * a * fl); g.add_color_stop_rgba(1, 0.7, 0.85, 1, 0)
+        ctx.set_source(g); ctx.arc(lx + 50 * k, ly - 40 * k, 110 * k, 0, 2 * math.pi); ctx.fill()
     if act == "phone":
         px, py = hx + 30 * k, hy + 66 * k
         ctx.save(); rrect(ctx, px - 13 * k, py - 22 * k, 26 * k, 40 * k, 5 * k)
@@ -567,13 +587,352 @@ def say_bubble(ctx, txt, x, y, a):
     ctx.restore()
 
 
+# ---------------------------------------------------------------- places (owner 2026-11-30 22:22: many locations)
+PLACES = ("kitchen", "office", "park", "living", "street", "bedroom", "cafe", "bank", "playground", "beach")
+LINE = (0.80, 0.80, 0.84)
+
+
+def _ln(ctx, pts, a, lw=3.0, col=LINE, close=False):
+    def P(c):
+        c.move_to(*pts[0])
+        for q in pts[1:]:
+            c.line_to(*q)
+        if close:
+            c.close_path()
+    glow_stroke(ctx, P, a, lw, col)
+
+
+def _box(ctx, x, y, w, h, a, lw=3.0, r=6):
+    glow_stroke(ctx, lambda c: rrect(c, x, y, w, h, r), a, lw, LINE)
+
+
+def _circ(ctx, x, y, r, a, lw=3.0, col=LINE):
+    glow_stroke(ctx, lambda c: (c.new_sub_path(), c.arc(x, y, r, 0, 2 * math.pi)), a, lw, col)
+
+
+def _clock(ctx, x, y, r, a, gt, speed=1.0):
+    _circ(ctx, x, y, r, a)
+    for i in range(12):
+        an = i * math.pi / 6
+        _ln(ctx, [(x + math.cos(an) * r * 0.8, y + math.sin(an) * r * 0.8), (x + math.cos(an) * r * 0.9, y + math.sin(an) * r * 0.9)], a * 0.7, 2)
+    m = gt * speed * 2 * math.pi / 6; h = m / 12
+    _ln(ctx, [(x, y), (x + math.sin(m) * r * 0.75, y - math.cos(m) * r * 0.75)], a, 3)
+    _ln(ctx, [(x, y), (x + math.sin(h) * r * 0.5, y - math.cos(h) * r * 0.5)], a, 4)
+
+
+def _window(ctx, x, y, w, h, a):
+    _box(ctx, x, y, w, h, a); _ln(ctx, [(x + w / 2, y), (x + w / 2, y + h)], a, 2.4); _ln(ctx, [(x, y + h / 2), (x + w, y + h / 2)], a, 2.4)
+
+
+def _steam(ctx, x, y, a, gt):
+    for i in range(3):
+        ph = (gt * 0.7 + i / 3) % 1
+        yy = y - ph * 90; aa = a * math.sin(ph * math.pi) * 0.8
+        _ln(ctx, [(x - 14 + i * 14 + math.sin(gt * 3 + i) * 6, yy), (x - 8 + i * 14 + math.sin(gt * 3 + i + 1) * 8, yy - 26)], aa, 2.4)
+
+
+def _lamp(ctx, x, y, a, gt):          # hanging lamp with a warm glow cone
+    _ln(ctx, [(x, 0), (x, y)], a * 0.8, 2)
+    _ln(ctx, [(x - 60, y + 50), (x - 26, y), (x + 26, y), (x + 60, y + 50)], a, 3, close=True)
+    g = cairo.RadialGradient(x, y + 60, 4, x, y + 60, 260)
+    g.add_color_stop_rgba(0, 1, 0.86, 0.55, 0.16 * a); g.add_color_stop_rgba(1, 1, 0.86, 0.55, 0)
+    ctx.set_source(g); ctx.arc(x, y + 60, 260, 0, 2 * math.pi); ctx.fill()
+
+
+def place(ctx, name, a, gt):
+    """faint line-art location behind the figures: the stage turns into a real place."""
+    if not name or a <= 0:
+        return
+    a *= 0.42
+    F = FLOOR
+    if name == "kitchen":
+        _window(ctx, 640, 690, 260, 230, a)
+        _lamp(ctx, 540, 600, a, gt)
+        _ln(ctx, [(380, F - 200), (800, F - 200)], a, 3.4)                 # table
+        _ln(ctx, [(410, F - 200), (420, F)], a); _ln(ctx, [(770, F - 200), (760, F)], a)
+        _box(ctx, 690, F - 250, 44, 50, a, 2.6, 4); _steam(ctx, 712, F - 262, a * 2, gt)
+        _clock(ctx, 300, 760, 54, a, gt, 0.6)
+        for i in range(3):                                                  # shelf with jars
+            _box(ctx, 840 + i * 52, 1000, 38, 56, a * 0.8, 2.4, 6)
+        _ln(ctx, [(820, 1058), (1010, 1058)], a, 3)
+    elif name == "office":
+        for i in range(3):                                                  # ceiling lights
+            _ln(ctx, [(220 + i * 300, 610), (380 + i * 300, 610)], a * (0.8 + 0.2 * math.sin(gt * 9 + i)), 5)
+        _box(ctx, 690, F - 330, 230, 150, a, 3, 8)                          # monitor
+        fl = 0.5 + 0.5 * math.sin(gt * 2.3)
+        for j in range(4):
+            _ln(ctx, [(715, F - 300 + j * 28), (715 + 60 + 110 * ((j * 37 + int(gt * 3)) % 5) / 5, F - 300 + j * 28)], a * (0.6 + 0.3 * fl), 2.2)
+        _ln(ctx, [(805, F - 180), (805, F - 150)], a, 3)
+        _ln(ctx, [(640, F - 150), (1000, F - 150)], a, 3.4)                 # desk
+        _ln(ctx, [(660, F - 150), (660, F)], a); _ln(ctx, [(980, F - 150), (980, F)], a)
+        _clock(ctx, 420, 760, 56, a, gt, 3.0)
+        for i in range(6):                                                  # stacked papers
+            _ln(ctx, [(880, F - 158 - i * 9), (960, F - 158 - i * 9)], a * 0.8, 2)
+    elif name == "park":
+        _circ(ctx, 860, 700, 70, a, 3, ACCENT)                              # sun
+        for i in range(2):                                                  # drifting clouds
+            cx = (300 + i * 420 + gt * 18) % 1300 - 110; cy = 720 + i * 70
+            glow_stroke(ctx, lambda c, cx=cx, cy=cy: (c.new_sub_path(), c.arc(cx, cy, 34, math.pi, 0), c.arc(cx + 50, cy - 14, 44, math.pi, 0),
+                                                      c.arc(cx + 104, cy, 32, math.pi, 0), c.close_path()), a * 0.8, 2.6, LINE)
+        tx = 890; sw = math.sin(gt * 1.3) * 6                              # tree
+        _ln(ctx, [(tx - 18, F), (tx - 12, F - 260), (tx + 12, F - 260), (tx + 18, F)], a, 3)
+        glow_stroke(ctx, lambda c: (c.new_sub_path(), c.arc(tx + sw, F - 340, 100, 0, 2 * math.pi), c.new_sub_path(),
+                                    c.arc(tx - 80 + sw, F - 290, 66, 0, 2 * math.pi), c.new_sub_path(), c.arc(tx + 80 + sw, F - 290, 66, 0, 2 * math.pi)), a, 3, LINE)
+        _ln(ctx, [(420, F - 110), (660, F - 110)], a, 3.4); _ln(ctx, [(420, F - 170), (660, F - 170)], a, 3)   # bench
+        _ln(ctx, [(440, F - 110), (440, F)], a); _ln(ctx, [(640, F - 110), (640, F)], a)
+        for i in range(3):                                                  # birds
+            bx = (gt * 90 + i * 140) % 1300 - 100; by = 860 + i * 30 + math.sin(gt * 3 + i) * 10; fl = math.sin(gt * 12 + i) * 10
+            _ln(ctx, [(bx - 16, by - fl), (bx, by), (bx + 16, by - fl)], a, 2.4)
+    elif name == "living":
+        _ln(ctx, [(380, F - 60), (380, F - 200), (420, F - 200), (420, F - 130), (740, F - 130), (740, F - 200), (780, F - 200), (780, F - 60)], a, 3.4)
+        _ln(ctx, [(370, F - 60), (790, F - 60)], a, 3.4); _ln(ctx, [(400, F - 60), (400, F)], a); _ln(ctx, [(760, F - 60), (760, F)], a)
+        _ln(ctx, [(420, F - 200), (440, F - 290), (720, F - 290), (740, F - 200)], a, 3)
+        _box(ctx, 610, 720, 320, 200, a, 3, 10)                             # tv
+        fl = 0.55 + 0.45 * math.sin(gt * 7) * math.sin(gt * 3.1)
+        ctx.save(); rrect(ctx, 620, 730, 300, 180, 8); ctx.set_source_rgba(0.6, 0.78, 1, 0.07 * a * 2 * fl); ctx.fill(); ctx.restore()
+        _ln(ctx, [(900, F), (900, F - 330)], a, 3); _ln(ctx, [(850, F - 330), (950, F - 330), (930, F - 400), (870, F - 400)], a, 3, close=True)
+        _box(ctx, 300, 740, 120, 150, a * 0.8, 2.6, 4); _box(ctx, 318, 758, 84, 114, a * 0.5, 2, 4)
+    elif name == "street":
+        xs = [(300, 330, 460), (480, 250, 600), (650, 380, 400), (840, 200, 520)]
+        for bx, bw, bh in xs:
+            _box(ctx, bx, F - bh, bw - 20, bh, a, 3, 4)
+            for r in range(int(bh / 90)):
+                for cc in range(int((bw - 40) / 60)):
+                    on = ((r * 7 + cc * 3 + bx) % 5) != 0 and math.sin(gt * 0.8 + r + cc + bx) > -0.7
+                    if on:
+                        ctx.save(); ctx.rectangle(bx + 18 + cc * 60, F - bh + 24 + r * 90, 28, 38)
+                        ctx.set_source_rgba(1, 0.86, 0.55, 0.22 * a); ctx.fill(); ctx.restore()
+        cx = (gt * 260) % 1700 - 300                                         # car passing behind
+        _ln(ctx, [(cx, F - 20), (cx, F - 60), (cx + 40, F - 100), (cx + 150, F - 100), (cx + 190, F - 60), (cx + 210, F - 60), (cx + 210, F - 20)], a * 1.2, 3, close=True)
+        _circ(ctx, cx + 45, F - 18, 18, a * 1.2); _circ(ctx, cx + 170, F - 18, 18, a * 1.2)
+    elif name == "bedroom":
+        _window(ctx, 380, 690, 240, 260, a)
+        _circ(ctx, 560, 750, 30, a, 3, ACCENT)
+        for i in range(5):
+            tw_ = 0.4 + 0.6 * abs(math.sin(gt * 2 + i * 1.7))
+            _circ(ctx, 410 + i * 40, 800 + (i % 2) * 70, 3, a * tw_, 2)
+        _ln(ctx, [(560, F - 90), (1000, F - 90), (1000, F - 250)], a, 3.4); _ln(ctx, [(560, F - 90), (560, F - 180)], a, 3.4)
+        _box(ctx, 590, F - 150, 140, 60, a, 3, 20)                          # pillow
+        _ln(ctx, [(580, F - 90), (580, F)], a); _ln(ctx, [(990, F - 90), (990, F)], a)
+    elif name == "cafe":
+        for i in range(3):
+            _lamp(ctx, 380 + i * 250, 640 + (i % 2) * 40, a * 0.9, gt)
+        _ln(ctx, [(330, F - 200), (1000, F - 200)], a, 3.4); _ln(ctx, [(330, F - 200), (330, F)], a, 3)
+        for i in range(4):
+            _box(ctx, 370 + i * 150, F - 250, 44, 50, a, 2.6, 4)
+        _steam(ctx, 392, F - 262, a * 2, gt); _steam(ctx, 692, F - 262, a * 2, gt + 0.5)
+    elif name == "bank":
+        _ln(ctx, [(330, 860), (680, 680), (1030, 860), (330, 860)], a, 3.4)
+        _ln(ctx, [(330, 890), (1030, 890)], a, 3)
+        for i in range(5):
+            x0 = 380 + i * 150
+            _ln(ctx, [(x0, 900), (x0, F - 40)], a, 3); _ln(ctx, [(x0 + 50, 900), (x0 + 50, F - 40)], a, 3)
+        _ln(ctx, [(330, F - 30), (1030, F - 30)], a, 3.4)
+        _circ(ctx, 680, 790, 34, a, 3, ACCENT)
+    elif name == "playground":
+        sw = math.sin(gt * 2.2) * 0.45                                       # a swing that swings
+        _ln(ctx, [(600, F), (650, 820), (900, 820), (950, F)], a, 3.4)
+        for d in (-22, 22):
+            _ln(ctx, [(775 + d, 820), (775 + d + math.sin(sw) * 330, 820 + math.cos(sw) * 330)], a, 2.4)
+        sx, sy = 775 + math.sin(sw) * 330, 820 + math.cos(sw) * 330
+        _ln(ctx, [(sx - 40, sy), (sx + 40, sy)], a, 4)
+        _ln(ctx, [(330, F), (330, F - 300), (390, F - 300), (560, F)], a, 3)   # slide
+        _ln(ctx, [(330, F - 300), (330, F - 340)], a, 3)
+    elif name == "beach":
+        _ln(ctx, [(0, 1080), (W, 1080)], a, 2.6)
+        _circ(ctx, 700, 1040, 90, a, 3, ACCENT)
+        ctx.save(); ctx.rectangle(0, 1081, W, 300); ctx.set_source_rgba(*BG, 1); ctx.fill(); ctx.restore()
+        _ln(ctx, [(0, 1080), (W, 1080)], a, 2.6)
+        for r in range(4):
+            yy = 1130 + r * 55; ph = gt * (1.2 + r * 0.3)
+            pts = [(x, yy + math.sin(x / 70 + ph) * 6) for x in range(330, W + 20, 30)]
+            _ln(ctx, pts, a * (0.9 - r * 0.15), 2.4)
+        _ln(ctx, [(940, F), (930, F - 200), (910, F - 380)], a, 3.4)        # palm
+        for an in (-2.6, -2.0, -1.2, -0.5):
+            sw = math.sin(gt * 1.5) * 0.08
+            _ln(ctx, [(910, F - 380), (910 + math.cos(an + sw) * 130, F - 380 + math.sin(an + sw) * 60 + 50)], a, 3)
+
+
+# ---------------------------------------------------------------- fx: things that move and happen
+FX = ("rain", "fly", "float", "stack", "burst", "clock", "drain", "kite")
+
+
+def fx(ctx, e, t, gt):
+    k = e.get("kind"); at = e.get("at", 0.4); ic = e.get("icon", "coin")
+    col = ACCENT if (ic == "coin" or e.get("gold")) else WHITE
+    if k == "rain":                       # icons fall across the stage
+        n = e.get("n", 14); d = e.get("dur", 1.8); x0, x1 = e.get("x0", 340), e.get("x1", 1010)
+        for i in range(n):
+            st = at + d * i / n; p = (t - st) / 0.9
+            if p <= 0:
+                continue
+            x = x0 + (x1 - x0) * ((i * 0.618) % 1)
+            y = 560 + min(1.0, p) ** 2 * (FLOOR - 600)
+            land = clamp((p - 1) / 0.5)
+            icon(ctx, ic, x, y - 30, 0.7, (1 - land * 0.7) * min(1, p * 4), col)
+    elif k == "fly":                      # a stream of icons from one point to another
+        n = e.get("n", 6); gap = e.get("gap", 0.14); d = e.get("dur", 0.7)
+        (fx0, fy0), (tx, ty) = e.get("from", (300, 900)), e.get("to", (800, 900))
+        for i in range(n):
+            p = (t - at - i * gap) / d
+            if p <= 0 or p >= 1.15:
+                continue
+            q = ease(min(1, p))
+            x = fx0 + (tx - fx0) * q; y = fy0 + (ty - fy0) * q - math.sin(q * math.pi) * e.get("arc", 160)
+            icon(ctx, ic, x, y, 0.62, min(1, p * 5) * (1 - clamp((p - 1) / 0.15)), col)
+    elif k == "float":                    # hearts (or anything) rising and fading
+        n = e.get("n", 5); x, y = e.get("x", 700), e.get("y", 1100)
+        for i in range(n):
+            p = (t - at - i * 0.28) / 1.6
+            if 0 < p < 1:
+                icon(ctx, ic, x + math.sin(p * 6 + i) * 40 + (i - n / 2) * 26, y - p * 360, 0.6 + 0.3 * p, math.sin(p * math.pi), ACCENT if ic == "heart" else col)
+    elif k == "stack":                    # coins pile up into a growing column
+        n = e.get("n", 10); d = e.get("dur", 1.6); x = e.get("x", 760); y = e.get("y", FLOOR - 10)
+        for i in range(n):
+            p = (t - at - d * i / n) / 0.25
+            if p <= 0:
+                continue
+            yy = y - i * 22 - (1 - ease(min(1, p))) * 120
+            glow_stroke(ctx, lambda c, yy=yy: (c.new_sub_path(), c.save(), c.translate(x, yy), c.scale(1, 0.32), c.arc(0, 0, 48, 0, 2 * math.pi), c.restore()),
+                        min(1, p * 2), 3, ACCENT)
+    elif k == "drain":                    # the opposite: a pile shrinks away
+        n = e.get("n", 10); d = e.get("dur", 1.6); x = e.get("x", 760); y = e.get("y", FLOOR - 10)
+        for i in range(n):
+            p = (t - at - d * (n - 1 - i) / n) / 0.3
+            a_ = 1 - clamp(p)
+            if a_ <= 0:
+                continue
+            yy = y - i * 22 - clamp(p) * 60
+            glow_stroke(ctx, lambda c, yy=yy: (c.new_sub_path(), c.save(), c.translate(x, yy), c.scale(1, 0.32), c.arc(0, 0, 48, 0, 2 * math.pi), c.restore()),
+                        a_, 3, (0.55, 0.55, 0.58))
+    elif k == "burst":                    # a sparkle when something good happens
+        p = (t - at) / 0.7
+        if 0 < p < 1:
+            x, y = e.get("x", 540), e.get("y", 900)
+            for i in range(12):
+                an = i * math.pi / 6
+                r0, r1 = 40 + p * 90, 70 + p * 150
+                _ln(ctx, [(x + math.cos(an) * r0, y + math.sin(an) * r0), (x + math.cos(an) * r1, y + math.sin(an) * r1)], 1 - p, 3, ACCENT)
+    elif k == "kite":                     # a kite dancing on the wind, string down to a hand
+        a_ = ease((t - at) / 0.5)
+        if a_ > 0:
+            hx, hy = e.get("hand", (720, FLOOR - 170))
+            rise = ease((t - at) / 1.4)
+            kx = e.get("x", 820) + math.sin(gt * 1.7) * 40; ky = hy - rise * (hy - e.get("y", 640)) + math.sin(gt * 2.3) * 26
+            tl = math.sin(gt * 2.0) * 0.25
+            ctx.save(); ctx.translate(kx, ky); ctx.rotate(tl)
+            glow_stroke(ctx, lambda c: (c.move_to(0, -70), c.line_to(48, 0), c.line_to(0, 90), c.line_to(-48, 0), c.close_path(),
+                                        c.move_to(0, -70), c.line_to(0, 90), c.move_to(-48, 0), c.line_to(48, 0)), a_, 3.4, ACCENT)
+            for i in range(4):
+                bx = math.sin(gt * 4 + i) * 16; by = 90 + 34 * (i + 1)
+                glow_stroke(ctx, lambda c, bx=bx, by=by: (c.move_to(bx - 10, by - 6), c.line_to(bx + 10, by + 6), c.move_to(bx + 10, by - 6), c.line_to(bx - 10, by + 6)), a_, 2.4, ACCENT)
+            ctx.restore()
+            glow_stroke(ctx, lambda c: (c.move_to(hx, hy), c.curve_to(hx + 60, hy - 200, kx - 40, ky + 260, kx, ky + 40)), a_ * 0.7, 1.6, WHITE)
+    elif k == "clock":                    # time flying by: hands spin
+        a_ = ease((t - at) / 0.3)
+        if a_ > 0:
+            _clock(ctx, e.get("x", 540), e.get("y", 900), e.get("r", 90), a_ * 2.2, (t - at) * e.get("speed", 6.0), 1.0)
+
+
+# ---------------------------------------------------------------- sound effects (engine/sfx.py)
+def sfx_events(scene, dur, first=False):
+    """(time, name, gain) for one mono scene: every visible event gets its sound."""
+    ev = []
+    if scene.get("hook"):
+        ev.append((0.02, "boom", 0.55))
+    elif not first:
+        ev.append((0.0, "swish", 0.22))
+    if scene.get("place") in ("park", "beach", "playground"):
+        ev.append((0.25, "birds", 0.13))
+    if scene.get("place") == "street":
+        ev.append((0.4, "whoosh", 0.12))
+    for c in scene.get("cards", []):
+        at = c.get("at", 0.3)
+        ev.append((at + 0.05, "pop", 0.30))
+        if c.get("badge") == "check":
+            ev.append((at + 0.40, "ding", 0.34))
+        elif c.get("badge") == "x":
+            ev.append((at + 0.40, "buzz", 0.30))
+    for c in scene.get("counters", []):
+        at = c.get("at", 0.3); d = c.get("dur", 1.4); n = int(d * 0.8 / 0.09)
+        for i in range(n):
+            ev.append((at + i * 0.09, "tick", 0.10 * (1 - i / max(1, n)) + 0.04))
+        money = c.get("prefix") == "$" or "$" in str(c.get("suffix", ""))
+        ev.append((at + d * 0.85, "cash" if money else ("ding" if c.get("accent") else "pop"), 0.42 if money else 0.28))
+    if scene.get("chart"):
+        ch = scene["chart"]; ev.append((ch.get("at", 0.3), "rise", 0.2))
+        if ch.get("prefix") == "$":
+            ev.append((ch.get("at", 0.3) + ch.get("dur", 2.6), "cash", 0.38))
+    g = scene.get("grid")
+    if g:
+        for r, row in enumerate(g.get("rows", [])):
+            for i in range(7):
+                if (row.get("fill") or [0] * 7)[i]:
+                    ev.append((g.get("at", 0.3) + r * 0.35 + 0.1 + i * 0.08, "tick", 0.16))
+    for e in scene.get("fx", []):
+        k = e.get("kind"); at = e.get("at", 0.4); coin = e.get("icon", "coin") == "coin"
+        if k == "rain":
+            n = e.get("n", 14); d = e.get("dur", 1.8)
+            for i in range(0, n, 2):
+                ev.append((at + d * i / n + 0.9, "coin" if coin else "pop", 0.16))
+        elif k == "fly":
+            for i in range(e.get("n", 6)):
+                ev.append((at + i * e.get("gap", 0.14) + e.get("dur", 0.7), "coin" if coin else "pop", 0.18))
+        elif k == "float":
+            ev.append((at, "heart" if e.get("icon") == "heart" else "sparkle", 0.35))
+        elif k == "stack":
+            n = e.get("n", 10)
+            for i in range(n):
+                ev.append((at + e.get("dur", 1.6) * i / n + 0.2, "coin", 0.14))
+        elif k == "drain":
+            ev.append((at, "whoosh", 0.22))
+        elif k == "kite":
+            ev.append((at, "whoosh", 0.20))
+        elif k == "burst":
+            ev.append((at, "sparkle", 0.36))
+        elif k == "clock":
+            for i in range(int(e.get("dur", 2.0) / 0.5)):
+                ev.append((at + i * 0.5, "tick", 0.16))
+    for f in scene.get("figures", []):
+        at = f.get("at", 0.0); act = f.get("act", "idle")
+        if act == "phone":
+            ev.append((at + 0.3, "phone", 0.26))
+        elif act == "work":
+            ev.append((at + 0.2, "typing", 0.22))
+        elif act in ("cheer", "jump"):
+            ev.append((at + 0.3, "sparkle", 0.24))
+        if "to" in f and "from" in f:
+            ev.append((f.get("move_at", at), "step", 0.22))
+    if scene.get("say"):
+        ev.append((scene.get("say_at", 0.3), "pop", 0.14))
+    if scene.get("slogan"):
+        ev.append((scene.get("slogan_at", 1.2), "chime", 0.40))
+    for s in scene.get("sfx", []):
+        ev.append((float(s[1]) if len(s) > 1 else 0.2, s[0], float(s[2]) if len(s) > 2 else 0.35))
+    return [(t, n, g_) for t, n, g_ in ev if t < dur]
+
+
+
+def fig_x(f, t):
+    """a figure can walk/run across the stage: from -> to."""
+    if "from" in f and "to" in f:
+        mt = f.get("move_at", f.get("at", 0.0)); md = f.get("move_dur", 1.6)
+        return f["from"] + (f["to"] - f["from"]) * ease((t - mt) / md), (mt <= t <= mt + md)
+    return f.get("x", 540), False
+
+
 def draw(ctx, scene, t, dur, style, gt):
     ctx.set_source_surface(background()); ctx.paint()
     fade_in = 1.0 if scene.get("hook") else ease(t / 0.35)
     figs = scene.get("figures", [])
+    # slow camera push on every scene: the picture never stands still (owner 22:22: "sok cselekvés")
+    z = 1.0 + scene.get("push", 0.045) * ease(t / max(1.0, dur))
+    ctx.save(); ctx.translate(W / 2, FLOOR - 300); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 300))
+    busy = scene.get("grid") or scene.get("chart") or scene.get("counters")
+    place(ctx, scene.get("place"), fade_in * (0.5 if busy else 1.0), gt)
     for f in figs:
         if f.get("spot", True):
-            spotlight(ctx, f.get("x", 540), ease((t - f.get("at", 0)) / 0.4) * (0.45 if f.get("dim") else 1.0) * fade_in)
+            spotlight(ctx, fig_x(f, t)[0], ease((t - f.get("at", 0)) / 0.4) * (0.45 if f.get("dim") else 1.0) * fade_in)
     floor_line(ctx, fade_in)
     g = scene.get("grid")
     if g:
@@ -583,11 +942,21 @@ def draw(ctx, scene, t, dur, style, gt):
         chart(ctx, ch, t, gt)
     for c in scene.get("cards", []):
         card(ctx, c, t, gt)
+    for e in scene.get("fx", []):
+        if e.get("kind") != "float":
+            fx(ctx, e, t, gt)
     for f in figs:
         fa = ease((t - f.get("at", 0)) / 0.4) * fade_in
-        pawn(ctx, f.get("x", 540), f.get("scale", 1.3), fa, f.get("who", "pawn"), f.get("act", "idle"), gt, f.get("dim", False))
+        x, moving = fig_x(f, t)
+        act = f.get("act", "idle")
+        if moving and act not in ("run",):
+            act = "walk"
+        pawn(ctx, x, f.get("scale", 1.3), fa, f.get("who", "pawn"), act, gt, f.get("dim", False))
         if f.get("label"):
-            label(ctx, f["label"], f.get("x", 540), FLOOR + 70, 28, fa, ACCENT if f.get("hero") else SOFT)
+            label(ctx, f["label"], x, FLOOR + 70, 28, fa, ACCENT if f.get("hero") else SOFT)
+    for e in scene.get("fx", []):
+        if e.get("kind") == "float":
+            fx(ctx, e, t, gt)
     # owner 2026-11-30 21:27: Grandpa is the wise guide in EVERY scene: he stands in the corner and explains
     if scene.get("guide", True) and not any(f.get("who") == "grandpa" for f in figs):
         ga = 1.0 if scene.get("hook") else ease(t / 0.35)
@@ -596,6 +965,7 @@ def draw(ctx, scene, t, dur, style, gt):
         label(ctx, "GRANDPA", 140, FLOOR + 70, 24, ga, ACCENT)
         if scene.get("say"):
             say_bubble(ctx, scene["say"], 40, FLOOR - 345, ease((t - scene.get("say_at", 0.3)) / 0.35) * ga)
+    ctx.restore()
     for c in scene.get("counters", []):
         counter(ctx, c, t)
     if scene.get("title"):
@@ -627,10 +997,19 @@ def validate(script, errs):
         p = "scene %d: " % k
         for f in s.get("figures", []):
             if f.get("who", "pawn") not in ("pawn", "grandpa", "child"): errs.append(p + "mono figure who: pawn, grandpa, child")
-            if f.get("act", "idle") not in ("idle", "cheer", "slump", "walk", "phone", "point"): errs.append(p + "mono figure act")
+            if f.get("act", "idle") not in ACTS: errs.append(p + "mono figure act")
             if len(f.get("label", "")) > 18: errs.append(p + "mono label max 18 chars")
             if s.get("guide", True) and f.get("who") != "grandpa" and f.get("x", 540) < 330: errs.append(p + "mono figures x >= 300 (Grandpa the guide stands bottom-left)")
         if len(s.get("say", "")) > 60: errs.append(p + "say max 60 chars")
+        if s.get("place") and s["place"] not in PLACES: errs.append(p + "mono place, one of " + ", ".join(PLACES))
+        for e in s.get("fx", []):
+            if e.get("kind") not in FX: errs.append(p + "mono fx kind, one of " + ", ".join(FX))
+            if e.get("icon", "coin") not in ICONS: errs.append(p + "mono fx icon, one of " + ", ".join(ICONS))
+        for f in s.get("figures", []):
+            if s.get("guide", True) and f.get("who") != "grandpa" and min(f.get("from", 540), f.get("to", 540)) < 330: errs.append(p + "mono walking figure must stay at x >= 330")
+        for x in s.get("sfx", []):
+            import sfx as _S
+            if x[0] not in _S.NAMES: errs.append(p + "sfx name, one of " + ", ".join(_S.NAMES))
         for c in s.get("cards", []):
             if c.get("icon") not in ICONS: errs.append(p + "mono icon, one of " + ", ".join(ICONS))
         for c in s.get("counters", []):
