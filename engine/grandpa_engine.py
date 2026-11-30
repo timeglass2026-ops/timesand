@@ -1362,7 +1362,7 @@ def draw_cine_stage(ctx, scene, t, dur, style, gt, idx):
     """TimeGlass stage look: dark minimal set, glossy mirror floor, glowing pose-animated figures"""
     seed = getattr(style, "seed", 0)
     fb = is_football(scene)
-    PAPER.Z = 1.16                      # stage look: a bit smaller, so the whole action reads like the references
+    PAPER.Z = scene.get("figz", 1.16)   # stage look: a bit smaller, so the whole action reads like the references
     acts = scene.get("actors", [])
     xs = [a.get("x", default_x(i, len(acts))) for i, a in enumerate(acts)] or [W / 2]
     fx = (sum(xs) / len(xs) - W / 2) * PAPER.Z + W / 2
@@ -1892,7 +1892,7 @@ def tell_stage(ctx, t, dur, style, gt, talk=0.0, look=1.0, phone=0.0, cam="zoom_
     """owner 2026-11-30: Grandpa's rocking-chair scenes in the SAME stage look as every other scene: glowing black
     figures, mirror floor, light rays, his own cosy story room (window onto the sunset valley, fireplace).
     Returns the screen positions of Grandpa's and the grandchild's heads."""
-    sc = {"type": "cine", "set": "story_room", "era": "then", "cam": cam,
+    sc = {"type": "cine", "set": "story_room", "era": "then", "cam": cam, "figz": 1.32,
           "actors": [{"who": "grandpa", "action": "rock", "x": 400, "dir": 1, "talk": talk},
                      {"who": child_who, "action": "sit_ground", "x": child_x, "dir": -1, "look": look, "phone": phone}]}
     style.last_heads = []
@@ -2496,6 +2496,9 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     a0 = 1 if script.get("narrator") else 0
     a1 = len(durs) - (1 if script.get("end_card", True) else 0)
     return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1],
+                timeline=[dict(type=sc.get("type", "room"), set=sc.get("set", ""), dur=round(float(d), 2),
+                               words=len(str(sc.get("narration") or "").split()), hook=bool(sc.get("hook")),
+                               turn=bool(sc.get("turn")), era=sc.get("era", "")) for sc, d in zip(scenes, durs)],
                 end_card=durs[-1] if script.get("end_card", True) else 0.0)
 
 if __name__ == "__main__":

@@ -27,6 +27,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
       IG_USER_ID: ${{ vars.IG_USER_ID }}
@@ -42,6 +43,9 @@ jobs:
       - name: Gombnyomások és esedékes közzétételek
         id: feldolgoz
         run: python pipeline/napi.py feldolgoz
+      - name: Elemző (nézési adatok, 6 óránként egyszer)
+        continue-on-error: true
+        run: python pipeline/elemzo.py
       # csak akkor telepít és gyárt, ha módosított változat vár
       - name: Python
         if: steps.feldolgoz.outputs.need_render == 'true'
@@ -80,7 +84,7 @@ jobs:
         run: |
           git config user.name "nagypapa-bot"
           git config user.email "nagypapa-bot@users.noreply.github.com"
-          git add varolista/ tortenetek/ forgatokonyvek/ || true
+          git add varolista/ tortenetek/ forgatokonyvek/ elemzes/ || true
           git commit -m "Nagypapa állapot $(date +%F\ %H:%M)" || exit 0
           for i in 1 2 3 4 5; do
             if git pull --rebase -X theirs && git push; then exit 0; fi

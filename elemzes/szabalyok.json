@@ -1,0 +1,19 @@
+{
+ "updated": "2026-11-30 14:59 UTC",
+ "based_on": 0,
+ "min_views": 300,
+ "kind_weights": {
+  "long": 0.4,
+  "short": 0.25,
+  "compare": 0.25,
+  "ages": 0.1
+ },
+ "max_seconds": {},
+ "cut_scene_types": [],
+ "hook_rule": "",
+ "favour_topics": [],
+ "avoid_topics": [],
+ "notes": [
+  "Még kevés adat: 0 videó érte el a 300 megtekintést. Addig az alap arányok maradnak."
+ ]
+}

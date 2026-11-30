@@ -376,8 +376,25 @@ def glow_figure(ctx, P, f, c, dark=True):
         ctx.set_source_rgb(*body)
         ctx.move_to(hx - R * 1.05 * d, hy - R * 0.25); ctx.curve_to(hx - R * 0.9 * d, hy - R * 1.35, hx + R * 0.9 * d, hy - R * 1.35, hx + R * 1.0 * d, hy - R * 0.45)
         ctx.line_to(hx + R * 1.55 * d, hy - R * 0.3); ctx.line_to(hx + R * 0.9 * d, hy - R * 0.15); ctx.close_path(); _rimfill(ctx, body, rim)
-        ctx.move_to(hx + R * 0.95 * d, hy + R * 0.05); ctx.curve_to(hx + R * 1.1 * d, hy + R * 0.9, hx + R * 0.3 * d, hy + R * 1.45, hx - R * 0.1 * d, hy + R * 0.85)
+        # full, rounded grandpa beard (owner 2026-11-30: "legyen szakálla"): from the cheek down well below the chin,
+        # pushed forward, with a moustache and a proper nose, so it reads clearly in silhouette
+        X = lambda u: hx + R * u * d
+        ctx.move_to(X(0.08), hy + R * 0.22)
+        ctx.curve_to(X(-0.08), hy + R * 0.95, X(0.12), hy + R * 1.62, X(0.55), hy + R * 1.70)
+        ctx.curve_to(X(0.98), hy + R * 1.72, X(1.30), hy + R * 1.22, X(1.22), hy + R * 0.62)
+        ctx.curve_to(X(1.18), hy + R * 0.38, X(1.08), hy + R * 0.24, X(0.95), hy + R * 0.20)
+        ctx.curve_to(X(0.65), hy + R * 0.34, X(0.30), hy + R * 0.34, X(0.08), hy + R * 0.22)
         ctx.close_path(); _rimfill(ctx, body, rim)
+        ctx.move_to(X(0.62), hy + R * 0.22)                                   # moustache
+        ctx.curve_to(X(0.85), hy + R * 0.05, X(1.25), hy + R * 0.12, X(1.34), hy + R * 0.42)
+        ctx.curve_to(X(1.10), hy + R * 0.40, X(0.85), hy + R * 0.42, X(0.62), hy + R * 0.22)
+        ctx.close_path(); _rimfill(ctx, body, rim)
+        ctx.move_to(X(0.92), hy - R * 0.22); ctx.curve_to(X(1.30), hy - R * 0.05, X(1.38), hy + R * 0.12, X(1.10), hy + R * 0.16)
+        ctx.line_to(X(0.95), hy + R * 0.10); ctx.close_path(); _rimfill(ctx, body, rim)   # nose
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_width(max(1.2, R * 0.045))
+        for u0, u1, v0, v1 in ((0.45, 0.50, 0.80, 1.45), (0.78, 0.76, 0.75, 1.40)):    # soft strands
+            ctx.move_to(X(u0), hy + R * v0); ctx.curve_to(X(u0 + 0.05), hy + R * (v0 + v1) / 2, X(u1 - 0.05), hy + R * (v0 + v1) / 2, X(u1), hy + R * v1)
+            ctx.set_source_rgba(*rim, 0.12); ctx.stroke()
     P = dict(P); P["B"] = dict(P["B"]); P["B"]["R"] = R
     return P
 
@@ -506,6 +523,23 @@ def props_in_hand(ctx, st, P, c):
         ctx.set_source_rgb(1, 1, 1); ctx.arc(x + st["dir"] * 14 * st["s"], y - 10 * st["s"], r, 0, 2 * math.pi); ctx.fill()
 
 
+def hourglass(ctx, x, base_y, s=1.0, fill_k=0.5):
+    """small glowing golden hourglass (the TimeGlass sign) standing on base_y"""
+    ctx.save(); ctx.translate(x, base_y - 66 * s); ctx.scale(s, s)
+    glow(ctx, 0, 0, 120, (1.0, 0.78, 0.42), 0.35)
+    gold = (1.0, 0.80, 0.45)
+    ctx.set_source_rgb(*gold); ctx.rectangle(-34, -66, 68, 10); ctx.fill(); ctx.rectangle(-34, 56, 68, 10); ctx.fill()
+    ctx.set_line_width(4)
+    for sx in (-1, 1):
+        ctx.move_to(sx * 26, -56); ctx.curve_to(sx * 26, -16, sx * 4, -8, sx * 4, 0)
+        ctx.curve_to(sx * 4, 8, sx * 26, 16, sx * 26, 56); ctx.stroke()
+    ctx.set_source_rgba(1, 0.86, 0.55, 0.95)
+    ctx.move_to(-22 * (1 - fill_k) - 4, -40 + 30 * fill_k); ctx.line_to(22 * (1 - fill_k) + 4, -40 + 30 * fill_k); ctx.line_to(0, -4); ctx.close_path(); ctx.fill()
+    ctx.move_to(-22, 54); ctx.line_to(22, 54); ctx.line_to(0, 54 - 40 * (1 - fill_k)); ctx.close_path(); ctx.fill()
+    ctx.set_line_width(2); ctx.move_to(0, -2); ctx.line_to(0, 50); ctx.stroke()
+    ctx.restore()
+
+
 def furniture(ctx, st, c, t):
     """dark furniture with a light edge (stage look)"""
     hx, hy = st["hip"]; d = st["dir"]
@@ -535,6 +569,14 @@ def furniture(ctx, st, c, t):
             st_([(x0 - d * 2, y0), (x0 + d * 30, y0 + 3)], 9, 0.8)
         st_([(bk - d * 30, seat - 150), (hx + d * 96, seat - 140), (hx + d * 100, seat)], 11)   # armrest
         ctx.restore()
+        if st.get("who") == "grandpa":
+            # his walking cane leaning against the front of the chair (like the profile picture)
+            cx0, cx1 = hx + d * 150, hx + d * 118
+            st_([(cx0, FLOOR - 4), (cx1, seat - 150)], 9)
+            ctx.new_path(); ctx.move_to(cx1, seat - 150)
+            ctx.curve_to(cx1 - d * 2, seat - 190, cx1 - d * 44, seat - 194, cx1 - d * 46, seat - 160)
+            ctx.set_source_rgba(*edge, 0.45); ctx.set_line_width(15); ctx.stroke_preserve()
+            ctx.set_source_rgb(*col); ctx.set_line_width(10); ctx.stroke()
     elif st["furniture"] == "armchair":
         bx = hx - d * 60
         ctx.set_source_rgb(*col)

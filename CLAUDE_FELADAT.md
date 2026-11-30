@@ -3,6 +3,17 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
+Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
+it only changes once videos have 300+ views). Follow it in everything you write today:
+- `kind_weights`: write more of the kinds with a high weight (long story / short summary / comparison / ages).
+- `max_seconds`: keep each kind under that length.
+- `cut_scene_types`: people swipe away in these scene types: make them shorter and livelier, or leave them out.
+- `hook_rule`: if set, the first 2 seconds lose too many people: stronger hook (number, contrast, motion, frame 0).
+- `favour_topics` / `avoid_topics`: more of the topics people watch, fewer of the weak ones (still keep the mix).
+Also look in `uploads/` or the latest owner message for TikTok Studio screenshots (watch-time graph): read where people
+leave and apply it the same way. Keep at least 10% of new scripts for experiments, so we keep learning.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

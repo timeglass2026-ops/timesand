@@ -237,6 +237,7 @@ const GROUPS = {
   approved: { name:"Beütemezve", short:"Ütemezve", st:["ok_req","approved"], icon:ICON('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>') },
   posted: { name:"Kikerült", short:"Kint", st:["posted"], icon:ICON('<path d="M5 12l5 5L20 7"/>') },
   rejected: { name:"Elutasítva", short:"Nem", st:["rejected"], icon:ICON('<path d="M6 6l12 12M18 6L6 18"/>') },
+  elemzes: { name:"Elemzés", short:"Elemzés", st:[], icon:ICON('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>') },
   settings: { name:"Beállítások", short:"Beállítás", st:[], icon:ICON('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>') },
 };
 
@@ -334,10 +335,67 @@ function settings(){
   </div></article>`;
 }
 
+// ---- Elemzés (owner 2026-11-30): where viewers leave, what works, what the writer changes next
+const TYPE_HU = {hook:"nyitókép", tell:"Grandpa mesél", cine:"jelenet", split:"összehasonlítás", result:"eredmény", host:"Grandpa zárókép", end:"zárókártya", ages:"évek-jelenet", text:"szöveg"};
+const KIND_HU = {long:"hosszú történet", short:"rövid", compare:"összehasonlító", ages:"évek múlása"};
+let ANA = null;
+function curveSvg(v){
+  if (!v.curve || !v.curve.length) return `<div class="hint">Nézési görbe még nincs (a YouTube 1-2 nap múlva adja, és kell hozzá az elemző kulcs).</div>`;
+  const W_=320, H_=120, d=v.duration||1;
+  const bands = (v.scenes||[]).map((s,i)=>`<rect x="${(s.start/d*W_).toFixed(1)}" y="0" width="${((s.end-s.start)/d*W_).toFixed(1)}" height="${H_}" fill="${i%2?"rgba(255,255,255,.04)":"rgba(255,255,255,.0)"}"/>` + (v.worst_scene && v.worst_scene.i===s.i ? `<rect x="${(s.start/d*W_).toFixed(1)}" y="0" width="${((s.end-s.start)/d*W_).toFixed(1)}" height="${H_}" fill="rgba(240,90,80,.22)"/>` : "")).join("");
+  const mx = Math.max(1, ...v.curve.map(c=>c[1]));
+  const pts = v.curve.map(c=>`${(c[0]*W_).toFixed(1)},${(H_ - c[1]/mx*H_*0.92).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 ${W_} ${H_}" style="width:100%;height:auto;background:rgba(0,0,0,.25);border-radius:10px" role="img" aria-label="Nézési görbe">${bands}<polyline points="${pts}" fill="none" stroke="#f0a23f" stroke-width="2"/></svg>`;
+}
+async function renderAnalysis(){
+  $("#main").innerHTML = `<div class="empty">Elemzés betöltése…</div>`;
+  try { ANA = (await readFile("elemzes/adatok.json")).data } catch(e){ ANA = null }
+  let rep = ""; try { const f = await gh(`/repos/${REPO}/contents/elemzes/jelentes.md?ref=${BRANCH}`); rep = unb64(f.content) } catch(e){}
+  if (!ANA){ $("#main").innerHTML = `<div class="empty">Még nincs elemzés. Az első kikerült videók után itt jelenik meg.</div>`; return }
+  const R = ANA.rules || {};
+  const vids = (ANA.videos||[]).slice().sort((a,b)=>(b.views||0)-(a.views||0));
+  const groups = (obj, names) => Object.entries(obj||{}).sort((a,b)=>b[1].score-a[1].score).map(([k,v])=>`<div>${esc(names[k]||k)}: <b>${Math.round(v.score*100)}</b> pont · ${v.n} videó · ${v.views} megtekintés</div>`).join("") || "<div class='hint'>még nincs adat</div>";
+  const learned = (R.based_on||0) >= 3;
+  $("#main").innerHTML = `
+    <div class="card"><div class="body">
+      <h3>Mit tanultunk</h3>
+      ${ANA.error ? `<div class="note">⚠️ ${esc(ANA.error)}</div>` : ""}
+      ${learned ? `
+        <div>Formátum-arányok: ${Object.entries(R.kind_weights||{}).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${Math.round(v*100)}%`).join(", ")}</div>
+        ${Object.keys(R.max_seconds||{}).length ? `<div>Ajánlott max. hossz: ${Object.entries(R.max_seconds).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${v} mp`).join(", ")}</div>`:""}
+        ${(R.cut_scene_types||[]).length ? `<div>Itt lépnek le a legtöbben, ezeket rövidítem: ${R.cut_scene_types.map(t=>esc(TYPE_HU[t]||t)).join(", ")}</div>`:""}
+        ${R.hook_rule ? `<div>${esc(R.hook_rule)}</div>`:""}
+        ${(R.favour_topics||[]).length ? `<div>Ezekből lesz több: ${R.favour_topics.map(esc).join(", ")}</div>`:""}`
+      : `<div class="hint">${esc((R.notes||[])[0]||"Gyűjtöm az adatot.")} A forgatókönyvíró addig az alap arányokkal dolgozik.</div>`}
+      <div class="hint" style="margin-top:8px">Frissítve: ${esc(ANA.updated||"")}</div>
+    </div></div>
+    <div class="card"><div class="body"><h3>Formátumok</h3>${groups(ANA.by_kind, KIND_HU)}<h3 style="margin-top:12px">Hossz</h3>${groups(ANA.by_len, {})}<h3 style="margin-top:12px">Témák</h3>${groups(ANA.by_topic, {})}</div></div>
+    ${vids.map(v=>`<div class="card"><div class="body">
+      <b>${esc(v.title||v.key)}</b>
+      <div class="hint">${esc(KIND_HU[v.kind]||v.kind)} · ${Math.round(v.duration||0)} mp · ${v.views||0} megtekintés · átlag ${Math.round(v.avg_pct||0)}% · 2 mp után marad: ${v.hook_keep!=null?Math.round(v.hook_keep*100)+"%":"?"}</div>
+      ${curveSvg(v)}
+      ${v.worst_scene ? `<div class="note">Itt mennek el a legtöbben: ${v.worst_scene.i+1}. jelenet (${esc(TYPE_HU[v.worst_scene.type]||v.worst_scene.type)}, ${Math.round(v.worst_scene.start)}–${Math.round(v.worst_scene.end)} mp), ${Math.round(v.worst_scene.loss*100)}% lépett le</div>`:""}
+      <details style="margin-top:8px"><summary>TikTok / Insta számok kézzel</summary>
+        <div class="row"><input id="tt-v-${v.key}" type="number" placeholder="TikTok megtekintés" value="${(v.manual.tiktok||{}).views||""}">
+        <input id="tt-a-${v.key}" type="number" placeholder="átlag nézési % " value="${(v.manual.tiktok||{}).avg_pct||""}">
+        <input id="tt-f-${v.key}" type="number" placeholder="végignézte %" value="${(v.manual.tiktok||{}).full_pct||""}"></div>
+        <div class="row"><button class="ghost small" data-tt="${v.key}">Mentés</button></div>
+      </details>
+    </div></div>`).join("")}`;
+  document.querySelectorAll("[data-tt]").forEach(b=>b.onclick=async()=>{
+    const k=b.dataset.tt, num=id=>{ const x=parseFloat(document.getElementById(id).value); return isNaN(x)?null:x };
+    const tt={views:num("tt-v-"+k), avg_pct:num("tt-a-"+k), full_pct:num("tt-f-"+k)};
+    b.disabled=true;
+    try { await writeFile(`varolista/${k}.json`, d=>{ d.kezi = Object.assign({}, d.kezi||{}, {tiktok: tt}); return d }, "TikTok számok kézzel"); toast("Elmentve, a következő elemzés már számol vele.") }
+    catch(e){ toast("Hiba: "+e.message) } finally { b.disabled=false }
+  });
+}
+
 function render(){
   chips();
   const g = GROUPS[TAB];
   if (TAB==="settings"){ $("#main").innerHTML = settings(); bindSettings(); return }
+  if (TAB==="elemzes"){ renderAnalysis(); return }
   let list = (IDX.videos||[]).filter(x=>g.st.includes(x.status));
   list.sort((a,b)=> TAB==="approved" ? (a.when||"").localeCompare(b.when||"") : (b.updated||b.key).localeCompare(a.updated||a.key));
   if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 30);

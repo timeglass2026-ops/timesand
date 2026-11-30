@@ -111,6 +111,11 @@ def make_video(v: dict, name: str, test=False) -> str:
     mp4 = str(OUT / f"{name}.mp4")
     info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6))
     v["duration"] = round(info.get("duration", 0), 1)
+    if info.get("timeline"):                     # for the analyzer: which second shows which scene
+        acc = 0.0; tl = []
+        for i, x in enumerate(info["timeline"]):
+            tl.append(dict(x, i=i, start=round(acc, 2), end=round(acc + x["dur"], 2))); acc += x["dur"]
+        v["timeline"] = tl
     return mp4
 
 
@@ -242,11 +247,23 @@ def mix_order(paths, n):
         try: vids.append((p, json.loads(p.read_text(encoding="utf-8"))))
         except Exception: vids.append((p, {}))
     recent = sorted(items(), key=lambda i: i.get("created", ""))[-8:]
+    learned = {}
+    try:
+        rl = json.loads((ROOT / "elemzes" / "szabalyok.json").read_text(encoding="utf-8"))
+        if rl.get("based_on", 0) >= 3:
+            w = dict(rl.get("kind_weights", {})); w["long"] = w.get("long", 0) + w.pop("ages", 0)
+            learned = w
+    except Exception:
+        pass
+    seen = list(recent)
     last = kind_of(recent[-1]) if recent else "compare"
     money_recent = sum(1 for i in recent[-3:] if is_money(i))
     out, left = [], list(vids)
     while left:
         want = KINDS[(KINDS.index(last) + 1) % 3]
+        if learned:                      # the analyzer found what people watch: lean towards it (elemzes/szabalyok.json)
+            hist = [kind_of(x) for x in seen[-10:]]
+            want = max(KINDS, key=lambda k: learned.get(k, 0) - (hist.count(k) / max(1, len(hist))))
         pool = [x for x in left if kind_of(x[1]) == want] or left
         time_pool = [x for x in pool if not is_money(x[1])]
         pool = (time_pool or pool) if money_recent >= 1 or len(time_pool) else pool

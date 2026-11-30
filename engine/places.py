@@ -628,6 +628,7 @@ def story_room(ctx, t, rng, c):
         ctx.line_to(cx0 + 70, y + h + 60); ctx.curve_to(cx0 + 60, y + 500, cx0 + 80, y + 200, cx0 + 60, y - 60); ctx.close_path()
         ctx.set_source_rgb(*S.mixc(c["mid"], (0.25, 0.05, 0.1), 0.5)); ctx.fill_preserve(); S.outline(ctx, c["line"], 0.25, 2)
     rect(ctx, x - 100, y - 74, w + 200, 14, c, 0.4)                 # rod
+    S.hourglass(ctx, x + w - 64, y + h, 0.7, 0.55)                     # the TimeGlass sign on the sill
     # fireplace on the right, fire flickers
     fx = 900
     rect(ctx, fx - 150, GY - 420, 300, 420, c, 0.35, (0.14, 0.08, 0.09))
