@@ -58,7 +58,7 @@ SR = 44100
 
 ACTIONS = {"narrate", "stand", "stand_cane", "sit_armchair", "sit_phone", "sit_desk", "walk_in", "walk_out", "look_up", "hold_ball",
            "run", "jump", "dance", "laugh", "cheer", "throw", "catch",
-           "wave", "clap", "hug", "point", "read", "fish", "guitar", "kite", "dig", "cook", "paint", "sit_ground",
+           "wave", "clap", "hug", "point", "read", "fish", "guitar", "kite", "dig", "cook", "paint", "sit_ground", "rock",
            "blow_candles", "skate", "bike"}
 WHO = {"grandpa", "dad", "mom", "child", "grandma", "teen"}
 PROPS = {"lamp", "window", "door", "door_open", "ball", "rug", "photo", "clock_wall", "empty_chair"}
@@ -826,6 +826,12 @@ def actor_state_stage(a, i, n, t, dur, style):
         hy = stand_y + y
         if act == "sit_ground":
             hy = FLOOR - 47 * s - BASE["w"] * s * 0.5
+            ph = float(a.get("phone", 0.0))
+            if ph > 0.5:                                  # on the phone: head down, hands up in front
+                pose = dict(pose); pose["head"] = pose.get("head", 0) + 22; st["phone"] = True
+            lookk = float(a.get("look", 0.0))             # looking up at Grandpa
+            if lookk > 0 and ph <= 0.5:
+                pose = dict(pose); pose["head"] = pose.get("head", 0) - 14 * lookk
         st.update(hip=(x, hy), pose=pose, prop=act, t=t)
         return st
     fbinfo = getattr(style, "football", None)
@@ -848,6 +854,16 @@ def actor_state_stage(a, i, n, t, dur, style):
         pose, y, dx = MO.idle(tt, s, seed, base)
         if who == "grandpa": st["cane"] = True
         st["ball_hand"] = act == "hold_ball" or a.get("hold") == "ball"
+    elif act == "rock":
+        # Grandpa telling in his rocking chair (owner 2026-11-30: same look as every other scene)
+        talk = float(a.get("talk", 0.0))
+        base = dict(POSES["sit_hunch"]) if who == "grandpa" else dict(POSES["sit"])
+        rk = math.sin(t * 1.5)
+        base["torso"] += 3.0 * rk + 1.0 * MO.noise(tt * 0.4, seed)
+        base["head"] += 2.0 * math.sin(t * 1.2) + 5.0 * talk * math.sin(t * 7.0) * math.sin(t * 2.3)
+        base["rua"] += -25 * talk * (0.6 + 0.4 * math.sin(t * 2.1)); base["rfa"] += -40 * talk * (0.5 + 0.5 * math.sin(t * 3.3))
+        st.update(hip=(x + 7 * rk * d, sit_y), pose=base, furniture="rocking", rock=rk)
+        return st
     elif act in ("sit_armchair", "sit_phone", "look_up"):
         if act == "sit_phone":
             base = dict(POSES["sit_phone"]); st["phone"] = True
@@ -1338,6 +1354,7 @@ def draw_cine_paper(ctx, scene, t, dur, style, gt, idx):
     for P in pts:
         (hx, hy), k = PAPER.to_screen(cam, *P["head"])
         spts.append({"head": (hx, hy), "B": {"R": P["B"]["R"] * k}, "rhand": PAPER.to_screen(cam, *P["rhand"])[0]})
+    style.last_heads = spts
     cine_overlays(ctx, scene, t, dur, spts)
     style.last_paper = True
 
@@ -1730,10 +1747,14 @@ def draw_host(ctx, scene, t, dur, style, gt):
     if getattr(style, "room_bg", None) is None:
         style.room_bg = ROOM.background()
     talk = 0.55 + 0.45 * math.sin(gt * 13) * math.sin(gt * 3.7) if 0.3 < t < dur - 0.6 else 0.0
-    z = 1.04 - 0.04 * ease(t / max(dur, 0.1))
-    ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
-    ROOM.draw(ctx, style.room_bg, gt, max(0.0, talk), ease((t - 0.6) / 0.8))
-    ctx.restore()
+    if TELL_STAGE:
+        _, chead = tell_stage(ctx, t, dur, style, gt, max(0.0, talk), 1.0, 0.0, "zoom_out", idx=getattr(style, "scene_idx", 0))
+        understand_glow(ctx, chead, gt, ease((t - 0.6) / 0.8))
+    else:
+        z = 1.04 - 0.04 * ease(t / max(dur, 0.1))
+        ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
+        ROOM.draw(ctx, style.room_bg, gt, max(0.0, talk), ease((t - 0.6) / 0.8))
+        ctx.restore()
     g = cairo.LinearGradient(0, 0, 0, 900)
     g.add_color_stop_rgba(0, 0, 0, 0, 0.75); g.add_color_stop_rgba(1, 0, 0, 0, 0)
     ctx.set_source(g); ctx.paint()
@@ -1810,10 +1831,14 @@ def draw_result(ctx, scene, t, dur, style, gt):
 def draw_end(ctx, scene, t, dur, style, gt):
     if getattr(style, "room_bg", None) is None:
         style.room_bg = ROOM.background()
-    z = 1.05 - 0.05 * ease(t / max(dur, 0.1))
-    ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
-    ROOM.draw(ctx, style.room_bg, gt, 0.0, 1.0)
-    ctx.restore()
+    if TELL_STAGE:
+        _, chead = tell_stage(ctx, t, dur, style, gt, 0.0, 1.0, 0.0, "zoom_out", idx=getattr(style, "scene_idx", 0))
+        understand_glow(ctx, chead, gt, 1.0)
+    else:
+        z = 1.05 - 0.05 * ease(t / max(dur, 0.1))
+        ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
+        ROOM.draw(ctx, style.room_bg, gt, 0.0, 1.0)
+        ctx.restore()
     g = cairo.LinearGradient(0, 0, 0, H)
     g.add_color_stop_rgba(0, 0, 0, 0, 0.2); g.add_color_stop_rgba(0.55, 0, 0, 0, 0.35); g.add_color_stop_rgba(0.72, 0, 0, 0, 0.8); g.add_color_stop_rgba(1, 0, 0, 0, 0.9)
     ctx.set_source(g); ctx.paint()
@@ -1863,6 +1888,33 @@ def draw_calc(ctx, c, t, dur, style):
         if c.get("note"):
             spaced_text(ctx, c["note"], W / 2, y + (430 if KINETIC else 380), 46 if KINETIC else 40, (0.97, 0.94, 0.88), alpha=ease((t - t1 - 0.6) / 0.4), spacing=0.12)
 
+def tell_stage(ctx, t, dur, style, gt, talk=0.0, look=1.0, phone=0.0, cam="zoom_in", child_who="child", child_x=700, idx=0):
+    """owner 2026-11-30: Grandpa's rocking-chair scenes in the SAME stage look as every other scene: glowing black
+    figures, mirror floor, light rays, his own cosy story room (window onto the sunset valley, fireplace).
+    Returns the screen positions of Grandpa's and the grandchild's heads."""
+    sc = {"type": "cine", "set": "story_room", "era": "then", "cam": cam,
+          "actors": [{"who": "grandpa", "action": "rock", "x": 400, "dir": 1, "talk": talk},
+                     {"who": child_who, "action": "sit_ground", "x": child_x, "dir": -1, "look": look, "phone": phone}]}
+    style.last_heads = []
+    draw_cine_stage(ctx, sc, t, dur, style, gt, idx)
+    hs = getattr(style, "last_heads", []) or [{"head": (470, 1000)}, {"head": (700, 1200)}]
+    return hs[0]["head"], (hs[1]["head"] if len(hs) > 1 else (700, 1200))
+
+
+def understand_glow(ctx, head, t, up):
+    if up <= 0.01:
+        return
+    x, y = head
+    ROOM._glow(ctx, x, y - 120, 150, (1, 0.85, 0.5), 0.55 * up)
+    ctx.set_source_rgba(1, 0.92, 0.7, up)
+    for i in range(6):
+        a = i / 6 * 2 * math.pi + t * 0.8
+        r = 70 + 6 * math.sin(t * 5 + i)
+        ctx.arc(x + math.cos(a) * r, y - 120 + math.sin(a) * r * 0.5, 4, 0, 2 * math.pi); ctx.fill()
+
+
+TELL_STAGE = os.environ.get("TG_TELL", "stage") == "stage"
+
 def draw_tell(ctx, scene, t, dur, style, gt):
     """TimeGlass storytelling room: all-black grandpa rocks in his chair and tells, the grandchild listens.
     Opening ("part": "open", default): near the end a thought cloud rises from his head and grows until the next
@@ -1873,15 +1925,20 @@ def draw_tell(ctx, scene, t, dur, style, gt):
     end = scene.get("part") == "end"
     talk = min(1.0, getattr(style, "amp", 0.0)) if not end else 0.25 * (1 - ease((t - 1.0) / 0.5))
     understand = ease((t - 1.1) / 0.9) if end else 0.0
-    z = 1.0 + 0.05 * ease(t / max(dur, 0.1))
-    ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
     phone = 0.0
     if not end and scene.get("child_phone"):
         phone = 1.0 - ease((t - max(0.0, dur - 1.9)) / 0.5)      # he looks up from the phone when grandpa starts
-    hx, hy = ROOM.draw(ctx, style.room_bg, gt, talk, understand, phone, end and scene.get("phone_down", False))
-    hx, hy = ctx.user_to_device(hx, hy) if False else (hx, hy)
-    ctx.restore()
-    hx = W / 2 + (hx - W / 2) * z; hy = 1150 + (hy - 1150) * z
+    if TELL_STAGE:
+        (hx, hy), chead = tell_stage(ctx, t, dur, style, gt, talk, 1.0 - phone, phone, "zoom_in" if not end else "zoom_out",
+                                     idx=getattr(style, "scene_idx", 0))
+        hy -= 30
+        understand_glow(ctx, chead, gt, understand)
+    else:
+        z = 1.0 + 0.05 * ease(t / max(dur, 0.1))
+        ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
+        hx, hy = ROOM.draw(ctx, style.room_bg, gt, talk, understand, phone, end and scene.get("phone_down", False))
+        ctx.restore()
+        hx = W / 2 + (hx - W / 2) * z; hy = 1150 + (hy - 1150) * z
     if end and scene.get("calc"):
         draw_calc(ctx, scene["calc"], t, dur, style)
     if end:
@@ -2040,7 +2097,11 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if scene.get("part", "open") == "open" and getattr(style, "host", ""):
             host_pill(ctx, style, ease((t - 0.2) / 0.4) * (1 - ease((t - (dur - 1.3)) / 0.4)))
     elif stype == "ages":
-        AGES.draw(ctx, scene, t, dur, style, gt, dict(ease=ease, bubble=bubble, rich_line=rich_line, rounded=rounded))
+        hp = dict(ease=ease, bubble=bubble, rich_line=rich_line, rounded=rounded)
+        if TELL_STAGE:
+            hp.update(stage=lambda c_, t_, d_, s_, g_, talk, look, ph, cam, who, cxx: tell_stage(
+                c_, t_, d_, s_, g_, talk, look, ph, cam, who, cxx, idx=getattr(s_, "scene_idx", 0)), understand=understand_glow)
+        AGES.draw(ctx, scene, t, dur, style, gt, hp)
         if GRADE: grade(ctx, 0.35)
     elif stype == "host":
         draw_host(ctx, scene, t, dur, style, gt)

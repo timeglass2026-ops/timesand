@@ -14,16 +14,16 @@ INK = (0.045, 0.03, 0.05)
 OUTDOOR = ["winter_snow", "fairground_night", "train_station", "harbour_sunset", "forest_trail", "farm_day",
            "rooftop_night", "stadium_night", "roadside_sunset", "market_day", "wedding_garden", "orchard_autumn"]
 INDOOR = ["birthday_party", "library_day", "cinema_night", "classroom_day", "workshop_evening", "dinner_table",
-          "kitchen_morning", "bedroom_dawn", "hospital_night"]
+          "kitchen_morning", "bedroom_dawn", "hospital_night", "story_room", "space_time"]
 SETS = OUTDOOR + INDOOR
-NEW = [s for s in SETS if s not in ("kitchen_morning", "bedroom_dawn", "hospital_night")]
+NEW = [s for s in SETS if s not in ("kitchen_morning", "bedroom_dawn", "hospital_night", "story_room", "space_time")]
 DARK = {"fairground_night", "rooftop_night", "stadium_night", "cinema_night"}
 LIGHT = {"winter_snow": (0.85, 0.92, 1.0), "fairground_night": (1.0, 0.6, 0.5), "train_station": (1.0, 0.8, 0.55),
          "harbour_sunset": (1.0, 0.6, 0.35), "forest_trail": (1.0, 0.9, 0.6), "farm_day": (1.0, 0.92, 0.7),
          "rooftop_night": (0.8, 0.7, 1.0), "stadium_night": (0.9, 0.95, 1.0), "roadside_sunset": (1.0, 0.55, 0.3),
          "market_day": (1.0, 0.9, 0.7), "wedding_garden": (1.0, 0.85, 0.7), "orchard_autumn": (1.0, 0.7, 0.4),
          "birthday_party": (1.0, 0.8, 0.6), "library_day": (1.0, 0.88, 0.65), "cinema_night": (0.7, 0.8, 1.0),
-         "classroom_day": (1.0, 0.92, 0.75), "workshop_evening": (1.0, 0.7, 0.4), "dinner_table": (1.0, 0.78, 0.5)}
+         "classroom_day": (1.0, 0.92, 0.75), "workshop_evening": (1.0, 0.7, 0.4), "dinner_table": (1.0, 0.78, 0.5), "story_room": (1.0, 0.7, 0.45)}
 
 
 def sil(ctx, c, a=0.45, w=2.2):
@@ -590,6 +590,139 @@ def hospital_night(ctx, t, rng, c):
         ctx.set_source_rgb(*PARTY[k]); ctx.arc(x, GY - 360, 18, 0, 2 * math.pi); ctx.fill()
 
 
+def story_room(ctx, t, rng, c):
+    """Grandpa's storytelling room (the face of the channel): big window onto the purple-orange sunset valley,
+    a warm fireplace, family photos, a rug. Clean, cosy, few objects (owner 2026-11-30)."""
+    wall(ctx, c, 0.18)
+    # soft wainscot line
+    ctx.set_source_rgba(*c["line"], 0.12); ctx.rectangle(0, GY - 300, W, 4); ctx.fill()
+    # big window (centre-left) with the brand sunset valley
+    x, y, w, h = 90, 300, 560, 700
+    ctx.save(); ctx.rectangle(x, y, w, h); ctx.clip()
+    g = cairo.LinearGradient(0, y, 0, y + h)
+    g.add_color_stop_rgb(0, 0.20, 0.10, 0.32); g.add_color_stop_rgb(0.55, 0.85, 0.42, 0.38); g.add_color_stop_rgb(1, 1.0, 0.72, 0.42)
+    ctx.set_source(g); ctx.paint()
+    for i in range(30):
+        sx, sy = x + rng.uniform(0, w), y + rng.uniform(0, h * 0.35)
+        ctx.set_source_rgba(1, 0.95, 0.9, 0.3 + 0.4 * abs(math.sin(t * 0.8 + i))); ctx.arc(sx, sy, 1.6, 0, 2 * math.pi); ctx.fill()
+    S.glow(ctx, x + w * 0.62, y + h * 0.72, 380, (1, 0.75, 0.45), 0.55)
+    ctx.set_source_rgb(1, 0.88, 0.62); ctx.arc(x + w * 0.62, y + h * 0.74, 78, 0, 2 * math.pi); ctx.fill()
+    for k, (yy, amp, col) in enumerate(((y + h * 0.74, 60, (0.62, 0.30, 0.42)), (y + h * 0.84, 50, (0.42, 0.18, 0.32)), (y + h * 0.93, 40, (0.22, 0.09, 0.18)))):
+        ctx.move_to(x - 20, y + h + 20)
+        xx = x - 20
+        while xx <= x + w + 40:
+            ctx.line_to(xx, yy - amp * (0.5 + 0.5 * math.sin(xx / (120 + 40 * k) + k * 1.7))); xx += 20
+        ctx.line_to(x + w + 40, y + h + 20); ctx.close_path(); ctx.set_source_rgb(*col); ctx.fill()
+    ctx.restore()
+    frame = S.mixc(c["mid"], (0, 0, 0), 0.6)
+    ctx.set_source_rgb(*frame); ctx.set_line_width(18); ctx.rectangle(x, y, w, h); ctx.stroke()
+    ctx.set_line_width(9); ctx.move_to(x + w / 2, y); ctx.line_to(x + w / 2, y + h); ctx.stroke()
+    ctx.move_to(x, y + h * 0.45); ctx.line_to(x + w, y + h * 0.45); ctx.stroke()
+    rect(ctx, x - 30, y + h, w + 60, 22, c, 0.4)                    # sill
+    # light from the window onto the floor
+    ctx.move_to(x, y + h); ctx.line_to(x + w, y + h); ctx.line_to(x + w + 260, GY); ctx.line_to(x + 120, GY); ctx.close_path()
+    ctx.set_source_rgba(1, 0.7, 0.45, 0.07); ctx.fill()
+    # curtains
+    for cx0, sgn in ((x - 70, 1), (x + w + 10, -1)):
+        ctx.move_to(cx0, y - 60); ctx.curve_to(cx0 + 30, y + 300, cx0 - 10 * sgn, y + 600, cx0 + 20, y + h + 60)
+        ctx.line_to(cx0 + 70, y + h + 60); ctx.curve_to(cx0 + 60, y + 500, cx0 + 80, y + 200, cx0 + 60, y - 60); ctx.close_path()
+        ctx.set_source_rgb(*S.mixc(c["mid"], (0.25, 0.05, 0.1), 0.5)); ctx.fill_preserve(); S.outline(ctx, c["line"], 0.25, 2)
+    rect(ctx, x - 100, y - 74, w + 200, 14, c, 0.4)                 # rod
+    # fireplace on the right, fire flickers
+    fx = 900
+    rect(ctx, fx - 150, GY - 420, 300, 420, c, 0.35, (0.14, 0.08, 0.09))
+    rect(ctx, fx - 180, GY - 440, 360, 30, c, 0.5, (0.22, 0.12, 0.12))
+    ctx.set_source_rgb(0.02, 0.01, 0.02); ctx.move_to(fx - 95, GY); ctx.line_to(fx - 95, GY - 200); ctx.curve_to(fx - 95, GY - 290, fx + 95, GY - 290, fx + 95, GY - 200); ctx.line_to(fx + 95, GY); ctx.close_path(); ctx.fill()
+    fl = 0.85 + 0.15 * math.sin(t * 9) * math.sin(t * 5.3)
+    S.glow(ctx, fx, GY - 80, 520, (1, 0.55, 0.2), 0.42 * fl)
+    S.glow(ctx, fx, GY - 70, 140, (1, 0.8, 0.4), 0.8 * fl)
+    for i, (dx, hh) in enumerate(((-40, 110), (0, 150), (40, 100), (-15, 80), (20, 90))):
+        h2 = hh * (0.8 + 0.25 * math.sin(t * (6 + i) + i * 2))
+        ctx.move_to(fx + dx - 22, GY - 30); ctx.curve_to(fx + dx - 26, GY - 30 - h2 * 0.5, fx + dx + 4 * math.sin(t * 7 + i), GY - 30 - h2 * 0.8, fx + dx, GY - 30 - h2)
+        ctx.curve_to(fx + dx + 8, GY - 30 - h2 * 0.6, fx + dx + 26, GY - 30 - h2 * 0.4, fx + dx + 22, GY - 30); ctx.close_path()
+        ctx.set_source_rgba(1, 0.55 + 0.1 * (i % 2), 0.18, 0.85); ctx.fill()
+    ctx.set_source_rgb(*INK); ctx.rectangle(fx - 70, GY - 34, 140, 22); ctx.fill()          # logs
+    # photos on the mantel + clock
+    for i, (px, pw, ph) in enumerate(((fx - 120, 60, 76), (fx - 40, 70, 56), (fx + 60, 56, 70))):
+        rect(ctx, px, GY - 440 - ph, pw, ph, c, 0.6, (0.2, 0.12, 0.12))
+        ctx.set_source_rgba(1, 0.8, 0.6, 0.18); ctx.rectangle(px + 6, GY - 434 - ph, pw - 12, ph - 12); ctx.fill()
+    # rug in front of the fire
+    ctx.save(); ctx.translate(640, GY + 40); ctx.scale(420, 46)
+    ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
+    ctx.set_source_rgba(0.55, 0.18, 0.22, 0.55); ctx.fill()
+
+
+def space_time(ctx, t, rng, c):
+    """the 'time flies' shot (owner 2026-11-30: clean, very beautiful): a huge golden clock glowing in a deep
+    starry sky, hands racing with soft motion trails, calendar pages drifting up past it in parallax."""
+    g = cairo.LinearGradient(0, 0, 0, GY)
+    g.add_color_stop_rgb(0, 0.04, 0.03, 0.12); g.add_color_stop_rgb(0.6, 0.12, 0.06, 0.24); g.add_color_stop_rgb(1, 0.42, 0.16, 0.30)
+    ctx.set_source(g); ctx.paint()
+    for i in range(170):
+        x, y = rng.uniform(0, W), rng.uniform(0, GY * 0.9)
+        a = 0.15 + 0.6 * abs(math.sin(t * rng.uniform(0.5, 2.0) + i))
+        ctx.set_source_rgba(1, 0.95, 0.88, a * (1 - y / GY * 0.6)); ctx.arc(x, y, rng.uniform(0.7, 2.0), 0, 2 * math.pi); ctx.fill()
+    cx, cy, r = 540, 820, 330
+    gold = (1.0, 0.78, 0.42)
+    S.glow(ctx, cx, cy, r * 2.2, (0.9, 0.5, 0.6), 0.22)
+    S.glow(ctx, cx, cy, r * 1.35, gold, 0.35)
+    # slow-turning outer ring of light
+    for k in range(3):
+        ctx.set_source_rgba(*gold, 0.10 + 0.05 * k); ctx.set_line_width(2)
+        ctx.arc(cx, cy, r * (1.12 + 0.07 * k), t * (0.2 + 0.1 * k), t * (0.2 + 0.1 * k) + math.pi * (1.2 - 0.25 * k)); ctx.stroke()
+    # glossy face
+    fg = cairo.RadialGradient(cx - r * 0.3, cy - r * 0.35, r * 0.1, cx, cy, r)
+    fg.add_color_stop_rgb(0, 0.26, 0.16, 0.30); fg.add_color_stop_rgb(0.7, 0.10, 0.06, 0.16); fg.add_color_stop_rgb(1, 0.05, 0.03, 0.09)
+    ctx.set_source(fg); ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgba(*gold, 0.95); ctx.set_line_width(14); ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.stroke()
+    ctx.set_source_rgba(1, 0.92, 0.7, 0.5); ctx.set_line_width(3); ctx.arc(cx, cy, r - 22, 0, 2 * math.pi); ctx.stroke()
+    for i in range(60):
+        a = i / 60 * 2 * math.pi; big = i % 5 == 0
+        r0, r1 = r * (0.80 if big else 0.88), r * 0.93
+        ctx.set_source_rgba(1, 0.9, 0.7, 0.95 if big else 0.45); ctx.set_line_width(9 if big else 3)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.move_to(cx + r0 * math.sin(a), cy - r0 * math.cos(a)); ctx.line_to(cx + r1 * math.sin(a), cy - r1 * math.cos(a)); ctx.stroke()
+    ctx.select_font_face("Inter Display Black", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(54)
+    for n, a in (("12", 0), ("3", 0.25), ("6", 0.5), ("9", 0.75)):
+        e = ctx.text_extents(n); rr = r * 0.66
+        ctx.move_to(cx + rr * math.sin(a * 2 * math.pi) - e.x_advance / 2, cy - rr * math.cos(a * 2 * math.pi) + e.height / 2)
+        ctx.set_source_rgba(1, 0.9, 0.72, 0.9); ctx.show_text(n)
+    # racing hands with motion trails
+    for speed, L, wd in ((1 / 3.0, r * 0.52, 16), (1 / 0.35, r * 0.78, 8)):
+        for j in range(7, -1, -1):
+            a = (t - j * 0.012 / speed * 3) * speed * 2 * math.pi
+            ctx.set_source_rgba(1, 0.86, 0.55, 1.0 if j == 0 else 0.10 * (1 - j / 8)); ctx.set_line_width(wd)
+            ctx.move_to(cx - 0.12 * L * math.sin(a), cy + 0.12 * L * math.cos(a)); ctx.line_to(cx + L * math.sin(a), cy - L * math.cos(a)); ctx.stroke()
+    ctx.set_source_rgb(1, 0.9, 0.7); ctx.arc(cx, cy, 20, 0, 2 * math.pi); ctx.fill()
+    ctx.set_source_rgb(0.3, 0.15, 0.2); ctx.arc(cx, cy, 8, 0, 2 * math.pi); ctx.fill()
+    # gold dust spiralling into the clock
+    for i in range(40):
+        p = (t * 0.25 + i / 40) % 1
+        a = i * 2.4 + p * 5
+        rr = r * (1.6 - 1.1 * p)
+        ctx.set_source_rgba(1, 0.85, 0.5, 0.6 * math.sin(p * math.pi)); ctx.arc(cx + rr * math.cos(a), cy + rr * math.sin(a) * 0.9, 2.5, 0, 2 * math.pi); ctx.fill()
+    # calendar pages drifting up (behind the figures, in front of the clock)
+    for i in range(9):
+        p = (t * 0.22 + i / 9) % 1
+        x = 540 + math.sin(i * 2.3) * (300 + 160 * (i % 3)) + 40 * math.sin(t + i)
+        y = GY - 80 - p * (GY - 40)
+        sc = 0.7 + 0.25 * (i % 3)
+        ctx.save(); ctx.translate(x, y); ctx.rotate(math.sin(t * 1.3 + i) * 0.5 + i); ctx.scale(sc, sc)
+        al = math.sin(p * math.pi)
+        S.glow(ctx, 0, 0, 70, gold, 0.18 * al)
+        ctx.set_source_rgba(0.98, 0.95, 0.9, 0.9 * al); S_round(ctx, -34, -42, 68, 84, 6); ctx.fill()
+        ctx.set_source_rgba(0.85, 0.3, 0.32, 0.9 * al); ctx.rectangle(-34, -42, 68, 18); ctx.fill()
+        ctx.set_source_rgba(0.3, 0.2, 0.25, 0.8 * al); ctx.set_font_size(30)
+        d = str((i * 7) % 28 + 1); e = ctx.text_extents(d); ctx.move_to(-e.x_advance / 2, 26); ctx.show_text(d)
+        ctx.restore()
+
+
+def S_round(ctx, x, y, w, h, r):
+    ctx.new_sub_path()
+    ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0); ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi); ctx.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); ctx.close_path()
+
+
 FUNCS = {n: globals()[n] for n in SETS}
 AFTER = {"winter_snow": winter_after, "stadium_night": stadium_after, "roadside_sunset": road_after}
 FRONT = {"winter_snow": snowfall}
@@ -614,7 +747,8 @@ TINT = {"winter_snow": ((0.10, 0.16, 0.32), (0.30, 0.40, 0.62), (0.85, 0.75, 0.8
         "hospital_night": ((0.06, 0.10, 0.16), (0.18, 0.26, 0.34), (0.50, 0.65, 0.80), 0.55),
         "bedroom_dawn": ((0.10, 0.10, 0.25), (0.30, 0.28, 0.50), (1.0, 0.70, 0.55), 0.5),
         "dinner_table": ((0.18, 0.04, 0.06), (0.42, 0.12, 0.14), (1.0, 0.65, 0.35), 0.5),
-        "birthday_party": ((0.25, 0.10, 0.25), (0.60, 0.30, 0.45), (1.0, 0.75, 0.60), 0.45)}
+        "birthday_party": ((0.25, 0.10, 0.25), (0.60, 0.30, 0.45), (1.0, 0.75, 0.60), 0.45),
+        "story_room": ((0.10, 0.05, 0.12), (0.30, 0.14, 0.20), (1.0, 0.65, 0.40), 0.6)}
 
 
 def tinted(name, c):

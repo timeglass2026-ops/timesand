@@ -13,6 +13,7 @@ SETS = ["bedroom_dawn", "kitchen_morning", "office_night", "living_evening", "ci
         "park_day", "beach_day", "garden_day", "living_day",
         "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening", "street_night",
         # owner 2026-11-29 23:26: every video somewhere else (drawn by places.py in the stage look)
+        "story_room",
         "winter_snow", "fairground_night", "train_station", "harbour_sunset", "forest_trail", "farm_day",
         "rooftop_night", "stadium_night", "roadside_sunset", "market_day", "wedding_garden", "orchard_autumn",
         "birthday_party", "library_day", "cinema_night", "classroom_day", "workshop_evening", "dinner_table"]

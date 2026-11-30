@@ -511,7 +511,31 @@ def furniture(ctx, st, c, t):
     hx, hy = st["hip"]; d = st["dir"]
     FLOOR = 1240
     col = (0.05, 0.03, 0.06); edge = c["line"]
-    if st["furniture"] == "armchair":
+    if st["furniture"] == "rocking":
+        # rocking chair: curved rockers, slanted ladder back, armrest; tilts with the rock
+        ang = math.radians(2.4 * st.get("rock", 0.0))
+        ctx.save(); ctx.translate(hx, FLOOR); ctx.rotate(ang * d); ctx.translate(-hx, -FLOOR)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+        seat = hy + 14
+        bk = hx - d * 70
+        def st_(pts, w, a=1.0):
+            ctx.new_path(); ctx.move_to(*pts[0])
+            for q in pts[1:]: ctx.line_to(*q)
+            ctx.set_source_rgba(*edge, 0.45 * a); ctx.set_line_width(w + 5); ctx.stroke_preserve()
+            ctx.set_source_rgb(*col); ctx.set_line_width(w); ctx.stroke()
+        # rockers
+        ctx.new_path(); ctx.move_to(hx - d * 190, FLOOR - 34); ctx.curve_to(hx - d * 90, FLOOR + 6, hx + d * 90, FLOOR + 6, hx + d * 190, FLOOR - 28)
+        ctx.set_source_rgba(*edge, 0.5); ctx.set_line_width(19); ctx.stroke_preserve(); ctx.set_source_rgb(*col); ctx.set_line_width(14); ctx.stroke()
+        st_([(bk, seat), (bk + d * 4, FLOOR - 10)], 11)
+        st_([(hx + d * 100, seat), (hx + d * 104, FLOOR - 10)], 11)
+        st_([(bk - d * 8, seat), (hx + d * 118, seat)], 20)                           # seat
+        st_([(bk, seat), (bk - d * 52, seat - 420)], 15)                             # back post
+        for u in (0.35, 0.58, 0.81):                                                  # ladder slats
+            x0 = bk - d * 52 * u; y0 = seat - 420 * u
+            st_([(x0 - d * 2, y0), (x0 + d * 30, y0 + 3)], 9, 0.8)
+        st_([(bk - d * 30, seat - 150), (hx + d * 96, seat - 140), (hx + d * 100, seat)], 11)   # armrest
+        ctx.restore()
+    elif st["furniture"] == "armchair":
         bx = hx - d * 60
         ctx.set_source_rgb(*col)
         ctx.rectangle(min(bx, hx + d * 110) - 10, hy + 8, 190, 50)

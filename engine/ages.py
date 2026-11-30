@@ -52,23 +52,30 @@ def draw(ctx, scene, t, dur, style, gt, hp):
     for b in scene.get("talk", []):
         if b.get("who") == "grandpa" and b.get("at", 0) < t < b.get("at", 0) + 1.3:
             talk_g = 0.5 + 0.5 * math.sin(gt * 12) * math.sin(gt * 3.3)
-    z = 1.0 + 0.035 * ease(t / max(dur, 0.1))            # slow push-in, the same shot every beat
-    ctx.save(); ctx.translate(W / 2, 1200); ctx.scale(z, z); ctx.translate(-W / 2, -1200)
-    ctx.set_source_surface(style.room_bg); ctx.paint()
-    ghead = ROOM.grandpa_rocking(ctx, gt, max(0.0, talk_g))
-    s = child_scale(scene.get("age", 8)); gap = float(scene.get("gap", 0))
-    ctx.save(); ctx.translate(ROOM.CX + gap, ROOM.FLOOR); ctx.scale(s, s); ctx.translate(-ROOM.CX, -ROOM.FLOOR)
     ph = 1.0 if scene.get("phone") else 0.0
     if scene.get("phone_at") is not None:
         ph = ease((t - scene["phone_at"]) / 0.4)
     if scene.get("phone_down"):
         ph = 1 - ease((t - scene.get("down_at", 0.6)) / 0.5)
     und = ease((t - scene.get("understand_at", 1.0)) / 0.8) if scene.get("understand") else 0.0
-    chead = ROOM.child_listening(ctx, gt, und, ph, bool(scene.get("phone_down")) and ph < 0.5)
-    ctx.restore()
-    ctx.restore()
-    cx, cy = ROOM.CX + gap + (chead[0] - ROOM.CX) * s * z, 1200 + ((ROOM.FLOOR + (chead[1] - ROOM.FLOOR) * s) - 1200) * z
-    gx, gy = W / 2 + (ghead[0] - W / 2) * z, 1200 + (ghead[1] - 1200) * z
+    gap = float(scene.get("gap", 0))
+    if "stage" in hp:          # owner 2026-11-30: same stage look as every other scene
+        who = "child" if float(scene.get("age", 8)) < 12 else "teen"
+        (gx, gy), (cx, cy) = hp["stage"](ctx, t, dur, style, gt, max(0.0, talk_g), 1.0 - ph, ph, "zoom_in", who, (750 if who == "child" else 820) + gap)
+        hp["understand"](ctx, (cx, cy), gt, und)
+        cy += 30
+    else:
+        z = 1.0 + 0.035 * ease(t / max(dur, 0.1))
+        ctx.save(); ctx.translate(W / 2, 1200); ctx.scale(z, z); ctx.translate(-W / 2, -1200)
+        ctx.set_source_surface(style.room_bg); ctx.paint()
+        ghead = ROOM.grandpa_rocking(ctx, gt, max(0.0, talk_g))
+        s = child_scale(scene.get("age", 8))
+        ctx.save(); ctx.translate(ROOM.CX + gap, ROOM.FLOOR); ctx.scale(s, s); ctx.translate(-ROOM.CX, -ROOM.FLOOR)
+        chead = ROOM.child_listening(ctx, gt, und, ph, bool(scene.get("phone_down")) and ph < 0.5)
+        ctx.restore()
+        ctx.restore()
+        cx, cy = ROOM.CX + gap + (chead[0] - ROOM.CX) * s * z, 1200 + ((ROOM.FLOOR + (chead[1] - ROOM.FLOOR) * s) - 1200) * z
+        gx, gy = W / 2 + (ghead[0] - W / 2) * z, 1200 + (ghead[1] - 1200) * z
     grade(ctx, mood)
     # chapter title on top
     a = 1.0 if scene.get("hook") else ease((t - 0.15) / 0.4)     # hook: the title is on frame 0
