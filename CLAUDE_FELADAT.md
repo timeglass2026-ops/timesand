@@ -171,7 +171,7 @@ allegory, mono) ALWAYS use the SAME type and colours** (theme "mono": Poppins, w
 automatic; never set "font" on them.
 
 **MONO comparison videos (owner 2026-11-30 20:13, from 6 reference shorts: "this look can go in the new videos").**
-Prefer this for NEW comparison items (about 1 in 3 new items): black stage with a faint dot grid, white glowing
+Owner 2026-11-30 21:27: "more of these, fewer stories" -> about HALF of all new items are MONO videos (stories ~3 in 10, summaries ~2 in 10). People are BLACK silhouettes with a white rim light (automatic). GRANDPA IS THE WISE GUIDE: he stands bottom-left in every scene automatically; give EVERY scene a short `say` line (max 60 chars, his own warm, wise words, never the same as the caption), and keep other figures at x >= 330. The look: black stage with a faint dot grid, white glowing
 line-art, faceless pawn figures under spotlights, a dashed floor line, small wide-spaced labels, big bold numbers.
 Our own drawings: never copy a reference video's scenes, objects or lines. 20-32 s, NO narrator. Top level
 `"format": "mono"` (also in `script`), `slogan_fixed` true, 5-7 scenes, all `{"type": "mono"}` (fields in the

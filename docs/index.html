@@ -297,7 +297,7 @@ function videoCard(x){
     if (x.status==="posted") extra += `<div class="links" style="margin-top:8px">${links || "<div class='hint'>Egy platform sincs még beállítva.</div>"}</div>`;
   }
   if (["posted","approved"].includes(x.status)) extra += `
-    <div class="row">${x.video_sha ? `<button class="ghost small" data-act="save" data-key="${x.key}">⬇ Videó mentése (TikTokhoz)</button>` : `<a href="${esc(safeUrl(x.video_url))}" download target="_blank" rel="noopener"><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>`}
+    <div class="row">${x.video_sha ? `<button class="ghost small" data-act="save" data-key="${x.key}">⬇ Videó mentése (TikTokhoz)</button>${x.video_url ? ` <a class="small" href="${esc(safeUrl(x.video_url))}" target="_blank" rel="noopener" style="align-self:center;font-size:13px;opacity:.75">közvetlen link</a>` : ""}` : `<a href="${esc(safeUrl(x.video_url))}" download target="_blank" rel="noopener"><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>`}
     <button class="ghost small" data-act="copy" data-key="${x.key}">📋 Szöveg másolása</button></div>`;
   const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">⚠️ ${esc(p)} (${e.tries}. próbálkozás): ${esc(e.last)}</div>`).join("");
   const note = x.note ? `<div class="note">ℹ️ ${esc(x.note)}</div>` : "";
@@ -419,7 +419,8 @@ async function act(a, key, btn){
     btn.disabled = true; const old = btn.textContent; btn.textContent = "Betöltés…";
     try {
       const b = await videoBlob(x.video_sha); const f = new File([b], `${x.key}.mp4`, { type:"video/mp4" });
-      if (navigator.canShare && navigator.canShare({ files:[f] })) { try { await navigator.share({ files:[f] }) } catch(e){ if (e.name === "NotAllowedError") toast("Betöltve. Koppints még egyszer a mentéshez.") } }  // iPhone: "Videó mentése" a Fotókba
+      const mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+      if (mobile && navigator.canShare && navigator.canShare({ files:[f] })) { try { await navigator.share({ files:[f] }) } catch(e){ if (e.name === "NotAllowedError") toast("Betöltve. Koppints még egyszer a mentéshez.") } }  // iPhone: "Videó mentése" a Fotókba
       else { const a2 = document.createElement("a"); a2.href = BLOBS[x.video_sha]; a2.download = `${x.key}.mp4`; document.body.appendChild(a2); a2.click(); a2.remove() }
     } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false; btn.textContent = old }
     return }

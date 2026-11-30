@@ -29,13 +29,13 @@
     "figures": [
      {
       "who": "pawn",
-      "x": 300,
+      "x": 420,
       "act": "phone",
       "label": "SCROLLER"
      },
      {
       "who": "pawn",
-      "x": 780,
+      "x": 820,
       "act": "idle",
       "label": "PLANNER",
       "hero": true
@@ -54,7 +54,9 @@
       "dur": 2.2,
       "size": 84
      }
-    ]
+    ],
+    "say": "Two people. Same evening.",
+    "say_at": 0.0
    },
    {
     "type": "mono",
@@ -62,7 +64,7 @@
     "figures": [
      {
       "who": "pawn",
-      "x": 540,
+      "x": 600,
       "act": "phone",
       "label": "SCROLLER"
      }
@@ -70,26 +72,26 @@
     "cards": [
      {
       "icon": "phone",
-      "x": 230,
-      "y": 860,
+      "x": 330,
+      "y": 840,
       "at": 0.4
      },
      {
       "icon": "tv",
-      "x": 430,
-      "y": 760,
+      "x": 530,
+      "y": 740,
       "at": 0.6
      },
      {
       "icon": "game",
-      "x": 650,
-      "y": 760,
+      "x": 740,
+      "y": 740,
       "at": 0.8
      },
      {
       "icon": "cart",
-      "x": 850,
-      "y": 860,
+      "x": 920,
+      "y": 840,
       "at": 1.0
      }
     ],
@@ -106,7 +108,8 @@
      }
     ],
     "caption": "Every evening. *Gone.*",
-    "caption_at": 1.6
+    "caption_at": 1.6,
+    "say": "Watch where it goes."
    },
    {
     "type": "mono",
@@ -114,14 +117,14 @@
     "figures": [
      {
       "who": "pawn",
-      "x": 430,
+      "x": 560,
       "act": "cheer",
       "label": "PLANNER",
       "hero": true
      },
      {
       "who": "child",
-      "x": 660,
+      "x": 780,
       "act": "cheer",
       "spot": false
      }
@@ -129,29 +132,29 @@
     "cards": [
      {
       "icon": "ball",
-      "x": 230,
-      "y": 860,
+      "x": 330,
+      "y": 840,
       "badge": "check",
       "at": 0.4
      },
      {
       "icon": "book",
-      "x": 430,
-      "y": 760,
+      "x": 530,
+      "y": 740,
       "badge": "check",
       "at": 0.6
      },
      {
       "icon": "fork",
-      "x": 650,
-      "y": 760,
+      "x": 740,
+      "y": 740,
       "badge": "check",
       "at": 0.8
      },
      {
       "icon": "music",
-      "x": 850,
-      "y": 860,
+      "x": 920,
+      "y": 840,
       "badge": "check",
       "at": 1.0
      }
@@ -170,7 +173,8 @@
      }
     ],
     "caption": "Same hours. *Spent on them.*",
-    "caption_at": 1.6
+    "caption_at": 1.6,
+    "say": "Now look at this one."
    },
    {
     "type": "mono",
@@ -216,13 +220,13 @@
     "figures": [
      {
       "who": "pawn",
-      "x": 540,
-      "act": "idle",
-      "spot": true
+      "x": 700,
+      "act": "idle"
      }
     ],
     "caption": "Evenings *blocked* in the calendar.",
-    "caption_at": 2.2
+    "caption_at": 2.2,
+    "say": "The secret? A plan."
    },
    {
     "type": "mono",
@@ -230,21 +234,21 @@
     "figures": [
      {
       "who": "pawn",
-      "x": 300,
+      "x": 440,
       "act": "phone",
       "dim": true,
       "label": "SCROLLER"
      },
      {
       "who": "pawn",
-      "x": 740,
+      "x": 760,
       "act": "cheer",
       "label": "PLANNER",
       "hero": true
      },
      {
       "who": "child",
-      "x": 900,
+      "x": 930,
       "act": "cheer",
       "spot": false
      }
@@ -273,7 +277,8 @@
      }
     ],
     "caption": "*Same hours.* Different life.",
-    "caption_at": 2.4
+    "caption_at": 2.4,
+    "say": "Ten years later..."
    },
    {
     "type": "mono",

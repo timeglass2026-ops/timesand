@@ -16,7 +16,9 @@ Scene {"type": "mono", "duration": 4,
             "prefix": "$", "at": 0.3, "dur": 2.6, "x_labels": ["20", "30", "65"]},
   "caption": "Same money. *Different start.*", "caption_at": 0.8,      bottom kinetic line
   "note": "EXAMPLE: 7% A YEAR. NOT PROMISED.",                         small print
-  "slogan": ["...", "*...*"], "slogan_at": 1.2}                         end lines (last scene)
+  "slogan": ["...", "*...*"], "slogan_at": 1.2,                        end lines (last scene)
+  "say": "Watch the evenings, kiddo.", "say_at": 0.3, "guide": true}   Grandpa the guide stands bottom-left in every
+                                                                       scene (unless he is in "figures") and says it
 """
 import math
 import cairo
@@ -183,49 +185,63 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
     def head(c):
         c.arc(hx + hunch * 0.5, hy + slump * 8 * k, 40 * k, 0, 2 * math.pi)
 
-    glow_fill(ctx, body, a, col); glow_fill(ctx, head, a, col)
-    # arms for cheer / phone
+    # owner 2026-11-30 21:27: our people are BLACK like in every other video -> black silhouettes with a white rim light
+    shapes, lines = [body, head], []
     if cheer:
         for sgn in (-1, 1):
-            glow_stroke(ctx, lambda c, sg=sgn: (c.move_to(hx + sg * 34 * k, hy + 78 * k),
-                                                 c.line_to(hx + sg * 72 * k, hy - 10 * k - abs(math.sin(gt * 5.5)) * 10 * k)),
-                        a, 15 * k, col)
-    if act == "phone":
-        px, py = hx + 30 * k, hy + 66 * k
-        ctx.save(); rrect(ctx, px - 13 * k, py - 22 * k, 26 * k, 40 * k, 5 * k)
-        ctx.set_source_rgba(0.05, 0.05, 0.06, a); ctx.fill(); ctx.restore()
-        g = cairo.RadialGradient(px, py - 30 * k, 2, px, py - 30 * k, 70 * k)
-        g.add_color_stop_rgba(0, 0.6, 0.8, 1, 0.35 * a); g.add_color_stop_rgba(1, 0.6, 0.8, 1, 0)
-        ctx.set_source(g); ctx.arc(px, py - 30 * k, 70 * k, 0, 2 * math.pi); ctx.fill()
+            lines.append((lambda c, sg=sgn: (c.move_to(hx + sg * 34 * k, hy + 78 * k),
+                                             c.line_to(hx + sg * 72 * k, hy - 10 * k - abs(math.sin(gt * 5.5)) * 10 * k)), 15 * k))
+    if act == "point":                       # Grandpa explains: arm out towards the scene
+        sw = math.sin(gt * 2.4) * 6 * k
+        lines.append((lambda c: (c.move_to(hx + 30 * k, hy + 80 * k), c.line_to(hx + 70 * k, hy + 60 * k + sw),
+                                 c.line_to(hx + 96 * k, hy + 34 * k + sw)), 14 * k))
+    gx = hx + hunch * 0.5
     if who == "grandpa":
-        gx = hx + hunch * 0.5
-        # flat cap
         def cap(c):
             c.move_to(gx - 44 * k, hy - 8 * k)
             c.curve_to(gx - 40 * k, hy - 52 * k, gx + 36 * k, hy - 56 * k, gx + 44 * k, hy - 14 * k)
             c.curve_to(gx + 62 * k, hy - 12 * k, gx + 70 * k, hy - 4 * k, gx + 66 * k, hy)
             c.line_to(gx - 44 * k, hy - 2 * k); c.close_path()
-        glow_fill(ctx, cap, a, col)
-        ctx.save(); ctx.move_to(gx - 44 * k, hy - 4 * k); ctx.line_to(gx + 64 * k, hy - 2 * k)
-        ctx.set_line_width(3 * k); ctx.set_source_rgba(*BG, a); ctx.stroke(); ctx.restore()
-        # beard: soft grey shape over the lower face, separated by a dark line
+
         def beard(c):
-            c.move_to(gx - 33 * k, hy + 6 * k)
-            c.curve_to(gx - 34 * k, hy + 50 * k, gx - 12 * k, hy + 76 * k, gx, hy + 80 * k)
-            c.curve_to(gx + 12 * k, hy + 76 * k, gx + 34 * k, hy + 50 * k, gx + 33 * k, hy + 6 * k)
-            c.curve_to(gx + 22 * k, hy + 20 * k, gx + 10 * k, hy + 14 * k, gx, hy + 22 * k)
-            c.curve_to(gx - 10 * k, hy + 14 * k, gx - 22 * k, hy + 20 * k, gx - 33 * k, hy + 6 * k); c.close_path()
-        ctx.save(); beard(ctx); ctx.set_source_rgba(0.86, 0.86, 0.86, a); ctx.fill_preserve()
-        ctx.set_source_rgba(*BG, 0.75 * a); ctx.set_line_width(2.6 * k); ctx.stroke(); ctx.restore()
-        # nose
-        ctx.save(); ctx.arc(gx, hy + 13 * k, 7 * k, 0, 2 * math.pi); ctx.set_source_rgba(0.9, 0.9, 0.9, a); ctx.fill_preserve()
-        ctx.set_source_rgba(*BG, 0.6 * a); ctx.set_line_width(2 * k); ctx.stroke(); ctx.restore()
-        # cane
-        cx0 = x + 92 * k
-        glow_stroke(ctx, lambda c: (c.move_to(cx0, FLOOR), c.line_to(cx0 - 4 * k, hy + 96 * k),
-                                    c.curve_to(cx0 - 4 * k, hy + 70 * k, cx0 - 34 * k, hy + 70 * k, cx0 - 36 * k, hy + 92 * k)),
-                    a, 6 * k, col)
-        glow_stroke(ctx, lambda c: (c.move_to(hx + 40 * k, hy + 110 * k), c.line_to(cx0 - 6 * k, hy + 104 * k)), a, 13 * k, col)
+            c.move_to(gx - 36 * k, hy + 4 * k)
+            c.curve_to(gx - 40 * k, hy + 56 * k, gx - 14 * k, hy + 92 * k, gx, hy + 98 * k)
+            c.curve_to(gx + 14 * k, hy + 92 * k, gx + 40 * k, hy + 56 * k, gx + 36 * k, hy + 4 * k); c.close_path()
+        shapes += [cap, beard]
+        cx0 = x + (-96 if act == "point" else 92) * k
+        lines.append((lambda c: (c.move_to(cx0, FLOOR), c.line_to(cx0 - 4 * k, hy + 120 * k),
+                                 c.curve_to(cx0 - 4 * k, hy + 94 * k, cx0 + (34 if act == "point" else -34) * k, hy + 94 * k, cx0 + (36 if act == "point" else -36) * k, hy + 116 * k)), 7 * k))
+        if act != "point":
+            lines.append((lambda c: (c.move_to(hx + 40 * k, hy + 130 * k), c.line_to(cx0 - 6 * k, hy + 126 * k)), 13 * k))
+        else:                                # other hand rests on the cane on his left
+            lines.append((lambda c: (c.move_to(hx - 40 * k, hy + 130 * k), c.line_to(cx0 + 30 * k, hy + 120 * k)), 13 * k))
+    rim = 0.45 if dim else 1.0
+    for wd, al in ((30, 0.05), (16, 0.10), (7, 0.55), (3.4, 1.0)):     # rim light: soft halo + crisp edge
+        ctx.save(); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.set_source_rgba(1, 1, 1, al * a * rim)
+        for sh in shapes:
+            ctx.new_path(); sh(ctx); ctx.set_line_width(wd); ctx.stroke()
+        for ln, lw in lines:
+            ctx.new_path(); ln(ctx); ctx.set_line_width(lw + wd); ctx.stroke()
+        ctx.restore()
+    ctx.save(); ctx.set_source_rgba(0.012, 0.012, 0.016, a)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    for sh in shapes:
+        ctx.new_path(); sh(ctx); ctx.fill()
+    for ln, lw in lines:
+        ctx.new_path(); ln(ctx); ctx.set_line_width(lw); ctx.stroke()
+    ctx.restore()
+    if who == "grandpa":                     # inner details in soft grey lines: cap brim, moustache, beard edge
+        ctx.save(); ctx.set_source_rgba(0.75, 0.75, 0.78, 0.55 * a * rim); ctx.set_line_width(2.2 * k); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.new_path(); ctx.move_to(gx - 40 * k, hy - 3 * k); ctx.line_to(gx + 62 * k, hy - 1 * k); ctx.stroke()
+        ctx.restore()
+    if act == "phone":
+        px, py = hx + 30 * k, hy + 66 * k
+        ctx.save(); rrect(ctx, px - 13 * k, py - 22 * k, 26 * k, 40 * k, 5 * k)
+        ctx.set_source_rgba(0.55, 0.75, 1.0, 0.9 * a); ctx.fill(); ctx.restore()
+        g = cairo.RadialGradient(px, py - 30 * k, 2, px, py - 30 * k, 80 * k)
+        g.add_color_stop_rgba(0, 0.6, 0.8, 1, 0.35 * a); g.add_color_stop_rgba(1, 0.6, 0.8, 1, 0)
+        ctx.set_source(g); ctx.arc(px, py - 30 * k, 80 * k, 0, 2 * math.pi); ctx.fill()
     return hx, hy
 
 
@@ -453,6 +469,35 @@ def chart(ctx, ch, t, gt):
             label(ctx, ln.get("label", ""), tx, ey + lyo + (34 if k else -54), 22, a, col if hero else SOFT, anchor="l")
 
 
+def say_bubble(ctx, txt, x, y, a):
+    """Grandpa's line: white outline bubble, tail down to him."""
+    if a <= 0 or not txt:
+        return
+    ctx.select_font_face(LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(34)
+    words = txt.upper().split(); lines_, cur = [], ""
+    for w_ in words:
+        if ctx.text_extents((cur + " " + w_).strip()).x_advance > 460 and cur:
+            lines_.append(cur); cur = w_
+        else:
+            cur = (cur + " " + w_).strip()
+    lines_.append(cur)
+    tw = max(ctx.text_extents(l).x_advance for l in lines_)
+    bw, bh = tw + 56, 46 * len(lines_) + 34
+    bx, by = x, y - bh
+    sc = back(a)
+    ctx.save(); ctx.translate(bx, y); ctx.scale(sc, sc); ctx.translate(-bx, -y)
+
+    def P(c):
+        rrect(c, bx, by, bw, bh, 22)
+        c.move_to(bx + 40, y); c.line_to(bx + 52, y + 26); c.line_to(bx + 74, y)
+    ctx.save(); rrect(ctx, bx, by, bw, bh, 22); ctx.set_source_rgba(*BG, 0.92 * a); ctx.fill(); ctx.restore()
+    glow_stroke(ctx, P, a, 3.2)
+    ctx.set_source_rgba(*WHITE, a)
+    for i, l in enumerate(lines_):
+        ctx.move_to(bx + 28, by + 52 + i * 46); ctx.show_text(l)
+    ctx.restore()
+
+
 def draw(ctx, scene, t, dur, style, gt):
     ctx.set_source_surface(background()); ctx.paint()
     fade_in = 1.0 if scene.get("hook") else ease(t / 0.35)
@@ -474,6 +519,14 @@ def draw(ctx, scene, t, dur, style, gt):
         pawn(ctx, f.get("x", 540), f.get("scale", 1.3), fa, f.get("who", "pawn"), f.get("act", "idle"), gt, f.get("dim", False))
         if f.get("label"):
             label(ctx, f["label"], f.get("x", 540), FLOOR + 70, 28, fa, ACCENT if f.get("hero") else SOFT)
+    # owner 2026-11-30 21:27: Grandpa is the wise guide in EVERY scene: he stands in the corner and explains
+    if scene.get("guide", True) and not any(f.get("who") == "grandpa" for f in figs):
+        ga = 1.0 if scene.get("hook") else ease(t / 0.35)
+        spotlight(ctx, 140, 0.7 * ga, 30, 130)
+        pawn(ctx, 140, 1.1, ga, "grandpa", "point", gt)
+        label(ctx, "GRANDPA", 140, FLOOR + 70, 24, ga, ACCENT)
+        if scene.get("say"):
+            say_bubble(ctx, scene["say"], 40, FLOOR - 345, ease((t - scene.get("say_at", 0.3)) / 0.35) * ga)
     for c in scene.get("counters", []):
         counter(ctx, c, t)
     if scene.get("title"):
@@ -505,8 +558,10 @@ def validate(script, errs):
         p = "scene %d: " % k
         for f in s.get("figures", []):
             if f.get("who", "pawn") not in ("pawn", "grandpa", "child"): errs.append(p + "mono figure who: pawn, grandpa, child")
-            if f.get("act", "idle") not in ("idle", "cheer", "slump", "walk", "phone"): errs.append(p + "mono figure act")
+            if f.get("act", "idle") not in ("idle", "cheer", "slump", "walk", "phone", "point"): errs.append(p + "mono figure act")
             if len(f.get("label", "")) > 18: errs.append(p + "mono label max 18 chars")
+            if s.get("guide", True) and f.get("who") != "grandpa" and f.get("x", 540) < 330: errs.append(p + "mono figures x >= 300 (Grandpa the guide stands bottom-left)")
+        if len(s.get("say", "")) > 60: errs.append(p + "say max 60 chars")
         for c in s.get("cards", []):
             if c.get("icon") not in ICONS: errs.append(p + "mono icon, one of " + ", ".join(ICONS))
         for c in s.get("counters", []):

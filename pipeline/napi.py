@@ -223,7 +223,9 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("long", "short", "compare")      # owner 2026-11-29: always mixed: long story, then short, then comparison
+KINDS = ("long", "short", "compare")      # owner 2026-11-29: always mixed: long story, short, comparison
+# owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
+TARGET = {"compare": 0.5, "long": 0.3, "short": 0.2}
 
 
 def kind_of(v):
@@ -260,7 +262,9 @@ def mix_order(paths, n):
     money_recent = sum(1 for i in recent[-3:] if is_money(i))
     out, left = [], list(vids)
     while left:
-        want = KINDS[(KINDS.index(last) + 1) % 3]
+        seen = list(recent) + [vv for p0 in out for pp, vv in vids if pp == p0]
+        hist0 = [kind_of(x) for x in seen[-8:]]
+        want = max(KINDS, key=lambda k: (TARGET[k] - hist0.count(k) / max(1, len(hist0)), k != last))
         if learned:                      # the analyzer found what people watch: lean towards it (elemzes/szabalyok.json)
             hist = [kind_of(x) for x in seen[-10:]]
             want = max(KINDS, key=lambda k: learned.get(k, 0) - (hist.count(k) / max(1, len(hist))))
