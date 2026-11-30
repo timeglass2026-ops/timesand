@@ -150,3 +150,25 @@ Every script whose `format` is not a story (summary, compare, allegory, metaphor
 `host` scene: Grandpa rocking in his chair with the grandchild, a badge (`<host_name>'S MATH`, `: TWO PATHS`,
 `'S WALLET` for money) and his line. Top-level keys: `host_line` (2 lines, `*accent*` allowed), `host_name`
 (default from `config.json`), `host: false` turns it off. Story tell-open scenes show the `'S STORIES` badge.
+
+
+## AGES format (2026-11-30): the same shot across the years
+`"format": "ages", "host": false`, scenes `{"type": "ages", ...}` (module `engine/ages.py`). One fixed shot: Grandpa in his
+rocking chair, the grandchild on the floor. Each scene is one year: chapter title on top, an ask and an answer in
+speech bubbles, a black dip between the years. Repetition with variation builds the feeling; no narration needed.
+
+| field | notes |
+| --- | --- |
+| `chapter`, `chapter_sub` | big title on top ("AGE 6"), optional small line under it |
+| `age` | the grandchild's size grows with it (5-18) |
+| `talk` | max 2 bubbles: `{"who": "kid" or "grandpa", "text": max 28 chars, "at": s, "until": s}` |
+| `tone` | `warm` (sunset, together), `neutral`, `cool`, `cold` (colour drains, blue, apart) |
+| `gap` | 0-120 px: the grandchild sits further away |
+| `phone`, `phone_at`, `phone_down` + `down_at` | glowing phone the whole scene / from a time / puts it down |
+| `caption` | bottom line, `*accent*`; the silent beat uses only this |
+| `tag`, `tag_at` | green calendar tag over the grandchild (the turn) |
+| `understand`, `laugh` (+ `_at`) | warm glow over the grandchild; HA HA / HO HO bubbles |
+| `hook` | first scene: chapter and first bubble on frame 0, no dip in |
+| `dip` | default true: fade from/to black |
+
+Example: `examples/ages-finn.json` (7 years, 35 s).

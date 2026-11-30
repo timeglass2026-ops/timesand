@@ -41,6 +41,13 @@ hashtags and the same few topics in every video. `pipeline/minoseg.py` (via `pip
 - STRUCTURE: don't always use the same order or rhythm; the models in `forgatokonyvek/` are examples of beats, not
   forms to fill in.
 
+**AGES format (owner 2026-11-30, "make one like this" after a 2.5M-view short):** about 1 in 6 long videos can be
+`"format": "ages"` (see `engine/SCRIPT_FORMAT.md`, model `engine/examples/ages-finn.json`): the same shot across the
+years, Grandpa and the grandchild, one asks and the other answers; the answers get shorter, the phone comes, the room
+gets colder, one SILENT beat (only a caption), then a small plan (green calendar tag) brings them back and they laugh.
+Never copy the model's lines or the original short (dad/son, ball, drawing, fishing rod, door): new relationship angle
+(Grandpa teaching a skill, Grandma's recipe, the old car, chess, the garden, letters), new props, new lines, new ages.
+
 **MIX (owner, 2026-11-29 22:58, ALWAYS):** the studio queue must always be mixed and mostly about TIME. Rotate
 long story -> short summary -> comparison (allegory/metaphor/compare), then again. Money videos at most ~1 in 4, and
 after a money video the next three are time videos. `pipeline/napi.py` `mix_order()` picks in this order; when you

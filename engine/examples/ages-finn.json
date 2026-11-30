@@ -1,0 +1,160 @@
+{
+ "title": "Grandpa had 80 years of stories",
+ "caption": "Some stories only one person can tell. Ask while you can.",
+ "hashtags": [
+  "grandparents",
+  "storytime",
+  "phonedown",
+  "familytime",
+  "grandpastories"
+ ],
+ "topic": "parents_grandparents",
+ "script": {
+  "title": "Grandpa had 80 years of stories",
+  "format": "ages",
+  "host": false,
+  "slogan_fixed": true,
+  "slogan": [
+   "THEIR STORIES WON'T WAIT.",
+   "*ASK THEM THIS SUNDAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "ages",
+    "hook": true,
+    "duration": 4.4,
+    "age": 6,
+    "tone": "warm",
+    "talk": [
+     {
+      "who": "kid",
+      "text": "Grandpa, tell me again!",
+      "at": 0.0,
+      "until": 1.9
+     },
+     {
+      "who": "grandpa",
+      "text": "Come sit, kiddo.",
+      "at": 2.0
+     }
+    ],
+    "laugh": false,
+    "chapter": "AGE 6",
+    "chapter_sub": "FINN & GRANDPA"
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 9,
+    "tone": "neutral",
+    "phone_at": 1.9,
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "Want the bear story?",
+      "at": 0.5,
+      "until": 2.0
+     },
+     {
+      "who": "kid",
+      "text": "After this level.",
+      "at": 2.2
+     }
+    ],
+    "chapter": "AGE 9"
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 13,
+    "gap": 90,
+    "tone": "cool",
+    "phone": true,
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "Fishing on Sunday?",
+      "at": 0.5,
+      "until": 2.0
+     },
+     {
+      "who": "kid",
+      "text": "Maybe next week.",
+      "at": 2.2
+     }
+    ],
+    "chapter": "AGE 13"
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 16,
+    "gap": 120,
+    "tone": "cold",
+    "phone": true,
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "I found old photos...",
+      "at": 0.5,
+      "until": 2.0
+     },
+     {
+      "who": "kid",
+      "text": "Mm-hm.",
+      "at": 2.4
+     }
+    ],
+    "chapter": "AGE 16"
+   },
+   {
+    "type": "ages",
+    "duration": 4.2,
+    "age": 17,
+    "gap": 120,
+    "tone": "cold",
+    "phone": true,
+    "caption": "*THE STORIES WAITED.*",
+    "caption_at": 1.0,
+    "chapter": "AGE 17"
+   },
+   {
+    "type": "ages",
+    "duration": 5.2,
+    "age": 18,
+    "gap": 0,
+    "tone": "warm",
+    "phone_down": true,
+    "down_at": 0.5,
+    "tag": "SUN: GRANDPA",
+    "tag_at": 1.0,
+    "talk": [
+     {
+      "who": "kid",
+      "text": "Tell me about back then?",
+      "at": 1.7,
+      "until": 3.3
+     },
+     {
+      "who": "grandpa",
+      "text": "Come sit, kiddo.",
+      "at": 3.4
+     }
+    ],
+    "chapter": "AGE 18"
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 18,
+    "tone": "warm",
+    "understand": true,
+    "understand_at": 0.6,
+    "laugh": true,
+    "laugh_at": 0.8,
+    "dip": true,
+    "chapter": "EVERY SUNDAY"
+   }
+  ]
+ }
+}

@@ -20,6 +20,7 @@ import hill as HILL
 import tellroom as ROOM
 import paper as PAPER
 import allegory as ALLEG
+import ages as AGES
 import stage as STAGE
 import metaphor as META
 import typo as TYPO
@@ -1017,7 +1018,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -2038,6 +2039,9 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         draw_tell(ctx, scene, t, dur, style, gt)
         if scene.get("part", "open") == "open" and getattr(style, "host", ""):
             host_pill(ctx, style, ease((t - 0.2) / 0.4) * (1 - ease((t - (dur - 1.3)) / 0.4)))
+    elif stype == "ages":
+        AGES.draw(ctx, scene, t, dur, style, gt, dict(ease=ease, bubble=bubble, rich_line=rich_line, rounded=rounded))
+        if GRADE: grade(ctx, 0.35)
     elif stype == "host":
         draw_host(ctx, scene, t, dur, style, gt)
         if GRADE: grade(ctx, 0.35)

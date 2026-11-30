@@ -225,10 +225,35 @@ def summary_problems(v):
     return out
 
 
+def ages_problems(v):
+    """AGES format (owner 2026-11-30): the same shot across the years, Grandpa asks / the grandchild answers,
+    the room gets colder, one silent beat, then a small plan brings them back."""
+    out = []
+    s = v.get("script", {}); sc = s.get("scenes", [])
+    ag = [x for x in sc if x.get("type") == "ages"]
+    if not 5 <= len(ag) <= 9: out.append("ages: 5-9 ages scenes (one per year)")
+    if not sc or not sc[0].get("hook"): out.append('ages: first scene "hook": true (chapter + first bubble on frame 0)')
+    nums = [x.get("age") for x in ag if isinstance(x.get("age"), (int, float))]
+    if nums != sorted(nums): out.append("ages: the ages must go up")
+    if not any(not x.get("talk") and x.get("caption") for x in ag): out.append("ages: one silent beat (no bubbles, only a caption)")
+    if not any(x.get("tag") for x in ag): out.append('ages: the turn = a green calendar "tag" on the grandchild (e.g. "SUN: GRANDPA")')
+    if not ({x.get("tone") for x in ag} >= {"warm", "cold"}): out.append('ages: "tone" goes from "warm" to "cold" and back to "warm"')
+    if ag and ag[-1].get("tone") != "warm": out.append("ages: happy, warm ending")
+    for x in ag:
+        for b in x.get("talk", []):
+            if len(b.get("text", "")) > 28: out.append(f"ages: bubble max 28 chars: {b.get('text')}")
+    if s.get("host", True): out.append('ages: "host": false (Grandpa is already in every shot)')
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
+    if len(v.get("title", "")) > 60: out.append("title max 60 characters")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
     sc = s.get("scenes", [])
+    if s.get("format") == "ages" or v.get("format") == "ages":
+        return ages_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":
