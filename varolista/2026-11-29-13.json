@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "living_evening",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -40,12 +40,12 @@
     "lines": [
      {
       "text": "SHE DREW THE FAMILY.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*DAD WASN'T IN IT.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -54,7 +54,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Ruby asked why Dad always works. Grandpa remembered back in his day."
    },
@@ -330,11 +330,11 @@
  },
  "key": "2026-11-29-13",
  "version": 3,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-29T17:06:50",
  "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
  "video_sha": "53413b2404a584462467b1578a0c00d4e7fa136e",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-13-v3.mp4",
  "duration": 48.3,
- "updated": "2026-11-30T09:16:38"
+ "updated": "2026-11-30T09:37:00"
 }
