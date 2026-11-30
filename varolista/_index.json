@@ -1,9 +1,7 @@
 {
  "stock": 32,
- "checked": "2026-11-30T12:35:58",
- "platforms": [
-  "youtube"
- ],
+ "checked": "2026-11-30T12:44:26",
+ "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -356,12 +354,13 @@
     "parenting",
     "shorts"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-1-v1.mp4",
-   "video_sha": "af30a77bac8a819f1fcf5af32482388789d91bec",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-1-v2.mp4",
+   "video_sha": "54f230fc2ed81be0af5e2c5e3c7623018ab7b60a",
+   "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
    "created": "2026-11-30T00:16:20",
-   "updated": "2026-11-30T00:16:27",
-   "duration": 14.0
+   "updated": "2026-11-30T12:44:26",
+   "duration": 16.8
   },
   {
    "key": "2026-11-30-2",
@@ -375,11 +374,12 @@
     "visit",
     "time"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-2-v1.mp4",
-   "video_sha": "35f92e3a85efd862a36e95b66b53103507cbfa0e",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-2-v2.mp4",
+   "video_sha": "57290432edea3d33fc5bb81624f4470ba64420c8",
+   "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
    "created": "2026-11-30T00:20:42",
-   "updated": "2026-11-30T00:20:57",
+   "updated": "2026-11-30T12:44:26",
    "duration": 44.0
   },
   {
