@@ -349,6 +349,13 @@
  "video_sha": "d86fd8b87b92512dde472a4ca8e33c2ebbf586f6",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-7-v1.mp4",
  "duration": 47.9,
- "updated": "2026-11-29T17:05:30",
- "when": "2026-11-29T19:30:00"
+ "updated": "2026-11-29T20:52:49",
+ "when": "2026-11-29T19:30:00",
+ "published": {},
+ "errors": {
+  "youtube": {
+   "tries": 1,
+   "last": "YouTube start error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Data API v3 has not been used in project 698882346692 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtube.googleapis.com/overview?project=698882346692 then retry. If yo"
+  }
+ }
 }
