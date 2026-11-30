@@ -143,3 +143,10 @@ A spinning clock icon is always drawn at the top of a text scene.
 ## Free offline voice (optional)
 
 `grandpa_voice.speak(text, out_wav, seed=0)` makes a deep, slow, slightly raspy old-man voice with Kokoro TTS (`am_onyx`, pitched down, plus tremor and warmth). It needs `pip install kokoro-onnx soundfile` and the two model files (see the file header; set `KOKORO_DIR`). ElevenLabs remains the better-sounding option. Both produce one file per scene for `scene_audio`.
+
+
+## Grandpa closing shot (2026-11-30)
+Every script whose `format` is not a story (summary, compare, allegory, metaphor) automatically ends with a 2.8 s
+`host` scene: Grandpa rocking in his chair with the grandchild, a badge (`<host_name>'S MATH`, `: TWO PATHS`,
+`'S WALLET` for money) and his line. Top-level keys: `host_line` (2 lines, `*accent*` allowed), `host_name`
+(default from `config.json`), `host: false` turns it off. Story tell-open scenes show the `'S STORIES` badge.

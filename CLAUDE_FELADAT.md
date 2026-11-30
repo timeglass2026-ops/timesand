@@ -42,6 +42,13 @@ keep each kind at 5+ scripts.
   on a result scene turns it off). Keep the number big and alone.
 - Same grandpa, same voice, same slogan in every video: consistency builds the channel.
 
+**GRANDPA IS THE FACE (owner, 2026-11-30 13:25-13:29, ALWAYS):** channel name "Grandpa Stories"; the character is
+simply "Grandpa" (no personal name; `config.json` `host_name`). He is in EVERY video: long stories open and close in
+his rocking chair (as before, with a "GRANDPA'S STORIES" badge); summaries, comparisons and metaphors automatically get
+a 2.8 s closing shot of Grandpa in the rocking chair with the grandchild, a badge (GRANDPA'S MATH / GRANDPA: TWO PATHS /
+GRANDPA'S WALLET) and his one warm line. Give every non-story script a fitting top-level `"host_line"`: 2 short lines,
+max 22 characters each, warm and a little humorous, never preachy, e.g. ["THE JAR DOESN'T LIE,", "*KIDDO.*"].
+
 **VARIETY (owner, 2026-11-29 23:26, ALWAYS): "every video must have different events and a different place; until now
 the same thing happened in the same place."** Every story is its own little world:
 - Every BACK THEN scene in its own place, at least 2 of the newer places (winter_snow, harbour_sunset, forest_trail,

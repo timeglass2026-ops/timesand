@@ -1,6 +1,6 @@
 {
  "app_name": "TimeGlass Studio",
- "channel_name": "TimeGlass",
+ "channel_name": "Grandpa Stories",
  "videos_per_day": 2,
  "post_times": [
   "12:30",
@@ -9,5 +9,6 @@
  "auto_approve": false,
  "voice": true,
  "timezone": "America/New_York",
- "claude_runs": "reggel 4 és délután 4 körül"
+ "claude_runs": "reggel 4 és délután 4 körül",
+ "host_name": "Grandpa"
 }

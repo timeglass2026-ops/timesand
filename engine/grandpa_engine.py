@@ -1684,6 +1684,75 @@ def scribble_circle(ctx, cx, cy, rx, ry, prog, col=(1.0, 0.3, 0.25), alpha=1.0, 
         ctx.set_source_rgba(*(col if pas else (0.05, 0.02, 0.03)), alpha * ca); ctx.stroke()
     ctx.restore()
 
+def _host_default():
+    """owner 2026-11-30: grandpa is the face of every video; his name lives in config.json ("host_name")"""
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config.json")))
+        if cfg.get("host_name"):
+            return cfg["host_name"]
+    except Exception:
+        pass
+    return os.environ.get("TG_HOST", "GRANDPA")
+
+HOST_NAME = _host_default()
+SEGMENT = {"story": "'S STORIES", "summary": "'S MATH", "compare": ": TWO PATHS", "allegory": ": TWO PATHS",
+           "metaphor": ": TWO PATHS", "money": "'S WALLET"}
+HOST_LINE = {"summary": ["SMALL HOURS ADD UP,", "*KIDDO.*"], "money": ["START SMALL.", "*START TODAY, KIDDO.*"],
+             "time": ["PLAN THE TIME", "*THAT MATTERS, KIDDO.*"]}
+
+def host_label(style):
+    seg = SEGMENT.get(getattr(style, "fmt", "story"), "'S STORIES")
+    if getattr(style, "money", False) and style.fmt != "story":
+        seg = SEGMENT["money"]
+    return style.host + seg
+
+def host_pill(ctx, style, a, y=210):
+    """'GRANDPA JOE'S STORIES' name badge with a small hourglass"""
+    if a <= 0:
+        return
+    txt = host_label(style)
+    ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(34)
+    tw = ctx.text_extents(txt).x_advance; w = tw + 110; x0 = W / 2 - w / 2
+    ctx.save(); ctx.translate(0, (1 - a) * -20)
+    rr = 32
+    ctx.new_path(); ctx.arc(x0 + rr, y, rr, math.pi / 2, 3 * math.pi / 2); ctx.arc(x0 + w - rr, y, rr, -math.pi / 2, math.pi / 2); ctx.close_path()
+    ctx.set_source_rgba(0.07, 0.04, 0.09, 0.82 * a); ctx.fill_preserve()
+    ctx.set_source_rgba(1.0, 0.78, 0.4, 0.9 * a); ctx.set_line_width(3); ctx.stroke()
+    hx = x0 + 42
+    ctx.set_source_rgba(1.0, 0.78, 0.4, a)
+    ctx.move_to(hx - 12, y - 18); ctx.line_to(hx + 12, y - 18); ctx.line_to(hx - 12, y + 18); ctx.line_to(hx + 12, y + 18); ctx.close_path(); ctx.fill()
+    ctx.move_to(x0 + 72, y + 12); ctx.set_source_rgba(1, 0.95, 0.88, a); ctx.show_text(txt)
+    ctx.restore()
+
+def draw_host(ctx, scene, t, dur, style, gt):
+    """Grandpa (the face of the channel) in his rocking chair closes every short / comparison video with one warm line"""
+    if getattr(style, "room_bg", None) is None:
+        style.room_bg = ROOM.background()
+    talk = 0.55 + 0.45 * math.sin(gt * 13) * math.sin(gt * 3.7) if 0.3 < t < dur - 0.6 else 0.0
+    z = 1.04 - 0.04 * ease(t / max(dur, 0.1))
+    ctx.save(); ctx.translate(W / 2, 1150); ctx.scale(z, z); ctx.translate(-W / 2, -1150)
+    ROOM.draw(ctx, style.room_bg, gt, max(0.0, talk), ease((t - 0.6) / 0.8))
+    ctx.restore()
+    g = cairo.LinearGradient(0, 0, 0, 900)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.75); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.paint()
+    host_pill(ctx, style, ease(t / 0.35))
+    y = 420
+    for i, ln in enumerate(scene.get("line", [])[:2]):
+        a = ease((t - 0.25 - i * 0.35) / 0.35)
+        if a > 0:
+            rich_line(ctx, ln, W / 2, y + (1 - a) * 16, 78 if i else 66, (0.97, 0.94, 0.88), style.accent, a, spacing=0.06)
+        y += 120
+    sl = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
+    if getattr(style, "prev_type", "") in tuple(ALLEG.TYPES) + tuple(META.TYPES):
+        sl = []                     # their closing card already said it
+    yy = 1600
+    for i, ln in enumerate(sl):
+        a = ease((t - 1.0 - i * 0.3) / 0.4)
+        if a > 0:
+            rich_line(ctx, ln, W / 2, yy, 46 if i == 0 else 58, (1, 1, 1), style.accent, a)
+        yy += 90
+
 def draw_result(ctx, scene, t, dur, style, gt):
     """the payoff card: the two yearly numbers next to each other, then the slogan"""
     g = cairo.LinearGradient(0, 0, 0, H)
@@ -1728,6 +1797,8 @@ def draw_result(ctx, scene, t, dur, style, gt):
     if scene.get("note"):
         _pill(ctx, W / 2, y - 40, scene["note"], (0.10, 0.06, 0.12), 42, ease((t - 1.3) / 0.4) * 0.92, align="center")
     sl = scene.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])
+    if getattr(style, "next_type", "") == "host":
+        sl = []                     # grandpa says it right after
     yy = 1560
     for i, ln in enumerate(sl):
         a = ease((t - 1.8 - i * 0.4) / 0.4)
@@ -1965,6 +2036,11 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if GRADE: grade(ctx)
     elif stype == "tell":
         draw_tell(ctx, scene, t, dur, style, gt)
+        if scene.get("part", "open") == "open" and getattr(style, "host", ""):
+            host_pill(ctx, style, ease((t - 0.2) / 0.4) * (1 - ease((t - (dur - 1.3)) / 0.4)))
+    elif stype == "host":
+        draw_host(ctx, scene, t, dur, style, gt)
+        if GRADE: grade(ctx, 0.35)
     elif narr is None:
         draw_room(ctx, bg, scene, t, dur, style, gt)
     else:
@@ -2236,6 +2312,15 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     if script.get("narrator"):
         scenes = [{"type": "intro", "duration": INTRO}] + scenes
         voices = [None] + voices
+    fmt = script.get("format") or ("compare" if any(x.get("type") == "split" for x in scenes) else "story")
+    style.fmt = fmt
+    style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
+    style.host = str(script.get("host_name", HOST_NAME)).upper()
+    if script.get("host", True) and fmt != "story" and not any(x.get("type") == "host" for x in scenes):
+        line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
+        scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
+                            "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
+        voices = voices + [None]
     if script.get("end_card", True):
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
