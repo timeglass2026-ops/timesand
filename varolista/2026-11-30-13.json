@@ -45,7 +45,16 @@
      }
     ],
     "say": "Same raise. Watch closely.",
-    "say_at": 0.0
+    "say_at": 0.0,
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 800,
+      "y": 1050,
+      "at": 0.8
+     }
+    ],
+    "place": "bank"
    },
    {
     "type": "mono",
@@ -93,7 +102,27 @@
     ],
     "caption": "Nicer car. Newer phone. *Gone.*",
     "caption_at": 1.6,
-    "say": "Nice for a month or two."
+    "say": "Nice for a month or two.",
+    "fx": [
+     {
+      "kind": "fly",
+      "icon": "coin",
+      "from": [
+       580,
+       1180
+      ],
+      "to": [
+       980,
+       700
+      ],
+      "at": 1.2,
+      "n": 6,
+      "gap": 0.15,
+      "dur": 0.8,
+      "arc": 120
+     }
+    ],
+    "place": "street"
    },
    {
     "type": "mono",
@@ -146,7 +175,18 @@
     ],
     "caption": "Automatic. *On payday.*",
     "caption_at": 1.6,
-    "say": "This one set it and forgot it."
+    "say": "This one set it and forgot it.",
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 850,
+      "y": 1370,
+      "at": 1.0,
+      "dur": 2.6,
+      "n": 10
+     }
+    ],
+    "place": "bank"
    },
    {
     "type": "mono",
@@ -232,7 +272,27 @@
     "caption": "Same raise. *Different life.*",
     "caption_at": 2.4,
     "note": "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE.",
-    "say": "Same paycheck. Different choice."
+    "say": "Same paycheck. Different choice.",
+    "fx": [
+     {
+      "kind": "rain",
+      "icon": "coin",
+      "at": 1.0,
+      "dur": 2.2,
+      "n": 16,
+      "x0": 640,
+      "x1": 1000
+     },
+     {
+      "kind": "drain",
+      "x": 560,
+      "y": 1370,
+      "at": 0.4,
+      "dur": 1.2,
+      "n": 6
+     }
+    ],
+    "place": "bank"
    },
    {
     "type": "mono",
@@ -262,7 +322,18 @@
      "A RAISE IS A CHOICE.",
      "*EXAMPLE. NOT PROMISED. NOT ADVICE.*"
     ],
-    "slogan_at": 1.4
+    "slogan_at": 1.4,
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 900,
+      "y": 1370,
+      "at": 0.6,
+      "dur": 2.0,
+      "n": 8
+     }
+    ],
+    "place": "park"
    }
   ]
  },
@@ -276,7 +347,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 2.8
   },
   {
@@ -341,12 +412,12 @@
   }
  ],
  "key": "2026-11-30-13",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-11-30T15:46:40",
- "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
- "video_sha": "467cfd088f61a58bbfc104033a510bf521414d08",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-13-v1.mp4",
+ "note": "Új: helyszínek, mozgás, hangeffektek (pénzcsörgés, suhanás, ketyegés).",
+ "video_sha": "fc09d615075a2b748547c9a8cb15fcfe0f6d5fbd",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-13-v2.mp4",
  "duration": 25.0,
- "updated": "2026-11-30T15:46:40"
+ "updated": "2026-11-30T16:31:28"
 }
