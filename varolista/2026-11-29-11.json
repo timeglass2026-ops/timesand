@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "living_evening",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -51,12 +51,12 @@
     "lines": [
      {
       "text": "FOUR PEOPLE.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*FOUR SCREENS.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -66,7 +66,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Four screens lit the table. Grandpa sighed: before phones, dinner was loud."
    },
@@ -344,10 +344,10 @@
  "duration": 47.8,
  "key": "2026-11-29-11",
  "version": 3,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-29T17:04:58",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v3.mp4",
  "video_sha": "6c15a5036b92a4198f0a7508c6c7e5475377a91e",
- "updated": "2026-11-30T09:16:38",
+ "updated": "2026-11-30T09:36:37",
  "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok)."
 }
