@@ -12,8 +12,9 @@ def enabled():
 
 
 def texts(it):
-    tags = " ".join("#" + h.lstrip("#").replace(" ", "") for h in it["hashtags"])
-    return f"{it['caption']}\n\n{tags}".strip(), tags
+    """anti-repetition (owner 2026-11-30): the description layout and tag order rotate per video"""
+    import ismetles
+    return ismetles.post_text(it)
 
 
 def publish(it, mp4, platform):

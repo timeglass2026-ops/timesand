@@ -99,6 +99,9 @@ def write_status():
 def make_video(v: dict, name: str, test=False) -> str:
     import grandpa_engine as ge
     OUT.mkdir(exist_ok=True)
+    import ismetles
+    recent = [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", "")) if i.get("status") != "rejected"][-5:]
+    ismetles.rotate_closer(v["script"], recent, name)   # anti-repetition: never the same closing line as the last 5
     ge.validate(v["script"])  # before spending time on the voice
     audio = None
     if not test and VOICE:
@@ -230,6 +233,7 @@ def is_money(v):
 
 
 def mix_order(paths, n):
+    import ismetles
     """Order the stock so the dashboard always gets a mix (owner 2026-11-29 22:58): long story -> short -> comparison,
     repeating, and mostly TIME videos (at most 1 money video in every 4)."""
     vids = []
@@ -244,7 +248,10 @@ def mix_order(paths, n):
         want = KINDS[(KINDS.index(last) + 1) % 3]
         pool = [x for x in left if kind_of(x[1]) == want] or left
         time_pool = [x for x in pool if not is_money(x[1])]
-        pick = (time_pool or pool)[0] if money_recent >= 1 or len(time_pool) else pool[0]
+        pool = (time_pool or pool) if money_recent >= 1 or len(time_pool) else pool
+        # anti-repetition (owner 2026-11-30): not the same title shape / topic / grandchild as the last videos
+        seen = list(recent) + [vv for p0 in out for pp, vv in vids if pp == p0]
+        pick = min(pool, key=lambda x: (ismetles.order_score(x[1], seen), pool.index(x)))
         if is_money(pick[1]): money_recent = 3          # next three: time videos
         else: money_recent = max(0, money_recent - 1)
         out.append(pick[0]); left.remove(pick); last = kind_of(pick[1])

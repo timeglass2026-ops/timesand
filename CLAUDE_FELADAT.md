@@ -23,6 +23,24 @@ If there are fewer than 21, write new ones until there are 21.
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in
   `forgatokonyvek/`. Vary the relationship, object, metaphor and structure.
 
+**NO TEMPLATE / ANTI-REPETITION (owner 2026-11-30, HARD RULE):** YouTube demonetizes automated channels for
+"repetitive / inauthentic content": the same title shape, the same opening sentence, the same closing line, the same
+hashtags and the same few topics in every video. `pipeline/minoseg.py` (via `pipeline/ismetles.py`) flags all of it:
+- TITLE SHAPES rotate: plain question / short statement / "What if..." / number + noun ("18 summers") /
+  "Name: subtitle" / dash hook ("He said later - 20 years ago") / two beats ("Same table. Four screens.") / A = B.
+  No shape over 35% of the stock; napi never puts the same shape right after the last 2 videos.
+- TOPIC: set `"topic"` to one of kids, partner, parents_grandparents, friends, work_life, phone, money (shares about
+  4/3/4/2/3/2/2 of 20). Check new ideas against everything in `tortenetek/elozmenyek.json` AND near-duplicates
+  (same object, metaphor or twist), not only the same title.
+- OPENER and LESSON sentences: never the same sentence shape as another script (names are masked when compared).
+  Vary who speaks first, the verb, the length, the rhythm; sometimes start with the grandchild's question, sometimes
+  with Grandpa's line, sometimes with an object ("The phone buzzed again.").
+- GRANDCHILD NAME: a different name each time (Noah, Zoe, Ella, Jack, Nora, Owen, Ruby, Finn, Ivy, Theo, ...), and
+  sometimes grandson, sometimes granddaughter.
+- HASHTAGS: a different mix every time (1-2 broad + 3-4 specific to this story); never the same set as the last 3.
+- STRUCTURE: don't always use the same order or rhythm; the models in `forgatokonyvek/` are examples of beats, not
+  forms to fill in.
+
 **MIX (owner, 2026-11-29 22:58, ALWAYS):** the studio queue must always be mixed and mostly about TIME. Rotate
 long story -> short summary -> comparison (allegory/metaphor/compare), then again. Money videos at most ~1 in 4, and
 after a money video the next three are time videos. `pipeline/napi.py` `mix_order()` picks in this order; when you
@@ -73,15 +91,18 @@ Format: third-person narrator, fast and ACTION-PACKED (owner 2026-11-29 14:19: m
 scenes need movement, and every BACK THEN scene must move: `run` (from/to across the screen), `jump`, `dance`,
 `laugh`, `cheer`, `throw` + `catch` with scene `"toss": [i, j]` (a ball flying between actors i and j), `walk_in/out`.
 Today scenes can be still (that is the point: people frozen on phones),
-top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`. Scene by scene:
+no top-level `"slogan"` needed: `pipeline/napi.py` gives every video a closing line from `pipeline/ismetles.py`
+SLOGANS that none of the last 5 videos used (write your own + `"slogan_fixed": true` only if the story needs it).
+The example sentences below show the BEAT, never copy their wording (see NO TEMPLATE below). Scene by scene:
 1. **HOOK** (`"hook": true`, `duration` 2.0, `cam` `zoom_in`): today's shocking truth first, clickbait style ("Three
    hours a day. Gone into a screen."), a `red` hourglass on screen, 2 big top `lines` at `"at": 0.0` (max 22
    characters each, the second one in `*accent*`), a 4-10 word narration that is NOT a question.
-2. **TELLING** `{"type": "tell", "part": "open", "duration": 3.0, "child_phone": true, "narration": "Leo scrolled.
-   Grandpa smiled and told him how it was back then."}`: the all-black grandpa rocks in his rocking chair, the grandchild
+2. **TELLING** `{"type": "tell", "part": "open", "duration": 3.0, "child_phone": true, "narration": "<grandchild
+   doing something on a screen> + <Grandpa starting to tell about his own days>"}`, every time worded differently: the all-black grandpa rocks in his rocking chair, the grandchild
    sits on the floor looking at a glowing phone, then looks up; a thought cloud grows into the story. 6-12 words.
 3. **"What if..."** question in big top `lines` (`space_time` set with grandpa is fine).
-4. **BACK THEN** (2-3 scenes, `"era": "then"`, bright day sets): "When Grandpa was young, ..." quality time with
+4. **BACK THEN** (2-3 scenes, `"era": "then"`, bright day sets): Grandpa's youth (say it a new way each time: "At
+   twenty, ...", "In 1968, ...", "Long ago, ...", "Before phones, ...") with quality time with
    Grandma, his mother, family, friends. They were HAPPY: laughing, playing, having fun (bubbles like "HA HA!"); the
    engine paints "then" scenes in vivid, warm, colourful tones. Young grandpa is `teen` or `dad`, his mother is
    `grandma`, Grandma when young is `mom`.
@@ -91,9 +112,9 @@ top-level `"slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"]`. Scene by 
    a green actor `tag`, max 14 characters, e.g. `"tag": "6PM: DINNER", "tag_color": "green"`; a hourglass filling
    `green`, `"era": "then"`: the colour comes back). Then one happy bright-day scene (`"era": "then"`).
 7. **LAST: closing telling scene** `{"type": "tell", "part": "end", "duration": 4.5, "phone_down": true, "narration":
-   "Leo understood and put the phone down. Time is what you plan for.", "calc": {"text": ["3 HOURS A DAY", "*ON THE
+   "<the grandchild gets it, in a new way each time> + <the lesson about planning time>", "calc": {"text": ["3 HOURS A DAY", "*ON THE
    PHONE*"], "to": 45, "suffix": " DAYS", "note": "EVERY SINGLE YEAR"}}`: back with grandpa, the phone lies on the floor,
-   the grandchild understands (say "understood") and the lesson is about planning time for what matters.
+   the grandchild understands (understood / realized / nodded / put the phone down ...) and the lesson is about planning time for what matters.
    **ONE calculation per video, only here**, simple and felt, and it must add up (3 h x 365 = 1095 h = 45 days;
    1 visit a month for 20 years = 240 visits). No other counters in the video.
 **MONEY AND TIME stories (owner 2026-11-29 14:25): about 1 story in 4.** Grandpa is financially independent, because he

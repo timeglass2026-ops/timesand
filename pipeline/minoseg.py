@@ -22,7 +22,15 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
    without ever naming or selling an app.
 6. One happy bright-day scene, and a final scene with big lines (the lesson).
 """
-import json, re, sys
+import json, re, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ismetles
+
+# owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
+BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
+YOUTH = BACK + r"|when grandpa was young|grandpa was (twenty|thirty|young|a boy)|young grandpa"
+WHATIF = r"(what if|imagine|picture|suppose|now imagine|but what if|here's the thing|now think)"
+GOTIT = r"understood|understands|got it|realized|realised|looked up|put (the|his|her) phone down|nodded|smiled|knew|learned|decided"
 
 DAY = {"park_day", "beach_day", "garden_day", "living_day", "school_stage", "campfire_night", "lake_day", "mountain_day", "playground_day", "cafe_evening",
        # owner 2026-11-29 23:26: every video somewhere else -> many more warm BACK THEN places
@@ -258,12 +266,12 @@ def problems(v):
         n1 = (sc[1].get("narration") or "").lower()
         if not 6 <= nt <= 12 or "grandpa" not in n1:
             out.append(f"tell scene: narration 6-12 words about Grandpa telling his grandchild (now {nt})")
-        if not re.search(r"back then|when he was young|young days", n1):
+        if not re.search(BACK, n1):
             out.append("tell scene: say that Grandpa tells how it was BACK THEN (e.g. 'Leo scrolled. Grandpa told him how it was back then.')")
         if not sc[1].get("child_phone"):
             out.append("tell scene: the grandchild starts on his phone (\"child_phone\": true)")
     allnar = " ".join((x.get("narration") or "") for x in sc).lower()
-    if "when grandpa was young" not in allnar:
+    if not re.search(YOUTH, allnar):
         out.append("story: show Grandpa's youth ('When Grandpa was young, ...'): time with his mother, Grandma, family, friends")
     eras = [x.get("era") for x in sc if x.get("type") == "cine"]
     if eras.count("then") < 3 or eras.count("today") < 2:
@@ -277,7 +285,7 @@ def problems(v):
         out.append("back then they laugh: give a then-scene a bubble like \"HA HA!\"")
     if not re.search(r"\btoday\b", allnar):
         out.append("story: contrast it with TODAY ('Today, ...'): phones, work, time that isn't quality time")
-    if len(sc) > 2 and not (sc[2].get("narration") or "").lower().startswith("what if"):
+    if len(sc) > 2 and not re.match(WHATIF, (sc[2].get("narration") or "").lower()):
         out.append("scene 3 should be the 'What if...' question")
     if sum(1 for x in sc if x.get("type") == "tell") != 2:
         out.append("exactly two tell scenes: scene 2 (part open) and the last scene (part end)")
@@ -286,7 +294,7 @@ def problems(v):
         out.append("last scene must be {\"type\": \"tell\", \"part\": \"end\"}: the grandchild understands the lesson")
     else:
         en = (e.get("narration") or "").lower()
-        if "understood" not in en and "understands" not in en:
+        if not re.search(GOTIT, en):
             out.append("end scene: say that the grandchild understood the lesson (\"His grandson understood: ...\")")
         if not re.search(r"plan|calendar|schedul|block|time", en):
             out.append("end scene: the lesson must be about planning time for what matters")
@@ -345,9 +353,11 @@ if __name__ == "__main__":
             allv.append(json.load(open(p, encoding="utf-8")))
         except Exception:
             allv.append(None)
+    extra = ismetles.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v])
     for p, v in zip(sys.argv[1:], allv):
         try:
-            pr = problems(v) + variety_problems(v, [o for o in allv if o])
+            others = [o for o in allv if o and o is not v]
+            pr = problems(v) + variety_problems(v, [o for o in allv if o]) + ismetles.problems(v, others, ordered=False) + extra.get(p, [])
         except Exception as e:
             pr = [f"unreadable: {e}"]
         if pr:
