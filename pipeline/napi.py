@@ -102,6 +102,7 @@ def make_video(v: dict, name: str, test=False) -> str:
     import ismetles
     recent = [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", "")) if i.get("status") != "rejected"][-5:]
     ismetles.rotate_closer(v["script"], recent, name)   # anti-repetition: never the same closing line as the last 5
+    ismetles.rotate_host_line(v["script"], recent, name)
     ge.validate(v["script"])  # before spending time on the voice
     audio = None
     if not test and VOICE:

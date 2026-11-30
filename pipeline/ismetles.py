@@ -230,3 +230,25 @@ def rotate_closer(script, recent_scripts, seed):
     for x in script.get("scenes", []):
         if "slogan" in x: x["slogan"] = new
     return new
+
+
+# Grandpa's closing line in the host shot of short / comparison videos (when the script has no "host_line")
+HOST_LINES = {
+    "time": [["PLAN THE TIME", "*THAT MATTERS, KIDDO.*"], ["WRITE THEM IN FIRST,", "*THE REST CAN WAIT.*"],
+             ["I WISH SOMEONE", "*HAD TOLD ME THIS.*"], ["PICK ONE EVENING.", "*KEEP IT FOR THEM.*"],
+             ["THE CALENDAR NEVER LIES,", "*KIDDO.*"], ["ASK ME HOW I KNOW.", "*I MISSED SOME.*"]],
+    "summary": [["SMALL HOURS ADD UP,", "*KIDDO.*"], ["DO THE MATH ONCE.", "*THEN DECIDE.*"],
+                ["NUMBERS DON'T LIE,", "*BUT THEY CAN CHANGE.*"], ["COUNT THEM NOW,", "*NOT LATER.*"]],
+    "money": [["START SMALL.", "*START TODAY, KIDDO.*"], ["I STARTED LATE.", "*DON'T COPY ME.*"],
+              ["TIME DOES THE HEAVY", "*LIFTING, KIDDO.*"], ["A LITTLE, OFTEN.", "*THAT'S THE SECRET.*"]],
+}
+
+
+def rotate_host_line(script, recent_scripts, seed):
+    if script.get("host_line") or script.get("format", "story") == "story": return script.get("host_line")
+    money = '"prefix": "$"' in str(script).replace("'", '"') or script.get("topic") == "money"
+    pool = HOST_LINES["money" if money else ("summary" if script.get("format") == "summary" else "time")]
+    used = {slogan_key(s.get("host_line")) for s in recent_scripts[-4:]}
+    free = [x for x in pool if slogan_key(x) not in used] or pool
+    script["host_line"] = free[int(hashlib.sha1(str(seed).encode()).hexdigest(), 16) % len(free)]
+    return script["host_line"]
