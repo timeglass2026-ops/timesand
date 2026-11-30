@@ -1,7 +1,9 @@
 {
  "stock": 34,
- "checked": "2026-11-30T07:50:01",
- "platforms": [],
+ "checked": "2026-11-30T07:50:18",
+ "platforms": [
+  "youtube"
+ ],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -269,7 +271,7 @@
   },
   {
    "key": "2026-11-29-7",
-   "status": "approved",
+   "status": "posted",
    "title": "She shouted: did you see?",
    "caption": "She let go of his hand and shouted back. He almost missed it.",
    "hashtags": [
@@ -283,10 +285,14 @@
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-7-v1.mp4",
    "video_sha": "d86fd8b87b92512dde472a4ca8e33c2ebbf586f6",
    "when": "2026-11-30T07:50:01",
-   "published": {},
+   "published": {
+    "youtube": "https://youtube.com/shorts/qXxWfWySVXI"
+   },
+   "errors": {},
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-29T16:56:59",
-   "updated": "2026-11-30T07:50:01",
+   "updated": "2026-11-30T07:50:18",
+   "posted_at": "2026-11-30T07:50:15",
    "duration": 47.9
   },
   {
