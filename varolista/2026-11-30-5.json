@@ -18,17 +18,17 @@
     "set": "living_evening",
     "era": "today",
     "hook": true,
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "lines": [
      {
       "text": "SAME COUPLE.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*TWO WEEKENDS.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -55,7 +55,7 @@
    },
    {
     "type": "split",
-    "duration": 8.0,
+    "duration": 8,
     "top": {
      "label": "PHONES ON",
      "color": "red",
@@ -189,7 +189,7 @@
    },
    {
     "type": "result",
-    "duration": 4.0,
+    "duration": 4,
     "title": "TIME TOGETHER, PER YEAR",
     "days": 52,
     "rows": [
@@ -217,38 +217,38 @@
   {
    "type": "cine",
    "set": "living_evening",
-   "dur": 2.0,
+   "dur": 2,
    "words": 0,
    "hook": true,
    "turn": false,
    "era": "today",
    "i": 0,
-   "start": 0.0,
-   "end": 2.0
+   "start": 0,
+   "end": 2
   },
   {
    "type": "split",
    "set": "",
-   "dur": 8.0,
+   "dur": 8,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 2.0,
-   "end": 10.0
+   "start": 2,
+   "end": 10
   },
   {
    "type": "result",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 10.0,
-   "end": 14.0
+   "start": 10,
+   "end": 14
   },
   {
    "type": "host",
@@ -259,15 +259,15 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 14.0,
+   "start": 14,
    "end": 16.8
   }
  ],
  "key": "2026-11-30-5",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-30T12:29:16",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-5-v1.mp4",
  "video_sha": "850a4b03ec92a98d71c2fbafce7581f9570b2067",
- "updated": "2026-11-30T12:29:23"
+ "updated": "2026-11-30T12:35:36"
 }
