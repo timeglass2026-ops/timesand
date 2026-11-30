@@ -1,0 +1,544 @@
+{
+ "title": "The last time he carried you, nobody knew",
+ "caption": "One day your dad put you down and never picked you up again. Nobody told either of you.",
+ "hashtags": [
+  "dad",
+  "childhood",
+  "lasttime",
+  "familytime",
+  "grandpastories"
+ ],
+ "topic": "kids",
+ "script": {
+  "title": "The last time he carried you, nobody knew",
+  "slogan": [
+   "THE LAST TIME COMES QUIETLY.",
+   "*MAKE THIS ONE COUNT.*"
+  ],
+  "slogan_fixed": true,
+  "end_card": true,
+  "scenes": [
+   {
+    "type": "cine",
+    "set": "park_sunset",
+    "duration": 2.2,
+    "cam": "zoom_in",
+    "hook": true,
+    "era": "today",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.3,
+       0.05
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "One day, your dad carried you for the last time.",
+    "lines": [
+     {
+      "text": "THE LAST TIME HE",
+      "at": 0.0,
+      "size": 60
+     },
+     {
+      "text": "*CARRIED YOU?*",
+      "at": 0.0,
+      "size": 74
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "tell",
+    "part": "open",
+    "duration": 3.0,
+    "child_phone": true,
+    "narration": "Leo begged Dad for shoulders. Grandpa told him about back then."
+   },
+   {
+    "type": "cine",
+    "set": "space_time",
+    "duration": 2.5,
+    "cam": "auto",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "stand_cane",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "What if you knew which time was the last?",
+    "lines": [
+     {
+      "text": "WHAT IF YOU KNEW",
+      "at": 0.1,
+      "size": 56
+     },
+     {
+      "text": "*IT WAS THE LAST?*",
+      "at": 0.4,
+      "size": 66
+     }
+    ],
+    "lines_y": 330
+   },
+   {
+    "type": "cine",
+    "set": "fairground_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 420,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "laugh",
+      "x": 680,
+      "dir": -1
+     }
+    ],
+    "narration": "When Grandpa was young, his father carried him everywhere.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "HIGHER!",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "beach_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "run",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "run",
+      "x": 700,
+      "dir": 1
+     }
+    ],
+    "narration": "To the sea. To the fair. Home asleep."
+   },
+   {
+    "type": "cine",
+    "set": "winter_snow",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "throw",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "catch",
+      "x": 720,
+      "dir": -1
+     }
+    ],
+    "narration": "Then one winter evening, he put him down.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "YOU'RE HEAVY NOW!",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "roadside_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "actors": [
+     {
+      "who": "child",
+      "action": "look_up",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Nobody knew it was the last time."
+   },
+   {
+    "type": "cine",
+    "set": "office_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "today",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_desk",
+      "x": 540,
+      "dir": 1
+     }
+    ],
+    "narration": "Today, Leo's dad answers emails at nine."
+   },
+   {
+    "type": "cine",
+    "set": "living_evening",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "today",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "sit_phone",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "wave",
+      "x": 720,
+      "dir": -1
+     }
+    ],
+    "narration": "Leo waits by the couch. Arms up.",
+    "bubbles": [
+     {
+      "actor": 0,
+      "text": "NOT NOW, BUDDY.",
+      "at": 0.7
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "street_night",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "today",
+    "actors": [
+     {
+      "who": "child",
+      "action": "walk_out",
+      "x": 540,
+      "dir": 1,
+      "glass": [
+       0.7,
+       0.3
+      ],
+      "glass_color": "red"
+     }
+    ],
+    "narration": "He is seven. The rides won't last."
+   },
+   {
+    "type": "cine",
+    "set": "park_day",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "turn": true,
+    "actors": [
+     {
+      "who": "dad",
+      "action": "cheer",
+      "x": 380,
+      "dir": 1,
+      "tag": "SAT: SHOULDERS",
+      "tag_color": "green"
+     },
+     {
+      "who": "child",
+      "action": "jump",
+      "x": 700,
+      "dir": -1,
+      "glass": [
+       0.3,
+       0.9
+      ],
+      "glass_color": "green"
+     }
+    ],
+    "narration": "So Dad blocked Saturday mornings: shoulders, no phone."
+   },
+   {
+    "type": "cine",
+    "set": "harbour_sunset",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "actors": [
+     {
+      "who": "dad",
+      "action": "laugh",
+      "x": 400,
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "action": "cheer",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Leo saw the boats from up there.",
+    "bubbles": [
+     {
+      "actor": 1,
+      "text": "I'M A GIANT!",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "cine",
+    "set": "dinner_table",
+    "duration": 2.5,
+    "cam": "auto",
+    "era": "then",
+    "actors": [
+     {
+      "who": "grandpa",
+      "action": "laugh",
+      "x": 380,
+      "dir": 1
+     },
+     {
+      "who": "dad",
+      "action": "clap",
+      "x": 700,
+      "dir": -1
+     }
+    ],
+    "narration": "Grandpa watched them come home laughing."
+   },
+   {
+    "type": "tell",
+    "part": "end",
+    "duration": 4.5,
+    "phone_down": true,
+    "narration": "Leo understood: plan the time while it still exists.",
+    "calc": {
+     "text": [
+      "KIDS RIDE SHOULDERS",
+      "*UNTIL ABOUT 8*"
+     ],
+     "to": 416,
+     "suffix": " SATURDAYS",
+     "note": "8 YEARS X 52 WEEKS",
+     "prefix": ""
+    }
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "park_sunset",
+   "dur": 3.14,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0,
+   "end": 3.14
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.59,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.14,
+   "end": 7.73
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.65,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.73,
+   "end": 10.38
+  },
+  {
+   "type": "cine",
+   "set": "fairground_night",
+   "dur": 3.71,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 10.38,
+   "end": 14.09
+  },
+  {
+   "type": "cine",
+   "set": "beach_day",
+   "dur": 2.69,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 14.09,
+   "end": 16.78
+  },
+  {
+   "type": "cine",
+   "set": "winter_snow",
+   "dur": 3.01,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 16.78,
+   "end": 19.79
+  },
+  {
+   "type": "cine",
+   "set": "roadside_sunset",
+   "dur": 2.5,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 6,
+   "start": 19.79,
+   "end": 22.29
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 3.2,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 22.29,
+   "end": 25.49
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 2.86,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 25.49,
+   "end": 28.35
+  },
+  {
+   "type": "cine",
+   "set": "street_night",
+   "dur": 2.65,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 9,
+   "start": 28.35,
+   "end": 31.0
+  },
+  {
+   "type": "cine",
+   "set": "park_day",
+   "dur": 3.82,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 10,
+   "start": 31.0,
+   "end": 34.82
+  },
+  {
+   "type": "cine",
+   "set": "harbour_sunset",
+   "dur": 2.54,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 11,
+   "start": 34.82,
+   "end": 37.36
+  },
+  {
+   "type": "cine",
+   "set": "dinner_table",
+   "dur": 2.9,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 12,
+   "start": 37.36,
+   "end": 40.26
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.5,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 13,
+   "start": 40.26,
+   "end": 44.76
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 14,
+   "start": 44.76,
+   "end": 48.36
+  }
+ ],
+ "key": "2026-11-30-6",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T12:58:26",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "8ca4e24bc5156c664bbea98fdb1f43b19c0f5225",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-6-v1.mp4",
+ "duration": 48.3,
+ "updated": "2026-11-30T12:58:26"
+}

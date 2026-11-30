@@ -1,0 +1,276 @@
+{
+ "title": "Is the guest bed still made, Grandpa?",
+ "caption": "He kept the guest bed made for years. Just in case.",
+ "hashtags": [
+  "grandpa",
+  "sleepover",
+  "grandparents",
+  "callthem",
+  "grandpastories"
+ ],
+ "topic": "parents_grandparents",
+ "script": {
+  "title": "Is the guest bed still made, Grandpa?",
+  "format": "ages",
+  "host": false,
+  "slogan_fixed": true,
+  "slogan": [
+   "THE BED IS STILL MADE.",
+   "*GO SLEEP OVER.*"
+  ],
+  "scenes": [
+   {
+    "type": "ages",
+    "hook": true,
+    "duration": 4.4,
+    "age": 5,
+    "tone": "warm",
+    "chapter": "AGE 5",
+    "chapter_sub": "MAYA & GRANDPA",
+    "talk": [
+     {
+      "who": "kid",
+      "text": "Can I sleep over?",
+      "at": 0.0,
+      "until": 1.9
+     },
+     {
+      "who": "grandpa",
+      "text": "Bed's already made!",
+      "at": 2.0
+     }
+    ],
+    "laugh": true,
+    "laugh_at": 3.4
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 9,
+    "tone": "warm",
+    "chapter": "AGE 9",
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "Pancakes tomorrow?",
+      "at": 0.5,
+      "until": 2.0
+     },
+     {
+      "who": "kid",
+      "text": "With chocolate!",
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 13,
+    "gap": 90,
+    "tone": "neutral",
+    "phone_at": 1.6,
+    "chapter": "AGE 13",
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "Staying Friday?",
+      "at": 0.5,
+      "until": 2.0
+     },
+     {
+      "who": "kid",
+      "text": "There's a party.",
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "type": "ages",
+    "duration": 4.4,
+    "age": 16,
+    "gap": 120,
+    "tone": "cool",
+    "phone": true,
+    "chapter": "AGE 16",
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "The bed's still made.",
+      "at": 0.5,
+      "until": 2.0
+     },
+     {
+      "who": "kid",
+      "text": "I'm too old, Grandpa.",
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "type": "ages",
+    "duration": 4.2,
+    "age": 19,
+    "gap": 120,
+    "tone": "cold",
+    "phone": true,
+    "chapter": "AGE 19",
+    "caption": "*HE MADE IT EVERY WEEK.*",
+    "caption_at": 1.0
+   },
+   {
+    "type": "ages",
+    "duration": 5.4,
+    "age": 24,
+    "gap": 0,
+    "tone": "warm",
+    "phone_down": true,
+    "down_at": 0.5,
+    "chapter": "AGE 24",
+    "tag": "FRI: GRANDPA",
+    "tag_at": 1.0,
+    "talk": [
+     {
+      "who": "kid",
+      "text": "Is the bed still made?",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "type": "ages",
+    "duration": 5.0,
+    "age": 24,
+    "gap": 0,
+    "tone": "warm",
+    "chapter": "AGE 24",
+    "talk": [
+     {
+      "who": "grandpa",
+      "text": "Every single night.",
+      "at": 0.3,
+      "until": 2.1
+     },
+     {
+      "who": "kid",
+      "text": "Pancakes tomorrow?",
+      "at": 2.2,
+      "until": 3.5
+     }
+    ],
+    "laugh": true,
+    "laugh_at": 3.6,
+    "caption": "*SOME BEDS WAIT FOR YEARS.*",
+    "caption_at": 3.6,
+    "dip": false
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 4.4
+  },
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 4.4,
+   "end": 8.8
+  },
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.8,
+   "end": 13.2
+  },
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 13.2,
+   "end": 17.6
+  },
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 17.6,
+   "end": 21.8
+  },
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 5.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 21.8,
+   "end": 27.2
+  },
+  {
+   "type": "ages",
+   "set": "",
+   "dur": 5.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 27.2,
+   "end": 32.2
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 32.2,
+   "end": 35.8
+  }
+ ],
+ "key": "2026-11-30-7",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T12:58:26",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "1e245027de6903117222b3da7f7e6bde96caf1b3",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-7-v1.mp4",
+ "duration": 35.8,
+ "updated": "2026-11-30T12:58:26"
+}

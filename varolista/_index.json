@@ -1,6 +1,6 @@
 {
  "stock": 32,
- "checked": "2026-11-30T12:44:26",
+ "checked": "2026-11-30T12:58:26",
  "platforms": [],
  "videos": [
   {
@@ -440,6 +440,66 @@
    "created": "2026-11-30T12:29:16",
    "updated": "2026-11-30T12:35:58",
    "duration": 16.8
+  },
+  {
+   "key": "2026-11-30-6",
+   "status": "pending",
+   "title": "The last time he carried you, nobody knew",
+   "caption": "One day your dad put you down and never picked you up again. Nobody told either of you.",
+   "hashtags": [
+    "dad",
+    "childhood",
+    "lasttime",
+    "familytime",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-6-v1.mp4",
+   "video_sha": "8ca4e24bc5156c664bbea98fdb1f43b19c0f5225",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T12:58:26",
+   "updated": "2026-11-30T12:58:26",
+   "duration": 48.3
+  },
+  {
+   "key": "2026-11-30-7",
+   "status": "pending",
+   "title": "Is the guest bed still made, Grandpa?",
+   "caption": "He kept the guest bed made for years. Just in case.",
+   "hashtags": [
+    "grandpa",
+    "sleepover",
+    "grandparents",
+    "callthem",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-7-v1.mp4",
+   "video_sha": "1e245027de6903117222b3da7f7e6bde96caf1b3",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T12:58:26",
+   "updated": "2026-11-30T12:58:26",
+   "duration": 35.8
+  },
+  {
+   "key": "2026-11-30-8",
+   "status": "pending",
+   "title": "Same $200. Ten years earlier. Who won?",
+   "caption": "Grandpa started at 20 and stopped at 30. His brother started at 30 and never stopped. Example numbers, not a promise.",
+   "hashtags": [
+    "investing",
+    "compoundinterest",
+    "money",
+    "startearly",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-8-v1.mp4",
+   "video_sha": "fde95dd2cfd9a9f2663ce35fae70532fe9be751d",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T12:58:26",
+   "updated": "2026-11-30T12:58:26",
+   "duration": 47.5
   }
  ]
 }
