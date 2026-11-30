@@ -11,8 +11,8 @@
  "script": {
   "title": "He paid himself first. For 40 years.",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "PAY YOURSELF FIRST.",
+   "*EVERY MONTH.*"
   ],
   "end_card": true,
   "scenes": [
@@ -58,7 +58,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Mia spent her pocket money. Grandpa told her about back then."
+    "narration": "Zoe's pocket money was gone by Tuesday. Grandpa smiled: in 1975..."
    },
    {
     "type": "cine",
@@ -181,7 +181,7 @@
       "dir": 1
      }
     ],
-    "narration": "Today, Mia's mom saves what is left. Nothing is.",
+    "narration": "Today, Zoe's mom saves what is left. Nothing is.",
     "era": "today"
    },
    {
@@ -218,7 +218,7 @@
       "dir": 1
      }
     ],
-    "narration": "No time for Mia. No money saved.",
+    "narration": "No time for Zoe. No money saved.",
     "era": "today"
    },
    {
@@ -270,7 +270,7 @@
       "dir": -1
      }
     ],
-    "narration": "Automatic. Boring. And Saturdays free for Mia.",
+    "narration": "Automatic. Boring. And Saturdays free for Zoe.",
     "era": "then",
     "bubbles": [
      {
@@ -307,7 +307,7 @@
     "part": "end",
     "duration": 4.5,
     "phone_down": true,
-    "narration": "Mia understood: plan your money first, and your time follows.",
+    "narration": "Zoe got it: pay yourself first, then plan your time.",
     "calc": {
      "text": [
       "$200 A MONTH",
@@ -319,15 +319,16 @@
      "prefix": "$"
     }
    }
-  ]
+  ],
+  "slogan_fixed": true
  },
  "key": "2026-11-29-14",
- "version": 2,
+ "version": 3,
  "status": "pending",
  "created": "2026-11-29T17:06:50",
- "note": "Éjszakai javítás: új helyszínek és történések, nyitószöveg az első képkockán, kör a fő számon, jobb kép és hang.",
- "video_sha": "1c9f3235715ab37ab319435e9531dddff76264da",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-14-v2.mp4",
- "duration": 48.7,
- "updated": "2026-11-29T18:11:30"
+ "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
+ "video_sha": "66817615ebdee22bceb36edff25555081b6410cb",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-14-v3.mp4",
+ "duration": 51.4,
+ "updated": "2026-11-30T09:16:38"
 }
