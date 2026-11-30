@@ -508,7 +508,7 @@ def chart(ctx, ch, t, gt):
     if a <= 0:
         return
     p = ease((t - at) / d)
-    y1 = ch.get("y", 1250); hh = ch.get("h", 520); x0, x1 = 150, 960
+    y1 = ch.get("y", 1250); hh = ch.get("h", 520); x0, x1 = ch.get("x0", 150), 960
     glow_stroke(ctx, lambda c: (c.move_to(x0, y1 - hh - 20), c.line_to(x0, y1), c.line_to(x1 + 20, y1)), a * 0.8, 2.6, SOFT)
     labs = ch.get("x_labels", [])
     for i, l in enumerate(labs):
@@ -532,8 +532,10 @@ def chart(ctx, ch, t, gt):
             ctx.select_font_face(DISPLAY); ctx.set_font_size(46)
             tw = ctx.text_extents(txt).x_advance
             tx = min(ex - tw / 2, W - 40 - tw)
+            if ln.get("curve") == "flat":          # flat line sits on the axis: label it above, left of the end
+                tx, lyo = ex - tw - 30, -26
             ctx.move_to(tx, ey + lyo); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.show_text(txt)
-            label(ctx, ln.get("label", ""), tx, ey + lyo + (34 if k else -54), 22, a, col if hero else SOFT, anchor="l")
+            label(ctx, ln.get("label", ""), tx, ey + lyo + (-54 if (k == 0 or ln.get("curve") == "flat") else 34), 22, a, col if hero else SOFT, anchor="l")
 
 
 def say_bubble(ctx, txt, x, y, a):

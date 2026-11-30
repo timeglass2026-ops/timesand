@@ -282,7 +282,7 @@
    },
    {
     "type": "mono",
-    "duration": 5.0,
+    "duration": 4.2,
     "figures": [
      {
       "who": "grandpa",
@@ -312,12 +312,37 @@
      }
     ],
     "note": "12 YEARS X 52 WEEKS",
-    "narration": "Mia understood: plan the Saturdays while they last.",
+    "narration": "Mia understood: plan the Saturdays while they last."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "title": [
+     "SOMEDAY IS NOT A DAY,",
+     "*KIDDO.*"
+    ],
+    "title_y": 360,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 470,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 730,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
     "slogan": [
      "SOMEDAY IS NOT A DAY.",
      "*PICK A SATURDAY.*"
     ],
-    "slogan_at": 3.2
+    "slogan_at": 0.8
    }
   ]
  }
