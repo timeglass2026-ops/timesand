@@ -31,13 +31,13 @@
      {
       "who": "kid",
       "text": "Can I sleep over?",
-      "at": 0.0,
+      "at": 0,
       "until": 1.9
      },
      {
       "who": "grandpa",
       "text": "Bed's already made!",
-      "at": 2.0
+      "at": 2
      }
     ],
     "laugh": true,
@@ -54,7 +54,7 @@
       "who": "grandpa",
       "text": "Pancakes tomorrow?",
       "at": 0.5,
-      "until": 2.0
+      "until": 2
      },
      {
       "who": "kid",
@@ -76,7 +76,7 @@
       "who": "grandpa",
       "text": "Staying Friday?",
       "at": 0.5,
-      "until": 2.0
+      "until": 2
      },
      {
       "who": "kid",
@@ -98,7 +98,7 @@
       "who": "grandpa",
       "text": "The bed's still made.",
       "at": 0.5,
-      "until": 2.0
+      "until": 2
      },
      {
       "who": "kid",
@@ -116,7 +116,7 @@
     "phone": true,
     "chapter": "AGE 19",
     "caption": "*HE MADE IT EVERY WEEK.*",
-    "caption_at": 1.0
+    "caption_at": 1
    },
    {
     "type": "ages",
@@ -128,7 +128,7 @@
     "down_at": 0.5,
     "chapter": "AGE 24",
     "tag": "FRI: GRANDPA",
-    "tag_at": 1.0,
+    "tag_at": 1,
     "talk": [
      {
       "who": "kid",
@@ -139,7 +139,7 @@
    },
    {
     "type": "ages",
-    "duration": 5.0,
+    "duration": 5,
     "age": 24,
     "gap": 0,
     "tone": "warm",
@@ -242,7 +242,7 @@
   {
    "type": "ages",
    "set": "",
-   "dur": 5.0,
+   "dur": 5,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -266,11 +266,11 @@
  ],
  "key": "2026-11-30-7",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-30T12:58:26",
  "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
  "video_sha": "1e245027de6903117222b3da7f7e6bde96caf1b3",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-7-v1.mp4",
  "duration": 35.8,
- "updated": "2026-11-30T12:58:26"
+ "updated": "2026-11-30T16:22:50"
 }
