@@ -20,11 +20,16 @@ THEMES = {
     "brush":   dict(display="Caveat Brush", caption="Poppins Black", label="Poppins", serif="DM Serif Display"),
 }
 NAMES = sorted(THEMES)
+# owner 2026-11-30 20:13: comparison-type videos ALWAYS use the same type and colour (the MONO look): Poppins, white + gold
+THEMES["mono"] = dict(display="Poppins Black", caption="Poppins Black", label="Poppins", serif="DM Serif Display")
+FIXED = ("compare", "summary", "metaphor", "allegory", "mono")
 
 
 def pick(script):
     name = script.get("font")
     if name in THEMES: return name
+    if script.get("format") in FIXED or any(x.get("type") in ("split", "result", "mono") for x in script.get("scenes", [])):
+        return "mono"
     key = (script.get("title") or "") + "|" + str(len(script.get("scenes", [])))
     return NAMES[zlib.crc32(key.encode()) % len(NAMES)]
 

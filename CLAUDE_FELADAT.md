@@ -164,9 +164,25 @@ snowball, towers, buckets, calendar, lanterns, marbles; 1-3 `items` with label (
 `m_end` (`punch`, slogan). CHECK THE MATH (compound: pm*((1+r/12)^n-1)/(r/12)). Vary the kind; models
 `forgatokonyvek/20261129-2200-7*.json`. Invent new pairings (the same kinds work for time: hours, Saturdays, years).
 
-**TYPE:** every video gets its own typeface automatically (engine/typo.py, picked from the title); a script may force
-one with `"font": "poster" | "bold" | "warm" | "elegant" | "retro" | "comic" | "street" | "marker" | "slab" |
-"friendly" | "tall" | "brush"` (e.g. elegant for the most touching stories).
+**TYPE:** story and AGES videos get their own typeface automatically (engine/typo.py, picked from the title); a
+script may force one with `"font": "poster" | "bold" | "warm" | "elegant" | "retro" | "comic" | "street" | "marker" |
+"slab" | "friendly" | "tall" | "brush"`. **Owner 2026-11-30 20:13: COMPARISON-type videos (compare, summary, metaphor,
+allegory, mono) ALWAYS use the SAME type and colours** (theme "mono": Poppins, white + one warm gold accent). This is
+automatic; never set "font" on them.
+
+**MONO comparison videos (owner 2026-11-30 20:13, from 6 reference shorts: "this look can go in the new videos").**
+Prefer this for NEW comparison items (about 1 in 3 new items): black stage with a faint dot grid, white glowing
+line-art, faceless pawn figures under spotlights, a dashed floor line, small wide-spaced labels, big bold numbers.
+Our own drawings: never copy a reference video's scenes, objects or lines. 20-32 s, NO narrator. Top level
+`"format": "mono"` (also in `script`), `slogan_fixed` true, 5-7 scenes, all `{"type": "mono"}` (fields in the
+engine/mono.py docstring: `title`, `figures` [who pawn/child/grandpa, act idle/cheer/slump/walk/phone, label, hero,
+dim, spot], `cards` [icon + badge x/check], `counters`, `grid` (a week, fill 1 = icon, 2 = icon2 in gold), `chart`
+(money: compound vs late vs flat lines), `caption`, `note`, `slogan`). Shape: hook (two figures + 2-line title, on
+frame 0) -> the bad choice (icons + a counter) -> the good choice (check icons + the same counter in gold) -> the PLAN
+that makes the difference (week grid or calendar) -> the result in big numbers -> LAST scene: Grandpa (`who`
+grandpa, label GRANDPA, hero) with his line as `title` and the `slogan`. Numbers MUST add up. Money: `note`
+"EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."; the investor/planner is always the hero. Model:
+`forgatokonyvek/minta/mono-same-2-hours.json` (a model only: never copy it, invent new pairings).
 
 **SUMMARY videos (owner 2026-11-29 20:30): about 1 new item in 5.** 10-16 s, NO narrator, music only: ONE simple
 fact the viewer feels at once ("1 hour a day = 15 days a year", "you get 18 summers with them", "$5 a day = $1,825 a

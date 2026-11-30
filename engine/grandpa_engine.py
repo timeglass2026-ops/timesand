@@ -21,6 +21,7 @@ import tellroom as ROOM
 import paper as PAPER
 import allegory as ALLEG
 import ages as AGES
+import mono as MONOLOOK
 import stage as STAGE
 import metaphor as META
 import typo as TYPO
@@ -1034,7 +1035,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1075,6 +1076,7 @@ def validate(script):
         ALLEG.validate(script, errs)
     if script.get("format") == "metaphor":
         META.validate(script, errs)
+    MONOLOOK.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
 
@@ -2085,6 +2087,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         ALLEG.draw(ctx, scene, t, dur, style, gt)
     elif stype in META.TYPES:
         META.draw(ctx, scene, t, dur, style, gt)
+    elif stype in MONOLOOK.TYPES:
+        MONOLOOK.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
         draw_split(ctx, scene, t, dur, style, gt)
     elif stype == "result":
@@ -2381,12 +2385,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.fmt = fmt
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt != "story" and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    if script.get("end_card", True):
+    if script.get("end_card", fmt != "mono"):      # mono videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
     durs = []
@@ -2470,7 +2474,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in

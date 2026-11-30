@@ -229,7 +229,7 @@ KINDS = ("long", "short", "compare")      # owner 2026-11-29: always mixed: long
 def kind_of(v):
     f = v.get("format") or v.get("script", {}).get("format") or ""
     if f == "summary": return "short"
-    if f in ("compare", "allegory", "metaphor"): return "compare"
+    if f in ("compare", "allegory", "metaphor", "mono"): return "compare"
     return "long"
 
 

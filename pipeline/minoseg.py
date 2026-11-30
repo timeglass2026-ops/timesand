@@ -225,6 +225,23 @@ def summary_problems(v):
     return out
 
 
+def mono_problems(v):
+    """MONO comparison videos (owner 2026-11-30 20:13): black stage, white line art, the same type in every video."""
+    s = v.get("script", v); sc = s.get("scenes", []); out = []
+    if not 4 <= len(sc) <= 8: out.append(f"mono: {len(sc)} scenes (want 4-8, about 20-35 s)")
+    if any(x.get("type") != "mono" for x in sc): out.append("mono: every scene is {\"type\": \"mono\"}")
+    if sc and not (sc[0].get("hook") and sc[0].get("title")): out.append("mono: scene 1 is the hook (\"hook\": true + 2-line title)")
+    if not any(f.get("who") == "grandpa" for f in (sc[-1].get("figures", []) if sc else [])):
+        out.append("mono: the last scene shows Grandpa (figure who grandpa) with his line as title + the slogan")
+    if sc and not sc[-1].get("slogan"): out.append("mono: last scene needs the slogan")
+    if not any(x.get("counters") or x.get("chart") for x in sc): out.append("mono: show the difference as big numbers (counters or chart)")
+    if not any(x.get("grid") or "plan" in json.dumps(x).lower() or "calendar" in json.dumps(x).lower() for x in sc):
+        out.append("mono: the difference comes from a plan (a week grid or a planning caption)")
+    total = sum(x.get("duration", 4) for x in sc)
+    if not 16 <= total <= 36: out.append(f"mono: {total:.0f} s (want 16-36)")
+    return out
+
+
 def ages_problems(v):
     """AGES format (owner 2026-11-30): the same shot across the years, Grandpa asks / the grandchild answers,
     the room gets colder, one silent beat, then a small plan brings them back."""
@@ -254,6 +271,8 @@ def problems(v):
     sc = s.get("scenes", [])
     if s.get("format") == "ages" or v.get("format") == "ages":
         return ages_problems(v)
+    if s.get("format") == "mono" or v.get("format") == "mono":
+        return mono_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

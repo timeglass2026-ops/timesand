@@ -172,3 +172,9 @@ speech bubbles, a black dip between the years. Repetition with variation builds 
 | `dip` | default true: fade from/to black |
 
 Example: `examples/ages-finn.json` (7 years, 35 s).
+
+## MONO comparison look (owner 2026-11-30)
+`"format": "mono"`: every scene `{"type": "mono"}` drawn by engine/mono.py (black dot-grid stage, white line-art,
+pawn figures under spotlights, Poppins type in white + gold). No automatic host/end card: the last scene shows Grandpa
+(`figures: [{"who": "grandpa"}]`) with `title` + `slogan`. Fields are documented in the mono.py docstring; model
+script forgatokonyvek/minta/mono-same-2-hours.json. All comparison-type formats use the fixed "mono" type theme.
