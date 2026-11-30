@@ -1,6 +1,6 @@
 {
  "stock": 36,
- "checked": "2026-11-29T21:52:39",
+ "checked": "2026-11-29T22:56:05",
  "platforms": [
   "youtube"
  ],
@@ -271,7 +271,7 @@
   },
   {
    "key": "2026-11-29-7",
-   "status": "approved",
+   "status": "posted",
    "title": "She shouted: did you see?",
    "caption": "She let go of his hand and shouted back. He almost missed it.",
    "hashtags": [
@@ -288,13 +288,14 @@
    "published": {},
    "errors": {
     "youtube": {
-     "tries": 2,
+     "tries": 3,
      "last": "YouTube start error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Data API v3 has not been used in project 698882346692 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtube.googleapis.com/overview?project=698882346692 then retry. If yo"
     }
    },
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-29T16:56:59",
-   "updated": "2026-11-29T21:52:39",
+   "updated": "2026-11-29T22:56:05",
+   "posted_at": "2026-11-29T22:56:03",
    "duration": 47.9
   },
   {
