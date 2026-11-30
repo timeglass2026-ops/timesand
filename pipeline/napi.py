@@ -148,12 +148,27 @@ def next_slot():
             iso = t.strftime("%Y-%m-%dT%H:%M:%S")
             if t >= n + dt.timedelta(minutes=5) and iso not in used:
                 return iso
-    raise RuntimeError("no free slot in the next 30 days")
+    return None  # every slot of the next 30 days is booked
+
+
+FULL_NOTE = "Nincs szabad időpont a következő 30 napban. Adj meg több időpontot a Beállításokban, vagy várd meg, amíg kikerülnek az előzők."
 
 
 def approve(it):
-    """Book the next free time slot. feldolgoz publishes it when that time comes."""
-    it["status"], it["when"] = "approved", next_slot()
+    """Book the next free time slot. feldolgoz publishes it when that time comes.
+    When the next 30 days are full the item waits as "ok_req" (booked on a later run) instead of crashing the run."""
+    when = next_slot()
+    if when is None:
+        first = it.get("note") != FULL_NOTE
+        it["status"], it["note"] = "ok_req", FULL_NOTE
+        it.pop("when", None)
+        save_item(it)
+        if first:
+            notify(f"⚠️ **{it.get('title', it.get('key'))}**: {FULL_NOTE}")
+        return None
+    if it.get("note") == FULL_NOTE:
+        it.pop("note")
+    it["status"], it["when"] = "approved", when
     save_item(it)
     return it["when"]
 
@@ -315,8 +330,7 @@ def feldolgoz():
     """Applies the dashboard's clicks and publishes what is due. Light: needs only `requests`."""
     for it in items():
         if it.get("status") == "ok_req":
-            approve(it)
-            print("beütemezve:", it["key"], it["when"])
+            print("beütemezve:", it["key"], approve(it) or "nincs szabad időpont")
     try:
         publish_due()
     except Exception as e:

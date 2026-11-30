@@ -361,7 +361,7 @@ def check(p, W, its, approved_by_user, rejected, problems, issued, final):
                 for pl in en:
                     if pl not in it.get("published", {}) and it.get("errors", {}).get(pl, {}).get("tries", 0) < 3:
                         problems.append(f"{it['key']} posted but {pl} missing")
-            if it.get("status") == "ok_req":
+            if it.get("status") == "ok_req" and not str(it.get("note", "")).startswith("Nincs szabad időpont"):
                 problems.append(f"{it['key']} still ok_req at the end")
         # posted only after its time
         for it in its:
