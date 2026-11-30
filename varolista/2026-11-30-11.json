@@ -37,15 +37,19 @@
      },
      {
       "who": "pawn",
-      "x": 800,
       "act": "idle",
       "label": "DAD B",
       "hero": true,
-      "spot": true
+      "spot": true,
+      "from": 1000,
+      "to": 800,
+      "move_at": 0.0,
+      "move_dur": 1.2
      }
     ],
     "say": "Two dads. Same bedtime.",
-    "say_at": 0
+    "say_at": 0.0,
+    "place": "bedroom"
    },
    {
     "type": "mono",
@@ -93,13 +97,25 @@
       "x": 540,
       "y": 470,
       "at": 0.5,
-      "dur": 1,
+      "dur": 1.0,
       "size": 150
      }
     ],
     "caption": "\"One more email.\" *Lights out.*",
     "caption_at": 1.6,
-    "say": "He meant to. Every night."
+    "say": "He meant to. Every night.",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 900,
+      "y": 1150,
+      "r": 60,
+      "at": 0.3,
+      "dur": 3.5,
+      "speed": 10
+     }
+    ],
+    "place": "bedroom"
    },
    {
     "type": "mono",
@@ -157,7 +173,18 @@
     ],
     "caption": "Phone in the kitchen. *Book in bed.*",
     "caption_at": 1.6,
-    "say": "This one has a rule."
+    "say": "This one has a rule.",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 680,
+      "y": 1060,
+      "at": 1.2,
+      "n": 6
+     }
+    ],
+    "place": "bedroom"
    },
    {
     "type": "mono",
@@ -210,7 +237,16 @@
     ],
     "caption": "Written in the calendar. *Every night.*",
     "caption_at": 2.2,
-    "say": "Put it in the calendar."
+    "say": "Put it in the calendar.",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 720,
+      "y": 1050,
+      "at": 2.4
+     }
+    ],
+    "place": "kitchen"
    },
    {
     "type": "mono",
@@ -246,7 +282,7 @@
       "x": 540,
       "y": 430,
       "at": 0.3,
-      "dur": 1,
+      "dur": 1.0,
       "size": 110
      },
      {
@@ -255,8 +291,8 @@
       "x": 540,
       "y": 720,
       "suffix": " H",
-      "at": 1,
-      "dur": 2,
+      "at": 1.0,
+      "dur": 2.0,
       "size": 120,
       "accent": true
      }
@@ -264,7 +300,18 @@
     "caption": "*600 hours* of his voice.",
     "caption_at": 2.4,
     "note": "10 MIN X 365 NIGHTS X 10 YEARS = 608 H",
-    "say": "Guess which one he remembers."
+    "say": "Guess which one he remembers.",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 850,
+      "y": 1060,
+      "at": 2.0,
+      "n": 5
+     }
+    ],
+    "place": "bedroom"
    },
    {
     "type": "mono",
@@ -294,7 +341,18 @@
      "THE STORIES ARE THE CHILDHOOD.",
      "*READ ONE TONIGHT.*"
     ],
-    "slogan_at": 1.4
+    "slogan_at": 1.4,
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 730,
+      "y": 1080,
+      "at": 1.6,
+      "n": 4
+     }
+    ],
+    "place": "living"
    }
   ]
  },
@@ -308,7 +366,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 2.8
   },
   {
@@ -321,7 +379,7 @@
    "era": "",
    "i": 1,
    "start": 2.8,
-   "end": 7
+   "end": 7.0
   },
   {
    "type": "mono",
@@ -332,7 +390,7 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7,
+   "start": 7.0,
    "end": 11.2
   },
   {
@@ -373,13 +431,13 @@
   }
  ],
  "key": "2026-11-30-11",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-11-30T15:46:40",
- "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
- "video_sha": "d6d7810ad214f4005a7ce1b077bd7250b98cb936",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v1.mp4",
+ "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
+ "video_sha": "443f917eb9acfe7f434f3e432e247a0c6cfd8ec7",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v2.mp4",
  "duration": 24.8,
- "updated": "2026-11-30T16:22:34",
+ "updated": "2026-11-30T16:39:20",
  "when": "2026-12-04T12:30:00"
 }

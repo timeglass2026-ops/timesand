@@ -1,9 +1,7 @@
 {
  "stock": 32,
- "checked": "2026-11-30T16:32:48",
- "platforms": [
-  "youtube"
- ],
+ "checked": "2026-11-30T16:39:20",
+ "platforms": [],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -374,14 +372,14 @@
     "kite",
     "grandpastories"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v1.mp4",
-   "video_sha": "51bc0579df980f10e4223468ab10d0f8d02a2694",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v2.mp4",
+   "video_sha": "edcb94e2131b1e1e15ab630a3614761f373f2c1e",
    "when": "2026-12-03T19:30:00",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:21:34",
-   "duration": 36.4
+   "updated": "2026-11-30T16:39:20",
+   "duration": 37.6
   },
   {
    "key": "2026-11-30-11",
@@ -395,13 +393,13 @@
     "phonedown",
     "grandpastories"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v1.mp4",
-   "video_sha": "d6d7810ad214f4005a7ce1b077bd7250b98cb936",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v2.mp4",
+   "video_sha": "443f917eb9acfe7f434f3e432e247a0c6cfd8ec7",
    "when": "2026-12-04T12:30:00",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:22:34",
+   "updated": "2026-11-30T16:39:20",
    "duration": 24.8
   },
   {
@@ -416,13 +414,13 @@
     "timemanagement",
     "grandpastories"
    ],
-   "version": 1,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v1.mp4",
-   "video_sha": "265c8b2c726b432a2aa9ba7966f4ed2c45d3f38f",
+   "version": 2,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v2.mp4",
+   "video_sha": "73dafa549eb56653e363161f357835ffee29ea15",
    "when": "2026-12-04T19:30:00",
-   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:22:34",
+   "updated": "2026-11-30T16:39:20",
    "duration": 24.8
   },
   {
