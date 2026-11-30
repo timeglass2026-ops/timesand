@@ -1,7 +1,9 @@
 {
  "stock": 32,
- "checked": "2026-11-30T16:31:28",
- "platforms": [],
+ "checked": "2026-11-30T16:31:52",
+ "platforms": [
+  "youtube"
+ ],
  "videos": [
   {
    "key": "2026-11-29-1",
@@ -129,7 +131,7 @@
   },
   {
    "key": "2026-11-29-15",
-   "status": "approved",
+   "status": "pending",
    "title": "Same evening. Four choices.",
    "caption": "Everyone gets the same evening. Only one of them planned it.",
    "hashtags": [
@@ -142,10 +144,9 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-15-v1.mp4",
    "video_sha": "1b83e20beaa2a846a475173aa99629a30b63b41b",
-   "when": "2026-11-30T19:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-29T17:09:04",
-   "updated": "2026-11-29T17:24:50",
+   "updated": "2026-11-30T16:31:40",
    "duration": 30.4
   },
   {
