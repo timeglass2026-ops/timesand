@@ -14,7 +14,8 @@ def _token():
 
 def upload(mp4, title, description, tags):
     tok = _token()
-    meta = {"snippet": {"title": title[:100], "description": description[:5000], "tags": tags[:15], "categoryId": "22"},
+    meta = {"snippet": {"title": title[:100], "description": description[:5000], "tags": tags[:15], "categoryId": "22",
+                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True}}
     size = os.path.getsize(mp4)

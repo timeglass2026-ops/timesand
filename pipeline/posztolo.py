@@ -21,7 +21,7 @@ def publish(it, mp4, platform):
     text, tags = texts(it)
     if platform == "youtube":
         import youtube
-        return youtube.upload(mp4, f"{it['title']} #shorts", text + " #shorts", [h.lstrip("#") for h in it["hashtags"]])
+        return youtube.upload(mp4, it["title"], text + " #shorts", [h.lstrip("#") for h in it["hashtags"]])
     if platform == "instagram":
         import meta
         return meta.instagram(mp4, text)
