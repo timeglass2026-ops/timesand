@@ -1,0 +1,172 @@
+{
+ "title": "Same evening. Four choices.",
+ "caption": "Everyone gets the same evening. Only one of them planned it.",
+ "hashtags": [
+  "timeglass",
+  "time",
+  "family",
+  "screentime",
+  "planning"
+ ],
+ "format": "allegory",
+ "script": {
+  "format": "allegory",
+  "end_card": false,
+  "race": {
+   "dir": "down",
+   "family": [
+    "MOM",
+    "DAD",
+    "KIDS"
+   ],
+   "runners": [
+    {
+     "label": "SCROLLED",
+     "stop": 0.1,
+     "distraction": "phone"
+    },
+    {
+     "label": "WORKED LATE",
+     "stop": 0.32,
+     "distraction": "desk"
+    },
+    {
+     "label": "TOO TIRED",
+     "stop": 0.58,
+     "distraction": "sleep"
+    },
+    {
+     "label": "PLANNED IT",
+     "hero": true
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "race",
+    "duration": 3.2,
+    "p": [
+     0,
+     0.08
+    ],
+    "title": [
+     "SAME EVENING.",
+     "*FOUR CHOICES.*"
+    ],
+    "caption": [
+     {
+      "text": "WHO MAKES IT TO DINNER?",
+      "at": 1.2,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5,
+    "p": [
+     0.08,
+     0.4
+    ],
+    "caption": [
+     {
+      "text": "SCROLLED STOPPED AT 6:05.",
+      "at": 1.2,
+      "y": 300
+     },
+     {
+      "text": "WORKED LATE: ONE MORE EMAIL.",
+      "at": 3.2,
+      "y": 300
+     }
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 3.8,
+    "p": [
+     0.4,
+     0.55
+    ],
+    "tapes": [
+     {
+      "text": "JUST 5 MINUTES",
+      "at": 0.3
+     },
+     {
+      "text": "I'M TOO TIRED",
+      "at": 1.2
+     },
+     {
+      "text": "MAYBE TOMORROW",
+      "at": 2.1
+     }
+    ]
+   },
+   {
+    "type": "define",
+    "duration": 4.6,
+    "word": "quality time",
+    "phon": "/ˈkwɒl.ə.ti taɪm/",
+    "kind": "noun",
+    "text": "Time you give on purpose, with your phone down, to the people you love.",
+    "line": "IT DOESN'T HAPPEN. YOU PLAN IT."
+   },
+   {
+    "type": "big",
+    "duration": 2.4,
+    "words": [
+     "PHONE",
+     "*DOWN.*"
+    ]
+   },
+   {
+    "type": "race",
+    "duration": 5.4,
+    "p": [
+     0.55,
+     0.97
+    ],
+    "zoom": [
+     1,
+     0.5
+    ],
+    "caption": [
+     {
+      "text": "THEY ALL STOPPED.",
+      "at": 1.6,
+      "y": 300
+     },
+     {
+      "text": "PLANNED IT SAT DOWN TO EAT.",
+      "at": 3.4,
+      "y": 300,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "goal",
+    "duration": 6,
+    "punch": [
+     "THE SAME 24 HOURS.",
+     "*ONLY ONE PLANNED THEM.*"
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "key": "2026-11-29-15",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-11-29T17:09:04",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "1b83e20beaa2a846a475173aa99629a30b63b41b",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-15-v1.mp4",
+ "duration": 30.4,
+ "updated": "2026-11-29T17:24:50",
+ "when": "2026-11-30T19:30:00"
+}

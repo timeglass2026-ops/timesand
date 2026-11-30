@@ -1,6 +1,6 @@
 {
  "stock": 32,
- "checked": "2026-11-30T15:12:28",
+ "checked": "2026-11-30T15:13:06",
  "platforms": [],
  "videos": [
   {
@@ -25,6 +25,48 @@
    "duration": 50.1
   },
   {
+   "key": "2026-11-29-10",
+   "status": "approved",
+   "title": "Five dollars a day",
+   "caption": "Grandpa made his coffee at home. And put the rest aside.",
+   "hashtags": [
+    "moneytips",
+    "coffee",
+    "savingmoney",
+    "grandpawisdom",
+    "smallhabits"
+   ],
+   "version": 3,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-10-v3.mp4",
+   "video_sha": "8c2c2ab0011a95778cd90e3618764dfc9d64c537",
+   "when": "2026-12-01T12:30:00",
+   "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
+   "created": "2026-11-29T17:01:37",
+   "updated": "2026-11-30T09:37:28",
+   "duration": 45.3
+  },
+  {
+   "key": "2026-11-29-11",
+   "status": "approved",
+   "title": "Four people, four screens",
+   "caption": "Grandpa's family dinners had no screens. Just stories.",
+   "hashtags": [
+    "familydinner",
+    "nophones",
+    "familytime",
+    "screentime",
+    "grandpastories"
+   ],
+   "version": 3,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v3.mp4",
+   "video_sha": "6c15a5036b92a4198f0a7508c6c7e5475377a91e",
+   "when": "2026-12-01T19:30:00",
+   "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
+   "created": "2026-11-29T17:04:58",
+   "updated": "2026-11-30T09:37:28",
+   "duration": 47.8
+  },
+  {
    "key": "2026-11-29-12",
    "status": "pending",
    "title": "You get 18 summers with them",
@@ -45,6 +87,27 @@
    "duration": 14.8
   },
   {
+   "key": "2026-11-29-13",
+   "status": "approved",
+   "title": "She drew the family. Dad wasn't in it.",
+   "caption": "In her drawing, Dad's chair was empty. Then he wrote one line in his calendar.",
+   "hashtags": [
+    "family",
+    "dinner",
+    "dad",
+    "worklifebalance",
+    "kidsdrawing"
+   ],
+   "version": 3,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-13-v3.mp4",
+   "video_sha": "53413b2404a584462467b1578a0c00d4e7fa136e",
+   "when": "2026-12-02T12:30:00",
+   "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
+   "created": "2026-11-29T17:06:50",
+   "updated": "2026-11-30T09:37:28",
+   "duration": 48.3
+  },
+  {
    "key": "2026-11-29-14",
    "status": "pending",
    "title": "He paid himself first. For 40 years.",
@@ -63,6 +126,27 @@
    "created": "2026-11-29T17:06:50",
    "updated": "2026-11-30T10:30:55",
    "duration": 51.4
+  },
+  {
+   "key": "2026-11-29-15",
+   "status": "approved",
+   "title": "Same evening. Four choices.",
+   "caption": "Everyone gets the same evening. Only one of them planned it.",
+   "hashtags": [
+    "timeglass",
+    "time",
+    "family",
+    "screentime",
+    "planning"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-15-v1.mp4",
+   "video_sha": "1b83e20beaa2a846a475173aa99629a30b63b41b",
+   "when": "2026-11-30T19:30:00",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-29T17:09:04",
+   "updated": "2026-11-29T17:24:50",
+   "duration": 30.4
   },
   {
    "key": "2026-11-29-16",
