@@ -1,6 +1,6 @@
 {
  "stock": 32,
- "checked": "2026-11-30T16:46:24",
+ "checked": "2026-11-30T16:46:55",
  "platforms": [
   "youtube"
  ],
@@ -28,7 +28,7 @@
   },
   {
    "key": "2026-11-29-10",
-   "status": "pending",
+   "status": "rejected",
    "title": "Five dollars a day",
    "caption": "Grandpa made his coffee at home. And put the rest aside.",
    "hashtags": [
@@ -43,7 +43,7 @@
    "video_sha": "8c2c2ab0011a95778cd90e3618764dfc9d64c537",
    "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
    "created": "2026-11-29T17:01:37",
-   "updated": "2026-11-30T16:31:50",
+   "updated": "2026-11-30T16:46:12",
    "duration": 45.3
   },
   {
@@ -427,7 +427,7 @@
   },
   {
    "key": "2026-11-30-13",
-   "status": "pending",
+   "status": "approved",
    "title": "Same raise. Two futures.",
    "caption": "Two friends get the same $200 raise. One upgrades his life. One invests it. Example numbers, not a promise.",
    "hashtags": [
@@ -440,10 +440,11 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-13-v2.mp4",
    "video_sha": "fc09d615075a2b748547c9a8cb15fcfe0f6d5fbd",
+   "when": "2026-11-30T19:30:00",
    "note": "Új: helyszínek, mozgás, hangeffektek (pénzcsörgés, suhanás, ketyegés).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:31:28",
-   "duration": 25.0
+   "updated": "2026-11-30T16:46:55",
+   "duration": 25
   },
   {
    "key": "2026-11-30-14",
