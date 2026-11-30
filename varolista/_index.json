@@ -1,6 +1,6 @@
 {
- "stock": 36,
- "checked": "2026-11-29T22:56:05",
+ "stock": 34,
+ "checked": "2026-11-30T00:20:59",
  "platforms": [
   "youtube"
  ],
@@ -338,6 +338,44 @@
    "created": "2026-11-29T16:56:59",
    "updated": "2026-11-29T18:11:30",
    "duration": 49.3
+  },
+  {
+   "key": "2026-11-30-1",
+   "status": "pending",
+   "title": "Same family. Two evenings.",
+   "caption": "Same 24 hours. One family plays, one family scrolls.",
+   "hashtags": [
+    "family",
+    "screentime",
+    "timetogether",
+    "parenting",
+    "shorts"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-1-v1.mp4",
+   "video_sha": "af30a77bac8a819f1fcf5af32482388789d91bec",
+   "created": "2026-11-30T00:16:20",
+   "updated": "2026-11-30T00:16:27",
+   "duration": 14.0
+  },
+  {
+   "key": "2026-11-30-2",
+   "status": "pending",
+   "title": "One call a month",
+   "caption": "Grandpa baked bread with his mother every Sunday.",
+   "hashtags": [
+    "whatif",
+    "mom",
+    "family",
+    "visit",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-2-v1.mp4",
+   "video_sha": "35f92e3a85efd862a36e95b66b53103507cbfa0e",
+   "created": "2026-11-30T00:20:42",
+   "updated": "2026-11-30T00:20:57",
+   "duration": 44.0
   }
  ]
 }
