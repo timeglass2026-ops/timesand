@@ -1,6 +1,20 @@
 # Elemzés
 
-Frissítve: 2026-11-30 14:59 UTC
+Frissítve: 2026-11-30 15:35 UTC
+
+⚠️ Adatletöltés: qXxWfWySVXI: 403 {
+  "error": {
+    "code": 403,
+    "message": "Request had insufficient authentication scopes.",
+    "errors": [
+      {
+        "message": "Insufficient Permi; qXxWfWySVXI görbe: 403 {
+  "error": {
+    "code": 403,
+    "message": "Request had insufficient authentication scopes.",
+    "errors": [
+      {
+        "message": "Insufficient Permi
 
 ## Videók (legjobbtól)
 
