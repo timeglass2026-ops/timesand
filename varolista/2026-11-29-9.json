@@ -329,12 +329,168 @@
   "slogan_fixed": true
  },
  "key": "2026-11-29-9",
- "version": 3,
+ "version": 4,
  "status": "pending",
  "created": "2026-11-29T16:56:59",
- "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
- "video_sha": "f9d1a10ec4cea280b6fbe0b90e4399747a2de24f",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v3.mp4",
+ "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
+ "video_sha": "bff2f0c806c8cef990683e8052d457d2d4333164",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-9-v4.mp4",
  "duration": 50.9,
- "updated": "2026-11-30T09:16:38"
+ "updated": "2026-11-30T10:30:55",
+ "timeline": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 2.48,
+   "type": "cine",
+   "set": "city_dusk",
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "today"
+  },
+  {
+   "i": 1,
+   "start": 2.48,
+   "end": 7.67,
+   "type": "tell",
+   "set": "",
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 2,
+   "start": 7.67,
+   "end": 10.74,
+   "type": "cine",
+   "set": "space_time",
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 3,
+   "start": 10.74,
+   "end": 14.48,
+   "type": "cine",
+   "set": "kitchen_morning",
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then"
+  },
+  {
+   "i": 4,
+   "start": 14.48,
+   "end": 18.11,
+   "type": "cine",
+   "set": "wedding_garden",
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then"
+  },
+  {
+   "i": 5,
+   "start": 18.11,
+   "end": 20.97,
+   "type": "cine",
+   "set": "living_day",
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then"
+  },
+  {
+   "i": 6,
+   "start": 20.97,
+   "end": 24.79,
+   "type": "cine",
+   "set": "office_night",
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today"
+  },
+  {
+   "i": 7,
+   "start": 24.79,
+   "end": 28.4,
+   "type": "cine",
+   "set": "living_evening",
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "today"
+  },
+  {
+   "i": 8,
+   "start": 28.4,
+   "end": 31.71,
+   "type": "cine",
+   "set": "train_station",
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today"
+  },
+  {
+   "i": 9,
+   "start": 31.71,
+   "end": 35.17,
+   "type": "cine",
+   "set": "forest_trail",
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "era": "then"
+  },
+  {
+   "i": 10,
+   "start": 35.17,
+   "end": 39.25,
+   "type": "cine",
+   "set": "orchard_autumn",
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "then"
+  },
+  {
+   "i": 11,
+   "start": 39.25,
+   "end": 42.86,
+   "type": "cine",
+   "set": "dinner_table",
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then"
+  },
+  {
+   "i": 12,
+   "start": 42.86,
+   "end": 47.36,
+   "type": "tell",
+   "set": "",
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 13,
+   "start": 47.36,
+   "end": 50.96,
+   "type": "end",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  }
+ ]
 }

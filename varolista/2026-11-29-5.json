@@ -118,12 +118,80 @@
   ]
  },
  "key": "2026-11-29-5",
- "version": 3,
+ "version": 4,
  "status": "pending",
  "created": "2026-11-29T16:46:12",
- "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
- "video_sha": "ade552c828882688b0793f1c3b619b79d510efb6",
- "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-5-v3.mp4",
+ "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
+ "video_sha": "44a701cf89e61c8756893d035af422a539852dc0",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-5-v4.mp4",
  "duration": 24.4,
- "updated": "2026-11-30T09:16:38"
+ "updated": "2026-11-30T10:30:55",
+ "timeline": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2,
+   "type": "m_world",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 1,
+   "start": 3.2,
+   "end": 9.2,
+   "type": "m_world",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 2,
+   "start": 9.2,
+   "end": 11.6,
+   "type": "big",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 3,
+   "start": 11.6,
+   "end": 16.1,
+   "type": "m_world",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 4,
+   "start": 16.1,
+   "end": 21.6,
+   "type": "m_end",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  },
+  {
+   "i": 5,
+   "start": 21.6,
+   "end": 24.4,
+   "type": "host",
+   "set": "",
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": ""
+  }
+ ]
 }
