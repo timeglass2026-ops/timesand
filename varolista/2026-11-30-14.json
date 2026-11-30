@@ -1,0 +1,380 @@
+{
+ "title": "Lunch at the desk vs. lunch with a friend",
+ "caption": "Thirty minutes every workday. One eats alone at the screen. One walks with a friend. A year later, the difference is 125 hours.",
+ "hashtags": [
+  "friendship",
+  "lunchbreak",
+  "worklife",
+  "loneliness",
+  "grandpastories"
+ ],
+ "topic": "friends",
+ "format": "mono",
+ "script": {
+  "title": "Lunch at the desk vs. lunch with a friend",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "FRIENDS NEED TIME TOO.",
+   "*BOOK THE LUNCH.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.8,
+    "title": [
+     "SAME LUNCH BREAK.",
+     "*TWO LIVES.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "act": "phone",
+      "label": "AT THE DESK",
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "idle",
+      "label": "WITH A FRIEND",
+      "hero": true,
+      "spot": true
+     }
+    ],
+    "say": "Thirty minutes. Every day.",
+    "say_at": 0.0
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 580,
+      "act": "phone",
+      "label": "AT THE DESK",
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "fork",
+      "x": 400,
+      "y": 760,
+      "at": 0.4
+     },
+     {
+      "icon": "phone",
+      "x": 640,
+      "y": 680,
+      "at": 0.6
+     },
+     {
+      "icon": "briefcase",
+      "x": 870,
+      "y": 780,
+      "at": 0.8
+     }
+    ],
+    "counters": [
+     {
+      "label": "HOURS ALONE AT THE SCREEN, PER YEAR",
+      "to": 125,
+      "x": 540,
+      "y": 470,
+      "suffix": " H",
+      "at": 0.5,
+      "dur": 2.0,
+      "size": 150
+     }
+    ],
+    "caption": "Sandwich. Inbox. *Alone.*",
+    "caption_at": 1.6,
+    "note": "30 MIN X 250 WORKDAYS = 125 H",
+    "say": "He calls it saving time."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 520,
+      "act": "cheer",
+      "label": "WITH A FRIEND",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 740,
+      "act": "cheer",
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "fork",
+      "x": 400,
+      "y": 760,
+      "badge": "check",
+      "at": 0.4
+     },
+     {
+      "icon": "heart",
+      "x": 640,
+      "y": 680,
+      "badge": "check",
+      "at": 0.6
+     },
+     {
+      "icon": "music",
+      "x": 870,
+      "y": 780,
+      "badge": "check",
+      "at": 0.8
+     }
+    ],
+    "counters": [
+     {
+      "label": "HOURS WITH A FRIEND, PER YEAR",
+      "to": 125,
+      "x": 540,
+      "y": 470,
+      "suffix": " H",
+      "at": 0.5,
+      "dur": 2.0,
+      "size": 150,
+      "accent": true
+     }
+    ],
+    "caption": "A walk. A laugh. *A friend.*",
+    "caption_at": 1.6,
+    "say": "This one has a lunch buddy."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "title": [
+     "THE TRICK:",
+     "*BOOK IT LIKE A MEETING.*"
+    ],
+    "title_y": 250,
+    "grid": {
+     "y": 560,
+     "at": 0.4,
+     "rows": [
+      {
+       "label": "AT THE DESK",
+       "fill": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "icon": "phone"
+      },
+      {
+       "label": "WITH A FRIEND",
+       "fill": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0
+       ],
+       "icon": "phone",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 720,
+      "act": "idle",
+      "spot": true
+     }
+    ],
+    "caption": "*Mon, Wed, Fri* in the calendar.",
+    "caption_at": 2.2,
+    "say": "Friends need a slot too."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 440,
+      "act": "phone",
+      "label": "AT THE DESK",
+      "dim": true,
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "cheer",
+      "label": "WITH A FRIEND",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 930,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "counters": [
+     {
+      "label": "IN 10 YEARS: ALONE AT LUNCH",
+      "to": 1250,
+      "x": 540,
+      "y": 430,
+      "suffix": " H",
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 110
+     },
+     {
+      "label": "IN 10 YEARS: WITH A FRIEND",
+      "to": 1250,
+      "x": 540,
+      "y": 720,
+      "suffix": " H",
+      "at": 1.0,
+      "dur": 2.0,
+      "size": 110,
+      "accent": true
+     }
+    ],
+    "caption": "*Same lunch.* Different life.",
+    "caption_at": 2.4,
+    "say": "Lonely is a habit, kiddo."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "title": [
+     "MY BEST FRIEND WAS",
+     "*MY LUNCH FRIEND.*"
+    ],
+    "title_y": 360,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 470,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 730,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "slogan": [
+     "FRIENDS NEED TIME TOO.",
+     "*BOOK THE LUNCH.*"
+    ],
+    "slogan_at": 1.4
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 2.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.8,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.2
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.2,
+   "end": 15.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.8,
+   "end": 20.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 20.4,
+   "end": 24.8
+  }
+ ],
+ "key": "2026-11-30-14",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T15:46:40",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "d2ccb42b5bfd34669017539a8d29c6e659bdb0ad",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-14-v1.mp4",
+ "duration": 24.8,
+ "updated": "2026-11-30T15:46:40"
+}

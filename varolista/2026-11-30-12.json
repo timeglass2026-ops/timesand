@@ -1,0 +1,381 @@
+{
+ "title": "One hour of overtime. Every day.",
+ "caption": "One extra hour at the office, every day. It feels small. Over a year it is 250 hours away from home.",
+ "hashtags": [
+  "worklifebalance",
+  "overtime",
+  "familytime",
+  "timemanagement",
+  "grandpastories"
+ ],
+ "topic": "work_life",
+ "format": "mono",
+ "script": {
+  "title": "One hour of overtime. Every day.",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "WORK WILL ALWAYS WANT MORE.",
+   "*HOME WON'T WAIT.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.8,
+    "title": [
+     "JUST ONE MORE HOUR.",
+     "*EVERY DAY.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "act": "idle",
+      "label": "STAYS LATE",
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "idle",
+      "label": "LEAVES AT 5",
+      "hero": true,
+      "spot": true
+     }
+    ],
+    "say": "One hour. Sounds small.",
+    "say_at": 0.0
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 580,
+      "act": "slump",
+      "label": "STAYS LATE",
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "briefcase",
+      "x": 400,
+      "y": 760,
+      "at": 0.4
+     },
+     {
+      "icon": "clock",
+      "x": 640,
+      "y": 680,
+      "at": 0.6
+     },
+     {
+      "icon": "briefcase",
+      "x": 870,
+      "y": 780,
+      "at": 0.8
+     }
+    ],
+    "counters": [
+     {
+      "label": "EXTRA HOURS AT WORK, PER YEAR",
+      "to": 250,
+      "x": 540,
+      "y": 470,
+      "suffix": " H",
+      "at": 0.5,
+      "dur": 2.2,
+      "size": 150
+     }
+    ],
+    "caption": "1 hour x 250 workdays.",
+    "caption_at": 1.6,
+    "note": "1 H X 250 WORKDAYS = 250 H",
+    "say": "Nobody asked him to."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 560,
+      "act": "cheer",
+      "label": "LEAVES AT 5",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "ball",
+      "x": 400,
+      "y": 760,
+      "badge": "check",
+      "at": 0.4
+     },
+     {
+      "icon": "fork",
+      "x": 640,
+      "y": 680,
+      "badge": "check",
+      "at": 0.6
+     },
+     {
+      "icon": "music",
+      "x": 870,
+      "y": 780,
+      "badge": "check",
+      "at": 0.8
+     }
+    ],
+    "counters": [
+     {
+      "label": "EXTRA HOURS AT HOME, PER YEAR",
+      "to": 250,
+      "x": 540,
+      "y": 470,
+      "suffix": " H",
+      "at": 0.5,
+      "dur": 2.2,
+      "size": 150,
+      "accent": true
+     }
+    ],
+    "caption": "Same job. *Home for dinner.*",
+    "caption_at": 1.6,
+    "say": "This one plans his day."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "title": [
+     "THE TRICK:",
+     "*A HARD STOP AT 5.*"
+    ],
+    "title_y": 250,
+    "grid": {
+     "y": 560,
+     "at": 0.4,
+     "rows": [
+      {
+       "label": "STAYS LATE",
+       "fill": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+       ],
+       "icon": "briefcase"
+      },
+      {
+       "label": "LEAVES AT 5",
+       "fill": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "icon": "briefcase",
+       "icon2": "house"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 720,
+      "act": "idle",
+      "spot": true
+     }
+    ],
+    "caption": "*5 PM* blocked in the calendar.",
+    "caption_at": 2.2,
+    "say": "Block the evening first."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 440,
+      "act": "slump",
+      "label": "STAYS LATE",
+      "dim": true,
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "cheer",
+      "label": "LEAVES AT 5",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 930,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "counters": [
+     {
+      "label": "IN 10 YEARS: AT THE OFFICE",
+      "to": 2500,
+      "x": 540,
+      "y": 430,
+      "suffix": " H",
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 110
+     },
+     {
+      "label": "IN 10 YEARS: AT HOME",
+      "to": 2500,
+      "x": 540,
+      "y": 720,
+      "suffix": " H",
+      "at": 1.0,
+      "dur": 2.0,
+      "size": 110,
+      "accent": true
+     }
+    ],
+    "caption": "That's *104 full days.*",
+    "caption_at": 2.4,
+    "note": "2,500 H / 24 = 104 DAYS",
+    "say": "Ten years. Think about it."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "title": [
+     "I STAYED LATE TOO.",
+     "*DON'T COPY ME.*"
+    ],
+    "title_y": 360,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 470,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 730,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "slogan": [
+     "WORK WILL ALWAYS WANT MORE.",
+     "*HOME WON'T WAIT.*"
+    ],
+    "slogan_at": 1.4
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 2.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.8,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.2
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.2,
+   "end": 15.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.8,
+   "end": 20.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 20.4,
+   "end": 24.8
+  }
+ ],
+ "key": "2026-11-30-12",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T15:46:40",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "265c8b2c726b432a2aa9ba7966f4ed2c45d3f38f",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v1.mp4",
+ "duration": 24.8,
+ "updated": "2026-11-30T15:46:40"
+}

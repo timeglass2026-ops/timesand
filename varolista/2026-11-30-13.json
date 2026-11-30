@@ -1,0 +1,352 @@
+{
+ "title": "Same raise. Two futures.",
+ "caption": "Two friends get the same $200 raise. One upgrades his life. One invests it. Example numbers, not a promise.",
+ "hashtags": [
+  "money",
+  "investing",
+  "raise",
+  "lifestylecreep",
+  "grandpastories"
+ ],
+ "topic": "money",
+ "format": "mono",
+ "script": {
+  "title": "Same raise. Two futures.",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "A RAISE IS A CHOICE.",
+   "*EXAMPLE. NOT PROMISED. NOT ADVICE.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.8,
+    "title": [
+     "SAME $200 RAISE.",
+     "*TWO FUTURES.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "act": "cheer",
+      "label": "SPENDS IT",
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "cheer",
+      "label": "INVESTS IT",
+      "hero": true,
+      "spot": true
+     }
+    ],
+    "say": "Same raise. Watch closely.",
+    "say_at": 0.0
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 580,
+      "act": "idle",
+      "label": "SPENDS IT",
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "car",
+      "x": 400,
+      "y": 760,
+      "at": 0.4
+     },
+     {
+      "icon": "phone",
+      "x": 640,
+      "y": 680,
+      "at": 0.6
+     },
+     {
+      "icon": "cart",
+      "x": 870,
+      "y": 780,
+      "at": 0.8
+     }
+    ],
+    "counters": [
+     {
+      "label": "NEW STUFF, EVERY MONTH",
+      "to": 200,
+      "x": 540,
+      "y": 470,
+      "prefix": "$",
+      "at": 0.5,
+      "dur": 1.6,
+      "size": 150
+     }
+    ],
+    "caption": "Nicer car. Newer phone. *Gone.*",
+    "caption_at": 1.6,
+    "say": "Nice for a month or two."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 580,
+      "act": "idle",
+      "label": "INVESTS IT",
+      "hero": true,
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "piggy",
+      "x": 400,
+      "y": 760,
+      "badge": "check",
+      "at": 0.4
+     },
+     {
+      "icon": "chart",
+      "x": 640,
+      "y": 680,
+      "badge": "check",
+      "at": 0.6
+     },
+     {
+      "icon": "calendar",
+      "x": 870,
+      "y": 780,
+      "badge": "check",
+      "at": 0.8
+     }
+    ],
+    "counters": [
+     {
+      "label": "INVESTED, EVERY MONTH",
+      "to": 200,
+      "x": 540,
+      "y": 470,
+      "prefix": "$",
+      "at": 0.5,
+      "dur": 1.6,
+      "size": 150,
+      "accent": true
+     }
+    ],
+    "caption": "Automatic. *On payday.*",
+    "caption_at": 1.6,
+    "say": "This one set it and forgot it."
+   },
+   {
+    "type": "mono",
+    "duration": 5.0,
+    "title": [
+     "25 YEARS LATER"
+    ],
+    "title_y": 250,
+    "chart": {
+     "y": 1000,
+     "h": 540,
+     "prefix": "$",
+     "at": 0.3,
+     "dur": 3.0,
+     "x_labels": [
+      "YEAR 0",
+      "YEAR 12",
+      "YEAR 25"
+     ],
+     "lines": [
+      {
+       "label": "INVESTED IT",
+       "to": 162014,
+       "curve": "compound",
+       "hero": true
+      },
+      {
+       "label": "SPENT IT",
+       "to": 0,
+       "curve": "flat"
+      }
+     ],
+     "x0": 290
+    },
+    "figures": [],
+    "note": "$200/MONTH, 25 YEARS, 7% A YEAR. EXAMPLE. NOT PROMISED. NOT ADVICE.",
+    "guide": true
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 440,
+      "act": "slump",
+      "label": "SPENT IT",
+      "dim": true,
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "cheer",
+      "label": "INVESTED IT",
+      "hero": true,
+      "spot": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "PUT IN",
+      "to": 60000,
+      "x": 540,
+      "y": 430,
+      "prefix": "$",
+      "at": 0.3,
+      "dur": 1.6,
+      "size": 100
+     },
+     {
+      "label": "WORTH",
+      "to": 162014,
+      "x": 540,
+      "y": 700,
+      "prefix": "$",
+      "at": 1.0,
+      "dur": 2.0,
+      "size": 130,
+      "accent": true
+     }
+    ],
+    "caption": "Same raise. *Different life.*",
+    "caption_at": 2.4,
+    "note": "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE.",
+    "say": "Same paycheck. Different choice."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "title": [
+     "INVEST THE RAISE",
+     "*BEFORE YOU GET USED TO IT.*"
+    ],
+    "title_y": 360,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 470,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 730,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "slogan": [
+     "A RAISE IS A CHOICE.",
+     "*EXAMPLE. NOT PROMISED. NOT ADVICE.*"
+    ],
+    "slogan_at": 1.4
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 2.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.8,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.2
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 5.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.2,
+   "end": 16.2
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 16.2,
+   "end": 20.6
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 20.6,
+   "end": 25.0
+  }
+ ],
+ "key": "2026-11-30-13",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T15:46:40",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "467cfd088f61a58bbfc104033a510bf521414d08",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-13-v1.mp4",
+ "duration": 25.0,
+ "updated": "2026-11-30T15:46:40"
+}

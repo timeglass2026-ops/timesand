@@ -1,0 +1,384 @@
+{
+ "title": "10 minutes at bedtime. Who wins?",
+ "caption": "Two dads. Same 10 minutes at bedtime. One scrolls, one reads. Ten years later, one of them has 600 hours of stories.",
+ "hashtags": [
+  "bedtime",
+  "dad",
+  "storytime",
+  "phonedown",
+  "grandpastories"
+ ],
+ "topic": "kids",
+ "format": "mono",
+ "script": {
+  "title": "10 minutes at bedtime. Who wins?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE STORIES ARE THE CHILDHOOD.",
+   "*READ ONE TONIGHT.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.8,
+    "title": [
+     "10 MINUTES AT BEDTIME.",
+     "*WHO WINS?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "act": "phone",
+      "label": "DAD A",
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "idle",
+      "label": "DAD B",
+      "hero": true,
+      "spot": true
+     }
+    ],
+    "say": "Two dads. Same bedtime.",
+    "say_at": 0.0
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 560,
+      "act": "phone",
+      "label": "DAD A",
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 760,
+      "act": "slump",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "phone",
+      "x": 400,
+      "y": 780,
+      "at": 0.4
+     },
+     {
+      "icon": "tv",
+      "x": 640,
+      "y": 700,
+      "at": 0.6
+     },
+     {
+      "icon": "bed",
+      "x": 870,
+      "y": 800,
+      "badge": "x",
+      "at": 0.9
+     }
+    ],
+    "counters": [
+     {
+      "label": "STORIES READ THIS YEAR",
+      "to": 0,
+      "x": 540,
+      "y": 470,
+      "at": 0.5,
+      "dur": 1.0,
+      "size": 150
+     }
+    ],
+    "caption": "\"One more email.\" *Lights out.*",
+    "caption_at": 1.6,
+    "say": "He meant to. Every night."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 560,
+      "act": "cheer",
+      "label": "DAD B",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 770,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "book",
+      "x": 400,
+      "y": 780,
+      "badge": "check",
+      "at": 0.4
+     },
+     {
+      "icon": "heart",
+      "x": 640,
+      "y": 700,
+      "badge": "check",
+      "at": 0.6
+     },
+     {
+      "icon": "bed",
+      "x": 870,
+      "y": 800,
+      "badge": "check",
+      "at": 0.9
+     }
+    ],
+    "counters": [
+     {
+      "label": "MINUTES OF STORIES, PER YEAR",
+      "to": 3650,
+      "x": 540,
+      "y": 470,
+      "at": 0.5,
+      "dur": 2.2,
+      "size": 140,
+      "accent": true
+     }
+    ],
+    "caption": "Phone in the kitchen. *Book in bed.*",
+    "caption_at": 1.6,
+    "say": "This one has a rule."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "title": [
+     "THE RULE:",
+     "*8:30 IS STORY TIME.*"
+    ],
+    "title_y": 250,
+    "grid": {
+     "y": 560,
+     "at": 0.4,
+     "rows": [
+      {
+       "label": "DAD A'S WEEK",
+       "fill": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "icon": "phone"
+      },
+      {
+       "label": "DAD B'S WEEK",
+       "fill": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "icon": "phone",
+       "icon2": "book"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 720,
+      "act": "idle",
+      "spot": true
+     }
+    ],
+    "caption": "Written in the calendar. *Every night.*",
+    "caption_at": 2.2,
+    "say": "Put it in the calendar."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 440,
+      "act": "phone",
+      "label": "DAD A",
+      "dim": true,
+      "spot": true
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "cheer",
+      "label": "DAD B",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 930,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "counters": [
+     {
+      "label": "STORY HOURS BY AGE 10: DAD A",
+      "to": 0,
+      "x": 540,
+      "y": 430,
+      "at": 0.3,
+      "dur": 1.0,
+      "size": 110
+     },
+     {
+      "label": "STORY HOURS BY AGE 10: DAD B",
+      "to": 600,
+      "x": 540,
+      "y": 720,
+      "suffix": " H",
+      "at": 1.0,
+      "dur": 2.0,
+      "size": 120,
+      "accent": true
+     }
+    ],
+    "caption": "*600 hours* of his voice.",
+    "caption_at": 2.4,
+    "note": "10 MIN X 365 NIGHTS X 10 YEARS = 608 H",
+    "say": "Guess which one he remembers."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "title": [
+     "THEY STOP ASKING AT 10,",
+     "*KIDDO.*"
+    ],
+    "title_y": 360,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 470,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 730,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "slogan": [
+     "THE STORIES ARE THE CHILDHOOD.",
+     "*READ ONE TONIGHT.*"
+    ],
+    "slogan_at": 1.4
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 2.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.8,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.2
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.2,
+   "end": 15.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.8,
+   "end": 20.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 20.4,
+   "end": 24.8
+  }
+ ],
+ "key": "2026-11-30-11",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T15:46:40",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "d6d7810ad214f4005a7ce1b077bd7250b98cb936",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v1.mp4",
+ "duration": 24.8,
+ "updated": "2026-11-30T15:46:40"
+}

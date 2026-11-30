@@ -1,6 +1,6 @@
 {
  "stock": 32,
- "checked": "2026-11-30T15:36:52",
+ "checked": "2026-11-30T15:46:40",
  "platforms": [],
  "videos": [
   {
@@ -363,6 +363,106 @@
    "duration": 16.8
   },
   {
+   "key": "2026-11-30-10",
+   "status": "pending",
+   "title": "He said next weekend. Every weekend.",
+   "caption": "Mia's dad promised the kite every week. Grandpa remembered a dad who never did that. One calendar entry changed everything.",
+   "hashtags": [
+    "dad",
+    "weekend",
+    "familytime",
+    "kite",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v1.mp4",
+   "video_sha": "51bc0579df980f10e4223468ab10d0f8d02a2694",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T15:46:40",
+   "duration": 36.4
+  },
+  {
+   "key": "2026-11-30-11",
+   "status": "pending",
+   "title": "10 minutes at bedtime. Who wins?",
+   "caption": "Two dads. Same 10 minutes at bedtime. One scrolls, one reads. Ten years later, one of them has 600 hours of stories.",
+   "hashtags": [
+    "bedtime",
+    "dad",
+    "storytime",
+    "phonedown",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v1.mp4",
+   "video_sha": "d6d7810ad214f4005a7ce1b077bd7250b98cb936",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T15:46:40",
+   "duration": 24.8
+  },
+  {
+   "key": "2026-11-30-12",
+   "status": "pending",
+   "title": "One hour of overtime. Every day.",
+   "caption": "One extra hour at the office, every day. It feels small. Over a year it is 250 hours away from home.",
+   "hashtags": [
+    "worklifebalance",
+    "overtime",
+    "familytime",
+    "timemanagement",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v1.mp4",
+   "video_sha": "265c8b2c726b432a2aa9ba7966f4ed2c45d3f38f",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T15:46:40",
+   "duration": 24.8
+  },
+  {
+   "key": "2026-11-30-13",
+   "status": "pending",
+   "title": "Same raise. Two futures.",
+   "caption": "Two friends get the same $200 raise. One upgrades his life. One invests it. Example numbers, not a promise.",
+   "hashtags": [
+    "money",
+    "investing",
+    "raise",
+    "lifestylecreep",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-13-v1.mp4",
+   "video_sha": "467cfd088f61a58bbfc104033a510bf521414d08",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T15:46:40",
+   "duration": 25.0
+  },
+  {
+   "key": "2026-11-30-14",
+   "status": "pending",
+   "title": "Lunch at the desk vs. lunch with a friend",
+   "caption": "Thirty minutes every workday. One eats alone at the screen. One walks with a friend. A year later, the difference is 125 hours.",
+   "hashtags": [
+    "friendship",
+    "lunchbreak",
+    "worklife",
+    "loneliness",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-14-v1.mp4",
+   "video_sha": "d2ccb42b5bfd34669017539a8d29c6e659bdb0ad",
+   "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+   "created": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T15:46:40",
+   "duration": 24.8
+  },
+  {
    "key": "2026-11-30-2",
    "status": "pending",
    "title": "One call a month",
@@ -514,12 +614,12 @@
     "eveningroutine",
     "grandpastories"
    ],
-   "version": 2,
-   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v2.mp4",
-   "video_sha": "f6fd0d1ae1de8bc9100ec63e37bfd1d932fdce76",
-   "note": "Fekete figurák, Grandpa vezet",
+   "version": 3,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v3.mp4",
+   "video_sha": "bbf4bcdbafa3194f418e53a2b5bd281088029196",
+   "note": "Felismerhető Grandpa",
    "created": "2026-11-30T15:21:44",
-   "updated": "2026-11-30T15:36:52",
+   "updated": "2026-11-30T15:46:40",
    "duration": 24.8
   }
  ]

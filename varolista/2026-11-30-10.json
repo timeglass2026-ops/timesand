@@ -1,0 +1,492 @@
+{
+ "title": "He said next weekend. Every weekend.",
+ "caption": "Mia's dad promised the kite every week. Grandpa remembered a dad who never did that. One calendar entry changed everything.",
+ "hashtags": [
+  "dad",
+  "weekend",
+  "familytime",
+  "kite",
+  "grandpastories"
+ ],
+ "topic": "kids",
+ "format": "mono",
+ "script": {
+  "title": "He said next weekend. Every weekend.",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "SOMEDAY IS NOT A DAY.",
+   "*PICK A SATURDAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.4,
+    "title": [
+     "HE SAID",
+     "*NEXT WEEKEND.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 440,
+      "act": "phone",
+      "label": "DAD",
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 720,
+      "act": "idle",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "kite",
+      "x": 820,
+      "y": 820,
+      "at": 0.0
+     }
+    ],
+    "narration": "He promised the kite. Next weekend."
+   },
+   {
+    "type": "mono",
+    "duration": 3.4,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 420,
+      "act": "point",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "phone",
+      "spot": false
+     }
+    ],
+    "narration": "Mia waited. Grandpa told her how it was back then."
+   },
+   {
+    "type": "mono",
+    "duration": 2.8,
+    "title": [
+     "WHAT IF NEXT WEEKEND",
+     "*NEVER COMES?*"
+    ],
+    "cards": [
+     {
+      "icon": "calendar",
+      "x": 440,
+      "y": 800,
+      "at": 0.2,
+      "badge": "x"
+     },
+     {
+      "icon": "clock",
+      "x": 700,
+      "y": 800,
+      "at": 0.4
+     }
+    ],
+    "narration": "What if next weekend never comes?"
+   },
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 500,
+      "act": "cheer",
+      "label": "HIS DAD",
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 720,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "kite",
+      "x": 820,
+      "y": 620,
+      "at": 0.2
+     }
+    ],
+    "narration": "When Grandpa was young, his dad flew kites every Sunday."
+   },
+   {
+    "type": "mono",
+    "duration": 2.8,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 480,
+      "act": "cheer",
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 720,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "music",
+      "x": 420,
+      "y": 760,
+      "at": 0.2,
+      "badge": "check"
+     },
+     {
+      "icon": "heart",
+      "x": 700,
+      "y": 700,
+      "at": 0.4,
+      "badge": "check"
+     }
+    ],
+    "narration": "They laughed until the string snapped."
+   },
+   {
+    "type": "mono",
+    "duration": 2.8,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 560,
+      "act": "slump",
+      "label": "MIA'S DAD",
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "briefcase",
+      "x": 420,
+      "y": 760,
+      "at": 0.2
+     },
+     {
+      "icon": "phone",
+      "x": 700,
+      "y": 700,
+      "at": 0.4
+     }
+    ],
+    "narration": "Today, Mia's dad works through Saturdays."
+   },
+   {
+    "type": "mono",
+    "duration": 2.8,
+    "figures": [
+     {
+      "who": "child",
+      "x": 600,
+      "act": "slump",
+      "spot": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "kite",
+      "x": 780,
+      "y": 800,
+      "at": 0.2,
+      "badge": "x"
+     }
+    ],
+    "narration": "The kite stays in its box."
+   },
+   {
+    "type": "mono",
+    "duration": 3.4,
+    "grid": {
+     "y": 640,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "DAD'S NEW WEEK",
+       "fill": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0
+       ],
+       "icon": "briefcase",
+       "icon2": "kite"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 600,
+      "act": "idle",
+      "label": "DAD",
+      "spot": true
+     }
+    ],
+    "narration": "So Dad wrote it in the calendar: Saturday, kite."
+   },
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 480,
+      "act": "cheer",
+      "label": "DAD",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 720,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "cards": [
+     {
+      "icon": "kite",
+      "x": 640,
+      "y": 560,
+      "at": 0.1
+     },
+     {
+      "icon": "heart",
+      "x": 860,
+      "y": 760,
+      "at": 0.5,
+      "badge": "check"
+     }
+    ],
+    "narration": "The wind was perfect. Mia screamed with joy."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 420,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "counters": [
+     {
+      "label": "SATURDAYS UNTIL SHE'S 12",
+      "to": 624,
+      "x": 540,
+      "y": 520,
+      "at": 0.4,
+      "dur": 2.0,
+      "size": 150,
+      "accent": true
+     }
+    ],
+    "note": "12 YEARS X 52 WEEKS",
+    "narration": "Mia understood: plan the Saturdays while they last."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "title": [
+     "SOMEDAY IS NOT A DAY,",
+     "*KIDDO.*"
+    ],
+    "title_y": 360,
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 470,
+      "act": "idle",
+      "label": "GRANDPA",
+      "hero": true,
+      "spot": true
+     },
+     {
+      "who": "child",
+      "x": 730,
+      "act": "cheer",
+      "spot": false
+     }
+    ],
+    "slogan": [
+     "SOMEDAY IS NOT A DAY.",
+     "*PICK A SATURDAY.*"
+    ],
+    "slogan_at": 0.8
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.86,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 2.86
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.67,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.86,
+   "end": 6.53
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.53,
+   "end": 9.33
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.06,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.33,
+   "end": 13.39
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.39,
+   "end": 16.19
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.88,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.19,
+   "end": 19.07
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.07,
+   "end": 21.87
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.4,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 21.87,
+   "end": 25.27
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.37,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 25.27,
+   "end": 28.64
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 28.64,
+   "end": 32.84
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 32.84,
+   "end": 36.44
+  }
+ ],
+ "key": "2026-11-30-10",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-11-30T15:46:40",
+ "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "video_sha": "51bc0579df980f10e4223468ab10d0f8d02a2694",
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v1.mp4",
+ "duration": 36.4,
+ "updated": "2026-11-30T15:46:40"
+}
