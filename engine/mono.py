@@ -33,7 +33,7 @@ DISPLAY = "Poppins Black"
 LABEL = "Poppins"
 TYPES = ("mono",)
 ICONS = ("phone", "cup", "shirt", "plant", "house", "calendar", "clock", "coin", "briefcase", "heart", "book", "tv",
-         "game", "ball", "cart", "gift", "plane", "chart", "fork", "car", "bed", "music", "gear", "piggy")
+         "game", "ball", "cart", "gift", "plane", "chart", "fork", "car", "bed", "music", "gear", "piggy", "kite")
 
 
 def clamp(x, a=0.0, b=1.0):
@@ -161,6 +161,10 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
     if a <= 0:
         return
     k = s * (0.72 if who == "child" else 1.0)
+    if who == "grandpa":
+        ctx.new_path(); ctx.save(); ctx.translate(x + 10 * k, FLOOR + 4); ctx.scale(1, 0.2); ctx.arc(0, 0, 80 * k, 0, 2 * math.pi); ctx.restore()
+        ctx.save(); ctx.set_dash([7, 6]); ctx.set_line_width(1.8); ctx.set_source_rgba(1, 1, 1, 0.28 * a); ctx.stroke(); ctx.restore()
+        return grandpa_profile(ctx, x, k, a, act, gt, dim)
     bob = math.sin(gt * 2.2 + x) * 3 * k
     col = (0.42, 0.42, 0.44) if dim else WHITE
     slump = 1.0 if act == "slump" else 0.0
@@ -243,6 +247,65 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
         g.add_color_stop_rgba(0, 0.6, 0.8, 1, 0.35 * a); g.add_color_stop_rgba(1, 0.6, 0.8, 1, 0)
         ctx.set_source(g); ctx.arc(px, py - 30 * k, 80 * k, 0, 2 * math.pi); ctx.fill()
     return hx, hy
+
+
+def grandpa_profile(ctx, x, k, a, act, gt, dim=False):
+    """Grandpa, recognisable at a glance (owner 2026-11-30 21:39): side view facing the scene, hunched back,
+    flat cap, big nose, round glasses, a WHITE beard and eyebrows, cane in hand. Black silhouette + white rim light."""
+    br = math.sin(gt * 2.0) * 2.0
+    def T(px, py):
+        return x + px * k, FLOOR + (py - (br if py < -60 else 0)) * k
+    def coat(c):
+        c.move_to(*T(8, -196)); c.curve_to(*T(-30, -200), *T(-62, -172), *T(-64, -132))
+        c.curve_to(*T(-66, -100), *T(-60, -76), *T(-54, -62)); c.line_to(*T(42, -62))
+        c.curve_to(*T(48, -100), *T(46, -150), *T(34, -184)); c.close_path()
+    def head(c):
+        cx, cy = T(30, -224); c.new_sub_path(); c.arc(cx, cy, 34 * k, 0, 2 * math.pi)
+    def nose(c):
+        c.move_to(*T(58, -232)); c.curve_to(*T(80, -228), *T(82, -208), *T(60, -206)); c.close_path()
+    def cap(c):
+        c.move_to(*T(-8, -228)); c.curve_to(*T(-6, -262), *T(50, -268), *T(62, -244))
+        c.curve_to(*T(76, -246), *T(92, -242), *T(92, -236)); c.line_to(*T(-8, -226)); c.close_path()
+    shapes = [coat, head, nose, cap]
+    sw = math.sin(gt * 2.4) * 5
+    lines = [(lambda c: (c.move_to(*T(-18, -66)), c.curve_to(*T(-16, -40), *T(-26, -20), *T(-22, 0))), 15 * k),
+             (lambda c: (c.move_to(*T(18, -66)), c.curve_to(*T(22, -40), *T(14, -20), *T(20, 0))), 15 * k),
+             (lambda c: (c.move_to(*T(-22, 0)), c.line_to(*T(-4, 0))), 12 * k),
+             (lambda c: (c.move_to(*T(20, 0)), c.line_to(*T(38, 0))), 12 * k),
+             (lambda c: (c.move_to(*T(26, -176)), c.curve_to(*T(44, -150), *T(56, -132), *T(76, -124))), 14 * k),
+             (lambda c: (c.move_to(*T(84, 0)), c.line_to(*T(80, -124)), c.curve_to(*T(80, -150), *T(56, -150), *T(56, -130))), 7 * k)]
+    if act == "point":
+        lines.append((lambda c: (c.move_to(*T(20, -172)), c.curve_to(*T(50, -186), *T(70, -200 + sw), *T(100, -214 + sw))), 13 * k))
+    rim = 0.45 if dim else 1.0
+    for wd, al in ((30, 0.05), (16, 0.10), (7, 0.55), (3.4, 1.0)):
+        ctx.save(); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.set_source_rgba(1, 1, 1, al * a * rim)
+        for sh in shapes:
+            ctx.new_path(); sh(ctx); ctx.set_line_width(wd); ctx.stroke()
+        for ln, lw in lines:
+            ctx.new_path(); ln(ctx); ctx.set_line_width(lw + wd); ctx.stroke()
+        ctx.restore()
+    ctx.save(); ctx.set_source_rgba(0.012, 0.012, 0.016, a); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    for sh in shapes:
+        ctx.new_path(); sh(ctx); ctx.fill()
+    for ln, lw in lines:
+        ctx.new_path(); ln(ctx); ctx.set_line_width(lw); ctx.stroke()
+    ctx.restore()
+    wc = (0.93, 0.93, 0.92)
+    def beard(c):
+        c.move_to(*T(60, -202)); c.curve_to(*T(72, -194), *T(72, -178), *T(62, -166))
+        c.curve_to(*T(54, -150), *T(40, -152), *T(34, -162)); c.curve_to(*T(22, -170), *T(10, -186), *T(8, -206))
+        c.curve_to(*T(20, -200), *T(30, -204), *T(38, -210)); c.curve_to(*T(46, -204), *T(54, -204), *T(60, -206)); c.close_path()
+    glow_fill(ctx, beard, a * rim, wc, blur=(18, 9, 4))
+    ctx.save(); ctx.set_source_rgba(0.55, 0.55, 0.58, 0.8 * a); ctx.set_line_width(1.6 * k); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    for (x0, y0, x1, y1) in ((44, -192, 50, -172), (32, -186, 38, -168), (56, -190, 58, -176)):       # beard strands
+        ctx.new_path(); ctx.move_to(*T(x0, y0)); ctx.line_to(*T(x1, y1)); ctx.stroke()
+    ctx.restore()
+    # bushy white eyebrow + round glasses
+    glow_stroke(ctx, lambda c: (c.move_to(*T(40, -232)), c.curve_to(*T(48, -238), *T(58, -238), *T(64, -232))), a * rim, 5 * k, wc)
+    gxx, gyy = T(50, -220)
+    glow_stroke(ctx, lambda c: (c.new_sub_path(), c.arc(gxx, gyy, 10 * k, 0, 2 * math.pi), c.move_to(*T(40, -221)), c.line_to(*T(24, -224))), a * rim, 2.6 * k, wc)
+    return T(30, -224)
 
 
 # ---------------------------------------------------------------- icons (line art, centred, ~unit 1 = 60 px)
@@ -346,6 +409,10 @@ def icon(ctx, name, cx, cy, s=1.0, a=1.0, col=WHITE):
             c.move_to(cx - 0.5 * u, cy + 0.7 * u); c.line_to(cx - 0.5 * u, cy + u); c.move_to(cx + 0.45 * u, cy + 0.7 * u); c.line_to(cx + 0.45 * u, cy + u)
             c.move_to(cx - 0.2 * u, cy - 0.55 * u); c.line_to(cx + 0.25 * u, cy - 0.55 * u)
             rrect(c, cx + 0.85 * u, cy - 0.15 * u, 0.3 * u, 0.3 * u, 0.08 * u)
+        elif n == "kite":
+            c.move_to(cx, cy - u); c.line_to(cx + 0.7 * u, cy - 0.15 * u); c.line_to(cx, cy + 0.6 * u); c.line_to(cx - 0.7 * u, cy - 0.15 * u); c.close_path()
+            c.move_to(cx, cy - u); c.line_to(cx, cy + 0.6 * u); c.move_to(cx - 0.7 * u, cy - 0.15 * u); c.line_to(cx + 0.7 * u, cy - 0.15 * u)
+            c.move_to(cx, cy + 0.6 * u); c.curve_to(cx + 0.3 * u, cy + 0.8 * u, cx - 0.3 * u, cy + 0.9 * u, cx + 0.1 * u, cy + 1.1 * u)
         else:
             c.new_sub_path(); c.arc(cx, cy, 0.8 * u, 0, 2 * math.pi)
     glow_stroke(ctx, P, a, 3.4 * s, col)

@@ -228,7 +228,9 @@ def summary_problems(v):
 def mono_problems(v):
     """MONO comparison videos (owner 2026-11-30 20:13): black stage, white line art, the same type in every video."""
     s = v.get("script", v); sc = s.get("scenes", []); out = []
-    if not 4 <= len(sc) <= 8: out.append(f"mono: {len(sc)} scenes (want 4-8, about 20-35 s)")
+    story = any(x.get("narration") for x in sc)          # MONO story: Grandpa narrates (owner 2026-11-30 21:41)
+    lo, hi = (8, 14) if story else (4, 8)
+    if not lo <= len(sc) <= hi: out.append(f"mono: {len(sc)} scenes (want {lo}-{hi})")
     if any(x.get("type") != "mono" for x in sc): out.append("mono: every scene is {\"type\": \"mono\"}")
     if sc and not (sc[0].get("hook") and sc[0].get("title")): out.append("mono: scene 1 is the hook (\"hook\": true + 2-line title)")
     if not any(f.get("who") == "grandpa" for f in (sc[-1].get("figures", []) if sc else [])):
@@ -238,7 +240,7 @@ def mono_problems(v):
     if not any(x.get("grid") or "plan" in json.dumps(x).lower() or "calendar" in json.dumps(x).lower() for x in sc):
         out.append("mono: the difference comes from a plan (a week grid or a planning caption)")
     total = sum(x.get("duration", 4) for x in sc)
-    if not 16 <= total <= 36: out.append(f"mono: {total:.0f} s (want 16-36)")
+    if not 16 <= total <= (55 if story else 36): out.append(f"mono: {total:.0f} s (want 16-{55 if story else 36})")
     return out
 
 

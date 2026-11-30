@@ -181,7 +181,7 @@ dim, spot], `cards` [icon + badge x/check], `counters`, `grid` (a week, fill 1 =
 frame 0) -> the bad choice (icons + a counter) -> the good choice (check icons + the same counter in gold) -> the PLAN
 that makes the difference (week grid or calendar) -> the result in big numbers -> LAST scene: Grandpa (`who`
 grandpa, label GRANDPA, hero) with his line as `title` and the `slogan`. Numbers MUST add up. Money: `note`
-"EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."; the investor/planner is always the hero. Model:
+"EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."; the investor/planner is always the hero. MONO STORIES (owner 2026-11-30 21:41: "show story videos in this style too"): the same look with Grandpa narrating: 8-14 mono scenes with `narration` (same story rules as long stories: hook, Grandpa tells it, What if, then/today, a calendar turn, the grandchild understood, one calculation as a gold counter in the last scene with Grandpa + slogan); put Grandpa in `figures` of scene 2 and the last scene. Model: `forgatokonyvek/minta/mono-story-kite.json`. Model:
 `forgatokonyvek/minta/mono-same-2-hours.json` (a model only: never copy it, invent new pairings).
 
 **SUMMARY videos (owner 2026-11-29 20:30): about 1 new item in 5.** 10-16 s, NO narrator, music only: ONE simple
