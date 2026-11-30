@@ -1,6 +1,6 @@
 {
  "stock": 32,
- "checked": "2026-11-30T16:20:18",
+ "checked": "2026-11-30T16:21:34",
  "platforms": [
   "youtube"
  ],
@@ -382,12 +382,12 @@
    "when": "2026-12-03T19:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:20:18",
+   "updated": "2026-11-30T16:21:34",
    "duration": 36.4
   },
   {
    "key": "2026-11-30-11",
-   "status": "pending",
+   "status": "approved",
    "title": "10 minutes at bedtime. Who wins?",
    "caption": "Two dads. Same 10 minutes at bedtime. One scrolls, one reads. Ten years later, one of them has 600 hours of stories.",
    "hashtags": [
@@ -400,14 +400,15 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v1.mp4",
    "video_sha": "d6d7810ad214f4005a7ce1b077bd7250b98cb936",
+   "when": "2026-12-04T12:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T16:21:34",
    "duration": 24.8
   },
   {
    "key": "2026-11-30-12",
-   "status": "pending",
+   "status": "approved",
    "title": "One hour of overtime. Every day.",
    "caption": "One extra hour at the office, every day. It feels small. Over a year it is 250 hours away from home.",
    "hashtags": [
@@ -420,9 +421,10 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v1.mp4",
    "video_sha": "265c8b2c726b432a2aa9ba7966f4ed2c45d3f38f",
+   "when": "2026-12-04T19:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T15:46:40",
+   "updated": "2026-11-30T16:21:34",
    "duration": 24.8
   },
   {
