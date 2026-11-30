@@ -1,5 +1,5 @@
 {
- "title": "Breakfast at seven",
+ "title": "Four alarms. Four phones. No good morning.",
  "caption": "Grandpa's day always started at one table with his whole family.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Breakfast at seven",
+  "title": "Four alarms. Four phones. No good morning.",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Zoe scrolled in bed. Grandpa told her how it was back then."
+    "narration": "Alarm, then phone. Zoe scrolled until Grandpa spoke of long ago."
    },
    {
     "type": "cine",
@@ -299,7 +299,7 @@
     "part": "end",
     "duration": 4.5,
     "phone_down": true,
-    "narration": "Zoe understood: a good day starts with time you planned together.",
+    "narration": "Zoe smiled. Mornings together don't happen by accident; they're planned.",
     "calc": {
      "text": [
       "15 MINUTES A DAY",
@@ -311,5 +311,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "kids"
 }

@@ -62,7 +62,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Theo watched cartoons. Grandpa told him how it was back then."
+    "narration": "Cartoons blared. Theo barely heard Grandpa begin: \"When I was young...\""
    },
    {
     "type": "cine",
@@ -325,5 +325,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "parents_grandparents"
 }

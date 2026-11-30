@@ -62,7 +62,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Ella watched dance videos. Grandpa told her how it was back then."
+    "narration": "Dance videos played on loop. Grandpa leaned back: \"Long ago, we danced.\""
    },
    {
     "type": "cine",
@@ -315,5 +315,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "partner"
 }

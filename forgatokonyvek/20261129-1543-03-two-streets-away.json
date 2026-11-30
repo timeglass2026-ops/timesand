@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Noah played online. Grandpa told him how it was back then."
+    "narration": "Noah's game froze. Grandpa laughed: \"When I was ten, we ran outside.\""
    },
    {
     "type": "cine",
@@ -304,5 +304,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "kids"
 }

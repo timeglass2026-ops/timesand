@@ -1,5 +1,5 @@
 {
- "title": "The jar that bought a house",
+ "title": "What if your lunch bought a house?",
  "caption": "Grandpa's mother packed lunch and kept the coins in a jar.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "The jar that bought a house",
+  "title": "What if your lunch bought a house?",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Sam ordered lunch online. Grandpa told him how it was back then."
+    "narration": "Sam tapped 'order lunch'. Grandpa's jar story began in his young days."
    },
    {
     "type": "cine",
@@ -313,5 +313,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "money"
 }

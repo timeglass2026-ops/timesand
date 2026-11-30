@@ -1,5 +1,5 @@
 {
- "title": "Lunch at the desk",
+ "title": "Lunch: six minutes, one hand on the mouse",
  "caption": "Grandpa's lunch breaks were full of laughter. Today's are full of emails.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Lunch at the desk",
+  "title": "Lunch: six minutes, one hand on the mouse",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Ben scrolled. Grandpa told him how it was back then."
+    "narration": "Ben ate lunch watching a screen. Grandpa shook his head: \"Years ago...\""
    },
    {
     "type": "cine",
@@ -301,7 +301,7 @@
     "part": "end",
     "duration": 4.5,
     "phone_down": true,
-    "narration": "Ben understood: a good day starts with time you planned to enjoy.",
+    "narration": "Ben nodded. Plan the lunch break, or work eats it.",
     "calc": {
      "text": [
       "30 MINUTES",
@@ -313,5 +313,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "work_life"
 }

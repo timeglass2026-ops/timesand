@@ -1,5 +1,5 @@
 {
- "title": "The weekend that vanished",
+ "title": "Where did Mom's weekend go?",
  "caption": "Grandpa's weekends were picnics and laughter. Today the inbox gets them.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "The weekend that vanished",
+  "title": "Where did Mom's weekend go?",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Rosa waited. Grandpa told her how it was back then."
+    "narration": "Rosa waited on Mom's call. Grandpa described weekends back then."
    },
    {
     "type": "cine",
@@ -308,5 +308,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "work_life"
 }

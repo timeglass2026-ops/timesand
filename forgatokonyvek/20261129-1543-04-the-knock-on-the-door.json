@@ -1,5 +1,5 @@
 {
- "title": "The knock on the door",
+ "title": "\"I'm here\" - sent from the car",
  "caption": "Back then, friends just knocked. Today they text 'here' from the car.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "The knock on the door",
+  "title": "\"I'm here\" - sent from the car",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Mia texted her friends. Grandpa told her how it was back then."
+    "narration": "Mia typed 'here' to a friend. Grandpa smiled about the old days."
    },
    {
     "type": "cine",
@@ -316,5 +316,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "friends"
 }

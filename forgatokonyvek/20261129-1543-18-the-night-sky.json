@@ -62,7 +62,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Jack watched space videos. Grandpa told him how it was back then."
+    "narration": "Saturn glowed on Jack's tablet. Grandpa remembered real stars, years ago."
    },
    {
     "type": "cine",
@@ -311,5 +311,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "phone"
 }

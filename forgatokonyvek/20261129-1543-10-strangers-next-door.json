@@ -1,5 +1,5 @@
 {
- "title": "Strangers next door",
+ "title": "8 years next door - never said hello",
  "caption": "Grandpa knew every neighbor's name. Today we don't know who lives next door.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Strangers next door",
+  "title": "8 years next door - never said hello",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -62,7 +62,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Lily watched a video. Grandpa told her how it was back then."
+    "narration": "Lily didn't know the neighbours' names. Grandpa knew them all, back then."
    },
    {
     "type": "cine",
@@ -333,5 +333,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "friends"
 }

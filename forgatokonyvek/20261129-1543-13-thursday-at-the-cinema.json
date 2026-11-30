@@ -1,5 +1,5 @@
 {
- "title": "Thursday at the cinema",
+ "title": "Married 12 years. Last date: 2019.",
  "caption": "For fifty years, Thursday belonged to Grandma. It was his best decision.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Thursday at the cinema",
+  "title": "Married 12 years. Last date: 2019.",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Ruby watched a movie. Grandpa told her how it was back then."
+    "narration": "Ruby paused a movie to ask Grandpa about dating in 1968."
    },
    {
     "type": "cine",
@@ -294,5 +294,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "partner"
 }

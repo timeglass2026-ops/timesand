@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Leo scrolled. Grandpa told him how it was back then."
+    "narration": "Leo grew virtual tomatoes. Grandpa laughed: before phones, Grandma grew real ones."
    },
    {
     "type": "cine",
@@ -303,5 +303,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "parents_grandparents"
 }

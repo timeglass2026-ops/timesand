@@ -1,5 +1,5 @@
 {
- "title": "The Sunday walk",
+ "title": "When did you last walk with your grandma?",
  "caption": "Grandpa walked with his mother every Sunday. His daughter forgot hers for a year.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "The Sunday walk",
+  "title": "When did you last walk with your grandma?",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Sam watched a video. Grandpa told him how it was back then."
+    "narration": "Grandma's call went unanswered on Sam's phone. Grandpa remembered his young days."
    },
    {
     "type": "cine",
@@ -307,5 +307,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "parents_grandparents"
 }

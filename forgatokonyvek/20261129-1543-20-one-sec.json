@@ -62,7 +62,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Eli waited. Grandpa told him how it was back then."
+    "narration": "Dad texted Eli \"one sec\" again. Grandpa recalled his father, long ago."
    },
    {
     "type": "cine",
@@ -304,5 +304,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "kids"
 }

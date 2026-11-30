@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Ivy wore earbuds. Grandpa told her how it was back then."
+    "narration": "Ivy hummed into her earbuds. Grandpa hummed a song from long ago."
    },
    {
     "type": "cine",
@@ -307,5 +307,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "phone"
 }

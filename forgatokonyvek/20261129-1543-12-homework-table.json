@@ -62,7 +62,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Finn asked his phone. Grandpa told him how it was back then."
+    "narration": "A chatbot answered Finn's homework. Grandpa recalled the old days."
    },
    {
     "type": "cine",
@@ -296,5 +296,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "kids"
 }

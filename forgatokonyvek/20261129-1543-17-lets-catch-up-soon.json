@@ -1,5 +1,5 @@
 {
- "title": "Let's catch up soon",
+ "title": "\"Let's catch up soon\" = 3 years",
  "caption": "Grandpa saw his best friend every Wednesday for sixty years. 'Soon' wasn't in his vocabulary.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Let's catch up soon",
+  "title": "\"Let's catch up soon\" = 3 years",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Owen texted a friend. Grandpa told him how it was back then."
+    "narration": "\"Let's catch up!\" Owen texted. Grandpa snorted: \"At your age, we went.\""
    },
    {
     "type": "cine",
@@ -290,5 +290,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "friends"
 }

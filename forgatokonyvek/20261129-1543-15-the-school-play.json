@@ -1,5 +1,5 @@
 {
- "title": "Watching through a screen",
+ "title": "He filmed it all. He saw none of it.",
  "caption": "He filmed his daughter's whole school play. And didn't see a second of it.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Watching through a screen",
+  "title": "He filmed it all. He saw none of it.",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Nora rewatched a recording. Grandpa told her how it was back then."
+    "narration": "Nora replayed a shaky recording. Grandpa had a story from long ago."
    },
    {
     "type": "cine",
@@ -288,5 +288,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "kids"
 }

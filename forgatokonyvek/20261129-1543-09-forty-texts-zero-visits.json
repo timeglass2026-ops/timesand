@@ -1,5 +1,5 @@
 {
- "title": "Forty texts, zero visits",
+ "title": "40 birthday texts. 0 visits.",
  "caption": "Grandpa's birthdays were full of people. Today's are full of notifications.",
  "hashtags": [
   "whatif",
@@ -9,7 +9,7 @@
   "time"
  ],
  "script": {
-  "title": "Forty texts, zero visits",
+  "title": "40 birthday texts. 0 visits.",
   "slogan": [
    "YOU ONLY HAVE ONE LIFE.",
    "*DON'T MISS IT.*"
@@ -56,7 +56,7 @@
     "part": "open",
     "duration": 3.0,
     "child_phone": true,
-    "narration": "Ava counted her likes. Grandpa told her how it was back then."
+    "narration": "Her likes kept climbing. Grandpa asked Ava about birthdays before phones."
    },
    {
     "type": "cine",
@@ -308,5 +308,6 @@
     }
    }
   ]
- }
+ },
+ "topic": "friends"
 }
