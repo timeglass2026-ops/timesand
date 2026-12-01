@@ -1,6 +1,6 @@
 {
- "stock": 30,
- "checked": "2026-12-01T16:42:18",
+ "stock": 28,
+ "checked": "2026-12-01T17:05:56",
  "platforms": [
   "youtube"
  ],
@@ -676,6 +676,42 @@
    "created": "2026-12-01T01:15:15",
    "updated": "2026-12-01T01:15:25",
    "duration": 16.8
+  },
+  {
+   "key": "2026-12-01-3",
+   "status": "pending",
+   "title": "\"I'm here\" - sent from the car",
+   "caption": "Back then, friends just knocked. Today they text 'here' from the car.",
+   "hashtags": [
+    "whatif",
+    "friendship",
+    "gamenight",
+    "family",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v1.mp4",
+   "created": "2026-12-01T17:01:52",
+   "updated": "2026-12-01T17:02:00",
+   "duration": 46.7
+  },
+  {
+   "key": "2026-12-01-4",
+   "status": "pending",
+   "title": "Ten minutes in the kitchen",
+   "caption": "Grandpa danced with Grandma in the kitchen every night. Ten minutes was enough.",
+   "hashtags": [
+    "whatif",
+    "love",
+    "marriage",
+    "couples",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-4-v1.mp4",
+   "created": "2026-12-01T17:05:44",
+   "updated": "2026-12-01T17:05:54",
+   "duration": 44.5
   }
  ]
 }

@@ -11,8 +11,8 @@
  "script": {
   "title": "Ten minutes in the kitchen",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "ONE EVENING A WEEK",
+   "*CHANGES EVERYTHING.*"
   ],
   "end_card": true,
   "scenes": [
@@ -316,5 +316,170 @@
    }
   ]
  },
- "topic": "partner"
+ "topic": "partner",
+ "duration": 44.5,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 2.99,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 2.99
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.93,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.99,
+   "end": 7.92
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.65,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.92,
+   "end": 10.57
+  },
+  {
+   "type": "cine",
+   "set": "park_sunset",
+   "dur": 3.71,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 10.57,
+   "end": 14.28
+  },
+  {
+   "type": "cine",
+   "set": "campfire_night",
+   "dur": 3.16,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 14.28,
+   "end": 17.44
+  },
+  {
+   "type": "cine",
+   "set": "playground_day",
+   "dur": 2.86,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 17.44,
+   "end": 20.3
+  },
+  {
+   "type": "cine",
+   "set": "rooftop_night",
+   "dur": 3.65,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 6,
+   "start": 20.3,
+   "end": 23.95
+  },
+  {
+   "type": "cine",
+   "set": "bedroom_dawn",
+   "dur": 2.5,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 23.95,
+   "end": 26.45
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 2.99,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 26.45,
+   "end": 29.44
+  },
+  {
+   "type": "cine",
+   "set": "harbour_sunset",
+   "dur": 3.5,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 9,
+   "start": 29.44,
+   "end": 32.94
+  },
+  {
+   "type": "cine",
+   "set": "fairground_night",
+   "dur": 3.46,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 10,
+   "start": 32.94,
+   "end": 36.4
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.5,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 36.4,
+   "end": 40.9
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 40.9,
+   "end": 44.5
+  }
+ ],
+ "key": "2026-12-01-4",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-01T17:05:44",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-4-v1.mp4",
+ "updated": "2026-12-01T17:05:54"
 }
