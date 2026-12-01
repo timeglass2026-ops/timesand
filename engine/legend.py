@@ -471,7 +471,7 @@ def stack(ctx, sk, t, gt):
 # ---------------------------------------------------------------- scene
 def draw(ctx, scene, t, dur, style, gt):
     ctx.set_source_surface(M.background()); ctx.paint()
-    fade_in = 1.0 if scene.get("hook") else ease(t / 0.18)
+    fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.18)   # hard cut: the stage never goes blank
     # punchy camera: a small zoom-out "punch" on every cut, then a slow push; optional shake on big moments
     z = 1.0 + 0.07 * (1 - ease_out(t / 0.35)) + scene.get("push", 0.05) * ease(t / max(1.0, dur))
     sx = sy = 0.0
@@ -541,8 +541,8 @@ def draw(ctx, scene, t, dur, style, gt):
     M.ACCENT = old
     if scene.get("note"):
         M.label(ctx, scene["note"], W / 2, 1830, 20, 0.85 * fade_in, (0.55, 0.55, 0.57), track=0.12)
-    if t < 0.07 and not scene.get("hook"):    # tiny light flash on the cut
-        ctx.set_source_rgba(1, 0.92, 0.8, 0.22 * (1 - t / 0.07)); ctx.paint()
+    if t < 0.05 and not scene.get("hook"):    # tiny light flash on the cut
+        ctx.set_source_rgba(1, 0.95, 0.88, 0.10 * (1 - t / 0.05)); ctx.paint()
 
 
 def sfx_events(scene, dur, first=False):

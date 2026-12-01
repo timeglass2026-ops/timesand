@@ -39,7 +39,7 @@
     "hook": true,
     "duration": 2.8,
     "shake": true,
-    "narration": "A janitor died, and left almost eight million dollars.",
+    "narration": "A janitor died. He left almost eight million dollars.",
     "hl": [
      "janitor",
      "eight",
@@ -87,7 +87,7 @@
     "type": "legend",
     "duration": 3.2,
     "place": "living",
-    "narration": "Grandpa stopped rocking. This one is true, kiddo. Listen.",
+    "narration": "Grandpa smiled. This one is true, kiddo.",
     "hl": [
      "true"
     ],
@@ -106,7 +106,7 @@
    {
     "type": "legend",
     "duration": 2.6,
-    "narration": "His name was Ronald Read.",
+    "narration": "His name: Ronald Read.",
     "hl": [
      "ronald",
      "read"
@@ -121,7 +121,7 @@
    {
     "type": "legend",
     "duration": 2.8,
-    "narration": "Born in 1921, on a small Vermont farm.",
+    "narration": "Born in 1921, on a Vermont farm.",
     "hl": [
      "1921",
      "farm"
@@ -156,10 +156,9 @@
    {
     "type": "legend",
     "duration": 3.4,
-    "narration": "In World War Two he served in North Africa, Italy and the Pacific.",
+    "narration": "He went to war. North Africa. Italy. The Pacific.",
     "hl": [
-     "war",
-     "two"
+     "war"
     ],
     "figures": [
      {
@@ -190,14 +189,14 @@
        "PACIFIC"
       ]
      ],
-     "at": 0.5
+     "at": 0.3
     }
    },
    {
     "type": "legend",
     "duration": 3.0,
     "place": "street",
-    "narration": "He came home and pumped gas for about twenty-five years.",
+    "narration": "Back home, he pumped gas. Twenty-five years.",
     "hl": [
      "gas",
      "twenty-five"
@@ -234,7 +233,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "Then he swept floors at a department store. Seventeen more years.",
+    "narration": "Then he swept floors. Seventeen more years.",
     "hl": [
      "swept",
      "seventeen"
@@ -271,7 +270,7 @@
    {
     "type": "legend",
     "duration": 4.0,
-    "narration": "He drove a used car. Pinned his jacket with a safety pin. Chopped his own firewood.",
+    "narration": "A used car. A safety pin on his jacket. His own firewood.",
     "hl": [
      "used",
      "safety",
@@ -283,7 +282,7 @@
       "x": 260,
       "y": 1380,
       "s": 0.62,
-      "at": 0.2,
+      "at": 0.1,
       "anim": "slide"
      },
      {
@@ -291,7 +290,7 @@
       "x": 560,
       "y": 1380,
       "s": 0.62,
-      "at": 1.4,
+      "at": 1.0,
       "anim": "pop"
      },
      {
@@ -299,7 +298,7 @@
       "x": 830,
       "y": 1380,
       "s": 0.72,
-      "at": 2.6,
+      "at": 1.9,
       "anim": "pop"
      }
     ]
@@ -307,7 +306,7 @@
    {
     "type": "legend",
     "duration": 3.2,
-    "narration": "But every day, he read the business pages. And he saved most of what he earned.",
+    "narration": "But every day he read the business news. And saved.",
     "hl": [
      "every",
      "saved"
@@ -342,7 +341,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "He bought shares of big, steady companies that paid dividends.",
+    "narration": "He bought shares in steady companies that paid dividends.",
     "hl": [
      "shares",
      "dividends"
@@ -383,9 +382,9 @@
    {
     "type": "legend",
     "duration": 3.2,
-    "narration": "Every dividend bought more shares. And he almost never sold. He waited. For decades.",
+    "narration": "Every dividend bought more shares. He waited. For decades.",
     "hl": [
-     "never",
+     "waited",
      "decades"
     ],
     "figures": [
@@ -419,7 +418,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "In his bank box, a pile of stock certificates five inches high.",
+    "narration": "His bank box: stock certificates, five inches high.",
     "hl": [
      "five",
      "inches"
@@ -444,7 +443,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "He died in 2014, at ninety-two. Then the town read his will.",
+    "narration": "He died at ninety-two. Then the town read his will.",
     "hl": [
      "ninety-two",
      "will"
@@ -472,7 +471,7 @@
    {
     "type": "legend",
     "duration": 3.4,
-    "narration": "Four point eight million to the hospital. One point two million to the library.",
+    "narration": "Four point eight million to the hospital. One point two to the library.",
     "hl": [
      "hospital",
      "library"
@@ -532,7 +531,7 @@
     "type": "legend",
     "duration": 3.4,
     "place": "living",
-    "narration": "The boy put his phone down. He wasn't rich, Grandpa. He was patient.",
+    "narration": "The boy put his phone down. He wasn't rich. He was patient.",
     "hl": [
      "patient"
     ],
@@ -563,7 +562,7 @@
     "type": "legend",
     "duration": 4.6,
     "place": "living",
-    "narration": "A hundred dollars a month, for forty years, can grow past a quarter million.",
+    "narration": "A hundred dollars a month for forty years can pass a quarter million.",
     "hl": [
      "forty",
      "years"
@@ -599,7 +598,7 @@
      "YOU ONLY HAVE ONE LIFE.",
      "*DON'T MISS IT.*"
     ],
-    "slogan_at": 3.2
+    "slogan_at": 2.8
    }
   ]
  },
