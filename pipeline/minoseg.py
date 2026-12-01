@@ -306,6 +306,39 @@ def legend_problems(v):
     return out
 
 
+def drama_problems(v):
+    """DRAMA format (owner 2026-12-01, from a reference short): a silent mini-drama in speech bubbles that is
+    Grandpa's own memory. Rocking chair opens and closes it; young Grandpa (flat cap) acts in the flashback; time chips
+    jump; one turn, one sum, a two-line lesson (white + *gold*), happy ending."""
+    s = v.get("script", v); sc = s.get("scenes", []); out = []
+    whos = lambda x: [f.get("who") for f in x.get("figures", [])]
+    if not 9 <= len(sc) <= 15: out.append(f"drama: {len(sc)} scenes (want 9-15)")
+    if any(x.get("type") != "drama" for x in sc): out.append('drama: every scene is {"type": "drama"}')
+    if sc and not (sc[0].get("hook") and sc[0].get("title")): out.append("drama: scene 1 is the hook: \"hook\": true + a short title line from frame 0")
+    if sc and "grandpa_chair" not in whos(sc[0]) + (whos(sc[1]) if len(sc) > 1 else []): out.append("drama: Grandpa (grandpa_chair + child) opens the story in scene 1 or 2")
+    if sc and "grandpa_chair" not in whos(sc[-1]): out.append("drama: the last scene is Grandpa + grandchild with the lesson")
+    if not any("young" in whos(x) for x in sc): out.append('drama: the flashback shows young Grandpa {"who": "young"} (flat cap)')
+    nb = sum(len(x.get("bubbles", [])) for x in sc)
+    if nb < 6: out.append(f"drama: {nb} bubbles (want 6+: the dialogue tells the story)")
+    if sum(1 for x in sc if x.get("time")) < 2: out.append("drama: at least 2 time chips (day/year + clock) so the time jumps are felt")
+    if not any(x.get("warm") for x in sc): out.append("drama: one warm scene (\"warm\": true) = the happy turn")
+    if sum(1 for x in sc if x.get("calc")) != 1: out.append("drama: exactly ONE calc (the one big felt sum) near the end")
+    last = sc[-1] if sc else {}
+    if len(last.get("title", [])) != 2 or "*" not in "".join(last.get("title", [])): out.append("drama: last scene title = 2-line lesson, second part in *gold*")
+    if not last.get("slogan"): out.append("drama: last scene needs the slogan")
+    for i, x in enumerate(sc):
+        if x.get("narration"): out.append(f"drama: scene {i + 1} has narration (silent format: bubbles only)")
+        if not 2.6 <= float(x.get("duration", 3)) <= 5.6: out.append(f"drama: scene {i + 1} duration 2.6-5.6 s")
+        for b in x.get("bubbles", []):
+            need = b.get("at", 0.3) + len(b.get("text", "")) / 26 + 1.2
+            if need > float(x.get("duration", 3)) + 0.05: out.append(f"drama: scene {i + 1} bubble has no time to be read: {b.get('text')}")
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 30 <= total <= 55: out.append(f"drama: {total:.0f} s (want 30-55)")
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
+    if len(v.get("title", "")) > 60: out.append("title max 60 characters")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
@@ -316,6 +349,8 @@ def problems(v):
         return mono_problems(v)
     if s.get("format") == "legend" or v.get("format") == "legend":
         return legend_problems(v)
+    if s.get("format") == "drama" or v.get("format") == "drama":
+        return drama_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":
