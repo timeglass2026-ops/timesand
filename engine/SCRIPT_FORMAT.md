@@ -211,4 +211,4 @@ felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden li
 (hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap),
 `pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
 `kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
-laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-front-row.json.
+laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.

@@ -23,6 +23,8 @@ Scene {"type": "drama", "duration": 3.4,
   "calc": {"parts": ["18 YEARS", "=", "*936 WEEKENDS*"], "y": 820, "at": 0.3, "step": 0.5},
   "title": ["They don't remember", "*the money.*"], "title_y": 300, "title_at": 0.4,   two-line lesson / hook line
   "dark": 0.0..1.0 (black beat: the stage fades away), "warm": true (golden light: the happy turn),
+  "tally": {"text": "LATER", "n": 3, "from": 2, "at": 1.4, "y": 560},   running count of a repeated word (pops + shakes)
+  "call_line": [0, 1] (dashed phone line between two figures; figure "call": true = phone at the ear), "zoom": 1.16,
   "slogan": ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"], "slogan_at": 1.2, "note": "...", "hook": true}
 No narration: music + sound effects; the bubbles are the dialogue (watch-with-sound-off friendly).
 """
@@ -47,7 +49,7 @@ def prop(ctx, p, t, gt):
     name = p.get("prop")
     if name in L.PROPS:
         return L.prop(ctx, p, t, gt)
-    at = p.get("at", 0.0)
+    at = p.get("at", -1.0)                    # no "at": already there when the scene starts (no pop on every cut)
     q = (t - at) / 0.45
     if q <= 0:
         return
@@ -247,7 +249,7 @@ def tag(ctx, txt, x, y, a, gold=False):
     if a <= 0 or not txt:
         return
     col = GOLD if gold else (0.92, 0.92, 0.94)
-    M.label(ctx, txt, x, y - 26, 26, a, col, track=0.16)
+    M.label(ctx, txt, x, y - 26, 30, a, col, track=0.16)
     M.glow_fill(ctx, lambda c: (c.new_sub_path(), c.arc(x, y - 2, 6, 0, 2 * math.pi)), a, GOLD, blur=(12, 6, 2))
 
 
@@ -270,10 +272,10 @@ def bubble(ctx, b, hx, hy, t):
     if q <= 0:
         return
     txt = b["text"]
-    ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(40)
-    lines_ = _wrap(ctx, txt, 520)
+    ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(46)
+    lines_ = _wrap(ctx, txt, 600)
     tw = max(ctx.text_extents(l).x_advance for l in lines_)
-    bw, bh = tw + 64, 54 * len(lines_) + 36
+    bw, bh = tw + 70, 60 * len(lines_) + 40
     tail_y = hy - 70
     bx = clamp(hx - bw / 2 + b.get("dx", 0), 40, W - 40 - bw)
     by = tail_y - 30 - bh
@@ -300,7 +302,7 @@ def bubble(ctx, b, hx, hy, t):
     for i, l in enumerate(lines_):
         shown = l[:max(0, left)]; left -= len(l) + 1
         if shown:
-            ctx.move_to(bx + 32, by + 62 + i * 54); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.show_text(shown)
+            ctx.move_to(bx + 35, by + 68 + i * 60); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.show_text(shown)
     ctx.restore()
 
 
@@ -350,6 +352,42 @@ def calc(ctx, cc, t):
         x += w_ + gap
 
 
+def tally(ctx, tl, t, gt):
+    """running count of a repeated word, top right: \u201cLATER\u201d x 4 (pops, shakes, red)."""
+    at = tl.get("at", 0.4)
+    a = ease((t + 0.3) / 0.3) if tl.get("hook") else 1.0
+    n_from, n = tl.get("from", tl.get("n", 1) - 1), tl.get("n", 1)
+    q = clamp((t - at) / 0.25)
+    v = n if t >= at else n_from
+    x, y = tl.get("x", 540), tl.get("y", 560)
+    col = (1.0, 0.36, 0.30) if tl.get("color", "red") == "red" else GOLD
+    M.label(ctx, tl.get("text", "LATER"), x, y - 96, 30, a * 0.9, col, track=0.3)
+    k = 1.0 + 0.45 * (1 - ease_out(q)) if t >= at else 1.0
+    txt = tl.get("fmt", "\u00d7 {n}").format(n=format(int(v), ","))
+    ctx.save(); ctx.translate(x, y - 30); ctx.scale(k, k); ctx.translate(-x, -(y - 30))
+    old = M.ACCENT; M.ACCENT = col
+    M.display(ctx, "*" + txt + "*", x, y, tl.get("size", 110), a)
+    M.ACCENT = old
+    ctx.restore()
+
+
+def phone_glow(ctx, hx, hy, gt, a):
+    px, py = hx - 34, hy + 30
+    ctx.save(); M.rrect(ctx, px - 10, py - 20, 20, 38, 5); ctx.set_source_rgba(0.55, 0.75, 1.0, 0.9 * a); ctx.fill(); ctx.restore()
+    g = cairo.RadialGradient(px, py, 2, px, py, 90)
+    g.add_color_stop_rgba(0, 0.6, 0.8, 1, 0.30 * a * (0.8 + 0.2 * math.sin(gt * 9))); g.add_color_stop_rgba(1, 0.6, 0.8, 1, 0)
+    ctx.set_source(g); ctx.arc(px, py, 90, 0, 2 * math.pi); ctx.fill()
+
+
+def call_line(ctx, h1, h2, t, gt, a):
+    """dashed arc between two people on a phone call, with a dot running along it."""
+    (x1, y1), (x2, y2) = h1, h2
+    mx, my = (x1 + x2) / 2, min(y1, y2) - 220
+    r = ease(clamp(t / 0.5))
+    ctx.save(); ctx.set_dash([10, 10], -gt * 40); ctx.set_line_width(3.0); ctx.set_source_rgba(0.6, 0.8, 1.0, 0.7 * a * r)
+    ctx.move_to(x1 + 50, y1); ctx.curve_to(x1 + 60, my, x2 - 60, my, x2 - 50, y2); ctx.stroke(); ctx.restore()
+
+
 def warm_light(ctx, a, x=540):
     if a <= 0:
         return
@@ -364,7 +402,7 @@ def draw(ctx, scene, t, dur, style, gt):
     ctx.set_source_surface(M.background()); ctx.paint()
     hook = scene.get("hook")
     jump = scene.get("time") and not hook
-    fade_in = 1.0 if hook else ease(t / (0.55 if jump else 0.25))
+    fade_in = 1.0 if hook else 0.6 + 0.4 * ease(t / (0.3 if jump else 0.16))
     dark = clamp(scene.get("dark", 0.0) * ease((t - scene.get("dark_at", 0.0)) / 0.6)) if scene.get("dark") else 0.0
     stage_a = fade_in * (1 - dark)
     figs = [dict(f) for f in scene.get("figures", [])]
@@ -372,16 +410,26 @@ def draw(ctx, scene, t, dur, style, gt):
     for f in figs:
         if f.get("who") == "child" and has_chair and f.get("sit", True):
             f["_sitting"] = True
-    z = 1.0 + scene.get("push", 0.04) * ease(t / max(1.0, dur))
-    cy0 = FLOOR - 320
-    ctx.save(); ctx.translate(W / 2, cy0); ctx.scale(z, z); ctx.translate(-W / 2, -cy0)
+    z = scene.get("zoom", 1.16) + scene.get("push", 0.05) * ease(t / max(1.0, dur))
+    z += 0.07 * (1 - ease_out(t / 0.35)) if not hook else 0.0           # punch-in on every cut
+    for b in scene.get("bubbles", []):
+        bt = t - b.get("at", 0.3)
+        if 0 <= bt < 0.4:
+            z += 0.03 * (1 - ease_out(bt / 0.4))
+    sx = sy = 0.0
+    for st_ in [scene.get("tally")] if scene.get("tally") else []:
+        e = max(0.0, 1 - (t - st_.get("at", 0.4)) / 0.3) if t >= st_.get("at", 0.4) else 0.0
+        sx, sy = math.sin(gt * 63) * 12 * e, math.cos(gt * 57) * 9 * e
+    cy0 = FLOOR - 340
+    T = lambda px, py: (W / 2 + sx + (px - W / 2) * z, cy0 + sy + (py - cy0) * z)
+    ctx.save(); ctx.translate(W / 2 + sx, cy0 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -cy0)
     if scene.get("warm"):
         wx = scene.get("warm_x", 540)
         warm_light(ctx, stage_a * ease((t - scene.get("warm_at", 0.2)) / 0.8), wx)
     M.place(ctx, scene.get("place"), stage_a * 0.5, gt)
     for f in figs:
         if f.get("spot", True) and f.get("who") != "grandpa_chair":
-            M.spotlight(ctx, M.fig_x(f, t)[0], (1.0 if hook else ease((t - f.get("at", 0)) / 0.35)) * stage_a * (0.5 if f.get("dim") else 1.0))
+            M.spotlight(ctx, M.fig_x(f, t)[0], (1.0 if not f.get("at") else ease((t - f.get("at", 0)) / 0.35)) * stage_a * (0.5 if f.get("dim") else 1.0))
     if has_chair:
         gx = next(f for f in figs if f.get("who") == "grandpa_chair").get("x", 360)
         M.spotlight(ctx, gx + 80, stage_a, 60, 300)
@@ -393,7 +441,7 @@ def draw(ctx, scene, t, dur, style, gt):
             prop(ctx, p, t, gt)
     pos = []
     for f in figs:
-        fa = 1.0 if hook and not f.get("at") else ease((t - f.get("at", 0)) / 0.35)
+        fa = 1.0 if not f.get("at") else ease((t - f.get("at", 0)) / 0.35)   # no blink on cuts
         x, moving = M.fig_x(f, t)
         act = f.get("act", "idle")
         if moving and act != "run":
@@ -421,15 +469,23 @@ def draw(ctx, scene, t, dur, style, gt):
             tag(ctx, f["tag"], hx, hy - 18, fa * stage_a, f.get("tag_gold", f.get("who") in ("young", "grandpa", "grandpa_chair")))
         elif f.get("label"):
             M.label(ctx, f["label"], x, FLOOR + 70, 26, fa * stage_a, M.SOFT)
+    for f, (hx, hy) in zip(figs, heads):
+        if f.get("call"):
+            phone_glow(ctx, hx, hy, gt, stage_a)
+    if scene.get("call_line") and len(heads) >= 2:
+        i, j = scene["call_line"]
+        call_line(ctx, heads[i], heads[j], t, gt, stage_a)
+    ctx.restore()
     for b in scene.get("bubbles", []):
         i = b.get("by", 0)
         if 0 <= i < len(heads):
-            hx, hy = heads[i]
-            lift = 60 if figs[i].get("tag") else 0
+            hx, hy = T(*heads[i])
+            lift = (60 if figs[i].get("tag") else 0) * z
             ctx.save(); ctx.push_group()
             bubble(ctx, b, hx, hy - lift, t)
             ctx.pop_group_to_source(); ctx.paint_with_alpha(1 - dark); ctx.restore()
-    ctx.restore()
+    if scene.get("tally"):
+        tally(ctx, scene["tally"], t, gt)
     if scene.get("time"):
         time_chip(ctx, scene["time"], t, gt, hook)
     if scene.get("calc"):
@@ -449,10 +505,8 @@ def draw(ctx, scene, t, dur, style, gt):
                 M.display(ctx, ln, W / 2, 1640 + i * 80, 62, sa, maxw=960)
     if scene.get("note"):
         M.label(ctx, scene["note"], W / 2, 1840, 20, 0.85 * fade_in, (0.55, 0.55, 0.57), track=0.12)
-    if not hook and scene.get("fade_out", True):
-        d = max(0.0, (t - (dur - 0.25)) / 0.25)
-        if d > 0:
-            ctx.set_source_rgba(0, 0, 0, clamp(d) * 0.85); ctx.paint()
+    if not hook and t < 0.06:                 # tiny light flash on the cut (no dark dips)
+        ctx.set_source_rgba(1, 0.95, 0.88, 0.10 * (1 - t / 0.06)); ctx.paint()
 
 
 def sfx_events(scene, dur, first=False):
@@ -482,6 +536,10 @@ def sfx_events(scene, dur, first=False):
             ev.append((cc.get("at", 0.3) + i * cc.get("step", 0.5), "pop" if i < len(cc["parts"]) - 1 else "ding", 0.3))
     if scene.get("warm"):
         ev.append((scene.get("warm_at", 0.2), "rise", 0.22))
+    if scene.get("tally"):
+        ev.append((scene["tally"].get("at", 0.4), "buzz", 0.32))
+    if scene.get("call_line"):
+        ev.append((0.1, "phone", 0.22))
     if scene.get("dark"):
         ev.append((scene.get("dark_at", 0.0), "heart", 0.3))
     if scene.get("title") and not scene.get("hook"):
