@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:41 UTC",
+ "updated": "2026-12-01 11:48 UTC",
  "error": "qXxWfWySVXI: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; qXxWfWySVXI görbe: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; u_K0Lo375e0: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; u_K0Lo375e0 görbe: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; XWTrrM6ZsvY: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi",
  "videos": [
   {
@@ -101,7 +101,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-01 04:41 UTC",
+  "updated": "2026-12-01 11:48 UTC",
   "based_on": 0,
   "min_views": 300,
   "kind_weights": {
