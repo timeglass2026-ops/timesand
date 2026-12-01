@@ -1,6 +1,6 @@
 {
  "stock": 30,
- "checked": "2026-12-01T12:35:57",
+ "checked": "2026-12-01T16:42:18",
  "platforms": [
   "youtube"
  ],
@@ -642,7 +642,7 @@
   },
   {
    "key": "2026-12-01-1",
-   "status": "pending",
+   "status": "rejected",
    "title": "Two streets away",
    "caption": "Noah's best friends lived two streets away. They only met online, until Saturday.",
    "hashtags": [
@@ -655,7 +655,7 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-1-v1.mp4",
    "created": "2026-12-01T01:14:21",
-   "updated": "2026-12-01T01:14:27",
+   "updated": "2026-12-01T16:42:06",
    "duration": 45.9
   },
   {
