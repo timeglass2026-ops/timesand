@@ -1,6 +1,6 @@
 {
  "stock": 30,
- "checked": "2026-12-01T16:42:18",
+ "checked": "2026-12-01T17:08:54",
  "platforms": [
   "youtube"
  ],
@@ -676,6 +676,27 @@
    "created": "2026-12-01T01:15:15",
    "updated": "2026-12-01T01:15:25",
    "duration": 16.8
+  },
+  {
+   "key": "2026-12-01-3",
+   "status": "pending",
+   "title": "A janitor left $8 million. Nobody knew.",
+   "caption": "True story. Ronald Read pumped gas and swept floors in Vermont. When he died in 2014, his town found out what decades of patience can do.",
+   "hashtags": [
+    "truestory",
+    "ronaldread",
+    "patience",
+    "investing",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v1.mp4",
+   "video_sha": "d4b4f03f569db16304d33e4eedec063aaec96d58",
+   "last_feedback": null,
+   "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító.",
+   "created": "2026-12-01T18:30:00",
+   "updated": "2026-12-01T17:08:53",
+   "duration": 60.1
   }
  ]
 }
