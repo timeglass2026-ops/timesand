@@ -22,6 +22,7 @@ import paper as PAPER
 import allegory as ALLEG
 import ages as AGES
 import mono as MONOLOOK
+import legend as LEGEND
 import sfx as SFX
 import music as MUSIC
 import zlib
@@ -1038,7 +1039,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1080,6 +1081,7 @@ def validate(script):
     if script.get("format") == "metaphor":
         META.validate(script, errs)
     MONOLOOK.validate(script, errs)
+    LEGEND.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
 
@@ -2092,6 +2094,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         META.draw(ctx, scene, t, dur, style, gt)
     elif stype in MONOLOOK.TYPES:
         MONOLOOK.draw(ctx, scene, t, dur, style, gt)
+    elif stype in LEGEND.TYPES:
+        LEGEND.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
         draw_split(ctx, scene, t, dur, style, gt)
     elif stype == "result":
@@ -2173,7 +2177,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if ca > 0:
             spaced_text(ctx, scene["cta"], W / 2, 1420 if narr is None else 830, 32, style.accent, alpha=ca, spacing=0.1)
     ctx.set_source_surface(vig); ctx.paint()
-    subtitle(ctx, scene.get("narration", ""), ease((t + 0.06) / 0.12), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
+    if stype not in LEGEND.TYPES:      # legend scenes show the narration as kinetic top words themselves
+      subtitle(ctx, scene.get("narration", ""), ease((t + 0.06) / 0.12), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
     if getattr(style, "brand", ""):
         spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
     if KINETIC:
@@ -2366,6 +2371,8 @@ def scene_sfx(sc, d, first, money):
     """sound effects for every scene (owner 2026-11-30 22:22: money sounds, effects, a rich experience)."""
     if sc.get("type") in MONOLOOK.TYPES:
         return MONOLOOK.sfx_events(sc, d, first)
+    if sc.get("type") in LEGEND.TYPES:
+        return LEGEND.sfx_events(sc, d, first)
     j = json.dumps(sc)
     ev = [(0.02, "boom", 0.5)] if sc.get("hook") else ([] if first else [(0.0, "swish", 0.18)])
     if sc.get("type") == "end" or sc.get("slogan"):
@@ -2415,12 +2422,13 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.fmt = fmt
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt not in ("story", "mono") and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono", "legend") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    if script.get("end_card", fmt != "mono"):      # mono videos close on their own Grandpa scene
+    has_end = bool(script.get("end_card", fmt not in ("mono", "legend")))
+    if has_end:      # mono/legend videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
     durs = []
@@ -2517,7 +2525,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in
@@ -2541,12 +2549,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     os.remove(wav); os.rmdir(tmpd)
     intro = durs[0] if script.get("narrator") else 0.0
     a0 = 1 if script.get("narrator") else 0
-    a1 = len(durs) - (1 if script.get("end_card", True) else 0)
+    a1 = len(durs) - (1 if has_end else 0)
     return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1],
                 timeline=[dict(type=sc.get("type", "room"), set=sc.get("set", ""), dur=round(float(d), 2),
                                words=len(str(sc.get("narration") or "").split()), hook=bool(sc.get("hook")),
                                turn=bool(sc.get("turn")), era=sc.get("era", "")) for sc, d in zip(scenes, durs)],
-                end_card=durs[-1] if script.get("end_card", True) else 0.0)
+                end_card=durs[-1] if has_end else 0.0)
 
 if __name__ == "__main__":
     import argparse

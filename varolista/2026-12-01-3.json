@@ -1,0 +1,610 @@
+{
+ "title": "A janitor left $8 million. Nobody knew.",
+ "caption": "True story. Ronald Read pumped gas and swept floors in Vermont. When he died in 2014, his town found out what decades of patience can do.",
+ "hashtags": [
+  "truestory",
+  "ronaldread",
+  "patience",
+  "investing",
+  "grandpastories"
+ ],
+ "topic": "money",
+ "format": "legend",
+ "person": "Ronald Read (1921-2014)",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)",
+  "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+  "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396"
+ ],
+ "facts": [
+  "born 1921 Vermont, died June 2014 at 92",
+  "WWII: North Africa, Italy, Pacific",
+  "gas station about 25 years, then part-time janitor at a department store 17 years",
+  "used car, safety pin on his jacket, chopped his own firewood",
+  "read the business press daily, bought dividend stocks of large companies, reinvested, held for decades (earliest documented buy 1959)",
+  "stock certificates in a safe deposit box, a pile about five inches high",
+  "estate almost $8 million; $4.8 million to Brattleboro Memorial Hospital, $1.2 million to Brooks Memorial Library"
+ ],
+ "script": {
+  "title": "A janitor left $8 million. Nobody knew.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "hook": true,
+    "duration": 2.8,
+    "shake": true,
+    "narration": "A janitor died. He left almost eight million dollars.",
+    "hl": [
+     "janitor",
+     "eight",
+     "million"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "broom",
+      "x": 610,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 8000000,
+      "x": 540,
+      "y": 700,
+      "prefix": "$",
+      "at": 0.15,
+      "dur": 1.8,
+      "size": 140,
+      "accent": true
+     }
+    ],
+    "stamp": {
+     "text": "NOBODY KNEW.",
+     "x": 760,
+     "y": 900,
+     "at": 1.9,
+     "rot": -8,
+     "size": 64
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "living",
+    "narration": "Grandpa smiled. This one is true, kiddo.",
+    "hl": [
+     "true"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "His name: Ronald Read.",
+    "hl": [
+     "ronald",
+     "read"
+    ],
+    "name": {
+     "text": "RONALD READ",
+     "sub": "VERMONT  1921 - 2014",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Born in 1921, on a Vermont farm.",
+    "hl": [
+     "1921",
+     "farm"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 330,
+      "act": "idle",
+      "scale": 0.9
+     }
+    ],
+    "things": [
+     {
+      "prop": "farmhouse",
+      "x": 700,
+      "y": 1380,
+      "s": 0.95,
+      "at": 0.25,
+      "anim": "draw"
+     }
+    ],
+    "year": {
+     "to": 1921,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "BORN"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.4,
+    "narration": "He went to war. North Africa. Italy. The Pacific.",
+    "hl": [
+     "war"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "from": 260,
+      "to": 820,
+      "move_at": 0.2,
+      "move_dur": 3.0,
+      "act": "walk",
+      "scale": 0.9
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       230,
+       980,
+       "N. AFRICA"
+      ],
+      [
+       540,
+       800,
+       "ITALY"
+      ],
+      [
+       850,
+       960,
+       "PACIFIC"
+      ]
+     ],
+     "at": 0.3
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "street",
+    "narration": "Back home, he pumped gas. Twenty-five years.",
+    "hl": [
+     "gas",
+     "twenty-five"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "pump",
+      "x": 720,
+      "y": 1380,
+      "s": 1.0,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 25,
+      "x": 540,
+      "y": 700,
+      "suffix": " YEARS",
+      "at": 0.5,
+      "dur": 1.6,
+      "size": 110
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Then he swept floors. Seventeen more years.",
+    "hl": [
+     "swept",
+     "seventeen"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "from": 300,
+      "to": 520,
+      "move_at": 0.1,
+      "move_dur": 1.8,
+      "act": "walk"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 560,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.0,
+      "anim": "rise"
+     },
+     {
+      "prop": "broom",
+      "x": 680,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.6,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.0,
+    "narration": "A used car. A safety pin on his jacket. His own firewood.",
+    "hl": [
+     "used",
+     "safety",
+     "firewood"
+    ],
+    "things": [
+     {
+      "prop": "car",
+      "x": 260,
+      "y": 1380,
+      "s": 0.62,
+      "at": 0.1,
+      "anim": "slide"
+     },
+     {
+      "prop": "jacket",
+      "x": 560,
+      "y": 1380,
+      "s": 0.62,
+      "at": 1.0,
+      "anim": "pop"
+     },
+     {
+      "prop": "axe",
+      "x": 830,
+      "y": 1380,
+      "s": 0.72,
+      "at": 1.9,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "But every day he read the business news. And saved.",
+    "hl": [
+     "every",
+     "saved"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "newspaper",
+      "x": 720,
+      "y": 1300,
+      "s": 0.75,
+      "at": 0.3,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 880,
+      "at": 1.6,
+      "n": 8,
+      "dur": 1.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He bought shares in steady companies that paid dividends.",
+    "hl": [
+     "shares",
+     "dividends"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 300,
+      "act": "point"
+     }
+    ],
+    "things": [
+     {
+      "prop": "chart",
+      "x": 680,
+      "y": 1380,
+      "s": 0.95,
+      "at": 0.15,
+      "anim": "draw"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "fly",
+      "from": [
+       680,
+       1040
+      ],
+      "to": [
+       320,
+       1100
+      ],
+      "at": 1.4,
+      "n": 6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "Every dividend bought more shares. He waited. For decades.",
+    "hl": [
+     "waited",
+     "decades"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 360,
+      "act": "idle"
+     }
+    ],
+    "year": {
+     "from": 1959,
+     "to": 2014,
+     "x": 540,
+     "y": 700,
+     "at": 0.1,
+     "dur": 2.6,
+     "label": "STILL HOLDING"
+    },
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 800,
+      "y": 1200,
+      "r": 80,
+      "at": 0.2,
+      "dur": 3.0,
+      "speed": 30
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "His bank box: stock certificates, five inches high.",
+    "hl": [
+     "five",
+     "inches"
+    ],
+    "things": [
+     {
+      "prop": "safe",
+      "x": 330,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "pop"
+     }
+    ],
+    "stack": {
+     "x": 740,
+     "n": 15,
+     "at": 0.6,
+     "label": "5 INCHES"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He died at ninety-two. Then the town read his will.",
+    "hl": [
+     "ninety-two",
+     "will"
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 540,
+      "y": 1380,
+      "s": 0.95,
+      "at": 0.2,
+      "anim": "rise",
+      "accent": true
+     }
+    ],
+    "stamp": {
+     "text": "$8,000,000",
+     "x": 540,
+     "y": 780,
+     "at": 1.9,
+     "rot": -6,
+     "size": 96
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.4,
+    "narration": "Four point eight million to the hospital. One point two to the library.",
+    "hl": [
+     "hospital",
+     "library"
+    ],
+    "things": [
+     {
+      "prop": "hospital",
+      "x": 290,
+      "y": 1380,
+      "s": 0.62,
+      "at": 0.1,
+      "anim": "rise"
+     },
+     {
+      "prop": "library",
+      "x": 790,
+      "y": 1380,
+      "s": 0.62,
+      "at": 1.4,
+      "anim": "rise"
+     }
+    ],
+    "counters": [
+     {
+      "to": 4800000,
+      "x": 290,
+      "y": 800,
+      "prefix": "$",
+      "at": 0.3,
+      "dur": 1.2,
+      "size": 62,
+      "accent": true,
+      "label": "HOSPITAL"
+     },
+     {
+      "to": 1200000,
+      "x": 790,
+      "y": 800,
+      "prefix": "$",
+      "at": 1.6,
+      "dur": 1.2,
+      "size": 62,
+      "accent": true,
+      "label": "LIBRARY"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 1000,
+      "at": 2.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.4,
+    "place": "living",
+    "narration": "The boy put his phone down. He wasn't rich. He was patient.",
+    "hl": [
+     "patient"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 620,
+      "y": 1150,
+      "at": 1.6,
+      "n": 3
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "place": "living",
+    "narration": "A hundred dollars a month for forty years can pass a quarter million.",
+    "hl": [
+     "forty",
+     "years"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "scale": 1.0,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640,
+      "scale": 0.95
+     }
+    ],
+    "counters": [
+     {
+      "label": "$100 A MONTH, 40 YEARS",
+      "to": 262481,
+      "prefix": "$",
+      "x": 540,
+      "y": 720,
+      "at": 0.4,
+      "dur": 2.4,
+      "size": 130,
+      "accent": true
+     }
+    ],
+    "note": "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE.",
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ },
+ "key": "2026-12-01-3",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-01T18:30:00",
+ "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító."
+}
