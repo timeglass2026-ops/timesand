@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "city_dusk",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -41,12 +41,12 @@
     "lines": [
      {
       "text": "ONE CALL A MONTH.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*TO HIS MOTHER.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -56,7 +56,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Tom watched videos. Grandpa told him how it was back then."
    },
@@ -308,14 +308,14 @@
    }
   ]
  },
- "duration": 44.0,
+ "duration": 44,
  "key": "2026-11-30-2",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-11-30T00:20:42",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-2-v2.mp4",
  "video_sha": "57290432edea3d33fc5bb81624f4470ba64420c8",
- "updated": "2026-11-30T12:44:26",
+ "updated": "2026-12-01T06:56:51",
  "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
  "timeline": [
   {
@@ -340,7 +340,7 @@
    "era": "",
    "i": 1,
    "start": 2.84,
-   "end": 7.0
+   "end": 7
   },
   {
    "type": "cine",
@@ -351,7 +351,7 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.0,
+   "start": 7,
    "end": 9.69
   },
   {
@@ -388,7 +388,7 @@
    "era": "then",
    "i": 5,
    "start": 16.48,
-   "end": 20.0
+   "end": 20
   },
   {
    "type": "cine",
@@ -399,7 +399,7 @@
    "turn": false,
    "era": "today",
    "i": 6,
-   "start": 20.0,
+   "start": 20,
    "end": 23.35
   },
   {
