@@ -311,11 +311,11 @@
  "duration": 44,
  "key": "2026-11-30-2",
  "version": 2,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-11-30T00:20:42",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-2-v2.mp4",
  "video_sha": "57290432edea3d33fc5bb81624f4470ba64420c8",
- "updated": "2026-12-01T06:56:51",
+ "updated": "2026-12-01T06:57:04",
  "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
  "timeline": [
   {
@@ -474,5 +474,6 @@
    "start": 40.45,
    "end": 44.05
   }
- ]
+ ],
+ "when": "2026-12-05T19:30:00"
 }

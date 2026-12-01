@@ -1,6 +1,6 @@
 {
  "stock": 30,
- "checked": "2026-12-01T06:55:22",
+ "checked": "2026-12-01T06:57:04",
  "platforms": [
   "youtube"
  ],
@@ -473,7 +473,7 @@
   },
   {
    "key": "2026-11-30-2",
-   "status": "pending",
+   "status": "approved",
    "title": "One call a month",
    "caption": "Grandpa baked bread with his mother every Sunday.",
    "hashtags": [
@@ -486,10 +486,11 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-2-v2.mp4",
    "video_sha": "57290432edea3d33fc5bb81624f4470ba64420c8",
+   "when": "2026-12-05T19:30:00",
    "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
    "created": "2026-11-30T00:20:42",
-   "updated": "2026-11-30T12:44:26",
-   "duration": 44.0
+   "updated": "2026-12-01T06:57:04",
+   "duration": 44
   },
   {
    "key": "2026-11-30-3",
