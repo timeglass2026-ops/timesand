@@ -194,6 +194,68 @@
     ],
     "note": "4 HOURS EVERY SUNDAY x 52"
    }
+  ],
+  "slogan": [
+   "TIME DOESN'T WAIT.",
+   "*NEITHER SHOULD YOU.*"
   ]
- }
+ },
+ "duration": 16.8,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 2.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 2.0
+  },
+  {
+   "type": "split",
+   "set": "",
+   "dur": 8.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.0,
+   "end": 10.0
+  },
+  {
+   "type": "result",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 10.0,
+   "end": 14.0
+  },
+  {
+   "type": "host",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 14.0,
+   "end": 16.8
+  }
+ ],
+ "key": "2026-12-01-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-01T01:15:15",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-2-v1.mp4",
+ "video_sha": "706fabf22555c007ec856069b594814fceec98e2",
+ "updated": "2026-12-01T01:15:25"
 }
