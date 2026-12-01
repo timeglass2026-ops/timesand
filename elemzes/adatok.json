@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 11:48 UTC",
+ "updated": "2026-12-01 19:34 UTC",
  "error": "qXxWfWySVXI: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; qXxWfWySVXI görbe: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; u_K0Lo375e0: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; u_K0Lo375e0 görbe: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; XWTrrM6ZsvY: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi",
  "videos": [
   {
@@ -55,11 +55,29 @@
    "shares": null,
    "subs": null,
    "manual": {}
+  },
+  {
+   "key": "2026-11-30-9",
+   "title": "Same 2 hours. Two lives.",
+   "kind": "long",
+   "topic": "phone",
+   "title_shape": "two_beat",
+   "duration": 24.8,
+   "posted_at": "2026-12-01T12:35:54",
+   "youtube_id": "dOF-_UTuHAs",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {}
   }
  ],
  "by_kind": {
   "long": {
-   "n": 3,
+   "n": 4,
    "views": 0,
    "score": 0.0
   }
@@ -74,6 +92,11 @@
    "n": 2,
    "views": 0,
    "score": 0.0
+  },
+  "phone": {
+   "n": 1,
+   "views": 0,
+   "score": 0.0
   }
  },
  "by_len": {
@@ -83,7 +106,7 @@
    "score": 0.0
   },
   "15-30 s": {
-   "n": 1,
+   "n": 2,
    "views": 0,
    "score": 0.0
   }
@@ -95,13 +118,13 @@
    "score": 0.0
   },
   "two_beat": {
-   "n": 2,
+   "n": 3,
    "views": 0,
    "score": 0.0
   }
  },
  "rules": {
-  "updated": "2026-12-01 11:48 UTC",
+  "updated": "2026-12-01 19:34 UTC",
   "based_on": 0,
   "min_views": 300,
   "kind_weights": {

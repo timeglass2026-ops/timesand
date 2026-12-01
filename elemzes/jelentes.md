@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-01 11:48 UTC
+Frissítve: 2026-12-01 19:34 UTC
 
 ⚠️ Adatletöltés: qXxWfWySVXI: 403 {
   "error": {
@@ -39,6 +39,7 @@ Frissítve: 2026-12-01 11:48 UTC
 - **She shouted: did you see?** (long, 48 s): 0 megtekintés, átlag 0% végignézve, 2 mp után marad: 0%
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés, átlag 0% végignézve, 2 mp után marad: 0%
 - **Same raise. Two futures.** (long, 25 s): 0 megtekintés, átlag 0% végignézve, 2 mp után marad: 0%
+- **Same 2 hours. Two lives.** (long, 25 s): 0 megtekintés, átlag 0% végignézve, 2 mp után marad: 0%
 
 ## Mit tanultunk
 
