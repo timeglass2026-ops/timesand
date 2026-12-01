@@ -24,6 +24,7 @@ def kind_of(v):
     s = v.get("script", v)
     f = v.get("format") or s.get("format") or ""
     if f == "ages": return "ages"
+    if f == "legend": return "legend"
     if f == "summary": return "short"
     if f in ("compare", "allegory", "metaphor", "mono") or any(x.get("type") == "split" for x in s.get("scenes", [])):
         return "compare"
@@ -72,6 +73,7 @@ def data_problems(path, v, rules=None):
         out.append("viewers: money videos keep fewer viewers on YouTube (32% stayed, one got 1 view; time videos 45-56%): max 1 in 6, open on the family/time cost, not on dollars")
     money = [x for x in out if x.startswith("viewers: money")]     # advice for the mix (napi.py), never a rewrite
     rest = [x for x in out if x not in money]
-    if os.path.basename(str(path)) >= RULES_FROM:
+    name = os.path.basename(str(path))
+    if re.match(r"\d{8}", name) and name[:8] >= RULES_FROM:
         return rest, money
     return [], rest + money

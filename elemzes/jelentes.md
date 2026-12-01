@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-01 21:49 UTC
+Frissítve: 2026-12-01 21:53 UTC
 
 ⚠️ Adatletöltés: A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.
 
@@ -30,7 +30,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [adat] compare: aki elkezdte, átlag 17 mp-ig nézte, ezért max. 21 mp.
 - [adat] Átlagosan sokan lapoznak el az elején: minden videónál erősebb nyitókép.
 - Posztolás (New York-i idő): 12:30, 19:30
-- Hossz: long 30-34 mp, short 10-16 mp, compare 15-21 mp, ages 35-55 mp
+- Hossz: long 30-34 mp, short 10-16 mp, compare 15-21 mp, ages 35-55 mp, legend 35-55 mp
 
 ### TikTok (kevés adat, 2 videó, 0 megtekintés)
 
@@ -41,7 +41,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [feltételezés] Az amerikai esti órák (ET 19-21, magyar idő szerint hajnali 1-3) a legerősebbek; a TikTok Studio ütemezőjével kell beállítani.
 - [adat] Minden TikTok-videó 0 megtekintésen: ez fiókszintű elosztási gond, nem a tartalomé.
 - Posztolás (New York-i idő): 19:00, 21:00
-- Hossz: long 28-45 mp, short 9-15 mp, compare 14-22 mp, ages 28-45 mp
+- Hossz: long 28-45 mp, short 9-15 mp, compare 14-22 mp, ages 28-45 mp, legend 28-45 mp
 
 ### Facebook Reels (kevés adat, 2 videó, 309 megtekintés)
 
@@ -53,7 +53,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [feltételezés] Facebookon a hozzászólás és a megosztás viszi tovább a videót: a szövegben legyen egy személyes kérdés.
 - [adat] Legtöbb megtekintés: 'Same 2 hours. Two lives.' (compare, 25 mp), 266.
 - Posztolás (New York-i idő): 12:30, 20:00
-- Hossz: long 40-60 mp, short 12-18 mp, compare 18-28 mp, ages 40-60 mp
+- Hossz: long 40-60 mp, short 12-18 mp, compare 18-28 mp, ages 40-60 mp, legend 40-60 mp
 
 ## Videók (legjobbtól)
 
@@ -67,7 +67,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 43%, short 8%, compare 40%, ages 8%
+- Formátum-arányok a következő videóknál: long 40%, short 8%, compare 37%, ages 8%, legend 8%
 - Ajánlott maximális hossz: long 34 s, compare 21 s
 - Sokan lapoznak el az első 2 másodpercben: erősebb nyitókép kell (szám, ellentét, kérdés az első képkockán, mozgás).
 - Ezek a témák mennek a legjobban, ezekből több lesz: kids, phone

@@ -21,7 +21,7 @@ MIN_VIEWS = 300          # per platform, per video: below this a number is noise
 PROFILES = {
     "youtube": {
         "times_et": ["12:30", "19:30"],
-        "length": {"long": [35, 50], "short": [10, 16], "compare": [16, 24], "ages": [35, 55]},
+        "length": {"long": [35, 50], "short": [10, 16], "compare": [16, 24], "ages": [35, 55], "legend": [35, 55]},
         "hook_s": 1.0,
         "hashtags": [2, 3],
         "facts": [
@@ -46,7 +46,7 @@ PROFILES = {
     },
     "tiktok": {
         "times_et": ["19:00", "21:00"],
-        "length": {"long": [28, 45], "short": [9, 15], "compare": [14, 22], "ages": [28, 45]},
+        "length": {"long": [28, 45], "short": [9, 15], "compare": [14, 22], "ages": [28, 45], "legend": [28, 45]},
         "hook_s": 0.7,
         "hashtags": [3, 5],
         "facts": [
@@ -65,7 +65,7 @@ PROFILES = {
     },
     "facebook": {
         "times_et": ["12:30", "20:00"],
-        "length": {"long": [40, 60], "short": [12, 18], "compare": [18, 28], "ages": [40, 60]},
+        "length": {"long": [40, 60], "short": [12, 18], "compare": [18, 28], "ages": [40, 60], "legend": [40, 60]},
         "hook_s": 1.5,
         "hashtags": [2, 3],
         "facts": [
@@ -183,7 +183,7 @@ def platform_numbers(rec, api, manual):
     return out
 
 
-MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30}
+MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30}
 
 
 def stayer_seconds(x, dur):
@@ -228,7 +228,7 @@ def platform_rules(recs):
         if p == "tiktok" and rows and total == 0:
             notes.append(("adat", "Minden TikTok-videó 0 megtekintésen: ez fiókszintű elosztási gond, nem a tartalomé."))
         if status == "adat":
-            for k in ("long", "short", "compare", "ages"):
+            for k in ("long", "short", "compare", "ages", "legend"):
                 ks = [stayer_seconds(x, r["duration"]) for r, x in ok if r["kind"] == k and x.get("avg_s")]
                 ks = [v for v in ks if v]
                 if ks:

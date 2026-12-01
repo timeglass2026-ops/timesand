@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "city_dusk",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -40,12 +40,12 @@
     "lines": [
      {
       "text": "A SUNNY SATURDAY.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*ZERO KIDS OUTSIDE.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -54,7 +54,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Noah's game froze. Grandpa laughed: \"When I was ten, we ran outside.\""
    },
@@ -317,7 +317,7 @@
    "turn": false,
    "era": "today",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.22
   },
   {
@@ -467,8 +467,8 @@
  ],
  "key": "2026-12-01-1",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-12-01T01:14:21",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-1-v1.mp4",
- "updated": "2026-12-01T01:14:27"
+ "updated": "2026-12-01T16:42:06"
 }

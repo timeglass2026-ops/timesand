@@ -275,6 +275,37 @@ def ages_problems(v):
     return out
 
 
+def legend_problems(v):
+    """LEGEND format (owner 2026-12-01): Grandpa tells a TRUE story of a remarkable person, fast like the reference
+    short (a new picture every 2-4 s, kinetic words on top). Facts must be checkable: sources + fact list in the item."""
+    s = v.get("script", v); sc = s.get("scenes", []); out = []
+    if not 12 <= len(sc) <= 20: out.append(f"legend: {len(sc)} scenes (want 12-20: a new picture every 2-4 s)")
+    if any(x.get("type") != "legend" for x in sc): out.append('legend: every scene is {"type": "legend"}')
+    if sc and not sc[0].get("hook"): out.append("legend: scene 1 is the hook (the most surprising true fact first)")
+    for i, x in enumerate(sc):
+        if not x.get("narration"): out.append(f"legend: scene {i + 1} needs narration (the voice drives the kinetic words)")
+        if not 2.0 <= float(x.get("duration", 3)) <= 4.8: out.append(f"legend: scene {i + 1} duration 2-4.8 s")
+        if not x.get("hl"): out.append(f"legend: scene {i + 1} needs hl (1-3 key words drawn in the accent colour)")
+        if not (x.get("figures") or x.get("things") or x.get("name") or x.get("year") or x.get("route") or x.get("stack") or x.get("counters")):
+            out.append(f"legend: scene {i + 1} shows nothing: every sentence gets a picture")
+    g = lambda x: any(f.get("who") in ("grandpa", "grandpa_chair") for f in x.get("figures", []))
+    if not any(g(x) for x in sc[1:3]): out.append("legend: Grandpa (grandpa_chair + child) opens the story in scene 2 or 3")
+    if sc and not g(sc[-1]): out.append("legend: the last scene shows Grandpa with the lesson + slogan")
+    if sc and not sc[-1].get("slogan"): out.append("legend: last scene needs the slogan")
+    if not any(x.get("name") for x in sc): out.append('legend: one scene shows the person\'s "name" plate')
+    if not any(f.get("who") == "hero" for x in sc for f in x.get("figures", [])): out.append('legend: the real person is drawn as {"who": "hero"} (faceless, never a likeness)')
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 30 <= total <= 60: out.append(f"legend: {total:.0f} s (want 30-60)")
+    if len(v.get("sources", [])) < 2: out.append("legend: at least 2 reliable sources (URLs) in the item's \"sources\"")
+    if not v.get("facts"): out.append('legend: list the checked facts the script uses in "facts"')
+    if not v.get("person"): out.append('legend: "person": "Full Name (birth-death)"')
+    if '"prefix": "$"' in json.dumps(sc[-1:] if sc else []) and not (sc and sc[-1].get("note")):
+        out.append('legend: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
+    if len(v.get("title", "")) > 60: out.append("title max 60 characters")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
@@ -283,6 +314,8 @@ def problems(v):
         return ages_problems(v)
     if s.get("format") == "mono" or v.get("format") == "mono":
         return mono_problems(v)
+    if s.get("format") == "legend" or v.get("format") == "legend":
+        return legend_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

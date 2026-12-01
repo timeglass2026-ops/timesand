@@ -188,3 +188,15 @@ script forgatokonyvek/minta/mono-same-2-hours.json. All comparison-type formats 
   stack/drain {x, y, n, dur} · burst {x, y} · clock {x, y, r, dur, speed} · kite {x, y, hand:[x,y]}.
 - `"push"`: slow camera push per scene (default 0.045).
 - Sound effects are added automatically (engine/sfx.py, `scene_sfx` in grandpa_engine.py); extra: `"sfx": [[name, time, gain]]`; whole video off: script `"sfx": false`.
+
+
+## LEGEND: true stories of remarkable people (owner 2026-12-01)
+`"format": "legend"`: every scene `{"type": "legend"}`, drawn by engine/legend.py on the MONO stage (Poppins, white
+line art) with an ember-coloured faceless hero = the real person (never a likeness, no logos). The narration is spoken
+and also shown as big kinetic words on top (2-3 words at a time, `hl` words in the accent colour) instead of bottom
+subtitles. Quick punch-in on every cut, light flash, optional `shake`. No automatic host/end card: Grandpa sits in his
+rocking chair (`{"who": "grandpa_chair"}`) with the grandchild on the floor (`{"who": "child", "act": "phone",
+"down_at": 0.5}`) in scene 2 and in the last scene (with `slogan`). Extra elements: `things` (line-art props,
+legend.PROPS), `year` (calendar card with rolling year), `name` (name plate with turning rings), `stamp` (slams in),
+`route` (map pins with dashed travel line), `stack` (pile of papers with a height mark) + all mono `counters`,
+`cards`, `fx`, `place`. Fields in the legend.py docstring. Model: forgatokonyvek/minta/legend-ronald-read.json.

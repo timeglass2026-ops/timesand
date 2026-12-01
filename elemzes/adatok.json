@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 21:49 UTC",
+ "updated": "2026-12-01 21:53 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -263,14 +263,15 @@
   }
  },
  "rules": {
-  "updated": "2026-12-01 21:49 UTC",
+  "updated": "2026-12-01 21:53 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
-   "long": 0.434,
-   "short": 0.083,
-   "compare": 0.399,
-   "ages": 0.083
+   "long": 0.401,
+   "short": 0.077,
+   "compare": 0.369,
+   "ages": 0.077,
+   "legend": 0.077
   },
   "max_seconds": {
    "long": 34,
@@ -308,6 +309,10 @@
       21
      ],
      "ages": [
+      35,
+      55
+     ],
+     "legend": [
       35,
       55
      ]
@@ -431,6 +436,10 @@
      "ages": [
       28,
       45
+     ],
+     "legend": [
+      28,
+      45
      ]
     },
     "hook_s": 0.7,
@@ -496,6 +505,10 @@
       28
      ],
      "ages": [
+      40,
+      60
+     ],
+     "legend": [
       40,
       60
      ]
