@@ -140,13 +140,13 @@
  },
  "key": "2026-11-29-4",
  "version": 4,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-11-29T16:46:12",
  "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
  "video_sha": "2a1d6c2cc4b67e098c5c6249c1a0a5457da38c4d",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-4-v4.mp4",
  "duration": 29.2,
- "updated": "2026-12-01T06:57:40",
+ "updated": "2026-12-01T06:57:52",
  "timeline": [
   {
    "i": 0,
@@ -225,5 +225,6 @@
    "turn": false,
    "era": ""
   }
- ]
+ ],
+ "when": "2026-12-06T12:30:00"
 }
