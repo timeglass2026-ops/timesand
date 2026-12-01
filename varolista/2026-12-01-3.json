@@ -315,6 +315,10 @@
      "note": "OF LAUGHING, EVERY YEAR"
     }
    }
+  ],
+  "host_line": [
+   "START SMALL.",
+   "*START TODAY, KIDDO.*"
   ]
  },
  "topic": "friends",
@@ -480,7 +484,205 @@
  "key": "2026-12-01-3",
  "version": 1,
  "status": "pending",
- "created": "2026-12-01T17:01:52",
+ "created": "2026-12-01T18:30:00",
+ "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító.",
+ "last_feedback": null,
+ "duration": 60.1,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.95,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.95
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.95,
+   "end": 7.15
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.6,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.15,
+   "end": 9.75
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.93,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.75,
+   "end": 13.68
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.63,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.68,
+   "end": 17.31
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.33,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.31,
+   "end": 20.64
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.16,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.64,
+   "end": 23.8
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.38,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.8,
+   "end": 28.18
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.54,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.18,
+   "end": 31.72
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.48,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 31.72,
+   "end": 35.2
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.1,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 35.2,
+   "end": 39.3
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.84,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 39.3,
+   "end": 43.14
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.61,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 43.14,
+   "end": 46.75
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.72,
+   "words": 13,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 13,
+   "start": 46.75,
+   "end": 51.47
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.01,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 14,
+   "start": 51.47,
+   "end": 55.48
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 13,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 15,
+   "start": 55.48,
+   "end": 60.08
+  }
+ ],
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v1.mp4",
- "updated": "2026-12-01T17:02:00"
+ "video_sha": "d4b4f03f569db16304d33e4eedec063aaec96d58",
+ "updated": "2026-12-01T17:08:53"
 }
