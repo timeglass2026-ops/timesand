@@ -23,6 +23,8 @@ import allegory as ALLEG
 import ages as AGES
 import mono as MONOLOOK
 import sfx as SFX
+import music as MUSIC
+import zlib
 import stage as STAGE
 import metaphor as META
 import typo as TYPO
@@ -2433,7 +2435,14 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     total = float(sum(durs))
     style.frames3d = prepare_3d(scenes, durs, seed, fps)
     # audio
-    music = make_music(total, style, style.rng)
+    # owner 2026-12-01: the music changes from video to video (own compositions, engine/music.py)
+    mtheme = script.get("music") or ("nightfall" if style.pulse else None)
+    if mtheme == "classic":
+        music = make_music(total, style, style.rng)
+    else:
+        mseed = zlib.crc32(str(script.get("title") or json.dumps(script)[:400]).encode()) + seed
+        music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR)
+        print("zene:", style.music_theme)
     mix = music.copy()
     voice_track = None
     if any(v is not None for v in voices):
