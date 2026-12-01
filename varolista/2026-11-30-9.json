@@ -448,12 +448,17 @@
  "format": "mono",
  "key": "2026-11-30-9",
  "version": 4,
- "status": "approved",
+ "status": "posted",
  "created": "2026-11-30T15:21:44",
  "note": "Új: helyszínek, mozgás, hangeffektek (pénzcsörgés, suhanás, ketyegés).",
  "video_sha": "61563da2bb352c744d27e507664e900b461efe31",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v4.mp4",
  "duration": 24.8,
- "updated": "2026-12-01T06:55:22",
- "when": "2026-12-01T12:30:00"
+ "updated": "2026-12-01T12:35:57",
+ "when": "2026-12-01T12:30:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/dOF-_UTuHAs"
+ },
+ "errors": {},
+ "posted_at": "2026-12-01T12:35:54"
 }

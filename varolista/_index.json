@@ -1,6 +1,6 @@
 {
  "stock": 30,
- "checked": "2026-12-01T06:57:52",
+ "checked": "2026-12-01T12:35:57",
  "platforms": [
   "youtube"
  ],
@@ -616,7 +616,7 @@
   },
   {
    "key": "2026-11-30-9",
-   "status": "approved",
+   "status": "posted",
    "title": "Same 2 hours. Two lives.",
    "caption": "Two people get home at 7. Same two free hours every evening. Ten years later, they have very different lives.",
    "hashtags": [
@@ -630,9 +630,14 @@
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v4.mp4",
    "video_sha": "61563da2bb352c744d27e507664e900b461efe31",
    "when": "2026-12-01T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/dOF-_UTuHAs"
+   },
+   "errors": {},
    "note": "Új: helyszínek, mozgás, hangeffektek (pénzcsörgés, suhanás, ketyegés).",
    "created": "2026-11-30T15:21:44",
-   "updated": "2026-12-01T06:55:22",
+   "updated": "2026-12-01T12:35:57",
+   "posted_at": "2026-12-01T12:35:54",
    "duration": 24.8
   },
   {
