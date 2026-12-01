@@ -78,7 +78,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration")
+                "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration", "platform_text")
 
 
 def write_status():
@@ -134,6 +134,11 @@ def offer(it, mp4):
         it["video_url"] = mp4  # local test
     it["status"] = "pending"
     it.pop("when", None)
+    try:                                   # owner 2026-12-01: caption in the shape each platform likes (TikTok/Facebook copy)
+        import platformok
+        it["platform_text"] = platformok.all_texts(it)
+    except Exception as e:
+        print("platform-szöveg kihagyva:", e)
     save_item(it)
     if AUTO:
         approve(it)
@@ -219,7 +224,11 @@ def publish_due():
         it["status"] = "posted"; it["posted_at"] = n; save_item(it)
         write_status()
         links = "\n".join(f"- {p}: {u}" for p, u in done.items()) or "- (egy platform sincs még beállítva)"
-        notify(f"🚀 Kint van: **{it['title']}**\n{links}\n- TikTok: töltsd le a pultról, és tedd fel kézzel")
+        import platformok
+        pt = it.get("platform_text") or platformok.all_texts(it)
+        hu = lambda p: ", ".join(platformok.PROFILES[p]["times_et"])
+        notify(f"🚀 Kint van: **{it['title']}**\n{links}\n- TikTok: töltsd le a pultról, és ütemezd New York-i {hu('tiktok')}-ra a TikTok Studióban:\n```\n{pt.get('tiktok', '')}\n```"
+               f"\n- Facebook (New York-i {hu('facebook')}):\n```\n{pt.get('facebook', '')}\n```")
 
 
 # ---------------------------------------------------------------- commands
@@ -259,7 +268,7 @@ def mix_order(paths, n):
         pass
     seen = list(recent)
     last = kind_of(recent[-1]) if recent else "compare"
-    money_recent = sum(1 for i in recent[-3:] if is_money(i))
+    money_recent = sum(1 for i in recent[-5:] if is_money(i))   # owner 2026-12-01 data: money keeps fewer viewers -> 1 in 6
     out, left = [], list(vids)
     while left:
         seen = list(recent) + [vv for p0 in out for pp, vv in vids if pp == p0]
@@ -274,7 +283,7 @@ def mix_order(paths, n):
         # anti-repetition (owner 2026-11-30): not the same title shape / topic / grandchild as the last videos
         seen = list(recent) + [vv for p0 in out for pp, vv in vids if pp == p0]
         pick = min(pool, key=lambda x: (ismetles.order_score(x[1], seen), pool.index(x)))
-        if is_money(pick[1]): money_recent = 3          # next three: time videos
+        if is_money(pick[1]): money_recent = 5          # next five: time videos (viewer data 2026-12-01)
         else: money_recent = max(0, money_recent - 1)
         out.append(pick[0]); left.remove(pick); last = kind_of(pick[1])
     return out

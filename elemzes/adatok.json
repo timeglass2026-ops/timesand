@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 19:34 UTC",
- "error": "qXxWfWySVXI: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; qXxWfWySVXI görbe: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; u_K0Lo375e0: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; u_K0Lo375e0 görbe: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi; XWTrrM6ZsvY: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permi",
+ "updated": "2026-12-01 21:49 UTC",
+ "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -11,14 +11,57 @@
    "duration": 47.9,
    "posted_at": "2026-11-30T07:50:15",
    "youtube_id": "qXxWfWySVXI",
-   "views": 0,
-   "avg_pct": null,
-   "avg_s": null,
+   "views": 1098,
+   "avg_pct": 32.2,
+   "avg_s": 15.4,
    "likes": null,
    "comments": null,
    "shares": null,
    "subs": null,
-   "manual": {}
+   "manual": {
+    "youtube": {
+     "views": 1055,
+     "stayed_pct": 56.2,
+     "likes": 27,
+     "subs": 3,
+     "avg_s": 15.4,
+     "avg_pct": 32.2,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    },
+    "facebook": {
+     "views": 43,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    },
+    "tiktok": {
+     "views": 0,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "views": 1055,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)",
+     "avg_pct": 32.2,
+     "avg_s": 15.4,
+     "stayed_pct": 56.2
+    },
+    "tiktok": {
+     "views": 0,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    },
+    "facebook": {
+     "views": 43,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    }
+   },
+   "hook_keep": 0.562,
+   "stayer_s": 27.4,
+   "avg_leave_scene": {
+    "i": 7,
+    "label": "today",
+    "start": 24.3,
+    "end": 27.77
+   }
   },
   {
    "key": "2026-11-29-8",
@@ -29,117 +72,477 @@
    "duration": 47.4,
    "posted_at": "2026-11-30T12:34:31",
    "youtube_id": "u_K0Lo375e0",
-   "views": 0,
-   "avg_pct": null,
-   "avg_s": null,
+   "views": 1,
+   "avg_pct": 0.0,
+   "avg_s": 0.0,
    "likes": null,
    "comments": null,
    "shares": null,
    "subs": null,
-   "manual": {}
+   "manual": {
+    "youtube": {
+     "views": 1,
+     "stayed_pct": 100.0,
+     "likes": 0,
+     "subs": 0,
+     "avg_s": 0.0,
+     "avg_pct": 0.0,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "views": 1,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)",
+     "avg_pct": 0.0,
+     "avg_s": 0.0,
+     "stayed_pct": 100.0
+    }
+   },
+   "hook_keep": 1.0,
+   "stayer_s": null
   },
   {
    "key": "2026-11-30-13",
    "title": "Same raise. Two futures.",
-   "kind": "long",
+   "kind": "compare",
    "topic": "money",
    "title_shape": "two_beat",
    "duration": 25.0,
    "posted_at": "2026-11-30T19:33:08",
    "youtube_id": "XWTrrM6ZsvY",
-   "views": 0,
-   "avg_pct": null,
-   "avg_s": null,
+   "views": 586,
+   "avg_pct": 24.4,
+   "avg_s": 6.1,
    "likes": null,
    "comments": null,
    "shares": null,
    "subs": null,
-   "manual": {}
+   "manual": {
+    "youtube": {
+     "views": 586,
+     "stayed_pct": 32.4,
+     "likes": 2,
+     "subs": 0,
+     "avg_s": 6.1,
+     "avg_pct": 24.4,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "views": 586,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)",
+     "avg_pct": 24.4,
+     "avg_s": 6.1,
+     "stayed_pct": 32.4
+    }
+   },
+   "hook_keep": 0.324,
+   "stayer_s": 18.8,
+   "avg_leave_scene": {
+    "i": 4,
+    "label": "counters",
+    "start": 16.2,
+    "end": 20.6
+   }
   },
   {
    "key": "2026-11-30-9",
    "title": "Same 2 hours. Two lives.",
-   "kind": "long",
+   "kind": "compare",
    "topic": "phone",
    "title_shape": "two_beat",
    "duration": 24.8,
    "posted_at": "2026-12-01T12:35:54",
    "youtube_id": "dOF-_UTuHAs",
-   "views": 0,
-   "avg_pct": null,
-   "avg_s": null,
+   "views": 959,
+   "avg_pct": 27.4,
+   "avg_s": 6.8,
    "likes": null,
    "comments": null,
    "shares": null,
    "subs": null,
-   "manual": {}
+   "manual": {
+    "youtube": {
+     "views": 693,
+     "stayed_pct": 44.9,
+     "likes": 16,
+     "subs": 1,
+     "avg_s": 6.8,
+     "avg_pct": 27.4,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    },
+    "facebook": {
+     "views": 266,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    },
+    "tiktok": {
+     "views": 0,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "views": 693,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)",
+     "avg_pct": 27.4,
+     "avg_s": 6.8,
+     "stayed_pct": 44.9
+    },
+    "tiktok": {
+     "views": 0,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    },
+    "facebook": {
+     "views": 266,
+     "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-01 22:43 (Claude olvasta ki)"
+    }
+   },
+   "hook_keep": 0.449,
+   "stayer_s": 15.1,
+   "avg_leave_scene": {
+    "i": 3,
+    "label": "grid",
+    "start": 11.2,
+    "end": 15.8
+   }
   }
  ],
  "by_kind": {
   "long": {
-   "n": 4,
-   "views": 0,
-   "score": 0.0
+   "n": 2,
+   "views": 1099,
+   "score": 0.237
+  },
+  "compare": {
+   "n": 2,
+   "views": 1545,
+   "score": 0.207
   }
  },
  "by_topic": {
   "kids": {
    "n": 1,
-   "views": 0,
-   "score": 0.0
+   "views": 1098,
+   "score": 0.273
   },
   "money": {
    "n": 2,
-   "views": 0,
-   "score": 0.0
+   "views": 587,
+   "score": 0.194
   },
   "phone": {
    "n": 1,
-   "views": 0,
-   "score": 0.0
+   "views": 959,
+   "score": 0.227
   }
  },
  "by_len": {
   "45+ s": {
    "n": 2,
-   "views": 0,
-   "score": 0.0
+   "views": 1099,
+   "score": 0.237
   },
   "15-30 s": {
    "n": 2,
-   "views": 0,
-   "score": 0.0
+   "views": 1545,
+   "score": 0.207
   }
  },
  "by_title": {
   "question": {
    "n": 1,
-   "views": 0,
-   "score": 0.0
+   "views": 1098,
+   "score": 0.273
   },
   "two_beat": {
    "n": 3,
-   "views": 0,
-   "score": 0.0
+   "views": 1546,
+   "score": 0.205
   }
  },
  "rules": {
-  "updated": "2026-12-01 19:34 UTC",
-  "based_on": 0,
+  "updated": "2026-12-01 21:49 UTC",
+  "based_on": 3,
   "min_views": 300,
   "kind_weights": {
-   "long": 0.4,
-   "short": 0.25,
-   "compare": 0.25,
-   "ages": 0.1
+   "long": 0.434,
+   "short": 0.083,
+   "compare": 0.399,
+   "ages": 0.083
   },
-  "max_seconds": {},
+  "max_seconds": {
+   "long": 34,
+   "compare": 21
+  },
   "cut_scene_types": [],
-  "hook_rule": "",
-  "favour_topics": [],
+  "hook_rule": "Sokan lapoznak el az első 2 másodpercben: erősebb nyitókép kell (szám, ellentét, kérdés az első képkockán, mozgás).",
+  "favour_topics": [
+   "kids",
+   "phone"
+  ],
   "avoid_topics": [],
-  "notes": [
-   "Még kevés adat: 0 videó érte el a 300 megtekintést. Addig az alap arányok maradnak."
-  ]
+  "notes": [],
+  "platforms": {
+   "youtube": {
+    "name": "YouTube Shorts",
+    "status": "adat",
+    "videos": 4,
+    "views": 2335,
+    "times_et": [
+     "12:30",
+     "19:30"
+    ],
+    "length": {
+     "long": [
+      30,
+      34
+     ],
+     "short": [
+      10,
+      16
+     ],
+     "compare": [
+      15,
+      21
+     ],
+     "ages": [
+      35,
+      55
+     ]
+    },
+    "hook_s": 1.0,
+    "hashtags": [
+     2,
+     3
+    ],
+    "rules": [
+     "The payoff (the big number or the emotional turn) must land in the LAST 30% of the video; after it at most 4 s to the end.",
+     "No near-black frame between scenes: the next scene starts with its main element already visible.",
+     "A new visual event (text, number, figure move) at least every 2.5 s; a scene that only waits loses people.",
+     "Title carries the number or the contrast; 2-3 hashtags, #shorts goes into the description.",
+     "Hook = a PERSON losing something we all know (a child waiting, a parent on the phone) plus one short line; not a bare title on black.",
+     "Time/family topics first: money videos at most 1 in 6 on YouTube until a money video keeps 50%+ of viewers."
+    ],
+    "notes": [
+     {
+      "kind": "adat",
+      "text": "Legtöbb megtekintés: 'She shouted: did you see?' (long, 48 mp), 1055."
+     },
+     {
+      "kind": "adat",
+      "text": "'She shouted: did you see?': átlag 32% végignézve, vagyis kb. 15 mp után mennek el."
+     },
+     {
+      "kind": "adat",
+      "text": "'She shouted: did you see?': csak 56% maradt az első másodpercek után, gyenge a nyitókép."
+     },
+     {
+      "kind": "adat",
+      "text": "'Same raise. Two futures.': átlag 24% végignézve, vagyis kb. 6 mp után mennek el."
+     },
+     {
+      "kind": "adat",
+      "text": "'Same raise. Two futures.': csak 32% maradt az első másodpercek után, gyenge a nyitókép."
+     },
+     {
+      "kind": "adat",
+      "text": "'Same 2 hours. Two lives.': átlag 27% végignézve, vagyis kb. 7 mp után mennek el."
+     },
+     {
+      "kind": "adat",
+      "text": "'Same 2 hours. Two lives.': csak 45% maradt az első másodpercek után, gyenge a nyitókép."
+     },
+     {
+      "kind": "adat",
+      "text": "long: aki elkezdte, átlag 27 mp-ig nézte, ezért max. 34 mp."
+     },
+     {
+      "kind": "adat",
+      "text": "compare: aki elkezdte, átlag 17 mp-ig nézte, ezért max. 21 mp."
+     },
+     {
+      "kind": "adat",
+      "text": "Átlagosan sokan lapoznak el az elején: minden videónál erősebb nyitókép."
+     }
+    ],
+    "facts": [
+     {
+      "kind": "adat",
+      "text": "Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz."
+     },
+     {
+      "kind": "adat",
+      "text": "Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk."
+     },
+     {
+      "kind": "adat",
+      "text": "'She shouted: did you see?' (48 mp, érzelmi történet): 1055 megtekintés, 56% maradt, kb. 15 mp az átlagos nézés, 27 lájk, +3 feliratkozó. A legjobb."
+     },
+     {
+      "kind": "adat",
+      "text": "'Same 2 hours. Two lives.' (25 mp, fekete összehasonlító, idő-téma): 693 megtekintés 4 óra alatt, 45% maradt, kb. 7 mp átlag, 16 lájk, még nő."
+     },
+     {
+      "kind": "adat",
+      "text": "'Same raise. Two futures.' (25 mp, összehasonlító, pénz-téma): 586 megtekintés, csak 32% maradt, kb. 6 mp átlag, 2 lájk, megállt."
+     },
+     {
+      "kind": "adat",
+      "text": "'A coffee a day. Or $89,000.' (47 mp, pénz-téma): 1 megtekintés, a YouTube egyáltalán nem mutatta meg senkinek."
+     },
+     {
+      "kind": "adat",
+      "text": "A nézési idő 22%-a tévén megy: a szövegnek nagynak és rövidnek kell lennie."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "A pénzes videók nálunk gyengébbek (32% és 1 megtekintés az időtémák 45-56%-ával szemben): a YouTube-közönségünk az érzelmi, családi időtörténetekre jön."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "Az ember (gyerek, apa) és a veszteség az első képen jobban megfog, mint egy cím fekete háttéren: a She shouted nyitóképe a legjobb mintánk."
+     }
+    ]
+   },
+   "tiktok": {
+    "name": "TikTok",
+    "status": "kevés adat",
+    "videos": 2,
+    "views": 0,
+    "times_et": [
+     "19:00",
+     "21:00"
+    ],
+    "length": {
+     "long": [
+      28,
+      45
+     ],
+     "short": [
+      9,
+      15
+     ],
+     "compare": [
+      14,
+      22
+     ],
+     "ages": [
+      28,
+      45
+     ]
+    },
+    "hook_s": 0.7,
+    "hashtags": [
+     3,
+     5
+    ],
+    "rules": [
+     "Text on screen at frame 0 AND motion inside the first 0.7 s (TikTok viewers decide faster than YouTube's).",
+     "Only our own soundtrack (original sound); never a foreign or copyrighted sound.",
+     "Caption: one short line + a question; 3-5 specific hashtags; never #fyp #foryou #viral #ai.",
+     "1 video a day for the first 2 weeks, then 2; never re-upload the same video twice."
+    ],
+    "notes": [
+     {
+      "kind": "adat",
+      "text": "Minden TikTok-videó 0 megtekintésen: ez fiókszintű elosztási gond, nem a tartalomé."
+     }
+    ],
+    "facts": [
+     {
+      "kind": "adat",
+      "text": "@_timeglass (2026-12-01 22:43): 2 videó, mindkettő 0 megtekintés. Ugyanez a tartalom YouTube-on 693 és 1055 megtekintést hozott: a fiók elosztása a gond, nem a tartalom."
+     },
+     {
+      "kind": "adat",
+      "text": "A második videó magyar idő szerint 13:27-kor ment ki, ami Amerikában hajnali 7:27: rossz időpont."
+     },
+     {
+      "kind": "adat",
+      "text": "Az első videó szövege még spam címkéket tartalmaz (#fy #fyp cirill betűs címke, #ai); ma már nem szerkeszthető, holnap igen."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "Új fióknál a TikTok az első 1 mp-et és a végignézési arányt nézi: rövidebb (15-30 mp) videó könnyebben eléri a 100%-ot."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "Az amerikai esti órák (ET 19-21, magyar idő szerint hajnali 1-3) a legerősebbek; a TikTok Studio ütemezőjével kell beállítani."
+     }
+    ]
+   },
+   "facebook": {
+    "name": "Facebook Reels",
+    "status": "kevés adat",
+    "videos": 2,
+    "views": 309,
+    "times_et": [
+     "12:30",
+     "20:00"
+    ],
+    "length": {
+     "long": [
+      40,
+      60
+     ],
+     "short": [
+      12,
+      18
+     ],
+     "compare": [
+      18,
+      28
+     ],
+     "ages": [
+      40,
+      60
+     ]
+    },
+    "hook_s": 1.5,
+    "hashtags": [
+     2,
+     3
+    ],
+    "rules": [
+     "Short comparison videos (same people, two choices) first, family stories second; money videos only now and then.",
+     "Caption: 2-3 warm sentences + a personal question that invites a comment; 2-3 hashtags.",
+     "Longer story cut (45-60 s) is fine here; keep the same hook."
+    ],
+    "notes": [
+     {
+      "kind": "adat",
+      "text": "Legtöbb megtekintés: 'Same 2 hours. Two lives.' (compare, 25 mp), 266."
+     }
+    ],
+    "facts": [
+     {
+      "kind": "adat",
+      "text": "Facebook (2026-12-01 22:43): a videók a 'Time Glass' SZEMÉLYES profilon vannak, nem oldalon; a Business Suite szerint ehhez a fiókhoz nem tartozik oldal."
+     },
+     {
+      "kind": "adat",
+      "text": "Reels: 'Same 2 hours' 266, 'Her first ride' (She shouted) 43, 'Four dollars a day' 38 megtekintés."
+     },
+     {
+      "kind": "adat",
+      "text": "Itt fordított a sorrend: a rövid fekete összehasonlító nyert, a hosszú történet gyengébb."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "A Facebook Reels nézői idősebbek (35-65 év), szülők és nagyszülők; a tiszta, egyetlen képből érthető összehasonlítás itt jobban megy."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "Pénzt és mérhető nézettséget csak egy Facebook-OLDAL (vagy profi mód) ad; személyes profilon nincs statisztika és bevétel."
+     },
+     {
+      "kind": "feltételezés",
+      "text": "Facebookon a hozzászólás és a megosztás viszi tovább a videót: a szövegben legyen egy személyes kérdés."
+     }
+    ]
+   }
+  }
  }
 }
