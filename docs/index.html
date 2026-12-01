@@ -97,6 +97,7 @@ textarea{min-height:90px;resize:vertical}
 label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:16px 0 6px}
 .hint{color:var(--faint);font-size:12px;margin-top:6px}
 .note{background:var(--info-soft);color:var(--info);border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px}
+.gap{background:var(--accent-soft);color:var(--ink);border-radius:16px;padding:12px 14px;font-size:14px;margin:0 0 14px;line-height:1.45}.gap b{color:var(--accent)}.gap small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
 .err{background:var(--no-soft);color:var(--no);border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px;word-break:break-word}
 .links{font-size:13px}.links a{color:var(--info);word-break:break-all;text-decoration:none}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,8px);background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:14px;font-size:14px;font-weight:550;opacity:0;transition:.2s;pointer-events:none;max-width:calc(100% - 32px);z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.25)}
@@ -391,6 +392,28 @@ async function renderAnalysis(){
   });
 }
 
+// empty posting slots in the next 48 hours (same rule as the pipeline: a new approval takes the earliest free slot)
+function freeSlots(){
+  const tz = (CFG && CFG.timezone) || "Europe/Budapest", slots = ((CFG && CFG.post_times) || []).filter(t=>/^\d{1,2}:\d{2}$/.test(t||""));
+  if (!slots.length) return [];
+  const n = nowIso(), [Y,M,D] = n.slice(0,10).split("-").map(Number), soon = new Date(Date.parse(n+"Z") + 5*60000).toISOString().slice(0,19);
+  const used = new Set((IDX.videos||[]).filter(x=>x.status==="approved"||x.status==="posted").map(x=>x.when));
+  const out = [];
+  for (let d=0; d<2; d++){ const day = new Date(Date.UTC(Y,M-1,D+d)).toISOString().slice(0,10);
+    for (const t of [...slots].sort()){ const [h,m] = t.split(":"); const iso = `${day}T${h.padStart(2,"0")}:${m}:00`;
+      if (iso >= soon && !used.has(iso)) out.push(iso) } }
+  return out.sort();
+}
+function gapBanner(){
+  const f = freeSlots(); if (!f.length) return "";
+  const tz = (CFG && CFG.timezone) || "Europe/Budapest";
+  // shown in Hungarian time like the "Következő" chip, with the posting zone's own clock next to it
+  const lbl = iso => tz==="Europe/Budapest" ? fmt(iso).slice(5).replace("-",".") : `${hu(iso,tz).slice(5).replace("-",".")} <small style="display:inline;margin:0">(${esc(TZN[tz]||tz)}: ${iso.slice(11,16)})</small>`;
+  const waiting = (IDX.videos||[]).some(x=>x.status==="pending");
+  return `<div class="gap">📭 <b>${f.length} üres posztolási időpont</b> a következő 2 napban (magyar idő): ${f.slice(0,3).map(lbl).join(", ")}${f.length>3?" …":""}
+    <small>${waiting ? "Ha jóváhagysz egy videót, automatikusan a legkorábbi üres időpontra kerül." : "Nincs jóváhagyásra váró videó, ezek az időpontok kimaradnak."}</small></div>`;
+}
+
 function render(){
   chips();
   const g = GROUPS[TAB];
@@ -402,7 +425,7 @@ function render(){
   // keep half-written change requests when the list is redrawn
   const drafts = {}; document.querySelectorAll("[id^=ed-]").forEach(e=>{ const k=e.id.slice(3), t=document.getElementById("fb-"+k); if (!e.hidden || (t && t.value)) drafts[k] = t ? t.value : "" });
   const focused = document.activeElement && document.activeElement.id;
-  $("#main").innerHTML = list.length ? list.map(videoCard).join("") : `<div class="empty">${{pending:"Most nincs jóváhagyásra váró videó. 🎉",edit:"Nincs folyamatban módosítás.",approved:"Nincs beütemezett videó.",posted:"Még nem került ki videó.",rejected:"Nincs elutasított videó."}[TAB]}</div>`;
+  $("#main").innerHTML = (TAB==="pending"||TAB==="approved" ? gapBanner() : "") + (list.length ? list.map(videoCard).join("") : `<div class="empty">${{pending:"Most nincs jóváhagyásra váró videó. 🎉",edit:"Nincs folyamatban módosítás.",approved:"Nincs beütemezett videó.",posted:"Még nem került ki videó.",rejected:"Nincs elutasított videó."}[TAB]}</div>`);
   document.querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>act(b.dataset.act, b.dataset.key, b));
   for (const [k, v] of Object.entries(drafts)){ const e=document.getElementById("ed-"+k), t=document.getElementById("fb-"+k); if (e && t){ e.hidden=false; t.value=v } }
   if (focused && focused.startsWith("fb-")) { const t = document.getElementById(focused); if (t) t.focus() }
