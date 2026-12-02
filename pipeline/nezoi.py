@@ -25,6 +25,7 @@ def kind_of(v):
     f = v.get("format") or s.get("format") or ""
     if f == "ages": return "ages"
     if f == "legend": return "legend"
+    if f == "drama": return "drama"
     if f == "summary": return "short"
     if f in ("compare", "allegory", "metaphor", "mono") or any(x.get("type") == "split" for x in s.get("scenes", [])):
         return "compare"

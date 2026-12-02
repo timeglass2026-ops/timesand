@@ -1,0 +1,522 @@
+{
+  "title": "What if your kid says \"later\" back?",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+    "SOMEDAY IS NOT A DAY.",
+    "*PICK ONE.*"
+  ],
+  "scenes": [
+    {
+      "type": "drama",
+      "hook": true,
+      "duration": 3.4,
+      "place": "office",
+      "title": [
+        "He said *“later”* for years.",
+        "Then his son said it back."
+      ],
+      "title_y": 300,
+      "title_size": 72,
+      "figures": [
+        {
+          "who": "grandpa",
+          "x": 330,
+          "call": true,
+          "tag": "GRANDPA, 70"
+        },
+        {
+          "who": "pawn",
+          "x": 800,
+          "act": "work",
+          "tag": "SON, 36"
+        }
+      ],
+      "call_line": [
+        0,
+        1
+      ],
+      "bubbles": [
+        {
+          "by": 0,
+          "text": "Son, dinner on Sunday?",
+          "at": 0.0,
+          "out": 1.5
+        },
+        {
+          "by": 1,
+          "text": "Later, Dad.",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 2.8,
+      "place": "living",
+      "figures": [
+        {
+          "who": "grandpa_chair",
+          "x": 330
+        },
+        {
+          "who": "child",
+          "x": 790,
+          "act": "phone",
+          "down_at": 1.4
+        }
+      ],
+      "bubbles": [
+        {
+          "by": 0,
+          "text": "I taught him that word.",
+          "at": 0.2,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 2.9,
+      "place": "living",
+      "time": {
+        "small": "1986",
+        "big": "AGE 5"
+      },
+      "figures": [
+        {
+          "who": "young",
+          "x": 470,
+          "act": "work",
+          "tag": "GRANDPA, 34"
+        },
+        {
+          "who": "child",
+          "x": 840,
+          "scale": 1.15,
+          "act": "jump",
+          "tag": "SON, 5"
+        }
+      ],
+      "things": [
+        {
+          "prop": "ball",
+          "x": 960,
+          "at": 0.0
+        }
+      ],
+      "tally": {
+        "text": "“LATER”",
+        "n": 1,
+        "from": 0,
+        "at": 1.5,
+        "y": 600
+      },
+      "bubbles": [
+        {
+          "by": 1,
+          "text": "Dad, play ball with me?",
+          "at": 0.1,
+          "out": 1.3
+        },
+        {
+          "by": 0,
+          "text": "Later.",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.2,
+      "place": "park",
+      "time": {
+        "small": "1990",
+        "big": "AGE 9"
+      },
+      "figures": [
+        {
+          "who": "young",
+          "x": 450,
+          "act": "phone",
+          "tag": "GRANDPA, 38"
+        },
+        {
+          "who": "child",
+          "x": 830,
+          "scale": 1.45,
+          "act": "cheer",
+          "tag": "SON, 9"
+        }
+      ],
+      "things": [
+        {
+          "prop": "ball",
+          "x": 700,
+          "bounce": 1.6
+        }
+      ],
+      "tally": {
+        "text": "“LATER”",
+        "n": 2,
+        "from": 1,
+        "at": 1.5,
+        "y": 600
+      },
+      "bubbles": [
+        {
+          "by": 1,
+          "text": "Dad, watch my goal!",
+          "at": 0.1,
+          "out": 1.3
+        },
+        {
+          "by": 0,
+          "text": "Later, buddy.",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.2,
+      "place": "office",
+      "time": {
+        "small": "1994",
+        "big": "AGE 13"
+      },
+      "figures": [
+        {
+          "who": "young",
+          "x": 470,
+          "act": "work",
+          "tag": "GRANDPA, 42"
+        },
+        {
+          "who": "pawn",
+          "x": 840,
+          "scale": 1.0,
+          "tag": "SON, 13"
+        }
+      ],
+      "tally": {
+        "text": "“LATER”",
+        "n": 3,
+        "from": 2,
+        "at": 1.5,
+        "y": 600
+      },
+      "bubbles": [
+        {
+          "by": 1,
+          "text": "Dad... can we talk?",
+          "at": 0.1,
+          "out": 1.3
+        },
+        {
+          "by": 0,
+          "text": "Not now. Later.",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.0,
+      "place": "living",
+      "time": {
+        "small": "1998",
+        "big": "AGE 17"
+      },
+      "title": [
+        "He stopped *asking.*"
+      ],
+      "title_y": 600,
+      "title_at": 1.9,
+      "title_size": 80,
+      "figures": [
+        {
+          "who": "young",
+          "x": 450,
+          "tag": "GRANDPA, 46"
+        },
+        {
+          "who": "pawn",
+          "x": 830,
+          "scale": 1.2,
+          "act": "phone",
+          "tag": "SON, 17"
+        }
+      ],
+      "bubbles": [
+        {
+          "by": 0,
+          "text": "Hey... want to play ball?",
+          "at": 0.1,
+          "out": 1.4
+        },
+        {
+          "by": 1,
+          "text": "I'm good.",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.4,
+      "place": "office",
+      "time": {
+        "small": "30 YEARS LATER",
+        "big": "SUNDAY"
+      },
+      "figures": [
+        {
+          "who": "grandpa",
+          "x": 330,
+          "call": true,
+          "tag": "GRANDPA, 70"
+        },
+        {
+          "who": "pawn",
+          "x": 800,
+          "act": "work",
+          "tag": "SON, 36"
+        }
+      ],
+      "call_line": [
+        0,
+        1
+      ],
+      "tally": {
+        "text": "HIS FIRST “LATER”",
+        "n": 1,
+        "from": 1,
+        "at": 2.0,
+        "y": 620,
+        "fmt": "{n}"
+      },
+      "bubbles": [
+        {
+          "by": 0,
+          "text": "Son, dinner on Sunday?",
+          "at": 0.2,
+          "out": 1.5
+        },
+        {
+          "by": 1,
+          "text": "Later, Dad.",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 2.8,
+      "figures": [
+        {
+          "who": "grandpa",
+          "x": 540,
+          "dim": true,
+          "tag": "GRANDPA, 70"
+        }
+      ],
+      "things": [
+        {
+          "prop": "phone",
+          "x": 700,
+          "on": false
+        }
+      ],
+      "bubbles": [
+        {
+          "by": 0,
+          "text": "He learned it from me.",
+          "at": 0.3,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.6,
+      "place": "street",
+      "warm": true,
+      "warm_x": 800,
+      "warm_at": 0.0,
+      "figures": [
+        {
+          "who": "grandpa",
+          "x": 560,
+          "from": 200,
+          "to": 560,
+          "move_at": 0.0,
+          "move_dur": 1.3,
+          "tag": "GRANDPA, 70"
+        },
+        {
+          "who": "pawn",
+          "x": 830,
+          "at": 0.9,
+          "tag": "SON, 36"
+        }
+      ],
+      "things": [
+        {
+          "prop": "doorway",
+          "x": 860,
+          "at": 0.0
+        }
+      ],
+      "bubbles": [
+        {
+          "by": 0,
+          "text": "I'm 30 years late. Ball?",
+          "at": 1.4,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.8,
+      "place": "park",
+      "warm": true,
+      "warm_x": 560,
+      "figures": [
+        {
+          "who": "grandpa",
+          "x": 360,
+          "tag": "GRANDPA, 70"
+        },
+        {
+          "who": "pawn",
+          "x": 790,
+          "act": "cheer",
+          "tag": "SON, 36"
+        }
+      ],
+      "things": [
+        {
+          "prop": "ball",
+          "x": 580,
+          "bounce": 2.2
+        }
+      ],
+      "fx": [
+        {
+          "kind": "burst",
+          "x": 580,
+          "y": 1000
+        }
+      ],
+      "bubbles": [
+        {
+          "by": 1,
+          "text": "Same time next Sunday?",
+          "at": 0.3,
+          "out": 1.9
+        },
+        {
+          "by": 0,
+          "text": "Every Sunday.",
+          "at": 2.0,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.4,
+      "place": "living",
+      "time": {
+        "small": "",
+        "big": "TODAY"
+      },
+      "figures": [
+        {
+          "who": "grandpa_chair",
+          "x": 330
+        },
+        {
+          "who": "child",
+          "x": 790
+        }
+      ],
+      "things": [
+        {
+          "prop": "ball",
+          "x": 600,
+          "bounce": 0.6
+        }
+      ],
+      "bubbles": [
+        {
+          "by": 1,
+          "text": "Grandpa, play with me?",
+          "at": 0.2,
+          "out": 1.6
+        },
+        {
+          "by": 0,
+          "text": "Right now.",
+          "at": 1.7,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "type": "drama",
+      "duration": 3.0,
+      "place": "living",
+      "figures": [
+        {
+          "who": "grandpa_chair",
+          "x": 330
+        },
+        {
+          "who": "child",
+          "x": 790
+        }
+      ],
+      "calc": {
+        "parts": [
+          "6 YEARS",
+          "=",
+          "*2,190 EVENINGS*"
+        ],
+        "y": 620,
+        "at": 0.2,
+        "step": 0.5
+      }
+    },
+    {
+      "type": "drama",
+      "duration": 5.0,
+      "place": "living",
+      "warm": true,
+      "warm_x": 540,
+      "title": [
+        "Kids stop asking.",
+        "*Don't teach them to.*"
+      ],
+      "title_y": 420,
+      "title_size": 84,
+      "figures": [
+        {
+          "who": "grandpa_chair",
+          "x": 330
+        },
+        {
+          "who": "child",
+          "x": 790
+        }
+      ],
+      "slogan": [
+        "SOMEDAY IS NOT A DAY.",
+        "*PICK ONE.*"
+      ],
+      "slogan_at": 2.2
+    }
+  ]
+}
