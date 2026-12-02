@@ -28,7 +28,7 @@ function world() {
     if (rnd() < 0.05) { delete v.title; delete v.hashtags; delete v.version }
     vids.push(v);
   }
-  const cfg = { app_name: rnd() < 0.9 ? 'TimeGlass Studio' : '<i>TimeGlass</i>', channel_name: 'TimeGlass', videos_per_day: 3, post_times: ['08:00', '13:00', '19:30'],
+  const cfg = { app_name: rnd() < 0.9 ? 'TimeGlass Studio' : '<i>TimeGlass</i>', channel_name: 'Grandpa Knows', videos_per_day: 3, post_times: ['08:00', '13:00', '19:30'],
     auto_approve: false, voice: true, timezone: pick(['Europe/Budapest', 'America/New_York']), claude_runs: 'reggel 4 és délután 4 körül' };
   const files = { 'config.json': cfg };
   vids.forEach(v => files[`varolista/${v.key}.json`] = JSON.parse(JSON.stringify(v)));

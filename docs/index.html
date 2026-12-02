@@ -339,6 +339,19 @@ function settings(){
 // ---- Elemzés (owner 2026-11-30): where viewers leave, what works, what the writer changes next
 const TYPE_HU = {hook:"nyitókép", tell:"Grandpa mesél", cine:"jelenet", split:"összehasonlítás", result:"eredmény", host:"Grandpa zárókép", end:"zárókártya", ages:"évek-jelenet", text:"szöveg"};
 const KIND_HU = {long:"hosszú történet", short:"rövid", compare:"összehasonlító", ages:"évek múlása", legend:"igaz történet", drama:"mini-dráma"};
+Object.assign(TYPE_HU, {tell_open:"Grandpa bevezető", tell_end:"Grandpa tanulság", whatif:"'What if' kép", then:"régen jelenet", today:"ma jelenet", turn:"fordulópont", payoff:"boldog vég", cards:"kártyák", chart:"grafikon", counters:"számláló", grid:"naptárrács", lesson:"zárókép", figures:"figurák", scene:"jelenet"});
+const PLAT_HU = {youtube:"YouTube", tiktok:"TikTok", facebook:"Facebook"};
+// owner 2026-12-01: per-platform posting hours are kept in New York time; show them in Hungarian time too
+function tzOff(tz){ const d=new Date(); const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(d).map(x=>[x.type,x.value])); return (Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute)-d.getTime())/60000 }
+function etHu(hm){ const [h,m]=hm.split(":").map(Number); const t=((h*60+m+Math.round(tzOff("Europe/Budapest")-tzOff("America/New_York")))%1440+1440)%1440; return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0") }
+function platformCards(P){
+  return Object.entries(P||{}).map(([p,x])=>`<div class="card"><div class="body">
+    <h3>${esc(x.name||p)} <small class="hint">· ${esc(x.status)} · ${x.videos} videó · ${x.views} megtekintés</small></h3>
+    <div>Posztolás: ${(x.times_et||[]).map(t=>`<b>${esc(etHu(t))}</b> <small class="hint">(New York ${esc(t)})</small>`).join(", ")}</div>
+    <div class="hint">Hossz: ${Object.entries(x.length||{}).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${v[0]}–${v[1]} mp`).join(" · ")}</div>
+    <ul style="margin:8px 0 0 18px;padding:0">${[...(x.facts||[]),...(x.notes||[])].filter((n,i,a)=>a.findIndex(m=>m.text===n.text)===i).map(n=>`<li><b style="color:${n.kind==="adat"?"#7fd08a":"#f0a23f"}">${n.kind==="adat"?"adat":"feltételezés"}</b> ${esc(n.text)}</li>`).join("")}</ul>
+  </div></div>`).join("");
+}
 let ANA = null;
 function curveSvg(v){
   if (!v.curve || !v.curve.length) return `<div class="hint">Nézési görbe még nincs (a YouTube 1-2 nap múlva adja, és kell hozzá az elemző kulcs).</div>`;
@@ -370,24 +383,31 @@ async function renderAnalysis(){
       : `<div class="hint">${esc((R.notes||[])[0]||"Gyűjtöm az adatot.")} A forgatókönyvíró addig az alap arányokkal dolgozik.</div>`}
       <div class="hint" style="margin-top:8px">Frissítve: ${esc(ANA.updated||"")}</div>
     </div></div>
+    ${platformCards(R.platforms)}
     <div class="card"><div class="body"><h3>Formátumok</h3>${groups(ANA.by_kind, KIND_HU)}<h3 style="margin-top:12px">Hossz</h3>${groups(ANA.by_len, {})}<h3 style="margin-top:12px">Témák</h3>${groups(ANA.by_topic, {})}</div></div>
     ${vids.map(v=>`<div class="card"><div class="body">
       <b>${esc(v.title||v.key)}</b>
       <div class="hint">${esc(KIND_HU[v.kind]||v.kind)} · ${Math.round(v.duration||0)} mp · ${v.views||0} megtekintés · átlag ${Math.round(v.avg_pct||0)}% · 2 mp után marad: ${v.hook_keep!=null?Math.round(v.hook_keep*100)+"%":"?"}</div>
       ${curveSvg(v)}
-      ${v.worst_scene ? `<div class="note">Itt mennek el a legtöbben: ${v.worst_scene.i+1}. jelenet (${esc(TYPE_HU[v.worst_scene.type]||v.worst_scene.type)}, ${Math.round(v.worst_scene.start)}–${Math.round(v.worst_scene.end)} mp), ${Math.round(v.worst_scene.loss*100)}% lépett le</div>`:""}
-      <details style="margin-top:8px"><summary>TikTok / Insta számok kézzel</summary>
-        <div class="row"><input id="tt-v-${v.key}" type="number" placeholder="TikTok megtekintés" value="${(v.manual.tiktok||{}).views||""}">
-        <input id="tt-a-${v.key}" type="number" placeholder="átlag nézési % " value="${(v.manual.tiktok||{}).avg_pct||""}">
-        <input id="tt-f-${v.key}" type="number" placeholder="végignézte %" value="${(v.manual.tiktok||{}).full_pct||""}"></div>
+      <div class="hint">${Object.entries(v.platforms||{}).map(([p,x])=>`${esc(PLAT_HU[p]||p)}: ${x.views}${x.stayed_pct!=null?` · ottmaradt ${Math.round(x.stayed_pct)}%`:""}${x.avg_s!=null?` · átlag ${x.avg_s} mp`:""}`).join(" | ")}</div>
+      ${v.worst_scene ? `<div class="note">Itt mennek el a legtöbben: ${v.worst_scene.i+1}. jelenet (${esc(TYPE_HU[v.worst_scene.label||v.worst_scene.type]||v.worst_scene.type)}, ${Math.round(v.worst_scene.start)}–${Math.round(v.worst_scene.end)} mp), ${Math.round(v.worst_scene.loss*100)}% lépett le</div>`:""}
+      ${v.avg_leave_scene && !v.worst_scene ? `<div class="note">Aki elkezdte, átlag ${Math.round(v.stayer_s)} mp-ig nézte: a ${v.avg_leave_scene.i+1}. jelenetnél (${esc(TYPE_HU[v.avg_leave_scene.label]||v.avg_leave_scene.label)}) megy tovább. Ide kell erősebb jelenet.</div>`:""}
+      ${(v.fix_scenes||[]).map(f=>`<div class="note">Jobb jelenet kell: ${f.i+1}. (${esc(TYPE_HU[f.label]||f.label)}): ${esc(f.advice)}</div>`).join("")}
+      <details style="margin-top:8px"><summary>Számok kézzel (YouTube / TikTok / Facebook)</summary>
+        <div class="row"><select id="tt-p-${v.key}"><option value="youtube">YouTube</option><option value="tiktok">TikTok</option><option value="facebook">Facebook</option></select></div>
+        <div class="row"><input id="tt-v-${v.key}" type="number" placeholder="megtekintés">
+        <input id="tt-s-${v.key}" type="number" placeholder="ottmaradt % (nem lapozta el)">
+        <input id="tt-a-${v.key}" type="number" placeholder="átlag nézési %">
+        <input id="tt-f-${v.key}" type="number" placeholder="végignézte %"></div>
         <div class="row"><button class="ghost small" data-tt="${v.key}">Mentés</button></div>
       </details>
     </div></div>`).join("")}`;
   document.querySelectorAll("[data-tt]").forEach(b=>b.onclick=async()=>{
     const k=b.dataset.tt, num=id=>{ const x=parseFloat(document.getElementById(id).value); return isNaN(x)?null:x };
-    const tt={views:num("tt-v-"+k), avg_pct:num("tt-a-"+k), full_pct:num("tt-f-"+k)};
+    const plat=document.getElementById("tt-p-"+k).value;
+    const tt={views:num("tt-v-"+k), stayed_pct:num("tt-s-"+k), avg_pct:num("tt-a-"+k), full_pct:num("tt-f-"+k), source:"kézi, pult "+new Date().toISOString().slice(0,10)};
     b.disabled=true;
-    try { await writeFile(`varolista/${k}.json`, d=>{ d.kezi = Object.assign({}, d.kezi||{}, {tiktok: tt}); return d }, "TikTok számok kézzel"); toast("Elmentve, a következő elemzés már számol vele.") }
+    try { await writeFile(`varolista/${k}.json`, d=>{ d.kezi = Object.assign({}, d.kezi||{}, {[plat]: tt}); return d }, `${PLAT_HU[plat]} számok kézzel`); toast("Elmentve, a következő elemzés már számol vele.") }
     catch(e){ toast("Hiba: "+e.message) } finally { b.disabled=false }
   });
 }
@@ -448,7 +468,8 @@ async function act(a, key, btn){
     } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false; btn.textContent = old }
     return }
   if (a==="showedit"){ const e=$("#ed-"+key); e.hidden=!e.hidden; if(!e.hidden) $("#fb-"+key).focus(); return }
-  if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"").replace(/\s+/g,"")).join(" "); try { await navigator.clipboard.writeText(`${x.caption}\n\n${tags}`); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
+  if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
+    const txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
     ok:   d => d.status==="pending" ? {...d, status:"ok_req"} : null,
     no:   d => d.status==="pending" ? {...d, status:"rejected"} : null,
