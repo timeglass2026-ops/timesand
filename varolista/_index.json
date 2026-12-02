@@ -1,6 +1,6 @@
 {
  "stock": 26,
- "checked": "2026-12-02T17:25:12",
+ "checked": "2026-12-02T17:26:08",
  "platforms": [
   "youtube"
  ],
@@ -74,7 +74,7 @@
   },
   {
    "key": "2026-11-29-12",
-   "status": "pending",
+   "status": "rejected",
    "title": "You get 18 summers with them",
    "caption": "18 summers with your kid at home. How many are left?",
    "hashtags": [
@@ -89,12 +89,12 @@
    "video_sha": "a2a68d7fcea02d8e1bb38947513e2b83dc0fd45d",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-29T17:06:50",
-   "updated": "2026-11-30T10:30:55",
+   "updated": "2026-12-02T17:25:41",
    "duration": 14.8
   },
   {
    "key": "2026-11-29-13",
-   "status": "pending",
+   "status": "rejected",
    "title": "She drew the family. Dad wasn't in it.",
    "caption": "In her drawing, Dad's chair was empty. Then he wrote one line in his calendar.",
    "hashtags": [
@@ -109,12 +109,12 @@
    "video_sha": "53413b2404a584462467b1578a0c00d4e7fa136e",
    "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
    "created": "2026-11-29T17:06:50",
-   "updated": "2026-12-02T06:24:08",
+   "updated": "2026-12-02T17:25:06",
    "duration": 48.3
   },
   {
    "key": "2026-11-29-14",
-   "status": "pending",
+   "status": "rejected",
    "title": "He paid himself first. For 40 years.",
    "caption": "On every payday, the first $200 went to his future. Then he lived on the rest.",
    "hashtags": [
@@ -129,7 +129,7 @@
    "video_sha": "b0691f2c3ac7252e1b87cf5ce22f37dc27c21cf3",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-29T17:06:50",
-   "updated": "2026-11-30T10:30:55",
+   "updated": "2026-12-02T17:25:37",
    "duration": 51.4
   },
   {
@@ -154,7 +154,7 @@
   },
   {
    "key": "2026-11-29-16",
-   "status": "pending",
+   "status": "rejected",
    "title": "1 hour a day = 15 days a year",
    "caption": "One hour a day on the phone. Do the math.",
    "hashtags": [
@@ -169,7 +169,7 @@
    "video_sha": "ec3ba2fb24c4fa56be927583a1ce7758a4a50feb",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-29T17:09:04",
-   "updated": "2026-11-30T10:30:55",
+   "updated": "2026-12-02T17:25:32",
    "duration": 14.8
   },
   {
@@ -237,7 +237,7 @@
   },
   {
    "key": "2026-11-29-5",
-   "status": "pending",
+   "status": "rejected",
    "title": "936 Saturdays. How many are left?",
    "caption": "Between birth and 18 you get about 936 Saturdays with your kid. One marble each.",
    "hashtags": [
@@ -252,12 +252,12 @@
    "video_sha": "44a701cf89e61c8756893d035af422a539852dc0",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-29T16:46:12",
-   "updated": "2026-11-30T10:30:55",
+   "updated": "2026-12-02T17:25:26",
    "duration": 24.4
   },
   {
    "key": "2026-11-29-6",
-   "status": "pending",
+   "status": "rejected",
    "title": "3 hours a day = 7.5 years",
    "caption": "3 hours a day on a screen from 15 to 75 is 7.5 years. One hour is 2.5.",
    "hashtags": [
@@ -272,7 +272,7 @@
    "video_sha": "32083a6fd2f7e400b926bb3f859aa1d5ae4075ed",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-29T16:46:12",
-   "updated": "2026-11-30T10:30:55",
+   "updated": "2026-12-02T17:25:22",
    "duration": 29.2
   },
   {
@@ -329,7 +329,7 @@
   },
   {
    "key": "2026-11-29-9",
-   "status": "pending",
+   "status": "rejected",
    "title": "The recipe was only in her head",
    "caption": "Grandma's soup recipe was never written down. One Sunday a month changed that.",
    "hashtags": [
@@ -344,7 +344,7 @@
    "video_sha": "bff2f0c806c8cef990683e8052d457d2d4333164",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-29T16:56:59",
-   "updated": "2026-11-30T10:30:55",
+   "updated": "2026-12-02T17:25:18",
    "duration": 50.9
   },
   {
@@ -429,10 +429,10 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v2.mp4",
    "video_sha": "73dafa549eb56653e363161f357835ffee29ea15",
-   "when": "2026-12-04T19:30:00",
+   "when": "2026-12-05T12:30:00",
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-12-02T17:25:12",
+   "updated": "2026-12-02T17:26:08",
    "duration": 24.8
   },
   {
@@ -483,7 +483,7 @@
   },
   {
    "key": "2026-11-30-2",
-   "status": "pending",
+   "status": "rejected",
    "title": "One call a month",
    "caption": "Grandpa baked bread with his mother every Sunday.",
    "hashtags": [
@@ -498,12 +498,12 @@
    "video_sha": "57290432edea3d33fc5bb81624f4470ba64420c8",
    "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
    "created": "2026-11-30T00:20:42",
-   "updated": "2026-12-02T06:24:55",
+   "updated": "2026-12-02T17:24:52",
    "duration": 44
   },
   {
    "key": "2026-11-30-3",
-   "status": "pending",
+   "status": "rejected",
    "title": "Grandpa had 80 years of stories",
    "caption": "Some stories only one person can tell. Ask while you can.",
    "hashtags": [
@@ -518,8 +518,8 @@
    "video_sha": "401348728db3d59f5b6b4a754e7a9de4830812b5",
    "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
    "created": "2026-11-30T09:00:27",
-   "updated": "2026-11-30T10:30:55",
-   "duration": 35.0
+   "updated": "2026-12-02T17:25:14",
+   "duration": 35
   },
   {
    "key": "2026-11-30-4",
@@ -542,7 +542,7 @@
   },
   {
    "key": "2026-11-30-5",
-   "status": "pending",
+   "status": "rejected",
    "title": "Same couple. Two weekends.",
    "caption": "Every weekend is a choice. Scroll past each other, or go and live it.",
    "hashtags": [
@@ -556,7 +556,7 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-5-v1.mp4",
    "video_sha": "850a4b03ec92a98d71c2fbafce7581f9570b2067",
    "created": "2026-11-30T12:29:16",
-   "updated": "2026-12-02T06:24:14",
+   "updated": "2026-12-02T17:24:57",
    "duration": 16.8
   },
   {
@@ -735,11 +735,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-5-v1.mp4",
    "video_sha": "8f015cf709b6d563a736ae16de93e25ba4362056",
-   "when": "2026-12-05T12:30:00",
+   "when": "2026-12-05T19:30:00",
    "last_feedback": null,
    "note": "Új formátum: MINI-DRÁMA, 2. változat (a tulajdonos szerint az első nem volt elég érdekes): erősebb nyitás, gyors vágás, nagyobb figurák, \"later\" számláló, csavar.",
    "created": "2026-12-01T13:30:00",
-   "updated": "2026-12-02T17:25:12",
+   "updated": "2026-12-02T17:26:08",
    "duration": 43.5
   },
   {
@@ -828,7 +828,7 @@
   },
   {
    "key": "2026-12-02-2",
-   "status": "pending",
+   "status": "rejected",
    "title": "Lunch: six minutes, one hand on the mouse",
    "caption": "Grandpa's lunch breaks were full of laughter. Today's are full of emails.",
    "hashtags": [
@@ -841,7 +841,7 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-2-v1.mp4",
    "created": "2026-12-02T01:13:31",
-   "updated": "2026-12-02T01:13:38",
+   "updated": "2026-12-02T17:25:03",
    "duration": 46.8
   },
   {
