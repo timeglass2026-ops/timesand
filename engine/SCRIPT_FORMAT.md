@@ -226,3 +226,13 @@ rocking chair with the grandchild underneath, commenting in a `say` bubble. Side
 so write only what changes. People act with `act`, walk with `walk_to`; `fx`: payday, spend, storm, hearts. Hard cuts
 between house scenes (the set never fades). No end card / host scene: the last scene has `punch` + `slogan`.
 Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
+## PULSE: beat-cut montage (owner 2026-12-02)
+`"format": "pulse", "music": "vault", "bpm": 108`: every scene `{"type": "pulse", "shot": ..., "beats": n}` is drawn by
+engine/pulse.py; its length is `beats * 60 / bpm`, so each cut lands on a beat of our own "vault" track (music.vault:
+quiet bell + pad intro, riser, hard drop with 808 glides on the scene marked `"drop": true`, which must start on a
+bar = 12 or 16 beats in). Black & white film look (grain, flicker, vignette), gold accent only for *words*. Before the
+drop the camera pushes slowly; after it every beat punches the picture and every cut flashes. No host/end card:
+Grandpa (`"shot": "grandpa"`, rocking chair + grandchild, `phone`/`down`, `say`, `slogan`) opens and closes the video.
+Shots: number, grandpa, icon (+ `times`), machine (money counter, `counter` in its display), head (X-ray head full of
+coins and clocks), rain (falling notes of time), stack, chart (mono chart), bill (close-up of our banknote of time), slam.
+Models: forgatokonyvek/minta/pulse-five-dollars.json, pulse-eight-years.json.

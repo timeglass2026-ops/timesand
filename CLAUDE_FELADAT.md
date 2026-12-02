@@ -41,6 +41,12 @@ For every file `varolista/20*.json` whose `"status"` is `"revise"`:
   in a field `"note"`, and still set `"rerender"`.
 
 ## 2. Keep the story stock full
+
+**GRAPHICS + MUSIC RULE FOR EVERY FORMAT (owner 2026-12-02 12:50, after the PULSE samples: "every video should have this much graphics; the music should be trendy, no copyright").**
+- Every scene shows at least 2 moving graphic elements besides the text (icons, counters, props, figures, fx, chart, stack...), and the picture changes at least every 2-3 s. No scene is just a line of text on a background.
+- Every number the viewer should feel gets a counter or a visual (stack, chart, calendar, clock), never only words.
+- Music: never set `"music"` to a real song or a downloaded track. Leave it empty and the engine picks one of our own trendy compositions for the format (engine/music.py: drift phonk, lo-fi, epic trailer, vault trap, plus the piano/strings themes), different every video. The engine also punches the picture on the beat, flashes hard cuts and adds fine film grain (script `"finish": false` turns it off).
+- Of the "short" slots in the mix, about 2 in 3 should be PULSE videos.
 First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing story it flags must be REWRITTEN in
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
 If there are fewer than 21, write new ones until there are 21.
@@ -322,6 +328,10 @@ time, nothing explained in the picture, the viewer WATCHES both lives fill up an
   Time topics at least half. Never copy the reference account's scripts, captions or scenes; invent our own pairings.
 - Caption: one curious line + a question ("Which house would you live in?"). Check: `minoseg.house_problems`.
 - Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
+**PULSE videos = BEAT-CUT MONTAGE (owner 2026-12-02: "make this kind of video too, with this music, in our graphics", from a black-and-white "money edit" short).** No narrator. Every picture cuts ON THE BEAT of our own `vault` track (dark trap: quiet bell intro, riser, hard 808 drop; composed in engine/music.py, never a real song). About 1 in 8 new items; it counts as "short" in the mix. Rotate topics: half time (phone hours, weekends left, visits left), half money (small daily habit -> invested over decades).
+- Shape (11-18 scenes, every scene `{"type": "pulse", "shot": ..., "beats": n}`, script `"format": "pulse", "music": "vault", "bpm": 100-116` (new bpm each time), item `"format": "pulse"`): 1 hook = big number (`counter` with `"instant": true`) + `tag` + short `text` -> 2 `grandpa` (child with phone) says one line -> the sum built step by step (`icon` + `times`) -> `bill` (our banknote of time) with the turn line, 12 or 16 beats in total before the drop -> `"drop": true` on the next scene -> 1-3 beat shots: `machine`, `rain`, `head`, `chart`, `stack`, `number` (gold result) -> `grandpa` with `"down": true` and the lesson in `say` -> last: `grandpa` + `slogan`.
+- Text: max 2 short lines per shot, readable in one beat; money examples need the 7% / NOT PROMISED note. Never copy the reference's pictures or its sum; our numbers must be correct (write the calculation in the item "note").
+- Models: `forgatokonyvek/minta/pulse-five-dollars.json` (money), `forgatokonyvek/minta/pulse-eight-years.json` (time). Field list: engine/pulse.py docstring.
 
 ## 2b. Viewer panel review (before you keep a story)
 Imagine a panel of 100 viewers scrolling Shorts/Reels/TikTok: 30 parents aged 25-45, 20 busy office workers,

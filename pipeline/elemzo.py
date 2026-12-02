@@ -52,7 +52,7 @@ def kind(it):
     if f == "ages": return "ages"
     if f == "legend": return "legend"
     if f == "drama": return "drama"
-    if f == "summary": return "short"
+    if f in ("summary", "pulse"): return "short"
     if f in ("compare", "allegory", "metaphor", "mono", "house") or any(x.get("type") == "split" for x in it.get("script", {}).get("scenes", [])):
         return "compare"
     return "long"
