@@ -390,11 +390,12 @@
  ],
  "key": "2026-12-02-12",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-02T15:10:00",
  "note": "HOUSE minta (idő téma): 3 óra/este x 365 = 1095 óra = 45 nap/év; 6 év = 270 nap a képernyőn. A másik apa 365 estét tölt a gyerekkel évente (6 év = 2190). Fordulat: a végén ő is leteszi a telefont.",
  "last_feedback": null,
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-12-v1.mp4",
  "video_sha": "19297f6c13dd5dd0ad914fb7f700cc917796f550",
- "updated": "2026-12-02T16:26:24"
+ "updated": "2026-12-02T16:27:36",
+ "when": "2026-12-04T12:30:00"
 }
