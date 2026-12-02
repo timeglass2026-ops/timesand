@@ -257,7 +257,7 @@ def kind_of(v):
     if f == "summary": return "short"
     if f == "legend": return "legend"
     if f == "drama": return "drama"
-    if f in ("compare", "allegory", "metaphor", "mono"): return "compare"
+    if f in ("compare", "allegory", "metaphor", "mono", "house"): return "compare"
     return "long"
 
 

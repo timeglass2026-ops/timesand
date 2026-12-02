@@ -797,6 +797,48 @@
    "created": "2026-12-02T01:13:31",
    "updated": "2026-12-02T01:13:38",
    "duration": 46.8
+  },
+  {
+   "key": "2026-12-02-11",
+   "status": "pending",
+   "title": "Same pay. One new phone every year.",
+   "caption": "Same pay, same phone. One upgrades every single year, one keeps it for four. Watch the tree in year 3... Which house would you live in?",
+   "hashtags": [
+    "moneytips",
+    "investing",
+    "smartphone",
+    "personalfinance",
+    "grandpawisdom"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-11-v1.mp4",
+   "video_sha": "82f043c0023d3f0912a31ba1e5ca180fec8c52cb",
+   "last_feedback": null,
+   "note": "HOUSE minta (@moneyinmono elemzés alapján, saját rajz és zene): két metszetes ház, évszámláló, a különbség szemmel látható. Számolás: $1,000-os telefon; aki 4 évig tartja, a kihagyott években (2,3,4,6,7,8,10) $1,000-t tesz félre évi 7%-on: 10. év végén $9,505 (befizetve $7,000). Példa, nem ígéret.",
+   "created": "2026-12-02T15:10:00",
+   "updated": "2026-12-02T15:10:00",
+   "duration": 41.4
+  },
+  {
+   "key": "2026-12-02-12",
+   "status": "pending",
+   "title": "Same evenings. 3 hours. Two different dads.",
+   "caption": "Same job, same kid, same 3 free hours a night. Watch who stops knocking in year 3... Which dad would you be?",
+   "hashtags": [
+    "screentime",
+    "family",
+    "fatherhood",
+    "timemanagement",
+    "grandpa"
+   ],
+   "version": 1,
+   "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-12-v1.mp4",
+   "video_sha": "19297f6c13dd5dd0ad914fb7f700cc917796f550",
+   "last_feedback": null,
+   "note": "HOUSE minta (idő téma): 3 óra/este x 365 = 1095 óra = 45 nap/év; 6 év = 270 nap a képernyőn. A másik apa 365 estét tölt a gyerekkel évente (6 év = 2190). Fordulat: a végén ő is leteszi a telefont.",
+   "created": "2026-12-02T15:10:00",
+   "updated": "2026-12-02T15:10:00",
+   "duration": 41.4
   }
  ]
 }
