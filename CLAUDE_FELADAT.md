@@ -14,6 +14,23 @@ it only changes once videos have 300+ views). Follow it in everything you write 
 Also look in `uploads/` or the latest owner message for TikTok Studio screenshots (watch-time graph): read where people
 leave and apply it the same way. Keep at least 10% of new scripts for experiments, so we keep learning.
 
+### 0b. Per platform and per scene (owner 2026-12-01: "tailor everything to OUR viewers, per app")
+`elemzes/szabalyok.json` -> `platforms` holds YouTube / TikTok / Facebook separately (`pipeline/platformok.py`):
+`times_et`, `length` per kind, `rules`, and `facts` / `notes` marked `adat` (our numbers) or `feltételezés` (assumption).
+The full playbook in Hungarian is `elemzes/PLATFORMOK.md`. Apply it like this:
+- YouTube decides the script (it brings 95%+ of our views). Write for YouTube's `length` and `rules`; TikTok and
+  Facebook get the same video with their own caption (`platform_text`, made automatically by napi.py).
+- `cut_scene_types` / `scene_advice` and each video's `fix_scenes` / `avg_leave_scene` in `elemzes/adatok.json` tell
+  WHERE people leave. A scene of that kind in a new script must follow the advice (`platformok.ADVICE`): shorter,
+  a new visual event in its first second, the payoff earlier.
+- `pipeline/minoseg.py` now also runs `pipeline/nezoi.py`: for scripts named from 20261202 on, the viewer-data rules
+  are HARD (length per kind, max 2 dark TODAY scenes / 5 s, first number by 4 s in comparisons, a person acting in the
+  hook). Older scripts only print them as "nézői tanácsok": apply them whenever you rewrite one anyway.
+- Money videos: at most 1 in 6 (data 2026-12-01: 32% stayed and 1 view vs 45-56% for time videos); open them on the
+  family/time cost, not on dollars.
+These do NOT replace the anti-repetition rules below or the fixed comparison font/style (`engine/SCRIPT_FORMAT.md`,
+MONO look: Poppins white + gold): they stay exactly as they are.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
@@ -78,9 +95,10 @@ keep each kind at 5+ scripts.
   on a result scene turns it off). Keep the number big and alone.
 - Same grandpa, same voice, same slogan in every video: consistency builds the channel.
 
-**GRANDPA IS THE FACE (owner, 2026-11-30 13:25-13:29, ALWAYS):** channel name "Grandpa Stories"; the character is
+**GRANDPA IS THE FACE (owner, 2026-11-30 13:25-13:29, ALWAYS):** channel name "Grandpa Knows" (renamed 2026-12-02,
+was "Grandpa Stories"; hashtag #grandpaknows, never #grandpastories or #timeglass); the character is
 simply "Grandpa" (no personal name; `config.json` `host_name`). He is in EVERY video: long stories open and close in
-his rocking chair (as before, with a "GRANDPA'S STORIES" badge); summaries, comparisons and metaphors automatically get
+his rocking chair (as before, with a "GRANDPA KNOWS" badge); summaries, comparisons and metaphors automatically get
 a 2.8 s closing shot of Grandpa in the rocking chair with the grandchild, a badge (GRANDPA'S MATH / GRANDPA: TWO PATHS /
 GRANDPA'S WALLET) and his one warm line. Give every non-story script a fitting top-level `"host_line"`: 2 short lines,
 max 22 characters each, warm and a little humorous, never preachy, e.g. ["THE JAR DOESN'T LIE,", "*KIDDO.*"].
@@ -251,6 +269,25 @@ push-in, dutch angle, whip pan, crane, tracking). Set `cam` only to force one sh
 Light follows emotion: happy moments (together, playing, showing up) in the bright day sets (park_day, beach_day, garden_day, living_day); sad, phone and work beats in the dark/dusk sets.
 Themes: back then (quality time with family and friends) vs. today (phones, work, empty time), and how a little planning gives the time back.
 Warm, simple so everyone understands, never preachy, never selling.
+
+**HOUSE videos = two houses, the years tick, the difference piles up (owner 2026-12-02, @moneyinmono study).**
+`"format": "house"`, every scene `{"type": "house"}` (engine/house.py; fields in engine/SCRIPT_FORMAT.md). Counts as a
+comparison (`napi.TARGET` compare). Owner 2026-12-02 22:15 after the 2 samples: "very good, these can go, I really like them" -> make HOUSE about every second comparison item. Why it works (the reference account's 9.2M / 6.3M / 6.2M videos): ONE set the whole
+time, nothing explained in the picture, the viewer WATCHES both lives fill up and waits to see who ends up ahead.
+- Shape: 8-12 scenes, 35-55 s. Scene 1 = hook: `title` (white line + *gold line*), `labels` (one word each, e.g.
+  UPGRADES / KEEPS IT), `year`: 1, a `num` on both houses (shown on frame 0). Then one scene per year or a jump
+  (1, 2, 3, 4, 5, 8, 10); the `year` must move. The early leader (`lead`) is the "fun" choice; the lead FLIPS around the
+  middle. Something visible changes in every scene (coins in the jar, a new box by the door, the debt balloon grows,
+  a photo on the wall, the money tree grows, the kid comes in or stops knocking, a storm = a hard year).
+- Grandpa comments in EVERY scene (`say`, max 60 chars, short and warm, never a caption); the grandchild holds the phone
+  (`"child": "phone"`) until the lesson lands, then `"child": "down"`.
+- Last scene: `punch` = two lines (what one did / *what the other got*), `slogan`, and for money a note
+  "EXAMPLE: ... 7% A YEAR. NOT PROMISED. NOT ADVICE." with honest arithmetic (write the calculation in the item `note`).
+- Topics: everyday choices with the same pay (phone/car/sofa upgrades vs keeping, eating out vs cooking, renting vs
+  owning, scrolling vs showing up for the family, overtime vs evenings home, one hour a night learning a skill).
+  Time topics at least half. Never copy the reference account's scripts, captions or scenes; invent our own pairings.
+- Caption: one curious line + a question ("Which house would you live in?"). Check: `minoseg.house_problems`.
+- Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
 
 ## 2b. Viewer panel review (before you keep a story)
 Imagine a panel of 100 viewers scrolling Shorts/Reels/TikTok: 30 parents aged 25-45, 20 busy office workers,

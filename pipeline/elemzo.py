@@ -19,12 +19,16 @@ import datetime as dt, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
+import platformok
 OUT = ROOT / "elemzes"
 QUEUE = ROOT / "varolista"
 MIN_VIEWS = 300
 EXPLORE = 0.10
 KINDS = ("long", "short", "compare", "ages", "legend", "drama")
-TYPE_HU = {"hook": "nyitókép", "tell": "Grandpa mesél", "cine": "történetjelenet", "split": "összehasonlítás",
+TYPE_HU = {"tell_open": "Grandpa bevezető", "tell_end": "Grandpa tanulság", "whatif": "'What if' kép", "then": "régen jelenet",
+           "today": "ma jelenet", "turn": "fordulópont", "payoff": "boldog vég", "cards": "kártyák", "chart": "grafikon",
+           "counters": "számláló", "grid": "naptárrács", "lesson": "zárókép", "figures": "figurák", "scene": "jelenet",
+           "hook": "nyitókép", "tell": "Grandpa mesél", "cine": "történetjelenet", "split": "összehasonlítás",
            "result": "eredménykártya", "host": "Grandpa zárókép", "end": "zárókártya", "ages": "évek-jelenet",
            "race": "verseny", "define": "meghatározás", "big": "nagy szám", "goal": "cél", "text": "szöveges kép"}
 
@@ -49,7 +53,7 @@ def kind(it):
     if f == "legend": return "legend"
     if f == "drama": return "drama"
     if f == "summary": return "short"
-    if f in ("compare", "allegory", "metaphor") or any(x.get("type") == "split" for x in it.get("script", {}).get("scenes", [])):
+    if f in ("compare", "allegory", "metaphor", "mono", "house") or any(x.get("type") == "split" for x in it.get("script", {}).get("scenes", [])):
         return "compare"
     return "long"
 
@@ -106,7 +110,11 @@ def fetch(stats):
         except Exception as e:
             errs.append(f"{vid}: {e}")
         s["fetched"] = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%M")
-    stats["_error"] = "; ".join(errs[:5]) if errs else ""
+    if errs and all("insufficient authentication scopes" in e.lower() or "403" in e for e in errs):
+        stats["_error"] = ("A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a "
+                           "yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.")
+    else:
+        stats["_error"] = "; ".join(e[:120] for e in errs[:5]) if errs else ""
 
 
 # ---------------------------------------------------------------- analysis
@@ -121,8 +129,27 @@ def at(curve, ratio):
     return pts[-1][1]
 
 
+def timeline(it):
+    """which second shows which scene. Rendered videos store it; older ones get it estimated from the script
+    (scene durations scaled to the real video length)."""
+    sc = it.get("script", {}).get("scenes", [])
+    tl = [dict(x) for x in (it.get("timeline") or [])]
+    dur = float(it.get("duration") or 0)
+    if not tl and sc and dur:
+        tot = sum(float(x.get("duration", 2.5)) for x in sc) or 1
+        acc = 0.0
+        for i, x in enumerate(sc):
+            d = float(x.get("duration", 2.5)) * dur / tot
+            tl.append(dict(type=x.get("type", ""), set=x.get("set", ""), hook=bool(x.get("hook")) or i == 0, i=i,
+                           start=round(acc, 2), end=round(acc + d, 2), estimated=True)); acc += d
+    for x in tl:
+        if x["i"] < len(sc):
+            x["label"] = platformok.scene_label(sc[x["i"]], x["i"], len(sc))
+    return tl
+
+
 def scene_losses(it, curve):
-    tl = it.get("timeline") or []
+    tl = timeline(it)
     dur = float(it.get("duration") or (tl[-1]["end"] if tl else 0) or 0)
     if not (tl and curve and dur): return []
     out = []
@@ -130,7 +157,7 @@ def scene_losses(it, curve):
         a, b = at(curve, x["start"] / dur), at(curve, min(1.0, x["end"] / dur))
         if a is None or b is None: continue
         t = "hook" if x.get("hook") else x.get("type", "")
-        out.append(dict(i=x["i"], type=t, set=x.get("set", ""), start=x["start"], end=x["end"],
+        out.append(dict(i=x["i"], type=t, label=x.get("label", t), set=x.get("set", ""), start=x["start"], end=x["end"],
                         keep_start=round(a, 3), keep_end=round(b, 3), loss=round(max(0.0, a - b), 3),
                         loss_per_s=round(max(0.0, a - b) / max(0.5, x["end"] - x["start"]), 3)))
     return out
@@ -145,12 +172,23 @@ def video_record(it, s):
                youtube_id=s.get("youtube_id") or yt_id(it), views=int(s.get("views") or 0), avg_pct=s.get("averageViewPercentage"),
                avg_s=s.get("averageViewDuration"), likes=s.get("likes"), comments=s.get("comments"), shares=s.get("shares"),
                subs=s.get("subscribersGained"), manual=it.get("kezi") or {})
-    tt = (it.get("kezi") or {}).get("tiktok") or {}
-    if tt:                                   # TikTok numbers typed into the dashboard count too
-        rec["tiktok_views"] = int(tt.get("views") or 0)
-        rec["views"] += rec["tiktok_views"]
-        if rec["avg_pct"] is None and tt.get("avg_pct") is not None: rec["avg_pct"] = tt["avg_pct"]
-        if tt.get("full_pct") is not None: rec.setdefault("end_keep", tt["full_pct"] / 100.0)
+    # owner 2026-12-01: every platform separately (YouTube API + numbers typed on the dashboard / read from the Studios)
+    pl = platformok.platform_numbers(rec, s, it.get("kezi") or {})
+    rec["platforms"] = pl
+    rec["views"] = sum(x["views"] for x in pl.values()) or rec["views"]
+    yt = pl.get("youtube") or {}
+    for src in [yt] + [pl[p] for p in ("tiktok", "facebook") if p in pl]:
+        if rec["avg_pct"] is None and src.get("avg_pct") is not None: rec["avg_pct"] = src["avg_pct"]
+        if rec["avg_s"] is None and src.get("avg_s") is not None: rec["avg_s"] = src["avg_s"]
+        if src.get("stayed_pct") is not None: rec.setdefault("hook_keep", round(src["stayed_pct"] / 100.0, 3))
+        if src.get("full_pct") is not None: rec.setdefault("end_keep", src["full_pct"] / 100.0)
+    if yt.get("likes") is not None and rec["likes"] is None: rec["likes"] = yt["likes"]
+    if yt.get("subs") is not None and rec["subs"] is None: rec["subs"] = yt["subs"]
+    best = yt or next(iter(pl.values()), {})
+    rec["stayer_s"] = platformok.stayer_seconds(best, dur) if best else None
+    if rec["stayer_s"] and not curve:        # no curve yet: where in the story the viewers who started were when leaving
+        left = next((x for x in timeline(it) if x["start"] <= rec["stayer_s"] < x["end"]), None)
+        if left: rec["avg_leave_scene"] = dict(i=left["i"], label=left.get("label", ""), start=left["start"], end=left["end"])
     if curve and dur:
         rec["hook_keep"] = round(at(curve, min(1.0, 2.0 / dur)), 3)     # still watching after 2 s
         rec["end_keep"] = round(at(curve, 0.97), 3)
@@ -160,6 +198,11 @@ def video_record(it, s):
         if sl:
             w = max(sl[1:] or sl, key=lambda x: x["loss_per_s"])
             rec["worst_scene"] = w
+            # owner 2026-12-01 "when is a better scene needed": every scene that loses clearly more than the
+            # video's average gets a concrete fix for the writer
+            mean = sum(x["loss_per_s"] for x in sl) / len(sl)
+            rec["fix_scenes"] = [dict(x, advice=platformok.ADVICE.get(x["label"], platformok.ADVICE["scene"]))
+                                 for x in sl if x["loss_per_s"] > max(0.03, 1.5 * mean) and x["label"] != "lesson"]
     return rec
 
 
@@ -185,29 +228,38 @@ def rules(recs):
     ok = [r for r in recs if r["views"] >= MIN_VIEWS and (r.get("curve") or r.get("avg_pct") is not None)]
     out = dict(updated=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M UTC"), based_on=len(ok), min_views=MIN_VIEWS,
                kind_weights={"long": 0.05, "short": 0.12, "compare": 0.18, "ages": 0.05, "legend": 0.35, "drama": 0.25}, max_seconds={},
-               cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[])
+               cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[],
+               platforms=platformok.platform_rules(recs))
     if len(ok) < 3:
         out["notes"].append(f"Még kevés adat: {len(ok)} videó érte el a {MIN_VIEWS} megtekintést. Addig az alap arányok maradnak.")
         return out
     by_kind = aggregate(ok, "kind")
     tot = sum(v["score"] * (1 + v["views"] / 1000) for v in by_kind.values()) or 1
-    w = {k: max(EXPLORE, by_kind[k]["score"] * (1 + by_kind[k]["views"] / 1000) / tot) if k in by_kind else EXPLORE for k in KINDS}
+    # kinds without measured videos keep the owner's default share (e.g. legend 35%, 2026-12-02); the data only
+    # redistributes the share of the kinds it has actually measured
+    base = dict(out["kind_weights"])
+    measured = [k for k in KINDS if k in by_kind]
+    pool = sum(base.get(k, EXPLORE) for k in measured)
+    w = {k: base.get(k, EXPLORE) for k in KINDS}
+    for k in measured:
+        w[k] = max(EXPLORE * pool, pool * by_kind[k]["score"] * (1 + by_kind[k]["views"] / 1000) / tot)
     s = sum(w.values()); out["kind_weights"] = {k: round(v / s, 3) for k, v in w.items()}
     # length: per kind, the duration people actually watch (avg seconds) + 25 %, never under 12 s
-    for k in KINDS:
-        rs = [r for r in ok if r["kind"] == k and r.get("avg_s")]
+    for k in KINDS:        # owner 2026-12-01: measured on the people who started watching, not on the swipers
+        rs = [r["stayer_s"] for r in ok if r["kind"] == k and r.get("stayer_s")]
         if rs:
-            out["max_seconds"][k] = max(12, round(1.25 * sum(r["avg_s"] for r in rs) / len(rs)))
+            out["max_seconds"][k] = max(platformok.MIN_LEN[k], round(1.25 * sum(rs) / len(rs)))
     # scene types that lose more than 1.5x the average loss per second
     per = {}
     for r in ok:
         for x in r.get("scenes", []):
-            per.setdefault(x["type"], []).append(x["loss_per_s"])
+            per.setdefault(x.get("label") or x["type"], []).append(x["loss_per_s"])
     if per:
         avg = sum(sum(v) for v in per.values()) / max(1, sum(len(v) for v in per.values()))
-        out["cut_scene_types"] = sorted([t for t, v in per.items() if len(v) >= 2 and sum(v) / len(v) > 1.5 * avg and t not in ("end",)])
+        out["cut_scene_types"] = sorted([t for t, v in per.items() if len(v) >= 2 and sum(v) / len(v) > 1.5 * avg and t not in ("end", "lesson")])
+        out["scene_advice"] = {t: platformok.ADVICE.get(t, platformok.ADVICE["scene"]) for t in out["cut_scene_types"]}
     hk = [r["hook_keep"] for r in ok if r.get("hook_keep") is not None]
-    if hk and sum(hk) / len(hk) < 0.7:
+    if hk and sum(hk) / len(hk) < 0.65:
         out["hook_rule"] = "Sokan lapoznak el az első 2 másodpercben: erősebb nyitókép kell (szám, ellentét, kérdés az első képkockán, mozgás)."
     tp = aggregate(ok, "topic")
     if len(tp) >= 2:
@@ -219,16 +271,35 @@ def rules(recs):
 def report(recs, rl, err):
     L = ["# Elemzés", "", f"Frissítve: {rl['updated']}", ""]
     if err: L += [f"⚠️ Adatletöltés: {err}", ""]
-    posted = [r for r in recs if r.get("youtube_id")]
+    L += ["Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.", ""]
+    # owner 2026-12-01: per platform first
+    L += ["## Platformonként", ""]
+    for p, x in (rl.get("platforms") or {}).items():
+        L.append(f"### {x['name']} ({x['status']}, {x['videos']} videó, {x['views']} megtekintés)")
+        L.append("")
+        seen = set()
+        for n in x["facts"] + x["notes"]:
+            if n["text"] in seen: continue
+            seen.add(n["text"]); L.append(f"- [{n['kind']}] {n['text']}")
+        L.append("- Posztolás (New York-i idő): " + ", ".join(x["times_et"]))
+        L.append("- Hossz: " + ", ".join(f"{k} {v[0]}-{v[1]} mp" for k, v in x["length"].items()))
+        L.append("")
+    posted = [r for r in recs if r.get("youtube_id") or r.get("platforms")]
     if not posted:
-        L.append("Még nincs YouTube-ra kikerült videó adattal."); return "\n".join(L)
+        L.append("Még nincs kikerült videó adattal."); return "\n".join(L)
     srt = sorted(posted, key=lambda r: (-(r["views"] >= MIN_VIEWS), -score(r), -r["views"]))
     L += ["## Videók (legjobbtól)", ""]
     for r in srt:
         w = r.get("worst_scene")
-        L.append(f"- **{r['title']}** ({r['kind']}, {r['duration']:.0f} s): {r['views']} megtekintés, átlag {r.get('avg_pct') or 0:.0f}% "
-                 f"végignézve, 2 mp után marad: {round(100 * (r.get('hook_keep') or 0))}%"
-                 + (f"; itt mennek el a legtöbben: {w['i'] + 1}. jelenet ({TYPE_HU.get(w['type'], w['type'])}, {w['start']:.0f}-{w['end']:.0f} s)" if w else ""))
+        per = ", ".join(f"{platformok.NAME_HU[p]} {v['views']}" for p, v in (r.get("platforms") or {}).items())
+        L.append(f"- **{r['title']}** ({r['kind']}, {r['duration']:.0f} s): {r['views']} megtekintés ({per or 'nincs adat'}), átlag {r.get('avg_pct') or 0:.0f}% "
+                 f"végignézve, ottmaradt az elején: {round(100 * (r.get('hook_keep') or 0))}%"
+                 + (f"; itt mennek el a legtöbben: {w['i'] + 1}. jelenet ({TYPE_HU.get(w.get('label'), w.get('label') or w['type'])}, {w['start']:.0f}-{w['end']:.0f} s)" if w else ""))
+        lv = r.get("avg_leave_scene")
+        if lv:
+            L.append(f"  - [adat + becslés] aki elkezdte, átlag {r['stayer_s']:.0f} mp-ig nézte, a {lv['i'] + 1}. jelenetnél ({TYPE_HU.get(lv['label'], lv['label'])}, {lv['start']:.0f}-{lv['end']:.0f} s) lapoz tovább")
+        for f in r.get("fix_scenes", []):
+            L.append(f"  - jobb jelenet kell: {f['i'] + 1}. ({TYPE_HU.get(f['label'], f['label'])}): {platformok.ADVICE_HU.get(f['label'], platformok.ADVICE_HU['scene'])}")
     L += ["", "## Mit tanultunk", ""]
     L += [f"- {n}" for n in rl["notes"]]
     if rl["based_on"] >= 3:
@@ -238,6 +309,13 @@ def report(recs, rl, err):
         if rl["hook_rule"]: L.append("- " + rl["hook_rule"])
         if rl["favour_topics"]: L.append("- Ezek a témák mennek a legjobban, ezekből több lesz: " + ", ".join(rl["favour_topics"]))
     return "\n".join(L) + "\n"
+
+
+def short_error(e):
+    if e and "insufficient authentication scopes" in e.lower():
+        return ("A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a "
+                "yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.")
+    return (e or "")[:400]
 
 
 def main(offline=False):
@@ -255,6 +333,7 @@ def main(offline=False):
         sp.write_text(json.dumps(stats, indent=1, ensure_ascii=False))
     elif not due and not offline:
         print("elemző: 6 órán belül már futott"); return
+    stats["_error"] = short_error(stats.get("_error", ""))
     recs = [video_record(it, stats.get(it["key"], {})) for it in load_items() if it.get("status") == "posted"]
     rl = rules(recs)
     (OUT / "adatok.json").write_text(json.dumps(dict(updated=rl["updated"], error=stats.get("_error", ""), videos=recs,

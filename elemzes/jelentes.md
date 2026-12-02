@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-02 10:13 UTC
+Frissítve: 2026-12-02 16:53 UTC
 
 ⚠️ Adatletöltés: fTw-cgI_lyY: 403 {
   "error": {

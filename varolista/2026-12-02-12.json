@@ -1,0 +1,401 @@
+{
+ "title": "Same evenings. 3 hours. Two different dads.",
+ "caption": "Same job, same kid, same 3 free hours a night. Watch who stops knocking in year 3... Which dad would you be?",
+ "hashtags": [
+  "screentime",
+  "family",
+  "fatherhood",
+  "timemanagement",
+  "grandpa"
+ ],
+ "script": {
+  "title": "Same evenings. 3 hours. Two different dads.",
+  "format": "house",
+  "music": "heirloom",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.6,
+    "hook": true,
+    "title": [
+     "SAME JOB. SAME KID.",
+     "*SAME 3 FREE HOURS A NIGHT.*"
+    ],
+    "labels": [
+     "SCROLLS",
+     "SHOWS UP"
+    ],
+    "year": 1,
+    "year_label": "YEAR",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.5,
+     "kid": true,
+     "kid_x": 0.8,
+     "num": {
+      "to": 45,
+      "suffix": " DAYS",
+      "label": "ON THE SCREEN"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "kid": true,
+     "kid_x": 0.8,
+     "kid_act": "wave",
+     "num": {
+      "to": 365,
+      "label": "EVENINGS TOGETHER"
+     }
+    },
+    "say": "Two dads. Watch their evenings, kiddo.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 1,
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "kid_act": "wave",
+     "num": {
+      "to": 45,
+      "suffix": " DAYS",
+      "label": "ON THE SCREEN"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "kid_act": "dance",
+     "frames": 1,
+     "fx": "hearts",
+     "fx_at": 0.6,
+     "num": {
+      "to": 365,
+      "label": "EVENINGS TOGETHER"
+     }
+    },
+    "say": "Three hours a night is 45 days a year.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 2,
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "kid_act": "slump",
+     "num": {
+      "to": 90,
+      "suffix": " DAYS",
+      "label": "ON THE SCREEN"
+     }
+    },
+    "right": {
+     "act": "work",
+     "kid_act": "jump",
+     "frames": 2,
+     "num": {
+      "to": 730,
+      "label": "EVENINGS TOGETHER"
+     }
+    },
+    "say": "One reads emails. One builds a treehouse.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "year": 3,
+    "lead": "right",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "kid": false,
+     "light": 0.35,
+     "num": {
+      "to": 135,
+      "suffix": " DAYS",
+      "label": "ON THE SCREEN"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer",
+     "frames": 3,
+     "fx": "hearts",
+     "num": {
+      "to": 1095,
+      "label": "EVENINGS TOGETHER"
+     }
+    },
+    "say": "Look. His boy stopped knocking.",
+    "say_at": 0.5
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "year": 4,
+    "lead": "right",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "fx": "storm",
+     "fx_at": 0.3,
+     "num": {
+      "to": 180,
+      "suffix": " DAYS",
+      "label": "ON THE SCREEN"
+     }
+    },
+    "right": {
+     "act": "point",
+     "kid_act": "work",
+     "frames": 4,
+     "jar": 0.3,
+     "num": {
+      "to": 1460,
+      "label": "EVENINGS TOGETHER"
+     }
+    },
+    "say": "A hard year came to both houses.",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 4,
+    "lead": "right",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "x": 0.4
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer",
+     "fx": "hearts",
+     "fx_at": 0.4
+    },
+    "say": "Only one of them had someone to talk to.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "year": 6,
+    "lead": "right",
+    "focus": "right",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "light": 0.3,
+     "num": {
+      "to": 270,
+      "suffix": " DAYS",
+      "label": "ON THE SCREEN"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "kid_act": "dance",
+     "frames": 6,
+     "tree": 0.35,
+     "light": 1,
+     "num": {
+      "to": 2190,
+      "label": "EVENINGS TOGETHER"
+     }
+    },
+    "say": "Every photo on that wall was an ordinary Tuesday.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 6,
+    "lead": "right",
+    "child": "down",
+    "left": {
+     "act": "walk",
+     "x": 0.5,
+     "walk_to": 0.78,
+     "tv": false,
+     "light": 0.6
+    },
+    "right": {
+     "act": "wave",
+     "kid_act": "wave"
+    },
+    "say": "And then... he put the phone down.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 6.4,
+    "year": 6,
+    "lead": "right",
+    "child": "down",
+    "left": {
+     "act": "wave",
+     "x": 0.78,
+     "kid": true,
+     "kid_x": 0.62,
+     "kid_act": "jump",
+     "fx": "hearts",
+     "fx_at": 0.5,
+     "light": 0.9
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer"
+    },
+    "punch": [
+     "3 HOURS A NIGHT IS 45 DAYS A YEAR.",
+     "*SPEND THEM WHERE SOMEONE WAITS.*"
+    ],
+    "punch_at": 0.2,
+    "say": "It is never too late to knock back.",
+    "say_at": 1.6,
+    "slogan_at": 3.2,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "format": "house",
+ "topic": "time",
+ "duration": 41.4,
+ "timeline": [
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 3.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.6,
+   "end": 8
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8,
+   "end": 12.4
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 12.4,
+   "end": 17
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 17,
+   "end": 21.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 21.6,
+   "end": 26
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 26,
+   "end": 30.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 30.6,
+   "end": 35
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 6.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 35,
+   "end": 41.4
+  }
+ ],
+ "key": "2026-12-02-12",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-02T15:10:00",
+ "note": "HOUSE minta (idő téma): 3 óra/este x 365 = 1095 óra = 45 nap/év; 6 év = 270 nap a képernyőn. A másik apa 365 estét tölt a gyerekkel évente (6 év = 2190). Fordulat: a végén ő is leteszi a telefont.",
+ "last_feedback": null,
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-12-v1.mp4",
+ "video_sha": "19297f6c13dd5dd0ad914fb7f700cc917796f550",
+ "updated": "2026-12-02T16:27:36",
+ "when": "2026-12-04T12:30:00"
+}

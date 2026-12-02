@@ -128,7 +128,7 @@ Actor: `{"who": ..., "action": ..., "x": 0-1080, "dir": 1 or -1, ...}`
 | `lines` | list | max 4: `{"text": "1 HOUR A DAY", "at": s, "size": 70}`. Max 22 visible chars each. Wrap `*words*` in asterisks for the accent colour |
 | `lines_y` | number | optional, y of the first line (default 480, 100 px per line) |
 | `actors` | list | optional, same as room. Put a figure at x 780-820 so it doesn't cover the text |
-| `cta` | string | appears 2 s before the end, e.g. `"FOLLOW FOR MORE OF GRANDPA'S STORIES"` (keep it under 40 chars) |
+| `cta` | string | appears 2 s before the end, e.g. `"FOLLOW GRANDPA KNOWS FOR MORE"` (keep it under 40 chars) |
 | `label`, `narration` | | as in room |
 
 A spinning clock icon is always drawn at the top of a text scene.
@@ -149,7 +149,7 @@ A spinning clock icon is always drawn at the top of a text scene.
 Every script whose `format` is not a story (summary, compare, allegory, metaphor) automatically ends with a 2.8 s
 `host` scene: Grandpa rocking in his chair with the grandchild, a badge (`<host_name>'S MATH`, `: TWO PATHS`,
 `'S WALLET` for money) and his line. Top-level keys: `host_line` (2 lines, `*accent*` allowed), `host_name`
-(default from `config.json`), `host: false` turns it off. Story tell-open scenes show the `'S STORIES` badge.
+(default from `config.json`), `host: false` turns it off. Story tell-open scenes show the `GRANDPA KNOWS` badge (the channel name).
 
 
 ## AGES format (2026-11-30): the same shot across the years
@@ -212,3 +212,12 @@ felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden li
 `pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
 `kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
 laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.
+
+## HOUSE (owner 2026-12-02, from the @moneyinmono study)
+`"format": "house"`, every scene `{"type": "house"}` (engine/house.py, full field list in its docstring). ONE set for
+the whole video: two houses cut open side by side, a YEAR counter, a running number above each roof, Grandpa in his
+rocking chair with the grandchild underneath, commenting in a `say` bubble. Side state (`jar`, `pile`, `tree`, `debt`,
+`boxes`, `frames`, `light`, `tv`, `roof`, `kid`, `num`) carries over to the next scene and animates from the old value,
+so write only what changes. People act with `act`, walk with `walk_to`; `fx`: payday, spend, storm, hearts. Hard cuts
+between house scenes (the set never fades). No end card / host scene: the last scene has `punch` + `slogan`.
+Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.

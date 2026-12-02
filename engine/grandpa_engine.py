@@ -24,6 +24,7 @@ import ages as AGES
 import mono as MONOLOOK
 import legend as LEGEND
 import drama as DRAMA
+import house as HOUSE
 import sfx as SFX
 import music as MUSIC
 import zlib
@@ -1040,7 +1041,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1084,6 +1085,7 @@ def validate(script):
     MONOLOOK.validate(script, errs)
     LEGEND.validate(script, errs)
     DRAMA.validate(script, errs)
+    HOUSE.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
 
@@ -1722,19 +1724,19 @@ def _host_default():
     return os.environ.get("TG_HOST", "GRANDPA")
 
 HOST_NAME = _host_default()
-SEGMENT = {"story": "'S STORIES", "summary": "'S MATH", "compare": ": TWO PATHS", "allegory": ": TWO PATHS",
+SEGMENT = {"story": " KNOWS", "summary": "'S MATH", "compare": ": TWO PATHS", "allegory": ": TWO PATHS",
            "metaphor": ": TWO PATHS", "money": "'S WALLET"}
 HOST_LINE = {"summary": ["SMALL HOURS ADD UP,", "*KIDDO.*"], "money": ["START SMALL.", "*START TODAY, KIDDO.*"],
              "time": ["PLAN THE TIME", "*THAT MATTERS, KIDDO.*"]}
 
 def host_label(style):
-    seg = SEGMENT.get(getattr(style, "fmt", "story"), "'S STORIES")
+    seg = SEGMENT.get(getattr(style, "fmt", "story"), " KNOWS")
     if getattr(style, "money", False) and style.fmt != "story":
         seg = SEGMENT["money"]
     return style.host + seg
 
 def host_pill(ctx, style, a, y=210):
-    """'GRANDPA JOE'S STORIES' name badge with a small hourglass"""
+    """'GRANDPA KNOWS' (channel name) badge with a small hourglass"""
     if a <= 0:
         return
     txt = host_label(style)
@@ -2100,6 +2102,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         LEGEND.draw(ctx, scene, t, dur, style, gt)
     elif stype in DRAMA.TYPES:
         DRAMA.draw(ctx, scene, t, dur, style, gt)
+    elif stype in HOUSE.TYPES:
+        HOUSE.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
         draw_split(ctx, scene, t, dur, style, gt)
     elif stype == "result":
@@ -2379,6 +2383,8 @@ def scene_sfx(sc, d, first, money):
         return LEGEND.sfx_events(sc, d, first)
     if sc.get("type") in DRAMA.TYPES:
         return DRAMA.sfx_events(sc, d, first)
+    if sc.get("type") in HOUSE.TYPES:
+        return HOUSE.sfx_events(sc, d, first)
     j = json.dumps(sc)
     ev = [(0.02, "boom", 0.5)] if sc.get("hook") else ([] if first else [(0.0, "swish", 0.18)])
     if sc.get("type") == "end" or sc.get("slogan"):
@@ -2415,6 +2421,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     TYPO.apply(style.font_theme, sys.modules[__name__], ALLEG, META)
     style.pulse = script.get("format") in ("allegory", "metaphor")
     scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
+    scenes = HOUSE.carry(scenes)               # HOUSE: one set for the whole video, the state grows scene by scene
     voices = []
     for i, s in enumerate(scenes):
         p = scene_audio[i] if scene_audio and i < len(scene_audio) else None
@@ -2428,12 +2435,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.fmt = fmt
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama") and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama")))
+    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house")))
     if has_end:      # mono/legend videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
@@ -2531,7 +2538,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in
