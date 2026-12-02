@@ -23,6 +23,7 @@ import allegory as ALLEG
 import ages as AGES
 import mono as MONOLOOK
 import legend as LEGEND
+import pulse as PULSE
 import sfx as SFX
 import music as MUSIC
 import zlib
@@ -1039,7 +1040,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(PULSE.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1082,6 +1083,7 @@ def validate(script):
         META.validate(script, errs)
     MONOLOOK.validate(script, errs)
     LEGEND.validate(script, errs)
+    PULSE.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
 
@@ -2096,6 +2098,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         MONOLOOK.draw(ctx, scene, t, dur, style, gt)
     elif stype in LEGEND.TYPES:
         LEGEND.draw(ctx, scene, t, dur, style, gt)
+    elif stype in PULSE.TYPES:
+        PULSE.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
         draw_split(ctx, scene, t, dur, style, gt)
     elif stype == "result":
@@ -2373,6 +2377,8 @@ def scene_sfx(sc, d, first, money):
         return MONOLOOK.sfx_events(sc, d, first)
     if sc.get("type") in LEGEND.TYPES:
         return LEGEND.sfx_events(sc, d, first)
+    if sc.get("type") in PULSE.TYPES:
+        return PULSE.sfx_events(sc, d, first)
     j = json.dumps(sc)
     ev = [(0.02, "boom", 0.5)] if sc.get("hook") else ([] if first else [(0.0, "swish", 0.18)])
     if sc.get("type") == "end" or sc.get("slogan"):
@@ -2422,18 +2428,21 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.fmt = fmt
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt not in ("story", "mono", "legend") and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono", "legend", "pulse") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    has_end = bool(script.get("end_card", fmt not in ("mono", "legend")))
+    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "pulse")))
     if has_end:      # mono/legend videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
     durs = []
+    bpm = float(script.get("bpm") or 108)
     for s, v in zip(scenes, voices):
         d = float(s.get("duration", 4))
+        if s.get("type") in PULSE.TYPES:       # PULSE: lengths in beats, so every cut lands on the music's beat
+            d = float(s.get("beats", 2)) * 60.0 / bpm
         if s.get("narration") and v is None:   # silent captions: leave time to read
             d = max(d, len(s["narration"].split()) * 0.28 + 1.1)
         if v is not None:
@@ -2442,6 +2451,8 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     starts = np.cumsum([0] + durs[:-1])
     total = float(sum(durs))
     style.frames3d = prepare_3d(scenes, durs, seed, fps)
+    style.bpm = bpm
+    style.drop_t = next((float(st) for st, sc in zip(starts, scenes) if sc.get("drop")), None)
     # audio
     # owner 2026-12-01: the music changes from video to video (own compositions, engine/music.py)
     mtheme = script.get("music") or ("nightfall" if style.pulse else None)
@@ -2449,7 +2460,8 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         music = make_music(total, style, style.rng)
     else:
         mseed = zlib.crc32(str(script.get("title") or json.dumps(script)[:400]).encode()) + seed
-        music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR)
+        music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR, bpm=bpm if script.get("bpm") else None,
+                                                 drop=style.drop_t)
         print("zene:", style.music_theme)
     mix = music.copy()
     voice_track = None
@@ -2525,7 +2537,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(PULSE.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in

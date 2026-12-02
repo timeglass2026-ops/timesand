@@ -253,7 +253,7 @@ TARGET = {"compare": 0.5, "long": 0.15, "legend": 0.15, "short": 0.2}
 
 def kind_of(v):
     f = v.get("format") or v.get("script", {}).get("format") or ""
-    if f == "summary": return "short"
+    if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f in ("compare", "allegory", "metaphor", "mono"): return "compare"
     return "long"

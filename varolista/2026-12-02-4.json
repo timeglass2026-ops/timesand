@@ -1,0 +1,339 @@
+{
+ "title": "Your phone will take 8 years",
+ "caption": "3 hours a day. Grandpa did the math once.",
+ "hashtags": [
+  "screentime",
+  "timemanagement",
+  "family",
+  "grandpa",
+  "time"
+ ],
+ "script": {
+  "title": "Your phone will take 8 years",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 112,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "hook": true,
+    "tag": "YOUR PHONE WILL TAKE",
+    "counter": {
+     "to": 8,
+     "suffix": " YEARS",
+     "instant": true
+    },
+    "text": [
+     "OF YOUR *LIFE.*"
+    ],
+    "size": 80
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Grandpa did the math *once.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "phone",
+    "tag": "SCROLLING",
+    "times": "*3 HOURS* A DAY"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "EVERY DAY",
+    "times": "x 365"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "clock",
+    "tag": "FROM 15 TO 80",
+    "times": "x 65 YEARS"
+   },
+   {
+    "type": "pulse",
+    "shot": "bill",
+    "beats": 4,
+    "bill": {
+     "value": "ONE HOUR"
+    },
+    "text": [
+     "EVERY HOUR IS A NOTE",
+     "*YOU CAN'T PRINT AGAIN.*"
+    ],
+    "size": 70
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 0,
+     "to": 71175,
+     "prefix": "",
+     "suffix": " H",
+     "dur": 1.0
+    },
+    "text": [
+     "*71,175 HOURS*"
+    ],
+    "size": 100
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 8,
+    "text": [
+     "SPENT ON",
+     "*STRANGERS' LIVES.*"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "WHAT WOULD YOU",
+     "*DO WITH THEM?*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 3,
+    "stack": {
+     "n": 5
+    },
+    "tag": "THAT IS",
+    "counter": {
+     "from": 0,
+     "to": 416,
+     "suffix": " WEEKENDS",
+     "dur": 1.0,
+     "y": 600,
+     "size": 110
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "tag": "OR",
+    "counter": {
+     "from": 0,
+     "to": 2965,
+     "suffix": " DAYS",
+     "dur": 0.8,
+     "accent": true
+    },
+    "text": [
+     "WITH THE PEOPLE YOU LOVE."
+    ],
+    "size": 64
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Put it down. *They grow up fast.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "format": "pulse",
+ "topic": "phone",
+ "duration": 19.3,
+ "timeline": [
+  {
+   "type": "pulse",
+   "set": "number",
+   "dur": 1.61,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 1.61
+  },
+  {
+   "type": "pulse",
+   "set": "grandpa",
+   "dur": 1.61,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 1.61,
+   "end": 3.22
+  },
+  {
+   "type": "pulse",
+   "set": "icon",
+   "dur": 1.07,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 3.22,
+   "end": 4.29
+  },
+  {
+   "type": "pulse",
+   "set": "icon",
+   "dur": 1.07,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 4.29,
+   "end": 5.36
+  },
+  {
+   "type": "pulse",
+   "set": "icon",
+   "dur": 1.07,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 5.36,
+   "end": 6.43
+  },
+  {
+   "type": "pulse",
+   "set": "bill",
+   "dur": 2.14,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 6.43,
+   "end": 8.57
+  },
+  {
+   "type": "pulse",
+   "set": "machine",
+   "dur": 1.07,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "era": "",
+   "i": 6,
+   "start": 8.57,
+   "end": 9.64
+  },
+  {
+   "type": "pulse",
+   "set": "rain",
+   "dur": 1.07,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 9.64,
+   "end": 10.71
+  },
+  {
+   "type": "pulse",
+   "set": "head",
+   "dur": 1.07,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 10.71,
+   "end": 11.78
+  },
+  {
+   "type": "pulse",
+   "set": "stack",
+   "dur": 1.61,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 11.78,
+   "end": 13.39
+  },
+  {
+   "type": "pulse",
+   "set": "number",
+   "dur": 1.61,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 13.39,
+   "end": 15.0
+  },
+  {
+   "type": "pulse",
+   "set": "grandpa",
+   "dur": 2.14,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 15.0,
+   "end": 17.14
+  },
+  {
+   "type": "pulse",
+   "set": "grandpa",
+   "dur": 2.14,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 17.14,
+   "end": 19.28
+  }
+ ],
+ "key": "2026-12-02-4",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-02T12:30:00",
+ "note": "PULSE minta (idő téma): 3 óra/nap x 365 x 65 év (15-80) = 71,175 óra = 2,965 nap = 8,1 év = 416 hétvége (8 x 52).",
+ "last_feedback": null,
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/bf2fa5414d5c1c2dd8ed909da1033381aa89f4ba/minta-videok/2026-12-02-4-v1.mp4",
+ "video_sha": "97fd149295075e73be6d9fd158948e829e71ded6",
+ "updated": "2026-12-02T12:30:00"
+}

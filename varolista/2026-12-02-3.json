@@ -1,0 +1,371 @@
+{
+ "title": "The most expensive coffee in the world",
+ "caption": "Grandpa skipped one coffee a day. Time did the rest.",
+ "hashtags": [
+  "moneytips",
+  "investing",
+  "compoundinterest",
+  "grandpawisdom",
+  "savingmoney"
+ ],
+ "script": {
+  "title": "The most expensive coffee in the world",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 108,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "hook": true,
+    "tag": "THE REAL PRICE OF",
+    "counter": {
+     "to": 576790,
+     "prefix": "$",
+     "instant": true
+    },
+    "text": [
+     "ONE *$5 COFFEE* A DAY"
+    ],
+    "size": 70
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Grandpa skipped it. *For 45 years.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "cup",
+    "tag": "ONE COFFEE",
+    "times": "*$5* A DAY"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "EVERY DAY",
+    "times": "x 365"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "clock",
+    "tag": "FROM 20 TO 65",
+    "times": "x 45 YEARS"
+   },
+   {
+    "type": "pulse",
+    "shot": "bill",
+    "beats": 4,
+    "text": [
+     "HE PUT IN *$82,125*",
+     "THEN TIME DID THE WORK."
+    ],
+    "size": 70
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 82125,
+     "to": 190000,
+     "prefix": "$",
+     "dur": 1.0
+    },
+    "text": [
+     "*TIME*"
+    ],
+    "size": 120
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "text": [
+     "IT GREW",
+     "*WHILE HE SLEPT.*"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "HE THOUGHT IN",
+     "*YEARS, NOT DAYS.*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "chart",
+    "beats": 3,
+    "chart": {
+     "y": 1300,
+     "h": 560,
+     "dur": 1.4,
+     "at": 0.0,
+     "prefix": "$",
+     "lines": [
+      {
+       "label": "$5 A DAY",
+       "to": 576790,
+       "curve": "compound",
+       "hero": true
+      },
+      {
+       "label": "DRANK IT",
+       "to": 0,
+       "curve": "flat"
+      }
+     ],
+     "x_labels": [
+      "20",
+      "45",
+      "65"
+     ]
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 5
+    },
+    "counter": {
+     "from": 300000,
+     "to": 576790,
+     "prefix": "$",
+     "dur": 0.9,
+     "y": 600
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "tag": "ONE COFFEE A DAY",
+    "counter": {
+     "from": 0,
+     "to": 576790,
+     "prefix": "$",
+     "dur": 0.8,
+     "accent": true
+    },
+    "note": "EXAMPLE: 7% A YEAR FOR 45 YEARS. NOT PROMISED. NOT ADVICE."
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Small every day *beats big someday.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "format": "pulse",
+ "topic": "money",
+ "duration": 21.1,
+ "timeline": [
+  {
+   "type": "pulse",
+   "set": "number",
+   "dur": 1.67,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 1.67
+  },
+  {
+   "type": "pulse",
+   "set": "grandpa",
+   "dur": 1.67,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 1.67,
+   "end": 3.34
+  },
+  {
+   "type": "pulse",
+   "set": "icon",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 3.34,
+   "end": 4.45
+  },
+  {
+   "type": "pulse",
+   "set": "icon",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 4.45,
+   "end": 5.56
+  },
+  {
+   "type": "pulse",
+   "set": "icon",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 5.56,
+   "end": 6.67
+  },
+  {
+   "type": "pulse",
+   "set": "bill",
+   "dur": 2.22,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 6.67,
+   "end": 8.89
+  },
+  {
+   "type": "pulse",
+   "set": "machine",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "era": "",
+   "i": 6,
+   "start": 8.89,
+   "end": 10.0
+  },
+  {
+   "type": "pulse",
+   "set": "rain",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 10.0,
+   "end": 11.11
+  },
+  {
+   "type": "pulse",
+   "set": "head",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 11.11,
+   "end": 12.22
+  },
+  {
+   "type": "pulse",
+   "set": "chart",
+   "dur": 1.67,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 12.22,
+   "end": 13.89
+  },
+  {
+   "type": "pulse",
+   "set": "stack",
+   "dur": 1.11,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 13.89,
+   "end": 15.0
+  },
+  {
+   "type": "pulse",
+   "set": "number",
+   "dur": 1.67,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 15.0,
+   "end": 16.67
+  },
+  {
+   "type": "pulse",
+   "set": "grandpa",
+   "dur": 2.22,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 16.67,
+   "end": 18.89
+  },
+  {
+   "type": "pulse",
+   "set": "grandpa",
+   "dur": 2.22,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 13,
+   "start": 18.89,
+   "end": 21.11
+  }
+ ],
+ "key": "2026-12-02-3",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-02T12:30:00",
+ "note": "PULSE minta (új formátum a feltöltött videó alapján): ütemre vágott fekete-fehér montázs, saját 'vault' zene. Számolás: $5/nap = $152/hó, 45 év, évi 7% havi kamatos kamattal = $576,790; befizetve $82,125.",
+ "last_feedback": null,
+ "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/bf2fa5414d5c1c2dd8ed909da1033381aa89f4ba/minta-videok/2026-12-02-3-v1.mp4",
+ "video_sha": "d2d92b3a6735a1e875de864e11c5e193bf3147ff",
+ "updated": "2026-12-02T12:30:00"
+}

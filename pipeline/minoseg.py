@@ -306,6 +306,32 @@ def legend_problems(v):
     return out
 
 
+def pulse_problems(v):
+    """PULSE format (owner 2026-12-02): no narrator, a beat-cut black & white montage on our own "vault" track."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "pulse" for x in sc): out.append('pulse: every scene is {"type": "pulse"}')
+    if not 11 <= len(sc) <= 18: out.append(f"pulse: {len(sc)} scenes (want 11-18 shots)")
+    if s.get("music") != "vault": out.append('pulse: script "music": "vault" (the beat the cuts follow)')
+    if not 100 <= float(s.get("bpm", 0) or 0) <= 116: out.append("pulse: bpm 100-116 (pick a new one per video)")
+    if sc and not sc[0].get("hook"): out.append("pulse: scene 1 is the hook (the big surprising number first)")
+    if sc and not sc[0].get("counter"): out.append("pulse: the hook shows a big number (counter)")
+    if not any(x.get("shot") == "grandpa" for x in sc[1:3]): out.append("pulse: Grandpa (shot grandpa) in scene 2 or 3")
+    if sc and not (sc[-1].get("shot") == "grandpa" and sc[-1].get("slogan")): out.append("pulse: the last scene is Grandpa + slogan")
+    drops = [i for i, x in enumerate(sc) if x.get("drop")]
+    if len(drops) != 1: out.append("pulse: exactly one drop scene")
+    else:
+        before = sum(float(x.get("beats", 2)) for x in sc[:drops[0]])
+        if before not in (12, 16): out.append(f"pulse: {before:g} beats before the drop (want 12 or 16)")
+    if len({x.get("shot") for x in sc}) < 6: out.append("pulse: at least 6 different shots (variety on every beat)")
+    total = sum(float(x.get("beats", 2)) for x in sc) * 60 / float(s.get("bpm", 108) or 108)
+    if not 15 <= total <= 32: out.append(f"pulse: {total:.0f} s (want 15-32)")
+    money = '"prefix": "$"' in __import__("json").dumps(s)
+    if money and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
+        out.append('pulse: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    if len(v.get("title", "")) > 60: out.append("title max 60 characters")
+    return out
+
+
 def problems(v):
     out = []
     s = v.get("script", {})
@@ -316,6 +342,8 @@ def problems(v):
         return mono_problems(v)
     if s.get("format") == "legend" or v.get("format") == "legend":
         return legend_problems(v)
+    if s.get("format") == "pulse" or v.get("format") == "pulse":
+        return pulse_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

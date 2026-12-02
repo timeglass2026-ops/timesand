@@ -241,6 +241,11 @@ Light follows emotion: happy moments (together, playing, showing up) in the brig
 Themes: back then (quality time with family and friends) vs. today (phones, work, empty time), and how a little planning gives the time back.
 Warm, simple so everyone understands, never preachy, never selling.
 
+**PULSE videos = BEAT-CUT MONTAGE (owner 2026-12-02: "make this kind of video too, with this music, in our graphics", from a black-and-white "money edit" short).** No narrator. Every picture cuts ON THE BEAT of our own `vault` track (dark trap: quiet bell intro, riser, hard 808 drop; composed in engine/music.py, never a real song). About 1 in 8 new items; it counts as "short" in the mix. Rotate topics: half time (phone hours, weekends left, visits left), half money (small daily habit -> invested over decades).
+- Shape (11-18 scenes, every scene `{"type": "pulse", "shot": ..., "beats": n}`, script `"format": "pulse", "music": "vault", "bpm": 100-116` (new bpm each time), item `"format": "pulse"`): 1 hook = big number (`counter` with `"instant": true`) + `tag` + short `text` -> 2 `grandpa` (child with phone) says one line -> the sum built step by step (`icon` + `times`) -> `bill` (our banknote of time) with the turn line, 12 or 16 beats in total before the drop -> `"drop": true` on the next scene -> 1-3 beat shots: `machine`, `rain`, `head`, `chart`, `stack`, `number` (gold result) -> `grandpa` with `"down": true` and the lesson in `say` -> last: `grandpa` + `slogan`.
+- Text: max 2 short lines per shot, readable in one beat; money examples need the 7% / NOT PROMISED note. Never copy the reference's pictures or its sum; our numbers must be correct (write the calculation in the item "note").
+- Models: `forgatokonyvek/minta/pulse-five-dollars.json` (money), `forgatokonyvek/minta/pulse-eight-years.json` (time). Field list: engine/pulse.py docstring.
+
 ## 2b. Viewer panel review (before you keep a story)
 Imagine a panel of 100 viewers scrolling Shorts/Reels/TikTok: 30 parents aged 25-45, 20 busy office workers,
 15 grandparents, 15 teens and students, 10 people who don't speak English well, 10 people who hate preachy videos.

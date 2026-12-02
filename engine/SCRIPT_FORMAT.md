@@ -200,3 +200,15 @@ rocking chair (`{"who": "grandpa_chair"}`) with the grandchild on the floor (`{"
 legend.PROPS), `year` (calendar card with rolling year), `name` (name plate with turning rings), `stamp` (slams in),
 `route` (map pins with dashed travel line), `stack` (pile of papers with a height mark) + all mono `counters`,
 `cards`, `fx`, `place`. Fields in the legend.py docstring. Model: forgatokonyvek/minta/legend-ronald-read.json.
+
+
+## PULSE: beat-cut montage (owner 2026-12-02)
+`"format": "pulse", "music": "vault", "bpm": 108`: every scene `{"type": "pulse", "shot": ..., "beats": n}` is drawn by
+engine/pulse.py; its length is `beats * 60 / bpm`, so each cut lands on a beat of our own "vault" track (music.vault:
+quiet bell + pad intro, riser, hard drop with 808 glides on the scene marked `"drop": true`, which must start on a
+bar = 12 or 16 beats in). Black & white film look (grain, flicker, vignette), gold accent only for *words*. Before the
+drop the camera pushes slowly; after it every beat punches the picture and every cut flashes. No host/end card:
+Grandpa (`"shot": "grandpa"`, rocking chair + grandchild, `phone`/`down`, `say`, `slogan`) opens and closes the video.
+Shots: number, grandpa, icon (+ `times`), machine (money counter, `counter` in its display), head (X-ray head full of
+coins and clocks), rain (falling notes of time), stack, chart (mono chart), bill (close-up of our banknote of time), slam.
+Models: forgatokonyvek/minta/pulse-five-dollars.json, pulse-eight-years.json.

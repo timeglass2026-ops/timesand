@@ -1,0 +1,178 @@
+{
+ "title": "The most expensive coffee in the world",
+ "format": "pulse",
+ "music": "vault",
+ "bpm": 108,
+ "slogan_fixed": true,
+ "scenes": [
+  {
+   "type": "pulse",
+   "shot": "number",
+   "beats": 3,
+   "hook": true,
+   "tag": "THE REAL PRICE OF",
+   "counter": {
+    "to": 576790,
+    "prefix": "$",
+    "instant": true
+   },
+   "text": [
+    "ONE *$5 COFFEE* A DAY"
+   ],
+   "size": 70
+  },
+  {
+   "type": "pulse",
+   "shot": "grandpa",
+   "beats": 3,
+   "phone": true,
+   "say": "Grandpa skipped it. *For 45 years.*"
+  },
+  {
+   "type": "pulse",
+   "shot": "icon",
+   "beats": 2,
+   "icon": "cup",
+   "tag": "ONE COFFEE",
+   "times": "*$5* A DAY"
+  },
+  {
+   "type": "pulse",
+   "shot": "icon",
+   "beats": 2,
+   "icon": "calendar",
+   "tag": "EVERY DAY",
+   "times": "x 365"
+  },
+  {
+   "type": "pulse",
+   "shot": "icon",
+   "beats": 2,
+   "icon": "clock",
+   "tag": "FROM 20 TO 65",
+   "times": "x 45 YEARS"
+  },
+  {
+   "type": "pulse",
+   "shot": "bill",
+   "beats": 4,
+   "text": [
+    "HE PUT IN *$82,125*",
+    "THEN TIME DID THE WORK."
+   ],
+   "size": 70
+  },
+  {
+   "type": "pulse",
+   "shot": "machine",
+   "beats": 2,
+   "drop": true,
+   "counter": {
+    "from": 82125,
+    "to": 190000,
+    "prefix": "$",
+    "dur": 1.0
+   },
+   "text": [
+    "*TIME*"
+   ],
+   "size": 120
+  },
+  {
+   "type": "pulse",
+   "shot": "rain",
+   "beats": 2,
+   "text": [
+    "IT GREW",
+    "*WHILE HE SLEPT.*"
+   ]
+  },
+  {
+   "type": "pulse",
+   "shot": "head",
+   "beats": 2,
+   "text": [
+    "HE THOUGHT IN",
+    "*YEARS, NOT DAYS.*"
+   ],
+   "size": 96
+  },
+  {
+   "type": "pulse",
+   "shot": "chart",
+   "beats": 3,
+   "chart": {
+    "y": 1300,
+    "h": 560,
+    "dur": 1.4,
+    "at": 0.0,
+    "prefix": "$",
+    "lines": [
+     {
+      "label": "$5 A DAY",
+      "to": 576790,
+      "curve": "compound",
+      "hero": true
+     },
+     {
+      "label": "DRANK IT",
+      "to": 0,
+      "curve": "flat"
+     }
+    ],
+    "x_labels": [
+     "20",
+     "45",
+     "65"
+    ]
+   }
+  },
+  {
+   "type": "pulse",
+   "shot": "stack",
+   "beats": 2,
+   "stack": {
+    "n": 5
+   },
+   "counter": {
+    "from": 300000,
+    "to": 576790,
+    "prefix": "$",
+    "dur": 0.9,
+    "y": 600
+   }
+  },
+  {
+   "type": "pulse",
+   "shot": "number",
+   "beats": 3,
+   "tag": "ONE COFFEE A DAY",
+   "counter": {
+    "from": 0,
+    "to": 576790,
+    "prefix": "$",
+    "dur": 0.8,
+    "accent": true
+   },
+   "note": "EXAMPLE: 7% A YEAR FOR 45 YEARS. NOT PROMISED. NOT ADVICE."
+  },
+  {
+   "type": "pulse",
+   "shot": "grandpa",
+   "beats": 4,
+   "down": true,
+   "say": "Small every day *beats big someday.*"
+  },
+  {
+   "type": "pulse",
+   "shot": "grandpa",
+   "beats": 4,
+   "down": true,
+   "phone": false,
+   "slogan": [
+    "YOU ONLY HAVE ONE LIFE.",
+    "*DON'T MISS IT.*"
+   ]
+  }
+ ]
+}
