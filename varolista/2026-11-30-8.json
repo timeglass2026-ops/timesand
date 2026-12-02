@@ -44,12 +44,12 @@
     "lines": [
      {
       "text": "HE PUT IN LESS.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*HE STILL WON.*",
-      "at": 0.0,
+      "at": 0,
       "size": 74
      }
     ],
@@ -58,7 +58,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Eli wants to wait until thirty. Grandpa tells about back then."
    },
@@ -278,7 +278,7 @@
    {
     "type": "tell",
     "part": "end",
-    "duration": 5.0,
+    "duration": 5,
     "phone_down": true,
     "narration": "Eli understood: plan it early, and time does the work.",
     "calc": {
@@ -341,7 +341,7 @@
    "era": "then",
    "i": 3,
    "start": 9.67,
-   "end": 14.0
+   "end": 14
   },
   {
    "type": "cine",
@@ -352,7 +352,7 @@
    "turn": false,
    "era": "then",
    "i": 4,
-   "start": 14.0,
+   "start": 14,
    "end": 16.5
   },
   {
@@ -430,7 +430,7 @@
   {
    "type": "tell",
    "set": "",
-   "dur": 5.0,
+   "dur": 5,
    "words": 10,
    "hook": false,
    "turn": false,
@@ -454,11 +454,11 @@
  ],
  "key": "2026-11-30-8",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-30T12:58:26",
  "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
  "video_sha": "fde95dd2cfd9a9f2663ce35fae70532fe9be751d",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-8-v1.mp4",
  "duration": 47.5,
- "updated": "2026-11-30T12:58:26"
+ "updated": "2026-12-02T17:25:52"
 }
