@@ -249,8 +249,8 @@ KINDS = ("long", "short", "compare", "legend", "drama")      # owner 2026-11-29:
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
-# owner 2026-12-02: "these are good, many of these, each a very well-known story and person, very exciting"
-TARGET = {"compare": 0.45, "long": 0.05, "legend": 0.1, "drama": 0.25, "short": 0.15}
+# owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
+TARGET = {"compare": 0.2, "long": 0.05, "legend": 0.35, "drama": 0.25, "short": 0.15}
 
 
 def kind_of(v):
