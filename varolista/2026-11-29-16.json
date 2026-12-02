@@ -17,7 +17,7 @@
    {
     "type": "cine",
     "set": "living_evening",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -37,12 +37,12 @@
     "lines": [
      {
       "text": "JUST ONE HOUR",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*A DAY.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -52,7 +52,7 @@
     "type": "cine",
     "set": "bedroom_dawn",
     "era": "today",
-    "duration": 3.0,
+    "duration": 3,
     "cam": "auto",
     "actors": [
      {
@@ -65,7 +65,7 @@
     "lines": [
      {
       "text": "365 HOURS",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
@@ -80,7 +80,7 @@
     "type": "cine",
     "set": "park_day",
     "era": "then",
-    "duration": 3.0,
+    "duration": 3,
     "cam": "auto",
     "actors": [
      {
@@ -99,7 +99,7 @@
     "lines": [
      {
       "text": "THAT'S 15 FULL DAYS",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
@@ -116,7 +116,7 @@
    },
    {
     "type": "result",
-    "duration": 4.0,
+    "duration": 4,
     "title": "EVERY SINGLE YEAR",
     "rows": [
      [
@@ -160,18 +160,18 @@
  },
  "key": "2026-11-29-16",
  "version": 4,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-29T17:09:04",
  "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
  "video_sha": "ec3ba2fb24c4fa56be927583a1ce7758a4a50feb",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-16-v4.mp4",
  "duration": 14.8,
- "updated": "2026-11-30T10:30:55",
+ "updated": "2026-12-02T17:25:32",
  "timeline": [
   {
    "i": 0,
-   "start": 0.0,
-   "end": 2.0,
+   "start": 0,
+   "end": 2,
    "type": "cine",
    "set": "living_evening",
    "words": 0,
@@ -181,8 +181,8 @@
   },
   {
    "i": 1,
-   "start": 2.0,
-   "end": 5.0,
+   "start": 2,
+   "end": 5,
    "type": "cine",
    "set": "bedroom_dawn",
    "words": 0,
@@ -192,8 +192,8 @@
   },
   {
    "i": 2,
-   "start": 5.0,
-   "end": 8.0,
+   "start": 5,
+   "end": 8,
    "type": "cine",
    "set": "park_day",
    "words": 0,
@@ -203,8 +203,8 @@
   },
   {
    "i": 3,
-   "start": 8.0,
-   "end": 12.0,
+   "start": 8,
+   "end": 12,
    "type": "result",
    "set": "",
    "words": 0,
@@ -214,7 +214,7 @@
   },
   {
    "i": 4,
-   "start": 12.0,
+   "start": 12,
    "end": 14.8,
    "type": "host",
    "set": "",
