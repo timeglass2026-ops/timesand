@@ -335,6 +335,31 @@ def legend_problems(v):
     return out
 
 
+def house_problems(v):
+    """HOUSE format (owner 2026-12-02, @moneyinmono study): one set, two cut-open houses, the years tick, the
+    difference piles up in plain sight, the lead flips, Grandpa comments from his rocking chair."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "house" for x in sc): out.append('house: every scene is {"type": "house"}')
+    if not 7 <= len(sc) <= 14: out.append(f"house: {len(sc)} scenes (want 7-14)")
+    total = sum(float(x.get("duration", 4)) for x in sc)
+    if not 30 <= total <= 60: out.append(f"house: {total:.0f} s (want 30-60)")
+    if sc and not (sc[0].get("hook") and sc[0].get("title") and sc[0].get("labels")): out.append("house: scene 1 = hook with title + labels")
+    if sc and not any((sc[0].get(k) or {}).get("num", {}).get("to") for k in ("left", "right")): out.append("house: the hook shows a number (num) on frame 0")
+    years = [x["year"] for x in sc if x.get("year") is not None]
+    if len(set(years)) < 4: out.append("house: the year counter must move (4+ different years)")
+    leads = [x.get("lead", "") for x in sc]
+    if not any(a and b and a != b for a, b in zip(leads, leads[1:])) and not ("" in leads[:3] and any(leads[3:])):
+        out.append("house: the lead must change (or appear) halfway, it is a race not a reveal")
+    if sum(1 for x in sc if x.get("say")) < len(sc) - 1: out.append("house: Grandpa says something in (almost) every scene")
+    if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("house: last scene = punch (white line + *gold line*) + slogan")
+    changes = sum(1 for x in sc for k in ("left", "right") if set(x.get(k) or {}) & {"jar", "pile", "tree", "debt", "boxes", "frames", "roof", "kid", "fx"})
+    if changes < len(sc): out.append("house: something must visibly change in the houses in nearly every scene")
+    money = '"prefix": "$"' in __import__("json").dumps(s)
+    if money and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
+        out.append('house: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    return out
+
+
 def drama_problems(v):
     """DRAMA format (owner 2026-12-01, from a reference short): a silent mini-drama in speech bubbles that is
     Grandpa's own memory. Rocking chair opens and closes it; young Grandpa (flat cap) acts in the flashback; time chips
@@ -380,6 +405,8 @@ def problems(v):
         return legend_problems(v)
     if s.get("format") == "drama" or v.get("format") == "drama":
         return drama_problems(v)
+    if s.get("format") == "house" or v.get("format") == "house":
+        return house_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":
