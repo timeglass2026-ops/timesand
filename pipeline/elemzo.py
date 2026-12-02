@@ -23,7 +23,7 @@ OUT = ROOT / "elemzes"
 QUEUE = ROOT / "varolista"
 MIN_VIEWS = 300
 EXPLORE = 0.10
-KINDS = ("long", "short", "compare", "ages", "legend")
+KINDS = ("long", "short", "compare", "ages", "legend", "drama")
 TYPE_HU = {"hook": "nyitókép", "tell": "Grandpa mesél", "cine": "történetjelenet", "split": "összehasonlítás",
            "result": "eredménykártya", "host": "Grandpa zárókép", "end": "zárókártya", "ages": "évek-jelenet",
            "race": "verseny", "define": "meghatározás", "big": "nagy szám", "goal": "cél", "text": "szöveges kép"}
@@ -47,6 +47,7 @@ def kind(it):
     f = it.get("script", {}).get("format") or it.get("format") or ""
     if f == "ages": return "ages"
     if f == "legend": return "legend"
+    if f == "drama": return "drama"
     if f == "summary": return "short"
     if f in ("compare", "allegory", "metaphor") or any(x.get("type") == "split" for x in it.get("script", {}).get("scenes", [])):
         return "compare"
@@ -183,7 +184,7 @@ def aggregate(recs, field):
 def rules(recs):
     ok = [r for r in recs if r["views"] >= MIN_VIEWS and (r.get("curve") or r.get("avg_pct") is not None)]
     out = dict(updated=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M UTC"), based_on=len(ok), min_views=MIN_VIEWS,
-               kind_weights={"long": 0.15, "short": 0.15, "compare": 0.25, "ages": 0.10, "legend": 0.35}, max_seconds={},
+               kind_weights={"long": 0.15, "short": 0.12, "compare": 0.2, "ages": 0.05, "legend": 0.35, "drama": 0.13}, max_seconds={},
                cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[])
     if len(ok) < 3:
         out["notes"].append(f"Még kevés adat: {len(ok)} videó érte el a {MIN_VIEWS} megtekintést. Addig az alap arányok maradnak.")
