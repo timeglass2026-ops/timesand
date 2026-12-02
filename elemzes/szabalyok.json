@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-02 10:13 UTC",
+ "updated": "2026-12-02 16:53 UTC",
  "based_on": 0,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.3,
-  "short": 0.2,
-  "compare": 0.25,
-  "ages": 0.1,
-  "legend": 0.15
+  "long": 0.15,
+  "short": 0.12,
+  "compare": 0.2,
+  "ages": 0.05,
+  "legend": 0.35,
+  "drama": 0.13
  },
  "max_seconds": {},
  "cut_scene_types": [],
