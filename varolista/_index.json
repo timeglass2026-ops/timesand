@@ -1,6 +1,6 @@
 {
  "stock": 26,
- "checked": "2026-12-02T17:24:22",
+ "checked": "2026-12-02T17:25:12",
  "platforms": [
   "youtube"
  ],
@@ -416,7 +416,7 @@
   },
   {
    "key": "2026-11-30-12",
-   "status": "pending",
+   "status": "approved",
    "title": "One hour of overtime. Every day.",
    "caption": "One extra hour at the office, every day. It feels small. Over a year it is 250 hours away from home.",
    "hashtags": [
@@ -429,9 +429,10 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v2.mp4",
    "video_sha": "73dafa549eb56653e363161f357835ffee29ea15",
+   "when": "2026-12-04T19:30:00",
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-12-02T06:25:13",
+   "updated": "2026-12-02T17:25:12",
    "duration": 24.8
   },
   {
@@ -560,7 +561,7 @@
   },
   {
    "key": "2026-11-30-6",
-   "status": "pending",
+   "status": "rejected",
    "title": "The last time he carried you, nobody knew",
    "caption": "One day your dad put you down and never picked you up again. Nobody told either of you.",
    "hashtags": [
@@ -575,7 +576,7 @@
    "video_sha": "8ca4e24bc5156c664bbea98fdb1f43b19c0f5225",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-30T12:58:26",
-   "updated": "2026-12-02T06:24:59",
+   "updated": "2026-12-02T17:24:44",
    "duration": 48.3
   },
   {
@@ -721,7 +722,7 @@
   },
   {
    "key": "2026-12-01-5",
-   "status": "pending",
+   "status": "approved",
    "title": "What if your kid says \"later\" back?",
    "caption": "Grandpa said \"later\" to his son for years. Then one Sunday, his son said it back. What Grandpa did next changed everything.",
    "hashtags": [
@@ -734,10 +735,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-5-v1.mp4",
    "video_sha": "8f015cf709b6d563a736ae16de93e25ba4362056",
+   "when": "2026-12-05T12:30:00",
    "last_feedback": null,
    "note": "Új formátum: MINI-DRÁMA, 2. változat (a tulajdonos szerint az első nem volt elég érdekes): erősebb nyitás, gyors vágás, nagyobb figurák, \"later\" számláló, csavar.",
    "created": "2026-12-01T13:30:00",
-   "updated": "2026-12-02T06:27:04",
+   "updated": "2026-12-02T17:25:12",
    "duration": 43.5
   },
   {
@@ -844,7 +846,7 @@
   },
   {
    "key": "2026-12-02-3",
-   "status": "pending",
+   "status": "rejected",
    "title": "The most expensive coffee in the world",
    "caption": "Grandpa skipped one coffee a day. Time did the rest.",
    "hashtags": [
@@ -860,7 +862,7 @@
    "last_feedback": null,
    "note": "PULSE minta (új formátum a feltöltött videó alapján): ütemre vágott fekete-fehér montázs, saját 'vault' zene. Számolás: $5/nap = $152/hó, 45 év, évi 7% havi kamatos kamattal = $576,790; befizetve $82,125.",
    "created": "2026-12-02T12:30:00",
-   "updated": "2026-12-02T12:30:00",
+   "updated": "2026-12-02T17:24:47",
    "duration": 21.1
   },
   {
@@ -878,11 +880,11 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/bf2fa5414d5c1c2dd8ed909da1033381aa89f4ba/minta-videok/2026-12-02-4-v1.mp4",
    "video_sha": "97fd149295075e73be6d9fd158948e829e71ded6",
-   "when": "2026-12-04T19:30:00",
+   "when": "2026-12-05T19:30:00",
    "last_feedback": null,
    "note": "PULSE minta (idő téma): 3 óra/nap x 365 x 65 év (15-80) = 71,175 óra = 2,965 nap = 8,1 év = 416 hétvége (8 x 52).",
    "created": "2026-12-02T12:30:00",
-   "updated": "2026-12-02T17:24:22",
+   "updated": "2026-12-02T17:25:12",
    "duration": 19.3
   }
  ]
