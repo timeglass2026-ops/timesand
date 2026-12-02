@@ -483,7 +483,7 @@
  ],
  "key": "2026-12-01-3",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-01T18:30:00",
  "note": "A v1 videót véletlenül felülírta egy másik videó (kulcsütközés 12-01-én). Az új változat ugyanebből a forgatókönyvből készül.",
  "last_feedback": null,
