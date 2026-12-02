@@ -1,0 +1,542 @@
+"""HOUSE format (owner 2026-12-02, from the @moneyinmono study): ONE set for the whole video, two houses cut open side
+by side, two people with the same pay living through the years. Nothing is explained with words in the picture: the
+viewer WATCHES the difference pile up (jar of coins, boxes of new things, a debt balloon, photos on the wall, a money
+tree, a golden roof). A year counter keeps ticking, each house has its own running number, the lead flips halfway.
+Grandpa sits in his rocking chair under the houses with the grandchild and comments in short bubbles; the last scene
+lands a two-line punch (white line + gold line) and the slogan. Our own drawings, our own music, MONO type system.
+
+Scene {"type": "house", "duration": 4,
+  "hook": true, "title": ["SAME PAY.", "*ONE NEW PHONE A YEAR.*"],   headline on top (*word* = gold), hook scene only
+  "labels": ["UPGRADES", "KEEPS IT"],                                 caps labels under the houses (carried forward)
+  "lead": "left"|"right"|"",                                          that house's label + number turn gold
+  "year": 3, "year_label": "YEAR",                                    counter rolls from the previous scene's value
+  "focus": "left"|"right"|"",                                         camera leans into one house (smooth)
+  "left":  {side state}, "right": {side state},
+  "say": "Watch his jar, kiddo.", "say_at": 0.4,                      Grandpa's bubble (max 60 chars)
+  "child": "phone"|"sit", "punch": ["...", "*...*"], "slogan": [...], "note": "EXAMPLE: 7% A YEAR. NOT PROMISED."}
+
+Side state (numbers and counts carry over to the next scene and animate from the old value to the new one):
+  jar 0..1 coins in the glass jar | pile 0..1 coins spilling on the floor | tree 0..1 money tree growing (gold leaves)
+  debt 0..3 red DEBT balloon size | boxes 0..6 boxes of bought things | frames 0..6 photos on the wall
+  light 0..1 warm lamp | tv true/false blue screen glow | roof "gold"|"" | kid true/false a child in the house
+  num {"to": 7000, "prefix": "$", "label": "IN THE JAR"} running number above the roof
+  not carried: act (idle cheer slump walk phone point run jump wave work dance), x 0..1 position, walk_to 0..1,
+               kid_act, fx "payday"|"spend"|"storm"|"hearts"
+"""
+import copy
+import math
+import cairo
+import mono as M
+import legend as L
+
+W, H = M.W, M.H
+TYPES = ("house",)
+HF = 1130                          # house floor
+WALL = 330                         # wall height
+HW = 450                           # house width
+CENTERS = {"left": 285, "right": 795}
+GF = 1640                          # Grandpa's floor
+RED = (0.93, 0.30, 0.27)
+BLUE = (0.55, 0.78, 1.0)
+WARM = (1.0, 0.80, 0.45)
+CARRY = ("jar", "pile", "tree", "debt", "boxes", "frames", "light", "tv", "roof", "kid", "num")
+DEFAULT = dict(jar=0.0, pile=0.0, tree=0.0, debt=0.0, boxes=0, frames=0, light=0.8, tv=False, roof="", kid=False,
+               num=None)
+ACTS = M.ACTS + ("dance", "talk")
+FXS = ("payday", "spend", "storm", "hearts")
+ease, ease_out, clamp, back = M.ease, M.ease_out, M.clamp, M.back
+
+
+# ---------------------------------------------------------------- state carried across scenes
+def carry(scenes):
+    """Fill each house scene with the full state of both houses before (_prev) and after (_cur) it."""
+    st = {"left": dict(DEFAULT), "right": dict(DEFAULT)}
+    year, labels, focus = None, ["", ""], ""
+    out = []
+    for s in scenes:
+        if s.get("type") not in TYPES:
+            out.append(s); continue
+        s = copy.deepcopy(s)
+        for side in ("left", "right"):
+            s["_prev_" + side] = dict(st[side])
+            for k, v in (s.get(side) or {}).items():
+                if k in CARRY:
+                    st[side][k] = v
+            s["_cur_" + side] = dict(st[side])
+        s["_prev_year"] = year if year is not None else s.get("year")
+        if s.get("year") is not None:
+            year = s["year"]
+        s["_year"] = year
+        labels = s.get("labels", labels); s["_labels"] = labels
+        s["_prev_focus"] = focus; focus = s.get("focus", focus if s.get("hold_focus") else ""); s["_focus"] = focus
+        out.append(s)
+    return out
+
+
+def _mix(a, b, p):
+    return a + (b - a) * p
+
+
+def _num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+# ---------------------------------------------------------------- house parts (white line art)
+def _ln(ctx, fn, a, lw=3.0, col=(0.86, 0.86, 0.9)):
+    M.glow_stroke(ctx, fn, a, lw, col)
+
+
+def house_shell(ctx, x0, a, roof_gold, light, tv, gt):
+    x1 = x0 + HW; top = HF - WALL
+    # warm interior wash (lamp) or cold dark
+    g = cairo.RadialGradient(x0 + HW / 2, top + 40, 10, x0 + HW / 2, HF, WALL * 1.3)
+    g.add_color_stop_rgba(0, WARM[0], WARM[1], WARM[2], 0.20 * light * a)
+    g.add_color_stop_rgba(1, WARM[0], WARM[1], WARM[2], 0.03 * light * a)
+    ctx.save(); ctx.rectangle(x0, top, HW, WALL); ctx.set_source_rgba(0.07, 0.07, 0.08, 0.92 * a); ctx.fill_preserve()
+    ctx.set_source(g); ctx.fill(); ctx.restore()
+    if tv > 0.01:                                         # cold screen light flickers over the room
+        fl = 0.75 + 0.25 * math.sin(gt * 9.0) * math.sin(gt * 3.3)
+        g = cairo.RadialGradient(x0 + 330, top + 120, 5, x0 + 330, top + 120, 260)
+        g.add_color_stop_rgba(0, BLUE[0], BLUE[1], BLUE[2], 0.22 * tv * fl * a); g.add_color_stop_rgba(1, BLUE[0], BLUE[1], BLUE[2], 0)
+        ctx.save(); ctx.rectangle(x0, top, HW, WALL); ctx.clip(); ctx.set_source(g); ctx.paint(); ctx.restore()
+    # wall planks (soft vertical lines)
+    ctx.save(); ctx.set_source_rgba(1, 1, 1, 0.035 * a); ctx.set_line_width(1.5)
+    for i in range(1, 9):
+        ctx.move_to(x0 + i * HW / 9, top + 6); ctx.line_to(x0 + i * HW / 9, HF - 4)
+    ctx.stroke(); ctx.restore()
+    # roof
+    apex = top - 118
+
+    def roof(c):
+        c.move_to(x0 - 22, top + 8); c.line_to(x0 + HW / 2, apex); c.line_to(x1 + 22, top + 8)
+    if roof_gold > 0.01:
+        ctx.save(); ctx.move_to(x0 - 22, top + 8); ctx.line_to(x0 + HW / 2, apex); ctx.line_to(x1 + 22, top + 8); ctx.close_path()
+        ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1] * 0.9, M.ACCENT[2] * 0.6, 0.85 * roof_gold * a); ctx.fill(); ctx.restore()
+        _ln(ctx, roof, a * roof_gold, 5.0, M.ACCENT)
+    _ln(ctx, roof, a * (1 - 0.6 * roof_gold), 4.0)
+    _ln(ctx, lambda c: (c.move_to(x0, top), c.line_to(x1, top)), a, 3.0)
+    # walls + floor
+    _ln(ctx, lambda c: (c.move_to(x0, top), c.line_to(x0, HF), c.move_to(x1, top), c.line_to(x1, HF)), a, 3.4)
+    _ln(ctx, lambda c: (c.move_to(x0 - 14, HF), c.line_to(x1 + 14, HF)), a, 4.0)
+    # window (moonlight blue at night, warm when the lamp is on)
+    wx, wy = x0 + 170, top + 50
+    ctx.save(); ctx.rectangle(wx, wy, 96, 78); ctx.set_source_rgba(0.12, 0.14, 0.2, 0.9 * a); ctx.fill(); ctx.restore()
+    for sx in (0.3, 0.7):
+        ctx.save(); ctx.arc(wx + 96 * sx, wy + 20, 1.6, 0, 6.3); ctx.set_source_rgba(1, 1, 1, 0.5 * a); ctx.fill(); ctx.restore()
+    _ln(ctx, lambda c: (c.rectangle(wx, wy, 96, 78), c.move_to(wx + 48, wy), c.line_to(wx + 48, wy + 78),
+                        c.move_to(wx, wy + 39), c.line_to(wx + 96, wy + 39)), a, 2.4)
+    # hanging lamp
+    lx = x0 + HW / 2 + 20
+    _ln(ctx, lambda c: (c.move_to(lx, top), c.line_to(lx, top + 34)), a, 2.0)
+    _ln(ctx, lambda c: (c.move_to(lx - 20, top + 50), c.line_to(lx, top + 34), c.line_to(lx + 20, top + 50), c.close_path()), a, 2.4)
+    if light > 0.01:
+        cone = cairo.LinearGradient(0, top + 50, 0, HF)
+        cone.add_color_stop_rgba(0, WARM[0], WARM[1], WARM[2], 0.20 * light * a); cone.add_color_stop_rgba(1, WARM[0], WARM[1], WARM[2], 0)
+        ctx.save(); ctx.move_to(lx - 20, top + 50); ctx.line_to(lx + 20, top + 50); ctx.line_to(lx + 120, HF); ctx.line_to(lx - 120, HF)
+        ctx.close_path(); ctx.set_source(cone); ctx.fill(); ctx.restore()
+    # armchair
+    ax = x0 + 40
+
+    def chair(c):
+        c.move_to(ax, HF); c.line_to(ax, HF - 92); c.curve_to(ax, HF - 108, ax + 14, HF - 110, ax + 18, HF - 96)
+        c.line_to(ax + 18, HF - 52); c.line_to(ax + 76, HF - 52); c.line_to(ax + 76, HF)
+        c.move_to(ax + 18, HF - 30); c.line_to(ax + 76, HF - 30)
+    ctx.save(); ctx.move_to(ax, HF); ctx.line_to(ax, HF - 92); ctx.line_to(ax + 18, HF - 96); ctx.line_to(ax + 18, HF - 52)
+    ctx.line_to(ax + 76, HF - 52); ctx.line_to(ax + 76, HF); ctx.close_path(); ctx.set_source_rgba(0.62, 0.22, 0.22, 0.55 * a); ctx.fill(); ctx.restore()
+    _ln(ctx, chair, a, 2.6)
+    # cabinet for the jar
+    cx = x0 + 340
+    _ln(ctx, lambda c: (c.rectangle(cx, HF - 96, 84, 96), c.move_to(cx + 42, HF - 96), c.line_to(cx + 42, HF)), a, 2.6)
+    if tv > 0.01:                                          # flat screen on the wall above the cabinet
+        ctx.save(); M.rrect(ctx, cx - 6, top + 60, 96, 60, 4)
+        fl = 0.8 + 0.2 * math.sin(gt * 11)
+        ctx.set_source_rgba(BLUE[0] * fl, BLUE[1] * fl, BLUE[2], 0.85 * tv * a); ctx.fill(); ctx.restore()
+        _ln(ctx, lambda c: M.rrect(c, cx - 6, top + 60, 96, 60, 4), a * tv, 2.4)
+
+
+def frames(ctx, x0, n, newest_p, a):
+    """photos / postcards on the wall: warm little pictures, the newest one pops in."""
+    slots = [(x0 + 30, HF - WALL + 44), (x0 + 92, HF - WALL + 52), (x0 + 30, HF - WALL + 112), (x0 + 92, HF - WALL + 120),
+             (x0 + 290, HF - WALL + 150), (x0 + 350, HF - WALL + 150)]
+    pal = [(1.0, 0.72, 0.45), (0.55, 0.78, 1.0), (1.0, 0.86, 0.5), (0.6, 0.9, 0.7), (1.0, 0.6, 0.6), (0.8, 0.7, 1.0)]
+    for i in range(min(int(math.ceil(n)), len(slots))):
+        s = 1.0 if i < int(n) else back(newest_p)
+        if s <= 0:
+            continue
+        x, y = slots[i]; w, h = 50 * s, 40 * s
+        ctx.save(); ctx.translate(x + 25, y + 20); ctx.rotate((-0.06, 0.05, 0.04, -0.05, 0.03, -0.04)[i])
+        ctx.rectangle(-w / 2, -h / 2, w, h); ctx.set_source_rgba(*pal[i], 0.85 * a); ctx.fill()
+        ctx.move_to(-w / 2 + 6 * s, h / 2 - 6 * s); ctx.line_to(-w / 8, -h / 8); ctx.line_to(w / 8, h / 6); ctx.line_to(w / 2 - 6 * s, -h / 3)
+        ctx.set_source_rgba(0.1, 0.1, 0.12, 0.6 * a); ctx.set_line_width(2); ctx.stroke()
+        ctx.rectangle(-w / 2, -h / 2, w, h); ctx.set_source_rgba(1, 1, 1, 0.9 * a); ctx.set_line_width(2.4); ctx.stroke()
+        ctx.restore()
+
+
+def jar(ctx, x0, level, a, gt):
+    jx, jy, jw, jh = x0 + 352, HF - 96, 60, 92        # glass jar on the cabinet
+    if level > 0.005:
+        top = jy - jh * clamp(level) + 6
+        ctx.save(); M.rrect(ctx, jx + 4, top, jw - 8, jy - top - 2, 6); ctx.clip()
+        ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1] * 0.92, M.ACCENT[2] * 0.55, 0.95 * a); ctx.paint()
+        ctx.set_source_rgba(0.55, 0.38, 0.1, 0.7 * a); ctx.set_line_width(1.6)
+        r = 0
+        for yy in range(int(jy - 4), int(top), -9):
+            for xx in range(int(jx) + 8 + (r % 2) * 7, int(jx + jw) - 6, 14):
+                ctx.new_sub_path(); ctx.arc(xx, yy, 5.2, 0, 6.3)
+            r += 1
+        ctx.stroke(); ctx.restore()
+        g = cairo.RadialGradient(jx + jw / 2, jy - jh / 2, 4, jx + jw / 2, jy - jh / 2, 90)
+        g.add_color_stop_rgba(0, M.ACCENT[0], M.ACCENT[1], M.ACCENT[2], 0.25 * level * a); g.add_color_stop_rgba(1, 1, 0.8, 0.4, 0)
+        ctx.save(); ctx.set_source(g); ctx.arc(jx + jw / 2, jy - jh / 2, 90, 0, 6.3); ctx.fill(); ctx.restore()
+    _ln(ctx, lambda c: (c.move_to(jx + 8, jy - jh), c.line_to(jx + 4, jy - jh + 10), c.line_to(jx + 2, jy - 6),
+                        c.curve_to(jx + 2, jy, jx + 6, jy, jx + 10, jy), c.line_to(jx + jw - 10, jy),
+                        c.curve_to(jx + jw - 6, jy, jx + jw - 2, jy, jx + jw - 2, jy - 6), c.line_to(jx + jw - 4, jy - jh + 10),
+                        c.line_to(jx + jw - 8, jy - jh)), a, 2.6)
+    _ln(ctx, lambda c: (c.move_to(jx + 6, jy - jh - 8), c.line_to(jx + jw - 6, jy - jh - 8)), a, 4.0, M.ACCENT if level > 0.95 else (0.86, 0.86, 0.9))
+
+
+def pile(ctx, x0, amount, a):
+    if amount <= 0.01:
+        return
+    cx = x0 + 300; n = int(4 + amount * 40)
+    ctx.save()
+    for i in range(n):
+        row = int((math.sqrt(8 * i + 1) - 1) / 2); k = i - row * (row + 1) // 2
+        width = max(1, 9 - row)
+        if k >= width:
+            continue
+        xx = cx - width * 7 + k * 14 + (row % 2) * 7; yy = HF - 6 - row * 8
+        ctx.save(); ctx.translate(xx, yy); ctx.scale(1, 0.45); ctx.arc(0, 0, 9, 0, 6.3); ctx.restore()
+        ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1] * 0.92, M.ACCENT[2] * 0.5, 0.95 * a); ctx.fill_preserve()
+        ctx.set_source_rgba(0.45, 0.3, 0.08, 0.8 * a); ctx.set_line_width(1.4); ctx.stroke()
+    ctx.restore()
+
+
+def tree(ctx, x0, grow, a, gt):
+    """money tree in a pot: grows from a sprout; its leaves are gold coins."""
+    if grow <= 0.01:
+        return
+    px = x0 + 292
+    _ln(ctx, lambda c: (c.move_to(px - 20, HF), c.line_to(px - 26, HF - 34), c.line_to(px + 26, HF - 34), c.line_to(px + 20, HF), c.close_path()), a, 2.6)
+    h = 30 + 190 * grow
+    sway = math.sin(gt * 1.3) * 3 * grow
+    _ln(ctx, lambda c: (c.move_to(px, HF - 34), c.curve_to(px - 4, HF - 34 - h * 0.4, px + 6 + sway, HF - 34 - h * 0.7, px + sway, HF - 34 - h)), a, 3.4)
+    leaves = int(4 + grow * 38)
+    for i in range(leaves):
+        ang = i * 2.4; rr = (8 + (i * 37 % 100) / 100 * 62) * (0.4 + 0.6 * grow)
+        lx = px + sway + math.cos(ang) * rr; ly = HF - 34 - h + 18 + math.sin(ang) * rr * 0.75
+        wob = 1 + 0.08 * math.sin(gt * 3 + i)
+        ctx.save(); ctx.translate(lx, ly); ctx.scale(wob, 0.8 * wob); ctx.arc(0, 0, 9.5, 0, 6.3); ctx.restore()
+        ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1] * 0.92, M.ACCENT[2] * 0.5, 0.95 * a); ctx.fill()
+    g = cairo.RadialGradient(px, HF - 34 - h + 18, 4, px, HF - 34 - h + 18, 110)
+    g.add_color_stop_rgba(0, 1, 0.85, 0.4, 0.22 * grow * a); g.add_color_stop_rgba(1, 1, 0.8, 0.4, 0)
+    ctx.save(); ctx.set_source(g); ctx.arc(px, HF - 34 - h + 18, 110, 0, 6.3); ctx.fill(); ctx.restore()
+
+
+def boxes(ctx, x0, n, newest_p, a):
+    """boxes of new things stacked by the door (each one a phone/gadget box: line art with a tiny screen)."""
+    pos = [(x0 + 140, 0), (x0 + 196, 0), (x0 + 168, 1), (x0 + 252, 0), (x0 + 224, 1), (x0 + 196, 2)]
+    for i in range(min(int(math.ceil(n)), len(pos))):
+        s = 1.0 if i < int(n) else back(newest_p)
+        if s <= 0:
+            continue
+        x, lvl = pos[i]; w, h = 54 * s, 34 * s; y = HF - lvl * 34 - h
+        ctx.save(); ctx.rectangle(x - w / 2, y, w, h); ctx.set_source_rgba(0.55, 0.42, 0.28, 0.9 * a); ctx.fill(); ctx.restore()
+        _ln(ctx, lambda c: (c.rectangle(x - w / 2, y, w, h), c.move_to(x - 8 * s, y + 8 * s), c.line_to(x + 8 * s, y + 8 * s),
+                            c.line_to(x + 8 * s, y + h - 8 * s), c.line_to(x - 8 * s, y + h - 8 * s), c.close_path()), a, 2.0)
+
+
+def debt_balloon(ctx, x0, size, a, gt):
+    if size <= 0.02:
+        return
+    r = 18 + 14 * size
+    bx = x0 + 86 + math.sin(gt * 1.1) * 6; by = HF - WALL + 92 + math.sin(gt * 1.7) * 5 - size * 8
+    ctx.save(); ctx.set_source_rgba(1, 1, 1, 0.5 * a); ctx.set_line_width(1.4)
+    ctx.move_to(bx, by + r); ctx.curve_to(bx + 10, by + r + 40, bx - 10, by + r + 60, bx + 4, by + r + 90); ctx.stroke(); ctx.restore()
+    g = cairo.RadialGradient(bx - r * 0.3, by - r * 0.3, 2, bx, by, r)
+    g.add_color_stop_rgba(0, 1, 0.55, 0.5, a); g.add_color_stop_rgba(1, RED[0] * 0.8, RED[1] * 0.7, RED[2] * 0.7, a)
+    ctx.save(); ctx.arc(bx, by, r, 0, 6.3); ctx.set_source(g); ctx.fill(); ctx.restore()
+    halo = cairo.RadialGradient(bx, by, r, bx, by, r * 2.2)
+    halo.add_color_stop_rgba(0, RED[0], RED[1], RED[2], 0.25 * a); halo.add_color_stop_rgba(1, RED[0], RED[1], RED[2], 0)
+    ctx.save(); ctx.set_source(halo); ctx.arc(bx, by, r * 2.2, 0, 6.3); ctx.fill(); ctx.restore()
+    M.label(ctx, "DEBT", bx + 1, by + 6, max(12, r * 0.42), a, (1, 1, 1), track=0.1)
+
+
+def person(ctx, x, a, who, act, gt, k=0.64):
+    ctx.save(); ctx.translate(x, HF); ctx.scale(k, k); ctx.translate(-x, -M.FLOOR)
+    if act in ("dance", "talk"):
+        act = {"dance": "cheer", "talk": "point"}[act]
+    M.pawn(ctx, x, 1.0, a, who, act, gt)
+    ctx.restore()
+
+
+def coin_flight(ctx, x0, kind, p, a, gt):
+    """payday: coins drop into the house from the sky into the jar | spend: coins fly out the door."""
+    if p <= 0 or p >= 1.3:
+        return
+    for i in range(7):
+        q = clamp((p - i * 0.07) / 0.6)
+        if q <= 0 or q >= 1:
+            continue
+        if kind == "payday":
+            x = x0 + HW / 2 + (i - 3) * 14; y = HF - WALL - 220 + q * 260
+            x = _mix(x, x0 + 382, ease(q)); y = _mix(HF - WALL - 240, HF - 140, ease(q))
+        else:
+            x = _mix(x0 + 380, x0 - 60, ease(q)) + i * 6; y = HF - 120 - math.sin(q * math.pi) * 120
+        ctx.save(); ctx.translate(x, y); ctx.scale(math.cos(gt * 9 + i) * 0.8 + 0.2 if kind == "spend" else 1, 1)
+        ctx.arc(0, 0, 10, 0, 6.3); ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1] * 0.92, M.ACCENT[2] * 0.5, a * (1 - q * 0.2)); ctx.fill()
+        ctx.restore()
+
+
+def storm(ctx, x0, p, a, gt):
+    if p <= 0:
+        return
+    k = ease(clamp(p / 0.3)) * (1 - ease(clamp((p - 0.85) / 0.15)))
+    cx = x0 + HW / 2 - 40; cy = HF - WALL + 70
+    ctx.save()
+    for dx, dy, r in ((-70, 10, 44), (-20, -14, 56), (40, 0, 48), (88, 16, 36)):
+        ctx.new_sub_path(); ctx.arc(cx + dx, cy + dy, r, 0, 6.3)
+    ctx.set_source_rgba(0.24, 0.24, 0.28, 0.95 * k * a); ctx.fill(); ctx.restore()
+    if math.sin(gt * 13) > 0.85:
+        ctx.save(); ctx.move_to(cx + 10, cy + 40); ctx.line_to(cx - 8, cy + 90); ctx.line_to(cx + 12, cy + 90); ctx.line_to(cx - 6, cy + 150)
+        ctx.set_source_rgba(1, 0.95, 0.7, k * a); ctx.set_line_width(4); ctx.stroke(); ctx.restore()
+    ctx.save(); ctx.set_source_rgba(0.7, 0.8, 1.0, 0.5 * k * a); ctx.set_line_width(2)
+    for i in range(18):
+        x = cx - 110 + (i * 53) % 220; y = cy + 40 + ((gt * 420 + i * 37) % 150)
+        ctx.move_to(x, y); ctx.line_to(x - 4, y + 16)
+    ctx.stroke(); ctx.restore()
+
+
+def hearts(ctx, x0, p, a, gt):
+    if p <= 0 or p >= 1.4:
+        return
+    for i in range(5):
+        q = clamp((p - i * 0.12) / 0.8)
+        if q <= 0 or q >= 1:
+            continue
+        x = x0 + 210 + (i - 2) * 26 + math.sin(gt * 3 + i) * 8; y = HF - 170 - q * 150
+        s = 9 * (0.6 + 0.4 * back(min(1, q * 3)))
+        ctx.save(); ctx.translate(x, y)
+        ctx.move_to(0, s * 0.9); ctx.curve_to(-s * 2, -s * 0.4, -s * 0.6, -s * 1.6, 0, -s * 0.5)
+        ctx.curve_to(s * 0.6, -s * 1.6, s * 2, -s * 0.4, 0, s * 0.9)
+        ctx.set_source_rgba(1, 0.45, 0.45, a * (1 - q)); ctx.fill(); ctx.restore()
+
+
+# ---------------------------------------------------------------- one frame
+def side_state(scene, side, t, dur):
+    pv, cu, sd = scene["_prev_" + side], scene["_cur_" + side], scene.get(side) or {}
+    at = sd.get("at", 0.25); ramp = sd.get("ramp", min(2.4, dur * 0.7))
+    p = ease((t - at) / ramp)
+    s = {}
+    for k in ("jar", "pile", "tree", "debt", "light"):
+        s[k] = _mix(_num(pv[k]), _num(cu[k]), p)
+    for k in ("boxes", "frames"):
+        a0, a1 = _num(pv[k]), _num(cu[k])
+        s[k] = a1 if a1 < a0 else _mix(a0, a1, clamp((t - at) / ramp))
+    s["tv"] = _mix(1.0 if pv["tv"] else 0.0, 1.0 if cu["tv"] else 0.0, p)
+    s["roof"] = _mix(1.0 if pv["roof"] == "gold" else 0.0, 1.0 if cu["roof"] == "gold" else 0.0, p)
+    s["kid"] = _mix(1.0 if pv["kid"] else 0.0, 1.0 if cu["kid"] else 0.0, ease((t - at) / 0.6))
+    s["num"] = cu["num"]; s["num_from"] = (pv["num"] or {}).get("to", 0) if pv["num"] else 0
+    s["num_p"] = 1.0 if scene.get("hook") else ease_out((t - at) / max(0.6, ramp))   # hook number is on frame 0
+    return s
+
+
+def draw_house(ctx, scene, side, t, dur, gt, lead):
+    x0 = CENTERS[side] - HW / 2
+    sd = scene.get(side) or {}
+    s = side_state(scene, side, t, dur)
+    house_shell(ctx, x0, 1.0, s["roof"], s["light"], s["tv"], gt)
+    frames(ctx, x0, s["frames"], (s["frames"] % 1) or (1.0 if s["frames"] >= 1 else 0), 1.0)
+    debt_balloon(ctx, x0, s["debt"], 1.0, gt)
+    boxes(ctx, x0, s["boxes"], (s["boxes"] % 1) or 1.0, 1.0)
+    tree(ctx, x0, s["tree"], 1.0, gt)
+    pile(ctx, x0, s["pile"], 1.0)
+    jar(ctx, x0, s["jar"], 1.0, gt)
+    # people: they act out what Grandpa says
+    act = sd.get("act", "idle")
+    xr = sd.get("x", 0.5)
+    if "walk_to" in sd:
+        q = (t - sd.get("walk_at", 0.3)) / sd.get("walk_dur", 1.4)
+        if 0 < q < 1 and act in ("idle", "phone"):
+            act = "walk"
+        xr = _mix(xr, sd["walk_to"], ease(q))
+    if s["kid"] > 0.01:
+        kx = x0 + HW * sd.get("kid_x", 0.7)
+        person(ctx, kx, s["kid"], "child", sd.get("kid_act", "idle"), gt + 1.3)
+    person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt)
+    fxk = sd.get("fx"); fa = sd.get("fx_at", 0.2)
+    if fxk == "payday" or fxk == "spend":
+        coin_flight(ctx, x0, fxk, (t - fa) / 1.2, 1.0, gt)
+    elif fxk == "storm":
+        storm(ctx, x0, (t - fa) / max(1.0, dur - fa), 1.0, gt)
+    elif fxk == "hearts":
+        hearts(ctx, x0, (t - fa) / 1.6, 1.0, gt)
+
+
+def draw_tags(ctx, scene, side, t, dur, lead):
+    """running number above the roof + label under the house: drawn outside the camera so they never collide."""
+    s = side_state(scene, side, t, dur)
+    hero = lead == side
+    if s["num"]:
+        n = s["num"]; v = _mix(_num(s["num_from"]), _num(n.get("to", 0)), s["num_p"])
+        txt = M.fmt_num(v, n.get("prefix", ""), n.get("suffix", ""))
+        M.display(ctx, ("*" + txt + "*") if hero else txt, CENTERS[side], HF - WALL - 150, 58, 1.0, maxw=420)
+        if n.get("label"):
+            M.label(ctx, n["label"], CENTERS[side], HF - WALL - 214, 20, 0.9, M.ACCENT if hero else M.SOFT, track=0.18)
+    lab = scene["_labels"][0 if side == "left" else 1]
+    if lab:
+        M.label(ctx, lab, CENTERS[side], HF + 56, 26, 1.0, M.ACCENT if hero else M.SOFT)
+
+
+def draw(ctx, scene, t, dur, style, gt):
+    if "_cur_left" not in scene:                       # rendered without carry(): treat as a single scene
+        scene = carry([scene])[0]
+    ctx.set_source_surface(M.background()); ctx.paint()
+    # one spotlight over the two houses
+    g = cairo.RadialGradient(W / 2, HF - 420, 40, W / 2, HF - 200, 760)
+    g.add_color_stop_rgba(0, 1, 0.95, 0.85, 0.09); g.add_color_stop_rgba(1, 1, 1, 1, 0)
+    ctx.set_source(g); ctx.paint()
+    lead = scene.get("lead", "")
+    # camera: lean into one house, carried smoothly from the previous scene
+    def cam(f):
+        return {"left": (CENTERS["left"] + 150, 1.06), "right": (CENTERS["right"] - 150, 1.06)}.get(f, (W / 2, 1.0))
+    (x_a, z_a), (x_b, z_b) = cam(scene.get("_prev_focus", "")), cam(scene.get("_focus", ""))
+    q = ease(t / 0.9); cx = _mix(x_a, x_b, q); z = _mix(z_a, z_b, q) * (1 + 0.012 * math.sin(gt * 0.35))
+    ctx.push_group()
+    ctx.save(); ctx.translate(W / 2, HF - 200); ctx.scale(z, z); ctx.translate(-cx, -(HF - 200))
+    for side in ("left", "right"):
+        draw_house(ctx, scene, side, t, dur, gt, lead)
+    ctx.restore()
+    for side in ("left", "right"):
+        draw_tags(ctx, scene, side, t, dur, lead)
+    houses = ctx.pop_group()
+    ctx.set_source(houses); ctx.paint()
+    # glossy floor reflection of the houses
+    ctx.save(); ctx.rectangle(0, HF + 4, W, 260); ctx.clip()
+    ctx.translate(0, 2 * HF + 8); ctx.scale(1, -1); ctx.set_source(houses)
+    m = cairo.LinearGradient(0, HF, 0, HF - 260)
+    m.add_color_stop_rgba(0, 0, 0, 0, 0.16); m.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.mask(m); ctx.restore()
+    ctx.save(); ctx.set_dash([16, 12]); ctx.set_line_width(2.2); ctx.set_source_rgba(1, 1, 1, 0.25)
+    ctx.move_to(0, HF + 4); ctx.line_to(W, HF + 4); ctx.stroke(); ctx.restore()
+    # year counter
+    if scene.get("_year") is not None:
+        y0, y1 = _num(scene.get("_prev_year")), _num(scene["_year"])
+        v = round(_mix(y0, y1, ease_out((t - 0.15) / max(0.5, min(1.6, dur * 0.5)))))
+        M.label(ctx, scene.get("year_label", "YEAR"), W / 2, 470, 24, 0.9, M.SOFT)
+        M.display(ctx, "%02d" % v if v < 100 else str(v), W / 2, 560, 96, 1.0)
+    # headline (hook) / punch (end)
+    lines = scene.get("title") or []
+    if lines:
+        ta = 1.0 if scene.get("hook") else ease((t - scene.get("title_at", 0.1)) / 0.4)
+        for i, ln in enumerate(lines):
+            M.display(ctx, ln, W / 2, 210 + i * 92 + (1 - ta) * 14, 80, ta, maxw=980)
+    if scene.get("punch"):
+        pa_ = scene.get("punch_at", 0.3)
+        for i, ln in enumerate(scene["punch"]):
+            a = ease((t - pa_ - i * 0.7) / 0.45)
+            if a > 0:
+                M.display(ctx, ln, W / 2, 200 + i * 78, 58, a, maxw=1000)
+    # Grandpa in his rocking chair with the grandchild, under the houses
+    ctx.save(); ctx.translate(0, GF - M.FLOOR)
+    talking = bool(scene.get("say")) and t > scene.get("say_at", 0.4)
+    L.rocking_grandpa(ctx, 190, 0.78, 1.0, gt, talking)
+    ch = scene.get("child", "sit")
+    L.sitting_child(ctx, 470, 0.74, 1.0, gt, phone=ch == "phone", down=ease((t - 0.6) / 0.8) if ch == "down" else 0.0)
+    ctx.restore()
+    if scene.get("say"):
+        M.say_bubble(ctx, scene["say"], 290, GF - 236, ease((t - scene.get("say_at", 0.4)) / 0.35))
+    if scene.get("slogan"):
+        sa = ease((t - scene.get("slogan_at", 1.4)) / 0.5)
+        for i, ln in enumerate(scene["slogan"]):
+            if sa > 0:
+                M.display(ctx, ln, W / 2, 1772 + i * 66, 52, sa, maxw=960)
+    if scene.get("note"):
+        M.label(ctx, scene["note"], W / 2, 1890, 18, 0.8, (0.55, 0.55, 0.57), track=0.1)
+
+
+# ---------------------------------------------------------------- sound: every visible change has its sound
+def sfx_events(scene, dur, first=False):
+    if "_cur_left" not in scene:
+        scene = carry([scene])[0]
+    ev = [(0.02, "boom", 0.5)] if scene.get("hook") else []
+    y0, y1 = scene.get("_prev_year"), scene.get("_year")
+    if y0 is not None and y1 is not None and y1 != y0:
+        n = int(abs(_num(y1) - _num(y0)))
+        for i in range(min(n, 12)):
+            ev.append((0.2 + i * 0.12, "tick", 0.2))
+    for side in ("left", "right"):
+        pv, cu, sd = scene["_prev_" + side], scene["_cur_" + side], scene.get(side) or {}
+        at = sd.get("at", 0.25)
+        if _num(cu["jar"]) > _num(pv["jar"]) + 0.01 or _num(cu["pile"]) > _num(pv["pile"]) + 0.01:
+            for i in range(5):
+                ev.append((at + 0.2 + i * 0.25, "coin", 0.16))
+        if _num(cu["tree"]) > _num(pv["tree"]) + 0.01:
+            ev.append((at + 0.4, "sparkle", 0.26))
+        if _num(cu["debt"]) > _num(pv["debt"]) + 0.01:
+            ev.append((at + 0.5, "buzz", 0.26))
+        for i in range(int(_num(cu["frames"]) - _num(pv["frames"]))):
+            ev.append((at + 0.3 + i * 0.35, "pop", 0.24))
+        for i in range(int(_num(cu["boxes"]) - _num(pv["boxes"]))):
+            ev.append((at + 0.3 + i * 0.35, "door" if i == 0 else "pop", 0.22))
+        if cu["roof"] == "gold" and pv["roof"] != "gold":
+            ev.append((at + 0.6, "chime", 0.34))
+        if cu["kid"] and not pv["kid"]:
+            ev.append((at + 0.2, "door", 0.2))
+        if cu["num"] and (not pv["num"] or cu["num"].get("to") != pv["num"].get("to")):
+            ev.append((at + min(2.2, dur * 0.7), "cash" if cu["num"].get("prefix") == "$" else "ding", 0.3))
+        fxk = sd.get("fx"); fa = sd.get("fx_at", 0.2)
+        if fxk == "payday":
+            for i in range(4):
+                ev.append((fa + 0.5 + i * 0.12, "coin", 0.2))
+        elif fxk == "spend":
+            ev.append((fa + 0.1, "whoosh", 0.22))
+        elif fxk == "storm":
+            ev.append((fa + 0.1, "boom", 0.3))
+        elif fxk == "hearts":
+            ev.append((fa + 0.1, "heart", 0.3))
+        act = sd.get("act")
+        if act == "phone":
+            ev.append((at + 0.2, "phone", 0.2))
+        elif act in ("cheer", "jump", "dance"):
+            ev.append((at + 0.3, "sparkle", 0.2))
+        elif act == "work":
+            ev.append((at + 0.2, "typing", 0.2))
+        if "walk_to" in sd:
+            ev.append((sd.get("walk_at", 0.3), "step", 0.2))
+    if scene.get("say"):
+        ev.append((scene.get("say_at", 0.4), "pop", 0.12))
+    if scene.get("punch"):
+        ev.append((scene.get("punch_at", 0.3) + 0.7, "ding", 0.3))
+    if scene.get("slogan"):
+        ev.append((scene.get("slogan_at", 1.4), "chime", 0.4))
+    return [(t, n, g) for t, n, g in ev if t < dur]
+
+
+def validate(script, errs):
+    for k, s in enumerate(script.get("scenes", [])):
+        if s.get("type") not in TYPES:
+            continue
+        p = "scene %d: " % k
+        if len(s.get("say", "")) > 60: errs.append(p + "house say max 60 chars")
+        if s.get("lead", "") not in ("", "left", "right"): errs.append(p + "house lead: left, right or empty")
+        if s.get("focus", "") not in ("", "left", "right"): errs.append(p + "house focus: left, right or empty")
+        if s.get("child", "sit") not in ("sit", "phone", "down"): errs.append(p + "house child: sit, phone, down")
+        for lab in s.get("labels", []):
+            if len(lab) > 14: errs.append(p + "house label max 14 chars")
+        for side in ("left", "right"):
+            sd = s.get(side) or {}
+            for kk in sd:
+                if kk not in CARRY + ("act", "x", "walk_to", "walk_at", "walk_dur", "kid_act", "kid_x", "fx", "fx_at", "at", "ramp"):
+                    errs.append(p + "house %s: unknown key %s" % (side, kk))
+            if sd.get("act", "idle") not in ACTS or sd.get("kid_act", "idle") not in ACTS:
+                errs.append(p + "house act, one of " + ", ".join(ACTS))
+            if sd.get("fx") and sd["fx"] not in FXS: errs.append(p + "house fx, one of " + ", ".join(FXS))
+            for kk in ("jar", "pile", "tree", "light"):
+                if kk in sd and not 0 <= _num(sd[kk]) <= 1: errs.append(p + "house %s 0..1" % kk)
+            if "boxes" in sd and not 0 <= _num(sd["boxes"]) <= 6: errs.append(p + "house boxes 0..6")
+            if "frames" in sd and not 0 <= _num(sd["frames"]) <= 6: errs.append(p + "house frames 0..6")
+            if "debt" in sd and not 0 <= _num(sd["debt"]) <= 3: errs.append(p + "house debt 0..3")

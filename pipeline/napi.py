@@ -257,7 +257,7 @@ def kind_of(v):
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f == "drama": return "drama"
-    if f in ("compare", "allegory", "metaphor", "mono"): return "compare"
+    if f in ("compare", "allegory", "metaphor", "mono", "house"): return "compare"
     return "long"
 
 
