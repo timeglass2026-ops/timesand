@@ -1,6 +1,6 @@
 {
  "stock": 26,
- "checked": "2026-12-02T06:24:21",
+ "checked": "2026-12-02T06:25:02",
  "platforms": [
   "youtube"
  ],
@@ -538,7 +538,7 @@
   },
   {
    "key": "2026-11-30-5",
-   "status": "approved",
+   "status": "pending",
    "title": "Same couple. Two weekends.",
    "caption": "Every weekend is a choice. Scroll past each other, or go and live it.",
    "hashtags": [
@@ -551,9 +551,8 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-5-v1.mp4",
    "video_sha": "850a4b03ec92a98d71c2fbafce7581f9570b2067",
-   "when": "2026-12-02T19:30:00",
    "created": "2026-11-30T12:29:16",
-   "updated": "2026-11-30T12:35:58",
+   "updated": "2026-12-02T06:24:14",
    "duration": 16.8
   },
   {
