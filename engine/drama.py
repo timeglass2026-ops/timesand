@@ -39,7 +39,7 @@ GOLD = M.ACCENT
 WARM = (1.0, 0.72, 0.36)
 PROPS = ("bed", "window", "doorway", "table", "chair", "stage", "seats", "ticket", "sofa", "tv", "cake", "jar", "laptop",
          "swing", "ball", "bag", "phone")
-WHO = ("young", "pawn", "child", "grandpa", "grandpa_chair")
+WHO = ("young", "pawn", "child", "grandpa", "grandpa_chair", "hero")
 ACTS = M.ACTS + ("kneel", "sit")
 clamp, ease, ease_out, back = M.clamp, M.ease, M.ease_out, M.back
 
@@ -238,6 +238,8 @@ def figure(ctx, f, x, s, a, act, gt, figs, t):
         act = "idle"
     if who == "young":
         young(ctx, x, s, a, act, gt, f.get("dim", False))
+    elif who == "hero":                       # a real, famous person: faceless ember figure, never a likeness
+        L.hero(ctx, x, s, a, act, gt)
     else:
         M.pawn(ctx, x, s, a, who, act, gt, f.get("dim", False))
     if sq:

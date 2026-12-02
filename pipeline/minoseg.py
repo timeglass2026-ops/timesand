@@ -334,6 +334,11 @@ def drama_problems(v):
             if need > float(x.get("duration", 3)) + 0.05: out.append(f"drama: scene {i + 1} bubble has no time to be read: {b.get('text')}")
     total = sum(float(x.get("duration", 3)) for x in sc)
     if not 30 <= total <= 55: out.append(f"drama: {total:.0f} s (want 30-55)")
+    if not v.get("famous"): out.append('drama: "famous": the very well-known story or person it is built on (owner 2026-12-02)')
+    if v.get("person") or any(f.get("who") == "hero" for x in sc for f in x.get("figures", [])):
+        if len(v.get("sources", [])) < 2: out.append("drama: a real person needs at least 2 reliable sources (URLs) in \"sources\"")
+        if not v.get("facts"): out.append('drama: a real person needs the checked facts in "facts"')
+        if not v.get("person"): out.append('drama: "person": "Full Name" for a real person')
     if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
     if len(v.get("title", "")) > 60: out.append("title max 60 characters")
     return out
