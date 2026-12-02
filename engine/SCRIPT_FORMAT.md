@@ -213,7 +213,7 @@ art, glossy reflective floor). NO narration: music + sound effects; the dialogue
 type in (`{"by": figure index, "text": "...", "at": 0.3, "out": 2.2, "gold": true}`, max 48 chars). Name `tag`s over
 heads, `time` chips (`{"small": "TUESDAY · 1986", "big": "7:40 PM"}`, a time jump fades in softly), `calc` (the one
 felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden light = the happy turn), `title`
-(hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap),
+(hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap), `hero` (a real famous person: faceless ember pawn),
 `pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
 `kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
 laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.

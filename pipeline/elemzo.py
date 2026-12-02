@@ -227,7 +227,7 @@ def aggregate(recs, field):
 def rules(recs):
     ok = [r for r in recs if r["views"] >= MIN_VIEWS and (r.get("curve") or r.get("avg_pct") is not None)]
     out = dict(updated=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M UTC"), based_on=len(ok), min_views=MIN_VIEWS,
-               kind_weights={"long": 0.15, "short": 0.12, "compare": 0.2, "ages": 0.05, "legend": 0.35, "drama": 0.13}, max_seconds={},
+               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.18, "ages": 0.05, "legend": 0.35, "drama": 0.25}, max_seconds={},
                cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[],
                platforms=platformok.platform_rules(recs))
     if len(ok) < 3:
