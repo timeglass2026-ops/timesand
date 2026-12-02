@@ -245,16 +245,18 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("long", "short", "compare", "legend")      # owner 2026-11-29: always mixed: long story, short, comparison
+KINDS = ("long", "short", "compare", "legend", "drama")      # owner 2026-11-29: always mixed: long story, short, comparison
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
-TARGET = {"compare": 0.5, "long": 0.15, "legend": 0.15, "short": 0.2}
+# owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
+TARGET = {"compare": 0.3, "long": 0.05, "legend": 0.35, "drama": 0.13, "short": 0.17}   # owner 2026-12-02: "many true stories"
 
 
 def kind_of(v):
     f = v.get("format") or v.get("script", {}).get("format") or ""
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
+    if f == "drama": return "drama"
     if f in ("compare", "allegory", "metaphor", "mono"): return "compare"
     return "long"
 

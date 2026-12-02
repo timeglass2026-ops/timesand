@@ -89,7 +89,7 @@
    },
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3,
     "title": [
      "WHAT IF NEXT WEEKEND",
      "*NEVER COMES?*"
@@ -157,7 +157,7 @@
    },
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3,
     "place": "park",
     "figures": [
      {
@@ -175,7 +175,7 @@
     "fx": [
      {
       "kind": "kite",
-      "at": 0.0,
+      "at": 0,
       "x": 800,
       "y": 600,
       "hand": [
@@ -202,7 +202,7 @@
    },
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3,
     "place": "office",
     "figures": [
      {
@@ -218,7 +218,7 @@
       "x": 420,
       "y": 760,
       "r": 56,
-      "at": 0.0,
+      "at": 0,
       "dur": 3,
       "speed": 14
      }
@@ -236,7 +236,7 @@
    },
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3,
     "place": "bedroom",
     "figures": [
      {
@@ -309,7 +309,7 @@
       "who": "pawn",
       "from": 360,
       "to": 560,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.6,
       "act": "run",
       "label": "DAD",
@@ -319,7 +319,7 @@
       "who": "child",
       "from": 560,
       "to": 780,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.6,
       "act": "run",
       "spot": false
@@ -374,7 +374,7 @@
       "x": 540,
       "y": 560,
       "at": 0.4,
-      "dur": 2.0,
+      "dur": 2,
       "size": 150,
       "accent": true
      }
@@ -418,7 +418,7 @@
     "fx": [
      {
       "kind": "kite",
-      "at": 0.0,
+      "at": 0,
       "x": 840,
       "y": 700,
       "hand": [
@@ -445,7 +445,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.86
   },
   {
@@ -463,7 +463,7 @@
   {
    "type": "mono",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 6,
    "hook": false,
    "turn": false,
@@ -487,7 +487,7 @@
   {
    "type": "mono",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 6,
    "hook": false,
    "turn": false,
@@ -499,7 +499,7 @@
   {
    "type": "mono",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 6,
    "hook": false,
    "turn": false,
@@ -511,7 +511,7 @@
   {
    "type": "mono",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 6,
    "hook": false,
    "turn": false,
@@ -577,6 +577,6 @@
  "video_sha": "edcb94e2131b1e1e15ab630a3614761f373f2c1e",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v2.mp4",
  "duration": 37.6,
- "updated": "2026-11-30T16:39:20",
- "when": "2026-12-03T19:30:00"
+ "updated": "2026-12-02T06:27:58",
+ "when": "2026-12-02T12:30:00"
 }

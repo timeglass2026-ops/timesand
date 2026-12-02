@@ -608,7 +608,7 @@
  },
  "key": "2026-12-01-6",
  "version": 1,
- "status": "pending",
+ "status": "approved",
  "created": "2026-12-01T18:30:00",
  "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító. (Visszaállítva: a 12-01-3 kulcson felülíródott.)",
  "last_feedback": null,
@@ -809,5 +809,6 @@
  ],
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-6-v1.mp4",
  "video_sha": "9fa2d1633fb84b6def78f4ee13805e1a03983e50",
- "updated": "2026-12-01T22:31:59"
+ "updated": "2026-12-02T06:29:17",
+ "when": "2026-12-03T12:30:00"
 }

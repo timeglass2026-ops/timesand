@@ -202,6 +202,16 @@ legend.PROPS), `year` (calendar card with rolling year), `name` (name plate with
 `cards`, `fx`, `place`. Fields in the legend.py docstring. Model: forgatokonyvek/minta/legend-ronald-read.json.
 
 
+## DRAMA: silent mini-drama in speech bubbles, Grandpa's own memory (owner 2026-12-01)
+`"format": "drama"`: every scene `{"type": "drama"}`, drawn by engine/drama.py on the MONO stage (Poppins, white line
+art, glossy reflective floor). NO narration: music + sound effects; the dialogue is in dark glass `bubbles` whose words
+type in (`{"by": figure index, "text": "...", "at": 0.3, "out": 2.2, "gold": true}`, max 48 chars). Name `tag`s over
+heads, `time` chips (`{"small": "TUESDAY · 1986", "big": "7:40 PM"}`, a time jump fades in softly), `calc` (the one
+felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden light = the happy turn), `title`
+(hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap),
+`pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
+`kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
+laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.
 ## PULSE: beat-cut montage (owner 2026-12-02)
 `"format": "pulse", "music": "vault", "bpm": 108`: every scene `{"type": "pulse", "shot": ..., "beats": n}` is drawn by
 engine/pulse.py; its length is `beats * 60 / bpm`, so each cut lands on a beat of our own "vault" track (music.vault:
