@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-01 19:34 UTC",
+ "updated": "2026-12-02 03:24 UTC",
  "based_on": 0,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.4,
-  "short": 0.25,
+  "long": 0.3,
+  "short": 0.2,
   "compare": 0.25,
-  "ages": 0.1
+  "ages": 0.1,
+  "legend": 0.15
  },
  "max_seconds": {},
  "cut_scene_types": [],
