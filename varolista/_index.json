@@ -1,6 +1,6 @@
 {
  "stock": 26,
- "checked": "2026-12-02T06:29:17",
+ "checked": "2026-12-02T13:14:18",
  "platforms": [
   "youtube"
  ],
@@ -369,7 +369,7 @@
   },
   {
    "key": "2026-11-30-10",
-   "status": "approved",
+   "status": "posted",
    "title": "He said next weekend. Every weekend.",
    "caption": "Mia's dad promised the kite every week. Grandpa remembered a dad who never did that. One calendar entry changed everything.",
    "hashtags": [
@@ -383,9 +383,14 @@
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v2.mp4",
    "video_sha": "edcb94e2131b1e1e15ab630a3614761f373f2c1e",
    "when": "2026-12-02T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/78XlbpImnbw"
+   },
+   "errors": {},
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-12-02T06:27:58",
+   "updated": "2026-12-02T13:14:18",
+   "posted_at": "2026-12-02T13:14:11",
    "duration": 37.6
   },
   {
