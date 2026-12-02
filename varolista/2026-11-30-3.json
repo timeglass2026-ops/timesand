@@ -29,13 +29,13 @@
      {
       "who": "kid",
       "text": "Grandpa, tell me again!",
-      "at": 0.0,
+      "at": 0,
       "until": 1.9
      },
      {
       "who": "grandpa",
       "text": "Come sit, kiddo.",
-      "at": 2.0
+      "at": 2
      }
     ],
     "laugh": false,
@@ -53,7 +53,7 @@
       "who": "grandpa",
       "text": "Want the bear story?",
       "at": 0.5,
-      "until": 2.0
+      "until": 2
      },
      {
       "who": "kid",
@@ -75,7 +75,7 @@
       "who": "grandpa",
       "text": "Fishing on Sunday?",
       "at": 0.5,
-      "until": 2.0
+      "until": 2
      },
      {
       "who": "kid",
@@ -97,7 +97,7 @@
       "who": "grandpa",
       "text": "I found old photos...",
       "at": 0.5,
-      "until": 2.0
+      "until": 2
      },
      {
       "who": "kid",
@@ -115,7 +115,7 @@
     "tone": "cold",
     "phone": true,
     "caption": "*THE STORIES WAITED.*",
-    "caption_at": 1.0,
+    "caption_at": 1,
     "chapter": "AGE 17"
    },
    {
@@ -127,7 +127,7 @@
     "phone_down": true,
     "down_at": 0.5,
     "tag": "SUN: GRANDPA",
-    "tag_at": 1.0,
+    "tag_at": 1,
     "talk": [
      {
       "who": "kid",
@@ -159,17 +159,17 @@
  },
  "key": "2026-11-30-3",
  "version": 2,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-30T09:00:27",
  "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
  "video_sha": "401348728db3d59f5b6b4a754e7a9de4830812b5",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-3-v2.mp4",
- "duration": 35.0,
- "updated": "2026-11-30T10:30:55",
+ "duration": 35,
+ "updated": "2026-12-02T17:25:14",
  "timeline": [
   {
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.4,
    "type": "ages",
    "set": "",
@@ -225,7 +225,7 @@
   {
    "i": 5,
    "start": 21.8,
-   "end": 27.0,
+   "end": 27,
    "type": "ages",
    "set": "",
    "words": 0,
@@ -235,7 +235,7 @@
   },
   {
    "i": 6,
-   "start": 27.0,
+   "start": 27,
    "end": 31.4,
    "type": "ages",
    "set": "",
@@ -247,7 +247,7 @@
   {
    "i": 7,
    "start": 31.4,
-   "end": 35.0,
+   "end": 35,
    "type": "end",
    "set": "",
    "words": 0,
