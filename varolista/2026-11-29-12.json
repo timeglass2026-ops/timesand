@@ -17,7 +17,7 @@
    {
     "type": "cine",
     "set": "office_night",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -37,12 +37,12 @@
     "lines": [
      {
       "text": "YOU GET",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*18 SUMMERS.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -52,7 +52,7 @@
     "type": "cine",
     "set": "beach_day",
     "era": "then",
-    "duration": 3.0,
+    "duration": 3,
     "cam": "auto",
     "actors": [
      {
@@ -75,7 +75,7 @@
     "lines": [
      {
       "text": "WITH YOUR KID",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
@@ -90,7 +90,7 @@
     "type": "cine",
     "set": "lake_day",
     "era": "then",
-    "duration": 3.0,
+    "duration": 3,
     "cam": "auto",
     "actors": [
      {
@@ -109,7 +109,7 @@
     "lines": [
      {
       "text": "SHE IS 8 NOW.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
@@ -122,7 +122,7 @@
    },
    {
     "type": "result",
-    "duration": 4.0,
+    "duration": 4,
     "title": "UNTIL SHE IS 18",
     "rows": [
      [
@@ -162,18 +162,18 @@
  },
  "key": "2026-11-29-12",
  "version": 4,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-29T17:06:50",
  "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
  "video_sha": "a2a68d7fcea02d8e1bb38947513e2b83dc0fd45d",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-12-v4.mp4",
  "duration": 14.8,
- "updated": "2026-11-30T10:30:55",
+ "updated": "2026-12-02T17:25:41",
  "timeline": [
   {
    "i": 0,
-   "start": 0.0,
-   "end": 2.0,
+   "start": 0,
+   "end": 2,
    "type": "cine",
    "set": "office_night",
    "words": 0,
@@ -183,8 +183,8 @@
   },
   {
    "i": 1,
-   "start": 2.0,
-   "end": 5.0,
+   "start": 2,
+   "end": 5,
    "type": "cine",
    "set": "beach_day",
    "words": 0,
@@ -194,8 +194,8 @@
   },
   {
    "i": 2,
-   "start": 5.0,
-   "end": 8.0,
+   "start": 5,
+   "end": 8,
    "type": "cine",
    "set": "lake_day",
    "words": 0,
@@ -205,8 +205,8 @@
   },
   {
    "i": 3,
-   "start": 8.0,
-   "end": 12.0,
+   "start": 8,
+   "end": 12,
    "type": "result",
    "set": "",
    "words": 0,
@@ -216,7 +216,7 @@
   },
   {
    "i": 4,
-   "start": 12.0,
+   "start": 12,
    "end": 14.8,
    "type": "host",
    "set": "",
