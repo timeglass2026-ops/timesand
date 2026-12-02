@@ -1,6 +1,6 @@
 {
  "stock": 26,
- "checked": "2026-12-02T06:25:02",
+ "checked": "2026-12-02T06:27:05",
  "platforms": [
   "youtube"
  ],
@@ -369,7 +369,7 @@
   },
   {
    "key": "2026-11-30-10",
-   "status": "approved",
+   "status": "pending",
    "title": "He said next weekend. Every weekend.",
    "caption": "Mia's dad promised the kite every week. Grandpa remembered a dad who never did that. One calendar entry changed everything.",
    "hashtags": [
@@ -382,15 +382,14 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v2.mp4",
    "video_sha": "edcb94e2131b1e1e15ab630a3614761f373f2c1e",
-   "when": "2026-12-03T19:30:00",
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:39:20",
+   "updated": "2026-12-02T06:25:05",
    "duration": 37.6
   },
   {
    "key": "2026-11-30-11",
-   "status": "approved",
+   "status": "pending",
    "title": "10 minutes at bedtime. Who wins?",
    "caption": "Two dads. Same 10 minutes at bedtime. One scrolls, one reads. Ten years later, one of them has 600 hours of stories.",
    "hashtags": [
@@ -403,15 +402,14 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v2.mp4",
    "video_sha": "443f917eb9acfe7f434f3e432e247a0c6cfd8ec7",
-   "when": "2026-12-04T12:30:00",
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:39:20",
+   "updated": "2026-12-02T06:25:09",
    "duration": 24.8
   },
   {
    "key": "2026-11-30-12",
-   "status": "approved",
+   "status": "pending",
    "title": "One hour of overtime. Every day.",
    "caption": "One extra hour at the office, every day. It feels small. Over a year it is 250 hours away from home.",
    "hashtags": [
@@ -424,10 +422,9 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v2.mp4",
    "video_sha": "73dafa549eb56653e363161f357835ffee29ea15",
-   "when": "2026-12-04T19:30:00",
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:39:20",
+   "updated": "2026-12-02T06:25:13",
    "duration": 24.8
   },
   {
@@ -478,7 +475,7 @@
   },
   {
    "key": "2026-11-30-2",
-   "status": "approved",
+   "status": "pending",
    "title": "One call a month",
    "caption": "Grandpa baked bread with his mother every Sunday.",
    "hashtags": [
@@ -491,10 +488,9 @@
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-2-v2.mp4",
    "video_sha": "57290432edea3d33fc5bb81624f4470ba64420c8",
-   "when": "2026-12-05T19:30:00",
    "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
    "created": "2026-11-30T00:20:42",
-   "updated": "2026-12-01T06:57:04",
+   "updated": "2026-12-02T06:24:55",
    "duration": 44
   },
   {
@@ -557,7 +553,7 @@
   },
   {
    "key": "2026-11-30-6",
-   "status": "approved",
+   "status": "pending",
    "title": "The last time he carried you, nobody knew",
    "caption": "One day your dad put you down and never picked you up again. Nobody told either of you.",
    "hashtags": [
@@ -570,10 +566,9 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-6-v1.mp4",
    "video_sha": "8ca4e24bc5156c664bbea98fdb1f43b19c0f5225",
-   "when": "2026-12-03T12:30:00",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-30T12:58:26",
-   "updated": "2026-11-30T15:20:26",
+   "updated": "2026-12-02T06:24:59",
    "duration": 48.3
   },
   {
@@ -717,6 +712,27 @@
    "created": "2026-12-01T17:05:44",
    "updated": "2026-12-01T17:05:54",
    "duration": 44.5
+  },
+  {
+   "key": "2026-12-01-5",
+   "status": "pending",
+   "title": "What if your kid says \"later\" back?",
+   "caption": "Grandpa said \"later\" to his son for years. Then one Sunday, his son said it back. What Grandpa did next changed everything.",
+   "hashtags": [
+    "grandpa",
+    "dad",
+    "family",
+    "timetogether",
+    "shorts"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-5-v1.mp4",
+   "video_sha": "8f015cf709b6d563a736ae16de93e25ba4362056",
+   "last_feedback": null,
+   "note": "Új formátum: MINI-DRÁMA, 2. változat (a tulajdonos szerint az első nem volt elég érdekes): erősebb nyitás, gyors vágás, nagyobb figurák, \"later\" számláló, csavar.",
+   "created": "2026-12-01T13:30:00",
+   "updated": "2026-12-02T06:27:04",
+   "duration": 43.5
   },
   {
    "key": "2026-12-01-6",
