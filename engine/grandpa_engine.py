@@ -1726,19 +1726,19 @@ def _host_default():
     return os.environ.get("TG_HOST", "GRANDPA")
 
 HOST_NAME = _host_default()
-SEGMENT = {"story": "'S STORIES", "summary": "'S MATH", "compare": ": TWO PATHS", "allegory": ": TWO PATHS",
+SEGMENT = {"story": " KNOWS", "summary": "'S MATH", "compare": ": TWO PATHS", "allegory": ": TWO PATHS",
            "metaphor": ": TWO PATHS", "money": "'S WALLET"}
 HOST_LINE = {"summary": ["SMALL HOURS ADD UP,", "*KIDDO.*"], "money": ["START SMALL.", "*START TODAY, KIDDO.*"],
              "time": ["PLAN THE TIME", "*THAT MATTERS, KIDDO.*"]}
 
 def host_label(style):
-    seg = SEGMENT.get(getattr(style, "fmt", "story"), "'S STORIES")
+    seg = SEGMENT.get(getattr(style, "fmt", "story"), " KNOWS")
     if getattr(style, "money", False) and style.fmt != "story":
         seg = SEGMENT["money"]
     return style.host + seg
 
 def host_pill(ctx, style, a, y=210):
-    """'GRANDPA JOE'S STORIES' name badge with a small hourglass"""
+    """'GRANDPA KNOWS' (channel name) badge with a small hourglass"""
     if a <= 0:
         return
     txt = host_label(style)

@@ -923,7 +923,9 @@ def fig_x(f, t):
 
 def draw(ctx, scene, t, dur, style, gt):
     ctx.set_source_surface(background()); ctx.paint()
-    fade_in = 1.0 if scene.get("hook") else ease(t / 0.35)
+    # owner 2026-12-01 (viewer data: people leave at the scene changes): no near-black frame between scenes, the
+    # stage stays lit and the new scene is readable within 0.2 s
+    fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.2)
     figs = scene.get("figures", [])
     # slow camera push on every scene: the picture never stands still (owner 22:22: "sok cselekvés")
     z = 1.0 + scene.get("push", 0.045) * ease(t / max(1.0, dur))
@@ -959,7 +961,7 @@ def draw(ctx, scene, t, dur, style, gt):
             fx(ctx, e, t, gt)
     # owner 2026-11-30 21:27: Grandpa is the wise guide in EVERY scene: he stands in the corner and explains
     if scene.get("guide", True) and not any(f.get("who") == "grandpa" for f in figs):
-        ga = 1.0 if scene.get("hook") else ease(t / 0.35)
+        ga = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.2)
         spotlight(ctx, 140, 0.7 * ga, 30, 130)
         pawn(ctx, 140, 1.1, ga, "grandpa", "point", gt)
         label(ctx, "GRANDPA", 140, FLOOR + 70, 24, ga, ACCENT)
@@ -969,7 +971,7 @@ def draw(ctx, scene, t, dur, style, gt):
     for c in scene.get("counters", []):
         counter(ctx, c, t)
     if scene.get("title"):
-        ta = 1.0 if scene.get("hook") else ease((t - scene.get("title_at", 0.1)) / 0.4)
+        ta = 1.0 if scene.get("hook") else ease((t - scene.get("title_at", 0.0)) / 0.25)
         y = scene.get("title_y", 300)
         for i, ln in enumerate(scene["title"]):
             display(ctx, ln, W / 2, y + i * 104 + (1 - ta) * 16, 92, ta)
@@ -987,7 +989,7 @@ def draw(ctx, scene, t, dur, style, gt):
     if not scene.get("hook"):
         d = max(0.0, (t - (dur - 0.22)) / 0.22)
         if d > 0:
-            ctx.set_source_rgba(0, 0, 0, clamp(d) * 0.9); ctx.paint()
+            ctx.set_source_rgba(0, 0, 0, clamp(d) * 0.3); ctx.paint()
 
 
 def validate(script, errs):

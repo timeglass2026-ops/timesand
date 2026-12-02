@@ -128,7 +128,7 @@ Actor: `{"who": ..., "action": ..., "x": 0-1080, "dir": 1 or -1, ...}`
 | `lines` | list | max 4: `{"text": "1 HOUR A DAY", "at": s, "size": 70}`. Max 22 visible chars each. Wrap `*words*` in asterisks for the accent colour |
 | `lines_y` | number | optional, y of the first line (default 480, 100 px per line) |
 | `actors` | list | optional, same as room. Put a figure at x 780-820 so it doesn't cover the text |
-| `cta` | string | appears 2 s before the end, e.g. `"FOLLOW FOR MORE OF GRANDPA'S STORIES"` (keep it under 40 chars) |
+| `cta` | string | appears 2 s before the end, e.g. `"FOLLOW GRANDPA KNOWS FOR MORE"` (keep it under 40 chars) |
 | `label`, `narration` | | as in room |
 
 A spinning clock icon is always drawn at the top of a text scene.
@@ -149,7 +149,7 @@ A spinning clock icon is always drawn at the top of a text scene.
 Every script whose `format` is not a story (summary, compare, allegory, metaphor) automatically ends with a 2.8 s
 `host` scene: Grandpa rocking in his chair with the grandchild, a badge (`<host_name>'S MATH`, `: TWO PATHS`,
 `'S WALLET` for money) and his line. Top-level keys: `host_line` (2 lines, `*accent*` allowed), `host_name`
-(default from `config.json`), `host: false` turns it off. Story tell-open scenes show the `'S STORIES` badge.
+(default from `config.json`), `host: false` turns it off. Story tell-open scenes show the `GRANDPA KNOWS` badge (the channel name).
 
 
 ## AGES format (2026-11-30): the same shot across the years

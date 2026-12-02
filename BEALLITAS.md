@@ -40,6 +40,17 @@ Ehhez számítógép kell (böngésző), és egyszer kell megcsinálni.
 
 ⚠️ **Korlát:** a Google szabálya szerint egy új, még nem ellenőrzött API-projektből feltöltött videók **privátként** jelennek meg. Hogy nyilvánosak legyenek, ki kell tölteni az ingyenes YouTube API-ellenőrzési (audit) űrlapot: https://support.google.com/youtube/contact/yt_api_form. Ez pár hétig is eltarthat. Addig a videók privátként kerülnek fel, és a YouTube Studióban egy kattintással nyilvánossá teheted őket.
 
+## 2b. Elemző kulcs (hol lapoznak el a nézők) – 5 perc
+A posztoló kulcs csak feltölteni tud, a statisztikát nem látja (ezért írt az elemző 403-at). Egy MÁSODIK kulcs kell:
+1. https://console.cloud.google.com → ugyanaz a projekt → **API-k és szolgáltatások → Könyvtár** → keresd: **YouTube Analytics API** → **Engedélyezés**.
+2. https://developers.google.com/oauthplayground → ⚙️ → **Use your own OAuth credentials** (ugyanaz a Client ID és secret).
+3. Bal oldalt a mezőbe írd be EGYSZERRE ezt a hármat, szóközzel elválasztva:
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly`
+   → **Authorize APIs** → a timeglass2026 fiók → mindhárom engedélyt pipáld be.
+4. **Exchange authorization code for tokens** → a **Refresh token**-t mentsd el a GitHubon ÚJ titokként: **Settings → Secrets and variables → Actions → New repository secret**, név: `YT_ANALYTICS_REFRESH_TOKEN`.
+5. Kész: a következő futásnál (max. 6 óra) az Elemzés fülön megjelenik a nézési görbe, és jelenetenként látszik, hol kell jobb jelenet.
+Amíg ez nincs meg, a számokat a pult Elemzés fülén kézzel is be lehet írni (megtekintés, „ottmaradt %”, átlag %), vagy Claude kiolvassa a Studióból.
+
 ## 3. Instagram + Facebook (saját Meta-alkalmazás, ingyenes)
 1. Nyisd meg: https://developers.facebook.com → **Saját alkalmazások → Alkalmazás létrehozása**. Típusnak válaszd a **Vállalati (Business)** típust, név: `TimeGlass`.
 2. Az alkalmazás maradhat **fejlesztői módban**. Mivel te vagy az adminja, és a saját oldaladra posztolsz, nem kell Meta-ellenőrzés.

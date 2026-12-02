@@ -108,7 +108,7 @@ def child_name(v):
 
 
 def hashtag_overlap(a, b):
-    common = {"shorts", "timeglass", "grandpastories", "grandpa"}
+    common = {"shorts", "timeglass", "grandpastories", "grandpaknows", "grandpa"}
     sa = {h.lower().lstrip("#") for h in a} - common
     sb = {h.lower().lstrip("#") for h in b} - common
     return len(sa & sb) / max(1, min(len(sa), len(sb)))
