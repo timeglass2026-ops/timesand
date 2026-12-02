@@ -200,3 +200,15 @@ rocking chair (`{"who": "grandpa_chair"}`) with the grandchild on the floor (`{"
 legend.PROPS), `year` (calendar card with rolling year), `name` (name plate with turning rings), `stamp` (slams in),
 `route` (map pins with dashed travel line), `stack` (pile of papers with a height mark) + all mono `counters`,
 `cards`, `fx`, `place`. Fields in the legend.py docstring. Model: forgatokonyvek/minta/legend-ronald-read.json.
+
+
+## DRAMA: silent mini-drama in speech bubbles, Grandpa's own memory (owner 2026-12-01)
+`"format": "drama"`: every scene `{"type": "drama"}`, drawn by engine/drama.py on the MONO stage (Poppins, white line
+art, glossy reflective floor). NO narration: music + sound effects; the dialogue is in dark glass `bubbles` whose words
+type in (`{"by": figure index, "text": "...", "at": 0.3, "out": 2.2, "gold": true}`, max 48 chars). Name `tag`s over
+heads, `time` chips (`{"small": "TUESDAY · 1986", "big": "7:40 PM"}`, a time jump fades in softly), `calc` (the one
+felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden light = the happy turn), `title`
+(hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap),
+`pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
+`kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
+laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.
