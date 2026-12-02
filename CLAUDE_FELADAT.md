@@ -65,6 +65,40 @@ after a money video the next three are time videos. `pipeline/napi.py` `mix_orde
 refill the stock, write first whichever of the three kinds (long / short / comparison) has the fewest scripts, and
 keep each kind at 5+ scripts.
 
+**REFERENCE STUDY 2 (owner 2026-12-02: 6 more viral shorts, "study every part and apply it"; full notes in
+`elemzes/REFERENCIAK-2026-12-02.md`). We copy the CRAFT, never their characters, stories, lines or art. ALWAYS:**
+- **The number is on frame 0 and it MOVES.** Scene 1 shows a specific number from the very first frame and it rolls
+  (`counters` with `"at": 0.0, "roll": true`, from a bigger/smaller number to the shocking one: 9,999 -> 6,570 DAYS).
+  minoseg flags a mono/legend hook without a number on frame 0.
+- **Hook formulas that worked** (rotate them, never the same shape twice in a row): the BET ("WHO WINS? / SAME JOB.
+  SAME KIDS."), the COMFORTABLE TRAP ("<nice thing> is the most comfortable trap"), the WHY of a famous fact ("Why did
+  <famous person> ...?"), SAME X. DIFFERENT Y., the UNDERDOG TRUE FACT ("<famous company> once hired a man to sweep
+  the floor"). Then answer the hook with ONE gold line at the end ("THE SATURDAYS DID.").
+- **Comparisons are a RACE, not a reveal** (our viewer data: people left right before the one big number). In MONO
+  comparisons use a running `"score"` under the two figures in 3+ scenes (values roll from the last scene's number,
+  the leader glows gold, the other dims), and the lead must CHANGE at least once: the tempting choice leads first
+  (big trip, bigger salary, buying the house), the planner overtakes and wins. Add a `"tick"` time counter (YEAR 1 ->
+  10, MONTH 01 -> 12, KID'S AGE 4 -> 14) in 2+ scenes so people stay to see the end. Numbers MUST add up; put the
+  sum in `note`. Model: `forgatokonyvek/minta/mono-who-wins-saturdays.json` (never copy it).
+- **One persistent world.** Keep the same two people in the same spots across the race scenes; change the place,
+  the props and the numbers around them, so it feels like one continuous story, not a slideshow.
+- **Kinetic words with a PUNCH.** In legend scenes, give at most one word per scene in `"punch": ["trap"]`: it slams
+  in alone and huge (like "NOT." or "DEADLINE."). Use it 2-4 times per video on the turning words.
+- **Light tells who wins:** the winner glows gold at the end, the loser is `"dim": true` and `"act": "slump"`. Red
+  only for loss (tax, debt, salary stopped), gold only for the good choice.
+- **End with the answer + a follow tap:** the last scene can set `"follow": true` (our own FOLLOW GRANDPA pill gets
+  tapped), after the slogan. The last picture should echo the first one, so a replay loops.
+
+**EVERYBODY MOVES AND ACTS OUT THE WORDS (owner 2026-12-02: "the people should move much more and DO what you say,
+so it is a richer experience"). ALL formats:**
+- The engine now does it automatically: a figure/actor WITHOUT an explicit `"act"` (mono, legend, drama) or
+  `"action"` (story/cine scenes) acts out the first verb of the scene's narration/caption (ran -> run, worked ->
+  work at a laptop, scrolled -> phone, laughed -> laugh, danced -> dance, cooked -> cook, hugged -> hug, said -> talking
+  hands...). People who speak in a drama bubble talk with their hands; idle figures step into the shot and gesture.
+- So WRITE ACTION SENTENCES: every narration names a visible action ("She ran to the gate.", "He typed until nine.",
+  "They danced in the kitchen."), never an abstract one ("Time passed."). Set `"act"`/`"action"` yourself only when
+  the picture should show something else; `"auto_act": false` on a scene turns it off. New mono acts: `talk`, `dance`.
+
 **TRENDS (owner asked 2026-11-29 23:20: copy what the most-viewed Shorts do, in OUR style, own art only):**
 - Frame 0 is the thumbnail and the loop point: the hook text is on screen from the very first frame (the engine
   does this for `"hook": true` lines at 0.0). The hook is a SPECIFIC NUMBER ("40 BIRTHDAY TEXTS. 0 VISITS."), a
