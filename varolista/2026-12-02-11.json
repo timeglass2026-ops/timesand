@@ -134,7 +134,7 @@
      "act": "slump",
      "fx": "storm",
      "fx_at": 0.3,
-     "debt": 2.0,
+     "debt": 2,
      "light": 0.55
     },
     "right": {
@@ -191,7 +191,7 @@
      "frames": 3,
      "kid": true,
      "kid_act": "jump",
-     "light": 1.0,
+     "light": 1,
      "num": {
       "to": 7429,
       "prefix": "$",
@@ -215,7 +215,7 @@
     },
     "right": {
      "act": "cheer",
-     "tree": 1.0,
+     "tree": 1,
      "pile": 0.7,
      "frames": 4,
      "kid": true,
@@ -284,7 +284,7 @@
    "era": "",
    "i": 1,
    "start": 3.6,
-   "end": 8.0
+   "end": 8
   },
   {
    "type": "house",
@@ -295,7 +295,7 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 8.0,
+   "start": 8,
    "end": 12.4
   },
   {
@@ -308,7 +308,7 @@
    "era": "",
    "i": 3,
    "start": 12.4,
-   "end": 17.0
+   "end": 17
   },
   {
    "type": "house",
@@ -319,7 +319,7 @@
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 17.0,
+   "start": 17,
    "end": 21.6
   },
   {
@@ -332,7 +332,7 @@
    "era": "",
    "i": 5,
    "start": 21.6,
-   "end": 26.0
+   "end": 26
   },
   {
    "type": "house",
@@ -343,7 +343,7 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 26.0,
+   "start": 26,
    "end": 30.4
   },
   {
@@ -356,7 +356,7 @@
    "era": "",
    "i": 7,
    "start": 30.4,
-   "end": 35.0
+   "end": 35
   },
   {
    "type": "house",
@@ -367,17 +367,18 @@
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 35.0,
+   "start": 35,
    "end": 41.4
   }
  ],
  "key": "2026-12-02-11",
  "version": 1,
- "status": "pending",
+ "status": "approved",
  "created": "2026-12-02T15:10:00",
  "note": "HOUSE minta (@moneyinmono elemzés alapján, saját rajz és zene): két metszetes ház, évszámláló, a különbség szemmel látható. Számolás: $1,000-os telefon; aki 4 évig tartja, a kihagyott években (2,3,4,6,7,8,10) $1,000-t tesz félre évi 7%-on: 10. év végén $9,505 (befizetve $7,000). Példa, nem ígéret.",
  "last_feedback": null,
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-11-v1.mp4",
  "video_sha": "82f043c0023d3f0912a31ba1e5ca180fec8c52cb",
- "updated": "2026-12-02T15:10:00"
+ "updated": "2026-12-02T16:27:36",
+ "when": "2026-12-03T19:30:00"
 }
