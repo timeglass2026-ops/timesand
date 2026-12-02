@@ -27,7 +27,7 @@ def kind_of(v):
     if f == "legend": return "legend"
     if f == "drama": return "drama"
     if f == "summary": return "short"
-    if f in ("compare", "allegory", "metaphor", "mono") or any(x.get("type") == "split" for x in s.get("scenes", [])):
+    if f in ("compare", "allegory", "metaphor", "mono", "house") or any(x.get("type") == "split" for x in s.get("scenes", [])):
         return "compare"
     return "long"
 

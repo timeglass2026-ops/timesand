@@ -264,6 +264,25 @@ Light follows emotion: happy moments (together, playing, showing up) in the brig
 Themes: back then (quality time with family and friends) vs. today (phones, work, empty time), and how a little planning gives the time back.
 Warm, simple so everyone understands, never preachy, never selling.
 
+**HOUSE videos = two houses, the years tick, the difference piles up (owner 2026-12-02, @moneyinmono study).**
+`"format": "house"`, every scene `{"type": "house"}` (engine/house.py; fields in engine/SCRIPT_FORMAT.md). Counts as a
+comparison (`napi.TARGET` compare). Owner 2026-12-02 22:15 after the 2 samples: "very good, these can go, I really like them" -> make HOUSE about every second comparison item. Why it works (the reference account's 9.2M / 6.3M / 6.2M videos): ONE set the whole
+time, nothing explained in the picture, the viewer WATCHES both lives fill up and waits to see who ends up ahead.
+- Shape: 8-12 scenes, 35-55 s. Scene 1 = hook: `title` (white line + *gold line*), `labels` (one word each, e.g.
+  UPGRADES / KEEPS IT), `year`: 1, a `num` on both houses (shown on frame 0). Then one scene per year or a jump
+  (1, 2, 3, 4, 5, 8, 10); the `year` must move. The early leader (`lead`) is the "fun" choice; the lead FLIPS around the
+  middle. Something visible changes in every scene (coins in the jar, a new box by the door, the debt balloon grows,
+  a photo on the wall, the money tree grows, the kid comes in or stops knocking, a storm = a hard year).
+- Grandpa comments in EVERY scene (`say`, max 60 chars, short and warm, never a caption); the grandchild holds the phone
+  (`"child": "phone"`) until the lesson lands, then `"child": "down"`.
+- Last scene: `punch` = two lines (what one did / *what the other got*), `slogan`, and for money a note
+  "EXAMPLE: ... 7% A YEAR. NOT PROMISED. NOT ADVICE." with honest arithmetic (write the calculation in the item `note`).
+- Topics: everyday choices with the same pay (phone/car/sofa upgrades vs keeping, eating out vs cooking, renting vs
+  owning, scrolling vs showing up for the family, overtime vs evenings home, one hour a night learning a skill).
+  Time topics at least half. Never copy the reference account's scripts, captions or scenes; invent our own pairings.
+- Caption: one curious line + a question ("Which house would you live in?"). Check: `minoseg.house_problems`.
+- Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
+
 ## 2b. Viewer panel review (before you keep a story)
 Imagine a panel of 100 viewers scrolling Shorts/Reels/TikTok: 30 parents aged 25-45, 20 busy office workers,
 15 grandparents, 15 teens and students, 10 people who don't speak English well, 10 people who hate preachy videos.

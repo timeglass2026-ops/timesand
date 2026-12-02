@@ -212,3 +212,12 @@ felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden li
 `pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
 `kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
 laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.
+
+## HOUSE (owner 2026-12-02, from the @moneyinmono study)
+`"format": "house"`, every scene `{"type": "house"}` (engine/house.py, full field list in its docstring). ONE set for
+the whole video: two houses cut open side by side, a YEAR counter, a running number above each roof, Grandpa in his
+rocking chair with the grandchild underneath, commenting in a `say` bubble. Side state (`jar`, `pile`, `tree`, `debt`,
+`boxes`, `frames`, `light`, `tv`, `roof`, `kid`, `num`) carries over to the next scene and animates from the old value,
+so write only what changes. People act with `act`, walk with `walk_to`; `fx`: payday, spend, storm, hearts. Hard cuts
+between house scenes (the set never fades). No end card / host scene: the last scene has `punch` + `slogan`.
+Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
