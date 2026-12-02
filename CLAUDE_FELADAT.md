@@ -249,7 +249,7 @@ Warm, simple so everyone understands, never preachy, never selling.
 
 **HOUSE videos = two houses, the years tick, the difference piles up (owner 2026-12-02, @moneyinmono study).**
 `"format": "house"`, every scene `{"type": "house"}` (engine/house.py; fields in engine/SCRIPT_FORMAT.md). Counts as a
-comparison (`napi.TARGET` compare). Why it works (the reference account's 9.2M / 6.3M / 6.2M videos): ONE set the whole
+comparison (`napi.TARGET` compare). Owner 2026-12-02 22:15 after the 2 samples: "very good, these can go, I really like them" -> make HOUSE about every second comparison item. Why it works (the reference account's 9.2M / 6.3M / 6.2M videos): ONE set the whole
 time, nothing explained in the picture, the viewer WATCHES both lives fill up and waits to see who ends up ahead.
 - Shape: 8-12 scenes, 35-55 s. Scene 1 = hook: `title` (white line + *gold line*), `labels` (one word each, e.g.
   UPGRADES / KEEPS IT), `year`: 1, a `num` on both houses (shown on frame 0). Then one scene per year or a jump
