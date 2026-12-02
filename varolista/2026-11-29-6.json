@@ -42,9 +42,9 @@
   "scenes": [
    {
     "type": "m_world",
-    "duration": 3.0,
+    "duration": 3,
     "p": [
-     0.0,
+     0,
      0.03
     ],
     "title": [
@@ -82,10 +82,10 @@
    },
    {
     "type": "m_world",
-    "duration": 5.0,
+    "duration": 5,
     "p": [
      0.55,
-     1.0
+     1
     ],
     "caption": [
      {
@@ -103,7 +103,7 @@
    },
    {
     "type": "m_diff",
-    "duration": 5.0,
+    "duration": 5,
     "a": 0,
     "b": 1,
     "title": "FROM AGE 15 TO 75",
@@ -134,18 +134,18 @@
  },
  "key": "2026-11-29-6",
  "version": 4,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-29T16:46:12",
  "note": "Végleges Grandpa-kinézet: szakáll, hintaszék bottal, tiszta mesélő szoba",
  "video_sha": "32083a6fd2f7e400b926bb3f859aa1d5ae4075ed",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-6-v4.mp4",
  "duration": 29.2,
- "updated": "2026-11-30T10:30:55",
+ "updated": "2026-12-02T17:25:22",
  "timeline": [
   {
    "i": 0,
-   "start": 0.0,
-   "end": 3.0,
+   "start": 0,
+   "end": 3,
    "type": "m_world",
    "set": "",
    "words": 0,
@@ -155,7 +155,7 @@
   },
   {
    "i": 1,
-   "start": 3.0,
+   "start": 3,
    "end": 8.5,
    "type": "m_world",
    "set": "",
