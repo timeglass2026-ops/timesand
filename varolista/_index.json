@@ -1,6 +1,6 @@
 {
- "stock": 30,
- "checked": "2026-12-01T16:42:18",
+ "stock": 28,
+ "checked": "2026-12-01T22:32:00",
  "platforms": [
   "youtube"
  ],
@@ -48,7 +48,7 @@
   },
   {
    "key": "2026-11-29-11",
-   "status": "approved",
+   "status": "posted",
    "title": "Four people, four screens",
    "caption": "Grandpa's family dinners had no screens. Just stories.",
    "hashtags": [
@@ -62,9 +62,14 @@
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v3.mp4",
    "video_sha": "6c15a5036b92a4198f0a7508c6c7e5475377a91e",
    "when": "2026-12-01T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fTw-cgI_lyY"
+   },
+   "errors": {},
    "note": "Új verzió: Grandpa a végén, minden videóban más nyitó- és zárómondat, más unokanév és hashtagek (demonetizálás elleni szabályok).",
    "created": "2026-11-29T17:04:58",
-   "updated": "2026-11-30T09:37:28",
+   "updated": "2026-12-01T20:04:47",
+   "posted_at": "2026-12-01T20:04:45",
    "duration": 47.8
   },
   {
@@ -676,6 +681,65 @@
    "created": "2026-12-01T01:15:15",
    "updated": "2026-12-01T01:15:25",
    "duration": 16.8
+  },
+  {
+   "key": "2026-12-01-3",
+   "status": "pending",
+   "title": "\"I'm here\" - sent from the car",
+   "caption": "Back then, friends just knocked. Today they text 'here' from the car.",
+   "hashtags": [
+    "whatif",
+    "friendship",
+    "gamenight",
+    "family",
+    "time"
+   ],
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v2.mp4",
+   "last_feedback": null,
+   "note": "A v1 videót véletlenül felülírta egy másik videó (kulcsütközés 12-01-én). Az új változat ugyanebből a forgatókönyvből készül.",
+   "created": "2026-12-01T18:30:00",
+   "updated": "2026-12-01T22:30:09",
+   "duration": 46.7
+  },
+  {
+   "key": "2026-12-01-4",
+   "status": "pending",
+   "title": "Ten minutes in the kitchen",
+   "caption": "Grandpa danced with Grandma in the kitchen every night. Ten minutes was enough.",
+   "hashtags": [
+    "whatif",
+    "love",
+    "marriage",
+    "couples",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-4-v1.mp4",
+   "created": "2026-12-01T17:05:44",
+   "updated": "2026-12-01T17:05:54",
+   "duration": 44.5
+  },
+  {
+   "key": "2026-12-01-6",
+   "status": "pending",
+   "title": "A janitor left $8 million. Nobody knew.",
+   "caption": "True story. Ronald Read pumped gas and swept floors in Vermont. When he died in 2014, his town found out what decades of patience can do.",
+   "hashtags": [
+    "truestory",
+    "ronaldread",
+    "patience",
+    "investing",
+    "grandpastories"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-6-v1.mp4",
+   "video_sha": "9fa2d1633fb84b6def78f4ee13805e1a03983e50",
+   "last_feedback": null,
+   "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító. (Visszaállítva: a 12-01-3 kulcson felülíródott.)",
+   "created": "2026-12-01T18:30:00",
+   "updated": "2026-12-01T22:31:59",
+   "duration": 60.1
   }
  ]
 }

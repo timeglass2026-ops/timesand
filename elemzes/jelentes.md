@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-01 21:53 UTC
+Frissítve: 2026-12-02 03:33 UTC
 
 ⚠️ Adatletöltés: A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.
 
@@ -64,6 +64,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Same raise. Two futures.** (compare, 25 s): 586 megtekintés (YouTube Shorts 586), átlag 24% végignézve, ottmaradt az elején: 32%
   - [adat + becslés] aki elkezdte, átlag 19 mp-ig nézte, a 5. jelenetnél (számláló, 16-21 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 1 megtekintés (YouTube Shorts 1), átlag 0% végignézve, ottmaradt az elején: 100%
+- **Four people, four screens** (long, 48 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
