@@ -52,7 +52,7 @@
      {
       "by": 0,
       "text": "Son, dinner on Sunday?",
-      "at": 0.0,
+      "at": 0,
       "out": 1.5
      },
      {
@@ -114,7 +114,7 @@
      {
       "prop": "ball",
       "x": 960,
-      "at": 0.0
+      "at": 0
      }
     ],
     "tally": {
@@ -207,7 +207,7 @@
      {
       "who": "pawn",
       "x": 840,
-      "scale": 1.0,
+      "scale": 1,
       "tag": "SON, 13"
      }
     ],
@@ -234,7 +234,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "time": {
      "small": "1998",
@@ -304,7 +304,7 @@
      "text": "HIS FIRST “LATER”",
      "n": 1,
      "from": 1,
-     "at": 2.0,
+     "at": 2,
      "y": 620,
      "fmt": "{n}"
     },
@@ -355,14 +355,14 @@
     "place": "street",
     "warm": true,
     "warm_x": 800,
-    "warm_at": 0.0,
+    "warm_at": 0,
     "figures": [
      {
       "who": "grandpa",
       "x": 560,
       "from": 200,
       "to": 560,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.3,
       "tag": "GRANDPA, 70"
      },
@@ -377,7 +377,7 @@
      {
       "prop": "doorway",
       "x": 860,
-      "at": 0.0
+      "at": 0
      }
     ],
     "bubbles": [
@@ -432,7 +432,7 @@
      {
       "by": 0,
       "text": "Every Sunday.",
-      "at": 2.0,
+      "at": 2,
       "gold": true
      }
     ]
@@ -479,7 +479,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "figures": [
      {
@@ -504,7 +504,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 5,
     "place": "living",
     "warm": true,
     "warm_x": 540,
@@ -538,7 +538,7 @@
  },
  "key": "2026-12-01-5",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-01T13:30:00",
  "note": "Új formátum: MINI-DRÁMA, 2. változat (a tulajdonos szerint az első nem volt elég érdekes): erősebb nyitás, gyors vágás, nagyobb figurák, \"later\" számláló, csavar.",
  "last_feedback": null,
@@ -553,7 +553,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.4
   },
   {
@@ -607,7 +607,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -679,7 +679,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -691,7 +691,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 5.0,
+   "dur": 5,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -703,5 +703,5 @@
  ],
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-5-v1.mp4",
  "video_sha": "8f015cf709b6d563a736ae16de93e25ba4362056",
- "updated": "2026-12-02T06:27:04"
+ "updated": "2026-12-02T17:24:18"
 }
