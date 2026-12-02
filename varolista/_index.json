@@ -1,6 +1,6 @@
 {
- "stock": 26,
- "checked": "2026-12-02T17:26:08",
+ "stock": 24,
+ "checked": "2026-12-02T17:37:37",
  "platforms": [
   "youtube"
  ],
@@ -349,7 +349,7 @@
   },
   {
    "key": "2026-11-30-1",
-   "status": "pending",
+   "status": "rejected",
    "title": "Same family. Two evenings.",
    "caption": "Same 24 hours. One family plays, one family scrolls.",
    "hashtags": [
@@ -364,7 +364,7 @@
    "video_sha": "54f230fc2ed81be0af5e2c5e3c7623018ab7b60a",
    "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
    "created": "2026-11-30T00:16:20",
-   "updated": "2026-11-30T12:44:26",
+   "updated": "2026-12-02T17:25:48",
    "duration": 16.8
   },
   {
@@ -463,7 +463,7 @@
   },
   {
    "key": "2026-11-30-14",
-   "status": "pending",
+   "status": "rejected",
    "title": "Lunch at the desk vs. lunch with a friend",
    "caption": "Thirty minutes every workday. One eats alone at the screen. One walks with a friend. A year later, the difference is 125 hours.",
    "hashtags": [
@@ -478,7 +478,7 @@
    "video_sha": "1f6d852c979c41588953609044c97252a297f6ba",
    "note": "Új: helyszínek, mozgás, hangeffektek (pénzcsörgés, suhanás, ketyegés).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-11-30T16:31:28",
+   "updated": "2026-12-02T17:25:57",
    "duration": 24.8
   },
   {
@@ -523,7 +523,7 @@
   },
   {
    "key": "2026-11-30-4",
-   "status": "pending",
+   "status": "rejected",
    "title": "$5 a day = $1,825 a year",
    "caption": "Five dollars a day, just saved. No tricks.",
    "hashtags": [
@@ -537,7 +537,7 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-30-4-v1.mp4",
    "video_sha": "01a0f9e649d3fd0641218ecb8fd48ffaa7a82a56",
    "created": "2026-11-30T12:27:43",
-   "updated": "2026-11-30T12:27:51",
+   "updated": "2026-12-02T17:25:45",
    "duration": 14.8
   },
   {
@@ -601,7 +601,7 @@
   },
   {
    "key": "2026-11-30-8",
-   "status": "pending",
+   "status": "rejected",
    "title": "Same $200. Ten years earlier. Who won?",
    "caption": "Grandpa started at 20 and stopped at 30. His brother started at 30 and never stopped. Example numbers, not a promise.",
    "hashtags": [
@@ -616,7 +616,7 @@
    "video_sha": "fde95dd2cfd9a9f2663ce35fae70532fe9be751d",
    "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
    "created": "2026-11-30T12:58:26",
-   "updated": "2026-11-30T12:58:26",
+   "updated": "2026-12-02T17:25:52",
    "duration": 47.5
   },
   {
@@ -665,7 +665,7 @@
   },
   {
    "key": "2026-12-01-2",
-   "status": "pending",
+   "status": "rejected",
    "title": "Same grandson. Two Sundays.",
    "caption": "She will not be there forever. Sunday is a good day to go.",
    "hashtags": [
@@ -679,7 +679,7 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-2-v1.mp4",
    "video_sha": "706fabf22555c007ec856069b594814fceec98e2",
    "created": "2026-12-01T01:15:15",
-   "updated": "2026-12-01T01:15:25",
+   "updated": "2026-12-02T17:26:00",
    "duration": 16.8
   },
   {
@@ -704,7 +704,7 @@
   },
   {
    "key": "2026-12-01-4",
-   "status": "pending",
+   "status": "rejected",
    "title": "Ten minutes in the kitchen",
    "caption": "Grandpa danced with Grandma in the kitchen every night. Ten minutes was enough.",
    "hashtags": [
@@ -717,7 +717,7 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-4-v1.mp4",
    "created": "2026-12-01T17:05:44",
-   "updated": "2026-12-01T17:05:54",
+   "updated": "2026-12-02T17:26:04",
    "duration": 44.5
   },
   {
@@ -766,7 +766,7 @@
   },
   {
    "key": "2026-12-02-1",
-   "status": "pending",
+   "status": "rejected",
    "title": "When did you last walk with your grandma?",
    "caption": "Grandpa walked with his mother every Sunday. His daughter forgot hers for a year.",
    "hashtags": [
@@ -779,7 +779,7 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-1-v1.mp4",
    "created": "2026-12-02T01:08:44",
-   "updated": "2026-12-02T01:08:51",
+   "updated": "2026-12-02T17:26:07",
    "duration": 47.1
   },
   {
@@ -886,6 +886,52 @@
    "created": "2026-12-02T12:30:00",
    "updated": "2026-12-02T17:25:12",
    "duration": 19.3
+  },
+  {
+   "key": "2026-12-02-5",
+   "status": "pending",
+   "title": "40 birthday texts. 0 visits.",
+   "caption": "Grandpa's birthdays were full of people. Today's are full of notifications.",
+   "hashtags": [
+    "whatif",
+    "birthday",
+    "friends",
+    "loneliness",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-5-v1.mp4",
+   "created": "2026-12-02T17:32:33",
+   "updated": "2026-12-02T17:32:42",
+   "duration": 46.3,
+   "platform_text": {
+    "youtube": "Grandpa's birthdays were full of people. Today's are full of notifications.\n\n#whatif #birthday #friends #loneliness #time",
+    "tiktok": "40 birthday texts. 0 visits. Who is waiting for you to look up?\n\n#whatif #birthday #friends #loneliness",
+    "facebook": "40 birthday texts. 0 visits.\n\nGrandpa's birthdays were full of people. Today's are full of notifications.\n\nWho is waiting for you to look up?\n\n#whatif #birthday #friends"
+   }
+  },
+  {
+   "key": "2026-12-02-6",
+   "status": "pending",
+   "title": "The homework table",
+   "caption": "Grandpa's mother sat with him every afternoon. Twenty minutes changed his life.",
+   "hashtags": [
+    "whatif",
+    "parenting",
+    "homework",
+    "family",
+    "time"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-6-v1.mp4",
+   "created": "2026-12-02T17:37:26",
+   "updated": "2026-12-02T17:37:35",
+   "duration": 46.2,
+   "platform_text": {
+    "youtube": "Grandpa's mother sat with him every afternoon. Twenty minutes changed his life.\n\n— Grandpa\n\n#time #whatif #parenting #homework #family",
+    "tiktok": "The homework table Who would you call tonight?\n\n#whatif #parenting #homework #family",
+    "facebook": "The homework table\n\nGrandpa's mother sat with him every afternoon. Twenty minutes changed his life.\n\nWho would you call tonight?\n\n#whatif #parenting #homework"
+   }
   }
  ]
 }

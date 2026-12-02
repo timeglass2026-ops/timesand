@@ -11,8 +11,8 @@
  "script": {
   "title": "The homework table",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "THE HOURS ARE YOURS.",
+   "*SPEND THEM ON PURPOSE.*"
   ],
   "end_card": true,
   "scenes": [
@@ -297,5 +297,175 @@
    }
   ]
  },
- "topic": "kids"
+ "topic": "kids",
+ "duration": 46.2,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 2.95,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 2.95
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.74,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.95,
+   "end": 7.69
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.97,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.69,
+   "end": 10.66
+  },
+  {
+   "type": "cine",
+   "set": "harbour_sunset",
+   "dur": 3.31,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 10.66,
+   "end": 13.97
+  },
+  {
+   "type": "cine",
+   "set": "library_day",
+   "dur": 3.39,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 13.97,
+   "end": 17.36
+  },
+  {
+   "type": "cine",
+   "set": "classroom_day",
+   "dur": 3.91,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 17.36,
+   "end": 21.27
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 3.52,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 6,
+   "start": 21.27,
+   "end": 24.79
+  },
+  {
+   "type": "cine",
+   "set": "rooftop_night",
+   "dur": 2.88,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 24.79,
+   "end": 27.67
+  },
+  {
+   "type": "cine",
+   "set": "cafe_evening",
+   "dur": 3.37,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 27.67,
+   "end": 31.04
+  },
+  {
+   "type": "cine",
+   "set": "winter_snow",
+   "dur": 3.78,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 9,
+   "start": 31.04,
+   "end": 34.82
+  },
+  {
+   "type": "cine",
+   "set": "beach_day",
+   "dur": 3.31,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 10,
+   "start": 34.82,
+   "end": 38.13
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.5,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 38.13,
+   "end": 42.63
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 42.63,
+   "end": 46.23
+  }
+ ],
+ "key": "2026-12-02-6",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-02T17:37:26",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-6-v1.mp4",
+ "platform_text": {
+  "youtube": "Grandpa's mother sat with him every afternoon. Twenty minutes changed his life.\n\n— Grandpa\n\n#time #whatif #parenting #homework #family",
+  "tiktok": "The homework table Who would you call tonight?\n\n#whatif #parenting #homework #family",
+  "facebook": "The homework table\n\nGrandpa's mother sat with him every afternoon. Twenty minutes changed his life.\n\nWho would you call tonight?\n\n#whatif #parenting #homework"
+ },
+ "updated": "2026-12-02T17:37:35"
 }

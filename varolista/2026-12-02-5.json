@@ -11,8 +11,8 @@
  "script": {
   "title": "40 birthday texts. 0 visits.",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "THE PHONE CAN WAIT.",
+   "*THEY CAN'T.*"
   ],
   "end_card": true,
   "scenes": [
@@ -309,5 +309,175 @@
    }
   ]
  },
- "topic": "friends"
+ "topic": "friends",
+ "duration": 46.3,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "bedroom_dawn",
+   "dur": 3.05,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.05
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 5.25,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.05,
+   "end": 8.3
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.75,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.3,
+   "end": 11.05
+  },
+  {
+   "type": "cine",
+   "set": "garden_day",
+   "dur": 3.82,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 11.05,
+   "end": 14.87
+  },
+  {
+   "type": "cine",
+   "set": "kitchen_morning",
+   "dur": 3.69,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 14.87,
+   "end": 18.56
+  },
+  {
+   "type": "cine",
+   "set": "park_sunset",
+   "dur": 3.05,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 18.56,
+   "end": 21.61
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 3.61,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 6,
+   "start": 21.61,
+   "end": 25.22
+  },
+  {
+   "type": "cine",
+   "set": "rooftop_night",
+   "dur": 2.69,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 25.22,
+   "end": 27.91
+  },
+  {
+   "type": "cine",
+   "set": "train_station",
+   "dur": 3.46,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 27.91,
+   "end": 31.37
+  },
+  {
+   "type": "cine",
+   "set": "harbour_sunset",
+   "dur": 3.01,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 9,
+   "start": 31.37,
+   "end": 34.38
+  },
+  {
+   "type": "cine",
+   "set": "farm_day",
+   "dur": 3.82,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 10,
+   "start": 34.38,
+   "end": 38.2
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.5,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 38.2,
+   "end": 42.7
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 42.7,
+   "end": 46.3
+  }
+ ],
+ "key": "2026-12-02-5",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-02T17:32:33",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-5-v1.mp4",
+ "platform_text": {
+  "youtube": "Grandpa's birthdays were full of people. Today's are full of notifications.\n\n#whatif #birthday #friends #loneliness #time",
+  "tiktok": "40 birthday texts. 0 visits. Who is waiting for you to look up?\n\n#whatif #birthday #friends #loneliness",
+  "facebook": "40 birthday texts. 0 visits.\n\nGrandpa's birthdays were full of people. Today's are full of notifications.\n\nWho is waiting for you to look up?\n\n#whatif #birthday #friends"
+ },
+ "updated": "2026-12-02T17:32:42"
 }
