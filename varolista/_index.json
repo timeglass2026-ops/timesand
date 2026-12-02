@@ -1,6 +1,6 @@
 {
  "stock": 26,
- "checked": "2026-12-02T16:27:36",
+ "checked": "2026-12-02T17:24:22",
  "platforms": [
   "youtube"
  ],
@@ -56,7 +56,7 @@
     "nophones",
     "familytime",
     "screentime",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 3,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-11-v3.mp4",
@@ -138,7 +138,7 @@
    "title": "Same evening. Four choices.",
    "caption": "Everyone gets the same evening. Only one of them planned it.",
    "hashtags": [
-    "timeglass",
+    "grandpaknows",
     "time",
     "family",
     "screentime",
@@ -161,7 +161,7 @@
     "screentime",
     "digitalwellbeing",
     "lifemath",
-    "grandpastories",
+    "grandpaknows",
     "shorts"
    ],
    "version": 4,
@@ -224,7 +224,7 @@
     "moneyhabits",
     "startearly",
     "personalfinance",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 4,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-4-v4.mp4",
@@ -245,7 +245,7 @@
     "familytime",
     "kidsgrowup",
     "weekend",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 4,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-29-5-v4.mp4",
@@ -377,7 +377,7 @@
     "weekend",
     "familytime",
     "kite",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-10-v2.mp4",
@@ -403,7 +403,7 @@
     "dad",
     "storytime",
     "phonedown",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-11-v2.mp4",
@@ -424,7 +424,7 @@
     "overtime",
     "familytime",
     "timemanagement",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v2.mp4",
@@ -444,7 +444,7 @@
     "investing",
     "raise",
     "lifestylecreep",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-13-v2.mp4",
@@ -470,7 +470,7 @@
     "lunchbreak",
     "worklife",
     "loneliness",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-14-v2.mp4",
@@ -510,7 +510,7 @@
     "storytime",
     "phonedown",
     "familytime",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 2,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-3-v2.mp4",
@@ -568,7 +568,7 @@
     "childhood",
     "lasttime",
     "familytime",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-6-v1.mp4",
@@ -588,7 +588,7 @@
     "sleepover",
     "grandparents",
     "callthem",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-7-v1.mp4",
@@ -608,7 +608,7 @@
     "compoundinterest",
     "money",
     "startearly",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-8-v1.mp4",
@@ -628,7 +628,7 @@
     "familytime",
     "phonedown",
     "eveningroutine",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 4,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-9-v4.mp4",
@@ -750,7 +750,7 @@
     "ronaldread",
     "patience",
     "investing",
-    "grandpastories"
+    "grandpaknows"
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-6-v1.mp4",
@@ -865,7 +865,7 @@
   },
   {
    "key": "2026-12-02-4",
-   "status": "pending",
+   "status": "approved",
    "title": "Your phone will take 8 years",
    "caption": "3 hours a day. Grandpa did the math once.",
    "hashtags": [
@@ -878,10 +878,11 @@
    "version": 1,
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/bf2fa5414d5c1c2dd8ed909da1033381aa89f4ba/minta-videok/2026-12-02-4-v1.mp4",
    "video_sha": "97fd149295075e73be6d9fd158948e829e71ded6",
+   "when": "2026-12-04T19:30:00",
    "last_feedback": null,
    "note": "PULSE minta (idő téma): 3 óra/nap x 365 x 65 év (15-80) = 71,175 óra = 2,965 nap = 8,1 év = 416 hétvége (8 x 52).",
    "created": "2026-12-02T12:30:00",
-   "updated": "2026-12-02T12:30:00",
+   "updated": "2026-12-02T17:24:22",
    "duration": 19.3
   }
  ]
