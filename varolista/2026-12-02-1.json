@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "city_rain",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -40,12 +40,12 @@
     "lines": [
      {
       "text": "SHE ASKED FOR A WALK.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*12 MONTHS AGO.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -54,7 +54,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Grandma's call went unanswered on Sam's phone. Grandpa remembered his young days."
    },
@@ -320,7 +320,7 @@
    "turn": false,
    "era": "today",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.24
   },
   {
@@ -470,8 +470,8 @@
  ],
  "key": "2026-12-02-1",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-12-02T01:08:44",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-1-v1.mp4",
- "updated": "2026-12-02T01:08:51"
+ "updated": "2026-12-02T17:26:07"
 }
