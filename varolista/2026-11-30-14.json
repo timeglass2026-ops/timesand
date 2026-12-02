@@ -43,12 +43,12 @@
       "spot": true,
       "from": 1000,
       "to": 800,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.2
      }
     ],
     "say": "Thirty minutes. Every day.",
-    "say_at": 0.0,
+    "say_at": 0,
     "place": "office"
    },
    {
@@ -91,7 +91,7 @@
       "y": 470,
       "suffix": " H",
       "at": 0.5,
-      "dur": 2.0,
+      "dur": 2,
       "size": 150
      }
     ],
@@ -119,7 +119,7 @@
       "spot": true,
       "from": 1000,
       "to": 740,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.3
      }
     ],
@@ -154,7 +154,7 @@
       "y": 470,
       "suffix": " H",
       "at": 0.5,
-      "dur": 2.0,
+      "dur": 2,
       "size": 150,
       "accent": true
      }
@@ -271,7 +271,7 @@
       "y": 430,
       "suffix": " H",
       "at": 0.3,
-      "dur": 2.0,
+      "dur": 2,
       "size": 110
      },
      {
@@ -280,8 +280,8 @@
       "x": 540,
       "y": 720,
       "suffix": " H",
-      "at": 1.0,
-      "dur": 2.0,
+      "at": 1,
+      "dur": 2,
       "size": 110,
       "accent": true
      }
@@ -295,7 +295,7 @@
       "icon": "heart",
       "x": 850,
       "y": 1060,
-      "at": 2.0,
+      "at": 2,
       "n": 5
      }
     ],
@@ -354,7 +354,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.8
   },
   {
@@ -367,7 +367,7 @@
    "era": "",
    "i": 1,
    "start": 2.8,
-   "end": 7.0
+   "end": 7
   },
   {
    "type": "mono",
@@ -378,7 +378,7 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.0,
+   "start": 7,
    "end": 11.2
   },
   {
@@ -420,11 +420,11 @@
  ],
  "key": "2026-11-30-14",
  "version": 2,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-11-30T15:46:40",
  "note": "Új: helyszínek, mozgás, hangeffektek (pénzcsörgés, suhanás, ketyegés).",
  "video_sha": "1f6d852c979c41588953609044c97252a297f6ba",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-14-v2.mp4",
  "duration": 24.8,
- "updated": "2026-11-30T16:31:28"
+ "updated": "2026-12-02T17:25:57"
 }
