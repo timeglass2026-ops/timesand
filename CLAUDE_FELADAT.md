@@ -88,6 +88,40 @@ after a money video the next three are time videos. `pipeline/napi.py` `mix_orde
 refill the stock, write first whichever of the three kinds (long / short / comparison) has the fewest scripts, and
 keep each kind at 5+ scripts.
 
+**REFERENCE STUDY 2 (owner 2026-12-02: 6 more viral shorts, "study every part and apply it"; full notes in
+`elemzes/REFERENCIAK-2026-12-02.md`). We copy the CRAFT, never their characters, stories, lines or art. ALWAYS:**
+- **The number is on frame 0 and it MOVES.** Scene 1 shows a specific number from the very first frame and it rolls
+  (`counters` with `"at": 0.0, "roll": true`, from a bigger/smaller number to the shocking one: 9,999 -> 6,570 DAYS).
+  minoseg flags a mono/legend hook without a number on frame 0.
+- **Hook formulas that worked** (rotate them, never the same shape twice in a row): the BET ("WHO WINS? / SAME JOB.
+  SAME KIDS."), the COMFORTABLE TRAP ("<nice thing> is the most comfortable trap"), the WHY of a famous fact ("Why did
+  <famous person> ...?"), SAME X. DIFFERENT Y., the UNDERDOG TRUE FACT ("<famous company> once hired a man to sweep
+  the floor"). Then answer the hook with ONE gold line at the end ("THE SATURDAYS DID.").
+- **Comparisons are a RACE, not a reveal** (our viewer data: people left right before the one big number). In MONO
+  comparisons use a running `"score"` under the two figures in 3+ scenes (values roll from the last scene's number,
+  the leader glows gold, the other dims), and the lead must CHANGE at least once: the tempting choice leads first
+  (big trip, bigger salary, buying the house), the planner overtakes and wins. Add a `"tick"` time counter (YEAR 1 ->
+  10, MONTH 01 -> 12, KID'S AGE 4 -> 14) in 2+ scenes so people stay to see the end. Numbers MUST add up; put the
+  sum in `note`. Model: `forgatokonyvek/minta/mono-who-wins-saturdays.json` (never copy it).
+- **One persistent world.** Keep the same two people in the same spots across the race scenes; change the place,
+  the props and the numbers around them, so it feels like one continuous story, not a slideshow.
+- **Kinetic words with a PUNCH.** In legend scenes, give at most one word per scene in `"punch": ["trap"]`: it slams
+  in alone and huge (like "NOT." or "DEADLINE."). Use it 2-4 times per video on the turning words.
+- **Light tells who wins:** the winner glows gold at the end, the loser is `"dim": true` and `"act": "slump"`. Red
+  only for loss (tax, debt, salary stopped), gold only for the good choice.
+- **End with the answer + a follow tap:** the last scene can set `"follow": true` (our own FOLLOW GRANDPA pill gets
+  tapped), after the slogan. The last picture should echo the first one, so a replay loops.
+
+**EVERYBODY MOVES AND ACTS OUT THE WORDS (owner 2026-12-02: "the people should move much more and DO what you say,
+so it is a richer experience"). ALL formats:**
+- The engine now does it automatically: a figure/actor WITHOUT an explicit `"act"` (mono, legend, drama) or
+  `"action"` (story/cine scenes) acts out the first verb of the scene's narration/caption (ran -> run, worked ->
+  work at a laptop, scrolled -> phone, laughed -> laugh, danced -> dance, cooked -> cook, hugged -> hug, said -> talking
+  hands...). People who speak in a drama bubble talk with their hands; idle figures step into the shot and gesture.
+- So WRITE ACTION SENTENCES: every narration names a visible action ("She ran to the gate.", "He typed until nine.",
+  "They danced in the kitchen."), never an abstract one ("Time passed."). Set `"act"`/`"action"` yourself only when
+  the picture should show something else; `"auto_act": false` on a scene turns it off. New mono acts: `talk`, `dance`.
+
 **TRENDS (owner asked 2026-11-29 23:20: copy what the most-viewed Shorts do, in OUR style, own art only):**
 - Frame 0 is the thumbnail and the loop point: the hook text is on screen from the very first frame (the engine
   does this for `"hook": true` lines at 0.0). The hook is a SPECIFIC NUMBER ("40 BIRTHDAY TEXTS. 0 VISITS."), a
@@ -226,6 +260,11 @@ grandpa, label GRANDPA, hero) with his line as `title` and the `slogan`. Numbers
 **DRAMA videos = SILENT MINI-DRAMA IN SPEECH BUBBLES, GRANDPA'S OWN MEMORY (owner 2026-12-01: sent a reference short "Can I buy one hour of your time?" and said "this kind of meaningful video is perfect for time management").** About 1 item in 8 (`napi.TARGET` drama 0.13). Ideas: `tortenetek/drama-otletek.md` (use them first, then invent new ones). We copy the FORMAT, never the reference's story, lines or look: no "how much do you make an hour" story, no "The Ending Will Break You" title formula.
 - Shape (9-15 scenes, 30-55 s, every scene `{"type": "drama"}`, `"format": "drama"` in the item and the script, `"slogan_fixed": true`, NO narration): 1 hook = Grandpa in his rocking chair + grandchild on the floor with a phone, a short mystery `title` from frame 0 and the child's question in a bubble -> 2 Grandpa's answer bubble (gold), the child puts the phone down -> FLASHBACK with `time` chips (day + year + clock) and young Grandpa `{"who": "young", "tag": "GRANDPA, 34"}` making the everyday mistake (work, phone, "later") while a child / partner / parent asks for a little time -> the price (a quiet `dark` beat, the empty seat, the "it's okay" line) -> the TURN: he chooses them (`warm`: true, golden light; happy and grateful) -> back to TODAY: the grandchild asks something, Grandpa says yes -> ONE `calc` (the one felt sum: 18 YEARS = 936 WEEKENDS, 1 HOUR A DAY = 15 DAYS A YEAR...) -> last scene: Grandpa + child, 2-line lesson `title` (second line *gold*), `slogan`.
 - Dialogue: 6+ bubbles, everyday spoken English, max 48 chars, each with time to read (`at` + chars/26 + 1.2 s <= duration). Every scene changes something you can SEE (someone walks in, sits, kneels, a prop appears, the time jumps).
+- WELL-KNOWN AND EXCITING (owner 2026-12-02 after the "later" sample: "these are good, go, MANY of these, each one a very well-known story and person, very exciting"): now about 1 item in 4 (`napi.TARGET` drama 0.25). Every drama is built on something people already know, named in the item's `"famous"` field:
+  a) a famous TRUE story of a well-known person about time, family or work (El-Erian's daughter's list, Schireson leaving MongoDB, Randy Pausch's last lecture, Tsongas leaving the Senate, Jobs' biography for his kids, Bronnie Ware's regrets...). Grandpa tells it to the grandchild (rocking chair opens and closes), the person is the faceless ember `{"who": "hero", "tag": "PIMCO CEO"}` (never a likeness, no logos). Same rules as LEGEND: at least 2 reliable `"sources"`, `"facts"`, `"person"`; bubbles of the real person only say what the sources report (short paraphrase is fine, never invent a new line); everyone else (Grandpa, grandchild, unnamed child) may talk freely.
+  b) a famous folk parable told in our own words (the fisherman and the banker, the jar with rocks, pebbles and sand, the cracked pot...): never copy a published version's wording; Grandpa lived it as young Grandpa.
+  c) Grandpa's own memory on a famous everyday moment everyone has lived (the "later" pattern, the school play, the last time he carried you).
+  Pick from `tortenetek/drama-otletek.md` first. The hook still shows the most surprising moment first.
 - MUST BE GRIPPING (owner 2026-12-01 on the first sample: "not interesting enough, nobody will watch it"): scene 1 shows the strongest moment (the twist told first), a growing repeated pattern with a `tally` counter, a role reversal, 2.8-3.4 s scenes, no `dark` beats.
 - Rotate who asks (son, daughter, wife, his mother, his friend), places (office, kitchen, bedroom, park, school hall, playground) and the object Grandpa kept (ticket, drawing, jar, kite...). Model: `forgatokonyvek/minta/drama-later.json` (never copy it).
 

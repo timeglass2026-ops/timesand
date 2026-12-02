@@ -249,6 +249,35 @@ def mono_problems(v):
                                          for f in x.get("figures", []))
     still = sum(1 for x in sc if not moving(x) and not x.get("chart") and not x.get("grid") and not x.get("counters"))
     if still > 1: out.append(f"mono: {still} scenes where nothing moves: give each one action (figures walking/running in with from/to, act run/jump/wave/work, or an fx: rain, fly, float, stack, drain, burst, clock, kite)")
+    out += race_problems(sc, story)
+    return out
+
+
+def _leader(items, key, win):
+    vals = [it.get(key, it.get("to", 0)) for it in items]
+    if len(set(vals)) < 2:
+        return None
+    return vals.index((min if win == "low" else max)(vals))
+
+
+def race_problems(sc, story=False):
+    """Owner refs 2026-12-02 (6 viral shorts): the number is on frame 0 and spins; comparisons are a RACE with a
+    running scoreboard whose lead changes at least once, and a time counter (YEAR / MONTH / AGE) that keeps ticking.
+    Our viewer data: comparisons lost people right before the one big number at the end -> keep numbers moving all along."""
+    out = []
+    if not sc:
+        return out
+    h = sc[0]
+    num0 = any(c.get("at", 0.3) <= 0.1 for c in h.get("counters", [])) or (h.get("score") and h["score"].get("at", 0.2) <= 0.1) \
+        or any(ch.isdigit() for ln in h.get("title", []) for ch in ln) or h.get("stamp")
+    if not num0: out.append("hook: a specific NUMBER on frame 0 (counter at 0.0 with \"roll\": true, or a digit in the title)")
+    if story:
+        return out
+    sco = [x["score"] for x in sc if x.get("score")]
+    if len(sco) < 3: out.append("race: a running \"score\" (2 items under the two figures) in at least 3 scenes")
+    elif _leader(sco[0]["items"], "to", sco[0].get("win")) == _leader(sco[-1]["items"], "to", sco[-1].get("win")):
+        out.append("race: the lead must CHANGE at least once (the wrong choice leads first, the planner wins in the end)")
+    if sum(1 for x in sc if x.get("tick")) < 2: out.append("race: a \"tick\" time counter (YEAR / MONTH / KID'S AGE) in 2+ scenes")
     return out
 
 
@@ -359,6 +388,11 @@ def drama_problems(v):
             if need > float(x.get("duration", 3)) + 0.05: out.append(f"drama: scene {i + 1} bubble has no time to be read: {b.get('text')}")
     total = sum(float(x.get("duration", 3)) for x in sc)
     if not 30 <= total <= 55: out.append(f"drama: {total:.0f} s (want 30-55)")
+    if not v.get("famous"): out.append('drama: "famous": the very well-known story or person it is built on (owner 2026-12-02)')
+    if v.get("person") or any(f.get("who") == "hero" for x in sc for f in x.get("figures", [])):
+        if len(v.get("sources", [])) < 2: out.append("drama: a real person needs at least 2 reliable sources (URLs) in \"sources\"")
+        if not v.get("facts"): out.append('drama: a real person needs the checked facts in "facts"')
+        if not v.get("person"): out.append('drama: "person": "Full Name" for a real person')
     if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
 def pulse_problems(v):
     """PULSE format (owner 2026-12-02): no narrator, a beat-cut black & white montage on our own "vault" track."""

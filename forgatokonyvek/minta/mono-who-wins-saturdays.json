@@ -1,0 +1,360 @@
+{
+ "title": "Who wins? Same job. Same kids.",
+ "caption": "One dad saved up for a big trip. The other booked two hours every Saturday. Ten years later, the gap is huge.",
+ "hashtags": [
+  "familytime",
+  "weekendplans",
+  "dadlife",
+  "timewithkids",
+  "grandpastories"
+ ],
+ "topic": "kids",
+ "script": {
+  "title": "Who wins? Same job. Same kids.",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 3.0,
+    "place": "living",
+    "title": [
+     "WHO WINS?",
+     "*SAME JOB. SAME KIDS.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "BIG-TRIP DAD",
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SATURDAY DAD",
+      "act": "wave",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "UNTIL THE KIDS LEAVE HOME",
+      "from": 9999,
+      "to": 6570,
+      "suffix": " DAYS",
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 600,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Two dads. One bet, kiddo."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "beach",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 4,
+     "to": 5
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BIG-TRIP DAD",
+      "act": "cheer"
+     },
+     {
+      "who": "child",
+      "x": 560,
+      "act": "jump"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "SATURDAY DAD",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 168
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 104
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Year 1: a 2-week trip vs *2 hours a Saturday.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1050,
+      "at": 1.2
+     }
+    ],
+    "say": "The big trip takes the lead."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "office",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 5,
+     "to": 7
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BIG-TRIP DAD",
+      "act": "work"
+     },
+     {
+      "who": "child",
+      "x": 720,
+      "act": "jump"
+     },
+     {
+      "who": "pawn",
+      "x": 870,
+      "label": "SATURDAY DAD",
+      "act": "cheer",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 600,
+      "y": 800,
+      "badge": "x",
+      "at": 0.5,
+      "label": "POSTPONED"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 168,
+       "to": 168
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 104,
+       "to": 312
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 2.0
+    },
+    "caption": "The next trip got *postponed.* Twice.",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 430,
+      "y": 640,
+      "at": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "say": "Work always wants one more week."
+   },
+   {
+    "type": "mono",
+    "duration": 4.5,
+    "place": "park",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 7,
+     "to": 11
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY WEEK",
+       "fill": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+       ],
+       "icon": "briefcase",
+       "icon2": "ball"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "BIG-TRIP DAD",
+      "act": "phone",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SATURDAY DAD",
+      "act": "run",
+      "hero": true,
+      "from": 1000,
+      "to": 830,
+      "move_at": 0.0,
+      "move_dur": 1.1
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 168,
+       "to": 336
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 312,
+       "to": 728
+      }
+     ],
+     "suffix": " H",
+     "at": 0.6,
+     "dur": 2.0
+    },
+    "caption": "His trick: *Saturday 9 AM is booked.*",
+    "say": "Put them in the calendar first."
+   },
+   {
+    "type": "mono",
+    "duration": 4.5,
+    "place": "living",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 11,
+     "to": 14
+    },
+    "title": [
+     "THE TRIP DIDN'T WIN.",
+     "*THE SATURDAYS DID.*"
+    ],
+    "title_at": 0.9,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BIG-TRIP DAD",
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "dance"
+     },
+     {
+      "who": "pawn",
+      "x": 860,
+      "label": "SATURDAY DAD",
+      "act": "cheer",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 336,
+       "to": 336
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 728,
+       "to": 1040
+      }
+     ],
+     "suffix": " H",
+     "at": 0.3,
+     "dur": 1.8
+    },
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 780,
+      "y": 1050,
+      "at": 1.6
+     }
+    ],
+    "note": "2 H x 52 SATURDAYS x 10 YEARS = 1,040 H. TRIPS: 2 x 14 DAYS x 12 H = 336 H.",
+    "say": "Small and often beats big and someday."
+   },
+   {
+    "type": "mono",
+    "duration": 4.8,
+    "place": "park",
+    "title": [
+     "A BIG TRIP IS NICE.",
+     "*SATURDAYS ARE LIFE.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "jump"
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 1.1,
+    "follow": true,
+    "follow_at": 2.9
+   }
+  ]
+ }
+}

@@ -8,6 +8,8 @@ Real people are NEVER drawn with their likeness: the hero is a faceless ember-co
 Scene {"type": "legend", "duration": 3,
   "narration": "A janitor left eight million dollars.",      spoken + shown as kinetic top captions (2-3 words)
   "hl": ["janitor", "eight", "million"],                      words drawn in the accent colour
+  "punch": ["nobody"],                                        max 1 word: slams in alone, huge (refs 2026-12-02)
+  "score"/"tick"/"follow": see mono.py                        running scoreboard, time counter, follow tap
   "place": "street",                                          optional mono backdrop (mono.PLACES)
   "figures": [{"who": "hero"|"pawn"|"child"|"grandpa"|"grandpa_chair", "x": 540, "act": "idle", "label": "RONALD",
                "from": 300, "to": 700, "move_at": 0, "move_dur": 1.6, "scale": 1.3, "at": 0}],
@@ -82,9 +84,19 @@ def kinetic(ctx, scene, t, dur):
         acc += wgt
     else:
         ks = t0 + (t1 - t0) * (tot - weights[-1]) / tot
+    punch = {_norm(x) for x in scene.get("punch", [])}
+    p = clamp((t - ks) / 0.14)
+    if punch and any(_norm(w) in punch for w in ch[k]):
+        # PUNCH word (references 2026-12-02: "TRAP", "NOT.", "DEADLINE."): the one word alone, huge, slammed in
+        w = next(w for w in ch[k] if _norm(w) in punch).upper()
+        sc = 1.0 + 0.45 * (1 - ease_out(clamp((t - ks) / 0.18)))
+        y = scene.get("cap_y", 300) + 20
+        ctx.save(); ctx.translate(W / 2, y); ctx.scale(sc, sc); ctx.translate(-W / 2, -y)
+        M.display(ctx, "*" + w + "*", W / 2, y, 168, 1.0, maxw=1000)
+        ctx.restore()
+        return
     words = [("*%s*" % w.upper()) if _norm(w) in hl else w.upper() for w in ch[k]]
     line = " ".join(words).replace("* *", " ")
-    p = clamp((t - ks) / 0.14)
     a = 1.0 if scene.get("hook") and k == 0 else ease(p)
     sc = 1.0 + 0.16 * (1 - ease_out(p))
     y = scene.get("cap_y", 300)
@@ -501,11 +513,17 @@ def draw(ctx, scene, t, dur, style, gt):
     for e in scene.get("fx", []):
         if e.get("kind") != "float":
             M.fx(ctx, e, t, gt)
-    for f in figs:
+    acts = M.acts_for(scene, figs)              # owner 2026-12-02: figures act out the spoken sentence
+    for i, f in enumerate(figs):
         fa = ease((t - f.get("at", 0)) / 0.3) * fade_in
         x, moving = M.fig_x(f, t)
-        act = f.get("act", "idle")
-        if moving and act != "run":
+        dx, stepping = M.entrance(f, t, i, scene.get("hook"))
+        if f.get("who") != "child" or not any(g.get("who") == "grandpa_chair" for g in figs):
+            x += dx
+        else:
+            stepping = False
+        act = acts[i]
+        if (moving or stepping) and act not in ("run", "dance", "jump"):
             act = "walk"
         who = f.get("who", "pawn"); s = f.get("scale", 1.3)
         if who == "hero":
@@ -529,7 +547,8 @@ def draw(ctx, scene, t, dur, style, gt):
     if st:
         stamp(ctx, st, t)
     for c in scene.get("counters", []):
-        M.counter(ctx, c, t)
+        M.counter(ctx, dict(c, _hook=True) if scene.get("hook") else c, t)
+    M.overlays(ctx, scene, t, dur, gt)
     old = M.ACCENT
     M.ACCENT = EMBER_HI                       # keywords in the hero colour, like the reference pacing
     kinetic(ctx, scene, t, dur)
@@ -594,3 +613,5 @@ def validate(script, errs):
         if s.get("name") and not s["name"].get("text"): errs.append(p + "name needs text")
         if s.get("stamp") and not s["stamp"].get("text"): errs.append(p + "stamp needs text")
         if len((s.get("narration") or "").split()) > 22: errs.append(p + "legend narration max 22 words (fast cuts)")
+        if len(s.get("punch", [])) > 1: errs.append(p + "punch: at most 1 word per scene")
+    M.validate_overlays(script, errs, "legend")

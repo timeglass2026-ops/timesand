@@ -10,7 +10,7 @@ Command line:
 Script format: see SCRIPT_FORMAT.md next to this file.
 Dependencies: pycairo, numpy, ffmpeg on PATH.
 """
-import json, math, os, subprocess, sys, tempfile, time, wave, random
+import json, math, os, re, subprocess, sys, tempfile, time, wave, random
 import numpy as np
 import cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -2436,6 +2436,59 @@ def finish_frame(ctx, surf, snap, style, gt, t, k, scenes, cut_types):
     ctx.paint_with_alpha(0.16); ctx.restore()
 
 
+# owner 2026-12-02: "people should move much more, and DO what the narrator says". An actor without an "action" acts
+# out the scene's sentence (first matching verb); an explicit "action" always wins; "auto_act": false turns it off.
+CINE_VERBS = (
+    (r"\b(run|runs|ran|running|rac(e|ed|ing)|chas\w*|rush\w*|hurr\w*)\b", "run"),
+    (r"\b(jump\w*|leap\w*|hop\w*)\b", "jump"),
+    (r"\b(danc\w*|twirl\w*)\b", "dance"),
+    (r"\b(laugh\w*|giggl\w*|joke\w*)\b", "laugh"),
+    (r"\b(cheer\w*|won|win\w*|celebrat\w*|hooray|yes)\b", "cheer"),
+    (r"\b(clap\w*|applau\w*)\b", "clap"),
+    (r"\b(hug\w*|embrac\w*|held|hold\w*)\b", "hug"),
+    (r"\b(wav\w*|hello|goodbye|bye)\b", "wave"),
+    (r"\b(read\w*|book\w*|stor(y|ies)|letter\w*)\b", "read"),
+    (r"\b(fish\w*)\b", "fish"), (r"\b(guitar\w*|sang|sing\w*|song\w*)\b", "guitar"),
+    (r"\b(kite\w*)\b", "kite"), (r"\b(dig\w*|dug|garden\w*|plant\w*)\b", "dig"),
+    (r"\b(cook\w*|bak\w*|soup|bread|pancake\w*|kitchen)\b", "cook"), (r"\b(paint\w*|draw\w*|drew)\b", "paint"),
+    (r"\b(skat\w*)\b", "skate"), (r"\b(bike\w*|bicycl\w*|rode|cycl\w*)\b", "bike"),
+    (r"\b(candle\w*|birthday)\b", "blow_candles"),
+    (r"\b(threw|throw\w*|toss\w*|ball|catch\w*|caught)\b", "throw"),
+    (r"\b(phone\w*|scroll\w*|screen\w*|text\w*|swip\w*)\b", "sit_phone"),
+    (r"\b(work\w*|desk|office|email\w*|laptop|overtime|deadline\w*)\b", "sit_desk"),
+    (r"\b(point\w*|show\w*|look\w*)\b", "point"),
+)
+_CINE_SEATED = ("sit_phone", "sit_desk")
+
+
+def auto_actions(sc):
+    if sc.get("auto_act") is False or not sc.get("actors") or not sc.get("narration"):
+        return sc
+    text = sc["narration"].replace("*", "").lower()
+    found = []
+    for rx, act in CINE_VERBS:
+        m = re.search(rx, text)
+        if m:
+            found.append((m.start(), act))
+    if not found:
+        return sc
+    found.sort()
+    acts = [a for _, a in found]
+    today = sc.get("era") == "today"
+    out = []
+    k = 0
+    for a in sc["actors"]:
+        if "action" in a or a.get("who") == "grandpa" and sc.get("type") == "tell":
+            out.append(a); continue
+        act = acts[min(k, len(acts) - 1)]
+        if act == "throw" and not sc.get("toss"):
+            act = "hold_ball"
+        if act in _CINE_SEATED and not today:
+            act = "point" if act == "sit_desk" else act
+        out.append(dict(a, action=act)); k += 1
+    return dict(sc, actors=out)
+
+
 def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     validate(script)
     if script.get("race"):
@@ -2449,6 +2502,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     TYPO.apply(style.font_theme, sys.modules[__name__], ALLEG, META)
     style.pulse = script.get("format") in ("allegory", "metaphor")
     scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
+    scenes = [auto_actions(sc) for sc in scenes]
     scenes = HOUSE.carry(scenes)               # HOUSE: one set for the whole video, the state grows scene by scene
     voices = []
     for i, s in enumerate(scenes):

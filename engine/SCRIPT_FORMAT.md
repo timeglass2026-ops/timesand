@@ -178,6 +178,11 @@ Example: `examples/ages-finn.json` (7 years, 35 s).
 pawn figures under spotlights, Poppins type in white + gold). No automatic host/end card: the last scene shows Grandpa
 (`figures: [{"who": "grandpa"}]`) with `title` + `slogan`. Fields are documented in the mono.py docstring; model
 script forgatokonyvek/minta/mono-same-2-hours.json. All comparison-type formats use the fixed "mono" type theme.
+Race comparisons (owner refs 2026-12-02): `score` (running scoreboard, leader in gold, lead must change once),
+`tick` (YEAR / MONTH / AGE counter top right), counter `roll` (spinning hook number on frame 0), last scene `follow`;
+model forgatokonyvek/minta/mono-who-wins-saturdays.json.
+Auto acting (owner 2026-12-02, all formats): a figure without `act` (mono/legend/drama) or an actor without
+`action` (cine/story scenes) acts out the first verb of the scene's narration/caption; `"auto_act": false` disables.
 
 
 ### MONO: places, motion, fx, sound (2026-11-30 22:22)
@@ -208,7 +213,7 @@ art, glossy reflective floor). NO narration: music + sound effects; the dialogue
 type in (`{"by": figure index, "text": "...", "at": 0.3, "out": 2.2, "gold": true}`, max 48 chars). Name `tag`s over
 heads, `time` chips (`{"small": "TUESDAY · 1986", "big": "7:40 PM"}`, a time jump fades in softly), `calc` (the one
 felt sum, parts pop in one by one), `dark` (quiet black beat), `warm` (golden light = the happy turn), `title`
-(hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap),
+(hook line / 2-line lesson, second line can be *gold*), `slogan`. Figures: `young` (young Grandpa with his flat cap), `hero` (a real famous person: faceless ember pawn),
 `pawn`, `child`, `grandpa`, `grandpa_chair` (+ `child` sits on the floor, `act: "phone"`, `down_at`); extra acts
 `kneel`, `sit`. Props: drama.PROPS (bed, window, doorway, table, chair, stage, seats, ticket, sofa, tv, cake, jar,
 laptop, swing, ball, bag, phone) + legend.PROPS. No automatic host/end card. Model: forgatokonyvek/minta/drama-later.json.

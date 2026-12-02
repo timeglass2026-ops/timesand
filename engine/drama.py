@@ -39,7 +39,7 @@ GOLD = M.ACCENT
 WARM = (1.0, 0.72, 0.36)
 PROPS = ("bed", "window", "doorway", "table", "chair", "stage", "seats", "ticket", "sofa", "tv", "cake", "jar", "laptop",
          "swing", "ball", "bag", "phone")
-WHO = ("young", "pawn", "child", "grandpa", "grandpa_chair")
+WHO = ("young", "pawn", "child", "grandpa", "grandpa_chair", "hero")
 ACTS = M.ACTS + ("kneel", "sit")
 clamp, ease, ease_out, back = M.clamp, M.ease, M.ease_out, M.back
 
@@ -238,6 +238,8 @@ def figure(ctx, f, x, s, a, act, gt, figs, t):
         act = "idle"
     if who == "young":
         young(ctx, x, s, a, act, gt, f.get("dim", False))
+    elif who == "hero":                       # a real, famous person: faceless ember figure, never a likeness
+        L.hero(ctx, x, s, a, act, gt)
     else:
         M.pawn(ctx, x, s, a, who, act, gt, f.get("dim", False))
     if sq:
@@ -440,10 +442,15 @@ def draw(ctx, scene, t, dur, style, gt):
         if p.get("y", FLOOR) >= FLOOR - 2 and p.get("prop") not in ("window",):
             prop(ctx, p, t, gt)
     pos = []
-    for f in figs:
+    # owner 2026-12-02: figures act out the moment; a figure that is speaking in a bubble talks with its hands
+    speaking = {b.get("by") for b in scene.get("bubbles", []) if b.get("at", 0) <= t <= b.get("at", 0) + 0.4 + len(b.get("text", "")) / 26}
+    acts = M.acts_for(dict(scene, narration=" ".join(b.get("text", "") for b in scene.get("bubbles", []))), figs)
+    for i, f in enumerate(figs):
         fa = 1.0 if not f.get("at") else ease((t - f.get("at", 0)) / 0.35)   # no blink on cuts
         x, moving = M.fig_x(f, t)
-        act = f.get("act", "idle")
+        act = acts[i]
+        if "act" not in f and i in speaking and act == "idle":
+            act = "talk"
         if moving and act != "run":
             act = "walk"
         figure(ctx, f, x, f.get("scale", 1.25), fa, act, gt, figs, t)
