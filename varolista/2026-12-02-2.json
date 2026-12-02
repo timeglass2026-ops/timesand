@@ -11,8 +11,8 @@
  "script": {
   "title": "Lunch: six minutes, one hand on the mouse",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "START SMALL.",
+   "*START TODAY.*"
   ],
   "end_card": true,
   "scenes": [
@@ -314,5 +314,170 @@
    }
   ]
  },
- "topic": "work_life"
+ "topic": "work_life",
+ "duration": 46.8,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 3.14,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.14
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.95,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.14,
+   "end": 8.09
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.95,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.09,
+   "end": 11.04
+  },
+  {
+   "type": "cine",
+   "set": "kitchen_morning",
+   "dur": 3.86,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 11.04,
+   "end": 14.9
+  },
+  {
+   "type": "cine",
+   "set": "orchard_autumn",
+   "dur": 3.76,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 14.9,
+   "end": 18.66
+  },
+  {
+   "type": "cine",
+   "set": "dinner_table",
+   "dur": 3.14,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 18.66,
+   "end": 21.8
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 3.5,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 6,
+   "start": 21.8,
+   "end": 25.3
+  },
+  {
+   "type": "cine",
+   "set": "city_rain",
+   "dur": 3.12,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 25.3,
+   "end": 28.42
+  },
+  {
+   "type": "cine",
+   "set": "bedroom_dawn",
+   "dur": 2.67,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 28.42,
+   "end": 31.09
+  },
+  {
+   "type": "cine",
+   "set": "park_day",
+   "dur": 3.91,
+   "words": 9,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 9,
+   "start": 31.09,
+   "end": 35.0
+  },
+  {
+   "type": "cine",
+   "set": "library_day",
+   "dur": 3.67,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 10,
+   "start": 35.0,
+   "end": 38.67
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.5,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 38.67,
+   "end": 43.17
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 43.17,
+   "end": 46.77
+  }
+ ],
+ "key": "2026-12-02-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-02T01:13:31",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-2-v1.mp4",
+ "updated": "2026-12-02T01:13:38"
 }
