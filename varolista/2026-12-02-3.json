@@ -81,7 +81,7 @@
      "from": 82125,
      "to": 190000,
      "prefix": "$",
-     "dur": 1.0
+     "dur": 1
     },
     "text": [
      "*TIME*"
@@ -115,7 +115,7 @@
      "y": 1300,
      "h": 560,
      "dur": 1.4,
-     "at": 0.0,
+     "at": 0,
      "prefix": "$",
      "lines": [
       {
@@ -272,7 +272,7 @@
    "era": "",
    "i": 6,
    "start": 8.89,
-   "end": 10.0
+   "end": 10
   },
   {
    "type": "pulse",
@@ -283,7 +283,7 @@
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 10.0,
+   "start": 10,
    "end": 11.11
   },
   {
@@ -320,7 +320,7 @@
    "era": "",
    "i": 10,
    "start": 13.89,
-   "end": 15.0
+   "end": 15
   },
   {
    "type": "pulse",
@@ -331,7 +331,7 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 15.0,
+   "start": 15,
    "end": 16.67
   },
   {
@@ -361,11 +361,11 @@
  ],
  "key": "2026-12-02-3",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-12-02T12:30:00",
  "note": "PULSE minta (új formátum a feltöltött videó alapján): ütemre vágott fekete-fehér montázs, saját 'vault' zene. Számolás: $5/nap = $152/hó, 45 év, évi 7% havi kamatos kamattal = $576,790; befizetve $82,125.",
  "last_feedback": null,
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/bf2fa5414d5c1c2dd8ed909da1033381aa89f4ba/minta-videok/2026-12-02-3-v1.mp4",
  "video_sha": "d2d92b3a6735a1e875de864e11c5e193bf3147ff",
- "updated": "2026-12-02T12:30:00"
+ "updated": "2026-12-02T17:24:47"
 }
