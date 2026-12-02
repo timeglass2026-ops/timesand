@@ -1,6 +1,6 @@
 {
  "stock": 28,
- "checked": "2026-12-01T20:04:47",
+ "checked": "2026-12-01T20:20:19",
  "platforms": [
   "youtube"
  ],
@@ -684,7 +684,7 @@
   },
   {
    "key": "2026-12-01-3",
-   "status": "pending",
+   "status": "rerender",
    "title": "\"I'm here\" - sent from the car",
    "caption": "Back then, friends just knocked. Today they text 'here' from the car.",
    "hashtags": [
@@ -698,7 +698,7 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v1.mp4",
    "video_sha": "d4b4f03f569db16304d33e4eedec063aaec96d58",
    "last_feedback": null,
-   "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító.",
+   "note": "A v1 videót véletlenül felülírta egy másik videó (kulcsütközés 12-01-én). Az új változat ugyanebből a forgatókönyvből készül.",
    "created": "2026-12-01T18:30:00",
    "updated": "2026-12-01T17:08:53",
    "duration": 60.1
@@ -720,6 +720,22 @@
    "created": "2026-12-01T17:05:44",
    "updated": "2026-12-01T17:05:54",
    "duration": 44.5
+  },
+  {
+   "key": "2026-12-01-6",
+   "status": "rerender",
+   "title": "A janitor left $8 million. Nobody knew.",
+   "caption": "True story. Ronald Read pumped gas and swept floors in Vermont. When he died in 2014, his town found out what decades of patience can do.",
+   "hashtags": [
+    "truestory",
+    "ronaldread",
+    "patience",
+    "investing",
+    "grandpastories"
+   ],
+   "version": 0,
+   "note": "Új formátum: IGAZ TÖRTÉNET (Grandpa mesél egy valós sikeres emberről). Minta: Ronald Read, a titkos milliomos takarító. (Visszaállítva: a 12-01-3 kulcson felülíródott.)",
+   "created": "2026-12-01T18:30:00"
   }
  ]
 }

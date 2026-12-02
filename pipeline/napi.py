@@ -66,6 +66,8 @@ def now():
 
 def add_history(title):
     h = load_json(HISTORY, [])
+    if any(x.get("title") == title for x in h):  # a new version of the same story is not a new title
+        return
     h.append({"date": now().date().isoformat(), "title": title})
     save_json(HISTORY, h)
 
@@ -117,6 +119,26 @@ def make_video(v: dict, name: str, test=False) -> str:
             tl.append(dict(x, i=i, start=round(acc, 2), end=round(acc + x["dur"], 2))); acc += x["dur"]
         v["timeline"] = tl
     return mp4
+
+
+def key_taken(key, fresh=False):
+    """True if varolista/<key>.json exists here or (on GitHub) on the remote main branch.
+    Without this, a run that started before a merge could reuse a key the merge just added, and the
+    `git pull --rebase -X theirs` save step would overwrite that item and its video (2026-12-01-3)."""
+    if (QUEUE / f"{key}.json").exists():
+        return True
+    if not ON_GITHUB:
+        return False
+    import subprocess
+    try:
+        if fresh or not getattr(key_taken, "fetched", False):
+            branch = os.environ.get("GITHUB_REF_NAME") or "main"
+            subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", branch], cwd=ROOT, timeout=60, check=True, capture_output=True)
+            key_taken.fetched = True
+        return subprocess.run(["git", "cat-file", "-e", f"FETCH_HEAD:varolista/{key}.json"], cwd=ROOT, capture_output=True).returncode == 0
+    except Exception as e:
+        print("távoli kulcs-ellenőrzés kihagyva:", e)
+        return False
 
 
 def offer(it, mp4):
@@ -327,13 +349,19 @@ def gyart(test=False):
     for src, v in videos:
         n += 1
         key = f"{today}-{n}"
-        while (QUEUE / f"{key}.json").exists():  # second run on the same day
+        while key_taken(key):  # second run on the same day, or an item added meanwhile
             n += 1; key = f"{today}-{n}"
         try:
             mp4 = make_video(v, f"{key}-v1", test)
             print("kész:", key, v["title"], mp4)
             if test:
                 continue
+            if key_taken(key, fresh=True):  # rendering takes long: someone may have taken the key meanwhile
+                old = key
+                while key_taken(key):
+                    n += 1; key = f"{today}-{n}"
+                moved = str(OUT / f"{key}-v1.mp4"); os.replace(mp4, moved); mp4 = moved
+                print("kulcs foglalt lett közben:", old, "->", key)
             it = dict(v, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
             offer(it, mp4)
         except Exception as e:
