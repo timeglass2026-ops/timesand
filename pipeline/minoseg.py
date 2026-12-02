@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles
+import ismetles, nezoi
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -496,6 +496,7 @@ def problems(v):
 
 if __name__ == "__main__":
     bad = 0
+    tips = []
     allv = []
     for p in sys.argv[1:]:
         try:
@@ -507,12 +508,22 @@ if __name__ == "__main__":
         try:
             others = [o for o in allv if o and o is not v]
             pr = problems(v) + variety_problems(v, [o for o in allv if o]) + ismetles.problems(v, others, ordered=False) + extra.get(p, [])
+            hard, advice = nezoi.data_problems(p, v)      # owner 2026-12-01: viewer data (elemzes/szabalyok.json)
+            pr += hard
         except Exception as e:
-            pr = [f"unreadable: {e}"]
+            pr, advice = [f"unreadable: {e}"], []
+        if advice:
+            tips.append((p, advice))
         if pr:
             bad += 1
             print(p)
             for x in pr:
                 print("   -", x)
+    if tips:
+        print("\nnézői tanácsok (régebbi forgatókönyvek: nem kötelező, de átíráskor alkalmazd):")
+        for p, adv in tips:
+            print(p)
+            for x in adv:
+                print("   ~", x)
     print("minőség hibás:", bad)
     sys.exit(1 if bad else 0)

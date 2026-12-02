@@ -14,6 +14,23 @@ it only changes once videos have 300+ views). Follow it in everything you write 
 Also look in `uploads/` or the latest owner message for TikTok Studio screenshots (watch-time graph): read where people
 leave and apply it the same way. Keep at least 10% of new scripts for experiments, so we keep learning.
 
+### 0b. Per platform and per scene (owner 2026-12-01: "tailor everything to OUR viewers, per app")
+`elemzes/szabalyok.json` -> `platforms` holds YouTube / TikTok / Facebook separately (`pipeline/platformok.py`):
+`times_et`, `length` per kind, `rules`, and `facts` / `notes` marked `adat` (our numbers) or `feltételezés` (assumption).
+The full playbook in Hungarian is `elemzes/PLATFORMOK.md`. Apply it like this:
+- YouTube decides the script (it brings 95%+ of our views). Write for YouTube's `length` and `rules`; TikTok and
+  Facebook get the same video with their own caption (`platform_text`, made automatically by napi.py).
+- `cut_scene_types` / `scene_advice` and each video's `fix_scenes` / `avg_leave_scene` in `elemzes/adatok.json` tell
+  WHERE people leave. A scene of that kind in a new script must follow the advice (`platformok.ADVICE`): shorter,
+  a new visual event in its first second, the payoff earlier.
+- `pipeline/minoseg.py` now also runs `pipeline/nezoi.py`: for scripts named from 20261202 on, the viewer-data rules
+  are HARD (length per kind, max 2 dark TODAY scenes / 5 s, first number by 4 s in comparisons, a person acting in the
+  hook). Older scripts only print them as "nézői tanácsok": apply them whenever you rewrite one anyway.
+- Money videos: at most 1 in 6 (data 2026-12-01: 32% stayed and 1 view vs 45-56% for time videos); open them on the
+  family/time cost, not on dollars.
+These do NOT replace the anti-repetition rules below or the fixed comparison font/style (`engine/SCRIPT_FORMAT.md`,
+MONO look: Poppins white + gold): they stay exactly as they are.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
