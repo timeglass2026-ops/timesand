@@ -17,10 +17,19 @@ Scene {"type": "mono", "duration": 4,
   "caption": "Same money. *Different start.*", "caption_at": 0.8,      bottom kinetic line
   "note": "EXAMPLE: 7% A YEAR. NOT PROMISED.",                         small print
   "slogan": ["...", "*...*"], "slogan_at": 1.2,                        end lines (last scene)
-  "say": "Watch the evenings, kiddo.", "say_at": 0.3, "guide": true}   Grandpa the guide stands bottom-left in every
+  "say": "Watch the evenings, kiddo.", "say_at": 0.3, "guide": true,  Grandpa the guide stands bottom-left in every
                                                                        scene (unless he is in "figures") and says it
+  owner refs 2026-12-02 (race shorts):
+  "score": {"items": [{"x": 470, "label": "HOURS TOGETHER", "from": 168, "to": 168}, {"x": 830, ...}],
+            "prefix": "", "suffix": " H", "at": 0.4, "dur": 1.8, "win": "high"},   running scoreboard, leader glows gold
+  "tick": {"label": "KID'S AGE", "from": 5, "to": 7, "pad": 0},       time counter top right (YEAR / MONTH / AGE)
+  "follow": true, "follow_at": 2.9,                                    last scene: FOLLOW GRANDPA pill gets tapped
+  counters[...]["roll"]: true                                          slot-machine roll (hook number on frame 0)
+  "auto_act": false                                                    figures without "act" act out the sentence
+}
 """
 import math
+import re
 import cairo
 
 W, H = 1080, 1920
@@ -32,7 +41,73 @@ ACCENT = (1.0, 0.80, 0.38)           # the one warm accent, same in every video
 DISPLAY = "Poppins Black"
 LABEL = "Poppins"
 TYPES = ("mono",)
-ACTS = ("idle", "cheer", "slump", "walk", "phone", "point", "run", "jump", "wave", "work")
+ACTS = ("idle", "cheer", "slump", "walk", "phone", "point", "run", "jump", "wave", "work", "talk", "dance")
+
+# owner 2026-12-02: "people should move much more and DO what the narrator says". A figure without an explicit "act"
+# acts out the scene's sentence: the first verb in the narration / caption picks the action (an explicit "act" wins).
+VERBS = (
+    (r"\b(run|runs|ran|running|rush\w*|race\w*|rac(e|ing)|chas\w*|hurr\w*|sprint\w*)\b", "run"),
+    (r"\b(jump\w*|leap\w*|hop\w*|bounc\w*)\b", "jump"),
+    (r"\b(danc\w*|sway\w*|twirl\w*)\b", "dance"),
+    (r"\b(work\w*|typ\w*|email\w*|overtime|office|laptop|desk|deadline\w*|meeting\w*|job|shift\w*|built|build\w*|sav(e|ed|es|ing)|invest\w*)\b", "work"),
+    (r"\b(phone\w*|scroll\w*|screen\w*|text\w*|feed|swip\w*|notification\w*|online)\b", "phone"),
+    (r"\b(cheer\w*|won|win\w*|celebrat\w*|laugh\w*|happy|yes|thank\w*|grateful|hooray|proud)\b", "cheer"),
+    (r"\b(wav\w*|hello|hi|bye|goodbye|greet\w*)\b", "wave"),
+    (r"\b(tired|sad|alone|lonely|lost|broke|miss\w*|quit|stopp\w*|sank|sigh\w*|gone|empty|regret\w*|never|nothing)\b", "slump"),
+    (r"\b(walk\w*|went|go(es)?|came|come\w*|left|leav\w*|visit\w*|home|step\w*|arriv\w*|move[sd]?)\b", "walk"),
+    (r"\b(said|say\w*|ask\w*|told|tell\w*|call\w*|talk\w*|explain\w*|answer\w*|repl\w*|shout\w*|whisper\w*)\b", "talk"),
+    (r"\b(look\w*|see|saw|watch\w*|show\w*|point\w*|notic\w*)\b", "point"),
+)
+
+
+def infer_act(text):
+    """the action the sentence describes (earliest matching verb), or None."""
+    text = (text or "").replace("*", "").lower()
+    best = None
+    for rx, act in VERBS:
+        m = re.search(rx, text)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), act)
+    return best[1] if best else None
+
+
+def scene_text(scene):
+    return " ".join(str(scene.get(k) or "") for k in ("narration", "caption", "say")) + " " + " ".join(scene.get("title") or [])
+
+
+def acts_for(scene, figs):
+    """per figure: its act. Explicit "act" wins; otherwise the scene's sentence is acted out by the hero (or the first
+    lit figure), and every other figure without an act keeps 'talk'/'idle' life (owner 2026-12-02)."""
+    auto = None if scene.get("auto_act") is False else infer_act(scene_text(scene))
+    out = []
+    lead = None
+    if auto:
+        cand = [i for i, f in enumerate(figs) if "act" not in f and f.get("who") not in ("grandpa", "grandpa_chair")]
+        heroes = [i for i in cand if f_hero(figs[i])]
+        lit = [i for i in cand if not figs[i].get("dim")]
+        lead = (heroes or lit or cand or [None])[0]
+    for i, f in enumerate(figs):
+        if "act" in f:
+            out.append(f["act"])
+        elif i == lead:
+            out.append(auto)
+        else:
+            out.append("idle")
+    return out
+
+
+def f_hero(f):
+    return f.get("hero") or f.get("who") == "hero"
+
+
+def entrance(f, t, i, hook):
+    """figures without a walk step into the shot (owner 2026-12-02: more movement); "enter": false keeps them still."""
+    if hook or "from" in f or f.get("enter") is False or f.get("who") in ("grandpa", "grandpa_chair"):
+        return 0.0, False
+    at = f.get("at", 0.0)
+    p = clamp((t - at) / 0.6)
+    side = -1 if f.get("x", 540) < 540 else 1
+    return side * 70 * (1 - ease(p)), p < 1.0
 ICONS = ("phone", "cup", "shirt", "plant", "house", "calendar", "clock", "coin", "briefcase", "heart", "book", "tv",
          "game", "ball", "cart", "gift", "plane", "chart", "fork", "car", "bed", "music", "gear", "piggy", "kite")
 
@@ -176,6 +251,10 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
         hop = abs(math.sin(gt * 4.2)) * 46 * k
     if act == "run":
         walk = math.sin(gt * 15) * 7; hop = abs(math.sin(gt * 15)) * 12 * k
+    if act == "dance":
+        walk = math.sin(gt * 6.5) * 16 * k; hop = abs(math.sin(gt * 6.5)) * 14 * k
+    if act == "talk":
+        bob += math.sin(gt * 7.5) * 3 * k               # little nods while talking
     hx = x + walk
     hy = FLOOR - 205 * k - bob - hop + slump * 26 * k
     # dashed ring on the floor
@@ -204,6 +283,17 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
         ang = math.sin(gt * 9) * 0.45
         lines.append((lambda c: (c.move_to(hx + 32 * k, hy + 80 * k),
                                  c.line_to(hx + 70 * k + math.sin(ang) * 40 * k, hy - 20 * k - math.cos(ang) * 30 * k)), 14 * k))
+    if act == "dance":                       # arms up in turn
+        for sgn, ph in ((-1, 0.0), (1, math.pi)):
+            up = (math.sin(gt * 6.5 + ph) + 1) / 2
+            lines.append((lambda c, sg=sgn, u=up: (c.move_to(hx + sg * 32 * k, hy + 80 * k),
+                                                   c.line_to(hx + sg * 74 * k, hy + 70 * k - u * 90 * k)), 14 * k))
+    if act == "talk" or (act == "idle" and who != "grandpa" and ((gt * 0.37 + x * 0.0013) % 1.0) < 0.22):
+        # talking hands; an idle figure also gestures now and then, so nobody stands frozen (owner 2026-12-02)
+        g_ = math.sin(gt * (6.0 if act == "talk" else 9.0) + x) * 0.5 + 0.5
+        sg = 1 if x < 540 else -1
+        lines.append((lambda c: (c.move_to(hx + sg * 30 * k, hy + 84 * k),
+                                 c.line_to(hx + sg * (62 + 10 * g_) * k, hy + (70 - 34 * g_) * k)), 13 * k))
     if act == "work":                        # arms forward to a glowing laptop, typing
         ty = math.sin(gt * 22) * 3 * k
         lines.append((lambda c: (c.move_to(hx + 26 * k, hy + 82 * k), c.line_to(hx + 74 * k, hy + 118 * k + ty)), 13 * k))
@@ -470,12 +560,14 @@ def card(ctx, c, t, gt):
 
 def counter(ctx, c, t):
     at = c.get("at", 0.3); d = c.get("dur", 1.4)
-    a = ease((t - at) / 0.3)
+    a = 1.0 if c.get("_hook") and at <= 0.1 else ease((t - at) / 0.3)   # hook numbers are visible on frame 0
     if a <= 0:
         return
     p = ease_out((t - at) / d)
     v = c.get("from", 0) + (c["to"] - c.get("from", 0)) * p
     x, y = c.get("x", 540), c.get("y", 520)
+    if c.get("roll") and p < 1.0:            # slot-machine roll (reference 2026-12-02: the hook number spins on frame 0)
+        y += math.sin(t * 61) * 7 * (1 - p)
     if c.get("label"):
         label(ctx, c["label"], x, y - c.get("size", 120) * 0.95, 28, a)
     txt = fmt_num(v, c.get("prefix", ""), c.get("suffix", ""))
@@ -835,6 +927,104 @@ def fx(ctx, e, t, gt):
 
 
 # ---------------------------------------------------------------- sound effects (engine/sfx.py)
+# ---------------------------------------------------------------- overlays (owner refs 2026-12-02)
+def score(ctx, sc, t, gt):
+    """A running scoreboard under two (or three) figures: values roll from the previous number, the leader glows gold,
+    the others dim. Lead changes are the retention engine of the reference comparison shorts.
+    "score": {"items": [{"x": 420, "label": "HOME EQUITY", "from": 99000, "to": 141000}, {...}], "prefix": "$",
+              "suffix": "", "at": 0.2, "dur": 1.6, "win": "high"|"low", "y": 1560}"""
+    items = sc.get("items", [])
+    if not items:
+        return
+    at = sc.get("at", 0.2); d = sc.get("dur", 1.6)
+    p = ease_out((t - at) / d)
+    vals = [it.get("from", it["to"]) + (it["to"] - it.get("from", it["to"])) * p for it in items]
+    best = (min if sc.get("win") == "low" else max)(vals)
+    lead = [abs(v - best) < 1e-6 and sum(1 for w in vals if abs(w - best) < 1e-6) == 1 for v in vals]
+    y = sc.get("y", 1610)
+    for it, v, ld in zip(items, vals, lead):
+        x = it.get("x", 540)
+        col = ACCENT if ld else SOFT
+        label(ctx, it.get("label", ""), x, y - 78, 22, 1.0, col, track=0.18)
+        txt = fmt_num(v, sc.get("prefix", ""), sc.get("suffix", ""))
+        if ld:
+            g = cairo.RadialGradient(x, y - 26, 4, x, y - 26, 200)
+            g.add_color_stop_rgba(0, ACCENT[0], ACCENT[1], ACCENT[2], 0.20 + 0.05 * math.sin(gt * 4))
+            g.add_color_stop_rgba(1, ACCENT[0], ACCENT[1], ACCENT[2], 0)
+            ctx.set_source(g); ctx.arc(x, y - 26, 200, 0, 2 * math.pi); ctx.fill()
+            display(ctx, "*" + txt + "*", x, y, 76, 1.0, maxw=420)
+        else:
+            display(ctx, txt, x, y, 70, 0.55, maxw=420, glow=False)
+
+
+def lead_flip(sc):
+    """True if the leader at the start of the scene is not the leader at the end."""
+    items = sc.get("items", [])
+    if len(items) < 2:
+        return False
+    pick = (min if sc.get("win") == "low" else max)
+    a = [it.get("from", it["to"]) for it in items]; b = [it["to"] for it in items]
+    return a.index(pick(a)) != b.index(pick(b)) and len(set(a)) > 1
+
+
+def tick(ctx, tk, t):
+    """time-progress chip top right: YEAR 3 -> 5, MONTH 07, DAY 685 (references: a running clock keeps people
+    watching to the end). "tick": {"label": "YEAR", "from": 3, "to": 5, "at": 0.1, "dur": 0.8, "pad": 0}"""
+    at = tk.get("at", 0.1); d = tk.get("dur", 0.8)
+    p = ease_out((t - at) / d)
+    v = tk.get("from", tk["to"]) + (tk["to"] - tk.get("from", tk["to"])) * p
+    n = str(int(round(v))).zfill(tk.get("pad", 0))
+    x, y = tk.get("x", 935), tk.get("y", 92)
+    label(ctx, tk.get("label", "YEAR"), x, y, 26, 0.9, SOFT)
+    display(ctx, n, x, y + 78, 72, 1.0, maxw=260)
+
+
+def follow(ctx, at, t, gt):
+    """our own end tap: a FOLLOW pill gets tapped and turns gold (references end on a follow/subscribe beat)."""
+    p = ease((t - at) / 0.35)
+    if p <= 0:
+        return
+    tap = clamp((t - at - 0.55) / 0.25)
+    x, y, w, h = W / 2, 1790, 470, 84
+    col = ACCENT if tap >= 1 else WHITE
+    sc = 1.0 - 0.06 * math.sin(math.pi * tap)
+    ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc); ctx.translate(-x, -y)
+    if tap >= 1:
+        ctx.save(); rrect(ctx, x - w / 2, y - h / 2, w, h, h / 2); ctx.set_source_rgba(ACCENT[0], ACCENT[1], ACCENT[2], 0.16 * p); ctx.fill(); ctx.restore()
+    glow_stroke(ctx, lambda c: rrect(c, x - w / 2, y - h / 2, w, h, h / 2), p, 3.4, col)
+    label(ctx, ("FOLLOWING" if tap >= 1 else "FOLLOW") + " GRANDPA", x, y + 11, 30, p, col, track=0.16)
+    ctx.restore()
+    if 0 < tap < 1 or (t - at - 0.8) < 0.3:     # the finger: a small glowing tap ring
+        r = 18 + 40 * tap
+        ctx.save(); ctx.new_sub_path(); ctx.arc(x + 150, y + 10, r, 0, 2 * math.pi)
+        ctx.set_source_rgba(1, 1, 1, 0.5 * p * (1 - tap * 0.8)); ctx.set_line_width(3); ctx.stroke(); ctx.restore()
+
+
+def overlays(ctx, scene, t, dur, gt):
+    if scene.get("score"):
+        score(ctx, scene["score"], t, gt)
+    if scene.get("tick"):
+        tick(ctx, scene["tick"], t)
+    if scene.get("follow"):
+        follow(ctx, scene.get("follow_at", max(0.3, dur - 1.6)), t, gt)
+
+
+def overlay_sfx(scene, dur):
+    ev = []
+    sc = scene.get("score")
+    if sc:
+        at = sc.get("at", 0.2); d = sc.get("dur", 1.6)
+        for i in range(int(d * 0.7 / 0.11)):
+            ev.append((at + i * 0.11, "tick", 0.08))
+        if lead_flip(sc):
+            ev.append((at + d * 0.6, "swish", 0.30)); ev.append((at + d * 0.75, "ding", 0.36))
+    if scene.get("tick"):
+        ev.append((scene["tick"].get("at", 0.1), "tick", 0.22))
+    if scene.get("follow"):
+        ev.append((scene.get("follow_at", max(0.3, dur - 1.6)) + 0.6, "pop", 0.30))
+    return ev
+
+
 def sfx_events(scene, dur, first=False):
     """(time, name, gain) for one mono scene: every visible event gets its sound."""
     ev = []
@@ -893,18 +1083,21 @@ def sfx_events(scene, dur, first=False):
         elif k == "clock":
             for i in range(int(e.get("dur", 2.0) / 0.5)):
                 ev.append((at + i * 0.5, "tick", 0.16))
-    for f in scene.get("figures", []):
-        at = f.get("at", 0.0); act = f.get("act", "idle")
+    for f, act in zip(scene.get("figures", []), acts_for(scene, scene.get("figures", []))):
+        at = f.get("at", 0.0)
         if act == "phone":
             ev.append((at + 0.3, "phone", 0.26))
         elif act == "work":
             ev.append((at + 0.2, "typing", 0.22))
-        elif act in ("cheer", "jump"):
+        elif act in ("cheer", "jump", "dance"):
             ev.append((at + 0.3, "sparkle", 0.24))
+        elif act == "run":
+            ev.append((at + 0.1, "whoosh", 0.18))
         if "to" in f and "from" in f:
             ev.append((f.get("move_at", at), "step", 0.22))
     if scene.get("say"):
         ev.append((scene.get("say_at", 0.3), "pop", 0.14))
+    ev += overlay_sfx(scene, dur)
     if scene.get("slogan"):
         ev.append((scene.get("slogan_at", 1.2), "chime", 0.40))
     for s in scene.get("sfx", []):
@@ -934,7 +1127,7 @@ def draw(ctx, scene, t, dur, style, gt):
     place(ctx, scene.get("place"), fade_in * (0.5 if busy else 1.0), gt)
     for f in figs:
         if f.get("spot", True):
-            spotlight(ctx, fig_x(f, t)[0], ease((t - f.get("at", 0)) / 0.4) * (0.45 if f.get("dim") else 1.0) * fade_in)
+            spotlight(ctx, fig_x(f, t)[0], (1.0 if scene.get("hook") and f.get("at", 0) <= 0.1 else ease((t - f.get("at", 0)) / 0.4)) * (0.45 if f.get("dim") else 1.0) * fade_in)
     floor_line(ctx, fade_in)
     g = scene.get("grid")
     if g:
@@ -947,11 +1140,14 @@ def draw(ctx, scene, t, dur, style, gt):
     for e in scene.get("fx", []):
         if e.get("kind") != "float":
             fx(ctx, e, t, gt)
-    for f in figs:
-        fa = ease((t - f.get("at", 0)) / 0.4) * fade_in
+    acts = acts_for(scene, figs)
+    for i, f in enumerate(figs):
+        fa = 1.0 if scene.get("hook") and f.get("at", 0) <= 0.1 else ease((t - f.get("at", 0)) / 0.4) * fade_in
         x, moving = fig_x(f, t)
-        act = f.get("act", "idle")
-        if moving and act not in ("run",):
+        dx, stepping = entrance(f, t, i, scene.get("hook"))
+        x += dx
+        act = acts[i]
+        if (moving or stepping) and act not in ("run", "dance", "jump"):
             act = "walk"
         pawn(ctx, x, f.get("scale", 1.3), fa, f.get("who", "pawn"), act, gt, f.get("dim", False))
         if f.get("label"):
@@ -969,7 +1165,11 @@ def draw(ctx, scene, t, dur, style, gt):
             say_bubble(ctx, scene["say"], 40, FLOOR - 345, ease((t - scene.get("say_at", 0.3)) / 0.35) * ga)
     ctx.restore()
     for c in scene.get("counters", []):
+        if scene.get("hook"):
+            c = dict(c, _hook=True)
         counter(ctx, c, t)
+    overlays(ctx, scene, t, dur, gt)
+    low = 110 if scene.get("score") else 0     # the scoreboard sits where the caption was: push text down
     if scene.get("title"):
         ta = 1.0 if scene.get("hook") else ease((t - scene.get("title_at", 0.0)) / 0.25)
         y = scene.get("title_y", 300)
@@ -978,12 +1178,12 @@ def draw(ctx, scene, t, dur, style, gt):
     if scene.get("caption"):
         ca = ease((t - scene.get("caption_at", 0.8)) / 0.45)
         if ca > 0:
-            display(ctx, scene["caption"], W / 2, 1620 + (1 - ca) * 14, 62, ca, maxw=960)
+            display(ctx, scene["caption"], W / 2, 1620 + low + (1 - ca) * 14, 62, ca, maxw=960)
     if scene.get("slogan"):
         sa = ease((t - scene.get("slogan_at", 1.2)) / 0.5)
         if sa > 0:
             for i, ln in enumerate(scene["slogan"]):
-                display(ctx, ln, W / 2, 1600 + i * 80, 64, sa, maxw=960)
+                display(ctx, ln, W / 2, 1600 + low - (30 if scene.get("follow") else 0) + i * 80, 64, sa, maxw=960)
     if scene.get("note"):
         label(ctx, scene["note"], W / 2, 1830, 20, 0.85 * fade_in, (0.55, 0.55, 0.57), track=0.12)
     if not scene.get("hook"):
@@ -1017,3 +1217,19 @@ def validate(script, errs):
         for c in s.get("counters", []):
             if "to" not in c: errs.append(p + "counter needs to")
         if s.get("chart") and not s["chart"].get("lines"): errs.append(p + "chart needs lines")
+    validate_overlays(script, errs, "mono")
+
+
+def validate_overlays(script, errs, typ):
+    for k, s in enumerate(script.get("scenes", [])):
+        if s.get("type") != typ:
+            continue
+        p = "scene %d: " % k
+        sc = s.get("score")
+        if sc is not None:
+            if not 2 <= len(sc.get("items", [])) <= 3: errs.append(p + "score needs 2-3 items")
+            for it in sc.get("items", []):
+                if "to" not in it: errs.append(p + "score item needs to")
+                if len(it.get("label", "")) > 16: errs.append(p + "score label max 16 chars")
+            if s.get("caption") and s.get("slogan"): errs.append(p + "score + caption + slogan do not fit together")
+        if s.get("tick") is not None and "to" not in s["tick"]: errs.append(p + "tick needs to")

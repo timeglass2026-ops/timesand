@@ -178,6 +178,11 @@ Example: `examples/ages-finn.json` (7 years, 35 s).
 pawn figures under spotlights, Poppins type in white + gold). No automatic host/end card: the last scene shows Grandpa
 (`figures: [{"who": "grandpa"}]`) with `title` + `slogan`. Fields are documented in the mono.py docstring; model
 script forgatokonyvek/minta/mono-same-2-hours.json. All comparison-type formats use the fixed "mono" type theme.
+Race comparisons (owner refs 2026-12-02): `score` (running scoreboard, leader in gold, lead must change once),
+`tick` (YEAR / MONTH / AGE counter top right), counter `roll` (spinning hook number on frame 0), last scene `follow`;
+model forgatokonyvek/minta/mono-who-wins-saturdays.json.
+Auto acting (owner 2026-12-02, all formats): a figure without `act` (mono/legend/drama) or an actor without
+`action` (cine/story scenes) acts out the first verb of the scene's narration/caption; `"auto_act": false` disables.
 
 
 ### MONO: places, motion, fx, sound (2026-11-30 22:22)
