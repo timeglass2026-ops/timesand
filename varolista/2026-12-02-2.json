@@ -19,7 +19,7 @@
    {
     "type": "cine",
     "set": "office_night",
-    "duration": 2.0,
+    "duration": 2,
     "cam": "zoom_in",
     "actors": [
      {
@@ -40,12 +40,12 @@
     "lines": [
      {
       "text": "LUNCH: 6 MINUTES.",
-      "at": 0.0,
+      "at": 0,
       "size": 60
      },
      {
       "text": "*ONE HAND ON THE MOUSE.*",
-      "at": 0.0,
+      "at": 0,
       "size": 70
      }
     ],
@@ -54,7 +54,7 @@
    {
     "type": "tell",
     "part": "open",
-    "duration": 3.0,
+    "duration": 3,
     "child_phone": true,
     "narration": "Ben ate lunch watching a screen. Grandpa shook his head: \"Years ago...\""
    },
@@ -326,7 +326,7 @@
    "turn": false,
    "era": "today",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.14
   },
   {
@@ -435,7 +435,7 @@
    "era": "then",
    "i": 9,
    "start": 31.09,
-   "end": 35.0
+   "end": 35
   },
   {
    "type": "cine",
@@ -446,7 +446,7 @@
    "turn": false,
    "era": "then",
    "i": 10,
-   "start": 35.0,
+   "start": 35,
    "end": 38.67
   },
   {
@@ -476,8 +476,8 @@
  ],
  "key": "2026-12-02-2",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-12-02T01:13:31",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-2-v1.mp4",
- "updated": "2026-12-02T01:13:38"
+ "updated": "2026-12-02T17:25:03"
 }
