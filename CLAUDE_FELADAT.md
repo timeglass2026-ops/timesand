@@ -24,6 +24,12 @@ For every file `varolista/20*.json` whose `"status"` is `"revise"`:
   in a field `"note"`, and still set `"rerender"`.
 
 ## 2. Keep the story stock full
+
+**GRAPHICS + MUSIC RULE FOR EVERY FORMAT (owner 2026-12-02 12:50, after the PULSE samples: "every video should have this much graphics; the music should be trendy, no copyright").**
+- Every scene shows at least 2 moving graphic elements besides the text (icons, counters, props, figures, fx, chart, stack...), and the picture changes at least every 2-3 s. No scene is just a line of text on a background.
+- Every number the viewer should feel gets a counter or a visual (stack, chart, calendar, clock), never only words.
+- Music: never set `"music"` to a real song or a downloaded track. Leave it empty and the engine picks one of our own trendy compositions for the format (engine/music.py: drift phonk, lo-fi, epic trailer, vault trap, plus the piano/strings themes), different every video. The engine also punches the picture on the beat, flashes hard cuts and adds fine film grain (script `"finish": false` turns it off).
+- Of the "short" slots in the mix, about 2 in 3 should be PULSE videos.
 First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing story it flags must be REWRITTEN in
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
 If there are fewer than 21, write new ones until there are 21.

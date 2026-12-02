@@ -17,6 +17,18 @@ import numpy as np
 THEMES = ("empire", "ledger", "dynasty", "heirloom", "nightfall")
 WEIGHTS = (0.40, 0.17, 0.17, 0.14, 0.12)
 EXTRA = ("vault",)            # only on request (script "music"), never picked at random
+# owner 2026-12-02 12:50: "the music should be TRENDY, no copyright" -> trending genres, all composed here:
+# "drift" (drift phonk: cowbell riff, distorted 808, fast hats), "lofi" (lo-fi hip hop: dusty Rhodes 7th chords,
+# vinyl crackle, lazy swung beat), "epic" (cinematic trailer: string ostinato, taikos, braams, rising pulse).
+TRENDY = ("drift", "lofi", "epic")
+FORMAT_THEMES = {          # which moods fit which format (picked per video, so it never sounds the same)
+    "money": ("drift", "vault", "empire", "ledger", "epic"),
+    "compare": ("drift", "lofi", "empire", "ledger", "dynasty"),
+    "legend": ("epic", "empire", "dynasty", "drift"),
+    "drama": ("lofi", "heirloom", "nightfall", "epic"),
+    "story": ("lofi", "heirloom", "epic", "nightfall", "empire"),
+}
+LAST = {"bpm": None, "beat_from": 0.0}   # tempo of the last composed track (the picture punches on its beat)
 
 # chord = (root semitone from tonic, quality)
 PROGS = {
@@ -133,22 +145,34 @@ def pulse_beat(sr):
 
 
 # ---------------------------------------------------------------- composition
-def pick_theme(seed, hint=None):
-    if hint in THEMES or hint in EXTRA:
+def pick_theme(seed, hint=None, fmt=None):
+    if hint in THEMES or hint in EXTRA or hint in TRENDY:
         return hint
+    if fmt in FORMAT_THEMES:          # about 3 in 4 videos get a trendy genre, the rest our piano/strings themes
+        rr = random.Random(seed * 7919 + 29); opts = FORMAT_THEMES[fmt]
+        hot = [x for x in opts if x in TRENDY + EXTRA]
+        return rr.choice(hot if hot and rr.random() < 0.75 else opts)
     r = random.Random(seed * 7919 + 13)
     return r.choices(THEMES, WEIGHTS)[0]
 
 
-def compose(total, seed, theme=None, sr=44100, mood=None, bpm=None, drop=None):
+def compose(total, seed, theme=None, sr=44100, mood=None, bpm=None, drop=None, fmt=None):
     r = random.Random(seed)
-    theme = pick_theme(seed, theme)
+    theme = pick_theme(seed, theme, fmt)
     if theme == "vault":
-        return vault(total, seed, sr, bpm or 108, drop if drop is not None else 4 * 4 * 60.0 / (bpm or 108)), theme
+        b = bpm or 108
+        LAST.update(bpm=b, beat_from=drop if drop is not None else 16 * 60.0 / b)
+        return vault(total, seed, sr, b, drop if drop is not None else 4 * 4 * 60.0 / b), theme
+    if theme in TRENDY:
+        b = bpm or {"drift": 72, "lofi": 82, "epic": 92}[theme] * random.Random(seed + 3).uniform(0.96, 1.05)
+        x, start = {"drift": drift, "lofi": lofi, "epic": epic}[theme](total, seed, sr, b)
+        LAST.update(bpm=b, beat_from=start)
+        return x, theme
     n = int(total * sr)
     tonic = 50 + r.choice([0, 2, -2, 3, -3, 5])                 # D3 +- : every video in its own key
     bpm = TEMPO[theme] * r.uniform(0.95, 1.06)
     beat = 60.0 / bpm; bar = 4 * beat
+    LAST.update(bpm=bpm, beat_from=2 * bar if theme != "heirloom" else 1e9)
     prog = r.choice(PROGS[theme])
     swing = 0.12 if theme in ("empire", "ledger") else 0.04
     piano_b, str_b, drum_b, bass_b, lead_b = (Bus(n, sr) for _ in range(5))
@@ -369,3 +393,155 @@ def vault(total, seed, sr=44100, bpm=108, drop=8.9):
     mix *= np.clip((total - t) / 0.08, 0, 1)
     mix = np.tanh(mix * 1.6) / 1.6
     return mix / (np.abs(mix).max() + 1e-9) * 0.32
+
+
+# ---------------------------------------------------------------- TRENDY themes (owner 2026-12-02)
+def cowbell(f, sec, sr, vel=1.0):
+    """the 808-style cowbell of drift phonk: two square-ish tones, band-limited, fast decay."""
+    t = _tt(sec, sr); out = np.zeros_like(t)
+    for fr in (f, f * 1.48):
+        for n in (1, 3, 5):
+            out += np.sin(2 * math.pi * fr * n * t) / n
+    out = out - _smooth(out, 6)
+    return np.tanh(out * 1.5) * np.exp(-t * 9) * np.clip(t / 0.002, 0, 1) * vel * 0.6
+
+
+def rhodes(f, sec, sr, vel=1.0):
+    t = _tt(sec, sr)
+    mod = np.sin(2 * math.pi * f * 1.0 * t) * 1.2 * np.exp(-t * 3)
+    out = np.sin(2 * math.pi * f * t + mod) * np.exp(-t * 1.3) + 0.25 * np.sin(2 * math.pi * f * 2 * t) * np.exp(-t * 4)
+    trem = 1 + 0.15 * np.sin(2 * math.pi * 4.5 * t)
+    return out * trem * np.clip(t / 0.005, 0, 1) * np.clip((sec - t) / 0.1, 0, 1) * vel
+
+
+def crackle(n, sr, seed):
+    rng = np.random.default_rng(seed)
+    x = np.zeros(n)
+    idx = rng.integers(0, n, int(n / sr * 40))
+    x[idx] = rng.uniform(-1, 1, len(idx))
+    hiss = rng.uniform(-1, 1, n); hiss = hiss - _smooth(hiss, 3)
+    return _smooth(x, 3) * 0.5 + hiss * 0.02
+
+
+def taiko(sr):
+    t = _tt(0.9, sr)
+    body = np.sin(2 * math.pi * np.cumsum(70 + 60 * np.exp(-t * 18)) / sr) * np.exp(-t * 5)
+    nz = _noise(0.9, sr, 41); skin = _smooth(nz, 8) * np.exp(-t * 25) * 0.6
+    return np.tanh((body + skin) * 1.8)
+
+
+def braam(f, sec, sr):
+    t = _tt(sec, sr); out = np.zeros_like(t)
+    for det in (-0.01, 0, 0.012):
+        ph = 2 * math.pi * f * (1 + det) * t
+        for n in range(1, 10):
+            out += np.sin(n * ph) / n
+    env = np.clip(t / 0.05, 0, 1) * np.exp(-t * 0.8)
+    return np.tanh(_smooth(out, 5) * 0.8) * env
+
+
+def _scale_note(tonic, scale, d, octv=0):
+    return tonic + scale[d % 7] + 12 * (d // 7) + 12 * octv
+
+
+def drift(total, seed, sr, bpm):
+    """drift phonk: half-time 808 + cowbell riff in minor (phrygian colour), hats in 8ths/16ths, intro 1 bar."""
+    r = random.Random(seed * 13 + 1)
+    n = int(total * sr); tonic = 49 + r.choice([0, 1, 2, -1, 3])
+    sc = (0, 1, 3, 5, 7, 8, 10)
+    beat = 60.0 / bpm; bar = 4 * beat
+    riff = [r.choice([0, 0, 2, 4, 3, 1, -1, 5]) for _ in range(8)]
+    rpos = r.choice([[0, 0.75, 1.5, 2, 2.75, 3.5], [0, 0.5, 1.5, 2, 3, 3.5], [0, 0.75, 1.25, 2, 2.5, 3.25]])
+    roots = r.choice([[0, 0, 5, 1], [0, 3, 1, 0], [0, 5, 4, 1]])
+    lead, drums, bass, padb = (Bus(n, sr) for _ in range(4))
+    K, S, H = kick(sr), clap(sr), hat(sr)
+    for b in range(int(total / bar) + 2):
+        t0 = b * bar
+        for j, p in enumerate(rpos):
+            m = _scale_note(tonic, sc, riff[(j + b * 2) % 8], 2)
+            lead.add(t0 + p * beat, cowbell(mtof(m), beat * 0.9, sr, 0.9 if b else 0.6))
+        root = roots[b % 4]
+        for m in (0, 2, 4):
+            padb.add(t0, pad(mtof(_scale_note(tonic, sc, root + m, 0)), bar + 0.5, sr, 0.5))
+        if b == 0:
+            continue
+        bf = mtof(_scale_note(tonic, sc, root, -1))
+        bass.add(t0, glide808(bf, bf, beat * 1.6, sr)); bass.add(t0 + beat * 2.5, glide808(bf * 2 ** (1 / 12), bf, beat * 1.4, sr), 0.85)
+        for k in (0, 2.5):
+            drums.add(t0 + k * beat, K, 1.0)
+        drums.add(t0 + 2 * beat, S, 0.7)
+        for i in range(16):
+            if b % 2 and i >= 12 or i % 2 == 0:
+                drums.add(t0 + i * beat / 4, H, 0.35 if i % 4 == 0 else 0.25)
+    mix = lead.x * 0.5 + drums.x * 0.6 + np.tanh(bass.x * 1.4) * 0.45 + padb.x * 0.22
+    return _finish(mix, total, sr), bar
+
+
+def lofi(total, seed, sr, bpm):
+    """lo-fi hip hop: Rhodes 7th/9th chords, soft sub, swung boom-bap, vinyl crackle, low-passed."""
+    r = random.Random(seed * 17 + 2)
+    n = int(total * sr); tonic = 50 + r.choice([0, 2, 3, 5, -2])
+    beat = 60.0 / bpm; bar = 4 * beat
+    progs = [[(2, "m7"), (7, "7"), (0, "M7"), (9, "m7")], [(0, "M7"), (9, "m7"), (5, "M7"), (7, "7")],
+             [(9, "m7"), (5, "M7"), (0, "M7"), (7, "7")]]
+    prog = r.choice(progs)
+    shape = {"m7": (0, 3, 7, 10, 14), "7": (0, 4, 7, 10, 14), "M7": (0, 4, 7, 11, 14)}
+    keys, drums, bass, mel = (Bus(n, sr) for _ in range(4))
+    K, S, H = kick(sr), snare(sr), hat(sr)
+    motif = [r.choice([0, 2, 4, 7, 9, 12]) for _ in range(5)]
+    for b in range(int(total / bar) + 2):
+        t0 = b * bar
+        root, q = prog[b % 4]
+        for i, iv in enumerate(shape[q]):
+            keys.add(t0 + i * 0.018, rhodes(mtof(tonic + root + iv), bar * 0.95, sr, 0.5))
+        keys.add(t0 + beat * 2.5, rhodes(mtof(tonic + root + shape[q][2] + 12), beat, sr, 0.25))
+        bass.add(t0, piano(mtof(tonic - 12 + root % 12), bar * 0.9, sr, 0.8, 0.2))
+        if b >= 1:
+            for j, p in enumerate((0.5, 1.5, 2.25, 3)):
+                if r.random() < 0.7:
+                    mel.add(t0 + p * beat, piano(mtof(tonic + 12 + root % 12 + motif[(j + b) % 5]), beat * 1.2, sr, 0.35, 0.7))
+        if b == 0:
+            continue
+        sw = 0.18 * beat / 2
+        for k in (0, 1.75, 2.5):
+            drums.add(t0 + k * beat, K, 0.8)
+        for s_ in (1, 3):
+            drums.add(t0 + s_ * beat + 0.01, S, 0.5)
+        for i in range(8):
+            drums.add(t0 + i * beat / 2 + (sw if i % 2 else 0), H, 0.2 if i % 2 else 0.28)
+    mix = keys.x * 0.5 + _smooth(drums.x, 3) * 0.55 + bass.x * 0.35 + mel.x * 0.4
+    mix = _smooth(mix, 4) + crackle(n, sr, seed) * 0.6
+    return _finish(mix, total, sr), bar
+
+
+def epic(total, seed, sr, bpm):
+    """cinematic trailer: string ostinato from the start, taikos + braams from bar 2, rising pulse."""
+    r = random.Random(seed * 19 + 3)
+    n = int(total * sr); tonic = 45 + r.choice([0, 2, 3, -2, 5])
+    beat = 60.0 / bpm; bar = 4 * beat
+    prog = r.choice([[0, 8, 3, 10], [0, 5, 8, 7], [0, 8, 5, 7]])
+    ost, drums, low, hi = (Bus(n, sr) for _ in range(4))
+    T = taiko(sr)
+    for b in range(int(total / bar) + 2):
+        t0 = b * bar
+        root = prog[b % 4]
+        chord = (root, root + (3 if root in (0, 5) else 4), root + 7)
+        pat = [chord[0], chord[2], chord[1] + 12, chord[2]]
+        for i in range(16):
+            ost.add(t0 + i * beat / 4, pluck(mtof(tonic + 12 + pat[i % 4]), beat / 2, sr, 0.5 + 0.2 * (i % 4 == 0)))
+        for m in chord:
+            hi.add(t0, strings(mtof(tonic + 12 + m), bar + 0.3, sr, 0.5 if b < 2 else 0.8))
+        if b == 0:
+            continue
+        low.add(t0, braam(mtof(tonic - 12 + root % 12), bar, sr), 0.7 if b % 2 == 1 else 0.4)
+        for k in ((0, 1.5, 2, 3, 3.5) if b >= 3 else (0, 2)):
+            drums.add(t0 + k * beat, T, 0.9 if k in (0, 2) else 0.6)
+    mix = ost.x * 0.45 + drums.x * 0.6 + low.x * 0.35 + hi.x * 0.35
+    return _finish(mix, total, sr), bar
+
+
+def _finish(mix, total, sr):
+    n = len(mix); t = np.arange(n) / sr
+    mix = mix * np.clip(t / 0.4, 0, 1) * np.clip((total - t) / 1.2, 0, 1)
+    mix = np.tanh(mix * 1.4) / 1.4
+    return mix / (np.abs(mix).max() + 1e-9) * 0.3

@@ -2408,6 +2408,28 @@ def scene_sfx(sc, d, first, money):
     return [(t, n, g) for t, n, g in ev if t < d]
 
 
+def finish_frame(ctx, surf, snap, style, gt, t, k, scenes, cut_types):
+    """owner 2026-12-02 12:50 "every video should have this much graphics" (after the PULSE samples): the PULSE
+    finish on every format, gentler: the picture punches on the music's beat, a light flash on hard cuts,
+    fine film grain. Turn off with script "finish": false."""
+    bpm = getattr(style, "bpm", None)
+    if bpm and gt >= style.beat_from:
+        beat = 60.0 / bpm
+        bp = ((gt - style.beat_from) % beat) / beat
+        z = 1.0 + 0.014 * math.exp(-bp * 8)
+        if z > 1.0008:
+            c2 = cairo.Context(snap); c2.set_operator(cairo.OPERATOR_SOURCE); c2.set_source_surface(surf); c2.paint()
+            ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2)
+            ctx.set_operator(cairo.OPERATOR_SOURCE); ctx.set_source_surface(snap); ctx.paint(); ctx.restore()
+    own_dip = tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES)   # these fade through black themselves
+    if k > 0 and t < 0.1 and scenes[k].get("type") in cut_types and scenes[k - 1].get("type") in cut_types \
+            and scenes[k].get("type") not in own_dip:
+        ctx.set_source_rgba(1, 1, 1, 0.16 * (1 - t / 0.1)); ctx.paint()
+    fr = PULSE.grain_frames()[int(gt * 24) % 6]
+    ctx.save(); ctx.scale(3, 3); ctx.set_source_surface(fr); ctx.get_source().set_filter(cairo.FILTER_FAST)
+    ctx.paint_with_alpha(0.16); ctx.restore()
+
+
 def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     validate(script)
     if script.get("race"):
@@ -2461,14 +2483,20 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.drop_t = next((float(st) for st, sc in zip(starts, scenes) if sc.get("drop")), None)
     # audio
     # owner 2026-12-01: the music changes from video to video (own compositions, engine/music.py)
-    mtheme = script.get("music") or ("nightfall" if style.pulse else None)
+    mtheme = script.get("music")
+    # owner 2026-12-02 12:50: trendy, copyright-free music -> the mood is picked per format from engine/music.py
+    mfmt = "money" if style.money and fmt not in ("legend", "drama") else \
+        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare",
+         "legend": "legend", "drama": "drama"}.get(fmt, "story")
     if mtheme == "classic":
         music = make_music(total, style, style.rng)
     else:
         mseed = zlib.crc32(str(script.get("title") or json.dumps(script)[:400]).encode()) + seed
         music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR, bpm=bpm if script.get("bpm") else None,
-                                                 drop=style.drop_t)
+                                                 drop=style.drop_t, fmt=mfmt)
         print("zene:", style.music_theme)
+        if fmt != "pulse" and MUSIC.LAST.get("bpm"):
+            style.bpm, style.beat_from = MUSIC.LAST["bpm"], MUSIC.LAST["beat_from"]
     mix = music.copy()
     voice_track = None
     if any(v is not None for v in voices):
@@ -2511,6 +2539,9 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                             stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     ctx = cairo.Context(surf)
+    snap = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    if not hasattr(style, "beat_from"):
+        style.beat_from = 1e9
     vig = vignette()
     bgs = [make_background(style, s) for s in scenes]
     nfr = int(total * fps)
@@ -2561,6 +2592,8 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         style.next_scene = scenes[k + 1] if k + 1 < len(scenes) else None
         style.prev_scene = scenes[k - 1] if k > 0 else None
         draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
+        if fmt != "pulse" and script.get("finish", True):
+            finish_frame(ctx, surf, snap, style, gt, t, k, scenes, CUT)
         surf.flush()
         proc.stdin.write(bytes(surf.get_data()))
     proc.stdin.close(); proc.wait()
