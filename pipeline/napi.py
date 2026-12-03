@@ -351,6 +351,8 @@ def take_scripts(n):
 
 
 def gyart(test=False):
+    if not test:
+        sync_latest()
     today = now().date().isoformat()
     if test:
         examples = [load_json(p, {}) for p in sorted((ROOT / "engine" / "examples").glob("hourglass*.json"))]
@@ -397,8 +399,45 @@ def gyart(test=False):
         write_status()
 
 
+def sync_latest():
+    """GitHub Actions queues runs (concurrency group) but each one checks out the commit it was STARTED on.
+    A run that waited behind another one therefore saw old state: on 2026-12-02 22:25 two runs booked two videos
+    for the same slot (2026-12-05 19:30). Before touching the queue, move to the newest main (only on Actions,
+    only with a clean working tree)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    import subprocess
+    run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
+    try:
+        if run("status", "--porcelain").stdout.strip():
+            print("friss állapot kihagyva: van helyi változás")
+            return
+        f = run("fetch", "--depth=1", "origin", "main")
+        if f.returncode == 0 and run("reset", "--hard", "FETCH_HEAD").returncode == 0:
+            print("friss állapot:", run("log", "-1", "--format=%h %s").stdout.strip())
+        else:
+            print("friss állapot kihagyva:", (f.stderr or "")[:200])
+    except Exception as e:
+        print("friss állapot kihagyva:", e)
+
+
+def fix_double_bookings():
+    """Two approved videos on the same slot would go out together and leave another slot empty.
+    The one approved first keeps the slot, the others get the next free one."""
+    seen = set()
+    for it in sorted((i for i in items() if i.get("status") == "approved" and i.get("when")),
+                     key=lambda i: (i["when"], i.get("updated", ""), i["key"])):
+        if it["when"] not in seen:
+            seen.add(it["when"])
+            continue
+        old = it["when"]
+        print("dupla foglalás:", it["key"], old, "->", approve(it) or "nincs szabad időpont")
+
+
 def feldolgoz():
     """Applies the dashboard's clicks and publishes what is due. Light: needs only `requests`."""
+    sync_latest()
+    fix_double_bookings()
     for it in items():
         if it.get("status") == "ok_req":
             print("beütemezve:", it["key"], approve(it) or "nincs szabad időpont")
