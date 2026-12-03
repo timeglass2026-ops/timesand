@@ -4,6 +4,7 @@
   python pipeline/napi.py feldolgoz  # every ~10 min (and right after a dashboard click): book approved videos,
                                      # publish the ones whose time has come
   python pipeline/napi.py modosit    # render the rewritten videos (status "rerender") again
+  python pipeline/napi.py lejatszo   # make the missing phone-playable copies for the dashboard
   python pipeline/napi.py proba      # test run: example scripts, nothing stored
 
 Video states (varolista/<key>.json, the dashboard changes them):
@@ -147,11 +148,7 @@ def offer(it, mp4):
     if ON_GITHUB:
         import github
         it["video_url"] = github.upload_video(mp4, name)
-        try:  # playable copy for the dashboard (iPhone); posting does not depend on it
-            it["video_sha"] = github.store_for_player(mp4, name, keep=player_keep() | {name})
-        except Exception as e:
-            print("lejátszható másolat kihagyva:", e)
-            it.pop("video_sha", None)
+        add_player_copy(it, mp4)
     else:
         it["video_url"] = mp4  # local test
     it["status"] = "pending"
@@ -164,6 +161,74 @@ def offer(it, mp4):
     save_item(it)
     if AUTO:
         approve(it)
+
+
+PLAYER_MAX = 25 * 1024 * 1024  # the GitHub blob API refuses bigger files (422 "input too large", ~40 MB videos 2026-12-02)
+
+
+def player_file(mp4):
+    """Small phone-friendly copy for the dashboard player (720p H.264, faststart). The posted video stays full quality.
+    Since 2026-12-02 the richer graphics made videos ~45 MB: too big to store for the player, so phones had nothing to play."""
+    if os.path.getsize(mp4) <= PLAYER_MAX:
+        return mp4
+    import subprocess
+    out = str(pathlib.Path(mp4).with_suffix("")) + "-lejatszo.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vf", "scale=720:-2:flags=lanczos",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k",
+                    "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
+                    "-movflags", "+faststart", out], check=True, timeout=900)
+    return out
+
+
+def add_player_copy(it, mp4):
+    """Playable copy for the dashboard (iPhone); posting does not depend on it."""
+    import github
+    name = f"{it['key']}-v{it['version']}.mp4"
+    try:
+        it["video_sha"] = github.store_for_player(player_file(mp4), name, keep=player_keep() | {name})
+    except Exception as e:
+        print("lejátszható másolat kihagyva:", e)
+        it.pop("video_sha", None)
+
+
+def missing_player():
+    """Videos on the dashboard (not rejected/posted) that phones can't play yet: no player copy."""
+    return [i for i in items() if i.get("status") in ("pending", "ok_req", "approved", "revise")
+            and not i.get("video_sha") and str(i.get("video_url", "")).startswith("https://")]
+
+
+def latest_item(key):
+    """The item as it is on main right now (None off Actions or on error)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return None
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", "main"], cwd=ROOT, timeout=60, check=True, capture_output=True)
+        r = subprocess.run(["git", "show", f"FETCH_HEAD:varolista/{key}.json"], cwd=ROOT, capture_output=True, text=True, timeout=30)
+        return json.loads(r.stdout) if r.returncode == 0 else None
+    except Exception as e:
+        print("friss elem kihagyva:", e)
+        return None
+
+
+def lejatszo():
+    """Backfill player copies for videos that have none (e.g. too big before 2026-12-03). Needs ffmpeg."""
+    import github
+    OUT.mkdir(exist_ok=True)
+    for it in missing_player():
+        try:
+            mp4 = github.download(it["video_url"], str(OUT / f"{it['key']}-v{it.get('version', 1)}.mp4"))
+        except Exception as e:
+            print("letöltés kihagyva:", it["key"], e)
+            continue
+        add_player_copy(it, mp4)
+        if it.get("video_sha"):
+            fresh = latest_item(it["key"]) or it  # a dashboard click may have landed during the encode: keep it
+            if fresh.get("video_url") == it["video_url"]:
+                fresh["video_sha"] = it["video_sha"]
+                save_item(fresh)
+                print("lejátszható másolat kész:", it["key"])
+    write_status()
 
 
 def player_keep():
@@ -447,9 +512,11 @@ def feldolgoz():
         notify(f"⚠️ Közzétételi hiba: `{str(e)[:300]}`")
     write_status()
     need = any(i.get("status") == "rerender" or (API and i.get("status") == "revise") for i in items())
+    need_player = ON_GITHUB and bool(missing_player())
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"need_render={'true' if need else 'false'}\n")
+            f.write(f"need_player={'true' if need_player else 'false'}\n")
     print("módosítandó:", need)
 
 
@@ -491,4 +558,4 @@ def modosit():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "proba"
-    {"gyart": gyart, "feldolgoz": feldolgoz, "figyel": feldolgoz, "modosit": modosit, "proba": lambda: gyart(test=True)}[cmd]()
+    {"gyart": gyart, "feldolgoz": feldolgoz, "figyel": feldolgoz, "modosit": modosit, "lejatszo": lejatszo, "proba": lambda: gyart(test=True)}[cmd]()
