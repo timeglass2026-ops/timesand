@@ -70,6 +70,12 @@ def data_problems(path, v, rules=None):
         title = " ".join(h.get("title") or [l.get("text", "") for l in h.get("lines", [])])
         if h and not re.search(r"\d", title):
             out.append("viewers: compare hook needs a number on frame 0 ('Same 2 hours' kept 45%, it had 7PM-8PM)")
+        # data 2026-12-03: '10 minutes at bedtime. Who wins?' (two labelled dads + question) kept 54%, 953 views in 13 h;
+        # 'He said next weekend.' (statement, one dad, a story told in the black look) kept 25% on YouTube and lost
+        # most TikTok viewers at 0:01 -> the hook is a contest: a question or two named sides on frame 0
+        labs = [f for f in h.get("figures", []) if f.get("label")]
+        if h and v.get("format") != "house" and "?" not in title and len(labs) < 2:   # house = two houses already
+            out.append("viewers: compare hook must be a contest: a question ('WHO WINS?') or two labelled sides (DAD A / DAD B) on frame 0 ('Who wins?' kept 54%, a plain statement kept 25%, data 12-03)")
     if is_money(v):
         out.append("viewers: money videos keep fewer viewers on YouTube (32% stayed, one got 1 view; time videos 45-56%): max 1 in 6, open on the family/time cost, not on dollars")
     money = [x for x in out if x.startswith("viewers: money")]     # advice for the mix (napi.py), never a rewrite
