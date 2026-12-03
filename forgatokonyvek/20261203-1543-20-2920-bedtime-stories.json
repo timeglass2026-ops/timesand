@@ -1,0 +1,165 @@
+{
+ "title": "2,920 bedtime stories. Then never again.",
+ "caption": "From age 2 to 10, about one story a night. That's the whole window. Grandpa wishes he had counted sooner.",
+ "hashtags": [
+  "bedtimestories",
+  "parenting",
+  "readtoyourkids",
+  "screentime",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "pulse",
+ "note": "1 mese/éj x 365 x 8 év (2-10 éves kor) = 2,920 este. 2,920 x 15 perc = 730 óra = 30,4 nap.",
+ "script": {
+  "title": "2,920 bedtime stories. Then never again.",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 102,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "hook": true,
+    "phone": true,
+    "tag": "BEDTIME STORIES, AGE 2 TO 10",
+    "counter": {
+     "to": 2920,
+     "suffix": " NIGHTS",
+     "instant": true,
+     "y": 620,
+     "size": 140
+    },
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone"
+     }
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "book",
+    "tag": "ONE STORY",
+    "times": "*1* A NIGHT"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Then one night, *they read alone.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "EVERY NIGHT",
+    "times": "x 365"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "clock",
+    "tag": "FROM 2 TO 10",
+    "times": "x 8 YEARS",
+    "gold": true
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 0,
+     "to": 2920,
+     "prefix": "",
+     "suffix": " NIGHTS",
+     "dur": 1.0
+    },
+    "text": [
+     "*THAT'S ALL*"
+    ],
+    "size": 100
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 20,
+    "text": [
+     "HOW MANY",
+     "*DID THE PHONE TAKE?*"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "AT 11 THEY",
+     "*STOP ASKING.*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 5
+    },
+    "tag": "15 MINUTES EACH",
+    "counter": {
+     "from": 0,
+     "to": 730,
+     "suffix": " HOURS",
+     "dur": 1.0,
+     "y": 600,
+     "size": 110
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "tag": "THAT IS",
+    "counter": {
+     "from": 0,
+     "to": 30,
+     "suffix": " DAYS",
+     "dur": 0.8,
+     "accent": true
+    },
+    "text": [
+     "OF YOUR VOICE IN THEIR HEAD."
+    ],
+    "size": 60
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Read tonight. *The phone can wait.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "EVERY DAY COUNTS.",
+     "*MAKE THIS ONE COUNT.*"
+    ]
+   }
+  ]
+ }
+}

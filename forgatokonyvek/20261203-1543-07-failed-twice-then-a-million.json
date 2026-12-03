@@ -1,0 +1,460 @@
+{
+ "title": "Failed twice. Then a $1 million sale.",
+ "caption": "True story. Milton Hershey's first two candy businesses went under. The third one changed everything.",
+ "hashtags": [
+  "truestory",
+  "miltonhershey",
+  "chocolate",
+  "nevergiveup",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Milton Hershey (1857-1945)",
+ "sources": [
+  "https://hersheyarchives.org/encyclopedia/hershey-milton-snavely-1857-1945/",
+  "https://www.britannica.com/biography/Milton-Snavely-Hershey"
+ ],
+ "facts": [
+  "Philadelphia candy shop went bankrupt in 1882 after six years",
+  "New York business failed by 1886",
+  "learned caramel with fresh milk in Denver",
+  "Lancaster Caramel Company succeeded",
+  "in 1900 sold it for $1 million",
+  "built his chocolate factory 1903-1905 and a town around it"
+ ],
+ "script": {
+  "title": "Failed twice. Then a $1 million sale.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "MAKE TIME",
+   "*BEFORE TIME MAKES YOU.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "His candy shops failed twice. Then he sold a company for one million dollars.",
+    "hl": [
+     "twice",
+     "million"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 780,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 1000000,
+      "x": 540,
+      "y": 620,
+      "at": 0.0,
+      "dur": 0.9,
+      "size": 120,
+      "prefix": "$",
+      "accent": true,
+      "from": 0,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "FAILED x2",
+     "x": 740,
+     "y": 880,
+     "at": 1.6,
+     "rot": -8,
+     "size": 60
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Grandpa rocked slowly. This one tastes sweet at the end, kiddo.",
+    "hl": [
+     "sweet"
+    ],
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Milton Hershey.",
+    "hl": [
+     "hershey"
+    ],
+    "name": {
+     "text": "MILTON HERSHEY",
+     "sub": "1857 - 1945",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He opened a candy shop in Philadelphia. Six years of work.",
+    "hl": [
+     "candy",
+     "six"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 740,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1882,
+     "from": 1876,
+     "x": 540,
+     "y": 690,
+     "at": 0.2,
+     "dur": 2.0,
+     "label": "PHILADELPHIA"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "In 1882 it went bankrupt.",
+    "hl": [
+     "bankrupt"
+    ],
+    "punch": [
+     "bankrupt"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "slump"
+     }
+    ],
+    "stamp": {
+     "text": "CLOSED.",
+     "x": 700,
+     "y": 900,
+     "at": 0.8,
+     "rot": -8,
+     "size": 76
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He tried New York. By 1886, that failed too.",
+    "hl": [
+     "new",
+     "york"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 760,
+      "from": 330,
+      "to": 760,
+      "move_at": 0.1,
+      "move_dur": 1.8,
+      "act": "walk"
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       300,
+       960,
+       "PHILADELPHIA"
+      ],
+      [
+       800,
+       860,
+       "NEW YORK"
+      ]
+     ],
+     "at": 0.4
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "In Denver he learned something: caramel with fresh milk.",
+    "hl": [
+     "fresh",
+     "milk"
+    ],
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "work"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Back home in Lancaster, he started again.",
+    "hl": [
+     "again"
+    ],
+    "punch": [
+     "again"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 600,
+      "from": 330,
+      "to": 600,
+      "move_at": 0.1,
+      "move_dur": 1.4,
+      "act": "walk"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 820,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.4,
+      "anim": "rise"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "The Lancaster Caramel Company grew and grew.",
+    "hl": [
+     "grew"
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 760,
+      "at": 0.3,
+      "n": 10,
+      "dur": 1.8
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "cheer"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "In 1900 he sold it for one million dollars.",
+    "hl": [
+     "million"
+    ],
+    "counters": [
+     {
+      "to": 1000000,
+      "x": 540,
+      "y": 740,
+      "at": 0.3,
+      "dur": 1.6,
+      "size": 110,
+      "prefix": "$",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rain",
+      "at": 1.0,
+      "n": 12
+     }
+    ],
+    "year": {
+     "to": 1900,
+     "x": 540,
+     "y": 560,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "SOLD"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Then he built a chocolate factory. And a whole town around it.",
+    "hl": [
+     "chocolate",
+     "town"
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 420,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "rise"
+     },
+     {
+      "prop": "house",
+      "x": 720,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.8,
+      "anim": "rise"
+     },
+     {
+      "prop": "house",
+      "x": 880,
+      "y": 1380,
+      "s": 0.5,
+      "at": 1.3,
+      "anim": "rise"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Twenty-four years from the first shop to the big sale.",
+    "hl": [
+     "twenty-four"
+    ],
+    "counters": [
+     {
+      "to": 24,
+      "x": 540,
+      "y": 740,
+      "at": 0.3,
+      "dur": 1.6,
+      "size": 140,
+      "suffix": " YEARS"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 820,
+      "y": 1150,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.6,
+      "speed": 40
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "She switched the screen off. Two failures, and he kept going?",
+    "hl": [
+     "kept",
+     "going"
+    ],
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "He gave it years, not weeks. Patience is the secret ingredient.",
+    "hl": [
+     "years",
+     "patience"
+    ],
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 8766,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 130,
+      "accent": true,
+      "suffix": " DAYS",
+      "label": "24 YEARS OF NOT QUITTING"
+     }
+    ],
+    "slogan": [
+     "MAKE TIME",
+     "*BEFORE TIME MAKES YOU.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}

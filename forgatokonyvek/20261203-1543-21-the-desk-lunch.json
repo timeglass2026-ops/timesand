@@ -1,0 +1,180 @@
+{
+ "title": "The $10 desk lunch, 30 years later",
+ "caption": "Ten dollars, every workday. Grandpa packed his instead, and let time do the rest.",
+ "hashtags": [
+  "moneytips",
+  "packedlunch",
+  "investing",
+  "compoundinterest",
+  "grandpaknows"
+ ],
+ "topic": "money",
+ "format": "pulse",
+ "note": "$10 x 5 nap x 48 hét = $2,400/év = $200/hó. 30 év, évi 7% havi kamatos kamattal: 200 x ((1+0,07/12)^360 - 1) / (0,07/12) = $243,994. Befizetve $72,000. Példa, nem ígéret.",
+ "script": {
+  "title": "The $10 desk lunch, 30 years later",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 114,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "hook": true,
+    "phone": true,
+    "tag": "A $10 DESK LUNCH, 30 YEARS LATER",
+    "counter": {
+     "to": 243994,
+     "prefix": "$",
+     "instant": true,
+     "y": 620,
+     "size": 140
+    },
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone"
+     }
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "fork",
+    "tag": "LUNCH OUT",
+    "times": "*$10* A DAY"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Grandpa packed his. *For 30 years.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "WORKDAYS",
+    "times": "x 240 A YEAR"
+   },
+   {
+    "type": "pulse",
+    "shot": "bill",
+    "beats": 2,
+    "text": [
+     "$200 A MONTH.",
+     "*$72,000 IN 30 YEARS.*"
+    ],
+    "size": 70
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 72000,
+     "to": 150000,
+     "prefix": "$",
+     "dur": 1.0
+    },
+    "text": [
+     "*COMPOUNDING*"
+    ],
+    "size": 100
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 21,
+    "text": [
+     "HIS MONEY WORKED",
+     "*THROUGH LUNCH.*"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "chart",
+    "beats": 3,
+    "chart": {
+     "y": 1300,
+     "h": 560,
+     "dur": 1.4,
+     "at": 0.0,
+     "prefix": "$",
+     "lines": [
+      {
+       "label": "PACKED LUNCH",
+       "to": 243994,
+       "curve": "compound",
+       "hero": true
+      },
+      {
+       "label": "ATE OUT",
+       "to": 0,
+       "curve": "flat"
+      }
+     ],
+     "x_labels": [
+      "30",
+      "45",
+      "60"
+     ]
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 5
+    },
+    "counter": {
+     "from": 150000,
+     "to": 243994,
+     "prefix": "$",
+     "dur": 0.9,
+     "y": 600
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "tag": "ONE PACKED LUNCH A DAY",
+    "counter": {
+     "from": 0,
+     "to": 243994,
+     "prefix": "$",
+     "dur": 0.8,
+     "accent": true
+    },
+    "note": "EXAMPLE: $200 A MONTH, 7% A YEAR FOR 30 YEARS. NOT PROMISED. NOT ADVICE."
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Lunch with a friend on Fridays. *Pack the rest.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "PAY YOURSELF FIRST.",
+     "*EVERY MONTH.*"
+    ]
+   }
+  ]
+ }
+}

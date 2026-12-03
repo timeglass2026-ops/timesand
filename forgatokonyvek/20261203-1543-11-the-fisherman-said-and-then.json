@@ -1,0 +1,435 @@
+{
+ "title": "\"And then?\" The fisherman's question",
+ "caption": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.",
+ "hashtags": [
+  "parable",
+  "worklifebalance",
+  "fishing",
+  "familyfirst",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "drama",
+ "famous": "the fisherman and the banker (folk parable, told in our own words)",
+ "script": {
+  "title": "\"And then?\" The fisherman's question",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "ONE EVENING A WEEK",
+   "*CHANGES EVERYTHING.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "living",
+    "title": [
+     "He taught a fisherman",
+     "*how to get rich.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Did the fisherman get rich?",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.8,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "He already was. I was the fool.",
+      "at": 0.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "beach",
+    "time": {
+     "small": "SUMMER 1979",
+     "big": "2:00 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "talk",
+      "tag": "GRANDPA, 25"
+     },
+     {
+      "who": "pawn",
+      "x": 810,
+      "act": "idle",
+      "tag": "FISHERMAN"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Done fishing already?",
+      "at": 0.1,
+      "out": 1.5
+     },
+     {
+      "by": 1,
+      "text": "Now I play with my kids.",
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "beach",
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "point",
+      "tag": "GRANDPA, 25"
+     },
+     {
+      "who": "pawn",
+      "x": 810,
+      "tag": "FISHERMAN"
+     }
+    ],
+    "tally": {
+     "text": "AND THEN?",
+     "n": 1,
+     "from": 0,
+     "at": 2.2,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Fish all day! Buy a boat!",
+      "at": 0.1,
+      "out": 1.6
+     },
+     {
+      "by": 1,
+      "text": "And then?",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "beach",
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "cheer",
+      "tag": "GRANDPA, 25"
+     },
+     {
+      "who": "pawn",
+      "x": 810,
+      "tag": "FISHERMAN"
+     }
+    ],
+    "tally": {
+     "text": "AND THEN?",
+     "n": 2,
+     "from": 1,
+     "at": 2.2,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Ten boats! A big company!",
+      "at": 0.1,
+      "out": 1.6
+     },
+     {
+      "by": 1,
+      "text": "And then?",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "beach",
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "jump",
+      "tag": "GRANDPA, 25"
+     },
+     {
+      "who": "pawn",
+      "x": 810,
+      "tag": "FISHERMAN"
+     }
+    ],
+    "tally": {
+     "text": "AND THEN?",
+     "n": 3,
+     "from": 2,
+     "at": 2.4,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Retire rich in 25 years!",
+      "at": 0.1,
+      "out": 1.7
+     },
+     {
+      "by": 1,
+      "text": "And then?",
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.1,
+    "place": "beach",
+    "zoom": 1.16,
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "idle",
+      "tag": "GRANDPA, 25"
+     },
+     {
+      "who": "pawn",
+      "x": 810,
+      "act": "wave",
+      "tag": "FISHERMAN"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Then... fish a little. See your kids.",
+      "at": 0.1,
+      "out": 2.0
+     },
+     {
+      "by": 1,
+      "text": "I do that today.",
+      "at": 2.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "office",
+    "time": {
+     "small": "1979 - 1990",
+     "big": "11 YEARS"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 470,
+      "act": "work",
+      "tag": "GRANDPA, 36"
+     }
+    ],
+    "things": [
+     {
+      "prop": "laptop",
+      "x": 650
+     },
+     {
+      "prop": "chart",
+      "x": 860,
+      "at": 0.5
+     }
+    ],
+    "title": [
+     "I chased my ten boats.",
+     "*He had his afternoons.*"
+    ],
+    "title_y": 320,
+    "title_at": 0.4,
+    "title_size": 70
+   },
+   {
+    "type": "drama",
+    "duration": 4.1,
+    "place": "beach",
+    "warm": true,
+    "warm_x": 640,
+    "time": {
+     "small": "1990",
+     "big": "SATURDAY"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 520,
+      "from": 300,
+      "to": 520,
+      "move_at": 0.0,
+      "move_dur": 1.2,
+      "act": "run",
+      "tag": "GRANDPA, 36"
+     },
+     {
+      "who": "child",
+      "x": 820,
+      "act": "jump",
+      "tag": "SON, 7"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 700,
+      "y": 1000,
+      "at": 1.4
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "No office. Fishing, buddy?",
+      "at": 1.2,
+      "out": 2.5
+     },
+     {
+      "by": 1,
+      "text": "YES!",
+      "at": 2.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.9,
+    "place": "living",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Can we go fishing Sunday?",
+      "at": 0.2,
+      "out": 1.8
+     },
+     {
+      "by": 0,
+      "text": "Already planned it.",
+      "at": 1.9,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "calc": {
+     "parts": [
+      "2 HOURS A DAY",
+      "=",
+      "*730 HOURS A YEAR*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.5
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 5.0,
+    "place": "living",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "title": [
+     "Don't work 25 years",
+     "*to buy back an afternoon.*"
+    ],
+    "title_y": 420,
+    "title_size": 80,
+    "slogan": [
+     "ONE EVENING A WEEK",
+     "*CHANGES EVERYTHING.*"
+    ],
+    "slogan_at": 2.2
+   }
+  ]
+ }
+}

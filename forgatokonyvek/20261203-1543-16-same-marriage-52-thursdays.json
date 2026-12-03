@@ -1,0 +1,295 @@
+{
+ "title": "Same marriage. 52 Thursdays.",
+ "caption": "One husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?",
+ "hashtags": [
+  "marriage",
+  "datenight",
+  "relationshipgoals",
+  "husbandandwife",
+  "grandpaknows"
+ ],
+ "topic": "partner",
+ "format": "mono",
+ "note": "Csütörtökös: 1 óra x 52 x 4 év = 208 óra. Utazós: 2 út x 5 nap x 14 óra = 140 óra (a 2. és 3. évben elmaradt).",
+ "script": {
+  "title": "Same marriage. 52 Thursdays.",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "ONE EVENING A WEEK",
+   "*CHANGES EVERYTHING.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "SHE SAID YES ONCE.",
+   "*ASK AGAIN THURSDAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "place": "living",
+    "hook": true,
+    "title": [
+     "SAME MARRIAGE.",
+     "*52 THURSDAYS.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "TRIP HUSBAND",
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "THURSDAY HUSBAND",
+      "act": "dance",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "HOURS A YEAR, JUST THE TWO OF US",
+      "from": 999,
+      "to": 52,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 600,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Two husbands. Who stays closer?"
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "beach",
+    "tick": {
+     "label": "YEAR",
+     "from": 0,
+     "to": 1
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "TRIP HUSBAND",
+      "act": "cheer"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "THURSDAY HUSBAND",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "JUST US",
+       "from": 0,
+       "to": 70
+      },
+      {
+       "x": 830,
+       "label": "JUST US",
+       "from": 0,
+       "to": 52
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Year 1: a 5-day anniversary trip vs *a Thursday walk.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1050,
+      "at": 1.2
+     }
+    ],
+    "say": "The trip wins year one."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "office",
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 3
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "TRIP HUSBAND",
+      "act": "work"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "THURSDAY HUSBAND",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 620,
+      "y": 800,
+      "badge": "x",
+      "at": 0.5,
+      "label": "POSTPONED"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "JUST US",
+       "from": 70,
+       "to": 70
+      },
+      {
+       "x": 830,
+       "label": "JUST US",
+       "from": 52,
+       "to": 156
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "The next trip? *Postponed.* Twice.",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 430,
+      "y": 640,
+      "at": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "say": "Trips wait. Thursdays just happen."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "park",
+    "tick": {
+     "label": "YEAR",
+     "from": 3,
+     "to": 4
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY WEEK",
+       "fill": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+       ],
+       "icon": "tv",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "TRIP HUSBAND",
+      "act": "phone",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "THURSDAY HUSBAND",
+      "act": "dance",
+      "hero": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 830,
+      "y": 1050,
+      "at": 1.4
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "JUST US",
+       "from": 70,
+       "to": 140
+      },
+      {
+       "x": 830,
+       "label": "JUST US",
+       "from": 156,
+       "to": 208
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "His plan: *Thursday 7 PM is hers.*",
+    "note": "1 H x 52 THURSDAYS x 4 YEARS = 208 H. TRIPS: 2 x 5 DAYS x 14 H = 140 H.",
+    "say": "Write her in. In ink."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "street",
+    "title": [
+     "LOVE ISN'T A TRIP.",
+     "*IT'S A THURSDAY.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "wave"
+     }
+    ],
+    "slogan": [
+     "ONE EVENING A WEEK",
+     "*CHANGES EVERYTHING.*"
+    ],
+    "slogan_at": 1.1,
+    "follow": true,
+    "follow_at": 2.9
+   }
+  ]
+ }
+}

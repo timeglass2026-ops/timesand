@@ -1,0 +1,448 @@
+{
+ "title": "A CEO quit his job. Because of a list.",
+ "caption": "True story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead.",
+ "hashtags": [
+  "truestory",
+  "dadlife",
+  "worklifebalance",
+  "parenting",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "drama",
+ "famous": "Mohamed El-Erian left the CEO job at PIMCO after his daughter's list of 22 missed moments (2014)",
+ "person": "Mohamed El-Erian",
+ "sources": [
+  "https://www.irishtimes.com/business/daughter-s-list-of-missed-events-prompts-ceo-to-quit-100m-job-1.1941326",
+  "https://en.wikipedia.org/wiki/Mohamed_El-Erian",
+  "https://www.nbcnews.com/news/amp/wbna56125052"
+ ],
+ "facts": [
+  "CEO of PIMCO, one of the world's largest investment firms",
+  "asked his 10-year-old daughter several times to brush her teeth",
+  "she came back with a list of 22 important events he had missed (first day of school, first soccer match, a parent-teacher meeting, a Halloween parade)",
+  "he stepped down as CEO in 2014 to spend more time with her"
+ ],
+ "script": {
+  "title": "A CEO quit his job. Because of a list.",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "THEY WON'T ASK FOREVER.",
+   "*SAY YES TODAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "living",
+    "title": [
+     "A top CEO quit his job.",
+     "*Because of a list.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Who quits a big job for a list?",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.8,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "A dad who read it, kiddo.",
+      "at": 0.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "bedroom",
+    "time": {
+     "small": "2014",
+     "big": "9:05 PM"
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "act": "work",
+      "tag": "PIMCO CEO"
+     },
+     {
+      "who": "child",
+      "x": 820,
+      "act": "phone",
+      "tag": "DAUGHTER, 10"
+     }
+    ],
+    "things": [
+     {
+      "prop": "laptop",
+      "x": 600
+     }
+    ],
+    "tally": {
+     "text": "ASKED",
+     "n": 1,
+     "from": 0,
+     "at": 1.6,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Brush your teeth, please.",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "bedroom",
+    "time": {
+     "small": "2014",
+     "big": "9:20 PM"
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "act": "talk",
+      "tag": "PIMCO CEO"
+     },
+     {
+      "who": "child",
+      "x": 820,
+      "act": "idle",
+      "tag": "DAUGHTER, 10"
+     }
+    ],
+    "tally": {
+     "text": "ASKED",
+     "n": 3,
+     "from": 1,
+     "at": 0.4,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Teeth. Now. Please.",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "bedroom",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "tag": "PIMCO CEO"
+     },
+     {
+      "who": "child",
+      "x": 820,
+      "from": 1000,
+      "to": 820,
+      "move_at": 0.0,
+      "move_dur": 1.0,
+      "tag": "DAUGHTER, 10"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 700,
+      "at": 0.9,
+      "accent": true
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Wait. I made you a list.",
+      "at": 1.1
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "bedroom",
+    "title": [
+     "Things he *missed:*"
+    ],
+    "title_y": 300,
+    "title_size": 70,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "act": "sit",
+      "tag": "PIMCO CEO"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "accent": true
+     }
+    ],
+    "tally": {
+     "text": "MISSED",
+     "n": 22,
+     "from": 0,
+     "at": 0.6,
+     "y": 620
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "First day of school. Her first soccer match.",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "bedroom",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "act": "sit",
+      "tag": "PIMCO CEO"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "accent": true
+     },
+     {
+      "prop": "seats",
+      "x": 900,
+      "at": 0.8
+     }
+    ],
+    "title": [
+     "Twenty-two of them.",
+     "*He wasn't there.*"
+    ],
+    "title_y": 320,
+    "title_at": 0.3,
+    "title_size": 74
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "office",
+    "warm": true,
+    "warm_x": 700,
+    "time": {
+     "small": "2014",
+     "big": "HE QUIT"
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 640,
+      "from": 300,
+      "to": 640,
+      "move_at": 0.0,
+      "move_dur": 1.4,
+      "act": "walk",
+      "tag": "PIMCO CEO"
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 860
+     }
+    ],
+    "title": [
+     "He stepped down.",
+     "*To be on the list.*"
+    ],
+    "title_y": 320,
+    "title_at": 1.2,
+    "title_size": 74
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "office",
+    "time": {
+     "small": "2014",
+     "big": "THE NEWS"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "talk",
+      "call": true,
+      "tag": "GRANDPA, 58"
+     },
+     {
+      "who": "pawn",
+      "x": 820,
+      "tag": "SON, 24"
+     }
+    ],
+    "call_line": [
+     0,
+     1
+    ],
+    "things": [
+     {
+      "prop": "newspaper",
+      "x": 620,
+      "at": 0.0
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Dinner tonight? Just us.",
+      "at": 0.2,
+      "out": 1.6
+     },
+     {
+      "by": 1,
+      "text": "Really? I'll be there!",
+      "at": 1.7
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.5,
+    "place": "living",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Will you come to my game Saturday?",
+      "at": 0.2,
+      "out": 1.9
+     },
+     {
+      "by": 0,
+      "text": "Front row. It's in my calendar.",
+      "at": 2.0,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "calc": {
+     "parts": [
+      "22 MOMENTS",
+      "=",
+      "*1 CHILDHOOD*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.5
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 5.0,
+    "place": "living",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "title": [
+     "Kids keep a list.",
+     "*Be on the good side.*"
+    ],
+    "title_y": 420,
+    "title_size": 84,
+    "slogan": [
+     "THEY WON'T ASK FOREVER.",
+     "*SAY YES TODAY.*"
+    ],
+    "slogan_at": 2.2
+   }
+  ]
+ }
+}

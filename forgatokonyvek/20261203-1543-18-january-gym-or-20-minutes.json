@@ -1,0 +1,300 @@
+{
+ "title": "January gym or 20 minutes a day?",
+ "caption": "One signs up for the gym in January. One walks 20 minutes every morning with her daughter. Guess who's ahead by December.",
+ "hashtags": [
+  "newyearsresolution",
+  "dailywalk",
+  "motherdaughter",
+  "smallhabits",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "mono",
+ "note": "Sétáló: 20 perc x 365 nap = 121,7 ≈ 122 óra. Edzőtermes: 3 alkalom x 1,5 óra x 8 hét (jan-feb) = 36 óra, utána abbahagyta.",
+ "script": {
+  "title": "January gym or 20 minutes a day?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "START SMALL.",
+   "*START TODAY.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "TWENTY MINUTES,",
+   "*EVERY DAY, KIDDO.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "place": "street",
+    "hook": true,
+    "title": [
+     "JANUARY GYM",
+     "*OR 20 MINUTES A DAY?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "JANUARY GYM",
+      "act": "run"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "DAILY WALKER",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "HER WALK, MINUTES A DAY",
+      "from": 99,
+      "to": 20,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 600,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "New year. Two plans, kiddo."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "street",
+    "tick": {
+     "label": "MONTH",
+     "from": 1,
+     "to": 2,
+     "pad": 2
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "JANUARY GYM",
+      "act": "jump"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DAILY WALKER",
+      "act": "walk",
+      "hero": true
+     },
+     {
+      "who": "child",
+      "x": 960,
+      "act": "walk"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS MOVING",
+       "from": 0,
+       "to": 36
+      },
+      {
+       "x": 830,
+       "label": "HOURS MOVING",
+       "from": 0,
+       "to": 20
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "January: *3 gym sessions a week.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1050,
+      "at": 1.0
+     }
+    ],
+    "say": "The gym starts strong."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "office",
+    "tick": {
+     "label": "MONTH",
+     "from": 2,
+     "to": 6,
+     "pad": 2
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "JANUARY GYM",
+      "act": "work",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DAILY WALKER",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "coin",
+      "x": 620,
+      "y": 800,
+      "badge": "x",
+      "at": 0.5,
+      "label": "UNUSED PASS"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS MOVING",
+       "from": 36,
+       "to": 36
+      },
+      {
+       "x": 830,
+       "label": "HOURS MOVING",
+       "from": 20,
+       "to": 61
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "March: *too busy for the gym.*",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 430,
+      "y": 640,
+      "at": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "say": "Big plans need big days. Small ones don't."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "park",
+    "tick": {
+     "label": "MONTH",
+     "from": 6,
+     "to": 12,
+     "pad": 2
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY DAY",
+       "fill": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "icon": "briefcase",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "JANUARY GYM",
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "DAILY WALKER",
+      "act": "walk",
+      "hero": true
+     },
+     {
+      "who": "child",
+      "x": 940,
+      "act": "jump"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS MOVING",
+       "from": 36,
+       "to": 36
+      },
+      {
+       "x": 830,
+       "label": "HOURS MOVING",
+       "from": 61,
+       "to": 122
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Her plan: *7 AM walk with her daughter.*",
+    "note": "20 MIN x 365 DAYS = 122 H. GYM: 3 x 1.5 H x 8 WEEKS = 36 H.",
+    "say": "Twenty minutes, every day, together."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "playground",
+    "title": [
+     "THE BEST PLAN",
+     "*IS THE ONE YOU KEEP.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "run"
+     }
+    ],
+    "slogan": [
+     "START SMALL.",
+     "*START TODAY.*"
+    ],
+    "slogan_at": 1.1,
+    "follow": true,
+    "follow_at": 2.9
+   }
+  ]
+ }
+}

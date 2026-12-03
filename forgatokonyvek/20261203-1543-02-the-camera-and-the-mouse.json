@@ -1,0 +1,484 @@
+{
+ "title": "Why did Walt Disney sell his own camera?",
+ "caption": "True story. His first studio went bust and his first star was taken. On a train ride home, he drew a mouse.",
+ "hashtags": [
+  "truestory",
+  "waltdisney",
+  "neverquit",
+  "animationhistory",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Walt Disney (1901-1966)",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Laugh-O-Gram_Studio",
+  "https://www.abi.org/feed-item/walt-disney-never-filed-bankruptcy",
+  "https://en.wikipedia.org/wiki/Mickey_Mouse"
+ ],
+ "facts": [
+  "Laugh-O-Gram studio, Kansas City, 1921",
+  "a distributor paid only $100 of an $11,000 deal and went bust",
+  "the studio (the company, not Walt) went bankrupt in 1923",
+  "he sold his camera and went to Hollywood in 1923",
+  "1928: the distributor took his staff and Oswald, which belonged to Universal",
+  "on a 1928 train trip he came up with a mouse; his wife suggested the name Mickey"
+ ],
+ "script": {
+  "title": "Why did Walt Disney sell his own camera?",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "START SMALL.",
+   "*START TODAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Why did Walt Disney sell his own camera?",
+    "hl": [
+     "sell",
+     "camera"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 100,
+      "x": 540,
+      "y": 640,
+      "at": 0.0,
+      "dur": 0.8,
+      "size": 150,
+      "prefix": "$",
+      "accent": true,
+      "label": "PAID ON AN $11,000 DEAL",
+      "from": 11000,
+      "roll": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Grandpa stopped rocking. Because his studio had gone bust, kiddo.",
+    "hl": [
+     "bust"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Walt Disney. Kansas City, 1921.",
+    "hl": [
+     "walt",
+     "disney"
+    ],
+    "name": {
+     "text": "WALT DISNEY",
+     "sub": "1901 - 1966",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He opened a small cartoon studio. Laugh-O-Gram.",
+    "hl": [
+     "cartoon",
+     "studio"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 740,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1921,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "KANSAS CITY"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "A distributor owed him eleven thousand dollars. It paid one hundred. Then went bust.",
+    "hl": [
+     "hundred",
+     "bust"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 100,
+      "x": 760,
+      "y": 760,
+      "at": 0.6,
+      "dur": 1.2,
+      "size": 90,
+      "prefix": "$",
+      "label": "OF $11,000",
+      "from": 11000
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "In 1923 the studio went bankrupt.",
+    "hl": [
+     "bankrupt"
+    ],
+    "punch": [
+     "bankrupt"
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 600,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "slump"
+     }
+    ],
+    "stamp": {
+     "text": "CLOSED.",
+     "x": 640,
+     "y": 900,
+     "at": 1.0,
+     "rot": -8,
+     "size": 76
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He sold his camera and took the train to Hollywood.",
+    "hl": [
+     "camera",
+     "hollywood"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 850,
+      "from": 330,
+      "to": 850,
+      "move_at": 0.1,
+      "move_dur": 2.4,
+      "act": "walk"
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       260,
+       960,
+       "KANSAS CITY"
+      ],
+      [
+       820,
+       880,
+       "HOLLYWOOD"
+      ]
+     ],
+     "at": 0.4
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Five years later, he had a hit rabbit called Oswald.",
+    "hl": [
+     "oswald"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 0.8
+     }
+    ],
+    "year": {
+     "to": 1928,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "HOLLYWOOD"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "But the rabbit belonged to the studio's partner. They took Oswald. And most of his staff.",
+    "hl": [
+     "took",
+     "staff"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "slump"
+     },
+     {
+      "who": "pawn",
+      "x": 720,
+      "from": 720,
+      "to": 960,
+      "move_at": 1.0,
+      "move_dur": 1.6,
+      "act": "walk"
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 880,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "On the train home, he drew a new character. A mouse.",
+    "hl": [
+     "mouse"
+    ],
+    "punch": [
+     "mouse"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "pen",
+      "x": 720,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pop"
+     },
+     {
+      "prop": "scroll",
+      "x": 860,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.9,
+      "anim": "pop",
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "His wife suggested the name: Mickey.",
+    "hl": [
+     "mickey"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 720,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 580,
+      "y": 1120,
+      "at": 0.6,
+      "n": 3
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Same year, same man. The worst loss, and the best idea.",
+    "hl": [
+     "loss",
+     "idea"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 980,
+      "at": 0.4
+     },
+     {
+      "kind": "rain",
+      "at": 1.2,
+      "n": 10
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "She slid the phone under the pillow. So he just kept drawing?",
+    "hl": [
+     "kept",
+     "drawing"
+    ],
+    "place": "bedroom",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "Every day. Lose a year, and the next one can still be yours.",
+    "hl": [
+     "every",
+     "day"
+    ],
+    "place": "bedroom",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 1825,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 130,
+      "accent": true,
+      "suffix": " HOURS",
+      "label": "1 HOUR A DAY FOR 5 YEARS"
+     }
+    ],
+    "slogan": [
+     "START SMALL.",
+     "*START TODAY.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}
