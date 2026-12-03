@@ -341,7 +341,7 @@
     ],
     "counters": [
      {
-      "label": "HOURS OF MUSIC BY 25",
+      "label": "MUSIC BY 25",
       "to": 3650,
       "suffix": " H",
       "x": 830,
@@ -352,9 +352,9 @@
       "accent": true
      },
      {
-      "label": "VIDEOS HE REMEMBERS",
+      "label": "VIDEOS REMEMBERED",
       "to": 0,
-      "x": 430,
+      "x": 330,
       "y": 820,
       "at": 0.3,
       "dur": 0.8,

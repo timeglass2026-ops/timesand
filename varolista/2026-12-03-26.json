@@ -41,13 +41,13 @@
      {
       "who": "pawn",
       "x": 470,
-      "label": "BIG-VISIT GRANDSON",
+      "label": "BIG TRIP",
       "act": "talk"
      },
      {
       "who": "pawn",
       "x": 830,
-      "label": "SUNDAY GRANDSON",
+      "label": "SUNDAYS",
       "act": "wave",
       "hero": true
      }
@@ -80,7 +80,7 @@
      {
       "who": "pawn",
       "x": 430,
-      "label": "BIG-VISIT GRANDSON",
+      "label": "BIG TRIP",
       "act": "cheer"
      },
      {
@@ -91,7 +91,7 @@
      {
       "who": "pawn",
       "x": 870,
-      "label": "SUNDAY GRANDSON",
+      "label": "SUNDAYS",
       "act": "walk",
       "hero": true
      }
@@ -139,13 +139,13 @@
      {
       "who": "pawn",
       "x": 430,
-      "label": "BIG-VISIT GRANDSON",
+      "label": "BIG TRIP",
       "act": "work"
      },
      {
       "who": "pawn",
       "x": 830,
-      "label": "SUNDAY GRANDSON",
+      "label": "SUNDAYS",
       "act": "run",
       "hero": true,
       "from": 1000,
@@ -219,7 +219,7 @@
      {
       "who": "pawn",
       "x": 830,
-      "label": "SUNDAY GRANDSON",
+      "label": "SUNDAYS",
       "act": "dance",
       "hero": true
      },
@@ -269,14 +269,14 @@
      {
       "who": "pawn",
       "x": 430,
-      "label": "BIG-VISIT GRANDSON",
+      "label": "BIG TRIP",
       "act": "slump",
       "dim": true
      },
      {
       "who": "pawn",
       "x": 830,
-      "label": "SUNDAY GRANDSON",
+      "label": "SUNDAYS",
       "act": "cheer",
       "hero": true
      }
