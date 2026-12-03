@@ -11,8 +11,8 @@
  "script": {
   "title": "8 years next door - never said hello",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "EVERY DAY COUNTS.",
+   "*MAKE THIS ONE COUNT.*"
   ],
   "end_card": true,
   "scenes": [
@@ -334,5 +334,175 @@
    }
   ]
  },
- "topic": "friends"
+ "topic": "friends",
+ "duration": 45.2,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "city_dusk",
+   "dur": 3.22,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.22
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.4,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.22,
+   "end": 7.62
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.69,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.62,
+   "end": 10.31
+  },
+  {
+   "type": "cine",
+   "set": "dinner_table",
+   "dur": 3.48,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 10.31,
+   "end": 13.79
+  },
+  {
+   "type": "cine",
+   "set": "garden_day",
+   "dur": 3.76,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 13.79,
+   "end": 17.55
+  },
+  {
+   "type": "cine",
+   "set": "kitchen_morning",
+   "dur": 3.01,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 17.55,
+   "end": 20.56
+  },
+  {
+   "type": "cine",
+   "set": "cinema_night",
+   "dur": 3.48,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 6,
+   "start": 20.56,
+   "end": 24.04
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 3.37,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 24.04,
+   "end": 27.41
+  },
+  {
+   "type": "cine",
+   "set": "street_night",
+   "dur": 2.88,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 27.41,
+   "end": 30.29
+  },
+  {
+   "type": "cine",
+   "set": "mountain_day",
+   "dur": 2.97,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 9,
+   "start": 30.29,
+   "end": 33.26
+  },
+  {
+   "type": "cine",
+   "set": "classroom_day",
+   "dur": 3.84,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 10,
+   "start": 33.26,
+   "end": 37.1
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.52,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 37.1,
+   "end": 41.62
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 41.62,
+   "end": 45.22
+  }
+ ],
+ "key": "2026-12-03-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-03T01:25:39",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-2-v1.mp4",
+ "platform_text": {
+  "youtube": "Grandpa knew every neighbor's name. Today we don't know who lives next door.\n\nWhen did you last do this?\n\n#neighbors #community #family #time #whatif",
+  "tiktok": "8 years next door - never said hello What will you say yes to this week?\n\n#whatif #neighbors #community #family",
+  "facebook": "8 years next door - never said hello\n\nGrandpa knew every neighbor's name. Today we don't know who lives next door.\n\nWhat will you say yes to this week?\n\n#whatif #neighbors #community"
+ },
+ "updated": "2026-12-03T01:25:51"
 }

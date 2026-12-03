@@ -11,8 +11,8 @@
  "script": {
   "title": "Married 12 years. Last date: 2019.",
   "slogan": [
-   "YOU ONLY HAVE ONE LIFE.",
-   "*DON'T MISS IT.*"
+   "THEY WON'T ASK FOREVER.",
+   "*SAY YES TODAY.*"
   ],
   "end_card": true,
   "scenes": [
@@ -295,5 +295,175 @@
    }
   ]
  },
- "topic": "partner"
+ "topic": "partner",
+ "duration": 46.2,
+ "timeline": [
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 3.24,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "today",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.24
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 5.4,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.24,
+   "end": 8.64
+  },
+  {
+   "type": "cine",
+   "set": "space_time",
+   "dur": 2.9,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.64,
+   "end": 11.54
+  },
+  {
+   "type": "cine",
+   "set": "cinema_night",
+   "dur": 3.97,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 3,
+   "start": 11.54,
+   "end": 15.51
+  },
+  {
+   "type": "cine",
+   "set": "fairground_night",
+   "dur": 3.24,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 4,
+   "start": 15.51,
+   "end": 18.75
+  },
+  {
+   "type": "cine",
+   "set": "dinner_table",
+   "dur": 3.84,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 5,
+   "start": 18.75,
+   "end": 22.59
+  },
+  {
+   "type": "cine",
+   "set": "office_night",
+   "dur": 2.78,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 6,
+   "start": 22.59,
+   "end": 25.37
+  },
+  {
+   "type": "cine",
+   "set": "train_station",
+   "dur": 2.54,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 7,
+   "start": 25.37,
+   "end": 27.91
+  },
+  {
+   "type": "cine",
+   "set": "living_evening",
+   "dur": 2.92,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "today",
+   "i": 8,
+   "start": 27.91,
+   "end": 30.83
+  },
+  {
+   "type": "cine",
+   "set": "farm_day",
+   "dur": 3.69,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "era": "then",
+   "i": 9,
+   "start": 30.83,
+   "end": 34.52
+  },
+  {
+   "type": "cine",
+   "set": "wedding_garden",
+   "dur": 3.54,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "then",
+   "i": 10,
+   "start": 34.52,
+   "end": 38.06
+  },
+  {
+   "type": "tell",
+   "set": "",
+   "dur": 4.5,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 38.06,
+   "end": 42.56
+  },
+  {
+   "type": "end",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 42.56,
+   "end": 46.16
+  }
+ ],
+ "key": "2026-12-03-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-03T01:21:42",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-1-v1.mp4",
+ "platform_text": {
+  "youtube": "For fifty years, Thursday belonged to Grandma. It was his best decision.\n\n— Grandpa\n\n#time #whatif #datenight #marriage #love",
+  "tiktok": "Married 12 years. Last date: 2019. When did you last do this?\n\n#whatif #datenight #marriage #love",
+  "facebook": "Married 12 years. Last date: 2019.\n\nFor fifty years, Thursday belonged to Grandma. It was his best decision.\n\nWhen did you last do this?\n\n#whatif #datenight #marriage"
+ },
+ "updated": "2026-12-03T01:21:52"
 }
