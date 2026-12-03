@@ -1,6 +1,6 @@
 {
  "stock": 22,
- "checked": "2026-12-03T07:54:46",
+ "checked": "2026-12-03T08:56:43",
  "platforms": [
   "youtube"
  ],
@@ -701,10 +701,11 @@
    ],
    "version": 2,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v2.mp4",
+   "video_sha": "3fd497066fd2f45252e3ba5efb31ef7e721ba8c1",
    "last_feedback": null,
    "note": "A v1 videót véletlenül felülírta egy másik videó (kulcsütközés 12-01-én). Az új változat ugyanebből a forgatókönyvből készül.",
    "created": "2026-12-01T18:30:00",
-   "updated": "2026-12-02T06:27:58",
+   "updated": "2026-12-03T08:55:23",
    "duration": 46.7
   },
   {
@@ -906,8 +907,9 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-5-v1.mp4",
+   "video_sha": "852aecd11a45731d36694f3965869ae9f1aed796",
    "created": "2026-12-02T17:32:33",
-   "updated": "2026-12-02T17:32:42",
+   "updated": "2026-12-03T08:55:43",
    "duration": 46.3,
    "platform_text": {
     "youtube": "Grandpa's birthdays were full of people. Today's are full of notifications.\n\n#whatif #birthday #friends #loneliness #time",
@@ -929,8 +931,9 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-6-v1.mp4",
+   "video_sha": "9dcf185d1e33f45c0a88dfd283208be064ff1b83",
    "created": "2026-12-02T17:37:26",
-   "updated": "2026-12-02T17:37:35",
+   "updated": "2026-12-03T08:56:03",
    "duration": 46.2,
    "platform_text": {
     "youtube": "Grandpa's mother sat with him every afternoon. Twenty minutes changed his life.\n\n— Grandpa\n\n#time #whatif #parenting #homework #family",
@@ -952,8 +955,9 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-1-v1.mp4",
+   "video_sha": "8b70d63e8a077ece4446edf950394b5161fad8a3",
    "created": "2026-12-03T01:21:42",
-   "updated": "2026-12-03T01:21:52",
+   "updated": "2026-12-03T08:56:23",
    "duration": 46.2,
    "platform_text": {
     "youtube": "For fifty years, Thursday belonged to Grandma. It was his best decision.\n\n— Grandpa\n\n#time #whatif #datenight #marriage #love",
@@ -975,8 +979,9 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-2-v1.mp4",
+   "video_sha": "985c993a5c0adbd56f0eb5e4df153ac41c6e657e",
    "created": "2026-12-03T01:25:39",
-   "updated": "2026-12-03T01:25:51",
+   "updated": "2026-12-03T08:56:43",
    "duration": 45.2,
    "platform_text": {
     "youtube": "Grandpa knew every neighbor's name. Today we don't know who lives next door.\n\nWhen did you last do this?\n\n#neighbors #community #family #time #whatif",
