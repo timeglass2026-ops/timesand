@@ -481,7 +481,25 @@ def stack(ctx, sk, t, gt):
 
 
 # ---------------------------------------------------------------- scene
+def _frame0(scene):
+    """hook scene (owner 2026-12-03, watch-to-the-end rules): frame 0 is the thumbnail and the swipe decision, so
+    everything that starts at 0 is already fully visible there (the stamp still settles a little)."""
+    import copy
+    sc = copy.deepcopy(scene)
+    for f in sc.get("figures", []):
+        if f.get("at", 0) <= 0.2:
+            f["at"] = -0.3
+    for p in sc.get("things", []):
+        if p.get("at", 0.2) <= 0.2:
+            p["at"] = -0.45
+    if sc.get("stamp") and sc["stamp"].get("at", 1.0) <= 0.2:
+        sc["stamp"]["at"] = -0.16
+    return sc
+
+
 def draw(ctx, scene, t, dur, style, gt):
+    if scene.get("hook"):
+        scene = _frame0(scene)
     ctx.set_source_surface(M.background()); ctx.paint()
     fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.18)   # hard cut: the stage never goes blank
     # punchy camera: a small zoom-out "punch" on every cut, then a slow push; optional shake on big moments

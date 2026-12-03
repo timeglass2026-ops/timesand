@@ -1,0 +1,413 @@
+{
+ "key": "2026-12-03-27",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:36:00",
+ "title": "Nearly broke. He said no to a fortune.",
+ "caption": "True story. A struggling actor wrote a script in a few days. Studios offered him a fortune for it, but only without him. Here's what he said. Wait for the last part.",
+ "hashtags": [
+  "truestory",
+  "rocky",
+  "believeinyourself",
+  "neverquit",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Sylvester Stallone (b. 1946)",
+ "sources": [
+  "https://www.tcm.com/articles/19517/the-big-idea-rocky",
+  "https://nofilmschool.com/how-stallone-saved-the-rocky-script",
+  "https://en.wikipedia.org/wiki/Rocky"
+ ],
+ "facts": [
+  "1975: after watching the Ali-Wepner fight he wrote a first draft in about three days",
+  "he was nearly broke",
+  "studios raised their offer for the script alone (TCM: up to $150,000)",
+  "he refused unless he played Rocky himself",
+  "made for about $1 million",
+  "won Best Picture"
+ ],
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): Filming days: Wikipedia Rocky: 28 days. CHECK before publish if desired; 3 Oscars incl. Best Picture.",
+ "script": {
+  "title": "Nearly broke. He said no to a fortune.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He had almost nothing. They offered a fortune. He said no.",
+    "hl": [
+     "no"
+    ],
+    "hook": true,
+    "shake": true,
+    "punch": [
+     "no"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "talk"
+     }
+    ],
+    "counters": [
+     {
+      "from": 0,
+      "to": 150000,
+      "prefix": "$",
+      "x": 560,
+      "y": 700,
+      "at": 0.0,
+      "dur": 2.0,
+      "size": 130,
+      "accent": true,
+      "roll": true,
+      "label": "THE OFFER"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Grandpa chuckled. Crazy? Wait till you hear why.",
+    "hl": [
+     "why"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Sylvester Stallone. Small parts. Nearly broke.",
+    "hl": [
+     "broke"
+    ],
+    "name": {
+     "text": "SYLVESTER STALLONE",
+     "sub": "NEW YORK  1975",
+     "y": 700,
+     "at": 0.1
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "safe",
+      "x": 780,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "drain",
+      "x": 780,
+      "at": 0.6,
+      "n": 8
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "He watched an underdog boxer last almost fifteen rounds with the champ.",
+    "hl": [
+     "underdog",
+     "fifteen"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "jump"
+     }
+    ],
+    "tick": {
+     "label": "ROUND",
+     "from": 1,
+     "to": 15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Then he wrote for days. A whole movie.",
+    "hl": [
+     "wrote",
+     "days"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "draw"
+     },
+     {
+      "prop": "scroll",
+      "x": 900,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.8,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 760,
+      "y": 700,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.2,
+      "speed": 30
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Studios loved it. They offered more. And more.",
+    "hl": [
+     "more"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "idle"
+     }
+    ],
+    "counters": [
+     {
+      "from": 20000,
+      "to": 150000,
+      "prefix": "$",
+      "x": 620,
+      "y": 700,
+      "at": 0.3,
+      "dur": 2.2,
+      "size": 120,
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rain",
+      "x": 620,
+      "at": 0.8,
+      "n": 12
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "One condition: a famous star plays the boxer.",
+    "hl": [
+     "famous",
+     "star"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 740,
+      "act": "talk",
+      "label": "STUDIO"
+     },
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 580,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.3,
+      "anim": "rise",
+      "label": "CONTRACT"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "He said no. He would play the boxer himself.",
+    "hl": [
+     "himself"
+    ],
+    "punch": [
+     "no"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "point"
+     }
+    ],
+    "stamp": {
+     "text": "NO DEAL.",
+     "x": 620,
+     "y": 760,
+     "at": 0.9,
+     "rot": -8,
+     "size": 90
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "They gave in. Small budget. Twenty-eight days of filming.",
+    "hl": [
+     "small",
+     "twenty-eight"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "run",
+      "from": 260,
+      "to": 700,
+      "move_at": 0.2,
+      "move_dur": 1.8
+     }
+    ],
+    "tick": {
+     "label": "DAY",
+     "from": 1,
+     "to": 28
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "The movie was Rocky. It won Best Picture.",
+    "hl": [
+     "rocky",
+     "best"
+    ],
+    "punch": [
+     "rocky"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 0.8
+     },
+     {
+      "kind": "rain",
+      "x": 540,
+      "at": 1.2,
+      "n": 12
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.8,
+    "narration": "The girl put her phone down. Some chances are worth more than money.",
+    "hl": [
+     "worth"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 560,
+      "y": 1150,
+      "at": 1.2,
+      "n": 3
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.5,
+    "follow": true,
+    "follow_at": 3.9,
+    "counters": [
+     {
+      "label": "FOR BETTING ON HIMSELF",
+      "to": 3,
+      "suffix": " OSCARS",
+      "x": 560,
+      "y": 720,
+      "at": 0.4,
+      "dur": 1.4,
+      "size": 120,
+      "accent": true
+     }
+    ]
+   }
+  ]
+ }
+}

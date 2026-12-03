@@ -1,0 +1,477 @@
+{
+ "key": "2026-12-03-29",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:38:00",
+ "title": "Henry Ford's first two car companies failed",
+ "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
+ "hashtags": [
+  "truestory",
+  "henryford",
+  "tryagain",
+  "neverquit",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Henry Ford (1863-1947)",
+ "sources": [
+  "https://www.thehenryford.org/collections-and-research/digital-collections/sets/7139",
+  "https://en.wikipedia.org/wiki/Henry_Ford",
+  "https://en.wikipedia.org/wiki/Detroit_Automobile_Company"
+ ],
+ "facts": [
+  "Detroit Automobile Company closed January 1901 after about 18 months",
+  "won a race in 1901, got a second company, left it in 1902 (it became Cadillac)",
+  "Ford Motor Company founded 1903, he was 39 (about $28,000 cash from investors)",
+  "first car sold in 1903 for $850",
+  "Model T 1908; moving assembly line 1913"
+ ],
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): Model T 1908, moving assembly line 1913 (Wikipedia Henry Ford).",
+ "script": {
+  "title": "Henry Ford's first two car companies failed",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Two car companies. Two failures. Then he tried a third.",
+    "hl": [
+     "two",
+     "third"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "car",
+      "x": 760,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.0,
+      "anim": "slide"
+     }
+    ],
+    "stamp": {
+     "text": "FAILED x2",
+     "x": 580,
+     "y": 760,
+     "at": 0.0,
+     "rot": -8,
+     "size": 90
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Grandpa tapped his cane. Number three, kiddo. Listen.",
+    "hl": [
+     "three"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Henry Ford. A farm boy who loved engines.",
+    "hl": [
+     "engines"
+    ],
+    "name": {
+     "text": "HENRY FORD",
+     "sub": "MICHIGAN  1863 - 1947",
+     "y": 700,
+     "at": 0.1
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "farmhouse",
+      "x": 780,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "draw"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "His first car company made slow, costly cars. It closed.",
+    "hl": [
+     "closed"
+    ],
+    "punch": [
+     "closed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "rise"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "drain",
+      "x": 760,
+      "at": 0.8,
+      "n": 8
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1899,
+     "to": 1901
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "So he built a racer. And won the race.",
+    "hl": [
+     "racer",
+     "won"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 300,
+      "act": "run",
+      "from": 240,
+      "to": 860,
+      "move_at": 0.1,
+      "move_dur": 1.4
+     }
+    ],
+    "things": [
+     {
+      "prop": "car",
+      "x": 600,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.0,
+      "anim": "slide",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 860,
+      "y": 1000,
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "A second company. A year later he walked out.",
+    "hl": [
+     "second",
+     "walked"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 700,
+      "act": "walk",
+      "from": 560,
+      "to": 1000,
+      "move_at": 0.6,
+      "move_dur": 1.6
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 360,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "rise"
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1901,
+     "to": 1902
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "He was almost forty. Most people would quit.",
+    "hl": [
+     "forty",
+     "quit"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "from": 30,
+      "to": 39,
+      "x": 540,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.4,
+      "size": 140,
+      "label": "HIS AGE",
+      "roll": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "In 1903 he tried again. First car sold for eight hundred fifty dollars.",
+    "hl": [
+     "again",
+     "eight"
+    ],
+    "punch": [
+     "again"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "car",
+      "x": 760,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.4,
+      "anim": "slide"
+     }
+    ],
+    "counters": [
+     {
+      "to": 850,
+      "prefix": "$",
+      "x": 760,
+      "y": 700,
+      "at": 1.4,
+      "dur": 1.2,
+      "size": 110,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Five years later, a simple car almost anyone could drive.",
+    "hl": [
+     "anyone"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     }
+    ],
+    "things": [
+     {
+      "prop": "car",
+      "x": 640,
+      "y": 1380,
+      "s": 0.65,
+      "at": 0.2,
+      "anim": "slide"
+     },
+     {
+      "prop": "car",
+      "x": 900,
+      "y": 1380,
+      "s": 0.55,
+      "at": 0.6,
+      "anim": "slide"
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1903,
+     "to": 1908
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Then the moving line. A car every few minutes.",
+    "hl": [
+     "moving",
+     "minutes"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 320,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 720,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.1,
+      "anim": "rise",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 720,
+      "y": 700,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.4,
+      "speed": 40
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1908,
+     "to": 1913
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "The world started driving. Because he tried a third time.",
+    "hl": [
+     "third"
+    ],
+    "punch": [
+     "third"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 0.6
+     },
+     {
+      "kind": "rain",
+      "x": 540,
+      "at": 1.2,
+      "n": 10
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.8,
+    "narration": "The boy put his phone down. Failing twice is just practice.",
+    "hl": [
+     "practice"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 560,
+      "y": 1150,
+      "at": 1.2,
+      "n": 3
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.5,
+    "follow": true,
+    "follow_at": 3.9,
+    "counters": [
+     {
+      "label": "HIS AGE AT TRY NUMBER 3",
+      "to": 39,
+      "x": 560,
+      "y": 720,
+      "at": 0.4,
+      "dur": 1.4,
+      "size": 130,
+      "accent": true
+     }
+    ]
+   }
+  ]
+ }
+}

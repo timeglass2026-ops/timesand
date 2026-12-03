@@ -1,0 +1,421 @@
+{
+ "key": "2026-12-03-30",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:39:00",
+ "title": "12 publishers said no. Number 13 said yes.",
+ "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
+ "hashtags": [
+  "truestory",
+  "harrypotter",
+  "neverquit",
+  "writing",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "legend",
+ "person": "J.K. Rowling (b. 1965), book facts only",
+ "sources": [
+  "https://www.cbc.ca/news/entertainment/harry-potter-20-years-1.4093971",
+  "https://www.biography.com/authors-writers/jk-rowling-harry-potter-author-rags-to-riches-billionaire",
+  "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone"
+ ],
+ "facts": [
+  "single mother in Edinburgh, on welfare benefits while finishing the book",
+  "wrote in cafés",
+  "rejected by 12 publishers",
+  "Bloomsbury paid a GBP 1,500 advance",
+  "small first print run (about 500 hardbacks, often quoted as 1,000 copies in total)",
+  "published 26 June 1997",
+  "Forbes 2004: first person to become a billionaire mainly by writing books"
+ ],
+ "script": {
+  "title": "12 publishers said no. Number 13 said yes.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Twelve publishers said no. Then one said yes.",
+    "hl": [
+     "twelve",
+     "yes"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "from": 0,
+      "to": 12,
+      "x": 620,
+      "y": 700,
+      "at": 0.0,
+      "dur": 1.4,
+      "size": 160,
+      "accent": true,
+      "roll": true,
+      "label": "REJECTIONS"
+     }
+    ],
+    "stamp": {
+     "text": "NO.",
+     "x": 780,
+     "y": 960,
+     "at": 0.0,
+     "rot": -10,
+     "size": 90
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Grandpa set the book down. This one's about you, kiddo.",
+    "hl": [
+     "you"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Edinburgh. A single mum. A baby. Very little money.",
+    "hl": [
+     "single",
+     "little"
+    ],
+    "name": {
+     "text": "J.K. ROWLING",
+     "sub": "EDINBURGH  1990s",
+     "y": 700,
+     "at": 0.1
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     },
+     {
+      "who": "child",
+      "x": 560,
+      "act": "idle"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "While the baby slept, she wrote. In cafés.",
+    "hl": [
+     "slept",
+     "wrote"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 720,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.1,
+      "anim": "draw"
+     },
+     {
+      "prop": "pen",
+      "x": 880,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.6,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 760,
+      "y": 700,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.2,
+      "speed": 25
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "A boy wizard. A school. Years of pages.",
+    "hl": [
+     "wizard",
+     "years"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     }
+    ],
+    "stack": {
+     "x": 740,
+     "n": 14,
+     "at": 0.3,
+     "label": "THE BOOK"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "She sent it out. No. No. No.",
+    "hl": [
+     "no"
+    ],
+    "punch": [
+     "no"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "from": 1,
+      "to": 9,
+      "x": 720,
+      "y": 700,
+      "at": 0.3,
+      "dur": 1.8,
+      "size": 130,
+      "label": "REJECTIONS"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Twelve publishers. All of them said no.",
+    "hl": [
+     "twelve"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "from": 9,
+      "to": 12,
+      "x": 720,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.0,
+      "size": 140,
+      "label": "REJECTIONS"
+     }
+    ],
+    "stamp": {
+     "text": "REJECTED",
+     "x": 620,
+     "y": 960,
+     "at": 1.2,
+     "rot": -8,
+     "size": 80
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Number thirteen said yes. Fifteen hundred pounds.",
+    "hl": [
+     "thirteen",
+     "yes"
+    ],
+    "punch": [
+     "yes"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "jump"
+     }
+    ],
+    "counters": [
+     {
+      "to": 1500,
+      "prefix": "£",
+      "x": 720,
+      "y": 700,
+      "at": 0.8,
+      "dur": 1.2,
+      "size": 120,
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "A tiny first print. Then kids would not stop reading.",
+    "hl": [
+     "tiny",
+     "kids"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 340,
+      "act": "cheer"
+     },
+     {
+      "who": "child",
+      "x": 620,
+      "act": "jump"
+     },
+     {
+      "who": "child",
+      "x": 820,
+      "act": "dance"
+     }
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 960,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.3,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Seven years later: the first billionaire from writing books.",
+    "hl": [
+     "billionaire"
+    ],
+    "punch": [
+     "billionaire"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1997,
+     "to": 2004
+    },
+    "fx": [
+     {
+      "kind": "rain",
+      "x": 540,
+      "at": 1.0,
+      "n": 12
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.8,
+    "narration": "The boy put his phone down. Twelve no's. You only need one yes.",
+    "hl": [
+     "one",
+     "yes"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 560,
+      "y": 1150,
+      "at": 1.2,
+      "n": 3
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.5,
+    "follow": true,
+    "follow_at": 3.9,
+    "counters": [
+     {
+      "label": "YES SHE NEEDED",
+      "to": 1,
+      "x": 560,
+      "y": 720,
+      "at": 0.4,
+      "dur": 1.0,
+      "size": 150,
+      "accent": true
+     }
+    ]
+   }
+  ]
+ },
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): "
+}

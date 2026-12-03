@@ -1,0 +1,348 @@
+{
+ "key": "2026-12-03-26",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:35:00",
+ "title": "Two grandsons. Same grandpa. Who wins?",
+ "caption": "Same grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?",
+ "hashtags": [
+  "whowins",
+  "grandpa",
+  "familytime",
+  "sundayvisit",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "mono",
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): BIG-VISIT: 5-DAY TRIP YEAR 1 = 120 H, THEN 3 SHORT VISITS x 2 H = 6 H A YEAR -> 144 H BY YEAR 5. SUNDAY: 2 H x 52 = 104 H A YEAR -> 520 H BY YEAR 5.",
+ "script": {
+  "title": "Two grandsons. Same grandpa. Who wins?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "host_line": [
+   "SUNDAYS ARE LOUD,",
+   "*COME ANYWAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.8,
+    "place": "living",
+    "title": [
+     "5 YEARS. SAME GRANDPA.",
+     "*WHO WINS?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "BIG-VISIT GRANDSON",
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SUNDAY GRANDSON",
+      "act": "wave",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "SUNDAYS IN 5 YEARS",
+      "from": 999,
+      "to": 260,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 640,
+      "y": 640,
+      "size": 110
+     }
+    ],
+    "say": "Two grandsons. Guess who I see more."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "beach",
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 1
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BIG-VISIT GRANDSON",
+      "act": "cheer"
+     },
+     {
+      "who": "grandpa",
+      "x": 600,
+      "act": "cheer"
+     },
+     {
+      "who": "pawn",
+      "x": 870,
+      "label": "SUNDAY GRANDSON",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 120
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 104
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1000,
+      "at": 1.0
+     }
+    ],
+    "caption": "A 5-day beach trip *takes the lead.*",
+    "say": "Big trips feel like winning."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "office",
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 2
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BIG-VISIT GRANDSON",
+      "act": "work"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SUNDAY GRANDSON",
+      "act": "run",
+      "hero": true,
+      "from": 1000,
+      "to": 830,
+      "move_at": 0,
+      "move_dur": 1.0
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 430,
+      "y": 760,
+      "badge": "x",
+      "at": 0.5,
+      "label": "NEXT YEAR"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 120,
+       "to": 126
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 104,
+       "to": 208
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "caption": "The next trip? *Next year.*",
+    "say": "Next year is a sneaky word."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "kitchen",
+    "tick": {
+     "label": "YEAR",
+     "from": 2,
+     "to": 3
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY WEEK",
+       "fill": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+       ],
+       "icon": "briefcase",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SUNDAY GRANDSON",
+      "act": "dance",
+      "hero": true
+     },
+     {
+      "who": "grandpa",
+      "x": 620,
+      "act": "dance"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 126,
+       "to": 132
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 208,
+       "to": 312
+      }
+     ],
+     "suffix": " H",
+     "at": 0.6,
+     "dur": 1.6
+    },
+    "caption": "His rule: *Sunday 2 PM is Grandpa.*",
+    "say": "He taught me his music. I taught him chess."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "living",
+    "tick": {
+     "label": "YEAR",
+     "from": 3,
+     "to": 5
+    },
+    "title": [
+     "THE TRIP DIDN'T WIN.",
+     "*THE SUNDAYS DID.*"
+    ],
+    "title_at": 1.0,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BIG-VISIT GRANDSON",
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SUNDAY GRANDSON",
+      "act": "cheer",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 132,
+       "to": 144
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 312,
+       "to": 520
+      }
+     ],
+     "suffix": " H",
+     "at": 0.3,
+     "dur": 1.8
+    },
+    "note": "SUNDAYS: 2 H x 52 x 5 YEARS = 520 H",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 830,
+      "y": 1050,
+      "at": 1.6,
+      "n": 5
+     }
+    ],
+    "say": "Grandpas don't need trips. Just Sundays."
+   },
+   {
+    "type": "mono",
+    "duration": 4.8,
+    "place": "park",
+    "title": [
+     "SUNDAYS RUN OUT.",
+     "*SPEND ONE WITH GRANDPA.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "jump"
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 1.2,
+    "follow": true,
+    "follow_at": 3.0
+   }
+  ]
+ }
+}
