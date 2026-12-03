@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 15:14 UTC",
+ "updated": "2026-12-03 21:20 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -267,6 +267,26 @@
     "start": 11.2,
     "end": 15.8
    }
+  },
+  {
+   "key": "2026-12-01-6",
+   "title": "A janitor left $8 million. Nobody knew.",
+   "kind": "legend",
+   "topic": "money",
+   "title_shape": "two_beat",
+   "duration": 60.1,
+   "posted_at": "2026-12-03T13:09:15",
+   "youtube_id": "LSte9-Z3Klc",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
   }
  ],
  "by_kind": {
@@ -279,6 +299,11 @@
    "n": 4,
    "views": 1545,
    "score": 0.104
+  },
+  "legend": {
+   "n": 1,
+   "views": 0,
+   "score": 0.0
   }
  },
  "by_topic": {
@@ -293,9 +318,9 @@
    "score": 0.091
   },
   "money": {
-   "n": 2,
+   "n": 3,
    "views": 587,
-   "score": 0.194
+   "score": 0.129
   },
   "phone": {
    "n": 1,
@@ -305,9 +330,9 @@
  },
  "by_len": {
   "45+ s": {
-   "n": 3,
+   "n": 4,
    "views": 1099,
-   "score": 0.158
+   "score": 0.118
   },
   "30-45 s": {
    "n": 1,
@@ -332,13 +357,13 @@
    "score": 0.137
   },
   "two_beat": {
-   "n": 4,
+   "n": 5,
    "views": 1546,
-   "score": 0.153
+   "score": 0.123
   }
  },
  "rules": {
-  "updated": "2026-12-03 15:14 UTC",
+  "updated": "2026-12-03 21:20 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
