@@ -45,6 +45,10 @@ def data_problems(path, v, rules=None):
     out = []
     total = sum(float(x.get("duration", 2.5)) for x in sc)
     mx = (rl.get("max_seconds") or {}).get(k)
+    if (v.get("format") or s.get("format")) in ("mono", "house"):
+        # owner 2026-12-03: HOUSE (30-36 s) and MONO races (25-30 s) are approved and our 25 s race is the winner;
+        # the old 21 s cap came from the 3-scene split comparisons. Their caps live in vegignezes.MAX_S.
+        mx = None
     if mx and total > mx * 1.1:
         out.append(f"viewers: {k} videos are watched for about {round(mx / 1.25)} s by the people who start them -> keep it under {mx} s (now {total:.0f} s)")
     if k == "long":

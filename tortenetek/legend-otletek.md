@@ -39,13 +39,13 @@ Never draw a likeness or a logo: the person is the faceless ember hero; companie
    Picture (3 Oscars). AVOID the dog-selling detail (one source only).
    Sources: tcm.com/articles/19517/the-big-idea-rocky, nofilmschool.com/how-stallone-saved-the-rocky-script.
 
-6. **Colonel Sanders: started his big business in his 60s.** Twist: the age.
+6. **DONE forgatokonyvek 20261203-1543-06: Colonel Sanders: started his big business in his 60s.** Twist: the age.
    Facts: first restaurant 1930 at his Corbin service station; recipe 1939; first franchise 1952 (Pete Harman, Salt Lake
    City); incorporated Kentucky Fried Chicken at 65; sold it in 1964. CHECK: highway bypass year, sale price. AVOID the
    "1,009 rejections" story. No logo, no bucket brand, plain silhouette.
    Sources: history.com/articles/8-facts-real-colonel-sanders-kfc, en.wikipedia.org/wiki/Colonel_Sanders (open it).
 
-7. **Milton Hershey: failed twice, then a $1 million sale.** Twist: bankrupt candy maker -> chocolate town.
+7. **DONE forgatokonyvek 20261203-1543-07: Milton Hershey: failed twice, then a $1 million sale.** Twist: bankrupt candy maker -> chocolate town.
    Facts: Philadelphia candy shop went bankrupt in 1882 after six years; New York business failed by 1886; learned caramel
    with fresh milk in Denver; Lancaster Caramel Company succeeded; in 1900 sold it for $1 million; built his chocolate
    factory 1903-1905. Sources: hersheyarchives.org/encyclopedia/hershey-milton-snavely-1857-1945, britannica.com/biography/Milton-Snavely-Hershey.

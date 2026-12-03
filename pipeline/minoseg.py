@@ -394,6 +394,9 @@ def drama_problems(v):
         if not v.get("facts"): out.append('drama: a real person needs the checked facts in "facts"')
         if not v.get("person"): out.append('drama: "person": "Full Name" for a real person')
     if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
+    return out
+
+
 def pulse_problems(v):
     """PULSE format (owner 2026-12-02): no narrator, a beat-cut black & white montage on our own "vault" track."""
     s = v.get("script", {}); sc = s.get("scenes", []); out = []
