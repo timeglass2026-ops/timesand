@@ -54,9 +54,10 @@
     ],
     "counters": [
      {
-      "label": "AGE",
-      "from": 60,
-      "to": 18,
+      "label": "A MONTH. SAME AMOUNT.",
+      "from": 999,
+      "to": 100,
+      "prefix": "$",
       "roll": true,
       "at": 0.0,
       "dur": 1.0,
@@ -250,25 +251,10 @@
     "title": [
      "AT 60. WHO HAS MORE?"
     ],
-    "figures": [
-     {
-      "who": "pawn",
-      "x": 470,
-      "label": "STARTS AT 18",
-      "act": "cheer",
-      "hero": true
-     },
-     {
-      "who": "pawn",
-      "x": 830,
-      "label": "STARTS AT 28",
-      "act": "slump",
-      "dim": true
-     }
-    ],
+    "figures": [],
     "chart": {
-     "y": 1250,
-     "h": 460,
+     "y": 1150,
+     "h": 430,
      "lines": [
       {
        "label": "STARTED AT 18",
@@ -304,31 +290,31 @@
     "title_at": 0.2,
     "counters": [
      {
-      "label": "STARTED AT 18",
+      "label": "STARTED AT 18 (PUT IN $12,000)",
       "to": 161530,
       "prefix": "$",
-      "x": 470,
-      "y": 760,
+      "x": 640,
+      "y": 640,
       "at": 0.4,
       "dur": 1.6,
-      "size": 84,
+      "size": 104,
       "accent": true
      },
      {
-      "label": "STARTED AT 28",
+      "label": "STARTED AT 28 (PUT IN $38,400)",
       "to": 142841,
       "prefix": "$",
-      "x": 830,
-      "y": 760,
-      "at": 0.4,
-      "dur": 1.6,
+      "x": 640,
+      "y": 900,
+      "at": 0.9,
+      "dur": 1.4,
       "size": 84
      }
     ],
     "figures": [
      {
       "who": "pawn",
-      "x": 470,
+      "x": 700,
       "label": "STARTS AT 18",
       "act": "dance",
       "hero": true
@@ -337,7 +323,7 @@
     "fx": [
      {
       "kind": "rain",
-      "x": 470,
+      "x": 700,
       "at": 1.6,
       "n": 10
      }
