@@ -1,0 +1,399 @@
+{
+ "key": "2026-12-03-22",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:31:00",
+ "title": "Age 15. One hour a day. Who wins at 25?",
+ "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
+ "hashtags": [
+  "whowins",
+  "teenlife",
+  "screentime",
+  "learnguitar",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "format": "mono",
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 1 H x 365 = 365 H A YEAR; x 10 YEARS = 3,650 H. SCORE = HOURS OF REAL SKILL (scroller ~0 skill, short bursts of fun counted as FUN HOURS early).",
+ "script": {
+  "title": "Age 15. One hour a day. Who wins at 25?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "host_line": [
+   "THE GUITAR WAITS,",
+   "*KIDDO.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 2.8,
+    "place": "bedroom",
+    "title": [
+     "AGE 15. 1 HOUR A DAY.",
+     "*WHO WINS AT 25?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "SCROLLER",
+      "act": "phone"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "PLAYER",
+      "act": "wave",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "FREE HOURS UNTIL 25",
+      "from": 9999,
+      "to": 3650,
+      "suffix": " H",
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 640,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Same hour. Watch closely, kiddo."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "bedroom",
+    "tick": {
+     "label": "AGE",
+     "from": 15,
+     "to": 16
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "SCROLLER",
+      "act": "cheer"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "PLAYER",
+      "act": "slump",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "phone",
+      "x": 430,
+      "y": 800,
+      "badge": "check",
+      "at": 0.4,
+      "label": "FUN"
+     },
+     {
+      "icon": "music",
+      "x": 830,
+      "y": 800,
+      "badge": "x",
+      "at": 0.7,
+      "label": "SORE FINGERS"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "FUN POINTS",
+       "from": 0,
+       "to": 365
+      },
+      {
+       "x": 830,
+       "label": "FUN POINTS",
+       "from": 0,
+       "to": 40
+      }
+     ],
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "caption": "Year 1: the scroller is *way ahead.*",
+    "say": "Learning hurts at first."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "playground",
+    "tick": {
+     "label": "AGE",
+     "from": 16,
+     "to": 17
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "SCROLLER",
+      "act": "phone"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "PLAYER",
+      "act": "dance",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "FUN POINTS",
+       "from": 365,
+       "to": 600
+      },
+      {
+       "x": 830,
+       "label": "FUN POINTS",
+       "from": 40,
+       "to": 400
+      }
+     ],
+     "at": 0.3,
+     "dur": 1.6
+    },
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "music",
+      "x": 830,
+      "y": 1050,
+      "at": 1.0,
+      "n": 5
+     }
+    ],
+    "caption": "He plays his *first full song.*",
+    "say": "Then one day, it clicks."
+   },
+   {
+    "type": "mono",
+    "duration": 3.8,
+    "place": "street",
+    "tick": {
+     "label": "AGE",
+     "from": 17,
+     "to": 19
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "SCROLLER",
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "label": "PLAYER",
+      "act": "cheer",
+      "hero": true
+     },
+     {
+      "who": "pawn",
+      "x": 950,
+      "act": "jump"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "FUN POINTS",
+       "from": 600,
+       "to": 700
+      },
+      {
+       "x": 830,
+       "label": "FUN POINTS",
+       "from": 400,
+       "to": 1100
+      }
+     ],
+     "at": 0.3,
+     "dur": 1.8
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 830,
+      "y": 1000,
+      "at": 1.4
+     }
+    ],
+    "caption": "A band. A stage. *The lead flips.*",
+    "say": "Now his hour has friends in it."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "cafe",
+    "tick": {
+     "label": "AGE",
+     "from": 19,
+     "to": 22
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "SCROLLER'S WEEK",
+       "fill": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "icon": "phone"
+      },
+      {
+       "label": "PLAYER'S WEEK",
+       "fill": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "icon": "phone",
+       "icon2": "music"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 800,
+      "label": "PLAYER",
+      "act": "work",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "coin",
+      "x": 560,
+      "y": 1000,
+      "badge": "check",
+      "at": 1.6,
+      "label": "FIRST PAID GIG"
+     }
+    ],
+    "caption": "Same hour. *Every single day.*",
+    "say": "Small hour. Big habit."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "living",
+    "tick": {
+     "label": "AGE",
+     "from": 22,
+     "to": 25
+    },
+    "title": [
+     "THE PHONE DIDN'T LOSE.",
+     "*THE HOUR DID.*"
+    ],
+    "title_at": 1.0,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "SCROLLER",
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "PLAYER",
+      "act": "cheer",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "MUSIC BY 25",
+      "to": 3650,
+      "suffix": " H",
+      "x": 830,
+      "y": 820,
+      "at": 0.3,
+      "dur": 1.6,
+      "size": 100,
+      "accent": true
+     },
+     {
+      "label": "VIDEOS REMEMBERED",
+      "to": 0,
+      "x": 330,
+      "y": 820,
+      "at": 0.3,
+      "dur": 0.8,
+      "size": 100
+     }
+    ],
+    "note": "1 H x 365 DAYS x 10 YEARS = 3,650 H",
+    "say": "Guess which ten years he remembers."
+   },
+   {
+    "type": "mono",
+    "duration": 4.8,
+    "place": "park",
+    "title": [
+     "ONE HOUR IS SMALL.",
+     "*TEN YEARS OF IT IS YOU.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "jump"
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 1.2,
+    "follow": true,
+    "follow_at": 3.0
+   }
+  ]
+ }
+}

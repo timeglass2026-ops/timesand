@@ -1,0 +1,239 @@
+{
+ "key": "2026-12-03-24",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:33:00",
+ "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
+ "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
+ "hashtags": [
+  "whowins",
+  "sidehustle",
+  "screentime",
+  "habits",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "house",
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 2 H x 365 = 730 H A YEAR. TV HOUSE: ~1 EPISODE/H -> 730 EPISODES A YEAR, 3,650 BY YEAR 5. BUILDER: 730 H A YEAR OF PRACTICE, 3,650 H BY YEAR 5. NO MONEY CLAIMS.",
+ "script": {
+  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
+  "format": "house",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "hook": true,
+    "title": [
+     "SAME JOB. 2 FREE HOURS.",
+     "*WHO'S AHEAD IN YEAR 5?*"
+    ],
+    "labels": [
+     "WATCHES TV",
+     "BUILDS"
+    ],
+    "year": 1,
+    "year_label": "YEAR",
+    "child": "phone",
+    "lead": "left",
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.6,
+     "num": {
+      "to": 730,
+      "label": "EPISODES WATCHED"
+     }
+    },
+    "right": {
+     "act": "work",
+     "light": 0.8,
+     "num": {
+      "to": 0,
+      "label": "THINGS FINISHED"
+     }
+    },
+    "say": "Same evenings. Watch both windows.",
+    "say_at": 0.5
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 1,
+    "child": "phone",
+    "lead": "left",
+    "left": {
+     "act": "cheer",
+     "tv": true,
+     "fx": "hearts",
+     "num": {
+      "to": 730,
+      "label": "EPISODES WATCHED"
+     }
+    },
+    "right": {
+     "act": "slump",
+     "boxes": 1,
+     "num": {
+      "to": 1,
+      "label": "THINGS FINISHED"
+     }
+    },
+    "say": "Year one, the couch looks smarter.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 2,
+    "child": "phone",
+    "lead": "left",
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.5,
+     "num": {
+      "to": 1460,
+      "label": "EPISODES WATCHED"
+     }
+    },
+    "right": {
+     "act": "work",
+     "boxes": 2,
+     "frames": 1,
+     "num": {
+      "to": 4,
+      "label": "THINGS FINISHED"
+     }
+    },
+    "say": "His first table wobbled. He made another.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "right",
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.4,
+     "num": {
+      "to": 2190,
+      "label": "EPISODES WATCHED"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "frames": 3,
+     "tree": 0.3,
+     "kid": true,
+     "kid_act": "jump",
+     "fx": "payday",
+     "num": {
+      "to": 12,
+      "label": "THINGS FINISHED"
+     }
+    },
+    "say": "Year three. Neighbours start knocking.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 4,
+    "child": "sit",
+    "lead": "right",
+    "left": {
+     "act": "slump",
+     "fx": "storm",
+     "fx_at": 0.3,
+     "light": 0.35,
+     "num": {
+      "to": 2920,
+      "label": "EPISODES WATCHED"
+     }
+    },
+    "right": {
+     "act": "work",
+     "frames": 4,
+     "tree": 0.55,
+     "light": 1.0,
+     "num": {
+      "to": 30,
+      "label": "THINGS FINISHED"
+     }
+    },
+    "say": "The job got shaky for both of them.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 5,
+    "child": "down",
+    "lead": "right",
+    "focus": "left",
+    "left": {
+     "act": "walk",
+     "x": 0.5,
+     "walk_to": 0.75,
+     "tv": false,
+     "light": 0.7,
+     "num": {
+      "to": 3650,
+      "label": "EPISODES WATCHED"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "frames": 6,
+     "tree": 0.8,
+     "roof": "gold",
+     "kid": true,
+     "kid_act": "dance",
+     "fx": "hearts",
+     "num": {
+      "to": 60,
+      "label": "THINGS FINISHED"
+     }
+    },
+    "say": "One of them has a plan B. Guess which.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 6.2,
+    "year": 5,
+    "child": "down",
+    "lead": "right",
+    "left": {
+     "act": "wave",
+     "light": 0.9
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer"
+    },
+    "punch": [
+     "2 HOURS A NIGHT IS 730 HOURS A YEAR.",
+     "*BUILD SOMETHING WITH THEM.*"
+    ],
+    "punch_at": 0.2,
+    "say": "Start tonight. One hour counts.",
+    "say_at": 1.6,
+    "slogan_at": 3.2,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

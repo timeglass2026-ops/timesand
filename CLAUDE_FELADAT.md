@@ -42,6 +42,25 @@ The full playbook in Hungarian is `elemzes/PLATFORMOK.md`. Apply it like this:
 These do NOT replace the anti-repetition rules below or the fixed comparison font/style (`engine/SCRIPT_FORMAT.md`,
 MONO look: Poppins white + gold): they stay exactly as they are.
 
+### 0c. WATCH TO THE END (owner 2026-12-03: "10,000 YouTube views this week, much more interesting videos, people must be forced to watch to the end") - HARD RULE, checked by `pipeline/vegignezes.py`
+Our data: the winner "10 minutes at bedtime. Who wins?" (25 s MONO race, a question + two labelled sides on frame 0)
+got 953 views in 13 h with 54% staying; the statement-hook story "He said next weekend." kept 25%. 100% of our viewers
+are new, the biggest group is male 13-17: they decide in about 2 seconds. So EVERY new script:
+- **Length:** mono <= 30 s, house <= 36 s, legend/drama <= 42 s (10-13 legend scenes), pulse <= 30 s. Shorter beats longer.
+- **Frame 0 = the twist or the bet.** A rolling number, a stamp (FIRED AT 30, NO DEAL) or two labelled sides with a
+  question (WHO WINS?). Legends open on the turning point (fired / rejected / threw it in the trash / bankrupt), never
+  on the birth year. The hook scene is max 3.4 s.
+- **Open a loop, close it only at the end.** The title or caption promises something to wait for: "Who wins at 60?",
+  "Watch the score flip at 38...", "Wait for the last part.", "Count what happened after number 13." The answer comes
+  in the last 20% in big words (title/punch), then the slogan, and the last picture echoes the first one (replay loop).
+- **Re-hook in the middle (30-75% of the runtime):** a `punch` word, a `stamp`, a lead flip (`lead` / `dim`), or a
+  "But..." / "Then..." line. Races must make the viewer believe the wrong side is winning first ("Easy win... right?").
+- **A new picture every 2-4 s;** no middle scene over 4.6 s.
+- **Famous beats generic:** take the legend list (`tortenetek/legend-otletek.md`) top-down; "Who wins?" races with two
+  labelled people and a time counter are the best comparison shape we have. Teen-relevant pairs work (scroll vs learn
+  guitar, start investing at 18 vs 28, Sunday visits to Grandpa vs one big trip).
+Models (2026-12-03, never copy, invent new ones): varolista `2026-12-03-21` ... `2026-12-03-30`.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

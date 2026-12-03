@@ -1,0 +1,470 @@
+{
+ "key": "2026-12-03-23",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:32:00",
+ "title": "They took his character. On the train home, he drew a mouse.",
+ "caption": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.",
+ "hashtags": [
+  "truestory",
+  "waltdisney",
+  "comeback",
+  "animation",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Walt Disney (1901-1966)",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Laugh-O-Gram_Studio",
+  "https://www.abi.org/feed-item/walt-disney-never-filed-bankruptcy",
+  "https://en.wikipedia.org/wiki/Oswald_the_Lucky_Rabbit"
+ ],
+ "facts": [
+  "Laugh-O-Gram studio in Kansas City went bankrupt in 1923 (the company, not Walt)",
+  "he went to Hollywood in 1923",
+  "in 1928 the distributor took Oswald (owned by Universal) and most of his animators",
+  "on the 1928 train trip home he came up with a mouse; his wife suggested the name Mickey",
+  "Steamboat Willie (1928) made Mickey a hit"
+ ],
+ "script": {
+  "title": "They took his character. On the train home, he drew a mouse.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "They took his character. So he drew a mouse.",
+    "hl": [
+     "mouse"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "plane",
+      "x": 780,
+      "y": 1380,
+      "s": 0.6,
+      "at": 0.0,
+      "anim": "slide"
+     }
+    ],
+    "stamp": {
+     "text": "STOLEN",
+     "x": 560,
+     "y": 760,
+     "at": 0.0,
+     "rot": -8,
+     "size": 90
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Grandpa leaned in. You know this mouse, kiddo.",
+    "hl": [
+     "mouse"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Walt Disney. Age twenty. His first studio.",
+    "hl": [
+     "first",
+     "studio"
+    ],
+    "name": {
+     "text": "WALT DISNEY",
+     "sub": "KANSAS CITY  1922",
+     "y": 700,
+     "at": 0.1
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 780,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "draw"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Within two years, the studio went bankrupt.",
+    "hl": [
+     "bankrupt"
+    ],
+    "punch": [
+     "bankrupt"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 780,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "rise"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "drain",
+      "x": 780,
+      "at": 0.6,
+      "n": 8
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1922,
+     "to": 1923
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "He went west to Hollywood with almost nothing.",
+    "hl": [
+     "hollywood"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 300,
+      "act": "walk",
+      "from": 260,
+      "to": 760,
+      "move_at": 0.2,
+      "move_dur": 2.2
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       260,
+       900,
+       "KANSAS CITY"
+      ],
+      [
+       820,
+       820,
+       "HOLLYWOOD"
+      ]
+     ],
+     "at": 0.3
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "He made a hit: a lucky rabbit.",
+    "hl": [
+     "hit",
+     "rabbit"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 780,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 700,
+      "y": 900,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Then the distributor took the rabbit. And his artists.",
+    "hl": [
+     "took"
+    ],
+    "punch": [
+     "took"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "slump"
+     },
+     {
+      "who": "pawn",
+      "x": 720,
+      "act": "walk",
+      "from": 640,
+      "to": 1040,
+      "move_at": 0.4,
+      "move_dur": 2.0
+     },
+     {
+      "who": "pawn",
+      "x": 820,
+      "act": "walk",
+      "from": 740,
+      "to": 1060,
+      "move_at": 0.6,
+      "move_dur": 2.0
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1927,
+     "to": 1928
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "The rabbit belonged to the studio. Not to him.",
+    "hl": [
+     "not"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.2,
+      "anim": "rise",
+      "label": "CONTRACT"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "On the long train ride home, he drew a mouse.",
+    "hl": [
+     "train",
+     "mouse"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "pen",
+      "x": 720,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.2,
+      "anim": "pop",
+      "accent": true
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       220,
+       960,
+       "NEW YORK"
+      ],
+      [
+       860,
+       960,
+       "HOME"
+      ]
+     ],
+     "at": 0.2
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "His wife named him: Mickey.",
+    "hl": [
+     "mickey"
+    ],
+    "punch": [
+     "mickey"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 740,
+      "act": "talk",
+      "label": "HIS WIFE"
+     },
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 580,
+      "y": 1100,
+      "at": 0.8,
+      "n": 4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Same year: Mickey was a hit.",
+    "hl": [
+     "hit"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "dance"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 0.6
+     },
+     {
+      "kind": "rain",
+      "x": 540,
+      "at": 1.2,
+      "n": 12
+     }
+    ],
+    "stamp": {
+     "text": "1928",
+     "x": 540,
+     "y": 740,
+     "at": 0.3,
+     "rot": -4,
+     "size": 110
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 4.8,
+    "narration": "The boy looked up. A loss can be a start.",
+    "hl": [
+     "start"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 560,
+      "y": 1150,
+      "at": 1.2,
+      "n": 3
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.5,
+    "follow": true,
+    "follow_at": 3.9,
+    "counters": [
+     {
+      "label": "BANKRUPT TO MICKEY",
+      "to": 5,
+      "suffix": " YEARS",
+      "x": 560,
+      "y": 720,
+      "at": 0.4,
+      "dur": 1.4,
+      "size": 120,
+      "accent": true
+     }
+    ]
+   }
+  ]
+ },
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): "
+}

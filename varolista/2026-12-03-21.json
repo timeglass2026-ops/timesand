@@ -1,0 +1,439 @@
+{
+ "key": "2026-12-03-21",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-03T09:30:00",
+ "title": "Fired from his own company at 30. Then this.",
+ "caption": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.",
+ "hashtags": [
+  "truestory",
+  "stevejobs",
+  "neverquit",
+  "grandpaknows",
+  "motivation"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Steve Jobs (1955-2011)",
+ "sources": [
+  "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says",
+  "https://en.wikipedia.org/wiki/Steve_Jobs"
+ ],
+ "facts": [
+  "started Apple in his parents' garage at 20 (Stanford speech)",
+  "at 30 he was out, 'very publicly out' (Stanford speech)",
+  "in the next five years he started NeXT and Pixar (Stanford speech)",
+  "Pixar made the first computer-animated feature film, Toy Story (Stanford speech)",
+  "Apple bought NeXT and he returned (Stanford speech)",
+  "'none of this would have happened if I hadn't been fired' (Stanford speech)"
+ ],
+ "script": {
+  "title": "Fired from his own company at 30. Then this.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "He built a company. Then it fired him.",
+    "hl": [
+     "fired"
+    ],
+    "hook": true,
+    "shake": true,
+    "punch": [
+     "fired"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "stamp": {
+     "text": "FIRED AT 30",
+     "x": 560,
+     "y": 760,
+     "at": 0.0,
+     "rot": -8,
+     "size": 84
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Grandpa looked up. Want to hear the ending, kiddo?",
+    "hl": [
+     "ending"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Steve Jobs. Age twenty. His parents' garage.",
+    "hl": [
+     "twenty",
+     "garage"
+    ],
+    "name": {
+     "text": "STEVE JOBS",
+     "sub": "1955 - 2011",
+     "y": 700,
+     "at": 0.1
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "draw"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Ten years later: thousands of workers. Billions in sales.",
+    "hl": [
+     "thousands",
+     "billions"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 330,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 720,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.1,
+      "anim": "rise"
+     }
+    ],
+    "counters": [
+     {
+      "from": 2,
+      "to": 4000,
+      "x": 720,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.8,
+      "size": 110,
+      "accent": true,
+      "label": "PEOPLE",
+      "roll": true
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1976,
+     "to": 1985
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "At thirty, the board pushed him out.",
+    "hl": [
+     "thirty",
+     "out"
+    ],
+    "punch": [
+     "out"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 700,
+      "act": "walk",
+      "from": 620,
+      "to": 1020,
+      "move_at": 0.5,
+      "move_dur": 1.8
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 420,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 700,
+      "y": 1000,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "narration": "Very publicly out. He felt he'd failed.",
+    "hl": [
+     "publicly",
+     "failed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 560,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "newspaper",
+      "x": 820,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "shake": true
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "But he didn't stop. He started over. Twice.",
+    "hl": [
+     "twice"
+    ],
+    "punch": [
+     "twice"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "run",
+      "from": 260,
+      "to": 560,
+      "move_at": 0.2,
+      "move_dur": 1.2
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 760,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.6,
+      "anim": "rise",
+      "label": "NEXT"
+     },
+     {
+      "prop": "lamp",
+      "x": 920,
+      "y": 1380,
+      "s": 0.6,
+      "at": 1.2,
+      "anim": "pop",
+      "label": "PIXAR"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "A tiny studio drew the first movie made on computers.",
+    "hl": [
+     "first",
+     "computers"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 340,
+      "act": "point"
+     }
+    ],
+    "things": [
+     {
+      "prop": "lamp",
+      "x": 720,
+      "y": 1380,
+      "s": 0.95,
+      "at": 0.2,
+      "anim": "draw",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rain",
+      "x": 700,
+      "at": 1.0,
+      "n": 10
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "His old company bought his new one. He was back.",
+    "hl": [
+     "back"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "walk",
+      "from": 1000,
+      "to": 540,
+      "move_at": 0.6,
+      "move_dur": 1.6
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.0,
+      "anim": "rise"
+     }
+    ],
+    "stamp": {
+     "text": "HE'S BACK.",
+     "x": 560,
+     "y": 760,
+     "at": 2.2,
+     "rot": -6,
+     "size": 96
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "He said: being fired was the best thing that happened.",
+    "hl": [
+     "best"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1985,
+     "to": 1997
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 1000,
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.8,
+    "narration": "The boy dropped his phone. Bad years end. If you keep going.",
+    "hl": [
+     "keep",
+     "going"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 560,
+      "y": 1150,
+      "at": 1.2,
+      "n": 3
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.5,
+    "follow": true,
+    "follow_at": 3.9,
+    "counters": [
+     {
+      "label": "FIRED TO BACK ON TOP",
+      "to": 12,
+      "suffix": " YEARS",
+      "x": 560,
+      "y": 720,
+      "at": 0.4,
+      "dur": 1.6,
+      "size": 120,
+      "accent": true
+     }
+    ]
+   }
+  ]
+ },
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): "
+}

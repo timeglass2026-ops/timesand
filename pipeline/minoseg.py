@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles, nezoi
+import ismetles, nezoi, vegignezes
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -308,7 +308,7 @@ def legend_problems(v):
     """LEGEND format (owner 2026-12-01): Grandpa tells a TRUE story of a remarkable person, fast like the reference
     short (a new picture every 2-4 s, kinetic words on top). Facts must be checkable: sources + fact list in the item."""
     s = v.get("script", v); sc = s.get("scenes", []); out = []
-    if not 12 <= len(sc) <= 20: out.append(f"legend: {len(sc)} scenes (want 12-20: a new picture every 2-4 s)")
+    if not 10 <= len(sc) <= 20: out.append(f"legend: {len(sc)} scenes (want 10-20: a new picture every 2-4 s; viewer data 2026-12-03: 30-40 s keeps more people)")
     if any(x.get("type") != "legend" for x in sc): out.append('legend: every scene is {"type": "legend"}')
     if sc and not sc[0].get("hook"): out.append("legend: scene 1 is the hook (the most surprising true fact first)")
     for i, x in enumerate(sc):
@@ -394,6 +394,9 @@ def drama_problems(v):
         if not v.get("facts"): out.append('drama: a real person needs the checked facts in "facts"')
         if not v.get("person"): out.append('drama: "person": "Full Name" for a real person')
     if not 4 <= len(v.get("hashtags", [])) <= 6: out.append("hashtags: 4-6")
+    return out
+
+
 def pulse_problems(v):
     """PULSE format (owner 2026-12-02): no narrator, a beat-cut black & white montage on our own "vault" track."""
     s = v.get("script", {}); sc = s.get("scenes", []); out = []
@@ -575,6 +578,8 @@ if __name__ == "__main__":
             pr = problems(v) + variety_problems(v, [o for o in allv if o]) + ismetles.problems(v, others, ordered=False) + extra.get(p, [])
             hard, advice = nezoi.data_problems(p, v)      # owner 2026-12-01: viewer data (elemzes/szabalyok.json)
             pr += hard
+            hard2, advice2 = vegignezes.end_problems(p, v)  # owner 2026-12-03: watch to the end (10k views goal)
+            pr += hard2; advice = list(advice) + advice2
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:
