@@ -76,7 +76,7 @@
    {
     "type": "legend",
     "duration": 2.6,
-    "narration": "Grandpa tapped his cane. Number three, kiddo. Listen.",
+    "narration": "Grandpa tapped his cane. Number three, kiddo.",
     "hl": [
      "three"
     ],
@@ -127,7 +127,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "His first car company made slow, costly cars. It closed.",
+    "narration": "His first car company made costly cars. It closed.",
     "hl": [
      "closed"
     ],
@@ -168,7 +168,7 @@
    {
     "type": "legend",
     "duration": 2.6,
-    "narration": "So he built a racer. And won the race.",
+    "narration": "He built a racer. It won.",
     "hl": [
      "racer",
      "won"
@@ -207,7 +207,7 @@
    {
     "type": "legend",
     "duration": 2.8,
-    "narration": "A second company. A year later he walked out.",
+    "narration": "A second company. He walked out.",
     "hl": [
      "second",
      "walked"
@@ -242,7 +242,7 @@
    {
     "type": "legend",
     "duration": 2.6,
-    "narration": "He was almost forty. Most people would quit.",
+    "narration": "Almost forty. Most people would quit.",
     "hl": [
      "forty",
      "quit"
@@ -271,7 +271,7 @@
    {
     "type": "legend",
     "duration": 3.2,
-    "narration": "In 1903 he tried again. First car sold for eight hundred fifty dollars.",
+    "narration": "In 1903 he tried again. First car: eight hundred fifty dollars.",
     "hl": [
      "again",
      "eight"
@@ -312,7 +312,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "Five years later, a simple car almost anyone could drive.",
+    "narration": "Five years later: a car almost anyone could drive.",
     "hl": [
      "anyone"
     ],
@@ -352,8 +352,7 @@
     "duration": 2.8,
     "narration": "Then the moving line. A car every few minutes.",
     "hl": [
-     "moving",
-     "minutes"
+     "moving"
     ],
     "figures": [
      {
@@ -393,12 +392,12 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "The world started driving. Because he tried a third time.",
+    "narration": "The world started driving. Try number three.",
     "hl": [
-     "third"
+     "three"
     ],
     "punch": [
-     "third"
+     "three"
     ],
     "figures": [
      {

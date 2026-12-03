@@ -32,8 +32,16 @@ def fmt(v):
     return v.get("format") or s.get("format") or "long"
 
 
+def scene_len(x):
+    """the real length: a narrated scene lasts as long as the voice (about 2.9 words a second + 0.5 s; measured on
+    the Kokoro narrator 2026-12-03), even if "duration" says less."""
+    d = float(x.get("duration", 2.5))
+    words = len((x.get("narration") or "").split())
+    return max(d, words / 2.9 + 0.5) if words else d
+
+
 def total(sc):
-    return sum(float(x.get("duration", 2.5)) for x in sc)
+    return sum(scene_len(x) for x in sc)
 
 
 def hook_text(h):
@@ -92,12 +100,12 @@ def end_problems(name, v):
     # a re-hook between 30% and 75% of the runtime
     acc = 0.0; mid = False
     for x in sc:
-        start = acc; acc += float(x.get("duration", 2.5))
+        start = acc; acc += scene_len(x)
         if 0.3 * tot <= start <= 0.75 * tot and rehook(x):
             mid = True
     if not mid:
         out.append("end: add a re-hook in the middle (punch word, stamp, lead flip, 'BUT...'): people leave at 6-15 s when nothing turns")
-    long_scenes = [i + 1 for i, x in enumerate(sc[1:-1], 1) if float(x.get("duration", 2.5)) > 4.6]
+    long_scenes = [i + 1 for i, x in enumerate(sc[1:-1], 1) if scene_len(x) > 4.6]
     if long_scenes:
         out.append(f"end: scenes {long_scenes} are over 4.6 s: a new picture every 2-4 s")
     if not OPEN_LOOP.search(v.get("caption", "") + " " + v.get("title", "")):
