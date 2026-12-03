@@ -9,7 +9,10 @@ N = int(sys.argv[2]) if len(sys.argv) > 2 else 100
 SEED = int(sys.argv[3]) if len(sys.argv) > 3 else 1
 WORK = pathlib.Path(os.environ.get("SIMDIR", "/dev/shm/timesand-sim"))
 TZS = ["Europe/Budapest", "Europe/Budapest", "Europe/Budapest", "Europe/London", "America/New_York", "Asia/Tokyo", "Australia/Sydney"]
-BASE = [json.load(open(p)) for p in sorted((SRC / "forgatokonyvek").glob("*.json"))]
+# owner 2026-12-03: only new-graphics scripts are produced; the stock may be empty, so the models are the fallback
+BASE = [json.load(open(p)) for p in sorted((SRC / "forgatokonyvek").glob("*.json"))] or \
+       [v if "script" in v else {"title": v["title"], "caption": "c", "hashtags": ["time"], "format": v.get("format"), "script": v}
+        for v in (json.load(open(p)) for p in sorted((SRC / "forgatokonyvek" / "minta").glob("*.json")))]
 
 import requests  # patched below
 
@@ -337,7 +340,7 @@ def check(p, W, its, approved_by_user, rejected, problems, issued, final):
             if not w: problems.append(f"{it['key']} {st} without time")
             elif w in seen: problems.append(f"double booking {w}: {seen[w]} and {it['key']}")
             else: seen[w] = it["key"]
-        if st not in ("new", "pending", "ok_req", "approved", "posted", "rejected", "revise", "rerender"):
+        if st not in ("new", "pending", "ok_req", "approved", "posted", "rejected", "revise", "rerender", "archived"):
             problems.append(f"{it['key']} unknown status {st}")
         if st == "new": problems.append(f"{it['key']} stuck in 'new'")
         if st in ("pending", "ok_req", "approved", "revise", "rerender"):

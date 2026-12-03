@@ -211,12 +211,12 @@
  "duration": 16.8,
  "key": "2026-11-30-1",
  "version": 2,
- "status": "rejected",
+ "status": "archived",
  "created": "2026-11-30T00:16:20",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-1-v2.mp4",
  "video_sha": "54f230fc2ed81be0af5e2c5e3c7623018ab7b60a",
- "updated": "2026-12-02T17:25:48",
- "note": "Új Grandpa-kinézet (szakáll, hintaszék bottal)",
+ "updated": "2026-12-03T09:11:05",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba).",
  "timeline": [
   {
    "type": "cine",
@@ -266,5 +266,6 @@
    "start": 14,
    "end": 16.8
   }
- ]
+ ],
+ "archived_from": "rejected"
 }

@@ -319,12 +319,50 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("long", "short", "compare", "legend", "drama")      # owner 2026-11-29: always mixed: long story, short, comparison
+KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.2, "long": 0.05, "legend": 0.35, "drama": 0.25, "short": 0.15}
+TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
+# owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
+# Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
+NEW_FORMATS = ("mono", "legend", "drama", "house", "pulse")
+OLD_DIR = "regi-grafika"
+
+
+def fmt_of(v):
+    return v.get("format") or v.get("script", {}).get("format") or "story"
+
+
+def is_new_graphics(v):
+    return fmt_of(v) in NEW_FORMATS
+
+
+def archive_old(dry=False):
+    """Hide every not-yet-posted queue item made with the old graphics (status "archived", nothing is deleted,
+    the video file stays) and move old-look scripts out of the stock into forgatokonyvek/regi-grafika/."""
+    done = []
+    for it in items():
+        if it.get("status") in ("posted", "archived") or is_new_graphics(it):
+            continue
+        done.append((it["key"], it.get("status"), it.get("title")))
+        if dry:
+            continue
+        it["archived_from"] = it.get("status"); it["status"] = "archived"; it.pop("when", None)
+        it["note"] = "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba)."
+        save_item(it)
+    moved = []
+    for p in sorted(SCRIPTS.glob("*.json")):
+        try: v = json.loads(p.read_text(encoding="utf-8"))
+        except Exception: continue
+        if not is_new_graphics(v):
+            moved.append(p.name)
+            if not dry:
+                (SCRIPTS / OLD_DIR).mkdir(exist_ok=True); p.rename(SCRIPTS / OLD_DIR / p.name)
+    if not dry:
+        write_status()
+    return done, moved
 
 
 def kind_of(v):
@@ -391,6 +429,10 @@ def take_scripts(n):
             break
         try:
             v = json.loads(p.read_text(encoding="utf-8"))
+            if not is_new_graphics(v):      # owner 2026-12-03: only the new graphics go into the studio
+                print("régi grafika, félretéve:", p.name, fmt_of(v))
+                (SCRIPTS / OLD_DIR).mkdir(exist_ok=True); p.rename(SCRIPTS / OLD_DIR / p.name)
+                continue
             for k in ("title", "caption", "hashtags", "script"):
                 if k not in v:
                     raise ValueError(f"missing {k}")
@@ -407,7 +449,7 @@ def take_scripts(n):
             notify(f"⚠️ Hibás forgatókönyv félretéve: `{p.name}` ({str(e)[:200]}). A Claude-feladat pótolja.")
     if len(out) < n and API:
         from forgatokonyv import write_stories
-        out += [(None, v) for v in write_stories(n - len(out), [h["title"] for h in load_json(HISTORY, [])])]
+        out += [(None, v) for v in write_stories(n - len(out), [h["title"] for h in load_json(HISTORY, [])]) if is_new_graphics(v)]
     left = len(list(SCRIPTS.glob("*.json"))) - sum(1 for p, _ in out if p)
     if left < 2 * n:
         notify(f"ℹ️ Már csak {left} történet van tartalékban. A Claude-feladat a következő futáskor újakat ír."
@@ -558,4 +600,5 @@ def modosit():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "proba"
-    {"gyart": gyart, "feldolgoz": feldolgoz, "figyel": feldolgoz, "modosit": modosit, "lejatszo": lejatszo, "proba": lambda: gyart(test=True)}[cmd]()
+    {"gyart": gyart, "feldolgoz": feldolgoz, "figyel": feldolgoz, "modosit": modosit, "lejatszo": lejatszo,
+     "archival": lambda: print(*archive_old(), sep="\n"), "proba": lambda: gyart(test=True)}[cmd]()

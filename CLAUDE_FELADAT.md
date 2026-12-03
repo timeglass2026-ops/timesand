@@ -3,6 +3,17 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+## !! ONLY THE NEW GRAPHICS (owner 2026-12-03: "a stúdióban csak az új grafika kell nekem") !!
+Every new script MUST be one of these formats: `mono` (comparisons, races and MONO stories with Grandpa narrating),
+`legend`, `drama`, `house`, `pulse`. NEVER write the old looks again: cine/tell story scenes, `compare` (split),
+`summary`, `allegory`, `metaphor`, `ages`. `pipeline/napi.py` moves any old-look script to
+`forgatokonyvek/regi-grafika/` without rendering it, and `minoseg.py` flags it as OLD GRAPHICS.
+Everything below that describes the old formats is history: where it says "long story", write a MONO story or a DRAMA
+instead; where it says "summary", write a PULSE. Good topics from the archived old stories (in
+`forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
+as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
+Mix: legend ~35%, drama ~25%, comparison (house about every 2nd, otherwise mono race) ~25%, pulse ~15%.
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
