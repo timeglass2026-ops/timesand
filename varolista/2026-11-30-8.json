@@ -454,11 +454,12 @@
  ],
  "key": "2026-11-30-8",
  "version": 1,
- "status": "rejected",
+ "status": "archived",
  "created": "2026-11-30T12:58:26",
- "note": "Claude választása a legjobbak közül (új betűtípus, új stílus).",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba).",
  "video_sha": "fde95dd2cfd9a9f2663ce35fae70532fe9be751d",
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-8-v1.mp4",
  "duration": 47.5,
- "updated": "2026-12-02T17:25:52"
+ "updated": "2026-12-03T09:11:05",
+ "archived_from": "rejected"
 }

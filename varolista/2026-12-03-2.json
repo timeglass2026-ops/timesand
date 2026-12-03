@@ -496,7 +496,7 @@
  ],
  "key": "2026-12-03-2",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-03T01:25:39",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-2-v1.mp4",
  "platform_text": {
@@ -504,6 +504,8 @@
   "tiktok": "8 years next door - never said hello What will you say yes to this week?\n\n#whatif #neighbors #community #family",
   "facebook": "8 years next door - never said hello\n\nGrandpa knew every neighbor's name. Today we don't know who lives next door.\n\nWhat will you say yes to this week?\n\n#whatif #neighbors #community"
  },
- "updated": "2026-12-03T08:56:43",
- "video_sha": "985c993a5c0adbd56f0eb5e4df153ac41c6e657e"
+ "updated": "2026-12-03T09:11:05",
+ "video_sha": "985c993a5c0adbd56f0eb5e4df153ac41c6e657e",
+ "archived_from": "pending",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba)."
 }

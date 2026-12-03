@@ -476,8 +476,10 @@
  ],
  "key": "2026-12-02-2",
  "version": 1,
- "status": "rejected",
+ "status": "archived",
  "created": "2026-12-02T01:13:31",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-2-v1.mp4",
- "updated": "2026-12-02T17:25:03"
+ "updated": "2026-12-03T09:11:05",
+ "archived_from": "rejected",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba)."
 }

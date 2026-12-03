@@ -483,11 +483,12 @@
  ],
  "key": "2026-12-01-3",
  "version": 2,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-01T18:30:00",
- "note": "A v1 videót véletlenül felülírta egy másik videó (kulcsütközés 12-01-én). Az új változat ugyanebből a forgatókönyvből készül.",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba).",
  "last_feedback": null,
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-01-3-v2.mp4",
- "updated": "2026-12-03T08:55:23",
- "video_sha": "3fd497066fd2f45252e3ba5efb31ef7e721ba8c1"
+ "updated": "2026-12-03T09:11:05",
+ "video_sha": "3fd497066fd2f45252e3ba5efb31ef7e721ba8c1",
+ "archived_from": "pending"
 }

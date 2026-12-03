@@ -420,8 +420,15 @@ def pulse_problems(v):
     return out
 
 
+NEW_FORMATS = ("mono", "legend", "drama", "house", "pulse")   # owner 2026-12-03: only the new graphics
+
+
 def problems(v):
     out = []
+    f = v.get("format") or v.get("script", {}).get("format") or "story"
+    if f not in NEW_FORMATS:
+        return [f"OLD GRAPHICS ({f}): the owner wants only the new graphics (mono/legend/drama/house/pulse); "
+                "rewrite it in one of those formats, napi.py will not render it"]
     s = v.get("script", {})
     sc = s.get("scenes", [])
     if s.get("format") == "ages" or v.get("format") == "ages":

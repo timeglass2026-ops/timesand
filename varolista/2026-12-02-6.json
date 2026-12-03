@@ -459,7 +459,7 @@
  ],
  "key": "2026-12-02-6",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-02T17:37:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-02-6-v1.mp4",
  "platform_text": {
@@ -467,6 +467,8 @@
   "tiktok": "The homework table Who would you call tonight?\n\n#whatif #parenting #homework #family",
   "facebook": "The homework table\n\nGrandpa's mother sat with him every afternoon. Twenty minutes changed his life.\n\nWho would you call tonight?\n\n#whatif #parenting #homework"
  },
- "updated": "2026-12-03T08:56:03",
- "video_sha": "9dcf185d1e33f45c0a88dfd283208be064ff1b83"
+ "updated": "2026-12-03T09:11:05",
+ "video_sha": "9dcf185d1e33f45c0a88dfd283208be064ff1b83",
+ "archived_from": "pending",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba)."
 }

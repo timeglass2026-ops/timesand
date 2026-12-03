@@ -321,11 +321,12 @@
  "duration": 46.9,
  "key": "2026-11-29-3",
  "version": 4,
- "status": "rejected",
+ "status": "archived",
  "created": "2026-11-29T06:07:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-11-29-3-v4.mp4",
- "updated": "2026-11-29T16:57:31",
- "note": "Új történet az új koncepcióval: a papa a régi, minőségi időről mesél a mai telefonos, munkás világgal szemben, a végén egy nagy számolás.",
+ "updated": "2026-12-03T09:11:05",
+ "note": "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba).",
  "last_feedback": null,
- "video_sha": "7f4e99d84ca4ca80449334f6efd5fbe3c5b5b04b"
+ "video_sha": "7f4e99d84ca4ca80449334f6efd5fbe3c5b5b04b",
+ "archived_from": "rejected"
 }
