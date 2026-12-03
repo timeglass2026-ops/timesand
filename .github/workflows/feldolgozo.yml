@@ -79,6 +79,13 @@ jobs:
       - name: Módosított változat elkészítése
         if: steps.feldolgoz.outputs.need_render == 'true'
         run: python pipeline/napi.py modosit
+      # telefonos lejátszáshoz kicsi másolat azokhoz a videókhoz, amelyeknél hiányzik
+      - name: Lejátszható másolatok (telefon)
+        if: steps.feldolgoz.outputs.need_player == 'true'
+        continue-on-error: true
+        run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python pipeline/napi.py lejatszo
       - name: Állapot mentése
         if: always()
         run: |

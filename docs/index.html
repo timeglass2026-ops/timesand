@@ -306,7 +306,7 @@ function videoCard(x){
   return `<article class="card"><div class="vid">
       <div class="player">${x.video_sha
         ? `<video data-sha="${esc(x.video_sha)}" ${BLOBS[x.video_sha] ? `src="${BLOBS[x.video_sha]}"` : ""} controls playsinline preload="none"></video>${BLOBS[x.video_sha] ? "" : `<div class="poster" aria-hidden="true"><b>${esc(x.title)}</b><span>${x.duration?`${x.duration} mp · `:""}v${x.version||1}</span></div><button class="play" data-act="play" data-key="${x.key}" aria-label="Lejátszás">▶</button>`}`
-        : `<video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video>`}</div>
+        : `<video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video>`}</div>${!x.video_sha && /releases\/download/.test(x.video_url||"") ? `<p class="tags" style="margin:8px 14px 0">📱 A telefonon lejátszható változat még készül (a következő háttérfutásnál, kb. 1 órán belül). Addig gépen nézhető.</p>` : ""}
       <div class="body">
         <div class="meta"><span class="badge ${badge[1]}">${badge[0]}</span> · v${x.version||1} · ${esc(x.key)}${x.duration?` · ${x.duration} mp`:""}</div>
         <p class="title">${esc(x.title)}</p>
