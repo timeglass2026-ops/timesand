@@ -1,0 +1,475 @@
+{
+ "title": "12 publishers said no. Then the 13th said yes.",
+ "caption": "True story. A single mother wrote a book in cafés, got turned down again and again, and kept going.",
+ "hashtags": [
+  "truestory",
+  "jkrowling",
+  "harrypotter",
+  "neverquit",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "J.K. Rowling (born 1965)",
+ "sources": [
+  "https://www.cbc.ca/1.4093971",
+  "https://www.biography.com/authors-writers/jk-rowling-harry-potter-author-rags-to-riches-billionaire"
+ ],
+ "facts": [
+  "single mother in Edinburgh, received welfare benefits while finishing the book",
+  "wrote in cafés",
+  "rejected by 12 publishers",
+  "Bloomsbury paid a GBP 1,500 advance",
+  "first print run 1,000 copies, published 26 June 1997",
+  "Forbes 2004: first person to become a billionaire mainly by writing books"
+ ],
+ "script": {
+  "title": "12 publishers said no. Then the 13th said yes.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "SMALL HOURS.",
+   "*BIG LIFE.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Twelve publishers said no. The thirteenth paid fifteen hundred pounds.",
+    "hl": [
+     "twelve",
+     "no"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 12,
+      "x": 540,
+      "y": 620,
+      "at": 0.0,
+      "dur": 0.8,
+      "size": 170,
+      "accent": true,
+      "suffix": " x NO",
+      "from": 1,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "REJECTED.",
+     "x": 740,
+     "y": 880,
+     "at": 1.4,
+     "rot": -8,
+     "size": 64
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Grandpa laughed. The best story about stories, kiddo.",
+    "hl": [
+     "stories"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "J.K. Rowling. Edinburgh.",
+    "hl": [
+     "rowling"
+    ],
+    "name": {
+     "text": "J.K. ROWLING",
+     "sub": "EDINBURGH",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "A single mother, living on benefits, finishing a book.",
+    "hl": [
+     "single",
+     "book"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 560,
+      "from": 330,
+      "to": 560,
+      "move_at": 0.1,
+      "move_dur": 1.6,
+      "act": "walk"
+     }
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 800,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.6,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "She wrote in cafés. Page after page.",
+    "hl": [
+     "cafés",
+     "page"
+    ],
+    "place": "cafe",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "pen",
+      "x": 720,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 840,
+      "y": 1120,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.6,
+      "speed": 30
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "She sent it out. No. No. No.",
+    "hl": [
+     "no"
+    ],
+    "punch": [
+     "no"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "slump"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "book",
+      "x": 560,
+      "y": 900,
+      "badge": "x",
+      "at": 0.3
+     },
+     {
+      "icon": "book",
+      "x": 720,
+      "y": 900,
+      "badge": "x",
+      "at": 0.9
+     },
+     {
+      "icon": "book",
+      "x": 880,
+      "y": 900,
+      "badge": "x",
+      "at": 1.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Twelve publishers turned it down.",
+    "hl": [
+     "twelve"
+    ],
+    "counters": [
+     {
+      "to": 12,
+      "x": 540,
+      "y": 720,
+      "at": 0.2,
+      "dur": 1.4,
+      "size": 150,
+      "label": "REJECTIONS"
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 800,
+      "act": "slump"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Then one said yes. An advance of fifteen hundred pounds.",
+    "hl": [
+     "yes"
+    ],
+    "punch": [
+     "yes"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pop",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 1.0
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "First print run: one thousand copies.",
+    "hl": [
+     "thousand"
+    ],
+    "stack": {
+     "x": 720,
+     "n": 10,
+     "at": 0.3,
+     "label": "1,000 COPIES"
+    },
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     }
+    ],
+    "year": {
+     "to": 1997,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "26 JUNE"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "The book was Harry Potter and the Philosopher's Stone.",
+    "hl": [
+     "harry",
+     "potter"
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 540,
+      "y": 1380,
+      "s": 1.0,
+      "at": 0.2,
+      "anim": "rise",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "book",
+      "x": 540,
+      "y": 1100,
+      "at": 0.8,
+      "n": 4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "By 2004, Forbes called her the first person to become a billionaire by writing books.",
+    "hl": [
+     "billionaire",
+     "books"
+    ],
+    "counters": [
+     {
+      "to": 1000000000,
+      "x": 540,
+      "y": 760,
+      "at": 0.4,
+      "dur": 1.6,
+      "size": 80,
+      "prefix": "$",
+      "accent": true
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "From a café table. One hour at a time.",
+    "hl": [
+     "hour"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "lamp",
+      "x": 760,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.1,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 880,
+      "at": 0.6,
+      "n": 8,
+      "dur": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "The boy set the phone aside. I could write in a café too.",
+    "hl": [
+     "write"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "You could. One hour a day is a whole book a year.",
+    "hl": [
+     "hour",
+     "book"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 365,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 140,
+      "accent": true,
+      "suffix": " HOURS",
+      "label": "1 HOUR A DAY, 1 YEAR"
+     }
+    ],
+    "slogan": [
+     "SMALL HOURS.",
+     "*BIG LIFE.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}

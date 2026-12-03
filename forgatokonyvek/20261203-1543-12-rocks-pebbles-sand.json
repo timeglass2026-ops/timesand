@@ -1,0 +1,429 @@
+{
+ "title": "Why didn't the big rocks fit in the jar?",
+ "caption": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first?",
+ "hashtags": [
+  "jarofrocks",
+  "priorities",
+  "screentime",
+  "familytime",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "format": "drama",
+ "famous": "the jar of rocks, pebbles and sand (well-known parable, told in our own words)",
+ "script": {
+  "title": "Why didn't the big rocks fit in the jar?",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "PUT IT IN THE CALENDAR.",
+   "*THEN SHOW UP.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "kitchen",
+    "title": [
+     "The big rocks",
+     "*didn't fit in the jar.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560,
+      "at": 0.0
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Why do you keep a jar of sand?",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.8,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.2
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Because I filled mine wrong.",
+      "at": 0.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.9,
+    "place": "kitchen",
+    "time": {
+     "small": "1984",
+     "big": "SUNDAY"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "work",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "act": "talk",
+      "tag": "GRANDMA, 29"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 640,
+      "at": 0.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Sand first? What's the sand?",
+      "at": 0.1,
+      "out": 1.6
+     },
+     {
+      "by": 0,
+      "text": "TV. Errands. The office.",
+      "at": 1.7
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "work",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "tag": "GRANDMA, 29"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 640
+     }
+    ],
+    "tally": {
+     "text": "STUFF IN THE JAR",
+     "n": 2,
+     "from": 1,
+     "at": 0.3,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Then pebbles. Chores, hobbies.",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.9,
+    "place": "kitchen",
+    "zoom": 1.16,
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "slump",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "tag": "GRANDMA, 29"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 640,
+      "glow": true
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "And the big rocks... don't fit.",
+      "at": 0.3,
+      "out": 2.0
+     },
+     {
+      "by": 1,
+      "text": "What are they?",
+      "at": 2.1
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.3,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "point",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "act": "talk",
+      "tag": "GRANDMA, 29"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 640
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "You. The kids. Sunday lunch.",
+      "at": 0.1,
+      "out": 1.7
+     },
+     {
+      "by": 1,
+      "text": "Then pour it out. Rocks first.",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.6,
+    "place": "kitchen",
+    "warm": true,
+    "warm_x": 640,
+    "figures": [
+     {
+      "who": "young",
+      "x": 430,
+      "act": "cheer",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "act": "dance",
+      "tag": "GRANDMA, 29"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 640,
+      "accent": true,
+      "glow": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 640,
+      "y": 1000,
+      "at": 1.0
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Rocks, pebbles, sand... it all fits!",
+      "at": 0.4,
+      "out": 2.2
+     },
+     {
+      "by": 1,
+      "text": "The sand always finds room.",
+      "at": 2.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "kitchen",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "So my phone is sand?",
+      "at": 0.2,
+      "out": 1.5
+     },
+     {
+      "by": 0,
+      "text": "Pour it in last.",
+      "at": 1.6,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.9,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560,
+      "accent": true
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Big rock: fishing Saturday!",
+      "at": 0.2,
+      "out": 1.7
+     },
+     {
+      "by": 0,
+      "text": "Into the jar it goes.",
+      "at": 1.8,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "calc": {
+     "parts": [
+      "3 HOURS OF SAND A DAY",
+      "=",
+      "*45 DAYS A YEAR*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.5
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 5.0,
+    "place": "kitchen",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "title": [
+     "Big rocks first.",
+     "*The sand will fit.*"
+    ],
+    "title_y": 420,
+    "title_size": 84,
+    "slogan": [
+     "PUT IT IN THE CALENDAR.",
+     "*THEN SHOW UP.*"
+    ],
+    "slogan_at": 2.2
+   }
+  ]
+ }
+}

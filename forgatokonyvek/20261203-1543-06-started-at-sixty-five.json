@@ -1,0 +1,454 @@
+{
+ "title": "Started at 65 - the Colonel's second life",
+ "caption": "True story. Harland Sanders sold his first franchise at 62 and built his company at 65.",
+ "hashtags": [
+  "truestory",
+  "colonelsanders",
+  "nevertoolate",
+  "secondact",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "legend",
+ "person": "Harland Sanders (1890-1980)",
+ "sources": [
+  "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc",
+  "https://en.wikipedia.org/wiki/Colonel_Sanders"
+ ],
+ "facts": [
+  "first restaurant 1930 at his Corbin service station",
+  "recipe 1939",
+  "first franchise 1952 (Pete Harman, Salt Lake City)",
+  "incorporated Kentucky Fried Chicken at 65",
+  "sold it in 1964"
+ ],
+ "script": {
+  "title": "Started at 65 - the Colonel's second life",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "TIME DOESN'T WAIT.",
+   "*NEITHER SHOULD YOU.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He started his famous company at sixty-five.",
+    "hl": [
+     "sixty-five"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 780,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 65,
+      "x": 540,
+      "y": 620,
+      "at": 0.0,
+      "dur": 0.8,
+      "size": 170,
+      "accent": true,
+      "prefix": "AGE ",
+      "from": 25,
+      "roll": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Grandpa winked. And you think I'm too old for things.",
+    "hl": [
+     "old"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Harland Sanders. The Colonel.",
+    "hl": [
+     "sanders"
+    ],
+    "name": {
+     "text": "HARLAND SANDERS",
+     "sub": "1890 - 1980",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "In 1930 he cooked for travellers at his service station in Corbin.",
+    "hl": [
+     "cooked",
+     "station"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "pump",
+      "x": 760,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "year": {
+     "to": 1930,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "CORBIN, KY"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Year after year he worked on one recipe.",
+    "hl": [
+     "recipe"
+    ],
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "work"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 800,
+      "y": 1120,
+      "r": 80,
+      "at": 0.2,
+      "dur": 2.6,
+      "speed": 30
+     }
+    ],
+    "year": {
+     "to": 1939,
+     "from": 1930,
+     "x": 540,
+     "y": 690,
+     "at": 0.2,
+     "dur": 2.2,
+     "label": "THE RECIPE"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "By 1939 he had it.",
+    "hl": [
+     "1939"
+    ],
+    "punch": [
+     "it"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pop",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "In 1952 he sold his first franchise. Salt Lake City.",
+    "hl": [
+     "first",
+     "franchise"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "from": 330,
+      "to": 520,
+      "move_at": 0.1,
+      "move_dur": 1.4,
+      "act": "walk"
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       300,
+       960,
+       "CORBIN"
+      ],
+      [
+       820,
+       860,
+       "SALT LAKE CITY"
+      ]
+     ],
+     "at": 0.4
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "He was already sixty-two.",
+    "hl": [
+     "sixty-two"
+    ],
+    "counters": [
+     {
+      "to": 62,
+      "x": 540,
+      "y": 720,
+      "at": 0.2,
+      "dur": 1.2,
+      "size": 150,
+      "suffix": " YEARS OLD"
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 800,
+      "act": "walk"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "At sixty-five he formed Kentucky Fried Chicken.",
+    "hl": [
+     "sixty-five"
+    ],
+    "punch": [
+     "sixty-five"
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 700,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.1,
+      "anim": "rise"
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Year after year, more restaurants opened.",
+    "hl": [
+     "more"
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 760,
+      "at": 0.4,
+      "n": 10,
+      "dur": 1.6
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "cheer"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "In 1964 he sold the company.",
+    "hl": [
+     "sold"
+    ],
+    "things": [
+     {
+      "prop": "bank",
+      "x": 720,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "wave"
+     }
+    ],
+    "year": {
+     "to": 1964,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "SOLD"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "His biggest chapter started when most people stop.",
+    "hl": [
+     "biggest",
+     "chapter"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 800,
+      "from": 330,
+      "to": 800,
+      "move_at": 0.1,
+      "move_dur": 2.4,
+      "act": "run"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 800,
+      "y": 1000,
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "The boy laughed and dropped the phone. Never too late?",
+    "hl": [
+     "never",
+     "late"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "Never. One hour a day, from sixty-five to seventy-five, is a second life.",
+    "hl": [
+     "hour",
+     "second"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 3650,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 140,
+      "accent": true,
+      "suffix": " HOURS",
+      "label": "1 HOUR A DAY, 10 YEARS"
+     }
+    ],
+    "slogan": [
+     "TIME DOESN'T WAIT.",
+     "*NEITHER SHOULD YOU.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}

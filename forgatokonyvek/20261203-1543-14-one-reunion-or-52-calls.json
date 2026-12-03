@@ -1,0 +1,290 @@
+{
+ "title": "One big reunion or 52 short calls?",
+ "caption": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?",
+ "hashtags": [
+  "friendship",
+  "oldfriends",
+  "stayconnected",
+  "lifelessons",
+  "grandpaknows"
+ ],
+ "topic": "friends",
+ "format": "mono",
+ "note": "Hívó: 30 perc x 52 hét x 5 év = 130 óra. Találkozós: 2 hétvége x 48 óra = 96 óra (a 2. évben és 3. évben elmaradt).",
+ "script": {
+  "title": "One big reunion or 52 short calls?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE HOURS ARE YOURS.",
+   "*SPEND THEM ON PURPOSE.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "CALL THEM TUESDAY,",
+   "*NOT SOMEDAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "place": "living",
+    "hook": true,
+    "title": [
+     "ONE BIG REUNION",
+     "*OR 52 SHORT CALLS?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "REUNION GUY",
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "TUESDAY CALLER",
+      "act": "phone",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "WEEKS IN THE RACE",
+      "from": 999,
+      "to": 260,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 600,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Two old friends. One bet, kiddo."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "beach",
+    "tick": {
+     "label": "YEAR",
+     "from": 0,
+     "to": 1
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "REUNION GUY",
+      "act": "cheer"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "TUESDAY CALLER",
+      "act": "phone",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "WITH FRIENDS",
+       "from": 0,
+       "to": 48
+      },
+      {
+       "x": 830,
+       "label": "WITH FRIENDS",
+       "from": 0,
+       "to": 26
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Year 1: a reunion weekend vs *30 minutes every Tuesday.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1050,
+      "at": 1.2
+     }
+    ],
+    "say": "The big weekend takes the lead."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "office",
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 3
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "REUNION GUY",
+      "act": "work"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "TUESDAY CALLER",
+      "act": "talk",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 620,
+      "y": 800,
+      "badge": "x",
+      "at": 0.5,
+      "label": "POSTPONED"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "WITH FRIENDS",
+       "from": 48,
+       "to": 48
+      },
+      {
+       "x": 830,
+       "label": "WITH FRIENDS",
+       "from": 26,
+       "to": 78
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "The next reunion? *Postponed.* Twice.",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 430,
+      "y": 640,
+      "at": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "say": "Reunions get postponed. Tuesdays don't."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "park",
+    "tick": {
+     "label": "YEAR",
+     "from": 3,
+     "to": 5
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY WEEK",
+       "fill": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "icon": "briefcase",
+       "icon2": "phone"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "REUNION GUY",
+      "act": "phone",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "TUESDAY CALLER",
+      "act": "run",
+      "hero": true,
+      "from": 1000,
+      "to": 830,
+      "move_at": 0.0,
+      "move_dur": 1.1
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "WITH FRIENDS",
+       "from": 48,
+       "to": 96
+      },
+      {
+       "x": 830,
+       "label": "WITH FRIENDS",
+       "from": 78,
+       "to": 130
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "His plan: *Tuesday 8 PM, call Dan.*",
+    "note": "30 MIN x 52 x 5 YEARS = 130 H. REUNIONS: 2 x 48 H = 96 H.",
+    "say": "Put the friend in the calendar first."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "living",
+    "title": [
+     "FRIENDS FADE IN SILENCE.",
+     "*CALL ON TUESDAY.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "jump"
+     }
+    ],
+    "slogan": [
+     "THE HOURS ARE YOURS.",
+     "*SPEND THEM ON PURPOSE.*"
+    ],
+    "slogan_at": 1.1,
+    "follow": true,
+    "follow_at": 2.9
+   }
+  ]
+ }
+}

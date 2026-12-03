@@ -1,0 +1,291 @@
+{
+ "title": "A $500 console or 1 walk a week?",
+ "caption": "Same 13-year-old, two dads. One buys the console to play together, one books a Sunday walk. Four years later...",
+ "hashtags": [
+  "teenagers",
+  "dadlife",
+  "parentingteens",
+  "screentime",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "mono",
+ "note": "Sétáló: 1 óra x 52 vasárnap x 4 év = 208 óra. Konzolos: 1. évben 120 óra közös játék, utána évi kb. 10 óra = 150 óra.",
+ "script": {
+  "title": "A $500 console or 1 walk a week?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "SMALL HOURS.",
+   "*BIG LIFE.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "WALK WITH THEM,",
+   "*THEY'LL TALK.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "place": "living",
+    "hook": true,
+    "title": [
+     "A $500 CONSOLE",
+     "*OR 1 WALK A WEEK?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "CONSOLE DAD",
+      "act": "cheer"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "WALKING DAD",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "WEEKS UNTIL HE'S 18",
+      "from": 999,
+      "to": 260,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 600,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Same 13-year-old. Two dads."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "living",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 13,
+     "to": 14
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "CONSOLE DAD",
+      "act": "cheer"
+     },
+     {
+      "who": "child",
+      "x": 600,
+      "act": "jump"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "WALKING DAD",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 120
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 52
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Year 1: *they play together every night.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1050,
+      "at": 1.0
+     }
+    ],
+    "say": "The console wins year one."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "bedroom",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 14,
+     "to": 15
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "CONSOLE DAD",
+      "act": "phone",
+      "dim": true
+     },
+     {
+      "who": "child",
+      "x": 640,
+      "act": "phone"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "WALKING DAD",
+      "act": "cheer",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 120,
+       "to": 130
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 52,
+       "to": 104
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Then he plays *online. With friends.*",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 430,
+      "y": 640,
+      "at": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "say": "Then the door closes. Online."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "street",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 15,
+     "to": 17
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY WEEK",
+       "fill": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+       ],
+       "icon": "game",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "CONSOLE DAD",
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "WALKING DAD",
+      "act": "walk",
+      "hero": true,
+      "from": 1000,
+      "to": 830,
+      "move_at": 0.0,
+      "move_dur": 1.2
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 130,
+       "to": 150
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 104,
+       "to": 208
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "His plan: *Sunday 10 AM walk. No phones.*",
+    "note": "1 H x 52 SUNDAYS x 4 YEARS = 208 H. CONSOLE: 120 H IN YEAR 1, THEN ~10 H A YEAR = 150 H.",
+    "say": "Teens talk when you walk side by side."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "park",
+    "title": [
+     "THEY WON'T SIT AND TALK.",
+     "*THEY'LL WALK AND TALK.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "walk"
+     }
+    ],
+    "slogan": [
+     "SMALL HOURS.",
+     "*BIG LIFE.*"
+    ],
+    "slogan_at": 1.1,
+    "follow": true,
+    "follow_at": 2.9
+   }
+  ]
+ }
+}

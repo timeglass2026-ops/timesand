@@ -1,0 +1,292 @@
+{
+ "title": "Grandma: one summer visit or 26 Sundays?",
+ "caption": "One grandson saves it all for a long summer visit. The other comes for lunch every second Sunday. Watch the score.",
+ "hashtags": [
+  "grandma",
+  "familytime",
+  "visitgrandma",
+  "grandparents",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "mono",
+ "note": "Vasárnapos: 3 óra x 26 vasárnap x 4 év = 312 óra. Nyári: 2 nyár x 10 nap x 10 óra = 200 óra (a 2. és 3. nyár elmaradt).",
+ "script": {
+  "title": "Grandma: one summer visit or 26 Sundays?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "THEY WON'T ASK FOREVER.",
+   "*SAY YES TODAY.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "SHE'S WAITING,",
+   "*KIDDO. GO.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "place": "kitchen",
+    "hook": true,
+    "title": [
+     "ONE SUMMER VISIT",
+     "*OR 26 SUNDAYS?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "SUMMER GRANDSON",
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SUNDAY GRANDSON",
+      "act": "wave",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "GRANDMA IS",
+      "from": 99,
+      "to": 78,
+      "suffix": " YEARS OLD",
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 600,
+      "y": 640,
+      "size": 90
+     }
+    ],
+    "say": "Two grandsons. Same grandma."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "beach",
+    "tick": {
+     "label": "GRANDMA'S AGE",
+     "from": 78,
+     "to": 79
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "SUMMER GRANDSON",
+      "act": "cheer"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "SUNDAY GRANDSON",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "WITH GRANDMA",
+       "from": 0,
+       "to": 100
+      },
+      {
+       "x": 830,
+       "label": "WITH GRANDMA",
+       "from": 0,
+       "to": 78
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Year 1: 10 summer days vs *3 hours every 2nd Sunday.*",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 470,
+      "y": 1050,
+      "at": 1.0
+     }
+    ],
+    "say": "Ten whole days. Big lead."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "office",
+    "tick": {
+     "label": "GRANDMA'S AGE",
+     "from": 79,
+     "to": 80
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "SUMMER GRANDSON",
+      "act": "work"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "SUNDAY GRANDSON",
+      "act": "cheer",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 620,
+      "y": 800,
+      "badge": "x",
+      "at": 0.5,
+      "label": "NEXT SUMMER"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "WITH GRANDMA",
+       "from": 100,
+       "to": 100
+      },
+      {
+       "x": 830,
+       "label": "WITH GRANDMA",
+       "from": 78,
+       "to": 156
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Next summer? *Too busy.*",
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 430,
+      "y": 640,
+      "at": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "say": "Next summer always has a deadline."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "living",
+    "tick": {
+     "label": "GRANDMA'S AGE",
+     "from": 80,
+     "to": 82
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY 2ND WEEK",
+       "fill": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+       ],
+       "icon": "briefcase",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "SUMMER GRANDSON",
+      "act": "phone",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "SUNDAY GRANDSON",
+      "act": "run",
+      "hero": true,
+      "from": 1000,
+      "to": 830,
+      "move_at": 0.0,
+      "move_dur": 1.1
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "WITH GRANDMA",
+       "from": 100,
+       "to": 200
+      },
+      {
+       "x": 830,
+       "label": "WITH GRANDMA",
+       "from": 156,
+       "to": 312
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "His plan: *every 2nd Sunday, lunch at hers.*",
+    "note": "3 H x 26 SUNDAYS x 4 YEARS = 312 H. SUMMERS: 2 x 10 DAYS x 10 H = 200 H.",
+    "say": "Her calendar is short. Book it first."
+   },
+   {
+    "type": "mono",
+    "duration": 4.4,
+    "place": "kitchen",
+    "title": [
+     "BIG VISITS ARE NICE.",
+     "*SUNDAYS ARE HER LIFE.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "dance"
+     }
+    ],
+    "slogan": [
+     "THEY WON'T ASK FOREVER.",
+     "*SAY YES TODAY.*"
+    ],
+    "slogan_at": 1.1,
+    "follow": true,
+    "follow_at": 2.9
+   }
+  ]
+ }
+}

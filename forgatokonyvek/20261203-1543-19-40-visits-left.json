@@ -1,0 +1,169 @@
+{
+ "title": "40 visits left with your parents?",
+ "caption": "Home twice a year sounds like enough. Grandpa did the math, and then he booked a Sunday.",
+ "hashtags": [
+  "parents",
+  "familytime",
+  "callyourmom",
+  "timeflies",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "pulse",
+ "note": "Évi 2 látogatás x 20 év = 40. Havi 1 vasárnap x 12 x 20 év = 240 (6x több). 240 x 4 óra = 960 óra = 40 nap. (Példa: 65 éves szülők, 20 közös év.)",
+ "script": {
+  "title": "40 visits left with your parents?",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 106,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "hook": true,
+    "phone": true,
+    "tag": "TWICE A YEAR, FOR 20 YEARS",
+    "counter": {
+     "to": 40,
+     "suffix": " VISITS LEFT",
+     "instant": true,
+     "y": 620,
+     "size": 140
+    },
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone"
+     }
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "house",
+    "tag": "HOME FOR THE HOLIDAYS",
+    "times": "*2* A YEAR"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Grandpa did this math *too late.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "MOM AND DAD ARE 65",
+    "times": "x 20 YEARS"
+   },
+   {
+    "type": "pulse",
+    "shot": "bill",
+    "beats": 2,
+    "bill": {
+     "value": "ONE VISIT"
+    },
+    "text": [
+     "ONE VISIT.",
+     "*NO REFUNDS.*"
+    ],
+    "size": 80
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 40,
+     "to": 240,
+     "prefix": "",
+     "suffix": " VISITS",
+     "dur": 1.0
+    },
+    "text": [
+     "*1 SUNDAY A MONTH*"
+    ],
+    "size": 80
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 19,
+    "text": [
+     "SAME 20 YEARS.",
+     "*6 TIMES MORE.*"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "WHEN DID YOU",
+     "*LAST CALL HOME?*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 6
+    },
+    "tag": "4 HOURS EACH",
+    "counter": {
+     "from": 0,
+     "to": 960,
+     "suffix": " HOURS",
+     "dur": 1.0,
+     "y": 600,
+     "size": 110
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "tag": "THAT IS",
+    "counter": {
+     "from": 0,
+     "to": 40,
+     "suffix": " DAYS",
+     "dur": 0.8,
+     "accent": true
+    },
+    "text": [
+     "WITH THE PEOPLE WHO RAISED YOU."
+    ],
+    "size": 60
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Call her tonight. *Then book a Sunday.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "THEY WON'T ASK FOREVER.",
+     "*SAY YES TODAY.*"
+    ]
+   }
+  ]
+ }
+}
