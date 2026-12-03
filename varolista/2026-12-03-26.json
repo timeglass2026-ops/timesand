@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-26",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:35:00",
  "title": "Two grandsons. Same grandpa. Who wins?",
  "caption": "Same grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?",
@@ -344,5 +344,89 @@
     "follow_at": 3.0
    }
   ]
- }
+ },
+ "last_feedback": null,
+ "duration": 22.4,
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.8,
+   "end": 6.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.4,
+   "end": 10.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.0,
+   "end": 13.6
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.6,
+   "end": 17.6
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.6,
+   "end": 22.4
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-26-v1.mp4",
+ "video_sha": "f4932dbf6fab6b2528c0cfaa5e21535310f3cd0e",
+ "platform_text": {
+  "youtube": "Two grandsons. Same grandpa. Who wins?\n\nSame grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?\n\n#familytime #sundayvisit #grandpaknows #whowins #grandpa",
+  "tiktok": "Two grandsons. Same grandpa. Who wins? Which side are you on tonight?\n\n#whowins #grandpa #familytime #sundayvisit",
+  "facebook": "Two grandsons. Same grandpa. Who wins?\n\nSame grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?\n\nWhich side are you on tonight?\n\n#whowins #grandpa #familytime"
+ },
+ "updated": "2026-12-03T13:18:20"
 }

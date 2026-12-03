@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-30",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:39:00",
  "title": "12 publishers said no. Number 13 said yes.",
  "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
@@ -415,7 +415,155 @@
      }
     ]
    }
+  ],
+  "host_line": [
+   "I WISH SOMEONE",
+   "*HAD TOLD ME THIS.*"
   ]
  },
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): "
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): ",
+ "last_feedback": null,
+ "duration": 39.5,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.44,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.44
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.88,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.44,
+   "end": 7.32
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.8,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.32,
+   "end": 11.12
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.05,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.12,
+   "end": 14.17
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.29,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.17,
+   "end": 17.46
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.67,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.46,
+   "end": 20.13
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.88,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.13,
+   "end": 23.01
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.61,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.01,
+   "end": 26.62
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.97,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 26.62,
+   "end": 30.59
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.12,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 30.59,
+   "end": 34.71
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.8,
+   "words": 13,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 34.71,
+   "end": 39.51
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v1.mp4",
+ "video_sha": "4dc162a8ea53f78250f2ff885d62490b6991b928",
+ "platform_text": {
+  "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
+  "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing",
+  "facebook": "12 publishers said no. Number 13 said yes.\n\nTrue story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\nWho is waiting for you to look up?\n\n#truestory #harrypotter #neverquit"
+ },
+ "updated": "2026-12-03T13:23:26"
 }

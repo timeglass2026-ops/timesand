@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-29",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
  "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
@@ -471,6 +471,166 @@
      }
     ]
    }
+  ],
+  "host_line": [
+   "A LITTLE, OFTEN.",
+   "*THAT'S THE SECRET.*"
   ]
- }
+ },
+ "last_feedback": null,
+ "duration": 43.4,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.91,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.91
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.33,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.91,
+   "end": 7.24
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.48,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.24,
+   "end": 10.72
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.01,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.72,
+   "end": 14.73
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.6,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.73,
+   "end": 17.33
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.8,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.33,
+   "end": 20.13
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.03,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.13,
+   "end": 23.16
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.19,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.16,
+   "end": 28.35
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.86,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.35,
+   "end": 32.21
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.31,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 32.21,
+   "end": 35.52
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.1,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 35.52,
+   "end": 38.62
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.8,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 38.62,
+   "end": 43.42
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v1.mp4",
+ "video_sha": "0d7b2eb17efae963368200f03441fc703aa0f91a",
+ "platform_text": {
+  "youtube": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\n— Grandpa\n\n#grandpaknows #truestory #henryford #tryagain #neverquit",
+  "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit",
+  "facebook": "Henry Ford's first two car companies failed\n\nTrue story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\nWho taught you this?\n\n#truestory #henryford #tryagain"
+ },
+ "updated": "2026-12-03T13:22:05"
 }

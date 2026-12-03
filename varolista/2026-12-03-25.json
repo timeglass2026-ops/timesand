@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-25",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:34:00",
  "title": "He threw his first novel in the trash.",
  "caption": "True story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.",
@@ -466,7 +466,167 @@
      }
     ]
    }
+  ],
+  "host_line": [
+   "A LITTLE, OFTEN.",
+   "*THAT'S THE SECRET.*"
   ]
  },
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): "
+ "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): ",
+ "last_feedback": null,
+ "duration": 41.2,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.82,
+   "words": 11,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.82
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.46,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.82,
+   "end": 7.28
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.03,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.28,
+   "end": 11.31
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.6,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.31,
+   "end": 13.91
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.71,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.91,
+   "end": 16.62
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.92,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.62,
+   "end": 19.54
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.54,
+   "end": 22.14
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.1,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 22.14,
+   "end": 25.24
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.01,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 25.24,
+   "end": 29.25
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.03,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 29.25,
+   "end": 33.28
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.12,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 33.28,
+   "end": 36.4
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.8,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 36.4,
+   "end": 41.2
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-25-v1.mp4",
+ "video_sha": "1b680e624eca5252a2a8da891751adf488ea1600",
+ "platform_text": {
+  "youtube": "He threw his first novel in the trash.\n\nTrue story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.\n\n#writing #neverquit #grandpaknows #truestory #stephenking",
+  "tiktok": "He threw his first novel in the trash. Who would you call tonight?\n\n#truestory #stephenking #writing #neverquit",
+  "facebook": "He threw his first novel in the trash.\n\nTrue story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.\n\nWho would you call tonight?\n\n#truestory #stephenking #writing"
+ },
+ "updated": "2026-12-03T13:17:30"
 }

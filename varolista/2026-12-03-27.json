@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-27",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:36:00",
  "title": "Nearly broke. He said no to a fortune.",
  "caption": "True story. A struggling actor wrote a script in a few days. Studios offered him a fortune for it, but only without him. Here's what he said. Wait for the last part.",
@@ -408,6 +408,154 @@
      }
     ]
    }
+  ],
+  "host_line": [
+   "TIME DOES THE HEAVY",
+   "*LIFTING, KIDDO.*"
   ]
- }
+ },
+ "last_feedback": null,
+ "duration": 39.1,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.95,
+   "words": 11,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.95
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.5,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.95,
+   "end": 7.45
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.42,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.45,
+   "end": 10.87
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.88,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.87,
+   "end": 14.75
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.8,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.75,
+   "end": 17.55
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.16,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.55,
+   "end": 20.71
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.52,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.71,
+   "end": 24.23
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.29,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 24.23,
+   "end": 27.52
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.74,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 27.52,
+   "end": 31.26
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.05,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 31.26,
+   "end": 34.31
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.8,
+   "words": 13,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 34.31,
+   "end": 39.11
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-27-v1.mp4",
+ "video_sha": "b5533ba6009c9f1ff5aeb33fb31717d84d9a6b70",
+ "platform_text": {
+  "youtube": "True story. A struggling actor wrote a script in a few days. Studios offered him a fortune for it, but only without him. Here's what he said. Wait for the last part.\n\n#truestory #rocky #believeinyourself #neverquit #grandpaknows",
+  "tiktok": "Nearly broke. He said no to a fortune. When did you last do this?\n\n#truestory #rocky #believeinyourself #neverquit",
+  "facebook": "Nearly broke. He said no to a fortune.\n\nTrue story. A struggling actor wrote a script in a few days. Studios offered him a fortune for it, but only without him. Here's what he said. Wait for the last part.\n\nWhen did you last do this?\n\n#truestory #rocky #believeinyourself"
+ },
+ "updated": "2026-12-03T13:19:44"
 }

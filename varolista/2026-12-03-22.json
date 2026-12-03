@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-22",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
  "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
@@ -395,5 +395,101 @@
     "follow_at": 3.0
    }
   ]
- }
+ },
+ "last_feedback": null,
+ "duration": 26.4,
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 2.8,
+   "end": 6.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.4,
+   "end": 10.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.0,
+   "end": 13.8
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.8,
+   "end": 17.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.4,
+   "end": 21.6
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 21.6,
+   "end": 26.4
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v1.mp4",
+ "video_sha": "8c3db93dd562a99e75ad0349f2f90605e09e594c",
+ "platform_text": {
+  "youtube": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWho is waiting for your time?\n\n#teenlife #screentime #learnguitar #grandpaknows #whowins",
+  "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar",
+  "facebook": "Age 15. One hour a day. Who wins at 25?\n\nTwo 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWhich side are you on tonight?\n\n#whowins #teenlife #screentime"
+ },
+ "updated": "2026-12-03T13:13:31"
 }

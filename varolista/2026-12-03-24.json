@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-24",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-03T09:33:00",
  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
  "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
@@ -234,6 +234,106 @@
      "*DON'T MISS IT.*"
     ]
    }
+  ],
+  "host_line": [
+   "WRITE THEM IN FIRST,",
+   "*THE REST CAN WAIT.*"
   ]
- }
+ },
+ "last_feedback": null,
+ "duration": 30.2,
+ "timeline": [
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.4,
+   "end": 7.4
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.4,
+   "end": 11.4
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.4,
+   "end": 15.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.6,
+   "end": 19.8
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 19.8,
+   "end": 24.0
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 6.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 24.0,
+   "end": 30.2
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-24-v1.mp4",
+ "video_sha": "a8f993fadeaf6a8a483667641bade6861ca71cfb",
+ "platform_text": {
+  "youtube": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\n#screentime #habits #grandpaknows #whowins #sidehustle",
+  "tiktok": "Same job. 2 free hours a night. Who's ahead in year 5? Which side are you on tonight?\n\n#whowins #sidehustle #screentime #habits",
+  "facebook": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\nWhich side are you on tonight?\n\n#whowins #sidehustle #screentime"
+ },
+ "updated": "2026-12-03T13:16:04"
 }
