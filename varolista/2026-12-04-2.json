@@ -432,6 +432,169 @@
     ],
     "slogan_at": 2.2
    }
+  ],
+  "host_line": [
+   "PICK ONE EVENING.",
+   "*KEEP IT FOR THEM.*"
   ]
- }
+ },
+ "duration": 41.9,
+ "timeline": [
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.2,
+   "end": 5.8
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.75,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 5.8,
+   "end": 9.55
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.55,
+   "end": 12.95
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 12.95,
+   "end": 16.35
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.5,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.35,
+   "end": 19.85
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.85,
+   "end": 23.85
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.85,
+   "end": 26.85
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 26.85,
+   "end": 30.85
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.85,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 30.85,
+   "end": 34.7
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 34.7,
+   "end": 37.5
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 37.5,
+   "end": 41.9
+  }
+ ],
+ "key": "2026-12-04-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-04T00:10:07",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v1.mp4",
+ "video_sha": "ee2cd17055d6d134f34a8944e3f0cb653cbb4d21",
+ "platform_text": {
+  "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
+  "tiktok": "\"And then?\" The fisherman's question Who taught you this?\n\n#parable #worklifebalance #fishing #familyfirst",
+  "facebook": "\"And then?\" The fisherman's question\n\nGrandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\nWho taught you this?\n\n#parable #worklifebalance #fishing"
+ },
+ "updated": "2026-12-04T00:10:16"
 }
