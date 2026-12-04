@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-03 21:20 UTC
+Frissítve: 2026-12-04 04:35 UTC
 
 ⚠️ Adatletöltés: A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.
 
@@ -68,6 +68,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **He said next weekend. Every weekend.** (compare, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **10 minutes at bedtime. Who wins?** (compare, 25 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same pay. One new phone every year.** (compare, 41 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:20 UTC",
+ "updated": "2026-12-04 04:35 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -287,6 +287,26 @@
    "manual": {},
    "platforms": {},
    "stayer_s": null
+  },
+  {
+   "key": "2026-12-02-11",
+   "title": "Same pay. One new phone every year.",
+   "kind": "compare",
+   "topic": "money",
+   "title_shape": "two_beat",
+   "duration": 41.4,
+   "posted_at": "2026-12-03T20:18:44",
+   "youtube_id": "_fSq52ks1YA",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
   }
  ],
  "by_kind": {
@@ -296,9 +316,9 @@
    "score": 0.158
   },
   "compare": {
-   "n": 4,
+   "n": 5,
    "views": 1545,
-   "score": 0.104
+   "score": 0.083
   },
   "legend": {
    "n": 1,
@@ -318,9 +338,9 @@
    "score": 0.091
   },
   "money": {
-   "n": 3,
+   "n": 4,
    "views": 587,
-   "score": 0.129
+   "score": 0.097
   },
   "phone": {
    "n": 1,
@@ -335,7 +355,7 @@
    "score": 0.118
   },
   "30-45 s": {
-   "n": 1,
+   "n": 2,
    "views": 0,
    "score": 0.0
   },
@@ -357,13 +377,13 @@
    "score": 0.137
   },
   "two_beat": {
-   "n": 5,
+   "n": 6,
    "views": 1546,
-   "score": 0.123
+   "score": 0.102
   }
  },
  "rules": {
-  "updated": "2026-12-03 21:20 UTC",
+  "updated": "2026-12-04 04:35 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
