@@ -1,6 +1,6 @@
 {
  "title": "It snowed for one day. He almost missed it.",
- "caption": "Grandpa's own snow day in 1988: a report, a little girl at the window, and the best afternoon of that winter.",
+ "caption": "Grandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.",
  "hashtags": [
   "snowday",
   "dadlife",
@@ -34,12 +34,14 @@
     "figures": [
      {
       "who": "grandpa_chair",
-      "x": 330
+      "x": 330,
+      "label": "GRANDPA"
      },
      {
       "who": "child",
       "x": 790,
-      "act": "phone"
+      "act": "phone",
+      "label": "IVY, 8"
      }
     ],
     "things": [
@@ -249,7 +251,8 @@
      }
     ],
     "title": [
-     "He shut the *laptop.*"
+     "Then he shut",
+     "*the laptop.*"
     ],
     "title_y": 320,
     "title_size": 72

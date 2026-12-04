@@ -1,0 +1,390 @@
+{
+ "title": "Oprah at 22: pulled off the evening news",
+ "caption": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.",
+ "hashtags": [
+  "truestory",
+  "oprah",
+  "nevergiveup",
+  "badday",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Oprah Winfrey (born 1954)",
+ "sources": [
+  "https://www.baltimoremagazine.com/people/2011/05/when-oprah-was-ours",
+  "https://en.wikipedia.org/wiki/Oprah_Winfrey"
+ ],
+ "facts": [
+  "debuted on WJZ Baltimore evening news 16 Aug 1976, age 22, $22,000 a year",
+  "removed from the evening news less than eight months later ('I shall never forget April 1, 1977')",
+  "moved to morning cut-ins",
+  "first People Are Talking show 14 Aug 1978",
+  "January 1984: hired to host A.M. Chicago"
+ ],
+ "script": {
+  "title": "Oprah at 22: pulled off the evening news",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "PEOPLE WHO LAST",
+   "*KEEP SHOWING UP.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "At 22, she was pulled off the evening news.",
+    "hl": [
+     "pulled",
+     "off"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "newspaper",
+      "x": 780,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "stamp": {
+     "text": "OFF THE NEWS",
+     "x": 560,
+     "y": 760,
+     "at": 0.0,
+     "rot": -8,
+     "size": 84
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "Grandpa chuckled. Bad days can be doors.",
+    "hl": [
+     "doors"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Oprah Winfrey.",
+    "hl": [
+     "oprah"
+    ],
+    "name": {
+     "text": "OPRAH WINFREY",
+     "sub": "BALTIMORE - 1976",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "August 1976. Her first evening news job.",
+    "hl": [
+     "news"
+    ],
+    "place": "office",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1976,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "BALTIMORE"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "She was twenty-two, earning twenty-two thousand a year.",
+    "hl": [
+     "twenty-two"
+    ],
+    "place": "office",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "talk"
+     }
+    ],
+    "counters": [
+     {
+      "to": 22,
+      "from": 0,
+      "prefix": "AGE ",
+      "x": 600,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.2,
+      "size": 140,
+      "label": "FIRST NEWS JOB"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Less than eight months later, they moved her.",
+    "hl": [
+     "moved"
+    ],
+    "place": "office",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "stamp": {
+     "text": "APRIL 1, 1977",
+     "x": 660,
+     "y": 900,
+     "at": 0.9,
+     "rot": -8,
+     "size": 70
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "To morning cut-ins. Tiny local updates.",
+    "hl": [
+     "morning"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 700,
+      "act": "walk",
+      "from": 340,
+      "to": 700,
+      "move_at": 0.1,
+      "move_dur": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 820,
+      "y": 1100,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.4,
+      "speed": 30
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "But in 1978 they gave her a talk show.",
+    "hl": [
+     "talk",
+     "show"
+    ],
+    "punch": [
+     "talk"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "year": {
+     "to": 1978,
+     "from": 1977,
+     "x": 540,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.8,
+     "label": "PEOPLE ARE TALKING"
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "People Are Talking. Six years on that show.",
+    "hl": [
+     "six",
+     "years"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "cheer"
+     }
+    ],
+    "counters": [
+     {
+      "to": 6,
+      "from": 0,
+      "x": 560,
+      "y": 640,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 140,
+      "suffix": " YEARS"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "In January 1984 she left for Chicago.",
+    "hl": [
+     "chicago"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 760,
+      "act": "walk",
+      "from": 330,
+      "to": 760,
+      "move_at": 0.1,
+      "move_dur": 1.8
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       300,
+       960,
+       "BALTIMORE"
+      ],
+      [
+       820,
+       860,
+       "CHICAGO"
+      ]
+     ],
+     "at": 0.4
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "She put the phone down. Bad days count?",
+    "hl": [
+     "count"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "Sixteen months from her worst day to her own show.",
+    "hl": [
+     "sixteen",
+     "show"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 16,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.6,
+      "size": 150,
+      "accent": true,
+      "suffix": " MONTHS",
+      "label": "WORST DAY TO HER OWN SHOW"
+     }
+    ],
+    "slogan": [
+     "PEOPLE WHO LAST",
+     "*KEEP SHOWING UP.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}

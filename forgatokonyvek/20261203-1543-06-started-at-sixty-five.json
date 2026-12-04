@@ -1,6 +1,6 @@
 {
  "title": "Started at 65 - the Colonel's second life",
- "caption": "True story. Harland Sanders sold his first franchise at 62 and built his company at 65.",
+ "caption": "True story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65.",
  "hashtags": [
   "truestory",
   "colonelsanders",
@@ -34,9 +34,9 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "He started his famous company at sixty-five.",
+    "narration": "Most retire at 65. He started his company then.",
     "hl": [
-     "sixty-five"
+     "65"
     ],
     "hook": true,
     "shake": true,
@@ -70,12 +70,20 @@
       "from": 25,
       "roll": true
      }
-    ]
+    ],
+    "stamp": {
+     "text": "STARTED AT 65",
+     "x": 560,
+     "y": 900,
+     "at": 0.0,
+     "rot": -8,
+     "size": 80
+    }
    },
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "Grandpa winked. And you think I'm too old for things.",
+    "narration": "Grandpa winked. And you think I'm too old.",
     "hl": [
      "old"
     ],
@@ -109,10 +117,9 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "In 1930 he cooked for travellers at his service station in Corbin.",
+    "narration": "In 1930 he cooked at his Corbin service station.",
     "hl": [
-     "cooked",
-     "station"
+     "cooked"
     ],
     "place": "street",
     "figures": [
@@ -217,9 +224,9 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "In 1952 he sold his first franchise. Salt Lake City.",
+    "narration": "At sixty-two, his first franchise. Salt Lake City.",
     "hl": [
-     "first",
+     "sixty-two",
      "franchise"
     ],
     "figures": [
@@ -247,38 +254,23 @@
       ]
      ],
      "at": 0.4
-    }
-   },
-   {
-    "type": "legend",
-    "duration": 2.8,
-    "narration": "He was already sixty-two.",
-    "hl": [
-     "sixty-two"
-    ],
+    },
     "counters": [
      {
       "to": 62,
       "x": 540,
-      "y": 720,
+      "y": 560,
       "at": 0.2,
-      "dur": 1.2,
-      "size": 150,
+      "dur": 1.0,
+      "size": 120,
       "suffix": " YEARS OLD"
-     }
-    ],
-    "figures": [
-     {
-      "who": "hero",
-      "x": 800,
-      "act": "walk"
      }
     ]
    },
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "At sixty-five he formed Kentucky Fried Chicken.",
+    "narration": "But at sixty-five he formed Kentucky Fried Chicken.",
     "hl": [
      "sixty-five"
     ],
@@ -300,30 +292,6 @@
       "who": "hero",
       "x": 380,
       "act": "point"
-     }
-    ]
-   },
-   {
-    "type": "legend",
-    "duration": 3.0,
-    "narration": "Year after year, more restaurants opened.",
-    "hl": [
-     "more"
-    ],
-    "fx": [
-     {
-      "kind": "stack",
-      "x": 760,
-      "at": 0.4,
-      "n": 10,
-      "dur": 1.6
-     }
-    ],
-    "figures": [
-     {
-      "who": "hero",
-      "x": 400,
-      "act": "cheer"
      }
     ]
    },
@@ -365,8 +333,7 @@
     "duration": 3.0,
     "narration": "His biggest chapter started when most people stop.",
     "hl": [
-     "biggest",
-     "chapter"
+     "biggest"
     ],
     "figures": [
      {
@@ -391,7 +358,7 @@
    {
     "type": "legend",
     "duration": 3.2,
-    "narration": "The boy laughed and dropped the phone. Never too late?",
+    "narration": "The boy dropped the phone. Never too late?",
     "hl": [
      "never",
      "late"
@@ -413,7 +380,7 @@
    {
     "type": "legend",
     "duration": 4.6,
-    "narration": "Never. One hour a day, from sixty-five to seventy-five, is a second life.",
+    "narration": "Never. One hour a day for ten years is a second life.",
     "hl": [
      "hour",
      "second"

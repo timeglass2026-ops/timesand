@@ -1,6 +1,6 @@
 {
  "title": "Failed twice. Then a $1 million sale.",
- "caption": "True story. Milton Hershey's first two candy businesses went under. The third one changed everything.",
+ "caption": "True story. Milton Hershey's first two candy businesses went under. Wait for the third one.",
  "hashtags": [
   "truestory",
   "miltonhershey",
@@ -35,9 +35,9 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "His candy shops failed twice. Then he sold a company for one million dollars.",
+    "narration": "Two candy businesses failed. Then one million dollars.",
     "hl": [
-     "twice",
+     "two",
      "million"
     ],
     "hook": true,
@@ -84,8 +84,8 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
-    "narration": "Grandpa rocked slowly. This one tastes sweet at the end, kiddo.",
+    "duration": 2.9,
+    "narration": "Grandpa smiled. This one ends sweet, kiddo.",
     "hl": [
      "sweet"
     ],
@@ -118,11 +118,10 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
-    "narration": "He opened a candy shop in Philadelphia. Six years of work.",
+    "duration": 2.8,
+    "narration": "He opened a candy shop in Philadelphia.",
     "hl": [
-     "candy",
-     "six"
+     "candy"
     ],
     "place": "street",
     "figures": [
@@ -180,11 +179,10 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
-    "narration": "He tried New York. By 1886, that failed too.",
+    "duration": 2.9,
+    "narration": "New York next. By 1886, failed too.",
     "hl": [
-     "new",
-     "york"
+     "failed"
     ],
     "figures": [
      {
@@ -216,7 +214,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "In Denver he learned something: caramel with fresh milk.",
+    "narration": "In Denver he learned caramel with fresh milk.",
     "hl": [
      "fresh",
      "milk"
@@ -241,7 +239,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "Back home in Lancaster, he started again.",
+    "narration": "But back in Lancaster, he started again.",
     "hl": [
      "again"
     ],
@@ -272,8 +270,8 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
-    "narration": "The Lancaster Caramel Company grew and grew.",
+    "duration": 2.8,
+    "narration": "His caramel company grew and grew.",
     "hl": [
      "grew"
     ],
@@ -332,7 +330,7 @@
    {
     "type": "legend",
     "duration": 3.0,
-    "narration": "Then he built a chocolate factory. And a whole town around it.",
+    "narration": "Then he built a chocolate factory, and a town.",
     "hl": [
      "chocolate",
      "town"
@@ -366,41 +364,10 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
-    "narration": "Twenty-four years from the first shop to the big sale.",
-    "hl": [
-     "twenty-four"
-    ],
-    "counters": [
-     {
-      "to": 24,
-      "x": 540,
-      "y": 740,
-      "at": 0.3,
-      "dur": 1.6,
-      "size": 140,
-      "suffix": " YEARS"
-     }
-    ],
-    "fx": [
-     {
-      "kind": "clock",
-      "x": 820,
-      "y": 1150,
-      "r": 70,
-      "at": 0.2,
-      "dur": 2.6,
-      "speed": 40
-     }
-    ]
-   },
-   {
-    "type": "legend",
     "duration": 3.2,
-    "narration": "She switched the screen off. Two failures, and he kept going?",
+    "narration": "She put the phone down. He never quit?",
     "hl": [
-     "kept",
-     "going"
+     "quit"
     ],
     "place": "kitchen",
     "figures": [
@@ -419,9 +386,8 @@
    {
     "type": "legend",
     "duration": 4.6,
-    "narration": "He gave it years, not weeks. Patience is the secret ingredient.",
+    "narration": "Twenty-four years, kiddo. Patience is the secret ingredient.",
     "hl": [
-     "years",
      "patience"
     ],
     "place": "kitchen",

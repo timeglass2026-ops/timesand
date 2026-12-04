@@ -34,12 +34,14 @@
     "figures": [
      {
       "who": "grandpa_chair",
-      "x": 330
+      "x": 330,
+      "label": "GRANDPA"
      },
      {
       "who": "child",
       "x": 790,
-      "act": "phone"
+      "act": "phone",
+      "label": "RUBY, 12"
      }
     ],
     "things": [
@@ -206,6 +208,10 @@
       "text": "What are they?",
       "at": 2.1
      }
+    ],
+    "title": [
+     "But then...",
+     "*the big rocks.*"
     ]
    },
    {

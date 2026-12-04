@@ -1,6 +1,6 @@
 {
  "title": "A CEO quit his job. Because of a list.",
- "caption": "True story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead.",
+ "caption": "True story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead. Wait for what was on it.",
  "hashtags": [
   "truestory",
   "dadlife",
@@ -46,12 +46,14 @@
     "figures": [
      {
       "who": "grandpa_chair",
-      "x": 330
+      "x": 330,
+      "label": "GRANDPA"
      },
      {
       "who": "child",
       "x": 790,
-      "act": "phone"
+      "act": "phone",
+      "label": "LILY, 11"
      }
     ],
     "bubbles": [
@@ -267,8 +269,8 @@
      }
     ],
     "title": [
-     "Twenty-two of them.",
-     "*He wasn't there.*"
+     "But twenty-two times,",
+     "*he wasn't there.*"
     ],
     "title_y": 320,
     "title_at": 0.3,
@@ -417,7 +419,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 4.4,
     "place": "living",
     "warm": true,
     "warm_x": 540,

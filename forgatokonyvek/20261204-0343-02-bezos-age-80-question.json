@@ -1,0 +1,405 @@
+{
+ "title": "What if you asked your 80-year-old self?",
+ "caption": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.",
+ "hashtags": [
+  "truestory",
+  "jeffbezos",
+  "noregrets",
+  "bigdecision",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Jeff Bezos (born 1964)",
+ "sources": [
+  "https://www.cnbc.com/2017/11/17/what-amazons-jeff-bezos-did-at-30-to-avoid-living-with-regret.html",
+  "https://www.cnbc.com/2020/01/17/at-age-30-jeff-bezos-thought-this-would-be-his-biggest-regret-in-life.html",
+  "https://en.wikipedia.org/wiki/Jeff_Bezos"
+ ],
+ "facts": [
+  "1994, age 30, left a New York finance job (D. E. Shaw)",
+  "his own words: he projected himself to age 80 to minimize regrets; he would not regret trying, he would regret not trying",
+  "started the company in a garage near Seattle (Bellevue)",
+  "it went public in 1997"
+ ],
+ "script": {
+  "title": "What if you asked your 80-year-old self?",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "At 30 he quit a great job. Why?",
+    "hl": [
+     "quit"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "walk"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 780,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 30,
+      "from": 80,
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.0,
+      "size": 170,
+      "accent": true,
+      "prefix": "AGE ",
+      "roll": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Grandpa leaned in. Best question I know.",
+    "hl": [
+     "question"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Jeff Bezos.",
+    "hl": [
+     "bezos"
+    ],
+    "name": {
+     "text": "JEFF BEZOS",
+     "sub": "NEW YORK - 1994",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "A great finance job in New York.",
+    "hl": [
+     "great",
+     "job"
+    ],
+    "place": "office",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "year": {
+     "to": 1994,
+     "x": 540,
+     "y": 690,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "NEW YORK"
+    },
+    "fx": [
+     {
+      "kind": "rain",
+      "at": 0.8,
+      "n": 8
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Then came an idea: selling books online.",
+    "hl": [
+     "books",
+     "online"
+    ],
+    "place": "office",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "point"
+     }
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 760,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pop",
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 1.0
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Leaving felt risky. So he pictured himself at 80.",
+    "hl": [
+     "risky",
+     "80"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "idle"
+     }
+    ],
+    "counters": [
+     {
+      "to": 80,
+      "from": 30,
+      "x": 600,
+      "y": 640,
+      "at": 0.4,
+      "dur": 1.6,
+      "size": 150,
+      "prefix": "AGE ",
+      "roll": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 820,
+      "y": 1100,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.6,
+      "speed": 60
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Would he regret trying? No.",
+    "hl": [
+     "no"
+    ],
+    "punch": [
+     "no"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "idle"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "But he'd regret never trying.",
+    "hl": [
+     "never"
+    ],
+    "punch": [
+     "never"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "stamp": {
+     "text": "REGRET",
+     "x": 700,
+     "y": 900,
+     "at": 1.0,
+     "rot": -8,
+     "size": 80
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He quit. He started in a garage near Seattle.",
+    "hl": [
+     "garage"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 600,
+      "act": "walk",
+      "from": 330,
+      "to": 600,
+      "move_at": 0.1,
+      "move_dur": 1.6
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 820,
+      "y": 1380,
+      "s": 0.75,
+      "at": 0.3,
+      "anim": "rise"
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       300,
+       900,
+       "NEW YORK"
+      ],
+      [
+       820,
+       820,
+       "SEATTLE"
+      ]
+     ],
+     "at": 0.2
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "Three years later, the company went public.",
+    "hl": [
+     "three",
+     "public"
+    ],
+    "place": "bank",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "year": {
+     "to": 1997,
+     "from": 1994,
+     "x": 540,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1.2,
+     "label": "PUBLIC"
+    },
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 760,
+      "at": 0.4,
+      "n": 10,
+      "dur": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "The boy looked up. Me, at eighty?",
+    "hl": [
+     "eighty"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "At eighty you miss what you never tried. Start one now.",
+    "hl": [
+     "never",
+     "now"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 18250,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 130,
+      "accent": true,
+      "suffix": " HOURS",
+      "label": "1 HOUR A DAY, AGE 30 TO 80"
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ },
+ "note": "1 h x 365 x 50 years (30 -> 80) = 18,250 hours"
+}

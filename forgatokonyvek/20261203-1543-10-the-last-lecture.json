@@ -1,6 +1,6 @@
 {
  "title": "He had months to live. He gave a lecture.",
- "caption": "True story. Professor Randy Pausch's last lecture reached millions. Grandpa watched it, then closed the laptop.",
+ "caption": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.",
  "hashtags": [
   "truestory",
   "lastlecture",
@@ -47,12 +47,14 @@
     "figures": [
      {
       "who": "grandpa_chair",
-      "x": 330
+      "x": 330,
+      "label": "GRANDPA"
      },
      {
       "who": "child",
       "x": 790,
-      "act": "phone"
+      "act": "phone",
+      "label": "OWEN, 10"
      }
     ],
     "bubbles": [
@@ -252,7 +254,8 @@
      }
     ],
     "title": [
-     "I was watching *his lecture.*"
+     "But I was watching",
+     "*his lecture.*"
     ],
     "title_y": 320,
     "title_at": 0.2,

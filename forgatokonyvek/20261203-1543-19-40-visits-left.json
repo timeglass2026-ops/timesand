@@ -1,6 +1,6 @@
 {
- "title": "40 visits left with your parents?",
- "caption": "Home twice a year sounds like enough. Grandpa did the math, and then he booked a Sunday.",
+ "title": "40 visits left. Count again.",
+ "caption": "Home twice a year sounds like enough. Grandpa did the math. Wait for the second number.",
  "hashtags": [
   "parents",
   "familytime",
@@ -12,7 +12,7 @@
  "format": "pulse",
  "note": "Évi 2 látogatás x 20 év = 40. Havi 1 vasárnap x 12 x 20 év = 240 (6x több). 240 x 4 óra = 960 óra = 40 nap. (Példa: 65 éves szülők, 20 közös év.)",
  "script": {
-  "title": "40 visits left with your parents?",
+  "title": "40 visits left. Count again.",
   "format": "pulse",
   "music": "vault",
   "bpm": 106,
@@ -98,8 +98,11 @@
     "beats": 2,
     "seed": 19,
     "text": [
-     "SAME 20 YEARS.",
+     "BUT SAME 20 YEARS:",
      "*6 TIMES MORE.*"
+    ],
+    "punch": [
+     "BUT"
     ]
    },
    {

@@ -1,0 +1,253 @@
+{
+ "title": "Same 1 hour in bed. Two different stacks.",
+ "caption": "One scrolls, one reads, every night for 5 years. Which house would you live in?",
+ "hashtags": [
+  "bedtime",
+  "screentime",
+  "readmore",
+  "selfimprovement",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "format": "house",
+ "note": "1 h x 365 = 365 h a year (15 days); 5 years = 1,825 h. Books: assumption ~7 h per book -> about 1 a week = 52 a year, 260 in 5 years.",
+ "script": {
+  "title": "Same 1 hour in bed. Two different stacks.",
+  "format": "house",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "year": 1,
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.4,
+     "num": {
+      "to": 365,
+      "label": "HOURS SCROLLED"
+     }
+    },
+    "right": {
+     "act": "idle",
+     "light": 0.8,
+     "boxes": 0,
+     "num": {
+      "to": 0,
+      "label": "BOOKS FINISHED"
+     }
+    },
+    "say": "Same bed, same hour. Watch both lamps.",
+    "say_at": 0.3,
+    "hook": true,
+    "title": [
+     "SAME 1 HOUR IN BED.",
+     "*WHO'S AHEAD IN YEAR 5?*"
+    ],
+    "labels": [
+     "SCROLLS",
+     "READS"
+    ],
+    "year_label": "YEAR",
+    "child": "phone",
+    "lead": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 1,
+    "left": {
+     "act": "phone",
+     "fx": "hearts",
+     "fx_at": 0.5,
+     "num": {
+      "to": 365,
+      "label": "HOURS SCROLLED"
+     }
+    },
+    "right": {
+     "act": "work",
+     "boxes": 1,
+     "num": {
+      "to": 52,
+      "label": "BOOKS FINISHED"
+     }
+    },
+    "say": "Funny videos. Easy win... right?",
+    "say_at": 0.3,
+    "child": "phone",
+    "lead": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 2,
+    "left": {
+     "act": "phone",
+     "light": 0.3,
+     "num": {
+      "to": 730,
+      "label": "HOURS SCROLLED"
+     }
+    },
+    "right": {
+     "act": "point",
+     "boxes": 2,
+     "frames": 1,
+     "num": {
+      "to": 104,
+      "label": "BOOKS FINISHED"
+     }
+    },
+    "say": "Same pillow. One wakes up tired.",
+    "say_at": 0.3,
+    "child": "phone"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 3,
+    "left": {
+     "act": "slump",
+     "fx": "storm",
+     "fx_at": 0.4,
+     "num": {
+      "to": 1095,
+      "label": "HOURS SCROLLED"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "boxes": 3,
+     "frames": 2,
+     "fx": "payday",
+     "fx_at": 0.6,
+     "num": {
+      "to": 156,
+      "label": "BOOKS FINISHED"
+     }
+    },
+    "say": "Year 3. Look who got the promotion.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 4,
+    "left": {
+     "act": "phone",
+     "light": 0.25,
+     "kid": true,
+     "kid_act": "slump",
+     "num": {
+      "to": 1460,
+      "label": "HOURS SCROLLED"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "kid": true,
+     "kid_act": "jump",
+     "boxes": 4,
+     "frames": 3,
+     "num": {
+      "to": 208,
+      "label": "BOOKS FINISHED"
+     }
+    },
+    "say": "Kids copy what they see at bedtime.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 5,
+    "left": {
+     "act": "phone",
+     "num": {
+      "to": 1825,
+      "label": "HOURS SCROLLED"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "kid_act": "dance",
+     "boxes": 5,
+     "frames": 4,
+     "tree": 0.4,
+     "light": 1.0,
+     "num": {
+      "to": 260,
+      "label": "BOOKS FINISHED"
+     }
+    },
+    "say": "1,825 hours. Name one video he remembers.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "year": 5,
+    "left": {
+     "act": "walk",
+     "x": 0.5,
+     "walk_to": 0.75,
+     "tv": false,
+     "light": 0.6
+    },
+    "right": {
+     "act": "wave",
+     "kid_act": "wave"
+    },
+    "say": "Then... he left the phone in the kitchen.",
+    "say_at": 0.3,
+    "child": "down",
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 5.6,
+    "year": 5,
+    "left": {
+     "act": "work",
+     "x": 0.75,
+     "light": 0.9,
+     "kid_act": "jump",
+     "fx": "hearts",
+     "fx_at": 0.4
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer"
+    },
+    "say": "Tonight. One chapter. Starts now.",
+    "say_at": 1.6,
+    "child": "down",
+    "lead": "right",
+    "punch": [
+     "1 HOUR A NIGHT IS 15 DAYS A YEAR.",
+     "*SPEND IT ON SOMETHING THAT STAYS.*"
+    ],
+    "punch_at": 0.2,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 3.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "title": "His factory burned at 67. He called his family.",
+ "caption": "True story, December 1914. Watch what Thomas Edison told his son while it burned.",
+ "hashtags": [
+  "truestory",
+  "thomasedison",
+  "startover",
+  "resilience",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "legend",
+ "person": "Thomas Edison (1847-1931)",
+ "sources": [
+  "https://www.businessinsider.in/thomas-edisons-reaction-to-his-factory-burning-down-shows-why-he-was-so-successful/articleshow/34893119.cms",
+  "https://www.nps.gov/places/1914-fire-at-thomas-edison-s-laboratory.htm"
+ ],
+ "facts": [
+  "December 1914 fire at his West Orange, NJ plant",
+  "he was over 67 years old",
+  "damage $919,788 (Josephson), insurance covered about a third",
+  "to his son Charles (24): 'Go get your mother and all her friends. They'll never see a fire like this again.' (Charles, Reader's Digest 1961)",
+  "began rebuilding the next morning; part of the plant was running again after three weeks"
+ ],
+ "script": {
+  "title": "His factory burned at 67. He called his family.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "EVERY DAY COUNTS.",
+   "*START AGAIN TOMORROW.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "His factory burned down. He was 67.",
+    "hl": [
+     "burned",
+     "67"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 780,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 67,
+      "from": 20,
+      "prefix": "AGE ",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.2,
+      "size": 160,
+      "accent": true,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "BURNED DOWN",
+     "x": 600,
+     "y": 880,
+     "at": 0.0,
+     "rot": -8,
+     "size": 80
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "Grandpa nodded. This one's about starting over.",
+    "hl": [
+     "starting",
+     "over"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Thomas Edison.",
+    "hl": [
+     "edison"
+    ],
+    "name": {
+     "text": "THOMAS EDISON",
+     "sub": "1847 - 1931",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "December 1914. Flames swallowed his factory.",
+    "hl": [
+     "flames"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 760,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.1,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1914,
+     "x": 540,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "WEST ORANGE, NJ"
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1050,
+      "at": 0.6
+     },
+     {
+      "kind": "burst",
+      "x": 840,
+      "y": 980,
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Damage: almost a million dollars.",
+    "hl": [
+     "million"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "to": 919788,
+      "from": 0,
+      "prefix": "$",
+      "x": 580,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.4,
+      "size": 110
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Insurance covered only about a third.",
+    "hl": [
+     "third"
+    ],
+    "place": "bank",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "drain",
+      "x": 760,
+      "at": 0.4,
+      "n": 9,
+      "dur": 1.8
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "But he called his son Charles over.",
+    "hl": [
+     "son"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "wave"
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "run",
+      "label": "CHARLES, 24",
+      "from": 1000,
+      "to": 760,
+      "move_at": 0.2,
+      "move_dur": 1.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He said: go get your mother and her friends.",
+    "hl": [
+     "mother"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "point"
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "label": "CHARLES, 24"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "They'll never see a fire like this again.",
+    "hl": [
+     "never"
+    ],
+    "punch": [
+     "never"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "The next morning, he started rebuilding.",
+    "hl": [
+     "rebuilding"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 760,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.4,
+      "anim": "rise",
+      "accent": true
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Three weeks later, part of it was running again.",
+    "hl": [
+     "three",
+     "weeks"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "cheer"
+     }
+    ],
+    "counters": [
+     {
+      "to": 21,
+      "from": 0,
+      "x": 600,
+      "y": 660,
+      "at": 0.3,
+      "dur": 1.2,
+      "size": 130,
+      "suffix": " DAYS"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 780,
+      "at": 0.6,
+      "n": 8,
+      "dur": 1.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Ella dropped her phone. At sixty-seven?",
+    "hl": [
+     "sixty-seven"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "At any age, kiddo. Tomorrow is a fresh start.",
+    "hl": [
+     "tomorrow"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 21,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 150,
+      "accent": true,
+      "suffix": " DAYS",
+      "label": "FROM ASHES TO RUNNING AGAIN"
+     }
+    ],
+    "slogan": [
+     "EVERY DAY COUNTS.",
+     "*START AGAIN TOMORROW.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "title": "11 years old. 3 shares. Sold too soon.",
+ "caption": "True story. In 1942 an 11-year-old bought his first stock and sold it too early. Wait for the price it reached.",
+ "hashtags": [
+  "truestory",
+  "warrenbuffett",
+  "patience",
+  "firststock",
+  "grandpaknows"
+ ],
+ "topic": "money",
+ "format": "legend",
+ "person": "Warren Buffett (born 1930)",
+ "sources": [
+  "https://www.fool.com/investing/general/2013/09/07/1-crucial-investing-lesson-warren-buffett-learned.aspx",
+  "https://en.wikipedia.org/wiki/Warren_Buffett"
+ ],
+ "facts": [
+  "June 1942, age 11: 3 shares of Cities Service Preferred at $38 ($114)",
+  "the price fell to $27",
+  "he sold at $40",
+  "the stock later rose above $200 a share",
+  "his lesson: patience"
+ ],
+ "script": {
+  "title": "11 years old. 3 shares. Sold too soon.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "SMALL EVERY MONTH.",
+   "*TIME DOES THE REST.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "He sold at 40 dollars. It later passed 200.",
+    "hl": [
+     "sold",
+     "200"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 430,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "to": 200,
+      "from": 40,
+      "prefix": "$",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.6,
+      "size": 160,
+      "accent": true,
+      "roll": true,
+      "label": "ONE SHARE"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "Grandpa grinned. Even legends start impatient.",
+    "hl": [
+     "impatient"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Warren Buffett, age eleven.",
+    "hl": [
+     "buffett"
+    ],
+    "name": {
+     "text": "WARREN BUFFETT",
+     "sub": "AGE 11 - 1942",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "In 1942 he bought three shares. 38 dollars each.",
+    "hl": [
+     "three",
+     "shares"
+    ],
+    "place": "bank",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "point"
+     }
+    ],
+    "year": {
+     "to": 1942,
+     "x": 540,
+     "y": 560,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "FIRST STOCK"
+    },
+    "counters": [
+     {
+      "to": 114,
+      "from": 0,
+      "prefix": "$",
+      "x": 620,
+      "y": 760,
+      "at": 0.4,
+      "dur": 1.2,
+      "size": 110,
+      "label": "3 x $38"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "fly",
+      "x": 760,
+      "at": 0.6,
+      "n": 6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Then the price fell to 27.",
+    "hl": [
+     "fell"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "to": 27,
+      "from": 38,
+      "prefix": "$",
+      "x": 620,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.2,
+      "size": 140
+     }
+    ],
+    "fx": [
+     {
+      "kind": "drain",
+      "x": 780,
+      "at": 0.4,
+      "n": 8,
+      "dur": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "When it climbed back to 40, he sold.",
+    "hl": [
+     "sold"
+    ],
+    "place": "bank",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "cheer"
+     }
+    ],
+    "counters": [
+     {
+      "to": 40,
+      "from": 27,
+      "prefix": "$",
+      "x": 620,
+      "y": 700,
+      "at": 0.2,
+      "dur": 1.2,
+      "size": 140
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "A small win. Then the stock kept climbing.",
+    "hl": [
+     "climbing"
+    ],
+    "punch": [
+     "climbing"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 760,
+      "at": 0.4,
+      "n": 12,
+      "dur": 2.0
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "To over 200 dollars a share.",
+    "hl": [
+     "200"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "to": 200,
+      "from": 40,
+      "prefix": "$",
+      "x": 620,
+      "y": 660,
+      "at": 0.1,
+      "dur": 1.2,
+      "size": 150,
+      "accent": true
+     }
+    ],
+    "stamp": {
+     "text": "SOLD TOO SOON",
+     "x": 620,
+     "y": 900,
+     "at": 1.2,
+     "rot": -8,
+     "size": 70
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "His lesson for life: be patient.",
+    "hl": [
+     "patient"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 700,
+      "act": "walk",
+      "from": 340,
+      "to": 700,
+      "move_at": 0.1,
+      "move_dur": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 840,
+      "y": 1100,
+      "r": 70,
+      "at": 0.2,
+      "dur": 2.4,
+      "speed": 40
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Mia lowered her phone. Patience pays?",
+    "hl": [
+     "patience"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "Often, kiddo. Time does the heavy lifting.",
+    "hl": [
+     "time"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 262481,
+      "from": 0,
+      "prefix": "$",
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 2.0,
+      "size": 120,
+      "accent": true,
+      "label": "$100 A MONTH, 40 YEARS"
+     }
+    ],
+    "slogan": [
+     "SMALL EVERY MONTH.",
+     "*TIME DOES THE REST.*"
+    ],
+    "slogan_at": 2.8,
+    "note": "EXAMPLE: $100 A MONTH, 7% A YEAR, 40 YEARS. NOT PROMISED. NOT ADVICE."
+   }
+  ]
+ },
+ "note": "100 x ((1+0.07/12)^480 - 1) / (0.07/12) = $262,481 (put in: $48,000)"
+}

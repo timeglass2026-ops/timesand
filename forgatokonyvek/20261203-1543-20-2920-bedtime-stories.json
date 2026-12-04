@@ -1,6 +1,6 @@
 {
  "title": "2,920 bedtime stories. Then never again.",
- "caption": "From age 2 to 10, about one story a night. That's the whole window. Grandpa wishes he had counted sooner.",
+ "caption": "From age 2 to 10, about one story a night. Count how many the phone takes.",
  "hashtags": [
   "bedtimestories",
   "parenting",
@@ -94,8 +94,11 @@
     "beats": 2,
     "seed": 20,
     "text": [
-     "HOW MANY",
+     "BUT HOW MANY",
      "*DID THE PHONE TAKE?*"
+    ],
+    "punch": [
+     "BUT"
     ]
    },
    {

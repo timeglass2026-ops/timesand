@@ -1,0 +1,247 @@
+{
+ "title": "20 minutes after dinner = 121 hours a year",
+ "caption": "Same couple, two houses, one evening habit for 10 years. Which house would you live in?",
+ "hashtags": [
+  "marriage",
+  "couplegoals",
+  "eveningwalk",
+  "relationships",
+  "grandpaknows"
+ ],
+ "topic": "partner",
+ "format": "house",
+ "note": "20 min x 365 = 7,300 min = 121.7 h a year. A 20 min walk at 3 mph = 1 mile -> 365 miles a year, 3,650 in 10 years. One show a night = 365 a year.",
+ "script": {
+  "title": "20 minutes after dinner = 121 hours a year",
+  "format": "house",
+  "slogan_fixed": true,
+  "slogan": [
+   "MAKE TIME",
+   "*BEFORE TIME MAKES YOU.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "year": 1,
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.5,
+     "num": {
+      "to": 365,
+      "label": "SHOWS WATCHED APART"
+     }
+    },
+    "right": {
+     "act": "walk",
+     "light": 0.8,
+     "num": {
+      "to": 0,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "Two couples. Same 20 minutes after dinner.",
+    "say_at": 0.3,
+    "hook": true,
+    "title": [
+     "SAME COUPLE. 20 MINUTES.",
+     "*WHO'S CLOSER IN YEAR 10?*"
+    ],
+    "labels": [
+     "SCREENS",
+     "WALKS"
+    ],
+    "year_label": "YEAR",
+    "child": "phone",
+    "lead": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 1,
+    "left": {
+     "act": "phone",
+     "fx": "hearts",
+     "fx_at": 0.5
+    },
+    "right": {
+     "act": "walk",
+     "walk_to": 0.7,
+     "num": {
+      "to": 365,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "Couch and a show. Cozy... right?",
+    "say_at": 0.3,
+    "child": "phone",
+    "lead": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 2,
+    "left": {
+     "act": "phone",
+     "light": 0.35,
+     "num": {
+      "to": 730,
+      "label": "SHOWS WATCHED APART"
+     }
+    },
+    "right": {
+     "act": "point",
+     "frames": 1,
+     "num": {
+      "to": 730,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "One couple talks. One just scrolls.",
+    "say_at": 0.3,
+    "child": "phone"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 3,
+    "left": {
+     "act": "slump",
+     "fx": "storm",
+     "fx_at": 0.4,
+     "num": {
+      "to": 1095,
+      "label": "SHOWS WATCHED APART"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "frames": 2,
+     "fx": "hearts",
+     "fx_at": 0.5,
+     "num": {
+      "to": 1095,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "A hard year. Who talked it through?",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 5,
+    "left": {
+     "act": "phone",
+     "light": 0.25,
+     "num": {
+      "to": 1825,
+      "label": "SHOWS WATCHED APART"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "frames": 3,
+     "tree": 0.3,
+     "num": {
+      "to": 1825,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "They walked to the coast and back. Twice.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 8,
+    "left": {
+     "act": "idle",
+     "light": 0.2,
+     "num": {
+      "to": 2920,
+      "label": "SHOWS WATCHED APART"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "frames": 5,
+     "tree": 0.6,
+     "light": 1.0,
+     "num": {
+      "to": 2920,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "Same sofa. They forgot how to talk.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "year": 10,
+    "left": {
+     "act": "walk",
+     "x": 0.5,
+     "walk_to": 0.78,
+     "tv": false,
+     "light": 0.6,
+     "num": {
+      "to": 3650,
+      "label": "SHOWS WATCHED APART"
+     }
+    },
+    "right": {
+     "act": "walk",
+     "frames": 6,
+     "num": {
+      "to": 3650,
+      "label": "MILES WALKED TOGETHER"
+     }
+    },
+    "say": "Then... he picked up two coats.",
+    "say_at": 0.3,
+    "child": "down",
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 5.6,
+    "year": 10,
+    "left": {
+     "act": "dance",
+     "x": 0.78,
+     "light": 0.9,
+     "fx": "hearts",
+     "fx_at": 0.4
+    },
+    "right": {
+     "act": "cheer"
+    },
+    "say": "Grandma and I still walk. Every night.",
+    "say_at": 1.6,
+    "child": "down",
+    "lead": "right",
+    "punch": [
+     "20 MINUTES A DAY IS 121 HOURS A YEAR.",
+     "*SPEND THEM SIDE BY SIDE.*"
+    ],
+    "punch_at": 0.2,
+    "slogan": [
+     "MAKE TIME",
+     "*BEFORE TIME MAKES YOU.*"
+    ],
+    "slogan_at": 3.2
+   }
+  ]
+ }
+}
