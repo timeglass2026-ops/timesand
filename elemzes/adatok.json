@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 16:54 UTC",
+ "updated": "2026-12-04 23:32 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -307,6 +307,26 @@
    "manual": {},
    "platforms": {},
    "stayer_s": null
+  },
+  {
+   "key": "2026-12-02-12",
+   "title": "Same evenings. 3 hours. Two different dads.",
+   "kind": "compare",
+   "topic": "parents_grandparents",
+   "title_shape": "two_beat",
+   "duration": 41.4,
+   "posted_at": "2026-12-04T12:51:48",
+   "youtube_id": "Q7xTlc5ak3M",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
   }
  ],
  "by_kind": {
@@ -316,9 +336,9 @@
    "score": 0.158
   },
   "compare": {
-   "n": 5,
+   "n": 6,
    "views": 1545,
-   "score": 0.083
+   "score": 0.069
   },
   "legend": {
    "n": 1,
@@ -328,7 +348,7 @@
  },
  "by_topic": {
   "parents_grandparents": {
-   "n": 1,
+   "n": 2,
    "views": 0,
    "score": 0.0
   },
@@ -355,7 +375,7 @@
    "score": 0.118
   },
   "30-45 s": {
-   "n": 2,
+   "n": 3,
    "views": 0,
    "score": 0.0
   },
@@ -377,13 +397,13 @@
    "score": 0.137
   },
   "two_beat": {
-   "n": 6,
+   "n": 7,
    "views": 1546,
-   "score": 0.102
+   "score": 0.088
   }
  },
  "rules": {
-  "updated": "2026-12-04 16:54 UTC",
+  "updated": "2026-12-04 23:32 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
