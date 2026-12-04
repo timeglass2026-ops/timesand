@@ -1,6 +1,6 @@
 {
  "stock": 19,
- "checked": "2026-12-04T06:35:14",
+ "checked": "2026-12-04T12:51:51",
  "platforms": [
   "youtube"
  ],
@@ -827,7 +827,7 @@
   },
   {
    "key": "2026-12-02-12",
-   "status": "approved",
+   "status": "posted",
    "title": "Same evenings. 3 hours. Two different dads.",
    "caption": "Same job, same kid, same 3 free hours a night. Watch who stops knocking in year 3... Which dad would you be?",
    "hashtags": [
@@ -841,10 +841,15 @@
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-12-v1.mp4",
    "video_sha": "19297f6c13dd5dd0ad914fb7f700cc917796f550",
    "when": "2026-12-04T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/Q7xTlc5ak3M"
+   },
+   "errors": {},
    "last_feedback": null,
    "note": "HOUSE minta (idő téma): 3 óra/este x 365 = 1095 óra = 45 nap/év; 6 év = 270 nap a képernyőn. A másik apa 365 estét tölt a gyerekkel évente (6 év = 2190). Fordulat: a végén ő is leteszi a telefont.",
    "created": "2026-12-02T15:10:00",
-   "updated": "2026-12-02T16:27:36",
+   "updated": "2026-12-04T12:51:51",
+   "posted_at": "2026-12-04T12:51:48",
    "duration": 41.4
   },
   {
