@@ -373,12 +373,17 @@
  ],
  "key": "2026-12-02-11",
  "version": 1,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-02T15:10:00",
  "note": "HOUSE minta (@moneyinmono elemzés alapján, saját rajz és zene): két metszetes ház, évszámláló, a különbség szemmel látható. Számolás: $1,000-os telefon; aki 4 évig tartja, a kihagyott években (2,3,4,6,7,8,10) $1,000-t tesz félre évi 7%-on: 10. év végén $9,505 (befizetve $7,000). Példa, nem ígéret.",
  "last_feedback": null,
  "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/c0988b0f81406b0acd3d52ca2d17b0700b1d1d3d/minta-videok/2026-12-02-11-v1.mp4",
  "video_sha": "82f043c0023d3f0912a31ba1e5ca180fec8c52cb",
- "updated": "2026-12-02T16:27:36",
- "when": "2026-12-03T19:30:00"
+ "updated": "2026-12-03T20:18:46",
+ "when": "2026-12-03T19:30:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/_fSq52ks1YA"
+ },
+ "errors": {},
+ "posted_at": "2026-12-03T20:18:44"
 }
