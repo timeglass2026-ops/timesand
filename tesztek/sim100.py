@@ -325,8 +325,8 @@ def run(p: Persona):
     # let pending publications finish: 2 more days of background runs, failures off
     W.fail = {}
     for _ in range(2 * 144):
-        wf("feldolgoz"); after_feldolgoz()
         W.clock += tick
+        wf("feldolgoz"); after_feldolgoz()   # the final check must follow a run, not a clock step (else a slot due in the last 10 min looks 'never posted')
     check(p, W, items(), approved_by_user, rejected, problems, issued, final=True)
     return problems, crashes
 
