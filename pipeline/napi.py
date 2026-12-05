@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration", "platform_text")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text")
 
 
 def write_status():

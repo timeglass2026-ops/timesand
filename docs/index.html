@@ -77,6 +77,8 @@ main{padding:8px 0 40px}
 .vid .player .poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:22px 18px;color:#fff;text-align:left;pointer-events:none;
   background:radial-gradient(120% 70% at 50% 100%,rgba(240,162,63,.55),transparent 60%),linear-gradient(180deg,#1b1233 0%,#3a2352 55%,#7a3b3b 100%)}
 .vid .player .poster::before{content:"⌛";position:absolute;top:18px;left:18px;font-size:20px;opacity:.85}
+.vid .player .poster.has-fmt::before{content:none}
+.vid .player .poster i{position:absolute;top:16px;left:16px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .vid .player .poster b{font-size:19px;line-height:1.25;letter-spacing:-.01em;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .vid .player .poster span{font-size:12.5px;opacity:.82;font-variant-numeric:tabular-nums}
 .vid .player .play[disabled]{font-size:13px;width:auto;height:auto;padding:10px 16px;border-radius:20px}
@@ -165,6 +167,7 @@ let REPO = normRepo(store.get("hs_repo") || guessRepo());
 let TOKEN = store.get("hs_token") || "";
 let BRANCH = "main";
 const GH = "https://api.github.com";
+const FORMATS = {mono:"MONO", legend:"LEGENDA", drama:"DRÁMA", house:"HÁZ", pulse:"PULSE"};
 async function gh(path, opt={}){
   if (!navigator.onLine) { const e = new Error("nincs internetkapcsolat"); e.status = 0; throw e }
   const r = await fetch(GH + path, {...opt, headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opt.body?{"Content-Type":"application/json"}:{}) }, cache:"no-store"});
@@ -310,15 +313,16 @@ function videoCard(x){
   if (["posted","approved"].includes(x.status)) extra += `
     <div class="row">${x.video_sha ? `<button class="ghost small" data-act="save" data-key="${x.key}">⬇ Videó mentése (TikTokhoz)</button>${x.video_url ? ` <a class="small" href="${esc(safeUrl(x.video_url))}" target="_blank" rel="noopener" style="align-self:center;font-size:13px;opacity:.75">közvetlen link</a>` : ""}` : `<a href="${esc(safeUrl(x.video_url))}" download target="_blank" rel="noopener"><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>`}
     <button class="ghost small" data-act="copy" data-key="${x.key}">📋 Szöveg másolása</button></div>`;
+  const fmt = FORMATS[x.format] || "";
   const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">⚠️ ${esc(p)} (${e.tries}. próbálkozás): ${esc(e.last)}</div>`).join("");
   const note = x.note ? `<div class="note">ℹ️ ${esc(x.note)}</div>` : "";
   const last = x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : "";
   return `<article class="card"><div class="vid">
       <div class="player">${x.video_sha
-        ? `<video data-sha="${esc(x.video_sha)}" ${BLOBS[x.video_sha] ? `src="${BLOBS[x.video_sha]}"` : ""} controls playsinline preload="none"></video>${BLOBS[x.video_sha] ? "" : `<div class="poster" aria-hidden="true"><b>${esc(x.title)}</b><span>${x.duration?`${x.duration} mp · `:""}v${x.version||1}</span></div><button class="play" data-act="play" data-key="${x.key}" aria-label="Lejátszás">▶</button>`}`
+        ? `<video data-sha="${esc(x.video_sha)}" ${BLOBS[x.video_sha] ? `src="${BLOBS[x.video_sha]}"` : ""} controls playsinline preload="none"></video>${BLOBS[x.video_sha] ? "" : `<div class="poster${fmt?" has-fmt":""}" aria-hidden="true">${fmt?`<i>⌛ ${fmt}</i>`:""}<b>${esc(x.title)}</b><span>${x.duration?`${x.duration} mp · `:""}v${x.version||1}</span></div><button class="play" data-act="play" data-key="${x.key}" aria-label="Lejátszás">▶</button>`}`
         : `<video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video>`}</div>${!x.video_sha && /releases\/download/.test(x.video_url||"") ? `<p class="tags" style="margin:8px 14px 0">📱 A telefonon lejátszható változat még készül (a következő háttérfutásnál, kb. 1 órán belül). Addig gépen nézhető.</p>` : ""}
       <div class="body">
-        <div class="meta"><span class="badge ${badge[1]}">${badge[0]}</span> · v${x.version||1} · ${esc(x.key)}${x.duration?` · ${x.duration} mp`:""}</div>
+        <div class="meta"><span class="badge ${badge[1]}">${badge[0]}</span>${fmt?` · <span title="Formátum">${fmt}</span>`:""} · v${x.version||1} · ${esc(x.key)}${x.duration?` · ${x.duration} mp`:""}</div>
         <p class="title">${esc(x.title)}</p>
         <div class="cap">${esc(x.caption)}</div><div class="tags">${esc(tags)}</div>
         ${last}${note}${errs}${extra}
