@@ -1,0 +1,494 @@
+{
+ "title": "Ben Franklin's strangest gift: 200 years to wait",
+ "caption": "True story. He left about $4,000 and one rule: wait. Stay for what it became.",
+ "hashtags": [
+  "truestory",
+  "benjaminfranklin",
+  "patience",
+  "compoundinterest",
+  "grandpaknows"
+ ],
+ "topic": "money",
+ "format": "legend",
+ "person": "Benjamin Franklin (1706-1790)",
+ "sources": [
+  "https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/",
+  "https://www.mentalfloss.com/history/government-politics/200-year-old-gift-from-benjamin-franklin-to-boston-and-philadelphia"
+ ],
+ "facts": [
+  "codicil to his will added less than a year before his death (17 April 1790)",
+  "left 1,000 pounds sterling (about $4,000) each to Boston and Philadelphia",
+  "lent at 5% to young married tradesmen who had served an apprenticeship",
+  "after 100 years most was spent on public works, the rest kept another 100 years",
+  "Boston: about $391,000 after the first 100 years; helped fund the Franklin Union trade school (opened 1908)",
+  "by about 1990 Boston's fund was about $4.5-5 million (we say 4.5)"
+ ],
+ "script": {
+  "title": "Ben Franklin's strangest gift: 200 years to wait",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "SMALL. EARLY. PATIENT.",
+   "*TIME DOES THE REST.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "narration": "His gift had to wait 200 years.",
+    "hl": [
+     "200",
+     "years"
+    ],
+    "hook": true,
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "point"
+     }
+    ],
+    "things": [
+     {
+      "prop": "safe",
+      "x": 780,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 200,
+      "from": 1,
+      "suffix": " YEARS",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.3,
+      "size": 150,
+      "accent": true,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "DON'T TOUCH",
+     "x": 600,
+     "y": 900,
+     "at": 0.0,
+     "rot": -8,
+     "size": 80
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "Grandpa chuckled. Kai, this one's about waiting.",
+    "hl": [
+     "waiting"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Benjamin Franklin.",
+    "hl": [
+     "franklin"
+    ],
+    "name": {
+     "text": "BENJAMIN FRANKLIN",
+     "sub": "1706 - 1790",
+     "y": 860,
+     "at": 0.15
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "1789: one new page in his will.",
+    "hl": [
+     "will"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 760,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.2,
+      "anim": "draw"
+     },
+     {
+      "prop": "pen",
+      "x": 880,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.6,
+      "anim": "pop"
+     }
+    ],
+    "year": {
+     "to": 1789,
+     "x": 540,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.1,
+     "label": "PHILADELPHIA"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.9,
+    "narration": "A thousand pounds for Boston.",
+    "hl": [
+     "thousand"
+    ],
+    "place": "bank",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     }
+    ],
+    "counters": [
+     {
+      "to": 4000,
+      "from": 0,
+      "prefix": "$",
+      "x": 600,
+      "y": 680,
+      "at": 0.2,
+      "dur": 1.2,
+      "size": 130
+     }
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 780,
+      "at": 0.5,
+      "n": 6,
+      "dur": 1.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Lend it to young workers. Five percent.",
+    "hl": [
+     "lend",
+     "five"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "point"
+     },
+     {
+      "who": "pawn",
+      "x": 780,
+      "act": "work",
+      "label": "YOUNG SMITH",
+      "from": 1000,
+      "to": 780,
+      "move_at": 0.1,
+      "move_dur": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "kind": "fly",
+      "icon": "coin",
+      "from": [
+       420,
+       1000
+      ],
+      "to": [
+       760,
+       1000
+      ],
+      "n": 5,
+      "gap": 0.18,
+      "dur": 0.8,
+      "arc": 160,
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Wait one hundred years. Then another.",
+    "hl": [
+     "hundred"
+    ],
+    "punch": [
+     "wait"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1790,
+     "to": 1990
+    },
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 760,
+      "y": 980,
+      "r": 120,
+      "dur": 2.6,
+      "speed": 3,
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "He died months later. Never saw it.",
+    "hl": [
+     "never"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "slump"
+     }
+    ],
+    "stamp": {
+     "text": "NEVER SAW IT",
+     "x": 560,
+     "y": 820,
+     "at": 1.2,
+     "rot": -6,
+     "size": 76
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "A century later: $391,000.",
+    "hl": [
+     "century"
+    ],
+    "place": "street",
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 400,
+      "act": "cheer",
+      "label": "BOSTON"
+     }
+    ],
+    "counters": [
+     {
+      "to": 391000,
+      "from": 4000,
+      "prefix": "$",
+      "x": 600,
+      "y": 680,
+      "at": 0.2,
+      "dur": 1.5,
+      "size": 110
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rain",
+      "icon": "coin",
+      "n": 10,
+      "dur": 1.6,
+      "x0": 500,
+      "x1": 960,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Most built a school. The rest waited.",
+    "hl": [
+     "school",
+     "waited"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 380,
+      "act": "walk",
+      "from": 200,
+      "to": 380,
+      "move_at": 0,
+      "move_dur": 1.0,
+      "label": "STUDENT"
+     }
+    ],
+    "things": [
+     {
+      "prop": "library",
+      "x": 760,
+      "y": 1380,
+      "s": 0.85,
+      "at": 0.2,
+      "anim": "rise",
+      "label": "TRADE SCHOOL"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 760,
+      "y": 1000,
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "By 1990, almost five million dollars.",
+    "hl": [
+     "million"
+    ],
+    "punch": [
+     "million"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "cheer"
+     }
+    ],
+    "year": {
+     "to": 1990,
+     "from": 1890,
+     "x": 540,
+     "y": 560,
+     "at": 0.0,
+     "dur": 0.8
+    },
+    "counters": [
+     {
+      "to": 4500000,
+      "from": 391000,
+      "prefix": "$",
+      "x": 560,
+      "y": 820,
+      "at": 0.6,
+      "dur": 1.6,
+      "size": 110,
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 800,
+      "at": 0.6,
+      "n": 12,
+      "dur": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Kai dropped the phone. From four thousand?",
+    "hl": [
+     "four",
+     "thousand"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "narration": "Small, kiddo. But early. Time does the rest.",
+    "hl": [
+     "early",
+     "time"
+    ],
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 200,
+      "from": 0,
+      "suffix": " YEARS",
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 150,
+      "accent": true,
+      "label": "$4,000 BECAME $4.5 MILLION"
+     }
+    ],
+    "note": "TRUE STORY. HISTORY, NOT ADVICE.",
+    "slogan": [
+     "SMALL. EARLY. PATIENT.",
+     "*TIME DOES THE REST.*"
+    ],
+    "slogan_at": 2.8
+   }
+  ]
+ }
+}
