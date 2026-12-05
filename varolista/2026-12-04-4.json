@@ -445,6 +445,169 @@
     ],
     "slogan_at": 2.2
    }
+  ],
+  "host_line": [
+   "THE CALENDAR NEVER LIES,",
+   "*KIDDO.*"
   ]
- }
+ },
+ "duration": 41.9,
+ "timeline": [
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.4,
+   "end": 6.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.2,
+   "end": 9.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.6,
+   "end": 12.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 12.6,
+   "end": 16.0
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.0,
+   "end": 19.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.6,
+   "end": 22.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 22.6,
+   "end": 26.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 26.2,
+   "end": 30.0
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.5,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 30.0,
+   "end": 34.5
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 34.5,
+   "end": 37.5
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 37.5,
+   "end": 41.9
+  }
+ ],
+ "key": "2026-12-04-4",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-05T00:01:13",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-4-v1.mp4",
+ "video_sha": "69f32e325f7bd7a99593a1efc79a692bf567f8ee",
+ "platform_text": {
+  "youtube": "A CEO quit his job. Because of a list.\n\nTrue story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead. Wait for what was on it.\n\n#worklifebalance #parenting #grandpaknows #truestory #dadlife",
+  "tiktok": "A CEO quit his job. Because of a list. Who taught you this?\n\n#truestory #dadlife #worklifebalance #parenting",
+  "facebook": "A CEO quit his job. Because of a list.\n\nTrue story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead. Wait for what was on it.\n\nWho taught you this?\n\n#truestory #dadlife #worklifebalance"
+ },
+ "updated": "2026-12-05T00:01:21"
 }

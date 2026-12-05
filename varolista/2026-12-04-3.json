@@ -167,6 +167,169 @@
      "*SAY YES TODAY.*"
     ]
    }
+  ],
+  "host_line": [
+   "ASK ME HOW I KNOW.",
+   "*I MISSED SOME.*"
   ]
- }
+ },
+ "duration": 17.5,
+ "timeline": [
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.7,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 1.7
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 1.7,
+   "end": 2.83
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.7,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 2.83,
+   "end": 4.53
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 4.53,
+   "end": 5.66
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 5.66,
+   "end": 6.79
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 6.79,
+   "end": 7.92
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 7.92,
+   "end": 9.05
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 9.05,
+   "end": 10.18
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.13,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 10.18,
+   "end": 11.31
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.7,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 11.31,
+   "end": 13.01
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 2.26,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 13.01,
+   "end": 15.27
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 2.26,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 15.27,
+   "end": 17.53
+  }
+ ],
+ "key": "2026-12-04-3",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-04T23:59:57",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-3-v1.mp4",
+ "video_sha": "25b9fa6a4f68624f9fbb0c9df32f697a0838dcd8",
+ "platform_text": {
+  "youtube": "Home twice a year sounds like enough. Grandpa did the math. Wait for the second number.\n\n#parents #familytime #callyourmom #timeflies #grandpaknows",
+  "tiktok": "40 visits left. Count again. When did you last do this?\n\n#parents #familytime #callyourmom #timeflies",
+  "facebook": "40 visits left. Count again.\n\nHome twice a year sounds like enough. Grandpa did the math. Wait for the second number.\n\nWhen did you last do this?\n\n#parents #familytime #callyourmom"
+ },
+ "updated": "2026-12-05T00:00:06"
 }
