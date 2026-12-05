@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 23:32 UTC",
+ "updated": "2026-12-05 06:04 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -269,6 +269,26 @@
    }
   },
   {
+   "key": "2026-12-01-5",
+   "title": "What if your kid says \"later\" back?",
+   "kind": "drama",
+   "topic": "kids",
+   "title_shape": "what_if",
+   "duration": 43.5,
+   "posted_at": "2026-12-04T19:34:34",
+   "youtube_id": "13EZqpeVDQk",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
+  },
+  {
    "key": "2026-12-01-6",
    "title": "A janitor left $8 million. Nobody knew.",
    "kind": "legend",
@@ -340,6 +360,11 @@
    "views": 1545,
    "score": 0.069
   },
+  "drama": {
+   "n": 1,
+   "views": 0,
+   "score": 0.0
+  },
   "legend": {
    "n": 1,
    "views": 0,
@@ -353,9 +378,9 @@
    "score": 0.0
   },
   "kids": {
-   "n": 3,
+   "n": 4,
    "views": 1098,
-   "score": 0.091
+   "score": 0.068
   },
   "money": {
    "n": 4,
@@ -375,7 +400,7 @@
    "score": 0.118
   },
   "30-45 s": {
-   "n": 3,
+   "n": 4,
    "views": 0,
    "score": 0.0
   },
@@ -400,10 +425,15 @@
    "n": 7,
    "views": 1546,
    "score": 0.088
+  },
+  "what_if": {
+   "n": 1,
+   "views": 0,
+   "score": 0.0
   }
  },
  "rules": {
-  "updated": "2026-12-04 23:32 UTC",
+  "updated": "2026-12-05 06:04 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
