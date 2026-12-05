@@ -1,6 +1,6 @@
 {
  "stock": 17,
- "checked": "2026-12-05T06:21:16",
+ "checked": "2026-12-05T12:39:10",
  "platforms": [
   "youtube"
  ],
@@ -420,7 +420,7 @@
   },
   {
    "key": "2026-11-30-12",
-   "status": "approved",
+   "status": "posted",
    "title": "One hour of overtime. Every day.",
    "caption": "One extra hour at the office, every day. It feels small. Over a year it is 250 hours away from home.",
    "hashtags": [
@@ -434,9 +434,14 @@
    "video_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/videofajlok/2026-11-30-12-v2.mp4",
    "video_sha": "73dafa549eb56653e363161f357835ffee29ea15",
    "when": "2026-12-05T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/8sVQd4au1R4"
+   },
+   "errors": {},
    "note": "Új: helyszínek, mozgás, hangeffektek (a tulaj kérésére cserélve, jóváhagyás megmarad).",
    "created": "2026-11-30T15:46:40",
-   "updated": "2026-12-02T17:26:08",
+   "updated": "2026-12-05T12:39:10",
+   "posted_at": "2026-12-05T12:39:08",
    "duration": 24.8
   },
   {
