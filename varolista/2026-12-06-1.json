@@ -81,7 +81,7 @@
      "to": 2920,
      "prefix": "",
      "suffix": " NIGHTS",
-     "dur": 1.0
+     "dur": 1
     },
     "text": [
      "*THAT'S ALL*"
@@ -123,7 +123,7 @@
      "from": 0,
      "to": 730,
      "suffix": " HOURS",
-     "dur": 1.0,
+     "dur": 1,
      "y": 600,
      "size": 110
     }
@@ -180,7 +180,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 1.76
   },
   {
@@ -318,7 +318,7 @@
  ],
  "key": "2026-12-06-1",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-06T00:01:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-1-v1.mp4",
  "video_sha": "fe42f9cb598f658460852f360d32648ac364749d",
@@ -327,5 +327,5 @@
   "tiktok": "2,920 bedtime stories. Then never again. What would you do with that hour?\n\n#bedtimestories #parenting #readtoyourkids #screentime",
   "facebook": "2,920 bedtime stories. Then never again.\n\nFrom age 2 to 10, about one story a night. Count how many the phone takes.\n\nWhat would you do with that hour?\n\n#bedtimestories #parenting #readtoyourkids"
  },
- "updated": "2026-12-06T00:01:18"
+ "updated": "2026-12-06T07:51:24"
 }
