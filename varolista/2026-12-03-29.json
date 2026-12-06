@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-29",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
  "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
@@ -39,7 +39,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Two car companies. Two failures. Then he tried a third.",
     "hl": [
      "two",
@@ -60,7 +60,7 @@
       "x": 760,
       "y": 1380,
       "s": 0.7,
-      "at": 0.0,
+      "at": 0,
       "anim": "slide"
      }
     ],
@@ -68,7 +68,7 @@
      "text": "FAILED x2",
      "x": 580,
      "y": 760,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 90
     }
@@ -126,7 +126,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "His first car company made costly cars. It closed.",
     "hl": [
      "closed"
@@ -190,7 +190,7 @@
       "x": 600,
       "y": 1380,
       "s": 0.7,
-      "at": 0.0,
+      "at": 0,
       "anim": "slide",
       "accent": true
      }
@@ -311,7 +311,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Five years later: a car almost anyone could drive.",
     "hl": [
      "anyone"
@@ -391,7 +391,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "The world started driving. Try number three.",
     "hl": [
      "three"
@@ -489,7 +489,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.91
   },
   {
@@ -632,5 +632,5 @@
   "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit",
   "facebook": "Henry Ford's first two car companies failed\n\nTrue story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\nWho taught you this?\n\n#truestory #henryford #tryagain"
  },
- "updated": "2026-12-03T13:22:05"
+ "updated": "2026-12-06T07:51:47"
 }
