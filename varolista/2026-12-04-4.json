@@ -134,7 +134,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "bedroom",
     "time": {
      "small": "2014",
@@ -184,8 +184,8 @@
       "x": 820,
       "from": 1000,
       "to": 820,
-      "move_at": 0.0,
-      "move_dur": 1.0,
+      "move_at": 0,
+      "move_dur": 1,
       "tag": "DAUGHTER, 10"
      }
     ],
@@ -246,7 +246,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "bedroom",
     "figures": [
      {
@@ -292,7 +292,7 @@
       "x": 640,
       "from": 300,
       "to": 640,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.4,
       "act": "walk",
       "tag": "PIMCO CEO"
@@ -342,7 +342,7 @@
      {
       "prop": "newspaper",
       "x": 620,
-      "at": 0.0
+      "at": 0
      }
     ],
     "bubbles": [
@@ -387,14 +387,14 @@
      {
       "by": 0,
       "text": "Front row. It's in my calendar.",
-      "at": 2.0,
+      "at": 2,
       "gold": true
      }
     ]
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "figures": [
      {
@@ -462,7 +462,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.4
   },
   {
@@ -492,7 +492,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -511,7 +511,7 @@
    "era": "",
    "i": 4,
    "start": 12.6,
-   "end": 16.0
+   "end": 16
   },
   {
    "type": "drama",
@@ -522,13 +522,13 @@
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 16.0,
+   "start": 16,
    "end": 19.6
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -559,7 +559,7 @@
    "era": "",
    "i": 8,
    "start": 26.2,
-   "end": 30.0
+   "end": 30
   },
   {
    "type": "drama",
@@ -570,13 +570,13 @@
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 30.0,
+   "start": 30,
    "end": 34.5
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -600,7 +600,7 @@
  ],
  "key": "2026-12-04-4",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-05T00:01:13",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-4-v1.mp4",
  "video_sha": "69f32e325f7bd7a99593a1efc79a692bf567f8ee",
@@ -609,5 +609,5 @@
   "tiktok": "A CEO quit his job. Because of a list. Who taught you this?\n\n#truestory #dadlife #worklifebalance #parenting",
   "facebook": "A CEO quit his job. Because of a list.\n\nTrue story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead. Wait for what was on it.\n\nWho taught you this?\n\n#truestory #dadlife #worklifebalance"
  },
- "updated": "2026-12-05T00:01:21"
+ "updated": "2026-12-06T07:51:27"
 }
