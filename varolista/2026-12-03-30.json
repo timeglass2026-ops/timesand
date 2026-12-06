@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-30",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:39:00",
  "title": "12 publishers said no. Number 13 said yes.",
  "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
@@ -61,7 +61,7 @@
       "to": 12,
       "x": 620,
       "y": 700,
-      "at": 0.0,
+      "at": 0,
       "dur": 1.4,
       "size": 160,
       "accent": true,
@@ -73,7 +73,7 @@
      "text": "NO.",
      "x": 780,
      "y": 960,
-     "at": 0.0,
+     "at": 0,
      "rot": -10,
      "size": 90
     }
@@ -100,7 +100,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Edinburgh. A single mum. A baby. Very little money.",
     "hl": [
      "single",
@@ -244,7 +244,7 @@
       "x": 720,
       "y": 700,
       "at": 0.2,
-      "dur": 1.0,
+      "dur": 1,
       "size": 140,
       "label": "REJECTIONS"
      }
@@ -299,7 +299,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "A tiny first print. Then kids would not stop reading.",
     "hl": [
      "tiny",
@@ -335,7 +335,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Seven years later: the first billionaire from writing books.",
     "hl": [
      "billionaire"
@@ -359,7 +359,7 @@
      {
       "kind": "rain",
       "x": 540,
-      "at": 1.0,
+      "at": 1,
       "n": 12
      }
     ]
@@ -409,7 +409,7 @@
       "x": 560,
       "y": 720,
       "at": 0.4,
-      "dur": 1.0,
+      "dur": 1,
       "size": 150,
       "accent": true
      }
@@ -434,7 +434,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.44
   },
   {
@@ -565,5 +565,5 @@
   "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing",
   "facebook": "12 publishers said no. Number 13 said yes.\n\nTrue story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\nWho is waiting for you to look up?\n\n#truestory #harrypotter #neverquit"
  },
- "updated": "2026-12-03T13:23:26"
+ "updated": "2026-12-06T07:51:44"
 }
