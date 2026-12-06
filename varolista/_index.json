@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-06T06:20:49",
+ "checked": "2026-12-06T07:51:33",
  "platforms": [
   "youtube"
  ],
@@ -1339,7 +1339,7 @@
   },
   {
    "key": "2026-12-04-3",
-   "status": "pending",
+   "status": "approved",
    "title": "40 visits left. Count again.",
    "caption": "Home twice a year sounds like enough. Grandpa did the math. Wait for the second number.",
    "hashtags": [
@@ -1352,9 +1352,10 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-3-v1.mp4",
    "video_sha": "25b9fa6a4f68624f9fbb0c9df32f697a0838dcd8",
+   "when": "2026-12-06T12:30:00",
    "note": "Évi 2 látogatás x 20 év = 40. Havi 1 vasárnap x 12 x 20 év = 240 (6x több). 240 x 4 óra = 960 óra = 40 nap. (Példa: 65 éves szülők, 20 közös év.)",
    "created": "2026-12-04T23:59:57",
-   "updated": "2026-12-05T00:00:06",
+   "updated": "2026-12-06T07:51:33",
    "duration": 17.5,
    "platform_text": {
     "youtube": "Home twice a year sounds like enough. Grandpa did the math. Wait for the second number.\n\n#parents #familytime #callyourmom #timeflies #grandpaknows",
@@ -1364,7 +1365,7 @@
   },
   {
    "key": "2026-12-04-4",
-   "status": "pending",
+   "status": "approved",
    "title": "A CEO quit his job. Because of a list.",
    "caption": "True story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead. Wait for what was on it.",
    "hashtags": [
@@ -1377,8 +1378,9 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-4-v1.mp4",
    "video_sha": "69f32e325f7bd7a99593a1efc79a692bf567f8ee",
+   "when": "2026-12-06T19:30:00",
    "created": "2026-12-05T00:01:13",
-   "updated": "2026-12-05T00:01:21",
+   "updated": "2026-12-06T07:51:33",
    "duration": 41.9,
    "platform_text": {
     "youtube": "A CEO quit his job. Because of a list.\n\nTrue story. A top finance boss asked his 10-year-old to brush her teeth. She brought him a list instead. Wait for what was on it.\n\n#worklifebalance #parenting #grandpaknows #truestory #dadlife",
@@ -1388,7 +1390,7 @@
   },
   {
    "key": "2026-12-06-1",
-   "status": "pending",
+   "status": "approved",
    "title": "2,920 bedtime stories. Then never again.",
    "caption": "From age 2 to 10, about one story a night. Count how many the phone takes.",
    "hashtags": [
@@ -1401,9 +1403,10 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-1-v1.mp4",
    "video_sha": "fe42f9cb598f658460852f360d32648ac364749d",
+   "when": "2026-12-07T12:30:00",
    "note": "1 mese/éj x 365 x 8 év (2-10 éves kor) = 2,920 este. 2,920 x 15 perc = 730 óra = 30,4 nap.",
    "created": "2026-12-06T00:01:08",
-   "updated": "2026-12-06T00:01:18",
+   "updated": "2026-12-06T07:51:33",
    "duration": 18.2,
    "platform_text": {
     "youtube": "From age 2 to 10, about one story a night. Count how many the phone takes.\n\n#bedtimestories #parenting #readtoyourkids #screentime #grandpaknows",
@@ -1413,7 +1416,7 @@
   },
   {
    "key": "2026-12-06-2",
-   "status": "pending",
+   "status": "approved",
    "title": "Started at 65 - the Colonel's second life",
    "caption": "True story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65.",
    "hashtags": [
@@ -1426,8 +1429,9 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-2-v1.mp4",
    "video_sha": "d009be7f2f73f7f97e8d819dcc9ac08ff7572a7c",
+   "when": "2026-12-07T19:30:00",
    "created": "2026-12-06T00:02:52",
-   "updated": "2026-12-06T00:02:59",
+   "updated": "2026-12-06T07:51:33",
    "duration": 42.6,
    "platform_text": {
     "youtube": "True story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65. When did you last do this?\n\n#secondact #grandpaknows #truestory #colonelsanders #nevertoolate",
