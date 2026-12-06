@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-26",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:35:00",
  "title": "Two grandsons. Same grandpa. Who wins?",
  "caption": "Same grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?",
@@ -58,8 +58,8 @@
       "from": 999,
       "to": 260,
       "roll": true,
-      "at": 0.0,
-      "dur": 1.0,
+      "at": 0,
+      "dur": 1,
       "x": 640,
       "y": 640,
       "size": 110
@@ -120,7 +120,7 @@
       "kind": "burst",
       "x": 470,
       "y": 1000,
-      "at": 1.0
+      "at": 1
      }
     ],
     "caption": "A 5-day beach trip *takes the lead.*",
@@ -151,7 +151,7 @@
       "from": 1000,
       "to": 830,
       "move_at": 0,
-      "move_dur": 1.0
+      "move_dur": 1
      }
     ],
     "cards": [
@@ -253,7 +253,7 @@
    },
    {
     "type": "mono",
-    "duration": 4.0,
+    "duration": 4,
     "place": "living",
     "tick": {
      "label": "YEAR",
@@ -264,7 +264,7 @@
      "THE TRIP DIDN'T WIN.",
      "*THE SUNDAYS DID.*"
     ],
-    "title_at": 1.0,
+    "title_at": 1,
     "figures": [
      {
       "who": "pawn",
@@ -341,7 +341,7 @@
     ],
     "slogan_at": 1.2,
     "follow": true,
-    "follow_at": 3.0
+    "follow_at": 3
    }
   ]
  },
@@ -357,7 +357,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.8
   },
   {
@@ -382,7 +382,7 @@
    "era": "",
    "i": 2,
    "start": 6.4,
-   "end": 10.0
+   "end": 10
   },
   {
    "type": "mono",
@@ -393,13 +393,13 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.0,
+   "start": 10,
    "end": 13.6
   },
   {
    "type": "mono",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -428,5 +428,5 @@
   "tiktok": "Two grandsons. Same grandpa. Who wins? Which side are you on tonight?\n\n#whowins #grandpa #familytime #sundayvisit",
   "facebook": "Two grandsons. Same grandpa. Who wins?\n\nSame grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?\n\nWhich side are you on tonight?\n\n#whowins #grandpa #familytime"
  },
- "updated": "2026-12-03T13:18:20"
+ "updated": "2026-12-06T07:51:57"
 }
