@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-27",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:36:00",
  "title": "Nearly broke. He said no to a fortune.",
  "caption": "True story. A struggling actor wrote a script in a few days. Studios offered him a fortune for it, but only without him. Here's what he said. Wait for the last part.",
@@ -40,7 +40,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "He had almost nothing. They offered a fortune. He said no.",
     "hl": [
      "no"
@@ -64,8 +64,8 @@
       "prefix": "$",
       "x": 560,
       "y": 700,
-      "at": 0.0,
-      "dur": 2.0,
+      "at": 0,
+      "dur": 2,
       "size": 130,
       "accent": true,
       "roll": true,
@@ -301,7 +301,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "They gave in. Small budget. Twenty-eight days of filming.",
     "hl": [
      "small",
@@ -426,7 +426,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.95
   },
   {
@@ -557,5 +557,5 @@
   "tiktok": "Nearly broke. He said no to a fortune. When did you last do this?\n\n#truestory #rocky #believeinyourself #neverquit",
   "facebook": "Nearly broke. He said no to a fortune.\n\nTrue story. A struggling actor wrote a script in a few days. Studios offered him a fortune for it, but only without him. Here's what he said. Wait for the last part.\n\nWhen did you last do this?\n\n#truestory #rocky #believeinyourself"
  },
- "updated": "2026-12-03T13:19:44"
+ "updated": "2026-12-06T07:51:54"
 }
