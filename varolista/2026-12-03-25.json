@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-25",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:34:00",
  "title": "He threw his first novel in the trash.",
  "caption": "True story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.",
@@ -60,7 +60,7 @@
       "x": 760,
       "y": 1380,
       "s": 0.7,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop",
       "label": "TRASH"
      }
@@ -72,7 +72,7 @@
       "prefix": "$",
       "x": 560,
       "y": 700,
-      "at": 0.0,
+      "at": 0,
       "dur": 2.2,
       "size": 130,
       "accent": true,
@@ -254,8 +254,8 @@
       "act": "walk",
       "from": 1000,
       "to": 740,
-      "move_at": 0.0,
-      "move_dur": 1.0,
+      "move_at": 0,
+      "move_dur": 1,
       "label": "HIS WIFE"
      },
      {
@@ -270,7 +270,7 @@
       "x": 600,
       "y": 1380,
       "s": 0.6,
-      "at": 1.0,
+      "at": 1,
       "anim": "rise",
       "accent": true
      }
@@ -278,7 +278,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "She read them. She said: you've got something here.",
     "hl": [
      "something"
@@ -309,7 +309,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "He finished it. A publisher paid twenty-five hundred dollars.",
     "hl": [
      "finished",
@@ -460,7 +460,7 @@
       "x": 560,
       "y": 720,
       "at": 0.4,
-      "dur": 1.0,
+      "dur": 1,
       "size": 150,
       "accent": true
      }
@@ -485,7 +485,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.82
   },
   {
@@ -628,5 +628,5 @@
   "tiktok": "He threw his first novel in the trash. Who would you call tonight?\n\n#truestory #stephenking #writing #neverquit",
   "facebook": "He threw his first novel in the trash.\n\nTrue story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.\n\nWho would you call tonight?\n\n#truestory #stephenking #writing"
  },
- "updated": "2026-12-03T13:17:30"
+ "updated": "2026-12-06T07:52:03"
 }
