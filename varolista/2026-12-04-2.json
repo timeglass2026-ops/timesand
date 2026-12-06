@@ -229,7 +229,7 @@
    },
    {
     "type": "drama",
-    "duration": 4.0,
+    "duration": 4,
     "place": "beach",
     "zoom": 1.16,
     "figures": [
@@ -251,7 +251,7 @@
       "by": 0,
       "text": "Then... fish a little. See your kids.",
       "at": 0.1,
-      "out": 2.0
+      "out": 2
      },
      {
       "by": 1,
@@ -263,7 +263,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "office",
     "time": {
      "small": "1979 - 1990",
@@ -298,7 +298,7 @@
    },
    {
     "type": "drama",
-    "duration": 4.0,
+    "duration": 4,
     "place": "beach",
     "warm": true,
     "warm_x": 640,
@@ -312,7 +312,7 @@
       "x": 520,
       "from": 300,
       "to": 520,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.2,
       "act": "run",
       "tag": "GRANDPA, 36"
@@ -449,7 +449,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.2
   },
   {
@@ -515,7 +515,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -527,7 +527,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -539,7 +539,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -587,7 +587,7 @@
  ],
  "key": "2026-12-04-2",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-04T00:10:07",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v1.mp4",
  "video_sha": "ee2cd17055d6d134f34a8944e3f0cb653cbb4d21",
@@ -596,5 +596,5 @@
   "tiktok": "\"And then?\" The fisherman's question Who taught you this?\n\n#parable #worklifebalance #fishing #familyfirst",
   "facebook": "\"And then?\" The fisherman's question\n\nGrandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\nWho taught you this?\n\n#parable #worklifebalance #fishing"
  },
- "updated": "2026-12-04T00:10:16"
+ "updated": "2026-12-06T07:51:37"
 }
