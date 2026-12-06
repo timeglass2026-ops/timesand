@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-06T07:52:42",
+ "checked": "2026-12-06T13:11:55",
  "platforms": [
   "youtube"
  ],
@@ -1347,7 +1347,7 @@
   },
   {
    "key": "2026-12-04-3",
-   "status": "approved",
+   "status": "posted",
    "title": "40 visits left. Count again.",
    "caption": "Home twice a year sounds like enough. Grandpa did the math. Wait for the second number.",
    "hashtags": [
@@ -1361,9 +1361,14 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-3-v1.mp4",
    "video_sha": "25b9fa6a4f68624f9fbb0c9df32f697a0838dcd8",
    "when": "2026-12-06T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/tooJHIu_OZM"
+   },
+   "errors": {},
    "note": "Évi 2 látogatás x 20 év = 40. Havi 1 vasárnap x 12 x 20 év = 240 (6x több). 240 x 4 óra = 960 óra = 40 nap. (Példa: 65 éves szülők, 20 közös év.)",
    "created": "2026-12-04T23:59:57",
-   "updated": "2026-12-06T07:51:33",
+   "updated": "2026-12-06T13:11:55",
+   "posted_at": "2026-12-06T13:11:52",
    "duration": 17.5,
    "platform_text": {
     "youtube": "Home twice a year sounds like enough. Grandpa did the math. Wait for the second number.\n\n#parents #familytime #callyourmom #timeflies #grandpaknows",
