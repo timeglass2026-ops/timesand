@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 18:26 UTC",
+ "updated": "2026-12-06 01:16 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -367,6 +367,26 @@
    "manual": {},
    "platforms": {},
    "stayer_s": null
+  },
+  {
+   "key": "2026-12-02-4",
+   "title": "Your phone will take 8 years",
+   "kind": "short",
+   "topic": "phone",
+   "title_shape": "statement",
+   "duration": 19.3,
+   "posted_at": "2026-12-05T20:16:17",
+   "youtube_id": "pcZTDLWCpsg",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
   }
  ],
  "by_kind": {
@@ -386,6 +406,11 @@
    "score": 0.0
   },
   "legend": {
+   "n": 1,
+   "views": 0,
+   "score": 0.0
+  },
+  "short": {
    "n": 1,
    "views": 0,
    "score": 0.0
@@ -413,9 +438,9 @@
    "score": 0.0
   },
   "phone": {
-   "n": 1,
+   "n": 2,
    "views": 959,
-   "score": 0.227
+   "score": 0.114
   }
  },
  "by_len": {
@@ -430,9 +455,9 @@
    "score": 0.0
   },
   "15-30 s": {
-   "n": 4,
+   "n": 5,
    "views": 1545,
-   "score": 0.104
+   "score": 0.083
   }
  },
  "by_title": {
@@ -455,10 +480,15 @@
    "n": 1,
    "views": 0,
    "score": 0.0
+  },
+  "statement": {
+   "n": 1,
+   "views": 0,
+   "score": 0.0
   }
  },
  "rules": {
-  "updated": "2026-12-05 18:26 UTC",
+  "updated": "2026-12-06 01:16 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
