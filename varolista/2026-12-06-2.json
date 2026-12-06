@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Most retire at 65. He started his company then.",
     "hl": [
      "65"
@@ -62,7 +62,7 @@
       "to": 65,
       "x": 540,
       "y": 620,
-      "at": 0.0,
+      "at": 0,
       "dur": 0.8,
       "size": 170,
       "accent": true,
@@ -75,14 +75,14 @@
      "text": "STARTED AT 65",
      "x": 560,
      "y": 900,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 80
     }
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Grandpa winked. And you think I'm too old.",
     "hl": [
      "old"
@@ -116,7 +116,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "In 1930 he cooked at his Corbin service station.",
     "hl": [
      "cooked"
@@ -150,7 +150,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Year after year he worked on one recipe.",
     "hl": [
      "recipe"
@@ -186,7 +186,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "By 1939 he had it.",
     "hl": [
      "1939"
@@ -223,7 +223,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "At sixty-two, his first franchise. Salt Lake City.",
     "hl": [
      "sixty-two",
@@ -261,7 +261,7 @@
       "x": 540,
       "y": 560,
       "at": 0.2,
-      "dur": 1.0,
+      "dur": 1,
       "size": 120,
       "suffix": " YEARS OLD"
      }
@@ -269,7 +269,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "But at sixty-five he formed Kentucky Fried Chicken.",
     "hl": [
      "sixty-five"
@@ -297,7 +297,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "In 1964 he sold the company.",
     "hl": [
      "sold"
@@ -330,7 +330,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "His biggest chapter started when most people stop.",
     "hl": [
      "biggest"
@@ -403,7 +403,7 @@
       "x": 540,
       "y": 720,
       "at": 0.3,
-      "dur": 2.0,
+      "dur": 2,
       "size": 140,
       "accent": true,
       "suffix": " HOURS",
@@ -433,7 +433,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.23
   },
   {
@@ -571,7 +571,7 @@
  ],
  "key": "2026-12-06-2",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-06T00:02:52",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-2-v1.mp4",
  "video_sha": "d009be7f2f73f7f97e8d819dcc9ac08ff7572a7c",
@@ -580,5 +580,5 @@
   "tiktok": "Started at 65 - the Colonel's second life What would you do with that hour?\n\n#truestory #colonelsanders #nevertoolate #secondact",
   "facebook": "Started at 65 - the Colonel's second life\n\nTrue story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65.\n\nWhat would you do with that hour?\n\n#truestory #colonelsanders #nevertoolate"
  },
- "updated": "2026-12-06T00:02:59"
+ "updated": "2026-12-06T07:51:21"
 }
