@@ -48,7 +48,7 @@
      {
       "prop": "jar",
       "x": 560,
-      "at": 0.0
+      "at": 0
      }
     ],
     "bubbles": [
@@ -201,7 +201,7 @@
       "by": 0,
       "text": "And the big rocks... don't fit.",
       "at": 0.3,
-      "out": 2.0
+      "out": 2
      },
      {
       "by": 1,
@@ -285,7 +285,7 @@
       "kind": "burst",
       "x": 640,
       "y": 1000,
-      "at": 1.0
+      "at": 1
      }
     ],
     "bubbles": [
@@ -379,7 +379,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "kitchen",
     "figures": [
      {
@@ -404,7 +404,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 5,
     "place": "kitchen",
     "warm": true,
     "warm_x": 540,
@@ -447,7 +447,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.4
   },
   {
@@ -549,7 +549,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -561,7 +561,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 5.0,
+   "dur": 5,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -573,7 +573,7 @@
  ],
  "key": "2026-12-04-1",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-04T00:09:09",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v1.mp4",
  "video_sha": "2618e29a312c5e74867442f3c48504dbe1a15fc4",
@@ -582,5 +582,5 @@
   "tiktok": "Why didn't the big rocks fit in the jar? What will you say yes to this week?\n\n#jarofrocks #priorities #screentime #familytime",
   "facebook": "Why didn't the big rocks fit in the jar?\n\nThe jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first?\n\nWhat will you say yes to this week?\n\n#jarofrocks #priorities #screentime"
  },
- "updated": "2026-12-04T00:09:20"
+ "updated": "2026-12-06T07:51:40"
 }
