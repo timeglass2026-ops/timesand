@@ -1,0 +1,480 @@
+{
+ "title": "Not on the list at 15. Watch the next morning.",
+ "caption": "True story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.",
+ "hashtags": [
+  "truestory",
+  "michaeljordan",
+  "basketball",
+  "neverquit",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "legend",
+ "person": "Michael Jordan (born 1963)",
+ "sources": [
+  "https://vault.si.com/vault/2012/01/16/did-this-man-really-cut-michael-jordan",
+  "https://nbcsports.com/nba/news/the-man-who-cut-michael-jordan-in-high-school-sort-of",
+  "https://en.wikipedia.org/wiki/Leroy_Smith_(basketball)"
+ ],
+ "facts": [
+  "1978, sophomore at Laney High School, Wilmington NC, age 15",
+  "his name was not on the varsity list; he was put on junior varsity (not 'cut')",
+  "Leroy Smith, 6'7\", made varsity",
+  "Jordan has said he went home and cried",
+  "he practised hard and made varsity the next year",
+  "2009 Hall of Fame speech: he named Leroy Smith and the coach who picked Leroy over him",
+  "later won 6 NBA championships"
+ ],
+ "note": "Fiatal élő személy: csak a széles körben dokumentált tények (JV, nem 'kirúgták'); 6 NBA-bajnoki cím: 1991-93, 1996-98.",
+ "script": {
+  "title": "Not on the list at 15. Watch the next morning.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE LIST WAS NOT THE END.",
+   "*IT WAS MORNING ONE.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "hook": true,
+    "shake": true,
+    "narration": "At 15, he was not on the list.",
+    "hl": [
+     "15",
+     "list"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 780,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.0,
+      "anim": "pop",
+      "label": "VARSITY"
+     }
+    ],
+    "counters": [
+     {
+      "to": 15,
+      "from": 40,
+      "prefix": "AGE ",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.1,
+      "size": 160,
+      "accent": true,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "NOT ON THE LIST",
+     "x": 600,
+     "y": 900,
+     "at": 0.0,
+     "rot": -8,
+     "size": 76
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Owen scrolled. Grandpa smiled: about mornings.",
+    "hl": [
+     "mornings"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Michael Jordan.",
+    "hl": [
+     "jordan"
+    ],
+    "name": {
+     "text": "MICHAEL JORDAN",
+     "sub": "LANEY HIGH, 1978",
+     "y": 860,
+     "at": 0.15
+    },
+    "cards": [
+     {
+      "icon": "ball",
+      "x": 540,
+      "y": 1240,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "street",
+    "narration": "He ran to read the team list.",
+    "hl": [
+     "team",
+     "list"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 700,
+      "act": "run",
+      "from": 200,
+      "to": 700,
+      "move_at": 0.1,
+      "move_dur": 1.2
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 880,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "draw"
+     }
+    ],
+    "year": {
+     "to": 1978,
+     "from": 1975,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1.0,
+     "label": "WILMINGTON, NC"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "A taller boy got the spot.",
+    "hl": [
+     "taller"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "slump",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "cheer",
+      "label": "LEROY SMITH",
+      "scale": 1.3
+     }
+    ],
+    "counters": [
+     {
+      "to": 79,
+      "from": 60,
+      "suffix": " INCHES",
+      "x": 760,
+      "y": 620,
+      "at": 0.2,
+      "dur": 1.0,
+      "size": 100
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "bedroom",
+    "narration": "He went home and cried.",
+    "hl": [
+     "cried"
+    ],
+    "punch": [
+     "cried"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 860,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.2,
+      "anim": "slide"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "But the coach put him on JV.",
+    "hl": [
+     "coach",
+     "jv"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "jump"
+     },
+     {
+      "who": "pawn",
+      "x": 780,
+      "act": "point",
+      "label": "COACH"
+     }
+    ],
+    "stamp": {
+     "text": "JUNIOR VARSITY",
+     "x": 560,
+     "y": 880,
+     "at": 0.8,
+     "rot": 6,
+     "size": 70
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "playground",
+    "narration": "So he practised. Every single morning.",
+    "hl": [
+     "every",
+     "morning"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "jump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "clock",
+      "x": 840,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "pop",
+      "label": "6 AM"
+     }
+    ],
+    "tick": {
+     "label": "MORNING",
+     "from": 1,
+     "to": 365,
+     "at": 0.2,
+     "dur": 2.4
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 560,
+      "y": 900,
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "A year later, he made varsity.",
+    "hl": [
+     "varsity"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 540,
+      "act": "cheer"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "ball",
+      "x": 800,
+      "y": 800,
+      "at": 0.3,
+      "badge": "check"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Then the NBA. Six championships.",
+    "hl": [
+     "six",
+     "championships"
+    ],
+    "punch": [
+     "six"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "cheer",
+      "scale": 1.2
+     }
+    ],
+    "counters": [
+     {
+      "to": 6,
+      "from": 0,
+      "suffix": " TITLES",
+      "x": 700,
+      "y": 660,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 140,
+      "accent": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 700,
+      "y": 900,
+      "at": 1.4
+     },
+     {
+      "kind": "burst",
+      "x": 420,
+      "y": 1000,
+      "at": 2.0
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "narration": "Years later, he named that taller boy.",
+    "hl": [
+     "named"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "wave",
+      "label": "LEROY"
+     }
+    ],
+    "year": {
+     "to": 2009,
+     "from": 1978,
+     "x": 560,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1.2,
+     "label": "HALL OF FAME"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "living",
+    "narration": "Owen's phone dropped. He cried, and won?",
+    "hl": [
+     "won"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "place": "living",
+    "narration": "The list didn't decide it. The mornings did.",
+    "hl": [
+     "mornings"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 365,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 150,
+      "accent": true,
+      "suffix": " MORNINGS",
+      "label": "ONE YEAR OF PRACTICE"
+     }
+    ],
+    "slogan": [
+     "THE LIST WAS NOT THE END.",
+     "*IT WAS MORNING ONE.*"
+    ],
+    "slogan_at": 2.8,
+    "follow": true
+   }
+  ]
+ }
+}
