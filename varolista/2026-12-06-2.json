@@ -416,6 +416,169 @@
     ],
     "slogan_at": 2.8
    }
+  ],
+  "host_line": [
+   "WRITE THEM IN FIRST,",
+   "*THE REST CAN WAIT.*"
   ]
- }
+ },
+ "duration": 42.6,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.23,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 4.23
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 4.23,
+   "end": 7.43
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.41,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.43,
+   "end": 9.84
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.2,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.84,
+   "end": 14.04
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.12,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.04,
+   "end": 17.16
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.05,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.16,
+   "end": 20.21
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.84,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.21,
+   "end": 24.05
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.82,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 24.05,
+   "end": 27.87
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.63,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 27.87,
+   "end": 31.5
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.29,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 31.5,
+   "end": 34.79
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 34.79,
+   "end": 37.99
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 37.99,
+   "end": 42.59
+  }
+ ],
+ "key": "2026-12-06-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-06T00:02:52",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-2-v1.mp4",
+ "video_sha": "d009be7f2f73f7f97e8d819dcc9ac08ff7572a7c",
+ "platform_text": {
+  "youtube": "True story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65. When did you last do this?\n\n#secondact #grandpaknows #truestory #colonelsanders #nevertoolate",
+  "tiktok": "Started at 65 - the Colonel's second life What would you do with that hour?\n\n#truestory #colonelsanders #nevertoolate #secondact",
+  "facebook": "Started at 65 - the Colonel's second life\n\nTrue story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65.\n\nWhat would you do with that hour?\n\n#truestory #colonelsanders #nevertoolate"
+ },
+ "updated": "2026-12-06T00:02:59"
 }

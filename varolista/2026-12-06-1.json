@@ -1,0 +1,331 @@
+{
+ "title": "2,920 bedtime stories. Then never again.",
+ "caption": "From age 2 to 10, about one story a night. Count how many the phone takes.",
+ "hashtags": [
+  "bedtimestories",
+  "parenting",
+  "readtoyourkids",
+  "screentime",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "pulse",
+ "note": "1 mese/éj x 365 x 8 év (2-10 éves kor) = 2,920 este. 2,920 x 15 perc = 730 óra = 30,4 nap.",
+ "script": {
+  "title": "2,920 bedtime stories. Then never again.",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 102,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "hook": true,
+    "phone": true,
+    "tag": "BEDTIME STORIES, AGE 2 TO 10",
+    "counter": {
+     "to": 2920,
+     "suffix": " NIGHTS",
+     "instant": true,
+     "y": 620,
+     "size": 140
+    },
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone"
+     }
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "book",
+    "tag": "ONE STORY",
+    "times": "*1* A NIGHT"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Then one night, *they read alone.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "EVERY NIGHT",
+    "times": "x 365"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "clock",
+    "tag": "FROM 2 TO 10",
+    "times": "x 8 YEARS",
+    "gold": true
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 0,
+     "to": 2920,
+     "prefix": "",
+     "suffix": " NIGHTS",
+     "dur": 1.0
+    },
+    "text": [
+     "*THAT'S ALL*"
+    ],
+    "size": 100
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 20,
+    "text": [
+     "BUT HOW MANY",
+     "*DID THE PHONE TAKE?*"
+    ],
+    "punch": [
+     "BUT"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "AT 11 THEY",
+     "*STOP ASKING.*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 5
+    },
+    "tag": "15 MINUTES EACH",
+    "counter": {
+     "from": 0,
+     "to": 730,
+     "suffix": " HOURS",
+     "dur": 1.0,
+     "y": 600,
+     "size": 110
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "number",
+    "beats": 3,
+    "tag": "THAT IS",
+    "counter": {
+     "from": 0,
+     "to": 30,
+     "suffix": " DAYS",
+     "dur": 0.8,
+     "accent": true
+    },
+    "text": [
+     "OF YOUR VOICE IN THEIR HEAD."
+    ],
+    "size": 60
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Read tonight. *The phone can wait.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "EVERY DAY COUNTS.",
+     "*MAKE THIS ONE COUNT.*"
+    ]
+   }
+  ],
+  "host_line": [
+   "I WISH SOMEONE",
+   "*HAD TOLD ME THIS.*"
+  ]
+ },
+ "duration": 18.2,
+ "timeline": [
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.76,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 1.76
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 1.76,
+   "end": 2.94
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.76,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 2.94,
+   "end": 4.7
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 4.7,
+   "end": 5.88
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 5.88,
+   "end": 7.06
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 7.06,
+   "end": 8.24
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 8.24,
+   "end": 9.42
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 9.42,
+   "end": 10.6
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.18,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 10.6,
+   "end": 11.78
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.76,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 11.78,
+   "end": 13.54
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 2.35,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 13.54,
+   "end": 15.89
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 2.35,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 15.89,
+   "end": 18.24
+  }
+ ],
+ "key": "2026-12-06-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-06T00:01:08",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-1-v1.mp4",
+ "video_sha": "fe42f9cb598f658460852f360d32648ac364749d",
+ "platform_text": {
+  "youtube": "From age 2 to 10, about one story a night. Count how many the phone takes.\n\n#bedtimestories #parenting #readtoyourkids #screentime #grandpaknows",
+  "tiktok": "2,920 bedtime stories. Then never again. What would you do with that hour?\n\n#bedtimestories #parenting #readtoyourkids #screentime",
+  "facebook": "2,920 bedtime stories. Then never again.\n\nFrom age 2 to 10, about one story a night. Count how many the phone takes.\n\nWhat would you do with that hour?\n\n#bedtimestories #parenting #readtoyourkids"
+ },
+ "updated": "2026-12-06T00:01:18"
+}
