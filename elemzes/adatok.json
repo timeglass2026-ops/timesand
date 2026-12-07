@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 10:10 UTC",
+ "updated": "2026-12-07 16:54 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -528,7 +528,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-07 10:10 UTC",
+  "updated": "2026-12-07 16:54 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
