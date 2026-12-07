@@ -385,6 +385,169 @@
     ],
     "slogan_at": 2.8
    }
+  ],
+  "host_line": [
+   "ASK ME HOW I KNOW.",
+   "*I MISSED SOME.*"
   ]
- }
+ },
+ "duration": 42.5,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.29,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.29
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.35,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.29,
+   "end": 6.64
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.64,
+   "end": 9.04
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.57,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.04,
+   "end": 13.61
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.5,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.61,
+   "end": 17.11
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.11,
+   "end": 20.11
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.37,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.11,
+   "end": 23.48
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.01,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.48,
+   "end": 27.49
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.01,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 27.49,
+   "end": 30.5
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.23,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 30.5,
+   "end": 34.73
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 34.73,
+   "end": 37.93
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 37.93,
+   "end": 42.53
+  }
+ ],
+ "key": "2026-12-07-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-07T00:20:26",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v1.mp4",
+ "video_sha": "0105bcfd29ca5b5566f79afd27cef4b16f203b10",
+ "platform_text": {
+  "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
+  "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday",
+  "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
+ },
+ "updated": "2026-12-07T00:20:36"
 }

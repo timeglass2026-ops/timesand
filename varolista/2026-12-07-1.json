@@ -286,5 +286,80 @@
     "follow_at": 2.9
    }
   ]
- }
+ },
+ "duration": 19.8,
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.0,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.0,
+   "end": 15.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.4,
+   "end": 19.8
+  }
+ ],
+ "key": "2026-12-07-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-07T00:18:45",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v1.mp4",
+ "video_sha": "c94f668c5e24d3bc4342fe6281ecc3aceb56e98e",
+ "platform_text": {
+  "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",
+  "tiktok": "One big reunion or 52 short calls? Be honest: which one are you?\n\n#friendship #oldfriends #stayconnected #lifelessons",
+  "facebook": "One big reunion or 52 short calls?\n\nTwo old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nBe honest: which one are you?\n\n#friendship #oldfriends #stayconnected"
+ },
+ "updated": "2026-12-07T00:18:55"
 }
