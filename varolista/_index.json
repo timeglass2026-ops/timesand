@@ -1,6 +1,6 @@
 {
  "stock": 13,
- "checked": "2026-12-07T06:23:23",
+ "checked": "2026-12-07T12:55:29",
  "platforms": [
   "youtube"
  ],
@@ -1408,7 +1408,7 @@
   },
   {
    "key": "2026-12-06-1",
-   "status": "approved",
+   "status": "posted",
    "title": "2,920 bedtime stories. Then never again.",
    "caption": "From age 2 to 10, about one story a night. Count how many the phone takes.",
    "hashtags": [
@@ -1422,9 +1422,14 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-1-v1.mp4",
    "video_sha": "fe42f9cb598f658460852f360d32648ac364749d",
    "when": "2026-12-07T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/xCU-Hk3ZHkw"
+   },
+   "errors": {},
    "note": "1 mese/éj x 365 x 8 év (2-10 éves kor) = 2,920 este. 2,920 x 15 perc = 730 óra = 30,4 nap.",
    "created": "2026-12-06T00:01:08",
-   "updated": "2026-12-06T07:51:33",
+   "updated": "2026-12-07T12:55:29",
+   "posted_at": "2026-12-07T12:55:27",
    "duration": 18.2,
    "platform_text": {
     "youtube": "From age 2 to 10, about one story a night. Count how many the phone takes.\n\n#bedtimestories #parenting #readtoyourkids #screentime #grandpaknows",
