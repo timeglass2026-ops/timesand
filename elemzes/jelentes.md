@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-06 20:55 UTC
+Frissítve: 2026-12-07 03:29 UTC
 
 ⚠️ Adatletöltés: A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.
 
@@ -74,6 +74,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Same evenings. 3 hours. Two different dads.** (compare, 41 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Your phone will take 8 years** (short, 19 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **40 visits left. Count again.** (short, 18 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
+- **A CEO quit his job. Because of a list.** (drama, 42 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 

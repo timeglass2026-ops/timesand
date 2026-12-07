@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 20:55 UTC",
+ "updated": "2026-12-07 03:29 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -407,6 +407,26 @@
    "manual": {},
    "platforms": {},
    "stayer_s": null
+  },
+  {
+   "key": "2026-12-04-4",
+   "title": "A CEO quit his job. Because of a list.",
+   "kind": "drama",
+   "topic": "kids",
+   "title_shape": "two_beat",
+   "duration": 41.9,
+   "posted_at": "2026-12-06T20:00:34",
+   "youtube_id": "zQ_YeWYb5Uc",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
   }
  ],
  "by_kind": {
@@ -421,7 +441,7 @@
    "score": 0.059
   },
   "drama": {
-   "n": 1,
+   "n": 2,
    "views": 0,
    "score": 0.0
   },
@@ -443,9 +463,9 @@
    "score": 0.0
   },
   "kids": {
-   "n": 4,
+   "n": 5,
    "views": 1098,
-   "score": 0.068
+   "score": 0.055
   },
   "money": {
    "n": 4,
@@ -470,7 +490,7 @@
    "score": 0.118
   },
   "30-45 s": {
-   "n": 4,
+   "n": 5,
    "views": 0,
    "score": 0.0
   },
@@ -492,9 +512,9 @@
    "score": 0.137
   },
   "two_beat": {
-   "n": 7,
+   "n": 8,
    "views": 1546,
-   "score": 0.088
+   "score": 0.077
   },
   "what_if": {
    "n": 1,
@@ -508,7 +528,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-06 20:55 UTC",
+  "updated": "2026-12-07 03:29 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
