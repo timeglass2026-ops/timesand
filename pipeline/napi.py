@@ -313,7 +313,9 @@ def publish_due():
         write_status()
         links = "\n".join(f"- {p}: {u}" for p, u in done.items()) or "- (egy platform sincs még beállítva)"
         import platformok
-        pt = it.get("platform_text") or platformok.all_texts(it)
+        pt = dict(it.get("platform_text") or platformok.all_texts(it))
+        if pt.get("tiktok") and "#fyp" not in pt["tiktok"].lower():   # owner 2026-12-03: always #fyp (older items lack it)
+            pt["tiktok"] = pt["tiktok"].rstrip() + " #fyp"
         hu = lambda p: ", ".join(platformok.PROFILES[p]["times_et"])
         tt = ("- TikTok: a videó piszkozatként vár a TikTok appban (értesítés). Másold be ezt a feliratot, és nyomd meg a Közzététel gombot"
               if "tiktok" in done else "- TikTok: töltsd le a pultról, és ütemezd a TikTok Studióban")

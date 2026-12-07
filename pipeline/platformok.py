@@ -59,7 +59,7 @@ PROFILES = {
         "rules": [
             "Text on screen at frame 0 AND motion inside the first 0.7 s (TikTok viewers decide faster than YouTube's).",
             "Only our own soundtrack (original sound); never a foreign or copyrighted sound.",
-            "Caption: one short line + a question; 3-5 specific hashtags; never #fyp #foryou #viral #ai.",
+            "Caption: one short line + a question; 3-5 specific hashtags + always #fyp (owner 2026-12-03); never #foryou #viral #ai.",
             "1 video a day for the first 2 weeks, then 2; never re-upload the same video twice.",
         ],
     },
@@ -264,7 +264,7 @@ def platform_text(it, platform):
     if (it.get("format") or sc.get("format")) in ("mono", "compare", "allegory", "metaphor", "house", "quad"):
         q = ("Which one are you?", "Be honest: which one are you?", "Which side are you on tonight?")[h % 3]
     if platform == "tiktok":                 # short: the title (it carries the number/contrast) + one question
-        return f"{it.get('title', '').strip()} {q}\n\n{_tags(it, 4)}".strip()
+        return f"{it.get('title', '').strip()} {q}\n\n{_tags(it, 4)} #fyp".strip()   # owner 2026-12-03: always #fyp on TikTok
     if platform == "facebook":
         return f"{it.get('title', '')}\n\n{cap}\n\n{q}\n\n{_tags(it, 3)}".strip()
     import ismetles
