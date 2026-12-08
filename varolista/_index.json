@@ -1,6 +1,6 @@
 {
  "stock": 13,
- "checked": "2026-12-07T19:27:29",
+ "checked": "2026-12-07T20:52:55",
  "platforms": [
   "youtube"
  ],
@@ -1439,7 +1439,7 @@
   },
   {
    "key": "2026-12-06-2",
-   "status": "approved",
+   "status": "posted",
    "title": "Started at 65 - the Colonel's second life",
    "caption": "True story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65.",
    "hashtags": [
@@ -1453,8 +1453,13 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-06-2-v1.mp4",
    "video_sha": "d009be7f2f73f7f97e8d819dcc9ac08ff7572a7c",
    "when": "2026-12-07T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/KcYD-nhzMa4"
+   },
+   "errors": {},
    "created": "2026-12-06T00:02:52",
-   "updated": "2026-12-06T07:51:33",
+   "updated": "2026-12-07T20:52:55",
+   "posted_at": "2026-12-07T20:52:53",
    "duration": 42.6,
    "platform_text": {
     "youtube": "True story. Harland Sanders sold his first franchise at 62. Wait for what he did at 65. When did you last do this?\n\n#secondact #grandpaknows #truestory #colonelsanders #nevertoolate",
