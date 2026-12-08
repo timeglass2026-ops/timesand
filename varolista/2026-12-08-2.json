@@ -409,6 +409,181 @@
     ],
     "slogan_at": 2.8
    }
+  ],
+  "host_line": [
+   "A LITTLE, OFTEN.",
+   "*THAT'S THE SECRET.*"
   ]
- }
+ },
+ "duration": 41.9,
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.48,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.48
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.44,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.48,
+   "end": 6.92
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.92,
+   "end": 9.32
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.35,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.32,
+   "end": 13.67
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.8,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.67,
+   "end": 16.47
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.95,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.47,
+   "end": 19.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.42,
+   "end": 22.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 22.42,
+   "end": 25.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 25.42,
+   "end": 28.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.82,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 28.42,
+   "end": 31.24
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.03,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 31.24,
+   "end": 34.27
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.07,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 34.27,
+   "end": 37.34
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 37.34,
+   "end": 41.94
+  }
+ ],
+ "key": "2026-12-08-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-08T00:06:46",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v1.mp4",
+ "video_sha": "573e75a69f47df027a99804b2ba88022f60d5f1c",
+ "platform_text": {
+  "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
+  "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
+  "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
+ },
+ "updated": "2026-12-08T00:06:54"
 }
