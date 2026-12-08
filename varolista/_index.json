@@ -1,6 +1,6 @@
 {
  "stock": 11,
- "checked": "2026-12-08T06:43:27",
+ "checked": "2026-12-08T13:14:17",
  "platforms": [
   "youtube"
  ],
@@ -1135,7 +1135,7 @@
   },
   {
    "key": "2026-12-03-25",
-   "status": "approved",
+   "status": "posted",
    "title": "He threw his first novel in the trash.",
    "caption": "True story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.",
    "hashtags": [
@@ -1149,10 +1149,15 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-25-v1.mp4",
    "video_sha": "1b680e624eca5252a2a8da891751adf488ea1600",
    "when": "2026-12-08T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/NIT-K6lh6tU"
+   },
+   "errors": {},
    "last_feedback": null,
    "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): ",
    "created": "2026-12-03T09:34:00",
-   "updated": "2026-12-06T07:52:42",
+   "updated": "2026-12-08T13:14:17",
+   "posted_at": "2026-12-08T13:14:14",
    "duration": 41.2,
    "platform_text": {
     "youtube": "He threw his first novel in the trash.\n\nTrue story. A broke teacher threw his first novel in the trash. His wife fished it out. Watch what one person believing in you can do.\n\n#writing #neverquit #grandpaknows #truestory #stephenking",
