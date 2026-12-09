@@ -67,6 +67,30 @@ Models (2026-12-03, never copy, invent new ones): varolista `2026-12-03-21` ... 
 - Big and few: max 2-3 words per caption chunk, numbers big; prefer a race/lead flip with a stamp (FIRED / QUIT /
   SOLD OUT style) to a slow reveal; end comparisons with a debate question when it fits ("Which would YOU pick?").
 
+### 0e. GRAB THEM: TIME = VERY SAD, MONEY = VERY SPECTACULAR (owner 2026-12-09: "the content is very good, but be much more attention-grabbing: very sad when it is about time, very spectacular when it is about money; we need far more views")
+Owner's reference (a heavily viewed TikTok, 15 s, no narration): two rooms, a day/week/month/year clock races, the
+delivery bags PILE UP until they bury the spender, the other one's cash stacks up, then everything dims and one line
+lands: "SAME DINNER. $10,600 A YEAR APART." Never copy it; our versions live in HOUSE (engine/house.py, 2026-12-09):
+- **Money = HEAP house (15-30 s, 4-9 scenes).** `clock` on every scene (DAY 1, DAY 2, WEEK 2 / MONTH 1, MONTH 6 /
+  YEAR 1 / YEAR 5, YEAR 10), the spender's `heap` grows 0.08 -> 0.5 -> 1.1+ with a `heap_kind` that IS the habit
+  (cup = coffee, bag = takeout, box = online shopping, can = energy drinks, bottle = soda/beer), the saver's `cash`
+  0.3 -> 1.0 with `fx: "cashrain"` and a gold `roof` at the invested step. Hook title has the price and a question
+  ("$6.50 COFFEE. EVERY MORNING." / "*WHO WINS?*"). Last scene `dim_at` 0.2 + punch "SAME X." / "*$N APART.*".
+  Honest arithmetic in the item note, 7% NOT PROMISED note on the invested scene. Model: `forgatokonyvek/minta/house-coffee-heap.json`.
+- **Time = LOSS house (18-30 s).** A COUNTDOWN, not a gain: "VISITS LEFT", "SUNDAYS LEFT", "BEDTIME STORIES LEFT",
+  "SUMMERS LEFT" counting down on both houses while a loved one (`elder`: true) waits by the chair. The busy side
+  goes `gray` + `rain`, the present side collects `frames` (memories). The loved one leaves (`elder`: false) on
+  BOTH sides near the end (nobody escapes time, only the memories differ), then `dim_at` + punch
+  ("ONE SON HAS 36 SUNDAYS TO REMEMBER." / "*THE OTHER HAS 624.*"), Grandpa: "Call her today, kiddo.",
+  music `nightfall` or `heirloom`. Model: `forgatokonyvek/minta/house-sundays-left.json`.
+- **Every other time video gets the same sadness:** the hook names the person you will lose and a number that is
+  running out ("YOUR DAD HAS 9 SUMMERS LEFT."), the middle shows the empty chair / the phone winning, the turn comes
+  late, the ending is grateful but it must sting first. Never cheesy, never graphic; loss is shown by an empty
+  chair, a dimmed room, a counter at 0.
+- **Every other money video must LOOK big:** numbers huge and rolling all the time, the money physically piling up
+  (stack, cash rain, heap), never a static chart.
+Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their share. `minoseg.house_problems` checks both shapes.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

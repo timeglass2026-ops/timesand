@@ -337,26 +337,40 @@ def legend_problems(v):
 
 def house_problems(v):
     """HOUSE format (owner 2026-12-02, @moneyinmono study): one set, two cut-open houses, the years tick, the
-    difference piles up in plain sight, the lead flips, Grandpa comments from his rocking chair."""
+    difference piles up in plain sight, the lead flips, Grandpa comments from his rocking chair.
+    2026-12-09 (owner: "much more attention-grabbing: very SAD for time, very SPECTACULAR for money"): two short shapes
+    on top of the classic one - HEAP (money: a `clock` runs DAY 1 -> YEAR 10 and the wasted thing piles up until it
+    buries him, the other side's cash stacks up) and LOSS (time: a countdown of visits/Sundays left, the loved one
+    (`elder`) fades out, the room goes grey). Both are 15-30 s, 4-9 scenes."""
     s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    side = lambda x: [x.get(k) or {} for k in ("left", "right")]
+    heap = any("heap" in d for x in sc for d in side(x))
+    loss = any(d.get("elder") is False for x in sc for d in side(x))
+    short = heap or loss or any(x.get("clock") for x in sc)
     if any(x.get("type") != "house" for x in sc): out.append('house: every scene is {"type": "house"}')
-    if not 7 <= len(sc) <= 14: out.append(f"house: {len(sc)} scenes (want 7-14)")
+    lo, hi = (4, 9) if short else (7, 14)
+    if not lo <= len(sc) <= hi: out.append(f"house: {len(sc)} scenes (want {lo}-{hi})")
     total = sum(float(x.get("duration", 4)) for x in sc)
-    if not 30 <= total <= 60: out.append(f"house: {total:.0f} s (want 30-60)")
+    tlo, thi = (15, 30) if short else (30, 60)
+    if not tlo <= total <= thi: out.append(f"house: {total:.0f} s (want {tlo}-{thi})")
     if sc and not (sc[0].get("hook") and sc[0].get("title") and sc[0].get("labels")): out.append("house: scene 1 = hook with title + labels")
     if sc and not any((sc[0].get(k) or {}).get("num", {}).get("to") for k in ("left", "right")): out.append("house: the hook shows a number (num) on frame 0")
     years = [x["year"] for x in sc if x.get("year") is not None]
-    if len(set(years)) < 4: out.append("house: the year counter must move (4+ different years)")
+    clocks = [c for x in sc for c in (x.get("clock") or [])]
+    if len(set(years)) < 4 and len(set(clocks)) < 6: out.append("house: the time must move (4+ different years, or 6+ clock steps)")
     leads = [x.get("lead", "") for x in sc]
-    if not any(a and b and a != b for a, b in zip(leads, leads[1:])) and not ("" in leads[:3] and any(leads[3:])):
+    if not loss and not any(a and b and a != b for a, b in zip(leads, leads[1:])) and not ("" in leads[:3] and any(leads[3:])):
         out.append("house: the lead must change (or appear) halfway, it is a race not a reveal")
     if sum(1 for x in sc if x.get("say")) < len(sc) - 1: out.append("house: Grandpa says something in (almost) every scene")
     if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("house: last scene = punch (white line + *gold line*) + slogan")
-    changes = sum(1 for x in sc for k in ("left", "right") if set(x.get(k) or {}) & {"jar", "pile", "tree", "debt", "boxes", "frames", "roof", "kid", "fx"})
+    seen = {"jar", "pile", "tree", "debt", "boxes", "frames", "roof", "kid", "fx", "heap", "cash", "elder", "gray", "rain"}
+    changes = sum(1 for x in sc[:-1] for d in side(x) if set(d) & seen) + 2
     if changes < len(sc): out.append("house: something must visibly change in the houses in nearly every scene")
     money = '"prefix": "$"' in __import__("json").dumps(s)
     if money and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
         out.append('house: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    if money and short and not heap:
+        out.append("house: a short money house needs the HEAP (owner 2026-12-09: money = very spectacular)")
     return out
 
 

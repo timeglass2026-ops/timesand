@@ -1,0 +1,190 @@
+{
+ "title": "Coffee every morning. Who wins?",
+ "caption": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?",
+ "hashtags": [
+  "grandpaknows",
+  "money",
+  "investing",
+  "coffee",
+  "fyp"
+ ],
+ "topic": "money_habits",
+ "format": "house",
+ "note": "6.50/day bought vs 0.50 brewed: 6.00/day kept = 2190/yr; 10 yrs at 7%: 2190*13.8164=30,258; spent 2372.5*10=23,725",
+ "script": {
+  "title": "Coffee every morning. Who wins?",
+  "format": "house",
+  "music": "drift",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "$6.50 COFFEE. EVERY MORNING.",
+     "*WHO WINS?*"
+    ],
+    "labels": [
+     "BUYS IT",
+     "BREWS IT"
+    ],
+    "clock": [
+     "DAY 1",
+     "DAY 2",
+     "DAY 5",
+     "WEEK 2"
+    ],
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "heap_kind": "cup",
+     "heap": 0.08,
+     "num": {
+      "to": 91,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "work",
+     "num": {
+      "to": 84,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "Watch the cups, kiddo.",
+    "say_at": 0.5
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "clock": [
+     "MONTH 1",
+     "MONTH 3",
+     "MONTH 6"
+    ],
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "heap": 0.5,
+     "num": {
+      "to": 1183,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "point",
+     "cash": 0.3,
+     "num": {
+      "to": 1092,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "Six dollars fifty. Every single day.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "clock": [
+     "MONTH 9",
+     "YEAR 1"
+    ],
+    "lead": "right",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "heap": 1.18,
+     "light": 0.4,
+     "num": {
+      "to": 2372,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "cash": 0.6,
+     "fx": "cashrain",
+     "fx_at": 2.2,
+     "num": {
+      "to": 2190,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "One year. Same coffee.",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "clock": [
+     "YEAR 3",
+     "YEAR 5",
+     "YEAR 10"
+    ],
+    "lead": "right",
+    "focus": "right",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "num": {
+      "to": 23725,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "cash": 1.0,
+     "roof": "gold",
+     "fx": "cashrain",
+     "fx_at": 2.0,
+     "num": {
+      "to": 30258,
+      "prefix": "$",
+      "label": "IF INVESTED"
+     }
+    },
+    "say": "He put his into stocks.",
+    "say_at": 0.3,
+    "note": "EXAMPLE: 7% A YEAR. NOT PROMISED."
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "lead": "right",
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump"
+    },
+    "right": {
+     "act": "cheer"
+    },
+    "punch": [
+     "SAME COFFEE.",
+     "*$30,258 APART.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Small cups. Big difference.",
+    "say_at": 1.4,
+    "slogan_at": 2.6,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

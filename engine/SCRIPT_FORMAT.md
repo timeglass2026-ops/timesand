@@ -234,6 +234,12 @@ rocking chair with the grandchild underneath, commenting in a `say` bubble. Side
 so write only what changes. People act with `act`, walk with `walk_to`; `fx`: payday, spend, storm, hearts. Hard cuts
 between house scenes (the set never fades). No end card / host scene: the last scene has `punch` + `slogan`.
 Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
+2026-12-09 additions (owner: time = very sad, money = very spectacular): side state `heap` 0..1.3 + `heap_kind`
+(bag/cup/box/can/bottle: the habit piles up and buries the person, accelerating), `cash` 0..1 (bundles stack up),
+`elder` true/false (a loved one by the armchair; false = fades away, empty chair in cold light, `elder_at`),
+`gray` 0..1, `rain`; `fx` "cashrain"; scene `clock` (list of labels: DAY 1 ... YEAR 10, the numbers and the heap grow
+over the whole scene) and `dim_at` (the houses go dark, only the punch stays). Models:
+`forgatokonyvek/minta/house-coffee-heap.json` (money HEAP), `forgatokonyvek/minta/house-sundays-left.json` (time LOSS).
 ## PULSE: beat-cut montage (owner 2026-12-02)
 `"format": "pulse", "music": "vault", "bpm": 108`: every scene `{"type": "pulse", "shot": ..., "beats": n}` is drawn by
 engine/pulse.py; its length is `beats * 60 / bpm`, so each cut lands on a beat of our own "vault" track (music.vault:
