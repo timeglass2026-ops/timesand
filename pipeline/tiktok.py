@@ -97,6 +97,15 @@ def upload(mp4):
     return f"piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [{pid}]"
 
 
+def status(publish_id):
+    """What TikTok knows about an upload (PROCESSING_UPLOAD / SEND_TO_USER_INBOX / FAILED + reason)."""
+    tok = _access()
+    r = requests.post(f"{API}/post/publish/status/fetch/", timeout=60, json={"publish_id": publish_id},
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"})
+    j = r.json()
+    return json.dumps({"http": r.status_code, "data": j.get("data"), "error": j.get("error")}, ensure_ascii=False)
+
+
 def check():
     if not (os.environ.get("TIKTOK_CLIENT_KEY") and os.environ.get("TIKTOK_CLIENT_SECRET")):
         return "nincs beállítva"
@@ -112,5 +121,7 @@ def check():
 if __name__ == "__main__":
     if sys.argv[1:2] == ["connect"]:
         print("TikTok összekötve, engedélyek:", connect(sys.argv[2]))
+    elif sys.argv[1:2] == ["status"]:
+        print("TikTok feltöltés állapota:", status(sys.argv[2]))
     else:
         print("KULCSTESZT TikTok:", check())
