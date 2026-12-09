@@ -90,7 +90,7 @@
    },
    {
     "type": "house",
-    "duration": 4.0,
+    "duration": 4,
     "clock": [
      "YEAR 2",
      "YEAR 3",
@@ -149,7 +149,7 @@
      "plate": false
     },
     "say": "Then one Sunday... nobody set it.",
-    "say_at": 2.0
+    "say_at": 2
    },
    {
     "type": "house",
@@ -185,7 +185,7 @@
     ],
     "punch_at": 0.4,
     "say": "Go home this Sunday, kiddo.",
-    "say_at": 2.0,
+    "say_at": 2,
     "slogan_at": 3.4,
     "slogan": [
      "YOU ONLY HAVE ONE LIFE.",
@@ -200,9 +200,9 @@
  },
  "key": "2026-12-09-6",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T16:59:53",
+ "updated": "2026-12-09T17:27:53",
  "source": "20261209-2200-02-her-sundays",
  "last_feedback": null,
  "duration": 24.4,
@@ -217,7 +217,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.2
   },
   {
@@ -230,19 +230,19 @@
    "era": "",
    "i": 1,
    "start": 3.2,
-   "end": 7.0
+   "end": 7
   },
   {
    "type": "house",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.0,
-   "end": 11.0
+   "start": 7,
+   "end": 11
   },
   {
    "type": "house",
@@ -253,7 +253,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11.0,
+   "start": 11,
    "end": 15.2
   },
   {
