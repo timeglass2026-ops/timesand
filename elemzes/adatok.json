@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 19:21 UTC",
+ "updated": "2026-12-09 01:51 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -409,6 +409,26 @@
    "stayer_s": null
   },
   {
+   "key": "2026-12-03-26",
+   "title": "Two grandsons. Same grandpa. Who wins?",
+   "kind": "compare",
+   "topic": "parents_grandparents",
+   "title_shape": "question",
+   "duration": 22.4,
+   "posted_at": "2026-12-08T20:51:49",
+   "youtube_id": "CRKjTbSTSRY",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
+  },
+  {
    "key": "2026-12-04-3",
    "title": "40 visits left. Count again.",
    "kind": "short",
@@ -496,9 +516,9 @@
    "score": 0.158
   },
   "compare": {
-   "n": 7,
+   "n": 8,
    "views": 1545,
-   "score": 0.059
+   "score": 0.052
   },
   "drama": {
    "n": 2,
@@ -518,7 +538,7 @@
  },
  "by_topic": {
   "parents_grandparents": {
-   "n": 4,
+   "n": 5,
    "views": 0,
    "score": 0.0
   },
@@ -560,9 +580,9 @@
    "score": 0.0
   },
   "15-30 s": {
-   "n": 7,
+   "n": 8,
    "views": 1545,
-   "score": 0.059
+   "score": 0.052
   }
  },
  "by_title": {
@@ -572,9 +592,9 @@
    "score": 0.0
   },
   "question": {
-   "n": 2,
+   "n": 3,
    "views": 1098,
-   "score": 0.137
+   "score": 0.091
   },
   "two_beat": {
    "n": 8,
@@ -598,7 +618,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-08 19:21 UTC",
+  "updated": "2026-12-09 01:51 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {

@@ -1,6 +1,6 @@
 {
  "stock": 11,
- "checked": "2026-12-08T19:24:46",
+ "checked": "2026-12-08T20:51:52",
  "platforms": [
   "youtube"
  ],
@@ -1167,7 +1167,7 @@
   },
   {
    "key": "2026-12-03-26",
-   "status": "approved",
+   "status": "posted",
    "title": "Two grandsons. Same grandpa. Who wins?",
    "caption": "Same grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?",
    "hashtags": [
@@ -1181,10 +1181,15 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-26-v1.mp4",
    "video_sha": "f4932dbf6fab6b2528c0cfaa5e21535310f3cd0e",
    "when": "2026-12-08T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/CRKjTbSTSRY"
+   },
+   "errors": {},
    "last_feedback": null,
    "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): BIG-VISIT: 5-DAY TRIP YEAR 1 = 120 H, THEN 3 SHORT VISITS x 2 H = 6 H A YEAR -> 144 H BY YEAR 5. SUNDAY: 2 H x 52 = 104 H A YEAR -> 520 H BY YEAR 5.",
    "created": "2026-12-03T09:35:00",
-   "updated": "2026-12-06T07:52:42",
+   "updated": "2026-12-08T20:51:52",
+   "posted_at": "2026-12-08T20:51:49",
    "duration": 22.4,
    "platform_text": {
     "youtube": "Two grandsons. Same grandpa. Who wins?\n\nSame grandpa, two grandsons. One visits on his birthday, one every Sunday. Look at the score in year 3... Who are you?\n\n#familytime #sundayvisit #grandpaknows #whowins #grandpa",
