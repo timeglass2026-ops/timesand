@@ -129,7 +129,7 @@
    },
    {
     "type": "house",
-    "duration": 4.0,
+    "duration": 4,
     "clock": [
      "YEAR 3",
      "YEAR 5",
@@ -149,10 +149,10 @@
     },
     "right": {
      "act": "dance",
-     "cash": 1.0,
+     "cash": 1,
      "roof": "gold",
      "fx": "cashrain",
-     "fx_at": 2.0,
+     "fx_at": 2,
      "num": {
       "to": 30258,
       "prefix": "$",
@@ -198,9 +198,9 @@
  },
  "key": "2026-12-09-3",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T16:57:37",
+ "updated": "2026-12-09T17:28:46",
  "source": "20261209-2100-01-coffee-every-morning",
  "last_feedback": null,
  "duration": 19.2,
@@ -215,7 +215,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.2
   },
   {
@@ -245,7 +245,7 @@
   {
    "type": "house",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
