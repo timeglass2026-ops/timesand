@@ -22,6 +22,8 @@ def texts(it):
 
 def publish(it, mp4, platform):
     text, tags = texts(it)
+    import kiadas   # owner 2026-12-09: Full HD, high-bitrate upload copy per platform
+    mp4 = kiadas.for_platform(mp4, platform)
     if platform == "youtube":
         import youtube
         return youtube.upload(mp4, it["title"], text + " #shorts", [h.lstrip("#") for h in it["hashtags"]])

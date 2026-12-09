@@ -2597,7 +2597,8 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
             if s.get("narration"):
                 f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), s["narration"])); k += 1
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "%dx%d" % (W, H),
-                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-tune", "animation",
+                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-tune", "animation",
+                             "-x264-params", "aq-mode=3",  # 2026-12-09: cleaner dark gradients (less banding/blocks)
                              "-profile:v", "high", "-g", str(fps * 2), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
                              "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
                              "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out_mp4],
