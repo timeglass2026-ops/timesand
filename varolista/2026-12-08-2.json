@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "His factory burned down. He was 67.",
     "hl": [
      "burned",
@@ -54,7 +54,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.8,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -65,7 +65,7 @@
       "prefix": "AGE ",
       "x": 560,
       "y": 640,
-      "at": 0.0,
+      "at": 0,
       "dur": 1.2,
       "size": 160,
       "accent": true,
@@ -76,7 +76,7 @@
      "text": "BURNED DOWN",
      "x": 600,
      "y": 880,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 80
     }
@@ -217,7 +217,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "But he called his son Charles over.",
     "hl": [
      "son"
@@ -242,7 +242,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "He said: go get your mother and her friends.",
     "hl": [
      "mother"
@@ -262,7 +262,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "They'll never see a fire like this again.",
     "hl": [
      "never"
@@ -314,7 +314,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Three weeks later, part of it was running again.",
     "hl": [
      "three",
@@ -351,7 +351,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Ella dropped her phone. At sixty-seven?",
     "hl": [
      "sixty-seven"
@@ -426,7 +426,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.48
   },
   {
@@ -492,7 +492,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 7,
    "hook": false,
    "turn": false,
@@ -504,7 +504,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 9,
    "hook": false,
    "turn": false,
@@ -516,7 +516,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 8,
    "hook": false,
    "turn": false,
@@ -576,7 +576,7 @@
  ],
  "key": "2026-12-08-2",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-08T00:06:46",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v2.mp4",
  "video_sha": "b55b9b3c3c31be6899464a151f16bf0831b4f9ea",
@@ -585,7 +585,7 @@
   "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-09T16:54:36",
+ "updated": "2026-12-09T17:29:48",
  "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "last_feedback": null,
  "zone_hits": [
