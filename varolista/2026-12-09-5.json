@@ -23,7 +23,7 @@
   "scenes": [
    {
     "type": "quad",
-    "duration": 3.0,
+    "duration": 3,
     "hook": true,
     "goal": 100000,
     "prefix": "$",
@@ -115,7 +115,7 @@
       "act": "slump",
       "face": "worried",
       "stamp": "LOAN",
-      "stamp_at": 1.0
+      "stamp_at": 1
      },
      {
       "num": 41000,
@@ -270,9 +270,9 @@
  },
  "key": "2026-12-09-5",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T16:59:02",
+ "updated": "2026-12-09T17:27:28",
  "source": "20261209-2200-01-four-friends-100k",
  "last_feedback": null,
  "duration": 24.4,
@@ -283,14 +283,14 @@
   {
    "type": "quad",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
-   "end": 3.0
+   "start": 0,
+   "end": 3
   },
   {
    "type": "quad",
@@ -301,7 +301,7 @@
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.0,
+   "start": 3,
    "end": 6.4
   },
   {
@@ -314,7 +314,7 @@
    "era": "",
    "i": 2,
    "start": 6.4,
-   "end": 10.0
+   "end": 10
   },
   {
    "type": "quad",
@@ -325,7 +325,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.0,
+   "start": 10,
    "end": 13.6
   },
   {
@@ -350,7 +350,7 @@
    "era": "",
    "i": 5,
    "start": 17.2,
-   "end": 20.0
+   "end": 20
   },
   {
    "type": "quad",
@@ -361,7 +361,7 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.0,
+   "start": 20,
    "end": 24.4
   }
  ],
