@@ -192,12 +192,100 @@
      "*DON'T MISS IT.*"
     ]
    }
+  ],
+  "host_line": [
+   "ASK ME HOW I KNOW.",
+   "*I MISSED SOME.*"
   ]
  },
  "key": "2026-12-09-6",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T21:38:33",
- "source": "20261209-2200-02-her-sundays"
+ "updated": "2026-12-09T16:59:53",
+ "source": "20261209-2200-02-her-sundays",
+ "last_feedback": null,
+ "duration": 24.4,
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.2,
+   "end": 7.0
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.0
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.0,
+   "end": 15.2
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.2,
+   "end": 18.8
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 5.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 18.8,
+   "end": 24.4
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v1.mp4",
+ "video_sha": "b26b0c24c8312d3e68a4088a9a437dfb598fe92c",
+ "platform_text": {
+  "youtube": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.\n\n#grandpaknows #mom #family #sad #fyp",
+  "tiktok": "Every Sunday you said: next week. She set your plate anyway. Which one are you?\n\n#grandpaknows #mom #family #sad",
+  "facebook": "Every Sunday you said: next week. She set your plate anyway.\n\nEvery Sunday she set your plate. Wait for the last number. Send this to your mom.\n\nWhich one are you?\n\n#grandpaknows #mom #family"
+ }
 }

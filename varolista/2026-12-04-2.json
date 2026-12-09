@@ -449,7 +449,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
@@ -515,7 +515,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -527,7 +527,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -539,7 +539,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -586,17 +586,18 @@
   }
  ],
  "key": "2026-12-04-2",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-04T00:10:07",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v1.mp4",
- "video_sha": "ee2cd17055d6d134f34a8944e3f0cb653cbb4d21",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v2.mp4",
+ "video_sha": "dec34fe9e619651090d49608b082373e4743d18a",
  "platform_text": {
   "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
   "tiktok": "\"And then?\" The fisherman's question Who taught you this?\n\n#parable #worklifebalance #fishing #familyfirst",
   "facebook": "\"And then?\" The fisherman's question\n\nGrandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\nWho taught you this?\n\n#parable #worklifebalance #fishing"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-11T19:30:00",
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)"
+ "updated": "2026-12-09T16:50:33",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "last_feedback": null,
+ "zone_hits": []
 }

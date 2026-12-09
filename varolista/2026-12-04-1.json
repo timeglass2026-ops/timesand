@@ -447,7 +447,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.4
   },
   {
@@ -549,7 +549,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -561,7 +561,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 5,
+   "dur": 5.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -572,17 +572,18 @@
   }
  ],
  "key": "2026-12-04-1",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-04T00:09:09",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v1.mp4",
- "video_sha": "2618e29a312c5e74867442f3c48504dbe1a15fc4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v2.mp4",
+ "video_sha": "6fad78d5eb6ef83360177140568796e7ffb9775e",
  "platform_text": {
   "youtube": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first? Who is waiting for your time?\n\n#familytime #grandpaknows #jarofrocks #priorities #screentime",
   "tiktok": "Why didn't the big rocks fit in the jar? What will you say yes to this week?\n\n#jarofrocks #priorities #screentime #familytime",
   "facebook": "Why didn't the big rocks fit in the jar?\n\nThe jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first?\n\nWhat will you say yes to this week?\n\n#jarofrocks #priorities #screentime"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-11T12:30:00",
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)"
+ "updated": "2026-12-09T16:49:27",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "last_feedback": null,
+ "zone_hits": []
 }

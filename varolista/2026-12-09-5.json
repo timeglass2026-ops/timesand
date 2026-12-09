@@ -262,12 +262,114 @@
      "*DON'T MISS IT.*"
     ]
    }
+  ],
+  "host_line": [
+   "A LITTLE, OFTEN.",
+   "*THAT'S THE SECRET.*"
   ]
  },
  "key": "2026-12-09-5",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T21:38:33",
- "source": "20261209-2200-01-four-friends-100k"
+ "updated": "2026-12-09T16:59:02",
+ "source": "20261209-2200-01-four-friends-100k",
+ "last_feedback": null,
+ "duration": 24.4,
+ "zone_hits": [
+  "GRANDPA"
+ ],
+ "timeline": [
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.0
+  },
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.0,
+   "end": 6.4
+  },
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.4,
+   "end": 10.0
+  },
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.0,
+   "end": 13.6
+  },
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.6,
+   "end": 17.2
+  },
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.2,
+   "end": 20.0
+  },
+  {
+   "type": "quad",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.0,
+   "end": 24.4
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-5-v1.mp4",
+ "video_sha": "3e6fe00abd91f3f686cf142cfebbec6906ff333c",
+ "platform_text": {
+  "youtube": "Same pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #indexfund",
+  "tiktok": "4 friends. Same pay. Watch the lead flip at year 4. Be honest: which one are you?\n\n#grandpaknows #money #investing #indexfund",
+  "facebook": "4 friends. Same pay. Watch the lead flip at year 4.\n\nSame pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
+ }
 }

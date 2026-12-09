@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-30",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-03T09:39:00",
  "title": "12 publishers said no. Number 13 said yes.",
  "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
@@ -434,7 +434,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.44
   },
   {
@@ -558,13 +558,16 @@
    "end": 39.51
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v1.mp4",
- "video_sha": "4dc162a8ea53f78250f2ff885d62490b6991b928",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v2.mp4",
+ "video_sha": "41910e9283a7eba98a1e666ee78fdd87e2ad0000",
  "platform_text": {
   "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
   "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing",
   "facebook": "12 publishers said no. Number 13 said yes.\n\nTrue story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\nWho is waiting for you to look up?\n\n#truestory #harrypotter #neverquit"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-10T19:30:00"
+ "updated": "2026-12-09T16:48:14",
+ "zone_hits": [
+  "*NO.*",
+  "*YES.*"
+ ]
 }

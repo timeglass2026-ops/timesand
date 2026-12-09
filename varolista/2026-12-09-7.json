@@ -184,12 +184,138 @@
      "*DON'T MISS IT.*"
     ]
    }
+  ],
+  "host_line": [
+   "TIME DOES THE HEAVY",
+   "*LIFTING, KIDDO.*"
   ]
  },
  "key": "2026-12-09-7",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T21:38:33",
- "source": "20261209-2200-03-escape-the-wheel"
+ "updated": "2026-12-09T17:00:45",
+ "source": "20261209-2200-03-escape-the-wheel",
+ "last_feedback": null,
+ "duration": 32.0,
+ "zone_hits": [
+  "GRANDPA"
+ ],
+ "timeline": [
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.2,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.2,
+   "end": 6.4
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.4,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.4,
+   "end": 9.8
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.4,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.8,
+   "end": 13.2
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.2,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.2,
+   "end": 16.4
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.8,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.4,
+   "end": 20.2
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.4,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.2,
+   "end": 23.6
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.8,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.6,
+   "end": 27.4
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 27.4,
+   "end": 32.0
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v1.mp4",
+ "video_sha": "c158255bf603678254cc2b78087922a836ab2872",
+ "platform_text": {
+  "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
+  "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time",
+  "facebook": "You have about 4,000 weeks. Watch where they go.\n\nGrandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat would you do with that hour?\n\n#grandpaknows #motivation #discipline"
+ }
 }

@@ -575,16 +575,21 @@
   }
  ],
  "key": "2026-12-08-2",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-08T00:06:46",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v1.mp4",
- "video_sha": "573e75a69f47df027a99804b2ba88022f60d5f1c",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v2.mp4",
+ "video_sha": "b55b9b3c3c31be6899464a151f16bf0831b4f9ea",
  "platform_text": {
   "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
   "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-08T00:06:54",
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)"
+ "updated": "2026-12-09T16:54:36",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "last_feedback": null,
+ "zone_hits": [
+  "*NEVER*",
+  "HIS FACTORY *BURNED*"
+ ]
 }

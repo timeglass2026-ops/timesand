@@ -554,15 +554,20 @@
   }
  ],
  "key": "2026-12-08-1",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-08T00:05:04",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v1.mp4",
- "video_sha": "b6bdba2755edd8cd04a3ea52b43751fa1ef78640",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v2.mp4",
+ "video_sha": "6ba670449e6028ca41e3dde32f9f02642300db6a",
  "platform_text": {
   "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
   "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-08T00:05:15"
+ "updated": "2026-12-09T16:53:26",
+ "last_feedback": null,
+ "zone_hits": [
+  "*NEVER*",
+  "*NO.*"
+ ]
 }

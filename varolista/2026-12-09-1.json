@@ -596,16 +596,18 @@
   }
  ],
  "key": "2026-12-09-1",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-09T00:28:25",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v1.mp4",
- "video_sha": "20784e56a116185e5440d99cb89f165d8de918bc",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v2.mp4",
+ "video_sha": "2855af15faaa57ffbd7883fa779983ea5f114d79",
  "platform_text": {
   "youtube": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat's one hour you'd take back?\n\n#lastlecture #randypausch #timewithkids #grandpaknows #truestory",
   "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids",
   "facebook": "He had months to live. He gave a lecture.\n\nTrue story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat would you do with that hour?\n\n#truestory #lastlecture #randypausch"
  },
- "updated": "2026-12-09T00:28:36",
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)"
+ "updated": "2026-12-09T16:55:43",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "last_feedback": null,
+ "zone_hits": []
 }

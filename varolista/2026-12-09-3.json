@@ -190,12 +190,88 @@
      "*DON'T MISS IT.*"
     ]
    }
+  ],
+  "host_line": [
+   "TIME DOES THE HEAVY",
+   "*LIFTING, KIDDO.*"
   ]
  },
  "key": "2026-12-09-3",
- "version": 0,
- "status": "rerender",
+ "version": 1,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T21:38:33",
- "source": "20261209-2100-01-coffee-every-morning"
+ "updated": "2026-12-09T16:57:37",
+ "source": "20261209-2100-01-coffee-every-morning",
+ "last_feedback": null,
+ "duration": 19.2,
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.2,
+   "end": 6.8
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.8,
+   "end": 10.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.6,
+   "end": 14.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.6,
+   "end": 19.2
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v1.mp4",
+ "video_sha": "224e5c32bdfae62940016d11c93d373a0596de45",
+ "platform_text": {
+  "youtube": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #coffee",
+  "tiktok": "Coffee every morning. Who wins? Be honest: which one are you?\n\n#grandpaknows #money #investing #coffee",
+  "facebook": "Coffee every morning. Who wins?\n\nSame coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
+ }
 }

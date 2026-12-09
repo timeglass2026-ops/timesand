@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-29",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
  "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
@@ -489,7 +489,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.91
   },
   {
@@ -625,13 +625,18 @@
    "end": 43.42
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v1.mp4",
- "video_sha": "0d7b2eb17efae963368200f03441fc703aa0f91a",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v2.mp4",
+ "video_sha": "b6c0f7da57527ec86725583c3812e59637e9f8c8",
  "platform_text": {
   "youtube": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\n— Grandpa\n\n#grandpaknows #truestory #henryford #tryagain #neverquit",
   "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit",
   "facebook": "Henry Ford's first two car companies failed\n\nTrue story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\nWho taught you this?\n\n#truestory #henryford #tryagain"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-10T12:30:00"
+ "updated": "2026-12-09T16:47:07",
+ "zone_hits": [
+  "*AGAIN.*",
+  "*CLOSED.*",
+  "*THREE.*",
+  "*TWO* CAR COMPANIES."
+ ]
 }

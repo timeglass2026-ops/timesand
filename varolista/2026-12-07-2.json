@@ -539,16 +539,20 @@
   }
  ],
  "key": "2026-12-07-2",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-07T00:20:26",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v1.mp4",
- "video_sha": "0105bcfd29ca5b5566f79afd27cef4b16f203b10",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v2.mp4",
+ "video_sha": "f3fc6dc9b892b97ec6638c62b5c790221ac18780",
  "platform_text": {
   "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
   "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-07T00:20:36",
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)"
+ "updated": "2026-12-09T16:52:23",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "last_feedback": null,
+ "zone_hits": [
+  "*TALK*"
+ ]
 }

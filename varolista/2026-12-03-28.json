@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-28",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-03T09:37:00",
  "title": "$12,000 beat $38,400. Watch how.",
  "caption": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?",
@@ -375,7 +375,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 2.8
   },
   {
@@ -400,7 +400,7 @@
    "era": "",
    "i": 2,
    "start": 6.4,
-   "end": 10
+   "end": 10.0
   },
   {
    "type": "mono",
@@ -411,7 +411,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10,
+   "start": 10.0,
    "end": 13.8
   },
   {
@@ -451,13 +451,13 @@
    "end": 27.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-28-v1.mp4",
- "video_sha": "83352b9dd02767c47a59a25f092debd501d47bc7",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-28-v2.mp4",
+ "video_sha": "e87fd7a72b4f43e0df3fc2622bbb7146b30afa8c",
  "platform_text": {
   "youtube": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?\n\n#whowins #investing #compoundinterest #startearly #grandpaknows",
   "tiktok": "$12,000 beat $38,400. Watch how. Be honest: which one are you?\n\n#whowins #investing #compoundinterest #startearly",
   "facebook": "$12,000 beat $38,400. Watch how.\n\nOne saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?\n\nBe honest: which one are you?\n\n#whowins #investing #compoundinterest"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-09T19:30:00"
+ "updated": "2026-12-09T16:45:57",
+ "zone_hits": []
 }
