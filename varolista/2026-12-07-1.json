@@ -10,7 +10,7 @@
  ],
  "topic": "friends",
  "format": "mono",
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "One big reunion or 52 short calls?",
   "format": "mono",
@@ -352,7 +352,7 @@
  ],
  "key": "2026-12-07-1",
  "version": 2,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-07T00:18:45",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v2.mp4",
  "video_sha": "71c15dda4cd150587c9eeefa92186951d3c6c99e",

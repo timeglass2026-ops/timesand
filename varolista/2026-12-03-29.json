@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-29",
  "version": 2,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
  "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
@@ -27,7 +27,7 @@
   "first car sold in 1903 for $850",
   "Model T 1908; moving assembly line 1913"
  ],
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "Henry Ford's first two car companies failed",
   "format": "legend",
