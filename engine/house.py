@@ -35,7 +35,7 @@ HF = 1130                          # house floor
 WALL = 330                         # wall height
 HW = 450                           # house width
 CENTERS = {"left": 285, "right": 795}
-GF = 1640                          # Grandpa's floor
+GF = 1415                          # Grandpa's floor (owner 2026-12-09: above the Shorts bottom band)
 RED = (0.93, 0.30, 0.27)
 BLUE = (0.55, 0.78, 1.0)
 WARM = (1.0, 0.80, 0.45)
@@ -423,7 +423,7 @@ def draw(ctx, scene, t, dur, style, gt):
     ctx.save(); ctx.set_dash([16, 12]); ctx.set_line_width(2.2); ctx.set_source_rgba(1, 1, 1, 0.25)
     ctx.move_to(0, HF + 4); ctx.line_to(W, HF + 4); ctx.stroke(); ctx.restore()
     # year counter
-    if scene.get("_year") is not None:
+    if scene.get("_year") is not None and not (scene.get("slogan") and t > scene.get("slogan_at", 1.4)):
         y0, y1 = _num(scene.get("_prev_year")), _num(scene["_year"])
         v = round(_mix(y0, y1, ease_out((t - 0.15) / max(0.5, min(1.6, dur * 0.5)))))
         M.label(ctx, scene.get("year_label", "YEAR"), W / 2, 470, 24, 0.9, M.SOFT)
@@ -433,13 +433,13 @@ def draw(ctx, scene, t, dur, style, gt):
     if lines:
         ta = 1.0 if scene.get("hook") else ease((t - scene.get("title_at", 0.1)) / 0.4)
         for i, ln in enumerate(lines):
-            M.display(ctx, ln, W / 2, 210 + i * 92 + (1 - ta) * 14, 80, ta, maxw=980)
+            M.display(ctx, ln, W / 2, M.title_y({}, 262) + i * 92 + (1 - ta) * 14, 80, ta, maxw=980)
     if scene.get("punch"):
         pa_ = scene.get("punch_at", 0.3)
         for i, ln in enumerate(scene["punch"]):
             a = ease((t - pa_ - i * 0.7) / 0.45)
             if a > 0:
-                M.display(ctx, ln, W / 2, 200 + i * 78, 58, a, maxw=1000)
+                M.display(ctx, ln, W / 2, M.title_y({}, 262) + i * 78, 58, a, maxw=980)
     # Grandpa in his rocking chair with the grandchild, under the houses
     ctx.save(); ctx.translate(0, GF - M.FLOOR)
     talking = bool(scene.get("say")) and t > scene.get("say_at", 0.4)
@@ -448,14 +448,20 @@ def draw(ctx, scene, t, dur, style, gt):
     L.sitting_child(ctx, 470, 0.74, 1.0, gt, phone=ch == "phone", down=ease((t - 0.6) / 0.8) if ch == "down" else 0.0)
     ctx.restore()
     if scene.get("say"):
-        M.say_bubble(ctx, scene["say"], 290, GF - 236, ease((t - scene.get("say_at", 0.4)) / 0.35))
+        M.say_bubble(ctx, scene["say"], 290, GF - 196, ease((t - scene.get("say_at", 0.4)) / 0.35))
     if scene.get("slogan"):
         sa = ease((t - scene.get("slogan_at", 1.4)) / 0.5)
         for i, ln in enumerate(scene["slogan"]):
             if sa > 0:
-                M.display(ctx, ln, W / 2, 1772 + i * 66, 52, sa, maxw=960)
+                M.display(ctx, ln, W / 2, slogan_top(scene) + i * 70, 58, sa, maxw=960)
     if scene.get("note"):
-        M.label(ctx, scene["note"], W / 2, 1890, 18, 0.8, (0.55, 0.55, 0.57), track=0.1)
+        M.note(ctx, scene["note"], 0.8)
+
+
+def slogan_top(scene):
+    """the end lines sit at the top (under the punch lines): the bottom band belongs to the platform buttons."""
+    n = len(scene.get("punch") or scene.get("title") or [])
+    return M.title_y({}) + n * 80 + (30 if n else 0)
 
 
 # ---------------------------------------------------------------- sound: every visible change has its sound

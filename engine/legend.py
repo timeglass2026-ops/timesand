@@ -92,7 +92,7 @@ def kinetic(ctx, scene, t, dur):
         sc = 1.0 + 0.45 * (1 - ease_out(clamp((t - ks) / 0.18)))
         y = scene.get("cap_y", 300) + 20
         ctx.save(); ctx.translate(W / 2, y); ctx.scale(sc, sc); ctx.translate(-W / 2, -y)
-        M.display(ctx, "*" + w + "*", W / 2, y, 168, 1.0, maxw=1000)
+        M.display(ctx, "*" + w + "*", W / 2, y, 168, 1.0, maxw=960 / sc)
         ctx.restore()
         return
     words = [("*%s*" % w.upper()) if _norm(w) in hl else w.upper() for w in ch[k]]
@@ -510,7 +510,7 @@ def draw(ctx, scene, t, dur, style, gt):
         t0 = st.get("at", 1.0) if st else 0.0
         e = max(0.0, 1 - (t - t0) / 0.35) if t >= t0 else 0.0
         sx, sy = math.sin(gt * 63) * 14 * e, math.cos(gt * 57) * 10 * e
-    ctx.save(); ctx.translate(W / 2 + sx, FLOOR - 340 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 340))
+    ctx.save(); ctx.translate(0, -M.LIFT); ctx.translate(W / 2 + sx, FLOOR - 340 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 340))
     M.place(ctx, scene.get("place"), fade_in * 0.55, gt)
     figs = scene.get("figures", [])
     for f in figs:
@@ -553,13 +553,13 @@ def draw(ctx, scene, t, dur, style, gt):
         else:
             M.pawn(ctx, x, s, fa, who, act, gt, f.get("dim", False))
         if f.get("label"):
-            M.label(ctx, f["label"], x, FLOOR + 70, 28, fa, EMBER if who == "hero" else M.SOFT)
+            M.label(ctx, f["label"], x, FLOOR + 72, 33, fa, EMBER if who == "hero" else M.SOFT)
     for e in scene.get("fx", []):
         if e.get("kind") == "float":
             M.fx(ctx, e, t, gt)
-    if scene.get("year"):
-        year_card(ctx, scene["year"], t)
     ctx.restore()
+    if scene.get("year"):          # outside the lifted stage: it must stay clear of the top words
+        year_card(ctx, scene["year"], t)
     if scene.get("name"):
         name_plate(ctx, scene["name"], t, gt)
     if st:
@@ -574,10 +574,10 @@ def draw(ctx, scene, t, dur, style, gt):
         sa = ease((t - scene.get("slogan_at", 1.0)) / 0.5)
         if sa > 0:
             for i, ln in enumerate(scene["slogan"]):
-                M.display(ctx, ln, W / 2, 1600 + i * 80, 64, sa, maxw=960)
+                M.display(ctx, ln, M.TEXT_CX, M.slogan_y(scene) + i * 70, 60, sa, maxw=M.TEXT_W)
     M.ACCENT = old
     if scene.get("note"):
-        M.label(ctx, scene["note"], W / 2, 1830, 20, 0.85 * fade_in, (0.55, 0.55, 0.57), track=0.12)
+        M.note(ctx, scene["note"], 0.85 * fade_in)
     if t < 0.05 and not scene.get("hook"):    # tiny light flash on the cut
         ctx.set_source_rgba(1, 0.95, 0.88, 0.10 * (1 - t / 0.05)); ctx.paint()
 

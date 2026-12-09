@@ -317,7 +317,7 @@ def time_chip(ctx, tm, t, gt, hook=False):
     a = 1.0 if hook else ease((t - tm.get("at", 0.0)) / 0.45)
     if a <= 0:
         return
-    y = tm.get("y", 250)
+    y = max(tm.get("y", 300), 300)      # owner 2026-12-09: the small line stays below the platform's top bar
     dy = (1 - a) * 18
     if tm.get("small"):
         M.label(ctx, tm["small"], W / 2, y - 70 + dy, 26, a * 0.85, M.SOFT, track=0.26)
@@ -424,7 +424,7 @@ def draw(ctx, scene, t, dur, style, gt):
         sx, sy = math.sin(gt * 63) * 12 * e, math.cos(gt * 57) * 9 * e
     cy0 = FLOOR - 340
     T = lambda px, py: (W / 2 + sx + (px - W / 2) * z, cy0 + sy + (py - cy0) * z)
-    ctx.save(); ctx.translate(W / 2 + sx, cy0 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -cy0)
+    ctx.save(); ctx.translate(0, -M.LIFT); ctx.translate(W / 2 + sx, cy0 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -cy0)
     if scene.get("warm"):
         wx = scene.get("warm_x", 540)
         warm_light(ctx, stage_a * ease((t - scene.get("warm_at", 0.2)) / 0.8), wx)
@@ -509,9 +509,9 @@ def draw(ctx, scene, t, dur, style, gt):
         sa = ease((t - scene.get("slogan_at", 1.2)) / 0.5)
         if sa > 0:
             for i, ln in enumerate(scene["slogan"]):
-                M.display(ctx, ln, W / 2, 1640 + i * 80, 62, sa, maxw=960)
+                M.display(ctx, ln, M.TEXT_CX, M.slogan_y(scene) + i * 70, 60, sa, maxw=M.TEXT_W)
     if scene.get("note"):
-        M.label(ctx, scene["note"], W / 2, 1840, 20, 0.85 * fade_in, (0.55, 0.55, 0.57), track=0.12)
+        M.note(ctx, scene["note"], 0.85 * fade_in)
     if not hook and t < 0.06:                 # tiny light flash on the cut (no dark dips)
         ctx.set_source_rgba(1, 0.95, 0.88, 0.10 * (1 - t / 0.06)); ctx.paint()
 

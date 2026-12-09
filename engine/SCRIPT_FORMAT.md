@@ -173,6 +173,14 @@ speech bubbles, a black dip between the years. Repetition with variation builds 
 
 Example: `examples/ages-finn.json` (7 years, 35 s).
 
+## SAFE ZONE (owner 2026-12-09: "sok minden nem fér bele a képbe")
+Phones cover the top ~190 px, the bottom ~420 px (title, channel, sound) and a right column (x > 950, y 700-1500) with
+the platform's buttons. The MONO-family engines (mono, legend, drama, house, pulse) keep everything inside y 190-1490:
+the stage is drawn 200 px higher (`mono.LIFT`), the scoreboard, caption, slogan, FOLLOW pill and note have fixed safe
+places, and any text line that would run under the button column slides left by itself. Do not set "y" values that push
+text below 1450 or above 230 (score/tick/times y are clamped). The render reports `zone_hits` (text still under a
+button); it should be an empty list.
+
 ## MONO comparison look (owner 2026-11-30)
 `"format": "mono"`: every scene `{"type": "mono"}` drawn by engine/mono.py (black dot-grid stage, white line-art,
 pawn figures under spotlights, Poppins type in white + gold). No automatic host/end card: the last scene shows Grandpa

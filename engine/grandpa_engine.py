@@ -2431,9 +2431,12 @@ def finish_frame(ctx, surf, snap, style, gt, t, k, scenes, cut_types):
     if k > 0 and t < 0.1 and scenes[k].get("type") in cut_types and scenes[k - 1].get("type") in cut_types \
             and scenes[k].get("type") not in own_dip:
         ctx.set_source_rgba(1, 1, 1, 0.16 * (1 - t / 0.1)); ctx.paint()
-    fr = PULSE.grain_frames()[int(gt * 24) % 6]
-    ctx.save(); ctx.scale(3, 3); ctx.set_source_surface(fr); ctx.get_source().set_filter(cairo.FILTER_FAST)
-    ctx.paint_with_alpha(0.16); ctx.restore()
+    # owner 2026-12-09 "nagyon pixeles": the flickering 3x3 px grain made YouTube's encoder spend its bits on noise
+    # and turned the dark stage into blocks. Off by default; "grain": true brings back a soft, faint version.
+    if getattr(style, "grain", False):
+        fr = PULSE.grain_frames()[int(gt * 12) % 6]
+        ctx.save(); ctx.scale(3, 3); ctx.set_source_surface(fr); ctx.get_source().set_filter(cairo.FILTER_GOOD)
+        ctx.paint_with_alpha(0.05); ctx.restore()
 
 
 # owner 2026-12-02: "people should move much more, and DO what the narrator says". An actor without an "action" acts
@@ -2516,6 +2519,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     fmt = script.get("format") or ("compare" if any(x.get("type") == "split" for x in scenes) else "story")
     style.fmt = fmt
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
+    style.grain = bool(script.get("grain", False))
     style.host = str(script.get("host_name", HOST_NAME)).upper()
     if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "pulse") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
@@ -2601,6 +2605,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     ctx = cairo.Context(surf)
     snap = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    MONOLOOK.ZONE_HITS.clear()     # text under the Shorts/TikTok buttons, collected while drawing (mono.zone_check)
     if not hasattr(style, "beat_from"):
         style.beat_from = 1e9
     vig = vignette()
@@ -2662,7 +2667,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     intro = durs[0] if script.get("narrator") else 0.0
     a0 = 1 if script.get("narrator") else 0
     a1 = len(durs) - (1 if has_end else 0)
-    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1],
+    hits = sorted({h[0] for h in MONOLOOK.ZONE_HITS})
+    if hits:
+        print("FIGYELEM: szöveg a Shorts gombok alatt (nem látszik telefonon):", "; ".join(hits[:8]))
+    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1], zone_hits=hits,
                 timeline=[dict(type=sc.get("type", "room"), set=sc.get("set", ""), dur=round(float(d), 2),
                                words=len(str(sc.get("narration") or "").split()), hook=bool(sc.get("hook")),
                                turn=bool(sc.get("turn")), era=sc.get("era", "")) for sc, d in zip(scenes, durs)],
