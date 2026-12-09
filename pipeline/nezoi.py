@@ -62,7 +62,7 @@ def data_problems(path, v, rules=None):
         if best > 2 or tsum > 5.5:
             out.append(f"viewers: the dark TODAY part is where people leave (data 12-01): max 2 today scenes in a row and max 5 s in total (now {best} in a row, {tsum:.1f} s); go to the turning point faster")
         h = sc[0] if sc else {}
-        if h and not any(a.get("action") not in (None, "stand", "sit") for a in h.get("actors", [])):
+        if h and h.get("type") != "escape" and not any(a.get("action") not in (None, "stand", "sit") for a in h.get("actors", [])):
             out.append("viewers: hook must show a PERSON doing something (child waiting, dad on the phone): our best hook (56% stayed) did")
     if k == "compare":
         reveal = [i for i, x in enumerate(sc) if x.get("counters") or x.get("chart") or x.get("grid") or x.get("type") == "result"]

@@ -330,7 +330,7 @@ KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more
 TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "pulse")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")
 OLD_DIR = "regi-grafika"
 
 

@@ -1,0 +1,189 @@
+{
+ "title": "You have about 4,000 weeks. Watch where they go.",
+ "caption": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?",
+ "hashtags": [
+  "grandpaknows",
+  "motivation",
+  "discipline",
+  "time",
+  "fyp"
+ ],
+ "topic": "work_life",
+ "format": "escape",
+ "note": "2080 weeks = 40 years x 52. 1h/day = 365h = 15.2 days. $300/mo at 8%: from 20 to 65 = 1,582,362; from 40 = 285,308; gap 1,297,054.",
+ "script": {
+  "title": "You have about 4,000 weeks. Watch where they go.",
+  "format": "escape",
+  "music": "epic",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "YOU GET ~4,000 WEEKS.",
+     "*WATCH WHERE THEY GO.*"
+    ],
+    "wheels": [
+     "$3,195",
+     "$3,195",
+     "$3,195"
+    ],
+    "week": [
+     1,
+     2080
+    ],
+    "child": "phone",
+    "say": "I ran in that wheel for 40 years.",
+    "say_at": 0.8
+   },
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "pill": "SAME LIFE. ON REPEAT.",
+    "line": "Same desk. Same wheel. *Forty* years.",
+    "narration": "Same desk. Same wheel. Forty years.",
+    "wheels": [
+     "$3,648",
+     "$3,195",
+     "$2,230"
+    ],
+    "week": [
+     2080,
+     2080
+    ],
+    "out": 1.6,
+    "child": "phone",
+    "say": "Then one Monday, I stepped out.",
+    "say_at": 1.4
+   },
+   {
+    "type": "escape",
+    "shot": "crowd",
+    "duration": 3.4,
+    "line": "Everyone told me to *stay.*",
+    "narration": "Everyone told me to stay.",
+    "voices": [
+     "STAY",
+     "TOO RISKY",
+     "BE REALISTIC",
+     "WHO ARE YOU?"
+    ],
+    "mute": 2.2,
+    "child": "sit",
+    "say": "They didn't give a d*mn about my life.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.4,
+    "line": "I kept saying: *later.*",
+    "narration": "I kept saying: later.",
+    "cards": [
+     "TOMORROW",
+     "NEXT WEEK",
+     "NEXT YEAR"
+    ],
+    "child": "sit",
+    "say": "Later is a liar, kiddo.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.2,
+    "line": "So flip it. *Now.*",
+    "narration": "So flip it. Now.",
+    "toggle": 1.0,
+    "child": "sit",
+    "say": "Nobody cares about your sh*tty excuses.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "climb",
+    "duration": 3.8,
+    "line": "You will *fail.* A lot.",
+    "narration": "You will fail. A lot.",
+    "progress": [
+     0.1,
+     0.55
+    ],
+    "fails": [
+     1,
+     6
+    ],
+    "boulder": "EXCUSES",
+    "boulder_at": 1.2,
+    "rain": true,
+    "child": "sit",
+    "say": "Fall down. Get the h*ll back up.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "calendar",
+    "duration": 3.4,
+    "line": "One hour. *Every* day.",
+    "narration": "One hour. Every day.",
+    "days": [
+     1,
+     365
+    ],
+    "cal_label": "DAY",
+    "bars": 12,
+    "bars_label": "12 MONTHS",
+    "child": "sit",
+    "say": "One hour a day is 15 days a year.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "chart",
+    "duration": 3.8,
+    "line": "$300 a month. Start at *20*... or at 40?",
+    "narration": "Three hundred a month. Start at twenty, or at forty?",
+    "chart": {
+     "from": 0,
+     "to": 1582362,
+     "prefix": "$",
+     "label": "$300 A MONTH UNTIL 65",
+     "other": 285308,
+     "gap": "$1.3M GAP"
+    },
+    "child": "sit",
+    "say": "Twenty years late costs a fortune.",
+    "say_at": 0.4,
+    "note": "EXAMPLE: 8% A YEAR. NOT PROMISED. NOT ADVICE."
+   },
+   {
+    "type": "escape",
+    "shot": "top",
+    "duration": 4.6,
+    "big": "",
+    "child": "down",
+    "dim_at": 2.6,
+    "punch": [
+     "THE WHEEL PAYS THE BILLS.",
+     "*THE STAIRS PAY FOR YOUR LIFE.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Get off the wheel, kiddo.",
+    "say_at": 1.2,
+    "slogan_at": 2.8,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

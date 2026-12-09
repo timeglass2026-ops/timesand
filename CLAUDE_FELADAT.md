@@ -96,6 +96,25 @@ lands: "SAME DINNER. $10,600 A YEAR APART." Never copy it; our versions live in 
   moments (the shock at the hook, the tear at the loss, the proud smile at the win); real people (`hero`) stay faceless.
 Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their share. `minoseg.house_problems` checks both shapes.
 
+### 0f. ONLY LEARN FROM 1M+ VIEW VIDEOS (owner 2026-12-09: "every one should have 1 million views; whatever style works, ours should be like that") - studied, see elemzes/TREND-1M-2026-12-09.md
+- **QUAD (money, 20-30 s):** `"format": "quad"`, engine/quad.py. 2x2 grid, four people with the SAME pay, each under a
+  coloured spotlight with a glass jar and a huge number; a `clock` runs; `stamp` events hit them (LOAN, -70%,
+  BURNOUT, CAR #2); the early leader (the flashy one) LOSES, the boring one wins; `winner` + `zoom` flies into the
+  winner while coins burst; last scene `dim_at` + punch + slogan. Model `forgatokonyvek/minta/quad-four-friends.json`.
+- **ESCAPE (time/discipline, 26-34 s):** `"format": "escape"`, engine/escape.py, shots wheel (hamster wheels with
+  salaries + WEEK counter, YOU jumps out) -> crowd (everybody says STAY, the mute icon) -> choice (I'LL START
+  TOMORROW / NEXT WEEK crossed out; LATER -> NOW switch) -> climb (stairs in the rain, EXCUSES boulder, FAILS: n)
+  -> calendar (DAY 1..365, hourglasses) -> chart (start at 20 vs 40, the GAP) -> top (sunrise, punch). Every scene
+  has a short `line` (+ the same `narration`): its words light up while said, one *key* word in gold.
+  Model `forgatokonyvek/minta/escape-the-wheel.json`.
+- **Time = drama + sadness, second person:** "52 SUNDAYS A YEAR YOU SAID: NEXT WEEK, MOM." - the hidden thing a
+  parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
+  stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
+  Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
+- **Grandpa may talk rough** (owner 2026-12-09): short, blunt, a bit rude ("Later is a liar.", "Nobody cares about
+  your sh*tty excuses."). Masked words only (sh*t, d*mn, h*ll), only in `say` bubbles (never voiced), never in the
+  hook scene, the title or the caption: YouTube limits ads on early or strong swearing. At most 2 per video.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

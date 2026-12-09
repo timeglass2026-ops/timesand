@@ -400,6 +400,32 @@ def quad_problems(v):
     return out
 
 
+def escape_problems(v):
+    """ESCAPE format (owner 2026-12-09 references: life conveyor belt, hamster wheels + stairs, minimal glowing UI
+    essays): the wheel -> the people who say stay -> later/now -> the climb with failures -> the payoff."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "escape" for x in sc): out.append('escape: every scene is {"type": "escape"}')
+    if not 6 <= len(sc) <= 11: out.append(f"escape: {len(sc)} scenes (want 6-11)")
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 22 <= total <= 36: out.append(f"escape: {total:.0f} s (want 22-36)")
+    shots = {x.get("shot", "wheel") for x in sc}
+    if len(shots) < 4: out.append("escape: use 4+ different shots (wheel, crowd, choice, climb, calendar, chart, top)")
+    if sc and not (sc[0].get("hook") and sc[0].get("title")): out.append("escape: scene 1 = hook with a title")
+    if sum(1 for x in sc[1:] if x.get("line")) < len(sc) - 3: out.append("escape: (almost) every scene has a word-by-word `line` (the narration)")
+    if sum(1 for x in sc if x.get("say")) < len(sc) - 1: out.append("escape: Grandpa says something in (almost) every scene")
+    if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("escape: last scene = punch + slogan")
+    if any(x.get("chart") for x in sc) and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
+        out.append('escape: a money chart needs a note like "EXAMPLE: 8% A YEAR. NOT PROMISED. NOT ADVICE."')
+    import re as _re
+    for x in sc:
+        for k in ("say", "line", "narration"):
+            if _re.search(r"\b(shit|damn|fuck\w*|bitch|hell)\b", x.get(k, "") or "", _re.I):
+                out.append(f"escape: swear words only masked (sh*t, d*mn, h*ll) and only in `say`, never voiced ({k})")
+    if _re.search(r"[a-z]\*[a-z]", (v.get("title", "") + " " + v.get("caption", "")), _re.I):
+        out.append("escape: no swearing in the title or caption (YouTube limits ads)")
+    return out
+
+
 def drama_problems(v):
     """DRAMA format (owner 2026-12-01, from a reference short): a silent mini-drama in speech bubbles that is
     Grandpa's own memory. Rocking chair opens and closes it; young Grandpa (flat cap) acts in the flashback; time chips
@@ -463,7 +489,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "pulse")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")   # owner 2026-12-03: only the new graphics
 
 
 def problems(v):
@@ -486,6 +512,8 @@ def problems(v):
         return house_problems(v)
     if s.get("format") == "quad" or v.get("format") == "quad":
         return quad_problems(v)
+    if s.get("format") == "escape" or v.get("format") == "escape":
+        return escape_problems(v)
     if s.get("format") == "pulse" or v.get("format") == "pulse":
         return pulse_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":

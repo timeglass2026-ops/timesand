@@ -20,7 +20,7 @@ import re
 RULES_FROM = "20261203"
 
 # max seconds per format: the length people actually finish (winner 25 s; legends were 50-60 s)
-MAX_S = {"mono": 30, "house": 36, "quad": 30, "legend": 42, "drama": 42, "pulse": 30, "summary": 16, "ages": 45, "metaphor": 32,
+MAX_S = {"mono": 30, "house": 36, "quad": 30, "escape": 36, "legend": 42, "drama": 42, "pulse": 30, "summary": 16, "ages": 45, "metaphor": 32,
          "allegory": 32, "compare": 22}
 OPEN_LOOP = re.compile(r"\b(watch|wait|guess|look at|until|who wins|which one|which house|the last|ending|then this|"
                        r"count)\b|\?", re.I)
@@ -59,6 +59,8 @@ def frame0_event(h):
     if h.get("stamp") and float(h["stamp"].get("at", 1)) <= 0.2:
         return True
     if h.get("type") == "house" and (h.get("left", {}).get("num") or h.get("right", {}).get("num")):
+        return True
+    if h.get("type") == "escape" and (h.get("week") or h.get("chart") or h.get("days")):
         return True
     if h.get("type") == "quad" and sum(1 for p in h.get("panels", []) if p.get("label")) >= 2:
         return True
