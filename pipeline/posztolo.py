@@ -1,5 +1,6 @@
 """Publishes one video to every platform that is set up. No paid posting service.
-TikTok has no free public API for unaudited apps, so it is done by hand from the dashboard (download + copy caption)."""
+TikTok: free API only allows inbox DRAFTS for own-account tools -> the video lands in the TikTok app,
+the owner adds the caption and taps Post (pipeline/tiktok.py)."""
 import os
 
 
@@ -8,6 +9,8 @@ def enabled():
     if os.environ.get("YT_REFRESH_TOKEN"): p.append("youtube")
     if os.environ.get("META_PAGE_TOKEN") and os.environ.get("IG_USER_ID"): p.append("instagram")
     if os.environ.get("META_PAGE_TOKEN") and os.environ.get("FB_PAGE_ID"): p.append("facebook")
+    import tiktok
+    if tiktok.ready(): p.append("tiktok")
     return p
 
 
@@ -28,4 +31,7 @@ def publish(it, mp4, platform):
     if platform == "facebook":
         import meta
         return meta.facebook(mp4, text, it["title"])
+    if platform == "tiktok":
+        import tiktok
+        return tiktok.upload(mp4)
     raise ValueError(platform)
