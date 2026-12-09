@@ -1,6 +1,6 @@
 {
- "stock": 11,
- "checked": "2026-12-08T20:51:52",
+ "stock": 9,
+ "checked": "2026-12-09T00:29:42",
  "platforms": [
   "youtube"
  ],
@@ -1573,6 +1573,54 @@
     "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
     "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
     "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
+   }
+  },
+  {
+   "key": "2026-12-09-1",
+   "status": "pending",
+   "title": "He had months to live. He gave a lecture.",
+   "caption": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.",
+   "hashtags": [
+    "truestory",
+    "lastlecture",
+    "randypausch",
+    "timewithkids",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v1.mp4",
+   "video_sha": "20784e56a116185e5440d99cb89f165d8de918bc",
+   "created": "2026-12-09T00:28:25",
+   "updated": "2026-12-09T00:28:36",
+   "duration": 41.1,
+   "platform_text": {
+    "youtube": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat's one hour you'd take back?\n\n#lastlecture #randypausch #timewithkids #grandpaknows #truestory",
+    "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids",
+    "facebook": "He had months to live. He gave a lecture.\n\nTrue story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat would you do with that hour?\n\n#truestory #lastlecture #randypausch"
+   }
+  },
+  {
+   "key": "2026-12-09-2",
+   "status": "pending",
+   "title": "It snowed for one day. He almost missed it.",
+   "caption": "Grandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.",
+   "hashtags": [
+    "snowday",
+    "dadlife",
+    "childhoodmemories",
+    "workfromhome",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v1.mp4",
+   "video_sha": "62dbb30b02cf977136108bc874ad64dd2680f6b1",
+   "created": "2026-12-09T00:29:32",
+   "updated": "2026-12-09T00:29:40",
+   "duration": 40.0,
+   "platform_text": {
+    "youtube": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\n#childhoodmemories #workfromhome #grandpaknows #snowday #dadlife",
+    "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome",
+    "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
    }
   }
  ]

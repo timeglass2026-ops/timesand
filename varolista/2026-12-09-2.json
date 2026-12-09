@@ -436,6 +436,157 @@
     ],
     "slogan_at": 2.2
    }
+  ],
+  "host_line": [
+   "THE CALENDAR NEVER LIES,",
+   "*KIDDO.*"
   ]
- }
+ },
+ "duration": 40.0,
+ "timeline": [
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.4,
+   "end": 6.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.2,
+   "end": 9.8
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.8,
+   "end": 13.4
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.1,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.4,
+   "end": 17.5
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.1,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.5,
+   "end": 20.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.3,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.6,
+   "end": 24.9
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.7,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 24.9,
+   "end": 28.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.6,
+   "end": 32.0
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 32.0,
+   "end": 35.0
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 5.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 35.0,
+   "end": 40.0
+  }
+ ],
+ "key": "2026-12-09-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-09T00:29:32",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v1.mp4",
+ "video_sha": "62dbb30b02cf977136108bc874ad64dd2680f6b1",
+ "platform_text": {
+  "youtube": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\n#childhoodmemories #workfromhome #grandpaknows #snowday #dadlife",
+  "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome",
+  "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
+ },
+ "updated": "2026-12-09T00:29:40"
 }

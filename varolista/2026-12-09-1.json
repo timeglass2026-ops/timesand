@@ -442,6 +442,169 @@
     ],
     "slogan_at": 2.2
    }
+  ],
+  "host_line": [
+   "WRITE THEM IN FIRST,",
+   "*THE REST CAN WAIT.*"
   ]
- }
+ },
+ "duration": 41.1,
+ "timeline": [
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.4,
+   "end": 6.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.2,
+   "end": 9.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.6,
+   "end": 12.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 12.6,
+   "end": 15.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 15.6,
+   "end": 19.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.5,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.2,
+   "end": 22.7
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 22.7,
+   "end": 26.3
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 26.3,
+   "end": 29.5
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 29.5,
+   "end": 33.1
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 33.1,
+   "end": 36.1
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 5.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 36.1,
+   "end": 41.1
+  }
+ ],
+ "key": "2026-12-09-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-09T00:28:25",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v1.mp4",
+ "video_sha": "20784e56a116185e5440d99cb89f165d8de918bc",
+ "platform_text": {
+  "youtube": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat's one hour you'd take back?\n\n#lastlecture #randypausch #timewithkids #grandpaknows #truestory",
+  "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids",
+  "facebook": "He had months to live. He gave a lecture.\n\nTrue story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat would you do with that hour?\n\n#truestory #lastlecture #randypausch"
+ },
+ "updated": "2026-12-09T00:28:36"
 }
