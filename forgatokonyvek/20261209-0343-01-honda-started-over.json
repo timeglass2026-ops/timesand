@@ -1,0 +1,467 @@
+{
+ "title": "Bombed. Then shaken. Then he built Honda.",
+ "caption": "True story: his factory was destroyed twice, and he started over anyway. Wait for the number Grandpa gives Mila at the end.",
+ "hashtags": [
+  "truestory",
+  "soichirohonda",
+  "startagain",
+  "neverquit",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Soichiro Honda (1906-1991)",
+ "sources": [
+  "https://global.honda/en/75years-history/chapter1/",
+  "https://www.asianstudies.org/publications/eaa/archives/honda-soichiro-and-the-rise-of-the-japanese-motor-industry/"
+ ],
+ "facts": [
+  "1936: started a piston-ring company; early rings failed",
+  "around 30 he studied at night to learn the metal work",
+  "his factory was destroyed by an air raid, then by an earthquake",
+  "1 Sep 1946: Honda Technical Research Institute",
+  "24 Sep 1948: Honda Motor Co. founded with 1 million yen"
+ ],
+ "note": "1936 -> 1948 = 12 év. Nincs 'Toyota 47/50' részlet (forrás nem erősíti meg). Elhunyt személy, csak a listán ellenőrzött tények.",
+ "script": {
+  "title": "Bombed. Then shaken. Then he built Honda.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE WORLD CAN KNOCK YOU DOWN.",
+   "*GETTING UP IS YOURS.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "hook": true,
+    "shake": true,
+    "place": "street",
+    "narration": "2 disasters flattened his factory.",
+    "hl": [
+     "2",
+     "flattened"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 800,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 0,
+      "from": 2,
+      "suffix": " FACTORIES LEFT",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.2,
+      "size": 110,
+      "accent": true,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "DESTROYED",
+     "x": 600,
+     "y": 900,
+     "at": 0.0,
+     "rot": -8,
+     "size": 76
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Mila swiped past a failed level. Grandpa chuckled.",
+    "hl": [
+     "failed"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Soichiro Honda.",
+    "hl": [
+     "honda"
+    ],
+    "name": {
+     "text": "SOICHIRO HONDA",
+     "sub": "JAPAN, 1936",
+     "y": 860,
+     "at": 0.15
+    },
+    "cards": [
+     {
+      "icon": "gear",
+      "x": 540,
+      "y": 1240,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "He made piston rings. They failed.",
+    "hl": [
+     "failed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "work"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "gear",
+      "x": 800,
+      "y": 820,
+      "at": 0.4,
+      "badge": "x"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "slide"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "bedroom",
+    "narration": "So at thirty, he studied at night.",
+    "hl": [
+     "night"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "books",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "rise"
+     },
+     {
+      "prop": "lamp",
+      "x": 300,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.4,
+      "anim": "draw"
+     }
+    ],
+    "year": {
+     "to": 1936,
+     "from": 1930,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1.0,
+     "label": "NIGHT SCHOOL"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "He built a factory. It worked.",
+    "hl": [
+     "worked"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 820,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "gear",
+      "x": 800,
+      "y": 800,
+      "at": 0.6,
+      "badge": "check"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 820,
+      "y": 900,
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "street",
+    "dark": true,
+    "narration": "Then bombs fell. Then the ground shook.",
+    "hl": [
+     "bombs",
+     "shook"
+    ],
+    "punch": [
+     "shook"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 820,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "stamp": {
+     "text": "GONE",
+     "x": 760,
+     "y": 880,
+     "at": 1.4,
+     "rot": 6,
+     "size": 90
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.6,
+    "place": "street",
+    "narration": "Most men would quit. He didn't.",
+    "hl": [
+     "quit"
+    ],
+    "punch": [
+     "didn't"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "act": "walk",
+      "from": 240,
+      "to": 520,
+      "move_at": 0.1,
+      "move_dur": 1.1
+     },
+     {
+      "who": "pawn",
+      "x": 860,
+      "act": "slump",
+      "label": "OTHERS"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "office",
+    "narration": "He sold what was left. Started again.",
+    "hl": [
+     "again"
+    ],
+    "punch": [
+     "again"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "work"
+     }
+    ],
+    "year": {
+     "to": 1946,
+     "from": 1945,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.8,
+     "label": "A SMALL WORKSHOP"
+    },
+    "things": [
+     {
+      "prop": "bike",
+      "x": 830,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.4,
+      "anim": "draw"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "bank",
+    "narration": "Two years later, he founded Honda.",
+    "hl": [
+     "honda"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "cheer",
+      "scale": 1.2
+     }
+    ],
+    "year": {
+     "to": 1948,
+     "from": 1946,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1.0,
+     "label": "HONDA MOTOR"
+    },
+    "counters": [
+     {
+      "to": 1000000,
+      "from": 0,
+      "suffix": " YEN",
+      "x": 560,
+      "y": 820,
+      "at": 0.5,
+      "dur": 1.4,
+      "size": 90,
+      "label": "TO START"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Mila tapped retry. Twelve years?",
+    "hl": [
+     "retry"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "place": "living",
+    "narration": "Twelve years of starting over. Then everything.",
+    "hl": [
+     "twelve",
+     "everything"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 12,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 150,
+      "accent": true,
+      "suffix": " YEARS",
+      "label": "FROM NIGHT SCHOOL TO HONDA"
+     }
+    ],
+    "slogan": [
+     "THE WORLD CAN KNOCK YOU DOWN.",
+     "*GETTING UP IS YOURS.*"
+    ],
+    "slogan_at": 2.8,
+    "follow": true
+   }
+  ]
+ }
+}
