@@ -261,7 +261,7 @@ def platform_text(it, platform):
     cap = (it.get("caption") or "").strip()
     q = QUESTIONS[h % len(QUESTIONS)]
     sc = it.get("script", {})
-    if (it.get("format") or sc.get("format")) in ("mono", "compare", "allegory", "metaphor", "house"):
+    if (it.get("format") or sc.get("format")) in ("mono", "compare", "allegory", "metaphor", "house", "quad"):
         q = ("Which one are you?", "Be honest: which one are you?", "Which side are you on tonight?")[h % 3]
     if platform == "tiktok":                 # short: the title (it carries the number/contrast) + one question
         return f"{it.get('title', '').strip()} {q}\n\n{_tags(it, 4)}".strip()

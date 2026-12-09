@@ -27,7 +27,7 @@ def kind_of(v):
     if f == "legend": return "legend"
     if f == "drama": return "drama"
     if f == "summary": return "short"
-    if f in ("compare", "allegory", "metaphor", "mono", "house") or any(x.get("type") == "split" for x in s.get("scenes", [])):
+    if f in ("compare", "allegory", "metaphor", "mono", "house", "quad") or any(x.get("type") == "split" for x in s.get("scenes", [])):
         return "compare"
     return "long"
 
@@ -45,7 +45,7 @@ def data_problems(path, v, rules=None):
     out = []
     total = sum(float(x.get("duration", 2.5)) for x in sc)
     mx = (rl.get("max_seconds") or {}).get(k)
-    if (v.get("format") or s.get("format")) in ("mono", "house"):
+    if (v.get("format") or s.get("format")) in ("mono", "house", "quad"):
         # owner 2026-12-03: HOUSE (30-36 s) and MONO races (25-30 s) are approved and our 25 s race is the winner;
         # the old 21 s cap came from the 3-scene split comparisons. Their caps live in vegignezes.MAX_S.
         mx = None
@@ -62,7 +62,7 @@ def data_problems(path, v, rules=None):
         if best > 2 or tsum > 5.5:
             out.append(f"viewers: the dark TODAY part is where people leave (data 12-01): max 2 today scenes in a row and max 5 s in total (now {best} in a row, {tsum:.1f} s); go to the turning point faster")
         h = sc[0] if sc else {}
-        if h and not any(a.get("action") not in (None, "stand", "sit") for a in h.get("actors", [])):
+        if h and h.get("type") != "escape" and not any(a.get("action") not in (None, "stand", "sit") for a in h.get("actors", [])):
             out.append("viewers: hook must show a PERSON doing something (child waiting, dad on the phone): our best hook (56% stayed) did")
     if k == "compare":
         reveal = [i for i, x in enumerate(sc) if x.get("counters") or x.get("chart") or x.get("grid") or x.get("type") == "result"]

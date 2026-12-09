@@ -405,7 +405,7 @@
    "*KEEP IT FOR THEM.*"
   ]
  },
- "note": "1 h x 365 x 50 years (30 -> 80) = 18,250 hours",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "duration": 37.7,
  "timeline": [
   {
@@ -555,7 +555,7 @@
  ],
  "key": "2026-12-08-1",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-08T00:05:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v1.mp4",
  "video_sha": "b6bdba2755edd8cd04a3ea52b43751fa1ef78640",

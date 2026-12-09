@@ -13,6 +13,10 @@ Scene {"type": "house", "duration": 4,
   "focus": "left"|"right"|"",                                         camera leans into one house (smooth)
   "left":  {side state}, "right": {side state},
   "say": "Watch his jar, kiddo.", "say_at": 0.4,                      Grandpa's bubble (max 60 chars)
+  "clock": ["DAY 1", "DAY 2", "WEEK 2", "MONTH 3", "YEAR 1"],         the time label steps through the list during the
+                                                                      scene (replaces the year counter; numbers and the
+                                                                      heap then grow over the WHOLE scene, accelerating)
+  "dim_at": 1.2,                                                      houses fade into the dark, only the punch stays
   "child": "phone"|"sit", "punch": ["...", "*...*"], "slogan": [...], "note": "EXAMPLE: 7% A YEAR. NOT PROMISED."}
 
 Side state (numbers and counts carry over to the next scene and animate from the old value to the new one):
@@ -20,7 +24,15 @@ Side state (numbers and counts carry over to the next scene and animate from the
   debt 0..3 red DEBT balloon size | boxes 0..6 boxes of bought things | frames 0..6 photos on the wall
   light 0..1 warm lamp | tv true/false blue screen glow | roof "gold"|"" | kid true/false a child in the house
   num {"to": 7000, "prefix": "$", "label": "IN THE JAR"} running number above the roof
-  not carried: act (idle cheer slump walk phone point run jump wave work dance), x 0..1 position, walk_to 0..1,
+  heap 0..1.3 the wasted thing PILES UP in the room (owner 2026-12-09 "money = very spectacular"): bags/cups/boxes
+       drop from the ceiling, the mound grows faster and faster and at 1.0 it buries the person; heap_kind
+       "bag"|"cup"|"box"|"can"|"bottle" (carried) | cash 0..1 bundles of banknotes stacking up on the cabinet
+  elder true/false a loved one (old mother/father) stands by the armchair; true -> false = they fade out, the chair
+       stays empty in a cold light (owner 2026-12-09 "time = very sad") | gray 0..1 the colour/warmth drains from
+       the room | rain true/false rain on the window
+  face / kid_face / elder_face: happy sad cry angry worried shock tired confused proud none (default: from the act)
+  plate true/false a table set for one with a burning candle (a place kept for someone)
+  not carried: act (away = nobody but the loved one is home, idle cheer slump walk phone point run jump wave work dance), x 0..1 position, walk_to 0..1,
                kid_act, fx "payday"|"spend"|"storm"|"hearts"
 """
 import copy
@@ -39,11 +51,14 @@ GF = 1415                          # Grandpa's floor (owner 2026-12-09: above th
 RED = (0.93, 0.30, 0.27)
 BLUE = (0.55, 0.78, 1.0)
 WARM = (1.0, 0.80, 0.45)
-CARRY = ("jar", "pile", "tree", "debt", "boxes", "frames", "light", "tv", "roof", "kid", "num")
+CARRY = ("jar", "pile", "tree", "debt", "boxes", "frames", "light", "tv", "roof", "kid", "num",
+         "heap", "heap_kind", "cash", "elder", "gray", "rain", "plate")
 DEFAULT = dict(jar=0.0, pile=0.0, tree=0.0, debt=0.0, boxes=0, frames=0, light=0.8, tv=False, roof="", kid=False,
-               num=None)
-ACTS = M.ACTS + ("dance", "talk")
-FXS = ("payday", "spend", "storm", "hearts")
+               num=None, heap=0.0, heap_kind="bag", cash=0.0, elder=False, gray=0.0, rain=False, plate=False)
+HEAP_KINDS = ("bag", "cup", "box", "can", "bottle")
+HEAP_FULL = 96                     # objects in a room-filling mound (heap 1.0)
+ACTS = M.ACTS + ("dance", "talk", "away")
+FXS = ("payday", "spend", "storm", "hearts", "cashrain")
 ease, ease_out, clamp, back = M.ease, M.ease_out, M.clamp, M.back
 
 
@@ -265,11 +280,12 @@ def debt_balloon(ctx, x0, size, a, gt):
     M.label(ctx, "DEBT", bx + 1, by + 6, max(12, r * 0.42), a, (1, 1, 1), track=0.1)
 
 
-def person(ctx, x, a, who, act, gt, k=0.64):
+def person(ctx, x, a, who, act, gt, k=0.64, face=None):
     ctx.save(); ctx.translate(x, HF); ctx.scale(k, k); ctx.translate(-x, -M.FLOOR)
     if act in ("dance", "talk"):
+        face = face if face is not None else M.AUTO_FACE.get(act)
         act = {"dance": "cheer", "talk": "point"}[act]
-    M.pawn(ctx, x, 1.0, a, who, act, gt)
+    M.pawn(ctx, x, 1.0, a, who, act, gt, face_kind=face)
     ctx.restore()
 
 
@@ -325,14 +341,197 @@ def hearts(ctx, x0, p, a, gt):
         ctx.set_source_rgba(1, 0.45, 0.45, a * (1 - q)); ctx.fill(); ctx.restore()
 
 
+# ---------------------------------------------------------------- 2026-12-09: the heap, the cash, the empty chair
+_SLOTS = {}
+
+
+def heap_slots(x0):
+    """deterministic mound: every new object lands in the lowest spot near the middle, so the pile grows like a hill
+    and then fills the room up to the ceiling (and a bit into the roof when it overflows)."""
+    if x0 in _SLOTS:
+        return _SLOTS[x0]
+    cols, cw, rh = 11, 38.0, 36.0
+    hgt = [0] * cols; out = []
+    mid = (cols - 1) * 0.42
+    for i in range(int(HEAP_FULL * 1.35)):
+        best = min(range(cols), key=lambda c: hgt[c] + abs(c - mid) * 0.55 + ((c * 7 + i * 3) % 5) * 0.04)
+        r = hgt[best]; hgt[best] += 1
+        jx = ((i * 37) % 11 - 5) * 1.4
+        x = x0 + 22 + cw * best + cw / 2 + (r % 2) * cw * 0.25 + jx
+        y = HF - 4 - r * rh
+        rot = (((i * 53) % 17) - 8) * 0.03
+        out.append((x, y, rot))
+    _SLOTS[x0] = out
+    return out
+
+
+def heap_obj(ctx, kind, x, y, rot, s, a):
+    """one object standing on (x, y): our own flat line drawings."""
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s)
+    if kind == "bag":          # paper delivery bag with handle
+        ctx.rectangle(-17, -34, 34, 34); ctx.set_source_rgba(0.72, 0.53, 0.32, a); ctx.fill_preserve()
+        ctx.set_source_rgba(0.25, 0.17, 0.08, a); ctx.set_line_width(2); ctx.stroke()
+        ctx.move_to(-17, -28); ctx.line_to(17, -28); ctx.set_source_rgba(0.5, 0.36, 0.2, a); ctx.set_line_width(2); ctx.stroke()
+        ctx.arc(0, -34, 8, math.pi, 0); ctx.set_source_rgba(0.95, 0.9, 0.85, 0.9 * a); ctx.set_line_width(2.2); ctx.stroke()
+    elif kind == "cup":        # take-away coffee cup: lid, sleeve
+        ctx.move_to(-13, -36); ctx.line_to(13, -36); ctx.line_to(10, 0); ctx.line_to(-10, 0); ctx.close_path()
+        ctx.set_source_rgba(0.94, 0.93, 0.9, a); ctx.fill()
+        ctx.move_to(-12, -26); ctx.line_to(12, -26); ctx.line_to(11, -12); ctx.line_to(-11, -12); ctx.close_path()
+        ctx.set_source_rgba(0.6, 0.4, 0.22, a); ctx.fill()
+        M.rrect(ctx, -15, -42, 30, 7, 3); ctx.set_source_rgba(0.2, 0.2, 0.22, a); ctx.fill()
+    elif kind == "box":        # parcel with tape
+        ctx.rectangle(-18, -30, 36, 30); ctx.set_source_rgba(0.66, 0.5, 0.33, a); ctx.fill_preserve()
+        ctx.set_source_rgba(0.25, 0.17, 0.08, a); ctx.set_line_width(2); ctx.stroke()
+        ctx.rectangle(-4, -30, 8, 30); ctx.set_source_rgba(0.9, 0.82, 0.6, a); ctx.fill()
+    elif kind == "can":        # energy-drink can
+        M.rrect(ctx, -10, -34, 20, 34, 4); ctx.set_source_rgba(0.35, 0.62, 0.95, a); ctx.fill()
+        ctx.rectangle(-10, -24, 20, 8); ctx.set_source_rgba(0.95, 0.95, 0.98, a); ctx.fill()
+        ctx.rectangle(-8, -36, 16, 3); ctx.set_source_rgba(0.8, 0.8, 0.84, a); ctx.fill()
+    else:                      # bottle
+        ctx.move_to(-9, 0); ctx.line_to(-9, -24); ctx.line_to(-4, -32); ctx.line_to(-4, -42); ctx.line_to(4, -42)
+        ctx.line_to(4, -32); ctx.line_to(9, -24); ctx.line_to(9, 0); ctx.close_path()
+        ctx.set_source_rgba(0.45, 0.75, 0.55, 0.9 * a); ctx.fill()
+    ctx.restore()
+
+
+def heap(ctx, x0, amount, kind, a, gt):
+    """the mound; the newest objects are still falling from the ceiling and bounce when they land."""
+    if amount <= 0.004:
+        return
+    n = amount * HEAP_FULL
+    slots = heap_slots(x0)
+    top = HF - WALL - 40
+    for i in range(min(int(math.ceil(n)), len(slots))):
+        x, y, rot = slots[i]
+        p = clamp((n - i) / 5.0)                # the last five are in the air
+        if p <= 0:
+            continue
+        q = back(p) if p < 1 else 1.0
+        yy = _mix(top, y, min(1.0, ease_out(p) * 1.0)) + (1 - q) * -10
+        heap_obj(ctx, kind, x, yy, rot * (0.4 + 0.6 * p) + (1 - p) * 0.8, 1.0, a)
+
+
+def cash(ctx, x0, amount, a, gt):
+    """bundles of banknotes stacking on and around the cabinet, a soft gold glow grows with them."""
+    if amount <= 0.01:
+        return
+    cx = x0 + 382; n = amount * 60
+    pos = []
+    for row in range(12):
+        for k in range(3 if row < 6 else 2):
+            pos.append((cx - 26 + k * 26 + (row % 2) * 8, HF - 96 - row * 13))
+    for row in range(7):                   # then on the floor next to it, stacks growing towards the middle
+        for k in range(4):
+            pos.append((cx - 80 - k * 36, HF - row * 13))
+    g = cairo.RadialGradient(cx, HF - 120, 6, cx, HF - 120, 170)
+    g.add_color_stop_rgba(0, 1, 0.9, 0.5, 0.28 * amount * a); g.add_color_stop_rgba(1, 1, 0.8, 0.4, 0)
+    ctx.save(); ctx.set_source(g); ctx.arc(cx, HF - 120, 170, 0, 6.3); ctx.fill(); ctx.restore()
+    for i in range(min(int(math.ceil(n)), len(pos))):
+        p = clamp(n - i)
+        x, y = pos[i]; y -= (1 - ease_out(p)) * 60
+        ctx.save(); ctx.translate(x, y)
+        ctx.rectangle(-16, -11, 32, 11); ctx.set_source_rgba(0.42, 0.78, 0.48, a * p); ctx.fill_preserve()
+        ctx.set_source_rgba(0.12, 0.3, 0.15, a * p); ctx.set_line_width(1.4); ctx.stroke()
+        ctx.rectangle(-4, -11, 8, 11); ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1], M.ACCENT[2] * 0.6, a * p); ctx.fill()
+        ctx.restore()
+    if amount > 0.3:                       # sparkles
+        for i in range(5):
+            ph = (gt * 0.8 + i * 0.37) % 1.0
+            sx = cx - 60 + (i * 41) % 110; sy = HF - 110 - (i * 29) % 90
+            r = 6 * math.sin(ph * math.pi)
+            ctx.save(); ctx.set_source_rgba(1, 0.95, 0.7, 0.9 * a * math.sin(ph * math.pi)); ctx.set_line_width(2)
+            ctx.move_to(sx - r, sy); ctx.line_to(sx + r, sy); ctx.move_to(sx, sy - r); ctx.line_to(sx, sy + r); ctx.stroke(); ctx.restore()
+
+
+def cash_rain(ctx, x0, p, a, gt):
+    if p <= 0 or p >= 1.6:
+        return
+    for i in range(16):
+        q = clamp((p - i * 0.05) / 0.9)
+        if q <= 0 or q >= 1:
+            continue
+        x = x0 + 40 + (i * 61) % (HW - 80) + math.sin(gt * 4 + i) * 16
+        y = HF - WALL - 30 + q * (WALL - 10)
+        ctx.save(); ctx.translate(x, y); ctx.rotate(math.sin(gt * 5 + i * 1.7) * 0.6); ctx.scale(1, 0.55 + 0.45 * abs(math.cos(gt * 6 + i)))
+        ctx.rectangle(-14, -7, 28, 14); ctx.set_source_rgba(0.42, 0.78, 0.48, a * (1 - q * 0.3)); ctx.fill()
+        ctx.restore()
+
+
+def elder(ctx, x0, presence, a, gt, face="happy"):
+    """a loved one standing by the armchair. When they go, they dissolve upwards into soft motes of light and the
+    armchair is left in a cold little spotlight."""
+    ax = x0 + 78
+    if presence < 0.999:                   # cold spotlight on the empty chair
+        k = 1 - presence
+        g = cairo.LinearGradient(0, HF - WALL, 0, HF)
+        g.add_color_stop_rgba(0, 0.75, 0.82, 1.0, 0.0); g.add_color_stop_rgba(1, 0.75, 0.82, 1.0, 0.20 * k * a)
+        ctx.save(); ctx.move_to(ax - 10, HF - WALL); ctx.line_to(ax + 10, HF - WALL); ctx.line_to(ax + 70, HF); ctx.line_to(ax - 70, HF)
+        ctx.close_path(); ctx.set_source(g); ctx.fill(); ctx.restore()
+    if presence <= 0.01:
+        return
+    if presence < 0.99:                    # motes of light rising from the fading figure
+        for i in range(14):
+            ph = ((1 - presence) * 1.4 + i * 0.071) % 1.0
+            mx = ax + 20 + ((i * 23) % 40) - 20 + math.sin(gt * 2 + i) * 6
+            my = HF - 40 - ph * 260
+            ctx.save(); ctx.arc(mx, my, 2.6, 0, 6.3)
+            ctx.set_source_rgba(1, 0.9, 0.7, 0.8 * a * math.sin(ph * math.pi) * min(1, (1 - presence) * 3)); ctx.fill(); ctx.restore()
+    ctx.push_group()
+    person(ctx, ax + 22, 1.0, "pawn", "idle", gt * 0.5, k=0.6, face=face)
+    # a shawl / bun silhouette so she/he reads as old, not as the main pawn
+    ctx.save(); ctx.arc(ax + 22, HF - 150, 9, 0, 6.3); ctx.set_source_rgba(1, 1, 1, 0.9); ctx.fill(); ctx.restore()
+    ctx.pop_group_to_source(); ctx.paint_with_alpha(presence * a)
+
+
+def plate(ctx, x0, a, k, gt):
+    """a small table set for one: plate, cup and a candle that keeps burning (the place kept for someone)."""
+    if a <= 0.01:
+        return
+    tx = x0 + 250
+    _ln(ctx, lambda c: (c.move_to(tx - 70, HF - 62), c.line_to(tx + 70, HF - 62), c.move_to(tx - 56, HF - 62), c.line_to(tx - 56, HF),
+                        c.move_to(tx + 56, HF - 62), c.line_to(tx + 56, HF)), a * k, 3.0)
+    ctx.save(); ctx.translate(tx - 14, HF - 66); ctx.scale(1, 0.32); ctx.arc(0, 0, 26, 0, 6.3); ctx.restore()
+    ctx.set_source_rgba(0.95, 0.95, 0.97, 0.95 * a * k); ctx.fill()
+    ctx.save(); ctx.translate(tx - 14, HF - 66); ctx.scale(1, 0.32); ctx.arc(0, 0, 15, 0, 6.3); ctx.restore()
+    ctx.set_source_rgba(0.75, 0.75, 0.8, 0.9 * a * k); ctx.set_line_width(1.6); ctx.stroke()
+    ctx.rectangle(tx + 26, HF - 92, 8, 26); ctx.set_source_rgba(0.95, 0.92, 0.85, a * k); ctx.fill()
+    fl = 1 + 0.15 * math.sin(gt * 11) + 0.08 * math.sin(gt * 23)
+    g = cairo.RadialGradient(tx + 30, HF - 100, 1, tx + 30, HF - 100, 46 * fl)
+    g.add_color_stop_rgba(0, 1, 0.85, 0.5, 0.55 * a * k); g.add_color_stop_rgba(1, 1, 0.7, 0.3, 0)
+    ctx.save(); ctx.set_source(g); ctx.arc(tx + 30, HF - 100, 46 * fl, 0, 6.3); ctx.fill(); ctx.restore()
+    ctx.save(); ctx.translate(tx + 30, HF - 100); ctx.scale(1, 1.8 * fl); ctx.arc(0, 0, 4, 0, 6.3); ctx.restore()
+    ctx.set_source_rgba(1, 0.9, 0.55, a * k); ctx.fill()
+
+
+def gray_room(ctx, x0, k, rain, a, gt):
+    if k > 0.01:
+        ctx.save(); ctx.rectangle(x0, HF - WALL, HW, WALL); ctx.set_source_rgba(0.03, 0.05, 0.10, 0.55 * k * a); ctx.fill(); ctx.restore()
+    if rain > 0.01:
+        wx, wy = x0 + 170, HF - WALL + 50
+        ctx.save(); ctx.rectangle(wx, wy, 96, 78); ctx.clip(); ctx.set_source_rgba(0.7, 0.8, 1.0, 0.55 * rain * a); ctx.set_line_width(1.6)
+        for i in range(14):
+            x = wx + (i * 29) % 100; y = wy + ((gt * 260 + i * 41) % 100) - 10
+            ctx.move_to(x, y); ctx.line_to(x - 3, y + 12)
+        ctx.stroke(); ctx.restore()
+
+
 # ---------------------------------------------------------------- one frame
 def side_state(scene, side, t, dur):
     pv, cu, sd = scene["_prev_" + side], scene["_cur_" + side], scene.get(side) or {}
-    at = sd.get("at", 0.25); ramp = sd.get("ramp", min(2.4, dur * 0.7))
+    clock = bool(scene.get("clock"))
+    at = sd.get("at", 0.1 if clock else 0.25)
+    ramp = sd.get("ramp", dur * 0.82 - at if clock else min(2.4, dur * 0.7))
     p = ease((t - at) / ramp)
     s = {}
-    for k in ("jar", "pile", "tree", "debt", "light"):
+    for k in ("jar", "pile", "tree", "debt", "light", "cash", "gray"):
         s[k] = _mix(_num(pv[k]), _num(cu[k]), p)
+    q = clamp((t - at) / ramp)                     # the heap grows faster and faster: it gets out of hand
+    s["heap"] = _mix(_num(pv["heap"]), _num(cu["heap"]), q ** 1.7 if clock else ease(q))
+    s["heap_kind"] = cu["heap_kind"]
+    s["elder"] = (1.0 if cu["elder"] else 0.0) if scene.get("hook") else \
+        _mix(1.0 if pv["elder"] else 0.0, 1.0 if cu["elder"] else 0.0, ease((t - sd.get("elder_at", at)) / 1.8))
+    s["plate"] = _mix(1.0 if pv["plate"] else 0.0, 1.0 if cu["plate"] else 0.0, ease((t - at) / 0.6))
+    s["rain"] = _mix(1.0 if pv["rain"] else 0.0, 1.0 if cu["rain"] else 0.0, p)
     for k in ("boxes", "frames"):
         a0, a1 = _num(pv[k]), _num(cu[k])
         s[k] = a1 if a1 < a0 else _mix(a0, a1, clamp((t - at) / ramp))
@@ -340,7 +539,8 @@ def side_state(scene, side, t, dur):
     s["roof"] = _mix(1.0 if pv["roof"] == "gold" else 0.0, 1.0 if cu["roof"] == "gold" else 0.0, p)
     s["kid"] = _mix(1.0 if pv["kid"] else 0.0, 1.0 if cu["kid"] else 0.0, ease((t - at) / 0.6))
     s["num"] = cu["num"]; s["num_from"] = (pv["num"] or {}).get("to", 0) if pv["num"] else 0
-    s["num_p"] = 1.0 if scene.get("hook") else ease_out((t - at) / max(0.6, ramp))   # hook number is on frame 0
+    s["num_p"] = (1.0 if scene.get("hook") and not clock else
+                  clamp((t - at) / ramp) ** 1.4 if clock else ease_out((t - at) / max(0.6, ramp)))   # hook number is on frame 0
     return s
 
 
@@ -355,6 +555,9 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
     tree(ctx, x0, s["tree"], 1.0, gt)
     pile(ctx, x0, s["pile"], 1.0)
     jar(ctx, x0, s["jar"], 1.0, gt)
+    cash(ctx, x0, s["cash"], 1.0, gt)
+    plate(ctx, x0, s["plate"], 1.0, gt)
+    elder(ctx, x0, s["elder"], 1.0, gt, sd.get("elder_face", "happy"))
     # people: they act out what Grandpa says
     act = sd.get("act", "idle")
     xr = sd.get("x", 0.5)
@@ -365,8 +568,13 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
         xr = _mix(xr, sd["walk_to"], ease(q))
     if s["kid"] > 0.01:
         kx = x0 + HW * sd.get("kid_x", 0.7)
-        person(ctx, kx, s["kid"], "child", sd.get("kid_act", "idle"), gt + 1.3)
-    person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt)
+        person(ctx, kx, s["kid"], "child", sd.get("kid_act", "idle"), gt + 1.3, face=sd.get("kid_face"))
+    if s["heap"] > 0.85 and act in ("idle", "phone"):
+        act = "slump"                                  # buried under it
+    if act != "away":                                  # "away": nobody home but the loved one
+        person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt, face=sd.get("face"))
+    heap(ctx, x0, s["heap"], s["heap_kind"], 1.0, gt)
+    gray_room(ctx, x0, s["gray"], s["rain"], 1.0, gt)
     fxk = sd.get("fx"); fa = sd.get("fx_at", 0.2)
     if fxk == "payday" or fxk == "spend":
         coin_flight(ctx, x0, fxk, (t - fa) / 1.2, 1.0, gt)
@@ -374,6 +582,8 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
         storm(ctx, x0, (t - fa) / max(1.0, dur - fa), 1.0, gt)
     elif fxk == "hearts":
         hearts(ctx, x0, (t - fa) / 1.6, 1.0, gt)
+    elif fxk == "cashrain":
+        cash_rain(ctx, x0, (t - fa) / 1.6, 1.0, gt)
 
 
 def draw_tags(ctx, scene, side, t, dur, lead):
@@ -413,7 +623,9 @@ def draw(ctx, scene, t, dur, style, gt):
     for side in ("left", "right"):
         draw_tags(ctx, scene, side, t, dur, lead)
     houses = ctx.pop_group()
-    ctx.set_source(houses); ctx.paint()
+    ctx.set_source(houses)
+    dk = ease((t - scene["dim_at"]) / 0.7) if "dim_at" in scene else 0.0
+    ctx.paint_with_alpha(1 - 0.72 * dk)
     # glossy floor reflection of the houses
     ctx.save(); ctx.rectangle(0, HF + 4, W, 260); ctx.clip()
     ctx.translate(0, 2 * HF + 8); ctx.scale(1, -1); ctx.set_source(houses)
@@ -423,7 +635,12 @@ def draw(ctx, scene, t, dur, style, gt):
     ctx.save(); ctx.set_dash([16, 12]); ctx.set_line_width(2.2); ctx.set_source_rgba(1, 1, 1, 0.25)
     ctx.move_to(0, HF + 4); ctx.line_to(W, HF + 4); ctx.stroke(); ctx.restore()
     # year counter
-    if scene.get("_year") is not None and not (scene.get("slogan") and t > scene.get("slogan_at", 1.4)):
+    if scene.get("clock") and not (scene.get("slogan") and t > scene.get("slogan_at", 1.4)):
+        cl = scene["clock"]; span = dur * 0.82
+        i = min(len(cl) - 1, int(clamp(t / span) * len(cl)))
+        pop = back(clamp((t - i * span / len(cl)) / 0.18)) if i else 1.0
+        M.display(ctx, cl[i], W / 2, 560, int(84 * (0.9 + 0.1 * pop)), 1 - 0.6 * dk)
+    elif scene.get("_year") is not None and not (scene.get("slogan") and t > scene.get("slogan_at", 1.4)):
         y0, y1 = _num(scene.get("_prev_year")), _num(scene["_year"])
         v = round(_mix(y0, y1, ease_out((t - 0.15) / max(0.5, min(1.6, dur * 0.5)))))
         M.label(ctx, scene.get("year_label", "YEAR"), W / 2, 470, 24, 0.9, M.SOFT)
@@ -474,9 +691,27 @@ def sfx_events(scene, dur, first=False):
         n = int(abs(_num(y1) - _num(y0)))
         for i in range(min(n, 12)):
             ev.append((0.2 + i * 0.12, "tick", 0.2))
+    if scene.get("clock"):
+        cl = scene["clock"]
+        for i in range(1, len(cl)):
+            ev.append((i * dur * 0.82 / len(cl), "tick", 0.24))
+    if "dim_at" in scene:
+        ev.append((scene["dim_at"], "whoosh", 0.18))
     for side in ("left", "right"):
         pv, cu, sd = scene["_prev_" + side], scene["_cur_" + side], scene.get(side) or {}
         at = sd.get("at", 0.25)
+        dh = _num(cu["heap"]) - _num(pv["heap"])
+        if dh > 0.01:                                  # thud ... thud .. thud.thud: faster as the heap grows
+            n = min(14, int(4 + dh * 12)); span = (dur * 0.82 if scene.get("clock") else 2.4)
+            for i in range(n):
+                ev.append((at + span * (i / n) ** 0.6, "pop", 0.16 + 0.1 * i / n))
+        if _num(cu["cash"]) > _num(pv["cash"]) + 0.01:
+            for i in range(6):
+                ev.append((at + 0.3 + i * 0.3, "coin", 0.18))
+        if pv["elder"] and not cu["elder"]:
+            ev.append((sd.get("elder_at", at) + 0.2, "chime", 0.22))
+        if sd.get("fx") == "cashrain":
+            ev.append((sd.get("fx_at", 0.2) + 0.1, "cash", 0.34))
         if _num(cu["jar"]) > _num(pv["jar"]) + 0.01 or _num(cu["pile"]) > _num(pv["pile"]) + 0.01:
             for i in range(5):
                 ev.append((at + 0.2 + i * 0.25, "coin", 0.16))
@@ -536,13 +771,23 @@ def validate(script, errs):
         for side in ("left", "right"):
             sd = s.get(side) or {}
             for kk in sd:
-                if kk not in CARRY + ("act", "x", "walk_to", "walk_at", "walk_dur", "kid_act", "kid_x", "fx", "fx_at", "at", "ramp"):
+                if kk not in CARRY + ("act", "x", "walk_to", "walk_at", "walk_dur", "kid_act", "kid_x", "fx", "fx_at", "at", "ramp",
+                              "elder_at", "face", "kid_face", "elder_face"):
                     errs.append(p + "house %s: unknown key %s" % (side, kk))
             if sd.get("act", "idle") not in ACTS or sd.get("kid_act", "idle") not in ACTS:
                 errs.append(p + "house act, one of " + ", ".join(ACTS))
+            for kk in ("face", "kid_face", "elder_face"):
+                if sd.get(kk) and sd[kk] not in M.FACES: errs.append(p + "house %s, one of %s" % (kk, ", ".join(M.FACES)))
             if sd.get("fx") and sd["fx"] not in FXS: errs.append(p + "house fx, one of " + ", ".join(FXS))
             for kk in ("jar", "pile", "tree", "light"):
                 if kk in sd and not 0 <= _num(sd[kk]) <= 1: errs.append(p + "house %s 0..1" % kk)
             if "boxes" in sd and not 0 <= _num(sd["boxes"]) <= 6: errs.append(p + "house boxes 0..6")
             if "frames" in sd and not 0 <= _num(sd["frames"]) <= 6: errs.append(p + "house frames 0..6")
             if "debt" in sd and not 0 <= _num(sd["debt"]) <= 3: errs.append(p + "house debt 0..3")
+            if "heap" in sd and not 0 <= _num(sd["heap"]) <= 1.3: errs.append(p + "house heap 0..1.3")
+            if sd.get("heap_kind", "bag") not in HEAP_KINDS: errs.append(p + "house heap_kind, one of " + ", ".join(HEAP_KINDS))
+            for kk in ("cash", "gray"):
+                if kk in sd and not 0 <= _num(sd[kk]) <= 1: errs.append(p + "house %s 0..1" % kk)
+        cl = s.get("clock")
+        if cl is not None and (not isinstance(cl, list) or not 2 <= len(cl) <= 12 or any(len(str(c)) > 12 for c in cl)):
+            errs.append(p + "house clock: list of 2..12 labels, max 12 chars each")

@@ -1,0 +1,203 @@
+{
+ "title": "Every Sunday you said: next week. She set your plate anyway.",
+ "caption": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.",
+ "hashtags": [
+  "grandpaknows",
+  "mom",
+  "family",
+  "sad",
+  "fyp"
+ ],
+ "topic": "family_time",
+ "format": "house",
+ "note": "Új minta (2026-12-09 trend tanulmány)",
+ "script": {
+  "title": "Every Sunday you said: next week. She set your plate anyway.",
+  "format": "house",
+  "music": "nightfall",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "52 SUNDAYS A YEAR YOU SAID:",
+     "*\"NEXT WEEK, MOM.\"*"
+    ],
+    "labels": [
+     "YOU",
+     "MOM"
+    ],
+    "clock": [
+     "SUNDAY 1",
+     "SUNDAY 2",
+     "SUNDAY 3"
+    ],
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "tv": true,
+     "light": 0.5,
+     "num": {
+      "to": 0,
+      "label": "TIMES YOU CAME"
+     }
+    },
+    "right": {
+     "act": "away",
+     "elder": true,
+     "plate": true,
+     "num": {
+      "to": 3,
+      "label": "PLATES SHE SET"
+     }
+    },
+    "say": "Watch her table, kiddo.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "clock": [
+     "MONTH 2",
+     "MONTH 6",
+     "YEAR 1"
+    ],
+    "child": "phone",
+    "left": {
+     "act": "work",
+     "num": {
+      "to": 2,
+      "label": "TIMES YOU CAME"
+     }
+    },
+    "right": {
+     "act": "away",
+     "elder_face": "happy",
+     "frames": 1,
+     "num": {
+      "to": 52,
+      "label": "PLATES SHE SET"
+     }
+    },
+    "say": "You were busy. She understood.",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "clock": [
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4"
+    ],
+    "focus": "right",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "light": 0.35,
+     "num": {
+      "to": 4,
+      "label": "TIMES YOU CAME"
+     }
+    },
+    "right": {
+     "act": "away",
+     "elder_face": "sad",
+     "light": 0.5,
+     "rain": true,
+     "gray": 0.3,
+     "num": {
+      "to": 208,
+      "label": "PLATES SHE SET"
+     }
+    },
+    "say": "She still set your plate. Every Sunday.",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "clock": [
+     "YEAR 5",
+     "YEAR 6"
+    ],
+    "focus": "right",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "num": {
+      "to": 6,
+      "label": "TIMES YOU CAME"
+     }
+    },
+    "right": {
+     "act": "away",
+     "elder": false,
+     "elder_at": 1.4,
+     "gray": 0.85,
+     "light": 0.2,
+     "num": {
+      "to": 312,
+      "label": "PLATES SHE SET"
+     },
+     "plate": false
+    },
+    "say": "Then one Sunday... nobody set it.",
+    "say_at": 2.0
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "face": "cry",
+     "tv": false,
+     "light": 0.2
+    },
+    "right": {
+     "act": "away"
+    },
+    "say": "You finally had time.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 5.6,
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "face": "cry"
+    },
+    "right": {
+     "act": "away"
+    },
+    "punch": [
+     "SHE SET YOUR PLATE 312 TIMES.",
+     "*YOU CAME 6.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Go home this Sunday, kiddo.",
+    "say_at": 2.0,
+    "slogan_at": 3.4,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "key": "2026-12-09-6",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-09T21:38:33",
+ "source": "20261209-2200-02-her-sundays"
+}

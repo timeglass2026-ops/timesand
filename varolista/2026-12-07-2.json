@@ -540,7 +540,7 @@
  ],
  "key": "2026-12-07-2",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-07T00:20:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v1.mp4",
  "video_sha": "0105bcfd29ca5b5566f79afd27cef4b16f203b10",
@@ -549,5 +549,6 @@
   "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-07T00:20:36"
+ "updated": "2026-12-07T00:20:36",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)"
 }
