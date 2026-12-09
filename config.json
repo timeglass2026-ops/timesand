@@ -1,9 +1,10 @@
 {
  "app_name": "TimeGlass Studio",
  "channel_name": "Grandpa Knows",
- "videos_per_day": 2,
+ "videos_per_day": 3,
  "post_times": [
   "12:30",
+  "16:00",
   "19:30"
  ],
  "auto_approve": false,
