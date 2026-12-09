@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 13:53 UTC",
+ "updated": "2026-12-09 20:10 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -415,8 +415,28 @@
    "topic": "parents_grandparents",
    "title_shape": "question",
    "duration": 22.4,
-   "posted_at": "2026-12-08T20:51:49",
+   "posted_at": "2026-12-09T08:55:26",
    "youtube_id": "CRKjTbSTSRY",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {},
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-03-27",
+   "title": "Nearly broke. He said no to a fortune.",
+   "kind": "legend",
+   "topic": "work_life",
+   "title_shape": "two_beat",
+   "duration": 39.1,
+   "posted_at": "2026-12-09T12:59:59",
+   "youtube_id": "30dzAP6tK6A",
    "views": 0,
    "avg_pct": null,
    "avg_s": null,
@@ -526,7 +546,7 @@
    "score": 0.0
   },
   "legend": {
-   "n": 3,
+   "n": 4,
    "views": 0,
    "score": 0.0
   },
@@ -553,7 +573,7 @@
    "score": 0.097
   },
   "work_life": {
-   "n": 1,
+   "n": 2,
    "views": 0,
    "score": 0.0
   },
@@ -575,7 +595,7 @@
    "score": 0.118
   },
   "30-45 s": {
-   "n": 7,
+   "n": 8,
    "views": 0,
    "score": 0.0
   },
@@ -597,9 +617,9 @@
    "score": 0.091
   },
   "two_beat": {
-   "n": 8,
+   "n": 9,
    "views": 1546,
-   "score": 0.077
+   "score": 0.068
   },
   "what_if": {
    "n": 1,
@@ -618,7 +638,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-09 13:53 UTC",
+  "updated": "2026-12-09 20:10 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {

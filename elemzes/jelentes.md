@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-09 13:53 UTC
+Frissítve: 2026-12-09 20:10 UTC
 
 ⚠️ Adatletöltés: A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.
 
@@ -75,6 +75,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Your phone will take 8 years** (short, 19 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **He threw his first novel in the trash.** (legend, 41 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Nearly broke. He said no to a fortune.** (legend, 39 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **40 visits left. Count again.** (short, 18 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A CEO quit his job. Because of a list.** (drama, 42 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 - **2,920 bedtime stories. Then never again.** (short, 18 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
