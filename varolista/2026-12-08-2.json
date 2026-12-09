@@ -415,31 +415,31 @@
    "*THAT'S THE SECRET.*"
   ]
  },
- "duration": 41.9,
+ "duration": 48.9,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.48,
+   "dur": 4.45,
    "words": 7,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
-   "end": 3.48
+   "start": 0.0,
+   "end": 4.45
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.44,
+   "dur": 4.14,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.48,
-   "end": 6.92
+   "start": 4.45,
+   "end": 8.59
   },
   {
    "type": "legend",
@@ -450,116 +450,116 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.92,
-   "end": 9.32
+   "start": 8.59,
+   "end": 10.99
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.35,
+   "dur": 5.48,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 9.32,
-   "end": 13.67
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 2.8,
-   "words": 5,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 4,
-   "start": 13.67,
+   "start": 10.99,
    "end": 16.47
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.95,
+   "dur": 3.5,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 16.47,
+   "end": 19.97
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.7,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 16.47,
-   "end": 19.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 6,
-   "start": 19.42,
-   "end": 22.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 7,
-   "start": 22.42,
-   "end": 25.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 8,
-   "start": 25.42,
-   "end": 28.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 2.82,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 9,
-   "start": 28.42,
-   "end": 31.24
+   "start": 19.97,
+   "end": 23.67
   },
   {
    "type": "legend",
    "set": "",
    "dur": 3.03,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 23.67,
+   "end": 26.7
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.58,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 26.7,
+   "end": 30.28
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.26,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 30.28,
+   "end": 33.54
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.25,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 33.54,
+   "end": 36.79
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.73,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 31.24,
-   "end": 34.27
+   "start": 36.79,
+   "end": 40.52
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.07,
+   "dur": 3.81,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 34.27,
-   "end": 37.34
+   "start": 40.52,
+   "end": 44.33
   },
   {
    "type": "legend",
@@ -570,22 +570,22 @@
    "turn": false,
    "era": "",
    "i": 12,
-   "start": 37.34,
-   "end": 41.94
+   "start": 44.33,
+   "end": 48.93
   }
  ],
  "key": "2026-12-08-2",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-08T00:06:46",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v2.mp4",
- "video_sha": "b55b9b3c3c31be6899464a151f16bf0831b4f9ea",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v3.mp4",
+ "video_sha": "95e38634dd646929863705c84742d0cb554de458",
  "platform_text": {
   "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
   "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-09T17:31:02",
+ "updated": "2026-12-09T17:46:08",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": null,
  "zone_hits": [

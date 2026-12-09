@@ -391,31 +391,31 @@
    "*I MISSED SOME.*"
   ]
  },
- "duration": 42.5,
+ "duration": 50.6,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.29,
+   "dur": 4.28,
    "words": 9,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.29
+   "end": 4.28
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.35,
+   "dur": 4.3,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.29,
-   "end": 6.64
+   "start": 4.28,
+   "end": 8.58
   },
   {
    "type": "legend",
@@ -426,104 +426,104 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.64,
-   "end": 9.04
+   "start": 8.58,
+   "end": 10.98
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.57,
+   "dur": 5.75,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 9.04,
-   "end": 13.61
+   "start": 10.98,
+   "end": 16.73
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.5,
+   "dur": 4.68,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.61,
-   "end": 17.11
+   "start": 16.73,
+   "end": 21.41
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3.4,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.11,
-   "end": 20.11
+   "start": 21.41,
+   "end": 24.81
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.37,
+   "dur": 3.89,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.11,
-   "end": 23.48
+   "start": 24.81,
+   "end": 28.7
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.01,
+   "dur": 4.73,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 23.48,
-   "end": 27.49
+   "start": 28.7,
+   "end": 33.43
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.01,
+   "dur": 3.91,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 27.49,
-   "end": 30.5
+   "start": 33.43,
+   "end": 37.34
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.23,
+   "dur": 4.9,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 30.5,
-   "end": 34.73
+   "start": 37.34,
+   "end": 42.24
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.2,
+   "dur": 3.8,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 34.73,
-   "end": 37.93
+   "start": 42.24,
+   "end": 46.04
   },
   {
    "type": "legend",
@@ -534,22 +534,22 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 37.93,
-   "end": 42.53
+   "start": 46.04,
+   "end": 50.64
   }
  ],
  "key": "2026-12-07-2",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-07T00:20:26",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v2.mp4",
- "video_sha": "f3fc6dc9b892b97ec6638c62b5c790221ac18780",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v3.mp4",
+ "video_sha": "35e87486be47289772abc0f7d65c3423ccad920b",
  "platform_text": {
   "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
   "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-09T16:52:23",
+ "updated": "2026-12-09T17:44:09",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": null,
  "zone_hits": [

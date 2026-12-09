@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-30",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-03T09:39:00",
  "title": "12 publishers said no. Number 13 said yes.",
  "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
@@ -423,149 +423,149 @@
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": null,
- "duration": 39.5,
+ "duration": 49.2,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.44,
+   "dur": 4.47,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.44
+   "end": 4.47
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.88,
+   "dur": 4.62,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.44,
-   "end": 7.32
+   "start": 4.47,
+   "end": 9.09
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.8,
+   "dur": 4.7,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.32,
-   "end": 11.12
+   "start": 9.09,
+   "end": 13.79
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.05,
+   "dur": 3.95,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11.12,
-   "end": 14.17
+   "start": 13.79,
+   "end": 17.74
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.29,
+   "dur": 4.51,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 14.17,
-   "end": 17.46
+   "start": 17.74,
+   "end": 22.25
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.67,
+   "dur": 3.4,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.46,
-   "end": 20.13
+   "start": 22.25,
+   "end": 25.65
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.88,
+   "dur": 3.68,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.13,
-   "end": 23.01
+   "start": 25.65,
+   "end": 29.33
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.61,
+   "dur": 4.82,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 23.01,
-   "end": 26.62
+   "start": 29.33,
+   "end": 34.15
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.97,
+   "dur": 4.95,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 26.62,
-   "end": 30.59
+   "start": 34.15,
+   "end": 39.1
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.12,
+   "dur": 4.73,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 30.59,
-   "end": 34.71
+   "start": 39.1,
+   "end": 43.83
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.8,
+   "dur": 5.4,
    "words": 13,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 34.71,
-   "end": 39.51
+   "start": 43.83,
+   "end": 49.23
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v2.mp4",
- "video_sha": "41910e9283a7eba98a1e666ee78fdd87e2ad0000",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v3.mp4",
+ "video_sha": "8b293e9441c2600fdad5c060bc1fb7275b8fcf43",
  "platform_text": {
   "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
   "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing",
   "facebook": "12 publishers said no. Number 13 said yes.\n\nTrue story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\nWho is waiting for you to look up?\n\n#truestory #harrypotter #neverquit"
  },
- "updated": "2026-12-09T16:48:14",
+ "updated": "2026-12-09T17:40:29",
  "zone_hits": [
   "*NO.*",
   "*YES.*"

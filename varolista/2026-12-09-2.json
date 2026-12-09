@@ -442,7 +442,7 @@
    "*KIDDO.*"
   ]
  },
- "duration": 40,
+ "duration": 40.0,
  "timeline": [
   {
    "type": "drama",
@@ -453,7 +453,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.4
   },
   {
@@ -550,45 +550,45 @@
    "era": "",
    "i": 8,
    "start": 28.6,
-   "end": 32
+   "end": 32.0
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 32,
-   "end": 35
+   "start": 32.0,
+   "end": 35.0
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 5,
+   "dur": 5.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 35,
-   "end": 40
+   "start": 35.0,
+   "end": 40.0
   }
  ],
  "key": "2026-12-09-2",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-09T00:29:32",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v2.mp4",
- "video_sha": "d8b201126a4603fa4ad7af54b5ad0d834e7641ff",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v3.mp4",
+ "video_sha": "2bcc8ccbfe595761bc05312f0fc1426ace1ed991",
  "platform_text": {
   "youtube": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\n#childhoodmemories #workfromhome #grandpaknows #snowday #dadlife",
   "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome",
   "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
  },
- "updated": "2026-12-09T17:31:02",
+ "updated": "2026-12-09T17:48:03",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": null,
  "zone_hits": []

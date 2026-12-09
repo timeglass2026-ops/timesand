@@ -197,10 +197,10 @@
   ]
  },
  "key": "2026-12-09-3",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T17:31:03",
+ "updated": "2026-12-09T17:48:42",
  "source": "20261209-2100-01-coffee-every-morning",
  "last_feedback": null,
  "duration": 19.2,
@@ -215,7 +215,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
@@ -245,7 +245,7 @@
   {
    "type": "house",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -267,8 +267,8 @@
    "end": 19.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v1.mp4",
- "video_sha": "224e5c32bdfae62940016d11c93d373a0596de45",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v2.mp4",
+ "video_sha": "59caee716b88f7a9d510313e74531a7cea8d0893",
  "platform_text": {
   "youtube": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #coffee",
   "tiktok": "Coffee every morning. Who wins? Be honest: which one are you?\n\n#grandpaknows #money #investing #coffee",

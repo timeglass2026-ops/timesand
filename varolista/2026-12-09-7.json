@@ -191,13 +191,13 @@
   ]
  },
  "key": "2026-12-09-7",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T17:27:58",
+ "updated": "2026-12-09T17:51:33",
  "source": "20261209-2200-03-escape-the-wheel",
  "last_feedback": null,
- "duration": 32,
+ "duration": 33.6,
  "zone_hits": [
   "GRANDPA"
  ],
@@ -211,20 +211,20 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
    "type": "escape",
    "set": "",
-   "dur": 3.2,
+   "dur": 3.98,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
    "start": 3.2,
-   "end": 6.4
+   "end": 7.18
   },
   {
    "type": "escape",
@@ -235,8 +235,8 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.4,
-   "end": 9.8
+   "start": 7.18,
+   "end": 10.58
   },
   {
    "type": "escape",
@@ -247,8 +247,8 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 9.8,
-   "end": 13.2
+   "start": 10.58,
+   "end": 13.98
   },
   {
    "type": "escape",
@@ -259,8 +259,8 @@
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.2,
-   "end": 16.4
+   "start": 13.98,
+   "end": 17.18
   },
   {
    "type": "escape",
@@ -271,8 +271,8 @@
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 16.4,
-   "end": 20.2
+   "start": 17.18,
+   "end": 20.98
   },
   {
    "type": "escape",
@@ -283,20 +283,20 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.2,
-   "end": 23.6
+   "start": 20.98,
+   "end": 24.38
   },
   {
    "type": "escape",
    "set": "",
-   "dur": 3.8,
+   "dur": 4.67,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 23.6,
-   "end": 27.4
+   "start": 24.38,
+   "end": 29.05
   },
   {
    "type": "escape",
@@ -307,12 +307,12 @@
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 27.4,
-   "end": 32
+   "start": 29.05,
+   "end": 33.65
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v1.mp4",
- "video_sha": "c158255bf603678254cc2b78087922a836ab2872",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v2.mp4",
+ "video_sha": "6fc314c1d130fe1dfb521e5b3e9a46f3ee63de72",
  "platform_text": {
   "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
   "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time",

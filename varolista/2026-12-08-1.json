@@ -406,31 +406,31 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "duration": 37.7,
+ "duration": 44.1,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.03,
+   "dur": 3.69,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.03
+   "end": 3.69
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.29,
+   "dur": 4.07,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.03,
-   "end": 6.32
+   "start": 3.69,
+   "end": 7.76
   },
   {
    "type": "legend",
@@ -441,130 +441,130 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.32,
-   "end": 8.72
+   "start": 7.76,
+   "end": 10.16
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.9,
+   "dur": 3.28,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 8.72,
-   "end": 11.62
+   "start": 10.16,
+   "end": 13.44
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.07,
+   "dur": 4.04,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 11.62,
-   "end": 14.69
+   "start": 13.44,
+   "end": 17.48
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.69,
+   "dur": 4.56,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 14.69,
-   "end": 18.38
+   "start": 17.48,
+   "end": 22.04
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.8,
+   "dur": 3.05,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 18.38,
-   "end": 21.18
+   "start": 22.04,
+   "end": 25.09
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.8,
+   "dur": 3.24,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 21.18,
-   "end": 23.98
+   "start": 25.09,
+   "end": 28.33
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.18,
+   "dur": 3.95,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 23.98,
-   "end": 27.16
+   "start": 28.33,
+   "end": 32.28
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.9,
+   "dur": 3.65,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 27.16,
-   "end": 30.06
+   "start": 32.28,
+   "end": 35.93
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3.49,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 30.06,
-   "end": 33.06
+   "start": 35.93,
+   "end": 39.42
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.6,
+   "dur": 4.64,
    "words": 11,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 33.06,
-   "end": 37.66
+   "start": 39.42,
+   "end": 44.06
   }
  ],
  "key": "2026-12-08-1",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-08T00:05:04",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v2.mp4",
- "video_sha": "6ba670449e6028ca41e3dde32f9f02642300db6a",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v3.mp4",
+ "video_sha": "d068946acb1882d965012936a2dd15fb108ed024",
  "platform_text": {
   "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
   "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-09T16:53:26",
+ "updated": "2026-12-09T17:45:07",
  "last_feedback": null,
  "zone_hits": [
   "*NEVER*",

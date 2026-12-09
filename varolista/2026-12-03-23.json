@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-23",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-03T09:32:00",
  "title": "They took his character. On the train home, he drew a mouse.",
  "caption": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.",
@@ -472,139 +472,139 @@
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": null,
- "duration": 39.2,
+ "duration": 46.2,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.2,
+   "dur": 3.58,
    "words": 9,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.2
+   "end": 3.58
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.35,
+   "dur": 4.19,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.2,
-   "end": 6.55
+   "start": 3.58,
+   "end": 7.77
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.37,
+   "dur": 4.43,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.55,
-   "end": 9.92
+   "start": 7.77,
+   "end": 12.2
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.14,
+   "dur": 3.92,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 9.92,
-   "end": 13.06
+   "start": 12.2,
+   "end": 16.12
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.07,
+   "dur": 3.73,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.06,
-   "end": 16.13
+   "start": 16.12,
+   "end": 19.85
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.6,
+   "dur": 3.18,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 16.13,
-   "end": 18.73
+   "start": 19.85,
+   "end": 23.03
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.52,
+   "dur": 4.31,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 18.73,
-   "end": 22.25
+   "start": 23.03,
+   "end": 27.34
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.33,
+   "dur": 4.16,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 22.25,
-   "end": 25.58
+   "start": 27.34,
+   "end": 31.5
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.2,
+   "dur": 3.79,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 25.58,
-   "end": 28.78
+   "start": 31.5,
+   "end": 35.29
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.6,
+   "dur": 2.95,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 28.78,
-   "end": 31.38
+   "start": 35.29,
+   "end": 38.24
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3.13,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 31.38,
-   "end": 34.38
+   "start": 38.24,
+   "end": 41.37
   },
   {
    "type": "legend",
@@ -615,18 +615,18 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 34.38,
-   "end": 39.18
+   "start": 41.37,
+   "end": 46.17
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-23-v2.mp4",
- "video_sha": "34bb9b4d65eb93f9fc38a6081fa6100f3ca812e4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-23-v3.mp4",
+ "video_sha": "6d03e2bd357c14fb12104522a099e037bbf455e0",
  "platform_text": {
   "youtube": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part. Who would you call tonight?\n\n#animation #grandpaknows #truestory #waltdisney #comeback",
   "tiktok": "They took his character. On the train home, he drew a mouse. When did you last do this?\n\n#truestory #waltdisney #comeback #animation",
   "facebook": "They took his character. On the train home, he drew a mouse.\n\nTrue story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.\n\nWhen did you last do this?\n\n#truestory #waltdisney #comeback"
  },
- "updated": "2026-12-09T16:44:06",
+ "updated": "2026-12-09T17:36:48",
  "zone_hits": [
   "*MICKEY.*",
   "*TOOK*"

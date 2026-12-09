@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-22",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
  "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
@@ -484,13 +484,13 @@
    "end": 26.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v2.mp4",
- "video_sha": "01bfd593c9fadb6916d6f96d0b03c69b03bf0c11",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v3.mp4",
+ "video_sha": "c24003d07b73e08bbdd6e95d50319a6ae67f3c22",
  "platform_text": {
   "youtube": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWho is waiting for your time?\n\n#teenlife #screentime #learnguitar #grandpaknows #whowins",
   "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar",
   "facebook": "Age 15. One hour a day. Who wins at 25?\n\nTwo 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWhich side are you on tonight?\n\n#whowins #teenlife #screentime"
  },
- "updated": "2026-12-09T16:43:02",
+ "updated": "2026-12-09T17:35:53",
  "zone_hits": []
 }
