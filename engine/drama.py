@@ -241,7 +241,7 @@ def figure(ctx, f, x, s, a, act, gt, figs, t):
     elif who == "hero":                       # a real, famous person: faceless ember figure, never a likeness
         L.hero(ctx, x, s, a, act, gt)
     else:
-        M.pawn(ctx, x, s, a, who, act, gt, f.get("dim", False))
+        M.pawn(ctx, x, s, a, who, act, gt, f.get("dim", False), f.get("face"))
     if sq:
         ctx.restore()
 

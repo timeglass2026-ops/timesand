@@ -69,7 +69,8 @@
      "num": {
       "to": 30,
       "label": "VISITS LEFT"
-     }
+     },
+     "elder_face": "sad"
     },
     "right": {
      "act": "dance",
@@ -101,7 +102,8 @@
      "num": {
       "to": 18,
       "label": "VISITS LEFT"
-     }
+     },
+     "elder_face": "cry"
     },
     "right": {
      "act": "talk",
@@ -132,7 +134,8 @@
      "num": {
       "to": 0,
       "label": "VISITS LEFT"
-     }
+     },
+     "face": "cry"
     },
     "right": {
      "act": "slump",
@@ -143,7 +146,8 @@
      "num": {
       "to": 0,
       "label": "VISITS LEFT"
-     }
+     },
+     "face": "sad"
     },
     "say": "Then the Sundays ran out.",
     "say_at": 2.0,
@@ -155,10 +159,12 @@
     "child": "down",
     "dim_at": 0.2,
     "left": {
-     "act": "slump"
+     "act": "slump",
+     "face": "cry"
     },
     "right": {
-     "act": "idle"
+     "act": "idle",
+     "face": "sad"
     },
     "punch": [
      "ONE SON HAS 36 SUNDAYS TO REMEMBER.",

@@ -30,6 +30,7 @@ Side state (numbers and counts carry over to the next scene and animate from the
   elder true/false a loved one (old mother/father) stands by the armchair; true -> false = they fade out, the chair
        stays empty in a cold light (owner 2026-12-09 "time = very sad") | gray 0..1 the colour/warmth drains from
        the room | rain true/false rain on the window
+  face / kid_face / elder_face: happy sad cry angry worried shock tired confused proud none (default: from the act)
   not carried: act (idle cheer slump walk phone point run jump wave work dance), x 0..1 position, walk_to 0..1,
                kid_act, fx "payday"|"spend"|"storm"|"hearts"
 """
@@ -278,11 +279,12 @@ def debt_balloon(ctx, x0, size, a, gt):
     M.label(ctx, "DEBT", bx + 1, by + 6, max(12, r * 0.42), a, (1, 1, 1), track=0.1)
 
 
-def person(ctx, x, a, who, act, gt, k=0.64):
+def person(ctx, x, a, who, act, gt, k=0.64, face=None):
     ctx.save(); ctx.translate(x, HF); ctx.scale(k, k); ctx.translate(-x, -M.FLOOR)
     if act in ("dance", "talk"):
+        face = face if face is not None else M.AUTO_FACE.get(act)
         act = {"dance": "cheer", "talk": "point"}[act]
-    M.pawn(ctx, x, 1.0, a, who, act, gt)
+    M.pawn(ctx, x, 1.0, a, who, act, gt, face_kind=face)
     ctx.restore()
 
 
@@ -454,7 +456,7 @@ def cash_rain(ctx, x0, p, a, gt):
         ctx.restore()
 
 
-def elder(ctx, x0, presence, a, gt):
+def elder(ctx, x0, presence, a, gt, face="happy"):
     """a loved one standing by the armchair. When they go, they dissolve upwards into soft motes of light and the
     armchair is left in a cold little spotlight."""
     ax = x0 + 78
@@ -474,7 +476,7 @@ def elder(ctx, x0, presence, a, gt):
             ctx.save(); ctx.arc(mx, my, 2.6, 0, 6.3)
             ctx.set_source_rgba(1, 0.9, 0.7, 0.8 * a * math.sin(ph * math.pi) * min(1, (1 - presence) * 3)); ctx.fill(); ctx.restore()
     ctx.push_group()
-    person(ctx, ax + 22, 1.0, "pawn", "idle", gt * 0.5, k=0.6)
+    person(ctx, ax + 22, 1.0, "pawn", "idle", gt * 0.5, k=0.6, face=face)
     # a shawl / bun silhouette so she/he reads as old, not as the main pawn
     ctx.save(); ctx.arc(ax + 22, HF - 150, 9, 0, 6.3); ctx.set_source_rgba(1, 1, 1, 0.9); ctx.fill(); ctx.restore()
     ctx.pop_group_to_source(); ctx.paint_with_alpha(presence * a)
@@ -532,7 +534,7 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
     pile(ctx, x0, s["pile"], 1.0)
     jar(ctx, x0, s["jar"], 1.0, gt)
     cash(ctx, x0, s["cash"], 1.0, gt)
-    elder(ctx, x0, s["elder"], 1.0, gt)
+    elder(ctx, x0, s["elder"], 1.0, gt, sd.get("elder_face", "happy"))
     # people: they act out what Grandpa says
     act = sd.get("act", "idle")
     xr = sd.get("x", 0.5)
@@ -543,10 +545,10 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
         xr = _mix(xr, sd["walk_to"], ease(q))
     if s["kid"] > 0.01:
         kx = x0 + HW * sd.get("kid_x", 0.7)
-        person(ctx, kx, s["kid"], "child", sd.get("kid_act", "idle"), gt + 1.3)
+        person(ctx, kx, s["kid"], "child", sd.get("kid_act", "idle"), gt + 1.3, face=sd.get("kid_face"))
     if s["heap"] > 0.85 and act in ("idle", "phone"):
         act = "slump"                                  # buried under it
-    person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt)
+    person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt, face=sd.get("face"))
     heap(ctx, x0, s["heap"], s["heap_kind"], 1.0, gt)
     gray_room(ctx, x0, s["gray"], s["rain"], 1.0, gt)
     fxk = sd.get("fx"); fa = sd.get("fx_at", 0.2)
@@ -746,10 +748,12 @@ def validate(script, errs):
             sd = s.get(side) or {}
             for kk in sd:
                 if kk not in CARRY + ("act", "x", "walk_to", "walk_at", "walk_dur", "kid_act", "kid_x", "fx", "fx_at", "at", "ramp",
-                              "elder_at"):
+                              "elder_at", "face", "kid_face", "elder_face"):
                     errs.append(p + "house %s: unknown key %s" % (side, kk))
             if sd.get("act", "idle") not in ACTS or sd.get("kid_act", "idle") not in ACTS:
                 errs.append(p + "house act, one of " + ", ".join(ACTS))
+            for kk in ("face", "kid_face", "elder_face"):
+                if sd.get(kk) and sd[kk] not in M.FACES: errs.append(p + "house %s, one of %s" % (kk, ", ".join(M.FACES)))
             if sd.get("fx") and sd["fx"] not in FXS: errs.append(p + "house fx, one of " + ", ".join(FXS))
             for kk in ("jar", "pile", "tree", "light"):
                 if kk in sd and not 0 <= _num(sd[kk]) <= 1: errs.append(p + "house %s 0..1" % kk)

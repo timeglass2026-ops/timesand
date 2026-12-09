@@ -89,6 +89,11 @@ lands: "SAME DINNER. $10,600 A YEAR APART." Never copy it; our versions live in 
   chair, a dimmed room, a counter at 0.
 - **Every other money video must LOOK big:** numbers huge and rolling all the time, the money physically piling up
   (stack, cash rain, heap), never a static chart.
+- **Faces (owner 2026-12-09, liked the @mindmotion02 stick figures):** the black pawns can show a simple white
+  line face: `"face"` on mono/legend/drama figures, `face` / `kid_face` / `elder_face` on house sides, one of happy,
+  sad, cry, angry, worried, shock, tired (with a little z), confused (with ???), proud, none. Without a value the
+  face follows the act (slump = sad, cheer/jump/dance = happy, phone = tired). Put a deliberate face on the 2-3 key
+  moments (the shock at the hook, the tear at the loss, the proud smile at the win); real people (`hero`) stay faceless.
 Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their share. `minoseg.house_problems` checks both shapes.
 
 ## 1. Change requests first

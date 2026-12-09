@@ -238,7 +238,9 @@ Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/hous
 (bag/cup/box/can/bottle: the habit piles up and buries the person, accelerating), `cash` 0..1 (bundles stack up),
 `elder` true/false (a loved one by the armchair; false = fades away, empty chair in cold light, `elder_at`),
 `gray` 0..1, `rain`; `fx` "cashrain"; scene `clock` (list of labels: DAY 1 ... YEAR 10, the numbers and the heap grow
-over the whole scene) and `dim_at` (the houses go dark, only the punch stays). Models:
+over the whole scene) and `dim_at` (the houses go dark, only the punch stays). Faces on every pawn (mono, legend,
+drama figures `"face"`, house `face`/`kid_face`/`elder_face`): happy sad cry angry worried shock tired confused proud
+none; default follows the act (mono.AUTO_FACE). Models:
 `forgatokonyvek/minta/house-coffee-heap.json` (money HEAP), `forgatokonyvek/minta/house-sundays-left.json` (time LOSS).
 ## PULSE: beat-cut montage (owner 2026-12-02)
 `"format": "pulse", "music": "vault", "bpm": 108`: every scene `{"type": "pulse", "shot": ..., "beats": n}` is drawn by

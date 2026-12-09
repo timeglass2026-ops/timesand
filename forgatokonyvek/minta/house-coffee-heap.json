@@ -64,7 +64,8 @@
      "to": 1183,
      "prefix": "$",
      "label": "SPENT"
-    }
+    },
+    "face": "tired"
    },
    "right": {
     "act": "point",
@@ -73,7 +74,8 @@
      "to": 1092,
      "prefix": "$",
      "label": "KEPT"
-    }
+    },
+    "face": "proud"
    },
    "say": "Six dollars fifty. Every single day.",
    "say_at": 0.3
@@ -129,7 +131,8 @@
      "to": 23725,
      "prefix": "$",
      "label": "SPENT"
-    }
+    },
+    "face": "cry"
    },
    "right": {
     "act": "dance",
@@ -154,10 +157,12 @@
    "child": "down",
    "dim_at": 0.2,
    "left": {
-    "act": "slump"
+    "act": "slump",
+    "face": "cry"
    },
    "right": {
-    "act": "cheer"
+    "act": "cheer",
+    "face": "proud"
    },
    "punch": [
     "SAME COFFEE.",
