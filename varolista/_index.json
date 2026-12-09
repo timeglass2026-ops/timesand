@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-09T17:00:46",
+ "checked": "2026-12-09T17:26:26",
  "platforms": [
   "youtube",
   "facebook",
@@ -1749,7 +1749,7 @@
   },
   {
    "key": "2026-12-09-7",
-   "status": "pending",
+   "status": "approved",
    "title": "You have about 4,000 weeks. Watch where they go.",
    "caption": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?",
    "hashtags": [
@@ -1762,11 +1762,12 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v1.mp4",
    "video_sha": "c158255bf603678254cc2b78087922a836ab2872",
+   "when": "2026-12-09T19:30:00",
    "last_feedback": null,
    "note": "Új minta (2026-12-09 trend tanulmány)",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-09T17:00:45",
-   "duration": 32.0,
+   "updated": "2026-12-09T17:26:26",
+   "duration": 32,
    "platform_text": {
     "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
     "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time",
