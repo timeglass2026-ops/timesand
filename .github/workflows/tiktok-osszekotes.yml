@@ -6,8 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       kod:
-        description: "A tiktok.html oldalon megjelent kód"
-        required: true
+        description: "A tiktok.html oldalon megjelent kód (összekötéshez)"
+        required: false
+      publish_id:
+        description: "Feltöltés azonosítója (v_inbox_file~...) az állapot lekérdezéséhez"
+        required: false
 
 permissions:
   contents: write
@@ -23,6 +26,7 @@ jobs:
       TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
       TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
       KOD: ${{ github.event.inputs.kod }}
+      PUBLISH_ID: ${{ github.event.inputs.publish_id }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,7 +34,11 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Kód beváltása (a kulcs titkosítva kerül a tárolóba)
+        if: env.KOD != ''
         run: python pipeline/tiktok.py connect "$KOD"
+      - name: Feltöltés állapota
+        if: env.PUBLISH_ID != ''
+        run: python pipeline/tiktok.py status "$PUBLISH_ID"
       - name: Ellenőrzés
         run: python pipeline/tiktok.py check
       - name: Mentés
