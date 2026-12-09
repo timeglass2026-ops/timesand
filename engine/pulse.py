@@ -58,9 +58,11 @@ def grain_frames():
 
 
 def film(ctx, gt):
-    fr = grain_frames()[int(gt * 24) % 6]
-    ctx.save(); ctx.scale(3, 3); ctx.set_source_surface(fr); ctx.get_source().set_filter(cairo.FILTER_FAST)
-    ctx.paint_with_alpha(0.55); ctx.restore()
+    # owner 2026-12-09 "nagyon pixeles": hard 3x3 px grain at 24 changes a second became blocks after YouTube's
+    # compression. Softer grain (smoothed, fainter, 12 changes a second) keeps the film look without the blocks.
+    fr = grain_frames()[int(gt * 12) % 6]
+    ctx.save(); ctx.scale(3, 3); ctx.set_source_surface(fr); ctx.get_source().set_filter(cairo.FILTER_GOOD)
+    ctx.paint_with_alpha(0.22); ctx.restore()
     fl = 0.035 * math.sin(gt * 41.0) * math.sin(gt * 7.3)    # projector flicker
     if fl > 0:
         ctx.set_source_rgba(1, 1, 1, fl * 0.5); ctx.paint()
@@ -208,8 +210,10 @@ def slam(ctx, lines, t, y=900, size=108, at=0.0, a=1.0):
         s = 1.35 - 0.35 * ease_out(p)
         sz = size if i == len(lines) - 1 or len(lines) == 1 else size * 0.62
         yy = y + i * size * 1.02 - (len(lines) - 1) * size * 0.5
-        ctx.save(); ctx.translate(W / 2, yy); ctx.scale(s, s); ctx.translate(-W / 2, -yy)
-        M.display(ctx, ln, W / 2, yy, sz, a * ease(p), maxw=980)
+        mid = yy > M.SAFE["col_top"]          # beside the like/comment column: narrower, a bit to the left
+        cx, mw = (M.TEXT_CX, M.TEXT_W) if mid else (W / 2, 980)
+        ctx.save(); ctx.translate(cx, yy); ctx.scale(s, s); ctx.translate(-cx, -yy)
+        M.display(ctx, ln, cx, yy, sz, a * ease(p), maxw=mw / (s if mid else 1.0))
         ctx.restore()
 
 
@@ -236,7 +240,7 @@ def draw(ctx, scene, t, dur, style, gt):
         ox, oy = math.sin(gt * 90) * sh, math.cos(gt * 77) * sh
     else:
         z = 1.0 + 0.06 * ease(t / max(dur, 0.5)); ox = oy = 0
-    ctx.save(); ctx.translate(W / 2 + ox, H / 2 + oy); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2)
+    ctx.save(); ctx.translate(0, -M.LIFT); ctx.translate(W / 2 + ox, H / 2 + oy); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2)
     if shot == "grandpa":
         M.spotlight(ctx, 400, a, 40, 170); M.spotlight(ctx, 720, 0.6 * a, 30, 130)
         M.floor_line(ctx, a)
@@ -308,21 +312,21 @@ def draw(ctx, scene, t, dur, style, gt):
         ly = scene.get("label_y", 700 if shot == "number" else 330)
         M.label(ctx, scene["tag"], W / 2, ly, 34, 1.0 if hook else ease((t - 0.05) / 0.25), GREY)
     if scene.get("times"):
-        slam(ctx, [scene["times"]], t, scene.get("times_y", 1560), 130, 0.18)
+        slam(ctx, [scene["times"]], t, min(scene.get("times_y", 1420), 1420), 130, 0.18)
     if scene.get("text"):
         ty = scene.get("text_y", {"grandpa": 420, "head": 360, "machine": 450, "rain": 900, "slam": 920,
-                                  "bill": 1560, "chart": 420, "stack": 470, "icon": 420, "number": 1100}.get(shot, 900))
-        slam(ctx, scene["text"], t, ty, scene.get("size", 104), scene.get("text_at", 0.05))
+                                  "bill": 1400, "chart": 420, "stack": 470, "icon": 420, "number": 1100}.get(shot, 900))
+        slam(ctx, scene["text"], t, max(M.title_y({}, 262), min(ty, 1420)), scene.get("size", 104), scene.get("text_at", 0.05))
     if scene.get("say"):
         sa = ease((t - scene.get("say_at", 0.2)) / 0.3)
         if sa > 0:
-            M.display(ctx, scene["say"], W / 2, 1600 + (1 - sa) * 14, 60, sa, maxw=960)
+            M.display(ctx, scene["say"], M.TEXT_CX, M.CAPTION_Y + (1 - sa) * 14, 60, sa, maxw=M.TEXT_W)
     if scene.get("slogan"):
         sa = ease((t - scene.get("slogan_at", 0.4)) / 0.4)
         for i, ln in enumerate(scene["slogan"]):
-            M.display(ctx, ln, W / 2, 1610 + i * 84, 66, sa, maxw=960)
+            M.display(ctx, ln, M.TEXT_CX, M.slogan_y(scene) + i * 70, 62, sa, maxw=M.TEXT_W)
     if scene.get("note"):
-        M.label(ctx, scene["note"], W / 2, 1850, 20, 0.85, (0.55, 0.55, 0.57), track=0.12)
+        M.note(ctx, scene["note"], 0.85)
     film(ctx, gt)
     # cut accents: a white flash on every cut after the drop, a big one on the drop; a black dip before it
     if t < 0.14 and not hook:

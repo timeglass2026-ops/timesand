@@ -34,6 +34,19 @@ import cairo
 
 W, H = 1080, 1920
 FLOOR = 1380
+# owner 2026-12-09 ("sok minden nem fér bele a képbe"): the Shorts / TikTok buttons and texts cover the top ~190 px,
+# the bottom ~420 px and a right column (x > 950 between y 700 and 1500). Everything that matters stays inside
+# SAFE; the whole stage (floor, figures, props) is drawn LIFT px higher so the scoreboard and captions fit above
+# the bottom band. Device coordinates, after the lift.
+LIFT = 200
+SAFE = dict(top=190, bottom=1490, left=40, right=1040, col_x=950, col_top=700)
+CAPTION_Y = 1395          # bottom kinetic line (no scoreboard)
+SCORE_Y = 1390            # scoreboard numbers (labels 78 px above)
+SLOGAN_Y = 1330           # first slogan line, next lines +80
+FOLLOW_Y = 1458           # FOLLOW GRANDPA pill
+NOTE_Y = 1492             # small print
+TEXT_CX, TEXT_W = 515, 850   # bottom lines: centred left of the like/comment column
+ZONE_HITS = []            # text drawn into a covered zone during a render (read by the quality check)
 BG = (0.028, 0.028, 0.032)
 WHITE = (0.97, 0.97, 0.96)
 SOFT = (0.62, 0.62, 0.64)
@@ -196,12 +209,17 @@ def rrect(ctx, x, y, w, h, r):
 
 
 # ---------------------------------------------------------------- type
-def label(ctx, txt, cx, y, size=30, a=1.0, col=SOFT, track=0.22, anchor="c"):
+def label(ctx, txt, cx, y, size=30, a=1.0, col=SOFT, track=0.22, anchor="c", maxw=None):
     ctx.select_font_face(LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
     txt = txt.upper(); sp = size * track
     ws = [ctx.text_extents(ch).x_advance for ch in txt]
     tw = sum(ws) + sp * (len(txt) - 1)
+    if maxw and tw > maxw:
+        size *= maxw / tw; ctx.set_font_size(size); sp = size * track
+        ws = [ctx.text_extents(ch).x_advance for ch in txt]; tw = sum(ws) + sp * (len(txt) - 1)
     x = cx - tw / 2 if anchor == "c" else cx
+    x += nudge(ctx, x, y - size * 0.75, x + tw, y)
+    zone_check(ctx, x, y - size * 0.75, x + tw, y, txt, a)
     ctx.set_source_rgba(col[0], col[1], col[2], a)
     for ch, wd in zip(txt, ws):
         ctx.move_to(x, y); ctx.show_text(ch); x += wd + sp
@@ -216,6 +234,8 @@ def display(ctx, line, cx, y, size, a=1.0, maxw=980, glow=True):
     if tw > maxw:
         size *= maxw / tw; ctx.set_font_size(size); tw = maxw
     x = cx - tw / 2
+    x += nudge(ctx, x, y - size * 0.75, x + tw, y + size * 0.1)
+    zone_check(ctx, x, y - size * 0.75, x + tw, y + size * 0.1, line, a)
     for seg, acc in parts:
         col = ACCENT if acc else WHITE
         if glow:
@@ -224,6 +244,36 @@ def display(ctx, line, cx, y, size, a=1.0, maxw=980, glow=True):
         ctx.move_to(x, y); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.show_text(seg)
         x += ctx.text_extents(seg).x_advance
     return tw
+
+
+def nudge(ctx, x0, y0, x1, y1):
+    """user-space dx that slides a text line left/right so it clears the like/comment column and the edges."""
+    (dx0, dy0), (dx1, dy1) = ctx.user_to_device(x0, y0), ctx.user_to_device(x1, y1)
+    k = (dx1 - dx0) / max(1e-6, x1 - x0)
+    right = SAFE["col_x"] if (dy1 > SAFE["col_top"] and dy0 < SAFE["bottom"]) else SAFE["right"]
+    if dx1 > right and dx0 - (dx1 - right) >= SAFE["left"]:
+        return -(dx1 - right) / k
+    if dx0 < SAFE["left"]:
+        return (SAFE["left"] - dx0) / k
+    return 0.0
+
+
+def note(ctx, txt, a=0.85):
+    """small print (example numbers, "not advice"): one line, shrunk to fit beside the like/comment column."""
+    label(ctx, txt, TEXT_CX, NOTE_Y, 18, a, (0.55, 0.55, 0.57), track=0.1, maxw=TEXT_W - 20)
+
+
+def zone_check(ctx, x0, y0, x1, y1, txt, a=1.0):
+    """remember text that lands under the platform buttons (device space, so stage transforms count)."""
+    if a < 0.35:
+        return
+    pts = [ctx.user_to_device(x, y) for x, y in ((x0, y0), (x1, y0), (x0, y1), (x1, y1))]
+    dx0, dx1 = min(p[0] for p in pts), max(p[0] for p in pts)
+    dy0, dy1 = min(p[1] for p in pts), max(p[1] for p in pts)
+    bad = dy1 > SAFE["bottom"] + 12 or dy0 < SAFE["top"] - 12 or dx0 < SAFE["left"] - 12 or dx1 > SAFE["right"] + 12 or \
+        (dx1 > SAFE["col_x"] + 12 and dy1 > SAFE["col_top"] and dy0 < SAFE["bottom"])
+    if bad and len(ZONE_HITS) < 200:
+        ZONE_HITS.append((str(txt)[:40], int(dx0), int(dy0), int(dx1), int(dy1)))
 
 
 def fmt_num(v, prefix="", suffix=""):
@@ -941,20 +991,20 @@ def score(ctx, sc, t, gt):
     vals = [it.get("from", it["to"]) + (it["to"] - it.get("from", it["to"])) * p for it in items]
     best = (min if sc.get("win") == "low" else max)(vals)
     lead = [abs(v - best) < 1e-6 and sum(1 for w in vals if abs(w - best) < 1e-6) == 1 for v in vals]
-    y = sc.get("y", 1610)
+    y = min(sc.get("y", SCORE_Y), SCORE_Y)
     for it, v, ld in zip(items, vals, lead):
-        x = it.get("x", 540)
+        x = min(it.get("x", 540), SAFE["col_x"] - 120)
         col = ACCENT if ld else SOFT
-        label(ctx, it.get("label", ""), x, y - 78, 22, 1.0, col, track=0.18)
+        label(ctx, it.get("label", ""), x, y - 80, 27, 1.0, col, track=0.14)
         txt = fmt_num(v, sc.get("prefix", ""), sc.get("suffix", ""))
         if ld:
             g = cairo.RadialGradient(x, y - 26, 4, x, y - 26, 200)
             g.add_color_stop_rgba(0, ACCENT[0], ACCENT[1], ACCENT[2], 0.20 + 0.05 * math.sin(gt * 4))
             g.add_color_stop_rgba(1, ACCENT[0], ACCENT[1], ACCENT[2], 0)
             ctx.set_source(g); ctx.arc(x, y - 26, 200, 0, 2 * math.pi); ctx.fill()
-            display(ctx, "*" + txt + "*", x, y, 76, 1.0, maxw=420)
+            display(ctx, "*" + txt + "*", x, y, 84, 1.0, maxw=400)
         else:
-            display(ctx, txt, x, y, 70, 0.55, maxw=420, glow=False)
+            display(ctx, txt, x, y, 76, 0.6, maxw=400, glow=False)
 
 
 def lead_flip(sc):
@@ -974,9 +1024,9 @@ def tick(ctx, tk, t):
     p = ease_out((t - at) / d)
     v = tk.get("from", tk["to"]) + (tk["to"] - tk.get("from", tk["to"])) * p
     n = str(int(round(v))).zfill(tk.get("pad", 0))
-    x, y = tk.get("x", 935), tk.get("y", 92)
-    label(ctx, tk.get("label", "YEAR"), x, y, 26, 0.9, SOFT)
-    display(ctx, n, x, y + 78, 72, 1.0, maxw=260)
+    x, y = min(tk.get("x", 905), 905), max(tk.get("y", 236), 236)
+    label(ctx, tk.get("label", "YEAR"), x, y, 24, 0.9, SOFT)
+    display(ctx, n, x, y + 66, 64, 1.0, maxw=220)
 
 
 def follow(ctx, at, t, gt):
@@ -985,7 +1035,7 @@ def follow(ctx, at, t, gt):
     if p <= 0:
         return
     tap = clamp((t - at - 0.55) / 0.25)
-    x, y, w, h = W / 2, 1790, 470, 84
+    x, y, w, h = TEXT_CX, FOLLOW_Y, 470, 84
     col = ACCENT if tap >= 1 else WHITE
     sc = 1.0 - 0.06 * math.sin(math.pi * tap)
     ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc); ctx.translate(-x, -y)
@@ -1114,6 +1164,29 @@ def fig_x(f, t):
     return f.get("x", 540), False
 
 
+def title_y(scene, default=262):
+    """top headline baseline: never under the platform's top bar; below the YEAR chip column when it is there."""
+    return max(SAFE["top"] + 72, min(scene.get("title_y", default), 330))
+
+
+def title_w(scene):
+    return 720 if scene.get("tick") else 980
+
+
+def title_cx(scene):
+    return 455 if scene.get("tick") else W / 2
+
+
+def slogan_a(scene, t):
+    return ease((t - scene.get("slogan_at", 1.2)) / 0.5) if scene.get("slogan") else 0.0
+
+
+def slogan_y(scene):
+    n = len(scene.get("slogan") or [])
+    last = (FOLLOW_Y - 74) if scene.get("follow") else CAPTION_Y + 40
+    return last - (n - 1) * 70
+
+
 def draw(ctx, scene, t, dur, style, gt):
     ctx.set_source_surface(background()); ctx.paint()
     # owner 2026-12-01 (viewer data: people leave at the scene changes): no near-black frame between scenes, the
@@ -1122,7 +1195,7 @@ def draw(ctx, scene, t, dur, style, gt):
     figs = scene.get("figures", [])
     # slow camera push on every scene: the picture never stands still (owner 22:22: "sok cselekvés")
     z = 1.0 + scene.get("push", 0.045) * ease(t / max(1.0, dur))
-    ctx.save(); ctx.translate(W / 2, FLOOR - 300); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 300))
+    ctx.save(); ctx.translate(0, -LIFT); ctx.translate(W / 2, FLOOR - 300); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 300))
     busy = scene.get("grid") or scene.get("chart") or scene.get("counters")
     place(ctx, scene.get("place"), fade_in * (0.5 if busy else 1.0), gt)
     for f in figs:
@@ -1150,8 +1223,8 @@ def draw(ctx, scene, t, dur, style, gt):
         if (moving or stepping) and act not in ("run", "dance", "jump"):
             act = "walk"
         pawn(ctx, x, f.get("scale", 1.3), fa, f.get("who", "pawn"), act, gt, f.get("dim", False))
-        if f.get("label"):
-            label(ctx, f["label"], x, FLOOR + 70, 28, fa, ACCENT if f.get("hero") else SOFT)
+        if f.get("label"):        # the end lines take the space under the floor: labels make room
+            label(ctx, f["label"], x, FLOOR + 72, 33, fa * (1 - slogan_a(scene, t)), ACCENT if f.get("hero") else SOFT)
     for e in scene.get("fx", []):
         if e.get("kind") == "float":
             fx(ctx, e, t, gt)
@@ -1160,7 +1233,7 @@ def draw(ctx, scene, t, dur, style, gt):
         ga = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.2)
         spotlight(ctx, 140, 0.7 * ga, 30, 130)
         pawn(ctx, 140, 1.1, ga, "grandpa", "point", gt)
-        label(ctx, "GRANDPA", 140, FLOOR + 70, 24, ga, ACCENT)
+        label(ctx, "GRANDPA", 140, FLOOR + 72, 30, ga * (1 - slogan_a(scene, t)), ACCENT)
         if scene.get("say"):
             say_bubble(ctx, scene["say"], 40, FLOOR - 345, ease((t - scene.get("say_at", 0.3)) / 0.35) * ga)
     ctx.restore()
@@ -1169,23 +1242,23 @@ def draw(ctx, scene, t, dur, style, gt):
             c = dict(c, _hook=True)
         counter(ctx, c, t)
     overlays(ctx, scene, t, dur, gt)
-    low = 110 if scene.get("score") else 0     # the scoreboard sits where the caption was: push text down
+    low = 66 if scene.get("score") else 0      # the scoreboard sits where the caption was: caption one line lower
     if scene.get("title"):
         ta = 1.0 if scene.get("hook") else ease((t - scene.get("title_at", 0.0)) / 0.25)
-        y = scene.get("title_y", 300)
+        y = title_y(scene)
         for i, ln in enumerate(scene["title"]):
-            display(ctx, ln, W / 2, y + i * 104 + (1 - ta) * 16, 92, ta)
+            display(ctx, ln, title_cx(scene), y + i * 100 + (1 - ta) * 16, 92, ta, maxw=title_w(scene))
     if scene.get("caption"):
         ca = ease((t - scene.get("caption_at", 0.8)) / 0.45)
         if ca > 0:
-            display(ctx, scene["caption"], W / 2, 1620 + low + (1 - ca) * 14, 62, ca, maxw=960)
+            display(ctx, scene["caption"], TEXT_CX, CAPTION_Y + low + (1 - ca) * 14, 62, ca, maxw=TEXT_W)
     if scene.get("slogan"):
         sa = ease((t - scene.get("slogan_at", 1.2)) / 0.5)
         if sa > 0:
             for i, ln in enumerate(scene["slogan"]):
-                display(ctx, ln, W / 2, 1600 + low - (30 if scene.get("follow") else 0) + i * 80, 64, sa, maxw=960)
+                display(ctx, ln, TEXT_CX, slogan_y(scene) + i * 70, 60, sa, maxw=TEXT_W)
     if scene.get("note"):
-        label(ctx, scene["note"], W / 2, 1830, 20, 0.85 * fade_in, (0.55, 0.55, 0.57), track=0.12)
+        note(ctx, scene["note"], 0.85 * fade_in)
     if not scene.get("hook"):
         d = max(0.0, (t - (dur - 0.22)) / 0.22)
         if d > 0:

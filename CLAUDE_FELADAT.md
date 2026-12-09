@@ -61,6 +61,12 @@ are new, the biggest group is male 13-17: they decide in about 2 seconds. So EVE
   guitar, start investing at 18 vs 28, Sunday visits to Grandpa vs one big trip).
 Models (2026-12-03, never copy, invent new ones): varolista `2026-12-03-21` ... `2026-12-03-30`.
 
+### 0d. SAFE ZONE + BIG AND FEW (owner 2026-12-09, trend study elemzes/TRENDEK-2026-12-09.md)
+- Everything important sits between y 230 and 1450; never place cards/counters/text lower or higher (the phone's buttons
+  cover it). If a rendered item has non-empty `zone_hits`, fix the script and re-render.
+- Big and few: max 2-3 words per caption chunk, numbers big; prefer a race/lead flip with a stamp (FIRED / QUIT /
+  SOLD OUT style) to a slow reveal; end comparisons with a debate question when it fits ("Which would YOU pick?").
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

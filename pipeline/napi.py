@@ -114,6 +114,7 @@ def make_video(v: dict, name: str, test=False) -> str:
     mp4 = str(OUT / f"{name}.mp4")
     info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6))
     v["duration"] = round(info.get("duration", 0), 1)
+    v["zone_hits"] = info.get("zone_hits", [])   # text under the platform buttons (should stay empty)
     if info.get("timeline"):                     # for the analyzer: which second shows which scene
         acc = 0.0; tl = []
         for i, x in enumerate(info["timeline"]):
