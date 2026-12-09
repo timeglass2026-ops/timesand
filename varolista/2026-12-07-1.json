@@ -10,7 +10,7 @@
  ],
  "topic": "friends",
  "format": "mono",
- "note": "Hívó: 30 perc x 52 hét x 5 év = 130 óra. Találkozós: 2 hétvége x 48 óra = 96 óra (a 2. évben és 3. évben elmaradt).",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "script": {
   "title": "One big reunion or 52 short calls?",
   "format": "mono",
@@ -352,7 +352,7 @@
  ],
  "key": "2026-12-07-1",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-07T00:18:45",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v1.mp4",
  "video_sha": "c94f668c5e24d3bc4342fe6281ecc3aceb56e98e",

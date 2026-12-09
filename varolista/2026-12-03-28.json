@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-28",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-03T09:37:00",
  "title": "$12,000 beat $38,400. Watch how.",
  "caption": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?",
@@ -14,7 +14,7 @@
  ],
  "topic": "money",
  "format": "mono",
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): A: $100/MO AGE 18-28 (120 MO) AT 7%/YR MONTHLY = $17,308; LEFT ALONE TO 60 (384 MO) = $161,530; PUT IN $12,000. B: $100/MO AGE 28-60 (384 MO) = $142,841; PUT IN $38,400. AT 38: A PUT IN 12,000 = B 12,000 (TIE), AFTER THAT B LEADS IN PUT IN.",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "script": {
   "title": "$12,000 beat $38,400. Watch how.",
   "format": "mono",

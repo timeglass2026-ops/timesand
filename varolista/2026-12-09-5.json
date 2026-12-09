@@ -10,7 +10,7 @@
  ],
  "topic": "money_habits",
  "format": "quad",
- "note": "800/mo each. Index 7%/yr monthly: y1 9,914 y3 31,944 y5 57,274 y8 102,559. Saver 0%: 9,600/yr. Crypto illustrative (+ then -70%). Car: payments eat savings.",
+ "note": "Új minta (2026-12-09 trend tanulmány)",
  "script": {
   "title": "4 friends. Same pay. Watch the lead flip at year 4.",
   "format": "quad",
@@ -263,5 +263,11 @@
     ]
    }
   ]
- }
+ },
+ "key": "2026-12-09-5",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-09T21:38:33",
+ "source": "20261209-2200-01-four-friends-100k"
 }

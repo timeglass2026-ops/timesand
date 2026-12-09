@@ -10,7 +10,7 @@
  ],
  "topic": "work_life",
  "format": "escape",
- "note": "2080 weeks = 40 years x 52. 1h/day = 365h = 15.2 days. $300/mo at 8%: from 20 to 65 = 1,582,362; from 40 = 285,308; gap 1,297,054.",
+ "note": "Új minta (2026-12-09 trend tanulmány)",
  "script": {
   "title": "You have about 4,000 weeks. Watch where they go.",
   "format": "escape",
@@ -185,5 +185,11 @@
     ]
    }
   ]
- }
+ },
+ "key": "2026-12-09-7",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-09T21:38:33",
+ "source": "20261209-2200-03-escape-the-wheel"
 }

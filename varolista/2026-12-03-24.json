@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-24",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-03T09:33:00",
  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
  "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
@@ -14,7 +14,7 @@
  ],
  "topic": "work_life",
  "format": "house",
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 2 H x 365 = 730 H A YEAR. TV HOUSE: ~1 EPISODE/H -> 730 EPISODES A YEAR, 3,650 BY YEAR 5. BUILDER: 730 H A YEAR OF PRACTICE, 3,650 H BY YEAR 5. NO MONEY CLAIMS.",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "script": {
   "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
   "format": "house",

@@ -10,7 +10,7 @@
  ],
  "topic": "family_time",
  "format": "house",
- "note": "Weekly Sundays over 6 years = 312; you came 6 times.",
+ "note": "Új minta (2026-12-09 trend tanulmány)",
  "script": {
   "title": "Every Sunday you said: next week. She set your plate anyway.",
   "format": "house",
@@ -193,5 +193,11 @@
     ]
    }
   ]
- }
+ },
+ "key": "2026-12-09-6",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-09T21:38:33",
+ "source": "20261209-2200-02-her-sundays"
 }

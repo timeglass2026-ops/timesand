@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-22",
  "version": 1,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
  "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
@@ -14,7 +14,7 @@
  ],
  "topic": "phone",
  "format": "mono",
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 1 H x 365 = 365 H A YEAR; x 10 YEARS = 3,650 H. SCORE = HOURS OF REAL SKILL (scroller ~0 skill, short bursts of fun counted as FUN HOURS early).",
+ "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "script": {
   "title": "Age 15. One hour a day. Who wins at 25?",
   "format": "mono",

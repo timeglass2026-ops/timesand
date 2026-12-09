@@ -10,7 +10,7 @@
  ],
  "topic": "family_time",
  "format": "house",
- "note": "Mom 70->82 = 12 years; weekly 52*12=624 visits; 3/yr*12=36",
+ "note": "Új minta (2026-12-09 trend tanulmány)",
  "script": {
   "title": "Your mom is 70. How many Sundays are left?",
   "format": "house",
@@ -180,5 +180,11 @@
     ]
    }
   ]
- }
+ },
+ "key": "2026-12-09-4",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-09T21:38:33",
+ "source": "20261209-2100-02-sundays-left"
 }
