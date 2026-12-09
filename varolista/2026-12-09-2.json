@@ -246,7 +246,7 @@
      {
       "by": 0,
       "text": "Where are my gloves?!",
-      "at": 1.0,
+      "at": 1,
       "gold": true
      }
     ],
@@ -269,7 +269,7 @@
       "x": 520,
       "from": 300,
       "to": 520,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.2,
       "act": "run",
       "tag": "GRANDPA, 36"
@@ -285,7 +285,7 @@
      {
       "prop": "ball",
       "x": 700,
-      "bounce": 2.0
+      "bounce": 2
      }
     ],
     "fx": [
@@ -384,7 +384,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "figures": [
      {
@@ -410,7 +410,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 5,
     "place": "park",
     "warm": true,
     "warm_x": 540,
@@ -442,7 +442,7 @@
    "*KIDDO.*"
   ]
  },
- "duration": 40.0,
+ "duration": 40,
  "timeline": [
   {
    "type": "drama",
@@ -453,7 +453,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.4
   },
   {
@@ -550,36 +550,36 @@
    "era": "",
    "i": 8,
    "start": 28.6,
-   "end": 32.0
+   "end": 32
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 32.0,
-   "end": 35.0
+   "start": 32,
+   "end": 35
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 5.0,
+   "dur": 5,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 35.0,
-   "end": 40.0
+   "start": 35,
+   "end": 40
   }
  ],
  "key": "2026-12-09-2",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-09T00:29:32",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v2.mp4",
  "video_sha": "d8b201126a4603fa4ad7af54b5ad0d834e7641ff",
@@ -588,7 +588,7 @@
   "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome",
   "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
  },
- "updated": "2026-12-09T16:56:51",
+ "updated": "2026-12-09T17:29:04",
  "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
  "last_feedback": null,
  "zone_hits": []
