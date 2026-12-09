@@ -374,6 +374,32 @@ def house_problems(v):
     return out
 
 
+def quad_problems(v):
+    """QUAD format (owner 2026-12-09, from a 1.2M-view money race): four people, same pay, four jars in a 2x2 grid,
+    a clock runs, events hit them (stamps), the early leader is NOT the winner, the camera zooms into the winner."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "quad" for x in sc): out.append('quad: every scene is {"type": "quad"}')
+    if not 5 <= len(sc) <= 9: out.append(f"quad: {len(sc)} scenes (want 5-9)")
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 18 <= total <= 30: out.append(f"quad: {total:.0f} s (want 18-30)")
+    h = sc[0] if sc else {}
+    if not (h.get("hook") and h.get("title") and len([p for p in h.get("panels", []) if p.get("label")]) == 4):
+        out.append("quad: scene 1 = hook with a title (question) and 4 labelled panels")
+    if sum(len(x.get("clock") or []) for x in sc) < 6: out.append("quad: the clock must move (6+ steps)")
+    if sum(1 for x in sc for p in x.get("panels", []) if p.get("stamp")) < 2: out.append("quad: 2+ stamps (events that hit them)")
+    lead = []
+    for x in sc:
+        nums = [p.get("num") for p in x.get("panels", [])]
+        if len(nums) == 4 and all(n is not None for n in nums):
+            lead.append(max(range(4), key=lambda i: nums[i]))
+    if len(set(lead)) < 2: out.append("quad: the lead must change (the early leader loses)")
+    if not any(x.get("zoom") and x.get("winner") is not None for x in sc): out.append("quad: one scene zooms into the winner (winner + zoom)")
+    if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("quad: last scene = punch + slogan")
+    if '"prefix": "$"' in __import__("json").dumps(s) and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
+        out.append('quad: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    return out
+
+
 def drama_problems(v):
     """DRAMA format (owner 2026-12-01, from a reference short): a silent mini-drama in speech bubbles that is
     Grandpa's own memory. Rocking chair opens and closes it; young Grandpa (flat cap) acts in the flashback; time chips
@@ -437,7 +463,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "pulse")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "pulse")   # owner 2026-12-03: only the new graphics
 
 
 def problems(v):
@@ -458,6 +484,8 @@ def problems(v):
         return drama_problems(v)
     if s.get("format") == "house" or v.get("format") == "house":
         return house_problems(v)
+    if s.get("format") == "quad" or v.get("format") == "quad":
+        return quad_problems(v)
     if s.get("format") == "pulse" or v.get("format") == "pulse":
         return pulse_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":

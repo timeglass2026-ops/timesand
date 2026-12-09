@@ -31,7 +31,8 @@ Side state (numbers and counts carry over to the next scene and animate from the
        stays empty in a cold light (owner 2026-12-09 "time = very sad") | gray 0..1 the colour/warmth drains from
        the room | rain true/false rain on the window
   face / kid_face / elder_face: happy sad cry angry worried shock tired confused proud none (default: from the act)
-  not carried: act (idle cheer slump walk phone point run jump wave work dance), x 0..1 position, walk_to 0..1,
+  plate true/false a table set for one with a burning candle (a place kept for someone)
+  not carried: act (away = nobody but the loved one is home, idle cheer slump walk phone point run jump wave work dance), x 0..1 position, walk_to 0..1,
                kid_act, fx "payday"|"spend"|"storm"|"hearts"
 """
 import copy
@@ -51,12 +52,12 @@ RED = (0.93, 0.30, 0.27)
 BLUE = (0.55, 0.78, 1.0)
 WARM = (1.0, 0.80, 0.45)
 CARRY = ("jar", "pile", "tree", "debt", "boxes", "frames", "light", "tv", "roof", "kid", "num",
-         "heap", "heap_kind", "cash", "elder", "gray", "rain")
+         "heap", "heap_kind", "cash", "elder", "gray", "rain", "plate")
 DEFAULT = dict(jar=0.0, pile=0.0, tree=0.0, debt=0.0, boxes=0, frames=0, light=0.8, tv=False, roof="", kid=False,
-               num=None, heap=0.0, heap_kind="bag", cash=0.0, elder=False, gray=0.0, rain=False)
+               num=None, heap=0.0, heap_kind="bag", cash=0.0, elder=False, gray=0.0, rain=False, plate=False)
 HEAP_KINDS = ("bag", "cup", "box", "can", "bottle")
 HEAP_FULL = 96                     # objects in a room-filling mound (heap 1.0)
-ACTS = M.ACTS + ("dance", "talk")
+ACTS = M.ACTS + ("dance", "talk", "away")
 FXS = ("payday", "spend", "storm", "hearts", "cashrain")
 ease, ease_out, clamp, back = M.ease, M.ease_out, M.clamp, M.back
 
@@ -482,6 +483,26 @@ def elder(ctx, x0, presence, a, gt, face="happy"):
     ctx.pop_group_to_source(); ctx.paint_with_alpha(presence * a)
 
 
+def plate(ctx, x0, a, k, gt):
+    """a small table set for one: plate, cup and a candle that keeps burning (the place kept for someone)."""
+    if a <= 0.01:
+        return
+    tx = x0 + 250
+    _ln(ctx, lambda c: (c.move_to(tx - 70, HF - 62), c.line_to(tx + 70, HF - 62), c.move_to(tx - 56, HF - 62), c.line_to(tx - 56, HF),
+                        c.move_to(tx + 56, HF - 62), c.line_to(tx + 56, HF)), a * k, 3.0)
+    ctx.save(); ctx.translate(tx - 14, HF - 66); ctx.scale(1, 0.32); ctx.arc(0, 0, 26, 0, 6.3); ctx.restore()
+    ctx.set_source_rgba(0.95, 0.95, 0.97, 0.95 * a * k); ctx.fill()
+    ctx.save(); ctx.translate(tx - 14, HF - 66); ctx.scale(1, 0.32); ctx.arc(0, 0, 15, 0, 6.3); ctx.restore()
+    ctx.set_source_rgba(0.75, 0.75, 0.8, 0.9 * a * k); ctx.set_line_width(1.6); ctx.stroke()
+    ctx.rectangle(tx + 26, HF - 92, 8, 26); ctx.set_source_rgba(0.95, 0.92, 0.85, a * k); ctx.fill()
+    fl = 1 + 0.15 * math.sin(gt * 11) + 0.08 * math.sin(gt * 23)
+    g = cairo.RadialGradient(tx + 30, HF - 100, 1, tx + 30, HF - 100, 46 * fl)
+    g.add_color_stop_rgba(0, 1, 0.85, 0.5, 0.55 * a * k); g.add_color_stop_rgba(1, 1, 0.7, 0.3, 0)
+    ctx.save(); ctx.set_source(g); ctx.arc(tx + 30, HF - 100, 46 * fl, 0, 6.3); ctx.fill(); ctx.restore()
+    ctx.save(); ctx.translate(tx + 30, HF - 100); ctx.scale(1, 1.8 * fl); ctx.arc(0, 0, 4, 0, 6.3); ctx.restore()
+    ctx.set_source_rgba(1, 0.9, 0.55, a * k); ctx.fill()
+
+
 def gray_room(ctx, x0, k, rain, a, gt):
     if k > 0.01:
         ctx.save(); ctx.rectangle(x0, HF - WALL, HW, WALL); ctx.set_source_rgba(0.03, 0.05, 0.10, 0.55 * k * a); ctx.fill(); ctx.restore()
@@ -509,6 +530,7 @@ def side_state(scene, side, t, dur):
     s["heap_kind"] = cu["heap_kind"]
     s["elder"] = (1.0 if cu["elder"] else 0.0) if scene.get("hook") else \
         _mix(1.0 if pv["elder"] else 0.0, 1.0 if cu["elder"] else 0.0, ease((t - sd.get("elder_at", at)) / 1.8))
+    s["plate"] = _mix(1.0 if pv["plate"] else 0.0, 1.0 if cu["plate"] else 0.0, ease((t - at) / 0.6))
     s["rain"] = _mix(1.0 if pv["rain"] else 0.0, 1.0 if cu["rain"] else 0.0, p)
     for k in ("boxes", "frames"):
         a0, a1 = _num(pv[k]), _num(cu[k])
@@ -534,6 +556,7 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
     pile(ctx, x0, s["pile"], 1.0)
     jar(ctx, x0, s["jar"], 1.0, gt)
     cash(ctx, x0, s["cash"], 1.0, gt)
+    plate(ctx, x0, s["plate"], 1.0, gt)
     elder(ctx, x0, s["elder"], 1.0, gt, sd.get("elder_face", "happy"))
     # people: they act out what Grandpa says
     act = sd.get("act", "idle")
@@ -548,7 +571,8 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
         person(ctx, kx, s["kid"], "child", sd.get("kid_act", "idle"), gt + 1.3, face=sd.get("kid_face"))
     if s["heap"] > 0.85 and act in ("idle", "phone"):
         act = "slump"                                  # buried under it
-    person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt, face=sd.get("face"))
+    if act != "away":                                  # "away": nobody home but the loved one
+        person(ctx, x0 + HW * xr, 1.0, "pawn", act, gt, face=sd.get("face"))
     heap(ctx, x0, s["heap"], s["heap_kind"], 1.0, gt)
     gray_room(ctx, x0, s["gray"], s["rain"], 1.0, gt)
     fxk = sd.get("fx"); fa = sd.get("fx_at", 0.2)

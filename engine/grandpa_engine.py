@@ -25,6 +25,7 @@ import mono as MONOLOOK
 import legend as LEGEND
 import drama as DRAMA
 import house as HOUSE
+import quad as QUAD
 import pulse as PULSE
 import sfx as SFX
 import music as MUSIC
@@ -1042,7 +1043,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(PULSE.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(PULSE.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1087,6 +1088,7 @@ def validate(script):
     LEGEND.validate(script, errs)
     DRAMA.validate(script, errs)
     HOUSE.validate(script, errs)
+    QUAD.validate(script, errs)
     PULSE.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
@@ -2106,6 +2108,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         DRAMA.draw(ctx, scene, t, dur, style, gt)
     elif stype in HOUSE.TYPES:
         HOUSE.draw(ctx, scene, t, dur, style, gt)
+    elif stype in QUAD.TYPES:
+        QUAD.draw(ctx, scene, t, dur, style, gt)
     elif stype in PULSE.TYPES:
         PULSE.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
@@ -2389,6 +2393,8 @@ def scene_sfx(sc, d, first, money):
         return DRAMA.sfx_events(sc, d, first)
     if sc.get("type") in HOUSE.TYPES:
         return HOUSE.sfx_events(sc, d, first)
+    if sc.get("type") in QUAD.TYPES:
+        return QUAD.sfx_events(sc, d, first)
     if sc.get("type") in PULSE.TYPES:
         return PULSE.sfx_events(sc, d, first)
     j = json.dumps(sc)
@@ -2506,7 +2512,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.pulse = script.get("format") in ("allegory", "metaphor")
     scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
     scenes = [auto_actions(sc) for sc in scenes]
-    scenes = HOUSE.carry(scenes)               # HOUSE: one set for the whole video, the state grows scene by scene
+    scenes = QUAD.carry(HOUSE.carry(scenes))               # HOUSE: one set for the whole video, the state grows scene by scene
     voices = []
     for i, s in enumerate(scenes):
         p = scene_audio[i] if scene_audio and i < len(scene_audio) else None
@@ -2521,12 +2527,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.grain = bool(script.get("grain", False))
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "pulse") and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "quad", "pulse") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house", "pulse")))
+    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house", "quad", "pulse")))
     if has_end:      # mono/legend videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
@@ -2551,7 +2557,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     mtheme = script.get("music")
     # owner 2026-12-02 12:50: trendy, copyright-free music -> the mood is picked per format from engine/music.py
     mfmt = "money" if style.money and fmt not in ("legend", "drama") else \
-        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare", "house": "compare",
+        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare", "house": "compare", "quad": "compare",
          "legend": "legend", "drama": "drama"}.get(fmt, "story")
     if mtheme == "classic":
         music = make_music(total, style, style.rng)
@@ -2640,7 +2646,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(PULSE.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(PULSE.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in
