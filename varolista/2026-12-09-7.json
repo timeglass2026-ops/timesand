@@ -102,7 +102,7 @@
     "duration": 3.2,
     "line": "So flip it. *Now.*",
     "narration": "So flip it. Now.",
-    "toggle": 1.0,
+    "toggle": 1,
     "child": "sit",
     "say": "Nobody cares about your sh*tty excuses.",
     "say_at": 0.4
@@ -192,12 +192,12 @@
  },
  "key": "2026-12-09-7",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-09T17:00:45",
+ "updated": "2026-12-09T17:26:12",
  "source": "20261209-2200-03-escape-the-wheel",
  "last_feedback": null,
- "duration": 32.0,
+ "duration": 32,
  "zone_hits": [
   "GRANDPA"
  ],
@@ -211,7 +211,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.2
   },
   {
@@ -308,7 +308,7 @@
    "era": "",
    "i": 8,
    "start": 27.4,
-   "end": 32.0
+   "end": 32
   }
  ],
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v1.mp4",
