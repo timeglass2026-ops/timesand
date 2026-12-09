@@ -419,16 +419,28 @@ async function renderAnalysis(){
   });
 }
 
+// same as fnv() / day_slots() in pipeline/napi.py: on "vary_days" some days get 2 videos, some 3, times shift a few minutes
+function fnv(str){ let h = 0x811C9DC5; for (const b of new TextEncoder().encode(str)){ h = Math.imul(h ^ b, 0x01000193) >>> 0 }
+  h ^= h >>> 16; h = Math.imul(h, 0x85EBCA6B) >>> 0; h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35) >>> 0; return (h ^ (h >>> 16)) >>> 0 }
+function daySlots(day, slots){
+  slots = [...slots].sort(); if (!(CFG && CFG.vary_days)) return slots;
+  const J = CFG.jitter_min ?? 12, P = CFG.two_day_pct ?? 40;
+  if (slots.length >= 3 && fnv(day+"|n") % 100 < P) slots.splice(1 + fnv(day+"|d") % (slots.length-2), 1);
+  const out = slots.map(sl => { const [h,m] = sl.split(":").map(Number);
+    let t = h*60 + m + (J > 0 ? fnv(day+"|"+sl) % (2*J+1) - J : 0); t = Math.min(Math.max(t,0), 23*60+59);
+    return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0") });
+  return [...new Set(out)].sort();
+}
 // empty posting slots in the next 48 hours (same rule as the pipeline: a new approval takes the earliest free slot)
 function freeSlots(){
   const tz = (CFG && CFG.timezone) || "Europe/Budapest", slots = ((CFG && CFG.post_times) || []).filter(t=>/^\d{1,2}:\d{2}$/.test(t||""));
   if (!slots.length) return [];
   const n = nowIso(), [Y,M,D] = n.slice(0,10).split("-").map(Number), soon = new Date(Date.parse(n+"Z") + 5*60000).toISOString().slice(0,19);
-  const used = new Set((IDX.videos||[]).filter(x=>x.status==="approved"||x.status==="posted").map(x=>x.when));
+  const used = (IDX.videos||[]).filter(x=>(x.status==="approved"||x.status==="posted") && x.when).map(x=>Date.parse(x.when+"Z"));
   const out = [];
   for (let d=0; d<2; d++){ const day = new Date(Date.UTC(Y,M-1,D+d)).toISOString().slice(0,10);
-    for (const t of [...slots].sort()){ const [h,m] = t.split(":"); const iso = `${day}T${h.padStart(2,"0")}:${m}:00`;
-      if (iso >= soon && !used.has(iso)) out.push(iso) } }
+    for (const t of daySlots(day, slots)){ const [h,m] = t.split(":"); const iso = `${day}T${h.padStart(2,"0")}:${m}:00`;
+      if (iso >= soon && !used.some(u => Math.abs(u - Date.parse(iso+"Z")) < 3600e3)) out.push(iso) } }
   return out.sort();
 }
 function gapBanner(){
