@@ -287,7 +287,8 @@ function videoCard(x){
   const badge = { pending:["Vár","b-pend"], ok_req:["Beütemezés folyamatban","b-ok"], approved:["Beütemezve","b-ok"], posted:["Kint van","b-ok"],
                   rejected:["Elutasítva","b-no"], revise:["Claude átírja","b-edit"], rerender:["Újragyártás","b-edit"] }[x.status] || [x.status,"b-pend"];
   // owner checks on the phone WHEN a scheduled video goes out: put the (Hungarian) time into the badge, visible without scrolling
-  if (x.status==="approved" && x.when) badge[0] += " · " + whenShort(x.when);
+  // past its slot but the background run has not posted it yet (runs every ~40-60 min): say so instead of an old time
+  if (x.status==="approved" && x.when) { if (x.when <= nowIso()) { badge[0] = "Most kerül ki"; badge[1] = "b-edit" } else badge[0] += " · " + whenShort(x.when) }
   let extra = "";
   if (x.status==="pending") extra = `
     <div class="row">
@@ -496,6 +497,8 @@ async function act(a, key, btn){
     const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
     if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
     Object.assign(x, res); remember(x);
+    // a refresh that finished while saving replaced IDX: put the click on the new list too, or it vanishes until the next reload
+    const cur = (IDX.videos||[]).find(v=>v.key===key); if (cur && cur !== x) Object.assign(cur, res);
     runWorkflow("feldolgozo.yml").catch(e=>{ if (!store.get("hs_dispwarn")) { store.set("hs_dispwarn","1"); setTimeout(()=>toast("Mentve. Az azonnali indításhoz a kulcsnak Actions: Read and write jog kell, így most max. 10 perc."), 3400) } });
     toast({ok:"✅ Jóváhagyva, pár percen belül beütemezem.", no:"❌ Rendben, ez nem kerül ki.", edit:"✏️ Elküldve, Claude átírja.", undo:"↩ Visszavonva, újra jóváhagyásra vár."}[a]);
     render();
