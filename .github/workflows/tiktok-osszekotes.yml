@@ -1,0 +1,46 @@
+name: TikTok összekötés
+
+# Egyszer kell futtatni: a tiktok.html oldalon kapott kódot ide kell beilleszteni (Run workflow).
+# A kód 1 perc után lejár és csak egyszer használható, ezért nem titok.
+on:
+  workflow_dispatch:
+    inputs:
+      kod:
+        description: "A tiktok.html oldalon megjelent kód"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nagypapa
+  cancel-in-progress: false
+
+jobs:
+  osszekotes:
+    runs-on: ubuntu-latest
+    env:
+      TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      KOD: ${{ github.event.inputs.kod }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Kód beváltása (a kulcs titkosítva kerül a tárolóba)
+        run: python pipeline/tiktok.py connect "$KOD"
+      - name: Ellenőrzés
+        run: python pipeline/tiktok.py check
+      - name: Mentés
+        run: |
+          git config user.name "nagypapa-bot"
+          git config user.email "nagypapa-bot@users.noreply.github.com"
+          git add tiktok/token.enc
+          git commit -m "TikTok összekötés" || exit 0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i * 5))
+          done
+          exit 1

@@ -32,3 +32,5 @@ def meta():
 if __name__ == "__main__":
     print("KULCSTESZT YouTube:", youtube())
     print("KULCSTESZT Facebook/Instagram:", meta())
+    import tiktok
+    print("KULCSTESZT TikTok:", tiktok.check())

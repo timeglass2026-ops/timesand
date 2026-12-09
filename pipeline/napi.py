@@ -314,7 +314,9 @@ def publish_due():
         import platformok
         pt = it.get("platform_text") or platformok.all_texts(it)
         hu = lambda p: ", ".join(platformok.PROFILES[p]["times_et"])
-        notify(f"🚀 Kint van: **{it['title']}**\n{links}\n- TikTok: töltsd le a pultról, és ütemezd New York-i {hu('tiktok')}-ra a TikTok Studióban:\n```\n{pt.get('tiktok', '')}\n```"
+        tt = ("- TikTok: a videó piszkozatként vár a TikTok appban (értesítés). Másold be ezt a feliratot, és nyomd meg a Közzététel gombot"
+              if "tiktok" in done else "- TikTok: töltsd le a pultról, és ütemezd a TikTok Studióban")
+        notify(f"🚀 Kint van: **{it['title']}**\n{links}\n{tt} (New York-i {hu('tiktok')}):\n```\n{pt.get('tiktok', '')}\n```"
                f"\n- Facebook (New York-i {hu('facebook')}):\n```\n{pt.get('facebook', '')}\n```")
 
 

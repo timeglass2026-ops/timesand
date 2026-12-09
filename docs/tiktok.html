@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok összekötés – TimeGlass</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--muted:#666;--acc:#fe2c55;--box:#f4f4f6}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--muted:#aaa;--box:#222}}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6}
+a.btn,button{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;text-decoration:none;cursor:pointer}
+code{display:block;word-break:break-all;background:var(--box);padding:12px;border-radius:8px;margin:10px 0}
+.muted{color:var(--muted);font-size:14px}
+</style></head>
+<body>
+<h1>TimeGlass Studio – TikTok</h1>
+<div id="start">
+<p>This page connects the TimeGlass Studio to the owner's own TikTok account, so finished videos arrive in the TikTok app as drafts (inbox) to review and post.</p>
+<p><a class="btn" id="go" href="#">Connect TikTok</a></p>
+</div>
+<div id="done" hidden>
+<h2>1. lépés kész ✔</h2>
+<p>Másold ki ezt a kódot (1 percig érvényes):</p>
+<code id="code"></code>
+<p><button id="copy">Kód másolása</button></p>
+<p>2. lépés: nyisd meg a GitHubon a <a href="https://github.com/timeglass2026-ops/timesand/actions/workflows/tiktok-osszekotes.yml" target="_blank" rel="noopener">TikTok összekötés</a> munkafolyamatot → <b>Run workflow</b> → illeszd be a kódot → <b>Run workflow</b>.</p>
+<p class="muted">Ha lejárt, kezdd újra: <a href="tiktok.html">tiktok.html</a></p>
+</div>
+<div id="err" hidden><p>A TikTok hibát jelzett: <span id="emsg"></span></p><p><a href="tiktok.html">Újra</a></p></div>
+<p class="muted"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+<script>
+const KEY = "sbaw2gm24k2xm800t7";
+const REDIRECT = "https://timeglass2026-ops.github.io/timesand/tiktok.html";
+const q = new URLSearchParams(location.search);
+if (q.get("code")) {
+  document.getElementById("start").hidden = true;
+  document.getElementById("done").hidden = false;
+  document.getElementById("code").textContent = q.get("code");
+  document.getElementById("copy").onclick = () => navigator.clipboard.writeText(q.get("code")).then(() => { document.getElementById("copy").textContent = "Kimásolva ✔"; });
+} else if (q.get("error")) {
+  document.getElementById("start").hidden = true;
+  document.getElementById("err").hidden = false;
+  document.getElementById("emsg").textContent = q.get("error") + " " + (q.get("error_description") || "");
+}
+const state = Math.random().toString(36).slice(2);
+document.getElementById("go").href = "https://www.tiktok.com/v2/auth/authorize/?" + new URLSearchParams({
+  client_key: KEY, scope: "user.info.basic,video.upload", response_type: "code", redirect_uri: REDIRECT, state }).toString();
+</script>
+</body></html>

@@ -30,6 +30,8 @@ jobs:
       YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+      TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
       IG_USER_ID: ${{ vars.IG_USER_ID }}
     steps:
       - uses: actions/checkout@v4
@@ -91,7 +93,7 @@ jobs:
         run: |
           git config user.name "nagypapa-bot"
           git config user.email "nagypapa-bot@users.noreply.github.com"
-          git add varolista/ tortenetek/ forgatokonyvek/ elemzes/ || true
+          git add varolista/ tortenetek/ forgatokonyvek/ elemzes/ tiktok/ || true
           git commit -m "Nagypapa állapot $(date +%F\ %H:%M)" || exit 0
           for i in 1 2 3 4 5; do
             if git pull --rebase -X theirs && git push; then exit 0; fi
