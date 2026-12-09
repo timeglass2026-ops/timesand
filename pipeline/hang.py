@@ -1,5 +1,5 @@
 """Grandpa voice, one file per scene so scene length follows the voice.
-ElevenLabs when ELEVENLABS_API_KEY is set, otherwise the free offline narrator voice (grandpa_voice.narrate, Kokoro)."""
+ElevenLabs when ELEVENLABS_API_KEY is set, otherwise the free offline old-man Grandpa voice (grandpa_voice.grandpa, Kokoro am_santa, owner pick 2026-12-09)."""
 import os, requests
 
 API = os.environ.get("EL_BASE","https://api.elevenlabs.io") + "/v1/text-to-speech/{voice}"
@@ -39,6 +39,6 @@ def speak_scenes(narrations: list[str], folder: str, key: str) -> list[str | Non
         if eleven:
             out.append(speak(t, base + ".mp3"))
         else:
-            grandpa_voice.narrate(t, base + ".wav")
+            grandpa_voice.grandpa(t, base + ".wav", seed=i)
             out.append(base + ".wav")
     return out

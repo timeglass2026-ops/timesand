@@ -405,7 +405,7 @@
    "*KEEP IT FOR THEM.*"
   ]
  },
- "note": "Újragyártva a 2026-12-09-i tanulságokkal (arcok, új grafika)",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "duration": 37.7,
  "timeline": [
   {
@@ -555,7 +555,7 @@
  ],
  "key": "2026-12-08-1",
  "version": 2,
- "status": "pending",
+ "status": "rerender",
  "created": "2026-12-08T00:05:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v2.mp4",
  "video_sha": "6ba670449e6028ca41e3dde32f9f02642300db6a",

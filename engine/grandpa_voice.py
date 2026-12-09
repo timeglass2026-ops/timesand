@@ -64,3 +64,12 @@ def narrate(text, out_wav, voice="am_michael", speed=1.15):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
     os.remove(tmp)
     return out_wav
+
+
+# owner choice 2026-12-09 (decision card "A"): warm, deep, grandfatherly American old-man voice
+GRANDPA_VOICE = {"voice": "am_santa", "speed": 0.88, "pitch": 0.97}
+
+def grandpa(text, out_wav, seed=0, **kw):
+    """Grandpa's own voice for every narrated video (Kokoro am_santa + age processing)."""
+    o = dict(GRANDPA_VOICE); o.update(kw)
+    return speak(text, out_wav, seed=seed, **o)
