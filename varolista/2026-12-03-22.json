@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-22",
  "version": 5,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
  "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
@@ -59,8 +59,8 @@
       "to": 3650,
       "suffix": " H",
       "roll": true,
-      "at": 0.0,
-      "dur": 1.0,
+      "at": 0,
+      "dur": 1,
       "x": 640,
       "y": 640,
       "size": 96
@@ -179,7 +179,7 @@
       "icon": "music",
       "x": 830,
       "y": 1050,
-      "at": 1.0,
+      "at": 1,
       "n": 5
      }
     ],
@@ -322,7 +322,7 @@
      "THE PHONE DIDN'T LOSE.",
      "*THE HOUR DID.*"
     ],
-    "title_at": 1.0,
+    "title_at": 1,
     "figures": [
      {
       "who": "pawn",
@@ -392,7 +392,7 @@
     ],
     "slogan_at": 1.2,
     "follow": true,
-    "follow_at": 3.0
+    "follow_at": 3
    }
   ]
  },
@@ -408,7 +408,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.8
   },
   {
@@ -433,7 +433,7 @@
    "era": "",
    "i": 2,
    "start": 6.4,
-   "end": 10.0
+   "end": 10
   },
   {
    "type": "mono",
@@ -444,7 +444,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.0,
+   "start": 10,
    "end": 13.8
   },
   {
@@ -491,7 +491,7 @@
   "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar #fyp",
   "facebook": "Age 15. One hour a day. Who wins at 25?\n\nTwo 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWhich side are you on tonight?\n\n#whowins #teenlife #screentime"
  },
- "updated": "2026-12-10T11:48:12",
+ "updated": "2026-12-10T15:37:15",
  "zone_hits": [],
  "look": {
   "sky": "city",
