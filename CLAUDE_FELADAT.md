@@ -131,6 +131,14 @@ e.g. `"fejlesztes": "last legend lost people at 41 s -> 28 s; hook = rolling num
 `minoseg.py` rejects scripts named from 20261211 on without it. Our own numbers beat trends: where `next_rules` and
 `writer_rules` disagree, follow `next_rules`. Keep 10% experiments (a new shape), and say so in `fejlesztes`.
 
+### 0h. INSPIRATION FROM EVERYWHERE, MORE SPECTACULAR EVERY DAY (owner 2026-12-10, standing order: "impress me, very interesting and spectacular videos, improve every day, collect information and inspiration from everywhere: YT, Facebook, Insta, TikTok")
+Read the newest day in `elemzes/INSPIRACIO.md` (TikTok / Facebook / Instagram / YouTube notes, collected daily in the
+owner's Chrome, read-only) next to `elemzes/TREND-FIGYELO.md`. Every run, at least ONE new script must take an idea from
+the newest day's "Mit csinálunk ebből" list (a series header, a new look like neon split screens, a would-you-rather, an
+elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon split, two endings"). Each day's
+videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
+Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
