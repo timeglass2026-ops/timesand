@@ -132,9 +132,10 @@ async function persona(browser, i) {
     if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d$/.test(u.next.updated || '')) problems.push('bad updated ' + u.next.updated);
   }
   // stale summary: after a reload the clicked cards must not jump back
-  const changed = puts.filter(u => u.path !== 'config.json').map(u => u.next);
-  if (changed.length) {
+  if (puts.some(u => u.path !== 'config.json')) {
     await clk('#refresh'); await p.waitForTimeout(500 + net.slow * 3);
+    // read the saves only now: a click still retrying a conflict can land during the refresh
+    const changed = puts.filter(u => u.path !== 'config.json').map(u => u.next);
     const last = {}; changed.forEach(x => last[x.key] = x.status);
     const shown = await p.evaluate(() => (typeof IDX !== 'undefined' ? IDX.videos : []).map(v => [v.key, v.status]));
     for (const [k, s] of shown) if (last[k] && last[k] !== s) problems.push(`after refresh ${k} shows ${s}, saved ${last[k]}`);

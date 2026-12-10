@@ -213,7 +213,7 @@ function overlay(){
     const i = vids.findIndex(v=>v.key===k);
     const old = Date.now() - loc._at > 30*60*1000;
     if (old || (i >= 0 && (vids[i].updated||"") >= (loc.updated||""))) { delete LOCAL[k]; continue }
-    if (i >= 0) vids[i] = {...vids[i], ...loc};
+    if (i >= 0) { const v = {...vids[i], ...loc}; for (const f of ["when","feedback"]) if (!(f in loc)) delete v[f]; vids[i] = v }
   }
   store.set("hs_local", JSON.stringify(LOCAL));
 }
@@ -496,9 +496,11 @@ async function act(a, key, btn){
   try {
     const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
     if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
-    Object.assign(x, res); remember(x);
+    // the saved file is the truth: fields it dropped (undo removes "when" and "feedback") must not stay on the card
+    const apply = v => { for (const k of ["when","feedback"]) if (!(k in res)) delete v[k]; Object.assign(v, res) };
+    apply(x); remember(x);
     // a refresh that finished while saving replaced IDX: put the click on the new list too, or it vanishes until the next reload
-    const cur = (IDX.videos||[]).find(v=>v.key===key); if (cur && cur !== x) Object.assign(cur, res);
+    const cur = (IDX.videos||[]).find(v=>v.key===key); if (cur && cur !== x) apply(cur);
     runWorkflow("feldolgozo.yml").catch(e=>{ if (!store.get("hs_dispwarn")) { store.set("hs_dispwarn","1"); setTimeout(()=>toast("Mentve. Az azonnali indításhoz a kulcsnak Actions: Read and write jog kell, így most max. 10 perc."), 3400) } });
     toast({ok:"✅ Jóváhagyva, pár percen belül beütemezem.", no:"❌ Rendben, ez nem kerül ki.", edit:"✏️ Elküldve, Claude átírja.", undo:"↩ Visszavonva, újra jóváhagyásra vár."}[a]);
     render();
