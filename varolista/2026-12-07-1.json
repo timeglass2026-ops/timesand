@@ -27,7 +27,7 @@
   "scenes": [
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "hook": true,
     "title": [
@@ -55,8 +55,8 @@
       "from": 999,
       "to": 260,
       "roll": true,
-      "at": 0.0,
-      "dur": 1.0,
+      "at": 0,
+      "dur": 1,
       "x": 600,
       "y": 640,
       "size": 96
@@ -66,7 +66,7 @@
    },
    {
     "type": "mono",
-    "duration": 4.0,
+    "duration": 4,
     "place": "beach",
     "tick": {
      "label": "YEAR",
@@ -120,7 +120,7 @@
    },
    {
     "type": "mono",
-    "duration": 4.0,
+    "duration": 4,
     "place": "office",
     "tick": {
      "label": "YEAR",
@@ -228,7 +228,7 @@
       "hero": true,
       "from": 1000,
       "to": 830,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.1
      }
     ],
@@ -292,38 +292,38 @@
   {
    "type": "mono",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
-   "end": 3.0
+   "start": 0,
+   "end": 3
   },
   {
    "type": "mono",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.0,
-   "end": 7.0
+   "start": 3,
+   "end": 7
   },
   {
    "type": "mono",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.0,
-   "end": 11.0
+   "start": 7,
+   "end": 11
   },
   {
    "type": "mono",
@@ -334,7 +334,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11.0,
+   "start": 11,
    "end": 15.4
   },
   {
@@ -352,7 +352,7 @@
  ],
  "key": "2026-12-07-1",
  "version": 4,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-07T00:18:45",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v4.mp4",
  "video_sha": "b17d211b271bd0f17e1be7a0525f6114263ae3ee",
@@ -361,7 +361,7 @@
   "tiktok": "One big reunion or 52 short calls? Be honest: which one are you?\n\n#friendship #oldfriends #stayconnected #lifelessons #fyp",
   "facebook": "One big reunion or 52 short calls?\n\nTwo old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nBe honest: which one are you?\n\n#friendship #oldfriends #stayconnected"
  },
- "updated": "2026-12-10T05:12:08",
+ "updated": "2026-12-10T06:00:59",
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": []
 }
