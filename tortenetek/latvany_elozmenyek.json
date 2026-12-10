@@ -416,5 +416,100 @@
   ],
   "mirror": true,
   "key": "2026-12-10-2-v3"
+ },
+ {
+  "sky": "stars",
+  "grandpa": "library",
+  "house": "aframe",
+  "places": {
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": false,
+  "key": "2026-12-09-3-v5"
+ },
+ {
+  "sky": "petals",
+  "grandpa": "rain_window",
+  "house": "cottage",
+  "places": {
+   "living": "living_window",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": true,
+  "key": "2026-12-09-4-v5"
+ },
+ {
+  "sky": "aurora",
+  "grandpa": "attic",
+  "house": "townhouse",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "ink",
+   "blinds",
+   "flash"
+  ],
+  "mirror": false,
+  "key": "2026-12-09-5-v5"
+ },
+ {
+  "sky": "dawn",
+  "grandpa": "garden",
+  "house": "gable",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": true,
+  "key": "2026-12-09-6-v5"
+ },
+ {
+  "sky": "snow",
+  "grandpa": "campfire",
+  "house": "modern",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": false,
+  "key": "2026-12-09-7-v5"
  }
 ]

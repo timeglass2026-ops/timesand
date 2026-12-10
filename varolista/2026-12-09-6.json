@@ -199,12 +199,12 @@
   ]
  },
  "key": "2026-12-09-6",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T12:05:26",
+ "updated": "2026-12-10T14:17:58",
  "source": "20261209-2200-02-her-sundays",
- "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 24.4,
  "zone_hits": [],
  "timeline": [
@@ -281,30 +281,30 @@
    "end": 24.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v4.mp4",
- "video_sha": "9d8ebbc761c664037a46a631045badf127bd577e",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v5.mp4",
+ "video_sha": "638ab1f032fbff61a493a9e8c83385af2903483e",
  "platform_text": {
   "youtube": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.\n\n#grandpaknows #mom #family #sad #fyp",
   "tiktok": "Every Sunday you said: next week. She set your plate anyway. Which one are you?\n\n#grandpaknows #mom #family #sad #fyp",
   "facebook": "Every Sunday you said: next week. She set your plate anyway.\n\nEvery Sunday she set your plate. Wait for the last number. Send this to your mom.\n\nWhich one are you?\n\n#grandpaknows #mom #family"
  },
  "look": {
-  "sky": "fireflies",
-  "grandpa": "snow_window",
+  "sky": "dawn",
+  "grandpa": "garden",
   "house": "gable",
   "places": {
-   "living": "living",
-   "office": "office_city",
-   "kitchen": "kitchen_night",
-   "street": "street",
-   "park": "park_pond"
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
   },
   "trans": [
-   "ink",
-   "blinds",
-   "flash"
+   "sand",
+   "zoom",
+   "iris"
   ],
-  "mirror": false
+  "mirror": true
  },
  "when": "2026-12-18T12:30:00"
 }

@@ -191,12 +191,12 @@
   ]
  },
  "key": "2026-12-09-7",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T12:06:30",
+ "updated": "2026-12-10T14:18:47",
  "source": "20261209-2200-03-escape-the-wheel",
- "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 33.2,
  "zone_hits": [
   "GRANDPA"
@@ -311,30 +311,30 @@
    "end": 33.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v4.mp4",
- "video_sha": "1c873c679c89679edc770303ff81e92e56aaf1e8",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v5.mp4",
+ "video_sha": "d228c5da47d74edafe390f9756386eacf77b75c5",
  "platform_text": {
   "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
   "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time #fyp",
   "facebook": "You have about 4,000 weeks. Watch where they go.\n\nGrandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat would you do with that hour?\n\n#grandpaknows #motivation #discipline"
  },
  "look": {
-  "sky": "sunset",
-  "grandpa": "balcony",
-  "house": "townhouse",
+  "sky": "snow",
+  "grandpa": "campfire",
+  "house": "modern",
   "places": {
-   "living": "living_fire",
-   "office": "office",
-   "kitchen": "kitchen",
-   "street": "street_rain",
-   "park": "park"
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
   },
   "trans": [
-   "zoom",
-   "sand",
+   "clock",
+   "push",
    "iris"
   ],
-  "mirror": true
+  "mirror": false
  },
  "when": "2026-12-11T19:30:00"
 }
