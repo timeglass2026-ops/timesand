@@ -1,6 +1,6 @@
 {
  "stock": 19,
- "checked": "2026-12-10T06:00:36",
+ "checked": "2026-12-10T06:02:02",
  "platforms": [
   "youtube",
   "facebook",
@@ -1136,7 +1136,7 @@
   },
   {
    "key": "2026-12-03-24",
-   "status": "pending",
+   "status": "approved",
    "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
    "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
    "hashtags": [
@@ -1149,11 +1149,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-24-v4.mp4",
    "video_sha": "6cc8a79d0811322cf5859e2e5d7437770b7f18bf",
+   "when": "2026-12-10T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "house",
    "created": "2026-12-03T09:33:00",
-   "updated": "2026-12-10T05:05:32",
+   "updated": "2026-12-10T06:02:02",
    "duration": 30.2,
    "platform_text": {
     "youtube": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\n#screentime #habits #grandpaknows #whowins #sidehustle",
@@ -1266,7 +1267,7 @@
   },
   {
    "key": "2026-12-03-28",
-   "status": "pending",
+   "status": "approved",
    "title": "$12,000 beat $38,400. Watch how.",
    "caption": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?",
    "hashtags": [
@@ -1279,11 +1280,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-28-v4.mp4",
    "video_sha": "4bf03b91c2c2863f7bc995262791394c3094e192",
+   "when": "2026-12-11T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-03T09:37:00",
-   "updated": "2026-12-10T05:06:19",
+   "updated": "2026-12-10T06:02:02",
    "duration": 27.2,
    "platform_text": {
     "youtube": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?\n\n#whowins #investing #compoundinterest #startearly #grandpaknows",
@@ -1293,7 +1295,7 @@
   },
   {
    "key": "2026-12-03-29",
-   "status": "pending",
+   "status": "approved",
    "title": "Henry Ford's first two car companies failed",
    "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
    "hashtags": [
@@ -1306,12 +1308,13 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v4.mp4",
    "video_sha": "8ae2106343102099157c51baaa3a7ab9a494254f",
+   "when": "2026-12-11T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:38:00",
-   "updated": "2026-12-10T05:07:45",
-   "duration": 51.0,
+   "updated": "2026-12-10T06:02:02",
+   "duration": 51,
    "platform_text": {
     "youtube": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\n— Grandpa\n\n#grandpaknows #truestory #henryford #tryagain #neverquit",
     "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit #fyp",
@@ -1320,7 +1323,7 @@
   },
   {
    "key": "2026-12-03-30",
-   "status": "pending",
+   "status": "approved",
    "title": "12 publishers said no. Number 13 said yes.",
    "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
    "hashtags": [
@@ -1333,11 +1336,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v4.mp4",
    "video_sha": "86446d5058de4e563571a8129c2213f574b654ab",
+   "when": "2026-12-12T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:39:00",
-   "updated": "2026-12-10T05:09:05",
+   "updated": "2026-12-10T06:02:02",
    "duration": 47.4,
    "platform_text": {
     "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
@@ -1347,7 +1351,7 @@
   },
   {
    "key": "2026-12-04-1",
-   "status": "pending",
+   "status": "approved",
    "title": "Why didn't the big rocks fit in the jar?",
    "caption": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first?",
    "hashtags": [
@@ -1360,11 +1364,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v4.mp4",
    "video_sha": "01bd6b9f9c4cf76adb1dc2de547197ea303cb672",
+   "when": "2026-12-12T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:09:09",
-   "updated": "2026-12-10T05:10:26",
+   "updated": "2026-12-10T06:02:02",
    "duration": 41.8,
    "platform_text": {
     "youtube": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first? Who is waiting for your time?\n\n#familytime #grandpaknows #jarofrocks #priorities #screentime",
@@ -1374,7 +1379,7 @@
   },
   {
    "key": "2026-12-04-2",
-   "status": "pending",
+   "status": "approved",
    "title": "\"And then?\" The fisherman's question",
    "caption": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.",
    "hashtags": [
@@ -1387,11 +1392,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v4.mp4",
    "video_sha": "c0df1ed32e1e8151c8ccbeb9d7df405ff96f31d4",
+   "when": "2026-12-13T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:10:07",
-   "updated": "2026-12-10T05:11:33",
+   "updated": "2026-12-10T06:02:02",
    "duration": 41.9,
    "platform_text": {
     "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
@@ -1527,7 +1533,7 @@
   },
   {
    "key": "2026-12-07-1",
-   "status": "pending",
+   "status": "approved",
    "title": "One big reunion or 52 short calls?",
    "caption": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?",
    "hashtags": [
@@ -1540,11 +1546,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v4.mp4",
    "video_sha": "b17d211b271bd0f17e1be7a0525f6114263ae3ee",
+   "when": "2026-12-13T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-07T00:18:45",
-   "updated": "2026-12-10T05:12:08",
+   "updated": "2026-12-10T06:02:02",
    "duration": 19.8,
    "platform_text": {
     "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",
@@ -1554,7 +1561,7 @@
   },
   {
    "key": "2026-12-07-2",
-   "status": "pending",
+   "status": "approved",
    "title": "Oprah at 22: pulled off the evening news",
    "caption": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.",
    "hashtags": [
@@ -1567,12 +1574,13 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v4.mp4",
    "video_sha": "7f2d150e1fed2f2660351c3c234f703bb29a1726",
+   "when": "2026-12-14T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-07T00:20:26",
-   "updated": "2026-12-10T05:13:33",
-   "duration": 50.0,
+   "updated": "2026-12-10T06:02:02",
+   "duration": 50,
    "platform_text": {
     "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
     "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday #fyp",
@@ -1581,7 +1589,7 @@
   },
   {
    "key": "2026-12-08-1",
-   "status": "pending",
+   "status": "approved",
    "title": "What if you asked your 80-year-old self?",
    "caption": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.",
    "hashtags": [
@@ -1594,12 +1602,13 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v4.mp4",
    "video_sha": "f584b7947f1f4cda3a79a7995d6c99bc901ca5c5",
+   "when": "2026-12-14T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-08T00:05:04",
-   "updated": "2026-12-10T05:14:46",
-   "duration": 43.0,
+   "updated": "2026-12-10T06:02:02",
+   "duration": 43,
    "platform_text": {
     "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
     "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
@@ -1608,7 +1617,7 @@
   },
   {
    "key": "2026-12-08-2",
-   "status": "pending",
+   "status": "approved",
    "title": "His factory burned at 67. He called his family.",
    "caption": "True story, December 1914. Watch what Thomas Edison told his son while it burned.",
    "hashtags": [
@@ -1621,11 +1630,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v4.mp4",
    "video_sha": "828a1613ce610fe058519609ebf8bef726210d01",
+   "when": "2026-12-15T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-08T00:06:46",
-   "updated": "2026-12-10T05:16:08",
+   "updated": "2026-12-10T06:02:02",
    "duration": 48.8,
    "platform_text": {
     "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
@@ -1635,7 +1645,7 @@
   },
   {
    "key": "2026-12-09-1",
-   "status": "pending",
+   "status": "approved",
    "title": "He had months to live. He gave a lecture.",
    "caption": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.",
    "hashtags": [
@@ -1648,11 +1658,12 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v4.mp4",
    "video_sha": "94579c8a52a8b5df0bfd9e68fb50280fc37f0211",
+   "when": "2026-12-15T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-09T00:28:25",
-   "updated": "2026-12-10T05:17:12",
+   "updated": "2026-12-10T06:02:02",
    "duration": 41.1,
    "platform_text": {
     "youtube": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat's one hour you'd take back?\n\n#lastlecture #randypausch #timewithkids #grandpaknows #truestory",
@@ -1662,7 +1673,7 @@
   },
   {
    "key": "2026-12-09-2",
-   "status": "pending",
+   "status": "approved",
    "title": "It snowed for one day. He almost missed it.",
    "caption": "Grandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.",
    "hashtags": [
@@ -1675,12 +1686,13 @@
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v4.mp4",
    "video_sha": "35f6ca889c0d491f7da48c3e1c1025ffc3797d77",
+   "when": "2026-12-16T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-09T00:29:32",
-   "updated": "2026-12-10T05:18:20",
-   "duration": 40.0,
+   "updated": "2026-12-10T06:02:02",
+   "duration": 40,
    "platform_text": {
     "youtube": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\n#childhoodmemories #workfromhome #grandpaknows #snowday #dadlife",
     "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome #fyp",
@@ -1702,12 +1714,12 @@
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v3.mp4",
    "video_sha": "63f6b647ffc44f5015042995a0a63a3142306166",
-   "when": "2026-12-10T12:30:00",
+   "when": "2026-12-16T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "house",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-10T06:00:36",
+   "updated": "2026-12-10T06:02:02",
    "duration": 19.2,
    "platform_text": {
     "youtube": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #coffee",
@@ -1730,12 +1742,12 @@
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-4-v3.mp4",
    "video_sha": "e69bbfd2e3d6687c19cc832d684f3f6eb73c0e75",
-   "when": "2026-12-10T19:30:00",
+   "when": "2026-12-17T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "house",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-10T06:00:36",
+   "updated": "2026-12-10T06:02:02",
    "duration": 21.6,
    "platform_text": {
     "youtube": "Your mom is 70. Count the Sundays left before it's too late. Wait for the last number.\n\n#grandpaknows #mom #family #time #fyp",
@@ -1758,12 +1770,12 @@
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-5-v3.mp4",
    "video_sha": "94612b467619cdce3607d069c56ec108d63829ff",
-   "when": "2026-12-11T12:30:00",
+   "when": "2026-12-17T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "quad",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-10T06:00:36",
+   "updated": "2026-12-10T06:02:02",
    "duration": 24.4,
    "platform_text": {
     "youtube": "Same pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #indexfund",
@@ -1773,7 +1785,7 @@
   },
   {
    "key": "2026-12-09-6",
-   "status": "pending",
+   "status": "approved",
    "title": "Every Sunday you said: next week. She set your plate anyway.",
    "caption": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.",
    "hashtags": [
@@ -1786,11 +1798,12 @@
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v3.mp4",
    "video_sha": "2b10f3a140e7f58d929ef09fc150c4c4d4a022f5",
+   "when": "2026-12-18T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "house",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-10T05:21:28",
+   "updated": "2026-12-10T06:02:02",
    "duration": 24.4,
    "platform_text": {
     "youtube": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.\n\n#grandpaknows #mom #family #sad #fyp",
@@ -1828,7 +1841,7 @@
   },
   {
    "key": "2026-12-10-1",
-   "status": "pending",
+   "status": "approved",
    "title": "Not on the list at 15. Watch the next morning.",
    "caption": "True story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.",
    "hashtags": [
@@ -1841,12 +1854,13 @@
    "version": 2,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v2.mp4",
    "video_sha": "a05d9d81431077cabc6f547414189a93822a17bf",
+   "when": "2026-12-18T19:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Fiatal élő személy: csak a széles körben dokumentált tények (JV, nem 'kirúgták'); 6 NBA-bajnoki cím: 1991-93, 1996-98.",
    "format": "legend",
    "created": "2026-12-10T00:43:01",
-   "updated": "2026-12-10T05:23:42",
-   "duration": 44.0,
+   "updated": "2026-12-10T06:02:02",
+   "duration": 44,
    "platform_text": {
     "youtube": "True story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\n#truestory #michaeljordan #basketball #neverquit #grandpaknows",
     "tiktok": "Not on the list at 15. Watch the next morning. Who would you call tonight?\n\n#truestory #michaeljordan #basketball #neverquit #fyp",
@@ -1855,7 +1869,7 @@
   },
   {
    "key": "2026-12-10-2",
-   "status": "pending",
+   "status": "approved",
    "title": "5,126 failures. Then one vacuum.",
    "caption": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.",
    "hashtags": [
@@ -1868,12 +1882,13 @@
    "version": 2,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v2.mp4",
    "video_sha": "a07a237cbff68f5f174915c307606795c73573de",
+   "when": "2026-12-19T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "5,127 próba / (5 év x 365 nap = 1,825 nap) = 2.8 -> 'kb. 3 naponta'. Élő személy: csak széles körben dokumentált tények, nincs kitalált idézet.",
    "format": "legend",
    "created": "2026-12-10T00:44:23",
-   "updated": "2026-12-10T05:25:00",
-   "duration": 47.0,
+   "updated": "2026-12-10T06:02:02",
+   "duration": 47,
    "platform_text": {
     "youtube": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho is waiting for your time?\n\n#jamesdyson #inventor #neverquit #grandpaknows #truestory",
     "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
