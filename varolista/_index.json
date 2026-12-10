@@ -1,6 +1,6 @@
 {
  "stock": 19,
- "checked": "2026-12-10T05:25:01",
+ "checked": "2026-12-10T05:59:24",
  "platforms": [
   "youtube",
   "facebook",
@@ -1797,7 +1797,7 @@
   },
   {
    "key": "2026-12-09-7",
-   "status": "pending",
+   "status": "approved",
    "title": "You have about 4,000 weeks. Watch where they go.",
    "caption": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?",
    "hashtags": [
@@ -1810,11 +1810,12 @@
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v3.mp4",
    "video_sha": "81fa1236936e93cfe8811ffa8bfb0d10f31b4500",
+   "when": "2026-12-10T12:30:00",
    "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "escape",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-10T05:22:26",
+   "updated": "2026-12-10T05:59:24",
    "duration": 33.2,
    "platform_text": {
     "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
