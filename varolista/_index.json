@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-10T15:37:05",
+ "checked": "2026-12-10T15:37:46",
  "platforms": [
   "youtube",
   "facebook",
@@ -1082,7 +1082,7 @@
   },
   {
    "key": "2026-12-03-22",
-   "status": "pending",
+   "status": "approved",
    "title": "Age 15. One hour a day. Who wins at 25?",
    "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
    "hashtags": [
@@ -1095,11 +1095,12 @@
    "version": 5,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v5.mp4",
    "video_sha": "66c798d95b613fe544540f1933529c9426d35d80",
+   "when": "2026-12-19T19:30:00",
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-03T09:31:00",
-   "updated": "2026-12-10T11:48:12",
+   "updated": "2026-12-10T15:37:46",
    "duration": 26.4,
    "platform_text": {
     "youtube": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWho is waiting for your time?\n\n#teenlife #screentime #learnguitar #grandpaknows #whowins",
@@ -1122,12 +1123,12 @@
    "version": 5,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-23-v5.mp4",
    "video_sha": "766b6f024ff495cfdb25dd7b769c546ec8bfdb7d",
-   "when": "2026-12-19T19:30:00",
+   "when": "2026-12-20T12:30:00",
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:32:00",
-   "updated": "2026-12-10T15:37:05",
+   "updated": "2026-12-10T15:37:46",
    "duration": 45.9,
    "platform_text": {
     "youtube": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part. Who would you call tonight?\n\n#animation #grandpaknows #truestory #waltdisney #comeback",

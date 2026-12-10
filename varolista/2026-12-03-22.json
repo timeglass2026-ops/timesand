@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-22",
  "version": 5,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
  "caption": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?",
@@ -491,7 +491,7 @@
   "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar #fyp",
   "facebook": "Age 15. One hour a day. Who wins at 25?\n\nTwo 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWhich side are you on tonight?\n\n#whowins #teenlife #screentime"
  },
- "updated": "2026-12-10T15:37:15",
+ "updated": "2026-12-10T15:37:46",
  "zone_hits": [],
  "look": {
   "sky": "city",
@@ -510,5 +510,6 @@
    "push"
   ],
   "mirror": true
- }
+ },
+ "when": "2026-12-19T19:30:00"
 }
