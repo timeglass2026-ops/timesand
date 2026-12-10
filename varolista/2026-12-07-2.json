@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "At 22, she was pulled off the evening news.",
     "hl": [
      "pulled",
@@ -54,7 +54,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.75,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -62,7 +62,7 @@
      "text": "OFF THE NEWS",
      "x": 560,
      "y": 760,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 84
     }
@@ -137,7 +137,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "She was twenty-two, earning twenty-two thousand a year.",
     "hl": [
      "twenty-two"
@@ -166,7 +166,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Less than eight months later, they moved her.",
     "hl": [
      "moved"
@@ -221,7 +221,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "But in 1978 they gave her a talk show.",
     "hl": [
      "talk",
@@ -258,7 +258,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "People Are Talking. Six years on that show.",
     "hl": [
      "six",
@@ -391,19 +391,19 @@
    "*I MISSED SOME.*"
   ]
  },
- "duration": 50.0,
+ "duration": 50,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 9,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
-   "end": 4.0
+   "start": 0,
+   "end": 4
   },
   {
    "type": "legend",
@@ -414,7 +414,7 @@
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 4.0,
+   "start": 4,
    "end": 7.92
   },
   {
@@ -540,7 +540,7 @@
  ],
  "key": "2026-12-07-2",
  "version": 4,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-07T00:20:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v4.mp4",
  "video_sha": "7f2d150e1fed2f2660351c3c234f703bb29a1726",
@@ -549,7 +549,7 @@
   "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday #fyp",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-10T05:13:33",
+ "updated": "2026-12-10T06:00:56",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": [
