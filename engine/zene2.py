@@ -23,7 +23,11 @@ import subprocess
 import tempfile
 
 import numpy as np
-import mido
+
+try:
+    import mido
+except ImportError:          # old installs: the engine falls back to engine/music.py
+    mido = None
 
 try:
     import music as M          # reuse our own drum / 808 synths
@@ -48,6 +52,8 @@ def sf2():
 
 
 def available():
+    if mido is None:
+        return False
     try:
         sf2()
         return shutil.which("fluidsynth") is not None
