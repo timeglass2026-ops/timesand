@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-21",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "pending",
  "created": "2026-12-03T09:30:00",
  "title": "Fired from his own company at 30. Then this.",
  "caption": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.",
@@ -440,44 +440,44 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": null,
- "duration": 47.5,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "duration": 45.6,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.57,
+   "dur": 3.39,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.57
+   "end": 3.39
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.15,
+   "dur": 3.75,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.57,
-   "end": 7.72
+   "start": 3.39,
+   "end": 7.14
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.68,
+   "dur": 4.39,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.72,
-   "end": 12.4
+   "start": 7.14,
+   "end": 11.53
   },
   {
    "type": "legend",
@@ -488,107 +488,105 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 12.4,
-   "end": 17.81
+   "start": 11.53,
+   "end": 16.94
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.08,
+   "dur": 3.05,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 17.81,
-   "end": 20.89
+   "start": 16.94,
+   "end": 19.99
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.96,
+   "dur": 3.73,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 20.89,
-   "end": 24.85
+   "start": 19.99,
+   "end": 23.72
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.89,
+   "dur": 3.94,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 24.85,
-   "end": 28.74
+   "start": 23.72,
+   "end": 27.66
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.85,
+   "dur": 4.73,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 28.74,
-   "end": 33.59
+   "start": 27.66,
+   "end": 32.39
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.19,
+   "dur": 4.06,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 33.59,
-   "end": 37.78
+   "start": 32.39,
+   "end": 36.45
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.52,
+   "dur": 4.07,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 37.78,
-   "end": 42.3
+   "start": 36.45,
+   "end": 40.52
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 5.17,
+   "dur": 5.1,
    "words": 12,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 42.3,
-   "end": 47.47
+   "start": 40.52,
+   "end": 45.62
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-21-v3.mp4",
- "video_sha": "2195e35d08e90498f2c49c9648210e8cb8a108a8",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-21-v4.mp4",
+ "video_sha": "1683da721811f101cd05c29ee119213dc0e883e3",
  "platform_text": {
   "youtube": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part. Who is waiting for your time?\n\n#grandpaknows #motivation #truestory #stevejobs #neverquit",
-  "tiktok": "Fired from his own company at 30. Then this. Who would you call tonight?\n\n#truestory #stevejobs #neverquit #grandpaknows",
+  "tiktok": "Fired from his own company at 30. Then this. Who would you call tonight?\n\n#truestory #stevejobs #neverquit #grandpaknows #fyp",
   "facebook": "Fired from his own company at 30. Then this.\n\nTrue story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.\n\nWho would you call tonight?\n\n#truestory #stevejobs #neverquit"
  },
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:02:21",
  "zone_hits": [
   "*FIRED*",
   "*OUT.*",
-  "*THOUSANDS* OF WORKERS.",
   "*TWICE.*"
- ],
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ ]
 }

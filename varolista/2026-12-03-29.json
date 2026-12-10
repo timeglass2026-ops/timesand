@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-29",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "pending",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
  "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
@@ -477,167 +477,166 @@
    "*THAT'S THE SECRET.*"
   ]
  },
- "last_feedback": null,
- "duration": 53.0,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "duration": 51.0,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 4.94,
+   "dur": 4.8,
    "words": 10,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 4.94
+   "end": 4.8
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.17,
+   "dur": 3.91,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 4.94,
-   "end": 9.11
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 4.51,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 2,
-   "start": 9.11,
-   "end": 13.62
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 5.08,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 3,
-   "start": 13.62,
-   "end": 18.7
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 2.94,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 4,
-   "start": 18.7,
-   "end": 21.64
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3.16,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 5,
-   "start": 21.64,
-   "end": 24.8
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3.66,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 6,
-   "start": 24.8,
-   "end": 28.46
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 6.43,
-   "words": 11,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 7,
-   "start": 28.46,
-   "end": 34.89
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 4.79,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 8,
-   "start": 34.89,
-   "end": 39.68
+   "start": 4.8,
+   "end": 8.71
   },
   {
    "type": "legend",
    "set": "",
    "dur": 4.17,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.71,
+   "end": 12.88
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.73,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 12.88,
+   "end": 17.61
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.7,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 17.61,
+   "end": 20.31
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.09,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 20.31,
+   "end": 23.4
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.56,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 23.4,
+   "end": 26.96
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 6.71,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 26.96,
+   "end": 33.67
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 33.67,
+   "end": 38.27
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.13,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 39.68,
-   "end": 43.85
+   "start": 38.27,
+   "end": 42.4
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.92,
+   "dur": 3.77,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 43.85,
-   "end": 47.77
+   "start": 42.4,
+   "end": 46.17
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 5.23,
+   "dur": 4.88,
    "words": 11,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 47.77,
-   "end": 53.0
+   "start": 46.17,
+   "end": 51.05
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v3.mp4",
- "video_sha": "60fa72dd1eff5b23ca9be334d0c3c151d3344d02",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v4.mp4",
+ "video_sha": "8ae2106343102099157c51baaa3a7ab9a494254f",
  "platform_text": {
   "youtube": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\n— Grandpa\n\n#grandpaknows #truestory #henryford #tryagain #neverquit",
-  "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit",
+  "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit #fyp",
   "facebook": "Henry Ford's first two car companies failed\n\nTrue story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\nWho taught you this?\n\n#truestory #henryford #tryagain"
  },
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:07:45",
  "zone_hits": [
   "*AGAIN.*",
   "*CLOSED.*",
   "*THREE.*",
   "*TWO* CAR COMPANIES."
- ],
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ ]
 }

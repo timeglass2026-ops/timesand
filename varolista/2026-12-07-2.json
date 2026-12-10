@@ -391,31 +391,31 @@
    "*I MISSED SOME.*"
   ]
  },
- "duration": 50.6,
+ "duration": 50.0,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 4.28,
+   "dur": 4.0,
    "words": 9,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 4.28
+   "end": 4.0
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.3,
+   "dur": 3.92,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 4.28,
-   "end": 8.58
+   "start": 4.0,
+   "end": 7.92
   },
   {
    "type": "legend",
@@ -426,104 +426,104 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 8.58,
-   "end": 10.98
+   "start": 7.92,
+   "end": 10.32
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 5.75,
+   "dur": 6.05,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.98,
-   "end": 16.73
+   "start": 10.32,
+   "end": 16.37
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.68,
+   "dur": 4.32,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 16.73,
-   "end": 21.41
+   "start": 16.37,
+   "end": 20.69
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.4,
+   "dur": 3.43,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 21.41,
-   "end": 24.81
+   "start": 20.69,
+   "end": 24.12
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.89,
+   "dur": 3.9,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 24.81,
-   "end": 28.7
+   "start": 24.12,
+   "end": 28.02
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.73,
+   "dur": 4.79,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 28.7,
-   "end": 33.43
+   "start": 28.02,
+   "end": 32.81
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.91,
+   "dur": 3.7,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 33.43,
-   "end": 37.34
+   "start": 32.81,
+   "end": 36.51
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.9,
+   "dur": 5.2,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 37.34,
-   "end": 42.24
+   "start": 36.51,
+   "end": 41.71
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.8,
+   "dur": 3.62,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 42.24,
-   "end": 46.04
+   "start": 41.71,
+   "end": 45.33
   },
   {
    "type": "legend",
@@ -534,26 +534,25 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 46.04,
-   "end": 50.64
+   "start": 45.33,
+   "end": 49.93
   }
  ],
  "key": "2026-12-07-2",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "pending",
  "created": "2026-12-07T00:20:26",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v3.mp4",
- "video_sha": "35e87486be47289772abc0f7d65c3423ccad920b",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v4.mp4",
+ "video_sha": "7f2d150e1fed2f2660351c3c234f703bb29a1726",
  "platform_text": {
   "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
-  "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday",
+  "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday #fyp",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:13:33",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": null,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": [
   "*TALK*"
- ],
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ ]
 }

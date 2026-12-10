@@ -269,12 +269,12 @@
   ]
  },
  "key": "2026-12-09-5",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:20:36",
  "source": "20261209-2200-01-four-friends-100k",
- "last_feedback": null,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "duration": 24.4,
  "zone_hits": [
   "GRANDPA"
@@ -365,12 +365,11 @@
    "end": 24.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-5-v2.mp4",
- "video_sha": "2df08d3e59256ddaa4dbcf34cd7b282c02b90458",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-5-v3.mp4",
+ "video_sha": "94612b467619cdce3607d069c56ec108d63829ff",
  "platform_text": {
   "youtube": "Same pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #indexfund",
-  "tiktok": "4 friends. Same pay. Watch the lead flip at year 4. Be honest: which one are you?\n\n#grandpaknows #money #investing #indexfund",
+  "tiktok": "4 friends. Same pay. Watch the lead flip at year 4. Be honest: which one are you?\n\n#grandpaknows #money #investing #indexfund #fyp",
   "facebook": "4 friends. Same pay. Watch the lead flip at year 4.\n\nSame pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
- },
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ }
 }

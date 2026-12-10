@@ -501,7 +501,7 @@
    "*KEEP IT FOR THEM.*"
   ]
  },
- "duration": 47.5,
+ "duration": 47.0,
  "zone_hits": [
   "*HIMSELF.*",
   "*WORKED.*"
@@ -510,26 +510,26 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 5.43,
+   "dur": 5.82,
    "words": 5,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 5.43
+   "end": 5.82
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.03,
+   "dur": 3.75,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 5.43,
-   "end": 9.46
+   "start": 5.82,
+   "end": 9.57
   },
   {
    "type": "legend",
@@ -540,32 +540,32 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 9.46,
-   "end": 11.86
+   "start": 9.57,
+   "end": 11.97
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.77,
+   "dur": 3.65,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11.86,
-   "end": 15.63
+   "start": 11.97,
+   "end": 15.62
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.62,
+   "dur": 3.47,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 15.63,
-   "end": 19.25
+   "start": 15.62,
+   "end": 19.09
   },
   {
    "type": "legend",
@@ -576,8 +576,8 @@
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 19.25,
-   "end": 22.25
+   "start": 19.09,
+   "end": 22.09
   },
   {
    "type": "legend",
@@ -588,8 +588,8 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 22.25,
-   "end": 25.25
+   "start": 22.09,
+   "end": 25.09
   },
   {
    "type": "legend",
@@ -600,32 +600,32 @@
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 25.25,
-   "end": 28.45
+   "start": 25.09,
+   "end": 28.29
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.77,
+   "dur": 4.86,
    "words": 4,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 28.45,
-   "end": 33.22
+   "start": 28.29,
+   "end": 33.15
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.06,
+   "dur": 3.01,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 33.22,
-   "end": 36.28
+   "start": 33.15,
+   "end": 36.16
   },
   {
    "type": "legend",
@@ -636,20 +636,20 @@
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 36.28,
-   "end": 39.28
+   "start": 36.16,
+   "end": 39.16
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.65,
+   "dur": 3.3,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 39.28,
-   "end": 42.93
+   "start": 39.16,
+   "end": 42.46
   },
   {
    "type": "legend",
@@ -660,21 +660,21 @@
    "turn": false,
    "era": "",
    "i": 12,
-   "start": 42.93,
-   "end": 47.53
+   "start": 42.46,
+   "end": 47.06
   }
  ],
  "key": "2026-12-10-2",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-10T00:44:23",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v1.mp4",
- "video_sha": "7b836a2e4909da7923dbe972f21e682d9fe1d487",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v2.mp4",
+ "video_sha": "a07a237cbff68f5f174915c307606795c73573de",
  "platform_text": {
   "youtube": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho is waiting for your time?\n\n#jamesdyson #inventor #neverquit #grandpaknows #truestory",
   "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
   "facebook": "5,126 failures. Then one vacuum.\n\nTrue story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho would you call tonight?\n\n#truestory #jamesdyson #inventor"
  },
- "updated": "2026-12-10T04:45:36",
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ "updated": "2026-12-10T05:25:00",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
 }

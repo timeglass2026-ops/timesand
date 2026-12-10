@@ -191,13 +191,13 @@
   ]
  },
  "key": "2026-12-09-7",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:22:26",
  "source": "20261209-2200-03-escape-the-wheel",
- "last_feedback": null,
- "duration": 33.6,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "duration": 33.2,
  "zone_hits": [
   "GRANDPA"
  ],
@@ -217,14 +217,14 @@
   {
    "type": "escape",
    "set": "",
-   "dur": 3.98,
+   "dur": 3.71,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
    "start": 3.2,
-   "end": 7.18
+   "end": 6.91
   },
   {
    "type": "escape",
@@ -235,8 +235,8 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.18,
-   "end": 10.58
+   "start": 6.91,
+   "end": 10.31
   },
   {
    "type": "escape",
@@ -247,8 +247,8 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.58,
-   "end": 13.98
+   "start": 10.31,
+   "end": 13.71
   },
   {
    "type": "escape",
@@ -259,8 +259,8 @@
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.98,
-   "end": 17.18
+   "start": 13.71,
+   "end": 16.91
   },
   {
    "type": "escape",
@@ -271,8 +271,8 @@
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.18,
-   "end": 20.98
+   "start": 16.91,
+   "end": 20.71
   },
   {
    "type": "escape",
@@ -283,20 +283,20 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.98,
-   "end": 24.38
+   "start": 20.71,
+   "end": 24.11
   },
   {
    "type": "escape",
    "set": "",
-   "dur": 4.67,
+   "dur": 4.49,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 24.38,
-   "end": 29.05
+   "start": 24.11,
+   "end": 28.6
   },
   {
    "type": "escape",
@@ -307,16 +307,15 @@
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 29.05,
-   "end": 33.65
+   "start": 28.6,
+   "end": 33.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v2.mp4",
- "video_sha": "6fc314c1d130fe1dfb521e5b3e9a46f3ee63de72",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v3.mp4",
+ "video_sha": "81fa1236936e93cfe8811ffa8bfb0d10f31b4500",
  "platform_text": {
   "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
-  "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time",
+  "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time #fyp",
   "facebook": "You have about 4,000 weeks. Watch where they go.\n\nGrandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat would you do with that hour?\n\n#grandpaknows #motivation #discipline"
- },
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ }
 }

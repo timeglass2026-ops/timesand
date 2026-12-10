@@ -415,31 +415,31 @@
    "*THAT'S THE SECRET.*"
   ]
  },
- "duration": 48.9,
+ "duration": 48.8,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 4.45,
+   "dur": 4.19,
    "words": 7,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 4.45
+   "end": 4.19
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.14,
+   "dur": 4.18,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 4.45,
-   "end": 8.59
+   "start": 4.19,
+   "end": 8.37
   },
   {
    "type": "legend",
@@ -450,116 +450,116 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 8.59,
-   "end": 10.99
+   "start": 8.37,
+   "end": 10.77
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 5.48,
+   "dur": 5.76,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.99,
-   "end": 16.47
+   "start": 10.77,
+   "end": 16.53
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.5,
+   "dur": 3.2,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 16.47,
-   "end": 19.97
+   "start": 16.53,
+   "end": 19.73
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.7,
+   "dur": 3.63,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 19.97,
-   "end": 23.67
+   "start": 19.73,
+   "end": 23.36
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.03,
+   "dur": 3.07,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 23.67,
-   "end": 26.7
+   "start": 23.36,
+   "end": 26.43
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.58,
+   "dur": 3.67,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 26.7,
-   "end": 30.28
+   "start": 26.43,
+   "end": 30.1
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.26,
+   "dur": 3.32,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 30.28,
-   "end": 33.54
+   "start": 30.1,
+   "end": 33.42
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.25,
+   "dur": 3.24,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 33.54,
-   "end": 36.79
+   "start": 33.42,
+   "end": 36.66
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.73,
+   "dur": 3.86,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 36.79,
+   "start": 36.66,
    "end": 40.52
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.81,
+   "dur": 3.67,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
    "start": 40.52,
-   "end": 44.33
+   "end": 44.19
   },
   {
    "type": "legend",
@@ -570,27 +570,26 @@
    "turn": false,
    "era": "",
    "i": 12,
-   "start": 44.33,
-   "end": 48.93
+   "start": 44.19,
+   "end": 48.79
   }
  ],
  "key": "2026-12-08-2",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "pending",
  "created": "2026-12-08T00:06:46",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v3.mp4",
- "video_sha": "95e38634dd646929863705c84742d0cb554de458",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v4.mp4",
+ "video_sha": "828a1613ce610fe058519609ebf8bef726210d01",
  "platform_text": {
   "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
-  "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
+  "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience #fyp",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:16:08",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": null,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": [
   "*NEVER*",
   "HIS FACTORY *BURNED*"
- ],
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ ]
 }

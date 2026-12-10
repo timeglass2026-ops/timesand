@@ -481,7 +481,7 @@
    "*KIDDO.*"
   ]
  },
- "duration": 44.8,
+ "duration": 44.0,
  "zone_hits": [
   "*CRIED.*",
   "*SIX*"
@@ -490,26 +490,26 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3.41,
+   "dur": 3.22,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.41
+   "end": 3.22
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.94,
+   "dur": 4.88,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.41,
-   "end": 8.35
+   "start": 3.22,
+   "end": 8.1
   },
   {
    "type": "legend",
@@ -520,8 +520,8 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 8.35,
-   "end": 10.75
+   "start": 8.1,
+   "end": 10.5
   },
   {
    "type": "legend",
@@ -532,20 +532,20 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.75,
-   "end": 13.75
+   "start": 10.5,
+   "end": 13.5
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.85,
+   "dur": 2.8,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.75,
-   "end": 16.6
+   "start": 13.5,
+   "end": 16.3
   },
   {
    "type": "legend",
@@ -556,8 +556,8 @@
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 16.6,
-   "end": 19.4
+   "start": 16.3,
+   "end": 19.1
   },
   {
    "type": "legend",
@@ -568,68 +568,68 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 19.4,
-   "end": 22.4
+   "start": 19.1,
+   "end": 22.1
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.52,
+   "dur": 3.43,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 22.4,
-   "end": 25.92
+   "start": 22.1,
+   "end": 25.53
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.97,
+   "dur": 3.11,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 25.92,
-   "end": 28.89
+   "start": 25.53,
+   "end": 28.64
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.73,
+   "dur": 3.41,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 28.89,
-   "end": 32.62
+   "start": 28.64,
+   "end": 32.05
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.55,
+   "dur": 3.49,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 32.62,
-   "end": 36.17
+   "start": 32.05,
+   "end": 35.54
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.02,
+   "dur": 3.81,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 36.17,
-   "end": 40.19
+   "start": 35.54,
+   "end": 39.35
   },
   {
    "type": "legend",
@@ -640,21 +640,21 @@
    "turn": false,
    "era": "",
    "i": 12,
-   "start": 40.19,
-   "end": 44.79
+   "start": 39.35,
+   "end": 43.95
   }
  ],
  "key": "2026-12-10-1",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-10T00:43:01",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v1.mp4",
- "video_sha": "3e1465a9971b60c2890508701730a5269e7398cd",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v2.mp4",
+ "video_sha": "a05d9d81431077cabc6f547414189a93822a17bf",
  "platform_text": {
   "youtube": "True story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\n#truestory #michaeljordan #basketball #neverquit #grandpaknows",
   "tiktok": "Not on the list at 15. Watch the next morning. Who would you call tonight?\n\n#truestory #michaeljordan #basketball #neverquit #fyp",
   "facebook": "Not on the list at 15. Watch the next morning.\n\nTrue story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\nWho would you call tonight?\n\n#truestory #michaeljordan #basketball"
  },
- "updated": "2026-12-10T04:45:36",
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ "updated": "2026-12-10T05:23:42",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
 }

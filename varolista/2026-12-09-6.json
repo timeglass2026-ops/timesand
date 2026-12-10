@@ -199,12 +199,12 @@
   ]
  },
  "key": "2026-12-09-6",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T04:45:36",
+ "updated": "2026-12-10T05:21:28",
  "source": "20261209-2200-02-her-sundays",
- "last_feedback": null,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "duration": 24.4,
  "zone_hits": [],
  "timeline": [
@@ -281,12 +281,11 @@
    "end": 24.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v2.mp4",
- "video_sha": "b022b187db463d48555f2f0a92e4231baf43bde6",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v3.mp4",
+ "video_sha": "2b10f3a140e7f58d929ef09fc150c4c4d4a022f5",
  "platform_text": {
   "youtube": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.\n\n#grandpaknows #mom #family #sad #fyp",
-  "tiktok": "Every Sunday you said: next week. She set your plate anyway. Which one are you?\n\n#grandpaknows #mom #family #sad",
+  "tiktok": "Every Sunday you said: next week. She set your plate anyway. Which one are you?\n\n#grandpaknows #mom #family #sad #fyp",
   "facebook": "Every Sunday you said: next week. She set your plate anyway.\n\nEvery Sunday she set your plate. Wait for the last number. Send this to your mom.\n\nWhich one are you?\n\n#grandpaknows #mom #family"
- },
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ }
 }

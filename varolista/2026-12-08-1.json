@@ -406,31 +406,31 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "duration": 44.1,
+ "duration": 43.0,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.69,
+   "dur": 3.71,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.69
+   "end": 3.71
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.07,
+   "dur": 3.78,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.69,
-   "end": 7.76
+   "start": 3.71,
+   "end": 7.49
   },
   {
    "type": "legend",
@@ -441,80 +441,80 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.76,
-   "end": 10.16
+   "start": 7.49,
+   "end": 9.89
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.28,
+   "dur": 3.43,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.16,
-   "end": 13.44
+   "start": 9.89,
+   "end": 13.32
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.04,
+   "dur": 3.75,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.44,
-   "end": 17.48
+   "start": 13.32,
+   "end": 17.07
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.56,
+   "dur": 4.53,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.48,
-   "end": 22.04
+   "start": 17.07,
+   "end": 21.6
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.05,
+   "dur": 2.83,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 22.04,
-   "end": 25.09
+   "start": 21.6,
+   "end": 24.43
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.24,
+   "dur": 2.98,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 25.09,
-   "end": 28.33
+   "start": 24.43,
+   "end": 27.41
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.95,
+   "dur": 4.06,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 28.33,
-   "end": 32.28
+   "start": 27.41,
+   "end": 31.47
   },
   {
    "type": "legend",
@@ -525,50 +525,49 @@
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 32.28,
-   "end": 35.93
+   "start": 31.47,
+   "end": 35.12
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.49,
+   "dur": 3.31,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 35.93,
-   "end": 39.42
+   "start": 35.12,
+   "end": 38.43
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.64,
+   "dur": 4.6,
    "words": 11,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 39.42,
-   "end": 44.06
+   "start": 38.43,
+   "end": 43.03
   }
  ],
  "key": "2026-12-08-1",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "pending",
  "created": "2026-12-08T00:05:04",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v3.mp4",
- "video_sha": "d068946acb1882d965012936a2dd15fb108ed024",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v4.mp4",
+ "video_sha": "f584b7947f1f4cda3a79a7995d6c99bc901ca5c5",
  "platform_text": {
   "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
-  "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision",
+  "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-10T04:45:36",
- "last_feedback": null,
+ "updated": "2026-12-10T05:14:46",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": [
   "*NEVER*",
   "*NO.*"
- ],
- "feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
+ ]
 }
