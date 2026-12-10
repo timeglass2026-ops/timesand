@@ -37,7 +37,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "hook": true,
     "shake": true,
     "narration": "At 15, he was not on the list.",
@@ -58,7 +58,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.9,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop",
       "label": "VARSITY"
      }
@@ -70,7 +70,7 @@
       "prefix": "AGE ",
       "x": 560,
       "y": 640,
-      "at": 0.0,
+      "at": 0,
       "dur": 1.1,
       "size": 160,
       "accent": true,
@@ -81,7 +81,7 @@
      "text": "NOT ON THE LIST",
      "x": 600,
      "y": 900,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 76
     }
@@ -130,7 +130,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "street",
     "narration": "He ran to read the team list.",
     "hl": [
@@ -164,7 +164,7 @@
      "x": 420,
      "y": 640,
      "at": 0.1,
-     "dur": 1.0,
+     "dur": 1,
      "label": "WILMINGTON, NC"
     }
    },
@@ -198,7 +198,7 @@
       "x": 760,
       "y": 620,
       "at": 0.2,
-      "dur": 1.0,
+      "dur": 1,
       "size": 100
      }
     ]
@@ -234,7 +234,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "But the coach put him on JV.",
     "hl": [
      "coach",
@@ -264,7 +264,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "playground",
     "narration": "So he practised. Every single morning.",
     "hl": [
@@ -339,7 +339,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Then the NBA. Six championships.",
     "hl": [
      "six",
@@ -380,13 +380,13 @@
       "kind": "burst",
       "x": 420,
       "y": 1000,
-      "at": 2.0
+      "at": 2
      }
     ]
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Years later, he named that taller boy.",
     "hl": [
      "named"
@@ -416,7 +416,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "narration": "Owen's phone dropped. He cried, and won?",
     "hl": [
@@ -481,7 +481,7 @@
    "*KIDDO.*"
   ]
  },
- "duration": 44.0,
+ "duration": 44,
  "zone_hits": [
   "*CRIED.*",
   "*SIX*"
@@ -496,7 +496,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.22
   },
   {
@@ -526,7 +526,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 7,
    "hook": false,
    "turn": false,
@@ -562,7 +562,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 7,
    "hook": false,
    "turn": false,
@@ -646,7 +646,7 @@
  ],
  "key": "2026-12-10-1",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-10T00:43:01",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v2.mp4",
  "video_sha": "a05d9d81431077cabc6f547414189a93822a17bf",
@@ -655,6 +655,6 @@
   "tiktok": "Not on the list at 15. Watch the next morning. Who would you call tonight?\n\n#truestory #michaeljordan #basketball #neverquit #fyp",
   "facebook": "Not on the list at 15. Watch the next morning.\n\nTrue story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\nWho would you call tonight?\n\n#truestory #michaeljordan #basketball"
  },
- "updated": "2026-12-10T05:23:42",
+ "updated": "2026-12-10T06:00:42",
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10"
 }
