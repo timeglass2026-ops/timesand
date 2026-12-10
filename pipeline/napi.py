@@ -16,7 +16,7 @@ Scripts are written by a scheduled Claude task (subscription, see CLAUDE_FELADAT
 and change requests are rewritten by the same task. If ANTHROPIC_API_KEY is set, the paid API is used instead.
 Settings: config.json (edited on the dashboard), then env vars.
 """
-import datetime as dt, glob, json, os, pathlib, random, sys
+import datetime as dt, glob, json, os, pathlib, random, sys, time
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -114,6 +114,11 @@ def make_video(v: dict, name: str, test=False) -> str:
     mp4 = str(OUT / f"{name}.mp4")
     info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6))
     v["duration"] = round(info.get("duration", 0), 1)
+    if info.get("look"):        # owner 2026-12-10: every video its own sky/places/house/transitions -> remember it
+        v["look"] = info["look"]
+        if not test:
+            import valtozat
+            valtozat.remember(info["look"], name)
     v["zone_hits"] = info.get("zone_hits", [])   # text under the platform buttons (should stay empty)
     if info.get("timeline"):                     # for the analyzer: which second shows which scene
         acc = 0.0; tl = []
@@ -557,6 +562,8 @@ def feldolgoz():
         publish_due()
     except Exception as e:
         notify(f"⚠️ Közzétételi hiba: `{str(e)[:300]}`")
+    if mark_refresh():
+        write_status()
     write_status()
     need = any(i.get("status") == "rerender" or (API and i.get("status") == "revise") for i in items())
     need_player = ON_GITHUB and bool(missing_player())
@@ -567,8 +574,45 @@ def feldolgoz():
     print("módosítandó:", need)
 
 
-def modosit():
+REFRESH_FILE = QUEUE / "_frissites.json"     # owner 2026-12-10: re-make the waiting videos in the new look
+
+
+def mark_refresh():
+    """One-shot: varolista/_frissites.json ({"keys": [...]} or {"all": true}) puts every waiting new-graphics
+    video (pending/approved, not posted) back to "rerender" with the same story; approved ones KEEP their time
+    slot (keep_slot), so posting never stops while the new versions are made. The file is removed afterwards."""
+    if not REFRESH_FILE.exists():
+        return 0
+    try:
+        req = json.loads(REFRESH_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        req = {"all": True}
+    keys = set(req.get("keys") or [])
+    n = 0
     for it in items():
+        if it.get("status") not in ("pending", "approved", "ok_req") or not is_new_graphics(it) or fmt_of(it) == "pulse":
+            continue
+        if keys and it["key"] not in keys:
+            continue
+        if it.get("status") == "approved":
+            it["keep_slot"] = {"status": "approved", "when": it.get("when")}
+        it["status"] = "rerender"
+        it["feedback"] = req.get("why", "Új látvány: más helyszín, átmenetek, gondolatfelhők, animált mesélés.")
+        save_item(it); n += 1
+    REFRESH_FILE.unlink()
+    print("újragyártásra jelölve:", n)
+    return n
+
+
+MODOSIT_BUDGET = 60 * 60     # seconds; the job has 90 min, the rest waits for the next run (status stays rerender)
+
+
+def modosit():
+    t_start = time.time()
+    for it in items():
+        if time.time() - t_start > MODOSIT_BUDGET:
+            print("időkeret elfogyott, a többi a következő futásban")
+            break
         st = it.get("status")
         if st == "revise" and API:
             from forgatokonyv import revise_story
@@ -583,9 +627,17 @@ def modosit():
         try:
             nxt = dict(it, version=it["version"] + 1, last_feedback=it.get("feedback"))
             nxt.pop("feedback", None); nxt.pop("render_tries", None)
+            keep = nxt.pop("keep_slot", None)
             mp4 = make_video(nxt, f"{nxt['key']}-v{nxt['version']}")
             offer(nxt, mp4)
+            if keep and keep.get("when") and nxt.get("status") == "pending":   # same story, new look: keeps its slot
+                nxt["status"], nxt["when"] = keep["status"], keep["when"]
+                save_item(nxt)
             it = nxt
+            if keep:
+                print("új látvány kész:", it["key"], it["version"])
+                add_history(it["title"])
+                continue
         except Exception as e:
             tries = it.get("render_tries", 0) + 1
             print("újragyártás hiba:", it["key"], e)

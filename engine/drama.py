@@ -363,7 +363,7 @@ def tally(ctx, tl, t, gt):
     v = n if t >= at else n_from
     x, y = tl.get("x", 540), tl.get("y", 560)
     col = (1.0, 0.36, 0.30) if tl.get("color", "red") == "red" else GOLD
-    M.label(ctx, tl.get("text", "LATER"), x, y - 96, 30, a * 0.9, col, track=0.3)
+    M.label(ctx, tl.get("text", "LATER"), x, y - tl.get("size", 110) - 16, 30, a * 0.9, col, track=0.3)   # 2026-12-10: gap
     k = 1.0 + 0.45 * (1 - ease_out(q)) if t >= at else 1.0
     txt = tl.get("fmt", "\u00d7 {n}").format(n=format(int(v), ","))
     ctx.save(); ctx.translate(x, y - 30); ctx.scale(k, k); ctx.translate(-x, -(y - 30))
@@ -401,7 +401,8 @@ def warm_light(ctx, a, x=540):
 
 # ---------------------------------------------------------------- draw
 def draw(ctx, scene, t, dur, style, gt):
-    ctx.set_source_surface(M.background()); ctx.paint()
+    L.LABEL_A = 1 - ease((t - scene.get("slogan_at", 1.2) + 0.35) / 0.3) if scene.get("slogan") else 1.0
+    M.paint_bg(ctx, gt)
     hook = scene.get("hook")
     jump = scene.get("time") and not hook
     fade_in = 1.0 if hook else 0.6 + 0.4 * ease(t / (0.3 if jump else 0.16))
@@ -428,7 +429,7 @@ def draw(ctx, scene, t, dur, style, gt):
     if scene.get("warm"):
         wx = scene.get("warm_x", 540)
         warm_light(ctx, stage_a * ease((t - scene.get("warm_at", 0.2)) / 0.8), wx)
-    M.place(ctx, scene.get("place"), stage_a * 0.5, gt)
+    M.place(ctx, M.scene_place(scene), stage_a * 0.5, gt)
     for f in figs:
         if f.get("spot", True) and f.get("who") != "grandpa_chair":
             M.spotlight(ctx, M.fig_x(f, t)[0], (1.0 if not f.get("at") else ease((t - f.get("at", 0)) / 0.35)) * stage_a * (0.5 if f.get("dim") else 1.0))
@@ -469,11 +470,15 @@ def draw(ctx, scene, t, dur, style, gt):
     for e in scene.get("fx", []):
         M.fx(ctx, e, t, gt)
     heads = []
+    bubble_on = max([ease((t - b.get("at", 0.3) + 0.15) / 0.25) for b in scene.get("bubbles", [])] or [0.0])
     for f, (x, fa) in zip(figs, pos):
         hx, hy = head_xy(f, x, t)
         heads.append((hx, hy))
-        if f.get("tag"):
-            tag(ctx, f["tag"], hx, hy - 18, fa * stage_a, f.get("tag_gold", f.get("who") in ("young", "grandpa", "grandpa_chair")))
+        if f.get("tag"):          # owner 2026-12-10 "texts overlap": a name tag gives way while a bubble talks
+            tag(ctx, f["tag"], hx, hy - 18, fa * stage_a * (1 - bubble_on), f.get("tag_gold", f.get("who") in ("young", "grandpa", "grandpa_chair")))
+            if bubble_on > 0 and f.get("who") != "grandpa_chair":     # ... and moves under the feet
+                gold_ = f.get("tag_gold", f.get("who") in ("young", "grandpa"))
+                M.label(ctx, f["tag"], x, FLOOR + 70, 26, fa * stage_a * bubble_on * L.LABEL_A, GOLD if gold_ else M.SOFT)
         elif f.get("label"):
             M.label(ctx, f["label"], x, FLOOR + 70, 26, fa * stage_a, M.SOFT)
     for f, (hx, hy) in zip(figs, heads):
@@ -502,6 +507,8 @@ def draw(ctx, scene, t, dur, style, gt):
     if scene.get("title"):
         ta = 1.0 if hook else ease((t - scene.get("title_at", 0.3)) / 0.5)
         y = scene.get("title_y", 300)
+        if scene.get("time"):              # owner 2026-12-10 "texts overlap": the title goes under the time chip
+            y = max(y, max(scene["time"].get("y", 300), 300) + (150 if scene["time"].get("big") else 60))
         for i, ln in enumerate(scene["title"]):
             la = ta if i == 0 else (1.0 if hook else ease((t - scene.get("title_at", 0.3) - 0.7 * i) / 0.5))
             M.display(ctx, ln, W / 2, y + i * 104 + (1 - la) * 16, scene.get("title_size", 84), la)

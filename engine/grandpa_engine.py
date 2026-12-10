@@ -25,6 +25,7 @@ import mono as MONOLOOK
 import legend as LEGEND
 import drama as DRAMA
 import house as HOUSE
+import valtozat as VARI
 import quad as QUAD
 import escape as ESCAPE
 import pulse as PULSE
@@ -2504,8 +2505,12 @@ def auto_actions(sc):
     return dict(sc, actors=out)
 
 
-def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
+def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
     validate(script)
+    # owner 2026-12-10: every video its own sky, Grandpa corner, places, house and transitions (engine/valtozat.py)
+    if look is None:
+        look = VARI.pick(script) if script.get("format") in ("mono", "legend", "drama", "house", "quad", "escape") else None
+    VARI.set_look(look or None)
     if script.get("race"):
         script = dict(script, scenes=[dict(s, race=script["race"]) if s.get("type") in ("race", "goal") else s
                                       for s in script["scenes"]])
@@ -2621,6 +2626,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     if not hasattr(style, "beat_from"):
         style.beat_from = 1e9
     vig = vignette()
+    trans = VARI.plan(scenes, VARI.LOOK)
+    held = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)      # the old scene's last frame during a transition
+    cur_copy = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    last_k = -1
     bgs = [make_background(style, s) for s in scenes]
     nfr = int(total * fps)
     narr = narrator_scene(script, style)
@@ -2669,7 +2678,18 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         style.next_type = scenes[k + 1].get("type", "room") if k + 1 < len(scenes) else ""
         style.next_scene = scenes[k + 1] if k + 1 < len(scenes) else None
         style.prev_scene = scenes[k - 1] if k > 0 else None
+        if k != last_k:
+            if last_k >= 0 and trans[k]:
+                surf.flush()
+                hc = cairo.Context(held); hc.set_operator(cairo.OPERATOR_SOURCE); hc.set_source_surface(surf); hc.paint()
+            last_k = k
+        LEGEND.LABEL_A = 1.0
         draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
+        VARI.animate_said(ctx, scenes[k], t, d, gt)
+        if trans[k] and t < trans[k]["dur"]:
+            surf.flush()
+            cc = cairo.Context(cur_copy); cc.set_operator(cairo.OPERATOR_SOURCE); cc.set_source_surface(surf); cc.paint()
+            VARI.apply(ctx, surf, held, trans[k], t, gt, cur_copy)
         if fmt != "pulse" and script.get("finish", True):
             finish_frame(ctx, surf, snap, style, gt, t, k, scenes, CUT)
         surf.flush()
@@ -2682,7 +2702,9 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     hits = sorted({h[0] for h in MONOLOOK.ZONE_HITS})
     if hits:
         print("FIGYELEM: szöveg a Shorts gombok alatt (nem látszik telefonon):", "; ".join(hits[:8]))
-    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1], zone_hits=hits,
+    used_look = VARI.LOOK
+    VARI.set_look(None)
+    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1], zone_hits=hits, look=used_look,
                 timeline=[dict(type=sc.get("type", "room"), set=sc.get("set", ""), dur=round(float(d), 2),
                                words=len(str(sc.get("narration") or "").split()), hook=bool(sc.get("hook")),
                                turn=bool(sc.get("turn")), era=sc.get("era", "")) for sc, d in zip(scenes, durs)],
