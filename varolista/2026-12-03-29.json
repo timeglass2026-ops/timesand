@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-29",
  "version": 4,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
  "caption": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.",
@@ -478,7 +478,7 @@
   ]
  },
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
- "duration": 51.0,
+ "duration": 51,
  "timeline": [
   {
    "type": "legend",
@@ -489,7 +489,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.8
   },
   {
@@ -632,7 +632,7 @@
   "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit #fyp",
   "facebook": "Henry Ford's first two car companies failed\n\nTrue story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\nWho taught you this?\n\n#truestory #henryford #tryagain"
  },
- "updated": "2026-12-10T05:07:45",
+ "updated": "2026-12-10T06:01:12",
  "zone_hits": [
   "*AGAIN.*",
   "*CLOSED.*",
