@@ -449,7 +449,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.2
   },
   {
@@ -515,7 +515,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -527,7 +527,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3.0,
+   "dur": 3,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -539,7 +539,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -587,7 +587,7 @@
  ],
  "key": "2026-12-04-2",
  "version": 4,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-04T00:10:07",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v4.mp4",
  "video_sha": "c0df1ed32e1e8151c8ccbeb9d7df405ff96f31d4",
@@ -596,7 +596,7 @@
   "tiktok": "\"And then?\" The fisherman's question Who taught you this?\n\n#parable #worklifebalance #fishing #familyfirst #fyp",
   "facebook": "\"And then?\" The fisherman's question\n\nGrandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\nWho taught you this?\n\n#parable #worklifebalance #fishing"
  },
- "updated": "2026-12-10T05:11:33",
+ "updated": "2026-12-10T06:01:03",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": []
