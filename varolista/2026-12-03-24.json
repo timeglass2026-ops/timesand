@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-24",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-03T09:33:00",
  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
@@ -240,7 +240,7 @@
    "*THE REST CAN WAIT.*"
   ]
  },
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 30.2,
  "timeline": [
   {
@@ -252,13 +252,13 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.4
   },
   {
    "type": "house",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -270,7 +270,7 @@
   {
    "type": "house",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -313,7 +313,7 @@
    "era": "",
    "i": 5,
    "start": 19.8,
-   "end": 24
+   "end": 24.0
   },
   {
    "type": "house",
@@ -324,18 +324,36 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 24,
+   "start": 24.0,
    "end": 30.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-24-v4.mp4",
- "video_sha": "6cc8a79d0811322cf5859e2e5d7437770b7f18bf",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-24-v5.mp4",
+ "video_sha": "610bdcc16a51fde5b99f69b82332a92007ebde2b",
  "platform_text": {
   "youtube": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\n#screentime #habits #grandpaknows #whowins #sidehustle",
   "tiktok": "Same job. 2 free hours a night. Who's ahead in year 5? Which side are you on tonight?\n\n#whowins #sidehustle #screentime #habits #fyp",
   "facebook": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\nWhich side are you on tonight?\n\n#whowins #sidehustle #screentime"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T11:50:22",
  "zone_hits": [],
+ "look": {
+  "sky": "dawn",
+  "grandpa": "garden",
+  "house": "cabin",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "blinds",
+   "flash",
+   "ink"
+  ],
+  "mirror": true
+ },
  "when": "2026-12-10T19:30:00"
 }

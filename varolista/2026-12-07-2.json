@@ -391,19 +391,19 @@
    "*I MISSED SOME.*"
   ]
  },
- "duration": 50,
+ "duration": 50.0,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 4,
+   "dur": 4.01,
    "words": 9,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
-   "end": 4
+   "start": 0.0,
+   "end": 4.01
   },
   {
    "type": "legend",
@@ -414,8 +414,8 @@
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 4,
-   "end": 7.92
+   "start": 4.01,
+   "end": 7.93
   },
   {
    "type": "legend",
@@ -426,8 +426,8 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.92,
-   "end": 10.32
+   "start": 7.93,
+   "end": 10.33
   },
   {
    "type": "legend",
@@ -438,8 +438,8 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.32,
-   "end": 16.37
+   "start": 10.33,
+   "end": 16.38
   },
   {
    "type": "legend",
@@ -450,8 +450,8 @@
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 16.37,
-   "end": 20.69
+   "start": 16.38,
+   "end": 20.7
   },
   {
    "type": "legend",
@@ -462,8 +462,8 @@
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 20.69,
-   "end": 24.12
+   "start": 20.7,
+   "end": 24.13
   },
   {
    "type": "legend",
@@ -474,8 +474,8 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 24.12,
-   "end": 28.02
+   "start": 24.13,
+   "end": 28.03
   },
   {
    "type": "legend",
@@ -486,8 +486,8 @@
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 28.02,
-   "end": 32.81
+   "start": 28.03,
+   "end": 32.82
   },
   {
    "type": "legend",
@@ -498,8 +498,8 @@
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 32.81,
-   "end": 36.51
+   "start": 32.82,
+   "end": 36.52
   },
   {
    "type": "legend",
@@ -510,8 +510,8 @@
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 36.51,
-   "end": 41.71
+   "start": 36.52,
+   "end": 41.72
   },
   {
    "type": "legend",
@@ -522,8 +522,8 @@
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 41.71,
-   "end": 45.33
+   "start": 41.72,
+   "end": 45.34
   },
   {
    "type": "legend",
@@ -534,26 +534,44 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 45.33,
-   "end": 49.93
+   "start": 45.34,
+   "end": 49.94
   }
  ],
  "key": "2026-12-07-2",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-07T00:20:26",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v4.mp4",
- "video_sha": "7f2d150e1fed2f2660351c3c234f703bb29a1726",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v5.mp4",
+ "video_sha": "adf0a76739ca6cd8bad901290ffe9a27782b9493",
  "platform_text": {
   "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
   "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday #fyp",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T11:57:46",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
   "*TALK*"
  ],
+ "look": {
+  "sky": "aurora",
+  "grandpa": "snow_window",
+  "house": "gable",
+  "places": {
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": false
+ },
  "when": "2026-12-14T12:30:00"
 }

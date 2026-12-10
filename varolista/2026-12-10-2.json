@@ -501,7 +501,7 @@
    "*KEEP IT FOR THEM.*"
   ]
  },
- "duration": 47,
+ "duration": 47.0,
  "zone_hits": [
   "*HIMSELF.*",
   "*WORKED.*"
@@ -516,7 +516,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 5.82
   },
   {
@@ -570,7 +570,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 6,
    "hook": false,
    "turn": false,
@@ -582,7 +582,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 5,
    "hook": false,
    "turn": false,
@@ -630,7 +630,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 5,
    "hook": false,
    "turn": false,
@@ -665,17 +665,35 @@
   }
  ],
  "key": "2026-12-10-2",
- "version": 2,
+ "version": 3,
  "status": "approved",
  "created": "2026-12-10T00:44:23",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v2.mp4",
- "video_sha": "a07a237cbff68f5f174915c307606795c73573de",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v3.mp4",
+ "video_sha": "036cd6a07c86ad7d9c59bd8a9a3f702af3e1dd9d",
  "platform_text": {
   "youtube": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho is waiting for your time?\n\n#jamesdyson #inventor #neverquit #grandpaknows #truestory",
   "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
   "facebook": "5,126 failures. Then one vacuum.\n\nTrue story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho would you call tonight?\n\n#truestory #jamesdyson #inventor"
  },
- "updated": "2026-12-10T06:02:02",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "updated": "2026-12-10T12:08:54",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "look": {
+  "sky": "city",
+  "grandpa": "lake",
+  "house": "modern",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": true
+ },
  "when": "2026-12-19T12:30:00"
 }

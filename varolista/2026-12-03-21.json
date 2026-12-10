@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-21",
- "version": 4,
+ "version": 5,
  "status": "pending",
  "created": "2026-12-03T09:30:00",
  "title": "Fired from his own company at 30. Then this.",
@@ -440,7 +440,7 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 45.6,
  "timeline": [
   {
@@ -576,17 +576,35 @@
    "end": 45.62
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-21-v4.mp4",
- "video_sha": "1683da721811f101cd05c29ee119213dc0e883e3",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-21-v5.mp4",
+ "video_sha": "4aec6a8a329ab70321cd8604849178bbbfe44eb7",
  "platform_text": {
   "youtube": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part. Who is waiting for your time?\n\n#grandpaknows #motivation #truestory #stevejobs #neverquit",
   "tiktok": "Fired from his own company at 30. Then this. Who would you call tonight?\n\n#truestory #stevejobs #neverquit #grandpaknows #fyp",
   "facebook": "Fired from his own company at 30. Then this.\n\nTrue story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.\n\nWho would you call tonight?\n\n#truestory #stevejobs #neverquit"
  },
- "updated": "2026-12-10T05:02:21",
+ "updated": "2026-12-10T11:47:26",
  "zone_hits": [
   "*FIRED*",
   "*OUT.*",
   "*TWICE.*"
- ]
+ ],
+ "look": {
+  "sky": "aurora",
+  "grandpa": "lake",
+  "house": "cottage",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": false
+ }
 }

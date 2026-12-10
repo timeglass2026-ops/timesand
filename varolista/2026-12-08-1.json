@@ -406,7 +406,7 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "duration": 43,
+ "duration": 43.0,
  "timeline": [
   {
    "type": "legend",
@@ -417,7 +417,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.71
   },
   {
@@ -554,21 +554,39 @@
   }
  ],
  "key": "2026-12-08-1",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-08T00:05:04",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v4.mp4",
- "video_sha": "f584b7947f1f4cda3a79a7995d6c99bc901ca5c5",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v5.mp4",
+ "video_sha": "afe4c5a35e1fb833a86cc982c9c6405bd8635cf1",
  "platform_text": {
   "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
   "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-10T06:02:02",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "updated": "2026-12-10T11:58:54",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
   "*NEVER*",
   "*NO.*"
  ],
+ "look": {
+  "sky": "moon",
+  "grandpa": "library",
+  "house": "cottage",
+  "places": {
+   "living": "living_window",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "push",
+   "clock",
+   "iris"
+  ],
+  "mirror": true
+ },
  "when": "2026-12-14T19:30:00"
 }
