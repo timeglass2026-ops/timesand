@@ -1,5 +1,5 @@
 """Grandpa voice, one file per scene so scene length follows the voice.
-ElevenLabs when ELEVENLABS_API_KEY is set, otherwise the free offline old-man Grandpa voice (grandpa_voice.grandpa, Kokoro am_santa, owner pick 2026-12-09)."""
+ElevenLabs when ELEVENLABS_API_KEY is set, otherwise the free offline old-man Grandpa voice (grandpa_voice.grandpa, Kokoro bm_lewis deep British, owner pick 2026-12-10)."""
 import os, requests
 
 API = os.environ.get("EL_BASE","https://api.elevenlabs.io") + "/v1/text-to-speech/{voice}"
