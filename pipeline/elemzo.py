@@ -50,6 +50,8 @@ def yt_id(it):
 def kind(it):
     f = it.get("script", {}).get("format") or it.get("format") or ""
     if f == "ages": return "ages"
+    if f == "escape": return "short"
+    if f == "quad": return "compare"
     if f == "legend": return "legend"
     if f == "drama": return "drama"
     if f in ("summary", "pulse"): return "short"
@@ -72,6 +74,64 @@ def _token():
     return r.json()["access_token"]
 
 
+def google_reason(r):
+    """the real reason Google gives for a refused call, in Hungarian with the fix (owner 2026-12-10: the analyzer
+    showed only "403" for days, so nobody knew WHAT to fix). Never contains a key."""
+    try:
+        e = r.json().get("error", {})
+        reason = ((e.get("errors") or [{}])[0].get("reason") or e.get("status") or "")
+        msg = e.get("message") or ""
+    except Exception:
+        reason, msg = "", r.text[:200]
+    low = (reason + " " + msg).lower()
+    if "accessnotconfigured" in low or "service_disabled" in low or "has not been used" in low or "is disabled" in low:
+        m = re.search(r"project[ =]?(\d{6,})", msg)
+        proj = m.group(1) if m else "698882346692"
+        return ("A YouTube Analytics API nincs bekapcsolva a Google-projektben. Bekapcsolás (1 kattintás, Engedélyezés gomb): "
+                f"https://console.cloud.google.com/apis/library/youtubeanalytics.googleapis.com?project={proj}")
+    if "insufficient" in low and "scope" in low:
+        return ("A YouTube-kulcsnak nincs joga a statisztikához: új YT_ANALYTICS_REFRESH_TOKEN kell a "
+                "yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md 2b).")
+    if "forbidden" in low or "permission" in low:
+        return "A Google megtagadta a statisztikát (" + (reason or str(r.status_code)) + "): " + msg[:160]
+    return f"{r.status_code} {reason}: {msg[:160]}".strip()
+
+
+def token_scopes(tok):
+    """which rights the access token really has (names only)"""
+    import requests
+    try:
+        r = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": tok}, timeout=30)
+        return sorted(x.rsplit("/", 1)[-1] for x in (r.json().get("scope") or "").split()) if r.status_code == 200 else []
+    except Exception:
+        return []
+
+
+def data_api_stats(tok, stats, items):
+    """public counters from the YouTube Data API (views, likes, comments): works even when the Analytics API does
+    not, so every posted video gets its views automatically (1 quota unit per 50 videos)"""
+    import requests
+    ids = {yt_id(it): it["key"] for it in items if yt_id(it)}
+    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%M")
+    keys = list(ids)
+    for i in range(0, len(keys), 50):
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers={"Authorization": f"Bearer {tok}"},
+                         params={"part": "statistics", "id": ",".join(keys[i:i + 50]), "maxResults": 50}, timeout=60)
+        if r.status_code != 200:
+            return google_reason(r)
+        for v in r.json().get("items", []):
+            s = stats.setdefault(ids[v["id"]], {})
+            st = v.get("statistics", {})
+            s["public"] = {"views": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)),
+                           "comments": int(st.get("commentCount", 0)), "at": now}
+            # view history: lets the progress log compare every video at the same age (fejlodes.py)
+            h = s.setdefault("hist", [])
+            if not h or h[-1][1] != s["public"]["views"]:
+                h.append([now, s["public"]["views"]])
+            del h[:-60]
+    return ""
+
+
 def fetch(stats):
     """fills stats[video_key] with YouTube numbers + the retention curve"""
     import requests
@@ -80,6 +140,8 @@ def fetch(stats):
         stats["_error"] = "nincs YouTube-kulcs"
         return
     H = {"Authorization": f"Bearer {tok}"}
+    stats["_scopes"] = token_scopes(tok)
+    stats["_public_error"] = data_api_stats(tok, stats, load_items())
     today = dt.date.today().isoformat()
     base = "https://youtubeanalytics.googleapis.com/v2/reports"
     errs = []
@@ -99,22 +161,21 @@ def fetch(stats):
                 cols = [c["name"] for c in r.json().get("columnHeaders", [])]
                 if rows: s.update(dict(zip(cols, rows[0])))
             else:
-                errs.append(f"{vid}: {r.status_code} {r.text[:160]}")
+                errs.append(google_reason(r))
             r = requests.get(base, headers=H, timeout=60, params={
                 "ids": "channel==MINE", "startDate": start, "endDate": today, "filters": f"video=={vid}",
                 "dimensions": "elapsedVideoTimeRatio", "metrics": "audienceWatchRatio,relativeRetentionPerformance"})
             if r.status_code == 200 and r.json().get("rows"):
                 s["curve"] = [[round(a, 3), round(b, 4), round(c, 3)] for a, b, c in r.json()["rows"]]
             elif r.status_code != 200:
-                errs.append(f"{vid} görbe: {r.status_code} {r.text[:160]}")
+                errs.append(google_reason(r))
         except Exception as e:
             errs.append(f"{vid}: {e}")
         s["fetched"] = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%M")
-    if errs and all("insufficient authentication scopes" in e.lower() or "403" in e for e in errs):
-        stats["_error"] = ("A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a "
-                           "yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.")
-    else:
-        stats["_error"] = "; ".join(e[:120] for e in errs[:5]) if errs else ""
+    uniq = list(dict.fromkeys(errs))
+    stats["_error"] = " | ".join(e[:260] for e in uniq[:3])
+    if uniq and stats.get("_scopes") and "yt-analytics.readonly" not in stats["_scopes"]:
+        stats["_error"] += " (a kulcs jogai most: " + ", ".join(stats["_scopes"]) + ")"
 
 
 # ---------------------------------------------------------------- analysis
@@ -173,7 +234,12 @@ def video_record(it, s):
                avg_s=s.get("averageViewDuration"), likes=s.get("likes"), comments=s.get("comments"), shares=s.get("shares"),
                subs=s.get("subscribersGained"), manual=it.get("kezi") or {})
     # owner 2026-12-01: every platform separately (YouTube API + numbers typed on the dashboard / read from the Studios)
-    pl = platformok.platform_numbers(rec, s, it.get("kezi") or {})
+    api = dict(s)
+    if api.get("views") is None and s.get("public"):     # Analytics refused: the public counter still gives the views
+        api["views"] = s["public"]["views"]
+        rec["likes"] = rec["likes"] if rec["likes"] is not None else s["public"].get("likes")
+        rec["comments"] = rec["comments"] if rec["comments"] is not None else s["public"].get("comments")
+    pl = platformok.platform_numbers(rec, api, it.get("kezi") or {})
     rec["platforms"] = pl
     rec["views"] = sum(x["views"] for x in pl.values()) or rec["views"]
     yt = pl.get("youtube") or {}
@@ -312,10 +378,7 @@ def report(recs, rl, err):
 
 
 def short_error(e):
-    if e and "insufficient authentication scopes" in e.lower():
-        return ("A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a "
-                "yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.")
-    return (e or "")[:400]
+    return (e or "")[:600]
 
 
 def main(offline=False):
@@ -342,6 +405,12 @@ def main(offline=False):
     (OUT / "szabalyok.json").write_text(json.dumps(rl, indent=1, ensure_ascii=False))
     (OUT / "jelentes.md").write_text(report(recs, rl, stats.get("_error", "")), encoding="utf-8")
     print("elemző kész:", len(recs), "videó,", rl["based_on"], "elég adattal", ("| hiba: " + stats.get("_error", "")) if stats.get("_error") else "")
+    # owner 2026-12-10: "get better after every video" -> the progress log compares each new video with the ones before
+    try:
+        import fejlodes
+        fejlodes.main(stats, recs)
+    except Exception as e:
+        print("fejlődési napló hiba:", e)
 
 
 if __name__ == "__main__":

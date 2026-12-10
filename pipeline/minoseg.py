@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles, nezoi, vegignezes
+import ismetles, nezoi, vegignezes, fejlodes
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -650,6 +650,7 @@ if __name__ == "__main__":
             pr += hard
             hard2, advice2 = vegignezes.end_problems(p, v)  # owner 2026-12-03: watch to the end (10k views goal)
             pr += hard2; advice = list(advice) + advice2
+            pr += fejlodes.script_problems(p, v)            # owner 2026-12-10: every video better than the last
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:

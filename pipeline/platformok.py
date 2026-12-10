@@ -167,8 +167,9 @@ def platform_numbers(rec, api, manual):
     out = {}
     yt = dict(manual.get("youtube") or {})
     if api.get("views") is not None:
-        yt.update({"views": api.get("views"), "avg_pct": api.get("averageViewPercentage"),
-                   "avg_s": api.get("averageViewDuration"), "source": "api"})
+        yt.update({k: v for k, v in {"views": api.get("views"), "avg_pct": api.get("averageViewPercentage"),
+                   "avg_s": api.get("averageViewDuration")}.items() if v is not None})
+        yt["source"] = "api"
     for p, d in (("youtube", yt), ("tiktok", manual.get("tiktok") or {}), ("facebook", manual.get("facebook") or {})):
         v = _num(d.get("views"))
         if v is None:
