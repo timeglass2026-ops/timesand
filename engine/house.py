@@ -672,7 +672,7 @@ def draw(ctx, scene, t, dur, style, gt):
             if sa > 0:
                 M.display(ctx, ln, W / 2, slogan_top(scene) + i * 70, 58, sa, maxw=960)
     if scene.get("note"):
-        M.note(ctx, scene["note"], 0.8)
+        M.note(ctx, scene["note"], 0.8, left=290)   # the GRANDPA label sits on the same row (x ~95-255)
 
 
 def slogan_top(scene):

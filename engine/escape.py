@@ -36,7 +36,7 @@ import legend as L
 W, H = M.W, M.H
 TYPES = ("escape",)
 SHOTS = ("wheel", "choice", "climb", "chart", "top", "crowd", "calendar")
-GF = 1480
+GF = 1415                            # Grandpa's floor: his GRANDPA label stays above the Shorts bottom band (1490)
 BASE = 1130                          # ground line of the picture
 GOLD = M.ACCENT
 ease, ease_out, clamp, back = M.ease, M.ease_out, M.clamp, M.back
@@ -383,7 +383,7 @@ def draw(ctx, scene, t, dur, style, gt):
             if sa > 0:
                 M.display(ctx, ln, W / 2, M.title_y({}) + n * 80 + 30 + i * 70, 58, sa, maxw=960)
     if scene.get("note"):
-        M.note(ctx, scene["note"], 0.8)
+        M.note(ctx, scene["note"], 0.8, left=290)   # the GRANDPA label sits on the same row
 
 
 def sfx_events(scene, dur, first=False):

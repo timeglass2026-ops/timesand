@@ -1,0 +1,487 @@
+{
+ "title": "47 notes said: Are you coming tonight?",
+ "caption": "Every morning she hid the same 4 words in his bag. Wait for note 48. Send this to your dad.",
+ "hashtags": [
+  "dadlife",
+  "lunchboxnotes",
+  "worklifebalance",
+  "daughter",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "drama",
+ "famous": "the note a child hides in a parent's bag (Grandpa's own memory, an everyday moment everyone knows)",
+ "note": "47 notes from her; note 48 is his, driven to her school at 3 PM. Calc: dinner at 6 on school nights from age 7 to 18 = 11 years x 260 school nights (52 x 5) = 2,860 dinners.",
+ "fejlesztes": "no fejlodes.json yet (analyzer 403), so 0c: open loop on frame 0 ('wait for note 48') closed in the last 20%, growing tally 1 -> 47 as the re-hook, 2.8-3.6 s scenes, no dark beats, 38 s",
+ "script": {
+  "title": "47 notes said: Are you coming tonight?",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE DEADLINE CAN WAIT.",
+   "*SHE CAN'T.*"
+  ],
+  "host_line": [
+   "SAY YES TONIGHT,",
+   "*KIDDO.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "hook": true,
+    "place": "living",
+    "title": [
+     "47 notes. Same 4 words.",
+     "*Wait for note 48.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330,
+      "label": "GRANDPA"
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "label": "ZOE, 9"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560,
+      "accent": true,
+      "glow": true
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Why is this jar full of paper?",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.0
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560,
+      "accent": true
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Your mom wrote them. At 7.",
+      "at": 0.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "kitchen",
+    "time": {
+     "small": "MARCH 1991",
+     "big": "7:05 AM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 450,
+      "act": "walk",
+      "tag": "GRANDPA, 38"
+     },
+     {
+      "who": "child",
+      "x": 830,
+      "act": "jump",
+      "tag": "DAUGHTER, 7"
+     }
+    ],
+    "things": [
+     {
+      "prop": "bag",
+      "x": 640,
+      "accent": true
+     }
+    ],
+    "tally": {
+     "text": "“COMING TONIGHT?”",
+     "n": 1,
+     "from": 0,
+     "at": 1.6,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Don't open it till lunch!",
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "place": "office",
+    "time": {
+     "small": "MARCH 1991",
+     "big": "12:30 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 520,
+      "act": "work",
+      "tag": "GRANDPA, 38"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 700
+     },
+     {
+      "prop": "scroll",
+      "x": 860,
+      "accent": true,
+      "anim": "pop"
+     }
+    ],
+    "tally": {
+     "text": "“COMING TONIGHT?”",
+     "n": 12,
+     "from": 1,
+     "at": 0.4,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Not tonight, sweetie. Next week.",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "place": "office",
+    "time": {
+     "small": "JUNE 1991",
+     "big": "9:40 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 520,
+      "act": "work",
+      "tag": "GRANDPA, 38"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 700
+     },
+     {
+      "prop": "clock",
+      "x": 880
+     }
+    ],
+    "tally": {
+     "text": "“COMING TONIGHT?”",
+     "n": 30,
+     "from": 12,
+     "at": 0.3,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "She'll get it when she's older.",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "kitchen",
+    "time": {
+     "small": "OCTOBER 1991",
+     "big": "7:05 AM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 450,
+      "act": "walk",
+      "tag": "GRANDPA, 38"
+     },
+     {
+      "who": "child",
+      "x": 830,
+      "act": "idle",
+      "tag": "DAUGHTER, 7"
+     }
+    ],
+    "things": [
+     {
+      "prop": "bag",
+      "x": 640
+     }
+    ],
+    "tally": {
+     "text": "“COMING TONIGHT?”",
+     "n": 47,
+     "from": 30,
+     "at": 0.3,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Same note, Daddy.",
+      "at": 0.3,
+      "out": 1.6
+     },
+     {
+      "by": 0,
+      "text": "Next week.",
+      "at": 1.7
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "place": "office",
+    "zoom": 1.16,
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "slump",
+      "tag": "GRANDPA, 38"
+     }
+    ],
+    "things": [
+     {
+      "prop": "bag",
+      "x": 760,
+      "accent": true,
+      "glow": true
+     }
+    ],
+    "title": [
+     "But one morning,",
+     "*no note.*"
+    ],
+    "title_y": 320,
+    "title_size": 72,
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "She stopped asking.",
+      "at": 1.2
+     }
+    ],
+    "shake": true
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "office",
+    "figures": [
+     {
+      "who": "young",
+      "x": 520,
+      "act": "idle",
+      "tag": "GRANDPA, 38"
+     }
+    ],
+    "things": [
+     {
+      "prop": "pen",
+      "x": 720,
+      "accent": true,
+      "anim": "pop"
+     },
+     {
+      "prop": "scroll",
+      "x": 860,
+      "accent": true,
+      "glow": true,
+      "at": 0.8
+     }
+    ],
+    "title": [
+     "So he wrote",
+     "*note 48.*"
+    ],
+    "title_y": 320,
+    "title_size": 72,
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Then he drove it to her school.",
+      "at": 1.0,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.2,
+    "place": "playground",
+    "warm": true,
+    "warm_x": 640,
+    "time": {
+     "small": "OCTOBER 1991",
+     "big": "3:00 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 520,
+      "from": 280,
+      "to": 520,
+      "move_at": 0,
+      "move_dur": 1.2,
+      "act": "run",
+      "tag": "GRANDPA, 38"
+     },
+     {
+      "who": "child",
+      "x": 830,
+      "act": "dance",
+      "tag": "DAUGHTER, 7"
+     }
+    ],
+    "things": [
+     {
+      "prop": "swing",
+      "x": 930
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 680,
+      "y": 1100,
+      "at": 1.4,
+      "n": 3
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "You came to my school?!",
+      "at": 1.0,
+      "out": 2.1
+     },
+     {
+      "by": 0,
+      "text": "Dinner at 6. Every night.",
+      "at": 2.0,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560,
+      "accent": true
+     }
+    ],
+    "calc": {
+     "parts": [
+      "11 YEARS",
+      "x 260 NIGHTS",
+      "=",
+      "*2,860 DINNERS*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.45
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 5.0,
+    "place": "living",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "jar",
+      "x": 560,
+      "accent": true,
+      "glow": true
+     }
+    ],
+    "title": [
+     "Note 48 said:",
+     "*YES. 6 PM. ALWAYS.*"
+    ],
+    "title_y": 420,
+    "title_size": 84,
+    "slogan": [
+     "THE DEADLINE CAN WAIT.",
+     "*SHE CAN'T.*"
+    ],
+    "slogan_at": 2.2
+   }
+  ]
+ }
+}

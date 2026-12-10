@@ -29,7 +29,7 @@ COLORS = {"red": (0.95, 0.36, 0.32), "blue": (0.42, 0.70, 1.0), "purple": (0.72,
           "green": (0.42, 0.88, 0.55), "gold": M.ACCENT}
 PW, PH = 540, 410                    # one panel
 TOP = 420                            # top of the grid (title + clock above); grid ends at 1240
-GF = 1480                            # Grandpa's floor (inside the Shorts safe zone, under the grid)
+GF = 1415                            # Grandpa's floor: his GRANDPA label stays above the Shorts bottom band (1490)
 FXS = ("coins_in", "coins_out")
 ease, ease_out, clamp, back = M.ease, M.ease_out, M.clamp, M.back
 
@@ -247,12 +247,13 @@ def draw(ctx, scene, t, dur, style, gt):
     # Grandpa + grandchild under the grid
     ctx.save(); ctx.translate(0, GF - M.FLOOR)
     talking = bool(scene.get("say")) and t > scene.get("say_at", 0.4)
-    L.rocking_grandpa(ctx, 190, 0.7, 1.0, gt, talking)
+    L.rocking_grandpa(ctx, 150, 0.6, 1.0, gt, talking)   # small + far left: his cap stays under the SAVER number
     ch = scene.get("child", "sit")
-    L.sitting_child(ctx, 450, 0.66, 1.0, gt, phone=ch == "phone", down=ease((t - 0.6) / 0.8) if ch == "down" else 0.0)
+    L.sitting_child(ctx, 390, 0.58, 1.0, gt, phone=ch == "phone", down=ease((t - 0.6) / 0.8) if ch == "down" else 0.0)
     ctx.restore()
     if scene.get("say"):
-        M.say_bubble(ctx, scene["say"], 290, GF - 176, ease((t - scene.get("say_at", 0.4)) / 0.35))
+        # beside the grandchild, tail to Grandpa: above him are the bottom panels' numbers, which must stay readable
+        M.say_bubble(ctx, scene["say"], 460, GF - 104, ease((t - scene.get("say_at", 0.4)) / 0.35), tail="left", wrap=360)
     if scene.get("slogan"):
         sa = ease((t - scene.get("slogan_at", 1.4)) / 0.5)
         n = len(scene.get("punch") or [])
@@ -260,7 +261,7 @@ def draw(ctx, scene, t, dur, style, gt):
             if sa > 0:
                 M.display(ctx, ln, W / 2, M.title_y({}) + n * 80 + 30 + i * 70, 58, sa, maxw=960)
     if scene.get("note"):
-        M.note(ctx, scene["note"], 0.8)
+        M.note(ctx, scene["note"], 0.8, left=250)   # the GRANDPA label sits on the same row
 
 
 def sfx_events(scene, dur, first=False):
