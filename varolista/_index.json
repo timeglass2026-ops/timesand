@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-10T12:08:54",
+ "checked": "2026-12-10T13:14:51",
  "platforms": [
   "youtube",
   "facebook",
@@ -1309,11 +1309,21 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v5.mp4",
    "video_sha": "52bc7c69c91fbfdbd7cfa57e027ef9908a5eccf5",
    "when": "2026-12-10T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/LvN95M3IXHU",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7717740267935746070]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AncDMr0z_4qGmFQRbncYQTF\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:38:00",
-   "updated": "2026-12-10T11:52:16",
+   "updated": "2026-12-10T13:14:51",
    "duration": 51.0,
    "platform_text": {
     "youtube": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\n— Grandpa\n\n#grandpaknows #truestory #henryford #tryagain #neverquit",
