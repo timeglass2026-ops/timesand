@@ -151,6 +151,14 @@ What YOU must do so this works:
 - Pin parts of the look only for a reason: "look": {"sky": "snow"} (a winter story); "transition": false on a scene keeps
   a hard cut; "auto_anim": false on a scene turns the illustrations off.
 
+### 0i. INSPIRATION FROM EVERYWHERE, MORE SPECTACULAR EVERY DAY (owner 2026-12-10, standing order: "impress me, very interesting and spectacular videos, improve every day, collect information and inspiration from everywhere: YT, Facebook, Insta, TikTok")
+Read the newest day in `elemzes/INSPIRACIO.md` (TikTok / Facebook / Instagram / YouTube notes, collected daily in the
+owner's Chrome, read-only) next to `elemzes/TREND-FIGYELO.md`. Every run, at least ONE new script must take an idea from
+the newest day's "Mit csinálunk ebből" list (a series header, a new look like neon split screens, a would-you-rather, an
+elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon split, two endings"). Each day's
+videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
+Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
