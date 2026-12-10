@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-09 20:10 UTC
+Frissítve: 2026-12-10 02:37 UTC
 
 ⚠️ Adatletöltés: A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.
 
