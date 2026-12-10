@@ -1,0 +1,253 @@
+{
+ "title": "4 friends. Same pay. Watch the lead flip at year 4.",
+ "format": "quad",
+ "music": "drift",
+ "slogan_fixed": true,
+ "slogan": [
+  "YOU ONLY HAVE ONE LIFE.",
+  "*DON'T MISS IT.*"
+ ],
+ "scenes": [
+  {
+   "type": "quad",
+   "duration": 3.0,
+   "hook": true,
+   "goal": 100000,
+   "prefix": "$",
+   "title": [
+    "SAME PAY. 4 FRIENDS.",
+    "*WHO HITS $100K FIRST?*"
+   ],
+   "clock": [
+    "MONTH 1"
+   ],
+   "child": "phone",
+   "panels": [
+    {
+     "label": "NEW CAR",
+     "color": "red",
+     "num": 0,
+     "act": "wave"
+    },
+    {
+     "label": "CRYPTO",
+     "color": "purple",
+     "num": 0,
+     "act": "phone",
+     "face": "happy"
+    },
+    {
+     "label": "SAVER",
+     "color": "green",
+     "num": 0,
+     "act": "work"
+    },
+    {
+     "label": "INDEX FUND",
+     "color": "blue",
+     "num": 0,
+     "act": "idle",
+     "face": "proud"
+    }
+   ],
+   "say": "Each saves $800 a month. Watch.",
+   "say_at": 0.5
+  },
+  {
+   "type": "quad",
+   "duration": 3.4,
+   "clock": [
+    "MONTH 6",
+    "YEAR 1"
+   ],
+   "child": "phone",
+   "panels": [
+    {
+     "num": 1200,
+     "act": "cheer",
+     "stamp": "NEW CAR!",
+     "bad": false,
+     "stamp_at": 0.4
+    },
+    {
+     "num": 15000,
+     "act": "dance",
+     "fx": "coins_in",
+     "fx_at": 0.6
+    },
+    {
+     "num": 9600,
+     "act": "work"
+    },
+    {
+     "num": 9914,
+     "act": "idle",
+     "face": "proud"
+    }
+   ],
+   "say": "Crypto takes the lead.",
+   "say_at": 0.4
+  },
+  {
+   "type": "quad",
+   "duration": 3.6,
+   "clock": [
+    "YEAR 2",
+    "YEAR 3"
+   ],
+   "child": "sit",
+   "panels": [
+    {
+     "num": 2500,
+     "act": "slump",
+     "face": "worried",
+     "stamp": "LOAN",
+     "stamp_at": 1.0
+    },
+    {
+     "num": 41000,
+     "act": "cheer",
+     "stamp": "TO THE MOON",
+     "bad": false,
+     "stamp_at": 1.4,
+     "fx": "coins_in"
+    },
+    {
+     "num": 28800,
+     "act": "work"
+    },
+    {
+     "num": 31944,
+     "act": "idle",
+     "face": "proud"
+    }
+   ],
+   "say": "Easy win for crypto... right?",
+   "say_at": 0.4
+  },
+  {
+   "type": "quad",
+   "duration": 3.6,
+   "clock": [
+    "YEAR 4",
+    "YEAR 5"
+   ],
+   "child": "sit",
+   "panels": [
+    {
+     "num": 3000,
+     "act": "phone",
+     "face": "tired"
+    },
+    {
+     "num": 14000,
+     "act": "slump",
+     "face": "cry",
+     "stamp": "-70%",
+     "stamp_at": 0.9,
+     "fx": "coins_out",
+     "fx_at": 0.9
+    },
+    {
+     "num": 48000,
+     "act": "work",
+     "face": "happy"
+    },
+    {
+     "num": 57274,
+     "act": "point",
+     "face": "proud"
+    }
+   ],
+   "say": "Then the crash came.",
+   "say_at": 0.7
+  },
+  {
+   "type": "quad",
+   "duration": 3.6,
+   "clock": [
+    "YEAR 6",
+    "YEAR 7",
+    "YEAR 8"
+   ],
+   "child": "sit",
+   "panels": [
+    {
+     "num": 4000,
+     "act": "slump",
+     "face": "sad",
+     "stamp": "CAR #2",
+     "stamp_at": 1.2
+    },
+    {
+     "num": 30000,
+     "act": "phone",
+     "face": "worried"
+    },
+    {
+     "num": 76800,
+     "act": "work",
+     "face": "happy"
+    },
+    {
+     "num": 102559,
+     "act": "cheer"
+    }
+   ],
+   "say": "Slow and boring...",
+   "say_at": 0.4
+  },
+  {
+   "type": "quad",
+   "duration": 2.8,
+   "winner": 3,
+   "zoom": true,
+   "child": "down",
+   "panels": [
+    {},
+    {},
+    {},
+    {
+     "act": "dance",
+     "face": "happy"
+    }
+   ],
+   "say": "...wins. Every time, kiddo.",
+   "say_at": 0.5,
+   "note": "EXAMPLE: $800/MONTH AT 7% A YEAR. NOT PROMISED. NOT ADVICE."
+  },
+  {
+   "type": "quad",
+   "duration": 4.4,
+   "winner": 3,
+   "child": "down",
+   "dim_at": 0.2,
+   "panels": [
+    {
+     "face": "cry"
+    },
+    {
+     "face": "sad"
+    },
+    {
+     "face": "happy"
+    },
+    {
+     "act": "cheer"
+    }
+   ],
+   "punch": [
+    "SAME PAY. 8 YEARS.",
+    "*BORING WON.*"
+   ],
+   "punch_at": 0.4,
+   "say": "Start boring. Start early.",
+   "say_at": 1.4,
+   "slogan_at": 2.6,
+   "slogan": [
+    "YOU ONLY HAVE ONE LIFE.",
+    "*DON'T MISS IT.*"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-30",
- "version": 1,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-03T09:39:00",
  "title": "12 publishers said no. Number 13 said yes.",
@@ -421,150 +421,172 @@
    "*HAD TOLD ME THIS.*"
   ]
  },
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): ",
- "last_feedback": null,
- "duration": 39.5,
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "duration": 47.4,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.44,
+   "dur": 4.09,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
-   "end": 3.44
+   "start": 0.0,
+   "end": 4.09
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.88,
+   "dur": 4.42,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.44,
-   "end": 7.32
+   "start": 4.09,
+   "end": 8.51
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.8,
+   "dur": 4.79,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.32,
-   "end": 11.12
+   "start": 8.51,
+   "end": 13.3
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.05,
+   "dur": 3.89,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11.12,
-   "end": 14.17
+   "start": 13.3,
+   "end": 17.19
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.29,
+   "dur": 4.29,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 14.17,
-   "end": 17.46
+   "start": 17.19,
+   "end": 21.48
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.67,
+   "dur": 3.24,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.46,
-   "end": 20.13
+   "start": 21.48,
+   "end": 24.72
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.88,
+   "dur": 3.51,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.13,
-   "end": 23.01
+   "start": 24.72,
+   "end": 28.23
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.61,
+   "dur": 4.55,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 23.01,
-   "end": 26.62
+   "start": 28.23,
+   "end": 32.78
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.97,
+   "dur": 4.65,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 26.62,
-   "end": 30.59
+   "start": 32.78,
+   "end": 37.43
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.12,
+   "dur": 4.73,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 30.59,
-   "end": 34.71
+   "start": 37.43,
+   "end": 42.16
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.8,
+   "dur": 5.28,
    "words": 13,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 34.71,
-   "end": 39.51
+   "start": 42.16,
+   "end": 47.44
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v1.mp4",
- "video_sha": "4dc162a8ea53f78250f2ff885d62490b6991b928",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v5.mp4",
+ "video_sha": "daf121d88197d1efadb5f73e28ac87de8be9bb15",
  "platform_text": {
   "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
-  "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing",
+  "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing #fyp",
   "facebook": "12 publishers said no. Number 13 said yes.\n\nTrue story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\nWho is waiting for you to look up?\n\n#truestory #harrypotter #neverquit"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-10T19:30:00"
+ "updated": "2026-12-10T11:53:30",
+ "zone_hits": [
+  "*NO.*",
+  "*YES.*"
+ ],
+ "look": {
+  "sky": "dust",
+  "grandpa": "rain_window",
+  "house": "cottage",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "ink",
+   "blinds",
+   "flash"
+  ],
+  "mirror": false
+ },
+ "when": "2026-12-12T12:30:00"
 }

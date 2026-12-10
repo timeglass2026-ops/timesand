@@ -1,0 +1,296 @@
+{
+ "title": "Coffee every morning. Who wins?",
+ "caption": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?",
+ "hashtags": [
+  "grandpaknows",
+  "money",
+  "investing",
+  "coffee",
+  "fyp"
+ ],
+ "topic": "money_habits",
+ "format": "house",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "script": {
+  "title": "Coffee every morning. Who wins?",
+  "format": "house",
+  "music": "drift",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "$6.50 COFFEE. EVERY MORNING.",
+     "*WHO WINS?*"
+    ],
+    "labels": [
+     "BUYS IT",
+     "BREWS IT"
+    ],
+    "clock": [
+     "DAY 1",
+     "DAY 2",
+     "DAY 5",
+     "WEEK 2"
+    ],
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "heap_kind": "cup",
+     "heap": 0.08,
+     "num": {
+      "to": 91,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "work",
+     "num": {
+      "to": 84,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "Watch the cups, kiddo.",
+    "say_at": 0.5
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "clock": [
+     "MONTH 1",
+     "MONTH 3",
+     "MONTH 6"
+    ],
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "heap": 0.5,
+     "num": {
+      "to": 1183,
+      "prefix": "$",
+      "label": "SPENT"
+     },
+     "face": "tired"
+    },
+    "right": {
+     "act": "point",
+     "cash": 0.3,
+     "num": {
+      "to": 1092,
+      "prefix": "$",
+      "label": "KEPT"
+     },
+     "face": "proud"
+    },
+    "say": "Six dollars fifty. Every single day.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "clock": [
+     "MONTH 9",
+     "YEAR 1"
+    ],
+    "lead": "right",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "heap": 1.18,
+     "light": 0.4,
+     "num": {
+      "to": 2372,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "cash": 0.6,
+     "fx": "cashrain",
+     "fx_at": 2.2,
+     "num": {
+      "to": 2190,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "One year. Same coffee.",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4,
+    "clock": [
+     "YEAR 3",
+     "YEAR 5",
+     "YEAR 10"
+    ],
+    "lead": "right",
+    "focus": "right",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "num": {
+      "to": 23725,
+      "prefix": "$",
+      "label": "SPENT"
+     },
+     "face": "cry"
+    },
+    "right": {
+     "act": "dance",
+     "cash": 1,
+     "roof": "gold",
+     "fx": "cashrain",
+     "fx_at": 2,
+     "num": {
+      "to": 30258,
+      "prefix": "$",
+      "label": "IF INVESTED"
+     }
+    },
+    "say": "He put his into stocks.",
+    "say_at": 0.3,
+    "note": "EXAMPLE: 7% A YEAR. NOT PROMISED."
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "lead": "right",
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump",
+     "face": "cry"
+    },
+    "right": {
+     "act": "cheer",
+     "face": "proud"
+    },
+    "punch": [
+     "SAME COFFEE.",
+     "*$30,258 APART.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Small cups. Big difference.",
+    "say_at": 1.4,
+    "slogan_at": 2.6,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ],
+  "host_line": [
+   "TIME DOES THE HEAVY",
+   "*LIFTING, KIDDO.*"
+  ]
+ },
+ "key": "2026-12-09-3",
+ "version": 4,
+ "status": "approved",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-10T12:03:09",
+ "source": "20261209-2100-01-coffee-every-morning",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "duration": 19.2,
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.2,
+   "end": 6.8
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.8,
+   "end": 10.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.6,
+   "end": 14.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.6,
+   "end": 19.2
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v4.mp4",
+ "video_sha": "5d159e50c7303567dc042170f6ba0a850fd2e6cd",
+ "platform_text": {
+  "youtube": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #coffee",
+  "tiktok": "Coffee every morning. Who wins? Be honest: which one are you?\n\n#grandpaknows #money #investing #coffee #fyp",
+  "facebook": "Coffee every morning. Who wins?\n\nSame coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
+ },
+ "look": {
+  "sky": "rain",
+  "grandpa": "garden",
+  "house": "modern",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "ink",
+   "flash",
+   "blinds"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-16T19:30:00"
+}

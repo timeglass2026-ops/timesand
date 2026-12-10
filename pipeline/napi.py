@@ -16,7 +16,7 @@ Scripts are written by a scheduled Claude task (subscription, see CLAUDE_FELADAT
 and change requests are rewritten by the same task. If ANTHROPIC_API_KEY is set, the paid API is used instead.
 Settings: config.json (edited on the dashboard), then env vars.
 """
-import datetime as dt, glob, json, os, pathlib, random, sys
+import datetime as dt, glob, json, os, pathlib, random, sys, time
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration", "platform_text")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text")
 
 
 def write_status():
@@ -114,6 +114,11 @@ def make_video(v: dict, name: str, test=False) -> str:
     mp4 = str(OUT / f"{name}.mp4")
     info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6))
     v["duration"] = round(info.get("duration", 0), 1)
+    if info.get("look"):        # owner 2026-12-10: every video its own sky/places/house/transitions -> remember it
+        v["look"] = info["look"]
+        if not test:
+            import valtozat
+            valtozat.remember(info["look"], name)
     v["zone_hits"] = info.get("zone_hits", [])   # text under the platform buttons (should stay empty)
     if info.get("timeline"):                     # for the analyzer: which second shows which scene
         acc = 0.0; tl = []
@@ -170,11 +175,12 @@ PLAYER_MAX = 25 * 1024 * 1024  # the GitHub blob API refuses bigger files (422 "
 def player_file(mp4):
     """Small phone-friendly copy for the dashboard player (720p H.264, faststart). The posted video stays full quality.
     Since 2026-12-02 the richer graphics made videos ~45 MB: too big to store for the player, so phones had nothing to play."""
+    import posztolo
     if os.path.getsize(mp4) <= PLAYER_MAX:
-        return mp4
+        return posztolo.platform_copy(mp4, "studio")     # only the full-mix track (2nd track = no-music TikTok audio)
     import subprocess
     out = str(pathlib.Path(mp4).with_suffix("")) + "-lejatszo.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vf", "scale=720:-2:flags=lanczos",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-map", "0:v:0", "-map", "0:a:0", "-vf", "scale=720:-2:flags=lanczos",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k",
                     "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
                     "-movflags", "+faststart", out], check=True, timeout=900)
@@ -313,7 +319,9 @@ def publish_due():
         write_status()
         links = "\n".join(f"- {p}: {u}" for p, u in done.items()) or "- (egy platform sincs még beállítva)"
         import platformok
-        pt = it.get("platform_text") or platformok.all_texts(it)
+        pt = dict(it.get("platform_text") or platformok.all_texts(it))
+        if pt.get("tiktok") and "#fyp" not in pt["tiktok"].lower():   # owner 2026-12-03: always #fyp (older items lack it)
+            pt["tiktok"] = pt["tiktok"].rstrip() + " #fyp"
         hu = lambda p: ", ".join(platformok.PROFILES[p]["times_et"])
         tt = ("- TikTok: a videó piszkozatként vár a TikTok appban (értesítés). Másold be ezt a feliratot, és nyomd meg a Közzététel gombot"
               if "tiktok" in done else "- TikTok: töltsd le a pultról, és ütemezd a TikTok Studióban")
@@ -330,7 +338,7 @@ KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more
 TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "pulse")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")
 OLD_DIR = "regi-grafika"
 
 
@@ -373,7 +381,7 @@ def kind_of(v):
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f == "drama": return "drama"
-    if f in ("compare", "allegory", "metaphor", "mono", "house"): return "compare"
+    if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
     return "long"
 
 
@@ -555,6 +563,8 @@ def feldolgoz():
         publish_due()
     except Exception as e:
         notify(f"⚠️ Közzétételi hiba: `{str(e)[:300]}`")
+    if mark_refresh():
+        write_status()
     write_status()
     need = any(i.get("status") == "rerender" or (API and i.get("status") == "revise") for i in items())
     need_player = ON_GITHUB and bool(missing_player())
@@ -565,8 +575,45 @@ def feldolgoz():
     print("módosítandó:", need)
 
 
-def modosit():
+REFRESH_FILE = QUEUE / "_frissites.json"     # owner 2026-12-10: re-make the waiting videos in the new look
+
+
+def mark_refresh():
+    """One-shot: varolista/_frissites.json ({"keys": [...]} or {"all": true}) puts every waiting new-graphics
+    video (pending/approved, not posted) back to "rerender" with the same story; approved ones KEEP their time
+    slot (keep_slot), so posting never stops while the new versions are made. The file is removed afterwards."""
+    if not REFRESH_FILE.exists():
+        return 0
+    try:
+        req = json.loads(REFRESH_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        req = {"all": True}
+    keys = set(req.get("keys") or [])
+    n = 0
     for it in items():
+        if it.get("status") not in ("pending", "approved", "ok_req") or not is_new_graphics(it) or fmt_of(it) == "pulse":
+            continue
+        if keys and it["key"] not in keys:
+            continue
+        if it.get("status") == "approved":
+            it["keep_slot"] = {"status": "approved", "when": it.get("when")}
+        it["status"] = "rerender"
+        it["feedback"] = req.get("why", "Új látvány: más helyszín, átmenetek, gondolatfelhők, animált mesélés.")
+        save_item(it); n += 1
+    REFRESH_FILE.unlink()
+    print("újragyártásra jelölve:", n)
+    return n
+
+
+MODOSIT_BUDGET = 60 * 60     # seconds; the job has 90 min, the rest waits for the next run (status stays rerender)
+
+
+def modosit():
+    t_start = time.time()
+    for it in items():
+        if time.time() - t_start > MODOSIT_BUDGET:
+            print("időkeret elfogyott, a többi a következő futásban")
+            break
         st = it.get("status")
         if st == "revise" and API:
             from forgatokonyv import revise_story
@@ -581,9 +628,17 @@ def modosit():
         try:
             nxt = dict(it, version=it["version"] + 1, last_feedback=it.get("feedback"))
             nxt.pop("feedback", None); nxt.pop("render_tries", None)
+            keep = nxt.pop("keep_slot", None)
             mp4 = make_video(nxt, f"{nxt['key']}-v{nxt['version']}")
             offer(nxt, mp4)
+            if keep and keep.get("when") and nxt.get("status") == "pending":   # same story, new look: keeps its slot
+                nxt["status"], nxt["when"] = keep["status"], keep["when"]
+                save_item(nxt)
             it = nxt
+            if keep:
+                print("új látvány kész:", it["key"], it["version"])
+                add_history(it["title"])
+                continue
         except Exception as e:
             tries = it.get("render_tries", 0) + 1
             print("újragyártás hiba:", it["key"], e)

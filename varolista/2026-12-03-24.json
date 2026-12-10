@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-24",
- "version": 1,
- "status": "pending",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-03T09:33:00",
  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
  "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
@@ -14,7 +14,7 @@
  ],
  "topic": "work_life",
  "format": "house",
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 2 H x 365 = 730 H A YEAR. TV HOUSE: ~1 EPISODE/H -> 730 EPISODES A YEAR, 3,650 BY YEAR 5. BUILDER: 730 H A YEAR OF PRACTICE, 3,650 H BY YEAR 5. NO MONEY CLAIMS.",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
   "format": "house",
@@ -62,7 +62,7 @@
    },
    {
     "type": "house",
-    "duration": 4.0,
+    "duration": 4,
     "year": 1,
     "child": "phone",
     "lead": "left",
@@ -88,7 +88,7 @@
    },
    {
     "type": "house",
-    "duration": 4.0,
+    "duration": 4,
     "year": 2,
     "child": "phone",
     "lead": "left",
@@ -164,7 +164,7 @@
      "act": "work",
      "frames": 4,
      "tree": 0.55,
-     "light": 1.0,
+     "light": 1,
      "num": {
       "to": 30,
       "label": "THINGS FINISHED"
@@ -240,7 +240,7 @@
    "*THE REST CAN WAIT.*"
   ]
  },
- "last_feedback": null,
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 30.2,
  "timeline": [
   {
@@ -328,12 +328,32 @@
    "end": 30.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-24-v1.mp4",
- "video_sha": "a8f993fadeaf6a8a483667641bade6861ca71cfb",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-24-v5.mp4",
+ "video_sha": "610bdcc16a51fde5b99f69b82332a92007ebde2b",
  "platform_text": {
   "youtube": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\n#screentime #habits #grandpaknows #whowins #sidehustle",
-  "tiktok": "Same job. 2 free hours a night. Who's ahead in year 5? Which side are you on tonight?\n\n#whowins #sidehustle #screentime #habits",
+  "tiktok": "Same job. 2 free hours a night. Who's ahead in year 5? Which side are you on tonight?\n\n#whowins #sidehustle #screentime #habits #fyp",
   "facebook": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\nWhich side are you on tonight?\n\n#whowins #sidehustle #screentime"
  },
- "updated": "2026-12-03T13:16:04"
+ "updated": "2026-12-10T11:50:22",
+ "zone_hits": [],
+ "look": {
+  "sky": "dawn",
+  "grandpa": "garden",
+  "house": "cabin",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "blinds",
+   "flash",
+   "ink"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-10T19:30:00"
 }

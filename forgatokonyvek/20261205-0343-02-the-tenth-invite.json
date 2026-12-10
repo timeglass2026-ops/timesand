@@ -1,0 +1,429 @@
+{
+ "title": "The 10th invite from his best friend",
+ "caption": "Grandpa said 'next time' to his best friend 9 times. Wait for invite number 10.",
+ "hashtags": [
+  "bestfriend",
+  "friendship",
+  "sayyes",
+  "nextime",
+  "grandpaknows"
+ ],
+ "topic": "friends",
+ "format": "drama",
+ "famous": "the friend you keep postponing until it is almost too late (Grandpa's own memory)",
+ "script": {
+  "title": "The 10th invite from his best friend",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "NEXT TIME ISN'T PROMISED.",
+   "*SAY YES TODAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "living",
+    "title": [
+     "He said no 9 times.",
+     "*Invite number 10...*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330,
+      "label": "GRANDPA"
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "label": "KAI, 13"
+     }
+    ],
+    "tally": {
+     "text": "“NEXT TIME”",
+     "n": 9,
+     "from": 0,
+     "at": 0.0,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Max wants to skate. Nah, next time.",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.8,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "I had a Max once. His name was Walt.",
+      "at": 0.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "office",
+    "time": {
+     "small": "MAY 1979",
+     "big": "SATURDAY"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 450,
+      "act": "work",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "act": "wave",
+      "tag": "WALT, 30",
+      "from": 1000,
+      "to": 830,
+      "move_at": 0,
+      "move_dur": 0.8
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 600
+     }
+    ],
+    "tally": {
+     "text": "“NEXT TIME”",
+     "n": 1,
+     "from": 0,
+     "at": 1.8,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Fishing at the lake? 6 AM!",
+      "at": 0.2,
+      "out": 1.6
+     },
+     {
+      "by": 0,
+      "text": "Overtime. Next time.",
+      "at": 1.7
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.9,
+    "place": "street",
+    "time": {
+     "small": "1979 - 1981",
+     "big": "8 MORE"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 450,
+      "act": "walk",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "act": "talk",
+      "tag": "WALT, 30"
+     }
+    ],
+    "tally": {
+     "text": "“NEXT TIME”",
+     "n": 9,
+     "from": 1,
+     "at": 0.4,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Bowling? Ballgame? Barbecue?",
+      "at": 0.2,
+      "out": 1.7
+     },
+     {
+      "by": 0,
+      "text": "Busy week. Next time!",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.4,
+    "place": "living",
+    "time": {
+     "small": "JUNE 1981",
+     "big": "9:40 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 450,
+      "act": "idle",
+      "tag": "GRANDPA, 30"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "act": "slump",
+      "tag": "WALT, 30",
+      "from": 1000,
+      "to": 830,
+      "move_at": 0,
+      "move_dur": 0.9
+     }
+    ],
+    "things": [
+     {
+      "prop": "doorway",
+      "x": 960
+     },
+     {
+      "prop": "bag",
+      "x": 720
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "We're moving to Oregon. Friday.",
+      "at": 0.3,
+      "out": 1.8
+     },
+     {
+      "by": 1,
+      "text": "One last fishing trip? Thursday?",
+      "at": 1.9,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.8,
+    "place": "living",
+    "dark": true,
+    "title": [
+     "Invite number 10.",
+     "*But this time...*"
+    ],
+    "title_y": 420,
+    "title_size": 76,
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "idle",
+      "tag": "GRANDPA, 30"
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "bedroom",
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "jump",
+      "tag": "GRANDPA, 30"
+     }
+    ],
+    "things": [
+     {
+      "prop": "bed",
+      "x": 800
+     }
+    ],
+    "time": {
+     "small": "THURSDAY",
+     "big": "5:00 AM"
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Rods are in the car. I'm in!",
+      "at": 0.6,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.6,
+    "place": "beach",
+    "warm": true,
+    "warm_x": 640,
+    "figures": [
+     {
+      "who": "young",
+      "x": 500,
+      "act": "run",
+      "tag": "GRANDPA, 30",
+      "from": 260,
+      "to": 500,
+      "move_at": 0,
+      "move_dur": 1.1
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "dance",
+      "tag": "WALT, 30"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 660,
+      "y": 1100,
+      "at": 1.4,
+      "n": 3
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "You actually came!",
+      "at": 1.1,
+      "out": 2.2
+     },
+     {
+      "by": 0,
+      "text": "Should've said yes all nine.",
+      "at": 2.3,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.7,
+    "place": "living",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Max is asking again...",
+      "at": 0.2,
+      "out": 1.5
+     },
+     {
+      "by": 0,
+      "text": "Then text him yes. Go!",
+      "at": 1.6,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "calc": {
+     "parts": [
+      "9 “NEXT TIMES”",
+      "+ 1 YES",
+      "=",
+      "*THE DAY HE REMEMBERS*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.45
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 4.8,
+    "place": "living",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "run",
+      "from": 790,
+      "to": 1000,
+      "move_at": 0.4,
+      "move_dur": 1.2
+     }
+    ],
+    "title": [
+     "Friends ask for a while.",
+     "*Then they stop asking.*"
+    ],
+    "title_y": 420,
+    "title_size": 80,
+    "slogan": [
+     "NEXT TIME ISN'T PROMISED.",
+     "*SAY YES TODAY.*"
+    ],
+    "slogan_at": 2.4
+   }
+  ]
+ }
+}

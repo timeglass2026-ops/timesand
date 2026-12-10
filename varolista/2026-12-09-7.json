@@ -1,0 +1,340 @@
+{
+ "title": "You have about 4,000 weeks. Watch where they go.",
+ "caption": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?",
+ "hashtags": [
+  "grandpaknows",
+  "motivation",
+  "discipline",
+  "time",
+  "fyp"
+ ],
+ "topic": "work_life",
+ "format": "escape",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "script": {
+  "title": "You have about 4,000 weeks. Watch where they go.",
+  "format": "escape",
+  "music": "epic",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "YOU GET ~4,000 WEEKS.",
+     "*WATCH WHERE THEY GO.*"
+    ],
+    "wheels": [
+     "$3,195",
+     "$3,195",
+     "$3,195"
+    ],
+    "week": [
+     1,
+     2080
+    ],
+    "child": "phone",
+    "say": "I ran in that wheel for 40 years.",
+    "say_at": 0.8
+   },
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "pill": "SAME LIFE. ON REPEAT.",
+    "line": "Same desk. Same wheel. *Forty* years.",
+    "narration": "Same desk. Same wheel. Forty years.",
+    "wheels": [
+     "$3,648",
+     "$3,195",
+     "$2,230"
+    ],
+    "week": [
+     2080,
+     2080
+    ],
+    "out": 1.6,
+    "child": "phone",
+    "say": "Then one Monday, I stepped out.",
+    "say_at": 1.4
+   },
+   {
+    "type": "escape",
+    "shot": "crowd",
+    "duration": 3.4,
+    "line": "Everyone told me to *stay.*",
+    "narration": "Everyone told me to stay.",
+    "voices": [
+     "STAY",
+     "TOO RISKY",
+     "BE REALISTIC",
+     "WHO ARE YOU?"
+    ],
+    "mute": 2.2,
+    "child": "sit",
+    "say": "They didn't give a d*mn about my life.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.4,
+    "line": "I kept saying: *later.*",
+    "narration": "I kept saying: later.",
+    "cards": [
+     "TOMORROW",
+     "NEXT WEEK",
+     "NEXT YEAR"
+    ],
+    "child": "sit",
+    "say": "Later is a liar, kiddo.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.2,
+    "line": "So flip it. *Now.*",
+    "narration": "So flip it. Now.",
+    "toggle": 1,
+    "child": "sit",
+    "say": "Nobody cares about your sh*tty excuses.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "climb",
+    "duration": 3.8,
+    "line": "You will *fail.* A lot.",
+    "narration": "You will fail. A lot.",
+    "progress": [
+     0.1,
+     0.55
+    ],
+    "fails": [
+     1,
+     6
+    ],
+    "boulder": "EXCUSES",
+    "boulder_at": 1.2,
+    "rain": true,
+    "child": "sit",
+    "say": "Fall down. Get the h*ll back up.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "calendar",
+    "duration": 3.4,
+    "line": "One hour. *Every* day.",
+    "narration": "One hour. Every day.",
+    "days": [
+     1,
+     365
+    ],
+    "cal_label": "DAY",
+    "bars": 12,
+    "bars_label": "12 MONTHS",
+    "child": "sit",
+    "say": "One hour a day is 15 days a year.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "chart",
+    "duration": 3.8,
+    "line": "$300 a month. Start at *20*... or at 40?",
+    "narration": "Three hundred a month. Start at twenty, or at forty?",
+    "chart": {
+     "from": 0,
+     "to": 1582362,
+     "prefix": "$",
+     "label": "$300 A MONTH UNTIL 65",
+     "other": 285308,
+     "gap": "$1.3M GAP"
+    },
+    "child": "sit",
+    "say": "Twenty years late costs a fortune.",
+    "say_at": 0.4,
+    "note": "EXAMPLE: 8% A YEAR. NOT PROMISED. NOT ADVICE."
+   },
+   {
+    "type": "escape",
+    "shot": "top",
+    "duration": 4.6,
+    "big": "",
+    "child": "down",
+    "dim_at": 2.6,
+    "punch": [
+     "THE WHEEL PAYS THE BILLS.",
+     "*THE STAIRS PAY FOR YOUR LIFE.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Get off the wheel, kiddo.",
+    "say_at": 1.2,
+    "slogan_at": 2.8,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ],
+  "host_line": [
+   "TIME DOES THE HEAVY",
+   "*LIFTING, KIDDO.*"
+  ]
+ },
+ "key": "2026-12-09-7",
+ "version": 4,
+ "status": "approved",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-10T12:06:30",
+ "source": "20261209-2200-03-escape-the-wheel",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "duration": 33.2,
+ "zone_hits": [
+  "GRANDPA"
+ ],
+ "timeline": [
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.71,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.2,
+   "end": 6.91
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.4,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.91,
+   "end": 10.31
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.4,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.31,
+   "end": 13.71
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.2,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.71,
+   "end": 16.91
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.8,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.91,
+   "end": 20.71
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 3.4,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.71,
+   "end": 24.11
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 4.49,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 24.11,
+   "end": 28.6
+  },
+  {
+   "type": "escape",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.6,
+   "end": 33.2
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v4.mp4",
+ "video_sha": "1c873c679c89679edc770303ff81e92e56aaf1e8",
+ "platform_text": {
+  "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
+  "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time #fyp",
+  "facebook": "You have about 4,000 weeks. Watch where they go.\n\nGrandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat would you do with that hour?\n\n#grandpaknows #motivation #discipline"
+ },
+ "look": {
+  "sky": "sunset",
+  "grandpa": "balcony",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-11T19:30:00"
+}

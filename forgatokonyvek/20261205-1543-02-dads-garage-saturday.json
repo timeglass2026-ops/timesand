@@ -1,0 +1,471 @@
+{
+ "title": "Dad's garage, Saturday 8 AM",
+ "caption": "Every week his father asked for help with the old truck, and every week he said 'after the game'. Wait for the Saturday he finally knocked.",
+ "hashtags": [
+  "fatherandson",
+  "dadlife",
+  "oldtruck",
+  "saturdaymorning",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "drama",
+ "famous": "Grandpa's own memory: the Saturdays in his father's garage he almost missed",
+ "note": "1 szombat/hét x 3 óra x 52 hét = 156 óra egy év alatt az apjával.",
+ "script": {
+  "title": "Dad's garage, Saturday 8 AM",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "DAD WON'T ALWAYS ASK.",
+   "*GO WHILE HE DOES.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "living",
+    "title": [
+     "156 hours with Dad.",
+     "*I almost said no.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330,
+      "label": "GRANDPA"
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "label": "LUCAS, 14"
+     }
+    ],
+    "things": [
+     {
+      "prop": "bike",
+      "x": 960
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Help me fix your bike?",
+      "at": 0.2,
+      "out": 1.2
+     },
+     {
+      "by": 1,
+      "text": "After this match.",
+      "at": 1.3
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.8,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.3
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Funny. I told my father the same.",
+      "at": 0.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.0,
+    "place": "street",
+    "time": {
+     "small": "SATURDAY · 1967",
+     "big": "8:00 AM"
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 820,
+      "act": "work",
+      "tag": "DAD, 44"
+     },
+     {
+      "who": "young",
+      "x": 450,
+      "act": "walk",
+      "tag": "GRANDPA, 15",
+      "from": 260,
+      "to": 450,
+      "move_at": 0,
+      "move_dur": 1.0
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 900
+     },
+     {
+      "prop": "car",
+      "x": 700
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Truck won't start. Help me?",
+      "at": 0.2,
+      "out": 1.6
+     },
+     {
+      "by": 1,
+      "text": "After the ballgame, Dad!",
+      "at": 1.7
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "park",
+    "time": {
+     "small": "EVERY SATURDAY",
+     "big": "ALL SPRING"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 520,
+      "act": "run",
+      "tag": "GRANDPA, 15",
+      "from": 380,
+      "to": 700,
+      "move_at": 0,
+      "move_dur": 1.4
+     }
+    ],
+    "things": [
+     {
+      "prop": "ball",
+      "x": 820
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Next Saturday. Promise.",
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "street",
+    "time": {
+     "small": "JUNE 1967",
+     "big": "7:40 PM"
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 820,
+      "act": "slump",
+      "tag": "DAD, 44",
+      "dim": true
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 900
+     },
+     {
+      "prop": "car",
+      "x": 700
+     },
+     {
+      "prop": "lamp",
+      "x": 560
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Guess I'll fix it alone again.",
+      "at": 0.5,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.6,
+    "place": "bedroom",
+    "dark": true,
+    "title": [
+     "He stopped asking.",
+     "*Then I got scared.*"
+    ],
+    "title_y": 420,
+    "title_size": 76,
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "sit",
+      "tag": "GRANDPA, 15"
+     }
+    ],
+    "things": [
+     {
+      "prop": "window",
+      "x": 820
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "bedroom",
+    "time": {
+     "small": "SATURDAY",
+     "big": "7:55 AM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "jump",
+      "tag": "GRANDPA, 15"
+     }
+    ],
+    "things": [
+     {
+      "prop": "clock",
+      "x": 820
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Alarm set. I'm going down first.",
+      "at": 0.5,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.4,
+    "place": "street",
+    "warm": true,
+    "warm_x": 640,
+    "figures": [
+     {
+      "who": "young",
+      "x": 480,
+      "act": "work",
+      "tag": "GRANDPA, 15",
+      "from": 260,
+      "to": 480,
+      "move_at": 0,
+      "move_dur": 0.9
+     },
+     {
+      "who": "pawn",
+      "x": 820,
+      "act": "cheer",
+      "tag": "DAD, 44"
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 900
+     },
+     {
+      "prop": "car",
+      "x": 680
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 680,
+      "y": 1100,
+      "at": 2.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "You're up before me?!",
+      "at": 0.9,
+      "out": 2.0
+     },
+     {
+      "by": 0,
+      "text": "It started! Lake, Dad?",
+      "at": 2.1,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "beach",
+    "warm": true,
+    "warm_x": 540,
+    "time": {
+     "small": "THAT SUMMER",
+     "big": "EVERY SATURDAY"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 480,
+      "act": "cheer",
+      "tag": "GRANDPA, 15"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "wave",
+      "tag": "DAD, 44"
+     }
+    ],
+    "things": [
+     {
+      "prop": "car",
+      "x": 640
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 640,
+      "y": 1100,
+      "at": 1.0,
+      "n": 3
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Same time next week, kid?",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "place": "living",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "kneel"
+     }
+    ],
+    "things": [
+     {
+      "prop": "bike",
+      "x": 960
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Okay. Show me the bike. Now.",
+      "at": 0.3,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "living",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "work"
+     }
+    ],
+    "calc": {
+     "parts": [
+      "3 HOURS",
+      "x 52 SATURDAYS",
+      "=",
+      "*156 HOURS WITH DAD*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.45
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 4.6,
+    "place": "living",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "cheer"
+     }
+    ],
+    "title": [
+     "156 hours with Dad.",
+     "*Best year of my life.*"
+    ],
+    "title_y": 420,
+    "title_size": 76,
+    "slogan": [
+     "DAD WON'T ALWAYS ASK.",
+     "*GO WHILE HE DOES.*"
+    ],
+    "slogan_at": 2.4
+   }
+  ]
+ }
+}

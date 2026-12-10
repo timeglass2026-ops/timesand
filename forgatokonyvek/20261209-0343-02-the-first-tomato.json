@@ -1,0 +1,447 @@
+{
+ "title": "She saved him the first tomato. Every summer.",
+ "caption": "Grandpa's mother saved him the first tomato of her garden, summer after summer. Wait for what Grandpa keeps on his windowsill.",
+ "hashtags": [
+  "mom",
+  "gardenlove",
+  "visityourparents",
+  "summermemories",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "drama",
+ "famous": "the small thing a parent keeps saving for you (Grandpa's own memory)",
+ "note": "3 kihagyott nyár (1974-1976) + 1977 vasárnap. Nincs paradicsom kellék: 'plant' ikon + ablak.",
+ "script": {
+  "title": "She saved him the first tomato. Every summer.",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "SHE'S SAVING SOMETHING FOR YOU.",
+   "*GO GET IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "kitchen",
+    "title": [
+     "3 summers, she saved it.",
+     "*He never came.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330,
+      "label": "GRANDPA"
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "label": "ELLIOT, 12"
+     }
+    ],
+    "tally": {
+     "text": "FIRST TOMATO",
+     "n": 3,
+     "from": 0,
+     "at": 0.0,
+     "y": 600
+    },
+    "things": [
+     {
+      "prop": "window",
+      "x": 560,
+      "at": 0.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Elliot. I saved you the first tomato.",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.0
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "A tomato? Grandpa, really?",
+      "at": 0.2,
+      "out": 1.0
+     },
+     {
+      "by": 0,
+      "text": "My mother did the same for me.",
+      "at": 1.0,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "park",
+    "time": {
+     "small": "JULY 1974",
+     "big": "SUNDAY"
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "act": "kneel",
+      "tag": "MOM, 61"
+     },
+     {
+      "who": "young",
+      "x": 800,
+      "act": "phone",
+      "call": true,
+      "tag": "GRANDPA, 35"
+     }
+    ],
+    "call_line": [
+     0,
+     1
+    ],
+    "cards": [
+     {
+      "icon": "plant",
+      "x": 560,
+      "y": 1180,
+      "at": 0.4
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "First tomato is ripe! Come Sunday?",
+      "at": 0.2,
+      "out": 1.3
+     },
+     {
+      "by": 1,
+      "text": "Busy month, Mom. Next summer.",
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "kitchen",
+    "time": {
+     "small": "1975 - 1976",
+     "big": "2 MORE"
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 540,
+      "act": "sit",
+      "tag": "MOM, 63"
+     }
+    ],
+    "things": [
+     {
+      "prop": "window",
+      "x": 820
+     },
+     {
+      "prop": "table",
+      "x": 540
+     }
+    ],
+    "tally": {
+     "text": "FIRST TOMATO",
+     "n": 3,
+     "from": 1,
+     "at": 0.3,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "He'll come next year.",
+      "at": 1.4,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "office",
+    "time": {
+     "small": "JULY 1977",
+     "big": "FRIDAY"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 460,
+      "act": "work",
+      "tag": "GRANDPA, 38"
+     }
+    ],
+    "things": [
+     {
+      "prop": "laptop",
+      "x": 720
+     },
+     {
+      "prop": "phone",
+      "x": 860,
+      "accent": true,
+      "at": 0.6
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "A letter? \"I'm saving one for you.\"",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 2.6,
+    "place": "office",
+    "dark": true,
+    "title": [
+     "Four summers.",
+     "*Then he opened the calendar.*"
+    ],
+    "title_y": 420,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "idle",
+      "tag": "GRANDPA, 38"
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "office",
+    "time": {
+     "small": "JULY 1977",
+     "big": "SUNDAY: MOM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 480,
+      "act": "point",
+      "tag": "GRANDPA, 38"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "calendar",
+      "x": 800,
+      "y": 820,
+      "at": 0.3,
+      "badge": "check"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Sunday. Mom. Nothing else.",
+      "at": 0.6,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.4,
+    "place": "park",
+    "warm": true,
+    "warm_x": 600,
+    "figures": [
+     {
+      "who": "young",
+      "x": 480,
+      "act": "run",
+      "from": 200,
+      "to": 480,
+      "move_at": 0,
+      "move_dur": 1.0,
+      "tag": "GRANDPA, 38"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "cheer",
+      "tag": "MOM, 64"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plant",
+      "x": 640,
+      "y": 1150,
+      "at": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 640,
+      "y": 1100,
+      "at": 1.3,
+      "n": 3
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "You came! Still warm from the sun.",
+      "at": 1.0,
+      "out": 2.1
+     },
+     {
+      "by": 0,
+      "text": "Best thing I ate all year.",
+      "at": 2.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.0,
+    "place": "kitchen",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 0.6
+     }
+    ],
+    "things": [
+     {
+      "prop": "window",
+      "x": 560
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "So... where's mine?",
+      "at": 0.3,
+      "out": 1.3
+     },
+     {
+      "by": 0,
+      "text": "On the windowsill. Waiting.",
+      "at": 1.4,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790
+     }
+    ],
+    "calc": {
+     "parts": [
+      "3 SUMMERS MISSED",
+      "+ 1 SUNDAY",
+      "=",
+      "*HER BEST DAY*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.45
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 4.6,
+    "place": "kitchen",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "run",
+      "from": 790,
+      "to": 620,
+      "move_at": 0.3,
+      "move_dur": 1.0
+     }
+    ],
+    "things": [
+     {
+      "prop": "window",
+      "x": 560
+     }
+    ],
+    "title": [
+     "Someone is saving you",
+     "*the first one.*"
+    ],
+    "title_y": 420,
+    "title_size": 80,
+    "slogan": [
+     "SHE'S SAVING SOMETHING FOR YOU.",
+     "*GO GET IT.*"
+    ],
+    "slogan_at": 2.4
+   }
+  ]
+ }
+}

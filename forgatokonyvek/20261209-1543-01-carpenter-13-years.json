@@ -1,0 +1,502 @@
+{
+ "title": "13 years of small roles. Watch what the carpenter did.",
+ "caption": "True story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.",
+ "hashtags": [
+  "truestory",
+  "harrisonford",
+  "keepgoing",
+  "patience",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Harrison Ford (born 1942)",
+ "sources": [
+  "https://www.wikiwand.com/en/articles/Harrison_Ford",
+  "https://cinemablend.com/star-wars/story-behind-harrison-ford-being-cast-star-wars-han-solo-how-carpenter-gig-involved",
+  "https://faroutmagazine.co.uk/how-harrison-ford-landed-his-role-in-star-wars/"
+ ],
+ "facts": [
+  "1964: signed with Columbia Pictures' new talent program",
+  "unhappy with small roles, he taught himself carpentry to support his wife and two young sons",
+  "1973: American Graffiti (Bob Falfa); it did not change his career",
+  "Coppola hired him to work on his offices; Ford says he was building a portico entrance when Lucas came in for Star Wars interviews",
+  "Lucas had him read lines with auditioning actors; then he was cast as Han Solo",
+  "Star Wars released 1977"
+ ],
+ "note": "1964 -> 1977 = 13 év. Nem 'ajtót javított', hanem bejáratot épített Coppola irodájánál (Ford saját szavai). Nincs fizetés-szám (forrás nem egyezik). Élő személy: csak a listán lévő, általa is elmondott tények.",
+ "script": {
+  "title": "13 years of small roles. Watch what the carpenter did.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE WAITING YEARS COUNT.",
+   "*USE THEM.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "hook": true,
+    "shake": true,
+    "place": "street",
+    "narration": "Thirteen years in Hollywood. Still a carpenter.",
+    "hl": [
+     "thirteen",
+     "carpenter"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 440,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 810,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 13,
+      "from": 0,
+      "suffix": " YEARS",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.2,
+      "size": 120,
+      "accent": true,
+      "roll": true,
+      "label": "IN HOLLYWOOD"
+     }
+    ],
+    "stamp": {
+     "text": "NO BIG ROLE",
+     "x": 600,
+     "y": 900,
+     "at": 0.6,
+     "rot": -8,
+     "size": 72
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Jonah quit the game at level one.",
+    "hl": [
+     "quit"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Harrison Ford.",
+    "hl": [
+     "ford"
+    ],
+    "name": {
+     "text": "HARRISON FORD",
+     "sub": "CHICAGO, 1942",
+     "y": 860,
+     "at": 0.15
+    },
+    "things": [
+     {
+      "prop": "newspaper",
+      "x": 540,
+      "y": 1300,
+      "s": 0.7,
+      "at": 0.5,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "In 1964, a studio signed him.",
+    "hl": [
+     "signed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "act": "walk",
+      "from": 300,
+      "to": 520,
+      "move_at": 0.1,
+      "move_dur": 1.1
+     }
+    ],
+    "year": {
+     "to": 1964,
+     "from": 1960,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.9,
+     "label": "NEW TALENT"
+    },
+    "things": [
+     {
+      "prop": "pen",
+      "x": 820,
+      "y": 1300,
+      "s": 0.7,
+      "at": 0.6,
+      "anim": "draw"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "But the parts stayed tiny.",
+    "hl": [
+     "tiny"
+    ],
+    "punch": [
+     "tiny"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "slump",
+      "scale": 0.8
+     }
+    ],
+    "cards": [
+     {
+      "icon": "tv",
+      "x": 800,
+      "y": 820,
+      "at": 0.4,
+      "badge": "x"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "living",
+    "narration": "So he taught himself carpentry.",
+    "hl": [
+     "carpentry"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 470,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "axe",
+      "x": 300,
+      "y": 1380,
+      "s": 0.7,
+      "at": 0.2,
+      "anim": "draw"
+     },
+     {
+      "prop": "door",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.5,
+      "anim": "rise"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 820,
+      "y": 1000,
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "kitchen",
+    "narration": "It fed his wife and two sons.",
+    "hl": [
+     "two sons"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "cheer"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "house",
+      "x": 800,
+      "y": 820,
+      "at": 0.3,
+      "badge": "check"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 780,
+      "y": 1100,
+      "at": 0.8,
+      "n": 3
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "street",
+    "narration": "1973: a hit film. Phone stayed quiet.",
+    "hl": [
+     "hit",
+     "quiet"
+    ],
+    "punch": [
+     "quiet"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "phone"
+     }
+    ],
+    "year": {
+     "to": 1973,
+     "from": 1970,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.8,
+     "label": "AMERICAN GRAFFITI"
+    },
+    "cards": [
+     {
+      "icon": "phone",
+      "x": 800,
+      "y": 840,
+      "at": 0.9,
+      "badge": "x"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "office",
+    "narration": "He built an entrance at Coppola's office.",
+    "hl": [
+     "coppola"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 820,
+      "y": 1380,
+      "s": 1.0,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1976,
+     "from": 1974,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.8,
+     "label": "CARPENTER"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "Lucas hired him to read lines.",
+    "hl": [
+     "read lines"
+    ],
+    "punch": [
+     "lines"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 820,
+      "act": "idle",
+      "label": "LUCAS"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 640,
+      "y": 1300,
+      "s": 0.6,
+      "at": 0.5,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "street",
+    "narration": "Those reads won him Han Solo.",
+    "hl": [
+     "han solo"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "cheer",
+      "scale": 1.2
+     }
+    ],
+    "things": [
+     {
+      "prop": "rocket",
+      "x": 820,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.3,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1977,
+     "from": 1976,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.7,
+     "label": "STAR WARS"
+    },
+    "stamp": {
+     "text": "CAST",
+     "x": 640,
+     "y": 900,
+     "at": 1.2,
+     "rot": 6,
+     "size": 96
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Jonah tapped level one again.",
+    "hl": [
+     "again"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "place": "living",
+    "narration": "Thirteen years of waiting. Hands never idle.",
+    "hl": [
+     "thirteen",
+     "never idle"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 13,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 150,
+      "accent": true,
+      "suffix": " YEARS",
+      "label": "FROM FIRST CONTRACT TO STAR"
+     }
+    ],
+    "slogan": [
+     "THE WAITING YEARS COUNT.",
+     "*USE THEM.*"
+    ],
+    "slogan_at": 2.8,
+    "follow": true
+   }
+  ]
+ }
+}

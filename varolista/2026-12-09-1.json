@@ -126,7 +126,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "figures": [
      {
       "who": "hero",
@@ -158,7 +158,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "figures": [
      {
       "who": "hero",
@@ -280,7 +280,7 @@
       "x": 560,
       "from": 300,
       "to": 560,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.2,
       "act": "run",
       "tag": "GRANDPA, 52"
@@ -296,7 +296,7 @@
      {
       "prop": "ball",
       "x": 700,
-      "bounce": 2.0
+      "bounce": 2
      }
     ],
     "fx": [
@@ -391,7 +391,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "figures": [
      {
@@ -416,7 +416,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 5,
     "place": "living",
     "warm": true,
     "warm_x": 540,
@@ -596,15 +596,37 @@
   }
  ],
  "key": "2026-12-09-1",
- "version": 1,
- "status": "pending",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-09T00:28:25",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v1.mp4",
- "video_sha": "20784e56a116185e5440d99cb89f165d8de918bc",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v5.mp4",
+ "video_sha": "15b462a4ea2737c4b4bf7af63e03e9419f6ae989",
  "platform_text": {
   "youtube": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat's one hour you'd take back?\n\n#lastlecture #randypausch #timewithkids #grandpaknows #truestory",
-  "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids",
+  "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids #fyp",
   "facebook": "He had months to live. He gave a lecture.\n\nTrue story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat would you do with that hour?\n\n#truestory #lastlecture #randypausch"
  },
- "updated": "2026-12-09T00:28:36"
+ "updated": "2026-12-10T12:01:18",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "zone_hits": [],
+ "look": {
+  "sky": "stars",
+  "grandpa": "attic",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-15T19:30:00"
 }

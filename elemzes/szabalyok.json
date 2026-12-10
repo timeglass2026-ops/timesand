@@ -1,33 +1,37 @@
 {
- "updated": "2026-12-09 13:53 UTC",
- "based_on": 3,
+ "updated": "2026-12-10 16:45 UTC",
+ "based_on": 13,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.12,
-  "short": 0.12,
-  "compare": 0.11,
+  "long": 0.07,
+  "short": 0.119,
+  "compare": 0.302,
   "ages": 0.05,
   "legend": 0.35,
-  "drama": 0.25
+  "drama": 0.108
  },
  "max_seconds": {
-  "long": 34,
-  "compare": 21
+  "long": 47,
+  "short": 14,
+  "compare": 24,
+  "drama": 30
  },
  "cut_scene_types": [],
- "hook_rule": "Sokan lapoznak el az első 2 másodpercben: erősebb nyitókép kell (szám, ellentét, kérdés az első képkockán, mozgás).",
+ "hook_rule": "",
  "favour_topics": [
-  "kids",
-  "phone"
+  "phone",
+  "parents_grandparents"
  ],
- "avoid_topics": [],
+ "avoid_topics": [
+  "kids"
+ ],
  "notes": [],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 4,
-   "views": 2335,
+   "videos": 20,
+   "views": 15482,
    "times_et": [
     "12:30",
     "19:30"
@@ -35,15 +39,15 @@
    "length": {
     "long": [
      30,
-     34
+     47
     ],
     "short": [
-     10,
-     16
+     9,
+     14
     ],
     "compare": [
      15,
-     21
+     24
     ],
     "ages": [
      35,
@@ -54,8 +58,8 @@
      55
     ],
     "drama": [
-     35,
-     55
+     30,
+     30
     ]
    },
    "hook_s": 1.0,
@@ -74,11 +78,15 @@
    "notes": [
     {
      "kind": "adat",
-     "text": "Legtöbb megtekintés: 'She shouted: did you see?' (long, 48 mp), 1055."
+     "text": "Legtöbb megtekintés: 'Same pay. One new phone every year.' (compare, 41 mp), 2112."
     },
     {
      "kind": "adat",
-     "text": "'She shouted: did you see?': átlag 32% végignézve, vagyis kb. 15 mp után mennek el."
+     "text": "'Four people, four screens': átlag 37% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'She shouted: did you see?': átlag 46% végignézve, vagyis kb. 22 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -86,7 +94,19 @@
     },
     {
      "kind": "adat",
-     "text": "'Same raise. Two futures.': átlag 24% végignézve, vagyis kb. 6 mp után mennek el."
+     "text": "'He said next weekend. Every weekend.': átlag 49% végignézve, vagyis kb. 18 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'10 minutes at bedtime. Who wins?': átlag 54% végignézve, vagyis kb. 13 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'One hour of overtime. Every day.': átlag 56% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Same raise. Two futures.': átlag 52% végignézve, vagyis kb. 13 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -94,7 +114,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Same 2 hours. Two lives.': átlag 27% végignézve, vagyis kb. 7 mp után mennek el."
+     "text": "'Same 2 hours. Two lives.': átlag 52% végignézve, vagyis kb. 13 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -102,11 +122,47 @@
     },
     {
      "kind": "adat",
-     "text": "long: aki elkezdte, átlag 27 mp-ig nézte, ezért max. 34 mp."
+     "text": "'What if your kid says \"later\" back?': átlag 58% végignézve, vagyis kb. 25 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "compare: aki elkezdte, átlag 17 mp-ig nézte, ezért max. 21 mp."
+     "text": "'Same pay. One new phone every year.': átlag 57% végignézve, vagyis kb. 24 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Same evenings. 3 hours. Two different dads.': átlag 46% végignézve, vagyis kb. 19 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Your phone will take 8 years': átlag 65% végignézve, vagyis kb. 13 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'40 visits left. Count again.': átlag 66% végignézve, vagyis kb. 12 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'A CEO quit his job. Because of a list.': átlag 42% végignézve, vagyis kb. 18 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'2,920 bedtime stories. Then never again.': átlag 51% végignézve, vagyis kb. 9 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "long: aki elkezdte, átlag 37 mp-ig nézte, ezért max. 47 mp."
+    },
+    {
+     "kind": "adat",
+     "text": "short: aki elkezdte, átlag 11 mp-ig nézte, ezért max. 14 mp."
+    },
+    {
+     "kind": "adat",
+     "text": "compare: aki elkezdte, átlag 19 mp-ig nézte, ezért max. 24 mp."
+    },
+    {
+     "kind": "adat",
+     "text": "drama: aki elkezdte, átlag 21 mp-ig nézte, ezért max. 30 mp."
     },
     {
      "kind": "adat",
@@ -195,7 +251,7 @@
    "rules": [
     "Text on screen at frame 0 AND motion inside the first 0.7 s (TikTok viewers decide faster than YouTube's).",
     "Only our own soundtrack (original sound); never a foreign or copyrighted sound.",
-    "Caption: one short line + a question; 3-5 specific hashtags; never #fyp #foryou #viral #ai.",
+    "Caption: one short line + a question; 3-5 specific hashtags + always #fyp (owner 2026-12-03); never #foryou #viral #ai.",
     "1 video a day for the first 2 weeks, then 2; never re-upload the same video twice."
    ],
    "notes": [
@@ -305,5 +361,6 @@
     }
    ]
   }
- }
+ },
+ "scene_advice": {}
 }

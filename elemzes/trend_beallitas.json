@@ -1,0 +1,22 @@
+{
+ "_megjegyzes": "Trendfigyelő beállításai (pipeline/trendfigyelo.py, naponta egyszer). queries = a témáink keresőszavai, channels = híres csatornák, akiktől tanulunk (@handle). Bővíthető; a nem létező csatorna csak hibaként jelenik meg a jelentésben.",
+ "days": 7,
+ "queries": [
+  "who wins money comparison",
+  "same salary different life",
+  "time with parents left",
+  "grandpa life advice",
+  "compound interest animation",
+  "stick figure life lesson",
+  "phone addiction animation",
+  "true story famous person failed before success"
+ ],
+ "channels": [
+  "@StickWithDaily",
+  "@inkninterest",
+  "@misterjokess",
+  "@VORALYXO",
+  "@moneyinmono",
+  "@mindmotion02"
+ ]
+}

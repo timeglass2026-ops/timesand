@@ -1,0 +1,459 @@
+{
+ "title": "Why did Grandma pour his tea away every night?",
+ "caption": "Every night at 9 she made two cups of tea, and every night his went cold. Wait for what Grandpa did the night her cup was gone.",
+ "hashtags": [
+  "marriage",
+  "comehomeontime",
+  "worklifebalance",
+  "lovestory",
+  "grandpaknows"
+ ],
+ "topic": "partner",
+ "format": "drama",
+ "famous": "the quiet thing a partner keeps doing while you work late (Grandpa's own memory)",
+ "note": "1980 -> 2024 = 44 év; 44 x 365 = 16 060 csésze (szökőnapok nélkül). Nincs csésze kellék: 'cup' ikon kártyán + asztal.",
+ "fejlesztes": "trend writer_rules: question titles 35% vs ours 20% -> question title that opens a loop (why the tea?), closed at the end; owner 0e time = very sad: the sting (her cup is gone) comes before the turn; 12 scenes, 39 s",
+ "script": {
+  "title": "Why did Grandma pour his tea away every night?",
+  "format": "drama",
+  "slogan_fixed": true,
+  "slogan": [
+   "GO HOME ON TIME.",
+   "*SOMEONE IS WAITING.*"
+  ],
+  "scenes": [
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "hook": true,
+    "place": "kitchen",
+    "title": [
+     "Tea at 9. Every night.",
+     "*He came home at 11.*"
+    ],
+    "title_y": 300,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330,
+      "label": "GRANDPA"
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "label": "RUBY, 11"
+     }
+    ],
+    "tally": {
+     "text": "COLD TEA",
+     "n": 3,
+     "from": 0,
+     "at": 0.0,
+     "y": 600
+    },
+    "things": [
+     {
+      "prop": "table",
+      "x": 560,
+      "at": 0.2
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Grandma poured my tea away.",
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.6,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 1.0,
+      "face": "confused"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Why? That's mean!",
+      "at": 0.2,
+      "out": 1.0
+     },
+     {
+      "by": 0,
+      "text": "It went cold. Waiting for me.",
+      "at": 1.1,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.2,
+    "place": "kitchen",
+    "time": {
+     "small": "TUESDAY - 1979",
+     "big": "9:00 PM"
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "act": "sit",
+      "tag": "GRANDMA, 31",
+      "face": "happy"
+     }
+    ],
+    "things": [
+     {
+      "prop": "table",
+      "x": 560
+     },
+     {
+      "prop": "window",
+      "x": 860
+     }
+    ],
+    "cards": [
+     {
+      "icon": "cup",
+      "x": 600,
+      "y": 1120,
+      "at": 0.3
+     },
+     {
+      "icon": "cup",
+      "x": 720,
+      "y": 1120,
+      "at": 0.5
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Two cups. He'll be home soon.",
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "office",
+    "time": {
+     "small": "TUESDAY - 1979",
+     "big": "9:40 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 460,
+      "act": "work",
+      "tag": "GRANDPA, 33",
+      "face": "tired"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 740
+     },
+     {
+      "prop": "lamp",
+      "x": 880,
+      "at": 0.4
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Ten more minutes. Just this report.",
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.4,
+    "place": "kitchen",
+    "time": {
+     "small": "1979 - 1980",
+     "big": "EVERY NIGHT"
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 540,
+      "act": "sit",
+      "tag": "GRANDMA, 32",
+      "face": "sad"
+     }
+    ],
+    "things": [
+     {
+      "prop": "table",
+      "x": 540
+     },
+     {
+      "prop": "window",
+      "x": 860
+     }
+    ],
+    "tally": {
+     "text": "COLD TEA",
+     "n": 3,
+     "from": 1,
+     "at": 0.3,
+     "y": 600
+    },
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "Cold again.",
+      "at": 1.6,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "kitchen",
+    "dark": true,
+    "title": [
+     "Then one night: no cup.",
+     "*She stopped waiting.*"
+    ],
+    "title_y": 420,
+    "title_size": 72,
+    "figures": [
+     {
+      "who": "young",
+      "x": 540,
+      "act": "slump",
+      "tag": "GRANDPA, 34",
+      "face": "cry"
+     }
+    ],
+    "things": [
+     {
+      "prop": "table",
+      "x": 760
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "office",
+    "time": {
+     "small": "THURSDAY - 1980",
+     "big": "8:55 PM"
+    },
+    "figures": [
+     {
+      "who": "young",
+      "x": 480,
+      "act": "point",
+      "tag": "GRANDPA, 34"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "calendar",
+      "x": 800,
+      "y": 820,
+      "at": 0.3,
+      "badge": "check"
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 0,
+      "text": "9 PM: tea with her. Done.",
+      "at": 0.5,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 4.6,
+    "place": "kitchen",
+    "warm": true,
+    "warm_x": 600,
+    "figures": [
+     {
+      "who": "young",
+      "x": 460,
+      "act": "run",
+      "from": 200,
+      "to": 460,
+      "move_at": 0,
+      "move_dur": 1.0,
+      "tag": "GRANDPA, 34"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "act": "cheer",
+      "tag": "GRANDMA, 32",
+      "face": "happy"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "cup",
+      "x": 640,
+      "y": 1120,
+      "at": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 640,
+      "y": 1100,
+      "at": 1.3,
+      "n": 3
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "You're home! It's still hot.",
+      "at": 1.0,
+      "out": 2.1
+     },
+     {
+      "by": 0,
+      "text": "Every night now. I promise.",
+      "at": 2.2,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.8,
+    "place": "kitchen",
+    "time": {
+     "small": "",
+     "big": "TODAY"
+    },
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "phone",
+      "down_at": 0.6
+     }
+    ],
+    "things": [
+     {
+      "prop": "table",
+      "x": 560
+     }
+    ],
+    "bubbles": [
+     {
+      "by": 1,
+      "text": "Did you keep the promise?",
+      "at": 0.3,
+      "out": 1.3
+     },
+     {
+      "by": 0,
+      "text": "Forty-four years of 9 PM tea.",
+      "at": 1.4,
+      "gold": true
+     }
+    ]
+   },
+   {
+    "type": "drama",
+    "duration": 3.0,
+    "place": "kitchen",
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "face": "shock"
+     }
+    ],
+    "calc": {
+     "parts": [
+      "44 YEARS",
+      "x 365",
+      "=",
+      "*16,060 HOT CUPS*"
+     ],
+     "y": 620,
+     "at": 0.2,
+     "step": 0.45
+    }
+   },
+   {
+    "type": "drama",
+    "duration": 4.6,
+    "place": "kitchen",
+    "warm": true,
+    "warm_x": 540,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 330
+     },
+     {
+      "who": "child",
+      "x": 790,
+      "act": "run",
+      "from": 790,
+      "to": 620,
+      "move_at": 0.3,
+      "move_dur": 1.0
+     }
+    ],
+    "things": [
+     {
+      "prop": "table",
+      "x": 560
+     }
+    ],
+    "title": [
+     "Someone is keeping",
+     "*your cup warm.*"
+    ],
+    "title_y": 420,
+    "title_size": 80,
+    "slogan": [
+     "GO HOME ON TIME.",
+     "*SOMEONE IS WAITING.*"
+    ],
+    "slogan_at": 2.4
+   }
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "title": "Who still has friends in year 10?",
+ "caption": "Two old friends, one game night a month, ten years. Watch who knocks on the door in year 10.",
+ "hashtags": [
+  "friendship",
+  "gamenight",
+  "worklifebalance",
+  "bestfriends",
+  "grandpaknows"
+ ],
+ "topic": "friends",
+ "format": "house",
+ "note": "1 game night a month = 12 a year: year 2 = 24, 3 = 36, 5 = 60, 8 = 96, 10 = 120. Same 12 Saturdays a year worked on the left.",
+ "script": {
+  "title": "Who still has friends in year 10?",
+  "format": "house",
+  "slogan_fixed": true,
+  "slogan": [
+   "FRIENDS ARE BUILT",
+   "*ONE NIGHT AT A TIME.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "year": 1,
+    "hook": true,
+    "left": {
+     "act": "work",
+     "light": 0.6,
+     "num": {
+      "to": 12,
+      "label": "SATURDAYS WORKED"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "light": 0.8,
+     "num": {
+      "to": 12,
+      "label": "GAME NIGHTS"
+     }
+    },
+    "say": "Two old friends. One invite a month.",
+    "say_at": 0.3,
+    "title": [
+     "SAME FRIENDS. ONE INVITE.",
+     "*WHO'S STILL CLOSE IN YEAR 10?*"
+    ],
+    "labels": [
+     "OVERTIME",
+     "FRIENDS"
+    ],
+    "year_label": "YEAR",
+    "child": "phone",
+    "lead": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "year": 1,
+    "left": {
+     "act": "work",
+     "fx": "payday",
+     "fx_at": 0.5
+    },
+    "right": {
+     "act": "dance",
+     "frames": 1
+    },
+    "say": "One works Saturdays. Extra pay... smart, right?",
+    "say_at": 0.3,
+    "child": "phone",
+    "lead": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "year": 2,
+    "left": {
+     "act": "phone",
+     "light": 0.45,
+     "num": {
+      "to": 24,
+      "label": "SATURDAYS WORKED"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "frames": 2,
+     "fx": "hearts",
+     "fx_at": 0.4,
+     "num": {
+      "to": 24,
+      "label": "GAME NIGHTS"
+     }
+    },
+    "say": "He texts 'next time'. They deal the cards.",
+    "say_at": 0.3,
+    "child": "phone"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 3,
+    "left": {
+     "act": "slump",
+     "fx": "storm",
+     "fx_at": 0.4,
+     "num": {
+      "to": 36,
+      "label": "SATURDAYS WORKED"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "frames": 3,
+     "fx": "hearts",
+     "fx_at": 0.5,
+     "num": {
+      "to": 36,
+      "label": "GAME NIGHTS"
+     }
+    },
+    "say": "He lost his job. Guess who showed up?",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 5,
+    "left": {
+     "act": "idle",
+     "light": 0.3,
+     "num": {
+      "to": 60,
+      "label": "SATURDAYS WORKED"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "frames": 4,
+     "tree": 0.4,
+     "num": {
+      "to": 60,
+      "label": "GAME NIGHTS"
+     }
+    },
+    "say": "Sixty nights. Weddings, babies, bad jokes.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 8,
+    "left": {
+     "act": "phone",
+     "light": 0.2,
+     "num": {
+      "to": 96,
+      "label": "SATURDAYS WORKED"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "frames": 5,
+     "tree": 0.7,
+     "light": 1.0,
+     "num": {
+      "to": 96,
+      "label": "GAME NIGHTS"
+     }
+    },
+    "say": "His phone stays quiet on his birthday.",
+    "say_at": 0.3,
+    "child": "sit",
+    "lead": "right",
+    "focus": "left"
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "year": 10,
+    "left": {
+     "act": "walk",
+     "x": 0.5,
+     "walk_to": 0.78,
+     "light": 0.6,
+     "num": {
+      "to": 120,
+      "label": "SATURDAYS WORKED"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "frames": 6,
+     "num": {
+      "to": 120,
+      "label": "GAME NIGHTS"
+     }
+    },
+    "say": "Then... he knocked. With snacks.",
+    "say_at": 0.3,
+    "child": "down",
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 5.6,
+    "year": 10,
+    "left": {
+     "act": "dance",
+     "x": 0.78,
+     "light": 0.9,
+     "fx": "hearts",
+     "fx_at": 0.4
+    },
+    "right": {
+     "act": "cheer"
+    },
+    "say": "Your friends wait. But not forever, Ivy.",
+    "say_at": 1.6,
+    "child": "down",
+    "lead": "right",
+    "punch": [
+     "12 NIGHTS A YEAR IS 120 IN 10.",
+     "*THEY STILL SHOWED UP.*"
+    ],
+    "punch_at": 0.2,
+    "slogan": [
+     "FRIENDS ARE BUILT",
+     "*ONE NIGHT AT A TIME.*"
+    ],
+    "slogan_at": 3.2
+   }
+  ]
+ }
+}

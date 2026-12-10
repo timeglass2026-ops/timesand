@@ -10,7 +10,7 @@ Command line:
 Script format: see SCRIPT_FORMAT.md next to this file.
 Dependencies: pycairo, numpy, ffmpeg on PATH.
 """
-import json, math, os, re, subprocess, sys, tempfile, time, wave, random
+import json, math, os, re, shutil, subprocess, sys, tempfile, time, wave, random
 import numpy as np
 import cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -25,9 +25,13 @@ import mono as MONOLOOK
 import legend as LEGEND
 import drama as DRAMA
 import house as HOUSE
+import valtozat as VARI
+import quad as QUAD
+import escape as ESCAPE
 import pulse as PULSE
 import sfx as SFX
 import music as MUSIC
+import zene2 as ZENE2
 import zlib
 import stage as STAGE
 import metaphor as META
@@ -661,7 +665,7 @@ def _chunks(text):
             out.append(cur); cur = []
     if cur: out.append(cur)
     if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) <= 3:
-        out[-2] = out[-2] + out.pop()
+        last = out.pop(); out[-1] = out[-1] + last
     return out
 
 def kinetic_caption(ctx, text, alpha, t, dur, y0=1600):
@@ -1042,7 +1046,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(PULSE.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(ESCAPE.TYPES) + tuple(PULSE.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1087,6 +1091,8 @@ def validate(script):
     LEGEND.validate(script, errs)
     DRAMA.validate(script, errs)
     HOUSE.validate(script, errs)
+    QUAD.validate(script, errs)
+    ESCAPE.validate(script, errs)
     PULSE.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
@@ -2106,6 +2112,10 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         DRAMA.draw(ctx, scene, t, dur, style, gt)
     elif stype in HOUSE.TYPES:
         HOUSE.draw(ctx, scene, t, dur, style, gt)
+    elif stype in QUAD.TYPES:
+        QUAD.draw(ctx, scene, t, dur, style, gt)
+    elif stype in ESCAPE.TYPES:
+        ESCAPE.draw(ctx, scene, t, dur, style, gt)
     elif stype in PULSE.TYPES:
         PULSE.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
@@ -2189,7 +2199,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if ca > 0:
             spaced_text(ctx, scene["cta"], W / 2, 1420 if narr is None else 830, 32, style.accent, alpha=ca, spacing=0.1)
     ctx.set_source_surface(vig); ctx.paint()
-    if stype not in LEGEND.TYPES:      # legend scenes show the narration as kinetic top words themselves
+    if stype not in LEGEND.TYPES + ESCAPE.TYPES:      # legend + escape scenes show the narration as words at the top themselves
       subtitle(ctx, scene.get("narration", ""), ease((t + 0.06) / 0.12), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
     if getattr(style, "brand", ""):
         spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
@@ -2259,7 +2269,7 @@ def make_music(total, style, rng):
 def write_wav(path, x):
     pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
     with wave.open(path, "wb") as wf:
-        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes(pcm.tobytes())
+        wf.setnchannels(2 if pcm.ndim == 2 else 1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes(pcm.tobytes())
 
 def srt_time(s):
     ms = int(round(s * 1000))
@@ -2389,6 +2399,10 @@ def scene_sfx(sc, d, first, money):
         return DRAMA.sfx_events(sc, d, first)
     if sc.get("type") in HOUSE.TYPES:
         return HOUSE.sfx_events(sc, d, first)
+    if sc.get("type") in QUAD.TYPES:
+        return QUAD.sfx_events(sc, d, first)
+    if sc.get("type") in ESCAPE.TYPES:
+        return ESCAPE.sfx_events(sc, d, first)
     if sc.get("type") in PULSE.TYPES:
         return PULSE.sfx_events(sc, d, first)
     j = json.dumps(sc)
@@ -2492,8 +2506,12 @@ def auto_actions(sc):
     return dict(sc, actors=out)
 
 
-def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
+def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
     validate(script)
+    # owner 2026-12-10: every video its own sky, Grandpa corner, places, house and transitions (engine/valtozat.py)
+    if look is None:
+        look = VARI.pick(script) if script.get("format") in ("mono", "legend", "drama", "house", "quad", "escape") else None
+    VARI.set_look(look or None)
     if script.get("race"):
         script = dict(script, scenes=[dict(s, race=script["race"]) if s.get("type") in ("race", "goal") else s
                                       for s in script["scenes"]])
@@ -2506,7 +2524,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.pulse = script.get("format") in ("allegory", "metaphor")
     scenes = [mirror_scene(sc) if style.window_side < 0 else sc for sc in script["scenes"]]
     scenes = [auto_actions(sc) for sc in scenes]
-    scenes = HOUSE.carry(scenes)               # HOUSE: one set for the whole video, the state grows scene by scene
+    scenes = QUAD.carry(HOUSE.carry(scenes))               # HOUSE: one set for the whole video, the state grows scene by scene
     voices = []
     for i, s in enumerate(scenes):
         p = scene_audio[i] if scene_audio and i < len(scene_audio) else None
@@ -2521,12 +2539,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.grain = bool(script.get("grain", False))
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "pulse") and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "quad", "escape", "pulse") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house", "pulse")))
+    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house", "quad", "escape", "pulse")))
     if has_end:      # mono/legend videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
@@ -2551,45 +2569,68 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     mtheme = script.get("music")
     # owner 2026-12-02 12:50: trendy, copyright-free music -> the mood is picked per format from engine/music.py
     mfmt = "money" if style.money and fmt not in ("legend", "drama") else \
-        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare", "house": "compare",
+        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare", "house": "compare", "quad": "compare", "escape": "story",
          "legend": "legend", "drama": "drama"}.get(fmt, "story")
     if mtheme == "classic":
         music = make_music(total, style, style.rng)
     else:
         mseed = zlib.crc32(str(script.get("title") or json.dumps(script)[:400]).encode()) + seed
-        music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR, bpm=bpm if script.get("bpm") else None,
-                                                 drop=style.drop_t, fmt=mfmt)
+        # owner 2026-12-10: "the music is bad" -> v2: own compositions played by real sampled instruments (engine/zene2.py).
+        # PULSE keeps its beat-locked "vault" track; old music.py is the fallback where FluidSynth is missing.
+        if fmt != "pulse" and mtheme not in MUSIC.THEMES + MUSIC.EXTRA + MUSIC.TRENDY and ZENE2.available():
+            try:
+                st2, style.music_theme = ZENE2.compose(total, mseed, mtheme, SR, fmt=mfmt)
+                music = st2 * (0.3 / (np.abs(st2).max() + 1e-9))
+                style.music_theme = "v2-" + style.music_theme
+                if ZENE2.LAST.get("bpm"):
+                    style.bpm, style.beat_from = ZENE2.LAST["bpm"], ZENE2.LAST["beat_from"]
+            except Exception as e:
+                print("zene2 hiba, régi zene:", e)
+                music = None
+        else:
+            music = None
+        if music is None:
+            music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR, bpm=bpm if script.get("bpm") else None,
+                                                     drop=style.drop_t, fmt=mfmt)
+            if fmt != "pulse" and MUSIC.LAST.get("bpm"):
+                style.bpm, style.beat_from = MUSIC.LAST["bpm"], MUSIC.LAST["beat_from"]
         print("zene:", style.music_theme)
-        if fmt != "pulse" and MUSIC.LAST.get("bpm"):
-            style.bpm, style.beat_from = MUSIC.LAST["bpm"], MUSIC.LAST["beat_from"]
-    mix = music.copy()
+    if music.ndim == 1:
+        music = np.repeat(music[:, None], 2, 1)
+    nS = len(music)
     voice_track = None
+    dry = np.zeros(nS)                 # voice + sound effects only (owner 2026-12-10: TikTok copy has NO music)
+    duck = np.ones(nS)
     if any(v is not None for v in voices):
-        voice_track = np.zeros_like(mix)
+        voice_track = np.zeros(nS)
         for st, v in zip(starts, voices):
             if v is None: continue
             i0 = int((st + 0.25) * SR)
             n = min(len(v), len(voice_track) - i0)
             voice_track[i0:i0 + n] += v[:n]
         env = np.convolve(np.abs(voice_track) > 0.01, np.ones(SR // 4) / (SR // 4), "same")
-        duck = 1 - 0.65 * np.clip(env * 3, 0, 1)
-        mix = music * duck * 0.8 + voice_track * 0.95
+        duck = (1 - 0.65 * np.clip(env * 3, 0, 1)) * 0.8
+        dry = dry + voice_track * 0.95
     if script.get("sfx", True):
-        fx_track = np.zeros_like(mix)
+        fx_track = np.zeros(nS)
         for k_, (st, d, sc) in enumerate(zip(starts, durs, scenes)):
             for t_, name, g in scene_sfx(sc, d, k_ == 0, style.money):
                 SFX.play(fx_track, st + t_, name, g)
-        mix = mix + fx_track * (0.55 if voice_track is not None else 0.8)
+        dry = dry + fx_track * (0.55 if voice_track is not None else 0.8)
+    mix = music * duck[:, None] + dry[:, None]
     tmpd = tempfile.mkdtemp()
     wav = os.path.join(tmpd, "a.wav")
+    wav_dry = os.path.join(tmpd, "d.wav")
     write_wav(wav, mix)
-    try:   # platforms play at about -14 LUFS: match it so the voice is neither quiet nor turned down
-        nw = os.path.join(tmpd, "n.wav")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", nw],
-                       check=True, timeout=300)
-        os.replace(nw, wav)
-    except Exception as e:
-        print("loudnorm kihagyva:", e)
+    write_wav(wav_dry, dry if np.abs(dry).max() > 1e-4 else dry + 1e-5)
+    for w_ in (wav, wav_dry):
+        try:   # platforms play at about -14 LUFS: match it so the voice is neither quiet nor turned down
+            nw = os.path.join(tmpd, "n.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", w_, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", nw],
+                           check=True, timeout=300)
+            os.replace(nw, w_)
+        except Exception as e:
+            print("loudnorm kihagyva:", e)
     # subtitles file
     with open(os.path.splitext(out_mp4)[0] + ".srt", "w") as f:
         k = 1
@@ -2597,7 +2638,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
             if s.get("narration"):
                 f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), s["narration"])); k += 1
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "%dx%d" % (W, H),
-                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-tune", "animation",
+                             "-r", str(fps), "-i", "-", "-i", wav, "-i", wav_dry,
+                             # audio 1 = full mix (default), audio 2 = voice + effects without music (TikTok copy, pipeline/posztolo.py)
+                             "-map", "0:v", "-map", "1:a", "-map", "2:a", "-disposition:a:0", "default", "-disposition:a:1", "0",
+                             "-metadata:s:a:0", "title=mix", "-metadata:s:a:1", "title=zene nelkul", "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-tune", "animation",
                              "-x264-params", "aq-mode=3",  # 2026-12-09: cleaner dark gradients (less banding/blocks)
                              "-profile:v", "high", "-g", str(fps * 2), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
                              "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
@@ -2610,6 +2654,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
     if not hasattr(style, "beat_from"):
         style.beat_from = 1e9
     vig = vignette()
+    trans = VARI.plan(scenes, VARI.LOOK)
+    held = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)      # the old scene's last frame during a transition
+    cur_copy = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    last_k = -1
     bgs = [make_background(style, s) for s in scenes]
     nfr = int(total * fps)
     narr = narrator_scene(script, style)
@@ -2641,7 +2689,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(PULSE.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(ESCAPE.TYPES) + tuple(PULSE.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in
@@ -2658,20 +2706,33 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS):
         style.next_type = scenes[k + 1].get("type", "room") if k + 1 < len(scenes) else ""
         style.next_scene = scenes[k + 1] if k + 1 < len(scenes) else None
         style.prev_scene = scenes[k - 1] if k > 0 else None
+        if k != last_k:
+            if last_k >= 0 and trans[k]:
+                surf.flush()
+                hc = cairo.Context(held); hc.set_operator(cairo.OPERATOR_SOURCE); hc.set_source_surface(surf); hc.paint()
+            last_k = k
+        LEGEND.LABEL_A = 1.0
         draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
+        VARI.animate_said(ctx, scenes[k], t, d, gt)
+        if trans[k] and t < trans[k]["dur"]:
+            surf.flush()
+            cc = cairo.Context(cur_copy); cc.set_operator(cairo.OPERATOR_SOURCE); cc.set_source_surface(surf); cc.paint()
+            VARI.apply(ctx, surf, held, trans[k], t, gt, cur_copy)
         if fmt != "pulse" and script.get("finish", True):
             finish_frame(ctx, surf, snap, style, gt, t, k, scenes, CUT)
         surf.flush()
         proc.stdin.write(bytes(surf.get_data()))
     proc.stdin.close(); proc.wait()
-    os.remove(wav); os.rmdir(tmpd)
+    shutil.rmtree(tmpd, ignore_errors=True)
     intro = durs[0] if script.get("narrator") else 0.0
     a0 = 1 if script.get("narrator") else 0
     a1 = len(durs) - (1 if has_end else 0)
     hits = sorted({h[0] for h in MONOLOOK.ZONE_HITS})
     if hits:
         print("FIGYELEM: szöveg a Shorts gombok alatt (nem látszik telefonon):", "; ".join(hits[:8]))
-    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1], zone_hits=hits,
+    used_look = VARI.LOOK
+    VARI.set_look(None)
+    return dict(path=out_mp4, duration=total, intro=intro, scene_durations=durs[a0:a1], zone_hits=hits, look=used_look,
                 timeline=[dict(type=sc.get("type", "room"), set=sc.get("set", ""), dur=round(float(d), 2),
                                words=len(str(sc.get("narration") or "").split()), hook=bool(sc.get("hook")),
                                turn=bool(sc.get("turn")), era=sc.get("era", "")) for sc, d in zip(scenes, durs)],

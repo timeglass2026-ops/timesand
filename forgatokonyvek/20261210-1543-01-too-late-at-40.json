@@ -1,0 +1,546 @@
+{
+ "title": "Missed the Olympics. Too late at 40?",
+ "caption": "True story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.",
+ "hashtags": [
+  "truestory",
+  "verawang",
+  "nevertoolate",
+  "startnow",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "Vera Wang (born 1949)",
+ "sources": [
+  "https://www.britannica.com/biography/Vera-Wang",
+  "https://www.cnbc.com/2021/05/18/vera-wang-on-starting-her-company-at-40-.html"
+ ],
+ "facts": [
+  "skated from about age six; pairs skater",
+  "1968 U.S. championships: placed outside the top three, failed to qualify for the Olympics",
+  "after graduating (1971) joined Vogue; fashion editor at 23; 17 years there; did not get the editor-in-chief job; left 1987",
+  "1989: could not find a wedding dress she liked (married 1989)",
+  "her father suggested her own business; her words: 'I thought maybe it's just too late for me'",
+  "1990: opened her bridal salon in New York, aged about 40"
+ ],
+ "note": "1949 + 6 = 1955 (korcsolya), 1949 + 23 = 1972 (Vogue szerkesztő), 1990 - 1949 = 41/40 éves (a CNBC '40'-et mond). Élő személy: csak a két forrásban szereplő, általa is elmondott tények; nincs arc, nincs logó.",
+ "fejlesztes": "trend writer_rules: question titles 35% vs ours 20% -> question title with an open loop ('Too late at 40?'), answered by the gold 40 at the end; 12 scenes ~37 s (cut from 42) and lines <=7 words for our narrated-scene pacing",
+ "script": {
+  "title": "Missed the Olympics. Too late at 40?",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "IT'S NOT TOO LATE.",
+   "*IT'S DAY ONE.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "hook": true,
+    "shake": true,
+    "place": "street",
+    "narration": "No Olympics. At forty: too late?",
+    "hl": [
+     "no olympics",
+     "too late"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 440,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "clock",
+      "x": 820,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 40,
+      "from": 18,
+      "suffix": "",
+      "x": 560,
+      "y": 640,
+      "at": 0.0,
+      "dur": 1.2,
+      "size": 140,
+      "accent": true,
+      "roll": true,
+      "label": "HER AGE"
+     }
+    ],
+    "stamp": {
+     "text": "TOO LATE?",
+     "x": 600,
+     "y": 900,
+     "at": 0.6,
+     "rot": -8,
+     "size": 72
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Mila deleted the piano app.",
+    "hl": [
+     "deleted"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "face": "sad"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "music",
+      "x": 780,
+      "y": 820,
+      "at": 0.4,
+      "badge": "x"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "Vera Wang.",
+    "hl": [
+     "wang"
+    ],
+    "name": {
+     "text": "VERA WANG",
+     "sub": "NEW YORK, 1949",
+     "y": 860,
+     "at": 0.15
+    },
+    "things": [
+     {
+      "prop": "newspaper",
+      "x": 540,
+      "y": 1300,
+      "s": 0.7,
+      "at": 0.5,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "park",
+    "narration": "She skated from age six.",
+    "hl": [
+     "skated"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "act": "dance",
+      "from": 300,
+      "to": 620,
+      "move_at": 0.1,
+      "move_dur": 1.6
+     }
+    ],
+    "year": {
+     "to": 1955,
+     "from": 1951,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.9,
+     "label": "ON THE ICE"
+    },
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 800,
+      "y": 1100,
+      "at": 0.8,
+      "n": 2
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "park",
+    "narration": "1968: she missed the Olympic team.",
+    "hl": [
+     "missed"
+    ],
+    "punch": [
+     "missed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "slump",
+      "scale": 0.85
+     }
+    ],
+    "year": {
+     "to": 1968,
+     "from": 1965,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.8,
+     "label": "U.S. TRIALS"
+    },
+    "stamp": {
+     "text": "NO OLYMPICS",
+     "x": 600,
+     "y": 900,
+     "at": 1.0,
+     "rot": 7,
+     "size": 72
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "At twenty-three, a Vogue fashion editor.",
+    "hl": [
+     "vogue"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "desk",
+      "x": 800,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "rise"
+     },
+     {
+      "prop": "pen",
+      "x": 820,
+      "y": 1150,
+      "s": 0.6,
+      "at": 0.7,
+      "anim": "draw"
+     }
+    ],
+    "year": {
+     "to": 1972,
+     "from": 1969,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.8,
+     "label": "VOGUE"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "office",
+    "narration": "Seventeen years. The top job? No.",
+    "hl": [
+     "seventeen",
+     "no"
+    ],
+    "punch": [
+     "no"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "slump"
+     }
+    ],
+    "counters": [
+     {
+      "to": 17,
+      "from": 0,
+      "suffix": " YEARS",
+      "x": 560,
+      "y": 640,
+      "at": 0.1,
+      "dur": 1.1,
+      "size": 110,
+      "label": "AT THE MAGAZINE"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "briefcase",
+      "x": 800,
+      "y": 900,
+      "at": 1.4,
+      "badge": "x"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "street",
+    "narration": "1989: she searched for a wedding dress.",
+    "hl": [
+     "wedding dress"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "walk",
+      "from": 260,
+      "to": 520,
+      "move_at": 0.1,
+      "move_dur": 1.2
+     }
+    ],
+    "year": {
+     "to": 1989,
+     "from": 1987,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.7,
+     "label": "HER WEDDING"
+    },
+    "cards": [
+     {
+      "icon": "shirt",
+      "x": 820,
+      "y": 840,
+      "at": 0.9,
+      "badge": "x"
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "rise"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "living",
+    "narration": "Dad said: open your own shop.",
+    "hl": [
+     "your own"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 760,
+      "act": "talk",
+      "label": "DAD"
+     },
+     {
+      "who": "hero",
+      "x": 400,
+      "act": "idle"
+     }
+    ],
+    "things": [
+     {
+      "prop": "scroll",
+      "x": 580,
+      "y": 1300,
+      "s": 0.6,
+      "at": 0.6,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.0,
+    "place": "living",
+    "narration": "She thought: maybe it's too late.",
+    "hl": [
+     "too late"
+    ],
+    "punch": [
+     "late"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "clock",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pop"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "clock",
+      "x": 800,
+      "y": 900,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "street",
+    "narration": "1990: she opened her bridal salon.",
+    "hl": [
+     "opened"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "cheer",
+      "scale": 1.2
+     }
+    ],
+    "things": [
+     {
+      "prop": "store",
+      "x": 820,
+      "y": 1380,
+      "s": 1.0,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1990,
+     "from": 1989,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 0.6,
+     "label": "NEW YORK"
+    },
+    "stamp": {
+     "text": "OPEN",
+     "x": 640,
+     "y": 900,
+     "at": 1.2,
+     "rot": 6,
+     "size": 96
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Mila downloaded the piano app again.",
+    "hl": [
+     "again"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "face": "happy"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "music",
+      "x": 780,
+      "y": 820,
+      "at": 0.4,
+      "badge": "check"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "place": "living",
+    "narration": "Forty wasn't late. It was her start.",
+    "hl": [
+     "forty",
+     "start"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 40,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 150,
+      "accent": true,
+      "suffix": "",
+      "label": "AGE SHE STARTED"
+     }
+    ],
+    "slogan": [
+     "IT'S NOT TOO LATE.",
+     "*IT'S DAY ONE.*"
+    ],
+    "slogan_at": 2.8,
+    "follow": true
+   }
+  ]
+ }
+}

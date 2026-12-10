@@ -67,6 +67,90 @@ Models (2026-12-03, never copy, invent new ones): varolista `2026-12-03-21` ... 
 - Big and few: max 2-3 words per caption chunk, numbers big; prefer a race/lead flip with a stamp (FIRED / QUIT /
   SOLD OUT style) to a slow reveal; end comparisons with a debate question when it fits ("Which would YOU pick?").
 
+### 0e. GRAB THEM: TIME = VERY SAD, MONEY = VERY SPECTACULAR (owner 2026-12-09: "the content is very good, but be much more attention-grabbing: very sad when it is about time, very spectacular when it is about money; we need far more views")
+Owner's reference (a heavily viewed TikTok, 15 s, no narration): two rooms, a day/week/month/year clock races, the
+delivery bags PILE UP until they bury the spender, the other one's cash stacks up, then everything dims and one line
+lands: "SAME DINNER. $10,600 A YEAR APART." Never copy it; our versions live in HOUSE (engine/house.py, 2026-12-09):
+- **Money = HEAP house (15-30 s, 4-9 scenes).** `clock` on every scene (DAY 1, DAY 2, WEEK 2 / MONTH 1, MONTH 6 /
+  YEAR 1 / YEAR 5, YEAR 10), the spender's `heap` grows 0.08 -> 0.5 -> 1.1+ with a `heap_kind` that IS the habit
+  (cup = coffee, bag = takeout, box = online shopping, can = energy drinks, bottle = soda/beer), the saver's `cash`
+  0.3 -> 1.0 with `fx: "cashrain"` and a gold `roof` at the invested step. Hook title has the price and a question
+  ("$6.50 COFFEE. EVERY MORNING." / "*WHO WINS?*"). Last scene `dim_at` 0.2 + punch "SAME X." / "*$N APART.*".
+  Honest arithmetic in the item note, 7% NOT PROMISED note on the invested scene. Model: `forgatokonyvek/minta/house-coffee-heap.json`.
+- **Time = LOSS house (18-30 s).** A COUNTDOWN, not a gain: "VISITS LEFT", "SUNDAYS LEFT", "BEDTIME STORIES LEFT",
+  "SUMMERS LEFT" counting down on both houses while a loved one (`elder`: true) waits by the chair. The busy side
+  goes `gray` + `rain`, the present side collects `frames` (memories). The loved one leaves (`elder`: false) on
+  BOTH sides near the end (nobody escapes time, only the memories differ), then `dim_at` + punch
+  ("ONE SON HAS 36 SUNDAYS TO REMEMBER." / "*THE OTHER HAS 624.*"), Grandpa: "Call her today, kiddo.",
+  music `nightfall` or `heirloom`. Model: `forgatokonyvek/minta/house-sundays-left.json`.
+- **Every other time video gets the same sadness:** the hook names the person you will lose and a number that is
+  running out ("YOUR DAD HAS 9 SUMMERS LEFT."), the middle shows the empty chair / the phone winning, the turn comes
+  late, the ending is grateful but it must sting first. Never cheesy, never graphic; loss is shown by an empty
+  chair, a dimmed room, a counter at 0.
+- **Every other money video must LOOK big:** numbers huge and rolling all the time, the money physically piling up
+  (stack, cash rain, heap), never a static chart.
+- **Faces (owner 2026-12-09, liked the @mindmotion02 stick figures):** the black pawns can show a simple white
+  line face: `"face"` on mono/legend/drama figures, `face` / `kid_face` / `elder_face` on house sides, one of happy,
+  sad, cry, angry, worried, shock, tired (with a little z), confused (with ???), proud, none. Without a value the
+  face follows the act (slump = sad, cheer/jump/dance = happy, phone = tired). Put a deliberate face on the 2-3 key
+  moments (the shock at the hook, the tear at the loss, the proud smile at the win); real people (`hero`) stay faceless.
+Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their share. `minoseg.house_problems` checks both shapes.
+
+### 0f. ONLY LEARN FROM 1M+ VIEW VIDEOS (owner 2026-12-09: "every one should have 1 million views; whatever style works, ours should be like that") - studied, see elemzes/TREND-1M-2026-12-09.md
+- **QUAD (money, 20-30 s):** `"format": "quad"`, engine/quad.py. 2x2 grid, four people with the SAME pay, each under a
+  coloured spotlight with a glass jar and a huge number; a `clock` runs; `stamp` events hit them (LOAN, -70%,
+  BURNOUT, CAR #2); the early leader (the flashy one) LOSES, the boring one wins; `winner` + `zoom` flies into the
+  winner while coins burst; last scene `dim_at` + punch + slogan. Model `forgatokonyvek/minta/quad-four-friends.json`.
+- **ESCAPE (time/discipline, 26-34 s):** `"format": "escape"`, engine/escape.py, shots wheel (hamster wheels with
+  salaries + WEEK counter, YOU jumps out) -> crowd (everybody says STAY, the mute icon) -> choice (I'LL START
+  TOMORROW / NEXT WEEK crossed out; LATER -> NOW switch) -> climb (stairs in the rain, EXCUSES boulder, FAILS: n)
+  -> calendar (DAY 1..365, hourglasses) -> chart (start at 20 vs 40, the GAP) -> top (sunrise, punch). Every scene
+  has a short `line` (+ the same `narration`): its words light up while said, one *key* word in gold.
+  Model `forgatokonyvek/minta/escape-the-wheel.json`.
+- **Time = drama + sadness, second person:** "52 SUNDAYS A YEAR YOU SAID: NEXT WEEK, MOM." - the hidden thing a
+  parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
+  stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
+  Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
+- **Grandpa may talk rough** (owner 2026-12-09): short, blunt, a bit rude ("Later is a liar.", "Nobody cares about
+  your sh*tty excuses."). Masked words only (sh*t, d*mn, h*ll), only in `say` bubbles (never voiced), never in the
+  hook scene, the title or the caption: YouTube limits ads on early or strong swearing. At most 2 per video.
+
+### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
+Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
+- `elemzes/fejlodes.json` (Hungarian twin `elemzes/FEJLODESI-NAPLO.md`, made by `pipeline/fejlodes.py` after every
+  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % stayed, % watched)
+  -> `videos[].lesson` (better / worse and what was different) and `next_rules` (best/weakest format, title shape,
+  topic, length, strongest hook). If `last.lesson.verdict` is "rosszabb", the next script must NOT repeat that
+  format + title shape + length combination.
+- `elemzes/trendek.json` (twin `elemzes/TREND-FIGYELO.md`, `pipeline/trendfigyelo.py`, once a day via the free YouTube
+  Data API): this week's most viewed Shorts in our niches, the famous channels' outliers (2x+ their own median),
+  and `writer_rules` (title features and length the winners share vs ours). Learn the SHAPE only (hook type, length,
+  structure, pacing); never copy a title, a story, a character or a picture. Channels watched: `elemzes/trend_beallitas.json`.
+Every new script gets a top-level field `"fejlesztes"`: one English line naming the lesson or trend it applies and how,
+e.g. `"fejlesztes": "last legend lost people at 41 s -> 28 s; hook = rolling number on frame 0 like our best (70% stayed)"`.
+`minoseg.py` rejects scripts named from 20261211 on without it. Our own numbers beat trends: where `next_rules` and
+`writer_rules` disagree, follow `next_rules`. Keep 10% experiments (a new shape), and say so in `fejlesztes`.
+
+### 0h. EVERY VIDEO LOOKS DIFFERENT + ANIMATE WHAT IS SAID (owner 2026-12-10: "the graphics must always be different, not always the same place and the same house; animate other things while he tells, animate everything; spectacular transitions, thought clouds"; plus a reference sample of glowing line-art objects that appear, connect, get crossed out, crumble and grow)
+The engine does the look by itself (`engine/valtozat.py`): every mono/legend/drama/house/quad/escape video gets its own sky
+(12: stars, moon, sunset, snow, rain, leaves, fireflies, aurora, city, dawn, petals, dust), its own Grandpa corner
+(fireplace, porch, rain window, garden, library, lake dock, snow window, balcony, campfire, attic), its own version of
+each everyday place (three living rooms, two offices, two kitchens, two streets, two parks, mirrored or not), its own
+house style (gable, cottage, modern, A-frame, townhouse, log cabin) and its own three transitions (iris, clock sweep,
+push, zoom, blinds, ink, sand, flash). It never repeats the last videos (tortenetek/latvany_elozmenyek.json).
+Grandpa -> story always opens through his THOUGHT CLOUD and story -> Grandpa shrinks back into it.
+What YOU must do so this works:
+- Use MANY different places: never the same "place" in more than 2 scenes of a video, at least 3 different ones, and not
+  the same main place as the previous video. New names you can use: train, hospital, school, lake, garden, garage,
+  store, concert, car, airport (plus kitchen, office, park, living, street, bedroom, cafe, bank, playground, beach).
+- Write narration with CONCRETE things in it (phone, coffee, money, home, clock, Sunday, job, mother, book, TV, car,
+  dinner, bed, song, garden, plane, gift ...): each one pops in as a glowing illustration the moment it is said, and
+  in Grandpa's scenes it appears in the thought cloud over his head. "Never / didn't / quit / failed / closed" crosses
+  the thing out, "gone / wasted / spent / lost" makes it crumble into dust, "grew / doubled / compound" grows a curve,
+  two things with "instead / but / or / than" get a not-equal sign between them.
+- Pin parts of the look only for a reason: "look": {"sky": "snow"} (a winter story); "transition": false on a scene keeps
+  a hard cut; "auto_anim": false on a scene turns the illustrations off.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

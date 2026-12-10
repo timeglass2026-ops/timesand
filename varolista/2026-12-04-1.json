@@ -447,7 +447,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.4
   },
   {
@@ -549,7 +549,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -561,7 +561,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 5,
+   "dur": 5.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -572,16 +572,37 @@
   }
  ],
  "key": "2026-12-04-1",
- "version": 1,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-04T00:09:09",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v1.mp4",
- "video_sha": "2618e29a312c5e74867442f3c48504dbe1a15fc4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v5.mp4",
+ "video_sha": "bd43f64367105d93d29029e2c34c48a05291b608",
  "platform_text": {
   "youtube": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first? Who is waiting for your time?\n\n#familytime #grandpaknows #jarofrocks #priorities #screentime",
-  "tiktok": "Why didn't the big rocks fit in the jar? What will you say yes to this week?\n\n#jarofrocks #priorities #screentime #familytime",
+  "tiktok": "Why didn't the big rocks fit in the jar? What will you say yes to this week?\n\n#jarofrocks #priorities #screentime #familytime #fyp",
   "facebook": "Why didn't the big rocks fit in the jar?\n\nThe jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first?\n\nWhat will you say yes to this week?\n\n#jarofrocks #priorities #screentime"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-11T12:30:00"
+ "updated": "2026-12-10T11:54:52",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "zone_hits": [],
+ "look": {
+  "sky": "sunset",
+  "grandpa": "porch",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-12T19:30:00"
 }

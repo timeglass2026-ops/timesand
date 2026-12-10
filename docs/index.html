@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <title>TimeGlass Studio</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -13,140 +13,264 @@
 <meta name="apple-mobile-web-app-title" content="TimeGlass">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
+/* 2026-12-10 owner: "modern, clear, fast, as clean as Apple" - iOS-style layout, system font, no web-font download */
 :root{
-  --bg:#f7f7f5;--surface:#ffffff;--surface-2:#f1f0ed;--ink:#17171a;--muted:#6e6e76;--faint:#a1a1a8;--line:#e6e5e1;
-  --accent:#d4892a;--accent-ink:#ffffff;--accent-soft:#fbefdc;
-  --ok:#1f9d5c;--ok-soft:#e3f5eb;--no:#d6453b;--no-soft:#fbe7e5;--info:#3b6fd8;--info-soft:#e8eefc;
-  --shadow:0 1px 2px rgba(16,16,20,.04),0 8px 24px rgba(16,16,20,.06);--r:20px;
-  color-scheme:light;
+  --bg:#f2f2f7;--surface:#ffffff;--surface-2:#f2f2f7;--fill:rgba(118,118,128,.12);--fill-2:rgba(118,118,128,.2);
+  --ink:#000000;--muted:rgba(60,60,67,.62);--faint:rgba(60,60,67,.36);--line:rgba(60,60,67,.18);
+  --accent:#ff9500;--accent-ink:#ffffff;--accent-soft:rgba(255,149,0,.13);
+  --ok:#34c759;--ok-soft:rgba(52,199,89,.14);--no:#ff3b30;--no-soft:rgba(255,59,48,.11);--info:#007aff;--info-soft:rgba(0,122,255,.1);
+  --bar:rgba(249,249,249,.8);--shadow:0 1px 3px rgba(0,0,0,.04),0 6px 20px rgba(0,0,0,.05);--r:18px;color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0e0e10;--surface:#18181b;--surface-2:#222226;--ink:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--line:#2a2a2f;
-  --accent:#f0a23f;--accent-ink:#1a1206;--accent-soft:#2e2414;
-  --ok:#34c77b;--ok-soft:#10291c;--no:#f2685e;--no-soft:#33171a;--info:#7aa2ff;--info-soft:#18203a;
-  --shadow:0 1px 0 rgba(255,255,255,.03);color-scheme:dark}}
+  --bg:#000000;--surface:#1c1c1e;--surface-2:#2c2c2e;--fill:rgba(118,118,128,.24);--fill-2:rgba(118,118,128,.34);
+  --ink:#ffffff;--muted:rgba(235,235,245,.62);--faint:rgba(235,235,245,.32);--line:rgba(84,84,88,.6);
+  --accent:#ff9f0a;--accent-ink:#1a1000;--accent-soft:rgba(255,159,10,.18);
+  --ok:#30d158;--ok-soft:rgba(48,209,88,.16);--no:#ff453a;--no-soft:rgba(255,69,58,.16);--info:#0a84ff;--info-soft:rgba(10,132,255,.16);
+  --bar:rgba(22,22,24,.78);--shadow:none;color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0e0e10;--surface:#18181b;--surface-2:#222226;--ink:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--line:#2a2a2f;
-  --accent:#f0a23f;--accent-ink:#1a1206;--accent-soft:#2e2414;
-  --ok:#34c77b;--ok-soft:#10291c;--no:#f2685e;--no-soft:#33171a;--info:#7aa2ff;--info-soft:#18203a;
-  --shadow:0 1px 0 rgba(255,255,255,.03);color-scheme:dark}
+  --bg:#000000;--surface:#1c1c1e;--surface-2:#2c2c2e;--fill:rgba(118,118,128,.24);--fill-2:rgba(118,118,128,.34);
+  --ink:#ffffff;--muted:rgba(235,235,245,.62);--faint:rgba(235,235,245,.32);--line:rgba(84,84,88,.6);
+  --accent:#ff9f0a;--accent-ink:#1a1000;--accent-soft:rgba(255,159,10,.18);
+  --ok:#30d158;--ok-soft:rgba(48,209,88,.16);--no:#ff453a;--no-soft:rgba(255,69,58,.16);--info:#0a84ff;--info-soft:rgba(10,132,255,.16);
+  --bar:rgba(22,22,24,.78);--shadow:none;color-scheme:dark}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.005em}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);padding-top:env(safe-area-inset-top)}
-.top{display:flex;align-items:center;gap:12px;padding:16px 0 12px}
-.logo{width:38px;height:38px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex:none}
-.logo svg{width:20px;height:20px}
-h1{font-size:17px;font-weight:650;margin:0;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sub{color:var(--faint);font-size:12px;margin-top:1px}
-.grow{flex:1;min-width:0}
-button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;background:var(--surface-2);color:var(--ink);transition:transform .08s ease,background .15s ease,opacity .15s}
-button:active{transform:scale(.97)}
-button:disabled{opacity:.45;cursor:default;transform:none}
-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-button.ok{background:var(--ink);color:var(--bg)}
-button.no{background:transparent;color:var(--no);box-shadow:inset 0 0 0 1px var(--line)}
-button.edit{background:var(--surface-2);color:var(--ink)}
-button.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);font-weight:550}
-button.small{padding:7px 12px;font-size:13px;border-radius:10px}
-#refresh{width:38px;height:38px;padding:0;border-radius:11px;font-size:17px}
-#make{background:var(--accent);color:var(--accent-ink);border-radius:11px;height:38px;padding:0 14px;font-size:14px}
-.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:4px 0 14px}
-.chip{background:var(--surface);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);border:1px solid var(--line);min-width:0}
-.chip small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--faint);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.chip b{display:block;font-size:15px;font-weight:650;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.chip span{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-nav{display:flex;gap:4px;padding:4px;margin-bottom:12px;background:var(--surface-2);border-radius:14px;overflow-x:auto;scrollbar-width:none}
-nav::-webkit-scrollbar{display:none}
-nav button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:transparent;color:var(--muted);font-size:13px;padding:8px 10px;border-radius:10px;white-space:nowrap}
-nav button svg{width:17px;height:17px;flex:none}
-nav button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
-nav .n{min-width:18px;height:18px;line-height:18px;padding:0 5px;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-size:11px;font-weight:700;text-align:center}
-main{padding:8px 0 40px}
-.empty{color:var(--muted);text-align:center;padding:72px 16px;font-size:15px}
-.empty:before{content:"";display:block;width:44px;height:44px;margin:0 auto 14px;border-radius:50%;background:var(--surface-2)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
-.card .body{padding:18px 20px 20px;min-width:0}
-.vid{display:grid;grid-template-columns:240px minmax(0,1fr)}
-.vid .player{background:#000;display:flex;justify-content:center;align-items:center;position:relative}
-.vid .player .play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;padding:0;background:rgba(255,255,255,.92);color:#111;font-size:26px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.vid .player .poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:22px 18px;color:#fff;text-align:left;pointer-events:none;
-  background:radial-gradient(120% 70% at 50% 100%,rgba(240,162,63,.55),transparent 60%),linear-gradient(180deg,#1b1233 0%,#3a2352 55%,#7a3b3b 100%)}
-.vid .player .poster::before{content:"⌛";position:absolute;top:18px;left:18px;font-size:20px;opacity:.85}
-.vid .player .poster b{font-size:19px;line-height:1.25;letter-spacing:-.01em;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.45)}
-.vid .player .poster span{font-size:12.5px;opacity:.82;font-variant-numeric:tabular-nums}
-.vid .player .play[disabled]{font-size:13px;width:auto;height:auto;padding:10px 16px;border-radius:20px}
-video{width:100%;aspect-ratio:9/16;max-height:72vh;background:#000;display:block;object-fit:contain}
-.title{font-size:19px;font-weight:650;margin:0 0 6px;letter-spacing:-.015em;line-height:1.3}
-.meta{color:var(--faint);font-size:12px;margin-bottom:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.cap{white-space:pre-wrap;margin:4px 0 6px;color:var(--ink)}
-.tags{color:var(--muted);font-size:13px}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.row > button{flex:0 0 auto}
-.vid .body > .row:first-of-type button.ok{flex:1 1 120px}
-.badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase;letter-spacing:.05em}
-.badge:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.b-pend{background:var(--accent-soft);color:var(--accent)}.b-ok{background:var(--ok-soft);color:var(--ok)}
-.b-no{background:var(--no-soft);color:var(--no)}.b-edit{background:var(--info-soft);color:var(--info)}
-textarea,input,select{font:inherit;width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:var(--bg);color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:16px 0 6px}
-.hint{color:var(--faint);font-size:12px;margin-top:6px}
-.note{background:var(--info-soft);color:var(--info);border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px}
-.gap{background:var(--accent-soft);color:var(--ink);border-radius:16px;padding:12px 14px;font-size:14px;margin:0 0 14px;line-height:1.45}.gap b{color:var(--accent)}.gap small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
-.err{background:var(--no-soft);color:var(--no);border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px;word-break:break-word}
-.links{font-size:13px}.links a{color:var(--info);word-break:break-all;text-decoration:none}
-.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,8px);background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:14px;font-size:14px;font-weight:550;opacity:0;transition:.2s;pointer-events:none;max-width:calc(100% - 32px);z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-.login{max-width:520px;margin:32px auto}
-.login ol{padding-left:20px;color:var(--muted);font-size:14px}.login li{margin:6px 0}
-code{background:var(--surface-2);padding:2px 6px;border-radius:6px;font-size:12px}
-.times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.times input{width:100%}
-.switch{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:14px}.switch input{width:20px;height:20px;accent-color:var(--accent);flex:none}
-@media (max-width:700px){
-  .wrap{padding:0 14px}
-  header{position:static;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
-  .top{padding:12px 0 10px}
-  .chips{gap:8px}.chip{padding:10px 11px;border-radius:14px}.chip b{font-size:14px}
-  .vid{grid-template-columns:1fr}
-  video{max-height:64vh}
-  .card .body{padding:16px}
-  /* app-like bottom tab bar */
-  nav{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;border-radius:0;gap:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);border-top:1px solid var(--line);overflow:visible}
-  nav button{flex-direction:column;gap:3px;font-size:10px;font-weight:600;padding:6px 2px;position:relative;min-width:0}
-  nav button.on{background:transparent;box-shadow:none;color:var(--accent)}
-  nav button .lbl-long{display:none}
-  nav .n{position:absolute;top:1px;left:calc(50% + 6px);height:16px;line-height:16px;min-width:16px;font-size:10px}
-  main.wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
-  html{scroll-padding-bottom:calc(90px + env(safe-area-inset-bottom))}
-  .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,system-ui,sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+svg{flex:none}
+button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:11px 18px;cursor:pointer;background:var(--fill);color:var(--ink);transition:transform .12s ease,background .15s,opacity .15s;touch-action:manipulation}
+button:active{transform:scale(.96)}
+button:disabled{opacity:.4;cursor:default;transform:none}
+:focus-visible{outline:2px solid var(--info);outline-offset:2px}
+a{color:var(--info);text-decoration:none}
+
+/* ---- shell */
+.app{min-height:100vh}
+.content{max-width:760px;margin:0 auto;padding:0 16px calc(100px + env(safe-area-inset-bottom))}
+.bar{position:sticky;top:0;z-index:15;padding-top:env(safe-area-inset-top);background:transparent;transition:background .2s,box-shadow .2s}
+.bar.scrolled{background:var(--bar);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);box-shadow:0 .5px 0 var(--line)}
+.bar-in{max-width:760px;margin:0 auto;height:48px;padding:0 12px 0 16px;display:flex;align-items:center;gap:8px;position:relative}
+.bar-title{position:absolute;left:50%;transform:translateX(-50%);font-weight:600;font-size:17px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap;max-width:50%;overflow:hidden;text-overflow:ellipsis}
+.bar.scrolled .bar-title{opacity:1}
+.brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--muted);min-width:0;transition:opacity .2s}
+.bar.scrolled .brand{opacity:0}
+.logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(160deg,#2b1d45,#110b1d);display:grid;place-items:center;flex:none}
+.logo svg{width:16px;height:16px}
+.spacer{flex:1}
+.icon-btn{width:36px;height:36px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:var(--accent)}
+.icon-btn svg{width:19px;height:19px}
+.icon-btn.busy svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#make{height:36px;padding:0 14px;border-radius:18px;background:var(--accent);color:var(--accent-ink);font-size:15px;display:flex;align-items:center;gap:4px;white-space:nowrap}
+#make svg{width:16px;height:16px}
+#make.sure{background:var(--no);color:#fff}
+.hero{padding:6px 4px 14px}
+.hero h1{font-size:34px;line-height:1.12;font-weight:700;letter-spacing:-.025em;margin:0}
+.sub{color:var(--muted);font-size:14px;margin-top:4px;display:flex;align-items:center;gap:6px;min-height:20px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block}
+.dot.stale{background:var(--faint)}.dot.off{background:var(--no)}
+
+/* ---- bottom tab bar (phone) / sidebar (desktop) */
+nav#tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:space-around;padding:6px 4px calc(4px + env(safe-area-inset-bottom));background:var(--bar);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);box-shadow:0 -.5px 0 var(--line)}
+nav#tabs .nav-brand{display:none}
+nav#tabs button{flex:1;max-width:110px;display:flex;flex-direction:column;align-items:center;gap:2px;background:transparent;color:var(--faint);font-size:10.5px;font-weight:600;padding:4px 2px;border-radius:10px;position:relative;min-width:0}
+nav#tabs button.on{color:var(--accent)}
+nav#tabs button svg{width:25px;height:25px}
+nav#tabs button span.l{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.n{min-width:18px;height:18px;line-height:18px;padding:0 5px;border-radius:9px;background:var(--no);color:#fff;font-size:11px;font-weight:700;text-align:center}
+nav#tabs .n{position:absolute;top:0;left:calc(50% + 7px)}
+@media (min-width:900px){
+  nav#tabs{top:0;right:auto;width:248px;flex-direction:column;justify-content:flex-start;gap:2px;padding:calc(18px + env(safe-area-inset-top)) 12px 12px;box-shadow:.5px 0 0 var(--line);background:var(--surface)}
+  nav#tabs .nav-brand{display:flex;align-items:center;gap:10px;padding:2px 10px 18px;font-weight:700;font-size:17px}
+  nav#tabs .nav-brand .logo{width:34px;height:34px;border-radius:10px}
+  nav#tabs button{max-width:none;flex:0 0 auto;flex-direction:row;gap:12px;font-size:15px;font-weight:500;color:var(--ink);padding:9px 10px;text-align:left}
+  nav#tabs button svg{width:21px;height:21px;color:var(--accent)}
+  nav#tabs button.on{background:var(--fill);color:var(--ink);font-weight:600}
+  nav#tabs .n{position:static;margin-left:auto}
+  .app{padding-left:248px}
+  .brand{display:none}
+  .content{padding-bottom:48px}
 }
-@media (min-width:701px){ nav button .lbl-short{display:none} }
-@media (max-width:360px){ .chip span{display:none} #make .lbl{display:none} }
+
+/* ---- segmented control */
+.seg{display:flex;background:var(--fill);border-radius:10px;padding:2px;margin:0 0 16px;gap:2px}
+.seg button{flex:1;background:transparent;color:var(--ink);font-size:14px;font-weight:500;padding:7px 8px;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:6px;min-width:0}
+.seg button.on{background:var(--surface);font-weight:600;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+:root[data-theme="dark"] .seg button.on{background:#636366}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .seg button.on{background:#636366}}
+.seg .c{color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+
+/* ---- stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.stat{background:var(--surface);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);min-width:0}
+.stat small{display:block;color:var(--muted);font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat b{display:block;font-size:20px;font-weight:700;letter-spacing:-.02em;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+.stat span{display:block;color:var(--faint);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:370px){.stats{gap:6px}.stat{padding:10px}.stat b{font-size:16px}}
+
+/* ---- cards */
+.card{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
+.card .body{padding:18px;min-width:0}
+.vcard{display:grid;grid-template-columns:1fr}
+@media (min-width:640px){.vcard{grid-template-columns:250px minmax(0,1fr)}}
+.eyebrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--muted);font-size:13px;font-weight:500;margin-bottom:6px}
+.title{font-size:21px;font-weight:700;margin:0 0 6px;letter-spacing:-.02em;line-height:1.25}
+.cap{white-space:pre-wrap;margin:0 0 6px;color:var(--ink);font-size:15px}
+.tags{color:var(--info);font-size:14px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px}
+.p-pend{background:var(--accent-soft);color:var(--accent)}.p-ok{background:var(--ok-soft);color:var(--ok)}
+.p-no{background:var(--no-soft);color:var(--no)}.p-edit{background:var(--info-soft);color:var(--info)}.p-fmt{background:var(--fill);color:var(--ink)}
+.actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.actions button{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.actions button svg{width:18px;height:18px}
+button.primary{background:var(--accent);color:var(--accent-ink);flex:1.6 1 0}
+button.ok{background:var(--accent);color:var(--accent-ink)}
+button.danger{background:var(--no-soft);color:var(--no)}
+button.tinted{background:var(--fill);color:var(--info)}
+button.small{padding:8px 12px;font-size:14px;border-radius:10px;flex:0 0 auto}
+.drawer{margin-top:14px;padding-top:14px;border-top:.5px solid var(--line)}
+textarea,input,select{font:inherit;font-size:16px;width:100%;border:0;border-radius:12px;padding:11px 13px;background:var(--fill);color:var(--ink);-webkit-appearance:none;appearance:none}
+textarea{min-height:96px;resize:vertical}
+label{display:block;font-size:13px;font-weight:500;color:var(--muted);margin:0 0 6px}
+.hint{color:var(--muted);font-size:13px;margin-top:6px}
+.note{background:var(--info-soft);color:var(--ink);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+.note b{color:var(--info)}
+.err{background:var(--no-soft);color:var(--no);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+.links{font-size:14px;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.links a,.links span{display:inline-flex;align-items:center;gap:5px;background:var(--fill);border-radius:999px;padding:5px 11px;font-weight:500;color:var(--ink)}
+.links a::after{content:"↗";color:var(--muted);font-size:12px}
+
+/* ---- player */
+.player{background:#000;position:relative;display:flex;justify-content:center;align-items:center;min-height:0}
+video{width:100%;aspect-ratio:9/16;max-height:min(68vh,560px);background:#000;display:block;object-fit:contain}
+.poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:20px 18px;color:#fff;pointer-events:none}
+.poster i{position:absolute;top:14px;left:14px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.poster b{font-size:19px;line-height:1.22;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.poster span{font-size:13px;opacity:.8;font-variant-numeric:tabular-nums}
+.play{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;padding:0;background:rgba(255,255,255,.9);color:#000;display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);backdrop-filter:blur(10px)}
+.play svg{width:26px;height:26px;margin-left:3px}
+.play .ring{position:absolute;inset:-5px;width:78px;height:78px;margin:0;transform:rotate(-90deg)}
+.play .ring circle{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;transition:stroke-dashoffset .2s}
+.play.loading svg.ico{opacity:.35}
+/* format colours (no real thumbnails exist, so every format gets its own calm gradient) */
+.g-default{background:radial-gradient(120% 70% at 50% 100%,rgba(255,159,10,.55),transparent 60%),linear-gradient(180deg,#1b1233,#3a2352 55%,#7a3b3b)}
+.g-mono{background:radial-gradient(90% 60% at 50% 40%,#2a2a2a,#050505)}
+.g-legend{background:radial-gradient(120% 70% at 50% 100%,rgba(255,196,80,.55),transparent 60%),linear-gradient(180deg,#1a1408,#3d2c0c 60%,#6b4a12)}
+.g-drama{background:radial-gradient(120% 70% at 50% 100%,rgba(255,99,132,.45),transparent 60%),linear-gradient(180deg,#160f2e,#2f1d55 60%,#5a2a5e)}
+.g-house{background:radial-gradient(120% 70% at 50% 100%,rgba(48,209,88,.4),transparent 60%),linear-gradient(180deg,#07171a,#0f3036 60%,#1b4d3b)}
+.g-pulse{background:linear-gradient(180deg,#0b0b0b,#3a3a3a 60%,#8a8a8a)}
+
+/* ---- list rows (schedule, posted, rejected, edits) */
+.group-h{font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:22px 4px 8px;display:flex;justify-content:space-between;gap:8px}
+.group-h:first-child{margin-top:4px}
+.list{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;margin-bottom:12px}
+.item + .item{box-shadow:inset 0 .5px 0 var(--line)}
+.row-head{width:100%;display:flex;align-items:center;gap:12px;background:transparent;border-radius:0;padding:10px 14px;text-align:left;font-weight:400;color:var(--ink)}
+.row-head:active{transform:none;background:var(--fill)}
+.thumb{width:42px;height:56px;border-radius:9px;flex:none;display:grid;place-items:center;color:rgba(255,255,255,.92);font-size:9px;font-weight:800;letter-spacing:.06em;overflow:hidden}
+.time{flex:none;width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.time b{display:block;font-size:17px;font-weight:600;letter-spacing:-.02em}
+.time small{display:block;font-size:11px;color:var(--faint)}
+.rt{flex:1;min-width:0}
+.rt b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;font-weight:600;font-size:16px;line-height:1.25}
+.rt small{display:block;color:var(--muted);font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chev{width:16px;height:16px;color:var(--faint);transition:transform .2s;flex:none}
+.row-head[aria-expanded="true"] .chev{transform:rotate(90deg)}
+.detail{padding:0 14px 16px}
+.detail .player{border-radius:14px;overflow:hidden;max-width:320px;margin:0 auto 12px}
+
+/* ---- banners, empty states */
+.banner{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px;margin:0 0 16px;font-size:15px}
+.banner .ic{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
+.banner .ic svg{width:19px;height:19px}
+.banner small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.empty{text-align:center;padding:64px 20px;color:var(--muted)}
+.empty .ic{width:64px;height:64px;border-radius:50%;background:var(--fill);display:grid;place-items:center;margin:0 auto 14px;color:var(--faint)}
+.empty .ic svg{width:30px;height:30px}
+.empty b{display:block;color:var(--ink);font-size:19px;font-weight:600;margin-bottom:4px}
+.skel{background:var(--surface);border-radius:var(--r);height:120px;margin-bottom:16px;position:relative;overflow:hidden}
+.skel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--fill),transparent);animation:sh 1.2s infinite}
+@keyframes sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+
+/* ---- settings (iOS grouped list) */
+.form{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;margin-bottom:8px}
+.cell{display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:50px}
+.cell + .cell{box-shadow:inset 16px .5px 0 var(--surface),inset 0 .5px 0 var(--line)}
+.cell > span{flex:1;min-width:0}
+.cell small{display:block;color:var(--muted);font-size:13px}
+.cell select{width:auto;min-width:72px;text-align:right;background:var(--fill);padding:7px 12px;border-radius:9px}
+.cell input[type=text]{background:transparent;text-align:right;padding:4px 0;color:var(--muted);flex:1}
+.cell.col{flex-direction:column;align-items:stretch}
+.times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.times input{text-align:center;padding:9px 6px;min-height:40px}
+input[type=checkbox].sw{width:51px;height:31px;flex:none;border-radius:16px;background:var(--fill-2);position:relative;cursor:pointer;transition:background .2s;padding:0}
+input[type=checkbox].sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.15),0 1px 1px rgba(0,0,0,.16);transition:transform .2s}
+input[type=checkbox].sw:checked{background:var(--ok)}
+input[type=checkbox].sw:checked::after{transform:translateX(20px)}
+.foot{color:var(--muted);font-size:13px;margin:0 16px 22px;line-height:1.4}
+.plat{display:inline-flex;align-items:center;gap:6px}
+.plat i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.plat i.off{background:var(--faint)}
+button.block{width:100%;margin:4px 0 8px;padding:14px}
+.cell button.link{background:transparent;color:var(--info);padding:0;font-weight:400;text-align:left;width:100%}
+.cell button.link.red{color:var(--no)}
+
+/* ---- analysis */
+.card h3{font-size:17px;font-weight:600;margin:0 0 8px;letter-spacing:-.01em}
+.card h3 small{font-weight:400;color:var(--muted);font-size:13px}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:15px}
+.kv + .kv{box-shadow:inset 0 .5px 0 var(--line)}
+.kv b{font-variant-numeric:tabular-nums}
+.ul{margin:6px 0 0;padding-left:18px}.ul li{margin:4px 0}
+.tag-a{color:var(--ok);font-weight:600}.tag-f{color:var(--accent);font-weight:600}
+details summary{cursor:pointer;color:var(--info);font-size:14px;margin-top:10px}
+details .grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+
+/* ---- login + toast */
+.login{max-width:480px;margin:20px auto}
+.login ol{padding-left:20px;color:var(--muted);font-size:14px}.login li{margin:6px 0}
+.login label{margin-top:14px}
+code{background:var(--fill);padding:2px 6px;border-radius:6px;font-size:13px}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translate(-50%,12px) scale(.98);background:rgba(30,30,32,.92);color:#fff;padding:12px 18px;border-radius:16px;font-size:15px;font-weight:500;opacity:0;transition:.25s cubic-bezier(.2,.8,.2,1);pointer-events:none;max-width:calc(100% - 32px);z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.25);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
+@media (min-width:900px){.toast{bottom:28px;margin-left:124px}}
+.fade{animation:fd .25s ease}
+@keyframes fd{from{opacity:.0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="top"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f0a23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg></span>
-    <div class="grow"><h1 id="appname">TimeGlass Studio</h1><div class="sub" id="sub">Irányítópult</div></div>
-    <button id="refresh" title="Frissítés" aria-label="Frissítés">↻</button>
-    <button id="make" title="Gyárts most új videókat">＋<span class="lbl"> Gyártás</span></button>
-  </div>
-  <div class="chips" id="chips"></div>
+<div class="app">
   <nav id="tabs" aria-label="Nézetek"></nav>
-</div></header>
-<main class="wrap" id="main"></main>
-<div class="toast" id="toast"></div>
+  <header class="bar" id="bar"><div class="bar-in">
+    <div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9f0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg></span><span id="appname">TimeGlass Studio</span></div>
+    <span class="bar-title" id="barTitle"></span>
+    <span class="spacer"></span>
+    <button id="refresh" class="icon-btn" title="Frissítés" aria-label="Frissítés"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+    <button id="make" title="Gyárts most új videókat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Gyártás</span></button>
+  </div></header>
+  <div class="content">
+    <div class="hero" id="hero"><h1 id="pageTitle">Jóváhagyás</h1><div class="sub" id="sub"></div></div>
+    <div id="seg"></div>
+    <main id="main"></main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store = { get(k){ try { return localStorage.getItem(k) } catch(e){ return null } }, set(k,v){ try { localStorage.setItem(k,v) } catch(e){} }, del(k){ try { localStorage.removeItem(k) } catch(e){} } };
 function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("show"); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove("show"),3200) }
+const ICON = (d, w=2) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const I = {
+  check: ICON('<path d="M5 12.5l4.5 4.5L19 7"/>', 2.4), x: ICON('<path d="M6 6l12 12M18 6L6 18"/>', 2.2), pen: ICON('<path d="M4 20h4L19 9l-4-4L4 16z"/>'),
+  undo: ICON('<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>'), down: ICON('<path d="M12 4v12M6 11l6 6 6-6M5 20h14"/>'), copy: ICON('<rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/>'),
+  play: `<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>`,
+  chev: ICON('<path d="M9 6l6 6-6 6"/>', 2.4).replace("<svg ", '<svg class="chev" '), cal: ICON('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+  inbox: ICON('<path d="M3 13h5l1.5 3h5L16 13h5"/><path d="M5 5h14l2 8v6H3v-6z"/>'), spark: ICON('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/>'),
+};
 
 // ---- repo + token
 function guessRepo(){
@@ -163,8 +287,9 @@ function normRepo(v){
 }
 let REPO = normRepo(store.get("hs_repo") || guessRepo());
 let TOKEN = store.get("hs_token") || "";
-let BRANCH = "main";
+let BRANCH = store.get("hs_branch:" + REPO) || "";
 const GH = "https://api.github.com";
+const FORMATS = {mono:"MONO", legend:"LEGENDA", drama:"DRÁMA", house:"HÁZ", pulse:"PULSE"};
 async function gh(path, opt={}){
   if (!navigator.onLine) { const e = new Error("nincs internetkapcsolat"); e.status = 0; throw e }
   const r = await fetch(GH + path, {...opt, headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opt.body?{"Content-Type":"application/json"}:{}) }, cache:"no-store"});
@@ -187,19 +312,48 @@ async function writeFile(path, mutate, msg){
   }
   throw new Error("Ütközés: próbáld újra pár másodperc múlva.");
 }
-// Videos come from the GitHub API as raw bytes and play as video/mp4 (iPhones refuse the release download links)
-const BLOBS = {}, BYTES = {};
-async function videoBlob(sha){
-  if (BYTES[sha]) return BYTES[sha];
-  const r = await fetch(`${GH}/repos/${REPO}/git/blobs/${sha}`, { headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept":"application/vnd.github.raw+json", "X-GitHub-Api-Version":"2022-11-28" } });
-  if (!r.ok) throw new Error(`a videó nem tölthető be (${r.status})`);
-  const b = new Blob([await r.arrayBuffer()], { type:"video/mp4" });
-  BYTES[sha] = b; BLOBS[sha] = URL.createObjectURL(b); return b;
+
+// ---- videos: from the GitHub API as raw bytes, played as video/mp4 (iPhones refuse the release download links).
+// Speed: kept in the browser's Cache Storage by blob sha (a sha never changes), so a video downloads once, ever;
+// the pending ones are fetched in the background, so "play" starts at once.
+const BLOBS = {}, BYTES = {}, INFLIGHT = {}, PROG = {};
+const VCACHE = "tg-videos-v1", VKEEP = 14;
+const vkey = sha => `https://timeglass.local/v/${sha}`;
+async function cacheGet(sha){ try { if (!self.caches) return null; const c = await caches.open(VCACHE); const r = await c.match(vkey(sha)); return r ? new Blob([await r.arrayBuffer()], { type:"video/mp4" }) : null } catch(e){ return null } }
+async function cachePut(sha, b){ try { if (!self.caches) return; const c = await caches.open(VCACHE); await c.put(vkey(sha), new Response(b, { headers:{ "Content-Type":"video/mp4" } }));
+  const keys = await c.keys(); for (const k of keys.slice(0, Math.max(0, keys.length - VKEEP))) await c.delete(k) } catch(e){} }
+function videoBlob(sha){
+  if (BYTES[sha]) return Promise.resolve(BYTES[sha]);
+  if (INFLIGHT[sha]) return INFLIGHT[sha];
+  return INFLIGHT[sha] = (async () => {
+    let b = await cacheGet(sha);
+    if (!b){
+      const r = await fetch(`${GH}/repos/${REPO}/git/blobs/${sha}`, { headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept":"application/vnd.github.raw+json", "X-GitHub-Api-Version":"2022-11-28" } });
+      if (!r.ok) throw new Error(`a videó nem tölthető be (${r.status})`);
+      const total = +r.headers.get("content-length") || 0;
+      if (r.body && r.body.getReader && total){
+        const rd = r.body.getReader(), parts = []; let got = 0;
+        for (;;){ const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; progress(sha, Math.min(1, got/total)) }
+        b = new Blob(parts, { type:"video/mp4" });
+      } else b = new Blob([await r.arrayBuffer()], { type:"video/mp4" });
+      cachePut(sha, b);
+    }
+    BYTES[sha] = b; BLOBS[sha] = URL.createObjectURL(b); progress(sha, 1); return b;
+  })().finally(() => { delete INFLIGHT[sha] });
 }
+function progress(sha, f){ PROG[sha] = f; document.querySelectorAll(`.play[data-sha="${sha}"] .ring circle`).forEach(c => c.style.strokeDashoffset = String(226 * (1 - f))) }
+function prefetch(){
+  if (navigator.connection && navigator.connection.saveData) return;
+  const shas = (IDX.videos||[]).filter(x=>x.status==="pending" && x.video_sha && !BYTES[x.video_sha]).map(x=>x.video_sha).slice(0,3);
+  (async () => { for (const s of shas) { try { await videoBlob(s); markReady(s) } catch(e){ return } } })();
+}
+// a prefetched video: swap the poster for the real player without redrawing the card
+function markReady(sha){ document.querySelectorAll(`.play[data-sha="${sha}"]`).forEach(b => b.classList.remove("loading")) }
 async function runWorkflow(file){ await gh(`/repos/${REPO}/actions/workflows/${file}/dispatches`, { method:"POST", body: JSON.stringify({ ref: BRANCH }) }) }
 
 // ---- state
 let IDX = { videos: [], stock: 0, platforms: [] }, CFG = null, TAB = store.get("hs_tab") || "pending";
+const OPEN = new Set();   // expanded list rows survive redraws
 // clicks are saved at once, but the summary file is rewritten by the next background run (1-10 min):
 // until then show the clicked state, not the old one
 let LOCAL = {}; try { LOCAL = JSON.parse(store.get("hs_local") || "{}") } catch(e){ LOCAL = {} }
@@ -210,15 +364,16 @@ function overlay(){
     const i = vids.findIndex(v=>v.key===k);
     const old = Date.now() - loc._at > 30*60*1000;
     if (old || (i >= 0 && (vids[i].updated||"") >= (loc.updated||""))) { delete LOCAL[k]; continue }
-    if (i >= 0) vids[i] = {...vids[i], ...loc};
+    if (i >= 0) { const v = {...vids[i], ...loc}; for (const f of ["when","feedback"]) if (!(f in loc)) delete v[f]; vids[i] = v }
   }
   store.set("hs_local", JSON.stringify(LOCAL));
 }
 // same clock as the pipeline: local time of the configured time zone, "YYYY-MM-DDTHH:MM:SS"
 const safeUrl = u => /^(https?:\/\/|[\w.-]+\.mp4$)/.test(String(u||"")) ? u : "";
-const nowIso = () => { try { return new Date().toLocaleString("sv-SE", { timeZone: (CFG && CFG.timezone) || "Europe/Budapest", hour12:false }).replace(" ","T") } catch(e){ return new Date().toISOString().slice(0,19) } };
+const TZ = () => (CFG && CFG.timezone) || "Europe/Budapest";
+const nowIso = () => { try { return new Date().toLocaleString("sv-SE", { timeZone: TZ(), hour12:false }).replace(" ","T") } catch(e){ return new Date().toISOString().slice(0,19) } };
 const fmt = iso => iso ? iso.replace("T"," ").slice(0,16) : "";
-// posting times are wall-clock times in the configured zone (e.g. New York); show the Hungarian time too
+// posting times are wall-clock times in the configured zone (e.g. New York); the owner reads them in Hungarian time
 const TZN = { "America/New_York":"New York", "America/Chicago":"Chicago", "America/Los_Angeles":"Los Angeles", "Europe/Budapest":"magyar", "Europe/London":"London" };
 function zoneOffset(ms, tz){ const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(new Date(ms)).map(x=>[x.type,x.value])); return Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second) - ms }
 function hu(iso, tz){
@@ -226,189 +381,333 @@ function hu(iso, tz){
     let ms = Date.UTC(Y,M-1,D,h,m); ms -= zoneOffset(ms, tz); ms = Date.UTC(Y,M-1,D,h,m) - zoneOffset(ms, tz);
     return new Date(ms).toLocaleString("sv-SE",{timeZone:"Europe/Budapest",hour12:false}).slice(0,16) } catch(e){ return "" }
 }
+const huOf = iso => !iso ? "" : (TZ() === "Europe/Budapest" ? fmt(iso) : hu(iso, TZ()));   // "YYYY-MM-DD HH:MM" Hungarian
+const todayHu = () => new Date().toLocaleString("sv-SE",{timeZone:"Europe/Budapest"}).slice(0,10);
+function dayLabel(d){
+  const t = todayHu(), [Y,M,D] = t.split("-").map(Number), tm = new Date(Date.UTC(Y,M-1,D+1)).toISOString().slice(0,10);
+  if (d === t) return "Ma"; if (d === tm) return "Holnap";
+  const [y,m,dd] = d.split("-").map(Number);
+  try { return new Intl.DateTimeFormat("hu-HU",{timeZone:"UTC",month:"long",day:"numeric",weekday:"long"}).format(new Date(Date.UTC(y,m-1,dd))) } catch(e){ return d }
+}
+const shortDay = d => { const l = dayLabel(d); return l === "Ma" || l === "Holnap" ? l.toLowerCase() : d.slice(5).replace("-",".") + "." };
 function fmtWhen(iso){
-  const tz = (CFG && CFG.timezone) || "Europe/Budapest"; if (!iso) return "";
-  if (tz === "Europe/Budapest") return fmt(iso);
-  const h = hu(iso, tz); return `${fmt(iso)} (${TZN[tz]||tz}) · magyar idő: ${h.slice(5).replace("-",".")}`;
+  if (!iso) return ""; const h = huOf(iso);
+  return `${dayLabel(h.slice(0,10))}, ${h.slice(11,16)}` + (TZ() !== "Europe/Budapest" ? ` · ${TZN[TZ()]||TZ()}: ${iso.slice(11,16)}` : "");
 }
-function whenShort(iso){  // "12.05. 01:30" in Hungarian time
-  const tz = (CFG && CFG.timezone) || "Europe/Budapest";
-  const h = tz === "Europe/Budapest" ? fmt(iso) : hu(iso, tz);
-  return h ? h.slice(5,10).replace("-",".") + ". " + h.slice(11,16) : "";
-}
-const ICON = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const GROUPS = {
-  pending: { name:"Jóváhagyásra vár", short:"Vár", st:["pending"], icon:ICON('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>') },
-  edit: { name:"Módosítás alatt", short:"Módosul", st:["revise","rerender"], icon:ICON('<path d="M4 20h4L19 9l-4-4L4 16z"/>') },
-  approved: { name:"Beütemezve", short:"Ütemezve", st:["ok_req","approved"], icon:ICON('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>') },
-  posted: { name:"Kikerült", short:"Kint", st:["posted"], icon:ICON('<path d="M5 12l5 5L20 7"/>') },
-  rejected: { name:"Elutasítva", short:"Nem", st:["rejected"], icon:ICON('<path d="M6 6l12 12M18 6L6 18"/>') },
-  elemzes: { name:"Elemzés", short:"Elemzés", st:[], icon:ICON('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>') },
-  settings: { name:"Beállítások", short:"Beállítás", st:[], icon:ICON('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>') },
+function ago(iso){ if (!iso) return ""; const h = huOf(iso); const now = new Date().toLocaleString("sv-SE",{timeZone:"Europe/Budapest"}).slice(0,16);
+  const mins = Math.round((Date.parse(now.replace(" ","T")+"Z") - Date.parse(h.replace(" ","T")+"Z"))/60000);
+  if (isNaN(mins)) return ""; if (mins < 1) return "épp most"; if (mins < 60) return `${mins} perce`; if (mins < 24*60) return `${Math.round(mins/60)} órája`; return h.slice(5).replace("-",".") }
+
+// ---- navigation: 5 main tabs; two of them have a segmented control (pending|edit, posted|rejected)
+const MAIN = {
+  pending:  { name:"Jóváhagyás", short:"Jóváhagyás", icon:ICON('<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/>'), segs:["pending","edit"] },
+  approved: { name:"Ütemezés", short:"Ütemezés", icon:I.cal, segs:["approved"] },
+  posted:   { name:"Kikerült", short:"Kikerült", icon:ICON('<path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>'), segs:["posted","rejected"] },
+  elemzes:  { name:"Elemzés", short:"Elemzés", icon:ICON('<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>'), segs:["elemzes"] },
+  settings: { name:"Beállítások", short:"Beállítás", icon:ICON('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>', 1.8), segs:["settings"] },
 };
+const GROUPS = {
+  pending: { name:"Vár", st:["pending"] }, edit: { name:"Módosul", st:["revise","rerender"] },
+  approved: { name:"Beütemezve", st:["ok_req","approved"] }, posted: { name:"Kint", st:["posted"] }, rejected: { name:"Elutasítva", st:["rejected"] },
+  elemzes: { st:[] }, settings: { st:[] },
+};
+const mainOf = t => Object.keys(MAIN).find(k => MAIN[k].segs.includes(t)) || "pending";
+const count = t => (IDX.videos||[]).filter(x => GROUPS[t].st.includes(x.status)).length;
+function setTab(t){ if (!GROUPS[t]) t = "pending"; const same = t === TAB; TAB = t; store.set("hs_tab", t); render(); if (!same) window.scrollTo({ top: 0 }) }
 
+function nav(){
+  const badge = { pending: count("pending") + count("edit"), approved: 0 };
+  $("#tabs").innerHTML = `<div class="nav-brand"><span class="logo" aria-hidden="true">${$(".brand .logo").innerHTML}</span><span>${esc((CFG && CFG.app_name) || "TimeGlass Studio")}</span></div>` +
+    Object.entries(MAIN).map(([k,g]) => `<button class="${k===mainOf(TAB)?"on":""}" data-tab="${k}" aria-label="${g.name}"${k===mainOf(TAB)?' aria-current="page"':""}>${g.icon}<span class="l">${window.innerWidth >= 900 ? g.name : g.short}</span>${badge[k] ? `<span class="n">${badge[k]}</span>` : ""}</button>`).join("");
+  const m = MAIN[mainOf(TAB)];
+  $("#pageTitle").textContent = m.name; $("#barTitle").textContent = m.name; document.title = `${m.name} · ${(CFG && CFG.app_name) || "TimeGlass Studio"}`;
+  $("#seg").innerHTML = m.segs.length > 1 ? `<div class="seg" role="tablist">${m.segs.map(s => `<button role="tab" class="${s===TAB?"on":""}" aria-selected="${s===TAB}" data-tab="${s}">${GROUPS[s].name}<span class="c">${count(s) || ""}</span></button>`).join("")}</div>` : "";
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) setTab(b.dataset.tab) });
+
+// ---- load: draw the last known state at once (localStorage), then refresh quietly in the background
+let LAST_SIG = "", LOADING = false, LAST_OK = 0, LAST_LOAD = Date.now(), DIRTY = false;
+function saveCache(raw){ store.set("hs_cache:" + REPO, raw) }
+function fromCache(){ try { const c = JSON.parse(store.get("hs_cache:" + REPO) || "null"); if (c && c.idx && c.cfg) { IDX = c.idx; CFG = c.cfg; LAST_SIG = JSON.stringify(c); overlay(); return true } } catch(e){} return false }
+function status(){
+  const s = $("#sub"); if (!s) return;
+  if (LOADING && !LAST_OK) { s.innerHTML = `<span class="dot stale"></span>Betöltés…`; return }
+  const off = !navigator.onLine;
+  s.innerHTML = `<span class="dot ${off ? "off" : (Date.now()-LAST_OK > 10*60000 ? "stale" : "")}"></span>` +
+    (off ? "Nincs internet · mentett állapot" : `Háttérfutás: ${IDX.checked ? esc(ago(IDX.checked)) : "még nem futott"}`);
+}
 async function load(){
-  $("#sub").textContent = "Betöltés…";
+  if (LOADING) return; LOADING = true; LAST_LOAD = Date.now(); $("#refresh").classList.add("busy"); status();
   try {
-    const repo = await gh(`/repos/${REPO}`); BRANCH = repo.default_branch;
-    const [ix, cf] = await Promise.all([ readFile("varolista/_index.json").catch(()=>({data:{videos:[],stock:0,platforms:[]}})), readFile("config.json") ]);
-    IDX = ix.data; CFG = cf.data; applyName(); overlay();
-    $("#sub").textContent = `Frissítve: ${IDX.checked ? (CFG.timezone && CFG.timezone!=="Europe/Budapest" ? hu(IDX.checked, CFG.timezone) : fmt(IDX.checked)) : "még nem futott"}`;
-    render();
+    if (!BRANCH) { const repo = await gh(`/repos/${REPO}`); BRANCH = repo.default_branch; store.set("hs_branch:" + REPO, BRANCH) }
+    const [ix, cf] = await Promise.all([ readFile("varolista/_index.json").catch(e=>{ if (e.status===401) throw e; return {data:{videos:[],stock:0,platforms:[]}} }), readFile("config.json") ]);
+    const raw = JSON.stringify({ idx: ix.data, cfg: cf.data });
+    LAST_OK = Date.now();
+    if (raw !== LAST_SIG || Object.keys(LOCAL).length) { LAST_SIG = raw; saveCache(raw); IDX = ix.data; CFG = cf.data; applyName(); overlay(); safeRender() }
+    prefetch();
   } catch(e){
-    if (e.status === 401 || e.status === 404) { store.del("hs_token"); TOKEN=""; showLogin("A belépés nem sikerült: ellenőrizd a tárolót és a kulcsot.") }
-    else { $("#sub").textContent = "Hiba a betöltéskor"; toast(e.message) }
-  }
+    if (e.status === 401 || e.status === 404) { store.del("hs_token"); store.del("hs_branch:" + REPO); TOKEN=""; BRANCH=""; showLogin("A belépés nem sikerült: ellenőrizd a tárolót és a kulcsot.") }
+    else if (!LAST_SIG) $("#main").innerHTML = `<div class="empty"><div class="ic">${I.x}</div><b>Nem sikerült betölteni</b>${esc(e.message)}<div class="actions" style="justify-content:center"><button class="ok small" onclick="load()">Újra</button></div></div>`;
+    else toast("Nem sikerült frissíteni: " + e.message);
+  } finally { LOADING = false; $("#refresh").classList.remove("busy"); status() }
 }
+// never redraw under the owner's thumb: not while a video plays or a change request is being typed
+const playing = () => [...document.querySelectorAll("video")].some(v => !v.paused && !v.ended);
+const typing = () => [...document.querySelectorAll("textarea,#main input")].some(t => (t.tagName==="TEXTAREA" && t.value.trim()) || t===document.activeElement);
+function safeRender(){ if (playing() || (TAB!=="settings" && typing())) { DIRTY = true; return } DIRTY = false; render() }
+document.addEventListener("pause", e => { if (DIRTY && e.target.tagName==="VIDEO") setTimeout(safeRender, 400) }, true);
+document.addEventListener("ended", e => { if (DIRTY && e.target.tagName==="VIDEO") setTimeout(safeRender, 400) }, true);
 
-function applyName(){ if (CFG && CFG.app_name){ $("#appname").textContent = CFG.app_name; document.title = CFG.app_name } }
-function chips(){
-  const v = IDX.videos || [];
-  const next = v.filter(x=>x.status==="approved").map(x=>x.when).sort()[0];
-  const plats = (IDX.platforms||[]).length ? IDX.platforms.join(", ") : "még nincs beállítva";
-  $("#chips").innerHTML = `
-    <div class="chip"><small>Tartalék</small><b>${IDX.stock ?? "?"} történet</b><span>kb. ${Math.floor((IDX.stock||0)/Math.max(1,(CFG&&CFG.videos_per_day)||1))} napra</span></div>
-    <div class="chip"><small>Következő</small><b>${next ? (CFG && CFG.timezone && CFG.timezone!=="Europe/Budapest" ? hu(next, CFG.timezone).slice(5).replace("-",".") : fmt(next).slice(5)) : "nincs"}</b><span>${next ? "magyar idő" : "nincs beütemezve"}</span></div>
-    <div class="chip"><small>Platformok</small><b>${(IDX.platforms||[]).length ? (IDX.platforms||[]).length + " + TikTok" : "még nincs"}</b><span>${esc((IDX.platforms||[]).length ? plats : "kulcsok hiányoznak")}</span></div>`;
-  $("#tabs").innerHTML = Object.entries(GROUPS).map(([k,g])=>{
-    const n = v.filter(x=>g.st.includes(x.status)).length;
-    return `<button class="${k===TAB?"on":""}" data-tab="${k}" aria-label="${g.name}">${g.icon}<span class="lbl-long">${g.name}</span><span class="lbl-short">${g.short}</span>${n && k!=="posted" && k!=="rejected" ? `<span class="n">${n}</span>`:""}</button>` }).join("");
-  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{ TAB=b.dataset.tab; store.set("hs_tab",TAB); render() });
+function applyName(){ if (CFG && CFG.app_name){ $("#appname").textContent = CFG.app_name } }
+
+// ---- pieces
+const HG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg>';
+const fmtName = x => FORMATS[x.format] || "";
+const grad = x => "g-" + (FORMATS[x.format] ? x.format : "default");
+function badgeOf(x){
+  const b = { pending:["Jóváhagyásra vár","p-pend"], ok_req:["Beütemezés…","p-ok"], approved:["Beütemezve","p-ok"], posted:["Kint van","p-ok"],
+              rejected:["Elutasítva","p-no"], revise:["Claude átírja","p-edit"], rerender:["Újragyártás","p-edit"] }[x.status] || [x.status,"p-pend"];
+  // past its slot but the background run has not posted it yet (runs every ~40-60 min): say so instead of an old time
+  if (x.status==="approved" && x.when && x.when <= nowIso()) return ["Most kerül ki","p-edit"];
+  return b;
 }
-
-function videoCard(x){
+function player(x){
+  if (!x.video_sha) return `<div class="player"><video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video></div>` +
+    (/releases\/download/.test(x.video_url||"") ? `<p class="hint" style="margin:8px 14px 0">A telefonon lejátszható változat még készül (kb. 1 órán belül). Addig gépen nézhető.</p>` : "");
+  const ready = BLOBS[x.video_sha], f = fmtName(x), p = PROG[x.video_sha];
+  return `<div class="player">
+    <video data-sha="${esc(x.video_sha)}" ${ready ? `src="${ready}"` : ""} controls playsinline preload="${ready?"metadata":"none"}"></video>
+    ${ready ? "" : `<div class="poster ${grad(x)}" aria-hidden="true">${f?`<i>${f}</i>`:""}<b>${esc(x.title)}</b><span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${x.version||1}</span></div>
+    <button class="play${INFLIGHT[x.video_sha]?" loading":""}" data-act="play" data-key="${esc(x.key)}" data-sha="${esc(x.video_sha)}" aria-label="Lejátszás">${I.play}<svg class="ring" viewBox="0 0 78 78" aria-hidden="true"><circle cx="39" cy="39" r="36" stroke-dasharray="226" style="stroke-dashoffset:${226*(1-(p||0))}"/></svg></button>`}
+  </div>`;
+}
+function infoBlock(x){
   const tags = (x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"")).join(" ");
-  const badge = { pending:["Vár","b-pend"], ok_req:["Beütemezés folyamatban","b-ok"], approved:["Beütemezve","b-ok"], posted:["Kint van","b-ok"],
-                  rejected:["Elutasítva","b-no"], revise:["Claude átírja","b-edit"], rerender:["Újragyártás","b-edit"] }[x.status] || [x.status,"b-pend"];
-  // owner checks on the phone WHEN a scheduled video goes out: put the (Hungarian) time into the badge, visible without scrolling
-  if (x.status==="approved" && x.when) badge[0] += " · " + whenShort(x.when);
-  let extra = "";
-  if (x.status==="pending") extra = `
-    <div class="row">
-      <button class="ok" data-act="ok" data-key="${x.key}">✅ Mehet</button>
-      <button class="edit" data-act="showedit" data-key="${x.key}">✏️ Módosítás</button>
-      <button class="no" data-act="no" data-key="${x.key}">❌ Ne</button>
-    </div>
-    <div id="ed-${x.key}" hidden>
-      <label>Mit változtassak? (írhatod magyarul)</label>
-      <textarea id="fb-${x.key}" placeholder="pl. legyen boldogabb a vége, és a park legyen nappali"></textarea>
-      <div class="row"><button class="edit" data-act="edit" data-key="${x.key}">Küldés Claude-nak</button></div>
-    </div>`;
-  if (x.status==="revise") extra = `<div class="note">✏️ Kérésed: „${esc(x.feedback)}”<br>Claude a következő futásakor átírja (${esc(CFG?.claude_runs||"")}), utána itt jelenik meg az új változat.</div>
-    <div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégse, maradjon az eredeti</button></div>`;
-  if (x.status==="rerender") extra = `<div class="note">🎬 Claude átírta, most készül az új változat.</div>`;
-  if (x.status==="ok_req" && !/^Nincs szabad időpont/.test(x.note||"")) extra = `<div class="note">⏳ Pár percen belül megkapja a következő szabad időpontot.</div>`;
-  if (x.status==="approved") extra = `<div class="note">📅 Kikerül: <b>${fmtWhen(x.when)}</b></div><div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Visszavonás</button></div>`;
-  if (x.status==="rejected") extra = `<div class="row"><button class="ghost small" data-act="undo" data-key="${x.key}">↩ Mégis megnézem újra</button></div>`;
-  if (x.status==="posted" || x.status==="approved") {
-    const links = Object.entries(x.published||{}).map(([p,u])=>`<div>✔ ${esc(p)}: ${/^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>` : esc(u)}</div>`).join("");
-    if (x.status==="posted") extra += `<div class="links" style="margin-top:8px">${links || "<div class='hint'>Egy platform sincs még beállítva.</div>"}</div>`;
-  }
-  if (["posted","approved"].includes(x.status)) extra += `
-    <div class="row">${x.video_sha ? `<button class="ghost small" data-act="save" data-key="${x.key}">⬇ Videó mentése (TikTokhoz)</button>${x.video_url ? ` <a class="small" href="${esc(safeUrl(x.video_url))}" target="_blank" rel="noopener" style="align-self:center;font-size:13px;opacity:.75">közvetlen link</a>` : ""}` : `<a href="${esc(safeUrl(x.video_url))}" download target="_blank" rel="noopener"><button class="ghost small">⬇ Videó letöltése (TikTokhoz)</button></a>`}
-    <button class="ghost small" data-act="copy" data-key="${x.key}">📋 Szöveg másolása</button></div>`;
-  const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">⚠️ ${esc(p)} (${e.tries}. próbálkozás): ${esc(e.last)}</div>`).join("");
-  const note = x.note ? `<div class="note">ℹ️ ${esc(x.note)}</div>` : "";
-  const last = x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : "";
-  return `<article class="card"><div class="vid">
-      <div class="player">${x.video_sha
-        ? `<video data-sha="${esc(x.video_sha)}" ${BLOBS[x.video_sha] ? `src="${BLOBS[x.video_sha]}"` : ""} controls playsinline preload="none"></video>${BLOBS[x.video_sha] ? "" : `<div class="poster" aria-hidden="true"><b>${esc(x.title)}</b><span>${x.duration?`${x.duration} mp · `:""}v${x.version||1}</span></div><button class="play" data-act="play" data-key="${x.key}" aria-label="Lejátszás">▶</button>`}`
-        : `<video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video>`}</div>${!x.video_sha && /releases\/download/.test(x.video_url||"") ? `<p class="tags" style="margin:8px 14px 0">📱 A telefonon lejátszható változat még készül (a következő háttérfutásnál, kb. 1 órán belül). Addig gépen nézhető.</p>` : ""}
-      <div class="body">
-        <div class="meta"><span class="badge ${badge[1]}">${badge[0]}</span> · v${x.version||1} · ${esc(x.key)}${x.duration?` · ${x.duration} mp`:""}</div>
-        <p class="title">${esc(x.title)}</p>
-        <div class="cap">${esc(x.caption)}</div><div class="tags">${esc(tags)}</div>
-        ${last}${note}${errs}${extra}
-      </div></div></article>`;
+  const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">${esc(p)} (${esc(e.tries)}. próbálkozás): ${esc(e.last)}</div>`).join("");
+  return `${x.caption ? `<p class="cap">${esc(x.caption)}</p>` : ""}${tags ? `<div class="tags">${esc(tags)}</div>` : ""}
+    ${x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : ""}
+    ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}`;
 }
+function shareRow(x){
+  if (!["posted","approved"].includes(x.status)) return "";
+  const links = x.status==="posted" ? Object.entries(x.published||{}).map(([p,u]) => /^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(PLAT_HU[p]||p)}</a>` : `<span>${esc(PLAT_HU[p]||p)}: ${esc(u)}</span>`).join("") : "";
+  return (x.status==="posted" ? `<div class="links">${links || `<span>Egy platform sincs még beállítva</span>`}</div>` : "") + `
+    <div class="actions">${x.video_sha ? `<button class="tinted small" data-act="save" data-key="${esc(x.key)}">${I.down} Videó mentése</button>` : `<a href="${esc(safeUrl(x.video_url))}" download target="_blank" rel="noopener"><button class="tinted small">${I.down} Letöltés</button></a>`}
+    <button class="tinted small" data-act="copy" data-key="${esc(x.key)}">${I.copy} TikTok-szöveg</button></div>`;
+}
+
+// pending: the big card, watch + decide
+function videoCard(x){
+  const b = badgeOf(x), f = fmtName(x), k = esc(x.key);
+  return `<article class="card vcard fade">
+    ${player(x)}
+    <div class="body">
+      <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span></div>
+      <h2 class="title">${esc(x.title)}</h2>
+      ${infoBlock(x)}
+      <div class="actions">
+        <button class="danger" data-act="no" data-key="${k}" aria-label="Elutasítás">${I.x}<span>Ne</span></button>
+        <button class="tinted" data-act="showedit" data-key="${k}">${I.pen}<span>Módosítás</span></button>
+        <button class="primary" data-act="ok" data-key="${k}">${I.check}<span>Mehet</span></button>
+      </div>
+      <div class="drawer" id="ed-${k}" hidden>
+        <label for="fb-${k}">Mit változtasson Claude? (magyarul is jó)</label>
+        <textarea id="fb-${k}" placeholder="pl. legyen boldogabb a vége, és a park legyen nappali"></textarea>
+        <div class="actions"><button class="ok" data-act="edit" data-key="${k}">Küldés Claude-nak</button></div>
+      </div>
+    </div></article>`;
+}
+// everything else: a compact row, tap to open
+function rowItem(x, lead){
+  const b = badgeOf(x), f = fmtName(x), k = esc(x.key), open = OPEN.has(x.key);
+  let extra = "";
+  if (x.status==="revise") extra = `<div class="note">Kérésed: „${esc(x.feedback)}”<br>Claude a következő futásakor átírja${CFG?.claude_runs?` (${esc(CFG.claude_runs)})`:""}, utána a Jóváhagyásnál jelenik meg.</div>
+    <div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégse, maradjon az eredeti</button></div>`;
+  if (x.status==="rerender") extra = `<div class="note">Claude átírta, most készül az új változat.</div>`;
+  if (x.status==="ok_req" && !/^Nincs szabad időpont/.test(x.note||"")) extra = `<div class="note">Pár percen belül megkapja a következő szabad időpontot.</div>`;
+  if (x.status==="approved") extra = `<div class="note">Kikerül: <b>${esc(fmtWhen(x.when))}</b></div><div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Visszavonás</button></div>`;
+  if (x.status==="rejected") extra = `<div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégis megnézem újra</button></div>`;
+  const sub = [f, x.duration ? `${Math.round(x.duration)} mp` : "", x.status==="posted" && x.when ? fmtWhen(x.when).split(" · ")[0] : "", ["approved","posted"].includes(x.status) ? "" : b[0]].filter(Boolean).join(" · ");
+  return `<div class="item" data-row="${k}">
+    <button class="row-head" data-open="${k}" aria-expanded="${open}">
+      ${lead || `<span class="thumb ${grad(x)}">${HG}</span>`}
+      <span class="rt"><b>${esc(x.title || x.key)}</b><small>${esc(sub)}</small></span>
+      ${x.status==="approved" && b[0]==="Most kerül ki" ? `<span class="pill p-edit">most</span>` : ""}${Object.keys(x.errors||{}).length ? `<span class="pill p-no">hiba</span>` : ""}
+      ${I.chev}
+    </button>
+    <div class="detail" ${open ? "" : "hidden"}>${player(x)}${infoBlock(x)}${extra}${shareRow(x)}</div>
+  </div>`;
+}
+document.addEventListener("click", e => { const h = e.target.closest("[data-open]"); if (!h) return; const k = h.dataset.open, d = h.nextElementSibling;
+  const open = h.getAttribute("aria-expanded") !== "true"; h.setAttribute("aria-expanded", open); d.hidden = !open; open ? OPEN.add(k) : OPEN.delete(k);
+  if (!open) d.querySelectorAll("video").forEach(v => v.pause()) });
+
+function statsBar(){
+  const v = IDX.videos || [];
+  const ap = v.filter(x=>x.status==="approved" && x.when).sort((a,b)=>a.when.localeCompare(b.when));
+  const next = ap.find(x => x.when > nowIso()) || ap[0];
+  const last = ap.length ? huOf(ap[ap.length-1].when).slice(0,10) : "";
+  const per = Math.max(1, (CFG && CFG.videos_per_day) || 1);
+  return `<div class="stats">
+    <div class="stat"><small>Következő</small><b>${next ? esc(huOf(next.when).slice(11,16)) : "–"}</b><span>${next ? esc(shortDay(huOf(next.when).slice(0,10))) : "nincs ütemezve"}</span></div>
+    <div class="stat"><small>Beütemezve</small><b>${ap.length}</b><span>${last ? "eddig: " + esc(shortDay(last)) : "videó"}</span></div>
+    <div class="stat"><small>Tartalék</small><b>${esc(IDX.stock ?? "?")}</b><span>kb. ${Math.floor((IDX.stock||0)/per)} napra</span></div>
+  </div>`;
+}
+
+// same as fnv() / day_slots() in pipeline/napi.py: on "vary_days" some days get 2 videos, some 3, times shift a few minutes
+function fnv(str){ let h = 0x811C9DC5; for (const b of new TextEncoder().encode(str)){ h = Math.imul(h ^ b, 0x01000193) >>> 0 }
+  h ^= h >>> 16; h = Math.imul(h, 0x85EBCA6B) >>> 0; h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35) >>> 0; return (h ^ (h >>> 16)) >>> 0 }
+function daySlots(day, slots){
+  slots = [...slots].sort(); if (!(CFG && CFG.vary_days)) return slots;
+  const J = CFG.jitter_min ?? 12, P = CFG.two_day_pct ?? 40;
+  if (slots.length >= 3 && fnv(day+"|n") % 100 < P) slots.splice(1 + fnv(day+"|d") % (slots.length-2), 1);
+  const out = slots.map(sl => { const [h,m] = sl.split(":").map(Number);
+    let t = h*60 + m + (J > 0 ? fnv(day+"|"+sl) % (2*J+1) - J : 0); t = Math.min(Math.max(t,0), 23*60+59);
+    return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0") });
+  return [...new Set(out)].sort();
+}
+// empty posting slots in the next 48 hours (same rule as the pipeline: a new approval takes the earliest free slot)
+function freeSlots(){
+  const slots = ((CFG && CFG.post_times) || []).filter(t=>/^\d{1,2}:\d{2}$/.test(t||""));
+  if (!slots.length) return [];
+  const n = nowIso(), [Y,M,D] = n.slice(0,10).split("-").map(Number), soon = new Date(Date.parse(n+"Z") + 5*60000).toISOString().slice(0,19);
+  const used = (IDX.videos||[]).filter(x=>(x.status==="approved"||x.status==="posted") && x.when).map(x=>Date.parse(x.when+"Z"));
+  const out = [];
+  for (let d=0; d<2; d++){ const day = new Date(Date.UTC(Y,M-1,D+d)).toISOString().slice(0,10);
+    for (const t of daySlots(day, slots)){ const [h,m] = t.split(":"); const iso = `${day}T${h.padStart(2,"0")}:${m}:00`;
+      if (iso >= soon && !used.some(u => Math.abs(u - Date.parse(iso+"Z")) < 3600e3)) out.push(iso) } }
+  return out.sort();
+}
+function gapBanner(){
+  const f = freeSlots(); if (!f.length) return "";
+  const waiting = (IDX.videos||[]).some(x=>x.status==="pending");
+  return `<div class="banner fade"><span class="ic">${I.inbox}</span><div><b>${f.length} üres posztolási időpont</b> a következő 2 napban: ${f.slice(0,3).map(i => esc(`${shortDay(huOf(i).slice(0,10))} ${huOf(i).slice(11,16)}`)).join(", ")}${f.length>3?" …":""}
+    <small>${waiting ? "Ha jóváhagysz egy videót, automatikusan a legkorábbi üres időpontra kerül." : "Nincs jóváhagyásra váró videó, ezek az időpontok kimaradnak."}</small></div></div>`;
+}
+const EMPTY = {
+  pending: ["Minden jóváhagyva", "Az új videók a következő gyártás után jelennek meg itt.", I.check],
+  edit: ["Nincs folyamatban módosítás", "Ha egy videónál a Módosítást választod, itt követheted.", I.pen],
+  approved: ["Nincs beütemezett videó", "A jóváhagyott videók itt sorakoznak napok szerint.", I.cal],
+  posted: ["Még nem került ki videó", "A kikerült videók linkjei itt lesznek.", I.spark],
+  rejected: ["Nincs elutasított videó", "", I.x],
+};
+const empty = t => `<div class="empty fade"><div class="ic">${EMPTY[t][2]}</div><b>${EMPTY[t][0]}</b>${esc(EMPTY[t][1])}</div>`;
 
 function settings(){
   if (!CFG) return "";
-  const t = CFG.post_times || [];
-  return `<article class="card"><div class="body">
-    <p class="title">Beállítások</p>
-    <label>Az alkalmazás neve</label><input id="s-name" value="${esc(CFG.app_name||"")}">
-    <label>Hány videó készüljön naponta?</label>
-    <select id="s-count">${[1,2,3,4,5,6].map(n=>`<option ${n==CFG.videos_per_day?"selected":""}>${n}</option>`).join("")}</select>
-    <label>Posztolási időpontok (${esc(TZN[CFG.timezone]||CFG.timezone||"magyar")} idő szerint)</label>
-    <div class="times" id="s-times">${[0,1,2,3,4,5].map(i=>`<input type="time" value="${t[i]||""}">`).join("")}</div>
-    <div class="hint">${CFG.timezone && CFG.timezone!=="Europe/Budapest" ? `Magyar idő szerint: ${t.filter(Boolean).map(x=>hu(new Date().toISOString().slice(0,10)+"T"+x, CFG.timezone).slice(11)).join(", ")}. ` : ""}Az üresen hagyott mezők nem számítanak. Ha több videó készül naponta, mint ahány időpont van, a videók a következő napokra csúsznak.</div>
-    <div class="switch"><input type="checkbox" id="s-auto" ${CFG.auto_approve?"checked":""}><span>Automatikus jóváhagyás (kérdezés nélkül beütemez)</span></div>
-    <div class="switch"><input type="checkbox" id="s-voice" ${CFG.voice!==false?"checked":""}><span>Narrátorhang a videókban</span></div>
-    <div class="row"><button class="ok" id="s-save">Mentés</button></div>
-    <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-    <div class="hint">Tároló: <code>${esc(REPO)}</code></div>
-    <div class="row"><button class="ghost small" id="logout">Kijelentkezés ezen az eszközön</button>
-    <button class="ghost small" id="theme">Világos / sötét</button></div>
-  </div></article>`;
+  const t = CFG.post_times || [], pl = (IDX.platforms||[]).map(p=>String(p).toLowerCase());
+  const th = store.get("hs_theme"), thName = th === "dark" ? "Sötét" : th === "light" ? "Világos" : "Automatikus";
+  const huTimes = CFG.timezone && CFG.timezone!=="Europe/Budapest" ? t.filter(Boolean).map(x=>hu(new Date().toISOString().slice(0,10)+"T"+x, CFG.timezone).slice(11)).join(", ") : "";
+  return `<div class="fade">
+    <div class="group-h">Posztolás</div>
+    <div class="form">
+      <div class="cell"><span>Videók naponta</span><select id="s-count" aria-label="Videók naponta">${[1,2,3,4,5,6].map(n=>`<option ${n==CFG.videos_per_day?"selected":""}>${n}</option>`).join("")}</select></div>
+      <div class="cell col"><span>Időpontok <small>${esc(TZN[CFG.timezone]||CFG.timezone||"magyar")} idő szerint${huTimes ? ` · magyar idő: ${esc(huTimes)}` : ""}</small></span>
+        <div class="times" id="s-times">${[0,1,2,3,4,5].map(i=>`<input type="time" aria-label="${i+1}. időpont" value="${esc(t[i]||"")}">`).join("")}</div></div>
+      <div class="cell"><span>Automatikus jóváhagyás<small>Kérdezés nélkül beütemez</small></span><input type="checkbox" class="sw" role="switch" id="s-auto" ${CFG.auto_approve?"checked":""}></div>
+      <div class="cell"><span>Narrátorhang</span><input type="checkbox" class="sw" role="switch" id="s-voice" ${CFG.voice!==false?"checked":""}></div>
+      <div class="cell"><span>Az app neve</span><input type="text" id="s-name" value="${esc(CFG.app_name||"")}" aria-label="Az app neve"></div>
+    </div>
+    <p class="foot">Az üres időpontok nem számítanak. Ha több videó készül naponta, mint ahány időpont van, a videók a következő napokra csúsznak.</p>
+    <button class="ok block" id="s-save">Mentés</button>
+    <div class="group-h">Platformok</div>
+    <div class="form">${["youtube","facebook","tiktok","instagram"].map(p=>`<div class="cell"><span>${PLAT_HU[p]}</span><span class="plat" style="flex:none;color:var(--muted);font-size:15px"><i class="${pl.includes(p)?"":"off"}"></i>${pl.includes(p)?"bekötve":"nincs bekötve"}</span></div>`).join("")}</div>
+    <div class="group-h">Megjelenés és fiók</div>
+    <div class="form">
+      <div class="cell"><button class="link" id="theme">Téma: ${thName}</button></div>
+      <div class="cell"><span>Tároló</span><code>${esc(REPO)}</code></div>
+      <div class="cell"><button class="link red" id="logout">Kijelentkezés ezen az eszközön</button></div>
+    </div>
+  </div>`;
 }
 
 // ---- Elemzés (owner 2026-11-30): where viewers leave, what works, what the writer changes next
-const TYPE_HU = {hook:"nyitókép", tell:"Grandpa mesél", cine:"jelenet", split:"összehasonlítás", result:"eredmény", host:"Grandpa zárókép", end:"zárókártya", ages:"évek-jelenet", text:"szöveg"};
+const TYPE_HU = {hook:"nyitókép", tell:"Grandpa mesél", cine:"jelenet", split:"összehasonlítás", result:"eredmény", host:"Grandpa zárókép", end:"zárókártya", ages:"évek-jelenet", text:"szöveg",
+  tell_open:"Grandpa bevezető", tell_end:"Grandpa tanulság", whatif:"'What if' kép", then:"régen jelenet", today:"ma jelenet", turn:"fordulópont", payoff:"boldog vég", cards:"kártyák", chart:"grafikon", counters:"számláló", grid:"naptárrács", lesson:"zárókép", figures:"figurák", scene:"jelenet"};
 const KIND_HU = {long:"hosszú történet", short:"rövid", compare:"összehasonlító", ages:"évek múlása", legend:"igaz történet", drama:"mini-dráma"};
-Object.assign(TYPE_HU, {tell_open:"Grandpa bevezető", tell_end:"Grandpa tanulság", whatif:"'What if' kép", then:"régen jelenet", today:"ma jelenet", turn:"fordulópont", payoff:"boldog vég", cards:"kártyák", chart:"grafikon", counters:"számláló", grid:"naptárrács", lesson:"zárókép", figures:"figurák", scene:"jelenet"});
-const PLAT_HU = {youtube:"YouTube", tiktok:"TikTok", facebook:"Facebook"};
+const PLAT_HU = {youtube:"YouTube", tiktok:"TikTok", facebook:"Facebook", instagram:"Instagram"};
 // owner 2026-12-01: per-platform posting hours are kept in New York time; show them in Hungarian time too
 function tzOff(tz){ const d=new Date(); const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(d).map(x=>[x.type,x.value])); return (Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute)-d.getTime())/60000 }
-function etHu(hm){ const [h,m]=hm.split(":").map(Number); const t=((h*60+m+Math.round(tzOff("Europe/Budapest")-tzOff("America/New_York")))%1440+1440)%1440; return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0") }
+function etHu(hm){ const [h,m]=String(hm).split(":").map(Number); const t=((h*60+m+Math.round(tzOff("Europe/Budapest")-tzOff("America/New_York")))%1440+1440)%1440; return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0") }
 function platformCards(P){
   return Object.entries(P||{}).map(([p,x])=>`<div class="card"><div class="body">
-    <h3>${esc(x.name||p)} <small class="hint">· ${esc(x.status)} · ${x.videos} videó · ${x.views} megtekintés</small></h3>
-    <div>Posztolás: ${(x.times_et||[]).map(t=>`<b>${esc(etHu(t))}</b> <small class="hint">(New York ${esc(t)})</small>`).join(", ")}</div>
-    <div class="hint">Hossz: ${Object.entries(x.length||{}).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${v[0]}–${v[1]} mp`).join(" · ")}</div>
-    <ul style="margin:8px 0 0 18px;padding:0">${[...(x.facts||[]),...(x.notes||[])].filter((n,i,a)=>a.findIndex(m=>m.text===n.text)===i).map(n=>`<li><b style="color:${n.kind==="adat"?"#7fd08a":"#f0a23f"}">${n.kind==="adat"?"adat":"feltételezés"}</b> ${esc(n.text)}</li>`).join("")}</ul>
+    <h3>${esc(x.name||p)} <small>· ${esc(x.status)} · ${esc(x.videos)} videó · ${esc(x.views)} megtekintés</small></h3>
+    <div>Posztolás: ${(x.times_et||[]).map(t=>`<b>${esc(etHu(t))}</b> <small class="hint">(NY ${esc(t)})</small>`).join(", ")}</div>
+    <div class="hint">Hossz: ${Object.entries(x.length||{}).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${esc(v[0])}–${esc(v[1])} mp`).join(" · ")}</div>
+    <ul class="ul">${[...(x.facts||[]),...(x.notes||[])].filter((n,i,a)=>a.findIndex(m=>m.text===n.text)===i).map(n=>`<li><span class="${n.kind==="adat"?"tag-a":"tag-f"}">${n.kind==="adat"?"adat":"feltételezés"}</span> ${esc(n.text)}</li>`).join("")}</ul>
   </div></div>`).join("");
 }
-let ANA = null;
+let ANA = null, ANA_AT = 0;
 function curveSvg(v){
-  if (!v.curve || !v.curve.length) return `<div class="hint">Nézési görbe még nincs (a YouTube 1-2 nap múlva adja, és kell hozzá az elemző kulcs).</div>`;
-  const W_=320, H_=120, d=v.duration||1;
-  const bands = (v.scenes||[]).map((s,i)=>`<rect x="${(s.start/d*W_).toFixed(1)}" y="0" width="${((s.end-s.start)/d*W_).toFixed(1)}" height="${H_}" fill="${i%2?"rgba(255,255,255,.04)":"rgba(255,255,255,.0)"}"/>` + (v.worst_scene && v.worst_scene.i===s.i ? `<rect x="${(s.start/d*W_).toFixed(1)}" y="0" width="${((s.end-s.start)/d*W_).toFixed(1)}" height="${H_}" fill="rgba(240,90,80,.22)"/>` : "")).join("");
+  if (!v.curve || !v.curve.length) return `<div class="hint">Nézési görbe még nincs (a YouTube 1-2 nap múlva adja).</div>`;
+  const W_=320, H_=110, d=v.duration||1;
+  const bands = (v.scenes||[]).map((s,i)=> v.worst_scene && v.worst_scene.i===s.i ? `<rect x="${(s.start/d*W_).toFixed(1)}" y="0" width="${((s.end-s.start)/d*W_).toFixed(1)}" height="${H_}" fill="rgba(255,59,48,.16)"/>` : "").join("");
   const mx = Math.max(1, ...v.curve.map(c=>c[1]));
   const pts = v.curve.map(c=>`${(c[0]*W_).toFixed(1)},${(H_ - c[1]/mx*H_*0.92).toFixed(1)}`).join(" ");
-  return `<svg viewBox="0 0 ${W_} ${H_}" style="width:100%;height:auto;background:rgba(0,0,0,.25);border-radius:10px" role="img" aria-label="Nézési görbe">${bands}<polyline points="${pts}" fill="none" stroke="#f0a23f" stroke-width="2"/></svg>`;
+  return `<svg viewBox="0 0 ${W_} ${H_}" style="width:100%;height:auto;background:var(--fill);border-radius:12px;margin-top:10px" role="img" aria-label="Nézési görbe">${bands}<polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linejoin="round"/></svg>`;
 }
-async function renderAnalysis(){
-  $("#main").innerHTML = `<div class="empty">Elemzés betöltése…</div>`;
-  try { ANA = (await readFile("elemzes/adatok.json")).data } catch(e){ ANA = null }
-  let rep = ""; try { const f = await gh(`/repos/${REPO}/contents/elemzes/jelentes.md?ref=${BRANCH}`); rep = unb64(f.content) } catch(e){}
-  if (!ANA){ $("#main").innerHTML = `<div class="empty">Még nincs elemzés. Az első kikerült videók után itt jelenik meg.</div>`; return }
-  const R = ANA.rules || {};
-  const vids = (ANA.videos||[]).slice().sort((a,b)=>(b.views||0)-(a.views||0));
-  const groups = (obj, names) => Object.entries(obj||{}).sort((a,b)=>b[1].score-a[1].score).map(([k,v])=>`<div>${esc(names[k]||k)}: <b>${Math.round(v.score*100)}</b> pont · ${v.n} videó · ${v.views} megtekintés</div>`).join("") || "<div class='hint'>még nincs adat</div>";
+async function renderAnalysis(force){
+  if (!ANA || force || Date.now() - ANA_AT > 5*60000){
+    if (!ANA) $("#main").innerHTML = `<div class="skel"></div><div class="skel"></div><div class="skel"></div>`;
+    // the four files load side by side (they used to load one after the other)
+    const rd = p => readFile(p).then(f=>f.data).catch(()=>null);
+    const [a, rep, fej, trd] = await Promise.all([ rd("elemzes/adatok.json"), Promise.resolve(""), rd("elemzes/fejlodes.json"), rd("elemzes/trendek.json") ]);
+    ANA = { a, fej, trd }; ANA_AT = Date.now();
+    if (TAB !== "elemzes") return;
+  }
+  const { a: A, fej: FEJ, trd: TRD } = ANA;
+  const ARW = {"jobb":"▲","rosszabb":"▼","vegyes":"◆"};
+  const fejCard = FEJ ? `<div class="card"><div class="body"><h3>Fejlődés videóról videóra</h3>
+      ${(FEJ.trend||[]).length ? `<div>Utolsó videók iránya: <b>${(FEJ.trend||[]).map(v=>esc(ARW[v]||"•")).join(" ")}</b> <span class="hint">(▲ jobb, ▼ gyengébb, mint az előző 5, 48 órásan mérve)</span></div>`:""}
+      ${FEJ.last && FEJ.last.lesson ? `<div class="note">Legutóbbi: <b>${esc(FEJ.last.title||"")}</b>: ${esc((FEJ.last.lesson.verdict||"").toUpperCase())}${(FEJ.last.lesson.reasons||[]).length?" · "+FEJ.last.lesson.reasons.map(esc).join(" · "):""}</div>`:""}
+      ${(FEJ.next_hu||[]).length ? `<ul class="ul">${FEJ.next_hu.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      <div class="hint">Frissítve: ${esc(FEJ.updated||"")}</div></div></div>` : "";
+  const trdCard = TRD ? `<div class="card"><div class="body"><h3>Felkapott Shortsok a héten</h3>
+      ${(TRD.errors||[]).length ? `<div class="hint">${TRD.errors.slice(0,2).map(esc).join(" · ")}</div>`:""}
+      ${(TRD.advice_hu||[]).length ? `<ul class="ul">${TRD.advice_hu.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${(TRD.top||[]).slice(0,5).map(v=>`<div class="kv"><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc((v.title||"").slice(0,60))}</a><b>${Number(v.views_per_day||0).toLocaleString("hu-HU")}/nap</b></div>`).join("")}
+      ${(TRD.channels||[]).filter(c=>(c.outliers||[]).length).slice(0,4).map(c=>`<div class="hint">${esc(c.name)}: ${c.outliers.map(v=>`<a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc((v.title||"").slice(0,40))}</a> (${esc(v.x_median)}x)`).join(", ")}</div>`).join("")}
+      <div class="hint">Frissítve: ${esc(TRD.updated||"")}</div></div></div>` : "";
+  if (!A){ $("#main").innerHTML = fejCard + trdCard + `<div class="empty"><div class="ic">${MAIN.elemzes.icon}</div><b>Még nincs elemzés</b>Az első kikerült videók után itt jelenik meg.</div>`; return }
+  const R = A.rules || {};
+  const vids = (A.videos||[]).slice().sort((a,b)=>(b.views||0)-(a.views||0));
+  const groups = (obj, names) => Object.entries(obj||{}).sort((a,b)=>b[1].score-a[1].score).map(([k,v])=>`<div class="kv"><span>${esc(names[k]||k)} <small class="hint">· ${esc(v.n)} videó · ${esc(v.views)} megtekintés</small></span><b>${Math.round(v.score*100)}</b></div>`).join("") || "<div class='hint'>még nincs adat</div>";
   const learned = (R.based_on||0) >= 3;
-  $("#main").innerHTML = `
+  $("#main").innerHTML = `<div class="fade">
     <div class="card"><div class="body">
       <h3>Mit tanultunk</h3>
-      ${ANA.error ? `<div class="note">⚠️ ${esc(ANA.error)}</div>` : ""}
-      ${learned ? `
-        <div>Formátum-arányok: ${Object.entries(R.kind_weights||{}).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${Math.round(v*100)}%`).join(", ")}</div>
-        ${Object.keys(R.max_seconds||{}).length ? `<div>Ajánlott max. hossz: ${Object.entries(R.max_seconds).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${v} mp`).join(", ")}</div>`:""}
-        ${(R.cut_scene_types||[]).length ? `<div>Itt lépnek le a legtöbben, ezeket rövidítem: ${R.cut_scene_types.map(t=>esc(TYPE_HU[t]||t)).join(", ")}</div>`:""}
-        ${R.hook_rule ? `<div>${esc(R.hook_rule)}</div>`:""}
-        ${(R.favour_topics||[]).length ? `<div>Ezekből lesz több: ${R.favour_topics.map(esc).join(", ")}</div>`:""}`
+      ${A.error ? `<div class="note">${esc(A.error)}</div>` : ""}
+      ${learned ? `<ul class="ul">
+        <li>Formátum-arányok: ${Object.entries(R.kind_weights||{}).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${Math.round(v*100)}%`).join(", ")}</li>
+        ${Object.keys(R.max_seconds||{}).length ? `<li>Ajánlott max. hossz: ${Object.entries(R.max_seconds).map(([k,v])=>`${esc(KIND_HU[k]||k)} ${esc(v)} mp`).join(", ")}</li>`:""}
+        ${(R.cut_scene_types||[]).length ? `<li>Itt lépnek le a legtöbben, ezeket rövidítem: ${R.cut_scene_types.map(t=>esc(TYPE_HU[t]||t)).join(", ")}</li>`:""}
+        ${R.hook_rule ? `<li>${esc(R.hook_rule)}</li>`:""}
+        ${(R.favour_topics||[]).length ? `<li>Ezekből lesz több: ${R.favour_topics.map(esc).join(", ")}</li>`:""}</ul>`
       : `<div class="hint">${esc((R.notes||[])[0]||"Gyűjtöm az adatot.")} A forgatókönyvíró addig az alap arányokkal dolgozik.</div>`}
-      <div class="hint" style="margin-top:8px">Frissítve: ${esc(ANA.updated||"")}</div>
+      <div class="hint">Frissítve: ${esc(A.updated||"")}</div>
     </div></div>
+    ${fejCard}${trdCard}
     ${platformCards(R.platforms)}
-    <div class="card"><div class="body"><h3>Formátumok</h3>${groups(ANA.by_kind, KIND_HU)}<h3 style="margin-top:12px">Hossz</h3>${groups(ANA.by_len, {})}<h3 style="margin-top:12px">Témák</h3>${groups(ANA.by_topic, {})}</div></div>
+    <div class="card"><div class="body"><h3>Formátumok</h3>${groups(A.by_kind, KIND_HU)}<h3 style="margin-top:16px">Hossz</h3>${groups(A.by_len, {})}<h3 style="margin-top:16px">Témák</h3>${groups(A.by_topic, {})}</div></div>
+    <div class="group-h">Videók megtekintés szerint</div>
     ${vids.map(v=>`<div class="card"><div class="body">
-      <b>${esc(v.title||v.key)}</b>
-      <div class="hint">${esc(KIND_HU[v.kind]||v.kind)} · ${Math.round(v.duration||0)} mp · ${v.views||0} megtekintés · átlag ${Math.round(v.avg_pct||0)}% · 2 mp után marad: ${v.hook_keep!=null?Math.round(v.hook_keep*100)+"%":"?"}</div>
+      <h3>${esc(v.title||v.key)}</h3>
+      <div class="hint">${esc(KIND_HU[v.kind]||v.kind)} · ${Math.round(v.duration||0)} mp · ${esc(v.views||0)} megtekintés · átlag ${Math.round(v.avg_pct||0)}% · 2 mp után marad: ${v.hook_keep!=null?Math.round(v.hook_keep*100)+"%":"?"}</div>
       ${curveSvg(v)}
-      <div class="hint">${Object.entries(v.platforms||{}).map(([p,x])=>`${esc(PLAT_HU[p]||p)}: ${x.views}${x.stayed_pct!=null?` · ottmaradt ${Math.round(x.stayed_pct)}%`:""}${x.avg_s!=null?` · átlag ${x.avg_s} mp`:""}`).join(" | ")}</div>
+      <div class="hint">${Object.entries(v.platforms||{}).map(([p,x])=>`${esc(PLAT_HU[p]||p)}: ${esc(x.views)}${x.stayed_pct!=null?` · ottmaradt ${Math.round(x.stayed_pct)}%`:""}${x.avg_s!=null?` · átlag ${esc(x.avg_s)} mp`:""}`).join(" | ")}</div>
       ${v.worst_scene ? `<div class="note">Itt mennek el a legtöbben: ${v.worst_scene.i+1}. jelenet (${esc(TYPE_HU[v.worst_scene.label||v.worst_scene.type]||v.worst_scene.type)}, ${Math.round(v.worst_scene.start)}–${Math.round(v.worst_scene.end)} mp), ${Math.round(v.worst_scene.loss*100)}% lépett le</div>`:""}
       ${v.avg_leave_scene && !v.worst_scene ? `<div class="note">Aki elkezdte, átlag ${Math.round(v.stayer_s)} mp-ig nézte: a ${v.avg_leave_scene.i+1}. jelenetnél (${esc(TYPE_HU[v.avg_leave_scene.label]||v.avg_leave_scene.label)}) megy tovább. Ide kell erősebb jelenet.</div>`:""}
       ${(v.fix_scenes||[]).map(f=>`<div class="note">Jobb jelenet kell: ${f.i+1}. (${esc(TYPE_HU[f.label]||f.label)}): ${esc(f.advice)}</div>`).join("")}
-      <details style="margin-top:8px"><summary>Számok kézzel (YouTube / TikTok / Facebook)</summary>
-        <div class="row"><select id="tt-p-${v.key}"><option value="youtube">YouTube</option><option value="tiktok">TikTok</option><option value="facebook">Facebook</option></select></div>
-        <div class="row"><input id="tt-v-${v.key}" type="number" placeholder="megtekintés">
-        <input id="tt-s-${v.key}" type="number" placeholder="ottmaradt % (nem lapozta el)">
-        <input id="tt-a-${v.key}" type="number" placeholder="átlag nézési %">
-        <input id="tt-f-${v.key}" type="number" placeholder="végignézte %"></div>
-        <div class="row"><button class="ghost small" data-tt="${v.key}">Mentés</button></div>
+      <details><summary>Számok kézzel (YouTube / TikTok / Facebook)</summary>
+        <div class="grid4"><select id="tt-p-${esc(v.key)}"><option value="youtube">YouTube</option><option value="tiktok">TikTok</option><option value="facebook">Facebook</option></select>
+        <input id="tt-v-${esc(v.key)}" type="number" inputmode="decimal" placeholder="megtekintés">
+        <input id="tt-s-${esc(v.key)}" type="number" inputmode="decimal" placeholder="ottmaradt %">
+        <input id="tt-a-${esc(v.key)}" type="number" inputmode="decimal" placeholder="átlag nézési %">
+        <input id="tt-f-${esc(v.key)}" type="number" inputmode="decimal" placeholder="végignézte %"></div>
+        <div class="actions"><button class="ok small" data-tt="${esc(v.key)}">Mentés</button></div>
       </details>
-    </div></div>`).join("")}`;
+    </div></div>`).join("")}</div>`;
   document.querySelectorAll("[data-tt]").forEach(b=>b.onclick=async()=>{
     const k=b.dataset.tt, num=id=>{ const x=parseFloat(document.getElementById(id).value); return isNaN(x)?null:x };
     const plat=document.getElementById("tt-p-"+k).value;
@@ -419,138 +718,150 @@ async function renderAnalysis(){
   });
 }
 
-// empty posting slots in the next 48 hours (same rule as the pipeline: a new approval takes the earliest free slot)
-function freeSlots(){
-  const tz = (CFG && CFG.timezone) || "Europe/Budapest", slots = ((CFG && CFG.post_times) || []).filter(t=>/^\d{1,2}:\d{2}$/.test(t||""));
-  if (!slots.length) return [];
-  const n = nowIso(), [Y,M,D] = n.slice(0,10).split("-").map(Number), soon = new Date(Date.parse(n+"Z") + 5*60000).toISOString().slice(0,19);
-  const used = new Set((IDX.videos||[]).filter(x=>x.status==="approved"||x.status==="posted").map(x=>x.when));
-  const out = [];
-  for (let d=0; d<2; d++){ const day = new Date(Date.UTC(Y,M-1,D+d)).toISOString().slice(0,10);
-    for (const t of [...slots].sort()){ const [h,m] = t.split(":"); const iso = `${day}T${h.padStart(2,"0")}:${m}:00`;
-      if (iso >= soon && !used.has(iso)) out.push(iso) } }
-  return out.sort();
-}
-function gapBanner(){
-  const f = freeSlots(); if (!f.length) return "";
-  const tz = (CFG && CFG.timezone) || "Europe/Budapest";
-  // shown in Hungarian time like the "Következő" chip, with the posting zone's own clock next to it
-  const lbl = iso => tz==="Europe/Budapest" ? fmt(iso).slice(5).replace("-",".") : `${hu(iso,tz).slice(5).replace("-",".")} <small style="display:inline;margin:0">(${esc(TZN[tz]||tz)}: ${iso.slice(11,16)})</small>`;
-  const waiting = (IDX.videos||[]).some(x=>x.status==="pending");
-  return `<div class="gap">📭 <b>${f.length} üres posztolási időpont</b> a következő 2 napban (magyar idő): ${f.slice(0,3).map(lbl).join(", ")}${f.length>3?" …":""}
-    <small>${waiting ? "Ha jóváhagysz egy videót, automatikusan a legkorábbi üres időpontra kerül." : "Nincs jóváhagyásra váró videó, ezek az időpontok kimaradnak."}</small></div>`;
-}
-
 function render(){
-  chips();
-  const g = GROUPS[TAB];
+  nav(); status();
   if (TAB==="settings"){ $("#main").innerHTML = settings(); bindSettings(); return }
   if (TAB==="elemzes"){ renderAnalysis(); return }
+  const g = GROUPS[TAB];
   let list = (IDX.videos||[]).filter(x=>g.st.includes(x.status));
-  list.sort((a,b)=> TAB==="approved" ? (a.when||"").localeCompare(b.when||"") : (b.updated||b.key).localeCompare(a.updated||a.key));
-  if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 30);
+  list.sort((a,b)=> TAB==="approved" ? (a.when||"~").localeCompare(b.when||"~") : (b.updated||b.key).localeCompare(a.updated||a.key));
+  if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 40);
   // keep half-written change requests when the list is redrawn
   const drafts = {}; document.querySelectorAll("[id^=ed-]").forEach(e=>{ const k=e.id.slice(3), t=document.getElementById("fb-"+k); if (!e.hidden || (t && t.value)) drafts[k] = t ? t.value : "" });
   const focused = document.activeElement && document.activeElement.id;
-  $("#main").innerHTML = (TAB==="pending"||TAB==="approved" ? gapBanner() : "") + (list.length ? list.map(videoCard).join("") : `<div class="empty">${{pending:"Most nincs jóváhagyásra váró videó. 🎉",edit:"Nincs folyamatban módosítás.",approved:"Nincs beütemezett videó.",posted:"Még nem került ki videó.",rejected:"Nincs elutasított videó."}[TAB]}</div>`);
-  document.querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>act(b.dataset.act, b.dataset.key, b));
+  let html = "";
+  if (TAB==="pending") html = statsBar() + gapBanner() + (list.length ? list.map(videoCard).join("") : empty("pending"));
+  else if (TAB==="approved"){
+    html = gapBanner();
+    if (!list.length) html += empty("approved");
+    else {
+      // a timeline: one group per (Hungarian) day, the time in front of every row
+      const days = {}; for (const x of list) { const d = x.when ? huOf(x.when).slice(0,10) : "~"; (days[d] = days[d] || []).push(x) }
+      html += Object.entries(days).map(([d, xs]) => `<div class="group-h"><span>${d==="~" ? "Időpontra vár" : esc(dayLabel(d))}</span><span>${xs.length} videó</span></div>
+        <div class="list">${xs.map(x => rowItem(x, `<span class="time"><b>${x.when ? esc(huOf(x.when).slice(11,16)) : "…"}</b><small>${x.when && TZ()!=="Europe/Budapest" ? "NY " + esc(x.when.slice(11,16)) : ""}</small></span><span class="thumb ${grad(x)}">${HG}</span>`)).join("")}</div>`).join("");
+    }
+  }
+  else html = list.length ? `<div class="list fade">${list.map(x => rowItem(x)).join("")}</div>` : empty(TAB);
+  $("#main").innerHTML = html;
   for (const [k, v] of Object.entries(drafts)){ const e=document.getElementById("ed-"+k), t=document.getElementById("fb-"+k); if (e && t){ e.hidden=false; t.value=v } }
   if (focused && focused.startsWith("fb-")) { const t = document.getElementById(focused); if (t) t.focus() }
 }
+document.addEventListener("click", e => { const b = e.target.closest("[data-act]"); if (b && !b.disabled) act(b.dataset.act, b.dataset.key, b) });
 
 async function act(a, key, btn){
-  const x = (IDX.videos||[]).find(v=>v.key===key);
+  const x = (IDX.videos||[]).find(v=>v.key===key); if (!x) return;
   if (a==="play"){
-    btn.disabled = true; btn.textContent = "Betöltés…";
-    try { await videoBlob(x.video_sha); const v = btn.parentElement.querySelector("video"); v.src = BLOBS[x.video_sha]; btn.parentElement.querySelector(".poster")?.remove(); btn.remove(); v.play().catch(()=>{}) }
-    catch(e){ btn.disabled = false; btn.textContent = "▶"; toast("Hiba: " + e.message) }
+    btn.classList.add("loading"); btn.disabled = true;
+    try { await videoBlob(x.video_sha); const box = btn.parentElement, v = box.querySelector("video"); v.src = BLOBS[x.video_sha]; v.preload = "auto"; box.querySelector(".poster")?.remove(); btn.remove(); v.play().catch(()=>{}) }
+    catch(e){ btn.disabled = false; btn.classList.remove("loading"); progress(x.video_sha, 0); toast("Hiba: " + e.message) }
     return }
   if (a==="save"){
-    btn.disabled = true; const old = btn.textContent; btn.textContent = "Betöltés…";
+    btn.disabled = true;
     try {
       const b = await videoBlob(x.video_sha); const f = new File([b], `${x.key}.mp4`, { type:"video/mp4" });
       const mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
       if (mobile && navigator.canShare && navigator.canShare({ files:[f] })) { try { await navigator.share({ files:[f] }) } catch(e){ if (e.name === "NotAllowedError") toast("Betöltve. Koppints még egyszer a mentéshez.") } }  // iPhone: "Videó mentése" a Fotókba
       else { const a2 = document.createElement("a"); a2.href = BLOBS[x.video_sha]; a2.download = `${x.key}.mp4`; document.body.appendChild(a2); a2.click(); a2.remove() }
-    } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false; btn.textContent = old }
+    } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false }
     return }
-  if (a==="showedit"){ const e=$("#ed-"+key); e.hidden=!e.hidden; if(!e.hidden) $("#fb-"+key).focus(); return }
+  if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }
   if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
-    const txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
+    let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
     ok:   d => d.status==="pending" ? {...d, status:"ok_req"} : null,
     no:   d => d.status==="pending" ? {...d, status:"rejected"} : null,
-    edit: d => { const f=$("#fb-"+key).value.trim(); if(!f){ toast("Írd be, mit változtassak."); return null } return d.status==="pending" ? {...d, status:"revise", feedback:f} : null },
+    edit: d => { const f=document.getElementById("fb-"+key).value.trim(); if(!f){ toast("Írd be, mit változtassak."); return null } return d.status==="pending" ? {...d, status:"revise", feedback:f} : null },
     undo: d => ["approved","rejected","revise"].includes(d.status) ? (()=>{ const n={...d, status:"pending"}; delete n.when; delete n.feedback; return n })() : null,
   }[a];
   if (!change) return;
+  if (a==="edit" && !document.getElementById("fb-"+key).value.trim()) { toast("Írd be, mit változtassak."); return }
   btn.disabled = true;
   try {
     const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
     if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
-    Object.assign(x, res); remember(x);
+    // the saved file is the truth: fields it dropped (undo removes "when" and "feedback") must not stay on the card
+    const apply = v => { for (const k of ["when","feedback"]) if (!(k in res)) delete v[k]; Object.assign(v, res) };
+    apply(x); remember(x);
+    // a refresh that finished while saving replaced IDX: put the click on the new list too, or it vanishes until the next reload
+    const cur = (IDX.videos||[]).find(v=>v.key===key); if (cur && cur !== x) apply(cur);
     runWorkflow("feldolgozo.yml").catch(e=>{ if (!store.get("hs_dispwarn")) { store.set("hs_dispwarn","1"); setTimeout(()=>toast("Mentve. Az azonnali indításhoz a kulcsnak Actions: Read and write jog kell, így most max. 10 perc."), 3400) } });
-    toast({ok:"✅ Jóváhagyva, pár percen belül beütemezem.", no:"❌ Rendben, ez nem kerül ki.", edit:"✏️ Elküldve, Claude átírja.", undo:"↩ Visszavonva, újra jóváhagyásra vár."}[a]);
+    toast({ok:"Jóváhagyva. Pár percen belül beütemezem.", no:"Rendben, ez nem kerül ki.", edit:"Elküldve, Claude átírja.", undo:"Visszavonva, újra jóváhagyásra vár."}[a]);
+    if (a==="edit") { const t = document.getElementById("fb-"+key); if (t) t.value = ""; const e = document.getElementById("ed-"+key); if (e) e.hidden = true }
     render();
   } catch(e){ toast("Hiba: " + e.message); btn.disabled=false }
 }
 
 function bindSettings(){
   $("#s-save").onclick = async e => {
-    const times = [...document.querySelectorAll("#s-times input")].map(i=>i.value).filter(Boolean).sort();
+    const times = [...document.querySelectorAll("#s-times input")].map(i=>i.value).filter(v=>/^\d\d:\d\d$/.test(v)).sort();
     if (!times.length) return toast("Adj meg legalább egy időpontot.");
-    e.target.disabled = true;
+    const btn = e.currentTarget; btn.disabled = true; btn.textContent = "Mentés…";
     try {
-      CFG = await writeFile("config.json", d => ({...d, app_name: $("#s-name").value.trim() || d.app_name, videos_per_day: +$("#s-count").value, post_times: times, auto_approve: $("#s-auto").checked, voice: $("#s-voice").checked}), "Pult: beállítások");
-      applyName(); toast("Mentve. A következő futástól érvényes.");
-    } catch(err){ toast("Hiba: " + err.message) } finally { e.target.disabled = false }
+      CFG = await writeFile("config.json", d => ({...d, app_name: $("#s-name").value.trim() || d.app_name, videos_per_day: +$("#s-count").value, post_times: [...new Set(times)], auto_approve: $("#s-auto").checked, voice: $("#s-voice").checked}), "Pult: beállítások");
+      applyName(); nav(); toast("Mentve. A következő futástól érvényes.");
+    } catch(err){ toast("Hiba: " + err.message) } finally { btn.disabled = false; btn.textContent = "Mentés" }
   };
   $("#logout").onclick = () => { store.del("hs_token"); location.reload() };
-  $("#theme").onclick = () => { const r=document.documentElement; const d = r.dataset.theme==="dark" || (!r.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches); r.dataset.theme = d?"light":"dark"; store.set("hs_theme", r.dataset.theme) };
+  // Automatikus -> Világos -> Sötét -> Automatikus
+  $("#theme").onclick = () => { const cur = store.get("hs_theme"), nx = !cur ? "light" : cur === "light" ? "dark" : "";
+    if (nx) { document.documentElement.dataset.theme = nx; store.set("hs_theme", nx) } else { delete document.documentElement.dataset.theme; store.del("hs_theme") }
+    $("#theme").textContent = "Téma: " + (nx === "dark" ? "Sötét" : nx === "light" ? "Világos" : "Automatikus") };
 }
 
 function showLogin(msg){
-  $("#chips").innerHTML = ""; $("#tabs").innerHTML = ""; $("#sub").textContent = "Belépés";
+  $("#tabs").innerHTML = ""; $("#seg").innerHTML = ""; $("#pageTitle").textContent = "Belépés"; $("#sub").textContent = "Egyszer kell megadnod ezen az eszközön.";
   $("#main").innerHTML = `<div class="card login"><div class="body">
-    <p class="title">Belépés az irányítópultba</p>
-    ${msg?`<div class="err">${esc(msg)}</div>`:""}
-    <p>Egyszer kell megadnod ezen az eszközön. A kulcs csak a böngésződben marad.</p>
+    ${msg?`<div class="err" style="margin:0 0 12px">${esc(msg)}</div>`:""}
+    <p style="margin-top:0">A kulcs csak a böngésződben marad.</p>
     <ol>
       <li>GitHubon: <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</b></li>
       <li><b>Repository access:</b> Only select repositories → a videós tárolód</li>
       <li><b>Permissions:</b> Contents → <i>Read and write</i>, Actions → <i>Read and write</i></li>
       <li>Expiration: 1 év. Másold ide a kapott kulcsot.</li>
     </ol>
-    <label>Tároló (felhasználónév/tárolónév)</label><input id="l-repo" value="${esc(REPO)}" placeholder="pl. erik/hourglass-tales">
-    <label>Kulcs (token)</label><input id="l-token" type="password" placeholder="github_pat_…">
-    <div class="row"><button class="ok" id="l-go">Belépés</button></div>
+    <label for="l-repo">Tároló (felhasználónév/tárolónév)</label><input id="l-repo" value="${esc(REPO)}" placeholder="pl. erik/timesand" autocapitalize="off" autocorrect="off">
+    <label for="l-token">Kulcs (token)</label><input id="l-token" type="password" placeholder="github_pat_…" autocomplete="off">
+    <div class="actions"><button class="ok" id="l-go">Belépés</button></div>
   </div></div>`;
-  $("#l-go").onclick = () => { REPO=normRepo($("#l-repo").value); TOKEN=$("#l-token").value.trim(); if(!REPO||!TOKEN) return toast("Mindkét mező kell."); store.set("hs_repo",REPO); store.set("hs_token",TOKEN); load() };
+  $("#l-go").onclick = () => { REPO=normRepo($("#l-repo").value); TOKEN=$("#l-token").value.trim(); if(!REPO||!TOKEN) return toast("Mindkét mező kell."); BRANCH = store.get("hs_branch:" + REPO) || ""; store.set("hs_repo",REPO); store.set("hs_token",TOKEN); LAST_SIG = ""; if (fromCache()) render(); load() };
 }
 
-$("#refresh").onclick = load;
-$("#make").onclick = async e => { if (!confirmMake()) return; e.target.disabled=true; try { await runWorkflow("napi-videok.yml"); toast("▶ Elindítottam. Kb. 15–30 perc múlva itt lesznek az új videók.") } catch(err){ toast("Hiba: "+err.message) } finally { e.target.disabled=false } };
-function confirmMake(){ const b=$("#make"); if (b.dataset.sure) { delete b.dataset.sure; b.innerHTML='＋<span class="lbl"> Gyártás</span>'; return true } b.dataset.sure=1; b.textContent="Biztos? Még egyszer"; setTimeout(()=>{ delete b.dataset.sure; b.innerHTML='＋<span class="lbl"> Gyártás</span>' }, 4000); return false }
+$("#refresh").onclick = () => { if (TAB==="elemzes") ANA_AT = 0; load().then(() => { if (TAB==="elemzes") renderAnalysis(true) }) };
+// production costs ~20 minutes of Actions time: a second tap confirms (no browser dialog)
+$("#make").onclick = async () => { const b = $("#make");
+  if (!b.dataset.sure) { b.dataset.sure = 1; b.classList.add("sure"); b.querySelector(".lbl").textContent = "Biztos? Koppints újra"; clearTimeout(b.t); b.t = setTimeout(resetMake, 4000); return }
+  resetMake(); b.disabled = true;
+  try { await runWorkflow("napi-videok.yml"); toast("Elindítottam. Kb. 15–30 perc múlva itt lesznek az új videók.") } catch(err){ toast("Hiba: "+err.message) } finally { b.disabled = false } };
+function resetMake(){ const b = $("#make"); delete b.dataset.sure; b.classList.remove("sure"); b.querySelector(".lbl").textContent = "Gyártás" }
 const th = store.get("hs_theme"); if (th) document.documentElement.dataset.theme = th;
-const typing = () => [...document.querySelectorAll("textarea")].some(t=>t.value.trim() || t===document.activeElement);
+// large title -> small centered title in the blurred bar once it scrolls away (like iOS)
+if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => $("#bar").classList.toggle("scrolled", !e.isIntersecting), { rootMargin: "-56px 0px 0px 0px" }).observe($("#hero"));
 // coming back to the app (phone unlock, app switch): fetch fresh data, the installed app is never reloaded otherwise
-let LAST_LOAD = Date.now();
-document.addEventListener("visibilitychange", ()=>{ if (document.visibilityState==="visible" && TOKEN && Date.now()-LAST_LOAD > 30000 && !typing()) { LAST_LOAD = Date.now(); load() } });
-setInterval(()=>{ if (TOKEN && document.visibilityState==="visible" && TAB!=="settings" && !typing()) load() }, 120000);
-if (new URLSearchParams(location.search).has("demo")) demo(); else TOKEN && REPO ? load() : showLogin();
+document.addEventListener("visibilitychange", ()=>{ if (document.visibilityState==="visible" && TOKEN && Date.now()-LAST_LOAD > 30000) load() });
+addEventListener("online", () => { status(); if (TOKEN) load() }); addEventListener("offline", status);
+let RW = innerWidth >= 900; addEventListener("resize", () => { const w = innerWidth >= 900; if (w !== RW) { RW = w; if (TOKEN) nav() } });
+setInterval(()=>{ if (TOKEN && document.visibilityState==="visible") load() }, 120000);
+setInterval(status, 30000);
+if (new URLSearchParams(location.search).has("demo")) demo();
+else if (TOKEN && REPO) { if (fromCache()) render(); else $("#main").innerHTML = `<div class="skel"></div><div class="skel"></div>`; load() }
+else showLogin();
+
 function demo(){
-  const V = "data:video/mp4;base64,";
-  const mk = (key, status, title, extra={}) => ({ key, status, title, version:1, duration:36.5, video_url:"demo.mp4", caption:"What if your phone showed the time it takes from you?", hashtags:["whatif","family","time"], updated:key, ...extra });
-  IDX = { stock: 7, checked: "2026-11-29T07:50:00", platforms:["youtube","instagram","facebook"], videos:[
-    mk("2026-11-29-1","pending","The phone hourglass"), mk("2026-11-29-2","pending","The last bedtime story"),
-    mk("2026-11-29-3","revise","Paid in time",{feedback:"legyen boldogabb a vége"}),
-    mk("2026-11-28-1","approved","Sunday at six",{when:"2026-11-29T13:00:00"}),
-    mk("2026-11-28-2","posted","Summers left",{when:"2026-11-28T19:30:00",published:{youtube:"https://youtube.com/shorts/demo",instagram:"https://www.instagram.com/",facebook:"https://www.facebook.com/reel/demo"}}) ]};
-  CFG = { app_name:"TimeGlass Studio", videos_per_day:3, post_times:["08:00","13:00","19:30"], auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
-  REPO = "demo/timesand"; applyName(); $("#sub").textContent = "Bemutató mód (próbaadatok)";
+  const mk = (key, status, title, extra={}) => ({ key, status, title, version:1, duration:36.5, video_url:"demo.mp4", video_sha:"demo-"+key, caption:"What if your phone showed the time it takes from you?", hashtags:["whatif","family","time"], updated:key, ...extra });
+  const d0 = todayHu(), [Y,M,D] = d0.split("-").map(Number), day = n => new Date(Date.UTC(Y,M-1,D+n)).toISOString().slice(0,10);
+  IDX = { stock: 19, checked: nowIso(), platforms:["youtube","facebook","tiktok"], videos:[
+    mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend"}), mk("d-2","pending","Same pay. One new phone.",{format:"house"}),
+    mk("d-3","revise","Paid in time",{feedback:"legyen boldogabb a vége",format:"drama"}),
+    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
+    mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),
+    mk("d-6","approved","40 visits left",{when:day(1)+"T19:30:00",format:"pulse"}),
+    mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"}}) ]};
+  CFG = { app_name:"TimeGlass Studio", videos_per_day:2, post_times:["12:30","19:30"], timezone:"America/New_York", auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
+  REPO = "demo/timesand"; TOKEN = "demo"; LAST_OK = Date.now(); applyName();
   writeFile = async (path, mutate) => { const key = path.split("/").pop().replace(".json",""); const x = IDX.videos.find(v=>v.key===key) || CFG; return mutate({...x}) };
   runWorkflow = async () => {};
-  load = async () => render();
+  videoBlob = async () => { throw new Error("bemutató módban nincs valódi videó") }; prefetch = () => {};
+  load = async () => { LAST_OK = Date.now(); render() };
   render();
 }
 </script>

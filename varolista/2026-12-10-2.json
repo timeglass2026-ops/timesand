@@ -1,0 +1,699 @@
+{
+ "title": "5,126 failures. Then one vacuum.",
+ "caption": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.",
+ "hashtags": [
+  "truestory",
+  "jamesdyson",
+  "inventor",
+  "neverquit",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "legend",
+ "person": "James Dyson (born 1947)",
+ "sources": [
+  "https://www.dyson.com/james-dyson",
+  "https://www.london.edu/faculty-and-research/lbsr/diie-innovation-icons-dyson",
+  "https://www.britannica.com/money/James-Dyson"
+ ],
+ "facts": [
+  "1978: his vacuum lost suction because the bag clogged",
+  "the idea came from an industrial cyclone at a sawmill",
+  "he built 5,127 prototypes over about five years in his coach-house workshop",
+  "5,126 failed before one worked",
+  "established manufacturers did not take his design",
+  "1993: launched his own vacuum, DC01"
+ ],
+ "note": "5,127 próba / (5 év x 365 nap = 1,825 nap) = 2.8 -> 'kb. 3 naponta'. Élő személy: csak széles körben dokumentált tények, nincs kitalált idézet.",
+ "script": {
+  "title": "5,126 failures. Then one vacuum.",
+  "format": "legend",
+  "slogan_fixed": true,
+  "slogan": [
+   "FAILING ISN'T LOSING.",
+   "*QUITTING IS.*"
+  ],
+  "scenes": [
+   {
+    "type": "legend",
+    "duration": 3,
+    "hook": true,
+    "shake": true,
+    "place": "office",
+    "narration": "5,126 times, his machine failed.",
+    "hl": [
+     "5,126",
+     "failed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "slump"
+     }
+    ],
+    "things": [
+     {
+      "prop": "garage",
+      "x": 800,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0,
+      "anim": "pop"
+     }
+    ],
+    "counters": [
+     {
+      "to": 5126,
+      "from": 9999,
+      "suffix": " FAILS",
+      "x": 560,
+      "y": 640,
+      "at": 0,
+      "dur": 1.2,
+      "size": 140,
+      "accent": true,
+      "roll": true
+     }
+    ],
+    "stamp": {
+     "text": "FAILED",
+     "x": 600,
+     "y": 900,
+     "at": 0,
+     "rot": -8,
+     "size": 80
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "living",
+    "narration": "Ruby tapped her game. Grandpa leaned in.",
+    "hl": [
+     "leaned"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.4,
+    "narration": "James Dyson.",
+    "hl": [
+     "dyson"
+    ],
+    "name": {
+     "text": "JAMES DYSON",
+     "sub": "ENGLAND, 1978",
+     "y": 860,
+     "at": 0.15
+    },
+    "cards": [
+     {
+      "icon": "gear",
+      "x": 540,
+      "y": 1240,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3,
+    "place": "living",
+    "narration": "His vacuum choked. The bag clogged.",
+    "hl": [
+     "clogged"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "work"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "house",
+      "x": 800,
+      "y": 820,
+      "at": 0.3,
+      "badge": "x"
+     }
+    ],
+    "things": [
+     {
+      "prop": "door",
+      "x": 860,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.1,
+      "anim": "slide"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3,
+    "place": "street",
+    "narration": "At a sawmill, he watched a cyclone spin.",
+    "hl": [
+     "cyclone"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 420,
+      "act": "walk",
+      "from": 200,
+      "to": 420,
+      "move_at": 0.1,
+      "move_dur": 1.1
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 820,
+      "y": 1380,
+      "s": 0.9,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 820,
+      "y": 900,
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3,
+    "place": "office",
+    "narration": "He built one in his shed.",
+    "hl": [
+     "shed"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "act": "work"
+     }
+    ],
+    "things": [
+     {
+      "prop": "lamp",
+      "x": 820,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "draw"
+     }
+    ],
+    "year": {
+     "to": 1979,
+     "from": 1975,
+     "x": 420,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1,
+     "label": "THE COACH HOUSE"
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3,
+    "narration": "It failed. He built another.",
+    "hl": [
+     "another"
+    ],
+    "punch": [
+     "another"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 480,
+      "act": "work"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "gear",
+      "x": 800,
+      "y": 800,
+      "at": 0.2,
+      "badge": "x"
+     }
+    ],
+    "counters": [
+     {
+      "to": 100,
+      "from": 1,
+      "suffix": " TRIES",
+      "x": 560,
+      "y": 640,
+      "at": 0.2,
+      "dur": 1.6,
+      "size": 110
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3.2,
+    "place": "office",
+    "narration": "And another. For five years.",
+    "hl": [
+     "five",
+     "years"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "act": "work"
+     }
+    ],
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 5,
+     "at": 0.2,
+     "dur": 2.4
+    },
+    "counters": [
+     {
+      "to": 5126,
+      "from": 100,
+      "suffix": " TRIES",
+      "x": 560,
+      "y": 640,
+      "at": 0.2,
+      "dur": 2.4,
+      "size": 120
+     }
+    ],
+    "things": [
+     {
+      "prop": "clock",
+      "x": 840,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "pop"
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "narration": "Then number 5,127 worked.",
+    "hl": [
+     "5,127",
+     "worked"
+    ],
+    "punch": [
+     "worked"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 460,
+      "act": "cheer",
+      "scale": 1.2
+     }
+    ],
+    "cards": [
+     {
+      "icon": "gear",
+      "x": 800,
+      "y": 800,
+      "at": 0.3,
+      "badge": "check"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 2.8,
+    "place": "bank",
+    "narration": "Big companies shook their heads.",
+    "hl": [
+     "heads"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 380,
+      "act": "talk"
+     },
+     {
+      "who": "pawn",
+      "x": 740,
+      "act": "idle",
+      "label": "BIG MAKERS"
+     }
+    ],
+    "stamp": {
+     "text": "NO DEAL",
+     "x": 600,
+     "y": 880,
+     "at": 0.6,
+     "rot": 6,
+     "size": 76
+    }
+   },
+   {
+    "type": "legend",
+    "duration": 3,
+    "place": "street",
+    "narration": "So he sold it himself.",
+    "hl": [
+     "himself"
+    ],
+    "punch": [
+     "himself"
+    ],
+    "figures": [
+     {
+      "who": "hero",
+      "x": 520,
+      "act": "cheer"
+     }
+    ],
+    "things": [
+     {
+      "prop": "factory",
+      "x": 840,
+      "y": 1380,
+      "s": 0.8,
+      "at": 0.2,
+      "anim": "rise"
+     }
+    ],
+    "year": {
+     "to": 1993,
+     "from": 1979,
+     "x": 480,
+     "y": 640,
+     "at": 0.1,
+     "dur": 1.2,
+     "label": "HIS OWN VACUUM"
+    },
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 540,
+      "y": 900,
+      "at": 1.3
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 3,
+    "place": "living",
+    "narration": "Ruby dropped the game. Just tries?",
+    "hl": [
+     "tries"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 360
+     },
+     {
+      "who": "child",
+      "x": 780,
+      "act": "phone",
+      "down_at": 0.4
+     }
+    ]
+   },
+   {
+    "type": "legend",
+    "duration": 4.6,
+    "place": "living",
+    "narration": "Almost three tries a day. That's the secret.",
+    "hl": [
+     "three",
+     "secret"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 300,
+      "talk": false
+     },
+     {
+      "who": "child",
+      "x": 640
+     }
+    ],
+    "counters": [
+     {
+      "to": 5127,
+      "from": 0,
+      "x": 540,
+      "y": 720,
+      "at": 0.3,
+      "dur": 1.4,
+      "size": 140,
+      "accent": true,
+      "suffix": " TRIES",
+      "label": "ABOUT 3 A DAY FOR 5 YEARS"
+     }
+    ],
+    "slogan": [
+     "FAILING ISN'T LOSING.",
+     "*QUITTING IS.*"
+    ],
+    "slogan_at": 2.8,
+    "follow": true
+   }
+  ],
+  "host_line": [
+   "PICK ONE EVENING.",
+   "*KEEP IT FOR THEM.*"
+  ]
+ },
+ "duration": 47.0,
+ "zone_hits": [
+  "*HIMSELF.*",
+  "*WORKED.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.82,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 5.82
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.75,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 5.82,
+   "end": 9.57
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 9.57,
+   "end": 11.97
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.65,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.97,
+   "end": 15.62
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.47,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.62,
+   "end": 19.09
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 19.09,
+   "end": 22.09
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 22.09,
+   "end": 25.09
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 25.09,
+   "end": 28.29
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.86,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.29,
+   "end": 33.15
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.01,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 33.15,
+   "end": 36.16
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 36.16,
+   "end": 39.16
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.3,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 39.16,
+   "end": 42.46
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 42.46,
+   "end": 47.06
+  }
+ ],
+ "key": "2026-12-10-2",
+ "version": 3,
+ "status": "approved",
+ "created": "2026-12-10T00:44:23",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v3.mp4",
+ "video_sha": "036cd6a07c86ad7d9c59bd8a9a3f702af3e1dd9d",
+ "platform_text": {
+  "youtube": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho is waiting for your time?\n\n#jamesdyson #inventor #neverquit #grandpaknows #truestory",
+  "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
+  "facebook": "5,126 failures. Then one vacuum.\n\nTrue story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho would you call tonight?\n\n#truestory #jamesdyson #inventor"
+ },
+ "updated": "2026-12-10T12:08:54",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "look": {
+  "sky": "city",
+  "grandpa": "lake",
+  "house": "modern",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-19T12:30:00"
+}

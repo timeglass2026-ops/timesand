@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "At 22, she was pulled off the evening news.",
     "hl": [
      "pulled",
@@ -54,7 +54,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.75,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -62,7 +62,7 @@
      "text": "OFF THE NEWS",
      "x": 560,
      "y": 760,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 84
     }
@@ -137,7 +137,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "She was twenty-two, earning twenty-two thousand a year.",
     "hl": [
      "twenty-two"
@@ -166,7 +166,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Less than eight months later, they moved her.",
     "hl": [
      "moved"
@@ -221,7 +221,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "But in 1978 they gave her a talk show.",
     "hl": [
      "talk",
@@ -258,7 +258,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "People Are Talking. Six years on that show.",
     "hl": [
      "six",
@@ -391,31 +391,31 @@
    "*I MISSED SOME.*"
   ]
  },
- "duration": 42.5,
+ "duration": 50.0,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.29,
+   "dur": 4.01,
    "words": 9,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
    "start": 0.0,
-   "end": 3.29
+   "end": 4.01
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.35,
+   "dur": 3.92,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.29,
-   "end": 6.64
+   "start": 4.01,
+   "end": 7.93
   },
   {
    "type": "legend",
@@ -426,104 +426,104 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.64,
-   "end": 9.04
+   "start": 7.93,
+   "end": 10.33
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.57,
+   "dur": 6.05,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 9.04,
-   "end": 13.61
+   "start": 10.33,
+   "end": 16.38
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.5,
+   "dur": 4.32,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.61,
-   "end": 17.11
+   "start": 16.38,
+   "end": 20.7
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3.43,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.11,
-   "end": 20.11
+   "start": 20.7,
+   "end": 24.13
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.37,
+   "dur": 3.9,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.11,
-   "end": 23.48
+   "start": 24.13,
+   "end": 28.03
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.01,
+   "dur": 4.79,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 23.48,
-   "end": 27.49
+   "start": 28.03,
+   "end": 32.82
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.01,
+   "dur": 3.7,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 27.49,
-   "end": 30.5
+   "start": 32.82,
+   "end": 36.52
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.23,
+   "dur": 5.2,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 30.5,
-   "end": 34.73
+   "start": 36.52,
+   "end": 41.72
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.2,
+   "dur": 3.62,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 34.73,
-   "end": 37.93
+   "start": 41.72,
+   "end": 45.34
   },
   {
    "type": "legend",
@@ -534,20 +534,44 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 37.93,
-   "end": 42.53
+   "start": 45.34,
+   "end": 49.94
   }
  ],
  "key": "2026-12-07-2",
- "version": 1,
- "status": "pending",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-07T00:20:26",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v1.mp4",
- "video_sha": "0105bcfd29ca5b5566f79afd27cef4b16f203b10",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v5.mp4",
+ "video_sha": "adf0a76739ca6cd8bad901290ffe9a27782b9493",
  "platform_text": {
   "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",
-  "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday",
+  "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday #fyp",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-07T00:20:36"
+ "updated": "2026-12-10T11:57:46",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "zone_hits": [
+  "*TALK*"
+ ],
+ "look": {
+  "sky": "aurora",
+  "grandpa": "snow_window",
+  "house": "gable",
+  "places": {
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": false
+ },
+ "when": "2026-12-14T12:30:00"
 }

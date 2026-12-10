@@ -195,6 +195,12 @@ Auto acting (owner 2026-12-02, all formats): a figure without `act` (mono/legend
 
 ### MONO: places, motion, fx, sound (2026-11-30 22:22)
 - `"place"`: kitchen | office | park | living | street | bedroom | cafe | bank | playground | beach (faint animated line-art behind the figures; dimmed when a grid/chart/counter is on screen).
+  2026-12-10 (owner "always other places"): also train | hospital | school | lake | garden | garage | store | concert | car | airport.
+  Every video gets its own LOOK automatically (engine/valtozat.py): sky + atmosphere, Grandpa's corner, which version of
+  each place (and mirrored), house style, 3 transitions; Grandpa <-> story through a thought cloud; the concrete words of
+  each sentence pop in as glowing illustrations (crossed out / crumbling / growing by the verbs). Script level
+  `"look": {"sky": "snow", "grandpa": "campfire", "house": "cabin", "trans": ["clock"], "mirror": false}` pins parts,
+  `"look": false` = classic stage; scene level `"transition": "iris"|false`, `"auto_anim": false`.
 - figure motion: `"from": x0, "to": x1, "move_at": s, "move_dur": s` (walks; act "run" runs). New acts: run, jump, wave, work (laptop).
 - `"fx"`: list of `{"kind": "rain"|"fly"|"float"|"stack"|"drain"|"burst"|"clock"|"kite", "at": s, ...}`
   rain {icon, n, dur, x0, x1} · fly {icon, from:[x,y], to:[x,y], n, gap, dur, arc} · float {icon, x, y, n} ·
@@ -234,6 +240,14 @@ rocking chair with the grandchild underneath, commenting in a `say` bubble. Side
 so write only what changes. People act with `act`, walk with `walk_to`; `fx`: payday, spend, storm, hearts. Hard cuts
 between house scenes (the set never fades). No end card / host scene: the last scene has `punch` + `slogan`.
 Models: `forgatokonyvek/minta/house-ten-phones.json`, `forgatokonyvek/minta/house-three-hours.json`.
+2026-12-09 additions (owner: time = very sad, money = very spectacular): side state `heap` 0..1.3 + `heap_kind`
+(bag/cup/box/can/bottle: the habit piles up and buries the person, accelerating), `cash` 0..1 (bundles stack up),
+`elder` true/false (a loved one by the armchair; false = fades away, empty chair in cold light, `elder_at`),
+`gray` 0..1, `rain`; `fx` "cashrain"; scene `clock` (list of labels: DAY 1 ... YEAR 10, the numbers and the heap grow
+over the whole scene) and `dim_at` (the houses go dark, only the punch stays). Faces on every pawn (mono, legend,
+drama figures `"face"`, house `face`/`kid_face`/`elder_face`): happy sad cry angry worried shock tired confused proud
+none; default follows the act (mono.AUTO_FACE). Models:
+`forgatokonyvek/minta/house-coffee-heap.json` (money HEAP), `forgatokonyvek/minta/house-sundays-left.json` (time LOSS).
 ## PULSE: beat-cut montage (owner 2026-12-02)
 `"format": "pulse", "music": "vault", "bpm": 108`: every scene `{"type": "pulse", "shot": ..., "beats": n}` is drawn by
 engine/pulse.py; its length is `beats * 60 / bpm`, so each cut lands on a beat of our own "vault" track (music.vault:

@@ -48,6 +48,9 @@ jobs:
       - name: Elemző (nézési adatok, 6 óránként egyszer)
         continue-on-error: true
         run: python pipeline/elemzo.py
+      - name: Trendfigyelő (felkapott Shortsok + híres csatornák, naponta egyszer)
+        continue-on-error: true
+        run: python pipeline/trendfigyelo.py
       # csak akkor telepít és gyárt, ha módosított változat vár
       - name: Python
         if: steps.feldolgoz.outputs.need_render == 'true'
@@ -57,7 +60,7 @@ jobs:
       - name: Videógyártó telepítése
         if: steps.feldolgoz.outputs.need_render == 'true'
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core libcairo2-dev pkg-config
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core libcairo2-dev pkg-config fluidsynth fluid-soundfont-gm
           pip install -r requirements.txt
       - name: Narrátorhang beállítása
         id: voice

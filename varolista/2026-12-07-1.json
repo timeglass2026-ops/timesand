@@ -10,7 +10,7 @@
  ],
  "topic": "friends",
  "format": "mono",
- "note": "Hívó: 30 perc x 52 hét x 5 év = 130 óra. Találkozós: 2 hétvége x 48 óra = 96 óra (a 2. évben és 3. évben elmaradt).",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "One big reunion or 52 short calls?",
   "format": "mono",
@@ -27,7 +27,7 @@
   "scenes": [
    {
     "type": "mono",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "hook": true,
     "title": [
@@ -55,8 +55,8 @@
       "from": 999,
       "to": 260,
       "roll": true,
-      "at": 0.0,
-      "dur": 1.0,
+      "at": 0,
+      "dur": 1,
       "x": 600,
       "y": 640,
       "size": 96
@@ -66,7 +66,7 @@
    },
    {
     "type": "mono",
-    "duration": 4.0,
+    "duration": 4,
     "place": "beach",
     "tick": {
      "label": "YEAR",
@@ -120,7 +120,7 @@
    },
    {
     "type": "mono",
-    "duration": 4.0,
+    "duration": 4,
     "place": "office",
     "tick": {
      "label": "YEAR",
@@ -228,7 +228,7 @@
       "hero": true,
       "from": 1000,
       "to": 830,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.1
      }
     ],
@@ -351,15 +351,36 @@
   }
  ],
  "key": "2026-12-07-1",
- "version": 1,
- "status": "pending",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-07T00:18:45",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v1.mp4",
- "video_sha": "c94f668c5e24d3bc4342fe6281ecc3aceb56e98e",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v5.mp4",
+ "video_sha": "d5af40fc7e706bafe10cd18c20ddd47135696143",
  "platform_text": {
   "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",
-  "tiktok": "One big reunion or 52 short calls? Be honest: which one are you?\n\n#friendship #oldfriends #stayconnected #lifelessons",
+  "tiktok": "One big reunion or 52 short calls? Be honest: which one are you?\n\n#friendship #oldfriends #stayconnected #lifelessons #fyp",
   "facebook": "One big reunion or 52 short calls?\n\nTwo old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nBe honest: which one are you?\n\n#friendship #oldfriends #stayconnected"
  },
- "updated": "2026-12-07T00:18:55"
+ "updated": "2026-12-10T11:56:29",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "zone_hits": [],
+ "look": {
+  "sky": "petals",
+  "grandpa": "lake",
+  "house": "modern",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-13T19:30:00"
 }

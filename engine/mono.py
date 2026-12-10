@@ -151,6 +151,10 @@ _BG = {}
 def background():
     if "s" in _BG:
         return _BG["s"]
+    import valtozat as V
+    if V.LOOK is not None:                           # owner 2026-12-10: every video its own sky
+        _BG["s"] = V.background_surface(BG)
+        return _BG["s"]
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     c = cairo.Context(s)
     c.set_source_rgb(*BG); c.paint()
@@ -163,6 +167,21 @@ def background():
     c.set_source(g); c.paint()
     _BG["s"] = s
     return s
+
+
+def scene_place(scene):
+    """the scene's place; Grandpa's rocking-chair scenes sit in the video's own Grandpa corner (valtozat)."""
+    import valtozat as V
+    if V.LOOK and V.LOOK.get("grandpa") and any(f.get("who") == "grandpa_chair" for f in scene.get("figures", [])):
+        return "_grandpa"
+    return scene.get("place")
+
+
+def paint_bg(ctx, gt):
+    """the stage background + the video's moving atmosphere (snow, stars, rain ... see valtozat.py)."""
+    ctx.set_source_surface(background()); ctx.paint()
+    import valtozat as V
+    V.atmosphere(ctx, gt)
 
 
 def floor_line(ctx, a=1.0):
@@ -282,8 +301,89 @@ def fmt_num(v, prefix="", suffix=""):
 
 
 # ---------------------------------------------------------------- figures
-def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
-    """Faceless glowing pawn standing on the floor line. who: pawn | child | grandpa."""
+FACES = ("none", "happy", "sad", "cry", "angry", "worried", "shock", "tired", "confused", "proud")
+AUTO_FACE = {"slump": "sad", "cheer": "happy", "jump": "happy", "dance": "happy", "phone": "tired"}
+
+
+def face(ctx, cx, cy, r, kind, gt, a=1.0, seed=0.0):
+    """Simple line-art face on the black head (owner 2026-12-09, from the @mindmotion02 study: round heads with a
+    few white strokes - eyes, brows, mouth - plus a tear, a sweat drop, ??? or z). Our own drawing."""
+    if not kind or kind == "none" or a <= 0:
+        return
+    W_ = (1, 1, 1, 0.95 * a)
+    lw = max(1.4, r * 0.085)
+    ctx.save(); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(lw)
+    ex, ey = r * 0.34, cy - r * 0.08
+    blink = ((gt * 0.33 + seed) % 1.0) < 0.045
+    def eye_dot(sx, h=1.0):
+        ctx.new_path(); ctx.save(); ctx.translate(cx + sx * ex, ey); ctx.scale(1, 0.05 if blink else h)
+        ctx.arc(0, 0, r * 0.115, 0, 6.3); ctx.restore(); ctx.set_source_rgba(*W_); ctx.fill()
+    def brow(sx, inner_dy, outer_dy):
+        ctx.new_path(); ctx.move_to(cx + sx * ex * 0.45, ey - r * 0.26 + inner_dy * r)
+        ctx.line_to(cx + sx * ex * 1.45, ey - r * 0.26 + outer_dy * r); ctx.set_source_rgba(*W_); ctx.stroke()
+    def mouth(curve, w=0.34, dy=0.36):
+        my = cy + r * dy
+        ctx.new_path(); ctx.move_to(cx - r * w, my); ctx.curve_to(cx - r * w * 0.4, my + curve * r, cx + r * w * 0.4, my + curve * r, cx + r * w, my)
+        ctx.set_source_rgba(*W_); ctx.stroke()
+    def drop(x, y, col, ph):
+        ctx.new_path(); ctx.save(); ctx.translate(x, y + ph * r * 0.7)
+        ctx.move_to(0, -r * 0.14); ctx.curve_to(r * 0.1, 0, r * 0.1, r * 0.1, 0, r * 0.11); ctx.curve_to(-r * 0.1, r * 0.1, -r * 0.1, 0, 0, -r * 0.14)
+        ctx.restore(); ctx.set_source_rgba(col[0], col[1], col[2], a * (1 - ph * 0.6)); ctx.fill()
+    if kind in ("happy", "proud"):
+        for sx in (-1, 1):                                  # ^ ^ smiling eyes
+            ctx.new_path(); ctx.arc(cx + sx * ex, ey + r * 0.05, r * 0.12, math.pi * 1.1, math.pi * 1.9); ctx.set_source_rgba(*W_); ctx.stroke()
+        mouth(0.34 if kind == "happy" else 0.2, 0.36 if kind == "happy" else 0.26)
+        if kind == "proud":
+            brow(-1, -0.04, 0.0); brow(1, -0.04, 0.0)
+    elif kind in ("sad", "cry"):
+        eye_dot(-1, 0.8); eye_dot(1, 0.8)
+        brow(-1, -0.12, 0.06); brow(1, -0.12, 0.06)       # inner ends up: sad
+        mouth(-0.2, 0.26, 0.42)
+        for i, sx in enumerate((-1, 1) if kind == "cry" else (1,)):
+            ph = ((gt * 0.6 + i * 0.5 + seed) % 1.0)
+            drop(cx + sx * ex, ey + r * 0.2, (0.55, 0.78, 1.0), ph)
+    elif kind == "angry":
+        eye_dot(-1, 0.75); eye_dot(1, 0.75)
+        brow(-1, 0.08, -0.1); brow(1, 0.08, -0.1)         # inner ends down: angry
+        ctx.new_path(); my = cy + r * 0.4
+        ctx.move_to(cx - r * 0.24, my)
+        for i in range(1, 5):
+            ctx.line_to(cx - r * 0.24 + i * r * 0.12, my + (r * 0.05 if i % 2 else -r * 0.05))
+        ctx.set_source_rgba(*W_); ctx.stroke()
+    elif kind == "worried":
+        eye_dot(-1); eye_dot(1)
+        brow(-1, -0.14, -0.02); brow(1, -0.14, -0.02)
+        ctx.new_path(); my = cy + r * 0.4; ctx.move_to(cx - r * 0.22, my)
+        ctx.curve_to(cx - r * 0.08, my - r * 0.08, cx + r * 0.08, my + r * 0.08, cx + r * 0.22, my); ctx.set_source_rgba(*W_); ctx.stroke()
+        drop(cx + r * 0.86, cy - r * 0.42, (0.6, 0.85, 1.0), (gt * 0.5 + seed) % 1.0 * 0.4)
+    elif kind == "shock":
+        for sx in (-1, 1):
+            ctx.new_path(); ctx.arc(cx + sx * ex, ey, r * 0.16, 0, 6.3); ctx.set_source_rgba(*W_); ctx.stroke()
+            ctx.new_path(); ctx.arc(cx + sx * ex, ey, r * 0.06, 0, 6.3); ctx.fill()
+        brow(-1, -0.2, -0.16); brow(1, -0.2, -0.16)
+        ctx.new_path(); ctx.save(); ctx.translate(cx, cy + r * 0.42); ctx.scale(1, 1.3); ctx.arc(0, 0, r * 0.12, 0, 6.3); ctx.restore()
+        ctx.set_source_rgba(*W_); ctx.stroke()
+    elif kind == "tired":
+        for sx in (-1, 1):                                  # half-closed lids
+            ctx.new_path(); ctx.move_to(cx + sx * ex - r * 0.13, ey); ctx.line_to(cx + sx * ex + r * 0.13, ey); ctx.set_source_rgba(*W_); ctx.stroke()
+            ctx.new_path(); ctx.arc(cx + sx * ex, ey, r * 0.1, 0, math.pi); ctx.fill()
+        mouth(0.0, 0.18, 0.4)
+        ph = (gt * 0.4 + seed) % 1.0
+        ctx.select_font_face("Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(r * (0.4 + 0.3 * ph))
+        ctx.move_to(cx + r * (0.9 + ph * 0.4), cy - r * (0.9 + ph * 0.8)); ctx.set_source_rgba(1, 1, 1, a * 0.8 * math.sin(ph * math.pi)); ctx.show_text("z")
+    elif kind == "confused":
+        eye_dot(-1); eye_dot(1, 0.8)
+        brow(-1, -0.16, -0.22); brow(1, 0.02, 0.06)
+        ctx.new_path(); my = cy + r * 0.42; ctx.move_to(cx - r * 0.18, my + r * 0.04); ctx.line_to(cx + r * 0.2, my - r * 0.04); ctx.set_source_rgba(*W_); ctx.stroke()
+        ctx.select_font_face("Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(r * 0.62)
+        bob = math.sin(gt * 3 + seed) * r * 0.06
+        ext = ctx.text_extents("???"); ctx.move_to(cx - ext.width / 2, cy - r * 1.3 + bob); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text("???")
+    ctx.restore()
+
+
+def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False, face_kind=None):
+    """Glowing pawn standing on the floor line. who: pawn | child | grandpa. face_kind: one of FACES; None = automatic
+    from the act (slump sad, cheer/jump/dance happy, phone tired), otherwise faceless."""
     if a <= 0:
         return
     k = s * (0.72 if who == "child" else 1.0)
@@ -388,6 +488,9 @@ def pawn(ctx, x, s=1.0, a=1.0, who="pawn", act="idle", gt=0.0, dim=False):
     for ln, lw in lines:
         ctx.new_path(); ln(ctx); ctx.set_line_width(lw); ctx.stroke()
     ctx.restore()
+    fk = face_kind if face_kind is not None else AUTO_FACE.get(act)
+    if who != "grandpa" and fk:
+        face(ctx, hx, hy + slump * 8 * k, 40 * k, fk, gt, a * rim, seed=(x * 0.013) % 1.0)
     if who == "grandpa":                     # inner details in soft grey lines: cap brim, moustache, beard edge
         ctx.save(); ctx.set_source_rgba(0.75, 0.75, 0.78, 0.55 * a * rim); ctx.set_line_width(2.2 * k); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
         ctx.new_path(); ctx.move_to(gx - 40 * k, hy - 3 * k); ctx.line_to(gx + 62 * k, hy - 1 * k); ctx.stroke()
@@ -619,7 +722,7 @@ def counter(ctx, c, t):
     if c.get("roll") and p < 1.0:            # slot-machine roll (reference 2026-12-02: the hook number spins on frame 0)
         y += math.sin(t * 61) * 7 * (1 - p)
     if c.get("label"):
-        label(ctx, c["label"], x, y - c.get("size", 120) * 0.95, 28, a)
+        label(ctx, c["label"], x, y - c.get("size", 120) * 1.06, 28, a)   # 2026-12-10: a clear gap over the number
     txt = fmt_num(v, c.get("prefix", ""), c.get("suffix", ""))
     display(ctx, ("*" + txt + "*") if c.get("accent") else txt, x, y, c.get("size", 120), a, maxw=c.get("maxw", 900))
 
@@ -700,14 +803,14 @@ def chart(ctx, ch, t, gt):
             label(ctx, ln.get("label", ""), tx, ey + lyo + (-54 if (k == 0 or ln.get("curve") == "flat") else 34), 22, a, col if hero else SOFT, anchor="l")
 
 
-def say_bubble(ctx, txt, x, y, a):
+def say_bubble(ctx, txt, x, y, a, maxw=460):
     """Grandpa's line: white outline bubble, tail down to him."""
     if a <= 0 or not txt:
         return
     ctx.select_font_face(LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(34)
     words = txt.upper().split(); lines_, cur = [], ""
     for w_ in words:
-        if ctx.text_extents((cur + " " + w_).strip()).x_advance > 460 and cur:
+        if ctx.text_extents((cur + " " + w_).strip()).x_advance > maxw and cur:
             lines_.append(cur); cur = w_
         else:
             cur = (cur + " " + w_).strip()
@@ -730,7 +833,9 @@ def say_bubble(ctx, txt, x, y, a):
 
 
 # ---------------------------------------------------------------- places (owner 2026-11-30 22:22: many locations)
-PLACES = ("kitchen", "office", "park", "living", "street", "bedroom", "cafe", "bank", "playground", "beach")
+PLACES_BASE = ("kitchen", "office", "park", "living", "street", "bedroom", "cafe", "bank", "playground", "beach")
+# owner 2026-12-10 "always other places": new place names drawn by valtozat.py
+PLACES = PLACES_BASE + ("train", "hospital", "school", "lake", "garden", "garage", "store", "concert", "car", "airport")
 LINE = (0.80, 0.80, 0.84)
 
 
@@ -782,9 +887,20 @@ def _lamp(ctx, x, y, a, gt):          # hanging lamp with a warm glow cone
 
 
 def place(ctx, name, a, gt):
-    """faint line-art location behind the figures: the stage turns into a real place."""
+    """faint line-art location behind the figures: the stage turns into a real place. Goes through the video's
+    look (valtozat.py, owner 2026-12-10): another version of the place in every video, Grandpa's own corner."""
     if not name or a <= 0:
         return
+    import valtozat as V
+    if V.LOOK is not None:
+        if V.place(ctx, name, a, gt):
+            return
+    if name not in PLACES_BASE:
+        return
+    _place_base(ctx, name, a, gt)
+
+
+def _place_base(ctx, name, a, gt):
     a *= 0.42
     F = FLOOR
     if name == "kitchen":
@@ -1188,7 +1304,7 @@ def slogan_y(scene):
 
 
 def draw(ctx, scene, t, dur, style, gt):
-    ctx.set_source_surface(background()); ctx.paint()
+    paint_bg(ctx, gt)
     # owner 2026-12-01 (viewer data: people leave at the scene changes): no near-black frame between scenes, the
     # stage stays lit and the new scene is readable within 0.2 s
     fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.2)
@@ -1197,7 +1313,7 @@ def draw(ctx, scene, t, dur, style, gt):
     z = 1.0 + scene.get("push", 0.045) * ease(t / max(1.0, dur))
     ctx.save(); ctx.translate(0, -LIFT); ctx.translate(W / 2, FLOOR - 300); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 300))
     busy = scene.get("grid") or scene.get("chart") or scene.get("counters")
-    place(ctx, scene.get("place"), fade_in * (0.5 if busy else 1.0), gt)
+    place(ctx, scene_place(scene), fade_in * (0.5 if busy else 1.0), gt)
     for f in figs:
         if f.get("spot", True):
             spotlight(ctx, fig_x(f, t)[0], (1.0 if scene.get("hook") and f.get("at", 0) <= 0.1 else ease((t - f.get("at", 0)) / 0.4)) * (0.45 if f.get("dim") else 1.0) * fade_in)
@@ -1222,7 +1338,7 @@ def draw(ctx, scene, t, dur, style, gt):
         act = acts[i]
         if (moving or stepping) and act not in ("run", "dance", "jump"):
             act = "walk"
-        pawn(ctx, x, f.get("scale", 1.3), fa, f.get("who", "pawn"), act, gt, f.get("dim", False))
+        pawn(ctx, x, f.get("scale", 1.3), fa, f.get("who", "pawn"), act, gt, f.get("dim", False), f.get("face"))
         if f.get("label"):        # the end lines take the space under the floor: labels make room
             label(ctx, f["label"], x, FLOOR + 72, 33, fa * (1 - slogan_a(scene, t)), ACCENT if f.get("hero") else SOFT)
     for e in scene.get("fx", []):

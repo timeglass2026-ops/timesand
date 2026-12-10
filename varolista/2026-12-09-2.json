@@ -246,7 +246,7 @@
      {
       "by": 0,
       "text": "Where are my gloves?!",
-      "at": 1.0,
+      "at": 1,
       "gold": true
      }
     ],
@@ -269,7 +269,7 @@
       "x": 520,
       "from": 300,
       "to": 520,
-      "move_at": 0.0,
+      "move_at": 0,
       "move_dur": 1.2,
       "act": "run",
       "tag": "GRANDPA, 36"
@@ -285,7 +285,7 @@
      {
       "prop": "ball",
       "x": 700,
-      "bounce": 2.0
+      "bounce": 2
      }
     ],
     "fx": [
@@ -384,7 +384,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "figures": [
      {
@@ -410,7 +410,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 5,
     "place": "park",
     "warm": true,
     "warm_x": 540,
@@ -578,15 +578,37 @@
   }
  ],
  "key": "2026-12-09-2",
- "version": 1,
- "status": "pending",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-09T00:29:32",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v1.mp4",
- "video_sha": "62dbb30b02cf977136108bc874ad64dd2680f6b1",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v5.mp4",
+ "video_sha": "49ce65d2ec32d848561bcb77365fa0dda5fb9b30",
  "platform_text": {
   "youtube": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\n#childhoodmemories #workfromhome #grandpaknows #snowday #dadlife",
-  "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome",
+  "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome #fyp",
   "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
  },
- "updated": "2026-12-09T00:29:40"
+ "updated": "2026-12-10T12:02:23",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "zone_hits": [],
+ "look": {
+  "sky": "dawn",
+  "grandpa": "rain_window",
+  "house": "cabin",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": false
+ },
+ "when": "2026-12-16T12:30:00"
 }

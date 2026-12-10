@@ -32,7 +32,7 @@ def _ffmpeg():
 def command(src, out, platform):
     p = PROFILES[platform]
     r = p["rate"]
-    return ["ffmpeg", "-y", "-loglevel", "error", "-i", src,
+    return ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
             "-vf", f"scale={p['w']}:{p['h']}:flags=lanczos+accurate_rnd+full_chroma_int:out_color_matrix=bt709,fps=30,format=yuv420p",
             "-c:v", "libx264", "-preset", "slow", "-profile:v", "high", "-level", "5.1",
             "-b:v", f"{r}M", "-minrate", f"{int(r * 0.8)}M", "-maxrate", f"{int(r * 1.25)}M", "-bufsize", f"{r * 2}M",

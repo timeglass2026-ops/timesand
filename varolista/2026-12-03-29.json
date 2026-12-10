@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-29",
- "version": 1,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-03T09:38:00",
  "title": "Henry Ford's first two car companies failed",
@@ -27,7 +27,7 @@
   "first car sold in 1903 for $850",
   "Model T 1908; moving assembly line 1913"
  ],
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): Model T 1908, moving assembly line 1913 (Wikipedia Henry Ford).",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "Henry Ford's first two car companies failed",
   "format": "legend",
@@ -477,161 +477,193 @@
    "*THAT'S THE SECRET.*"
   ]
  },
- "last_feedback": null,
- "duration": 43.4,
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "duration": 51.0,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.91,
+   "dur": 4.8,
    "words": 10,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
-   "end": 3.91
+   "start": 0.0,
+   "end": 4.8
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.33,
+   "dur": 3.91,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.91,
-   "end": 7.24
+   "start": 4.8,
+   "end": 8.71
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.48,
+   "dur": 4.17,
    "words": 8,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7.24,
-   "end": 10.72
+   "start": 8.71,
+   "end": 12.88
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.01,
+   "dur": 4.73,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 10.72,
-   "end": 14.73
+   "start": 12.88,
+   "end": 17.61
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.6,
+   "dur": 2.7,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 14.73,
-   "end": 17.33
+   "start": 17.61,
+   "end": 20.31
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.8,
+   "dur": 3.08,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 17.33,
-   "end": 20.13
+   "start": 20.31,
+   "end": 23.39
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.03,
+   "dur": 3.56,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 20.13,
-   "end": 23.16
+   "start": 23.39,
+   "end": 26.95
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 5.19,
+   "dur": 6.71,
    "words": 11,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 23.16,
-   "end": 28.35
+   "start": 26.95,
+   "end": 33.66
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.86,
+   "dur": 4.6,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 28.35,
-   "end": 32.21
+   "start": 33.66,
+   "end": 38.26
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.31,
+   "dur": 4.13,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 32.21,
-   "end": 35.52
+   "start": 38.26,
+   "end": 42.39
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.1,
+   "dur": 3.77,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 35.52,
-   "end": 38.62
+   "start": 42.39,
+   "end": 46.16
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.8,
+   "dur": 4.88,
    "words": 11,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 38.62,
-   "end": 43.42
+   "start": 46.16,
+   "end": 51.04
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v1.mp4",
- "video_sha": "0d7b2eb17efae963368200f03441fc703aa0f91a",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-29-v5.mp4",
+ "video_sha": "52bc7c69c91fbfdbd7cfa57e027ef9908a5eccf5",
  "platform_text": {
   "youtube": "True story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\n— Grandpa\n\n#grandpaknows #truestory #henryford #tryagain #neverquit",
-  "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit",
+  "tiktok": "Henry Ford's first two car companies failed Who taught you this?\n\n#truestory #henryford #tryagain #neverquit #fyp",
   "facebook": "Henry Ford's first two car companies failed\n\nTrue story. Two car companies, two failures. At 39 he tried one more time. Count how many years it took.\n\nWho taught you this?\n\n#truestory #henryford #tryagain"
  },
- "updated": "2026-12-06T07:52:42",
- "when": "2026-12-10T12:30:00"
+ "updated": "2026-12-10T13:14:51",
+ "zone_hits": [
+  "*AGAIN.*",
+  "*THREE.*"
+ ],
+ "look": {
+  "sky": "leaves",
+  "grandpa": "attic",
+  "house": "aframe",
+  "places": {
+   "living": "living_window",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "when": "2026-12-10T12:30:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/LvN95M3IXHU",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7717740267935746070]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 1,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AncDMr0z_4qGmFQRbncYQTF\"}}"
+  }
+ }
 }

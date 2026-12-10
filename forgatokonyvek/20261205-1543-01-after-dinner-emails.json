@@ -1,0 +1,36 @@
+{
+ "title": "Just one email after dinner?",
+ "caption": "Grandpa's son answered just one more email every evening. Watch what the counter says about a year of them.",
+ "hashtags": ["worklifebalance", "afterwork", "familytime", "burnout", "grandpaknows"],
+ "topic": "work_life",
+ "format": "pulse",
+ "note": "45 perc/este x 5 hétköznap x 48 munkahét = 10,800 perc = 180 óra = 7,5 nap (7 teljes nap).",
+ "script": {
+  "title": "Just one email after dinner?",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 104,
+  "slogan_fixed": true,
+  "scenes": [
+   {"type": "pulse", "shot": "grandpa", "beats": 3, "hook": true, "phone": true,
+    "tag": "WORK EMAIL AFTER DINNER",
+    "counter": {"to": 180, "suffix": " HOURS", "instant": true, "y": 620, "size": 140},
+    "actors": [{"who": "child", "action": "sit_phone"}]},
+   {"type": "pulse", "shot": "icon", "beats": 2, "icon": "briefcase", "tag": "JUST ONE MORE", "times": "*45* MINUTES"},
+   {"type": "pulse", "shot": "grandpa", "beats": 3, "phone": true, "say": "Your dad typed while you *built the fort.*"},
+   {"type": "pulse", "shot": "icon", "beats": 2, "icon": "calendar", "tag": "MONDAY TO FRIDAY", "times": "x 5"},
+   {"type": "pulse", "shot": "icon", "beats": 2, "icon": "clock", "tag": "WORKING WEEKS", "times": "x 48", "gold": true},
+   {"type": "pulse", "shot": "machine", "beats": 2, "drop": true,
+    "counter": {"from": 0, "to": 180, "prefix": "", "suffix": " HOURS", "dur": 1.0},
+    "text": ["*EVERY YEAR*"], "size": 100},
+   {"type": "pulse", "shot": "rain", "beats": 2, "seed": 33, "text": ["BUT THE BOSS", "*NEVER ASKED.*"], "punch": ["NEVER"]},
+   {"type": "pulse", "shot": "head", "beats": 2, "text": ["THE FORT", "*FELL DOWN ALONE.*"], "size": 92},
+   {"type": "pulse", "shot": "stack", "beats": 2, "stack": {"n": 6}, "tag": "180 HOURS IS",
+    "counter": {"from": 0, "to": 7, "suffix": " FULL DAYS", "dur": 1.0, "y": 600, "size": 110}},
+   {"type": "pulse", "shot": "slam", "beats": 3, "text": ["LAPTOP SHUT", "*AT 7 PM.*"], "size": 100},
+   {"type": "pulse", "shot": "grandpa", "beats": 4, "down": true, "say": "Emails wait. *Forts don't.*"},
+   {"type": "pulse", "shot": "grandpa", "beats": 4, "down": true, "phone": false,
+    "slogan": ["THE INBOX NEVER ENDS.", "*THE EVENING DOES.*"]}
+  ]
+ }
+}

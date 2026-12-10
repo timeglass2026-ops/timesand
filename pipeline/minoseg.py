@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles, nezoi, vegignezes
+import ismetles, nezoi, vegignezes, fejlodes
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -337,26 +337,92 @@ def legend_problems(v):
 
 def house_problems(v):
     """HOUSE format (owner 2026-12-02, @moneyinmono study): one set, two cut-open houses, the years tick, the
-    difference piles up in plain sight, the lead flips, Grandpa comments from his rocking chair."""
+    difference piles up in plain sight, the lead flips, Grandpa comments from his rocking chair.
+    2026-12-09 (owner: "much more attention-grabbing: very SAD for time, very SPECTACULAR for money"): two short shapes
+    on top of the classic one - HEAP (money: a `clock` runs DAY 1 -> YEAR 10 and the wasted thing piles up until it
+    buries him, the other side's cash stacks up) and LOSS (time: a countdown of visits/Sundays left, the loved one
+    (`elder`) fades out, the room goes grey). Both are 15-30 s, 4-9 scenes."""
     s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    side = lambda x: [x.get(k) or {} for k in ("left", "right")]
+    heap = any("heap" in d for x in sc for d in side(x))
+    loss = any(d.get("elder") is False for x in sc for d in side(x))
+    short = heap or loss or any(x.get("clock") for x in sc)
     if any(x.get("type") != "house" for x in sc): out.append('house: every scene is {"type": "house"}')
-    if not 7 <= len(sc) <= 14: out.append(f"house: {len(sc)} scenes (want 7-14)")
+    lo, hi = (4, 9) if short else (7, 14)
+    if not lo <= len(sc) <= hi: out.append(f"house: {len(sc)} scenes (want {lo}-{hi})")
     total = sum(float(x.get("duration", 4)) for x in sc)
-    if not 30 <= total <= 60: out.append(f"house: {total:.0f} s (want 30-60)")
+    tlo, thi = (15, 30) if short else (30, 60)
+    if not tlo <= total <= thi: out.append(f"house: {total:.0f} s (want {tlo}-{thi})")
     if sc and not (sc[0].get("hook") and sc[0].get("title") and sc[0].get("labels")): out.append("house: scene 1 = hook with title + labels")
     if sc and not any((sc[0].get(k) or {}).get("num", {}).get("to") for k in ("left", "right")): out.append("house: the hook shows a number (num) on frame 0")
     years = [x["year"] for x in sc if x.get("year") is not None]
-    if len(set(years)) < 4: out.append("house: the year counter must move (4+ different years)")
+    clocks = [c for x in sc for c in (x.get("clock") or [])]
+    if len(set(years)) < 4 and len(set(clocks)) < 6: out.append("house: the time must move (4+ different years, or 6+ clock steps)")
     leads = [x.get("lead", "") for x in sc]
-    if not any(a and b and a != b for a, b in zip(leads, leads[1:])) and not ("" in leads[:3] and any(leads[3:])):
+    if not loss and not any(a and b and a != b for a, b in zip(leads, leads[1:])) and not ("" in leads[:3] and any(leads[3:])):
         out.append("house: the lead must change (or appear) halfway, it is a race not a reveal")
     if sum(1 for x in sc if x.get("say")) < len(sc) - 1: out.append("house: Grandpa says something in (almost) every scene")
     if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("house: last scene = punch (white line + *gold line*) + slogan")
-    changes = sum(1 for x in sc for k in ("left", "right") if set(x.get(k) or {}) & {"jar", "pile", "tree", "debt", "boxes", "frames", "roof", "kid", "fx"})
+    seen = {"jar", "pile", "tree", "debt", "boxes", "frames", "roof", "kid", "fx", "heap", "cash", "elder", "gray", "rain"}
+    changes = sum(1 for x in sc[:-1] for d in side(x) if set(d) & seen) + 2
     if changes < len(sc): out.append("house: something must visibly change in the houses in nearly every scene")
     money = '"prefix": "$"' in __import__("json").dumps(s)
     if money and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
         out.append('house: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    if money and short and not heap:
+        out.append("house: a short money house needs the HEAP (owner 2026-12-09: money = very spectacular)")
+    return out
+
+
+def quad_problems(v):
+    """QUAD format (owner 2026-12-09, from a 1.2M-view money race): four people, same pay, four jars in a 2x2 grid,
+    a clock runs, events hit them (stamps), the early leader is NOT the winner, the camera zooms into the winner."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "quad" for x in sc): out.append('quad: every scene is {"type": "quad"}')
+    if not 5 <= len(sc) <= 9: out.append(f"quad: {len(sc)} scenes (want 5-9)")
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 18 <= total <= 30: out.append(f"quad: {total:.0f} s (want 18-30)")
+    h = sc[0] if sc else {}
+    if not (h.get("hook") and h.get("title") and len([p for p in h.get("panels", []) if p.get("label")]) == 4):
+        out.append("quad: scene 1 = hook with a title (question) and 4 labelled panels")
+    if sum(len(x.get("clock") or []) for x in sc) < 6: out.append("quad: the clock must move (6+ steps)")
+    if sum(1 for x in sc for p in x.get("panels", []) if p.get("stamp")) < 2: out.append("quad: 2+ stamps (events that hit them)")
+    lead = []
+    for x in sc:
+        nums = [p.get("num") for p in x.get("panels", [])]
+        if len(nums) == 4 and all(n is not None for n in nums):
+            lead.append(max(range(4), key=lambda i: nums[i]))
+    if len(set(lead)) < 2: out.append("quad: the lead must change (the early leader loses)")
+    if not any(x.get("zoom") and x.get("winner") is not None for x in sc): out.append("quad: one scene zooms into the winner (winner + zoom)")
+    if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("quad: last scene = punch + slogan")
+    if '"prefix": "$"' in __import__("json").dumps(s) and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
+        out.append('quad: a money example needs a note like "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE."')
+    return out
+
+
+def escape_problems(v):
+    """ESCAPE format (owner 2026-12-09 references: life conveyor belt, hamster wheels + stairs, minimal glowing UI
+    essays): the wheel -> the people who say stay -> later/now -> the climb with failures -> the payoff."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "escape" for x in sc): out.append('escape: every scene is {"type": "escape"}')
+    if not 6 <= len(sc) <= 11: out.append(f"escape: {len(sc)} scenes (want 6-11)")
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 22 <= total <= 36: out.append(f"escape: {total:.0f} s (want 22-36)")
+    shots = {x.get("shot", "wheel") for x in sc}
+    if len(shots) < 4: out.append("escape: use 4+ different shots (wheel, crowd, choice, climb, calendar, chart, top)")
+    if sc and not (sc[0].get("hook") and sc[0].get("title")): out.append("escape: scene 1 = hook with a title")
+    if sum(1 for x in sc[1:] if x.get("line")) < len(sc) - 3: out.append("escape: (almost) every scene has a word-by-word `line` (the narration)")
+    if sum(1 for x in sc if x.get("say")) < len(sc) - 1: out.append("escape: Grandpa says something in (almost) every scene")
+    if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("escape: last scene = punch + slogan")
+    if any(x.get("chart") for x in sc) and not any("NOT PROMISED" in str(x.get("note", "")).upper() for x in sc):
+        out.append('escape: a money chart needs a note like "EXAMPLE: 8% A YEAR. NOT PROMISED. NOT ADVICE."')
+    import re as _re
+    for x in sc:
+        for k in ("say", "line", "narration"):
+            if _re.search(r"\b(shit|damn|fuck\w*|bitch|hell)\b", x.get(k, "") or "", _re.I):
+                out.append(f"escape: swear words only masked (sh*t, d*mn, h*ll) and only in `say`, never voiced ({k})")
+    if _re.search(r"[a-z]\*[a-z]", (v.get("title", "") + " " + v.get("caption", "")), _re.I):
+        out.append("escape: no swearing in the title or caption (YouTube limits ads)")
     return out
 
 
@@ -423,7 +489,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "pulse")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")   # owner 2026-12-03: only the new graphics
 
 
 def problems(v):
@@ -444,6 +510,10 @@ def problems(v):
         return drama_problems(v)
     if s.get("format") == "house" or v.get("format") == "house":
         return house_problems(v)
+    if s.get("format") == "quad" or v.get("format") == "quad":
+        return quad_problems(v)
+    if s.get("format") == "escape" or v.get("format") == "escape":
+        return escape_problems(v)
     if s.get("format") == "pulse" or v.get("format") == "pulse":
         return pulse_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
@@ -562,6 +632,27 @@ def problems(v):
     return out
 
 
+def place_spread_problems(path, v):
+    """owner 2026-12-10 "not always the same place": scripts written from 2026-12-11 on (CLAUDE_FELADAT 0h)."""
+    import os
+    if os.path.basename(str(path))[:8] < "20261211":
+        return []
+    f = v.get("format") or v.get("script", {}).get("format")
+    if f not in ("mono", "legend", "drama"):
+        return []
+    sc = [x for x in v.get("script", {}).get("scenes", [])
+          if not any(g.get("who") == "grandpa_chair" for g in x.get("figures", []))]
+    pl = [x.get("place") for x in sc if x.get("place")]
+    out = []
+    if len(set(pl)) < 3:
+        out.append("variety (0h): at least 3 different places outside Grandpa's scenes (new: train, hospital, school, "
+                   "lake, garden, garage, store, concert, car, airport)")
+    for p_ in sorted(set(pl)):
+        if pl.count(p_) > 2:
+            out.append(f"variety (0h): place \"{p_}\" in {pl.count(p_)} scenes (max 2)")
+    return out
+
+
 if __name__ == "__main__":
     bad = 0
     tips = []
@@ -580,6 +671,8 @@ if __name__ == "__main__":
             pr += hard
             hard2, advice2 = vegignezes.end_problems(p, v)  # owner 2026-12-03: watch to the end (10k views goal)
             pr += hard2; advice = list(advice) + advice2
+            pr += fejlodes.script_problems(p, v)            # owner 2026-12-10: every video better than the last
+            pr += place_spread_problems(p, v)               # owner 2026-12-10: every video other places
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:

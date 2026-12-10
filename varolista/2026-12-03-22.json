@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-22",
- "version": 1,
+ "version": 5,
  "status": "pending",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
@@ -14,7 +14,7 @@
  ],
  "topic": "phone",
  "format": "mono",
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 1 H x 365 = 365 H A YEAR; x 10 YEARS = 3,650 H. SCORE = HOURS OF REAL SKILL (scroller ~0 skill, short bursts of fun counted as FUN HOURS early).",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "Age 15. One hour a day. Who wins at 25?",
   "format": "mono",
@@ -396,7 +396,7 @@
    }
   ]
  },
- "last_feedback": null,
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 26.4,
  "timeline": [
   {
@@ -484,12 +484,31 @@
    "end": 26.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v1.mp4",
- "video_sha": "8c3db93dd562a99e75ad0349f2f90605e09e594c",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v5.mp4",
+ "video_sha": "66c798d95b613fe544540f1933529c9426d35d80",
  "platform_text": {
   "youtube": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWho is waiting for your time?\n\n#teenlife #screentime #learnguitar #grandpaknows #whowins",
-  "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar",
+  "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar #fyp",
   "facebook": "Age 15. One hour a day. Who wins at 25?\n\nTwo 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWhich side are you on tonight?\n\n#whowins #teenlife #screentime"
  },
- "updated": "2026-12-03T13:13:31"
+ "updated": "2026-12-10T11:48:12",
+ "zone_hits": [],
+ "look": {
+  "sky": "city",
+  "grandpa": "snow_window",
+  "house": "gable",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "push"
+  ],
+  "mirror": true
+ }
 }
