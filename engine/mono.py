@@ -258,9 +258,14 @@ def nudge(ctx, x0, y0, x1, y1):
     return 0.0
 
 
-def note(ctx, txt, a=0.85):
-    """small print (example numbers, "not advice"): one line, shrunk to fit beside the like/comment column."""
-    label(ctx, txt, TEXT_CX, NOTE_Y, 18, a, (0.55, 0.55, 0.57), track=0.1, maxw=TEXT_W - 20)
+def note(ctx, txt, a=0.85, left=None):
+    """small print (example numbers, "not advice"): one line, shrunk to fit beside the like/comment column.
+    left: start the line right of this x (a name label such as GRANDPA sits on the same row in house scenes)."""
+    if left is None:
+        label(ctx, txt, TEXT_CX, NOTE_Y, 18, a, (0.55, 0.55, 0.57), track=0.1, maxw=TEXT_W - 20)
+        return
+    right = SAFE["col_x"] - 10
+    label(ctx, txt, (left + right) / 2, NOTE_Y, 18, a, (0.55, 0.55, 0.57), track=0.1, maxw=right - left)
 
 
 def zone_check(ctx, x0, y0, x1, y1, txt, a=1.0):
@@ -784,27 +789,37 @@ def chart(ctx, ch, t, gt):
             label(ctx, ln.get("label", ""), tx, ey + lyo + (-54 if (k == 0 or ln.get("curve") == "flat") else 34), 22, a, col if hero else SOFT, anchor="l")
 
 
-def say_bubble(ctx, txt, x, y, a):
-    """Grandpa's line: white outline bubble, tail down to him."""
+def say_bubble(ctx, txt, x, y, a, tail="down", wrap=460):
+    """Grandpa's line: white outline bubble, tail down to him.
+    tail="left": (x, y) is the bubble's left edge and vertical middle, the tail points left at Grandpa (used where the
+    space above him holds numbers, e.g. the QUAD grid)."""
     if a <= 0 or not txt:
         return
     ctx.select_font_face(LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(34)
     words = txt.upper().split(); lines_, cur = [], ""
     for w_ in words:
-        if ctx.text_extents((cur + " " + w_).strip()).x_advance > 460 and cur:
+        if ctx.text_extents((cur + " " + w_).strip()).x_advance > wrap and cur:
             lines_.append(cur); cur = w_
         else:
             cur = (cur + " " + w_).strip()
     lines_.append(cur)
     tw = max(ctx.text_extents(l).x_advance for l in lines_)
     bw, bh = tw + 56, 46 * len(lines_) + 34
-    bx, by = x, y - bh
+    if tail == "left":
+        bx, by = x, y - bh / 2
+        ox, oy = bx, y                   # scale-in origin: the tail tip side
+    else:
+        bx, by = x, y - bh
+        ox, oy = bx, y
     sc = back(a)
-    ctx.save(); ctx.translate(bx, y); ctx.scale(sc, sc); ctx.translate(-bx, -y)
+    ctx.save(); ctx.translate(ox, oy); ctx.scale(sc, sc); ctx.translate(-ox, -oy)
 
     def P(c):
         rrect(c, bx, by, bw, bh, 22)
-        c.move_to(bx + 40, y); c.line_to(bx + 52, y + 26); c.line_to(bx + 74, y)
+        if tail == "left":
+            c.move_to(bx, y - 12); c.line_to(bx - 26, y + 6); c.line_to(bx, y + 14)
+        else:
+            c.move_to(bx + 40, y); c.line_to(bx + 52, y + 26); c.line_to(bx + 74, y)
     ctx.save(); rrect(ctx, bx, by, bw, bh, 22); ctx.set_source_rgba(*BG, 0.92 * a); ctx.fill(); ctx.restore()
     glow_stroke(ctx, P, a, 3.2)
     ctx.set_source_rgba(*WHITE, a)
