@@ -115,6 +115,22 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   your sh*tty excuses."). Masked words only (sh*t, d*mn, h*ll), only in `say` bubbles (never voiced), never in the
   hook scene, the title or the caption: YouTube limits ads on early or strong swearing. At most 2 per video.
 
+### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
+Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
+- `elemzes/fejlodes.json` (Hungarian twin `elemzes/FEJLODESI-NAPLO.md`, made by `pipeline/fejlodes.py` after every
+  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % stayed, % watched)
+  -> `videos[].lesson` (better / worse and what was different) and `next_rules` (best/weakest format, title shape,
+  topic, length, strongest hook). If `last.lesson.verdict` is "rosszabb", the next script must NOT repeat that
+  format + title shape + length combination.
+- `elemzes/trendek.json` (twin `elemzes/TREND-FIGYELO.md`, `pipeline/trendfigyelo.py`, once a day via the free YouTube
+  Data API): this week's most viewed Shorts in our niches, the famous channels' outliers (2x+ their own median),
+  and `writer_rules` (title features and length the winners share vs ours). Learn the SHAPE only (hook type, length,
+  structure, pacing); never copy a title, a story, a character or a picture. Channels watched: `elemzes/trend_beallitas.json`.
+Every new script gets a top-level field `"fejlesztes"`: one English line naming the lesson or trend it applies and how,
+e.g. `"fejlesztes": "last legend lost people at 41 s -> 28 s; hook = rolling number on frame 0 like our best (70% stayed)"`.
+`minoseg.py` rejects scripts named from 20261211 on without it. Our own numbers beat trends: where `next_rules` and
+`writer_rules` disagree, follow `next_rules`. Keep 10% experiments (a new shape), and say so in `fejlesztes`.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

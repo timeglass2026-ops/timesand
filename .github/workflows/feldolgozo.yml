@@ -48,6 +48,9 @@ jobs:
       - name: Elemző (nézési adatok, 6 óránként egyszer)
         continue-on-error: true
         run: python pipeline/elemzo.py
+      - name: Trendfigyelő (felkapott Shortsok + híres csatornák, naponta egyszer)
+        continue-on-error: true
+        run: python pipeline/trendfigyelo.py
       # csak akkor telepít és gyárt, ha módosított változat vár
       - name: Python
         if: steps.feldolgoz.outputs.need_render == 'true'

@@ -380,6 +380,21 @@ async function renderAnalysis(){
   $("#main").innerHTML = `<div class="empty">Elemzés betöltése…</div>`;
   try { ANA = (await readFile("elemzes/adatok.json")).data } catch(e){ ANA = null }
   let rep = ""; try { const f = await gh(`/repos/${REPO}/contents/elemzes/jelentes.md?ref=${BRANCH}`); rep = unb64(f.content) } catch(e){}
+  let FEJ = null, TRD = null;   // owner 2026-12-10: better after every video + daily trend watch
+  try { FEJ = (await readFile("elemzes/fejlodes.json")).data } catch(e){}
+  try { TRD = (await readFile("elemzes/trendek.json")).data } catch(e){}
+  const ICON = {"jobb":"▲","rosszabb":"▼","vegyes":"◆"};
+  const fejCard = FEJ ? `<div class="card"><div class="body"><h3>Fejlődés videóról videóra</h3>
+      ${(FEJ.trend||[]).length ? `<div>Utolsó videók iránya: <b>${(FEJ.trend||[]).map(v=>ICON[v]||"•").join(" ")}</b> <span class="hint">(▲ jobb, ▼ gyengébb, mint az előző 5, 48 órásan mérve)</span></div>`:""}
+      ${FEJ.last && FEJ.last.lesson ? `<div class="note">Legutóbbi: <b>${esc(FEJ.last.title||"")}</b>: ${esc((FEJ.last.lesson.verdict||"").toUpperCase())}${(FEJ.last.lesson.reasons||[]).length?" · "+FEJ.last.lesson.reasons.map(esc).join(" · "):""}</div>`:""}
+      ${(FEJ.next_hu||[]).map(x=>`<div>• ${esc(x)}</div>`).join("")}
+      <div class="hint" style="margin-top:8px">Frissítve: ${esc(FEJ.updated||"")}</div></div></div>` : "";
+  const trdCard = TRD ? `<div class="card"><div class="body"><h3>Felkapott Shortsok a héten</h3>
+      ${(TRD.errors||[]).length ? `<div class="hint">⚠️ ${TRD.errors.slice(0,2).map(esc).join(" · ")}</div>`:""}
+      ${(TRD.advice_hu||[]).map(x=>`<div>• ${esc(x)}</div>`).join("")}
+      ${(TRD.top||[]).slice(0,5).map(v=>`<div class="hint">${Number(v.views_per_day||0).toLocaleString("hu-HU")}/nap · ${v.seconds} mp · <a href="${esc(v.url)}" target="_blank" rel="noopener">${esc((v.title||"").slice(0,60))}</a></div>`).join("")}
+      ${(TRD.channels||[]).filter(c=>(c.outliers||[]).length).slice(0,4).map(c=>`<div class="hint">${esc(c.name)}: ${c.outliers.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc((v.title||"").slice(0,40))}</a> (${v.x_median}x)`).join(", ")}</div>`).join("")}
+      <div class="hint" style="margin-top:8px">Frissítve: ${esc(TRD.updated||"")}</div></div></div>` : "";
   if (!ANA){ $("#main").innerHTML = `<div class="empty">Még nincs elemzés. Az első kikerült videók után itt jelenik meg.</div>`; return }
   const R = ANA.rules || {};
   const vids = (ANA.videos||[]).slice().sort((a,b)=>(b.views||0)-(a.views||0));
@@ -398,6 +413,7 @@ async function renderAnalysis(){
       : `<div class="hint">${esc((R.notes||[])[0]||"Gyűjtöm az adatot.")} A forgatókönyvíró addig az alap arányokkal dolgozik.</div>`}
       <div class="hint" style="margin-top:8px">Frissítve: ${esc(ANA.updated||"")}</div>
     </div></div>
+    ${fejCard}${trdCard}
     ${platformCards(R.platforms)}
     <div class="card"><div class="body"><h3>Formátumok</h3>${groups(ANA.by_kind, KIND_HU)}<h3 style="margin-top:12px">Hossz</h3>${groups(ANA.by_len, {})}<h3 style="margin-top:12px">Témák</h3>${groups(ANA.by_topic, {})}</div></div>
     ${vids.map(v=>`<div class="card"><div class="body">
