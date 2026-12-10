@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 20:10 UTC",
+ "updated": "2026-12-10 10:00 UTC",
  "error": "A YouTube-kulcsnak nincs joga a statisztikához (403). Új YT_ANALYTICS_REFRESH_TOKEN kell a yt-analytics.readonly + youtube.readonly jogokkal (BEALLITAS.md). Addig a kézi számokból dolgozunk.",
  "videos": [
   {
@@ -638,7 +638,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-09 20:10 UTC",
+  "updated": "2026-12-10 10:00 UTC",
   "based_on": 3,
   "min_views": 300,
   "kind_weights": {
@@ -834,7 +834,7 @@
     "rules": [
      "Text on screen at frame 0 AND motion inside the first 0.7 s (TikTok viewers decide faster than YouTube's).",
      "Only our own soundtrack (original sound); never a foreign or copyrighted sound.",
-     "Caption: one short line + a question; 3-5 specific hashtags; never #fyp #foryou #viral #ai.",
+     "Caption: one short line + a question; 3-5 specific hashtags + always #fyp (owner 2026-12-03); never #foryou #viral #ai.",
      "1 video a day for the first 2 weeks, then 2; never re-upload the same video twice."
     ],
     "notes": [

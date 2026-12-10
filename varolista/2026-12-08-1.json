@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "At 30 he quit a great job. Why?",
     "hl": [
      "quit"
@@ -53,7 +53,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.75,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -63,8 +63,8 @@
       "from": 80,
       "x": 560,
       "y": 640,
-      "at": 0.0,
-      "dur": 1.0,
+      "at": 0,
+      "dur": 1,
       "size": 170,
       "accent": true,
       "prefix": "AGE ",
@@ -140,7 +140,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Then came an idea: selling books online.",
     "hl": [
      "books",
@@ -170,13 +170,13 @@
       "kind": "burst",
       "x": 760,
       "y": 1000,
-      "at": 1.0
+      "at": 1
      }
     ]
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Leaving felt risky. So he pictured himself at 80.",
     "hl": [
      "risky",
@@ -254,14 +254,14 @@
      "text": "REGRET",
      "x": 700,
      "y": 900,
-     "at": 1.0,
+     "at": 1,
      "rot": -8,
      "size": 80
     }
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "He quit. He started in a garage near Seattle.",
     "hl": [
      "garage"
@@ -340,7 +340,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "The boy looked up. Me, at eighty?",
     "hl": [
      "eighty"
@@ -386,7 +386,7 @@
       "x": 540,
       "y": 720,
       "at": 0.3,
-      "dur": 2.0,
+      "dur": 2,
       "size": 130,
       "accent": true,
       "suffix": " HOURS",
@@ -405,32 +405,32 @@
    "*KEEP IT FOR THEM.*"
   ]
  },
- "note": "1 h x 365 x 50 years (30 -> 80) = 18,250 hours",
- "duration": 37.7,
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "duration": 43,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.03,
+   "dur": 3.71,
    "words": 8,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
-   "end": 3.03
+   "start": 0,
+   "end": 3.71
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.29,
+   "dur": 3.78,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.03,
-   "end": 6.32
+   "start": 3.71,
+   "end": 7.49
   },
   {
    "type": "legend",
@@ -441,104 +441,104 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.32,
-   "end": 8.72
+   "start": 7.49,
+   "end": 9.89
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.9,
+   "dur": 3.43,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 8.72,
-   "end": 11.62
+   "start": 9.89,
+   "end": 13.32
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.07,
+   "dur": 3.75,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 11.62,
-   "end": 14.69
+   "start": 13.32,
+   "end": 17.07
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.69,
+   "dur": 4.53,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 14.69,
-   "end": 18.38
+   "start": 17.07,
+   "end": 21.6
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.8,
+   "dur": 2.83,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 18.38,
-   "end": 21.18
+   "start": 21.6,
+   "end": 24.43
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.8,
+   "dur": 2.98,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 7,
-   "start": 21.18,
-   "end": 23.98
+   "start": 24.43,
+   "end": 27.41
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.18,
+   "dur": 4.06,
    "words": 9,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
-   "start": 23.98,
-   "end": 27.16
+   "start": 27.41,
+   "end": 31.47
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.9,
+   "dur": 3.65,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 27.16,
-   "end": 30.06
+   "start": 31.47,
+   "end": 35.12
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.0,
+   "dur": 3.31,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 30.06,
-   "end": 33.06
+   "start": 35.12,
+   "end": 38.43
   },
   {
    "type": "legend",
@@ -549,20 +549,26 @@
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 33.06,
-   "end": 37.66
+   "start": 38.43,
+   "end": 43.03
   }
  ],
  "key": "2026-12-08-1",
- "version": 1,
- "status": "pending",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-08T00:05:04",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v1.mp4",
- "video_sha": "b6bdba2755edd8cd04a3ea52b43751fa1ef78640",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v4.mp4",
+ "video_sha": "f584b7947f1f4cda3a79a7995d6c99bc901ca5c5",
  "platform_text": {
   "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
-  "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision",
+  "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-08T00:05:15"
+ "updated": "2026-12-10T06:02:02",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "zone_hits": [
+  "*NEVER*",
+  "*NO.*"
+ ],
+ "when": "2026-12-14T19:30:00"
 }

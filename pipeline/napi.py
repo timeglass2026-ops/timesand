@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "created", "updated", "posted_at", "duration", "platform_text")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text")
 
 
 def write_status():
@@ -349,7 +349,9 @@ def publish_due():
         write_status()
         links = "\n".join(f"- {p}: {u}" for p, u in done.items()) or "- (egy platform sincs még beállítva)"
         import platformok
-        pt = it.get("platform_text") or platformok.all_texts(it)
+        pt = dict(it.get("platform_text") or platformok.all_texts(it))
+        if pt.get("tiktok") and "#fyp" not in pt["tiktok"].lower():   # owner 2026-12-03: always #fyp (older items lack it)
+            pt["tiktok"] = pt["tiktok"].rstrip() + " #fyp"
         hu = lambda p: ", ".join(platformok.PROFILES[p]["times_et"])
         tt = ("- TikTok: a videó piszkozatként vár a TikTok appban (értesítés). Másold be ezt a feliratot, és nyomd meg a Közzététel gombot"
               if "tiktok" in done else "- TikTok: töltsd le a pultról, és ütemezd a TikTok Studióban")
@@ -366,7 +368,7 @@ KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more
 TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "pulse")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")
 OLD_DIR = "regi-grafika"
 
 
@@ -409,7 +411,7 @@ def kind_of(v):
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f == "drama": return "drama"
-    if f in ("compare", "allegory", "metaphor", "mono", "house"): return "compare"
+    if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
     return "long"
 
 

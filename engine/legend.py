@@ -551,7 +551,7 @@ def draw(ctx, scene, t, dur, style, gt):
         elif who == "child" and f.get("sit", True) and any(g.get("who") == "grandpa_chair" for g in figs):
             sitting_child(ctx, x, f.get("scale", 1.15), fa, gt, act == "phone", clamp((t - f.get("down_at", 99)) / 0.6))
         else:
-            M.pawn(ctx, x, s, fa, who, act, gt, f.get("dim", False))
+            M.pawn(ctx, x, s, fa, who, act, gt, f.get("dim", False), f.get("face"))
         if f.get("label"):
             M.label(ctx, f["label"], x, FLOOR + 72, 33, fa, EMBER if who == "hero" else M.SOFT)
     for e in scene.get("fx", []):

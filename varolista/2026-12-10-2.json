@@ -36,7 +36,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "hook": true,
     "shake": true,
     "place": "office",
@@ -58,7 +58,7 @@
       "x": 800,
       "y": 1380,
       "s": 0.9,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -69,7 +69,7 @@
       "suffix": " FAILS",
       "x": 560,
       "y": 640,
-      "at": 0.0,
+      "at": 0,
       "dur": 1.2,
       "size": 140,
       "accent": true,
@@ -80,7 +80,7 @@
      "text": "FAILED",
      "x": 600,
      "y": 900,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 80
     }
@@ -129,7 +129,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "narration": "His vacuum choked. The bag clogged.",
     "hl": [
@@ -164,7 +164,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "street",
     "narration": "At a sawmill, he watched a cyclone spin.",
     "hl": [
@@ -202,7 +202,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "office",
     "narration": "He built one in his shed.",
     "hl": [
@@ -231,13 +231,13 @@
      "x": 420,
      "y": 640,
      "at": 0.1,
-     "dur": 1.0,
+     "dur": 1,
      "label": "THE COACH HOUSE"
     }
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "It failed. He built another.",
     "hl": [
      "another"
@@ -389,7 +389,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "street",
     "narration": "So he sold it himself.",
     "hl": [
@@ -435,7 +435,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "place": "living",
     "narration": "Ruby dropped the game. Just tries?",
     "hl": [
@@ -495,6 +495,187 @@
     "slogan_at": 2.8,
     "follow": true
    }
+  ],
+  "host_line": [
+   "PICK ONE EVENING.",
+   "*KEEP IT FOR THEM.*"
   ]
- }
+ },
+ "duration": 47,
+ "zone_hits": [
+  "*HIMSELF.*",
+  "*WORKED.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.82,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 5.82
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.75,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 5.82,
+   "end": 9.57
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 9.57,
+   "end": 11.97
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.65,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.97,
+   "end": 15.62
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.47,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.62,
+   "end": 19.09
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 19.09,
+   "end": 22.09
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 22.09,
+   "end": 25.09
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 25.09,
+   "end": 28.29
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.86,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.29,
+   "end": 33.15
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.01,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 33.15,
+   "end": 36.16
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 36.16,
+   "end": 39.16
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.3,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 39.16,
+   "end": 42.46
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 42.46,
+   "end": 47.06
+  }
+ ],
+ "key": "2026-12-10-2",
+ "version": 2,
+ "status": "approved",
+ "created": "2026-12-10T00:44:23",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v2.mp4",
+ "video_sha": "a07a237cbff68f5f174915c307606795c73573de",
+ "platform_text": {
+  "youtube": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho is waiting for your time?\n\n#jamesdyson #inventor #neverquit #grandpaknows #truestory",
+  "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
+  "facebook": "5,126 failures. Then one vacuum.\n\nTrue story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho would you call tonight?\n\n#truestory #jamesdyson #inventor"
+ },
+ "updated": "2026-12-10T06:02:02",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "when": "2026-12-19T12:30:00"
 }

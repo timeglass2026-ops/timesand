@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-22",
- "version": 1,
+ "version": 4,
  "status": "pending",
  "created": "2026-12-03T09:31:00",
  "title": "Age 15. One hour a day. Who wins at 25?",
@@ -14,7 +14,7 @@
  ],
  "topic": "phone",
  "format": "mono",
- "note": "VÉGIGNÉZÉS-csomag (2026-12-03, 10 ezer megtekintés cél): 1 H x 365 = 365 H A YEAR; x 10 YEARS = 3,650 H. SCORE = HOURS OF REAL SKILL (scroller ~0 skill, short bursts of fun counted as FUN HOURS early).",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "script": {
   "title": "Age 15. One hour a day. Who wins at 25?",
   "format": "mono",
@@ -396,7 +396,7 @@
    }
   ]
  },
- "last_feedback": null,
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "duration": 26.4,
  "timeline": [
   {
@@ -484,12 +484,13 @@
    "end": 26.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v1.mp4",
- "video_sha": "8c3db93dd562a99e75ad0349f2f90605e09e594c",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-22-v4.mp4",
+ "video_sha": "d14c7cab9a34b0cd60f5dc3e9374cb5ef82a789e",
  "platform_text": {
   "youtube": "Two 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWho is waiting for your time?\n\n#teenlife #screentime #learnguitar #grandpaknows #whowins",
-  "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar",
+  "tiktok": "Age 15. One hour a day. Who wins at 25? Which side are you on tonight?\n\n#whowins #teenlife #screentime #learnguitar #fyp",
   "facebook": "Age 15. One hour a day. Who wins at 25?\n\nTwo 15-year-olds. Same free hour every day. One scrolls, one picks up a guitar. Watch the score at age 20... Which one are you?\n\nWhich side are you on tonight?\n\n#whowins #teenlife #screentime"
  },
- "updated": "2026-12-03T13:13:31"
+ "updated": "2026-12-10T05:03:08",
+ "zone_hits": []
 }

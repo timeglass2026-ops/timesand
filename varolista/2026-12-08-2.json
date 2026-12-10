@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "His factory burned down. He was 67.",
     "hl": [
      "burned",
@@ -54,7 +54,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.8,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -65,7 +65,7 @@
       "prefix": "AGE ",
       "x": 560,
       "y": 640,
-      "at": 0.0,
+      "at": 0,
       "dur": 1.2,
       "size": 160,
       "accent": true,
@@ -76,7 +76,7 @@
      "text": "BURNED DOWN",
      "x": 600,
      "y": 880,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 80
     }
@@ -217,7 +217,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "But he called his son Charles over.",
     "hl": [
      "son"
@@ -242,7 +242,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "He said: go get your mother and her friends.",
     "hl": [
      "mother"
@@ -262,7 +262,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "They'll never see a fire like this again.",
     "hl": [
      "never"
@@ -314,7 +314,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Three weeks later, part of it was running again.",
     "hl": [
      "three",
@@ -351,7 +351,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Ella dropped her phone. At sixty-seven?",
     "hl": [
      "sixty-seven"
@@ -415,31 +415,31 @@
    "*THAT'S THE SECRET.*"
   ]
  },
- "duration": 41.9,
+ "duration": 48.8,
  "timeline": [
   {
    "type": "legend",
    "set": "",
-   "dur": 3.48,
+   "dur": 4.19,
    "words": 7,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
-   "end": 3.48
+   "start": 0,
+   "end": 4.19
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 3.44,
+   "dur": 4.18,
    "words": 7,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3.48,
-   "end": 6.92
+   "start": 4.19,
+   "end": 8.37
   },
   {
    "type": "legend",
@@ -450,116 +450,116 @@
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 6.92,
-   "end": 9.32
+   "start": 8.37,
+   "end": 10.77
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 4.35,
+   "dur": 5.76,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 9.32,
-   "end": 13.67
+   "start": 10.77,
+   "end": 16.53
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.8,
+   "dur": 3.2,
    "words": 5,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 4,
-   "start": 13.67,
-   "end": 16.47
+   "start": 16.53,
+   "end": 19.73
   },
   {
    "type": "legend",
    "set": "",
-   "dur": 2.95,
+   "dur": 3.63,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 5,
-   "start": 16.47,
-   "end": 19.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3.0,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 6,
-   "start": 19.42,
-   "end": 22.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3.0,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 7,
-   "start": 22.42,
-   "end": 25.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3.0,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 8,
-   "start": 25.42,
-   "end": 28.42
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 2.82,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 9,
-   "start": 28.42,
-   "end": 31.24
-  },
-  {
-   "type": "legend",
-   "set": "",
-   "dur": 3.03,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "era": "",
-   "i": 10,
-   "start": 31.24,
-   "end": 34.27
+   "start": 19.73,
+   "end": 23.36
   },
   {
    "type": "legend",
    "set": "",
    "dur": 3.07,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 23.36,
+   "end": 26.43
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.67,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 26.43,
+   "end": 30.1
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.32,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 30.1,
+   "end": 33.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.24,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 33.42,
+   "end": 36.66
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.86,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 36.66,
+   "end": 40.52
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.67,
    "words": 6,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 11,
-   "start": 34.27,
-   "end": 37.34
+   "start": 40.52,
+   "end": 44.19
   },
   {
    "type": "legend",
@@ -570,20 +570,27 @@
    "turn": false,
    "era": "",
    "i": 12,
-   "start": 37.34,
-   "end": 41.94
+   "start": 44.19,
+   "end": 48.79
   }
  ],
  "key": "2026-12-08-2",
- "version": 1,
- "status": "pending",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-08T00:06:46",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v1.mp4",
- "video_sha": "573e75a69f47df027a99804b2ba88022f60d5f1c",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v4.mp4",
+ "video_sha": "828a1613ce610fe058519609ebf8bef726210d01",
  "platform_text": {
   "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
-  "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience",
+  "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience #fyp",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-08T00:06:54"
+ "updated": "2026-12-10T06:02:02",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "zone_hits": [
+  "*NEVER*",
+  "HIS FACTORY *BURNED*"
+ ],
+ "when": "2026-12-15T12:30:00"
 }

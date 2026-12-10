@@ -1,0 +1,267 @@
+{
+ "title": "Your mom is 70. How many Sundays are left?",
+ "caption": "Your mom is 70. Count the Sundays left before it's too late. Wait for the last number.",
+ "hashtags": [
+  "grandpaknows",
+  "mom",
+  "family",
+  "time",
+  "fyp"
+ ],
+ "topic": "family_time",
+ "format": "house",
+ "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "script": {
+  "title": "Your mom is 70. How many Sundays are left?",
+  "format": "house",
+  "music": "nightfall",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "hook": true,
+    "title": [
+     "YOUR MOM IS 70.",
+     "*HOW MANY SUNDAYS ARE LEFT?*"
+    ],
+    "labels": [
+     "TOO BUSY",
+     "GOES SUNDAYS"
+    ],
+    "year": 70,
+    "year_label": "MOM'S AGE",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "elder": true,
+     "num": {
+      "to": 36,
+      "label": "VISITS LEFT"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "x": 0.62,
+     "elder": true,
+     "num": {
+      "to": 624,
+      "label": "VISITS LEFT"
+     }
+    },
+    "say": "Same mom. Two sons.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 4,
+    "year": 72,
+    "child": "phone",
+    "left": {
+     "act": "work",
+     "x": 0.62,
+     "light": 0.5,
+     "num": {
+      "to": 30,
+      "label": "VISITS LEFT"
+     },
+     "elder_face": "sad"
+    },
+    "right": {
+     "act": "dance",
+     "x": 0.5,
+     "frames": 2,
+     "fx": "hearts",
+     "fx_at": 0.6,
+     "num": {
+      "to": 520,
+      "label": "VISITS LEFT"
+     }
+    },
+    "say": "One always said: next Sunday, Mom.",
+    "say_at": 0.3,
+    "year_label": "MOM'S AGE"
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 76,
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "light": 0.3,
+     "gray": 0.4,
+     "rain": true,
+     "num": {
+      "to": 18,
+      "label": "VISITS LEFT"
+     },
+     "elder_face": "cry"
+    },
+    "right": {
+     "act": "talk",
+     "x": 0.5,
+     "frames": 4,
+     "num": {
+      "to": 312,
+      "label": "VISITS LEFT"
+     }
+    },
+    "say": "She kept his chair ready. Every week.",
+    "say_at": 0.3,
+    "year_label": "MOM'S AGE"
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 82,
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "x": 0.62,
+     "elder": false,
+     "elder_at": 0.6,
+     "gray": 0.85,
+     "light": 0.15,
+     "num": {
+      "to": 0,
+      "label": "VISITS LEFT"
+     },
+     "face": "cry"
+    },
+    "right": {
+     "act": "slump",
+     "x": 0.5,
+     "elder": false,
+     "elder_at": 1.2,
+     "frames": 6,
+     "num": {
+      "to": 0,
+      "label": "VISITS LEFT"
+     },
+     "face": "sad"
+    },
+    "say": "Then the Sundays ran out.",
+    "say_at": 2,
+    "year_label": "MOM'S AGE"
+   },
+   {
+    "type": "house",
+    "duration": 5.6,
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump",
+     "face": "cry"
+    },
+    "right": {
+     "act": "idle",
+     "face": "sad"
+    },
+    "punch": [
+     "ONE SON HAS 36 SUNDAYS TO REMEMBER.",
+     "*THE OTHER HAS 624.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Call her today, kiddo.",
+    "say_at": 2,
+    "slogan_at": 3.4,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ],
+  "host_line": [
+   "WRITE THEM IN FIRST,",
+   "*THE REST CAN WAIT.*"
+  ]
+ },
+ "key": "2026-12-09-4",
+ "version": 3,
+ "status": "approved",
+ "created": "2026-12-09T21:38:33",
+ "updated": "2026-12-10T06:02:02",
+ "source": "20261209-2100-02-sundays-left",
+ "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "duration": 21.6,
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "house",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0,
+   "end": 3.4
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.4,
+   "end": 7.4
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.4,
+   "end": 11.6
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.6,
+   "end": 16
+  },
+  {
+   "type": "house",
+   "set": "",
+   "dur": 5.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 16,
+   "end": 21.6
+  }
+ ],
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-4-v3.mp4",
+ "video_sha": "e69bbfd2e3d6687c19cc832d684f3f6eb73c0e75",
+ "platform_text": {
+  "youtube": "Your mom is 70. Count the Sundays left before it's too late. Wait for the last number.\n\n#grandpaknows #mom #family #time #fyp",
+  "tiktok": "Your mom is 70. How many Sundays are left? Be honest: which one are you?\n\n#grandpaknows #mom #family #time #fyp",
+  "facebook": "Your mom is 70. How many Sundays are left?\n\nYour mom is 70. Count the Sundays left before it's too late. Wait for the last number.\n\nBe honest: which one are you?\n\n#grandpaknows #mom #family"
+ },
+ "when": "2026-12-17T12:30:00"
+}
