@@ -353,7 +353,7 @@ DRAW = {"wheel": shot_wheel, "choice": shot_choice, "climb": shot_climb, "chart"
 
 
 def draw(ctx, scene, t, dur, style, gt):
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     dk = ease((t - scene["dim_at"]) / 0.7) if "dim_at" in scene else 0.0
     ctx.push_group()
     DRAW.get(scene.get("shot", "wheel"), shot_wheel)(ctx, scene, t, dur, gt)

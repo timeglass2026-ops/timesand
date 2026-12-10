@@ -122,16 +122,20 @@ def house_shell(ctx, x0, a, roof_gold, light, tv, gt):
     for i in range(1, 9):
         ctx.move_to(x0 + i * HW / 9, top + 6); ctx.line_to(x0 + i * HW / 9, HF - 4)
     ctx.stroke(); ctx.restore()
-    # roof
-    apex = top - 118
+    # roof: its shape is the video's house style (owner 2026-12-10: "not always the same house")
+    style = house_style()
+    roof_pts = ROOF_SHAPES.get(style, ROOF_SHAPES["gable"])(x0, x1, top)
 
     def roof(c):
-        c.move_to(x0 - 22, top + 8); c.line_to(x0 + HW / 2, apex); c.line_to(x1 + 22, top + 8)
+        c.move_to(*roof_pts[0])
+        for p_ in roof_pts[1:]:
+            c.line_to(*p_)
     if roof_gold > 0.01:
-        ctx.save(); ctx.move_to(x0 - 22, top + 8); ctx.line_to(x0 + HW / 2, apex); ctx.line_to(x1 + 22, top + 8); ctx.close_path()
+        ctx.save(); roof(ctx); ctx.close_path()
         ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1] * 0.9, M.ACCENT[2] * 0.6, 0.85 * roof_gold * a); ctx.fill(); ctx.restore()
         _ln(ctx, roof, a * roof_gold, 5.0, M.ACCENT)
     _ln(ctx, roof, a * (1 - 0.6 * roof_gold), 4.0)
+    house_details(ctx, style, x0, x1, top, a, gt, light)
     _ln(ctx, lambda c: (c.move_to(x0, top), c.line_to(x1, top)), a, 3.0)
     # walls + floor
     _ln(ctx, lambda c: (c.move_to(x0, top), c.line_to(x0, HF), c.move_to(x1, top), c.line_to(x1, HF)), a, 3.4)
@@ -170,6 +174,74 @@ def house_shell(ctx, x0, a, roof_gold, light, tv, gt):
         fl = 0.8 + 0.2 * math.sin(gt * 11)
         ctx.set_source_rgba(BLUE[0] * fl, BLUE[1] * fl, BLUE[2], 0.85 * tv * a); ctx.fill(); ctx.restore()
         _ln(ctx, lambda c: M.rrect(c, cx - 6, top + 60, 96, 60, 4), a * tv, 2.4)
+
+
+# ---------------------------------------------------------------- house styles (owner 2026-12-10)
+ROOF_SHAPES = {
+    "gable": lambda x0, x1, top: [(x0 - 22, top + 8), (x0 + HW / 2, top - 118), (x1 + 22, top + 8)],
+    "cottage": lambda x0, x1, top: [(x0 - 30, top + 10), (x0 + 40, top - 92), (x1 - 40, top - 92), (x1 + 30, top + 10)],
+    "modern": lambda x0, x1, top: [(x0 - 26, top - 4), (x0 - 26, top - 30), (x1 + 26, top - 64), (x1 + 26, top - 4)],
+    "aframe": lambda x0, x1, top: [(x0 - 40, top + 60), (x0 + HW / 2, top - 190), (x1 + 40, top + 60)],
+    "townhouse": lambda x0, x1, top: [(x0 - 10, top), (x0 - 10, top - 150), (x1 + 10, top - 150), (x1 + 10, top)],
+    "cabin": lambda x0, x1, top: [(x0 - 34, top + 14), (x0 + HW / 2, top - 96), (x1 + 34, top + 14)],
+}
+
+
+def house_style():
+    import valtozat as V
+    return (V.LOOK or {}).get("house") or "gable"
+
+
+def house_details(ctx, style, x0, x1, top, a, gt, light):
+    """what makes each style its own: chimney smoke, round window, upper floor, logs, solar panel ..."""
+    if style == "gable" or not style:
+        return
+    if style == "cottage":
+        cx = x1 - 110
+        _ln(ctx, lambda c: (c.move_to(cx, top - 60), c.line_to(cx, top - 130), c.line_to(cx + 40, top - 130), c.line_to(cx + 40, top - 82)), a, 3.0)
+        for i in range(4):                                              # chimney smoke curling up
+            p = (gt * 0.35 + i / 4) % 1.0
+            sx = cx + 20 + math.sin(p * 6 + i) * 18 * p; sy = top - 140 - p * 170
+            ctx.save(); ctx.arc(sx, sy, 10 + p * 22, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.10 * (1 - p) * a); ctx.fill(); ctx.restore()
+        for i in range(3):                                              # flower box under the window
+            M._circ(ctx, x0 + 186 + i * 32, top + 140, 7, a, 2.2, M.ACCENT)
+    elif style == "modern":
+        _ln(ctx, lambda c: (c.move_to(x0 + 30, top - 36), c.line_to(x0 + 150, top - 46)), a, 3.0)
+        g = 0.5 + 0.5 * math.sin(gt * 0.8)                              # solar panel glint
+        ctx.save(); ctx.move_to(x0 + 200, top - 40); ctx.line_to(x0 + 330, top - 56); ctx.line_to(x0 + 330, top - 70); ctx.line_to(x0 + 200, top - 54)
+        ctx.close_path(); ctx.set_source_rgba(0.55, 0.78, 1.0, (0.10 + 0.15 * g) * a); ctx.fill(); ctx.restore()
+    elif style == "aframe":
+        ctx.save(); ctx.arc(x0 + HW / 2, top - 70, 26, 0, 2 * math.pi); ctx.set_source_rgba(1, 0.85, 0.55, 0.18 * light * a); ctx.fill(); ctx.restore()
+        M._circ(ctx, x0 + HW / 2, top - 70, 26, a, 2.6)
+    elif style == "townhouse":
+        for i in range(3):                                              # upper floor windows, lit one by one
+            wx = x0 + 60 + i * 130
+            on = 0.5 + 0.5 * math.sin(gt * 0.6 + i * 2.1)
+            ctx.save(); ctx.rectangle(wx, top - 120, 70, 80); ctx.set_source_rgba(1, 0.85, 0.5, 0.16 * on * a); ctx.fill(); ctx.restore()
+            _ln(ctx, lambda c, wx=wx: c.rectangle(wx, top - 120, 70, 80), a, 2.4)
+        _ln(ctx, lambda c: (c.move_to(x0 - 20, top - 150), c.line_to(x1 + 20, top - 150)), a, 4.0)
+    elif style == "cabin":
+        for i in range(1, 6):                                           # log lines
+            ctx.save(); ctx.set_source_rgba(1, 1, 1, 0.05 * a); ctx.set_line_width(2)
+            ctx.move_to(x0 + 4, top + i * WALL / 6); ctx.line_to(x1 - 4, top + i * WALL / 6); ctx.stroke(); ctx.restore()
+        for i in range(5):                                              # snow resting on the roof
+            ctx.save(); ctx.arc(x0 + 40 + i * 92, top - 8 - (2 - abs(i - 2)) * 36, 16, math.pi, 0); ctx.set_source_rgba(1, 1, 1, 0.35 * a); ctx.fill(); ctx.restore()
+
+
+def house_yard(ctx, a, gt):
+    """between the two houses: a tree, a lamp post or a mailbox, so the street changes with the style."""
+    style = house_style(); x = W / 2
+    if style in ("gable", "cottage", "cabin"):
+        sw = math.sin(gt * 1.1) * 5
+        _ln(ctx, lambda c: (c.move_to(x, HF), c.line_to(x, HF - 190)), a, 3.0)
+        _ln(ctx, lambda c: (c.new_sub_path(), c.arc(x + sw, HF - 250, 60, 0, 2 * math.pi)), a, 3.0)
+    elif style in ("modern", "townhouse"):
+        _ln(ctx, lambda c: (c.move_to(x, HF), c.line_to(x, HF - 260), c.line_to(x - 26, HF - 270)), a, 3.0)
+        g = cairo.RadialGradient(x - 26, HF - 262, 3, x - 26, HF - 262, 120)
+        g.add_color_stop_rgba(0, 1, 0.85, 0.5, 0.25 * a); g.add_color_stop_rgba(1, 1, 0.85, 0.5, 0)
+        ctx.save(); ctx.set_source(g); ctx.arc(x - 26, HF - 262, 120, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+    else:
+        _ln(ctx, lambda c: (c.move_to(x, HF), c.line_to(x, HF - 90), c.rectangle(x - 22, HF - 128, 44, 38)), a, 3.0)
 
 
 def frames(ctx, x0, n, newest_p, a):
@@ -604,7 +676,7 @@ def draw_tags(ctx, scene, side, t, dur, lead):
 def draw(ctx, scene, t, dur, style, gt):
     if "_cur_left" not in scene:                       # rendered without carry(): treat as a single scene
         scene = carry([scene])[0]
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     # one spotlight over the two houses
     g = cairo.RadialGradient(W / 2, HF - 420, 40, W / 2, HF - 200, 760)
     g.add_color_stop_rgba(0, 1, 0.95, 0.85, 0.09); g.add_color_stop_rgba(1, 1, 1, 1, 0)
@@ -617,6 +689,7 @@ def draw(ctx, scene, t, dur, style, gt):
     q = ease(t / 0.9); cx = _mix(x_a, x_b, q); z = _mix(z_a, z_b, q) * (1 + 0.012 * math.sin(gt * 0.35))
     ctx.push_group()
     ctx.save(); ctx.translate(W / 2, HF - 200); ctx.scale(z, z); ctx.translate(-cx, -(HF - 200))
+    house_yard(ctx, 1.0, gt)
     for side in ("left", "right"):
         draw_house(ctx, scene, side, t, dur, gt, lead)
     ctx.restore()

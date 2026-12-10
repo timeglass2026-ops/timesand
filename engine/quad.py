@@ -197,7 +197,7 @@ def panel(ctx, scene, i, t, dur, gt, lead, a=1.0):
 def draw(ctx, scene, t, dur, style, gt):
     if "_cur" not in scene:
         scene = carry([scene])[0]
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     nums = [scene["_cur"][i]["num"] for i in range(4)]
     lead = scene.get("winner", max(range(4), key=lambda i: nums[i]) if any(nums) else -1)
     dk = ease((t - scene["dim_at"]) / 0.7) if "dim_at" in scene else 0.0

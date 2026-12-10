@@ -151,6 +151,10 @@ _BG = {}
 def background():
     if "s" in _BG:
         return _BG["s"]
+    import valtozat as V
+    if V.LOOK is not None:                           # owner 2026-12-10: every video its own sky
+        _BG["s"] = V.background_surface(BG)
+        return _BG["s"]
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     c = cairo.Context(s)
     c.set_source_rgb(*BG); c.paint()
@@ -163,6 +167,21 @@ def background():
     c.set_source(g); c.paint()
     _BG["s"] = s
     return s
+
+
+def scene_place(scene):
+    """the scene's place; Grandpa's rocking-chair scenes sit in the video's own Grandpa corner (valtozat)."""
+    import valtozat as V
+    if V.LOOK and V.LOOK.get("grandpa") and any(f.get("who") == "grandpa_chair" for f in scene.get("figures", [])):
+        return "_grandpa"
+    return scene.get("place")
+
+
+def paint_bg(ctx, gt):
+    """the stage background + the video's moving atmosphere (snow, stars, rain ... see valtozat.py)."""
+    ctx.set_source_surface(background()); ctx.paint()
+    import valtozat as V
+    V.atmosphere(ctx, gt)
 
 
 def floor_line(ctx, a=1.0):
@@ -814,7 +833,9 @@ def say_bubble(ctx, txt, x, y, a):
 
 
 # ---------------------------------------------------------------- places (owner 2026-11-30 22:22: many locations)
-PLACES = ("kitchen", "office", "park", "living", "street", "bedroom", "cafe", "bank", "playground", "beach")
+PLACES_BASE = ("kitchen", "office", "park", "living", "street", "bedroom", "cafe", "bank", "playground", "beach")
+# owner 2026-12-10 "always other places": new place names drawn by valtozat.py
+PLACES = PLACES_BASE + ("train", "hospital", "school", "lake", "garden", "garage", "store", "concert", "car", "airport")
 LINE = (0.80, 0.80, 0.84)
 
 
@@ -866,9 +887,20 @@ def _lamp(ctx, x, y, a, gt):          # hanging lamp with a warm glow cone
 
 
 def place(ctx, name, a, gt):
-    """faint line-art location behind the figures: the stage turns into a real place."""
+    """faint line-art location behind the figures: the stage turns into a real place. Goes through the video's
+    look (valtozat.py, owner 2026-12-10): another version of the place in every video, Grandpa's own corner."""
     if not name or a <= 0:
         return
+    import valtozat as V
+    if V.LOOK is not None:
+        if V.place(ctx, name, a, gt):
+            return
+    if name not in PLACES_BASE:
+        return
+    _place_base(ctx, name, a, gt)
+
+
+def _place_base(ctx, name, a, gt):
     a *= 0.42
     F = FLOOR
     if name == "kitchen":
@@ -1272,7 +1304,7 @@ def slogan_y(scene):
 
 
 def draw(ctx, scene, t, dur, style, gt):
-    ctx.set_source_surface(background()); ctx.paint()
+    paint_bg(ctx, gt)
     # owner 2026-12-01 (viewer data: people leave at the scene changes): no near-black frame between scenes, the
     # stage stays lit and the new scene is readable within 0.2 s
     fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.2)
@@ -1281,7 +1313,7 @@ def draw(ctx, scene, t, dur, style, gt):
     z = 1.0 + scene.get("push", 0.045) * ease(t / max(1.0, dur))
     ctx.save(); ctx.translate(0, -LIFT); ctx.translate(W / 2, FLOOR - 300); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 300))
     busy = scene.get("grid") or scene.get("chart") or scene.get("counters")
-    place(ctx, scene.get("place"), fade_in * (0.5 if busy else 1.0), gt)
+    place(ctx, scene_place(scene), fade_in * (0.5 if busy else 1.0), gt)
     for f in figs:
         if f.get("spot", True):
             spotlight(ctx, fig_x(f, t)[0], (1.0 if scene.get("hook") and f.get("at", 0) <= 0.1 else ease((t - f.get("at", 0)) / 0.4)) * (0.45 if f.get("dim") else 1.0) * fade_in)

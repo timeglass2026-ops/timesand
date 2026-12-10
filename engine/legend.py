@@ -500,7 +500,7 @@ def _frame0(scene):
 def draw(ctx, scene, t, dur, style, gt):
     if scene.get("hook"):
         scene = _frame0(scene)
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.18)   # hard cut: the stage never goes blank
     # punchy camera: a small zoom-out "punch" on every cut, then a slow push; optional shake on big moments
     z = 1.0 + 0.07 * (1 - ease_out(t / 0.35)) + scene.get("push", 0.05) * ease(t / max(1.0, dur))
@@ -511,7 +511,7 @@ def draw(ctx, scene, t, dur, style, gt):
         e = max(0.0, 1 - (t - t0) / 0.35) if t >= t0 else 0.0
         sx, sy = math.sin(gt * 63) * 14 * e, math.cos(gt * 57) * 10 * e
     ctx.save(); ctx.translate(0, -M.LIFT); ctx.translate(W / 2 + sx, FLOOR - 340 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 340))
-    M.place(ctx, scene.get("place"), fade_in * 0.55, gt)
+    M.place(ctx, M.scene_place(scene), fade_in * 0.55, gt)
     figs = scene.get("figures", [])
     for f in figs:
         if f.get("spot", True) and f.get("who") not in ("grandpa_chair",):

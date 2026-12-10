@@ -401,7 +401,7 @@ def warm_light(ctx, a, x=540):
 
 # ---------------------------------------------------------------- draw
 def draw(ctx, scene, t, dur, style, gt):
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     hook = scene.get("hook")
     jump = scene.get("time") and not hook
     fade_in = 1.0 if hook else 0.6 + 0.4 * ease(t / (0.3 if jump else 0.16))
@@ -428,7 +428,7 @@ def draw(ctx, scene, t, dur, style, gt):
     if scene.get("warm"):
         wx = scene.get("warm_x", 540)
         warm_light(ctx, stage_a * ease((t - scene.get("warm_at", 0.2)) / 0.8), wx)
-    M.place(ctx, scene.get("place"), stage_a * 0.5, gt)
+    M.place(ctx, M.scene_place(scene), stage_a * 0.5, gt)
     for f in figs:
         if f.get("spot", True) and f.get("who") != "grandpa_chair":
             M.spotlight(ctx, M.fig_x(f, t)[0], (1.0 if not f.get("at") else ease((t - f.get("at", 0)) / 0.35)) * stage_a * (0.5 if f.get("dim") else 1.0))
