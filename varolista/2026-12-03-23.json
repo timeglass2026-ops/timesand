@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-23",
  "version": 5,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:32:00",
  "title": "They took his character. On the train home, he drew a mouse.",
  "caption": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.",
@@ -58,7 +58,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.6,
-      "at": 0.0,
+      "at": 0,
       "anim": "slide"
      }
     ],
@@ -66,7 +66,7 @@
      "text": "STOLEN",
      "x": 560,
      "y": 760,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 90
     }
@@ -235,7 +235,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Then the distributor took the rabbit. And his artists.",
     "hl": [
      "took"
@@ -256,7 +256,7 @@
       "from": 640,
       "to": 1040,
       "move_at": 0.4,
-      "move_dur": 2.0
+      "move_dur": 2
      },
      {
       "who": "pawn",
@@ -265,7 +265,7 @@
       "from": 740,
       "to": 1060,
       "move_at": 0.6,
-      "move_dur": 2.0
+      "move_dur": 2
      }
     ],
     "tick": {
@@ -302,7 +302,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "On the long train ride home, he drew a mouse.",
     "hl": [
      "train",
@@ -378,7 +378,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Same year: Mickey was a hit.",
     "hl": [
      "hit"
@@ -483,7 +483,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.45
   },
   {
@@ -626,7 +626,7 @@
   "tiktok": "They took his character. On the train home, he drew a mouse. When did you last do this?\n\n#truestory #waltdisney #comeback #animation #fyp",
   "facebook": "They took his character. On the train home, he drew a mouse.\n\nTrue story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.\n\nWhen did you last do this?\n\n#truestory #waltdisney #comeback"
  },
- "updated": "2026-12-10T11:49:21",
+ "updated": "2026-12-10T15:36:50",
  "zone_hits": [
   "*MICKEY.*",
   "*TOOK*"
