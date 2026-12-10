@@ -449,7 +449,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
@@ -515,7 +515,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -527,7 +527,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -539,7 +539,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -586,19 +586,37 @@
   }
  ],
  "key": "2026-12-04-2",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-04T00:10:07",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v4.mp4",
- "video_sha": "c0df1ed32e1e8151c8ccbeb9d7df405ff96f31d4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v5.mp4",
+ "video_sha": "d2c27f0a563a0a0888c2e8d977c2de0bd3ff2343",
  "platform_text": {
   "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
   "tiktok": "\"And then?\" The fisherman's question Who taught you this?\n\n#parable #worklifebalance #fishing #familyfirst #fyp",
   "facebook": "\"And then?\" The fisherman's question\n\nGrandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\nWho taught you this?\n\n#parable #worklifebalance #fishing"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T11:55:53",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
+ "look": {
+  "sky": "snow",
+  "grandpa": "balcony",
+  "house": "cabin",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": false
+ },
  "when": "2026-12-13T12:30:00"
 }

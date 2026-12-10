@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-30",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-03T09:39:00",
  "title": "12 publishers said no. Number 13 said yes.",
@@ -422,7 +422,7 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 47.4,
  "timeline": [
   {
@@ -434,7 +434,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 4.09
   },
   {
@@ -524,14 +524,14 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 4.64,
+   "dur": 4.65,
    "words": 10,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 8,
    "start": 32.78,
-   "end": 37.42
+   "end": 37.43
   },
   {
    "type": "legend",
@@ -542,8 +542,8 @@
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 37.42,
-   "end": 42.15
+   "start": 37.43,
+   "end": 42.16
   },
   {
    "type": "legend",
@@ -554,21 +554,39 @@
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 42.15,
-   "end": 47.43
+   "start": 42.16,
+   "end": 47.44
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v4.mp4",
- "video_sha": "86446d5058de4e563571a8129c2213f574b654ab",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v5.mp4",
+ "video_sha": "daf121d88197d1efadb5f73e28ac87de8be9bb15",
  "platform_text": {
   "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
   "tiktok": "12 publishers said no. Number 13 said yes. Who is waiting for you to look up?\n\n#truestory #harrypotter #neverquit #writing #fyp",
   "facebook": "12 publishers said no. Number 13 said yes.\n\nTrue story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\nWho is waiting for you to look up?\n\n#truestory #harrypotter #neverquit"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T11:53:30",
  "zone_hits": [
   "*NO.*",
   "*YES.*"
  ],
+ "look": {
+  "sky": "dust",
+  "grandpa": "rain_window",
+  "house": "cottage",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "ink",
+   "blinds",
+   "flash"
+  ],
+  "mirror": false
+ },
  "when": "2026-12-12T12:30:00"
 }

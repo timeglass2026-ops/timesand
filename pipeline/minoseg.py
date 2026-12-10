@@ -632,6 +632,27 @@ def problems(v):
     return out
 
 
+def place_spread_problems(path, v):
+    """owner 2026-12-10 "not always the same place": scripts written from 2026-12-11 on (CLAUDE_FELADAT 0h)."""
+    import os
+    if os.path.basename(str(path))[:8] < "20261211":
+        return []
+    f = v.get("format") or v.get("script", {}).get("format")
+    if f not in ("mono", "legend", "drama"):
+        return []
+    sc = [x for x in v.get("script", {}).get("scenes", [])
+          if not any(g.get("who") == "grandpa_chair" for g in x.get("figures", []))]
+    pl = [x.get("place") for x in sc if x.get("place")]
+    out = []
+    if len(set(pl)) < 3:
+        out.append("variety (0h): at least 3 different places outside Grandpa's scenes (new: train, hospital, school, "
+                   "lake, garden, garage, store, concert, car, airport)")
+    for p_ in sorted(set(pl)):
+        if pl.count(p_) > 2:
+            out.append(f"variety (0h): place \"{p_}\" in {pl.count(p_)} scenes (max 2)")
+    return out
+
+
 if __name__ == "__main__":
     bad = 0
     tips = []
@@ -651,6 +672,7 @@ if __name__ == "__main__":
             hard2, advice2 = vegignezes.end_problems(p, v)  # owner 2026-12-03: watch to the end (10k views goal)
             pr += hard2; advice = list(advice) + advice2
             pr += fejlodes.script_problems(p, v)            # owner 2026-12-10: every video better than the last
+            pr += place_spread_problems(p, v)               # owner 2026-12-10: every video other places
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:

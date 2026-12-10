@@ -191,12 +191,12 @@
   ]
  },
  "key": "2026-12-09-7",
- "version": 3,
+ "version": 4,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T06:00:36",
+ "updated": "2026-12-10T12:06:30",
  "source": "20261209-2200-03-escape-the-wheel",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 33.2,
  "zone_hits": [
   "GRANDPA"
@@ -211,7 +211,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
@@ -311,12 +311,30 @@
    "end": 33.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v3.mp4",
- "video_sha": "81fa1236936e93cfe8811ffa8bfb0d10f31b4500",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v4.mp4",
+ "video_sha": "1c873c679c89679edc770303ff81e92e56aaf1e8",
  "platform_text": {
   "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
   "tiktok": "You have about 4,000 weeks. Watch where they go. What would you do with that hour?\n\n#grandpaknows #motivation #discipline #time #fyp",
   "facebook": "You have about 4,000 weeks. Watch where they go.\n\nGrandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat would you do with that hour?\n\n#grandpaknows #motivation #discipline"
+ },
+ "look": {
+  "sky": "sunset",
+  "grandpa": "balcony",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true
  },
  "when": "2026-12-11T19:30:00"
 }

@@ -292,38 +292,38 @@
   {
    "type": "mono",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": true,
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
-   "end": 3
+   "start": 0.0,
+   "end": 3.0
   },
   {
    "type": "mono",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 1,
-   "start": 3,
-   "end": 7
+   "start": 3.0,
+   "end": 7.0
   },
   {
    "type": "mono",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7,
-   "end": 11
+   "start": 7.0,
+   "end": 11.0
   },
   {
    "type": "mono",
@@ -334,7 +334,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11,
+   "start": 11.0,
    "end": 15.4
   },
   {
@@ -351,18 +351,36 @@
   }
  ],
  "key": "2026-12-07-1",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-07T00:18:45",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v4.mp4",
- "video_sha": "b17d211b271bd0f17e1be7a0525f6114263ae3ee",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v5.mp4",
+ "video_sha": "d5af40fc7e706bafe10cd18c20ddd47135696143",
  "platform_text": {
   "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",
   "tiktok": "One big reunion or 52 short calls? Be honest: which one are you?\n\n#friendship #oldfriends #stayconnected #lifelessons #fyp",
   "facebook": "One big reunion or 52 short calls?\n\nTwo old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nBe honest: which one are you?\n\n#friendship #oldfriends #stayconnected"
  },
- "updated": "2026-12-10T06:02:02",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "updated": "2026-12-10T11:56:29",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
+ "look": {
+  "sky": "petals",
+  "grandpa": "lake",
+  "house": "modern",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": true
+ },
  "when": "2026-12-13T19:30:00"
 }

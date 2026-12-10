@@ -79,12 +79,17 @@ async function persona(browser, i) {
   try { await p.waitForSelector('#tabs button', { timeout: 15000 }) } catch (e) { if (!net.fail) problems.push('dashboard did not load'); await ctx.close(); return { problems, puts, dev, net } }
   // a real thumb scrolls the button above the bottom tab bar first
   const clk = async (sel, o) => { try { await p.locator(sel).first().evaluate(e => e.scrollIntoView({ block: 'center' }), null, { timeout: 2000 }) } catch (e) {} return p.click(sel, o) };
+  // 2026-12-10 redesign: 'edit' and 'rejected' are segments inside the Jóváhagyás / Kikerült tabs,
+  // and scheduled/posted/rejected videos are compact rows that open on tap
+  const PARENT = { edit: 'pending', rejected: 'posted' };
+  const goTab = async (t, o) => { if (PARENT[t]) await clk(`[data-tab=${PARENT[t]}]`, o); return clk(`[data-tab=${t}]`, o) };
+  const expand = async key => { const r = p.locator(`[data-open="${key}"][aria-expanded="false"]`); if (await r.count()) await clk(`[data-open="${key}"]`, { timeout: 3000 }) };
   const steps = 6 + Math.floor(rnd() * 10);
   for (let s = 0; s < steps; s++) {
     const a = pick(['tab', 'tab', 'ok', 'ok', 'no', 'edit', 'edit', 'undo', 'copy', 'settings', 'theme', 'refresh', 'make', 'emptyedit', 'play', 'save']);
     if (process.env.DEBUG) console.log('  step', i, s, a);
     try {
-      if (a === 'tab') await clk(`[data-tab=${pick(['pending', 'edit', 'approved', 'posted', 'rejected', 'settings'])}]`, { timeout: 3000 });
+      if (a === 'tab') await goTab(pick(['pending', 'edit', 'approved', 'posted', 'rejected', 'settings', 'elemzes']), { timeout: 3000 });
       else if (a === 'refresh') await clk('#refresh');
       else if (a === 'theme') { await clk('[data-tab=settings]'); await clk('#theme') }
       else if (a === 'make') { await clk('#make'); if (rnd() < 0.7) await clk('#make') }
@@ -95,13 +100,13 @@ async function persona(browser, i) {
         await clk('#s-save');
       } else {
         const tab = { ok: 'pending', no: 'pending', edit: 'pending', emptyedit: 'pending', play: 'pending', save: pick(['approved', 'posted']), copy: pick(['approved', 'posted']), undo: pick(['approved', 'rejected', 'edit']) }[a];
-        await clk(`[data-tab=${tab}]`);
+        await goTab(tab);
         const btns = await p.$$(a === 'emptyedit' || a === 'edit' ? '[data-act=showedit]' : `[data-act=${a}]`);
         if (!btns.length) continue;
         const b = pick(btns); const key = await b.getAttribute('data-key');
         const sel = (a === 'edit' || a === 'emptyedit') ? `[data-act=showedit][data-key="${key}"]` : `[data-act=${a}][data-key="${key}"]`;
         const open = (a === 'edit' || a === 'emptyedit') && await p.evaluate(k => { const e = document.getElementById('ed-' + k); return e && !e.hidden }, key);
-        if (!open) await clk(sel, { timeout: 5000 });  // locator click re-finds the button after a redraw
+        if (!open) { await expand(key); await clk(sel, { timeout: 5000 }) }  // locator click re-finds the button after a redraw
         if (a === 'edit' || a === 'emptyedit') {
           await p.fill(`#fb-${key}`, a === 'edit' ? pick(['legyen boldogabb a vége', 'rövidebb 😀', 'más "zene"\nés új sor', '<script>x</script>']) : '');
           await clk(`[data-act=edit][data-key="${key}"]`);
@@ -112,7 +117,7 @@ async function persona(browser, i) {
   }
   await p.waitForTimeout(1200 + net.slow * 3);
   // checks
-  try { await clk('[data-tab=posted]'); await p.waitForTimeout(200) } catch (e) {}
+  try { await clk('[data-tab=posted]'); await p.waitForTimeout(200); await p.$$eval('[data-open][aria-expanded="false"]', b => b.forEach(x => x.click())); await p.waitForTimeout(100) } catch (e) {}
   const xss = await p.evaluate(() => window.__xss); if (xss) problems.push('XSS ran: ' + xss);
   const jsLinks = await p.$$eval('a[href^="javascript:"]', a => a.length); if (jsLinks) problems.push('javascript: link rendered');
   const over = await p.evaluate(() => document.scrollingElement.scrollWidth - innerWidth); if (over > 1) problems.push(`horizontal scroll ${over}px`);

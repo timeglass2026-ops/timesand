@@ -426,7 +426,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 4.19
   },
   {
@@ -575,22 +575,39 @@
   }
  ],
  "key": "2026-12-08-2",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-08T00:06:46",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v4.mp4",
- "video_sha": "828a1613ce610fe058519609ebf8bef726210d01",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v5.mp4",
+ "video_sha": "3eae76b832bb289292bb841cac3f5f94526201d6",
  "platform_text": {
   "youtube": "True story, December 1914. Watch what Thomas Edison told his son while it burned. Tag someone who needs to hear this.\n\n#resilience #grandpaknows #truestory #thomasedison #startover",
   "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience #fyp",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T12:00:16",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
-  "*NEVER*",
-  "HIS FACTORY *BURNED*"
+  "*NEVER*"
  ],
+ "look": {
+  "sky": "city",
+  "grandpa": "fireplace",
+  "house": "aframe",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": false
+ },
  "when": "2026-12-15T12:30:00"
 }

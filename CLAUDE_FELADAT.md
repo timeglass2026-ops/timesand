@@ -131,7 +131,27 @@ e.g. `"fejlesztes": "last legend lost people at 41 s -> 28 s; hook = rolling num
 `minoseg.py` rejects scripts named from 20261211 on without it. Our own numbers beat trends: where `next_rules` and
 `writer_rules` disagree, follow `next_rules`. Keep 10% experiments (a new shape), and say so in `fejlesztes`.
 
-### 0h. INSPIRATION FROM EVERYWHERE, MORE SPECTACULAR EVERY DAY (owner 2026-12-10, standing order: "impress me, very interesting and spectacular videos, improve every day, collect information and inspiration from everywhere: YT, Facebook, Insta, TikTok")
+### 0h. EVERY VIDEO LOOKS DIFFERENT + ANIMATE WHAT IS SAID (owner 2026-12-10: "the graphics must always be different, not always the same place and the same house; animate other things while he tells, animate everything; spectacular transitions, thought clouds"; plus a reference sample of glowing line-art objects that appear, connect, get crossed out, crumble and grow)
+The engine does the look by itself (`engine/valtozat.py`): every mono/legend/drama/house/quad/escape video gets its own sky
+(12: stars, moon, sunset, snow, rain, leaves, fireflies, aurora, city, dawn, petals, dust), its own Grandpa corner
+(fireplace, porch, rain window, garden, library, lake dock, snow window, balcony, campfire, attic), its own version of
+each everyday place (three living rooms, two offices, two kitchens, two streets, two parks, mirrored or not), its own
+house style (gable, cottage, modern, A-frame, townhouse, log cabin) and its own three transitions (iris, clock sweep,
+push, zoom, blinds, ink, sand, flash). It never repeats the last videos (tortenetek/latvany_elozmenyek.json).
+Grandpa -> story always opens through his THOUGHT CLOUD and story -> Grandpa shrinks back into it.
+What YOU must do so this works:
+- Use MANY different places: never the same "place" in more than 2 scenes of a video, at least 3 different ones, and not
+  the same main place as the previous video. New names you can use: train, hospital, school, lake, garden, garage,
+  store, concert, car, airport (plus kitchen, office, park, living, street, bedroom, cafe, bank, playground, beach).
+- Write narration with CONCRETE things in it (phone, coffee, money, home, clock, Sunday, job, mother, book, TV, car,
+  dinner, bed, song, garden, plane, gift ...): each one pops in as a glowing illustration the moment it is said, and
+  in Grandpa's scenes it appears in the thought cloud over his head. "Never / didn't / quit / failed / closed" crosses
+  the thing out, "gone / wasted / spent / lost" makes it crumble into dust, "grew / doubled / compound" grows a curve,
+  two things with "instead / but / or / than" get a not-equal sign between them.
+- Pin parts of the look only for a reason: "look": {"sky": "snow"} (a winter story); "transition": false on a scene keeps
+  a hard cut; "auto_anim": false on a scene turns the illustrations off.
+
+### 0i. INSPIRATION FROM EVERYWHERE, MORE SPECTACULAR EVERY DAY (owner 2026-12-10, standing order: "impress me, very interesting and spectacular videos, improve every day, collect information and inspiration from everywhere: YT, Facebook, Insta, TikTok")
 Read the newest day in `elemzes/INSPIRACIO.md` (TikTok / Facebook / Instagram / YouTube notes, collected daily in the
 owner's Chrome, read-only) next to `elemzes/TREND-FIGYELO.md`. Every run, at least ONE new script must take an idea from
 the newest day's "Mit csinálunk ebből" list (a series header, a new look like neon split screens, a would-you-rather, an

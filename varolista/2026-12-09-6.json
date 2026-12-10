@@ -199,12 +199,12 @@
   ]
  },
  "key": "2026-12-09-6",
- "version": 3,
+ "version": 4,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T12:05:26",
  "source": "20261209-2200-02-her-sundays",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 24.4,
  "zone_hits": [],
  "timeline": [
@@ -217,7 +217,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
@@ -230,19 +230,19 @@
    "era": "",
    "i": 1,
    "start": 3.2,
-   "end": 7
+   "end": 7.0
   },
   {
    "type": "house",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 2,
-   "start": 7,
-   "end": 11
+   "start": 7.0,
+   "end": 11.0
   },
   {
    "type": "house",
@@ -253,7 +253,7 @@
    "turn": false,
    "era": "",
    "i": 3,
-   "start": 11,
+   "start": 11.0,
    "end": 15.2
   },
   {
@@ -281,12 +281,30 @@
    "end": 24.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v3.mp4",
- "video_sha": "2b10f3a140e7f58d929ef09fc150c4c4d4a022f5",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-6-v4.mp4",
+ "video_sha": "9d8ebbc761c664037a46a631045badf127bd577e",
  "platform_text": {
   "youtube": "Every Sunday she set your plate. Wait for the last number. Send this to your mom.\n\n#grandpaknows #mom #family #sad #fyp",
   "tiktok": "Every Sunday you said: next week. She set your plate anyway. Which one are you?\n\n#grandpaknows #mom #family #sad #fyp",
   "facebook": "Every Sunday you said: next week. She set your plate anyway.\n\nEvery Sunday she set your plate. Wait for the last number. Send this to your mom.\n\nWhich one are you?\n\n#grandpaknows #mom #family"
+ },
+ "look": {
+  "sky": "fireflies",
+  "grandpa": "snow_window",
+  "house": "gable",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "ink",
+   "blinds",
+   "flash"
+  ],
+  "mirror": false
  },
  "when": "2026-12-18T12:30:00"
 }

@@ -1,6 +1,6 @@
 {
  "key": "2026-12-03-23",
- "version": 4,
+ "version": 5,
  "status": "pending",
  "created": "2026-12-03T09:32:00",
  "title": "They took his character. On the train home, he drew a mouse.",
@@ -471,7 +471,7 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 45.9,
  "timeline": [
   {
@@ -619,16 +619,34 @@
    "end": 45.95
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-23-v4.mp4",
- "video_sha": "92738ed0e3f65e0e0a466107971d30a914787b28",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-23-v5.mp4",
+ "video_sha": "766b6f024ff495cfdb25dd7b769c546ec8bfdb7d",
  "platform_text": {
   "youtube": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part. Who would you call tonight?\n\n#animation #grandpaknows #truestory #waltdisney #comeback",
   "tiktok": "They took his character. On the train home, he drew a mouse. When did you last do this?\n\n#truestory #waltdisney #comeback #animation #fyp",
   "facebook": "They took his character. On the train home, he drew a mouse.\n\nTrue story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.\n\nWhen did you last do this?\n\n#truestory #waltdisney #comeback"
  },
- "updated": "2026-12-10T05:04:27",
+ "updated": "2026-12-10T11:49:21",
  "zone_hits": [
   "*MICKEY.*",
   "*TOOK*"
- ]
+ ],
+ "look": {
+  "sky": "moon",
+  "grandpa": "library",
+  "house": "townhouse",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "clock",
+   "iris",
+   "push"
+  ],
+  "mirror": false
+ }
 }

@@ -197,7 +197,7 @@ def panel(ctx, scene, i, t, dur, gt, lead, a=1.0):
 def draw(ctx, scene, t, dur, style, gt):
     if "_cur" not in scene:
         scene = carry([scene])[0]
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     nums = [scene["_cur"][i]["num"] for i in range(4)]
     lead = scene.get("winner", max(range(4), key=lambda i: nums[i]) if any(nums) else -1)
     dk = ease((t - scene["dim_at"]) / 0.7) if "dim_at" in scene else 0.0
@@ -219,7 +219,8 @@ def draw(ctx, scene, t, dur, style, gt):
         ctx.save(); ctx.set_source_rgba(1, 1, 1, 0.12); ctx.set_line_width(2)
         ctx.move_to(W / 2, TOP + 20); ctx.line_to(W / 2, TOP + 2 * PH - 20); ctx.move_to(30, TOP + PH); ctx.line_to(W - 30, TOP + PH); ctx.stroke(); ctx.restore()
     ctx.restore()
-    grid = ctx.pop_group(); ctx.set_source(grid); ctx.paint_with_alpha(1 - 0.75 * dk)
+    sg = ease((t - scene.get("slogan_at", 1.4) + 0.3) / 0.4) if scene.get("slogan") else 0.0   # 2026-12-10: the end lines get a clean stage
+    grid = ctx.pop_group(); ctx.set_source(grid); ctx.paint_with_alpha((1 - 0.75 * dk) * (1 - 0.85 * sg))
     # clock pill in the middle of the grid
     if scene.get("clock") and not scene.get("zoom"):
         cl = scene["clock"]; span = dur * 0.82
@@ -252,7 +253,7 @@ def draw(ctx, scene, t, dur, style, gt):
     L.sitting_child(ctx, 450, 0.66, 1.0, gt, phone=ch == "phone", down=ease((t - 0.6) / 0.8) if ch == "down" else 0.0)
     ctx.restore()
     if scene.get("say"):
-        M.say_bubble(ctx, scene["say"], 290, GF - 176, ease((t - scene.get("say_at", 0.4)) / 0.35))
+        M.say_bubble(ctx, scene["say"], 290, GF - 176, ease((t - scene.get("say_at", 0.4)) / 0.35), maxw=640)   # one line: clear of the numbers
     if scene.get("slogan"):
         sa = ease((t - scene.get("slogan_at", 1.4)) / 0.5)
         n = len(scene.get("punch") or [])

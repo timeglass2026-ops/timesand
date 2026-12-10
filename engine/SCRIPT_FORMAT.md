@@ -195,6 +195,12 @@ Auto acting (owner 2026-12-02, all formats): a figure without `act` (mono/legend
 
 ### MONO: places, motion, fx, sound (2026-11-30 22:22)
 - `"place"`: kitchen | office | park | living | street | bedroom | cafe | bank | playground | beach (faint animated line-art behind the figures; dimmed when a grid/chart/counter is on screen).
+  2026-12-10 (owner "always other places"): also train | hospital | school | lake | garden | garage | store | concert | car | airport.
+  Every video gets its own LOOK automatically (engine/valtozat.py): sky + atmosphere, Grandpa's corner, which version of
+  each place (and mirrored), house style, 3 transitions; Grandpa <-> story through a thought cloud; the concrete words of
+  each sentence pop in as glowing illustrations (crossed out / crumbling / growing by the verbs). Script level
+  `"look": {"sky": "snow", "grandpa": "campfire", "house": "cabin", "trans": ["clock"], "mirror": false}` pins parts,
+  `"look": false` = classic stage; scene level `"transition": "iris"|false`, `"auto_anim": false`.
 - figure motion: `"from": x0, "to": x1, "move_at": s, "move_dur": s` (walks; act "run" runs). New acts: run, jump, wave, work (laptop).
 - `"fx"`: list of `{"kind": "rain"|"fly"|"float"|"stack"|"drain"|"burst"|"clock"|"kite", "at": s, ...}`
   rain {icon, n, dur, x0, x1} · fly {icon, from:[x,y], to:[x,y], n, gap, dur, arc} · float {icon, x, y, n} ·
