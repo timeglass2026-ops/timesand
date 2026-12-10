@@ -2683,6 +2683,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
                 surf.flush()
                 hc = cairo.Context(held); hc.set_operator(cairo.OPERATOR_SOURCE); hc.set_source_surface(surf); hc.paint()
             last_k = k
+        LEGEND.LABEL_A = 1.0
         draw_frame(ctx, bgs[k], vig, scenes[k], t, d, style, gt, total, fade, narr, base_bg)
         VARI.animate_said(ctx, scenes[k], t, d, gt)
         if trans[k] and t < trans[k]["dur"]:

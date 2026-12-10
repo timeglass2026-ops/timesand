@@ -722,7 +722,7 @@ def counter(ctx, c, t):
     if c.get("roll") and p < 1.0:            # slot-machine roll (reference 2026-12-02: the hook number spins on frame 0)
         y += math.sin(t * 61) * 7 * (1 - p)
     if c.get("label"):
-        label(ctx, c["label"], x, y - c.get("size", 120) * 0.95, 28, a)
+        label(ctx, c["label"], x, y - c.get("size", 120) * 1.06, 28, a)   # 2026-12-10: a clear gap over the number
     txt = fmt_num(v, c.get("prefix", ""), c.get("suffix", ""))
     display(ctx, ("*" + txt + "*") if c.get("accent") else txt, x, y, c.get("size", 120), a, maxw=c.get("maxw", 900))
 
@@ -803,14 +803,14 @@ def chart(ctx, ch, t, gt):
             label(ctx, ln.get("label", ""), tx, ey + lyo + (-54 if (k == 0 or ln.get("curve") == "flat") else 34), 22, a, col if hero else SOFT, anchor="l")
 
 
-def say_bubble(ctx, txt, x, y, a):
+def say_bubble(ctx, txt, x, y, a, maxw=460):
     """Grandpa's line: white outline bubble, tail down to him."""
     if a <= 0 or not txt:
         return
     ctx.select_font_face(LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(34)
     words = txt.upper().split(); lines_, cur = [], ""
     for w_ in words:
-        if ctx.text_extents((cur + " " + w_).strip()).x_advance > 460 and cur:
+        if ctx.text_extents((cur + " " + w_).strip()).x_advance > maxw and cur:
             lines_.append(cur); cur = w_
         else:
             cur = (cur + " " + w_).strip()

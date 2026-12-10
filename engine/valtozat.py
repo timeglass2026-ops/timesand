@@ -923,12 +923,16 @@ def animate_said(ctx, scene, t, dur, gt):
     head = _gp_head(scene)
     speak = dur * 0.82
     if head:
+        if scene.get("title") or any(scene.get(k) for k in BUSY_KEYS):   # the cloud would sit on the words
+            return
         ic, pos, _w = ics[0]
         t0 = 0.15 + pos * speak * 0.6
         p = M.clamp((t - t0) / 0.8)
         out = 1 - M.clamp((t - (dur - 0.35)) / 0.3)
         tx, ty = thought_xy(head)
         thought(ctx, tx, ty, 125, ic, p * out, gt, head=(head[0] + 40, head[1] - 50), p=p)
+        return
+    if scene.get("bubbles"):          # drama: the speech bubbles own that space
         return
     busy = any(scene.get(k) for k in BUSY_KEYS) or len(scene.get("title") or []) > 1
     if busy and any(scene.get(k) for k in ("caption", "score", "note", "calc")):

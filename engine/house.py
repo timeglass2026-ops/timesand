@@ -670,7 +670,7 @@ def draw_tags(ctx, scene, side, t, dur, lead):
             M.label(ctx, n["label"], CENTERS[side], HF - WALL - 214, 20, 0.9, M.ACCENT if hero else M.SOFT, track=0.18)
     lab = scene["_labels"][0 if side == "left" else 1]
     if lab:
-        M.label(ctx, lab, CENTERS[side], HF + 56, 26, 1.0, M.ACCENT if hero else M.SOFT)
+        M.label(ctx, lab, CENTERS[side], HF + 34, 24, 1.0, M.ACCENT if hero else M.SOFT)   # 2026-12-10: clear of the say bubble
 
 
 def draw(ctx, scene, t, dur, style, gt):
