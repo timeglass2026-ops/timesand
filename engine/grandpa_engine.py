@@ -10,7 +10,7 @@ Command line:
 Script format: see SCRIPT_FORMAT.md next to this file.
 Dependencies: pycairo, numpy, ffmpeg on PATH.
 """
-import json, math, os, re, subprocess, sys, tempfile, time, wave, random
+import json, math, os, re, shutil, subprocess, sys, tempfile, time, wave, random
 import numpy as np
 import cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,6 +31,7 @@ import escape as ESCAPE
 import pulse as PULSE
 import sfx as SFX
 import music as MUSIC
+import zene2 as ZENE2
 import zlib
 import stage as STAGE
 import metaphor as META
@@ -2268,7 +2269,7 @@ def make_music(total, style, rng):
 def write_wav(path, x):
     pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
     with wave.open(path, "wb") as wf:
-        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes(pcm.tobytes())
+        wf.setnchannels(2 if pcm.ndim == 2 else 1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes(pcm.tobytes())
 
 def srt_time(s):
     ms = int(round(s * 1000))
@@ -2574,39 +2575,62 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
         music = make_music(total, style, style.rng)
     else:
         mseed = zlib.crc32(str(script.get("title") or json.dumps(script)[:400]).encode()) + seed
-        music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR, bpm=bpm if script.get("bpm") else None,
-                                                 drop=style.drop_t, fmt=mfmt)
+        # owner 2026-12-10: "the music is bad" -> v2: own compositions played by real sampled instruments (engine/zene2.py).
+        # PULSE keeps its beat-locked "vault" track; old music.py is the fallback where FluidSynth is missing.
+        if fmt != "pulse" and mtheme not in MUSIC.THEMES + MUSIC.EXTRA + MUSIC.TRENDY and ZENE2.available():
+            try:
+                st2, style.music_theme = ZENE2.compose(total, mseed, mtheme, SR, fmt=mfmt)
+                music = st2 * (0.3 / (np.abs(st2).max() + 1e-9))
+                style.music_theme = "v2-" + style.music_theme
+                if ZENE2.LAST.get("bpm"):
+                    style.bpm, style.beat_from = ZENE2.LAST["bpm"], ZENE2.LAST["beat_from"]
+            except Exception as e:
+                print("zene2 hiba, régi zene:", e)
+                music = None
+        else:
+            music = None
+        if music is None:
+            music, style.music_theme = MUSIC.compose(total, mseed, mtheme, SR, bpm=bpm if script.get("bpm") else None,
+                                                     drop=style.drop_t, fmt=mfmt)
+            if fmt != "pulse" and MUSIC.LAST.get("bpm"):
+                style.bpm, style.beat_from = MUSIC.LAST["bpm"], MUSIC.LAST["beat_from"]
         print("zene:", style.music_theme)
-        if fmt != "pulse" and MUSIC.LAST.get("bpm"):
-            style.bpm, style.beat_from = MUSIC.LAST["bpm"], MUSIC.LAST["beat_from"]
-    mix = music.copy()
+    if music.ndim == 1:
+        music = np.repeat(music[:, None], 2, 1)
+    nS = len(music)
     voice_track = None
+    dry = np.zeros(nS)                 # voice + sound effects only (owner 2026-12-10: TikTok copy has NO music)
+    duck = np.ones(nS)
     if any(v is not None for v in voices):
-        voice_track = np.zeros_like(mix)
+        voice_track = np.zeros(nS)
         for st, v in zip(starts, voices):
             if v is None: continue
             i0 = int((st + 0.25) * SR)
             n = min(len(v), len(voice_track) - i0)
             voice_track[i0:i0 + n] += v[:n]
         env = np.convolve(np.abs(voice_track) > 0.01, np.ones(SR // 4) / (SR // 4), "same")
-        duck = 1 - 0.65 * np.clip(env * 3, 0, 1)
-        mix = music * duck * 0.8 + voice_track * 0.95
+        duck = (1 - 0.65 * np.clip(env * 3, 0, 1)) * 0.8
+        dry = dry + voice_track * 0.95
     if script.get("sfx", True):
-        fx_track = np.zeros_like(mix)
+        fx_track = np.zeros(nS)
         for k_, (st, d, sc) in enumerate(zip(starts, durs, scenes)):
             for t_, name, g in scene_sfx(sc, d, k_ == 0, style.money):
                 SFX.play(fx_track, st + t_, name, g)
-        mix = mix + fx_track * (0.55 if voice_track is not None else 0.8)
+        dry = dry + fx_track * (0.55 if voice_track is not None else 0.8)
+    mix = music * duck[:, None] + dry[:, None]
     tmpd = tempfile.mkdtemp()
     wav = os.path.join(tmpd, "a.wav")
+    wav_dry = os.path.join(tmpd, "d.wav")
     write_wav(wav, mix)
-    try:   # platforms play at about -14 LUFS: match it so the voice is neither quiet nor turned down
-        nw = os.path.join(tmpd, "n.wav")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", nw],
-                       check=True, timeout=300)
-        os.replace(nw, wav)
-    except Exception as e:
-        print("loudnorm kihagyva:", e)
+    write_wav(wav_dry, dry if np.abs(dry).max() > 1e-4 else dry + 1e-5)
+    for w_ in (wav, wav_dry):
+        try:   # platforms play at about -14 LUFS: match it so the voice is neither quiet nor turned down
+            nw = os.path.join(tmpd, "n.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", w_, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", nw],
+                           check=True, timeout=300)
+            os.replace(nw, w_)
+        except Exception as e:
+            print("loudnorm kihagyva:", e)
     # subtitles file
     with open(os.path.splitext(out_mp4)[0] + ".srt", "w") as f:
         k = 1
@@ -2614,7 +2638,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
             if s.get("narration"):
                 f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), s["narration"])); k += 1
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "%dx%d" % (W, H),
-                             "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-tune", "animation",
+                             "-r", str(fps), "-i", "-", "-i", wav, "-i", wav_dry,
+                             # audio 1 = full mix (default), audio 2 = voice + effects without music (TikTok copy, pipeline/posztolo.py)
+                             "-map", "0:v", "-map", "1:a", "-map", "2:a", "-disposition:a:0", "default", "-disposition:a:1", "0",
+                             "-metadata:s:a:0", "title=mix", "-metadata:s:a:1", "title=zene nelkul", "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-tune", "animation",
                              "-profile:v", "high", "-g", str(fps * 2), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
                              "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
                              "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out_mp4],
@@ -2695,7 +2722,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
         surf.flush()
         proc.stdin.write(bytes(surf.get_data()))
     proc.stdin.close(); proc.wait()
-    os.remove(wav); os.rmdir(tmpd)
+    shutil.rmtree(tmpd, ignore_errors=True)
     intro = durs[0] if script.get("narrator") else 0.0
     a0 = 1 if script.get("narrator") else 0
     a1 = len(durs) - (1 if has_end else 0)

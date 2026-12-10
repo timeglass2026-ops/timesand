@@ -42,7 +42,7 @@ jobs:
       - name: Videógyártó telepítése
         if: success()
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core libcairo2-dev pkg-config
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core libcairo2-dev pkg-config fluidsynth fluid-soundfont-gm
           pip install -r requirements.txt
       - name: Narrátorhang beállítása
         id: voice

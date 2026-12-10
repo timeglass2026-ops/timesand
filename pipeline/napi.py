@@ -175,11 +175,12 @@ PLAYER_MAX = 25 * 1024 * 1024  # the GitHub blob API refuses bigger files (422 "
 def player_file(mp4):
     """Small phone-friendly copy for the dashboard player (720p H.264, faststart). The posted video stays full quality.
     Since 2026-12-02 the richer graphics made videos ~45 MB: too big to store for the player, so phones had nothing to play."""
+    import posztolo
     if os.path.getsize(mp4) <= PLAYER_MAX:
-        return mp4
+        return posztolo.platform_copy(mp4, "studio")     # only the full-mix track (2nd track = no-music TikTok audio)
     import subprocess
     out = str(pathlib.Path(mp4).with_suffix("")) + "-lejatszo.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vf", "scale=720:-2:flags=lanczos",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-map", "0:v:0", "-map", "0:a:0", "-vf", "scale=720:-2:flags=lanczos",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k",
                     "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
                     "-movflags", "+faststart", out], check=True, timeout=900)
