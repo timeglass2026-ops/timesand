@@ -33,7 +33,7 @@
   "scenes": [
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "At 30 he quit a great job. Why?",
     "hl": [
      "quit"
@@ -53,7 +53,7 @@
       "x": 780,
       "y": 1380,
       "s": 0.75,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -63,8 +63,8 @@
       "from": 80,
       "x": 560,
       "y": 640,
-      "at": 0.0,
-      "dur": 1.0,
+      "at": 0,
+      "dur": 1,
       "size": 170,
       "accent": true,
       "prefix": "AGE ",
@@ -140,7 +140,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Then came an idea: selling books online.",
     "hl": [
      "books",
@@ -170,13 +170,13 @@
       "kind": "burst",
       "x": 760,
       "y": 1000,
-      "at": 1.0
+      "at": 1
      }
     ]
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Leaving felt risky. So he pictured himself at 80.",
     "hl": [
      "risky",
@@ -254,14 +254,14 @@
      "text": "REGRET",
      "x": 700,
      "y": 900,
-     "at": 1.0,
+     "at": 1,
      "rot": -8,
      "size": 80
     }
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "He quit. He started in a garage near Seattle.",
     "hl": [
      "garage"
@@ -340,7 +340,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "The boy looked up. Me, at eighty?",
     "hl": [
      "eighty"
@@ -386,7 +386,7 @@
       "x": 540,
       "y": 720,
       "at": 0.3,
-      "dur": 2.0,
+      "dur": 2,
       "size": 130,
       "accent": true,
       "suffix": " HOURS",
@@ -406,7 +406,7 @@
   ]
  },
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "duration": 43.0,
+ "duration": 43,
  "timeline": [
   {
    "type": "legend",
@@ -417,7 +417,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.71
   },
   {
@@ -555,7 +555,7 @@
  ],
  "key": "2026-12-08-1",
  "version": 4,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-08T00:05:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v4.mp4",
  "video_sha": "f584b7947f1f4cda3a79a7995d6c99bc901ca5c5",
@@ -564,7 +564,7 @@
   "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-10T05:14:46",
+ "updated": "2026-12-10T06:00:52",
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "zone_hits": [
   "*NEVER*",
