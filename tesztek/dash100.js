@@ -32,7 +32,7 @@ function world() {
     auto_approve: false, voice: true, timezone: pick(['Europe/Budapest', 'America/New_York']), claude_runs: 'reggel 4 és délután 4 körül' };
   const files = { 'config.json': cfg };
   vids.forEach(v => files[`varolista/${v.key}.json`] = JSON.parse(JSON.stringify(v)));
-  files['varolista/_index.json'] = rnd() < 0.08 ? null : { stock: Math.floor(rnd() * 25), checked: '2026-11-28T22:40:00', platforms: pick([[], ['youtube'], ['youtube', 'instagram', 'facebook']]), videos: vids };
+  files['varolista/_index.json'] = rnd() < 0.08 ? null : { stock: Math.floor(rnd() * 25), checked: '2026-11-28T22:40:00', platforms: pick([[], ['youtube'], ['youtube', 'instagram', 'facebook'], ['youtube', 'facebook', 'tiktok']]), videos: vids };
   return files;
 }
 
