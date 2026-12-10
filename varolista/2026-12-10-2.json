@@ -495,6 +495,185 @@
     "slogan_at": 2.8,
     "follow": true
    }
+  ],
+  "host_line": [
+   "PICK ONE EVENING.",
+   "*KEEP IT FOR THEM.*"
   ]
- }
+ },
+ "duration": 47.5,
+ "zone_hits": [
+  "*HIMSELF.*",
+  "*WORKED.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.43,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 5.43
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.03,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 5.43,
+   "end": 9.46
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 9.46,
+   "end": 11.86
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.77,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.86,
+   "end": 15.63
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.62,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.63,
+   "end": 19.25
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 19.25,
+   "end": 22.25
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 22.25,
+   "end": 25.25
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 25.25,
+   "end": 28.45
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.77,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.45,
+   "end": 33.22
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.06,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 33.22,
+   "end": 36.28
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 36.28,
+   "end": 39.28
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.65,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 39.28,
+   "end": 42.93
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 42.93,
+   "end": 47.53
+  }
+ ],
+ "key": "2026-12-10-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-10T00:44:23",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v1.mp4",
+ "video_sha": "7b836a2e4909da7923dbe972f21e682d9fe1d487",
+ "platform_text": {
+  "youtube": "True story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho is waiting for your time?\n\n#jamesdyson #inventor #neverquit #grandpaknows #truestory",
+  "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
+  "facebook": "5,126 failures. Then one vacuum.\n\nTrue story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho would you call tonight?\n\n#truestory #jamesdyson #inventor"
+ },
+ "updated": "2026-12-10T00:44:30"
 }

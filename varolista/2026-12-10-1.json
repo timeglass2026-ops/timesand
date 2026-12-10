@@ -475,6 +475,185 @@
     "slogan_at": 2.8,
     "follow": true
    }
+  ],
+  "host_line": [
+   "THE CALENDAR NEVER LIES,",
+   "*KIDDO.*"
   ]
- }
+ },
+ "duration": 44.8,
+ "zone_hits": [
+  "*CRIED.*",
+  "*SIX*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.41,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.41
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.94,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.41,
+   "end": 8.35
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.35,
+   "end": 10.75
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.75,
+   "end": 13.75
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.85,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.75,
+   "end": 16.6
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.8,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.6,
+   "end": 19.4
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.4,
+   "end": 22.4
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.52,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 22.4,
+   "end": 25.92
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.97,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 25.92,
+   "end": 28.89
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.73,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 28.89,
+   "end": 32.62
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.55,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 32.62,
+   "end": 36.17
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.02,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 36.17,
+   "end": 40.19
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 40.19,
+   "end": 44.79
+  }
+ ],
+ "key": "2026-12-10-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-10T00:43:01",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v1.mp4",
+ "video_sha": "3e1465a9971b60c2890508701730a5269e7398cd",
+ "platform_text": {
+  "youtube": "True story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\n#truestory #michaeljordan #basketball #neverquit #grandpaknows",
+  "tiktok": "Not on the list at 15. Watch the next morning. Who would you call tonight?\n\n#truestory #michaeljordan #basketball #neverquit #fyp",
+  "facebook": "Not on the list at 15. Watch the next morning.\n\nTrue story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\nWho would you call tonight?\n\n#truestory #michaeljordan #basketball"
+ },
+ "updated": "2026-12-10T00:43:14"
 }
