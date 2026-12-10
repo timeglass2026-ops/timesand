@@ -2577,9 +2577,10 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
         mseed = zlib.crc32(str(script.get("title") or json.dumps(script)[:400]).encode()) + seed
         # owner 2026-12-10: "the music is bad" -> v2: own compositions played by real sampled instruments (engine/zene2.py).
         # PULSE keeps its beat-locked "vault" track; old music.py is the fallback where FluidSynth is missing.
-        if fmt != "pulse" and mtheme not in MUSIC.THEMES + MUSIC.EXTRA + MUSIC.TRENDY and ZENE2.available():
+        # owner 2026-12-10: old music.py themes named in a script (drift, nightfall, epic...) also get the v2 sound.
+        if fmt != "pulse" and ZENE2.available():
             try:
-                st2, style.music_theme = ZENE2.compose(total, mseed, mtheme, SR, fmt=mfmt)
+                st2, style.music_theme = ZENE2.compose(total, mseed, mtheme if mtheme in ZENE2.FUN else None, SR, fmt=mfmt)
                 music = st2 * (0.3 / (np.abs(st2).max() + 1e-9))
                 style.music_theme = "v2-" + style.music_theme
                 if ZENE2.LAST.get("bpm"):
