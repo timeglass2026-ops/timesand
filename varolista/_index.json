@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-10T15:37:46",
+ "checked": "2026-12-10T15:38:55",
  "platforms": [
   "youtube",
   "facebook",
@@ -1055,7 +1055,7 @@
   },
   {
    "key": "2026-12-03-21",
-   "status": "pending",
+   "status": "approved",
    "title": "Fired from his own company at 30. Then this.",
    "caption": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.",
    "hashtags": [
@@ -1068,11 +1068,12 @@
    "version": 5,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-21-v5.mp4",
    "video_sha": "4aec6a8a329ab70321cd8604849178bbbfe44eb7",
+   "when": "2026-12-20T19:30:00",
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:30:00",
-   "updated": "2026-12-10T11:47:26",
+   "updated": "2026-12-10T15:38:55",
    "duration": 45.6,
    "platform_text": {
     "youtube": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part. Who is waiting for your time?\n\n#grandpaknows #motivation #truestory #stevejobs #neverquit",
