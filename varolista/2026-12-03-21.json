@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-21",
  "version": 5,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:30:00",
  "title": "Fired from his own company at 30. Then this.",
  "caption": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.",
@@ -61,7 +61,7 @@
       "x": 760,
       "y": 1380,
       "s": 0.8,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -69,7 +69,7 @@
      "text": "FIRED AT 30",
      "x": 560,
      "y": 760,
-     "at": 0.0,
+     "at": 0,
      "rot": -8,
      "size": 84
     }
@@ -128,7 +128,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "Ten years later: thousands of workers. Billions in sales.",
     "hl": [
      "thousands",
@@ -199,7 +199,7 @@
       "x": 420,
       "y": 1380,
       "s": 0.9,
-      "at": 0.0,
+      "at": 0,
       "anim": "pop"
      }
     ],
@@ -283,7 +283,7 @@
    },
    {
     "type": "legend",
-    "duration": 3.0,
+    "duration": 3,
     "narration": "A tiny studio drew the first movie made on computers.",
     "hl": [
      "first",
@@ -311,7 +311,7 @@
      {
       "kind": "rain",
       "x": 700,
-      "at": 1.0,
+      "at": 1,
       "n": 10
      }
     ]
@@ -340,7 +340,7 @@
       "x": 820,
       "y": 1380,
       "s": 0.8,
-      "at": 0.0,
+      "at": 0,
       "anim": "rise"
      }
     ],
@@ -452,7 +452,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.39
   },
   {
@@ -583,7 +583,7 @@
   "tiktok": "Fired from his own company at 30. Then this. Who would you call tonight?\n\n#truestory #stevejobs #neverquit #grandpaknows #fyp",
   "facebook": "Fired from his own company at 30. Then this.\n\nTrue story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.\n\nWho would you call tonight?\n\n#truestory #stevejobs #neverquit"
  },
- "updated": "2026-12-10T11:47:26",
+ "updated": "2026-12-10T15:38:41",
  "zone_hits": [
   "*FIRED*",
   "*OUT.*",
