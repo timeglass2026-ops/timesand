@@ -271,7 +271,8 @@ def shot_chart(ctx, s, t, dur, gt):
         M.label(ctx, M.fmt_num(other, c.get("prefix", "")), x1 - 30, y0 - (y0 - y1) * other / top - 30, 28, 1.0, M.SOFT)
     if c.get("gap") and q > 0.9:
         pill(ctx, c["gap"], x1 - 160, (y1 + y0 - (y0 - y1) * other / top) / 2, ease(clamp((t - dur * 0.7) / 0.4)), 22, GOLD)
-    figure(ctx, _mix(x0 + 20, x1 - 40, q * 0.9), y0, 0.42, 1.0, s.get("act", "walk" if q < 0.95 else "cheer"), gt, s.get("face"), "YOU")
+    # YOU stops at 60% of the axis: further right it stood on the end of the grey line and hid the `other` number
+    figure(ctx, _mix(x0 + 20, x1 - 40, q * 0.6), y0, 0.42, 1.0, s.get("act", "walk" if q < 0.95 else "cheer"), gt, s.get("face"), "YOU")
 
 
 def shot_top(ctx, s, t, dur, gt):
