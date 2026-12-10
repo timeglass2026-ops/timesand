@@ -66,10 +66,23 @@ def narrate(text, out_wav, voice="am_michael", speed=1.15):
     return out_wav
 
 
-# owner choice 2026-12-09 (decision card "A"): warm, deep, grandfatherly American old-man voice
-GRANDPA_VOICE = {"voice": "am_santa", "speed": 0.88, "pitch": 0.97}
+# owner choice 2026-12-10 (sample "2-mely-brit"): deep, clear British grandpa voice,
+# no rasp/tremor. Replaces the 2026-12-09 am_santa voice, which the owner disliked.
+GRANDPA_VOICE = {"voice": "bm_lewis", "speed": 0.86, "pitch": 0.96, "lang": "en-gb"}
+
+_WARM = ("equalizer=f=120:t=q:w=1.2:g=3,equalizer=f=3000:t=q:w=1.5:g=-1.5,highpass=f=60,"
+         "acompressor=threshold=0.12:ratio=2.5:attack=10:release=200,"
+         "aecho=0.88:0.4:30:0.06,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5")
 
 def grandpa(text, out_wav, seed=0, **kw):
-    """Grandpa's own voice for every narrated video (Kokoro am_santa + age processing)."""
+    """Grandpa's own voice for every narrated video (Kokoro bm_lewis, deep British, clean)."""
+    import soundfile as sf
     o = dict(GRANDPA_VOICE); o.update(kw)
-    return speak(text, out_wav, seed=seed, **o)
+    a, sr = _model().create(text, voice=o["voice"], speed=o["speed"], lang=o["lang"])
+    tmp = tempfile.mktemp(suffix=".wav")
+    sf.write(tmp, a.astype(np.float32), sr)
+    p = o["pitch"]
+    af = (f"asetrate={int(sr * p)},aresample={sr},atempo={1 / p:.4f}," if p != 1 else "") + _WARM
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
+    os.remove(tmp)
+    return out_wav
