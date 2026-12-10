@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-24",
  "version": 4,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-03T09:33:00",
  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
  "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
@@ -62,7 +62,7 @@
    },
    {
     "type": "house",
-    "duration": 4.0,
+    "duration": 4,
     "year": 1,
     "child": "phone",
     "lead": "left",
@@ -88,7 +88,7 @@
    },
    {
     "type": "house",
-    "duration": 4.0,
+    "duration": 4,
     "year": 2,
     "child": "phone",
     "lead": "left",
@@ -164,7 +164,7 @@
      "act": "work",
      "frames": 4,
      "tree": 0.55,
-     "light": 1.0,
+     "light": 1,
      "num": {
       "to": 30,
       "label": "THINGS FINISHED"
@@ -252,13 +252,13 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.4
   },
   {
    "type": "house",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -270,7 +270,7 @@
   {
    "type": "house",
    "set": "",
-   "dur": 4.0,
+   "dur": 4,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -313,7 +313,7 @@
    "era": "",
    "i": 5,
    "start": 19.8,
-   "end": 24.0
+   "end": 24
   },
   {
    "type": "house",
@@ -324,7 +324,7 @@
    "turn": false,
    "era": "",
    "i": 6,
-   "start": 24.0,
+   "start": 24,
    "end": 30.2
   }
  ],
@@ -335,6 +335,6 @@
   "tiktok": "Same job. 2 free hours a night. Who's ahead in year 5? Which side are you on tonight?\n\n#whowins #sidehustle #screentime #habits #fyp",
   "facebook": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\nWhich side are you on tonight?\n\n#whowins #sidehustle #screentime"
  },
- "updated": "2026-12-10T05:05:32",
+ "updated": "2026-12-10T06:01:18",
  "zone_hits": []
 }
