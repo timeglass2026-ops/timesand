@@ -192,9 +192,9 @@
  },
  "key": "2026-12-09-7",
  "version": 3,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T05:22:26",
+ "updated": "2026-12-10T05:59:09",
  "source": "20261209-2200-03-escape-the-wheel",
  "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
  "duration": 33.2,
@@ -211,7 +211,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.2
   },
   {
