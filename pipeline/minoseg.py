@@ -489,7 +489,31 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")   # owner 2026-12-03: only the new graphics
+
+
+def whatif_problems(v):
+    """WHAT IF (owner 2026-12-11, Ifverse study): title 'What If ...?' with a number or a clear picture,
+    hook number on screen from frame 0, Grandpa in, a twist, a gold calculation near the end, the slogan last."""
+    import sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    import whatif
+    s = v.get("script", {})
+    out = whatif.validate(s, [])
+    sc = s.get("scenes", [])
+    if not sc:
+        return out
+    first = sc[0]
+    if not (first.get("big") or first.get("counter") or any(f.get("tag") for f in first.get("figures", []))):
+        out.append("whatif: the first scene must show the premise number on frame 0 (tag, counter or big)")
+    if not any(x.get("stamp") for x in sc):
+        out.append("whatif: needs a twist scene (stamp, e.g. THE TWIST.)")
+    short = [x for x in sc if x.get("short") is not False and x.get("only") != "long"]
+    if len(short) < 6 or len(short) > 16:
+        out.append(f"whatif: the Short has {len(short)} scenes (aim for 8-14, 45-60 s)")
+    if not sc[-1].get("slogan"):
+        out.append("whatif: the last scene must carry the slogan")
+    return out
 
 
 def problems(v):
@@ -516,6 +540,8 @@ def problems(v):
         return escape_problems(v)
     if s.get("format") == "pulse" or v.get("format") == "pulse":
         return pulse_problems(v)
+    if f == "whatif":
+        return whatif_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

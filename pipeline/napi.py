@@ -102,6 +102,13 @@ def write_status():
 def make_video(v: dict, name: str, test=False) -> str:
     import grandpa_engine as ge
     OUT.mkdir(exist_ok=True)
+    if fmt_of(v) == "whatif":     # owner 2026-12-11: WHAT IF format (engine/whatif.py); the studio gets the 9:16 Short
+        import whatif
+        mp4 = str(OUT / f"{name}.mp4")
+        info = whatif.render(v["script"], mp4, long=False, voice=(not test and VOICE), cache=str(OUT / f"{name}-hang"))
+        v["duration"] = info["duration"]
+        v["timeline"] = [dict(x, end=round(x["start"] + x["dur"], 2)) for x in info["timeline"]]
+        return mp4
     import ismetles
     recent = [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", "")) if i.get("status") != "rejected"][-5:]
     ismetles.rotate_closer(v["script"], recent, name)   # anti-repetition: never the same closing line as the last 5
@@ -338,7 +345,7 @@ KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more
 TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")
 OLD_DIR = "regi-grafika"
 
 
@@ -447,7 +454,14 @@ def take_scripts(n):
             for k in ("title", "caption", "hashtags", "script"):
                 if k not in v:
                     raise ValueError(f"missing {k}")
-            ge.validate(v["script"]); out.append((p, v))
+            if fmt_of(v) == "whatif":
+                import whatif
+                e = whatif.validate(v["script"], [])
+                if e:
+                    raise ValueError("; ".join(e))
+            else:
+                ge.validate(v["script"])
+            out.append((p, v))
             try:
                 from minoseg import problems
                 for x in problems(v):
