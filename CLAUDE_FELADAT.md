@@ -12,9 +12,9 @@ Everything below that describes the old formats is history: where it says "long 
 instead; where it says "summary", write a PULSE. Good topics from the archived old stories (in
 `forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
 as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
-Mix (owner 2026-12-11, lowered legends after our numbers): comparison ~45% (mostly MONO "Who wins?" races and the new
+Mix (owner 2026-12-11, lowered legends after our numbers; What if ~25% see 0j): comparison ~35% (mostly MONO "Who wins?" races and the new
 series from elemzes/INSPIRACIO.md, e.g. "Which Grandpa did you have?" split screens, DAY 1 vs DAY 365; house about every
-3rd), drama ~25%, legend ~15% (only with a question / race frame and under 30 s), pulse ~15%.
+3rd), drama ~18%, legend ~12% (only with a question / race frame and under 30 s), pulse ~15%.
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -161,7 +161,32 @@ elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon
 videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
 Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
 
-### 0j. DON'T ASK, DO WHAT WORKS (owner 2026-12-11 standing rule: "always improve yourself, don't ask, just do it, what works should go; analyse the trending channels; the graphics must get better and richer day by day")
+### 0j. WHAT IF (owner 2026-12-11: "let's make videos like this, try long ones too, the What if topic is hot right now") - studied, see elemzes/WHATIF-IFVERSE-2026-12-11.md
+- `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
+  present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).
+- **Title = "What If ...?" with ONE number or one instantly pictured idea** ("What If Every Minute on Your Phone Cost
+  $1?", "What If You Woke Up at 80 With All Your Memories?"). No PART 2 / sequels (they lost half the views each time).
+- **Arc:** hook (the number above YOUR head on frame 0) -> Grandpa sits the grandchild down -> the power feels great
+  (small wins, then bigger: work, money) -> the hidden cost (`bars` of the 24 hours, the felt calculation) -> a person
+  at stake with a hard number (MOM: 10 DAYS LEFT) -> `"stamp": "THE TWIST."` (the rule measures something else) ->
+  the turn (calendar with names, phone in a drawer, $X a day invested, 7% NOT PROMISED note) -> back to Grandpa, the
+  grandchild puts the phone down -> one gold calculation -> slogan + a cliffhanger question for the next What if.
+- **One script = two videos, both go to the studio automatically** (owner 2026-12-11): the 9:16 Short (scenes with
+  `"short": true`, `short_narration` <= 10 words, 10-14 scenes, 45-60 s, item `title` = short title) and the long
+  16:9 YouTube video (ALL scenes, 55-70 scenes, 850-1000 words = 6-7 min, `long_title` = "What If ...?", posted as a
+  normal video with `script.thumb`, own soft music `script.music`, e.g. "memory"). Model:
+  `forgatokonyvek/minta/whatif-woke-up-at-80.json`.
+- **People move like an animated cartoon** (owner 2026-12-11, engine/toon.py): every figure has arms and legs; use
+  walks (`from`/`to`, `move_at`, `move_dur`, `end_dir`), act timelines (`"acts": [[0, "phone"], [1.6, "hug"]]`),
+  `hold` (phone, cup, ball, briefcase, balloon, flower), kinds you / you_old / pawn / mom / child / girl / teen / old.
+  Acts: idle walk run jump cheer wave point phone work talk slump cry sit sit_phone dance hug carry shrug think sleep
+  kneel clap. Every scene should have movement or an act change; `rewind` = time runs backwards.
+- Sky moods: happy memory = `warm` (bright), phone / overwork = `dark` or `red`, normal = `night` / `dusk`.
+  Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
+- About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
+  `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
+
+### 0k. DON'T ASK, DO WHAT WORKS (owner 2026-12-11 standing rule: "always improve yourself, don't ask, just do it, what works should go; analyse the trending channels; the graphics must get better and richer day by day")
 - Never wait for the owner to approve a content, format-mix, length, title or graphics change that the data supports:
   make it in this run. The mix already follows the data by itself (`elemzes/szabalyok.json` kind_weights now include
   each kind's reach from `fejlodes.json`); you follow it and the 0g/0i lessons.
@@ -395,7 +420,7 @@ grandpa, label GRANDPA, hero) with his line as `title` and the `slogan`. Numbers
 
 `forgatokonyvek/minta/mono-same-2-hours.json` (a model only: never copy it, invent new pairings).
 
-**LEGEND videos = TRUE STORIES OF REMARKABLE PEOPLE (owner 2026-12-01: "Grandpa tells real, very interesting stories of successful people, animated as punchy as the example, in our style").** About 1 new item in 7 (`napi.TARGET` legend 0.15 since 2026-12-11, was 0.35; owner 2026-12-02: "lots of these, every one about a VERY well-known person and VERY exciting"). Only FAMOUS people everyone recognises by name, and a story with a real twist (fired, rejected, bankrupt, burned down, laughed at -> then the comeback). The idea list is ordered: take the first unused one. Pick from `tortenetek/legend-otletek.md` first (researched ideas with sources), then find new ones the same way.
+**LEGEND videos = TRUE STORIES OF REMARKABLE PEOPLE (owner 2026-12-01: "Grandpa tells real, very interesting stories of successful people, animated as punchy as the example, in our style").** About 1 new item in 7 (`napi.TARGET` legend 0.12 since 2026-12-11, was 0.35; owner 2026-12-02: "lots of these, every one about a VERY well-known person and VERY exciting"). Only FAMOUS people everyone recognises by name, and a story with a real twist (fired, rejected, bankrupt, burned down, laughed at -> then the comeback). The idea list is ordered: take the first unused one. Pick from `tortenetek/legend-otletek.md` first (researched ideas with sources), then find new ones the same way.
 - TRUE ONLY. Before writing, open at least 2 reliable sources (encyclopedia, major newspaper, the institution's own page, the person's own book/interview) and use ONLY facts they agree on. Put the URLs in `"sources"`, the facts you used in `"facts"` (short list), and `"person": "Full Name (1921-2014)"` in the item. Round numbers the way the sources do ("almost $8 million"). If a famous detail is disputed or a known myth (e.g. "1,009 rejections"), leave it out. Never invent dialogue for a real person; Grandpa and the grandchild may talk.
 - Respect: no mockery, nothing that could hurt a reputation, no private details beyond what the sources print. Prefer people who have died or stories they tell about themselves. No logos, no brand marks, no product names in pictures (a company may be named in the narration as plain fact); the person is ALWAYS the faceless ember-coloured `{"who": "hero"}`, never a likeness.
 - Fit the brand: the lesson is about TIME (starting early, patience, discipline, small daily hours, family vs work, using the time you have). About 1 in 3 may be about money (compounding, saving); then the last scene may show ONE example calculation with the note "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE.".
