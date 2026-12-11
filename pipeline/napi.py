@@ -335,7 +335,8 @@ KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
+# owner 2026-12-11 ("Igen" to lowering legends): our data - MONO "Who wins?" 4.5x average, last legends 44 and 111 views
+TARGET = {"compare": 0.45, "long": 0.0, "legend": 0.15, "drama": 0.25, "short": 0.15}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
 NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")

@@ -293,7 +293,7 @@ def aggregate(recs, field):
 def rules(recs):
     ok = [r for r in recs if r["views"] >= MIN_VIEWS and (r.get("curve") or r.get("avg_pct") is not None)]
     out = dict(updated=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M UTC"), based_on=len(ok), min_views=MIN_VIEWS,
-               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.18, "ages": 0.05, "legend": 0.35, "drama": 0.25}, max_seconds={},
+               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.38, "ages": 0.05, "legend": 0.15, "drama": 0.25}, max_seconds={},
                cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[],
                platforms=platformok.platform_rules(recs))
     if len(ok) < 3:
@@ -301,7 +301,7 @@ def rules(recs):
         return out
     by_kind = aggregate(ok, "kind")
     tot = sum(v["score"] * (1 + v["views"] / 1000) for v in by_kind.values()) or 1
-    # kinds without measured videos keep the owner's default share (e.g. legend 35%, 2026-12-02); the data only
+    # kinds without measured videos keep the owner's default share (e.g. legend 15%, owner 2026-12-11); the data only
     # redistributes the share of the kinds it has actually measured
     base = dict(out["kind_weights"])
     measured = [k for k in KINDS if k in by_kind]
