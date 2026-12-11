@@ -137,6 +137,9 @@ def _make(name):
             b = _bell(rng.uniform(2600, 4200), 0.4, 9.0, ((1, 1), (2.1, 0.3)))
             k = int(i * 0.07 * SR); _add(out, k, b * 0.18)
         return out
+    if name == "bleep":          # TV censor tone (the bleeped swear word of the opener, owner 2026-12-11)
+        sec = 0.42; t = _t(sec); env = np.clip(np.minimum(t, sec - t) / 0.008, 0, 1)
+        return np.sin(2 * math.pi * 1000 * t) * env * 0.6
     if name == "door":
         t = _t(0.5); x = _lowpass(_noise(0.5, 11), 300) * np.exp(-t * 12) * 1.5
         return x + np.sin(2 * math.pi * 90 * t) * np.exp(-t * 18) * 0.5

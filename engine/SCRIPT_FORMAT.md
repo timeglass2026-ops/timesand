@@ -258,3 +258,15 @@ Grandpa (`"shot": "grandpa"`, rocking chair + grandchild, `phone`/`down`, `say`,
 Shots: number, grandpa, icon (+ `times`), machine (money counter, `counter` in its display), head (X-ray head full of
 coins and clocks), rain (falling notes of time), stack, chart (mono chart), bill (close-up of our banknote of time), slam.
 Models: forgatokonyvek/minta/pulse-five-dollars.json, pulse-eight-years.json.
+
+## Bleeped opener + moody Grandpa voice (owner 2026-12-11)
+
+- Every new-graphics video (mono, legend, drama, house, quad, escape, pulse) starts with an `opener` scene
+  (`engine/nyito.py`): Grandpa in his rocking chair snaps a funny line, the swear word is BLEEPED (1 kHz censor tone)
+  and shown masked in a red censor box, a `#@$%!` burst pops, the grandchild jumps and drops the phone.
+  Script: `"opener": {"pre", "word" (masked), "post", "kind"}` or `"opener": false`. Missing = picked from `nyito.LINES`.
+  `render(..., opener_audio=(wav, beep_start, beep_len))` from `grandpa_voice.grandpa_bleeped`; the swear word is never
+  synthesised, so it can never be heard. Without a voice the bleep comes from the effects track.
+- Voice: `grandpa_voice.grandpa2(text, out, mood=...)` with the preset `VOICE_NAME` (Kokoro voice blends in `VOICES`)
+  and per-line moods `MOODS` (hot, gruff, neutral, wry, tender, sad: tempo, loudness and grit change). Scene field
+  `"voice_mood"`; missing = `auto_moods` (gruff hook, wry joke, tender/sad on the heavy beat, one soft beat per video).

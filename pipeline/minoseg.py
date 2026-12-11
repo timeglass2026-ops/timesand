@@ -492,7 +492,30 @@ def pulse_problems(v):
 NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")   # owner 2026-12-03: only the new graphics
 
 
+def opener_problems(v):
+    """owner 2026-12-11: bleeped swear opener (engine/nyito.py). Swearing only there, masked + bleeped; never in the
+    title, caption or hashtags (YouTube: early/unbleeped profanity or profanity in title/thumbnail limits ads)."""
+    import re as _re
+    out = []
+    op = v.get("script", {}).get("opener")
+    if isinstance(op, dict):
+        if not op.get("word") or "*" not in op["word"]:
+            out.append('opener: "word" must be the masked swear word (sh*t, f*ck, d*mn, h*ll)')
+        if _re.search(r"\b(shit\w*|damn\w*|fuck\w*|bitch\w*|hell|crap|ass|piss\w*|bullshit)\b", op.get("pre", "") + " " + op.get("post", ""), _re.I):
+            out.append("opener: pre/post are voiced - no swear word there, only in the bleeped `word`")
+        if len((op.get("pre", "") + " " + op.get("post", "")).split()) > 13:
+            out.append("opener: max 13 words besides the bleeped word (it must be over in about 3 s)")
+    meta = " ".join([v.get("title", ""), v.get("caption", "")] + list(v.get("hashtags", [])))
+    if _re.search(r"[a-z]\*[a-z]|\b(shit|damn|fuck\w*|bitch|crap|bullshit)\b", meta, _re.I):
+        out.append("no swearing (masked or not) in the title, caption or hashtags: it only lives in the bleeped opener")
+    return out
+
+
 def problems(v):
+    return opener_problems(v) + _problems(v)
+
+
+def _problems(v):
     out = []
     f = v.get("format") or v.get("script", {}).get("format") or "story"
     if f not in NEW_FORMATS:
