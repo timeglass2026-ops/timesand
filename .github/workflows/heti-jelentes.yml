@@ -1,0 +1,62 @@
+name: Heti jelentés
+
+on:
+  schedule:
+    - cron: "0 6 * * 2"   # minden kedden 06:00 UTC (télen 07:00, nyáron 08:00 magyar idő): az előző hétfő-vasárnap
+  workflow_dispatch:
+    inputs:
+      het:
+        description: "A hét hétfője (pl. 2026-12-07); üresen az utolsó lezárt hét"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: nagypapa
+  cancel-in-progress: false
+
+jobs:
+  jelentes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Jelentés elkészítése
+        run: |
+          if [ -n "${{ github.event.inputs.het }}" ]; then python pipeline/heti_jelentes.py --no-notify --het "${{ github.event.inputs.het }}"; else python pipeline/heti_jelentes.py --no-notify; fi
+      - name: Mentés
+        run: |
+          git config user.name "nagypapa-bot"
+          git config user.email "nagypapa-bot@users.noreply.github.com"
+          git add docs/jelentes/ elemzes/heti/
+          git commit -m "Heti jelentés $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i * 5))
+          done
+          exit 1
+      # a mentés után, hogy a link már éljen (a GitHub Pages kb. 1 perc alatt frissül)
+      - name: Értesítés
+        run: |
+          sleep 90
+          python -c "import sys, pathlib; sys.path.insert(0, 'pipeline'); import github; github.notify(pathlib.Path('elemzes/heti/utolso-ertesites.txt').read_text(encoding='utf-8'))"
+      - name: Értesítés hibáról
+        if: failure()
+        run: |
+          python -c "import sys; sys.path.insert(0, 'pipeline'); import github; github.notify('⚠️ A heti jelentés nem készült el. Részletek: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}  Másold be a hibát Claude-nak.')"
