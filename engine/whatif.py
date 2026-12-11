@@ -47,8 +47,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mono as M          # noqa: E402
 import legend as L        # noqa: E402
 import sfx as SFX         # noqa: E402
+import toon as TOON       # noqa: E402
 
 TYPES = ("whatif",)
+TOON_KINDS = ("you", "you_old", "pawn", "dad", "mom", "child", "girl", "old", "teen")
+INDOOR = ("bedroom", "kitchen", "living", "office", "cafe", "bank")
+TOON_ON = True             # owner 2026-12-11: real animated people (engine/toon.py); script "toon": false = old pawns
 FPS = 30
 GOLD = (1.0, 0.80, 0.38)
 GOLD_HI = (1.0, 0.88, 0.55)
@@ -260,7 +264,7 @@ def fig_x(f, t):
     return F.lx(f.get("x", 0.5)), False
 
 
-def tag(ctx, tg, x, t, s, who):
+def tag(ctx, tg, x, t, s, who, head_top=None):
     """the glowing number above a head (stage coordinates)."""
     at = tg.get("at", 0.0)
     a = ease((t - at) / 0.3) if at > 0 else 1.0
@@ -270,8 +274,8 @@ def tag(ctx, tg, x, t, s, who):
     v0 = tg.get("from", tg.get("to", 0)); v = v0 + (tg.get("to", v0) - v0) * p
     txt = tg.get("text") or (tg.get("prefix", "") + f"{int(round(v)):,}" + tg.get("suffix", ""))
     col = {"gold": GOLD, "red": RED, "white": WHITE}.get(tg.get("col", "gold"), GOLD)
-    head = M.FLOOR - (330 if who != "child" else 250) * s
-    y = head - 70 * s + math.sin(t * 2.4 + x) * 5
+    head = head_top if head_top is not None else M.FLOOR - (330 if who != "child" else 250) * s
+    y = head - (40 if head_top is not None else 70) * s + math.sin(t * 2.4 + x) * 5
     size = tg.get("size", 52) * max(0.8, s)
     ctx.select_font_face(DISPLAY); ctx.set_font_size(size)
     tw = ctx.text_extents(txt).x_advance
@@ -320,10 +324,30 @@ def figure(ctx, f, act, t, gt, i, hook):
         return
     x, moving = fig_x(f, t)
     who = f.get("who", "pawn"); s = f.get("s", 1.25)
+    for t0, ac in f.get("acts", []):          # act timeline inside one scene: [[0, "walk"], [1.6, "hug"]]
+        if t >= t0:
+            act = ac
     if moving and act not in ("run", "dance", "jump"):
         act = "walk"
     if who != "grandpa_chair" and who != "kid_floor":
         M.spotlight(ctx, x, a * 0.8)
+    if TOON_ON and who in TOON_KINDS:
+        if "dir" in f:
+            facing = f["dir"]
+        elif "from" in f and "to" in f and moving:
+            facing = 1 if f["to"] >= f["from"] else -1
+        elif "from" in f and "to" in f:
+            facing = f.get("end_dir", 1 if f["to"] >= f["from"] else -1)
+        else:
+            facing = 1 if f.get("x", 0.5) < 0.5 else -1
+        kind = {"pawn": "pawn"}.get(who, who)
+        head = TOON.draw(ctx, x, M.FLOOR, s * (1.32 if F.long else 1.12), kind, act, gt + i * 0.37, a, facing, f.get("face"), seed=i * 0.31,
+                         hold=f.get("hold"), dim=f.get("dim", False))
+        if f.get("tag") and head:
+            tag(ctx, f["tag"], head[0], t, s, who, head[1] - head[2])
+        if f.get("name"):
+            small(ctx, f["name"], x, M.FLOOR + 60, 26, a, GOLD if who in ("you", "you_old") else SOFT)
+        return
     if who == "you":
         you(ctx, x, s, a, act, gt, f.get("face"))
     elif who == "grandpa_chair":
@@ -449,9 +473,16 @@ def draw(ctx, sc, t, dur, gt, vdur, hook=False):
         sx, sy = math.sin(gt * 63) * 16 * e, math.cos(gt * 57) * 11 * e
     ctx.save()
     ctx.translate(F.W / 2 + sx, F.floor - 200 + sy); ctx.scale(z, z); ctx.translate(-F.W / 2, -(F.floor - 200))
+    if sc.get("pan"):                    # slow camera travel across the set (fraction of the width over the scene)
+        ctx.translate(-sc["pan"] * F.W * ease(t / max(1.0, dur)), 0)
     ctx.translate(F.tx, F.ty); ctx.scale(F.k, F.k)
+    if sc.get("place") in INDOOR:          # inside: a dark wall over the sky, the room's own lines brighter
+        ctx.save(); ctx.identity_matrix()
+        g = cairo.LinearGradient(0, 0, 0, F.floor)
+        g.add_color_stop_rgba(0, 0.02, 0.015, 0.035, 0.78); g.add_color_stop_rgba(1, 0.05, 0.035, 0.07, 0.55)
+        ctx.rectangle(0, 0, F.W, F.floor); ctx.set_source(g); ctx.fill(); ctx.restore()
     if sc.get("place"):
-        M._place_base(ctx, sc["place"], 0.95, gt) if sc["place"] in M.PLACES_BASE else None
+        M._place_base(ctx, sc["place"], 1.9, gt) if sc["place"] in M.PLACES_BASE else None
     ctx.save(); ctx.set_dash([16, 12]); ctx.set_line_width(2.4)
     ctx.set_source_rgba(1, 1, 1, 0.30); ctx.move_to(F.lx(0) - 50, M.FLOOR); ctx.line_to(F.lx(1) + 50, M.FLOOR); ctx.stroke(); ctx.restore()
     for p in sc.get("props", []):
@@ -481,6 +512,8 @@ def draw(ctx, sc, t, dur, gt, vdur, hook=False):
         slogan(ctx, t)
     if sc.get("note"):
         note(ctx, sc["note"], ease((t - 0.3) / 0.4))
+    if sc.get("rewind"):            # time runs backwards: VHS lines, streaks, the rewind sign
+        rewind(ctx, t, gt)
     if sc.get("memory"):            # Grandpa's memory: warm film edges
         g = cairo.RadialGradient(F.W / 2, F.H / 2, min(F.W, F.H) * 0.35, F.W / 2, F.H / 2, max(F.W, F.H) * 0.7)
         g.add_color_stop_rgba(0, 1, 0.8, 0.5, 0); g.add_color_stop_rgba(1, 0.45, 0.25, 0.08, 0.45)
@@ -490,6 +523,26 @@ def draw(ctx, sc, t, dur, gt, vdur, hook=False):
     brand(ctx)
     if t < 0.06 and not hook:
         ctx.set_source_rgba(1, 0.95, 0.88, 0.14 * (1 - t / 0.06)); ctx.paint()
+
+
+def rewind(ctx, t, gt):
+    a = 1 - ease((t - 1.4) / 0.6)
+    if a <= 0:
+        return
+    for i in range(14):
+        y = (i * 97 + gt * 1400) % F.H
+        ctx.rectangle(0, y, F.W, 3 + (i % 3) * 2); ctx.set_source_rgba(1, 1, 1, 0.10 * a); ctx.fill()
+    for i in range(22):
+        y = (i * 53.7) % F.H; x = (F.W - ((gt * 2600 + i * 311) % (F.W + 400)))
+        ctx.rectangle(x, y, 260, 2); ctx.set_source_rgba(1, 0.85, 0.6, 0.35 * a); ctx.fill()
+    ya = F.H * (0.14 if F.long else 0.22)
+    al = a * (0.6 + 0.4 * math.sin(gt * 9))
+    w = text(ctx, "*REWIND*", F.W / 2 + 50, ya, 70, al)
+    x0 = F.W / 2 + 50 - w / 2 - 30
+    for j in range(2):                      # two "rewind" triangles, drawn (no font glyph needed)
+        xx = x0 - j * 44
+        ctx.move_to(xx, ya - 52); ctx.line_to(xx, ya - 4); ctx.line_to(xx - 40, ya - 28); ctx.close_path()
+        ctx.set_source_rgba(GOLD[0], GOLD[1], GOLD[2], al); ctx.fill()
 
 
 def sfx_events(sc, dur, first):
@@ -520,6 +573,20 @@ def sfx_events(sc, dur, first):
             ev.append((0.25 + i * 0.45, "swish", 0.2))
     if sc.get("slogan"):
         ev.append((0.4, "chime", 0.3))
+    if sc.get("rewind"):
+        ev.append((0.0, "rise", 0.3)); ev.append((0.05, "clock", 0.25))
+    for f in sc.get("figures", []):
+        if "from" in f and "to" in f and f.get("who") in TOON_KINDS:
+            st, d = f.get("move_at", 0.0), f.get("move_dur", 1.5)
+            run = f.get("act") == "run"
+            k = st
+            while k < st + d:
+                ev.append((k, "step", 0.10 if not run else 0.13)); k += 0.36 if not run else 0.2
+        for t0, ac in f.get("acts", []):
+            if ac in ("cheer", "clap"):
+                ev.append((t0 + 0.1, "sparkle", 0.18))
+            if ac == "hug":
+                ev.append((t0 + 0.1, "heart", 0.25))
     for e in sc.get("sfx", []):
         ev.append(tuple(e))
     return ev
@@ -555,8 +622,9 @@ def voice_files(scenes, folder, voice=True):
 
 
 def render(script, out_mp4, long=True, fps=FPS, cache=None, voice=True):
-    global F
+    global F, TOON_ON
     F = Frame(long)
+    TOON_ON = script.get("toon", True)
     _SKY.clear()
     import soundfile as sf
     scenes = scenes_for(script, long)
@@ -588,8 +656,21 @@ def render(script, out_mp4, long=True, fps=FPS, cache=None, voice=True):
                 SFX.play(track, t0 + et, name, g)
         t0 += d
     track = np.clip(track, -1, 1)
+    out = track
+    if long and script.get("music"):
+        # long YouTube videos can't get a sound added in the app later -> our own soft bed (zene2, no Content ID),
+        # ducked under Grandpa's voice. Shorts stay without music (owner 2026-12-11: trending sounds added in-app).
+        try:
+            import zene2
+            mus, _st = zene2.compose(total + 1.0, abs(hash(script.get("title", ""))) % 1000, style=script["music"])
+            mus = mus[:n] if len(mus) >= n else np.pad(mus, ((0, n - len(mus)), (0, 0)))
+            env = np.convolve(np.abs(track), np.ones(4410) / 4410, "same")
+            duck = 1.0 - 0.55 * np.clip(env / 0.04, 0, 1)
+            out = np.clip(track[:, None] + mus * 0.32 * duck[:, None], -1, 1)
+        except Exception as e:          # no SoundFont on this machine: voice + effects only
+            print("music skipped:", e)
     wav = os.path.join(folder, "mix.wav")
-    sf.write(wav, track, SFX.SR)
+    sf.write(wav, out, SFX.SR)
     nwav = os.path.join(folder, "mixn.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", nwav], check=True)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, F.W, F.H)
@@ -619,14 +700,15 @@ def render(script, out_mp4, long=True, fps=FPS, cache=None, voice=True):
 
 def thumbnail(script, out_png):
     """1280x720: two huge words left (white + gold), YOU with the glowing number right, purple night."""
-    global F
+    global F, TOON_ON
     F = Frame(True)
+    TOON_ON = script.get("toon", True)
     _SKY.clear()
     th = script.get("thumb", {})
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, F.W, F.H)
     c = cairo.Context(s)
-    sc = {"sky": th.get("sky", "night"), "figures": [{"who": "you", "x": 0.72, "s": 2.0, "act": th.get("act", "idle"), "face": th.get("face", "shock"),
-                                                    "tag": {"to": 0, "text": th.get("tag", ""), "col": th.get("tag_col", "gold"), "size": 60}}]}
+    sc = {"sky": th.get("sky", "night"), "figures": [{"who": th.get("kind", "you"), "x": 0.78, "s": 2.0, "act": th.get("act", "idle"), "face": th.get("face", "shock"),
+                                                    "tag": {"to": 0, "text": th.get("tag", ""), "col": th.get("tag_col", "gold"), "size": 44}}]}
     c.set_source_surface(sky_surface(sc["sky"]), 0, 0); c.paint()
     moon(c, sc["sky"], 0)
     c.save(); c.translate(F.tx, F.ty + 120); c.scale(F.k, F.k)
@@ -634,7 +716,7 @@ def thumbnail(script, out_png):
     c.restore()
     for i, ln in enumerate(th.get("text", [])):
         txt_y = 330 + i * 230
-        text(c, ln, 90, txt_y, 230, 1.0, maxw=1000, anchor="l")
+        text(c, ln, 90, txt_y, 230, 1.0, maxw=880, anchor="l")
     out = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1280, 720)
     o = cairo.Context(out); o.scale(1280 / F.W, 720 / F.H); o.set_source_surface(s, 0, 0); o.paint()
     out.write_to_png(out_png)

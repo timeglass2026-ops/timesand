@@ -147,6 +147,7 @@ label{display:block;font-size:13px;font-weight:500;color:var(--muted);margin:0 0
 /* ---- player */
 .player{background:#000;position:relative;display:flex;justify-content:center;align-items:center;min-height:0}
 video{width:100%;aspect-ratio:9/16;max-height:min(68vh,560px);background:#000;display:block;object-fit:contain}
+.player.wide video{aspect-ratio:16/9;max-height:none}
 .poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:20px 18px;color:#fff;pointer-events:none}
 .poster i{position:absolute;top:14px;left:14px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .poster b{font-size:19px;line-height:1.22;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.5)}
@@ -160,6 +161,7 @@ video{width:100%;aspect-ratio:9/16;max-height:min(68vh,560px);background:#000;di
 .g-default{background:radial-gradient(120% 70% at 50% 100%,rgba(255,159,10,.55),transparent 60%),linear-gradient(180deg,#1b1233,#3a2352 55%,#7a3b3b)}
 .g-mono{background:radial-gradient(90% 60% at 50% 40%,#2a2a2a,#050505)}
 .g-legend{background:radial-gradient(120% 70% at 50% 100%,rgba(255,196,80,.55),transparent 60%),linear-gradient(180deg,#1a1408,#3d2c0c 60%,#6b4a12)}
+.g-whatif{background:radial-gradient(110% 70% at 50% 100%,rgba(255,150,60,.45),transparent 60%),linear-gradient(180deg,#0b0820,#2a1446 60%,#5a2a4a)}
 .g-drama{background:radial-gradient(120% 70% at 50% 100%,rgba(255,99,132,.45),transparent 60%),linear-gradient(180deg,#160f2e,#2f1d55 60%,#5a2a5e)}
 .g-house{background:radial-gradient(120% 70% at 50% 100%,rgba(48,209,88,.4),transparent 60%),linear-gradient(180deg,#07171a,#0f3036 60%,#1b4d3b)}
 .g-pulse{background:linear-gradient(180deg,#0b0b0b,#3a3a3a 60%,#8a8a8a)}
@@ -293,7 +295,7 @@ let REPO = normRepo(store.get("hs_repo") || guessRepo());
 let TOKEN = store.get("hs_token") || "";
 let BRANCH = store.get("hs_branch:" + REPO) || "";
 const GH = "https://api.github.com";
-const FORMATS = {mono:"MONO", legend:"LEGENDA", drama:"DRÁMA", house:"HÁZ", pulse:"PULSE"};
+const FORMATS = {mono:"MONO", legend:"LEGENDA", drama:"DRÁMA", house:"HÁZ", pulse:"PULSE", whatif:"WHAT IF"};
 async function gh(path, opt={}){
   if (!navigator.onLine) { const e = new Error("nincs internetkapcsolat"); e.status = 0; throw e }
   const r = await fetch(GH + path, {...opt, headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opt.body?{"Content-Type":"application/json"}:{}) }, cache:"no-store"});
@@ -466,7 +468,7 @@ function applyName(){ if (CFG && CFG.app_name){ $("#appname").textContent = CFG.
 
 // ---- pieces
 const HG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg>';
-const fmtName = x => FORMATS[x.format] || "";
+const fmtName = x => (FORMATS[x.format] || "") + (x.long ? " · HOSSZÚ 16:9" : "");
 const grad = x => "g-" + (FORMATS[x.format] ? x.format : "default");
 function badgeOf(x){
   const b = { pending:["Jóváhagyásra vár","p-pend"], ok_req:["Beütemezés…","p-ok"], approved:["Beütemezve","p-ok"], posted:["Kint van","p-ok"],
@@ -476,10 +478,10 @@ function badgeOf(x){
   return b;
 }
 function player(x){
-  if (!x.video_sha) return `<div class="player"><video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video></div>` +
+  if (!x.video_sha) return `<div class="player${x.long?" wide":""}"><video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video></div>` +
     (/releases\/download/.test(x.video_url||"") ? `<p class="hint" style="margin:8px 14px 0">A telefonon lejátszható változat még készül (kb. 1 órán belül). Addig gépen nézhető.</p>` : "");
   const ready = BLOBS[x.video_sha], f = fmtName(x), p = PROG[x.video_sha];
-  return `<div class="player">
+  return `<div class="player${x.long?" wide":""}">
     <video data-sha="${esc(x.video_sha)}" ${ready ? `src="${ready}"` : ""} controls playsinline preload="${ready?"metadata":"none"}"></video>
     ${ready ? "" : `<div class="poster ${grad(x)}" aria-hidden="true">${f?`<i>${f}</i>`:""}<b>${esc(x.title)}</b><span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${x.version||1}</span></div>
     <button class="play${INFLIGHT[x.video_sha]?" loading":""}" data-act="play" data-key="${esc(x.key)}" data-sha="${esc(x.video_sha)}" aria-label="Lejátszás">${I.play}<svg class="ring" viewBox="0 0 78 78" aria-hidden="true"><circle cx="39" cy="39" r="36" stroke-dasharray="226" style="stroke-dashoffset:${226*(1-(p||0))}"/></svg></button>`}

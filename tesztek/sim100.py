@@ -179,6 +179,7 @@ def run(p: Persona):
     def new_story(broken=False):
         counter[0] += 1
         v = copy.deepcopy(r.choice(BASE)); v["title"] = f"P{p.i}-story-{counter[0]}"
+        if "long_title" in v: v["long_title"] = v["title"] + "-long"
         if broken:
             kind = r.choice(["noscript", "badscene", "garbage"])
             if kind == "noscript": v.pop("script")
@@ -200,7 +201,7 @@ def run(p: Persona):
         os.environ.pop(k, None)
     os.environ.update(env)
     sys.path[:] = [str(WORK / "pipeline"), str(WORK / "engine")] + [x for x in sys.path if "timesand-sim" not in x]
-    for m in ("napi", "github", "posztolo", "youtube", "meta", "hang", "grandpa_engine", "cine", "front_grandpa", "grandpa_voice"):
+    for m in ("napi", "github", "posztolo", "youtube", "meta", "hang", "grandpa_engine", "cine", "front_grandpa", "grandpa_voice", "whatif"):
         sys.modules.pop(m, None)
     import grandpa_engine as ge, hang, github, meta
     meta.time = types.SimpleNamespace(sleep=lambda s: None); github.time = types.SimpleNamespace(sleep=lambda s: None)
@@ -209,6 +210,14 @@ def run(p: Persona):
         if r.random() < p.render_fail: raise RuntimeError("simulated render crash")
         pathlib.Path(out).write_bytes(b"MP4" + os.urandom(8)); return {"duration": 33.3}
     ge.render = fake_render
+    import whatif                       # 2026-12-11: What if Short + long 16:9 video (own renderer)
+
+    def fake_whatif(script, out, long=True, fps=30, cache=None, voice=True):
+        if r.random() < p.render_fail: raise RuntimeError("simulated render crash")
+        pathlib.Path(out).write_bytes(b"MP4" + os.urandom(8))
+        return {"duration": 380.0 if long else 52.0, "scenes": 3, "timeline": [{"i": 0, "start": 0.0, "dur": 1.0, "say": ""}]}
+    whatif.render = fake_whatif
+    whatif.thumbnail = lambda script, out: pathlib.Path(out).write_bytes(b"PNG")
     hang.speak_scenes = lambda narr, folder, key: [None] * len(narr)
 
     class FakeDT(dt.datetime):
@@ -361,7 +370,7 @@ def check(p, W, its, approved_by_user, rejected, problems, issued, final):
             if it.get("status") == "approved" and it.get("when", "9") < nowl:
                 problems.append(f"{it['key']} approved for {it['when']} but never posted (errors={it.get('errors')})")
             if it.get("status") == "posted":
-                for pl in en:
+                for pl in ([x for x in en if x == "youtube"] if it.get("long") else en):   # long 16:9 = YouTube only
                     if pl not in it.get("published", {}) and it.get("errors", {}).get(pl, {}).get("tries", 0) < 3:
                         problems.append(f"{it['key']} posted but {pl} missing")
             if it.get("status") == "ok_req" and not str(it.get("note", "")).startswith("Nincs szabad időpont"):

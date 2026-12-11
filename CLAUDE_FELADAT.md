@@ -169,9 +169,16 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   at stake with a hard number (MOM: 10 DAYS LEFT) -> `"stamp": "THE TWIST."` (the rule measures something else) ->
   the turn (calendar with names, phone in a drawer, $X a day invested, 7% NOT PROMISED note) -> back to Grandpa, the
   grandchild puts the phone down -> one gold calculation -> slogan + a cliffhanger question for the next What if.
-- **One script = two videos:** long 16:9 (`python engine/whatif.py x.json out.mp4 --long --thumb t.png`, 4-8 min,
-  30-40 scenes) and the 9:16 Short (scenes with `"short": true`, `short_narration` shorter, 10-14 scenes, 45-60 s).
-  napi.py renders the Short into the studio; the long one is rendered by hand for now.
+- **One script = two videos, both go to the studio automatically** (owner 2026-12-11): the 9:16 Short (scenes with
+  `"short": true`, `short_narration` <= 10 words, 10-14 scenes, 45-60 s, item `title` = short title) and the long
+  16:9 YouTube video (ALL scenes, 55-70 scenes, 850-1000 words = 6-7 min, `long_title` = "What If ...?", posted as a
+  normal video with `script.thumb`, own soft music `script.music`, e.g. "memory"). Model:
+  `forgatokonyvek/minta/whatif-woke-up-at-80.json`.
+- **People move like an animated cartoon** (owner 2026-12-11, engine/toon.py): every figure has arms and legs; use
+  walks (`from`/`to`, `move_at`, `move_dur`, `end_dir`), act timelines (`"acts": [[0, "phone"], [1.6, "hug"]]`),
+  `hold` (phone, cup, ball, briefcase, balloon, flower), kinds you / you_old / pawn / mom / child / girl / teen / old.
+  Acts: idle walk run jump cheer wave point phone work talk slump cry sit sit_phone dance hug carry shrug think sleep
+  kneel clap. Every scene should have movement or an act change; `rewind` = time runs backwards.
 - Sky moods: happy memory = `warm` (bright), phone / overwork = `dark` or `red`, normal = `night` / `dusk`.
   Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
 - At most 1 whatif in every 5 videos until the analyzer shows how it does. Model:
