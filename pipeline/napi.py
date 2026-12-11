@@ -102,6 +102,17 @@ def write_status():
 def make_video(v: dict, name: str, test=False) -> str:
     import grandpa_engine as ge
     OUT.mkdir(exist_ok=True)
+    if fmt_of(v) == "whatif":     # owner 2026-12-11: WHAT IF format (engine/whatif.py); the studio gets the 9:16 Short
+        import whatif
+        mp4 = str(OUT / f"{name}.mp4")
+        long = bool(v.get("long"))
+        info = whatif.render(v["script"], mp4, long=long, voice=(not test and VOICE), cache=str(OUT / f"{name}-hang"))
+        if long:                                   # YouTube long video: our own thumbnail goes with it
+            v["_thumb"] = str(OUT / f"{name}-thumb.png")
+            whatif.thumbnail(v["script"], v["_thumb"])
+        v["duration"] = info["duration"]
+        v["timeline"] = [dict(x, end=round(x["start"] + x["dur"], 2)) for x in info["timeline"]]
+        return mp4
     import ismetles
     recent = [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", "")) if i.get("status") != "rejected"][-5:]
     ismetles.rotate_closer(v["script"], recent, name)   # anti-repetition: never the same closing line as the last 5
@@ -148,6 +159,26 @@ def key_taken(key, fresh=False):
         return False
 
 
+def offer_long(v, key):
+    """owner 2026-12-11 ("the long one goes to the studio too"): the 16:9 What if video as its own studio item,
+    posted to YouTube as a normal (not Shorts) video with our thumbnail."""
+    lv = json.loads(json.dumps(v)); lv["long"] = True
+    lv["title"] = v.get("long_title") or (v["title"] + " (Full Story)")   # the Short keeps the short title
+    try:
+        mp4 = make_video(lv, f"{key}-v1")
+        it = dict(lv, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
+        thumb = it.pop("_thumb", None)
+        if thumb and ON_GITHUB and os.path.exists(thumb):
+            import github
+            it["thumb_url"] = github.upload_video(thumb, f"{key}-v1-thumb.png", "image/png")
+        offer(it, mp4)
+        print("kész (hosszú):", key, it["title"], mp4)
+    except Exception as e:
+        print("hosszú videó hiba:", key, e)
+        (QUEUE / f"{key}.json").unlink(missing_ok=True)
+        notify(f"⚠️ A hosszú What if videó nem készült el: **{v.get('title')}**\n\n`{str(e)[:300]}`")
+
+
 def offer(it, mp4):
     """Store the video and put it on the dashboard for approval (or book it right away with auto-approve)."""
     name = f"{it['key']}-v{it['version']}.mp4"
@@ -180,10 +211,18 @@ def player_file(mp4):
         return posztolo.platform_copy(mp4, "studio")     # only the full-mix track (2nd track = no-music TikTok audio)
     import subprocess
     out = str(pathlib.Path(mp4).with_suffix("")) + "-lejatszo.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-map", "0:v:0", "-map", "0:a:0", "-vf", "scale=720:-2:flags=lanczos",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k",
-                    "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
-                    "-movflags", "+faststart", out], check=True, timeout=900)
+    try:
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4],
+                                   capture_output=True, text=True, timeout=60).stdout.strip() or 0)
+    except Exception:
+        dur = 0.0
+    # long 16:9 videos (whatif, 2026-12-11): 480p and a bitrate that keeps 4-9 minutes under the 25 MB blob limit
+    vf, crf, mr = ("scale=-2:480:flags=lanczos", "27", f"{max(250, int(20 * 8 * 1024 / max(60.0, dur)) - 110)}k") if dur > 120 \
+        else ("scale=720:-2:flags=lanczos", "23", "2500k")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-map", "0:v:0", "-map", "0:a:0", "-vf", vf,
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, "-maxrate", mr, "-bufsize", "5000k",
+                    "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k" if dur > 120 else "128k",
+                    "-movflags", "+faststart", out], check=True, timeout=1800)
     return out
 
 
@@ -302,7 +341,8 @@ def publish_due():
             it.get("errors", {}).pop("letöltés", None)
         done = it.setdefault("published", {})
         errors = it.setdefault("errors", {})
-        for p in enabled():
+        plats = [p for p in enabled() if p == "youtube"] if it.get("long") else enabled()   # long 16:9 = YouTube only
+        for p in plats:
             if p in done or errors.get(p, {}).get("tries", 0) >= 3:
                 continue
             try:
@@ -313,7 +353,7 @@ def publish_due():
                 if er["tries"] >= 3:
                     notify(f"⚠️ **{it['title']}**: {p} feltöltés 3 próbálkozás után sem sikerült.\n\n`{er['last']}`")
             save_item(it)
-        if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in enabled()):
+        if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in plats):
             continue  # try the rest on the next run
         it["status"] = "posted"; it["posted_at"] = n; save_item(it)
         write_status()
@@ -330,15 +370,15 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("short", "compare", "legend", "drama")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
+KINDS = ("short", "compare", "legend", "drama", "whatif")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.25, "long": 0.0, "legend": 0.35, "drama": 0.25, "short": 0.15}
+TARGET = {"compare": 0.18, "long": 0.0, "legend": 0.28, "drama": 0.20, "short": 0.09, "whatif": 0.25}   # owner 2026-12-11: What if in the Shorts often ("very interesting")
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")
 OLD_DIR = "regi-grafika"
 
 
@@ -381,6 +421,7 @@ def kind_of(v):
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f == "drama": return "drama"
+    if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
     return "long"
 
@@ -404,6 +445,7 @@ def mix_order(paths, n):
         rl = json.loads((ROOT / "elemzes" / "szabalyok.json").read_text(encoding="utf-8"))
         if rl.get("based_on", 0) >= 3:
             w = dict(rl.get("kind_weights", {})); w["long"] = w.get("long", 0) + w.pop("ages", 0)
+            w.setdefault("whatif", TARGET["whatif"])     # new format: explore until the analyzer measures it
             learned = w
     except Exception:
         pass
@@ -435,7 +477,12 @@ def take_scripts(n):
     video is made (see gyart), so a failed run loses nothing. Broken files are moved to forgatokonyvek/hibas/."""
     import grandpa_engine as ge
     out = []
-    for p in mix_order(sorted(SCRIPTS.glob("*.json")), n):
+    order = mix_order(sorted(SCRIPTS.glob("*.json")), n)
+    def _first(p):                         # "elsobbseg": true = the owner asked for it now (e.g. new format samples)
+        try: return 0 if json.loads(p.read_text(encoding="utf-8")).get("elsobbseg") else 1
+        except Exception: return 1
+    order = sorted(order, key=_first)      # stable: the mix order stays among the rest
+    for p in order:
         if len(out) >= n:
             break
         try:
@@ -447,7 +494,14 @@ def take_scripts(n):
             for k in ("title", "caption", "hashtags", "script"):
                 if k not in v:
                     raise ValueError(f"missing {k}")
-            ge.validate(v["script"]); out.append((p, v))
+            if fmt_of(v) == "whatif":
+                import whatif
+                e = whatif.validate(v["script"], [])
+                if e:
+                    raise ValueError("; ".join(e))
+            else:
+                ge.validate(v["script"])
+            out.append((p, v))
             try:
                 from minoseg import problems
                 for x in problems(v):
@@ -496,6 +550,11 @@ def gyart(test=False):
                 print("kulcs foglalt lett közben:", old, "->", key)
             it = dict(v, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
             offer(it, mp4)
+            if fmt_of(v) == "whatif" and v["script"].get("long_video", True) and not v.get("long"):
+                n += 1; lkey = f"{today}-{n}"
+                while key_taken(lkey, fresh=True):
+                    n += 1; lkey = f"{today}-{n}"
+                offer_long(v, lkey)
         except Exception as e:
             print("hiba:", key, e)
             if not test:
