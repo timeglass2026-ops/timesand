@@ -309,6 +309,23 @@ def rules(recs):
     w = {k: base.get(k, EXPLORE) for k in KINDS}
     for k in measured:
         w[k] = max(EXPLORE * pool, pool * by_kind[k]["score"] * (1 + by_kind[k]["views"] / 1000) / tot)
+    # owner 2026-12-11 "what works should go, don't ask": the reach of each kind in the progress log (views at 48 h,
+    # elemzes/fejlodes.json from the previous run) pulls its share up or down, max 2x / min 0.5x
+    try:
+        import statistics
+        fj = json.loads((OUT / "fejlodes.json").read_text(encoding="utf-8"))
+        ms = [m for m in fj.get("videos", []) if m.get("v48") is not None][-12:]
+        allm = statistics.median([m["v48"] for m in ms]) if len(ms) >= 4 else 0
+        if allm:
+            for k in KINDS:
+                vs = [m["v48"] for m in ms if m.get("kind") == k]
+                if len(vs) >= 2:
+                    f = max(0.5, min(2.0, (statistics.median(vs) / allm) ** 0.5))
+                    w[k] = max(EXPLORE * pool, w[k] * f)
+                    if abs(f - 1) >= 0.2:
+                        out["notes"].append(f"{k}: elérés {round(statistics.median(vs))} nézés/48 óra (medián {round(allm)}) -> arány x{f:.2f}")
+    except Exception:
+        pass
     s = sum(w.values()); out["kind_weights"] = {k: round(v / s, 3) for k, v in w.items()}
     # length: per kind, the duration people actually watch (avg seconds) + 25 %, never under 12 s
     for k in KINDS:        # owner 2026-12-01: measured on the people who started watching, not on the swipers

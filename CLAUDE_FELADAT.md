@@ -161,6 +161,18 @@ elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon
 videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
 Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
 
+### 0j. DON'T ASK, DO WHAT WORKS (owner 2026-12-11 standing rule: "always improve yourself, don't ask, just do it, what works should go; analyse the trending channels; the graphics must get better and richer day by day")
+- Never wait for the owner to approve a content, format-mix, length, title or graphics change that the data supports:
+  make it in this run. The mix already follows the data by itself (`elemzes/szabalyok.json` kind_weights now include
+  each kind's reach from `fejlodes.json`); you follow it and the 0g/0i lessons.
+- What worked (verdict "jobb" in fejlodes.json) -> write 1-2 more in that shape right away (new topic, same structure).
+  What failed twice in a row -> rewrite its hook and length, or pause that shape until the data turns.
+- Every run, at least one script uses a look or motion the last videos have not had (the newest INSPIRACIO day, an
+  unused `look` variant, a new prop, a new transition). Say it in `fejlesztes`.
+- Still hard limits: the owner's fixed rules above (Grandpa in every video, safe zone, no copyrighted music, masked
+  swearing rules, MONO font/colour, no noir, never copy others' titles/characters/pictures), and nothing about posting
+  times, secrets or platforms.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
