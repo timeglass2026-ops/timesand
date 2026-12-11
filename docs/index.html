@@ -136,6 +136,10 @@ label{display:block;font-size:13px;font-weight:500;color:var(--muted);margin:0 0
 .note{background:var(--info-soft);color:var(--ink);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
 .note b{color:var(--info)}
 .err{background:var(--no-soft);color:var(--no);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+.err-why{margin-top:4px;line-height:1.35}
+.err details{margin-top:6px;font-size:12px}
+.err summary{cursor:pointer;opacity:.8}
+.err code{display:block;white-space:pre-wrap;word-break:break-word;margin-top:4px;opacity:.8}
 .links{font-size:14px;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
 .links a,.links span{display:inline-flex;align-items:center;gap:5px;background:var(--fill);border-radius:999px;padding:5px 11px;font-weight:500;color:var(--ink)}
 .links a::after{content:"↗";color:var(--muted);font-size:12px}
@@ -481,9 +485,26 @@ function player(x){
     <button class="play${INFLIGHT[x.video_sha]?" loading":""}" data-act="play" data-key="${esc(x.key)}" data-sha="${esc(x.video_sha)}" aria-label="Lejátszás">${I.play}<svg class="ring" viewBox="0 0 78 78" aria-hidden="true"><circle cx="39" cy="39" r="36" stroke-dasharray="226" style="stroke-dashoffset:${226*(1-(p||0))}"/></svg></button>`}
   </div>`;
 }
+// Ismert platformhibák emberi nyelven (a nyers üzenet a „Részletek" alatt marad).
+function platName(p){ return ({youtube:"YouTube",facebook:"Facebook",tiktok:"TikTok",instagram:"Instagram"})[p] || p; }
+function errHint(p, msg){
+  const m = String(msg||"");
+  if (/on behalf of user|OAuthException|code"?:\s*(190|200)\b|Invalid OAuth|access token/i.test(m))
+    return "A kapcsolat jogosultsága nem jó vagy lejárt: kösd össze újra a fiókot, és mentsd el az új kulcsot a GitHubon.";
+  if (/invalid_grant|refresh token|unauthorized|401/i.test(m))
+    return "A bejelentkezés lejárt: kérj új kulcsot, és cseréld le a GitHub titkok között.";
+  if (/quota|rate.?limit|429|spam_risk/i.test(m))
+    return "Túl sok kérés ment ki rövid idő alatt: a rendszer később magától újrapróbálja.";
+  if (/timed? ?out|ECONN|5\d\d\b/i.test(m))
+    return "Átmeneti hálózati vagy szerverhiba: a következő körben újrapróbálja.";
+  return "";
+}
 function infoBlock(x){
   const tags = (x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"")).join(" ");
-  const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">${esc(p)} (${esc(e.tries)}. próbálkozás): ${esc(e.last)}</div>`).join("");
+  const errs = Object.entries(x.errors||{}).map(([p,e])=>{
+    const why = errHint(p, e.last);
+    return `<div class="err"><b>${esc(platName(p))}</b> · ${esc(e.tries)}. próbálkozás${why?`<div class="err-why">${esc(why)}</div>`:""}<details><summary>Részletek</summary><code>${esc(e.last)}</code></details></div>`;
+  }).join("");
   return `${x.caption ? `<p class="cap">${esc(x.caption)}</p>` : ""}${tags ? `<div class="tags">${esc(tags)}</div>` : ""}
     ${x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : ""}
     ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}`;
@@ -855,7 +876,7 @@ function demo(){
     mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
     mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),
     mk("d-6","approved","40 visits left",{when:day(1)+"T19:30:00",format:"pulse"}),
-    mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"}}) ]};
+    mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"},errors:{facebook:{tries:3,last:'Facebook start error 400: {"error":{"message":"Cannot call API for app 1 on behalf of user 2","type":"OAuthException","code":200}}'}}}) ]};
   CFG = { app_name:"TimeGlass Studio", videos_per_day:2, post_times:["12:30","19:30"], timezone:"America/New_York", auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
   REPO = "demo/timesand"; TOKEN = "demo"; LAST_OK = Date.now(); applyName();
   writeFile = async (path, mutate) => { const key = path.split("/").pop().replace(".json",""); const x = IDX.videos.find(v=>v.key===key) || CFG; return mutate({...x}) };
