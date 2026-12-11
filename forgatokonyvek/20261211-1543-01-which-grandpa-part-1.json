@@ -1,0 +1,346 @@
+{
+ "title": "Which grandpa did you have? Part 1",
+ "caption": "Same grandkid, two grandpas: one books a big cruise, one sits on the porch every Saturday. Wait for age 16... which one did you have?",
+ "hashtags": [
+  "grandpa",
+  "grandparents",
+  "familytime",
+  "showup",
+  "whichone",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "mono",
+ "fejlesztes": "inspiracio 2026-12-11 #1: 'Which grandpa did you have?' series header (PART 1) + our best shape (mono race, 1002 views/48 h: two labelled sides + question on frame 0, 23 s); favoured topic parents_grandparents; time = very sad (hospital, only one gets visits)",
+ "note": "Verandás nagypapa: 1 óra x 52 szombat x 10 év = 520 óra. Elfoglalt nagypapa: 1 hajóút 40 óra + karácsony 4 óra x 10 év = 80 óra.",
+ "script": {
+  "title": "Which grandpa did you have? Part 1",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "SHOW UP ON SATURDAY.",
+   "*THEY REMEMBER.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "I PICKED THE PORCH,",
+   "*KIDDO.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 2.8,
+    "place": "garden",
+    "hook": true,
+    "title": [
+     "PART 1: TWO GRANDPAS.",
+     "*WHO GETS THE VISIT?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "BUSY GRANDPA",
+      "act": "phone",
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "PORCH GRANDPA",
+      "act": "wave",
+      "face": "happy",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "SATURDAYS IN 10 YEARS",
+      "from": 999,
+      "to": 520,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 640,
+      "y": 640,
+      "size": 100
+     }
+    ],
+    "say": "Same grandkid. Two grandpas."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "airport",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 6,
+     "to": 6
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BUSY GRANDPA",
+      "act": "cheer",
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "PORCH GRANDPA",
+      "act": "walk",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 640,
+      "y": 820,
+      "badge": "check",
+      "at": 0.5,
+      "label": "CRUISE WEEK"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 40
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 26
+      }
+     ],
+     "suffix": "",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "A cruise week *takes the lead.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1000,
+      "at": 1.0
+     }
+    ],
+    "say": "One big trip. Big lead."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "lake",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 6,
+     "to": 8
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BUSY GRANDPA",
+      "act": "work",
+      "face": "worried"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "PORCH GRANDPA",
+      "act": "talk",
+      "face": "happy",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "plane",
+      "x": 430,
+      "y": 780,
+      "badge": "x",
+      "at": 0.5,
+      "label": "NEXT YEAR"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 40,
+       "to": 48
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 26,
+       "to": 130
+      }
+     ],
+     "suffix": "",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "Every Saturday: *one hour at the lake.*",
+    "say": "The next trip kept moving."
+   },
+   {
+    "type": "mono",
+    "duration": 3.8,
+    "place": "school",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 8,
+     "to": 12
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BUSY GRANDPA",
+      "act": "phone",
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "PORCH GRANDPA",
+      "act": "run",
+      "hero": true,
+      "from": 1000,
+      "to": 850,
+      "move_at": 0.0,
+      "move_dur": 1.0
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 48,
+       "to": 64
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 130,
+       "to": 338
+      }
+     ],
+     "suffix": "",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "At 12 kids stop calling. *But he kept calling.*",
+    "say": "He drove to every school play."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "hospital",
+    "tick": {
+     "label": "KID'S AGE",
+     "from": 12,
+     "to": 16
+    },
+    "title": [
+     "BOTH GOT SICK.",
+     "*ONE GOT VISITS.*"
+    ],
+    "title_at": 1.0,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "BUSY GRANDPA",
+      "act": "slump",
+      "face": "sad",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "label": "PORCH GRANDPA",
+      "act": "idle",
+      "face": "proud",
+      "hero": true
+     },
+     {
+      "who": "child",
+      "x": 940,
+      "act": "wave"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "HOURS TOGETHER",
+       "from": 64,
+       "to": 80
+      },
+      {
+       "x": 830,
+       "label": "HOURS TOGETHER",
+       "from": 338,
+       "to": 520
+      }
+     ],
+     "suffix": "",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "note": "1 H x 52 SATURDAYS x 10 YEARS = 520 H. 40 H TRIP + 4 H x 10 CHRISTMASES = 80 H.",
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 830,
+      "y": 1050,
+      "at": 1.6,
+      "n": 4
+     }
+    ],
+    "say": "Kids visit the ones who showed up."
+   },
+   {
+    "type": "mono",
+    "duration": 4.8,
+    "place": "garden",
+    "title": [
+     "WHICH GRANDPA",
+     "*DID YOU HAVE?*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "jump"
+     }
+    ],
+    "slogan": [
+     "SHOW UP ON SATURDAY.",
+     "*THEY REMEMBER.*"
+    ],
+    "slogan_at": 1.2,
+    "follow": true,
+    "follow_at": 3.0
+   }
+  ]
+ }
+}
