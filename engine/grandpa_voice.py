@@ -110,6 +110,15 @@ VOICES.update({
     "oreg_cowboy": {"mix": [("am_adam", 0.5), ("am_onyx", 0.5)], "lang": "en-us", "speed": 0.85, "pitch": 0.88, "grit": 0.5, "rasp": 0.6},
     "lewis_rekedt": {"mix": [("bm_lewis", 1.0)], "lang": "en-gb", "speed": 0.85, "pitch": 0.9, "grit": 0.45, "rasp": 0.6},
 })
+# second round 2026-12-11 16:47 (owner: "csinálj még hangokat")
+VOICES.update({
+    "mely_lassu":   {"mix": [("am_onyx", 0.7), ("bm_george", 0.3)], "lang": "en-us", "speed": 0.8, "pitch": 0.82, "grit": 0.5, "rasp": 0.5},
+    "brit_lord":    {"mix": [("bm_george", 0.7), ("bm_fable", 0.3)], "lang": "en-gb", "speed": 0.85, "pitch": 0.89, "grit": 0.4, "rasp": 0.45},
+    "texas":        {"mix": [("am_fenrir", 0.6), ("am_adam", 0.4)], "lang": "en-us", "speed": 0.82, "pitch": 0.86, "grit": 0.6, "rasp": 0.7},
+    "suttogo":      {"mix": [("bm_daniel", 0.6), ("bm_lewis", 0.4)], "lang": "en-gb", "speed": 0.84, "pitch": 0.9, "grit": 0.3, "rasp": 0.9},
+    "veteran":      {"mix": [("am_eric", 0.5), ("am_michael", 0.5)], "lang": "en-us", "speed": 0.85, "pitch": 0.85, "grit": 0.55, "rasp": 0.65},
+    "echo_mely":    {"mix": [("am_echo", 0.5), ("am_onyx", 0.5)], "lang": "en-us", "speed": 0.84, "pitch": 0.84, "grit": 0.6, "rasp": 0.6},
+})
 VOICE_NAME = "cigis"        # current Grandpa voice (owner picks from the 2026-12-11 samples)
 
 # mood -> tempo x, pitch x, loudness dB, grit x
