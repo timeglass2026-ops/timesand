@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-10 23:38 UTC
+Frissítve: 2026-12-11 05:56 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 21 videó, 15595 megtekintés)
+### YouTube Shorts (adat, 22 videó, 16351 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -106,6 +106,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 1001 megtekintés (YouTube Shorts 1001), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same job. 2 free hours a night. Who's ahead in year 5?** (compare, 30 s): 709 megtekintés (YouTube Shorts 709), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 55 megtekintés (YouTube Shorts 55), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -123,8 +124,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **Nearly broke. He said no to a fortune.** (legend, 39 s): 94 megtekintés (YouTube Shorts 94), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Henry Ford's first two car companies failed** (legend, 51 s): 48 megtekintés (YouTube Shorts 48), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Nearly broke. He said no to a fortune.** (legend, 39 s): 109 megtekintés (YouTube Shorts 109), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Henry Ford's first two car companies failed** (legend, 51 s): 80 megtekintés (YouTube Shorts 80), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 

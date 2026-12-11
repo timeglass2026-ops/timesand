@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 23:38 UTC",
+ "updated": "2026-12-11 05:56 UTC",
  "error": "",
  "videos": [
   {
@@ -7210,6 +7210,31 @@
    ]
   },
   {
+   "key": "2026-12-03-24",
+   "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
+   "kind": "compare",
+   "topic": "work_life",
+   "title_shape": "question",
+   "duration": 30.2,
+   "posted_at": "2026-12-10T23:12:24",
+   "youtube_id": "l1IrMkeutJs",
+   "views": 709,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 4,
+   "comments": 1,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 709,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
    "key": "2026-12-03-25",
    "title": "He threw his first novel in the trash.",
    "kind": "legend",
@@ -7873,7 +7898,7 @@
    "duration": 39.1,
    "posted_at": "2026-12-09T12:59:59",
    "youtube_id": "30dzAP6tK6A",
-   "views": 94,
+   "views": 109,
    "avg_pct": null,
    "avg_s": null,
    "likes": 2,
@@ -7883,7 +7908,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 94,
+     "views": 109,
      "source": "api"
     }
    },
@@ -7898,7 +7923,7 @@
    "duration": 51.0,
    "posted_at": "2026-12-10T14:48:01",
    "youtube_id": "LvN95M3IXHU",
-   "views": 48,
+   "views": 80,
    "avg_pct": null,
    "avg_s": null,
    "likes": 1,
@@ -7908,7 +7933,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 48,
+     "views": 80,
      "source": "api"
     }
    },
@@ -10416,9 +10441,9 @@
    "score": 0.369
   },
   "compare": {
-   "n": 8,
-   "views": 9311,
-   "score": 0.464
+   "n": 9,
+   "views": 10020,
+   "score": 0.413
   },
   "drama": {
    "n": 2,
@@ -10427,7 +10452,7 @@
   },
   "legend": {
    "n": 5,
-   "views": 285,
+   "views": 332,
    "score": 0.28
   },
   "short": {
@@ -10453,9 +10478,9 @@
    "score": 0.48
   },
   "work_life": {
-   "n": 3,
-   "views": 1448,
-   "score": 0.189
+   "n": 4,
+   "views": 2204,
+   "score": 0.141
   },
   "phone": {
    "n": 2,
@@ -10471,13 +10496,13 @@
  "by_len": {
   "45+ s": {
    "n": 5,
-   "views": 1594,
+   "views": 1626,
    "score": 0.355
   },
   "30-45 s": {
-   "n": 8,
-   "views": 6456,
-   "score": 0.419
+   "n": 9,
+   "views": 7180,
+   "score": 0.372
   },
   "15-30 s": {
    "n": 8,
@@ -10492,13 +10517,13 @@
    "score": 0.531
   },
   "question": {
-   "n": 3,
-   "views": 3429,
-   "score": 0.346
+   "n": 4,
+   "views": 4138,
+   "score": 0.259
   },
   "two_beat": {
    "n": 9,
-   "views": 7179,
+   "views": 7194,
    "score": 0.438
   },
   "what_if": {
@@ -10508,7 +10533,7 @@
   },
   "statement": {
    "n": 3,
-   "views": 1061,
+   "views": 1093,
    "score": 0.324
   },
   "dash": {
@@ -10518,7 +10543,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-10 23:38 UTC",
+  "updated": "2026-12-11 05:56 UTC",
   "based_on": 13,
   "min_views": 300,
   "kind_weights": {
@@ -10549,8 +10574,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 21,
-    "views": 15595,
+    "videos": 22,
+    "views": 16351,
     "times_et": [
      "12:30",
      "19:30"
