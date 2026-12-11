@@ -538,6 +538,19 @@ function videoCard(x){
       </div>
     </div></article>`;
 }
+// owner 2026-12-11: YouTube (+Facebook) are uploaded by the owner from the phone app with a trending sound.
+// Here: the no-music file, the texts to paste, and the time to schedule it for (Budapest time, as the phone shows it).
+function kezi(x){
+  const man = IDX.manual || []; if (!man.length || !x.kezi) return "";
+  const k = esc(x.key), z = x.zenetlen;
+  const file = /^https:\/\//.test(z||"") ? `<a href="${esc(safeUrl(z))}" download target="_blank" rel="noopener"><button class="primary small">${I.down} Zene nélküli videó</button></a>`
+    : z==="regi" ? `<span class="hint">Régi videó: ebből nem vehető ki a zene, a sima „Videó mentése” változat zenés.</span>`
+    : `<span class="hint">A zene nélküli fájl pár percen belül elkészül.</span>`;
+  const yt = man.includes("youtube") && x.kezi.yt, fb = man.includes("facebook");
+  return `<div class="note">📲 <b>Te töltöd fel, felkapott hanggal.</b> Mentsd el a zene nélküli videót, a YouTube appban válassz alá hangot, másold be a címet és a leírást, és ütemezd erre: <b>${esc(x.kezi.bp.replace(/^(\d{4})-(\d\d)-(\d\d) /, "$2.$3. "))}</b> (magyar idő).</div>
+    <div class="actions">${file}</div>
+    <div class="actions">${yt ? `<button class="tinted small" data-act="kcopy" data-what="title" data-key="${k}">${I.copy} YouTube-cím</button><button class="tinted small" data-act="kcopy" data-what="desc" data-key="${k}">${I.copy} YouTube-leírás</button>` : ""}${fb ? `<button class="tinted small" data-act="kcopy" data-what="fb" data-key="${k}">${I.copy} Facebook-szöveg</button>` : ""}</div>`;
+}
 // everything else: a compact row, tap to open
 function rowItem(x, lead){
   const b = badgeOf(x), f = fmtName(x), k = esc(x.key), open = OPEN.has(x.key);
@@ -546,7 +559,7 @@ function rowItem(x, lead){
     <div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégse, maradjon az eredeti</button></div>`;
   if (x.status==="rerender") extra = `<div class="note">Claude átírta, most készül az új változat.</div>`;
   if (x.status==="ok_req" && !/^Nincs szabad időpont/.test(x.note||"")) extra = `<div class="note">Pár percen belül megkapja a következő szabad időpontot.</div>`;
-  if (x.status==="approved") extra = `<div class="note">Kikerül: <b>${esc(fmtWhen(x.when))}</b></div><div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Visszavonás</button></div>`;
+  if (x.status==="approved") extra = `<div class="note">Kikerül: <b>${esc(fmtWhen(x.when))}</b></div>${kezi(x)}<div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Visszavonás</button></div>`;
   if (x.status==="rejected") extra = `<div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégis megnézem újra</button></div>`;
   const sub = [f, x.duration ? `${Math.round(x.duration)} mp` : "", x.status==="posted" && x.when ? fmtWhen(x.when).split(" · ")[0] : "", ["approved","posted"].includes(x.status) ? "" : b[0]].filter(Boolean).join(" · ");
   return `<div class="item" data-row="${k}">
@@ -785,6 +798,9 @@ async function act(a, key, btn){
       else { const a2 = document.createElement("a"); a2.href = BLOBS[x.video_sha]; a2.download = `${x.key}.mp4`; document.body.appendChild(a2); a2.click(); a2.remove() }
     } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false }
     return }
+  if (a==="kcopy"){ const w = btn.dataset.what, yt = (x.kezi||{}).yt || {};
+    const txt = w==="title" ? yt.title : w==="desc" ? yt.description : ((x.platform_text||{}).facebook || x.caption || "");
+    try { await navigator.clipboard.writeText(txt || ""); toast(w==="title" ? "Cím kimásolva" : w==="desc" ? "Leírás kimásolva" : "Facebook-szöveg kimásolva") } catch(e){ toast("Nem sikerült másolni") } return }
   if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }
   if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
     let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
@@ -870,10 +886,10 @@ else showLogin();
 function demo(){
   const mk = (key, status, title, extra={}) => ({ key, status, title, version:1, duration:36.5, video_url:"demo.mp4", video_sha:"demo-"+key, caption:"What if your phone showed the time it takes from you?", hashtags:["whatif","family","time"], updated:key, ...extra });
   const d0 = todayHu(), [Y,M,D] = d0.split("-").map(Number), day = n => new Date(Date.UTC(Y,M-1,D+n)).toISOString().slice(0,10);
-  IDX = { stock: 19, checked: nowIso(), platforms:["youtube","facebook","tiktok"], videos:[
+  IDX = { stock: 19, checked: nowIso(), platforms:["tiktok"], manual:["youtube","facebook"], videos:[
     mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend"}), mk("d-2","pending","Same pay. One new phone.",{format:"house"}),
     mk("d-3","revise","Paid in time",{feedback:"legyen boldogabb a vége",format:"drama"}),
-    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
+    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend",zenetlen:"https://example.com/d-4-zene-nelkul.mp4",kezi:{bp:day(1)+" 01:30",yt:{title:"He threw his first novel in the trash",description:"True story. #shorts"}}}),
     mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),
     mk("d-6","approved","40 visits left",{when:day(1)+"T19:30:00",format:"pulse"}),
     mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"},errors:{facebook:{tries:3,last:'Facebook start error 400: {"error":{"message":"Cannot call API for app 1 on behalf of user 2","type":"OAuthException","code":200}}'}}}) ]};

@@ -81,21 +81,38 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "zenetlen")
 
 
 def write_status():
     """One summary file the dashboard reads in a single request (it writes the per-video files itself)."""
-    from posztolo import enabled
+    from posztolo import enabled, manual, youtube_text
     limit = (now() - dt.timedelta(days=45)).date().isoformat()
-    vids = [{k: i[k] for k in INDEX_FIELDS if k in i} for i in items() if i.get("key", "") >= limit]
+    vids = []
+    for i in items():
+        if i.get("key", "") < limit:
+            continue
+        v = {k: i[k] for k in INDEX_FIELDS if k in i}
+        if manual() and i.get("status") in ("approved", "posted") and i.get("when"):
+            v["kezi"] = kezi_info(i)   # owner 2026-12-11: what to type in the phone app, and when (Budapest time)
+            if "youtube" in manual():
+                v["kezi"]["yt"] = youtube_text(i)
+        vids.append(v)
     new = {"stock": len(list(SCRIPTS.glob("*.json"))), "checked": now().strftime("%Y-%m-%dT%H:%M:%S"),
-           "platforms": enabled(), "videos": vids}
+           "platforms": enabled(), "manual": manual(), "videos": vids}
     old = load_json(QUEUE / "_index.json", {})
     same = {k: v for k, v in old.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}
     if same and old.get("checked", "") > (now() - dt.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%S"):
         return  # nothing changed: no commit every 10 minutes
     save_json(QUEUE / "_index.json", new)
+
+
+OWNER_TZ = "Europe/Budapest"   # the owner schedules manual uploads in the phone app, in their own time
+
+
+def kezi_info(it):
+    t = dt.datetime.fromisoformat(it["when"]).replace(tzinfo=ZoneInfo(TZ)).astimezone(ZoneInfo(OWNER_TZ))
+    return {"bp": t.strftime("%Y-%m-%d %H:%M")}
 
 
 # ---------------------------------------------------------------- making a video
@@ -196,12 +213,34 @@ def add_player_copy(it, mp4):
     except Exception as e:
         print("lejátszható másolat kihagyva:", e)
         it.pop("video_sha", None)
+    add_nomusic(it, mp4)
+
+
+def add_nomusic(it, mp4):
+    """Owner 2026-12-11: full-quality copy without music for the platforms the owner posts with a trending sound.
+    "regi" = old single-track video (music can't be removed)."""
+    import posztolo
+    if not posztolo.manual():
+        return
+    try:
+        p = posztolo.nomusic_copy(mp4)
+        if p is None:
+            it["zenetlen"] = "regi"
+        else:
+            import github
+            it["zenetlen"] = github.upload_video(p, f"{it['key']}-v{it.get('version', 1)}-zene-nelkul.mp4")
+    except Exception as e:
+        print("zene nélküli másolat kihagyva:", e)
+        it.pop("zenetlen", None)
 
 
 def missing_player():
     """Videos on the dashboard (not rejected/posted) that phones can't play yet: no player copy."""
+    import posztolo
+    man = bool(posztolo.manual())
     return [i for i in items() if i.get("status") in ("pending", "ok_req", "approved", "revise")
-            and not i.get("video_sha") and str(i.get("video_url", "")).startswith("https://")]
+            and (not i.get("video_sha") or (man and not i.get("zenetlen")))
+            and str(i.get("video_url", "")).startswith("https://")]
 
 
 def latest_item(key):
@@ -228,13 +267,18 @@ def lejatszo():
         except Exception as e:
             print("letöltés kihagyva:", it["key"], e)
             continue
-        add_player_copy(it, mp4)
-        if it.get("video_sha"):
+        if not it.get("video_sha"):
+            add_player_copy(it, mp4)
+        else:
+            add_nomusic(it, mp4)
+        if it.get("video_sha") or it.get("zenetlen"):
             fresh = latest_item(it["key"]) or it  # a dashboard click may have landed during the encode: keep it
             if fresh.get("video_url") == it["video_url"]:
-                fresh["video_sha"] = it["video_sha"]
+                for k in ("video_sha", "zenetlen"):
+                    if it.get(k):
+                        fresh[k] = it[k]
                 save_item(fresh)
-                print("lejátszható másolat kész:", it["key"])
+                print("lejátszható / zene nélküli másolat kész:", it["key"])
     write_status()
 
 
@@ -281,6 +325,32 @@ def approve(it):
     return it["when"]
 
 
+MANUAL_GRACE_H = 6   # after this many hours past the slot a manual upload we can't find is reported once
+
+
+def check_manual(it, done):
+    """Owner uploads YouTube from the phone app (trending sound). Link the item to that upload by title so the analyzer
+    keeps working. True when nothing manual is left to wait for."""
+    from posztolo import manual
+    if "youtube" not in manual() or "youtube" in done:
+        return True
+    if os.environ.get("YT_REFRESH_TOKEN"):
+        try:
+            import youtube
+            url = youtube.find_by_title(it["title"])
+            if url:
+                done["youtube"] = url
+                return True
+        except Exception as e:
+            print("YouTube-keresés kihagyva:", e)
+    late = now().replace(tzinfo=None) > dt.datetime.fromisoformat(it["when"]) + dt.timedelta(hours=MANUAL_GRACE_H)
+    if late:
+        it["note"] = "YouTube: nem találtam a csatornán (kézi feltöltés)"
+        notify(f"📲 **{it['title']}**: nem találom a YouTube-csatornán. Ha még nem töltötted fel, a pulton megtalálod "
+               f"a zene nélküli fájlt és a szöveget. (Ha más címmel ment fel, ez az üzenet nyugodtan figyelmen kívül hagyható.)")
+    return late
+
+
 def publish_due():
     from posztolo import enabled, publish
     n = now().strftime("%Y-%m-%dT%H:%M:%S")
@@ -315,6 +385,9 @@ def publish_due():
             save_item(it)
         if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in enabled()):
             continue  # try the rest on the next run
+        if not check_manual(it, done):
+            save_item(it)
+            continue  # the owner's own upload (with trending sound) isn't on the channel yet: look again next run
         it["status"] = "posted"; it["posted_at"] = n; save_item(it)
         write_status()
         links = "\n".join(f"- {p}: {u}" for p, u in done.items()) or "- (egy platform sincs még beállítva)"

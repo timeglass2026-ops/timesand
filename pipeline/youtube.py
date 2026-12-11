@@ -31,3 +31,38 @@ def upload(mp4, title, description, tags):
     if r2.status_code not in (200, 201):
         raise RuntimeError(f"YouTube upload error {r2.status_code}: {r2.text[:300]}")
     return "https://youtube.com/shorts/" + r2.json()["id"]
+
+
+def _norm(t):
+    import re
+    return re.sub(r"[^a-z0-9]+", " ", str(t).lower()).strip()
+
+
+def find_by_title(title, pages=3):
+    """The owner uploads some videos from the phone app (with a trending sound). Find it on the channel by its title,
+    scheduled/private ones included (the uploads list shows them to the owner's own token). Returns the Shorts URL or None."""
+    tok = _token()
+    h = {"Authorization": f"Bearer {tok}"}
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", headers=h,
+                     params={"part": "contentDetails", "mine": "true"}, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"YouTube channel error {r.status_code}: {r.text[:300]}")
+    uploads = r.json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    want, page = _norm(title), None
+    for _ in range(pages):
+        params = {"part": "snippet", "playlistId": uploads, "maxResults": 50}
+        if page:
+            params["pageToken"] = page
+        r = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", headers=h, params=params, timeout=60)
+        if r.status_code != 200:
+            raise RuntimeError(f"YouTube list error {r.status_code}: {r.text[:300]}")
+        d = r.json()
+        for x in d.get("items", []):
+            sn = x["snippet"]
+            got = _norm(sn.get("title", ""))
+            if got and (got == want or (len(want) > 12 and (want in got or got in want))):
+                return "https://youtube.com/shorts/" + sn["resourceId"]["videoId"]
+        page = d.get("nextPageToken")
+        if not page:
+            break
+    return None

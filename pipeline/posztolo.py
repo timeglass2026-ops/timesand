@@ -1,10 +1,29 @@
 """Publishes one video to every platform that is set up. No paid posting service.
 TikTok: free API only allows inbox DRAFTS for own-account tools -> the video lands in the TikTok app,
 the owner adds the caption and taps Post (pipeline/tiktok.py)."""
-import os
+import json, os, pathlib
+
+CONFIG = pathlib.Path(__file__).resolve().parent.parent / "config.json"
+
+
+def manual():
+    """Owner 2026-12-11: "ütemezd be előre, és én teszek alájuk zenét". Trending sounds are copyrighted and can only be
+    added inside the platform's own app, and YouTube can't add one to a Short after upload. So these platforms are NOT
+    auto-posted: the studio gives the owner a no-music file + title/description + time, the owner uploads it from the
+    phone app with a trending sound and schedules it there. config.json "kezi_zene" lists them."""
+    try:
+        return list(json.loads(CONFIG.read_text()).get("kezi_zene", []))
+    except Exception:
+        return []
 
 
 def enabled():
+    """Platforms the pipeline posts to by itself (the owner's manual ones left out)."""
+    m = set(manual())
+    return [p for p in configured() if p not in m]
+
+
+def configured():
     p = []
     if os.environ.get("YT_REFRESH_TOKEN"): p.append("youtube")
     if os.environ.get("META_PAGE_TOKEN") and os.environ.get("IG_USER_ID"): p.append("instagram")
@@ -46,6 +65,24 @@ def platform_copy(mp4, platform):
     return out
 
 
+def nomusic_copy(mp4):
+    """Full-quality copy with only the voice + sound-effects track (for the owner's own trending sound).
+    None for old single-track videos: their music can't be taken out."""
+    import subprocess
+    if audio_streams(mp4) < 2:
+        return None
+    out = mp4[:-4] + "-zene-nelkul.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-map", "0:v", "-map", "0:a:1", "-c", "copy",
+                    "-disposition:a:0", "default", "-movflags", "+faststart", out], check=True, timeout=300)
+    return out
+
+
+def youtube_text(it):
+    """Title + description exactly as the automatic YouTube upload used them (the owner copies these in the app)."""
+    text, _ = texts(it)
+    return {"title": it["title"][:100], "description": (text + " #shorts")[:5000]}
+
+
 def publish(it, mp4, platform):
     text, tags = texts(it)
     mp4 = platform_copy(mp4, platform)
@@ -66,4 +103,4 @@ def publish(it, mp4, platform):
 
 if __name__ == "__main__":   # python pipeline/posztolo.py tiktok video.mp4 -> video-tiktok.mp4 (no music, for manual upload)
     import sys
-    print(platform_copy(sys.argv[2], sys.argv[1]))
+    print(nomusic_copy(sys.argv[2]) if sys.argv[1] == "zenetlen" else platform_copy(sys.argv[2], sys.argv[1]))
