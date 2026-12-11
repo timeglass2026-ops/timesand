@@ -92,7 +92,7 @@
    },
    {
     "type": "drama",
-    "duration": 4.0,
+    "duration": 3.8,
     "place": "street",
     "time": {
      "small": "SATURDAY · 1967",
@@ -142,7 +142,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.4,
+    "duration": 3.0,
     "place": "park",
     "time": {
      "small": "EVERY SATURDAY",
@@ -170,47 +170,7 @@
      {
       "by": 0,
       "text": "Next Saturday. Promise.",
-      "at": 1.2
-     }
-    ]
-   },
-   {
-    "type": "drama",
-    "duration": 3.6,
-    "place": "street",
-    "time": {
-     "small": "JUNE 1967",
-     "big": "7:40 PM"
-    },
-    "figures": [
-     {
-      "who": "pawn",
-      "x": 820,
-      "act": "slump",
-      "tag": "DAD, 44",
-      "dim": true
-     }
-    ],
-    "things": [
-     {
-      "prop": "garage",
-      "x": 900
-     },
-     {
-      "prop": "car",
-      "x": 700
-     },
-     {
-      "prop": "lamp",
-      "x": 560
-     }
-    ],
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "Guess I'll fix it alone again.",
-      "at": 0.5,
-      "gold": true
+      "at": 0.8
      }
     ]
    },
@@ -273,7 +233,7 @@
    },
    {
     "type": "drama",
-    "duration": 4.4,
+    "duration": 4.3,
     "place": "street",
     "warm": true,
     "warm_x": 640,
@@ -330,55 +290,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.8,
-    "place": "beach",
-    "warm": true,
-    "warm_x": 540,
-    "time": {
-     "small": "THAT SUMMER",
-     "big": "EVERY SATURDAY"
-    },
-    "figures": [
-     {
-      "who": "young",
-      "x": 480,
-      "act": "cheer",
-      "tag": "GRANDPA, 15"
-     },
-     {
-      "who": "pawn",
-      "x": 800,
-      "act": "wave",
-      "tag": "DAD, 44"
-     }
-    ],
-    "things": [
-     {
-      "prop": "car",
-      "x": 640
-     }
-    ],
-    "fx": [
-     {
-      "kind": "float",
-      "icon": "heart",
-      "x": 640,
-      "y": 1100,
-      "at": 1.0,
-      "n": 3
-     }
-    ],
-    "bubbles": [
-     {
-      "by": 1,
-      "text": "Same time next week, kid?",
-      "at": 0.6
-     }
-    ]
-   },
-   {
-    "type": "drama",
-    "duration": 3.2,
+    "duration": 2.7,
     "place": "living",
     "time": {
      "small": "",
@@ -439,7 +351,7 @@
    },
    {
     "type": "drama",
-    "duration": 4.6,
+    "duration": 4.2,
     "place": "living",
     "warm": true,
     "warm_x": 540,

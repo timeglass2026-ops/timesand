@@ -149,84 +149,6 @@
    },
    {
     "type": "drama",
-    "duration": 3.4,
-    "place": "kitchen",
-    "time": {
-     "small": "1975 - 1976",
-     "big": "2 MORE"
-    },
-    "figures": [
-     {
-      "who": "pawn",
-      "x": 540,
-      "act": "sit",
-      "tag": "MOM, 63"
-     }
-    ],
-    "things": [
-     {
-      "prop": "window",
-      "x": 820
-     },
-     {
-      "prop": "table",
-      "x": 540
-     }
-    ],
-    "tally": {
-     "text": "FIRST TOMATO",
-     "n": 3,
-     "from": 1,
-     "at": 0.3,
-     "y": 600
-    },
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "He'll come next year.",
-      "at": 1.4,
-      "gold": true
-     }
-    ]
-   },
-   {
-    "type": "drama",
-    "duration": 3.4,
-    "place": "office",
-    "time": {
-     "small": "JULY 1977",
-     "big": "FRIDAY"
-    },
-    "figures": [
-     {
-      "who": "young",
-      "x": 460,
-      "act": "work",
-      "tag": "GRANDPA, 38"
-     }
-    ],
-    "things": [
-     {
-      "prop": "laptop",
-      "x": 720
-     },
-     {
-      "prop": "phone",
-      "x": 860,
-      "accent": true,
-      "at": 0.6
-     }
-    ],
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "A letter? \"I'm saving one for you.\"",
-      "at": 0.9
-     }
-    ]
-   },
-   {
-    "type": "drama",
     "duration": 2.6,
     "place": "office",
     "dark": true,
@@ -247,7 +169,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 2.9,
     "place": "office",
     "time": {
      "small": "JULY 1977",
@@ -338,7 +260,7 @@
    },
    {
     "type": "drama",
-    "duration": 4.0,
+    "duration": 3.8,
     "place": "kitchen",
     "time": {
      "small": "",

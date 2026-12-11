@@ -107,7 +107,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.4,
+    "duration": 3.0,
     "place": "office",
     "time": {
      "small": "2014",
@@ -143,92 +143,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
-    "place": "street",
-    "time": {
-     "small": "EVERY 2-3 WEEKS",
-     "big": "WEST - EAST"
-    },
-    "figures": [
-     {
-      "who": "hero",
-      "x": 760,
-      "act": "walk",
-      "from": 340,
-      "to": 760,
-      "move_at": 0.1,
-      "move_dur": 1.4,
-      "tag": "TECH CEO"
-     }
-    ],
-    "things": [
-     {
-      "prop": "bag",
-      "x": 520,
-      "at": 0.3
-     },
-     {
-      "prop": "plane",
-      "x": 800,
-      "y": 700,
-      "s": 0.7,
-      "at": 0.8,
-      "anim": "pop"
-     }
-    ],
-    "tally": {
-     "text": "FLIGHTS",
-     "n": 3,
-     "from": 1,
-     "at": 0.3,
-     "y": 600
-    }
-   },
-   {
-    "type": "drama",
-    "duration": 3.0,
-    "place": "kitchen",
-    "time": {
-     "small": "AT HOME",
-     "big": "3 KIDS"
-    },
-    "figures": [
-     {
-      "who": "pawn",
-      "x": 420,
-      "act": "work",
-      "tag": "MOM: DOCTOR"
-     },
-     {
-      "who": "child",
-      "x": 760,
-      "act": "wave",
-      "tag": "14, 12, 9"
-     }
-    ],
-    "things": [
-     {
-      "prop": "table",
-      "x": 600
-     },
-     {
-      "prop": "chair",
-      "x": 880,
-      "accent": true,
-      "at": 0.5
-     }
-    ],
-    "tally": {
-     "text": "FLIGHTS",
-     "n": 3,
-     "from": 2,
-     "at": 1.2,
-     "y": 600
-    }
-   },
-   {
-    "type": "drama",
-    "duration": 3.2,
+    "duration": 2.9,
     "place": "office",
     "time": {
      "small": "2014",
@@ -261,7 +176,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.4,
+    "duration": 2.7,
     "place": "office",
     "time": {
      "small": "AUGUST 2014",
@@ -336,7 +251,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.6,
+    "duration": 2.6,
     "place": "kitchen",
     "warm": true,
     "warm_x": 600,
