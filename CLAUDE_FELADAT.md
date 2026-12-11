@@ -169,6 +169,10 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   What failed twice in a row -> rewrite its hook and length, or pause that shape until the data turns.
 - Every run, at least one script uses a look or motion the last videos have not had (the newest INSPIRACIO day, an
   unused `look` variant, a new prop, a new transition). Say it in `fejlesztes`.
+- Nightly maintainer run (2:17, reads this file): the owner allows (2026-12-11) that its "one small improvement" is
+  ONE visual improvement of the video engine (engine/*.py) taken from the newest INSPIRACIO.md ideas or the best video
+  in FEJLODESI-NAPLO.md: render a before/after sample, keep it only if it clearly looks better and every script still
+  renders, and note it under today's date in INSPIRACIO.md ("Beépítve éjjel: ...").
 - Still hard limits: the owner's fixed rules above (Grandpa in every video, safe zone, no copyrighted music, masked
   swearing rules, MONO font/colour, no noir, never copy others' titles/characters/pictures), and nothing about posting
   times, secrets or platforms.
