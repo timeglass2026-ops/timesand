@@ -181,7 +181,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   kneel clap. Every scene should have movement or an act change; `rewind` = time runs backwards.
 - Sky moods: happy memory = `warm` (bright), phone / overwork = `dark` or `red`, normal = `night` / `dusk`.
   Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
-- At most 1 whatif in every 5 videos until the analyzer shows how it does. Model:
+- About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
 
 ## 1. Change requests first
