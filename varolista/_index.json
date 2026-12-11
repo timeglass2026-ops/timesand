@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-10T19:44:52",
+ "checked": "2026-12-10T21:30:46",
  "platforms": [
   "youtube",
   "facebook",
@@ -1159,15 +1159,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AulH4wX_JpliUXFKM7dpkW0\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A33-rjtJzNqVSjRCoSjM5wR\"}}"
     }
    },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "house",
    "created": "2026-12-03T09:33:00",
-   "updated": "2026-12-10T19:44:52",
+   "updated": "2026-12-10T21:30:46",
    "duration": 30.2,
    "platform_text": {
     "youtube": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\n#screentime #habits #grandpaknows #whowins #sidehustle",
