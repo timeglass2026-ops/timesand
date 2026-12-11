@@ -6,6 +6,30 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-11
+
+(A Mac Chrome-ja ma nem volt elérhető: csak a YouTube-adatokból, TREND-FIGYELO.md + FEJLODESI-NAPLO.md.)
+
+### YouTube Shorts – a hét nyertesei
+- "Strict parents vs chill parents" most YouTube-on is tarol: 2,8M (64 s) és 1,9M (54 s), "Same party, different ending"
+  / "The difference is INSANE" – ugyanaz a helyzet, két kimenet, két szülőtípus. Folytatásos sorozat (több rész ugyanazzal a fejléccel).
+- "Which mom did you have?" (565K, 41 s) és "Did your mom … ?" (Stick With It, 485K és 198K, 31 s): második személyű
+  kérdés-cím, a néző saját gyerekkorára kérdez rá -> kommentek.
+- "I Love You Mom" (6,7M, 20 s) animációs mém: rövid, egyetlen érzelmi poén.
+- "Day 1 vs Day 365: … vs Phone Addiction" (39 s): két út egy év alatt, napszámláló.
+- A nyertesek 61%-a idő/család téma, 39%-ában "ki nyer / melyik" és kérdés a címben; nálunk csak 10% és 20%.
+
+### Saját számaink (fejlődési napló)
+- MONO verseny a legjobb: "Two grandsons. Same grandpa. Who wins?" 1002 nézés/48 óra = 4,5x az átlag.
+- LEGENDA a leggyengébb mostanában (44 és 111 nézés/48 óra): rövidebb kell, és kérdés/verseny-keret nélkül nem megy.
+
+### Mit csinálunk ebből (író)
+1. "WHICH GRANDPA DID YOU HAVE?" sorozat: két nagypapa, ugyanaz a helyzet (unoka hív, unoka hibázik), két kimenet,
+   osztott kép, a végén "Which one did you have?" – sorozat-fejléccel, rész-számmal (PART 1, PART 2…).
+2. "Did your dad ever…?" második személyű kérdés-cím a szomorú idő-videóknál (a néző saját emléke).
+3. DAY 1 vs DAY 365 kétutas verseny (pl. 10 perc olvasás vs 10 perc görgetés), napszámláló + bélyeg a végén.
+4. LEGENDA csak "Who wins?"/kérdés-kerettel és 30 mp alatt (pl. "Fired at 30 vs hired at 30: who wins?").
+
 ## 2026-12-10
 
 ### TikTok – idő/család (szomorú)

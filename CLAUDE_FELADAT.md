@@ -159,6 +159,31 @@ elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon
 videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
 Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
 
+### 0j. WHAT IF (owner 2026-12-11: "let's make videos like this, try long ones too, the What if topic is hot right now") - studied, see elemzes/WHATIF-IFVERSE-2026-12-11.md
+- `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
+  present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).
+- **Title = "What If ...?" with ONE number or one instantly pictured idea** ("What If Every Minute on Your Phone Cost
+  $1?", "What If You Woke Up at 80 With All Your Memories?"). No PART 2 / sequels (they lost half the views each time).
+- **Arc:** hook (the number above YOUR head on frame 0) -> Grandpa sits the grandchild down -> the power feels great
+  (small wins, then bigger: work, money) -> the hidden cost (`bars` of the 24 hours, the felt calculation) -> a person
+  at stake with a hard number (MOM: 10 DAYS LEFT) -> `"stamp": "THE TWIST."` (the rule measures something else) ->
+  the turn (calendar with names, phone in a drawer, $X a day invested, 7% NOT PROMISED note) -> back to Grandpa, the
+  grandchild puts the phone down -> one gold calculation -> slogan + a cliffhanger question for the next What if.
+- **One script = two videos, both go to the studio automatically** (owner 2026-12-11): the 9:16 Short (scenes with
+  `"short": true`, `short_narration` <= 10 words, 10-14 scenes, 45-60 s, item `title` = short title) and the long
+  16:9 YouTube video (ALL scenes, 55-70 scenes, 850-1000 words = 6-7 min, `long_title` = "What If ...?", posted as a
+  normal video with `script.thumb`, own soft music `script.music`, e.g. "memory"). Model:
+  `forgatokonyvek/minta/whatif-woke-up-at-80.json`.
+- **People move like an animated cartoon** (owner 2026-12-11, engine/toon.py): every figure has arms and legs; use
+  walks (`from`/`to`, `move_at`, `move_dur`, `end_dir`), act timelines (`"acts": [[0, "phone"], [1.6, "hug"]]`),
+  `hold` (phone, cup, ball, briefcase, balloon, flower), kinds you / you_old / pawn / mom / child / girl / teen / old.
+  Acts: idle walk run jump cheer wave point phone work talk slump cry sit sit_phone dance hug carry shrug think sleep
+  kneel clap. Every scene should have movement or an act change; `rewind` = time runs backwards.
+- Sky moods: happy memory = `warm` (bright), phone / overwork = `dark` or `red`, normal = `night` / `dusk`.
+  Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
+- About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
+  `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

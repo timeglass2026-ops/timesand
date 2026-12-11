@@ -1,0 +1,1953 @@
+{
+ "title": "What if you woke up at 80 tomorrow?",
+ "caption": "Grandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.",
+ "hashtags": [
+  "whatif",
+  "time",
+  "family",
+  "grandpaknows",
+  "animation"
+ ],
+ "topic": "time",
+ "format": "whatif",
+ "fejlesztes": "owner 2026-12-11: long video like Ifverse + people move like a real animated cartoon -> engine/toon.py rigged people (walk/run/hug/cry/sit...), act timelines, rewind transition, 6-7 min 16:9",
+ "note": "Számítás: 3 óra/nap x 365 x 50 év = 54 750 óra = 6,25 év. 50 év sávjai: alvás 17, munka 10 (10 óra x 5 nap, 35 év ~ 91 000 óra), házimunka 8, telefon 6, TV 4, közlekedés 3, család 2 = 50. $15/nap = $5475/év, 7%, 40 év, évi kamatozás: 5475*((1.07^40-1)/0.07) = ~$1 093 000.",
+ "script": {
+  "title": "What If You Woke Up at 80 With All Your Memories?",
+  "format": "whatif",
+  "toon": true,
+  "music": "memory",
+  "thumb": {
+   "text": [
+    "WOKE UP",
+    "*AT 80.*"
+   ],
+   "tag": "50 YEARS GONE",
+   "tag_col": "red",
+   "sky": "night",
+   "face": "shock",
+   "kind": "you_old"
+  },
+  "scenes": [
+   {
+    "narration": "What if you went to sleep tonight at thirty... and woke up at eighty?",
+    "short": true,
+    "short_narration": "What if you fell asleep at thirty... and woke up at eighty?",
+    "sky": "night",
+    "place": "bedroom",
+    "hl": [
+     "thirty",
+     "eighty"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.42,
+      "act": "sleep",
+      "tag": {
+       "from": 30,
+       "to": 80,
+       "prefix": "AGE ",
+       "dur": 1.6,
+       "col": "red",
+       "size": 60
+      }
+     }
+    ]
+   },
+   {
+    "narration": "Sit down, kid. This one is strange. But it might save you forty years.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "forty",
+     "years"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "phone"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "It starts like any other night. You scroll in bed until one a.m. The phone slips and falls on your face. You laugh. You fall asleep.",
+    "sky": "night",
+    "place": "bedroom",
+    "hl": [
+     "one",
+     "a.m."
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "acts": [
+       [
+        0,
+        "sit_phone"
+       ],
+       [
+        3.2,
+        "slump"
+       ],
+       [
+        4.2,
+        "sleep"
+       ]
+      ],
+      "tag": {
+       "text": "AGE 30",
+       "col": "gold"
+      }
+     }
+    ],
+    "sfx": [
+     [
+      3.2,
+      "pop",
+      0.3
+     ]
+    ],
+    "short": false
+   },
+   {
+    "narration": "You open your eyes. Your back hurts. Your hands are covered in wrinkles.",
+    "short": true,
+    "short_narration": "You open your eyes. Your hands are wrinkled.",
+    "sky": "dark",
+    "place": "bedroom",
+    "hl": [
+     "wrinkles",
+     "wrinkled"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.45,
+      "acts": [
+       [
+        0,
+        "sleep"
+       ],
+       [
+        1.2,
+        "idle"
+       ]
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "narration": "You shuffle to the mirror. White beard. A flat cap on the chair. Eighty years old.",
+    "sky": "dark",
+    "place": "bedroom",
+    "hl": [
+     "eighty"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "from": 0.2,
+      "to": 0.45,
+      "move_dur": 2.2,
+      "end_dir": 1,
+      "face": "shock"
+     },
+     {
+      "who": "you_old",
+      "x": 0.72,
+      "dir": -1,
+      "face": "shock",
+      "dim": true
+     }
+    ],
+    "big": {
+     "text": "AGE *80*",
+     "at": 2.4,
+     "y": 0.22
+    },
+    "short": false
+   },
+   {
+    "narration": "And here is the strange part. You remember everything.",
+    "sky": "night",
+    "hl": [
+     "everything"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.5,
+      "act": "think",
+      "s": 1.4
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Every day of the fifty years you skipped. The life you are going to live... if you change nothing.",
+    "sky": "night",
+    "hl": [
+     "fifty",
+     "nothing"
+    ],
+    "counter": {
+     "from": 0,
+     "to": 50,
+     "suffix": " YEARS",
+     "label": "REMEMBERED",
+     "at": 0.3,
+     "dur": 2.0
+    },
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.5,
+      "act": "slump",
+      "s": 1.2
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Thirty five. The office. The last light on the whole floor is yours.",
+    "memory": true,
+    "sky": "dark",
+    "place": "office",
+    "hl": [
+     "last",
+     "light"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.42,
+      "act": "work",
+      "tag": {
+       "text": "AGE 35",
+       "col": "white"
+      }
+     }
+    ],
+    "props": [
+     {
+      "prop": "clock",
+      "x": 0.78,
+      "at": 0.3
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your boss smiles. Your inbox never ends. You tell yourself: it's just for now.",
+    "memory": true,
+    "sky": "dark",
+    "place": "office",
+    "hl": [
+     "just",
+     "now"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.35,
+      "act": "work"
+     },
+     {
+      "who": "pawn",
+      "from": 0.95,
+      "to": 0.68,
+      "move_dur": 1.6,
+      "acts": [
+       [
+        1.6,
+        "point"
+       ]
+      ],
+      "dir": -1,
+      "face": "happy"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Thirty eight. Your daughter's school play. She looks for you in the crowd.",
+    "memory": true,
+    "sky": "night",
+    "place": "playground",
+    "hl": [
+     "looks",
+     "you"
+    ],
+    "short": true,
+    "short_narration": "Your daughter's school play. She looks for you.",
+    "figures": [
+     {
+      "who": "girl",
+      "x": 0.5,
+      "acts": [
+       [
+        0,
+        "wave"
+       ],
+       [
+        1.8,
+        "idle"
+       ]
+      ],
+      "face": "worried"
+     },
+     {
+      "who": "pawn",
+      "x": 0.22,
+      "act": "clap",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 0.8,
+      "act": "clap",
+      "dim": true
+     }
+    ]
+   },
+   {
+    "narration": "Forty. Your wedding anniversary. A table for two. You answer emails under the table. She notices. She always notices.",
+    "memory": true,
+    "sky": "night",
+    "place": "cafe",
+    "hl": [
+     "notices"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.36,
+      "act": "sit_phone",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "x": 0.62,
+      "acts": [
+       [
+        0,
+        "talk"
+       ],
+       [
+        2.6,
+        "slump"
+       ]
+      ],
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "heart",
+      "x": 0.5,
+      "h": 560,
+      "s": 1.0,
+      "at": 0.3,
+      "col": "red"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your seat is empty. You were on a call. A very important call. You can't remember a word of it.",
+    "memory": true,
+    "sky": "dark",
+    "place": "office",
+    "hl": [
+     "empty",
+     "word"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "act": "phone",
+      "tag": {
+       "text": "AGE 38",
+       "col": "white"
+      }
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Forty two. Your son runs in with a ball. Dad, play with me?",
+    "memory": true,
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "play"
+    ],
+    "figures": [
+     {
+      "who": "child",
+      "from": 0.95,
+      "to": 0.62,
+      "move_dur": 1.4,
+      "act": "run",
+      "hold": "ball",
+      "end_dir": -1
+     },
+     {
+      "who": "you",
+      "x": 0.32,
+      "act": "sit_phone",
+      "dir": 1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Later, buddy. Later. He walks away. After a while, he stops asking.",
+    "memory": true,
+    "sky": "dark",
+    "place": "living",
+    "hl": [
+     "later",
+     "stops"
+    ],
+    "short": true,
+    "short_narration": "Later, buddy. After a while, he stops asking.",
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.32,
+      "act": "sit_phone"
+     },
+     {
+      "who": "child",
+      "from": 0.6,
+      "to": 1.05,
+      "move_dur": 3.0,
+      "act": "slump",
+      "hold": "ball"
+     }
+    ]
+   },
+   {
+    "narration": "Forty five. Your best friend calls. One beer, like the old days? Next month, man. He moves away. You never call him back.",
+    "memory": true,
+    "sky": "dark",
+    "place": "street",
+    "hl": [
+     "next",
+     "month"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.3,
+      "act": "phone",
+      "dir": 1
+     },
+     {
+      "who": "pawn",
+      "from": 0.65,
+      "to": 1.08,
+      "move_dur": 3.0,
+      "move_at": 2.2,
+      "acts": [
+       [
+        0,
+        "wave"
+       ]
+      ],
+      "dir": -1,
+      "face": "sad"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Fifty two. Mom's seventy fifth birthday. You're in an airport. You send a heart emoji.",
+    "memory": true,
+    "sky": "night",
+    "place": "street",
+    "hl": [
+     "heart",
+     "emoji"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.15,
+      "to": 0.4,
+      "move_dur": 1.6,
+      "hold": "briefcase",
+      "acts": [
+       [
+        1.6,
+        "phone"
+       ]
+      ]
+     }
+    ],
+    "icons": [
+     {
+      "icon": "plane",
+      "x": 0.75,
+      "h": 560,
+      "s": 1.6,
+      "at": 0.4
+     },
+     {
+      "icon": "heart",
+      "x": 0.5,
+      "h": 620,
+      "s": 1.0,
+      "at": 2.4,
+      "col": "red"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "It was her last birthday.",
+    "memory": true,
+    "sky": "red",
+    "hl": [
+     "last"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "mom",
+      "x": 0.5,
+      "act": "idle",
+      "face": "sad",
+      "s": 1.35
+     }
+    ],
+    "icons": [
+     {
+      "icon": "gift",
+      "x": 0.7,
+      "h": 260,
+      "s": 1.2,
+      "at": 0.3
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Sixty five. A retirement party. A cake. A gold watch. Thirty years, in one handshake.",
+    "memory": true,
+    "sky": "night",
+    "place": "office",
+    "hl": [
+     "watch",
+     "handshake"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.42,
+      "acts": [
+       [
+        0,
+        "idle"
+       ],
+       [
+        1.5,
+        "hug"
+       ]
+      ],
+      "tag": {
+       "text": "AGE 65",
+       "col": "white"
+      }
+     },
+     {
+      "who": "pawn",
+      "x": 0.6,
+      "act": "hug",
+      "dir": -1,
+      "face": "happy"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "clock",
+      "x": 0.5,
+      "h": 560,
+      "s": 1.2,
+      "at": 0.5,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Seventy. Finally, you have all the time in the world. But nobody needs your time anymore.",
+    "memory": true,
+    "sky": "dark",
+    "place": "park",
+    "hl": [
+     "nobody"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "from": 0.2,
+      "to": 0.5,
+      "move_dur": 3.0,
+      "face": "sad"
+     },
+     {
+      "who": "pawn",
+      "x": 0.82,
+      "act": "phone",
+      "dim": true,
+      "dir": -1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "You did make money. A big house. Two cars. One point two million in the bank.",
+    "sky": "night",
+    "place": "street",
+    "hl": [
+     "money",
+     "million"
+    ],
+    "props": [
+     {
+      "prop": "house",
+      "x": 0.3,
+      "at": 0.3
+     },
+     {
+      "prop": "car",
+      "x": 0.62,
+      "at": 0.8
+     },
+     {
+      "prop": "car",
+      "x": 0.82,
+      "at": 1.2
+     }
+    ],
+    "counter": {
+     "from": 0,
+     "to": 1200000,
+     "prefix": "$",
+     "label": "IN THE BANK",
+     "at": 1.4,
+     "dur": 2.2,
+     "y": 0.2,
+     "size": 120
+    },
+    "short": false
+   },
+   {
+    "narration": "But walk through that big house. Look at the photos on the wall.",
+    "sky": "dark",
+    "place": "living",
+    "hl": [
+     "photos"
+    ],
+    "pan": 0.08,
+    "figures": [
+     {
+      "who": "you_old",
+      "from": 0.15,
+      "to": 0.55,
+      "move_dur": 3.4
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Birthdays. Holidays. Weddings. You're not in most of them. You were holding the camera... or you weren't there.",
+    "sky": "dark",
+    "place": "living",
+    "hl": [
+     "not",
+     "weren't"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.55,
+      "act": "slump",
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "heart",
+      "x": 0.25,
+      "h": 620,
+      "s": 1.0,
+      "at": 0.3
+     },
+     {
+      "icon": "gift",
+      "x": 0.38,
+      "h": 560,
+      "s": 1.0,
+      "at": 0.7
+     },
+     {
+      "icon": "cup",
+      "x": 0.78,
+      "h": 600,
+      "s": 1.0,
+      "at": 1.1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "So you do the math. Fifty years. Where did they actually go?",
+    "sky": "dark",
+    "hl": [
+     "math",
+     "fifty"
+    ],
+    "bars": [
+     [
+      "SLEEP",
+      17
+     ],
+     [
+      "WORK",
+      10
+     ],
+     [
+      "CHORES",
+      8
+     ],
+     [
+      "PHONE",
+      6,
+      "red"
+     ],
+     [
+      "TV",
+      4
+     ],
+     [
+      "TRAVEL",
+      3
+     ],
+     [
+      "FAMILY",
+      2,
+      "gold"
+     ]
+    ],
+    "short": false
+   },
+   {
+    "narration": "Six years on a phone. Two years with the people you love.",
+    "sky": "red",
+    "hl": [
+     "six",
+     "two"
+    ],
+    "shake": true,
+    "short": true,
+    "short_narration": "Six years on a phone. Two with family.",
+    "big": {
+     "text": "*6* YEARS vs *2* YEARS",
+     "sub": "PHONE  ·  FAMILY",
+     "at": 0.3
+    }
+   },
+   {
+    "narration": "Two years, kid. Out of fifty. That's what most people get. And they don't even notice it happening.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "two",
+     "years"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "phone"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Then the doorbell rings. Your daughter. She is fifty now.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "daughter",
+     "fifty"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.3,
+      "act": "idle",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "from": 1.0,
+      "to": 0.62,
+      "move_dur": 2.0,
+      "end_dir": -1,
+      "tag": {
+       "text": "AGE 50",
+       "col": "white"
+      }
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "She hugs you. Polite. Quick. The way you hug someone at work.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "polite",
+     "quick"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.42,
+      "act": "hug",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "x": 0.56,
+      "acts": [
+       [
+        0,
+        "hug"
+       ],
+       [
+        1.6,
+        "phone"
+       ]
+      ],
+      "dir": -1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Her son walks in behind her. Headphones on. Eyes on his screen. He doesn't even look up.",
+    "sky": "dark",
+    "place": "living",
+    "hl": [
+     "screen"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.3,
+      "act": "wave",
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "from": 1.0,
+      "to": 0.7,
+      "move_dur": 2.2,
+      "act": "phone",
+      "end_dir": -1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "You try. So, how's school? Fine. How's work, sweetheart? Busy, Dad.",
+    "sky": "dark",
+    "place": "living",
+    "hl": [
+     "fine",
+     "busy"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.28,
+      "act": "talk",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "x": 0.56,
+      "act": "phone",
+      "dir": -1
+     },
+     {
+      "who": "teen",
+      "x": 0.78,
+      "act": "phone",
+      "dir": -1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Then you ask her to stay for dinner. And she says the word. Later, Dad. Later.",
+    "sky": "red",
+    "place": "kitchen",
+    "hl": [
+     "later"
+    ],
+    "shake": true,
+    "short": true,
+    "short_narration": "You ask her to stay. She says: later, Dad.",
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.3,
+      "act": "point",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "from": 0.6,
+      "to": 1.05,
+      "move_dur": 2.6,
+      "move_at": 1.2,
+      "acts": [
+       [
+        0,
+        "phone"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "narration": "Your word. Your exact word. She learned it from you.",
+    "sky": "red",
+    "hl": [
+     "your",
+     "word"
+    ],
+    "shake": true,
+    "big": {
+     "text": "SHE LEARNED IT *FROM YOU.*",
+     "at": 0.5,
+     "y": 0.24
+    },
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.5,
+      "act": "cry",
+      "s": 1.3
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "They leave after forty minutes. The house is so quiet, you can hear the clock.",
+    "sky": "dark",
+    "place": "living",
+    "hl": [
+     "quiet",
+     "clock"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.45,
+      "act": "sit",
+      "face": "sad"
+     }
+    ],
+    "props": [
+     {
+      "prop": "clock",
+      "x": 0.75,
+      "at": 0.3
+     }
+    ],
+    "sfx": [
+     [
+      0.5,
+      "clock",
+      0.35
+     ]
+    ],
+    "short": false
+   },
+   {
+    "narration": "Everybody gets that moment, kid. Most people get it at eighty. When it's too late.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "too",
+     "late"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "phone"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "But here is what nobody told you.",
+    "sky": "red",
+    "hl": [
+     "nobody"
+    ],
+    "stamp": "THE TWIST.",
+    "short": true
+   },
+   {
+    "narration": "That night you fall asleep in your chair... and the clock starts spinning backwards.",
+    "sky": "night",
+    "place": "bedroom",
+    "hl": [
+     "backwards"
+    ],
+    "rewind": true,
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.45,
+      "act": "sleep",
+      "tag": {
+       "from": 80,
+       "to": 30,
+       "prefix": "AGE ",
+       "dur": 2.4,
+       "col": "gold",
+       "size": 60
+      }
+     }
+    ],
+    "short": true,
+    "short_narration": "You fall asleep... and the clock spins backwards."
+   },
+   {
+    "narration": "Beep. Beep. Your alarm. Seven a.m. You're thirty. It's this morning.",
+    "sky": "dusk",
+    "place": "bedroom",
+    "hl": [
+     "thirty",
+     "morning"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "acts": [
+       [
+        0,
+        "sleep"
+       ],
+       [
+        1.4,
+        "jump"
+       ],
+       [
+        2.6,
+        "cheer"
+       ]
+      ],
+      "face": "shock",
+      "tag": {
+       "text": "AGE 30",
+       "col": "gold",
+       "at": 1.4
+      }
+     }
+    ],
+    "props": [
+     {
+      "prop": "clock",
+      "x": 0.78,
+      "at": 0.2,
+      "accent": true
+     }
+    ],
+    "sfx": [
+     [
+      0.1,
+      "phone",
+      0.3
+     ],
+     [
+      0.6,
+      "phone",
+      0.3
+     ]
+    ],
+    "short": false
+   },
+   {
+    "narration": "Forty seven notifications. And you remember everything.",
+    "sky": "dusk",
+    "place": "bedroom",
+    "hl": [
+     "everything"
+    ],
+    "short": true,
+    "short_narration": "You're thirty again. And you remember everything.",
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "act": "phone",
+      "face": "shock"
+     }
+    ],
+    "counter": {
+     "from": 0,
+     "to": 47,
+     "label": "NOTIFICATIONS",
+     "at": 0.2,
+     "dur": 1.0,
+     "col": "red",
+     "y": 0.2,
+     "size": 110
+    }
+   },
+   {
+    "narration": "You're the only person alive who knows exactly how your life ends, if you change nothing.",
+    "sky": "night",
+    "hl": [
+     "only",
+     "nothing"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "act": "think",
+      "s": 1.4
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "So you change everything.",
+    "sky": "dusk",
+    "hl": [
+     "everything"
+    ],
+    "big": {
+     "text": "SO YOU CHANGE *EVERYTHING.*",
+     "at": 0.2,
+     "y": 0.3
+    },
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "act": "cheer",
+      "s": 1.3
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "The phone goes in a drawer. First thing. Every morning.",
+    "sky": "dusk",
+    "place": "bedroom",
+    "hl": [
+     "drawer"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.25,
+      "to": 0.55,
+      "move_dur": 1.4,
+      "acts": [
+       [
+        0,
+        "phone"
+       ],
+       [
+        1.6,
+        "point"
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "prop": "desk",
+      "x": 0.72,
+      "at": 0.2
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "You call your mom. No reason. Just to talk. She cries a little. The good kind.",
+    "sky": "warm",
+    "place": "kitchen",
+    "hl": [
+     "mom",
+     "talk"
+    ],
+    "short": true,
+    "short_narration": "You call your mom. Just to talk.",
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.3,
+      "act": "phone",
+      "face": "happy",
+      "hold": "phone"
+     },
+     {
+      "who": "mom",
+      "x": 0.72,
+      "act": "cry",
+      "face": "happy",
+      "dir": -1
+     }
+    ]
+   },
+   {
+    "narration": "At work, you leave at five. Your boss frowns. And the world... does not end.",
+    "sky": "dusk",
+    "place": "office",
+    "hl": [
+     "five"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 0.3,
+      "act": "talk",
+      "face": "angry"
+     },
+     {
+      "who": "you",
+      "from": 0.45,
+      "to": 1.0,
+      "move_dur": 2.2,
+      "move_at": 0.8,
+      "hold": "briefcase",
+      "face": "happy"
+     }
+    ],
+    "props": [
+     {
+      "prop": "clock",
+      "x": 0.72,
+      "at": 0.2
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your son runs in with a ball. Dad, play with me? This time you say: right now.",
+    "sky": "warm",
+    "place": "park",
+    "hl": [
+     "right",
+     "now"
+    ],
+    "short": true,
+    "short_narration": "Your son asks to play. This time: right now.",
+    "figures": [
+     {
+      "who": "child",
+      "x": 0.62,
+      "act": "jump",
+      "hold": "ball",
+      "dir": -1
+     },
+     {
+      "who": "you",
+      "from": 0.1,
+      "to": 0.4,
+      "move_dur": 1.4,
+      "act": "run"
+     }
+    ]
+   },
+   {
+    "narration": "You're terrible at football. He laughs so hard he falls over.",
+    "sky": "warm",
+    "place": "park",
+    "hl": [
+     "laughs"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.35,
+      "act": "dance",
+      "face": "happy"
+     },
+     {
+      "who": "child",
+      "x": 0.62,
+      "acts": [
+       [
+        0,
+        "cheer"
+       ],
+       [
+        1.8,
+        "sleep"
+       ]
+      ],
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "ball",
+      "x": 0.5,
+      "h": 360,
+      "s": 1.0,
+      "at": 0.2
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "The school play. Front row. She finds you in one second. And she waves the whole time.",
+    "sky": "warm",
+    "place": "playground",
+    "hl": [
+     "front",
+     "waves"
+    ],
+    "figures": [
+     {
+      "who": "girl",
+      "x": 0.55,
+      "act": "wave",
+      "face": "happy"
+     },
+     {
+      "who": "you",
+      "x": 0.28,
+      "act": "clap",
+      "dir": 1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "She grows up. And every Sunday, she calls you. Not because she has to. Because she wants to.",
+    "sky": "warm",
+    "place": "living",
+    "hl": [
+     "wants"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.32,
+      "act": "phone",
+      "face": "happy",
+      "hold": "phone",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "x": 0.7,
+      "act": "phone",
+      "face": "happy",
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "heart",
+      "x": 0.5,
+      "h": 600,
+      "s": 1.0,
+      "at": 0.6,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Mom's seventy fifth birthday. You're there. Holding the cake. You're in every photo.",
+    "sky": "warm",
+    "place": "kitchen",
+    "hl": [
+     "every",
+     "photo"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.1,
+      "to": 0.42,
+      "move_dur": 1.4,
+      "acts": [
+       [
+        1.4,
+        "hug"
+       ]
+      ],
+      "end_dir": 1
+     },
+     {
+      "who": "mom",
+      "x": 0.56,
+      "acts": [
+       [
+        0,
+        "cheer"
+       ],
+       [
+        1.4,
+        "hug"
+       ]
+      ],
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "gift",
+      "x": 0.78,
+      "h": 300,
+      "s": 1.1,
+      "at": 0.4,
+      "col": "gold"
+     },
+     {
+      "icon": "heart",
+      "x": 0.5,
+      "h": 640,
+      "s": 1.0,
+      "at": 1.6,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your wife gets Thursdays. No phones. Just a slow walk around the block, holding hands.",
+    "sky": "warm",
+    "place": "street",
+    "hl": [
+     "thursdays"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.1,
+      "to": 0.6,
+      "move_dur": 4.0
+     },
+     {
+      "who": "mom",
+      "from": 0.2,
+      "to": 0.72,
+      "move_dur": 4.0,
+      "face": "happy"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your best friend calls. One beer, like the old days? You say: tonight.",
+    "sky": "warm",
+    "place": "cafe",
+    "hl": [
+     "tonight"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.36,
+      "acts": [
+       [
+        0,
+        "phone"
+       ],
+       [
+        2.0,
+        "cheer"
+       ]
+      ],
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "from": 1.0,
+      "to": 0.62,
+      "move_dur": 1.8,
+      "acts": [
+       [
+        1.8,
+        "cheer"
+       ]
+      ],
+      "end_dir": -1,
+      "face": "happy"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "cup",
+      "x": 0.5,
+      "h": 420,
+      "s": 1.1,
+      "at": 1.9,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "You see, kid? Nothing magic happened. He just said now instead of later. A thousand times.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "now",
+     "later"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "idle"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "And the money? You still save. Fifteen dollars a day, from the things you stopped wasting.",
+    "sky": "night",
+    "place": "bank",
+    "hl": [
+     "fifteen",
+     "dollars"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.4,
+      "act": "point"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "piggy",
+      "x": 0.7,
+      "h": 300,
+      "s": 1.6,
+      "at": 0.4,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "At seven percent a year, fifteen dollars a day for forty years grows to about one point one million.",
+    "sky": "night",
+    "hl": [
+     "one",
+     "point",
+     "million"
+    ],
+    "counter": {
+     "from": 0,
+     "to": 1093000,
+     "prefix": "$",
+     "label": "$15 A DAY, 40 YEARS",
+     "at": 0.3,
+     "dur": 3.0
+    },
+    "note": "EXAMPLE: 7% A YEAR, YEARLY COMPOUNDING. NOT PROMISED. NOT ADVICE.",
+    "short": false
+   },
+   {
+    "narration": "Almost the same money. But this time, you were there.",
+    "sky": "warm",
+    "hl": [
+     "there"
+    ],
+    "big": {
+     "text": "SAME MONEY. *YOU WERE THERE.*",
+     "at": 0.3,
+     "y": 0.24
+    },
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "act": "cheer",
+      "s": 1.3
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your calendar fills up with names. Sunday: Mom. Friday: the guys. Saturday: the lake.",
+    "sky": "warm",
+    "place": "beach",
+    "hl": [
+     "names"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.25,
+      "act": "dance"
+     },
+     {
+      "who": "pawn",
+      "x": 0.5,
+      "act": "cheer",
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "x": 0.72,
+      "act": "wave",
+      "face": "happy",
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "calendar",
+      "x": 0.5,
+      "h": 600,
+      "s": 1.5,
+      "at": 0.3,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "The years still fly. Forty. Fifty. Sixty. But now they are full.",
+    "sky": "warm",
+    "place": "park",
+    "hl": [
+     "full"
+    ],
+    "pan": 0.06,
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.1,
+      "to": 0.9,
+      "move_dur": 4.0,
+      "act": "walk",
+      "tag": {
+       "from": 40,
+       "to": 60,
+       "prefix": "AGE ",
+       "dur": 3.6,
+       "col": "gold",
+       "size": 54
+      }
+     },
+     {
+      "who": "child",
+      "from": 0.0,
+      "to": 0.78,
+      "move_dur": 4.0,
+      "act": "run"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "At seventy, the doctor says: take it easy. You laugh. Your calendar is full of grandkids.",
+    "sky": "warm",
+    "place": "park",
+    "hl": [
+     "grandkids"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.3,
+      "act": "cheer",
+      "face": "happy",
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "x": 0.55,
+      "act": "jump"
+     },
+     {
+      "who": "girl",
+      "x": 0.72,
+      "act": "dance",
+      "dir": -1
+     }
+    ],
+    "icons": [
+     {
+      "icon": "calendar",
+      "x": 0.5,
+      "h": 620,
+      "s": 1.3,
+      "at": 0.4,
+      "col": "gold"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "And one morning, fifty years later, you wake up at eighty. Again.",
+    "sky": "dusk",
+    "place": "bedroom",
+    "hl": [
+     "eighty",
+     "again"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.45,
+      "acts": [
+       [
+        0,
+        "sleep"
+       ],
+       [
+        1.5,
+        "idle"
+       ]
+      ],
+      "face": "happy",
+      "tag": {
+       "text": "AGE 80",
+       "col": "gold",
+       "at": 1.5
+      }
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "But this time, the house is loud.",
+    "sky": "warm",
+    "place": "living",
+    "hl": [
+     "loud"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.2,
+      "act": "clap",
+      "dir": 1
+     },
+     {
+      "who": "child",
+      "x": 0.42,
+      "act": "dance"
+     },
+     {
+      "who": "girl",
+      "x": 0.58,
+      "act": "jump"
+     },
+     {
+      "who": "mom",
+      "x": 0.78,
+      "act": "cheer",
+      "dir": -1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your grandson shows you a funny video. Then he puts the phone away. Grandpa, let's go fishing.",
+    "sky": "warm",
+    "place": "beach",
+    "hl": [
+     "fishing"
+    ],
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.3,
+      "act": "talk",
+      "face": "happy",
+      "dir": 1
+     },
+     {
+      "who": "teen",
+      "x": 0.6,
+      "acts": [
+       [
+        0,
+        "phone"
+       ],
+       [
+        2.4,
+        "point"
+       ]
+      ],
+      "dir": -1,
+      "face": "happy"
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Your daughter puts her phone face down on the table. Dad, tell us a story.",
+    "sky": "warm",
+    "place": "kitchen",
+    "hl": [
+     "story"
+    ],
+    "figures": [
+     {
+      "who": "mom",
+      "x": 0.6,
+      "acts": [
+       [
+        0,
+        "phone"
+       ],
+       [
+        1.4,
+        "point"
+       ]
+      ],
+      "dir": -1,
+      "face": "happy"
+     },
+     {
+      "who": "you_old",
+      "x": 0.3,
+      "act": "idle",
+      "face": "happy",
+      "dir": 1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "She learned that from you, too.",
+    "sky": "warm",
+    "hl": [
+     "you",
+     "too"
+    ],
+    "big": {
+     "text": "SHE LEARNED *THAT* FROM YOU.",
+     "at": 0.3,
+     "y": 0.24
+    },
+    "figures": [
+     {
+      "who": "you_old",
+      "x": 0.36,
+      "act": "hug",
+      "dir": 1
+     },
+     {
+      "who": "mom",
+      "x": 0.5,
+      "act": "hug",
+      "dir": -1
+     }
+    ],
+    "short": false
+   },
+   {
+    "narration": "Grandpa... why are you telling me this story? ... Because I woke up at eighty once, kid. And I'm not letting you wait that long.",
+    "short": true,
+    "short_narration": "Grandpa, why tell me? I woke up at eighty once.",
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "eighty",
+     "once"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "phone",
+      "down_at": 2.0
+     }
+    ]
+   },
+   {
+    "narration": "Three hours a day on a phone, from thirty to eighty, is six years of your life.",
+    "short": true,
+    "short_narration": "Three hours of phone a day, thirty to eighty: six years.",
+    "sky": "night",
+    "hl": [
+     "six",
+     "years"
+    ],
+    "big": {
+     "text": "*6 YEARS*",
+     "sub": "3 HOURS A DAY, AGE 30 TO 80",
+     "at": 0.2
+    }
+   },
+   {
+    "narration": "You only have one life. Don't miss it. Next time: what if every minute on your phone cost one dollar?",
+    "short": true,
+    "short_narration": "You only have one life. Don't miss it.",
+    "sky": "dusk",
+    "slogan": true,
+    "min": 4.5,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.3
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.56,
+      "act": "idle"
+     }
+    ]
+   }
+  ]
+ },
+ "elsobbseg": true,
+ "long_title": "What If You Woke Up at 80 With All Your Memories?"
+}
