@@ -1,0 +1,325 @@
+{
+ "title": "Just one email after dinner?",
+ "caption": "Grandpa's son answered just one more email every evening. Watch what the counter says about a year of them.",
+ "hashtags": [
+  "worklifebalance",
+  "afterwork",
+  "familytime",
+  "burnout",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "pulse",
+ "note": "45 perc/este x 5 hétköznap x 48 munkahét = 10,800 perc = 180 óra = 7,5 nap (7 teljes nap).",
+ "script": {
+  "title": "Just one email after dinner?",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 104,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "hook": true,
+    "phone": true,
+    "tag": "WORK EMAIL AFTER DINNER",
+    "counter": {
+     "to": 180,
+     "suffix": " HOURS",
+     "instant": true,
+     "y": 620,
+     "size": 140
+    },
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone"
+     }
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "briefcase",
+    "tag": "JUST ONE MORE",
+    "times": "*45* MINUTES"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Your dad typed while you *built the fort.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "MONDAY TO FRIDAY",
+    "times": "x 5"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "clock",
+    "tag": "WORKING WEEKS",
+    "times": "x 48",
+    "gold": true
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 0,
+     "to": 180,
+     "prefix": "",
+     "suffix": " HOURS",
+     "dur": 1.0
+    },
+    "text": [
+     "*EVERY YEAR*"
+    ],
+    "size": 100
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 33,
+    "text": [
+     "BUT THE BOSS",
+     "*NEVER ASKED.*"
+    ],
+    "punch": [
+     "NEVER"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "THE FORT",
+     "*FELL DOWN ALONE.*"
+    ],
+    "size": 92
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 6
+    },
+    "tag": "180 HOURS IS",
+    "counter": {
+     "from": 0,
+     "to": 7,
+     "suffix": " FULL DAYS",
+     "dur": 1.0,
+     "y": 600,
+     "size": 110
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "slam",
+    "beats": 3,
+    "text": [
+     "LAPTOP SHUT",
+     "*AT 7 PM.*"
+    ],
+    "size": 100
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Emails wait. *Forts don't.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "THE INBOX NEVER ENDS.",
+     "*THE EVENING DOES.*"
+    ]
+   }
+  ],
+  "host_line": [
+   "I WISH SOMEONE",
+   "*HAD TOLD ME THIS.*"
+  ]
+ },
+ "duration": 17.9,
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.73,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 1.73
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 1.73,
+   "end": 2.88
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.73,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 2.88,
+   "end": 4.61
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 4.61,
+   "end": 5.76
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 5.76,
+   "end": 6.91
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 6.91,
+   "end": 8.06
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 8.06,
+   "end": 9.21
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 9.21,
+   "end": 10.36
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.15,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 10.36,
+   "end": 11.51
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 1.73,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 11.51,
+   "end": 13.24
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 2.31,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 13.24,
+   "end": 15.55
+  },
+  {
+   "type": "pulse",
+   "set": "",
+   "dur": 2.31,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 15.55,
+   "end": 17.86
+  }
+ ],
+ "key": "2026-12-11-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-11T00:35:33",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-1-v1.mp4",
+ "video_sha": "c28508cdf9c0031dbe568070b41c234a8e480709",
+ "platform_text": {
+  "youtube": "Grandpa's son answered just one more email every evening. Watch what the counter says about a year of them.\n\n#worklifebalance #afterwork #familytime #burnout #grandpaknows",
+  "tiktok": "Just one email after dinner? Who taught you this?\n\n#worklifebalance #afterwork #familytime #burnout #fyp",
+  "facebook": "Just one email after dinner?\n\nGrandpa's son answered just one more email every evening. Watch what the counter says about a year of them.\n\nWho taught you this?\n\n#worklifebalance #afterwork #familytime"
+ },
+ "updated": "2026-12-11T00:35:44"
+}

@@ -511,5 +511,24 @@
   ],
   "mirror": false,
   "key": "2026-12-09-7-v5"
+ },
+ {
+  "sky": "dust",
+  "grandpa": "porch",
+  "house": "cabin",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "flash",
+   "blinds",
+   "ink"
+  ],
+  "mirror": true,
+  "key": "2026-12-11-2-v1"
  }
 ]
