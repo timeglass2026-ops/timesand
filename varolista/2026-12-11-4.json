@@ -217,7 +217,7 @@
       "tag": {
        "from": 60,
        "to": 9,
-       "dur": 1.0,
+       "dur": 1,
        "col": "red",
        "size": 66
       }
@@ -335,7 +335,7 @@
     ],
     "big": {
      "text": "*70* HOURS / WEEK",
-     "at": 1.0,
+     "at": 1,
      "y": 0.2
     }
    },
@@ -449,7 +449,7 @@
      "suffix": " DAYS",
      "label": "EVERY YEAR, ON THE PHONE",
      "at": 0.3,
-     "dur": 2.0,
+     "dur": 2,
      "col": "red",
      "y": 0.34
     },
@@ -740,7 +740,7 @@
       "icon": "ball",
       "x": 0.46,
       "h": 220,
-      "s": 1.0,
+      "s": 1,
       "at": 0.3
      }
     ]
@@ -793,7 +793,7 @@
       "icon": "phone",
       "x": 0.7,
       "h": 260,
-      "s": 1.0,
+      "s": 1,
       "at": 0.3
      }
     ],
@@ -887,7 +887,7 @@
      "prefix": "$",
      "label": "$10 A DAY, 30 YEARS",
      "at": 0.3,
-     "dur": 3.0
+     "dur": 3
     },
     "note": "EXAMPLE: 7% A YEAR, YEARLY COMPOUNDING. NOT PROMISED. NOT ADVICE."
    },
@@ -983,7 +983,7 @@
       "who": "kid_floor",
       "x": 0.62,
       "act": "phone",
-      "down_at": 1.0
+      "down_at": 1
      }
     ]
    },
@@ -1009,7 +1009,7 @@
     "short": true,
     "sky": "dusk",
     "slogan": true,
-    "min": 4.0,
+    "min": 4,
     "figures": [
      {
       "who": "grandpa_chair",
@@ -1030,7 +1030,7 @@
  "timeline": [
   {
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "dur": 5.13,
    "say": "What if you woke up tomorrow... and there was a number float",
    "end": 5.13
@@ -1291,7 +1291,7 @@
  "long": true,
  "key": "2026-12-11-4",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-11T11:02:01",
  "thumb_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-4-v1-thumb.png",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-4-v1.mp4",
@@ -1301,5 +1301,5 @@
   "tiktok": "What If You Could See How Many Hours You Have Left? What would you do with that hour?\n\n#whatif #time #life #grandpaknows #fyp",
   "facebook": "What If You Could See How Many Hours You Have Left?\n\nGrandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\nWhat would you do with that hour?\n\n#whatif #time #life"
  },
- "updated": "2026-12-11T11:02:33"
+ "updated": "2026-12-11T14:14:52"
 }
