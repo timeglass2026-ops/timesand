@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-11T13:36:53",
+ "checked": "2026-12-11T14:15:14",
  "platforms": [
   "youtube",
   "facebook",
@@ -1301,15 +1301,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AaseLDlkqMUJjV5b8D4C1aw\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A6KPZPoacmNcKQbZKGUkYBv\"}}"
     }
    },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-03T09:37:00",
-   "updated": "2026-12-11T13:36:53",
+   "updated": "2026-12-11T14:15:14",
    "duration": 27.2,
    "platform_text": {
     "youtube": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?\n\n#whowins #investing #compoundinterest #startearly #grandpaknows",
@@ -2010,7 +2010,7 @@
   },
   {
    "key": "2026-12-11-4",
-   "status": "pending",
+   "status": "approved",
    "title": "What If You Could See How Many Hours You Have Left?",
    "caption": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.",
    "hashtags": [
@@ -2023,10 +2023,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-4-v1.mp4",
    "video_sha": "6928234b66b4ce15398318079034d97d65994984",
+   "when": "2026-12-21T12:30:00",
    "note": "Számítás: 30 évesen ~47 év van hátra = 412 000 óra. 3 óra/nap = 1095 óra = 45,6 nap/év. Anya: 10 év = 87 600 óra; havi 2 óra = 24 óra/év -> 240 óra = 10 nap. $10/nap = $3650/év, 7%, 30 év, évi kamatozás: 3650*((1.07^30-1)/0.07) = $344 800 -> 'about $345,000'.",
    "format": "whatif",
    "created": "2026-12-11T11:02:01",
-   "updated": "2026-12-11T11:02:33",
+   "updated": "2026-12-11T14:15:14",
    "duration": 215.1,
    "platform_text": {
     "youtube": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\n#whatif #time #life #grandpaknows #animation",
