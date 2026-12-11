@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-11T14:15:14",
+ "checked": "2026-12-11T15:02:19",
  "platforms": [
   "youtube",
   "facebook",
@@ -1281,7 +1281,7 @@
   },
   {
    "key": "2026-12-03-28",
-   "status": "approved",
+   "status": "posted",
    "title": "$12,000 beat $38,400. Watch how.",
    "caption": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?",
    "hashtags": [
@@ -1301,15 +1301,16 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A6KPZPoacmNcKQbZKGUkYBv\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AFIjXXFga1dcJHbuasD44O1\"}}"
     }
    },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-03T09:37:00",
-   "updated": "2026-12-11T14:15:14",
+   "updated": "2026-12-11T15:02:19",
+   "posted_at": "2026-12-11T15:02:17",
    "duration": 27.2,
    "platform_text": {
     "youtube": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?\n\n#whowins #investing #compoundinterest #startearly #grandpaknows",
