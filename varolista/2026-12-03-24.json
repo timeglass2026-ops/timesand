@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-24",
  "version": 5,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-03T09:33:00",
  "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
  "caption": "Same job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?",
@@ -335,7 +335,7 @@
   "tiktok": "Same job. 2 free hours a night. Who's ahead in year 5? Which side are you on tonight?\n\n#whowins #sidehustle #screentime #habits #fyp",
   "facebook": "Same job. 2 free hours a night. Who's ahead in year 5?\n\nSame job, same 2 free hours every night. One watches TV, one builds something. Watch what happens in year 3... Which house is yours?\n\nWhich side are you on tonight?\n\n#whowins #sidehustle #screentime"
  },
- "updated": "2026-12-10T21:30:46",
+ "updated": "2026-12-10T23:12:26",
  "zone_hits": [],
  "look": {
   "sky": "dawn",
@@ -362,8 +362,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A33-rjtJzNqVSjRCoSjM5wR\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"APQnKgjcoP8zrkmV8mB5aGc\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-10T23:12:24"
 }
