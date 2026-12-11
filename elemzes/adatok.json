@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 12:32 UTC",
+ "updated": "2026-12-11 18:37 UTC",
  "error": "",
  "videos": [
   {
@@ -7218,7 +7218,7 @@
    "duration": 30.2,
    "posted_at": "2026-12-10T23:12:24",
    "youtube_id": "l1IrMkeutJs",
-   "views": 925,
+   "views": 933,
    "avg_pct": null,
    "avg_s": null,
    "likes": 4,
@@ -7228,7 +7228,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 925,
+     "views": 933,
      "source": "api"
     }
    },
@@ -7898,7 +7898,7 @@
    "duration": 39.1,
    "posted_at": "2026-12-09T12:59:59",
    "youtube_id": "30dzAP6tK6A",
-   "views": 110,
+   "views": 118,
    "avg_pct": null,
    "avg_s": null,
    "likes": 2,
@@ -7908,7 +7908,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 110,
+     "views": 118,
      "source": "api"
     }
    },
@@ -7923,7 +7923,7 @@
    "duration": 51.0,
    "posted_at": "2026-12-10T14:48:01",
    "youtube_id": "LvN95M3IXHU",
-   "views": 80,
+   "views": 81,
    "avg_pct": null,
    "avg_s": null,
    "likes": 1,
@@ -7933,7 +7933,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 80,
+     "views": 81,
      "source": "api"
     }
    },
@@ -10442,7 +10442,7 @@
   },
   "compare": {
    "n": 9,
-   "views": 10233,
+   "views": 10241,
    "score": 0.413
   },
   "drama": {
@@ -10452,7 +10452,7 @@
   },
   "legend": {
    "n": 5,
-   "views": 333,
+   "views": 342,
    "score": 0.28
   },
   "short": {
@@ -10479,7 +10479,7 @@
   },
   "work_life": {
    "n": 4,
-   "views": 2418,
+   "views": 2435,
    "score": 0.141
   },
   "phone": {
@@ -10496,12 +10496,12 @@
  "by_len": {
   "45+ s": {
    "n": 5,
-   "views": 1626,
+   "views": 1627,
    "score": 0.355
   },
   "30-45 s": {
    "n": 9,
-   "views": 7389,
+   "views": 7405,
    "score": 0.372
   },
   "15-30 s": {
@@ -10518,12 +10518,12 @@
   },
   "question": {
    "n": 4,
-   "views": 4356,
+   "views": 4364,
    "score": 0.259
   },
   "two_beat": {
    "n": 9,
-   "views": 7187,
+   "views": 7195,
    "score": 0.438
   },
   "what_if": {
@@ -10533,7 +10533,7 @@
   },
   "statement": {
    "n": 3,
-   "views": 1092,
+   "views": 1093,
    "score": 0.324
   },
   "dash": {
@@ -10543,7 +10543,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-11 12:32 UTC",
+  "updated": "2026-12-11 18:37 UTC",
   "based_on": 13,
   "min_views": 300,
   "kind_weights": {
@@ -10575,7 +10575,7 @@
     "name": "YouTube Shorts",
     "status": "adat",
     "videos": 22,
-    "views": 16555,
+    "views": 16572,
     "times_et": [
      "12:30",
      "19:30"
