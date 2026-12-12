@@ -2642,7 +2642,8 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
                              "-r", str(fps), "-i", "-", "-i", wav, "-i", wav_dry,
                              # audio 1 = full mix (default), audio 2 = voice + effects without music (TikTok copy, pipeline/posztolo.py)
                              "-map", "0:v", "-map", "1:a", "-map", "2:a", "-disposition:a:0", "default", "-disposition:a:1", "0",
-                             "-metadata:s:a:0", "title=mix", "-metadata:s:a:1", "title=zene nelkul", "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-tune", "animation",
+                             "-metadata:s:a:0", "title=mix", "-metadata:s:a:1", "title=zene nelkul", "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-tune", "animation",
+                             "-x264-params", "aq-mode=3",  # 2026-12-09: cleaner dark gradients (less banding/blocks)
                              "-profile:v", "high", "-g", str(fps * 2), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
                              "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
                              "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out_mp4],
