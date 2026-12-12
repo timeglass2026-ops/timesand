@@ -46,6 +46,16 @@ Ezen felül a motorban: a fekete összehasonlítók jelenetváltásánál eddig 
 - [feltételezés] Személyes profilon nincs statisztika és bevétel. Pénzhez egy „Grandpa Stories” Facebook-oldal vagy a profil profi módja kell.
 - Szöveg: cím + 2–3 meleg mondat + személyes kérdés + 3 címke (automatikusan készül). Posztolás New York-i 12:30 és 20:00 (magyar idő szerint 18:30 és 02:00).
 
+## Friss: 2026-12-03 14:40 (magyar idő)
+
+- [adat] YouTube 28 nap: 4,3 E megtekintés (12-01-én 1,6 E), 11,6 óra nézés, 4 feliratkozó; 100% új néző, a fő korcsoport a férfi 13–17 év.
+- [adat] Új nyertes: „10 minutes at bedtime. Who wins?” (25 mp, fekete, két apa + kérdés): 953 megtekintés 13 óra alatt, 54% maradt, 55% átlagos nézés, 9 lájk.
+- [adat] Bukás: „He said next weekend.” (38 mp, fekete, egy apa, kijelentő cím): YouTube 185, csak 25% maradt; TikTok 280, átlag 4,8 mp, 3,4% nézte végig, a legtöbben 0:01-nél léptek ki; Facebook 210.
+- [adat] „Same 2 hours” 1236 (45% maradt, 31 lájk, megáll); „She shouted” 1254; „Four people, four screens” (48 mp) 185, 54% maradt, de nem futott tovább; „Same raise” 595; „A coffee a day” 0.
+- [adat] TikTok: a fiók feloldódott, az új videó 98,6%-ban a Neked oldalról kapott 280 nézőt. A két régi videó 0-n maradt.
+- [adat] Facebook (személyes profil): „Same 2 hours” 268, „He said next weekend” 210, „Her first ride” 43, „Four dollars a day” 39.
+- Döntés (`nezoi.py`): a fekete összehasonlító nyitóképe VERSENY: kérdés („WHO WINS?”) vagy két felcímkézett fél (DAD A / DAD B) a 0. képkockán. Történetet nem mesélünk fekete stílusban 21 mp fölött.
+
 ## Ami nem változik
 
 Az ismétlés elleni szabályok (`CLAUDE_FELADAT.md`), a fekete összehasonlítók fix betűtípusa és stílusa (Poppins, fehér + arany, MONO), Grandpa minden videóban, a szlogen.

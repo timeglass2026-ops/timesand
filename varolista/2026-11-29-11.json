@@ -355,5 +355,15 @@
   "youtube": "https://youtube.com/shorts/fTw-cgI_lyY"
  },
  "errors": {},
- "posted_at": "2026-12-01T20:04:45"
+ "posted_at": "2026-12-01T20:04:45",
+ "kezi": {
+  "youtube": {
+   "views": 185,
+   "stayed_pct": 54.3,
+   "likes": 0,
+   "subs": 0,
+   "avg_s": 11.7,
+   "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-03 14:40 (Claude olvasta ki)"
+  }
+ }
 }
