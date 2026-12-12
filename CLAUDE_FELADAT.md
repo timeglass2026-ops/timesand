@@ -12,7 +12,9 @@ Everything below that describes the old formats is history: where it says "long 
 instead; where it says "summary", write a PULSE. Good topics from the archived old stories (in
 `forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
 as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
-Mix: legend ~35%, drama ~25%, comparison (house about every 2nd, otherwise mono race) ~25%, pulse ~15%.
+Mix (owner 2026-12-11, lowered legends after our numbers; What if ~25% see 0j): comparison ~35% (mostly MONO "Who wins?" races and the new
+series from elemzes/INSPIRACIO.md, e.g. "Which Grandpa did you have?" split screens, DAY 1 vs DAY 365; house about every
+3rd), drama ~18%, legend ~12% (only with a question / race frame and under 30 s), pulse ~15%.
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -183,6 +185,22 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
 - About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
+
+### 0k. DON'T ASK, DO WHAT WORKS (owner 2026-12-11 standing rule: "always improve yourself, don't ask, just do it, what works should go; analyse the trending channels; the graphics must get better and richer day by day")
+- Never wait for the owner to approve a content, format-mix, length, title or graphics change that the data supports:
+  make it in this run. The mix already follows the data by itself (`elemzes/szabalyok.json` kind_weights now include
+  each kind's reach from `fejlodes.json`); you follow it and the 0g/0i lessons.
+- What worked (verdict "jobb" in fejlodes.json) -> write 1-2 more in that shape right away (new topic, same structure).
+  What failed twice in a row -> rewrite its hook and length, or pause that shape until the data turns.
+- Every run, at least one script uses a look or motion the last videos have not had (the newest INSPIRACIO day, an
+  unused `look` variant, a new prop, a new transition). Say it in `fejlesztes`.
+- Nightly maintainer run (2:17, reads this file): the owner allows (2026-12-11) that its "one small improvement" is
+  ONE visual improvement of the video engine (engine/*.py) taken from the newest INSPIRACIO.md ideas or the best video
+  in FEJLODESI-NAPLO.md: render a before/after sample, keep it only if it clearly looks better and every script still
+  renders, and note it under today's date in INSPIRACIO.md ("Beépítve éjjel: ...").
+- Still hard limits: the owner's fixed rules above (Grandpa in every video, safe zone, no copyrighted music, masked
+  swearing rules, MONO font/colour, no noir, never copy others' titles/characters/pictures), and nothing about posting
+  times, secrets or platforms.
 
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
@@ -402,7 +420,7 @@ grandpa, label GRANDPA, hero) with his line as `title` and the `slogan`. Numbers
 
 `forgatokonyvek/minta/mono-same-2-hours.json` (a model only: never copy it, invent new pairings).
 
-**LEGEND videos = TRUE STORIES OF REMARKABLE PEOPLE (owner 2026-12-01: "Grandpa tells real, very interesting stories of successful people, animated as punchy as the example, in our style").** About 1 new item in 3 (`napi.TARGET` legend 0.35; owner 2026-12-02: "lots of these, every one about a VERY well-known person and VERY exciting"). Only FAMOUS people everyone recognises by name, and a story with a real twist (fired, rejected, bankrupt, burned down, laughed at -> then the comeback). The idea list is ordered: take the first unused one. Pick from `tortenetek/legend-otletek.md` first (researched ideas with sources), then find new ones the same way.
+**LEGEND videos = TRUE STORIES OF REMARKABLE PEOPLE (owner 2026-12-01: "Grandpa tells real, very interesting stories of successful people, animated as punchy as the example, in our style").** About 1 new item in 7 (`napi.TARGET` legend 0.12 since 2026-12-11, was 0.35; owner 2026-12-02: "lots of these, every one about a VERY well-known person and VERY exciting"). Only FAMOUS people everyone recognises by name, and a story with a real twist (fired, rejected, bankrupt, burned down, laughed at -> then the comeback). The idea list is ordered: take the first unused one. Pick from `tortenetek/legend-otletek.md` first (researched ideas with sources), then find new ones the same way.
 - TRUE ONLY. Before writing, open at least 2 reliable sources (encyclopedia, major newspaper, the institution's own page, the person's own book/interview) and use ONLY facts they agree on. Put the URLs in `"sources"`, the facts you used in `"facts"` (short list), and `"person": "Full Name (1921-2014)"` in the item. Round numbers the way the sources do ("almost $8 million"). If a famous detail is disputed or a known myth (e.g. "1,009 rejections"), leave it out. Never invent dialogue for a real person; Grandpa and the grandchild may talk.
 - Respect: no mockery, nothing that could hurt a reputation, no private details beyond what the sources print. Prefer people who have died or stories they tell about themselves. No logos, no brand marks, no product names in pictures (a company may be named in the narration as plain fact); the person is ALWAYS the faceless ember-coloured `{"who": "hero"}`, never a likeness.
 - Fit the brand: the lesson is about TIME (starting early, patience, discipline, small daily hours, family vs work, using the time you have). About 1 in 3 may be about money (compounding, saving); then the last scene may show ONE example calculation with the note "EXAMPLE: 7% A YEAR. NOT PROMISED. NOT ADVICE.".

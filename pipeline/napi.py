@@ -375,7 +375,9 @@ KINDS = ("short", "compare", "legend", "drama", "whatif")      # owner 2026-12-0
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.18, "long": 0.0, "legend": 0.28, "drama": 0.20, "short": 0.09, "whatif": 0.25}   # owner 2026-12-11: What if in the Shorts often ("very interesting")
+# owner 2026-12-11: legends lowered ("Igen"; MONO "Who wins?" 4.5x average, last legends 44 and 111 views/48 h)
+# + What if in the Shorts often ("very interesting")
+TARGET = {"compare": 0.35, "long": 0.0, "legend": 0.12, "drama": 0.18, "short": 0.10, "whatif": 0.25}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
 NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")
@@ -459,7 +461,7 @@ def mix_order(paths, n):
         want = max(KINDS, key=lambda k: (TARGET[k] - hist0.count(k) / max(1, len(hist0)), k != last))
         if learned:                      # the analyzer found what people watch: lean towards it (elemzes/szabalyok.json)
             hist = [kind_of(x) for x in seen[-10:]]
-            want = max(KINDS, key=lambda k: learned.get(k, 0) - (hist.count(k) / max(1, len(hist))))
+            want = max(KINDS, key=lambda k: learned.get(k, TARGET.get(k, 0)) - (hist.count(k) / max(1, len(hist))))
         pool = [x for x in left if kind_of(x[1]) == want] or left
         time_pool = [x for x in pool if not is_money(x[1])]
         pool = (time_pool or pool) if money_recent >= 1 or len(time_pool) else pool

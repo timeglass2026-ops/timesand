@@ -293,7 +293,7 @@ def aggregate(recs, field):
 def rules(recs):
     ok = [r for r in recs if r["views"] >= MIN_VIEWS and (r.get("curve") or r.get("avg_pct") is not None)]
     out = dict(updated=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M UTC"), based_on=len(ok), min_views=MIN_VIEWS,
-               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.18, "ages": 0.05, "legend": 0.35, "drama": 0.25}, max_seconds={},
+               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.38, "ages": 0.05, "legend": 0.15, "drama": 0.25}, max_seconds={},
                cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[],
                platforms=platformok.platform_rules(recs))
     if len(ok) < 3:
@@ -301,7 +301,7 @@ def rules(recs):
         return out
     by_kind = aggregate(ok, "kind")
     tot = sum(v["score"] * (1 + v["views"] / 1000) for v in by_kind.values()) or 1
-    # kinds without measured videos keep the owner's default share (e.g. legend 35%, 2026-12-02); the data only
+    # kinds without measured videos keep the owner's default share (e.g. legend 15%, owner 2026-12-11); the data only
     # redistributes the share of the kinds it has actually measured
     base = dict(out["kind_weights"])
     measured = [k for k in KINDS if k in by_kind]
@@ -309,6 +309,23 @@ def rules(recs):
     w = {k: base.get(k, EXPLORE) for k in KINDS}
     for k in measured:
         w[k] = max(EXPLORE * pool, pool * by_kind[k]["score"] * (1 + by_kind[k]["views"] / 1000) / tot)
+    # owner 2026-12-11 "what works should go, don't ask": the reach of each kind in the progress log (views at 48 h,
+    # elemzes/fejlodes.json from the previous run) pulls its share up or down, max 2x / min 0.5x
+    try:
+        import statistics
+        fj = json.loads((OUT / "fejlodes.json").read_text(encoding="utf-8"))
+        ms = [m for m in fj.get("videos", []) if m.get("v48") is not None][-12:]
+        allm = statistics.median([m["v48"] for m in ms]) if len(ms) >= 4 else 0
+        if allm:
+            for k in KINDS:
+                vs = [m["v48"] for m in ms if m.get("kind") == k]
+                if len(vs) >= 2:
+                    f = max(0.5, min(2.0, (statistics.median(vs) / allm) ** 0.5))
+                    w[k] = max(EXPLORE * pool, w[k] * f)
+                    if abs(f - 1) >= 0.2:
+                        out["notes"].append(f"{k}: elérés {round(statistics.median(vs))} nézés/48 óra (medián {round(allm)}) -> arány x{f:.2f}")
+    except Exception:
+        pass
     s = sum(w.values()); out["kind_weights"] = {k: round(v / s, 3) for k, v in w.items()}
     # length: per kind, the duration people actually watch (avg seconds) + 25 %, never under 12 s
     for k in KINDS:        # owner 2026-12-01: measured on the people who started watching, not on the swipers
