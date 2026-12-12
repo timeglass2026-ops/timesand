@@ -1,6 +1,6 @@
 {
  "stock": 19,
- "checked": "2026-12-12T06:58:55",
+ "checked": "2026-12-12T12:45:53",
  "platforms": [
   "youtube",
   "facebook",
@@ -1373,11 +1373,21 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v5.mp4",
    "video_sha": "daf121d88197d1efadb5f73e28ac87de8be9bb15",
    "when": "2026-12-12T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/dLBFdBmctKg",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718475027632654358]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ar5C1u72v_ryH-Nclw5KGab\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:39:00",
-   "updated": "2026-12-10T11:53:30",
+   "updated": "2026-12-12T12:45:53",
    "duration": 47.4,
    "platform_text": {
     "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
