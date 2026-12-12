@@ -194,7 +194,7 @@
  "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-11T19:33:22",
+ "updated": "2026-12-11T21:23:32",
  "source": "20261209-2200-03-escape-the-wheel",
  "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 33.2,
@@ -343,8 +343,8 @@
  },
  "errors": {
   "facebook": {
-   "tries": 1,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AmRjR5Zybn1MX7Mm7vNBG5R\"}}"
+   "tries": 2,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Apuz1tYjE425L1mwrxCRKeL\"}}"
   }
  }
 }
