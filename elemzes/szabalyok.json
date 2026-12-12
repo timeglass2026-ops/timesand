@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12 15:39 UTC",
- "based_on": 13,
+ "updated": "2026-12-12 22:19 UTC",
+ "based_on": 14,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.07,
-  "short": 0.12,
-  "compare": 0.302,
+  "long": 0.067,
+  "short": 0.114,
+  "compare": 0.316,
   "ages": 0.05,
   "legend": 0.35,
-  "drama": 0.108
+  "drama": 0.103
  },
  "max_seconds": {
   "long": 47,
@@ -30,8 +30,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 24,
-   "views": 17186,
+   "videos": 25,
+   "views": 17259,
    "times_et": [
     "12:30",
     "19:30"
@@ -135,6 +135,14 @@
     {
      "kind": "adat",
      "text": "'Your phone will take 8 years': átlag 65% végignézve, vagyis kb. 13 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Same job. 2 free hours a night. Who's ahead in year 5?': átlag 54% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Nearly broke. He said no to a fortune.': átlag 37% végignézve, vagyis kb. 14 mp után mennek el."
     },
     {
      "kind": "adat",
