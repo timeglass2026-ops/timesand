@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-12 08:32 UTC
+Frissítve: 2026-12-12 15:39 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 24 videó, 17135 megtekintés)
+### YouTube Shorts (adat, 24 videó, 17186 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -106,8 +106,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Same job. 2 free hours a night. Who's ahead in year 5?** (compare, 30 s): 1011 megtekintés (YouTube Shorts 1011), átlag 0% végignézve, ottmaradt az elején: 0%
-- **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 908 megtekintés (YouTube Shorts 908), átlag 0% végignézve, ottmaradt az elején: 0%
-- **$12,000 beat $38,400. Watch how.** (compare, 27 s): 610 megtekintés (YouTube Shorts 610), átlag 0% végignézve, ottmaradt az elején: 0%
+- **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 925 megtekintés (YouTube Shorts 925), átlag 0% végignézve, ottmaradt az elején: 0%
+- **$12,000 beat $38,400. Watch how.** (compare, 27 s): 642 megtekintés (YouTube Shorts 642), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -130,7 +130,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 16 megtekintés (YouTube Shorts 16), átlag 54% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 12 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **Henry Ford's first two car companies failed** (legend, 51 s): 85 megtekintés (YouTube Shorts 85), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Henry Ford's first two car companies failed** (legend, 51 s): 87 megtekintés (YouTube Shorts 87), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
