@@ -291,5 +291,99 @@
     "follow_at": 2.9
    }
   ]
- }
+ },
+ "duration": 19.8,
+ "look": {
+  "sky": "fireflies",
+  "grandpa": "fireplace",
+  "house": "aframe",
+  "places": {
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": false
+ },
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.0,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.0,
+   "end": 15.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.4,
+   "end": 19.8
+  }
+ ],
+ "key": "2026-12-12-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-12T00:19:24",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-12-1-v1.mp4",
+ "video_sha": "9069dcaba98abcc0df031f5af9f1c5127d57cef4",
+ "platform_text": {
+  "youtube": "Same marriage. 52 Thursdays.\n\nOne husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?\n\n#relationshipgoals #husbandandwife #grandpaknows #marriage #datenight",
+  "tiktok": "Same marriage. 52 Thursdays. Which one are you?\n\n#marriage #datenight #relationshipgoals #husbandandwife #fyp",
+  "facebook": "Same marriage. 52 Thursdays.\n\nOne husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?\n\nWhich one are you?\n\n#marriage #datenight #relationshipgoals"
+ },
+ "updated": "2026-12-12T00:19:34"
 }
