@@ -20,7 +20,7 @@ MIN_VIEWS = 300          # per platform, per video: below this a number is noise
 # TikTok and Facebook are posted by hand / by the cross-posting task: use the platform's own scheduler for these hours.
 PROFILES = {
     "youtube": {
-        "times_et": ["12:30", "19:30"],
+        "times_et": ["12:30", "16:00", "19:30"],
         "length": {"long": [35, 50], "short": [10, 16], "compare": [16, 24], "ages": [35, 55], "legend": [35, 55], "drama": [35, 55]},
         "hook_s": 1.0,
         "hashtags": [2, 3],

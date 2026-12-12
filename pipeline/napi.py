@@ -285,16 +285,52 @@ def player_keep():
 
 
 # ---------------------------------------------------------------- scheduling and publishing
+VARY = bool(CFG.get("vary_days"))   # owner 2026-12-09: not robotic -> some days 2 videos, some 3, times shift a few minutes
+JITTER = int(CFG.get("jitter_min", 12))
+DROP_PCT = int(CFG.get("two_day_pct", 40))
+GAP_MIN = 60   # a slot within this many minutes of an already booked video counts as taken
+
+
+def fnv(s):
+    """FNV-1a 32 bit + murmur3 finaliser: same numbers as fnv() in docs/index.html, so the dashboard shows the same slots."""
+    h = 0x811C9DC5
+    for b in s.encode("utf-8"):
+        h = ((h ^ b) * 0x01000193) & 0xFFFFFFFF
+    h ^= h >> 16; h = (h * 0x85EBCA6B) & 0xFFFFFFFF   # final mix: neighbouring dates must not give near-equal numbers
+    h ^= h >> 13; h = (h * 0xC2B2AE35) & 0xFFFFFFFF
+    return h ^ (h >> 16)
+
+
+def day_slots(day):
+    """The posting times (HH:MM) of one date (YYYY-MM-DD). Fixed per date, so every run books the same times.
+    With vary_days: on about two_day_pct% of days one middle slot is left out (the first and last prime slots stay),
+    and every slot moves by -jitter_min..+jitter_min minutes."""
+    slots = sorted(SLOTS)
+    if not VARY:
+        return slots
+    if len(slots) >= 3 and fnv(day + "|n") % 100 < DROP_PCT:
+        del slots[1 + fnv(day + "|d") % (len(slots) - 2)]
+    out = []
+    for sl in slots:
+        h, m = map(int, sl.split(":"))
+        t = h * 60 + m + (fnv(day + "|" + sl) % (2 * JITTER + 1) - JITTER if JITTER > 0 else 0)
+        t = min(max(t, 0), 23 * 60 + 59)
+        out.append(f"{t // 60:02d}:{t % 60:02d}")
+    return sorted(set(out))
+
+
 def next_slot():
     n = now()
-    used = {i.get("when") for i in items() if i.get("status") in ("approved", "posted")}
+    used = [dt.datetime.strptime(i["when"], "%Y-%m-%dT%H:%M:%S") for i in items()
+            if i.get("status") in ("approved", "posted") and i.get("when")]
     for day in range(0, 30):
-        for sl in SLOTS:
+        d = n + dt.timedelta(days=day)
+        for sl in day_slots(d.strftime("%Y-%m-%d")):
             h, m = map(int, sl.split(":"))
-            t = (n + dt.timedelta(days=day)).replace(hour=h, minute=m, second=0, microsecond=0)
-            iso = t.strftime("%Y-%m-%dT%H:%M:%S")
-            if t >= n + dt.timedelta(minutes=5) and iso not in used:
-                return iso
+            t = d.replace(hour=h, minute=m, second=0, microsecond=0)
+            naive = t.replace(tzinfo=None)
+            if t >= n + dt.timedelta(minutes=5) and not any(abs((naive - u).total_seconds()) < GAP_MIN * 60 for u in used):
+                return t.strftime("%Y-%m-%dT%H:%M:%S")
     return None  # every slot of the next 30 days is booked
 
 
