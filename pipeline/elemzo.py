@@ -256,7 +256,8 @@ def video_record(it, s):
         left = next((x for x in timeline(it) if x["start"] <= rec["stayer_s"] < x["end"]), None)
         if left: rec["avg_leave_scene"] = dict(i=left["i"], label=left.get("label", ""), start=left["start"], end=left["end"])
     if curve and dur:
-        rec["hook_keep"] = round(at(curve, min(1.0, 2.0 / dur)), 3)     # still watching after 2 s
+        # still watching after 2 s; YouTube's audienceWatchRatio counts replays (Shorts loop), so it can pass 1.0
+        rec["hook_keep"] = round(min(1.0, at(curve, min(1.0, 2.0 / dur))), 3)
         rec["end_keep"] = round(at(curve, 0.97), 3)
         rec["curve"] = [[c[0], c[1]] for c in curve]
         sl = scene_losses(it, curve)
