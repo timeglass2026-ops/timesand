@@ -23,6 +23,7 @@ import allegory as ALLEG
 import ages as AGES
 import mono as MONOLOOK
 import legend as LEGEND
+import nyito as NYITO
 import drama as DRAMA
 import house as HOUSE
 import valtozat as VARI
@@ -2108,6 +2109,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         MONOLOOK.draw(ctx, scene, t, dur, style, gt)
     elif stype in LEGEND.TYPES:
         LEGEND.draw(ctx, scene, t, dur, style, gt)
+    elif stype in NYITO.TYPES:
+        NYITO.draw(ctx, scene, t, dur, style, gt)
     elif stype in DRAMA.TYPES:
         DRAMA.draw(ctx, scene, t, dur, style, gt)
     elif stype in HOUSE.TYPES:
@@ -2199,7 +2202,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if ca > 0:
             spaced_text(ctx, scene["cta"], W / 2, 1420 if narr is None else 830, 32, style.accent, alpha=ca, spacing=0.1)
     ctx.set_source_surface(vig); ctx.paint()
-    if stype not in LEGEND.TYPES + ESCAPE.TYPES:      # legend + escape scenes show the narration as words at the top themselves
+    if stype not in LEGEND.TYPES + ESCAPE.TYPES + NYITO.TYPES:      # legend + escape scenes show the narration as words at the top themselves
       subtitle(ctx, scene.get("narration", ""), ease((t + 0.06) / 0.12), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
     if getattr(style, "brand", ""):
         spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
@@ -2395,6 +2398,8 @@ def scene_sfx(sc, d, first, money):
         return MONOLOOK.sfx_events(sc, d, first)
     if sc.get("type") in LEGEND.TYPES:
         return LEGEND.sfx_events(sc, d, first)
+    if sc.get("type") in NYITO.TYPES:
+        return NYITO.sfx_events(sc, d, first, voiced=sc.get("_voiced", False))
     if sc.get("type") in DRAMA.TYPES:
         return DRAMA.sfx_events(sc, d, first)
     if sc.get("type") in HOUSE.TYPES:
@@ -2506,7 +2511,8 @@ def auto_actions(sc):
     return dict(sc, actors=out)
 
 
-def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
+def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None, opener_audio=None):
+    """opener_audio = (wav, beep_start_s, beep_len_s) from grandpa_voice.grandpa_bleeped, or None (silent opener)."""
     validate(script)
     # owner 2026-12-10: every video its own sky, Grandpa corner, places, house and transitions (engine/valtozat.py)
     if look is None:
@@ -2534,6 +2540,18 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
     if script.get("narrator"):
         scenes = [{"type": "intro", "duration": INTRO}] + scenes
         voices = [None] + voices
+    # owner 2026-12-11: every video opens with Grandpa snapping a funny line, the swear word BLEEPED + masked (engine/nyito.py)
+    op = script.get("opener")
+    if op is None and script.get("format") in NYITO.FORMATS:
+        op = NYITO.pick(script, name=str(script.get("title", "")))
+    if op:
+        ov = decode_audio(opener_audio[0]) if opener_audio else None
+        osc = NYITO.scene_from(op, voice_len=len(ov) / SR if ov is not None else None,
+                               beep_at=0.25 + opener_audio[1] if opener_audio else None,
+                               beep_len=opener_audio[2] if opener_audio else 0.42)
+        osc["_voiced"] = ov is not None
+        scenes = [osc] + scenes
+        voices = [ov] + voices
     fmt = script.get("format") or ("compare" if any(x.get("type") == "split" for x in scenes) else "story")
     style.fmt = fmt
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
@@ -2636,8 +2654,9 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
     with open(os.path.splitext(out_mp4)[0] + ".srt", "w") as f:
         k = 1
         for st, d, s in zip(starts, durs, scenes):
-            if s.get("narration"):
-                f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), s["narration"])); k += 1
+            line = s.get("narration") or s.get("narration_srt")     # opener: the swear word is masked here too
+            if line:
+                f.write("%d\n%s --> %s\n%s\n\n" % (k, srt_time(st + 0.2), srt_time(st + d - 0.2), line)); k += 1
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "%dx%d" % (W, H),
                              "-r", str(fps), "-i", "-", "-i", wav, "-i", wav_dry,
                              # audio 1 = full mix (default), audio 2 = voice + effects without music (TikTok copy, pipeline/posztolo.py)

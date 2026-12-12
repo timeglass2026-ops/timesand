@@ -10,5 +10,6 @@
  "voice": true,
  "timezone": "America/New_York",
  "claude_runs": "reggel 4 és délután 4 körül",
- "host_name": "Grandpa"
+ "host_name": "Grandpa",
+ "grandpa_voice": "cigis"
 }

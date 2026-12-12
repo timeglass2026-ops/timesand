@@ -1,0 +1,222 @@
+"""OPENER (owner 2026-12-11): every video starts with Grandpa snapping a funny, attention-grabbing line with a
+swear word in it - the swear word is BLEEPED in the audio and MASKED in the captions (sh*t, f*ck, d*mn...).
+
+  "Egy szókimondó nagypapa legyen, aki kemény, nyers nagyon - de olykor érzékeny, amikor kell."
+
+Rules (YouTube advertiser-friendly guidelines: bleeped/muted profanity is fine, unbleeped profanity in the first
+seconds, the title or the thumbnail limits ads):
+  - the word is never synthesised: the voice is pre + BEEP + post (grandpa_voice.grandpa_bleeped)
+  - on screen and in the .srt the word is always masked (letters -> *)
+  - never in the title, caption/description, hashtags or the thumbnail (minoseg.py checks titles stay clean)
+  - the opener line rotates: never one of the last 8 used (anti-repetition, demonetisation risk)
+
+Script top level (optional; napi.py picks one from LINES when it is missing):
+  "opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}
+  "opener": false     -> no opener in this video
+The engine adds it as the first scene {"type": "opener", ...} (2.4-3.6 s), before the hook.
+"""
+import math
+import re
+import zlib
+import cairo
+import mono as M
+import legend as LEGEND
+
+W, H, FLOOR = M.W, M.H, M.FLOOR
+TYPES = ("opener",)
+FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "ages")   # the new-graphics formats
+RED = (0.93, 0.18, 0.2)
+
+# kind: time / money / any. Short (max ~12 words), funny, Grandpa-voiced, leads into the story.
+LINES = [
+    {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"},
+    {"pre": "Holy", "word": "sh*t,", "post": "it's 2 a.m. You've been scrolling since dinner!", "kind": "time"},
+    {"pre": "What the", "word": "h*ll", "post": "is a 'story'? In my day we just talked.", "kind": "time"},
+    {"pre": "Son of a", "word": "b*tch...", "post": "you spent HOW much on coffee?", "kind": "money"},
+    {"pre": "Well,", "word": "sh*t.", "post": "Nobody told me life goes this fast.", "kind": "time"},
+    {"pre": "That's a load of", "word": "b*llsh*t.", "post": "'I don't have time.' Sit down.", "kind": "time"},
+    {"pre": "Don't give me that", "word": "cr*p.", "post": "'Next year.' I heard that for forty years.", "kind": "any"},
+    {"pre": "Ah,", "word": "d*mn it,", "post": "the Wi-Fi is down. Good. Now we talk.", "kind": "time"},
+    {"pre": "Who the", "word": "h*ll", "post": "pays six bucks for a coffee?", "kind": "money"},
+    {"pre": "Bloody", "word": "h*ll,", "post": "kid. Your phone's been on longer than me today.", "kind": "time"},
+    {"pre": "Get your", "word": "a*s", "post": "off that couch. I've got a story.", "kind": "any"},
+    {"pre": "Holy", "word": "cr*p.", "post": "Eight hours of screen time? Eight?!", "kind": "time"},
+    {"pre": "That's", "word": "b*llsh*t", "post": "and you know it. Nobody's 'too busy'.", "kind": "time"},
+    {"pre": "Ah,", "word": "sh*t,", "post": "you again? Good. Sit. This one matters.", "kind": "any"},
+    {"pre": "What the", "word": "f*ck", "post": "is a 'subscription'? You pay every month for WHAT?", "kind": "money"},
+    {"pre": "", "word": "D*mn", "post": "kids. Forty dollars on snacks?", "kind": "money"},
+    {"pre": "Pay attention, you little", "word": "sh*t.", "post": "This'll save you ten years.", "kind": "any"},
+    {"pre": "Oh", "word": "h*ll", "post": "no. Not 'five more minutes' again.", "kind": "time"},
+    {"pre": "Hey!", "word": "Sh*t!", "post": "Did you just say you're BORED? At your age?", "kind": "time"},
+    {"pre": "Your boss doesn't give a", "word": "d*mn", "post": "about you. Your kids do.", "kind": "time"},
+    {"pre": "Holy", "word": "sh*t,", "post": "look at your bank app. Sit. Let me teach you.", "kind": "money"},
+    {"pre": "Christmas", "word": "cr*p", "post": "on credit again? Oh, kid.", "kind": "money"},
+    {"pre": "What the", "word": "h*ll", "post": "are you saving for? 'Later'? Later's a liar.", "kind": "money"},
+    {"pre": "Oh, for", "word": "sh*t's", "post": "sake. Another 'quick' meeting?", "kind": "time"},
+    {"pre": "You bet I'm", "word": "p*ssed.", "post": "I wasted ten years. You won't.", "kind": "any"},
+    {"pre": "Stop that", "word": "cr*p", "post": "and look at me. I'm eighty. Listen.", "kind": "any"},
+    {"pre": "Holy", "word": "f*ck,", "post": "a thousand bucks for a phone? Sit down.", "kind": "money"},
+    {"pre": "Well, I'll be", "word": "d*mned.", "post": "You actually looked up. Stay. This is good.", "kind": "any"},
+    {"pre": "", "word": "Sh*t,", "post": "kid, I was you once. Then I blinked.", "kind": "time"},
+    {"pre": "Who gives a", "word": "sh*t", "post": "about likes? Your mother called. Twice.", "kind": "time"},
+]
+SWEARS = ("shit", "fuck", "damn", "hell", "bitch", "bullshit", "crap", "ass", "piss", "pissed", "bastard", "dick")
+
+
+def mask(word):
+    """f*ck -> f*ck (already masked); fuck -> f*ck; shit's -> sh*t's (vowels -> *)"""
+    if "*" in word:
+        return word
+    return re.sub(r"(?i)\b(%s)" % "|".join(SWEARS), lambda m: m.group(0)[0] + re.sub("[aeiouAEIOU]", "*", m.group(0)[1:]), word)
+
+
+def unmasked_swear(text):
+    """True if the text holds a readable swear word (titles, captions, voiced lines must not)."""
+    return bool(re.search(r"(?i)\b(%s)\b" % "|".join(SWEARS + ("shitty", "fucking", "goddamn")), text or ""))
+
+
+def clean_parts(op):
+    """pre/post are voiced: they must not hold a readable swear word (only `word` may, and it is bleeped)."""
+    return not unmasked_swear(op.get("pre", "")) and not unmasked_swear(op.get("post", ""))
+
+
+def line_text(op):
+    return " ".join(x for x in (op.get("pre", ""), mask(op.get("word", "")), op.get("post", "")) if x).strip()
+
+
+def pick(script, recent_lines=(), name=""):
+    """An opener that fits the video (money / time) and is not one of the recent ones."""
+    j = str(script).lower()
+    money = '"prefix": "$"' in j or "'prefix': '$'" in j or any(w in j for w in ("invest", "money", "dollar", "$", "savings"))
+    want = "money" if money else "time"
+    used = set(recent_lines)
+    pool = [l for l in LINES if l["kind"] in (want, "any") and line_text(l) not in used] or \
+           [l for l in LINES if line_text(l) not in used] or LINES
+    return dict(pool[zlib.crc32((name or str(script.get("title", ""))).encode()) % len(pool)])
+
+
+def scene_from(op, voice_len=None, beep_at=None, beep_len=0.42):
+    pre_w = len(op.get("pre", "").split())
+    post_w = len(op.get("post", "").split())
+    if beep_at is None:                                  # silent render: estimated speaking times
+        beep_at = 0.25 + pre_w * 0.27
+    if voice_len is None:
+        voice_len = beep_at - 0.25 + beep_len + post_w * 0.27 + 0.2
+    dur = max(2.4, min(4.2, 0.25 + voice_len + 0.25))
+    return {"type": "opener", "duration": dur, "pre": op.get("pre", ""), "word": mask(op.get("word", "")),
+            "post": op.get("post", ""), "beep_at": beep_at, "beep_len": beep_len, "voice_end": 0.25 + voice_len,
+            "narration_srt": line_text(op)}
+
+
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def ease(x):
+    x = clamp(x)
+    return x * x * (3 - 2 * x)
+
+
+def _words(scene):
+    """[(text, start_time, is_bleep)] in speaking order"""
+    pre, post = scene.get("pre", "").split(), scene.get("post", "").split()
+    b0, bl, end = scene["beep_at"], scene["beep_len"], scene["voice_end"]
+    out = []
+    for i, w in enumerate(pre):
+        out.append((w, 0.18 + (b0 - 0.18) * i / max(1, len(pre)), False))
+    out.append((scene["word"], b0, True))
+    a = b0 + bl
+    for i, w in enumerate(post):
+        out.append((w, a + (end - a) * i / max(1, len(post)), False))
+    return out
+
+
+def _text(ctx, scene, t, shake):
+    """the line, word by word as Grandpa says it; the bleeped word in a red censor box"""
+    size = 70
+    ctx.select_font_face(M.DISPLAY, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(size)
+    words = _words(scene)
+    sp = ctx.text_extents(" ").x_advance + 6
+    rows, cur, cw = [], [], 0
+    for w in words:
+        ww = ctx.text_extents(w[0].upper()).x_advance + (34 if w[2] else 0)
+        if cur and cw + sp + ww > 880:
+            rows.append((cur, cw)); cur, cw = [], 0
+        cur.append((w, ww)); cw += (sp if len(cur) > 1 else 0) + ww
+    rows.append((cur, cw))
+    y = 360 + shake[1] * 0.5
+    for row, rw in rows:
+        x = 540 - rw / 2 + shake[0] * 0.5
+        for (txt, at, bl), ww in row:
+            a = ease((t - at + 0.05) / 0.12)
+            if a > 0:
+                pop = 1 + 0.25 * (1 - ease((t - at) / 0.18)) if bl else 1.0
+                ctx.save(); ctx.translate(x + ww / 2, y - size * 0.35); ctx.scale(pop, pop); ctx.translate(-(x + ww / 2), -(y - size * 0.35))
+                if bl:
+                    M.rrect(ctx, x, y - size * 0.86, ww, size * 1.12, 14)
+                    ctx.set_source_rgba(*RED, 0.95 * a); ctx.fill()
+                    ctx.move_to(x + 17, y); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(txt.upper())
+                else:
+                    ctx.move_to(x, y); ctx.text_path(txt.upper()); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+                    ctx.set_line_width(size * 0.16); ctx.set_source_rgba(1, 1, 1, 0.10 * a); ctx.stroke()
+                    ctx.move_to(x, y); ctx.set_source_rgba(*M.WHITE, a); ctx.show_text(txt.upper())
+                ctx.restore()
+                M.zone_check(ctx, x, y - size * 0.86, x + ww, y + size * 0.26, txt, a)
+            x += ww + sp
+        y += size * 1.22
+
+
+def _grawlix(ctx, x, y, a, gt):
+    """comic-book swearing: #@$%! in a spiky burst above Grandpa"""
+    if a <= 0:
+        return
+    s = M.back(a)
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(-0.08 + 0.03 * math.sin(gt * 30))
+    n = 14
+    ctx.new_path()
+    for i in range(n * 2):
+        r = (120 if i % 2 == 0 else 84)
+        ang = i * math.pi / n
+        ctx.line_to(math.cos(ang) * r * 1.25, math.sin(ang) * r * 0.8)
+    ctx.close_path()
+    ctx.set_source_rgba(*RED, 0.92 * a); ctx.fill_preserve()
+    ctx.set_line_width(5); ctx.set_source_rgba(1, 1, 1, a); ctx.stroke()
+    ctx.select_font_face(M.DISPLAY, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(62)
+    txt = "#@$%!"
+    e = ctx.text_extents(txt)
+    ctx.move_to(-e.x_advance / 2, 22); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(txt)
+    ctx.restore()
+
+
+def draw(ctx, scene, t, dur, style, gt):
+    b0, bl = scene["beep_at"], scene["beep_len"]
+    hit = clamp((t - b0) / 0.45)                       # 0 -> 1 after the bleep
+    e = max(0.0, 1 - (t - b0) / 0.4) if t >= b0 else 0.0
+    shake = (math.sin(gt * 63) * 18 * e, math.cos(gt * 57) * 12 * e)
+    M.paint_bg(ctx, gt)
+    z = 1.04 - 0.04 * ease(t / max(1.0, dur)) + 0.05 * e
+    ctx.save(); ctx.translate(0, -M.LIFT); ctx.translate(W / 2 + shake[0], FLOOR - 340 + shake[1]); ctx.scale(z, z)
+    ctx.translate(-W / 2, -(FLOOR - 340))
+    M.spotlight(ctx, 400, 1.0, 60, 300)
+    M.spotlight(ctx, 780, 0.7)
+    M.floor_line(ctx, 1.0)
+    talking = scene.get("voice_end", dur) > t > 0.2
+    LEGEND.rocking_grandpa(ctx, 330, 1.28, 1.0, gt * (2.6 if t < b0 + 0.5 else 1.0), talk=talking)
+    jump = math.sin(math.pi * clamp((t - b0) / 0.5)) * 70          # the kid jumps at the bleep, the phone drops
+    ctx.save(); ctx.translate(0, -jump)
+    LEGEND.sitting_child(ctx, 800, 1.15, 1.0, gt, phone=True, down=clamp((t - b0) / 0.6))
+    ctx.restore()
+    _grawlix(ctx, 470, FLOOR - 560, clamp((t - b0) / 0.18) * (1 - clamp((t - b0 - 1.1) / 0.3)), gt)
+    ctx.restore()
+    _text(ctx, scene, t, shake)
+    # a short white flash on the bleep, like a TV censor cut
+    if 0 <= t - b0 < 0.12:
+        ctx.set_source_rgba(1, 1, 1, 0.18 * (1 - (t - b0) / 0.12)); ctx.paint()
+
+
+def sfx_events(scene, dur, first=False, voiced=True):
+    ev = [(0.0, "boom", 0.35)]
+    if not voiced:               # silent render: the bleep comes from the effects track instead of the voice
+        ev.append((scene["beep_at"], "bleep", 0.6))
+    ev.append((scene["beep_at"] + 0.02, "pop", 0.3))
+    return ev

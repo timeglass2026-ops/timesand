@@ -117,13 +117,18 @@ def make_video(v: dict, name: str, test=False) -> str:
     recent = [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", "")) if i.get("status") != "rejected"][-5:]
     ismetles.rotate_closer(v["script"], recent, name)   # anti-repetition: never the same closing line as the last 5
     ismetles.rotate_host_line(v["script"], recent, name)
+    ismetles.rotate_opener(v["script"], [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", ""))
+                                         if i.get("status") != "rejected"][-8:], name)   # owner 2026-12-11: bleeped opener
     ge.validate(v["script"])  # before spending time on the voice
     audio = None
+    op_audio = None
     if not test and VOICE:
-        from hang import speak_scenes
-        audio = speak_scenes([s.get("narration", "") for s in v["script"]["scenes"]], str(OUT), name)
+        from hang import speak_scenes, speak_opener
+        audio = speak_scenes([s.get("narration", "") for s in v["script"]["scenes"]], str(OUT), name,
+                             moods=[s.get("voice_mood") for s in v["script"]["scenes"]])
+        op_audio = speak_opener(v["script"].get("opener"), str(OUT), name)
     mp4 = str(OUT / f"{name}.mp4")
-    info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6))
+    info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6), opener_audio=op_audio)
     v["duration"] = round(info.get("duration", 0), 1)
     if info.get("look"):        # owner 2026-12-10: every video its own sky/places/house/transitions -> remember it
         v["look"] = info["look"]

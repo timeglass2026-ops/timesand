@@ -111,9 +111,19 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
   stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
   Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
-- **Grandpa may talk rough** (owner 2026-12-09): short, blunt, a bit rude ("Later is a liar.", "Nobody cares about
-  your sh*tty excuses."). Masked words only (sh*t, d*mn, h*ll), only in `say` bubbles (never voiced), never in the
-  hook scene, the title or the caption: YouTube limits ads on early or strong swearing. At most 2 per video.
+- **Grandpa is blunt, raw and moody - but soft when it matters** (owner 2026-12-11: "szókimondó nagypapa, kemény,
+  nyers nagyon, de olykor érzékeny, amikor kell; hangulata ingadozzon, mint egy tényleges nagypapának"). Short, hard
+  lines ("Later is a liar.", "Nobody cares about your sh*tty excuses."), a dry joke, then one quiet, tender beat
+  (grandma, the last visit, the kid's face) - and back to gruff for the lesson. Give each narrated scene a
+  `"voice_mood"`: `gruff` (default for short hard lines), `wry` (dry joke), `tender` / `sad` (the soft beat, at least
+  one per video), `neutral`, `hot` (snapping). Missing = guessed by `grandpa_voice.auto_moods`.
+- **BLEEPED OPENER in EVERY video** (owner 2026-12-11, replaces "never in the first seconds"): the video starts with
+  Grandpa snapping a funny line with ONE swear word, BLEEPED in the audio and masked on screen. Top level
+  `"opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}`
+  (max 13 words besides `word`, about 3 s, leads into the story's topic; `word` masked; NO swear word in `pre`/`post`
+  because those are voiced). Leave it out and `ismetles.rotate_opener` picks one of the 30 lines in `engine/nyito.py`
+  that was not used in the last 8 videos. Never any swear word (masked or not) in the title, caption, hashtags or
+  thumbnail. Other swearing stays masked in `say` bubbles only, at most 2 per video.
 
 ### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
 Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
