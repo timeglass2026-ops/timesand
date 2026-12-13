@@ -167,22 +167,21 @@ def _finish(a, sr, out_wav, preset, mood):
     import soundfile as sf
     p = VOICES[preset] if isinstance(preset, str) else preset
     _, pm, db, gm = MOODS.get(mood, MOODS["neutral"])
+    # owner 2026-12-11 16:57 "miért recseg, jó minőségű hang legyen": NO added noise, creak or clipping any more.
+    # The deep, rough character comes from the voice blend, a clean pitch shift (rubberband, formants kept) and EQ only.
     g = p["grit"] * gm
-    r = p.get("rasp", 0.0) * (0.6 + 0.4 * gm)
-    if r > 0:      # owner 2026-12-11 "cigis rekedt mély idős hang": smoker's rasp = creak + breathy gravel on the voice
-        a = rasp(a, sr, r, seed=int(abs(a[:2000]).sum() * 1000) % 9973)
-    if g > 0:      # grit = gentle saturation of the low-mids: a raw, chesty voice, not a robot
-        drive = 1 + 2.2 * g
-        a = np.tanh(a * drive) / np.tanh(drive)
     tmp = tempfile.mktemp(suffix=".wav")
     sf.write(tmp, a, sr)
     pitch = p["pitch"] * pm
-    af = (f"asetrate={int(sr * pitch)},aresample={sr},atempo={1 / pitch:.4f}," if abs(pitch - 1) > 1e-3 else "")
-    af += (f"equalizer=f=115:t=q:w=1.2:g={3 + 2 * g:.1f},equalizer=f=900:t=q:w=1.4:g={1.5 * g:.1f},"
-           f"equalizer=f=3000:t=q:w=1.5:g={-1.5 + 1.5 * g:.1f},highpass=f=60,"
-           "acompressor=threshold=0.12:ratio=2.8:attack=8:release=180,"
-           "aecho=0.88:0.4:30:0.06,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5,"
-           f"volume={db:.1f}dB")
+    af = (_pitch_filter(pitch, sr) if abs(pitch - 1) > 1e-3 else "")
+    af += ("highpass=f=70,"
+           f"equalizer=f=120:t=q:w=1.0:g={2.5 + 1.5 * g:.1f},"      # chest
+           "equalizer=f=380:t=q:w=1.2:g=-2,"                         # less mud
+           f"equalizer=f=2800:t=q:w=1.4:g={1.5 + 0.5 * g:.1f},"     # clear words
+           "lowpass=f=11500,"
+           "acompressor=threshold=0.15:ratio=2.2:attack=12:release=220,"
+           "aecho=0.9:0.35:24:0.04,apad=pad_dur=0.15,loudnorm=I=-16:TP=-2,"
+           f"volume={db:.1f}dB,alimiter=limit=0.89")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
     os.remove(tmp)
     return out_wav
@@ -209,6 +208,19 @@ def rasp(a, sr, r, seed=0):
     a = a + band * env * (0.9 * r)
     return a.astype(np.float32)
 
+_RB = None
+def _pitch_filter(pitch, sr):
+    """rubberband (clean, formant-preserving) where ffmpeg has it, else the old resample trick"""
+    global _RB
+    if _RB is None:
+        try:
+            _RB = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True).stdout
+        except Exception:
+            _RB = False
+    if _RB:
+        return f"rubberband=pitch={pitch:.4f}:formant=preserved:transients=smooth:window=long,"
+    return f"asetrate={int(sr * pitch)},aresample={sr},atempo={1 / pitch:.4f},"
+
 def grandpa2(text, out_wav, seed=0, mood=None, preset=None):
     """The 2026-12-11 Grandpa: blunt and raw, soft when it matters. mood None = guessed from the words."""
     mood = mood or detect_mood(text)
@@ -230,7 +242,7 @@ def grandpa_bleeped(pre, post, out_wav, seed=0, mood="hot", preset=None, beep=0.
         a, sr = _raw(pre.strip(), preset, mood, seed); parts.append(_trim(a))
     t0 = sum(len(x) for x in parts) / sr + (0.03 if parts else 0)
     parts.append(np.zeros(int(0.03 * sr), np.float32) if len(parts) else np.zeros(0, np.float32))
-    parts.append(bleep(beep, sr) * 0.38)
+    parts.append(bleep(beep, sr) * 0.3)
     if post.strip():
         a, sr2 = _raw(post.strip(), preset, mood, seed + 1); parts.append(np.zeros(int(0.04 * sr), np.float32)); parts.append(_trim(a))
     a = np.concatenate(parts)
