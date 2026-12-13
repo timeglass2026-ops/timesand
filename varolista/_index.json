@@ -1,6 +1,6 @@
 {
  "stock": 19,
- "checked": "2026-12-12T19:30:19",
+ "checked": "2026-12-12T21:21:42",
  "platforms": [
   "youtube",
   "facebook",
@@ -1418,15 +1418,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"APTOXXXAIwD2DkHFZbPP67G\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"App32Pu7iBs63_9hHRAkLRa\"}}"
     }
    },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:09:09",
-   "updated": "2026-12-12T19:30:19",
+   "updated": "2026-12-12T21:21:42",
    "duration": 41.8,
    "platform_text": {
     "youtube": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first? Who is waiting for your time?\n\n#familytime #grandpaknows #jarofrocks #priorities #screentime",
