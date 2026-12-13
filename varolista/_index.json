@@ -1,6 +1,6 @@
 {
- "stock": 17,
- "checked": "2026-12-13T07:18:30",
+ "stock": 23,
+ "checked": "2026-12-13T12:55:53",
  "platforms": [
   "youtube",
   "facebook",
@@ -1451,11 +1451,21 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v5.mp4",
    "video_sha": "d2c27f0a563a0a0888c2e8d977c2de0bd3ff2343",
    "when": "2026-12-13T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fqB9g7sa294",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718848760633133058]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A_6Dy88SBr9YR7twoNpMGjM\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:10:07",
-   "updated": "2026-12-10T11:55:53",
+   "updated": "2026-12-13T12:55:53",
    "duration": 41.9,
    "platform_text": {
     "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
