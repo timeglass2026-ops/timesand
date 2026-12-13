@@ -1,0 +1,187 @@
+{
+ "title": "Your dad is 66. How many lake mornings are left?",
+ "caption": "Same dad, same lake, two sons. One always had a reason to skip it. Wait for the last number...",
+ "hashtags": [
+  "dadandson",
+  "fishingwithdad",
+  "timeflies",
+  "familyfirst",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "house",
+ "fejlesztes": "inspiracio 2026-12-13 #4 + 0e LOSS house: question title with one number, 22 s (our <=30 s videos do 5x better), countdown on both houses, dad leaves on both sides, the gap lands only in the last 20%",
+ "note": "Apa 66 -> kb. 84 éves koráig 18 év. Évente 1 horgászat = 18 reggel; havonta 1 = 12 x 18 = 216 reggel. Visszaszámlálás: 70: 14 / 168; 76: 8 / 96; 82: 2 / 24; 84: 0 / 0.",
+ "script": {
+  "title": "Your dad is 66. How many lake mornings are left?",
+  "format": "house",
+  "music": "heirloom",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "hook": true,
+    "title": [
+     "YOUR DAD IS 66.",
+     "*HOW MANY LAKE MORNINGS ARE LEFT?*"
+    ],
+    "labels": [
+     "NEXT TIME, DAD",
+     "EVERY MONTH"
+    ],
+    "year": 66,
+    "year_label": "DAD'S AGE",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "elder": true,
+     "face": "tired",
+     "num": {
+      "to": 18,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "x": 0.62,
+     "elder": true,
+     "face": "happy",
+     "num": {
+      "to": 216,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "say": "Same dad. Same lake. Two sons.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 70,
+    "year_label": "DAD'S AGE",
+    "child": "phone",
+    "left": {
+     "act": "work",
+     "x": 0.62,
+     "light": 0.5,
+     "elder_face": "sad",
+     "num": {
+      "to": 14,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "right": {
+     "act": "walk",
+     "x": 0.5,
+     "frames": 2,
+     "fx": "hearts",
+     "fx_at": 0.6,
+     "num": {
+      "to": 168,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "say": "One packed the rods at five. One packed emails.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 76,
+    "year_label": "DAD'S AGE",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "light": 0.3,
+     "gray": 0.4,
+     "rain": true,
+     "elder_face": "cry",
+     "num": {
+      "to": 8,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "right": {
+     "act": "talk",
+     "x": 0.5,
+     "frames": 4,
+     "num": {
+      "to": 96,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "say": "His dad kept two rods by the door. Every month.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 84,
+    "year_label": "DAD'S AGE",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "x": 0.62,
+     "elder": false,
+     "elder_at": 0.6,
+     "gray": 0.85,
+     "light": 0.15,
+     "face": "cry",
+     "num": {
+      "to": 0,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "right": {
+     "act": "slump",
+     "x": 0.5,
+     "elder": false,
+     "elder_at": 1.2,
+     "frames": 6,
+     "face": "sad",
+     "num": {
+      "to": 0,
+      "label": "MORNINGS LEFT"
+     }
+    },
+    "say": "Then the lake got quiet. For both of them.",
+    "say_at": 2.0
+   },
+   {
+    "type": "house",
+    "duration": 5.8,
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump",
+     "face": "cry"
+    },
+    "right": {
+     "act": "idle",
+     "face": "proud"
+    },
+    "punch": [
+     "ONE SON HAS 18 LAKE MORNINGS TO REMEMBER.",
+     "*THE OTHER HAS 216.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Call your dad. Bring the rods, kiddo.",
+    "say_at": 2.0,
+    "slogan_at": 3.6,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

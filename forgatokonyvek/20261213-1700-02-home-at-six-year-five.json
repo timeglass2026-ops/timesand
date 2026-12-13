@@ -1,0 +1,238 @@
+{
+ "title": "Same office. One goes home at 6. Who's ahead in year 5?",
+ "caption": "Two coworkers, same desk, same kids at home. One stays till 9 every night. Watch who is really ahead in year 5.",
+ "hashtags": [
+  "worklifebalance",
+  "overtime",
+  "dadlife",
+  "familydinner",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "house",
+ "fejlesztes": "next_rules: work_life is our best topic + question title; inspiracio 2026-12-13 #1/#4 'Who's ahead in year N?' open loop like our 1009-view house; re-hook = the overtime dad gets the promotion first (wrong side seems to win), 28 s",
+ "note": "Hétköznap kb. 230 munkanap. A 6-kor hazamenő: 230 vacsora/év -> 5 év = 1 150. A túlórázó: kb. 20 vacsora/év (szabadság) -> 5 év = 100. Különbség 1 050. Túlóra: 3 óra x 230 = 690 óra/év = 29 nap/év.",
+ "script": {
+  "title": "Same office. One goes home at 6. Who's ahead in year 5?",
+  "format": "house",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "hook": true,
+    "title": [
+     "SAME OFFICE. SAME KIDS.",
+     "*WHO'S AHEAD IN YEAR 5?*"
+    ],
+    "labels": [
+     "STAYS TILL 9",
+     "HOME AT 6"
+    ],
+    "year": 1,
+    "year_label": "YEAR",
+    "child": "phone",
+    "left": {
+     "act": "work",
+     "kid": true,
+     "kid_x": 0.8,
+     "kid_face": "sad",
+     "num": {
+      "to": 20,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "kid": true,
+     "kid_x": 0.8,
+     "kid_act": "jump",
+     "num": {
+      "to": 230,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "say": "Two dads. Same desk. Watch, kiddo.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 2,
+    "lead": "left",
+    "focus": "left",
+    "child": "phone",
+    "left": {
+     "act": "cheer",
+     "face": "proud",
+     "fx": "hearts",
+     "fx_at": 0.5,
+     "num": {
+      "to": 40,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "right": {
+     "act": "talk",
+     "kid_act": "dance",
+     "frames": 2,
+     "num": {
+      "to": 460,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "say": "Year two. He got the promotion. Easy win... right?",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 3,
+    "lead": "right",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "work",
+     "light": 0.35,
+     "kid": false,
+     "face": "tired",
+     "num": {
+      "to": 60,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "kid_act": "dance",
+     "frames": 3,
+     "fx": "hearts",
+     "num": {
+      "to": 690,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "say": "But his son stopped waiting at the window.",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 4,
+    "lead": "right",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "fx": "storm",
+     "fx_at": 0.3,
+     "gray": 0.5,
+     "face": "worried",
+     "num": {
+      "to": 80,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "right": {
+     "act": "point",
+     "kid_act": "work",
+     "frames": 4,
+     "num": {
+      "to": 920,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "say": "Three hours a night. 29 days a year at a desk.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 4,
+    "lead": "right",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "x": 0.4,
+     "light": 0.3,
+     "face": "sad"
+    },
+    "right": {
+     "act": "hug",
+     "kid_act": "hug",
+     "fx": "hearts",
+     "fx_at": 0.4,
+     "frames": 5
+    },
+    "say": "A bad week hit both houses. Only one had a hug waiting.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 5,
+    "lead": "right",
+    "focus": "right",
+    "child": "down",
+    "left": {
+     "act": "walk",
+     "x": 0.5,
+     "walk_to": 0.78,
+     "light": 0.6,
+     "num": {
+      "to": 100,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer",
+     "frames": 6,
+     "light": 1.0,
+     "num": {
+      "to": 1150,
+      "label": "DINNERS AT HOME"
+     }
+    },
+    "say": "Then, one Friday, he shut the laptop at six.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 6.0,
+    "year": 5,
+    "lead": "right",
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "wave",
+     "x": 0.78,
+     "kid": true,
+     "kid_x": 0.62,
+     "kid_act": "jump",
+     "face": "happy",
+     "fx": "hearts",
+     "fx_at": 0.6
+    },
+    "right": {
+     "act": "cheer",
+     "kid_act": "cheer"
+    },
+    "punch": [
+     "ONE PROMOTION.",
+     "*1,050 MISSED DINNERS.*"
+    ],
+    "punch_at": 0.3,
+    "say": "The office won't remember you. Your kid will.",
+    "say_at": 1.6,
+    "slogan_at": 3.4,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}
