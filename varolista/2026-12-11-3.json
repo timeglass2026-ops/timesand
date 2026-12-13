@@ -1,0 +1,1135 @@
+{
+ "title": "What if you could see your hours left?",
+ "caption": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.",
+ "hashtags": [
+  "whatif",
+  "time",
+  "life",
+  "grandpaknows",
+  "animation"
+ ],
+ "topic": "time",
+ "format": "whatif",
+ "fejlesztes": "Ifverse study 2026-12-11: one numeric premise in second person, power -> hidden cost -> person at stake -> twist -> quotable refrain -> cliffhanger; long 16:9 + a Shorts teaser from the same script",
+ "note": "Számítás: 30 évesen ~47 év van hátra = 412 000 óra. 3 óra/nap = 1095 óra = 45,6 nap/év. Anya: 10 év = 87 600 óra; havi 2 óra = 24 óra/év -> 240 óra = 10 nap. $10/nap = $3650/év, 7%, 30 év, évi kamatozás: 3650*((1.07^30-1)/0.07) = $344 800 -> 'about $345,000'.",
+ "script": {
+  "title": "What If You Could See How Many Hours You Have Left?",
+  "format": "whatif",
+  "thumb": {
+   "text": [
+    "HOURS",
+    "*LEFT.*"
+   ],
+   "tag": "412,000",
+   "sky": "night"
+  },
+  "scenes": [
+   {
+    "narration": "What if you woke up tomorrow... and there was a number floating above your head?",
+    "short_narration": "What if you woke up... and saw a number above your head?",
+    "short": true,
+    "sky": "night",
+    "place": "bedroom",
+    "hl": [
+     "number"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "s": 1.5,
+      "act": "idle",
+      "face": "shock",
+      "tag": {
+       "from": 999999,
+       "to": 412000,
+       "dur": 1.4,
+       "col": "gold"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "Sit down, kid. Put that phone away for a minute. Let me tell you what would happen.",
+    "short": false,
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "phone"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "phone"
+     }
+    ]
+   },
+   {
+    "narration": "Four hundred and twelve thousand. You blink. It's still there.",
+    "short": false,
+    "sky": "night",
+    "place": "bedroom",
+    "hl": [
+     "four",
+     "twelve",
+     "thousand"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "s": 1.4,
+      "act": "point",
+      "face": "confused",
+      "tag": {
+       "to": 412000,
+       "col": "gold"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "Then it moves. Four hundred eleven thousand, nine hundred ninety nine. It's not a number. It's hours.",
+    "short_narration": "It's not a number. It's the hours you have left.",
+    "short": true,
+    "sky": "night",
+    "place": "bedroom",
+    "hl": [
+     "hours"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "s": 1.4,
+      "act": "idle",
+      "face": "worried",
+      "tag": {
+       "from": 412000,
+       "to": 411999,
+       "at": 0.8,
+       "dur": 0.4,
+       "col": "gold"
+      }
+     }
+    ],
+    "props": [
+     {
+      "prop": "clock",
+      "x": 0.8,
+      "s": 1.1,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "narration": "The hours you have left. All of them.",
+    "short": false,
+    "sky": "dark",
+    "hl": [
+     "left"
+    ],
+    "big": {
+     "text": "*411,999* HOURS",
+     "sub": "LEFT. ALL OF THEM.",
+     "at": 0.15
+    }
+   },
+   {
+    "narration": "You walk outside. Everyone has one. The bus driver: one hundred ninety thousand.",
+    "short": false,
+    "sky": "dusk",
+    "place": "street",
+    "hl": [
+     "everyone"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.15,
+      "to": 0.35,
+      "act": "walk"
+     },
+     {
+      "who": "pawn",
+      "x": 0.68,
+      "tag": {
+       "to": 190000,
+       "col": "white"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "A little girl with a balloon: six hundred and fifty thousand.",
+    "short": false,
+    "sky": "dusk",
+    "place": "park",
+    "hl": [
+     "six",
+     "fifty"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 0.66,
+      "act": "dance",
+      "face": "happy",
+      "tag": {
+       "to": 650000,
+       "col": "white"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "And an old man on a bench, feeding the pigeons... nine.",
+    "short_narration": "Old man on a bench, feeding pigeons: nine.",
+    "short": true,
+    "sky": "dusk",
+    "place": "park",
+    "hl": [
+     "nine"
+    ],
+    "shake": true,
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.28,
+      "act": "idle",
+      "face": "shock"
+     },
+     {
+      "who": "old",
+      "x": 0.64,
+      "act": "idle",
+      "tag": {
+       "from": 60,
+       "to": 9,
+       "dur": 1.0,
+       "col": "red",
+       "size": 66
+      }
+     }
+    ]
+   },
+   {
+    "narration": "Nine hours. And he's smiling.",
+    "short": true,
+    "sky": "warm",
+    "place": "park",
+    "hl": [
+     "smiling"
+    ],
+    "figures": [
+     {
+      "who": "old",
+      "x": 0.5,
+      "s": 1.5,
+      "act": "idle",
+      "tag": {
+       "to": 9,
+       "col": "red",
+       "size": 66
+      }
+     }
+    ],
+    "icons": [
+     {
+      "icon": "heart",
+      "x": 0.68,
+      "h": 520,
+      "s": 1.2,
+      "at": 0.6,
+      "col": "gold"
+     }
+    ]
+   },
+   {
+    "narration": "At first? It's great. You become the most punctual person alive.",
+    "short": false,
+    "sky": "night",
+    "place": "office",
+    "hl": [
+     "great"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "act": "cheer",
+      "face": "happy",
+      "tag": {
+       "to": 411200,
+       "col": "gold"
+      }
+     }
+    ],
+    "props": [
+     {
+      "prop": "clock",
+      "x": 0.78,
+      "at": 0.4,
+      "accent": true
+     }
+    ]
+   },
+   {
+    "narration": "You never wait in a slow line again. You never finish a boring movie again.",
+    "short": false,
+    "sky": "night",
+    "place": "cafe",
+    "hl": [
+     "never"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.25,
+      "to": 0.7,
+      "act": "run"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "tv",
+      "x": 0.25,
+      "h": 480,
+      "s": 1.3,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "narration": "And your boss loves you. You work late. Then later. Seventy hours a week.",
+    "short": false,
+    "sky": "dark",
+    "place": "office",
+    "hl": [
+     "seventy"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.4,
+      "act": "work",
+      "face": "tired",
+      "tag": {
+       "from": 409000,
+       "to": 401000,
+       "dur": 3,
+       "col": "gold"
+      }
+     }
+    ],
+    "big": {
+     "text": "*70* HOURS / WEEK",
+     "at": 1.0,
+     "y": 0.2
+    }
+   },
+   {
+    "narration": "The money comes. A promotion. A bigger apartment. A nicer car.",
+    "short": false,
+    "sky": "night",
+    "place": "street",
+    "hl": [
+     "money"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.3,
+      "act": "cheer"
+     }
+    ],
+    "props": [
+     {
+      "prop": "house",
+      "x": 0.6,
+      "at": 0.3
+     },
+     {
+      "prop": "car",
+      "x": 0.84,
+      "at": 0.9
+     }
+    ],
+    "counter": {
+     "from": 40000,
+     "to": 120000,
+     "prefix": "$",
+     "label": "SALARY",
+     "at": 0.3,
+     "dur": 2.2,
+     "y": 0.22,
+     "size": 110
+    }
+   },
+   {
+    "narration": "But every night, before you sleep, you look up. And the number is smaller.",
+    "short": false,
+    "sky": "dark",
+    "place": "bedroom",
+    "hl": [
+     "smaller"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "s": 1.35,
+      "act": "slump",
+      "face": "sad",
+      "tag": {
+       "from": 395000,
+       "to": 380000,
+       "dur": 3,
+       "col": "red"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "So one night, you finally do the math. Where do your twenty four hours actually go?",
+    "short": false,
+    "sky": "dark",
+    "hl": [
+     "math"
+    ],
+    "bars": [
+     [
+      "SLEEP",
+      8
+     ],
+     [
+      "WORK",
+      10
+     ],
+     [
+      "PHONE",
+      3,
+      "red"
+     ],
+     [
+      "CHORES",
+      2
+     ],
+     [
+      "LIFE",
+      1,
+      "gold"
+     ]
+    ]
+   },
+   {
+    "narration": "Three hours a day on the phone. That's forty five full days a year. Gone.",
+    "short": false,
+    "sky": "red",
+    "hl": [
+     "three",
+     "forty",
+     "five",
+     "gone"
+    ],
+    "counter": {
+     "from": 0,
+     "to": 45,
+     "suffix": " DAYS",
+     "label": "EVERY YEAR, ON THE PHONE",
+     "at": 0.3,
+     "dur": 2.0,
+     "col": "red",
+     "y": 0.34
+    },
+    "icons": [
+     {
+      "icon": "phone",
+      "x": 0.5,
+      "h": 260,
+      "s": 1.8,
+      "at": 0.1,
+      "col": "red"
+     }
+    ]
+   },
+   {
+    "narration": "Then one evening, your mom calls. You're busy. Next week, you tell her. Next week.",
+    "short": false,
+    "sky": "dark",
+    "place": "office",
+    "hl": [
+     "mom",
+     "next",
+     "week"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.32,
+      "act": "phone",
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 0.78,
+      "act": "wave",
+      "dim": true,
+      "name": "MOM"
+     }
+    ]
+   },
+   {
+    "narration": "Next week, you visit. And for the first time, you look above her head.",
+    "short": true,
+    "short_narration": "You visit your mom. You look above her head.",
+    "sky": "warm",
+    "place": "kitchen",
+    "hl": [
+     "her"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "from": 0.1,
+      "to": 0.32,
+      "act": "walk"
+     },
+     {
+      "who": "pawn",
+      "x": 0.66,
+      "act": "wave",
+      "face": "happy",
+      "name": "MOM",
+      "tag": {
+       "from": 0,
+       "to": 87600,
+       "at": 1.2,
+       "dur": 1.2,
+       "col": "white"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "Eighty seven thousand. Ten years. Sounds like a lot. Then you do the math again.",
+    "short": false,
+    "sky": "warm",
+    "place": "kitchen",
+    "hl": [
+     "ten",
+     "years"
+    ],
+    "big": {
+     "text": "*10* YEARS",
+     "sub": "87,600 HOURS",
+     "at": 0.2
+    }
+   },
+   {
+    "narration": "You see her once a month. Two hours. That's twenty four hours a year.",
+    "short": false,
+    "sky": "dusk",
+    "place": "kitchen",
+    "hl": [
+     "once",
+     "two",
+     "twenty"
+    ],
+    "counter": {
+     "from": 0,
+     "to": 24,
+     "suffix": " H",
+     "label": "WITH HER, PER YEAR",
+     "at": 0.3,
+     "dur": 1.6
+    }
+   },
+   {
+    "narration": "Ten years. Two hundred forty hours. That's ten days. Ten days left with your mom.",
+    "short_narration": "Once a month, two hours. Ten days left with Mom.",
+    "short": true,
+    "sky": "red",
+    "hl": [
+     "ten",
+     "days"
+    ],
+    "shake": true,
+    "big": {
+     "text": "*10 DAYS* LEFT",
+     "sub": "WITH YOUR MOM",
+     "at": 0.6
+    },
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "act": "slump",
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "narration": "You stand in her kitchen. And you can't breathe.",
+    "short": false,
+    "sky": "dark",
+    "place": "kitchen",
+    "hl": [
+     "breathe"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.4,
+      "act": "slump",
+      "face": "cry"
+     },
+     {
+      "who": "pawn",
+      "x": 0.7,
+      "act": "talk",
+      "name": "MOM"
+     }
+    ]
+   },
+   {
+    "narration": "Everybody gets that moment, kid. Most people get it too late.",
+    "short": false,
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "too",
+     "late"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "idle"
+     }
+    ]
+   },
+   {
+    "narration": "But here's what nobody told you about the number.",
+    "short": true,
+    "sky": "red",
+    "hl": [
+     "nobody"
+    ],
+    "stamp": "THE TWIST."
+   },
+   {
+    "narration": "One night you scroll for an hour. You look up. Two hours are gone.",
+    "short_narration": "Scroll for an hour... two hours gone.",
+    "short": true,
+    "sky": "dark",
+    "place": "bedroom",
+    "hl": [
+     "two"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "act": "phone",
+      "face": "shock",
+      "tag": {
+       "from": 380000,
+       "to": 379998,
+       "at": 0.9,
+       "dur": 0.8,
+       "col": "red"
+      }
+     }
+    ],
+    "icons": [
+     {
+      "icon": "phone",
+      "x": 0.75,
+      "h": 520,
+      "s": 1.3,
+      "at": 0.4,
+      "col": "red"
+     }
+    ]
+   },
+   {
+    "narration": "Sunday, you drink tea with your mom. Three hours. And the number... doesn't move.",
+    "short_narration": "Tea with Mom. Three hours. The number doesn't move.",
+    "short": true,
+    "sky": "warm",
+    "place": "kitchen",
+    "hl": [
+     "doesn't",
+     "move"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.35,
+      "act": "talk",
+      "face": "happy",
+      "tag": {
+       "to": 379998,
+       "col": "gold"
+      }
+     },
+     {
+      "who": "pawn",
+      "x": 0.66,
+      "act": "cheer",
+      "face": "happy",
+      "name": "MOM"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "cup",
+      "x": 0.5,
+      "h": 300,
+      "s": 1.1,
+      "at": 0.4,
+      "col": "gold"
+     }
+    ]
+   },
+   {
+    "narration": "You test it. Football with the kid next door: frozen. Emails at midnight: falling.",
+    "short": false,
+    "sky": "dusk",
+    "place": "playground",
+    "hl": [
+     "frozen",
+     "falling"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.3,
+      "act": "jump",
+      "face": "happy",
+      "tag": {
+       "to": 379998,
+       "col": "gold"
+      }
+     },
+     {
+      "who": "child",
+      "x": 0.6,
+      "act": "run",
+      "face": "happy"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "ball",
+      "x": 0.46,
+      "h": 220,
+      "s": 1.0,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "narration": "And then you get it. The number never counted your life. It counts the hours you actually live.",
+    "short": true,
+    "short_narration": "It never counted your life. Only hours you truly live.",
+    "sky": "night",
+    "hl": [
+     "actually",
+     "live"
+    ],
+    "big": {
+     "text": "HOURS YOU *LIVE.*",
+     "at": 1.6,
+     "y": 0.26
+    },
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "s": 1.5,
+      "act": "idle",
+      "face": "proud",
+      "tag": {
+       "to": 379998,
+       "col": "gold"
+      }
+     }
+    ]
+   },
+   {
+    "narration": "So you change everything. The phone goes in a drawer at seven.",
+    "short": false,
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "drawer"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "act": "point"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "phone",
+      "x": 0.7,
+      "h": 260,
+      "s": 1.0,
+      "at": 0.3
+     }
+    ],
+    "props": [
+     {
+      "prop": "desk",
+      "x": 0.72,
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "narration": "Your calendar fills up with names, not meetings. Sunday: Mom. Friday: the guys. Saturday: the lake.",
+    "short": false,
+    "sky": "warm",
+    "place": "beach",
+    "hl": [
+     "names"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.3,
+      "act": "dance",
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "x": 0.6,
+      "act": "cheer",
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "x": 0.8,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "calendar",
+      "x": 0.5,
+      "h": 560,
+      "s": 1.5,
+      "at": 0.3,
+      "col": "gold"
+     }
+    ]
+   },
+   {
+    "narration": "You earn a little less. But you stop burning money on things you don't need. Ten dollars a day, invested instead.",
+    "short": false,
+    "sky": "night",
+    "place": "bank",
+    "hl": [
+     "ten",
+     "dollars",
+     "invested"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.4,
+      "act": "work"
+     }
+    ],
+    "icons": [
+     {
+      "icon": "piggy",
+      "x": 0.7,
+      "h": 300,
+      "s": 1.6,
+      "at": 0.4,
+      "col": "gold"
+     }
+    ]
+   },
+   {
+    "narration": "At seven percent a year, ten dollars a day for thirty years grows to about three hundred forty five thousand dollars.",
+    "short": false,
+    "sky": "night",
+    "hl": [
+     "three",
+     "forty",
+     "five"
+    ],
+    "counter": {
+     "from": 0,
+     "to": 345000,
+     "prefix": "$",
+     "label": "$10 A DAY, 30 YEARS",
+     "at": 0.3,
+     "dur": 3.0
+    },
+    "note": "EXAMPLE: 7% A YEAR, YEARLY COMPOUNDING. NOT PROMISED. NOT ADVICE."
+   },
+   {
+    "narration": "Your time and your money finally work for you. Not against you.",
+    "short": false,
+    "sky": "warm",
+    "place": "park",
+    "hl": [
+     "for",
+     "you"
+    ],
+    "figures": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "s": 1.4,
+      "act": "cheer",
+      "face": "happy",
+      "tag": {
+       "to": 379998,
+       "col": "gold"
+      }
+     }
+    ],
+    "icons": [
+     {
+      "icon": "clock",
+      "x": 0.3,
+      "h": 460,
+      "s": 1.2,
+      "at": 0.3,
+      "col": "gold"
+     },
+     {
+      "icon": "coin",
+      "x": 0.7,
+      "h": 460,
+      "s": 1.2,
+      "at": 0.6,
+      "col": "gold"
+     }
+    ]
+   },
+   {
+    "narration": "And the old man on the bench? You finally understand why he was smiling. He'd lived every one of his hours.",
+    "short": false,
+    "sky": "dusk",
+    "place": "park",
+    "hl": [
+     "smiling"
+    ],
+    "memory": true,
+    "figures": [
+     {
+      "who": "old",
+      "x": 0.5,
+      "s": 1.4,
+      "act": "idle",
+      "tag": {
+       "to": 9,
+       "col": "gold",
+       "size": 66
+      }
+     }
+    ],
+    "icons": [
+     {
+      "icon": "heart",
+      "x": 0.7,
+      "h": 520,
+      "s": 1.2,
+      "at": 0.8,
+      "col": "gold"
+     }
+    ]
+   },
+   {
+    "narration": "Grandpa? How many hours do you have left? ... Enough, kiddo. Enough to take you fishing tomorrow.",
+    "short_narration": "Grandpa, how many left? Enough to take you fishing.",
+    "short": true,
+    "sky": "dusk",
+    "place": "living",
+    "hl": [
+     "fishing"
+    ],
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.36
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.62,
+      "act": "phone",
+      "down_at": 1.0
+     }
+    ]
+   },
+   {
+    "narration": "Three hours a day on a phone is forty five days a year. Spend them on people.",
+    "short": true,
+    "sky": "night",
+    "hl": [
+     "forty",
+     "five",
+     "people"
+    ],
+    "big": {
+     "text": "*45 DAYS* A YEAR",
+     "sub": "3 HOURS A DAY ON THE PHONE",
+     "at": 0.2
+    },
+    "short_narration": "Three hours of phone a day: forty five days a year."
+   },
+   {
+    "narration": "You only have one life. Don't miss it. Next time: what if you woke up at eighty... with one day to go back?",
+    "short_narration": "You only have one life. Don't miss it.",
+    "short": true,
+    "sky": "dusk",
+    "slogan": true,
+    "min": 4.0,
+    "figures": [
+     {
+      "who": "grandpa_chair",
+      "x": 0.3
+     },
+     {
+      "who": "kid_floor",
+      "x": 0.56,
+      "act": "idle"
+     }
+    ]
+   }
+  ]
+ },
+ "elsobbseg": true,
+ "long_title": "What If You Could See How Many Hours You Have Left?",
+ "duration": 50.4,
+ "timeline": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "dur": 3.98,
+   "say": "What if you woke up... and saw a number above your head?",
+   "end": 3.98
+  },
+  {
+   "i": 1,
+   "start": 3.98,
+   "dur": 3.67,
+   "say": "It's not a number. It's the hours you have left.",
+   "end": 7.65
+  },
+  {
+   "i": 2,
+   "start": 7.65,
+   "dur": 4.09,
+   "say": "Old man on a bench, feeding pigeons: nine.",
+   "end": 11.74
+  },
+  {
+   "i": 3,
+   "start": 11.74,
+   "dur": 2.83,
+   "say": "Nine hours. And he's smiling.",
+   "end": 14.57
+  },
+  {
+   "i": 4,
+   "start": 14.57,
+   "dur": 3.48,
+   "say": "You visit your mom. You look above her head.",
+   "end": 18.05
+  },
+  {
+   "i": 5,
+   "start": 18.04,
+   "dur": 4.02,
+   "say": "Once a month, two hours. Ten days left with Mom.",
+   "end": 22.06
+  },
+  {
+   "i": 6,
+   "start": 22.07,
+   "dur": 3.51,
+   "say": "But here's what nobody told you about the number.",
+   "end": 25.58
+  },
+  {
+   "i": 7,
+   "start": 25.57,
+   "dur": 3.28,
+   "say": "Scroll for an hour... two hours gone.",
+   "end": 28.85
+  },
+  {
+   "i": 8,
+   "start": 28.85,
+   "dur": 4.28,
+   "say": "Tea with Mom. Three hours. The number doesn't move.",
+   "end": 33.13
+  },
+  {
+   "i": 9,
+   "start": 33.13,
+   "dur": 4.71,
+   "say": "It never counted your life. Only hours you truly live.",
+   "end": 37.84
+  },
+  {
+   "i": 10,
+   "start": 37.83,
+   "dur": 4.13,
+   "say": "Grandpa, how many left? Enough to take you fishing.",
+   "end": 41.96
+  },
+  {
+   "i": 11,
+   "start": 41.97,
+   "dur": 4.38,
+   "say": "Three hours of phone a day: forty five days a year.",
+   "end": 46.35
+  },
+  {
+   "i": 12,
+   "start": 46.35,
+   "dur": 4.0,
+   "say": "You only have one life. Don't miss it.",
+   "end": 50.35
+  }
+ ],
+ "key": "2026-12-11-3",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-11T10:58:08",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-3-v1.mp4",
+ "video_sha": "55e8b4304c1d60faa2eeed153fce19ac183bba98",
+ "platform_text": {
+  "youtube": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\n— Grandpa\n\n#animation #whatif #time #life #grandpaknows",
+  "tiktok": "What if you could see your hours left? Who taught you this?\n\n#whatif #time #life #grandpaknows #fyp",
+  "facebook": "What if you could see your hours left?\n\nGrandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\nWho taught you this?\n\n#whatif #time #life"
+ },
+ "updated": "2026-12-11T10:58:19"
+}

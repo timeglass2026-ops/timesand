@@ -72,7 +72,7 @@ def _assets(rid):
         page += 1
 
 
-def upload_video(path, name):
+def upload_video(path, name, ctype="video/mp4"):
     rel = _release()
     for a in _assets(rel["id"]):  # same name again (re-run): replace
         if a["name"] == name:
@@ -80,7 +80,7 @@ def upload_video(path, name):
     up = rel["upload_url"].split("{")[0]
     for attempt in range(2):
         with open(path, "rb") as f:
-            r = _req("post", up, params={"name": name}, headers=_h({"Content-Type": "video/mp4"}), data=f, timeout=600)
+            r = _req("post", up, params={"name": name}, headers=_h({"Content-Type": ctype}), data=f, timeout=600)
         if r.status_code == 422 and attempt == 0:  # a retried upload already arrived: replace it
             for a in _assets(rel["id"]):
                 if a["name"] == name:

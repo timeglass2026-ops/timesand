@@ -6,6 +6,29 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-13
+
+(A Mac Chrome-ja tegnap és ma sem volt elérhető: csak YouTube-adatokból. 12-12 kimaradt.)
+
+### Saját számaink – 3 javuló videó egymás után (▲ ▲ ▲)
+- "Same job. 2 free hours a night. Who's ahead in year 5?" (HÁZ, 30 s): 1009 nézés/48 óra = 11,6x, 54% végignézés (előtte 37%).
+- "You have about 4,000 weeks. Watch where they go." (ESCAPE, 33 s): 1199 nézés/48 óra, 1,7x.
+- "$12,000 beat $38,400. Watch how." (MONO, 27 s): 6,5x.
+- Közös: 27-33 mp, kérdés vagy "Watch…" nyitott hurok a címben, egy nagy szám. A 30 mp alattiak 5x jobbak (488 vs 99).
+- LEGENDA 51 mp-esen továbbra is gyenge (87) -> csak 30 mp alatt és kérdés-címmel.
+
+### YouTube Shorts – a hét nyertesei
+- "Strict vs chill parents" sorozat tovább nő (3,1M + 2,3M + egy 16 mp-es változat 173K): a 16 mp-es rövid változat is működik.
+- "Shared dreams… Two couples, two mindsets" (727K, 11 s): két pár, egy kép, 11 mp.
+- "Yelling MOM x1 vs x1,000,000,000" (160K): skálázás-vicc, a szám ugrál egyre nagyobbra.
+- "Overthinker vs Doer" (16 s): két típus, egy döntés.
+
+### Mit csinálunk ebből (író)
+1. "Watch…" / "Who's ahead in year N?" nyitott hurok MINDEN címben, ami nem kérdés (a 3 nyertes mind ilyen).
+2. 11-16 mp-es mini-verseny: két pár / két típus egy képen, egy döntés, egy szám (pl. "Two couples. Same Friday night.").
+3. Skálázó szám-poén: "1 hour on the phone x 365 x 50 years" – a szám ugrásszerűen nő, a végén mit ér ez Grandpa idejében.
+4. HÁZ formátumból több (11,6x): "Who's ahead in year 5?" kérdéssel, 30 mp-en belül.
+
 ## 2026-12-11
 
 (A Mac Chrome-ja ma nem volt elérhető: csak a YouTube-adatokból, TREND-FIGYELO.md + FEJLODESI-NAPLO.md.)

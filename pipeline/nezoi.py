@@ -42,6 +42,10 @@ def data_problems(path, v, rules=None):
     s = v.get("script", v)
     sc = s.get("scenes", [])
     k = kind_of(v)
+    if (v.get("format") or s.get("format")) == "whatif":     # 2026-12-11: own format, the Short is checked in vegignezes
+        k = "whatif"
+        import vegignezes
+        sc = vegignezes.short_view(sc)
     out = []
     total = sum(float(x.get("duration", 2.5)) for x in sc)
     mx = (rl.get("max_seconds") or {}).get(k)
