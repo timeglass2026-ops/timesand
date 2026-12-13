@@ -1,6 +1,6 @@
 {
  "stock": 19,
- "checked": "2026-12-12T15:02:23",
+ "checked": "2026-12-12T19:30:19",
  "platforms": [
   "youtube",
   "facebook",
@@ -1412,11 +1412,21 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v5.mp4",
    "video_sha": "bd43f64367105d93d29029e2c34c48a05291b608",
    "when": "2026-12-12T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/ccQxDSsZCuY",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718579100838823958]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"APTOXXXAIwD2DkHFZbPP67G\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:09:09",
-   "updated": "2026-12-10T11:54:52",
+   "updated": "2026-12-12T19:30:19",
    "duration": 41.8,
    "platform_text": {
     "youtube": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first? Who is waiting for your time?\n\n#familytime #grandpaknows #jarofrocks #priorities #screentime",
