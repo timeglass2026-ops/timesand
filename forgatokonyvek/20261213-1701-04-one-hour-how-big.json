@@ -1,0 +1,162 @@
+{
+ "title": "1 hour a day = 2 years of your life",
+ "caption": "Just one hour on the phone a day. Grandpa multiplies it until it stops looking small. Wait for the last number.",
+ "hashtags": [
+  "screentime",
+  "phoneaddiction",
+  "timemath",
+  "mindset",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "format": "pulse",
+ "fejlesztes": "inspiracio 2026-12-13 #3: scaling number joke (1 H -> x365 -> x50 -> 18,250 H -> 760 days), the number jumps bigger each beat; A = B title shape (rotating away from questions); 31 beats like the passing pulse; 'BUT' re-hook right after the drop",
+ "note": "1 óra x 365 = 365 óra/év; x 50 év (15-65) = 18 250 óra = 760 nap (18 250/24) = kb. 2,1 év. 760 nap = 380 hétvége (2 nap/hétvége).",
+ "script": {
+  "title": "1 hour a day = 2 years of your life",
+  "format": "pulse",
+  "music": "vault",
+  "bpm": 112,
+  "slogan_fixed": true,
+  "scenes": [
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "hook": true,
+    "phone": true,
+    "tag": "JUST ONE HOUR A DAY",
+    "counter": {
+     "to": 1,
+     "suffix": " HOUR",
+     "instant": true,
+     "y": 620,
+     "size": 140
+    },
+    "actors": [
+     {
+      "who": "child",
+      "action": "sit_phone"
+     }
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "phone",
+    "tag": "SCROLLING",
+    "times": "*1 HOUR* A DAY"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 3,
+    "phone": true,
+    "say": "Let's multiply it, *kiddo.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "calendar",
+    "tag": "EVERY DAY",
+    "times": "x 365"
+   },
+   {
+    "type": "pulse",
+    "shot": "icon",
+    "beats": 2,
+    "icon": "clock",
+    "tag": "FROM 15 TO 65",
+    "times": "x 50 YEARS",
+    "gold": true
+   },
+   {
+    "type": "pulse",
+    "shot": "machine",
+    "beats": 2,
+    "drop": true,
+    "counter": {
+     "from": 1,
+     "to": 18250,
+     "prefix": "",
+     "suffix": " HOURS",
+     "dur": 1.0
+    },
+    "text": [
+     "*JUST ONE HOUR?*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "rain",
+    "beats": 2,
+    "seed": 13,
+    "text": [
+     "BUT THAT'S",
+     "*760 FULL DAYS.*"
+    ],
+    "punch": [
+     "DAYS"
+    ]
+   },
+   {
+    "type": "pulse",
+    "shot": "stack",
+    "beats": 2,
+    "stack": {
+     "n": 6
+    },
+    "tag": "OR",
+    "counter": {
+     "from": 0,
+     "to": 380,
+     "suffix": " WEEKENDS",
+     "dur": 1.0,
+     "y": 600,
+     "size": 110
+    }
+   },
+   {
+    "type": "pulse",
+    "shot": "head",
+    "beats": 2,
+    "text": [
+     "GONE TO",
+     "*ONE SMALL HOUR.*"
+    ],
+    "size": 92
+   },
+   {
+    "type": "pulse",
+    "shot": "slam",
+    "beats": 3,
+    "text": [
+     "OVER 2 YEARS",
+     "*OF YOUR ONE LIFE.*"
+    ],
+    "size": 96
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "say": "Small hours. *Big life.*"
+   },
+   {
+    "type": "pulse",
+    "shot": "grandpa",
+    "beats": 4,
+    "down": true,
+    "phone": false,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

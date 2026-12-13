@@ -1,0 +1,243 @@
+{
+ "title": "\"Watch me, Dad!\" - 2,000 times, then never",
+ "caption": "Two dads, the same little girl, the same three words. Watch the numbers run out at age 12. Send this to a dad.",
+ "hashtags": [
+  "dadlife",
+  "watchme",
+  "parenting",
+  "daughters",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "house",
+ "fejlesztes": "kids was our weakest topic -> new hook shape: a child's quote + a big number on frame 0; HOUSE (11.6x, 54% stayed) as a sad LOSS race, 31 s, lead appears halfway, the kid leaves both houses at 12; inspiracio 2026-12-13 #4: more house",
+ "note": "Becslés: 6-12 éves kor között kb. napi 1 'Nézd, apa!' = ~2 000 alkalom. A telefonozó apa minden 10.-re néz fel = ~200. Visszaszámlálás (hátralévő esélyek, telefonos/figyelő apa): 6 év 200/2000, 7: 170/1700, 8: 140/1400, 9: 100/1000, 11: 20/200, 12: 0/0.",
+ "script": {
+  "title": "\"Watch me, Dad!\" - 2,000 times, then never",
+  "format": "house",
+  "music": "heirloom",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "hook": true,
+    "title": [
+     "2,000 MORE \"WATCH ME, DAD!\"s",
+     "*WHO WAS WATCHING?*"
+    ],
+    "labels": [
+     "ON THE PHONE",
+     "LOOKS UP"
+    ],
+    "year": 6,
+    "year_label": "HER AGE",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "num": {
+      "to": 200,
+      "label": "CHANCES LEFT"
+     },
+     "kid": true,
+     "kid_act": "jump",
+     "face": "tired"
+    },
+    "right": {
+     "act": "cheer",
+     "num": {
+      "to": 2000,
+      "label": "CHANCES LEFT"
+     },
+     "kid": true,
+     "kid_act": "jump"
+    },
+    "say": "Same girl. Two dads.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 7,
+    "year_label": "HER AGE",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "num": {
+      "to": 170,
+      "label": "CHANCES LEFT"
+     },
+     "kid_act": "wave",
+     "kid_face": "sad"
+    },
+    "right": {
+     "act": "cheer",
+     "num": {
+      "to": 1700,
+      "label": "CHANCES LEFT"
+     },
+     "frames": 1,
+     "kid_act": "dance",
+     "kid_face": "happy"
+    },
+    "say": "One said: in a minute, sweetie.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 8,
+    "year_label": "HER AGE",
+    "child": "phone",
+    "left": {
+     "act": "work",
+     "num": {
+      "to": 140,
+      "label": "CHANCES LEFT"
+     },
+     "light": 0.5,
+     "kid_act": "jump",
+     "kid_face": "worried"
+    },
+    "right": {
+     "act": "point",
+     "num": {
+      "to": 1400,
+      "label": "CHANCES LEFT"
+     },
+     "frames": 2,
+     "kid_act": "cheer",
+     "fx": "hearts",
+     "fx_at": 0.6
+    },
+    "say": "The other one put the phone down.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 9,
+    "year_label": "HER AGE",
+    "child": "sit",
+    "focus": "left",
+    "lead": "right",
+    "left": {
+     "act": "phone",
+     "num": {
+      "to": 100,
+      "label": "CHANCES LEFT"
+     },
+     "light": 0.35,
+     "gray": 0.4,
+     "rain": true,
+     "kid_act": "slump",
+     "kid_face": "cry"
+    },
+    "right": {
+     "act": "cheer",
+     "num": {
+      "to": 1000,
+      "label": "CHANCES LEFT"
+     },
+     "frames": 3,
+     "kid_act": "jump"
+    },
+    "say": "She practiced that cartwheel for him.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 11,
+    "year_label": "HER AGE",
+    "child": "sit",
+    "lead": "right",
+    "left": {
+     "act": "work",
+     "num": {
+      "to": 20,
+      "label": "CHANCES LEFT"
+     },
+     "light": 0.25,
+     "gray": 0.6,
+     "kid_act": "idle",
+     "kid_face": "sad"
+    },
+    "right": {
+     "act": "talk",
+     "num": {
+      "to": 200,
+      "label": "CHANCES LEFT"
+     },
+     "frames": 5,
+     "kid_act": "dance"
+    },
+    "say": "Then she stopped saying it.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "year": 12,
+    "year_label": "HER AGE",
+    "child": "sit",
+    "focus": "left",
+    "lead": "right",
+    "left": {
+     "act": "slump",
+     "num": {
+      "to": 0,
+      "label": "CHANCES LEFT"
+     },
+     "kid": false,
+     "gray": 0.85,
+     "light": 0.15,
+     "face": "cry"
+    },
+    "right": {
+     "act": "slump",
+     "num": {
+      "to": 0,
+      "label": "CHANCES LEFT"
+     },
+     "kid": false,
+     "frames": 6,
+     "face": "sad"
+    },
+    "say": "Her door closed. On both of them.",
+    "say_at": 1.6
+   },
+   {
+    "type": "house",
+    "duration": 5.8,
+    "child": "down",
+    "dim_at": 0.2,
+    "lead": "right",
+    "left": {
+     "act": "slump",
+     "face": "cry"
+    },
+    "right": {
+     "act": "idle",
+     "face": "proud"
+    },
+    "punch": [
+     "ONE DAD SAW 200 CARTWHEELS.",
+     "*THE OTHER SAW 2,000.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Look up, kiddo. She's asking now.",
+    "say_at": 2.0,
+    "slogan_at": 3.6,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}
