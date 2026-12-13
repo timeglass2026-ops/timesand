@@ -568,5 +568,43 @@
   ],
   "mirror": true,
   "key": "2026-12-12-2-v1"
+ },
+ {
+  "sky": "rain",
+  "grandpa": "library",
+  "house": "gable",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": false,
+  "key": "2026-12-13-1-v1"
+ },
+ {
+  "sky": "sunset",
+  "grandpa": "balcony",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true,
+  "key": "2026-12-13-2-v1"
  }
 ]

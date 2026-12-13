@@ -541,6 +541,204 @@
     "slogan_at": 2.8,
     "follow": true
    }
+  ],
+  "host_line": [
+   "WRITE THEM IN FIRST,",
+   "*THE REST CAN WAIT.*"
   ]
- }
+ },
+ "duration": 48.3,
+ "look": {
+  "sky": "sunset",
+  "grandpa": "balcony",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "zone_hits": [
+  "*LATE.*",
+  "*MISSED*",
+  "*NO.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.55,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.55
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.09,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.55,
+   "end": 6.64
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.64,
+   "end": 9.04
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.04,
+   "end": 12.04
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.82,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 12.04,
+   "end": 16.86
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.75,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.86,
+   "end": 20.61
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.71,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.61,
+   "end": 24.32
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.08,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 24.32,
+   "end": 29.4
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.19,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 29.4,
+   "end": 32.59
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 32.59,
+   "end": 35.59
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.76,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 35.59,
+   "end": 40.35
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.36,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 40.35,
+   "end": 43.71
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 43.71,
+   "end": 48.31
+  }
+ ],
+ "key": "2026-12-13-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-13T01:02:36",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-13-2-v1.mp4",
+ "video_sha": "11268751eba0478311b210859c9b6fb2d4d9e1c0",
+ "platform_text": {
+  "youtube": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\n#nevertoolate #startnow #grandpaknows #truestory #verawang",
+  "tiktok": "Missed the Olympics. Too late at 40? What will you say yes to this week?\n\n#truestory #verawang #nevertoolate #startnow #fyp",
+  "facebook": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\nWhat will you say yes to this week?\n\n#truestory #verawang #nevertoolate"
+ },
+ "updated": "2026-12-13T01:02:45"
 }
