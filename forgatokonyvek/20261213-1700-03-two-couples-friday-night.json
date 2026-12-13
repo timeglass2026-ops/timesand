@@ -36,7 +36,7 @@
       "who": "pawn",
       "x": 390,
       "label": "COUCH",
-      "act": "sit_phone",
+      "act": "phone",
       "face": "tired"
      },
      {
@@ -105,13 +105,13 @@
      "items": [
       {
        "x": 440,
-       "label": "HOURS SIDE BY SIDE",
+       "label": "HOURS TOGETHER",
        "from": 0,
        "to": 208
       },
       {
        "x": 820,
-       "label": "HOURS SIDE BY SIDE",
+       "label": "HOURS TOGETHER",
        "from": 0,
        "to": 104
       }

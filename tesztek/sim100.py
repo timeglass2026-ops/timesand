@@ -382,7 +382,7 @@ def check(p, W, its, approved_by_user, rejected, problems, issued, final):
         # no story lost: every issued story is in the stock, in hibas/ or became a video
         titles = {it["title"] for it in its}
         stock = set()
-        for x in glob.glob(str(WORK / "forgatokonyvek" / "*.json")):
+        for x in glob.glob(str(WORK / "forgatokonyvek" / "*.json")) + glob.glob(str(WORK / "forgatokonyvek" / "*" / "*.json")):
             try: stock.add(load(x).get("title"))
             except Exception: pass
         for t in issued:

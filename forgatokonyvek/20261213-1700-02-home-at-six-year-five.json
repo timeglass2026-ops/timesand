@@ -160,8 +160,8 @@
      "face": "sad"
     },
     "right": {
-     "act": "hug",
-     "kid_act": "hug",
+     "act": "talk",
+     "kid_act": "jump",
      "fx": "hearts",
      "fx_at": 0.4,
      "frames": 5
