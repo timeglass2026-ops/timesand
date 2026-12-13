@@ -1,0 +1,324 @@
+{
+ "title": "Overthinker vs doer. Who's ahead in month 12?",
+ "caption": "Same dream: learn to code. One plans the perfect start, one starts tonight with 20 minutes. Watch the score flip.",
+ "hashtags": [
+  "overthinking",
+  "juststart",
+  "learntocode",
+  "selfimprovement",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "mono",
+ "fejlesztes": "next_rules: mono is our best format + question title + work_life; inspiracio 2026-12-13 'Overthinker vs Doer' two-type shape (shape only); race where the wrong side leads at month 3 then a QUIT stamp flips it, 23 s",
+ "note": "Doer: 20 perc/nap = 10 óra/hónap -> 3. hó 30, 4. hó 40, 12. hó 120. Overthinker: 1-2. hó csak tervez (0), 3. hó napi 2 óra = 60, 4. hóban kiég és abbahagyja -> 60 marad.",
+ "script": {
+  "title": "Overthinker vs doer. Who's ahead in month 12?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "START UGLY.",
+   "*START TONIGHT.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "PERFECT IS A NAP,",
+   "*KIDDO.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 3.0,
+    "place": "bedroom",
+    "hook": true,
+    "title": [
+     "OVERTHINKER VS DOER.",
+     "*WHO'S AHEAD IN MONTH 12?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "OVERTHINKER",
+      "act": "idle",
+      "face": "confused"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DOER",
+      "act": "work",
+      "hero": true,
+      "face": "happy"
+     }
+    ],
+    "counters": [
+     {
+      "label": "MINUTES A DAY",
+      "from": 999,
+      "to": 20,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 640,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Same dream. Learn to code."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "cafe",
+    "tick": {
+     "label": "MONTH",
+     "from": 0,
+     "to": 2
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "OVERTHINKER",
+      "act": "phone"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DOER",
+      "act": "work",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "book",
+      "x": 430,
+      "y": 820,
+      "badge": "x",
+      "at": 0.5,
+      "label": "STILL PLANNING"
+     },
+     {
+      "icon": "clock",
+      "x": 850,
+      "y": 820,
+      "badge": "check",
+      "at": 0.9,
+      "label": "20 MIN"
+     }
+    ],
+    "caption": "He researches the *perfect* course.",
+    "say": "He's waiting for the right Monday."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "office",
+    "tick": {
+     "label": "MONTH",
+     "from": 2,
+     "to": 3
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "OVERTHINKER",
+      "act": "work",
+      "face": "proud"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DOER",
+      "act": "work",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 430,
+       "label": "HOURS PRACTISED",
+       "from": 0,
+       "to": 60
+      },
+      {
+       "x": 850,
+       "label": "HOURS PRACTISED",
+       "from": 20,
+       "to": 30
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "caption": "Then 2 hours a day. *Easy win... right?*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 430,
+      "y": 1050,
+      "at": 1.4
+     }
+    ],
+    "say": "Look at him go. For now."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "living",
+    "tick": {
+     "label": "MONTH",
+     "from": 3,
+     "to": 4
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "OVERTHINKER",
+      "act": "slump",
+      "dim": true,
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DOER",
+      "act": "work",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "book",
+      "x": 430,
+      "y": 820,
+      "badge": "x",
+      "at": 0.6,
+      "label": "QUIT"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 430,
+       "label": "HOURS PRACTISED",
+       "from": 60,
+       "to": 60
+      },
+      {
+       "x": 850,
+       "label": "HOURS PRACTISED",
+       "from": 30,
+       "to": 40
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "caption": "Month 4: too tired. *He quits.*",
+    "say": "Burned out like cheap toast."
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "street",
+    "tick": {
+     "label": "MONTH",
+     "from": 4,
+     "to": 12
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "OVERTHINKER",
+      "act": "idle",
+      "dim": true,
+      "face": "sad"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "DOER",
+      "act": "cheer",
+      "hero": true,
+      "face": "proud"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 430,
+       "label": "HOURS PRACTISED",
+       "from": 60,
+       "to": 60
+      },
+      {
+       "x": 850,
+       "label": "HOURS PRACTISED",
+       "from": 40,
+       "to": 120
+      }
+     ],
+     "suffix": " H",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "caption": "Twenty boring minutes. *Every night.*",
+    "fx": [
+     {
+      "kind": "stack",
+      "x": 850,
+      "y": 1000,
+      "at": 0.6
+     }
+    ],
+    "say": "Boring wins. Every single time."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "place": "park",
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 600,
+      "label": "GRANDPA",
+      "act": "talk",
+      "hero": true
+     }
+    ],
+    "title": [
+     "120 HOURS BEAT 60.",
+     "*BECAUSE HE NEVER STOPPED.*"
+    ],
+    "counters": [
+     {
+      "label": "HOURS IN MONTH 12",
+      "from": 60,
+      "to": 120,
+      "roll": true,
+      "at": 0.3,
+      "dur": 1.2,
+      "x": 600,
+      "y": 700,
+      "size": 110,
+      "accent": true
+     }
+    ],
+    "say": "Which one are you? Tell me.",
+    "slogan": [
+     "START UGLY.",
+     "*START TONIGHT.*"
+    ]
+   }
+  ]
+ }
+}

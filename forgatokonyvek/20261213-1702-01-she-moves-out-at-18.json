@@ -1,0 +1,241 @@
+{
+ "title": "She moves out at 18. Who's ahead in year 5?",
+ "caption": "Two dads, same job, same 13-year-old daughter. One works till nine. Watch the table in year 5.",
+ "hashtags": [
+  "dadlife",
+  "familydinner",
+  "overtime",
+  "teenagedaughter",
+  "worklifebalance",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "house",
+ "fejlesztes": "inspiracio 2026-12-13 #4 + #1: HOUSE (11.6x, our best lately) with a 'Who's ahead in year N?' question title, work_life (best topic), 31 s under the 36 s house cap; LOSS shape: the daughter leaves both houses at 18",
+ "note": "Este 9-ig dolgozó apa: csak hétvégi vacsora = 2 x 52 = 104/év, 5 év = 520. Hatkor hazaérő apa: 365/év, 5 év = 1,825. Életkor 13 -> 18.",
+ "script": {
+  "title": "She moves out at 18. Who's ahead in year 5?",
+  "format": "house",
+  "music": "heirloom",
+  "slogan_fixed": true,
+  "slogan": [
+   "SHE GROWS UP ONCE.",
+   "*BE AT THAT TABLE.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.4,
+    "hook": true,
+    "title": [
+     "SHE MOVES OUT AT 18.",
+     "*WHO'S AHEAD IN YEAR 5?*"
+    ],
+    "labels": [
+     "HOME AT 9",
+     "HOME AT 6"
+    ],
+    "year": 13,
+    "year_label": "HER AGE",
+    "child": "phone",
+    "lead": "right",
+    "left": {
+     "act": "work",
+     "kid": true,
+     "kid_face": "worried",
+     "light": 0.6,
+     "num": {
+      "to": 520,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "kid": true,
+     "kid_face": "happy",
+     "light": 0.8,
+     "num": {
+      "to": 1825,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "say": "Same job. Same girl. Two dads.",
+    "say_at": 0.5
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 14,
+    "year_label": "HER AGE",
+    "child": "phone",
+    "lead": "left",
+    "left": {
+     "act": "work",
+     "fx": "payday",
+     "fx_at": 0.5,
+     "plate": true,
+     "num": {
+      "to": 416,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "right": {
+     "act": "talk",
+     "frames": 1,
+     "num": {
+      "to": 1460,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "say": "He works late for her future. Smart, right?",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.2,
+    "year": 15,
+    "year_label": "HER AGE",
+    "child": "sit",
+    "focus": "left",
+    "left": {
+     "act": "phone",
+     "light": 0.4,
+     "gray": 0.3,
+     "rain": true,
+     "kid_face": "sad",
+     "num": {
+      "to": 312,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "frames": 3,
+     "fx": "hearts",
+     "fx_at": 0.5,
+     "num": {
+      "to": 1095,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "say": "Her plate goes cold at seven. Again.",
+    "say_at": 0.3,
+    "lead": "right"
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 16,
+    "year_label": "HER AGE",
+    "child": "sit",
+    "lead": "right",
+    "left": {
+     "act": "slump",
+     "light": 0.3,
+     "gray": 0.5,
+     "num": {
+      "to": 208,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "right": {
+     "act": "point",
+     "frames": 4,
+     "tree": 0.4,
+     "num": {
+      "to": 730,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "say": "She learned to drive. He heard about it.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 17,
+    "year_label": "HER AGE",
+    "child": "sit",
+    "lead": "right",
+    "focus": "right",
+    "left": {
+     "act": "work",
+     "light": 0.25,
+     "gray": 0.65,
+     "num": {
+      "to": 104,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "right": {
+     "act": "talk",
+     "frames": 5,
+     "light": 1.0,
+     "num": {
+      "to": 365,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "say": "First heartbreak. One dad was at the table.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "year": 18,
+    "year_label": "HER AGE",
+    "child": "down",
+    "lead": "right",
+    "left": {
+     "act": "slump",
+     "kid": false,
+     "gray": 0.85,
+     "light": 0.15,
+     "face": "cry",
+     "num": {
+      "to": 0,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "kid": false,
+     "frames": 6,
+     "face": "sad",
+     "num": {
+      "to": 0,
+      "label": "DINNERS LEFT WITH HER"
+     }
+    },
+    "say": "Then the car was packed. Both houses went quiet.",
+    "say_at": 1.4
+   },
+   {
+    "type": "house",
+    "duration": 6.4,
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump",
+     "face": "cry"
+    },
+    "right": {
+     "act": "idle",
+     "face": "proud"
+    },
+    "punch": [
+     "ONE DAD HAD 520 DINNERS WITH HER.",
+     "*THE OTHER HAD 1,825.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Be home by six, Owen. Overtime waits.",
+    "say_at": 2.0,
+    "slogan_at": 3.6,
+    "slogan": [
+     "SHE GROWS UP ONCE.",
+     "*BE AT THAT TABLE.*"
+    ]
+   }
+  ]
+ }
+}
