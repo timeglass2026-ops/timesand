@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-12 22:19 UTC
+Frissítve: 2026-12-13 06:20 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 25 videó, 17259 megtekintés)
+### YouTube Shorts (adat, 26 videó, 17930 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -109,8 +109,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **A CEO quit his job. Because of a list.** (drama, 42 s): 1152 megtekintés (YouTube Shorts 1152), átlag 42% végignézve, ottmaradt az elején: 107%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-6 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 939 megtekintés (YouTube Shorts 939), átlag 0% végignézve, ottmaradt az elején: 0%
-- **$12,000 beat $38,400. Watch how.** (compare, 27 s): 674 megtekintés (YouTube Shorts 674), átlag 0% végignézve, ottmaradt az elején: 0%
+- **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 947 megtekintés (YouTube Shorts 947), átlag 0% végignézve, ottmaradt az elején: 0%
+- **$12,000 beat $38,400. Watch how.** (compare, 27 s): 692 megtekintés (YouTube Shorts 692), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 628 megtekintés (YouTube Shorts 628), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -136,7 +137,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 19 megtekintés (YouTube Shorts 19), átlag 58% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **12 publishers said no. Number 13 said yes.** (legend, 47 s): 61 megtekintés (YouTube Shorts 61), átlag 0% végignézve, ottmaradt az elején: 0%
+- **12 publishers said no. Number 13 said yes.** (legend, 47 s): 78 megtekintés (YouTube Shorts 78), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
