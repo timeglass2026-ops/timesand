@@ -1,0 +1,156 @@
+{
+ "title": "1 hour a day on your phone. Watch it become 2 years.",
+ "caption": "Grandpa does the math on one small hour. Wait for the last number.",
+ "hashtags": [
+  "screentime",
+  "phoneaddiction",
+  "timemanagement",
+  "selfimprovement",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "format": "escape",
+ "fejlesztes": "inspiracio 2026-12-13 #3 scaling number joke (1 hour x 365 x 50 years) in the ESCAPE shape that just beat the last 5 (1199 views, 1.7x); 'Watch...' open loop title, 26 s",
+ "note": "1 óra x 365 = 365 óra = 15,2 nap/év. x 50 év = 18 250 óra = 760 nap = kb. 2 év (ébren töltött idővel számolva még több). 10 év = 3 650 óra.",
+ "script": {
+  "title": "1 hour a day on your phone. Watch it become 2 years.",
+  "format": "escape",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "1 HOUR A DAY.",
+     "*WATCH IT BECOME 2 YEARS.*"
+    ],
+    "wheels": [
+     "1 H",
+     "1 H",
+     "1 H"
+    ],
+    "week": [
+     1,
+     2600
+    ],
+    "child": "phone",
+    "say": "One little hour. Let's count it, kiddo.",
+    "say_at": 0.8
+   },
+   {
+    "type": "escape",
+    "shot": "calendar",
+    "duration": 3.4,
+    "line": "One hour. *Every* day.",
+    "narration": "One hour. Every day.",
+    "days": [
+     1,
+     365
+    ],
+    "cal_label": "DAY",
+    "bars": 12,
+    "bars_label": "12 MONTHS",
+    "child": "phone",
+    "say": "That is 15 days a year. Gone.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "calendar",
+    "duration": 3.8,
+    "line": "Now times fifty *years.*",
+    "narration": "Now times fifty years.",
+    "days": [
+     365,
+     18250
+    ],
+    "cal_label": "HOURS",
+    "bars": 50,
+    "bars_label": "50 YEARS",
+    "child": "sit",
+    "say": "18,250 hours. Two whole years of you.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "crowd",
+    "duration": 3.4,
+    "line": "But everyone says: *relax.*",
+    "narration": "But everyone says: relax.",
+    "voices": [
+     "ONE MORE VIDEO",
+     "5 MORE MIN",
+     "IT'S FREE",
+     "YOU DESERVE IT"
+    ],
+    "mute": 2.2,
+    "child": "sit",
+    "say": "That app doesn't give a d*mn about you.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.2,
+    "line": "Take that hour *back.*",
+    "narration": "Take that hour back.",
+    "cards": [
+     "TOMORROW",
+     "MONDAY",
+     "NEXT YEAR"
+    ],
+    "toggle": 1.6,
+    "child": "sit",
+    "say": "Not Monday. Tonight.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "climb",
+    "duration": 3.6,
+    "line": "Day one is *hard.*",
+    "narration": "Day one is hard.",
+    "progress": [
+     0.1,
+     0.6
+    ],
+    "fails": [
+     1,
+     4
+    ],
+    "boulder": "HABIT",
+    "boulder_at": 1.2,
+    "rain": true,
+    "child": "sit",
+    "say": "Slip? Get the h*ll back up.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "top",
+    "duration": 4.8,
+    "big": "2 YEARS",
+    "child": "down",
+    "dim_at": 2.6,
+    "punch": [
+     "2 YEARS ON A SCREEN.",
+     "*OR 2 YEARS OF LIVING?*"
+    ],
+    "punch_at": 0.4,
+    "say": "Spend them with someone, kiddo.",
+    "say_at": 1.2,
+    "slogan_at": 2.9,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

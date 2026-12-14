@@ -489,6 +489,203 @@
     ],
     "slogan_at": 2.8
    }
+  ],
+  "host_line": [
+   "START SMALL.",
+   "*START TODAY, KIDDO.*"
   ]
- }
+ },
+ "duration": 51.0,
+ "look": {
+  "sky": "leaves",
+  "grandpa": "rain_window",
+  "house": "cabin",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "push",
+   "clock",
+   "iris"
+  ],
+  "mirror": false
+ },
+ "zone_hits": [
+  "*MILLION*",
+  "*WAIT*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.54,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.54
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.43,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.54,
+   "end": 7.97
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.97,
+   "end": 10.37
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 6.02,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.37,
+   "end": 16.39
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 16.39,
+   "end": 19.39
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.64,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 19.39,
+   "end": 23.03
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.37,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 23.03,
+   "end": 26.4
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.49,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 26.4,
+   "end": 29.89
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.97,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 29.89,
+   "end": 34.86
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.45,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 34.86,
+   "end": 38.31
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.47,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 38.31,
+   "end": 42.78
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 42.78,
+   "end": 46.38
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 46.38,
+   "end": 50.98
+  }
+ ],
+ "key": "2026-12-14-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-14T00:48:10",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-14-2-v1.mp4",
+ "video_sha": "662f353a60a94ceb9c4f1e46c0685e738eed7857",
+ "platform_text": {
+  "youtube": "True story. He left about $4,000 and one rule: wait. Stay for what it became.\n\n#truestory #benjaminfranklin #patience #compoundinterest #grandpaknows",
+  "tiktok": "Ben Franklin's strangest gift: 200 years to wait Who taught you this?\n\n#truestory #benjaminfranklin #patience #compoundinterest #fyp",
+  "facebook": "Ben Franklin's strangest gift: 200 years to wait\n\nTrue story. He left about $4,000 and one rule: wait. Stay for what it became.\n\nWho taught you this?\n\n#truestory #benjaminfranklin #patience"
+ },
+ "updated": "2026-12-14T00:48:20"
 }

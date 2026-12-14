@@ -516,7 +516,31 @@ def whatif_problems(v):
     return out
 
 
+def engine_problems(v):
+    """The same check napi.py runs before rendering (grandpa_engine.validate). Without it the writer saw
+    "minőség hibás: 0" while the renderer moved the script to forgatokonyvek/hibas/ (nightly 2026-12-13:
+    act "hug" / "sit_phone", score label over 16 chars)."""
+    f = v.get("format") or v.get("script", {}).get("format") or "story"
+    if f == "whatif":
+        return []                                   # whatif_problems runs whatif.validate itself
+    import os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    try:
+        import grandpa_engine as ge
+    except ImportError:                             # no cairo on this machine: the renderer will still check
+        return []
+    try:
+        ge.validate(v.get("script", {}))
+    except Exception as e:
+        return ["RENDERER REJECTS IT (would go to hibas/): " + str(e)[:400]]
+    return []
+
+
 def problems(v):
+    return engine_problems(v) + format_problems(v)
+
+
+def format_problems(v):
     out = []
     f = v.get("format") or v.get("script", {}).get("format") or "story"
     if f not in NEW_FORMATS:

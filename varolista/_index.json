@@ -1,6 +1,6 @@
 {
- "stock": 19,
- "checked": "2026-12-11T07:32:01",
+ "stock": 21,
+ "checked": "2026-12-14T07:13:21",
  "platforms": [
   "youtube",
   "facebook",
@@ -1281,7 +1281,7 @@
   },
   {
    "key": "2026-12-03-28",
-   "status": "approved",
+   "status": "posted",
    "title": "$12,000 beat $38,400. Watch how.",
    "caption": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?",
    "hashtags": [
@@ -1295,11 +1295,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-28-v5.mp4",
    "video_sha": "51180dd64a641d9b79ac3c22fdb077b11cdf7043",
    "when": "2026-12-11T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/5ss8QWiI570",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718117042452662294]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AFIjXXFga1dcJHbuasD44O1\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-03T09:37:00",
-   "updated": "2026-12-10T11:51:04",
+   "updated": "2026-12-11T15:02:19",
+   "posted_at": "2026-12-11T15:02:17",
    "duration": 27.2,
    "platform_text": {
     "youtube": "One saves $100 a month from 18 to 28, then stops forever. The other starts at 28 and never stops. Watch the score flip at 38... who wins?\n\n#whowins #investing #compoundinterest #startearly #grandpaknows",
@@ -1348,7 +1359,7 @@
   },
   {
    "key": "2026-12-03-30",
-   "status": "approved",
+   "status": "posted",
    "title": "12 publishers said no. Number 13 said yes.",
    "caption": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.",
    "hashtags": [
@@ -1362,11 +1373,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-03-30-v5.mp4",
    "video_sha": "daf121d88197d1efadb5f73e28ac87de8be9bb15",
    "when": "2026-12-12T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/dLBFdBmctKg",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718475027632654358]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A2ONwCkIDC_BdmZuZZr04jL\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-03T09:39:00",
-   "updated": "2026-12-10T11:53:30",
+   "updated": "2026-12-12T15:02:23",
+   "posted_at": "2026-12-12T15:02:21",
    "duration": 47.4,
    "platform_text": {
     "youtube": "True story. A single mum wrote in cafés while her baby slept. Twelve publishers turned her down. Count what happened after number 13.\n\n— Grandpa\n\n#grandpaknows #truestory #harrypotter #neverquit #writing",
@@ -1376,7 +1398,7 @@
   },
   {
    "key": "2026-12-04-1",
-   "status": "approved",
+   "status": "posted",
    "title": "Why didn't the big rocks fit in the jar?",
    "caption": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first?",
    "hashtags": [
@@ -1390,11 +1412,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-1-v5.mp4",
    "video_sha": "bd43f64367105d93d29029e2c34c48a05291b608",
    "when": "2026-12-12T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/ccQxDSsZCuY",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718579100838823958]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AdOK5xwhsuB_zmSpJEynouy\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:09:09",
-   "updated": "2026-12-10T11:54:52",
+   "updated": "2026-12-12T23:10:45",
+   "posted_at": "2026-12-12T23:10:43",
    "duration": 41.8,
    "platform_text": {
     "youtube": "The jar of rocks, pebbles and sand, the way Grandma taught it to Grandpa in 1984. What goes in your jar first? Who is waiting for your time?\n\n#familytime #grandpaknows #jarofrocks #priorities #screentime",
@@ -1404,7 +1437,7 @@
   },
   {
    "key": "2026-12-04-2",
-   "status": "approved",
+   "status": "posted",
    "title": "\"And then?\" The fisherman's question",
    "caption": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.",
    "hashtags": [
@@ -1418,11 +1451,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v5.mp4",
    "video_sha": "d2c27f0a563a0a0888c2e8d977c2de0bd3ff2343",
    "when": "2026-12-13T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fqB9g7sa294",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718848760633133058]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AEfumklBWS0sV2IcN1CLetp\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:10:07",
-   "updated": "2026-12-10T11:55:53",
+   "updated": "2026-12-13T15:15:15",
+   "posted_at": "2026-12-13T15:15:12",
    "duration": 41.9,
    "platform_text": {
     "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
@@ -1558,7 +1602,7 @@
   },
   {
    "key": "2026-12-07-1",
-   "status": "approved",
+   "status": "posted",
    "title": "One big reunion or 52 short calls?",
    "caption": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?",
    "hashtags": [
@@ -1572,11 +1616,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v5.mp4",
    "video_sha": "d5af40fc7e706bafe10cd18c20ddd47135696143",
    "when": "2026-12-13T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fRPQDf3JNC0",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718978898515560450]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AV7gHCzlhDfsEIjg9q6UlEf\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-07T00:18:45",
-   "updated": "2026-12-10T11:56:29",
+   "updated": "2026-12-14T00:56:43",
+   "posted_at": "2026-12-14T00:56:41",
    "duration": 19.8,
    "platform_text": {
     "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",
@@ -1838,7 +1893,7 @@
   },
   {
    "key": "2026-12-09-7",
-   "status": "approved",
+   "status": "posted",
    "title": "You have about 4,000 weeks. Watch where they go.",
    "caption": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?",
    "hashtags": [
@@ -1852,11 +1907,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-7-v5.mp4",
    "video_sha": "d228c5da47d74edafe390f9756386eacf77b75c5",
    "when": "2026-12-11T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/bw7yvYchjhU",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718208563705071638]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AuWw5N9JTEy44uSv7mZqaIf\"}}"
+    }
+   },
    "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "escape",
    "created": "2026-12-09T21:38:33",
-   "updated": "2026-12-10T14:18:47",
+   "updated": "2026-12-11T22:55:37",
+   "posted_at": "2026-12-11T22:55:35",
    "duration": 33.2,
    "platform_text": {
     "youtube": "Grandpa ran in the wheel for 40 years. Wait for the last number. Which week are YOU in?\n\nWhat's one hour you'd take back?\n\n#motivation #discipline #time #fyp #grandpaknows",
@@ -1970,6 +2036,266 @@
     "youtube": "True story: his factory was destroyed twice, and he started over anyway. Wait for the number Grandpa gives Mila at the end.\n\n#truestory #soichirohonda #startagain #neverquit #grandpaknows",
     "tiktok": "Bombed. Then shaken. Then he built Honda. Who is waiting for you to look up?\n\n#truestory #soichirohonda #startagain #neverquit #fyp",
     "facebook": "Bombed. Then shaken. Then he built Honda.\n\nTrue story: his factory was destroyed twice, and he started over anyway. Wait for the number Grandpa gives Mila at the end.\n\nWho is waiting for you to look up?\n\n#truestory #soichirohonda #startagain"
+   }
+  },
+  {
+   "key": "2026-12-11-3",
+   "status": "pending",
+   "title": "What if you could see your hours left?",
+   "caption": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.",
+   "hashtags": [
+    "whatif",
+    "time",
+    "life",
+    "grandpaknows",
+    "animation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-3-v1.mp4",
+   "video_sha": "55e8b4304c1d60faa2eeed153fce19ac183bba98",
+   "note": "Számítás: 30 évesen ~47 év van hátra = 412 000 óra. 3 óra/nap = 1095 óra = 45,6 nap/év. Anya: 10 év = 87 600 óra; havi 2 óra = 24 óra/év -> 240 óra = 10 nap. $10/nap = $3650/év, 7%, 30 év, évi kamatozás: 3650*((1.07^30-1)/0.07) = $344 800 -> 'about $345,000'.",
+   "format": "whatif",
+   "created": "2026-12-11T10:58:08",
+   "updated": "2026-12-11T10:58:19",
+   "duration": 50.4,
+   "platform_text": {
+    "youtube": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\n— Grandpa\n\n#animation #whatif #time #life #grandpaknows",
+    "tiktok": "What if you could see your hours left? Who taught you this?\n\n#whatif #time #life #grandpaknows #fyp",
+    "facebook": "What if you could see your hours left?\n\nGrandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\nWho taught you this?\n\n#whatif #time #life"
+   }
+  },
+  {
+   "key": "2026-12-11-4",
+   "status": "approved",
+   "title": "What If You Could See How Many Hours You Have Left?",
+   "caption": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.",
+   "hashtags": [
+    "whatif",
+    "time",
+    "life",
+    "grandpaknows",
+    "animation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-4-v1.mp4",
+   "video_sha": "6928234b66b4ce15398318079034d97d65994984",
+   "when": "2026-12-21T12:30:00",
+   "note": "Számítás: 30 évesen ~47 év van hátra = 412 000 óra. 3 óra/nap = 1095 óra = 45,6 nap/év. Anya: 10 év = 87 600 óra; havi 2 óra = 24 óra/év -> 240 óra = 10 nap. $10/nap = $3650/év, 7%, 30 év, évi kamatozás: 3650*((1.07^30-1)/0.07) = $344 800 -> 'about $345,000'.",
+   "format": "whatif",
+   "created": "2026-12-11T11:02:01",
+   "updated": "2026-12-11T14:15:14",
+   "duration": 215.1,
+   "platform_text": {
+    "youtube": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\n#whatif #time #life #grandpaknows #animation",
+    "tiktok": "What If You Could See How Many Hours You Have Left? What would you do with that hour?\n\n#whatif #time #life #grandpaknows #fyp",
+    "facebook": "What If You Could See How Many Hours You Have Left?\n\nGrandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\nWhat would you do with that hour?\n\n#whatif #time #life"
+   }
+  },
+  {
+   "key": "2026-12-11-5",
+   "status": "pending",
+   "title": "What if you woke up at 80 tomorrow?",
+   "caption": "Grandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.",
+   "hashtags": [
+    "whatif",
+    "time",
+    "family",
+    "grandpaknows",
+    "animation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-5-v1.mp4",
+   "video_sha": "a6956926f2e34a30bdc6c6ecea4826db0f090b1e",
+   "note": "Számítás: 3 óra/nap x 365 x 50 év = 54 750 óra = 6,25 év. 50 év sávjai: alvás 17, munka 10 (10 óra x 5 nap, 35 év ~ 91 000 óra), házimunka 8, telefon 6, TV 4, közlekedés 3, család 2 = 50. $15/nap = $5475/év, 7%, 40 év, évi kamatozás: 5475*((1.07^40-1)/0.07) = ~$1 093 000.",
+   "format": "whatif",
+   "created": "2026-12-11T11:03:38",
+   "updated": "2026-12-11T11:03:46",
+   "duration": 53.1,
+   "platform_text": {
+    "youtube": "Grandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.\n\n— Grandpa\n\n#animation #whatif #time #family #grandpaknows",
+    "tiktok": "What if you woke up at 80 tomorrow? When did you last do this?\n\n#whatif #time #family #grandpaknows #fyp",
+    "facebook": "What if you woke up at 80 tomorrow?\n\nGrandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.\n\nWhen did you last do this?\n\n#whatif #time #family"
+   }
+  },
+  {
+   "key": "2026-12-11-6",
+   "status": "pending",
+   "title": "What If You Woke Up at 80 With All Your Memories?",
+   "caption": "Grandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.",
+   "hashtags": [
+    "whatif",
+    "time",
+    "family",
+    "grandpaknows",
+    "animation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-6-v1.mp4",
+   "video_sha": "de420faa3f86e6c59d268c5c90789dd5fd738bac",
+   "note": "Számítás: 3 óra/nap x 365 x 50 év = 54 750 óra = 6,25 év. 50 év sávjai: alvás 17, munka 10 (10 óra x 5 nap, 35 év ~ 91 000 óra), házimunka 8, telefon 6, TV 4, közlekedés 3, család 2 = 50. $15/nap = $5475/év, 7%, 40 év, évi kamatozás: 5475*((1.07^40-1)/0.07) = ~$1 093 000.",
+   "format": "whatif",
+   "created": "2026-12-11T11:12:28",
+   "updated": "2026-12-11T11:13:14",
+   "duration": 381.6,
+   "platform_text": {
+    "youtube": "Grandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.\n\n#whatif #time #family #grandpaknows #animation",
+    "tiktok": "What If You Woke Up at 80 With All Your Memories? What would you do with that hour?\n\n#whatif #time #family #grandpaknows #fyp",
+    "facebook": "What If You Woke Up at 80 With All Your Memories?\n\nGrandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.\n\nWhat would you do with that hour?\n\n#whatif #time #family"
+   }
+  },
+  {
+   "key": "2026-12-12-1",
+   "status": "pending",
+   "title": "Same marriage. 52 Thursdays.",
+   "caption": "One husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?",
+   "hashtags": [
+    "marriage",
+    "datenight",
+    "relationshipgoals",
+    "husbandandwife",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-12-1-v1.mp4",
+   "video_sha": "9069dcaba98abcc0df031f5af9f1c5127d57cef4",
+   "note": "Csütörtökös: 1 óra x 52 x 4 év = 208 óra. Utazós: 2 út x 5 nap x 14 óra = 140 óra (a 2. és 3. évben elmaradt).",
+   "format": "mono",
+   "created": "2026-12-12T00:19:24",
+   "updated": "2026-12-12T00:19:34",
+   "duration": 19.8,
+   "platform_text": {
+    "youtube": "Same marriage. 52 Thursdays.\n\nOne husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?\n\n#relationshipgoals #husbandandwife #grandpaknows #marriage #datenight",
+    "tiktok": "Same marriage. 52 Thursdays. Which one are you?\n\n#marriage #datenight #relationshipgoals #husbandandwife #fyp",
+    "facebook": "Same marriage. 52 Thursdays.\n\nOne husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?\n\nWhich one are you?\n\n#marriage #datenight #relationshipgoals"
+   }
+  },
+  {
+   "key": "2026-12-12-2",
+   "status": "pending",
+   "title": "A $500 console or 1 walk a week?",
+   "caption": "Same 13-year-old, two dads. One buys the console to play together, one books a Sunday walk. Four years later...",
+   "hashtags": [
+    "teenagers",
+    "dadlife",
+    "parentingteens",
+    "screentime",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-12-2-v1.mp4",
+   "video_sha": "758133d52c0ef6dd0ddc58c3f4ac27a91acadeec",
+   "note": "Sétáló: 1 óra x 52 vasárnap x 4 év = 208 óra. Konzolos: 1. évben 120 óra közös játék, utána évi kb. 10 óra = 150 óra.",
+   "format": "mono",
+   "created": "2026-12-12T00:20:00",
+   "updated": "2026-12-12T00:20:07",
+   "duration": 19.8,
+   "platform_text": {
+    "youtube": "A $500 console or 1 walk a week?\n\nSame 13-year-old, two dads. One buys the console to play together, one books a Sunday walk. Four years later...\n\n#parentingteens #screentime #grandpaknows #teenagers #dadlife",
+    "tiktok": "A $500 console or 1 walk a week? Which side are you on tonight?\n\n#teenagers #dadlife #parentingteens #screentime #fyp",
+    "facebook": "A $500 console or 1 walk a week?\n\nSame 13-year-old, two dads. One buys the console to play together, one books a Sunday walk. Four years later...\n\nWhich side are you on tonight?\n\n#teenagers #dadlife #parentingteens"
+   }
+  },
+  {
+   "key": "2026-12-13-1",
+   "status": "pending",
+   "title": "13 years of small roles. Watch what the carpenter did.",
+   "caption": "True story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.",
+   "hashtags": [
+    "truestory",
+    "harrisonford",
+    "keepgoing",
+    "patience",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-13-1-v1.mp4",
+   "video_sha": "6d2d6f6fbc9bbeb8a6fd6c951cb6e27c405ac42b",
+   "note": "1964 -> 1977 = 13 év. Nem 'ajtót javított', hanem bejáratot épített Coppola irodájánál (Ford saját szavai). Nincs fizetés-szám (forrás nem egyezik). Élő személy: csak a listán lévő, általa is elmondott tények.",
+   "format": "legend",
+   "created": "2026-12-13T01:00:19",
+   "updated": "2026-12-13T01:00:35",
+   "duration": 46.6,
+   "platform_text": {
+    "youtube": "True story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.\n\n— Grandpa\n\n#grandpaknows #truestory #harrisonford #keepgoing #patience",
+    "tiktok": "13 years of small roles. Watch what the carpenter did. Who is waiting for you to look up?\n\n#truestory #harrisonford #keepgoing #patience #fyp",
+    "facebook": "13 years of small roles. Watch what the carpenter did.\n\nTrue story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.\n\nWho is waiting for you to look up?\n\n#truestory #harrisonford #keepgoing"
+   }
+  },
+  {
+   "key": "2026-12-13-2",
+   "status": "pending",
+   "title": "Missed the Olympics. Too late at 40?",
+   "caption": "True story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.",
+   "hashtags": [
+    "truestory",
+    "verawang",
+    "nevertoolate",
+    "startnow",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-13-2-v1.mp4",
+   "video_sha": "11268751eba0478311b210859c9b6fb2d4d9e1c0",
+   "note": "1949 + 6 = 1955 (korcsolya), 1949 + 23 = 1972 (Vogue szerkesztő), 1990 - 1949 = 41/40 éves (a CNBC '40'-et mond). Élő személy: csak a két forrásban szereplő, általa is elmondott tények; nincs arc, nincs logó.",
+   "format": "legend",
+   "created": "2026-12-13T01:02:36",
+   "updated": "2026-12-13T01:02:45",
+   "duration": 48.3,
+   "platform_text": {
+    "youtube": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\n#nevertoolate #startnow #grandpaknows #truestory #verawang",
+    "tiktok": "Missed the Olympics. Too late at 40? What will you say yes to this week?\n\n#truestory #verawang #nevertoolate #startnow #fyp",
+    "facebook": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\nWhat will you say yes to this week?\n\n#truestory #verawang #nevertoolate"
+   }
+  },
+  {
+   "key": "2026-12-14-1",
+   "status": "pending",
+   "title": "45 hours a year on the walk to school",
+   "caption": "She talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year.",
+   "hashtags": [
+    "schoolrun",
+    "phonefree",
+    "parenting",
+    "presentparent",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-14-1-v1.mp4",
+   "video_sha": "ea474d679da4fb3822dc6e846c7332971da12494",
+   "note": "15 perc/reggel x 180 tanítási nap = 2,700 perc = 45 óra/tanév (45/24 = 1,9 nap, 'ALMOST 2 FULL DAYS').",
+   "format": "pulse",
+   "created": "2026-12-14T00:46:38",
+   "updated": "2026-12-14T00:46:49",
+   "duration": 17.9,
+   "platform_text": {
+    "youtube": "She talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year. Who would you call tonight?\n\n#presentparent #grandpaknows #schoolrun #phonefree #parenting",
+    "tiktok": "45 hours a year on the walk to school What will you say yes to this week?\n\n#schoolrun #phonefree #parenting #presentparent #fyp",
+    "facebook": "45 hours a year on the walk to school\n\nShe talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year.\n\nWhat will you say yes to this week?\n\n#schoolrun #phonefree #parenting"
+   }
+  },
+  {
+   "key": "2026-12-14-2",
+   "status": "pending",
+   "title": "Ben Franklin's strangest gift: 200 years to wait",
+   "caption": "True story. He left about $4,000 and one rule: wait. Stay for what it became.",
+   "hashtags": [
+    "truestory",
+    "benjaminfranklin",
+    "patience",
+    "compoundinterest",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-14-2-v1.mp4",
+   "video_sha": "662f353a60a94ceb9c4f1e46c0685e738eed7857",
+   "format": "legend",
+   "created": "2026-12-14T00:48:10",
+   "updated": "2026-12-14T00:48:20",
+   "duration": 51.0,
+   "platform_text": {
+    "youtube": "True story. He left about $4,000 and one rule: wait. Stay for what it became.\n\n#truestory #benjaminfranklin #patience #compoundinterest #grandpaknows",
+    "tiktok": "Ben Franklin's strangest gift: 200 years to wait Who taught you this?\n\n#truestory #benjaminfranklin #patience #compoundinterest #fyp",
+    "facebook": "Ben Franklin's strangest gift: 200 years to wait\n\nTrue story. He left about $4,000 and one rule: wait. Stay for what it became.\n\nWho taught you this?\n\n#truestory #benjaminfranklin #patience"
    }
   }
  ]

@@ -497,6 +497,204 @@
     "slogan_at": 2.8,
     "follow": true
    }
+  ],
+  "host_line": [
+   "ASK ME HOW I KNOW.",
+   "*I MISSED SOME.*"
   ]
- }
+ },
+ "duration": 46.6,
+ "look": {
+  "sky": "rain",
+  "grandpa": "library",
+  "house": "gable",
+  "places": {
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "blinds",
+   "ink",
+   "flash"
+  ],
+  "mirror": false
+ },
+ "zone_hits": [
+  "*LINES.*",
+  "*QUIET.*",
+  "*TINY.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.15,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 4.15
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.1,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 4.15,
+   "end": 7.25
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.25,
+   "end": 9.65
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.57,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 9.65,
+   "end": 14.22
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.22,
+   "end": 17.22
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.22,
+   "end": 20.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 20.42,
+   "end": 23.42
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.59,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.42,
+   "end": 29.01
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.44,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 29.01,
+   "end": 32.45
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.26,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 32.45,
+   "end": 35.71
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 35.71,
+   "end": 38.91
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.07,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 38.91,
+   "end": 41.98
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 41.98,
+   "end": 46.58
+  }
+ ],
+ "key": "2026-12-13-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-13T01:00:19",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-13-1-v1.mp4",
+ "video_sha": "6d2d6f6fbc9bbeb8a6fd6c951cb6e27c405ac42b",
+ "platform_text": {
+  "youtube": "True story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.\n\n— Grandpa\n\n#grandpaknows #truestory #harrisonford #keepgoing #patience",
+  "tiktok": "13 years of small roles. Watch what the carpenter did. Who is waiting for you to look up?\n\n#truestory #harrisonford #keepgoing #patience #fyp",
+  "facebook": "13 years of small roles. Watch what the carpenter did.\n\nTrue story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.\n\nWho is waiting for you to look up?\n\n#truestory #harrisonford #keepgoing"
+ },
+ "updated": "2026-12-13T01:00:35"
 }

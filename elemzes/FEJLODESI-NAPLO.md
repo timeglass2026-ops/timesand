@@ -1,107 +1,136 @@
 # Fejlődési napló
 
-Frissítve: 2026-12-11 12:32 UTC. Minden videót ugyanannyi idősen (48 óra) mérünk az előző 5-höz. Ebből jön, mit csinál jobban a következő.
+Frissítve: 2026-12-14 10:23 UTC. Minden videót ugyanannyi idősen (48 óra) mérünk az előző 5-höz. Ebből jön, mit csinál jobban a következő.
 
 ## A következő videóknál
 
-- Legjobb formátum mostanában: MONO verseny (medián 718 nézés/48 óra, 2 videó); leggyengébb: LEGENDA (44).
-- Legjobb címforma mostanában: two_beat (medián 432 nézés/48 óra, 4 videó); leggyengébb: statement (194).
-- Legjobb téma mostanában: kids (medián 399 nézés/48 óra, 3 videó); leggyengébb: work_life (273).
-- Legerősebb nyitókép: '40 visits left. Count again.' (117% maradt): ennek a nyitásmódját vigyük tovább.
-- Az utolsó videó ('Nearly broke. He said no to a fortune.') gyengébb lett: a következőnél ezt a kombinációt kerüljük.
+- Legjobb formátum mostanában: MONO verseny (medián 852 nézés/48 óra, 2 videó); leggyengébb: LEGENDA (87).
+- Legjobb címforma mostanában: question (medián 1,002 nézés/48 óra, 3 videó); leggyengébb: statement (66).
+- Legjobb téma mostanában: work_life (medián 548 nézés/48 óra, 4 videó); leggyengébb: kids (129).
+- A 30 mp alatti videók mennek jobban mostanában (852 vs 106 nézés/48 óra).
+- Legerősebb nyitókép: 'Henry Ford's first two car companies failed' (117% maradt): ennek a nyitásmódját vigyük tovább.
 
-Az utolsó 10 videó iránya: ◆ • ▲ ▲ ◆ ▼ ▼ ▼ ▲ ▼
+Az utolsó 10 videó iránya: ▼ ▼ ▲ ◆ ◆ ▲ ▲ ◆ ▼ ▲
 
 ## Videónként (legújabb elöl)
 
-- **Nearly broke. He said no to a fortune.** (LEGENDA, 39 mp, 48 órás): ROSSZABB
-  - 111 nézés 48 óra alatt (becslés), az előző 5 medián 225: 0.49x
-- **Two grandsons. Same grandpa. Who wins?** (MONO verseny, 22 mp, 52 órás): JOBB
-  - 1,002 nézés 48 óra alatt, az előző 5 medián 225: 4.45x
+- **Why didn't the big rocks fit in the jar?** (DRÁMA, 42 mp, 35 órás): JOBB
+  - 995 nézés 48 óra alatt (becslés), az előző 5 medián 702: 1.42x
+  - ami más volt: más formátum (DRÁMA), hosszabb (42 mp vs 33 mp)
+- **12 publishers said no. Number 13 said yes.** (LEGENDA, 47 mp, 43 órás): ROSSZABB
+  - 100 nézés 48 óra alatt (becslés), az előző 5 medián 702: 0.14x
+  - ami más volt: hosszabb (47 mp vs 33 mp)
+- **You have about 4,000 weeks. Watch where they go.** (ESCAPE, 33 mp, 59 órás): VEGYES
+  - 984 nézés 48 óra alatt, az előző 5 medián 702: 1.4x
+  - ottmaradt az elején: 104% (előtte medián 111%, -7)
+  - átlag végignézés: 37% (előtte 55%, -18)
+  - ami más volt: más formátum (ESCAPE)
+- **$12,000 beat $38,400. Watch how.** (MONO verseny, 27 mp, 67 órás): JOBB
+  - 702 nézés 48 óra alatt, az előző 5 medián 111: 6.32x
+  - ottmaradt az elején: 107% (előtte medián 111%, -4)
+  - átlag végignézés: 61% (előtte 47%, +14)
+  - ami más volt: más formátum (MONO verseny), rövidebb (27 mp vs 39 mp), új címforma (number)
+- **Same job. 2 free hours a night. Who's ahead in year 5?** (HÁZ, 30 mp, 83 órás): JOBB
+  - 1,009 nézés 48 óra alatt, az előző 5 medián 87: 11.6x
+  - ottmaradt az elején: 110% (előtte medián 108%, +2)
+  - átlag végignézés: 55% (előtte 35%, +20)
+  - ami más volt: más formátum (HÁZ), rövidebb (30 mp vs 41 mp)
+- **Henry Ford's first two car companies failed** (LEGENDA, 51 mp, 92 órás): VEGYES
+  - 87 nézés 48 óra alatt, az előző 5 medián 111: 0.78x
+  - ottmaradt az elején: 117% (előtte medián 106%, +10)
+  - átlag végignézés: 47% (előtte 35%, +12)
+  - ami más volt: hosszabb (51 mp vs 39 mp)
+- **Nearly broke. He said no to a fortune.** (LEGENDA, 39 mp, 117 órás): VEGYES
+  - 111 nézés 48 óra alatt, az előző 5 medián 129: 0.86x
+  - ottmaradt az elején: 112% (előtte medián 106%, +6)
+  - átlag végignézés: 35% (előtte 42%, -7)
+- **Two grandsons. Same grandpa. Who wins?** (MONO verseny, 22 mp, 121 órás): JOBB
+  - 1,002 nézés 48 óra alatt, az előző 5 medián 129: 7.77x
+  - átlag végignézés: 58% (előtte 42%, +16)
   - ami más volt: más formátum (MONO verseny), rövidebb (22 mp vs 41 mp), új címforma (question)
-- **He threw his first novel in the trash.** (LEGENDA, 41 mp, 71 órás): ROSSZABB
-  - 44 nézés 48 óra alatt, az előző 5 medián 343: 0.13x
+- **He threw his first novel in the trash.** (LEGENDA, 41 mp, 141 órás): ROSSZABB
+  - 44 nézés 48 óra alatt, az előző 5 medián 227: 0.19x
   - ottmaradt az elején: 104% (előtte medián 108%, -4)
-  - átlag végignézés: 25% (előtte 51%, -26)
+  - átlag végignézés: 25% (előtte 50%, -25)
   - ami más volt: más formátum (LEGENDA), hosszabb (41 mp vs 19 mp)
-- **Started at 65 - the Colonel's second life** (LEGENDA, 43 mp, 88 órás): ROSSZABB
-  - 27 nézés 48 óra alatt (becslés), az előző 5 medián 361: 0.07x
+- **Started at 65 - the Colonel's second life** (LEGENDA, 43 mp, 158 órás): ROSSZABB
+  - 15 nézés 48 óra alatt (becslés), az előző 5 medián 228: 0.07x
   - ottmaradt az elején: 105% (előtte medián 112%, -7)
   - átlag végignézés: 33% (előtte 56%, -23)
   - ami más volt: más formátum (LEGENDA), hosszabb (43 mp vs 19 mp), új címforma (dash)
-- **2,920 bedtime stories. Then never again.** (PULSE, 18 mp, 96 órás): ROSSZABB
-  - 225 nézés 48 óra alatt (becslés), az előző 5 medián 399: 0.56x
+- **2,920 bedtime stories. Then never again.** (PULSE, 18 mp, 165 órás): ROSSZABB
+  - 129 nézés 48 óra alatt (becslés), az előző 5 medián 278: 0.46x
   - ottmaradt az elején: 108% (előtte medián 112%, -4)
-  - átlag végignézés: 51% (előtte 58%, -7)
+  - átlag végignézés: 50% (előtte 58%, -8)
   - ami más volt: más formátum (PULSE), rövidebb (18 mp vs 25 mp)
-- **A CEO quit his job. Because of a list.** (DRÁMA, 42 mp, 113 órás): VEGYES
-  - 491 nézés 48 óra alatt (becslés), az előző 5 medián 372: 1.32x
+- **A CEO quit his job. Because of a list.** (DRÁMA, 42 mp, 182 órás): ROSSZABB
+  - 303 nézés 48 óra alatt (becslés), az előző 5 medián 262: 1.16x
   - ottmaradt az elején: 107% (előtte medián 112%, -5)
   - átlag végignézés: 42% (előtte 58%, -16)
   - ami más volt: más formátum (DRÁMA), hosszabb (42 mp vs 25 mp)
-- **40 visits left. Count again.** (PULSE, 18 mp, 119 órás): JOBB
-  - 361 nézés 48 óra alatt (becslés), az előző 5 medián 399: 0.9x
+- **40 visits left. Count again.** (PULSE, 18 mp, 189 órás): JOBB
+  - 228 nézés 48 óra alatt (becslés), az előző 5 medián 278: 0.82x
   - ottmaradt az elején: 117% (előtte medián 109%, +8)
   - átlag végignézés: 66% (előtte 57%, +9)
   - ami más volt: más formátum (PULSE), rövidebb (18 mp vs 41 mp)
-- **Your phone will take 8 years** (PULSE, 19 mp, 136 órás): JOBB
-  - 343 nézés 48 óra alatt (becslés), az előző 5 medián 399: 0.86x
+- **Your phone will take 8 years** (PULSE, 19 mp, 206 órás): JOBB
+  - 227 nézés 48 óra alatt (becslés), az előző 5 medián 278: 0.82x
   - ottmaradt az elején: 113% (előtte medián 109%, +4)
   - átlag végignézés: 65% (előtte 56%, +9)
   - ami más volt: más formátum (PULSE), rövidebb (19 mp vs 41 mp), új címforma (statement)
-- **One hour of overtime. Every day.** (MONO verseny, 25 mp, 144 órás): HASONLÓ
-  - 435 nézés 48 óra alatt (becslés), az előző 5 medián 372: 1.17x
+- **One hour of overtime. Every day.** (MONO verseny, 25 mp, 214 órás): HASONLÓ
+  - 295 nézés 48 óra alatt (becslés), az előző 5 medián 262: 1.13x
   - ottmaradt az elején: 112% (előtte medián 109%, +3)
   - átlag végignézés: 56% (előtte 56%, +0)
   - ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 41 mp), új címforma (number)
-- **What if your kid says "later" back?** (DRÁMA, 44 mp, 161 órás): VEGYES
-  - 399 nézés 48 óra alatt (becslés), az előző 5 medián 260: 1.53x
+- **What if your kid says "later" back?** (DRÁMA, 44 mp, 231 órás): VEGYES
+  - 278 nézés 48 óra alatt (becslés), az előző 5 medián 195: 1.43x
   - ottmaradt az elején: 105% (előtte medián 110%, -5)
   - átlag végignézés: 58% (előtte 54%, +4)
   - ami más volt: más formátum (DRÁMA), új címforma (what_if)
-- **Same evenings. 3 hours. Two different dads.** (HÁZ, 41 mp, 168 órás): VEGYES
-  - 372 nézés 48 óra alatt (becslés), az előző 5 medián 82: 4.54x
+- **Same evenings. 3 hours. Two different dads.** (HÁZ, 41 mp, 238 órás): VEGYES
+  - 262 nézés 48 óra alatt (becslés), az előző 5 medián 62: 4.23x
   - ottmaradt az elején: 108% (előtte medián 110%, -2)
   - átlag végignézés: 46% (előtte 54%, -8)
   - ami más volt: más formátum (HÁZ)
-- **Same pay. One new phone every year.** (HÁZ, 41 mp, 184 órás): JOBB
-  - 550 nézés 48 óra alatt (becslés), az előző 5 medián 82: 6.71x
+- **Same pay. One new phone every year.** (HÁZ, 41 mp, 254 órás): JOBB
+  - 399 nézés 48 óra alatt (becslés), az előző 5 medián 62: 6.44x
   - ottmaradt az elején: 109% (előtte medián 110%, -1)
   - átlag végignézés: 57% (előtte 52%, +5)
   - ami más volt: más formátum (HÁZ)
-- **A janitor left $8 million. Nobody knew.** (LEGENDA, 60 mp, 191 órás): VEGYES
-  - 14 nézés 48 óra alatt (becslés), az előző 5 medián 111: 0.13x
+- **A janitor left $8 million. Nobody knew.** (LEGENDA, 60 mp, 261 órás): VEGYES
+  - 10 nézés 48 óra alatt (becslés), az előző 5 medián 87: 0.11x
   - ottmaradt az elején: 130% (előtte medián 107%, +23)
   - átlag végignézés: 56% (előtte 52%, +4)
   - ami más volt: más formátum (LEGENDA), hosszabb (60 mp vs 25 mp)
-- **10 minutes at bedtime. Who wins?** (MONO verseny, 25 mp, 209 órás): JOBB
-  - 260 nézés 48 óra alatt (becslés), az előző 5 medián 82: 3.17x
+- **10 minutes at bedtime. Who wins?** (MONO verseny, 25 mp, 279 órás): JOBB
+  - 195 nézés 48 óra alatt (becslés), az előző 5 medián 62: 3.15x
   - ottmaradt az elején: 110% (előtte medián 107%, +3)
   - átlag végignézés: 54% (előtte 49%, +5)
   - ami más volt: rövidebb (25 mp vs 38 mp), új címforma (question)
-- **He said next weekend. Every weekend.** (MONO verseny, 38 mp, 215 órás): VEGYES
-  - 82 nézés 48 óra alatt (becslés), az előző 5 medián 111: 0.74x
+- **He said next weekend. Every weekend.** (MONO verseny, 38 mp, 285 órás): VEGYES
+  - 62 nézés 48 óra alatt (becslés), az előző 5 medián 87: 0.71x
   - ottmaradt az elején: 115% (előtte medián 107%, +8)
   - átlag végignézés: 49% (előtte 46%, +3)
   - ami más volt: más formátum (MONO verseny), rövidebb (38 mp vs 47 mp)
-- **Four people, four screens** (long, 48 mp, 232 órás): ROSSZABB
-  - 40 nézés 48 óra alatt (becslés), az előző 4 medián 172: 0.23x
+- **Four people, four screens** (long, 48 mp, 302 órás): ROSSZABB
+  - 31 nézés 48 óra alatt (becslés), az előző 4 medián 136: 0.23x
   - ottmaradt az elején: 103% (előtte medián 107%, -4)
   - átlag végignézés: 37% (előtte 49%, -12)
   - ami más volt: hosszabb (48 mp vs 36 mp), új címforma (number)
-- **Same 2 hours. Two lives.** (MONO verseny, 25 mp, 240 órás): JOBB
-  - 300 nézés 48 óra alatt (becslés), az előző 3 medián 111: 2.7x
+- **Same 2 hours. Two lives.** (MONO verseny, 25 mp, 310 órás): JOBB
+  - 232 nézés 48 óra alatt (becslés), az előző 3 medián 87: 2.67x
   - ottmaradt az elején: 107% (előtte medián 107%, +0)
   - átlag végignézés: 52% (előtte 46%, +6)
   - ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 47 mp)
-- **Same raise. Two futures.** (MONO verseny, 25 mp, 257 órás): JOBB
-  - 111 nézés 48 óra alatt (becslés), az előző 2 medián 116: 0.96x
+- **Same raise. Two futures.** (MONO verseny, 25 mp, 327 órás): JOBB
+  - 87 nézés 48 óra alatt (becslés), az előző 2 medián 92: 0.95x
   - ottmaradt az elején: 107% (előtte medián 104%, +2)
   - átlag végignézés: 52% (előtte 23%, +29)
   - ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 48 mp)
-- **A coffee a day. Or $89,000.** (long, 47 mp, 264 órás): ROSSZABB
-  - 0 nézés 48 óra alatt (becslés), az előző 1 medián 232: 0.0x
+- **A coffee a day. Or $89,000.** (long, 47 mp, 334 órás): ROSSZABB
+  - 0 nézés 48 óra alatt (becslés), az előző 1 medián 184: 0.0x
   - ottmaradt az elején: 100% (előtte medián 109%, -9)
   - átlag végignézés: 0% (előtte 46%, -46)
   - ami más volt: új címforma (two_beat)
-- **She shouted: did you see?** (long, 48 mp, 269 órás): ELSŐ
+- **She shouted: did you see?** (long, 48 mp, 339 órás): ELSŐ

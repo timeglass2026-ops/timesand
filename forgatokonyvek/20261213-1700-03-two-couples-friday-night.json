@@ -1,0 +1,298 @@
+{
+ "title": "Two couples. Same Friday night. Watch the score flip.",
+ "caption": "Both couples spend every Friday together. Only one of them is actually there. Watch the score flip...",
+ "hashtags": [
+  "couplegoals",
+  "datenight",
+  "phonefree",
+  "marriagetips",
+  "grandpaknows"
+ ],
+ "topic": "partner",
+ "format": "mono",
+ "fejlesztes": "inspiracio 2026-12-13 #2: 11-16 s mini-race, two couples one picture one decision one number (+ the scoreboard label flips as re-hook, like our car-ride test); experiment: shortest mono yet, 18 s",
+ "note": "Kanapé-pár: péntekenként 4 óra egymás mellett x 52 = 208 óra (de telefonnal). Valódi beszélgetés: kb. 10 óra/év -> 10 év = 100 óra. Randis pár: 2 óra x 52 = 104 óra/év -> 10 év = 1 040 óra.",
+ "script": {
+  "title": "Two couples. Same Friday night. Watch the score flip.",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "end_card": false,
+  "scenes": [
+   {
+    "type": "mono",
+    "hook": true,
+    "duration": 3.0,
+    "place": "living",
+    "title": [
+     "WHO WINS?",
+     "*52 FRIDAYS A YEAR.*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 390,
+      "label": "COUCH",
+      "act": "phone",
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 500,
+      "act": "phone"
+     },
+     {
+      "who": "pawn",
+      "x": 760,
+      "label": "DATE NIGHT",
+      "act": "dance",
+      "hero": true,
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "x": 880,
+      "act": "dance"
+     }
+    ],
+    "counters": [
+     {
+      "label": "FRIDAYS IN 10 YEARS",
+      "from": 9999,
+      "to": 520,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 640,
+      "y": 640,
+      "size": 96
+     }
+    ],
+    "say": "Two couples. One bet, kiddo."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "cafe",
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 1
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "label": "COUCH",
+      "act": "phone"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "label": "DATE NIGHT",
+      "act": "walk",
+      "hero": true,
+      "from": 1000,
+      "to": 800,
+      "move_at": 0.0,
+      "move_dur": 1.0
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 440,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 208
+      },
+      {
+       "x": 820,
+       "label": "HOURS TOGETHER",
+       "from": 0,
+       "to": 104
+      }
+     ],
+     "suffix": " H",
+     "at": 0.3,
+     "dur": 1.6
+    },
+    "caption": "4 hours on the couch. *Easy win... right?*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 440,
+      "y": 1050,
+      "at": 1.4
+     }
+    ],
+    "say": "Sitting close is not the same as being close."
+   },
+   {
+    "type": "mono",
+    "duration": 3.8,
+    "place": "kitchen",
+    "tick": {
+     "label": "YEAR",
+     "from": 1,
+     "to": 5
+    },
+    "title": [
+     "BUT WHO",
+     "*ACTUALLY TALKED?*"
+    ],
+    "title_at": 0.2,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "label": "COUCH",
+      "act": "phone",
+      "dim": true,
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "label": "DATE NIGHT",
+      "act": "talk",
+      "hero": true,
+      "face": "happy"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 440,
+       "label": "HOURS TALKING",
+       "from": 208,
+       "to": 50
+      },
+      {
+       "x": 820,
+       "label": "HOURS TALKING",
+       "from": 104,
+       "to": 520
+      }
+     ],
+     "suffix": " H",
+     "at": 0.6,
+     "dur": 1.8
+    },
+    "fx": [
+     {
+      "kind": "float",
+      "icon": "heart",
+      "x": 800,
+      "y": 1050,
+      "at": 1.4
+     }
+    ],
+    "say": "Phones don't talk back. Wives do."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "park",
+    "tick": {
+     "label": "YEAR",
+     "from": 5,
+     "to": 10
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 420,
+      "label": "COUCH",
+      "act": "slump",
+      "dim": true,
+      "face": "sad"
+     },
+     {
+      "who": "pawn",
+      "x": 800,
+      "label": "DATE NIGHT",
+      "act": "cheer",
+      "hero": true,
+      "face": "proud"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 440,
+       "label": "HOURS TALKING",
+       "from": 50,
+       "to": 100
+      },
+      {
+       "x": 820,
+       "label": "HOURS TALKING",
+       "from": 520,
+       "to": 1040
+      }
+     ],
+     "suffix": " H",
+     "at": 0.3,
+     "dur": 1.6
+    },
+    "caption": "Their trick: *Friday 7 PM is booked.*",
+    "note": "2 H x 52 FRIDAYS x 10 YEARS = 1,040 H.",
+    "say": "Book Friday before the phone books it.",
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "EVERY WEEK",
+       "fill": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+       ],
+       "icon": "phone",
+       "icon2": "heart"
+      }
+     ]
+    }
+   },
+   {
+    "type": "mono",
+    "duration": 4.2,
+    "place": "street",
+    "title": [
+     "SAME COUCH IS NOT",
+     "*SAME LIFE.*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 720,
+      "act": "jump"
+     }
+    ],
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ],
+    "slogan_at": 1.0,
+    "follow": true,
+    "follow_at": 2.6
+   }
+  ]
+ }
+}

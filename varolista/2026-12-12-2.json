@@ -287,5 +287,99 @@
     "follow_at": 2.9
    }
   ]
- }
+ },
+ "duration": 19.8,
+ "look": {
+  "sky": "moon",
+  "grandpa": "snow_window",
+  "house": "cottage",
+  "places": {
+   "living": "living_window",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "push",
+   "clock",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.0,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.0,
+   "end": 15.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.4,
+   "end": 19.8
+  }
+ ],
+ "key": "2026-12-12-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-12T00:20:00",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-12-2-v1.mp4",
+ "video_sha": "758133d52c0ef6dd0ddc58c3f4ac27a91acadeec",
+ "platform_text": {
+  "youtube": "A $500 console or 1 walk a week?\n\nSame 13-year-old, two dads. One buys the console to play together, one books a Sunday walk. Four years later...\n\n#parentingteens #screentime #grandpaknows #teenagers #dadlife",
+  "tiktok": "A $500 console or 1 walk a week? Which side are you on tonight?\n\n#teenagers #dadlife #parentingteens #screentime #fyp",
+  "facebook": "A $500 console or 1 walk a week?\n\nSame 13-year-old, two dads. One buys the console to play together, one books a Sunday walk. Four years later...\n\nWhich side are you on tonight?\n\n#teenagers #dadlife #parentingteens"
+ },
+ "updated": "2026-12-12T00:20:07"
 }

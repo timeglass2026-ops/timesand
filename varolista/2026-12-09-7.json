@@ -192,9 +192,9 @@
  },
  "key": "2026-12-09-7",
  "version": 5,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T14:18:47",
+ "updated": "2026-12-11T22:55:37",
  "source": "20261209-2200-03-escape-the-wheel",
  "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 33.2,
@@ -336,5 +336,16 @@
   ],
   "mirror": false
  },
- "when": "2026-12-11T19:30:00"
+ "when": "2026-12-11T19:30:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/bw7yvYchjhU",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718208563705071638]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AuWw5N9JTEy44uSv7mZqaIf\"}}"
+  }
+ },
+ "posted_at": "2026-12-11T22:55:35"
 }
