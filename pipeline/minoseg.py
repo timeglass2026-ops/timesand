@@ -489,7 +489,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film", "rope")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("film", "rope")   # owner 2026-12-14 18:19: ONLY engine/anim (film + rope) from now on; 12-03 list retired
 
 
 def whatif_problems(v):
@@ -530,11 +530,15 @@ def film_problems(v):
         q = " ".join(str(s.get("narration") or "") for s in shots[:2]).lower()
         if "?" not in q:
             out.append("film: shots 1-2 = punch line, then ONE curiosity question (0k: What if ... ?)")
-    def _setname(s):
-        st = s.get("set", "den")
-        return st.get("name", "den") if isinstance(st, dict) else st
-    if shots and not any(_setname(s) == "den" for s in shots[:2]):
-        out.append("film: open on Grandpa in his den (boss look, cigar) - the face of the channel")
+    def _boss(s):
+        return any(str(a.get("look", "")).startswith("grandpa") for a in s.get("actors", []))
+    if shots and not any(_boss(s) for s in shots[:2]):
+        out.append("film: open on boss Grandpa (look grandpa: shades, suit, cane, cigar) in shot 1 or 2 - the face of the channel")
+    long_film = str(v.get("script", {}).get("aspect", "")) == "16:9"
+    if not long_film:
+        words = sum(len(str(s.get("narration") or "").split()) for s in shots)
+        if words > 80:
+            out.append("film: %d words = over ~32 s with the boss voice; keep it 50-75 words (data: videos under 30 s ~8x the views)" % words)
     return out
 
 
@@ -565,9 +569,9 @@ def problems(v):
 def format_problems(v):
     out = []
     f = v.get("format") or v.get("script", {}).get("format") or "story"
-    if f not in NEW_FORMATS:
-        return [f"OLD GRAPHICS ({f}): the owner wants only the new graphics (mono/legend/drama/house/pulse); "
-                "rewrite it in one of those formats, napi.py will not render it"]
+    if f not in NEW_FORMATS and (v.get("engine") or v.get("script", {}).get("engine")) != "anim":
+        return [f"OLD GRAPHICS ({f}): the owner wants only the engine/anim graphics now (2026-12-14: film + rope, boss "
+                "Grandpa); rewrite it as a FILM or ROPE (CLAUDE_FELADAT 0l / 0m), napi.py will not render it"]
     s = v.get("script", {})
     sc = s.get("scenes", [])
     if s.get("format") == "ages" or v.get("format") == "ages":

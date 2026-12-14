@@ -184,7 +184,7 @@ def platform_numbers(rec, api, manual):
     return out
 
 
-MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30, "drama": 30}
+MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30, "drama": 30, "film": 20, "rope": 20}
 
 
 def stayer_seconds(x, dur):

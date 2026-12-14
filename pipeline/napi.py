@@ -429,15 +429,18 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("short", "compare", "legend", "drama", "whatif", "rope")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
+# owner 2026-12-14 18:19 Budapest: "from now on make ONLY this (engine/anim boss-Grandpa graphics), incl. the long
+# videos, max effort" + "replace all videos with film + rope, varied, eventful" -> the mix is FILM + ROPE only.
+KINDS = ("film", "rope")
+# history (kept for the analyzer's notes): 12-03 no more old-look "long" cine stories; 11-29 always mixed
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.15, "long": 0.0, "legend": 0.12, "drama": 0.13, "short": 0.07, "whatif": 0.23, "rope": 0.30}   # owner 2026-12-14: ROPE main direction   # owner 2026-12-11: What if in the Shorts often ("very interesting")
+TARGET = {"film": 0.6, "rope": 0.4}      # ROPE = Grandpa's own climb (owner 12-14 main direction), FILM = everything else
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film", "rope")
+NEW_FORMATS = ("film", "rope")        # 12-14: only engine/anim; legend/drama/mono/house/quad/escape/pulse/whatif retired
 OLD_DIR = "regi-grafika"
 
 
@@ -446,21 +449,22 @@ def fmt_of(v):
 
 
 def is_new_graphics(v):
-    return fmt_of(v) in NEW_FORMATS
+    # "engine": "anim" lets another format name (e.g. a What if long film) ride on engine/anim
+    return fmt_of(v) in NEW_FORMATS or (v.get("engine") or v.get("script", {}).get("engine")) == "anim"
 
 
-def archive_old(dry=False):
+def archive_old(dry=False, note=None):
     """Hide every not-yet-posted queue item made with the old graphics (status "archived", nothing is deleted,
     the video file stays) and move old-look scripts out of the stock into forgatokonyvek/regi-grafika/."""
     done = []
     for it in items():
-        if it.get("status") in ("posted", "archived") or is_new_graphics(it):
+        if it.get("status") in ("posted", "archived", "rejected") or is_new_graphics(it):
             continue
         done.append((it["key"], it.get("status"), it.get("title")))
         if dry:
             continue
         it["archived_from"] = it.get("status"); it["status"] = "archived"; it.pop("when", None)
-        it["note"] = "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba)."
+        it["note"] = note or "Régi grafika: archiválva (a tulaj kérése 2026-12-03, csak az új grafika kell a stúdióba)."
         save_item(it)
     moved = []
     for p in sorted(SCRIPTS.glob("*.json")):
@@ -480,9 +484,8 @@ def kind_of(v):
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f == "rope": return "rope"                     # owner 2026-12-14: ROPE (engine/anim + threads), main direction
-    if f == "film" and str(v.get("title") or v.get("script", {}).get("title", "")).lower().startswith("what if"):
-        return "whatif"                               # owner 2026-12-14: What if now made in the new FILM look
-    if f in ("drama", "film"): return "drama"        # film = animated mini film (engine/anim), a story like drama
+    if f == "film": return "film"                     # owner 2026-12-14: animated boss-Grandpa film (engine/anim)
+    if f == "drama": return "drama"
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
     return "long"
@@ -507,8 +510,8 @@ def mix_order(paths, n):
         rl = json.loads((ROOT / "elemzes" / "szabalyok.json").read_text(encoding="utf-8"))
         if rl.get("based_on", 0) >= 3:
             w = dict(rl.get("kind_weights", {})); w["long"] = w.get("long", 0) + w.pop("ages", 0)
-            w.setdefault("whatif", TARGET["whatif"])     # new format: explore until the analyzer measures it
-            w.setdefault("rope", TARGET["rope"])
+            for k in KINDS:                              # new formats: explore until the analyzer measures them
+                w.setdefault(k, TARGET[k])
             learned = w
     except Exception:
         pass
@@ -592,6 +595,25 @@ def take_scripts(n):
     return out
 
 
+SWAP_FILE = QUEUE / "_csere.json"     # owner 2026-12-14: "cseréld le az összes videót" (film + rope only)
+
+
+def queue_swap():
+    """One-shot at the start of a production run: varolista/_csere.json ({"count": 6}) archives every waiting
+    video that is not engine/anim (pending AND approved, their slots free up), moves old-format stock scripts to
+    forgatokonyvek/regi-grafika/, and makes this run produce "count" new films at once so the studio refills
+    in the same run. The file is removed afterwards. Returns how many videos this run should make."""
+    if not SWAP_FILE.exists():
+        return COUNT
+    cfg = load_json(SWAP_FILE, {})
+    done, moved = archive_old(note="Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).")
+    SWAP_FILE.unlink(missing_ok=True)
+    n = max(COUNT, int(cfg.get("count", COUNT)))
+    notify(f"🔁 Várólista-csere: {len(done)} régi grafikás videó archiválva, {len(moved)} régi forgatókönyv félretéve. "
+           f"Most {n} új film készül (csak az új grafika).")
+    return n
+
+
 def gyart(test=False):
     if not test:
         sync_latest()
@@ -600,7 +622,7 @@ def gyart(test=False):
         examples = [load_json(p, {}) for p in sorted((ROOT / "engine" / "examples").glob("hourglass*.json"))]
         videos = [(None, {"title": e.get("title", "Example"), "caption": "Test caption.", "hashtags": ["test"], "script": e}) for e in examples][:COUNT]
     else:
-        videos = take_scripts(COUNT)
+        videos = take_scripts(queue_swap())
     made, n = [], 0
     for src, v in videos:
         n += 1

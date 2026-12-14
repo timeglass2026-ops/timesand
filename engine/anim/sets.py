@@ -1053,15 +1053,35 @@ class Street(Set):
         car = self.opt("car")
         if car is None:
             return
+        cc = self.opt("car_col")
         with F.layer(1.15) as (c, g):
             x = float(car)
             c.save(); c.translate(x, 1560)
             c.move_to(-330, 0); c.curve_to(-330, -90, -260, -110, -170, -120)
             c.curve_to(-120, -200, 110, -200, 170, -120); c.curve_to(290, -110, 340, -80, 340, 0); c.close_path()
-            c.set_source_rgb(0.04, 0.04, 0.05); c.fill()
+            if cc:            # a shiny show-off car (the Cadillac): paint, chrome, glass, lights
+                body = CAR_COLS.get(cc, (0.55, 0.05, 0.07)) if isinstance(cc, str) else tuple(cc)
+                lg = cairo.LinearGradient(0, -200, 0, 0)
+                lg.add_color_stop_rgb(0, *[min(1.0, v * 1.6 + 0.08) for v in body])
+                lg.add_color_stop_rgb(0.55, *body)
+                lg.add_color_stop_rgb(1, *[v * 0.45 for v in body])
+                c.set_source(lg); c.fill()
+                c.move_to(-150, -122); c.curve_to(-110, -186, 100, -186, 150, -122); c.close_path()
+                c.set_source_rgba(0.08, 0.10, 0.14, 0.92); c.fill()
+                _line(c, [(-110, -170), (-40, -128)], (1, 1, 1), 5, 0.35)
+                _line(c, [(-325, -40), (338, -40)], (0.92, 0.92, 0.95), 5, 0.9)      # chrome trim
+                _line(c, [(-300, -118), (-180, -121)], (0.92, 0.92, 0.95), 3, 0.7)
+                fx.glow_dot(g, 330, -62, 90, (1.0, 0.92, 0.7), 0.6)
+                c.arc(326, -62, 10, 0, 2 * math.pi); c.set_source_rgb(1.0, 0.95, 0.8); c.fill()
+                fx.glow_dot(g, -326, -66, 50, (1.0, 0.1, 0.1), 0.5)
+            else:
+                c.set_source_rgb(0.04, 0.04, 0.05); c.fill()
             for wx in (-200, 200):
                 c.arc(wx, 0, 62, 0, 2 * math.pi); c.set_source_rgb(0.01, 0.01, 0.01); c.fill()
-            _line(c, [(-160, -124), (160, -124)], (0.5, 0.55, 0.7), 3, 0.5)
+                if cc:
+                    c.arc(wx, 0, 30, 0, 2 * math.pi); c.set_source_rgb(0.80, 0.80, 0.84); c.fill()
+            if not cc:
+                _line(c, [(-160, -124), (160, -124)], (0.5, 0.55, 0.7), 3, 0.5)
             c.restore()
 
     def light(self, F):
@@ -1183,6 +1203,9 @@ class Bar(Set):
             fx.light_pool(c, 700, 1074, 640, 20, a=0.25)
             fx.smoke(c, t, (900, 900), rate=2.0, life=7.0, rise=30, spread=200, size=70, a=0.035, seed=9.0, wind=8)
 
+
+CAR_COLS = {"red": (0.55, 0.05, 0.07), "pink": (0.80, 0.38, 0.55), "gold": (0.70, 0.52, 0.20),
+            "white": (0.82, 0.82, 0.85), "blue": (0.10, 0.20, 0.45), "black": (0.05, 0.05, 0.06)}
 
 SETS = {"den": Den, "apartment": Apartment, "stairs": Stairs, "office": Office, "street": Street, "bar": Bar}
 

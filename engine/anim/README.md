@@ -10,14 +10,14 @@ where characters really act, the camera moves like a film camera and the edit is
 | `rig.py` | 2D skeleton (FK + 2-bone IK), body kinds (adult/old/kid/woman), looks (hero, extra, grandpa ...), props |
 | `acts.py` | acting: walk/run/stairs with planted feet, climb, fall, drop, get up, sit (boss/write/laugh ...), puff, gestures |
 | `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch |
-| `sets.py` | full-frame lit places: `den` (Grandpa now), `apartment` (1976 kitchen + TV room), `stairs` (metaphor world) |
+| `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
 | `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, puff, whoosh, coins ...) |
 | `film.py` | the editor: shots, transitions, voice, foley, parallel render, `validate()` |
 | `qa.py` | motion report vs the references + contact sheet |
 
-Render: `python -c "from anim import film; import json; film.render(json.load(open('anim/examples/one-hour-a-night.json')), 'out.mp4')"`
+Render: `python -c "from anim import film; import json; film.render(json.load(open('anim/examples/name-your-price.json')), 'out.mp4')"`
 (needs `KOKORO_DIR` for the voice). Check: `python -m anim.qa out.mp4` (target: mean motion >= 2.5,
 >= 80% moving frames, nothing frozen > 1.2 s).
 
@@ -25,19 +25,37 @@ In the pipeline: a script with `"format": "film"` and the film spec in `"script"
 `napi.make_video` -> `anim.film.render`; `minoseg.film_problems` checks it.
 
 ## Grandpa (owner 2026-12-14)
-Rich, cool, wise boss: dark suit, flat cap, white beard, gold tie, gold watch and ring, cigar. He sits deep in his
-leather wingback in the den (`"seat": "chair"`), puffs (`puff`), points with the cigar (`gesture` point), waves it
-off, leans in. Young Grandpa (`young_grandpa`) is the white hero with the same flat cap, so you know him at any age.
+Rich, cool, wise boss: gentleman's three-piece pinstripe suit (wine tie, gold tie bar, pocket-watch chain, pocket
+square), flat cap, white beard, BLACK-frame sunglasses, big gold watch that glints when he gestures, gold ring,
+cigar, and his walking cane always in hand (planted in front of his knees when he sits). Looks: `grandpa` /
+`grandpa_cane` (all of it), `grandpa_free` (no cane), `grandpa_bare` (no shades). He sits deep in his wingback in
+the den (`"seat": "chair"`) or in the booth of his own bar (`"seat": "booth"`), puffs (`puff`), points with the
+cigar (`gesture` point), waves it off, leans in; standing he can `gesture` and `puff` too. Young Grandpa
+(`young_grandpa`) is the white hero with the same flat cap, so you know him at any age. His mouth moves with the
+voice (lip-sync) in every shot where he is on screen (`"talks": false` to stop it, `"voiceover": true` on the shot).
+
+## Faces (owner 2026-12-14: "more lifelike mimics")
+Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track
+`[[0, "cool"], ["v1-0.3", "smirk"]]` (blends over 0.28 s). Names: neutral, smile, grin, laugh, smirk, cool, angry,
+shout, sad, cry, worried, surprised, scared, focused, tired, proud, bored, hopeful.
 
 ## Film spec
 ```json
-{"format": "film", "title": "...", "fps": 30, "seed": 7, "turn": 6,
- "shots": [ {"name": "punch", "set": {"name": "den"}, "dur": 2.6,
-             "narration": "Put the phone down, kid.", "voice_at": 0.35, "sub_gold": ["kid."],
+{"format": "film", "title": "...", "seed": 7, "turn": 6, "palette": "teal_orange",
+ "shots": [ {"name": "punch", "set": {"name": "bar", "neon": "gold"}, "dur": 2.6,
+             "narration": "Put the phone down, kid.", "sub_gold": ["kid."],
              "actors": [...], "camera": {...}, "text": [...], "trans": {...}, "fx": {...}, "sfx": [[t, "boom", 0.5]]} ]}
 ```
-A shot lasts `max(dur, voice_at + voice + tail)`. Actor times are shot-local seconds (negative = already going
-when the shot starts). `turn` = the shot index where the story turns (TikTok drop sync, reported as `turn_time`).
+Timing follows ONE continuous voice track ("tight", default): a narrated shot lasts exactly its line plus the
+natural pause after it, so the voice never stops for dead air. `dur` counts only for shots without narration, the
+turn shot, the last shot (+ `tail`) and shots with `"keep": true` (an action that must finish). `voice_at` is set
+automatically (only shot 1 may need it). Times anywhere in a shot may be relative: `"v0"` (the line starts), `"v1"`
+(it ends), `"d"` (the shot ends), with offsets (`"v1-0.3"`, `"d-0.5"`) or `"40%"` - use them, the voice length is
+only known at render time. Actor times are shot-local seconds (negative = already going when the shot starts).
+`turn` = the shot index where the story turns (TikTok drop sync, reported as `turn_time`). Films render at 60 fps.
+`palette`: golden, teal_orange, cold, rose, emerald, amber, silver, classic (default: picked from the title).
+`"aspect": "16:9"` = a 1920x1080 long video (camera zooms x `wide_zoom` 0.68, text mapped, long limits in
+`validate`: 40-90 shots, 600-1100 words).
 
 ### Sets and their coordinates (world px, floor/ground y)
 - `den` floor 1400. Wingback at x 300 (`"seat": "chair"` puts the sitter in it, hand on the armrest, armrest drawn
@@ -50,13 +68,24 @@ when the shot starts). `turn` = the shot index where the story turns (TikTok dro
 - `stairs` the metaphor world: block i at `(120 + 120 i, 1500 - 64 i)`, its top = y - 32; ground left of block 0 = 1532.
   `grow` (blocks visible, track), `break` [t, first, count], `strikes` [t ...], `storm` 0..1, `sky` 0 night .. 1
   sunrise (track), `summit` index (a rock plateau above the clouds), `sun_screen` [x, y]. Characters h 320.
+- `office` floor 1400, 1976-84 at night: window wall with blinds on the city, 3 desks at x 360 / 1160 / 1960 with
+  green lamps and glowing computers. Seats `desk1`-`desk3` (`"seat": "desk1"` + `sit` style `type` / `write` /
+  `slump`). Options: `lamps` [1, 0, 0], `rain`, `screens`, `screen` (green / amber).
+- `street` floor 1400, rainy night: facades, streetlamps, wet sidewalk x -1500..4500, the bar's neon sign over its
+  door at `bar_x` (1520). Options: `sign` (default BAR), `neon` (colour name: pink, gold, teal, red, blue, green,
+  purple, white), `car` (x of a parked car in front), `car_col` (red, pink, gold, white, blue, black = a shiny
+  show-off car), `steam_x`, `rain`.
+- `bar` floor 1400: backlit bottles, mirror, counter x 120-1300 with stools `stool1`-`stool3` (330 / 640 / 950),
+  Grandpa's leather booth `"seat": "booth"` ([1750, 1262], table to his right) under the pink "GRANDPA'S" neon.
+  Options: `era` now (rich) | old, `sign` (wall neon, default WHISKEY / BAR), `neon`, `booth_sign`, `booth_neon`.
 
 ### Actors
 `{"id", "kind": adult|old|kid|woman, "h", "look", "x", "f": 1 right | -1 left, "props": {"r": "cigar"}, "z",
 "alpha": track, "neck_add"/"lean_add": acting tracks, "do": [...]}`
 
-Looks: `grandpa`, `grandpa_cane`, `young_grandpa`, `hero`, `extra` (grey people), `dim`, `kid`, `woman`, `line`,
-`silhouette`. Props: cigar, cigar_mouth, phone, glass, bottle, book, block, briefcase.
+Looks: `grandpa`, `grandpa_cane`, `grandpa_free`, `grandpa_bare`, `young_grandpa`, `hero`, `extra` (grey people),
+`dim`, `kid`, `woman`, `line`, `silhouette`. Props: cigar, cigar_mouth, phone, glass, bottle, book, block,
+briefcase, ball, cup (take-away coffee).
 
 Actions (`"do"`): `walk|brisk|trudge|sneak|run|old` (`to`, `speed` px/s; follows stairs), `stairs`, `climb`,
 `idle`, `pose`, `turn`, `fall`, `slip`, `drop` (`to`: the ground gives way, gravity fall), `getup`, `sit_down` (`seat`),
@@ -69,8 +98,8 @@ wave_off, lean_in, open, count). A `"props"` key on an action switches props fro
 "shake": [[t, len, px]], "punch": [[t, amount]], "drift": 1}`
 
 ### Edit
-`trans`: cut, fade, flash, whip (`dir`), iris (`at`), zoom (`at`), bubble / unbubble (`at` cloud, `head`: Grandpa's
-head on screen). `speed`: time remap track (slow motion, ramps). `letterbox`, `grade` (den, past, storm, warm,
+`trans`: cut, fade, flash, whip (`dir`), iris (`at`), zoom (`at`), bubble / unbubble (the thought cloud grows out of
+Grandpa's real head on screen; `at` / `head` only to override). `speed`: time remap track (slow motion, ramps). `letterbox`, `grade` (den, past, storm, warm,
 gold, night), `bloom`, `vignette`, `grain`.
 
 ### Text and effects
