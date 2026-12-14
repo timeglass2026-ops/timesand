@@ -446,10 +446,20 @@ class Den(Set):
 
     def front(self, F):
         with F.layer(1.3) as (c, g):
-            # out-of-focus foreground: the corner of a sofa / a plant at the frame edge
-            c.save()
-            _fill_grad(c, 0, 1500, 0, 1920, [(0, 0.03, 0.02, 0.015), (1, 0.0, 0.0, 0.0)])
-            rr(c, 1060, 1480, 520, 600, 60); c.fill()
+            # out-of-focus foreground: the leather back of a sofa past the frame edge, soft like a lens blur (a
+            # hard box read as a glitch in 16:9, where the wider frame shows all of it), the fire catching its rim
+            c.save(); c.translate(1330, 1860); c.scale(1.0, 300 / 340)
+            rg = cairo.RadialGradient(0, 0, 0, 0, 0, 340)
+            rg.add_color_stop_rgba(0, 0.022, 0.015, 0.011, 0.97)
+            rg.add_color_stop_rgba(0.72, 0.022, 0.015, 0.011, 0.93)
+            rg.add_color_stop_rgba(1, 0.022, 0.015, 0.011, 0)
+            c.set_source(rg); c.arc(0, 0, 340, 0, 2 * math.pi); c.fill()
+            if self.fire_on:
+                fl = 0.8 + 0.2 * noise(F.t * 4.0, 9.0)
+                rim = cairo.RadialGradient(-150, -190, 0, -150, -190, 230)
+                rim.add_color_stop_rgba(0, 1.0, 0.55, 0.22, 0.10 * fl)
+                rim.add_color_stop_rgba(1, 1.0, 0.55, 0.22, 0)
+                c.set_source(rim); c.arc(0, 0, 330, 0, 2 * math.pi); c.fill()
             c.restore()
 
     def light(self, F):

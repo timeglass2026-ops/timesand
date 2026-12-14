@@ -388,6 +388,8 @@ def puff(ctx, t, t0, src, direction=1, n=16, a=0.22, seed=0.0, size=14.0):
         if ag < 0:
             continue
         u = ag / 3.0
+        if u >= 1.0:            # a late puff particle is gone (and (1 - u) ** 1.5 would be nan)
+            continue
         v = 140 * (0.6 + 0.6 * rand(i, seed))
         dist = v * (1 - math.exp(-ag * 2.2)) / 2.2
         ang = (rand(i, seed + 3) - 0.5) * 0.7 - 0.25

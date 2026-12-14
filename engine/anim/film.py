@@ -13,6 +13,7 @@ Film spec (JSON):
   "wide_zoom": 0.68,                # 16:9 only: camera zooms x this (1.0 = zooms already written for 16:9)
   "tight": true,                    # narrated shots last exactly line + natural pause (no dead air)
   "palette": "golden",              # colour palette (fx.PALETTES), default picked from the title
+  "punch_in": true,                 # editor's punch-in on the strongest word of long talking shots (default: 16:9)
   "shots": [
     {"set": {"name": "den", "fire": true},
      "dur": 3.4,                    # length of a shot without narration; with narration only for the turn shot,
@@ -25,7 +26,9 @@ Film spec (JSON):
      "trans": {"type": "bubble", "dur": 0.9},     # how this shot comes in (bubble: cloud over Grandpa's head)
      "fx": {"smoke": true},
      "sfx": [[1.2, "boom", 0.6]], "beds": [["fire", 0.12]],
-     "grade": "den", "mblur": 1, "speed": 1.0}
+     "grade": "den", "mblur": 1, "speed": 1.0,
+     "beats": true,                 # the speaker nods / leans / marks the stressed words with his hand (default on)
+     "punch_in": false}             # this shot only
   ]
 }
 Transitions: cut, fade, flash, whip, iris, zoom, bubble (story grows out of a thought cloud over Grandpa's head),
@@ -194,6 +197,49 @@ class Shot:
                         self._spk = a.id
                         break
         return self._spk
+
+    def setup_beats(self, seed=0):
+        """the speaker moves with his words (owner 2026-12-14: lifelike): beats on the stressed words from the
+        voice's word times (evenly spread when there is no voice). "beats": false in a shot turns it off."""
+        spk = self.speaker()
+        if not spk or self.spec.get("beats") is False or spk not in self.actors:
+            return
+        words = str(self.spec.get("narration") or "").split()
+        if not words:
+            return
+        wt = self.word_times if self.word_times and len(self.word_times) == len(words) else None
+        if wt is None:
+            vl = self.voice_len or max(1.2, len(words) * 0.33)
+            step = vl / len(words)
+            wt = [(w, i * step, (i + 1) * step) for i, w in enumerate(words)]
+        beats = talk_beats(wt, self.spec.get("sub_gold", ()), seed=seed * 31 + self.idx)
+        va = self.v_at
+        a = self.actors[spk]
+        a.set_beats([(va + t0, s, k) for (t0, s, k) in beats], speak=(va + float(wt[0][1]), va + float(wt[-1][2])))
+        self._auto_cut_in(a, [(va + t0, s) for (t0, s, k) in beats])
+
+    def _auto_cut_in(self, a, beats):
+        """an editor's punch-in on the strongest word of a long talking shot (16:9 by default, where talking shots
+        run longer and the wide frame needs it; "punch_in": true/false in a shot or the film overrides): one hard
+        cut to a 16% tighter frame on the speaker's head, never in the first 1.3 s or the last 1.1 s, never on a
+        follow camera or a shot that already zooms a lot"""
+        want = self.spec.get("punch_in", self.film_punch_in)
+        if want is None:
+            want = WIDE
+        if not want or not beats or self.cam is None or self.cam.follow or self.cam.cutins:
+            return
+        zs = [self.cam.z(t) for t in (0.0, self.dur * 0.5, self.dur)]
+        if max(zs) / max(1e-6, min(zs)) > 1.3 or self.dur < 3.8:
+            return
+        ok = [(s, -tb, tb) for tb, s in beats if 1.3 <= tb <= self.dur - 1.1]
+        if not ok:
+            return
+        s, _, tb = max(ok)
+        J = rig.fk(a.body, a.pose_at(tb))
+        hx, hy = J["head"]
+        self.cam.cutins = [(tb - 0.04, 0.16, (hx, hy + a.body.head_r * 0.6))]
+
+    film_punch_in = None
 
     talk_env = None
 
@@ -408,6 +454,74 @@ def talk_envelope(a, sr=24000):
     return np.concatenate([out * 0.62, [0.0, 0.0]])
 
 
+_STOP = set("a an the and or but so to of in on at for with by from is am are was were be been it its it's i i'm "
+            "me my you you're your he she we they them his her our their this that these those than then as if not "
+            "no do does did don't have has had just will would can could there here what when who".split())
+_NUMW = set("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen "
+            "eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion "
+            "half double every never always nobody everything nothing".split())
+
+
+def talk_beats(times, gold=(), seed=0):
+    """the stressed words of a line -> beats [(t, strength, kind)], t from the start of the line.
+    times = [(word, t0, t1)]. Stress: the gold subtitle words, numbers and absolutes, long words, a word that opens
+    a phrase or ends a question; never two beats closer than 0.85 s, and no stretch of speech longer than ~1.8 s
+    without one (a speaker who stops moving looks dead). Kinds vary: nod, up (chin + brows), lean."""
+    gold = {str(g).lower().strip(".,!?;:\"'") for g in (gold or ())}
+    cand = []
+    prev_end = True
+    for i, (w, t0, t1) in enumerate(times):
+        c = w.lower().strip(".,!?;:\"'()…—-")
+        wt = 0.0
+        if c in gold:
+            wt += 2.0
+        if any(ch.isdigit() for ch in c) or c in _NUMW or w.startswith("$"):
+            wt += 1.5
+        wt += 1.0 if len(c) >= 6 else 0.4 if len(c) >= 4 else 0.0
+        if c in _STOP:
+            wt -= 1.5
+        if prev_end:
+            wt += 0.5
+        if w.endswith(("!", "?")):
+            wt += 0.6
+        if t1 - t0 >= 0.38:
+            wt += 0.5
+        cand.append((wt, float(t0), i))
+        prev_end = w.endswith((".", ",", "!", "?", ";", ":", "…", "—", "-"))
+    picked = []
+    for wt, t0, i in sorted(cand, key=lambda c: (-c[0], c[1])):
+        if wt < 0.9:
+            break
+        if all(abs(t0 - p[1]) >= 0.85 for p in picked):      # a cool boss: deliberate, never a bobblehead
+            picked.append((wt, t0, i))
+    if times:
+        # fill long stretches with a soft beat on the best word inside
+        edges = [float(times[0][1]) - 0.9] + sorted(p[1] for p in picked) + [float(times[-1][2]) + 0.9]
+        for a, b in zip(edges, edges[1:]):
+            if b - a > 2.4:
+                inner = [c for c in cand if a + 0.6 <= c[1] <= b - 0.6 and c[0] > -0.5]
+                if inner:
+                    picked.append(max(inner, key=lambda c: c[0]))
+    picked.sort(key=lambda p: p[1])
+    out, last, run = [], None, 0
+    for k, (wt, t0, i) in enumerate(picked):
+        w = times[i][0]
+        if w.endswith("?"):
+            kind = "up"
+        elif wt >= 3.0:
+            kind = "lean"
+        else:
+            kind = "nod" if rand(k, seed * 1.7 + 0.3) < 0.62 else "up"
+        if kind == last == "up":
+            kind = "nod"
+        run = run + 1 if kind == last else 1
+        if kind == "nod" and run > 2:
+            kind, run = "up", 1
+        out.append((t0, clamp(0.5 + 0.2 * wt, 0.5, 1.15), kind))
+        last = kind
+    return out
+
+
 class Film:
     """Shot lengths follow the voice (owner 2026-12-14: "a hang ... darabos"): the lines sit on ONE track,
     one after the other with natural pauses (anim.voice.pause_after), and a cut comes just before each new line
@@ -442,6 +556,7 @@ class Film:
         self.palette = self._palette()
         for sh, d in zip(self.shots, self.durs):
             sh.wide_zoom = spec.get("wide_zoom")
+            sh.film_punch_in = spec.get("punch_in")
             sh.finalize(d)
             if self.palette and "palette" not in sh.spec:
                 sh.grade = sh.grade.then(fx.PALETTES[self.palette]) if sh.grade else fx.PALETTES[self.palette]
@@ -451,6 +566,7 @@ class Film:
             if self.lines[sh.idx] is not None:
                 sh.talk_env = talk_envelope(self.lines[sh.idx])
             sh.word_times = self.words[sh.idx]
+            sh.setup_beats(self.seed)
         self.starts = list(np.cumsum([0.0] + self.durs[:-1]))
         self.total = float(sum(self.durs))
         tv = spec.get("turn")

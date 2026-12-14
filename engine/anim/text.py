@@ -158,28 +158,31 @@ def subtitle(ctx, words, t, dur, y=1385, size=40, max_w=820, hi=GOLD, lead=0.25,
     grp = groups[idx]
     a = smoothstep(0, 0.12, t) * (1 - smoothstep(dur, dur + 0.25, t))
     _font(ctx, size, "bold")
-    line = " ".join(grp)
-    e = ctx.text_extents(line)
-    sc = min(1.0, max_w / max(1.0, e.x_advance))
+    # word gap = a space + a little air: the outline and the spoken word's pop never close it up
+    gap = ctx.text_extents(" ").x_advance + size * 0.14
+    wws = [ctx.text_extents(w_).x_advance for w_ in grp]
+    total = sum(wws) + gap * (len(grp) - 1)
+    sc = min(1.0, max_w / max(1.0, total))
     ctx.save()
     ctx.translate(min(W / 2, (SAFE_L + COL_X) / 2 + 20), y)
     ctx.scale(sc, sc)
-    x = -e.x_advance / 2
+    x = -total / 2
     golds = {gw.upper() for gw in gold}
     for j, w_ in enumerate(grp):
         wi = acc + j
-        we = ctx.text_extents(w_ + " ")
+        ww = wws[j]
         spoken = wi <= cur
         col = hi if (wi == cur or w_.upper().strip(".,!?") in golds) else WHITE
         al = a * (1.0 if spoken else 0.45)
-        pop = 1.0 + 0.08 * (1 - clamp((t - lead - starts[wi]) / 0.15)) if wi == cur else 1.0
-        ctx.save(); ctx.translate(x, 0); ctx.scale(pop, pop)
+        pop = 1.0 + 0.07 * (1 - clamp((t - lead - starts[wi]) / 0.15)) if wi == cur else 1.0
+        # the spoken word pops around its middle
+        ctx.save(); ctx.translate(x + ww / 2, 0); ctx.scale(pop, pop); ctx.translate(-ww / 2, 0)
         ctx.move_to(3, 4); ctx.text_path(w_); ctx.set_source_rgba(0, 0, 0, 0.55 * al); ctx.fill()
         ctx.move_to(0, 0); ctx.text_path(w_)
         ctx.set_source_rgba(0, 0, 0, 0.6 * al); ctx.set_line_width(5); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke_preserve()
         ctx.set_source_rgba(col[0], col[1], col[2], al); ctx.fill()
         ctx.restore()
-        x += we.x_advance
+        x += ww + gap
     ctx.restore()
 
 

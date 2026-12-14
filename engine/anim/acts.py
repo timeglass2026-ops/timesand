@@ -1125,7 +1125,96 @@ class Actor:
         p = self._pose_at(t)
         for ch, tr in self.add_tracks.items():
             p[ch] = p.get(ch, 0.0) + float(tr(t))
+        if self.beats or self.speak:
+            d = self.beat_add(t)
+            if d:
+                for ch in ("neck", "lean", "r_sh", "r_el"):
+                    if d[ch]:
+                        p[ch] = p.get(ch, 0.0) + d[ch]
         return p
+
+    # ------------------------------------------------------------------ talk beats (owner 2026-12-14: lifelike)
+    # A speaker moves with his words: a small nod, chin-up or lean on the stressed words, the near hand (the cigar)
+    # marks the beat a moment before the head, brows lift on the big ones, and the head never stands quite still
+    # while the line runs. The film sets the beats from the voice's word times (film.talk_beats). Not during a puff,
+    # a walk or any other big action; the hand keeps out of explicit gestures. All of it fades in and out smoothly.
+    beats = ()
+    speak = None
+    HEAD_OK = ("Sit", "Idle", "Pose", "Gesture", "StandGesture")
+    HAND_OK = ("Sit", "Idle", "Pose")
+
+    def set_beats(self, beats, speak=None):
+        """beats = [(t, strength 0.5..1.2, kind nod|up|lean)] in shot time; speak = (t0, t1) of the line"""
+        self.beats = sorted(beats)
+        self.speak = speak
+        self._no_head, self._no_hand = [], []
+        for i, (item, t0, a) in enumerate(self.segs):
+            t1 = self.segs[i + 1][1] if i + 1 < len(self.segs) else 1e9
+            nm = type(a).__name__
+            if nm not in self.HEAD_OK:
+                self._no_head.append((t0, t1))
+            if nm not in self.HAND_OK:
+                self._no_hand.append((t0, t1))
+        self._bd = (None, None)
+
+    @staticmethod
+    def _gate(t, spans, edge=0.25):
+        w = 1.0
+        for (t0, t1) in spans:
+            if t0 - edge < t < t1 + edge:
+                w = min(w, 1.0 - smoothstep(t0 - edge, t0, t) * (1.0 - smoothstep(t1, t1 + edge, t)))
+        return w
+
+    @staticmethod
+    def _env(x, a):
+        """beat shape: 0 before the onset, smooth rise to 1 at x = a, gentle settle (gone by 6a)"""
+        if x <= 0.0 or x >= 6.0 * a:
+            return 0.0
+        u = x / a
+        return u * u * math.exp(2.0 * (1.0 - u))
+
+    def beat_add(self, t):
+        """additive neck / lean / near arm (degrees) and brow at time t"""
+        if self._bd[0] == t:
+            return self._bd[1]
+        d = None
+        wh = self._gate(t, self._no_head)
+        if wh > 0.0:
+            d = {"neck": 0.0, "lean": 0.0, "r_sh": 0.0, "r_el": 0.0, "brow": 0.0}
+            sd = self.seed
+            if self.speak:
+                s0, s1 = self.speak
+                g = smoothstep(s0 - 0.2, s0 + 0.3, t) * (1.0 - smoothstep(s1 - 0.1, s1 + 0.5, t))
+                if g > 0.0:
+                    d["neck"] += 1.8 * g * noise(t * 0.85, sd + 11.0)
+                    d["lean"] += 0.9 * g * noise(t * 0.55, sd + 13.0)
+            for (tb, s, kind) in self.beats:
+                if tb > t + 0.3:
+                    break
+                if t - tb > 1.0:
+                    continue
+                eh = self._env(t - tb + 0.10, 0.15) * s        # the head lands on the stressed syllable
+                ea = self._env(t - tb + 0.20, 0.13) * s        # the hand leads it a little
+                if kind == "up":
+                    d["neck"] -= 4.0 * eh
+                    d["brow"] += 0.6 * eh
+                elif kind == "lean":
+                    d["lean"] += 3.0 * eh
+                    d["neck"] += 2.0 * eh
+                    d["brow"] += 0.25 * eh
+                else:
+                    d["neck"] += 5.0 * eh
+                    d["lean"] += 1.0 * eh
+                if kind != "up":
+                    d["r_el"] += 11.0 * ea
+                    d["r_sh"] += 3.5 * ea
+            wa = self._gate(t, self._no_hand) * wh
+            for k in ("neck", "lean", "brow"):
+                d[k] *= wh
+            for k in ("r_sh", "r_el"):
+                d[k] *= wa
+        self._bd = (t, d)
+        return d
 
     def _pose_at(self, t):
         self.t_global = t
@@ -1200,7 +1289,12 @@ class Actor:
     def draw(self, ctx, t, glow=None, alpha=1.0, extra=None):
         p = self.pose_at(t)
         ex = dict(extra or {})
-        ex.setdefault("face", self.face_at(t))
+        face = self.face_at(t)
+        if self.beats or self.speak:
+            d = self.beat_add(t)
+            if d and d["brow"]:
+                face = dict(face, brow=face["brow"] + d["brow"])
+        ex.setdefault("face", face)
         ex.setdefault("blink", self.blink_at(t))
         ex.setdefault("ground", self.ground(p["x"]))
         if "_ember" in p:
