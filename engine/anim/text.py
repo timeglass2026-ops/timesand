@@ -1,5 +1,6 @@
 """anim.text: on-screen words - boxed caps captions (2-4 words, top), word-by-word subtitles for the voice,
 rolling counters and year ticks. Everything stays inside the Shorts/TikTok safe zone (no text under the buttons).
+Positions are written in portrait units (1080x1920); a 16:9 film maps them (core.map_xy) and uses a title-safe margin.
 
 Text items in a shot (times are shot-local seconds):
     {"t": 0.4, "dur": 2.4, "box": "ONE HOUR.", "gold": ["HOUR"]}          boxed caption (top third)
@@ -15,9 +16,12 @@ import subprocess
 
 import cairo
 
-from .core import W, H, clamp, lerp, ease, smoothstep
+from .core import W, H, WIDE, TS, map_xy, clamp, lerp, ease, smoothstep
 
-SAFE_TOP, SAFE_BOTTOM, SAFE_L, SAFE_R, COL_X, COL_TOP = 190, 1490, 40, 1040, 950, 700
+if WIDE:      # 16:9 long videos: no phone buttons, just a title-safe margin
+    SAFE_TOP, SAFE_BOTTOM, SAFE_L, SAFE_R, COL_X, COL_TOP = 60, 1020, 120, 1800, 1800, 0
+else:         # Shorts/TikTok: keep clear of the right-hand button column and the caption area
+    SAFE_TOP, SAFE_BOTTOM, SAFE_L, SAFE_R, COL_X, COL_TOP = 190, 1490, 40, 1040, 950, 700
 GOLD = (1.0, 0.80, 0.38)
 WHITE = (0.97, 0.97, 0.96)
 FONT = "Poppins"
@@ -227,20 +231,26 @@ def _rr(ctx, x, y, w, h, r):
     ctx.close_path()
 
 
+def _my(y):
+    return map_xy(540, y)[1]
+
+
 def draw_items(ctx, items, t):
+    """text items of a shot; x / y are written in portrait units (1080x1920) and mapped for 16:9"""
     for it in items:
         t0 = float(it.get("t", 0.0))
         d = float(it.get("dur", 2.5))
         tl = t - t0
         if "box" in it:
-            box(ctx, it["box"], tl, d, y=float(it.get("y", 330)), gold=it.get("gold", ()), size=float(it.get("size", 44)))
+            box(ctx, it["box"], tl, d, y=_my(it.get("y", 330)), gold=it.get("gold", ()), size=float(it.get("size", 44)) * TS)
         elif "counter" in it:
             v0, v1 = it["counter"]
-            counter(ctx, tl, d, v0, v1, y=float(it.get("y", 560)), prefix=it.get("prefix", ""), suffix=it.get("suffix", ""),
-                    size=float(it.get("size", 64)), x=it.get("x"))
+            x = it.get("x")
+            counter(ctx, tl, d, v0, v1, y=_my(it.get("y", 560)), prefix=it.get("prefix", ""), suffix=it.get("suffix", ""),
+                    size=float(it.get("size", 64)) * TS, x=None if x is None else map_xy(x, 0)[0])
         elif "year" in it:
             y0, y1 = it["year"]
-            year(ctx, tl, d, y0, y1, x=float(it.get("x", 880)), y=float(it.get("y", 300)), size=float(it.get("size", 34)),
-                 label=it.get("label", "YEAR"))
+            x, y = map_xy(it.get("x", 880), it.get("y", 300))
+            year(ctx, tl, d, y0, y1, x=x, y=y, size=float(it.get("size", 34)) * TS, label=it.get("label", "YEAR"))
         elif "big" in it:
-            big(ctx, tl, d, it["big"], it.get("sub", ""), y=float(it.get("y", 760)), size=float(it.get("size", 120)))
+            big(ctx, tl, d, it["big"], it.get("sub", ""), y=_my(it.get("y", 760)), size=float(it.get("size", 120)) * TS)

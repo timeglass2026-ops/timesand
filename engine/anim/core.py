@@ -4,8 +4,22 @@ Everything is a pure function of time, so any frame can be rendered alone (paral
 sub-frames, previews) and the same script always gives the same picture.
 """
 import math
+import os
 
-W, H = 1080, 1920
+# 9:16 Shorts by default; ANIM_ASPECT=16:9 (set before anim is imported) renders long landscape films.
+# film.render() starts a subprocess with it when a spec says "aspect": "16:9".
+ASPECT = "16:9" if os.environ.get("ANIM_ASPECT", "").strip().lower() in ("16:9", "wide", "landscape") else "9:16"
+W, H = (1920, 1080) if ASPECT == "16:9" else (1080, 1920)
+WIDE = W > H
+CX0, CY0 = 540.0, 960.0      # the world is laid out around a portrait frame: camera home + parallax anchor
+TS = 0.85 if WIDE else 1.0   # on-screen text scale (16:9 text is a little smaller relative to the short side)
+
+
+def map_xy(x, y):
+    """a screen point written in portrait units (1080x1920) -> this frame (identity for 9:16)"""
+    if not WIDE:
+        return float(x), float(y)
+    return W / 2 + (float(x) - 540.0) * (W / 1080.0), float(y) * (H / 1920.0)
 D2R = math.pi / 180.0
 
 

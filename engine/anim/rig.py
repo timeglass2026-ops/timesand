@@ -936,6 +936,17 @@ def _prop(ctx, glow, body, J, f, kind, side, behind, extra):
         ctx.restore()
     elif kind == "block":
         gold_block(ctx, glow, hx + f * 6 * s, hy - 6 * s, 30 * s, 1.0)
+    elif kind == "ball":
+        # a kid's play ball: red with a white band, dark rim and a highlight, held in the palm
+        r = 17 * s
+        ctx.save(); ctx.translate(hx + f * 8 * s, hy - 6 * s)
+        ctx.arc(0, 0, r + 2 * s, 0, 2 * math.pi); ctx.set_source_rgb(0.10, 0.06, 0.05); ctx.fill()
+        ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.set_source_rgb(0.86, 0.18, 0.14); ctx.fill()
+        ctx.save(); ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.clip()
+        ctx.rectangle(-r, -r * 0.24, 2 * r, r * 0.48); ctx.set_source_rgb(0.97, 0.94, 0.88); ctx.fill()
+        ctx.restore()
+        ctx.arc(-r * 0.35, -r * 0.4, r * 0.22, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.55); ctx.fill()
+        ctx.restore()
     elif kind == "briefcase":
         ctx.save(); ctx.translate(hx, hy + 18 * s)
         _rr(ctx, -20 * s, -14 * s, 40 * s, 28 * s, 4 * s); ctx.set_source_rgb(0.28, 0.17, 0.10); ctx.fill()

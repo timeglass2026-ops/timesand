@@ -12,7 +12,7 @@ import math
 
 import cairo
 
-from .core import W, H, clamp, lerp, mixc, rand, noise, fbm, smoothstep, ease, Track
+from .core import W, H, map_xy, clamp, lerp, mixc, rand, noise, fbm, smoothstep, ease, Track
 from . import fx
 from .rig import rr, gold_block, GOLD
 
@@ -669,8 +669,8 @@ class Stairs(Set):
         if k > 0.55 and self.opt("sun_screen"):
             # the sun is at infinity: fixed on screen (it rises a little with the sky phase)
             with F.screen() as (c, g):
-                sx, sy = self.opt("sun_screen")
-                fx.sun(c, g, float(sx), float(sy) + 160 * (1 - smoothstep(0.55, 1.0, k)), 78,
+                sx, sy = map_xy(*self.opt("sun_screen"))
+                fx.sun(c, g, sx, sy + 160 * H / 1920.0 * (1 - smoothstep(0.55, 1.0, k)), 78,
                        a=0.85 * smoothstep(0.55, 0.9, k))
         storm = self.storm(t)
         with F.layer(0.35) as (c, g):
