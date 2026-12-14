@@ -12,7 +12,7 @@ def _token():
     return r.json()["access_token"]
 
 
-def upload(mp4, title, description, tags):
+def upload(mp4, title, description, tags, shorts=True, thumb_url=None):
     tok = _token()
     meta = {"snippet": {"title": title[:100], "description": description[:5000], "tags": tags[:15], "categoryId": "22",
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
@@ -30,4 +30,14 @@ def upload(mp4, title, description, tags):
                           data=f, timeout=900)
     if r2.status_code not in (200, 201):
         raise RuntimeError(f"YouTube upload error {r2.status_code}: {r2.text[:300]}")
-    return "https://youtube.com/shorts/" + r2.json()["id"]
+    vid = r2.json()["id"]
+    if thumb_url:                     # custom thumbnail (needs a verified channel; the video stays up if this fails)
+        try:
+            img = requests.get(thumb_url, timeout=120).content
+            r3 = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}&uploadType=media",
+                               headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/png"}, data=img, timeout=120)
+            if r3.status_code != 200:
+                print("thumbnail kihagyva:", r3.status_code, r3.text[:200])
+        except Exception as e:
+            print("thumbnail kihagyva:", e)
+    return ("https://youtube.com/shorts/" if shorts else "https://youtu.be/") + vid

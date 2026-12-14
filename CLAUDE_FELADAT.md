@@ -131,6 +131,59 @@ e.g. `"fejlesztes": "last legend lost people at 41 s -> 28 s; hook = rolling num
 `minoseg.py` rejects scripts named from 20261211 on without it. Our own numbers beat trends: where `next_rules` and
 `writer_rules` disagree, follow `next_rules`. Keep 10% experiments (a new shape), and say so in `fejlesztes`.
 
+### 0h. EVERY VIDEO LOOKS DIFFERENT + ANIMATE WHAT IS SAID (owner 2026-12-10: "the graphics must always be different, not always the same place and the same house; animate other things while he tells, animate everything; spectacular transitions, thought clouds"; plus a reference sample of glowing line-art objects that appear, connect, get crossed out, crumble and grow)
+The engine does the look by itself (`engine/valtozat.py`): every mono/legend/drama/house/quad/escape video gets its own sky
+(12: stars, moon, sunset, snow, rain, leaves, fireflies, aurora, city, dawn, petals, dust), its own Grandpa corner
+(fireplace, porch, rain window, garden, library, lake dock, snow window, balcony, campfire, attic), its own version of
+each everyday place (three living rooms, two offices, two kitchens, two streets, two parks, mirrored or not), its own
+house style (gable, cottage, modern, A-frame, townhouse, log cabin) and its own three transitions (iris, clock sweep,
+push, zoom, blinds, ink, sand, flash). It never repeats the last videos (tortenetek/latvany_elozmenyek.json).
+Grandpa -> story always opens through his THOUGHT CLOUD and story -> Grandpa shrinks back into it.
+What YOU must do so this works:
+- Use MANY different places: never the same "place" in more than 2 scenes of a video, at least 3 different ones, and not
+  the same main place as the previous video. New names you can use: train, hospital, school, lake, garden, garage,
+  store, concert, car, airport (plus kitchen, office, park, living, street, bedroom, cafe, bank, playground, beach).
+- Write narration with CONCRETE things in it (phone, coffee, money, home, clock, Sunday, job, mother, book, TV, car,
+  dinner, bed, song, garden, plane, gift ...): each one pops in as a glowing illustration the moment it is said, and
+  in Grandpa's scenes it appears in the thought cloud over his head. "Never / didn't / quit / failed / closed" crosses
+  the thing out, "gone / wasted / spent / lost" makes it crumble into dust, "grew / doubled / compound" grows a curve,
+  two things with "instead / but / or / than" get a not-equal sign between them.
+- Pin parts of the look only for a reason: "look": {"sky": "snow"} (a winter story); "transition": false on a scene keeps
+  a hard cut; "auto_anim": false on a scene turns the illustrations off.
+
+### 0i. INSPIRATION FROM EVERYWHERE, MORE SPECTACULAR EVERY DAY (owner 2026-12-10, standing order: "impress me, very interesting and spectacular videos, improve every day, collect information and inspiration from everywhere: YT, Facebook, Insta, TikTok")
+Read the newest day in `elemzes/INSPIRACIO.md` (TikTok / Facebook / Instagram / YouTube notes, collected daily in the
+owner's Chrome, read-only) next to `elemzes/TREND-FIGYELO.md`. Every run, at least ONE new script must take an idea from
+the newest day's "Mit csinálunk ebből" list (a series header, a new look like neon split screens, a would-you-rather, an
+elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon split, two endings"). Each day's
+videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
+Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
+
+### 0j. WHAT IF (owner 2026-12-11: "let's make videos like this, try long ones too, the What if topic is hot right now") - studied, see elemzes/WHATIF-IFVERSE-2026-12-11.md
+- `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
+  present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).
+- **Title = "What If ...?" with ONE number or one instantly pictured idea** ("What If Every Minute on Your Phone Cost
+  $1?", "What If You Woke Up at 80 With All Your Memories?"). No PART 2 / sequels (they lost half the views each time).
+- **Arc:** hook (the number above YOUR head on frame 0) -> Grandpa sits the grandchild down -> the power feels great
+  (small wins, then bigger: work, money) -> the hidden cost (`bars` of the 24 hours, the felt calculation) -> a person
+  at stake with a hard number (MOM: 10 DAYS LEFT) -> `"stamp": "THE TWIST."` (the rule measures something else) ->
+  the turn (calendar with names, phone in a drawer, $X a day invested, 7% NOT PROMISED note) -> back to Grandpa, the
+  grandchild puts the phone down -> one gold calculation -> slogan + a cliffhanger question for the next What if.
+- **One script = two videos, both go to the studio automatically** (owner 2026-12-11): the 9:16 Short (scenes with
+  `"short": true`, `short_narration` <= 10 words, 10-14 scenes, 45-60 s, item `title` = short title) and the long
+  16:9 YouTube video (ALL scenes, 55-70 scenes, 850-1000 words = 6-7 min, `long_title` = "What If ...?", posted as a
+  normal video with `script.thumb`, own soft music `script.music`, e.g. "memory"). Model:
+  `forgatokonyvek/minta/whatif-woke-up-at-80.json`.
+- **People move like an animated cartoon** (owner 2026-12-11, engine/toon.py): every figure has arms and legs; use
+  walks (`from`/`to`, `move_at`, `move_dur`, `end_dir`), act timelines (`"acts": [[0, "phone"], [1.6, "hug"]]`),
+  `hold` (phone, cup, ball, briefcase, balloon, flower), kinds you / you_old / pawn / mom / child / girl / teen / old.
+  Acts: idle walk run jump cheer wave point phone work talk slump cry sit sit_phone dance hug carry shrug think sleep
+  kneel clap. Every scene should have movement or an act change; `rewind` = time runs backwards.
+- Sky moods: happy memory = `warm` (bright), phone / overwork = `dark` or `red`, normal = `night` / `dusk`.
+  Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
+- About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
+  `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
@@ -145,7 +198,7 @@ For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 **GRAPHICS + MUSIC RULE FOR EVERY FORMAT (owner 2026-12-02 12:50, after the PULSE samples: "every video should have this much graphics; the music should be trendy, no copyright").**
 - Every scene shows at least 2 moving graphic elements besides the text (icons, counters, props, figures, fx, chart, stack...), and the picture changes at least every 2-3 s. No scene is just a line of text on a background.
 - Every number the viewer should feel gets a counter or a visual (stack, chart, calendar, clock), never only words.
-- Music: never set `"music"` to a real song or a downloaded track. Leave it empty and the engine picks one of our own trendy compositions for the format (engine/music.py: drift phonk, lo-fi, epic trailer, vault trap, plus the piano/strings themes), different every video. The engine also punches the picture on the beat, flashes hard cuts and adds fine film grain (script `"finish": false` turns it off).
+- Music: never set `"music"` to a real song or a downloaded track. Leave it empty and the engine picks one of our own trendy compositions for the format (engine/zene2.py, real sampled instruments: slowed, phonk, succession, memory, lofi, hybrid; old engine/music.py names are ignored except PULSE `vault`), different every video. The engine also punches the picture on the beat, flashes hard cuts and adds fine film grain (script `"finish": false` turns it off).
 - Of the "short" slots in the mix, about 2 in 3 should be PULSE videos.
 First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing story it flags must be REWRITTEN in
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.

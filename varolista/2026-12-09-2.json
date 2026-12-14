@@ -442,7 +442,7 @@
    "*KIDDO.*"
   ]
  },
- "duration": 40,
+ "duration": 40.0,
  "timeline": [
   {
    "type": "drama",
@@ -453,7 +453,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.4
   },
   {
@@ -550,47 +550,65 @@
    "era": "",
    "i": 8,
    "start": 28.6,
-   "end": 32
+   "end": 32.0
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 9,
-   "start": 32,
-   "end": 35
+   "start": 32.0,
+   "end": 35.0
   },
   {
    "type": "drama",
    "set": "",
-   "dur": 5,
+   "dur": 5.0,
    "words": 0,
    "hook": false,
    "turn": false,
    "era": "",
    "i": 10,
-   "start": 35,
-   "end": 40
+   "start": 35.0,
+   "end": 40.0
   }
  ],
  "key": "2026-12-09-2",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T00:29:32",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v4.mp4",
- "video_sha": "35f6ca889c0d491f7da48c3e1c1025ffc3797d77",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v5.mp4",
+ "video_sha": "49ce65d2ec32d848561bcb77365fa0dda5fb9b30",
  "platform_text": {
   "youtube": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\n#childhoodmemories #workfromhome #grandpaknows #snowday #dadlife",
   "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome #fyp",
   "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T12:02:23",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
+ "look": {
+  "sky": "dawn",
+  "grandpa": "rain_window",
+  "house": "cabin",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": false
+ },
  "when": "2026-12-16T12:30:00"
 }

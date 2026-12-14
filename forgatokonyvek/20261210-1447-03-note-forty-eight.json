@@ -68,7 +68,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 2.8,
     "place": "living",
     "figures": [
      {
@@ -100,7 +100,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.4,
+    "duration": 2.8,
     "place": "kitchen",
     "time": {
      "small": "MARCH 1991",
@@ -144,90 +144,6 @@
    },
    {
     "type": "drama",
-    "duration": 3.2,
-    "place": "office",
-    "time": {
-     "small": "MARCH 1991",
-     "big": "12:30 PM"
-    },
-    "figures": [
-     {
-      "who": "young",
-      "x": 520,
-      "act": "work",
-      "tag": "GRANDPA, 38"
-     }
-    ],
-    "things": [
-     {
-      "prop": "desk",
-      "x": 700
-     },
-     {
-      "prop": "scroll",
-      "x": 860,
-      "accent": true,
-      "anim": "pop"
-     }
-    ],
-    "tally": {
-     "text": "“COMING TONIGHT?”",
-     "n": 12,
-     "from": 1,
-     "at": 0.4,
-     "y": 600
-    },
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "Not tonight, sweetie. Next week.",
-      "at": 0.6
-     }
-    ]
-   },
-   {
-    "type": "drama",
-    "duration": 3.2,
-    "place": "office",
-    "time": {
-     "small": "JUNE 1991",
-     "big": "9:40 PM"
-    },
-    "figures": [
-     {
-      "who": "young",
-      "x": 520,
-      "act": "work",
-      "tag": "GRANDPA, 38"
-     }
-    ],
-    "things": [
-     {
-      "prop": "desk",
-      "x": 700
-     },
-     {
-      "prop": "clock",
-      "x": 880
-     }
-    ],
-    "tally": {
-     "text": "“COMING TONIGHT?”",
-     "n": 30,
-     "from": 12,
-     "at": 0.3,
-     "y": 600
-    },
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "She'll get it when she's older.",
-      "at": 0.6
-     }
-    ]
-   },
-   {
-    "type": "drama",
     "duration": 3.4,
     "place": "kitchen",
     "time": {
@@ -257,7 +173,7 @@
     "tally": {
      "text": "“COMING TONIGHT?”",
      "n": 47,
-     "from": 30,
+     "from": 1,
      "at": 0.3,
      "y": 600
     },
@@ -366,9 +282,9 @@
     "figures": [
      {
       "who": "young",
-      "x": 520,
+      "x": 470,
       "from": 280,
-      "to": 520,
+      "to": 470,
       "move_at": 0,
       "move_dur": 1.2,
       "act": "run",
@@ -414,7 +330,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.2,
+    "duration": 2.8,
     "place": "living",
     "figures": [
      {
@@ -447,7 +363,7 @@
    },
    {
     "type": "drama",
-    "duration": 5.0,
+    "duration": 4.6,
     "place": "living",
     "warm": true,
     "warm_x": 540,

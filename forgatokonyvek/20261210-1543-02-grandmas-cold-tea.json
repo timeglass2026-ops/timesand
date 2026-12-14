@@ -12,7 +12,7 @@
  "format": "drama",
  "famous": "the quiet thing a partner keeps doing while you work late (Grandpa's own memory)",
  "note": "1980 -> 2024 = 44 év; 44 x 365 = 16 060 csésze (szökőnapok nélkül). Nincs csésze kellék: 'cup' ikon kártyán + asztal.",
- "fejlesztes": "trend writer_rules: question titles 35% vs ours 20% -> question title that opens a loop (why the tea?), closed at the end; owner 0e time = very sad: the sting (her cup is gone) comes before the turn; 12 scenes, 39 s",
+ "fejlesztes": "trend writer_rules: question titles 35% vs ours 20% -> question title that opens a loop (why the tea?), closed at the end; owner 0e time = very sad: the sting (her cup is gone) comes before the turn; 9 scenes, 32 s (viewer data: dramas watched ~24 s)",
  "script": {
   "title": "Why did Grandma pour his tea away every night?",
   "format": "drama",
@@ -102,56 +102,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.2,
-    "place": "kitchen",
-    "time": {
-     "small": "TUESDAY - 1979",
-     "big": "9:00 PM"
-    },
-    "figures": [
-     {
-      "who": "pawn",
-      "x": 430,
-      "act": "sit",
-      "tag": "GRANDMA, 31",
-      "face": "happy"
-     }
-    ],
-    "things": [
-     {
-      "prop": "table",
-      "x": 560
-     },
-     {
-      "prop": "window",
-      "x": 860
-     }
-    ],
-    "cards": [
-     {
-      "icon": "cup",
-      "x": 600,
-      "y": 1120,
-      "at": 0.3
-     },
-     {
-      "icon": "cup",
-      "x": 720,
-      "y": 1120,
-      "at": 0.5
-     }
-    ],
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "Two cups. He'll be home soon.",
-      "at": 0.4
-     }
-    ]
-   },
-   {
-    "type": "drama",
-    "duration": 3.4,
+    "duration": 3.3,
     "place": "office",
     "time": {
      "small": "TUESDAY - 1979",
@@ -187,50 +138,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.4,
-    "place": "kitchen",
-    "time": {
-     "small": "1979 - 1980",
-     "big": "EVERY NIGHT"
-    },
-    "figures": [
-     {
-      "who": "pawn",
-      "x": 540,
-      "act": "sit",
-      "tag": "GRANDMA, 32",
-      "face": "sad"
-     }
-    ],
-    "things": [
-     {
-      "prop": "table",
-      "x": 540
-     },
-     {
-      "prop": "window",
-      "x": 860
-     }
-    ],
-    "tally": {
-     "text": "COLD TEA",
-     "n": 3,
-     "from": 1,
-     "at": 0.3,
-     "y": 600
-    },
-    "bubbles": [
-     {
-      "by": 0,
-      "text": "Cold again.",
-      "at": 1.6,
-      "gold": true
-     }
-    ]
-   },
-   {
-    "type": "drama",
-    "duration": 3.0,
+    "duration": 2.6,
     "place": "kitchen",
     "dark": true,
     "title": [
@@ -257,7 +165,7 @@
    },
    {
     "type": "drama",
-    "duration": 3.0,
+    "duration": 2.8,
     "place": "office",
     "time": {
      "small": "THURSDAY - 1980",

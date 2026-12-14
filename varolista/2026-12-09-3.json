@@ -197,12 +197,12 @@
   ]
  },
  "key": "2026-12-09-3",
- "version": 3,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T14:15:51",
  "source": "20261209-2100-01-coffee-every-morning",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 19.2,
  "zone_hits": [],
  "timeline": [
@@ -215,7 +215,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.2
   },
   {
@@ -245,7 +245,7 @@
   {
    "type": "house",
    "set": "",
-   "dur": 4,
+   "dur": 4.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -267,12 +267,30 @@
    "end": 19.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v3.mp4",
- "video_sha": "63f6b647ffc44f5015042995a0a63a3142306166",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v5.mp4",
+ "video_sha": "3d2adffbe09076ea26e9b1c68531090c1af7b55f",
  "platform_text": {
   "youtube": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #coffee",
   "tiktok": "Coffee every morning. Who wins? Be honest: which one are you?\n\n#grandpaknows #money #investing #coffee #fyp",
   "facebook": "Coffee every morning. Who wins?\n\nSame coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
+ },
+ "look": {
+  "sky": "stars",
+  "grandpa": "library",
+  "house": "aframe",
+  "places": {
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": false
  },
  "when": "2026-12-16T19:30:00"
 }

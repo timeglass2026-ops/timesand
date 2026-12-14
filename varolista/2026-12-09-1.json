@@ -459,7 +459,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.4
   },
   {
@@ -489,7 +489,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -501,7 +501,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -573,7 +573,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -585,7 +585,7 @@
   {
    "type": "drama",
    "set": "",
-   "dur": 5,
+   "dur": 5.0,
    "words": 0,
    "hook": false,
    "turn": false,
@@ -596,19 +596,37 @@
   }
  ],
  "key": "2026-12-09-1",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T00:28:25",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v4.mp4",
- "video_sha": "94579c8a52a8b5df0bfd9e68fb50280fc37f0211",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v5.mp4",
+ "video_sha": "15b462a4ea2737c4b4bf7af63e03e9419f6ae989",
  "platform_text": {
   "youtube": "True story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat's one hour you'd take back?\n\n#lastlecture #randypausch #timewithkids #grandpaknows #truestory",
   "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids #fyp",
   "facebook": "He had months to live. He gave a lecture.\n\nTrue story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat would you do with that hour?\n\n#truestory #lastlecture #randypausch"
  },
- "updated": "2026-12-10T06:02:02",
+ "updated": "2026-12-10T12:01:18",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
+ "look": {
+  "sky": "stars",
+  "grandpa": "attic",
+  "house": "townhouse",
+  "places": {
+   "living": "living_fire",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "zoom",
+   "sand",
+   "iris"
+  ],
+  "mirror": true
+ },
  "when": "2026-12-15T19:30:00"
 }

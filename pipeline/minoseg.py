@@ -489,10 +489,58 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")   # owner 2026-12-03: only the new graphics
+
+
+def whatif_problems(v):
+    """WHAT IF (owner 2026-12-11, Ifverse study): title 'What If ...?' with a number or a clear picture,
+    hook number on screen from frame 0, Grandpa in, a twist, a gold calculation near the end, the slogan last."""
+    import sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    import whatif
+    s = v.get("script", {})
+    out = whatif.validate(s, [])
+    sc = s.get("scenes", [])
+    if not sc:
+        return out
+    first = sc[0]
+    if not (first.get("big") or first.get("counter") or any(f.get("tag") for f in first.get("figures", []))):
+        out.append("whatif: the first scene must show the premise number on frame 0 (tag, counter or big)")
+    if not any(x.get("stamp") for x in sc):
+        out.append("whatif: needs a twist scene (stamp, e.g. THE TWIST.)")
+    short = [x for x in sc if x.get("short") is not False and x.get("only") != "long"]
+    if len(short) < 6 or len(short) > 16:
+        out.append(f"whatif: the Short has {len(short)} scenes (aim for 8-14, 45-60 s)")
+    if not sc[-1].get("slogan"):
+        out.append("whatif: the last scene must carry the slogan")
+    return out
+
+
+def engine_problems(v):
+    """The same check napi.py runs before rendering (grandpa_engine.validate). Without it the writer saw
+    "minőség hibás: 0" while the renderer moved the script to forgatokonyvek/hibas/ (nightly 2026-12-13:
+    act "hug" / "sit_phone", score label over 16 chars)."""
+    f = v.get("format") or v.get("script", {}).get("format") or "story"
+    if f == "whatif":
+        return []                                   # whatif_problems runs whatif.validate itself
+    import os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    try:
+        import grandpa_engine as ge
+    except ImportError:                             # no cairo on this machine: the renderer will still check
+        return []
+    try:
+        ge.validate(v.get("script", {}))
+    except Exception as e:
+        return ["RENDERER REJECTS IT (would go to hibas/): " + str(e)[:400]]
+    return []
 
 
 def problems(v):
+    return engine_problems(v) + format_problems(v)
+
+
+def format_problems(v):
     out = []
     f = v.get("format") or v.get("script", {}).get("format") or "story"
     if f not in NEW_FORMATS:
@@ -516,6 +564,8 @@ def problems(v):
         return escape_problems(v)
     if s.get("format") == "pulse" or v.get("format") == "pulse":
         return pulse_problems(v)
+    if f == "whatif":
+        return whatif_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":
@@ -632,6 +682,27 @@ def problems(v):
     return out
 
 
+def place_spread_problems(path, v):
+    """owner 2026-12-10 "not always the same place": scripts written from 2026-12-11 on (CLAUDE_FELADAT 0h)."""
+    import os
+    if os.path.basename(str(path))[:8] < "20261211":
+        return []
+    f = v.get("format") or v.get("script", {}).get("format")
+    if f not in ("mono", "legend", "drama"):
+        return []
+    sc = [x for x in v.get("script", {}).get("scenes", [])
+          if not any(g.get("who") == "grandpa_chair" for g in x.get("figures", []))]
+    pl = [x.get("place") for x in sc if x.get("place")]
+    out = []
+    if len(set(pl)) < 3:
+        out.append("variety (0h): at least 3 different places outside Grandpa's scenes (new: train, hospital, school, "
+                   "lake, garden, garage, store, concert, car, airport)")
+    for p_ in sorted(set(pl)):
+        if pl.count(p_) > 2:
+            out.append(f"variety (0h): place \"{p_}\" in {pl.count(p_)} scenes (max 2)")
+    return out
+
+
 if __name__ == "__main__":
     bad = 0
     tips = []
@@ -651,6 +722,7 @@ if __name__ == "__main__":
             hard2, advice2 = vegignezes.end_problems(p, v)  # owner 2026-12-03: watch to the end (10k views goal)
             pr += hard2; advice = list(advice) + advice2
             pr += fejlodes.script_problems(p, v)            # owner 2026-12-10: every video better than the last
+            pr += place_spread_problems(p, v)               # owner 2026-12-10: every video other places
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:

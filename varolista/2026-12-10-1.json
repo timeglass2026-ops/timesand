@@ -481,7 +481,7 @@
    "*KIDDO.*"
   ]
  },
- "duration": 44,
+ "duration": 44.0,
  "zone_hits": [
   "*CRIED.*",
   "*SIX*"
@@ -496,7 +496,7 @@
    "turn": false,
    "era": "",
    "i": 0,
-   "start": 0,
+   "start": 0.0,
    "end": 3.22
   },
   {
@@ -526,7 +526,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 7,
    "hook": false,
    "turn": false,
@@ -562,7 +562,7 @@
   {
    "type": "legend",
    "set": "",
-   "dur": 3,
+   "dur": 3.0,
    "words": 7,
    "hook": false,
    "turn": false,
@@ -645,17 +645,35 @@
   }
  ],
  "key": "2026-12-10-1",
- "version": 2,
+ "version": 3,
  "status": "approved",
  "created": "2026-12-10T00:43:01",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v2.mp4",
- "video_sha": "a05d9d81431077cabc6f547414189a93822a17bf",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v3.mp4",
+ "video_sha": "3e0f4bf7fb5a2594fea98b66306ff2189492c022",
  "platform_text": {
   "youtube": "True story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\n#truestory #michaeljordan #basketball #neverquit #grandpaknows",
   "tiktok": "Not on the list at 15. Watch the next morning. Who would you call tonight?\n\n#truestory #michaeljordan #basketball #neverquit #fyp",
   "facebook": "Not on the list at 15. Watch the next morning.\n\nTrue story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\nWho would you call tonight?\n\n#truestory #michaeljordan #basketball"
  },
- "updated": "2026-12-10T06:02:02",
- "last_feedback": "Új Grandpa-hang (mély brit, bm_lewis), tulajdonos kérése 2026-12-10",
+ "updated": "2026-12-10T12:07:41",
+ "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "look": {
+  "sky": "moon",
+  "grandpa": "fireplace",
+  "house": "cabin",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "clock",
+   "push",
+   "iris"
+  ],
+  "mirror": false
+ },
  "when": "2026-12-18T19:30:00"
 }

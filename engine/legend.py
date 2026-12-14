@@ -85,14 +85,15 @@ def kinetic(ctx, scene, t, dur):
     else:
         ks = t0 + (t1 - t0) * (tot - weights[-1]) / tot
     punch = {_norm(x) for x in scene.get("punch", [])}
+    cx, mw = M.title_cx(scene), M.title_w(scene)      # owner 2026-12-10 "texts overlap": keep clear of the YEAR chip
     p = clamp((t - ks) / 0.14)
     if punch and any(_norm(w) in punch for w in ch[k]):
         # PUNCH word (references 2026-12-02: "TRAP", "NOT.", "DEADLINE."): the one word alone, huge, slammed in
         w = next(w for w in ch[k] if _norm(w) in punch).upper()
         sc = 1.0 + 0.45 * (1 - ease_out(clamp((t - ks) / 0.18)))
         y = scene.get("cap_y", 300) + 20
-        ctx.save(); ctx.translate(W / 2, y); ctx.scale(sc, sc); ctx.translate(-W / 2, -y)
-        M.display(ctx, "*" + w + "*", W / 2, y, 168, 1.0, maxw=960 / sc)
+        ctx.save(); ctx.translate(cx, y); ctx.scale(sc, sc); ctx.translate(-cx, -y)
+        M.display(ctx, "*" + w + "*", cx, y, 168, 1.0, maxw=min(960, mw) / sc)
         ctx.restore()
         return
     words = [("*%s*" % w.upper()) if _norm(w) in hl else w.upper() for w in ch[k]]
@@ -100,9 +101,9 @@ def kinetic(ctx, scene, t, dur):
     a = 1.0 if scene.get("hook") and k == 0 else ease(p)
     sc = 1.0 + 0.16 * (1 - ease_out(p))
     y = scene.get("cap_y", 300)
-    ctx.save(); ctx.translate(W / 2, y); ctx.scale(sc, sc); ctx.translate(-W / 2, -y)
+    ctx.save(); ctx.translate(cx, y); ctx.scale(sc, sc); ctx.translate(-cx, -y)
     size = 96 if len(line.replace("*", "")) <= 12 else 80
-    M.display(ctx, line, W / 2, y, size, a, maxw=980)
+    M.display(ctx, line, cx, y, size, a, maxw=mw / sc)
     ctx.restore()
 
 
@@ -123,6 +124,9 @@ def hero(ctx, x, s, a, act, gt):
     r = cairo.RadialGradient(0, 0, 4, 0, 0, 170 * s)
     r.add_color_stop_rgba(0, EMBER[0], EMBER[1], EMBER[2], 0.30 * a); r.add_color_stop_rgba(1, EMBER[0], EMBER[1], EMBER[2], 0)
     ctx.set_source(r); ctx.arc(0, 0, 170 * s, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+
+
+LABEL_A = 1.0       # owner 2026-12-10 "texts overlap": the GRANDPA name fades out when the end lines come in
 
 
 def rocking_grandpa(ctx, x, k, a, gt, talk=True):
@@ -198,7 +202,7 @@ def rocking_grandpa(ctx, x, k, a, gt, talk=True):
     gx, gy = U(28, -314)
     M.glow_stroke(ctx, lambda c: (c.new_sub_path(), c.arc(gx, gy, 10 * k, 0, 2 * math.pi), c.move_to(*U(18, -315)), c.line_to(*U(2, -318))), a, 2.6 * k, wc)
     ctx.restore()
-    M.label(ctx, "GRANDPA", x - 20 * k, FLOOR + 70, 24, a, M.ACCENT)
+    M.label(ctx, "GRANDPA", x - 20 * k, FLOOR + 70, 24, a * LABEL_A, M.ACCENT)
 
 
 def sitting_child(ctx, x, k, a, gt, phone=False, down=0.0):
@@ -498,9 +502,11 @@ def _frame0(scene):
 
 
 def draw(ctx, scene, t, dur, style, gt):
+    global LABEL_A
+    LABEL_A = 1 - ease((t - scene.get("slogan_at", 1.0) + 0.35) / 0.3) if scene.get("slogan") else 1.0
     if scene.get("hook"):
         scene = _frame0(scene)
-    ctx.set_source_surface(M.background()); ctx.paint()
+    M.paint_bg(ctx, gt)
     fade_in = 1.0 if scene.get("hook") else 0.55 + 0.45 * ease(t / 0.18)   # hard cut: the stage never goes blank
     # punchy camera: a small zoom-out "punch" on every cut, then a slow push; optional shake on big moments
     z = 1.0 + 0.07 * (1 - ease_out(t / 0.35)) + scene.get("push", 0.05) * ease(t / max(1.0, dur))
@@ -511,7 +517,7 @@ def draw(ctx, scene, t, dur, style, gt):
         e = max(0.0, 1 - (t - t0) / 0.35) if t >= t0 else 0.0
         sx, sy = math.sin(gt * 63) * 14 * e, math.cos(gt * 57) * 10 * e
     ctx.save(); ctx.translate(0, -M.LIFT); ctx.translate(W / 2 + sx, FLOOR - 340 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -(FLOOR - 340))
-    M.place(ctx, scene.get("place"), fade_in * 0.55, gt)
+    M.place(ctx, M.scene_place(scene), fade_in * 0.55, gt)
     figs = scene.get("figures", [])
     for f in figs:
         if f.get("spot", True) and f.get("who") not in ("grandpa_chair",):

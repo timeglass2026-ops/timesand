@@ -20,10 +20,40 @@ def texts(it):
     return ismetles.post_text(it)
 
 
+def audio_streams(mp4):
+    import subprocess
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                            "-of", "csv=p=0", mp4], capture_output=True, text=True, timeout=60)
+        return len([x for x in r.stdout.split() if x.strip()])
+    except Exception:
+        return 1
+
+
+def platform_copy(mp4, platform):
+    """Videos carry 2 audio tracks: 1 = full mix, 2 = voice + sound effects WITHOUT music.
+    Owner 2026-12-10: on TikTok the owner adds the music, so the TikTok copy gets track 2;
+    every other platform gets only track 1 (no confusing second track). Old single-track videos go as they are."""
+    import subprocess
+    if audio_streams(mp4) < 2:
+        if platform == "tiktok":
+            print("TikTok: ez a videó még régi (egy hangsáv), zenével megy")
+        return mp4
+    a = "0:a:1" if platform == "tiktok" else "0:a:0"
+    out = mp4[:-4] + ("-tiktok.mp4" if platform == "tiktok" else "-1sav.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-map", "0:v", "-map", a, "-c", "copy",
+                    "-disposition:a:0", "default", "-movflags", "+faststart", out], check=True, timeout=300)
+    return out
+
+
 def publish(it, mp4, platform):
     text, tags = texts(it)
+    mp4 = platform_copy(mp4, platform)
     if platform == "youtube":
         import youtube
+        if it.get("long"):            # 16:9 What if video (2026-12-11): normal video + our thumbnail, no #shorts
+            return youtube.upload(mp4, it["title"], text, [h.lstrip("#") for h in it["hashtags"]],
+                                  shorts=False, thumb_url=it.get("thumb_url"))
         return youtube.upload(mp4, it["title"], text + " #shorts", [h.lstrip("#") for h in it["hashtags"]])
     if platform == "instagram":
         import meta
@@ -35,3 +65,8 @@ def publish(it, mp4, platform):
         import tiktok
         return tiktok.upload(mp4)
     raise ValueError(platform)
+
+
+if __name__ == "__main__":   # python pipeline/posztolo.py tiktok video.mp4 -> video-tiktok.mp4 (no music, for manual upload)
+    import sys
+    print(platform_copy(sys.argv[2], sys.argv[1]))
