@@ -184,6 +184,24 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
 
+### 0k. HOOK ORDER: PUNCH FIRST, THEN THE QUESTION, "WHAT IF" FIRST (owner 2026-12-11: "start with something punchy like the swearing, then ask this attention-grabbing question, but What if should be first")
+- **Every video opens in this order:** (1) the punch: Grandpa's short bleeped opener line (the rotating bleeped
+  openers from the new Grandpa voice work, PR #39, once merged; until then a blunt line without swearing) ->
+  (2) right after it, within the first 3 s, ONE curiosity question in the second person -> (3) the story.
+  This owner rule overrides "never in the hook scene" in 0f for the bleeped opener only; titles and captions stay clean.
+- **Question openers, in priority order.** "What if" is the first choice and the most used, about every second video.
+  The others rotate, and none repeats in 3 videos in a row:
+  1. **What if ...?** - "What if every minute on your phone cost you $1?"
+  2. **POV:** - "POV: You're 80 and you finally understand what mattered."
+  3. **The last time you ...** - "The last time your dad carried you, nobody told you it was the last time."
+  4. **Day 1 vs Day 365** - "Day 1 of saving $5 a day. Day 365..."
+  5. **Nobody tells you ...** - "Nobody tells you your parents get old while you're busy."
+  6. **Would you rather ...?** - "Would you rather have $1 million or 10 more years with your family?"
+  7. **Imagine if ...** / **What happens when ...** / **You have 24 hours to ...** / **Everyone has a number ...** /
+     **I wish someone told me ...** / **This is what X looks like** / **Grandpa, why ...?** /
+     **Stop scrolling if ...** / **If you're reading this ...** / **You won't believe what ...**
+- The question also goes into the title (same opener), with ONE number or one instantly pictured idea.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
