@@ -1,6 +1,6 @@
 {
  "stock": 23,
- "checked": "2026-12-13T15:15:15",
+ "checked": "2026-12-13T21:21:52",
  "platforms": [
   "youtube",
   "facebook",
@@ -1616,11 +1616,21 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v5.mp4",
    "video_sha": "d5af40fc7e706bafe10cd18c20ddd47135696143",
    "when": "2026-12-13T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fRPQDf3JNC0",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718978898515560450]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AgREWLBphoS8_OCiKzlW6qs\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-07T00:18:45",
-   "updated": "2026-12-10T11:56:29",
+   "updated": "2026-12-13T21:21:52",
    "duration": 19.8,
    "platform_text": {
     "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",

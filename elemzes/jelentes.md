@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-13 20:16 UTC
+Frissítve: 2026-12-14 02:22 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 27 videó, 18225 megtekintés)
+### YouTube Shorts (adat, 27 videó, 18402 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -98,7 +98,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Same 2 hours. Two lives.** (compare, 25 s): 1500 megtekintés (YouTube Shorts 1234, TikTok 0, Facebook Reels 266), átlag 52% végignézve, ottmaradt az elején: 107%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
   - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
   - jobb jelenet kell: 3. (számláló): egyetlen szám, gyors pörgés; két szám már sok
-- **2,920 bedtime stories. Then never again.** (short, 18 s): 447 megtekintés (YouTube Shorts 447), átlag 50% végignézve, ottmaradt az elején: 108%; itt mennek el a legtöbben: 4. jelenet (jelenet, 5-6 s)
+- **2,920 bedtime stories. Then never again.** (short, 18 s): 446 megtekintés (YouTube Shorts 446), átlag 50% végignézve, ottmaradt az elején: 108%; itt mennek el a legtöbben: 4. jelenet (jelenet, 5-6 s)
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 5. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -116,7 +116,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 922 megtekintés (YouTube Shorts 922), átlag 37% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 706 megtekintés (YouTube Shorts 706), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 715 megtekintés (YouTube Shorts 715), átlag 0% végignézve, ottmaradt az elején: 0%
+- **"And then?" The fisherman's question** (drama, 42 s): 352 megtekintés (YouTube Shorts 352), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -135,15 +136,14 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **He threw his first novel in the trash.** (legend, 41 s): 44 megtekintés (YouTube Shorts 44), átlag 25% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
+- **He threw his first novel in the trash.** (legend, 41 s): 43 megtekintés (YouTube Shorts 43), átlag 25% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 20 megtekintés (YouTube Shorts 20), átlag 58% végignézve, ottmaradt az elején: 0%
+- **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 19 megtekintés (YouTube Shorts 19), átlag 58% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **"And then?" The fisherman's question** (drama, 42 s): 183 megtekintés (YouTube Shorts 183), átlag 0% végignézve, ottmaradt az elején: 0%
-- **12 publishers said no. Number 13 said yes.** (legend, 47 s): 88 megtekintés (YouTube Shorts 88), átlag 0% végignézve, ottmaradt az elején: 0%
+- **12 publishers said no. Number 13 said yes.** (legend, 47 s): 90 megtekintés (YouTube Shorts 90), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
