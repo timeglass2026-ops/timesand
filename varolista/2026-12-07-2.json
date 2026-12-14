@@ -549,7 +549,7 @@
   "tiktok": "Oprah at 22: pulled off the evening news What will you say yes to this week?\n\n#truestory #oprah #nevergiveup #badday #fyp",
   "facebook": "Oprah at 22: pulled off the evening news\n\nTrue story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\nWhat will you say yes to this week?\n\n#truestory #oprah #nevergiveup"
  },
- "updated": "2026-12-14T12:41:41",
+ "updated": "2026-12-14T14:02:22",
  "note": "Új Grandpa hang (A: meleg, mély idős hang)",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
@@ -580,8 +580,8 @@
  },
  "errors": {
   "facebook": {
-   "tries": 1,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWWY4QumZHCCg4_Ed-Jgmzd\"}}"
+   "tries": 2,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AoQ-2gFg5aPdeE--kb6-N2R\"}}"
   }
  }
 }
