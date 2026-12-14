@@ -489,7 +489,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film", "rope")   # owner 2026-12-03: only the new graphics
 
 
 def whatif_problems(v):
@@ -543,7 +543,7 @@ def engine_problems(v):
     "minőség hibás: 0" while the renderer moved the script to forgatokonyvek/hibas/ (nightly 2026-12-13:
     act "hug" / "sit_phone", score label over 16 chars)."""
     f = v.get("format") or v.get("script", {}).get("format") or "story"
-    if f in ("whatif", "film"):
+    if f in ("whatif", "film", "rope"):
         return []                                   # whatif_problems / film_problems run their own validate
     import os
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
@@ -590,6 +590,12 @@ def format_problems(v):
         return whatif_problems(v)
     if f == "film":
         return film_problems(v)
+    if f == "rope":                                  # ROPE = a film with the gold thread (owner 2026-12-14)
+        out = film_problems(v)
+        sh = v.get("script", {}).get("shots", [])
+        if sum(1 for x in sh if x.get("threads")) < 3: out.append("rope: the gold thread (`threads`) in at least 3 shots")
+        if not any(x.get("turn") for x in sh) and v.get("script", {}).get("turn") is None: out.append("rope: mark the turn (drop)")
+        return out
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

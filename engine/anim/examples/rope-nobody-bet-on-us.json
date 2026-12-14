@@ -4,7 +4,7 @@
  "slug": "nobody-bet-on-us",
  "fps": 30,
  "seed": 11,
- "turn": 7,
+ "turn": 8,
  "notes": "ROPE on engine/anim: Grandpa + Grandma's own climb (owner 2026-12-14 'not bro but grandma'), gold thread between them, turn = the summit (TikTok drop).",
  "shots": [
   {
@@ -138,6 +138,82 @@
      "box": "NOBODY BET ON US.",
      "gold": [
       "US."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "question",
+   "set": {
+    "name": "den",
+    "fire": true
+   },
+   "dur": 3.3,
+   "narration": "What if one person believing in you is enough?",
+   "voice_at": 0.2,
+   "sub_gold": [
+    "one",
+    "person",
+    "enough?"
+   ],
+   "actors": [
+    {
+     "id": "gp",
+     "kind": "old",
+     "h": 540,
+     "look": "grandpa",
+     "props": {
+      "r": "cigar"
+     },
+     "do": [
+      {
+       "t": -4,
+       "do": "sit",
+       "style": "boss",
+       "seat": "chair"
+      },
+      {
+       "t": 0.1,
+       "do": "gesture",
+       "kind": "lean_in",
+       "dur": 1.6
+      },
+      {
+       "t": 1.8,
+       "do": "gesture",
+       "kind": "count",
+       "dur": 1.4
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     [
+      0,
+      [
+       300,
+       1120
+      ],
+      1.95
+     ],
+     [
+      3.4,
+      [
+       288,
+       1108
+      ],
+      2.25
+     ]
+    ]
+   },
+   "text": [
+    {
+     "t": 0.5,
+     "dur": 2.8,
+     "box": "WHAT IF ONE IS ENOUGH?",
+     "gold": [
+      "ONE"
      ]
     }
    ]

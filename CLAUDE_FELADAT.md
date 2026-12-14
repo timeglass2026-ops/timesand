@@ -220,6 +220,18 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   ..."` `film.validate(spec)` must return `[]` (napi moves failures to hibas/); `minoseg.film_problems` checks the rest.
 - **Mix:** about 1 in 5 videos while the analyzer measures it (napi counts it with drama). Data decides after that.
 
+### 0m. ROPE = GRANDPA'S OWN CLIMB WITH THE GOLD THREAD - MAIN DIRECTION (owner 2026-12-14: "things that happened to Grandpa and that's why he became successful", "let's BE like these", "not bro but grandma", "the turn lands on the drop")
+- `"format": "rope"`; the script is a FILM spec (0l, engine/anim/README.md) and renders through anim.film. Never the
+  old engine/rope.py look. Model: `engine/anim/examples/rope-nobody-bet-on-us.json`; refs elemzes/ROPE-REFERENCIAK-2026-12-14.md.
+- Grandpa tells HIS OWN invented life (never a real person): the start with nothing, the people who said it won't
+  last, the gold thread (`"threads"`) that kept pulling him (a goal, his future, Grandma), everyone has one and most let
+  go (extras whose thread has `"drop"`), years of nights (counter), a hard setback on the stairs (storm, `break`,
+  `drop`), the get-up, the payoff at the summit = the TURN (`"turn"`, TikTok drop), back to the boss chair, the thread
+  goes into the grandchild's hand.
+- About 1 in 3 rope films is Grandpa + Grandma (kind "woman"): they boost and pull each other up, thread hand to hand.
+- At least 3 shots with `threads`; every film different sets/years/setbacks/twist (rotate den, apartment, office,
+  street, bar, stairs). Money stories: how he became financially independent, "EXAMPLE ... NOT PROMISED. NOT ADVICE.".
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to

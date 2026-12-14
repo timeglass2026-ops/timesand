@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at")
 
 
 def write_status():
@@ -102,7 +102,7 @@ def write_status():
 def make_video(v: dict, name: str, test=False) -> str:
     import grandpa_engine as ge
     OUT.mkdir(exist_ok=True)
-    if fmt_of(v) == "film":       # owner 2026-12-14: pro animation toolkit (engine/anim): acting characters, camera, edit
+    if fmt_of(v) in ("film", "rope"):       # owner 2026-12-14: pro animation toolkit; ROPE = Grandpa's own climb with gold threads, same engine (engine/anim): acting characters, camera, edit
         from anim import film as anim_film
         mp4 = str(OUT / f"{name}.mp4")
         info = anim_film.render(v["script"], mp4, voice=(not test and VOICE), cache=str(OUT / f"{name}-hang"))
@@ -383,15 +383,15 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("short", "compare", "legend", "drama", "whatif")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
+KINDS = ("short", "compare", "legend", "drama", "whatif", "rope")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.18, "long": 0.0, "legend": 0.28, "drama": 0.20, "short": 0.09, "whatif": 0.25}   # owner 2026-12-11: What if in the Shorts often ("very interesting")
+TARGET = {"compare": 0.15, "long": 0.0, "legend": 0.12, "drama": 0.13, "short": 0.07, "whatif": 0.23, "rope": 0.30}   # owner 2026-12-14: ROPE main direction   # owner 2026-12-11: What if in the Shorts often ("very interesting")
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film", "rope")
 OLD_DIR = "regi-grafika"
 
 
@@ -433,6 +433,7 @@ def kind_of(v):
     f = v.get("format") or v.get("script", {}).get("format") or ""
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
+    if f == "rope": return "rope"                     # owner 2026-12-14: ROPE (engine/anim + threads), main direction
     if f in ("drama", "film"): return "drama"        # film = animated mini film (engine/anim), a story like drama
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
@@ -459,6 +460,7 @@ def mix_order(paths, n):
         if rl.get("based_on", 0) >= 3:
             w = dict(rl.get("kind_weights", {})); w["long"] = w.get("long", 0) + w.pop("ages", 0)
             w.setdefault("whatif", TARGET["whatif"])     # new format: explore until the analyzer measures it
+            w.setdefault("rope", TARGET["rope"])
             learned = w
     except Exception:
         pass
@@ -512,7 +514,7 @@ def take_scripts(n):
                 e = whatif.validate(v["script"], [])
                 if e:
                     raise ValueError("; ".join(e))
-            elif fmt_of(v) == "film":
+            elif fmt_of(v) in ("film", "rope"):
                 from anim import film as anim_film
                 e = anim_film.validate(v["script"])
                 if e:
