@@ -262,8 +262,12 @@ LOOKS = {
     # young Grandpa: the white hero + his flat cap (the cap is how you know him at every age)
     "young_grandpa": Look("pure", cap=True),
     # Grandpa now (owner 2026-12-14): rich, cool, wise boss - dark suit, flat cap, white beard, gold, cigar
-    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD),
-    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, cane=True),
+    # owner 2026-12-14 14:46: + sunglasses and an expensive gold watch on the wrist
+    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, shades=True),
+    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, cane=True,
+                         shades=True),
+    # the same boss without the glasses (indoors at night, a tender moment)
+    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD),
     "kid": Look("pure", fill=(0.96, 0.96, 0.95)),
     "woman": Look("pure", hair="bun"),
 }
@@ -388,7 +392,8 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
 
 
 def _bling(ctx, glow, body, J, w):
-    """the boss details on the near arm: a white shirt cuff, a gold watch, a gold ring with a glint"""
+    """the boss details on the near arm: a white shirt cuff, a big gold watch (bezel, champagne dial, linked
+    bracelet, a glint that flashes when the wrist turns to the light) and a gold ring"""
     ex, ey = J["r_elbow"]
     hx, hy = J["r_hand"]
     dx, dy = hx - ex, hy - ey
@@ -403,17 +408,55 @@ def _bling(ctx, glow, body, J, w):
     ctx.line_to(cx - nx * hw + ux * w * 0.14, cy - ny * hw + uy * w * 0.14)
     ctx.line_to(cx + nx * hw + ux * w * 0.14, cy + ny * hw + uy * w * 0.14)
     ctx.close_path(); ctx.set_source_rgb(0.93, 0.91, 0.86); ctx.fill()
-    # watch on the wrist, just above the cuff
-    wx, wy = hx - ux * w * 1.05, hy - uy * w * 1.05
-    hw = w * 0.58
+    # bracelet: a wide gold band across the wrist with link lines
+    wx, wy = hx - ux * w * 1.12, hy - uy * w * 1.12
+    hw = w * 0.60
+    bw = w * 0.46
+    ctx.set_line_cap(cairo.LINE_CAP_BUTT)
     ctx.move_to(wx + nx * hw, wy + ny * hw); ctx.line_to(wx - nx * hw, wy - ny * hw)
-    ctx.set_source_rgb(*GOLD); ctx.set_line_width(w * 0.28); ctx.stroke()
-    ctx.arc(wx + nx * w * 0.1, wy + ny * w * 0.1, w * 0.2, 0, 2 * math.pi); ctx.set_source_rgb(1.0, 0.92, 0.65); ctx.fill()
+    ctx.set_source_rgb(0.55, 0.38, 0.12); ctx.set_line_width(bw + max(1.5, w * 0.08)); ctx.stroke()
+    ctx.move_to(wx + nx * hw, wy + ny * hw); ctx.line_to(wx - nx * hw, wy - ny * hw)
+    ctx.set_source_rgb(*GOLD); ctx.set_line_width(bw); ctx.stroke()
+    for k in (-0.66, -0.22, 0.22, 0.66):                      # links
+        px, py = wx + nx * hw * k, wy + ny * hw * k
+        ctx.move_to(px - ux * bw * 0.5, py - uy * bw * 0.5); ctx.line_to(px + ux * bw * 0.5, py + uy * bw * 0.5)
+        ctx.set_source_rgba(0.62, 0.44, 0.14, 0.9); ctx.set_line_width(max(1.0, w * 0.05)); ctx.stroke()
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    # the case sits on the outside of the wrist: gold bezel, champagne dial, two hands
+    fx_, fy_ = wx + nx * w * 0.30, wy + ny * w * 0.30
+    R = w * 0.40
+    ctx.arc(fx_, fy_, R + max(1.5, w * 0.07), 0, 2 * math.pi); ctx.set_source_rgb(0.45, 0.30, 0.08); ctx.fill()
+    ctx.arc(fx_, fy_, R, 0, 2 * math.pi)
+    g = cairo.RadialGradient(fx_ - R * 0.3, fy_ - R * 0.3, R * 0.1, fx_, fy_, R)
+    g.add_color_stop_rgb(0, 1.0, 0.93, 0.62); g.add_color_stop_rgb(1, 0.86, 0.62, 0.22)
+    ctx.set_source(g); ctx.fill()
+    ctx.arc(fx_, fy_, R * 0.66, 0, 2 * math.pi); ctx.set_source_rgb(0.97, 0.90, 0.72); ctx.fill()   # dial
+    for k in range(12):                                         # hour marks
+        a = k * math.pi / 6
+        ctx.arc(fx_ + math.cos(a) * R * 0.52, fy_ + math.sin(a) * R * 0.52, max(0.6, R * 0.05), 0, 2 * math.pi)
+        ctx.set_source_rgb(0.55, 0.40, 0.14); ctx.fill()
+    ctx.move_to(fx_, fy_); ctx.line_to(fx_ + R * 0.42, fy_ - R * 0.12)
+    ctx.move_to(fx_, fy_); ctx.line_to(fx_ - R * 0.10, fy_ - R * 0.50)
+    ctx.set_source_rgb(0.20, 0.16, 0.10); ctx.set_line_width(max(1.0, R * 0.09)); ctx.stroke()
+    # glint: strongest when the forearm points to the upper right light (it flashes as he gestures)
+    light = max(0.0, ux * 0.55 - uy * 0.83)
+    glint = 0.25 + 0.75 * light ** 3
+    ctx.move_to(fx_ - R * 0.45, fy_ - R * 0.05); ctx.line_to(fx_ - R * 0.05, fy_ - R * 0.45)
+    ctx.set_source_rgba(1, 1, 1, 0.55 + 0.4 * glint); ctx.set_line_width(max(1.0, R * 0.12)); ctx.stroke()
     # ring
     rx, ry = hx + ux * w * 0.25 + nx * w * 0.2, hy + uy * w * 0.25 + ny * w * 0.2
-    ctx.arc(rx, ry, w * 0.16, 0, 2 * math.pi); ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(rx, ry, w * 0.18, 0, 2 * math.pi); ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(rx - w * 0.05, ry - w * 0.05, w * 0.06, 0, 2 * math.pi); ctx.set_source_rgb(1, 0.97, 0.85); ctx.fill()
     if glow is not None:
-        glow.arc(wx, wy, w * 0.9, 0, 2 * math.pi); glow.set_source_rgba(1.0, 0.8, 0.4, 0.35); glow.fill()
+        glow.arc(fx_, fy_, R * 1.15, 0, 2 * math.pi)
+        glow.set_source_rgba(1.0, 0.80, 0.40, 0.08 + 0.17 * glint); glow.fill()
+        if glint > 0.75:                                        # a small star flash on the bezel
+            k = (glint - 0.75) / 0.25
+            sx, sy = fx_ - R * 0.35, fy_ - R * 0.35
+            for (ax, ay) in ((1, 0), (0, 1)):
+                glow.move_to(sx - ax * R * 1.4 * k, sy - ay * R * 1.4 * k)
+                glow.line_to(sx + ax * R * 1.4 * k, sy + ay * R * 1.4 * k)
+            glow.set_source_rgba(1, 0.95, 0.8, 0.55 * k); glow.set_line_width(max(1.0, R * 0.10)); glow.stroke()
 
 
 def _halo(g, body, J, look):
@@ -493,20 +536,45 @@ def _beard(ctx, body, J, f, look, lw):
 
 
 def _shades(ctx, glow, body, J, f):
+    """boss sunglasses in profile: dark gradient lens, thin gold frame + brow bar, gold temple to the ear, a glint"""
     hx, hy = J["head"]
     r = body.head_r
     a = J["head_a"] * D2R
     ctx.save()
     ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
-    ctx.move_to(r * 0.30, -r * 0.22); ctx.line_to(r * 1.02, -r * 0.22)
-    ctx.line_to(r * 0.98, r * 0.06); ctx.curve_to(r * 0.85, r * 0.16, r * 0.45, r * 0.14, r * 0.36, r * 0.02)
+    gold = (1.0, 0.80, 0.38)
+    # temple arm back to the ear (under the cap edge)
+    ctx.move_to(r * 0.40, -r * 0.10); ctx.line_to(-r * 0.42, -r * 0.16)
+    ctx.set_source_rgb(0.10, 0.08, 0.06); ctx.set_line_width(r * 0.10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
+    ctx.move_to(r * 0.40, -r * 0.10); ctx.line_to(-r * 0.42, -r * 0.16)
+    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.05); ctx.stroke()
+    # lens
+    ctx.new_path()
+    ctx.move_to(r * 0.36, -r * 0.17)
+    ctx.line_to(r * 1.07, -r * 0.19)
+    ctx.curve_to(r * 1.10, -r * 0.05, r * 1.07, r * 0.10, r * 0.98, r * 0.17)
+    ctx.curve_to(r * 0.80, r * 0.27, r * 0.52, r * 0.24, r * 0.42, r * 0.10)
+    ctx.curve_to(r * 0.37, r * 0.02, r * 0.35, -r * 0.08, r * 0.36, -r * 0.17)
     ctx.close_path()
-    ctx.set_source_rgb(0.04, 0.04, 0.05); ctx.fill()
-    ctx.move_to(r * 0.42, -r * 0.16); ctx.line_to(r * 0.62, -r * 0.16)
-    ctx.set_source_rgba(1, 1, 1, 0.55); ctx.set_line_width(r * 0.06); ctx.stroke()
-    ctx.move_to(r * 0.30, -r * 0.20); ctx.line_to(-r * 0.6, -r * 0.30)
-    ctx.set_source_rgb(0.04, 0.04, 0.05); ctx.set_line_width(r * 0.07); ctx.stroke()
+    lens = ctx.copy_path()
+    g = cairo.LinearGradient(0, -r * 0.2, 0, r * 0.26)
+    g.add_color_stop_rgb(0, 0.02, 0.02, 0.03); g.add_color_stop_rgb(1, 0.20, 0.16, 0.22)
+    ctx.set_source(g); ctx.fill()
+    ctx.append_path(lens)
+    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.045); ctx.stroke()
+    # brow bar
+    ctx.move_to(r * 0.33, -r * 0.18); ctx.line_to(r * 1.10, -r * 0.20)
+    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.08); ctx.stroke()
+    # glint
+    ctx.move_to(r * 0.56, r * 0.12); ctx.line_to(r * 0.80, -r * 0.10)
+    ctx.set_source_rgba(1, 1, 1, 0.60); ctx.set_line_width(r * 0.07); ctx.stroke()
+    ctx.move_to(r * 0.74, r * 0.14); ctx.line_to(r * 0.86, r * 0.03)
+    ctx.set_source_rgba(1, 1, 1, 0.35); ctx.set_line_width(r * 0.04); ctx.stroke()
     ctx.restore()
+    if glow is not None:
+        gx = hx + f * r * 0.72 * math.cos(a) - r * 0.0 * math.sin(a)
+        gy = hy + r * 0.72 * math.sin(a * f) * f
+        glow.arc(gx, gy, r * 0.30, 0, 2 * math.pi); glow.set_source_rgba(1.0, 0.85, 0.55, 0.18); glow.fill()
 
 
 def _hair(ctx, body, J, f, look):
