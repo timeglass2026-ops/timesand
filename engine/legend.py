@@ -2,7 +2,7 @@
 
 Inspired by the pacing of a reference short the owner sent (black stage, white line art, one warm-coloured hero,
 one or two big words on top that follow the voice, a new picture every 2-3 seconds), drawn entirely in our own
-TimeGlass MONO look: Poppins, white line art, gold/ember accent, our Grandpa (flat cap, beard, cane, rocking chair).
+TimeGlass MONO look: Inter (Studio look), white line art, gold/ember accent, our Grandpa (flat cap, beard, cane, rocking chair).
 Real people are NEVER drawn with their likeness: the hero is a faceless ember-coloured pawn; no logos, no brands.
 
 Scene {"type": "legend", "duration": 3,

@@ -56,7 +56,7 @@ def glow_line(ctx, fn, a=1.0, lw=3.0, col=(1, 1, 1)):
 def pill(ctx, txt, cx, y, a=1.0, size=24, col=(1, 1, 1)):
     if a <= 0 or not txt:
         return
-    ctx.save(); ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
     e = ctx.text_extents(txt); w = e.width + size * 1.6; h = size * 1.9
     M.rrect(ctx, cx - w / 2, y - h / 2, w, h, h / 2); ctx.set_source_rgba(col[0], col[1], col[2], 0.95 * a); ctx.fill()
     ctx.move_to(cx - e.width / 2 - e.x_bearing, y + size * 0.36); ctx.set_source_rgba(0.04, 0.04, 0.05, a); ctx.show_text(txt)
@@ -89,7 +89,7 @@ def karaoke(ctx, line, t, dur, a=1.0):
     if not line:
         return
     words = line.split(" ")
-    ctx.save(); ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     size = 46; ctx.set_font_size(size)
     maxw = 900; lines = [[]]; wcur = 0
     sp = ctx.text_extents("a a").x_advance - 2 * ctx.text_extents("a").x_advance
@@ -291,7 +291,7 @@ def shot_top(ctx, s, t, dur, gt):
 def bubble(ctx, txt, x, y, a):
     if a <= 0:
         return
-    ctx.save(); ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(18)
+    ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(18)
     e = ctx.text_extents(txt); w = e.width + 28
     M.rrect(ctx, x - w / 2, y - 22, w, 40, 14); ctx.set_source_rgba(0.06, 0.06, 0.07, 0.95 * a); ctx.fill_preserve()
     ctx.set_source_rgba(1, 1, 1, 0.8 * a); ctx.set_line_width(2); ctx.stroke()
@@ -325,7 +325,7 @@ def shot_calendar(ctx, s, t, dur, gt):
     ctx.save(); M.rrect(ctx, cx - 110, cy - 120, 220, 230, 18); ctx.set_source_rgba(0.97, 0.97, 0.98, 1); ctx.fill(); ctx.restore()
     ctx.save(); M.rrect(ctx, cx - 110, cy - 120, 220, 60, 18); ctx.set_source_rgba(0.12, 0.12, 0.14, 1); ctx.fill(); ctx.restore()
     M.label(ctx, s.get("cal_label", "DAY"), cx, cy - 80, 22, 1.0, (1, 1, 1))
-    ctx.save(); ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(100)
+    ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(100)
     tx = str(day); e = ctx.text_extents(tx); ctx.move_to(cx - e.width / 2 - e.x_bearing, cy + 70); ctx.set_source_rgba(0.06, 0.06, 0.08, 1); ctx.show_text(tx); ctx.restore()
     for sx in (-1, 1):                        # hourglasses on both sides, sand running
         hx = cx + sx * 250; hy = cy

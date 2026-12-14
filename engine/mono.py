@@ -1,7 +1,7 @@
 """MONO look (owner 2026-11-30, from 6 reference shorts): black stage with a faint dot grid, white glowing line-art,
 faceless pawn figures under spotlights, a dashed floor line, small wide-spaced caps labels and big bold numbers.
-One fixed type system and colour scheme for every comparison video: Poppins (Black for numbers and titles,
-Bold for labels), white, with one warm accent for the key words. Our own drawings, our own Grandpa (cap, beard, cane).
+One fixed type system and colour scheme for every comparison video, the Studio's Apple look (2026-12-14): Inter
+(Display Black for numbers and titles, Bold for labels), white, the Studio orange for the key words, dark cards. Our own drawings, our own Grandpa (cap, beard, cane).
 
 Scene {"type": "mono", "duration": 4,
   "title": ["SAME $200.", "*WHO WON?*"], "title_at": 0.1,              top headline (*word* = accent)
@@ -47,12 +47,21 @@ FOLLOW_Y = 1458           # FOLLOW GRANDPA pill
 NOTE_Y = 1492             # small print
 TEXT_CX, TEXT_W = 515, 850   # bottom lines: centred left of the like/comment column
 ZONE_HITS = []            # text drawn into a covered zone during a render (read by the quality check)
-BG = (0.028, 0.028, 0.032)
-WHITE = (0.97, 0.97, 0.96)
-SOFT = (0.62, 0.62, 0.64)
-ACCENT = (1.0, 0.80, 0.38)           # the one warm accent, same in every video
-DISPLAY = "Poppins Black"
-LABEL = "Poppins"
+# owner 2026-12-14 ("ahogy a stúdió néz ki, a videóknak is legyen olyan a grafikája"): the videos wear the Studio's
+# Apple dark look: pure black, Inter (SF-like), system orange, dark rounded cards (#1c1c1e) instead of glowing outlines
+BG = (0.0, 0.0, 0.0)
+WHITE = (1.0, 1.0, 1.0)
+SOFT = (0.60, 0.60, 0.63)            # iOS secondary label on black
+ACCENT = (1.0, 0.624, 0.039)         # #ff9f0a, the Studio's orange: the one accent, same in every video
+ACCENT_INK = (0.10, 0.06, 0.0)       # text on an orange fill
+CARD = (0.110, 0.110, 0.118)         # #1c1c1e
+CARD_2 = (0.173, 0.173, 0.180)       # #2c2c2e
+HAIR = (1.0, 1.0, 1.0, 0.14)         # card hairline
+GREEN = (0.188, 0.820, 0.345)        # #30d158
+RED = (1.0, 0.271, 0.227)            # #ff453a
+BLUE = (0.039, 0.518, 1.0)           # #0a84ff
+DISPLAY = "Inter Display Black"
+LABEL = "Inter"
 TYPES = ("mono",)
 ACTS = ("idle", "cheer", "slump", "walk", "phone", "point", "run", "jump", "wave", "work", "talk", "dance")
 
@@ -157,7 +166,7 @@ def background():
     for y in range(20, H, 40):                       # faint dot grid
         for x in range(20, W, 40):
             c.new_sub_path(); c.arc(x, y, 1.4, 0, 2 * math.pi)
-    c.set_source_rgba(1, 1, 1, 0.055); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.03); c.fill()
     g = cairo.RadialGradient(W / 2, H * 0.48, 200, W / 2, H * 0.48, 1150)
     g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.75)
     c.set_source(g); c.paint()
@@ -209,6 +218,16 @@ def rrect(ctx, x, y, w, h, r):
 
 
 # ---------------------------------------------------------------- type
+def ios_card(ctx, path, a=1.0, fill=CARD, hair=True):
+    """the Studio card: flat dark fill + a 1.5 px hairline (no glow), like the Studio's rounded panels."""
+    if a <= 0:
+        return
+    ctx.save(); ctx.new_path(); path(ctx); ctx.set_source_rgba(fill[0], fill[1], fill[2], 0.97 * a); ctx.fill_preserve()
+    if hair:
+        ctx.set_source_rgba(HAIR[0], HAIR[1], HAIR[2], HAIR[3] * a); ctx.set_line_width(1.5); ctx.stroke()
+    ctx.new_path(); ctx.restore()
+
+
 def label(ctx, txt, cx, y, size=30, a=1.0, col=SOFT, track=0.22, anchor="c", maxw=None):
     ctx.select_font_face(LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
     txt = txt.upper(); sp = size * track
@@ -227,7 +246,7 @@ def label(ctx, txt, cx, y, size=30, a=1.0, col=SOFT, track=0.22, anchor="c", max
 
 
 def display(ctx, line, cx, y, size, a=1.0, maxw=980, glow=True):
-    """Poppins Black, white; *word* in the accent colour."""
+    """Inter Display Black, white; *word* in the accent colour."""
     parts = [(seg, i % 2 == 1) for i, seg in enumerate(line.split("*")) if seg]
     ctx.select_font_face(DISPLAY, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(size)
     tw = sum(ctx.text_extents(s).x_advance for s, _ in parts)
@@ -677,16 +696,16 @@ def card(ctx, c, t, gt):
     w, h = 170 * sc, 120 * sc
     dim = c.get("dim", False)
     col = (0.5, 0.5, 0.52) if dim else WHITE
-    glow_stroke(ctx, lambda cc: rrect(cc, x - w / 2, y - h / 2, w, h, 12 * sc), a, 3.2, col)
+    ios_card(ctx, lambda cc: rrect(cc, x - w / 2, y - h / 2, w, h, 22 * sc), a)
     icon(ctx, c.get("icon", "coin"), x, y, 1.05 * sc, a, col)
     b = c.get("badge")
     if b:
         bp = ease((t - at - 0.35) / 0.3)
         if bp > 0:
             bx, by = x + w / 2 - 4, y - h / 2 + 4
-            ctx.save(); ctx.arc(bx, by, 24 * bp, 0, 2 * math.pi); ctx.set_source_rgba(*BG, 1); ctx.fill(); ctx.restore()
-            bc = ACCENT if b == "check" else WHITE
-            glow_stroke(ctx, lambda cc: (cc.new_sub_path(), cc.arc(bx, by, 22 * bp, 0, 2 * math.pi)), a * bp, 3, bc)
+            fc = GREEN if b == "check" else RED                 # iOS system green / red badge
+            ctx.save(); ctx.arc(bx, by, 24 * bp, 0, 2 * math.pi); ctx.set_source_rgba(fc[0], fc[1], fc[2], a); ctx.fill(); ctx.restore()
+            bc = WHITE
             if b == "x":
                 glow_stroke(ctx, lambda cc: (cc.move_to(bx - 9 * bp, by - 9 * bp), cc.line_to(bx + 9 * bp, by + 9 * bp),
                                              cc.move_to(bx + 9 * bp, by - 9 * bp), cc.line_to(bx - 9 * bp, by + 9 * bp)), a * bp, 3, bc)
@@ -790,7 +809,7 @@ def chart(ctx, ch, t, gt):
 
 
 def say_bubble(ctx, txt, x, y, a, tail="down", wrap=460):
-    """Grandpa's line: white outline bubble, tail down to him.
+    """Grandpa's line: a Studio card bubble (dark #1c1c1e, hairline, round), tail down to him.
     tail="left": (x, y) is the bubble's left edge and vertical middle, the tail points left at Grandpa (used where the
     space above him holds numbers, e.g. the QUAD grid)."""
     if a <= 0 or not txt:
@@ -814,14 +833,15 @@ def say_bubble(ctx, txt, x, y, a, tail="down", wrap=460):
     sc = back(a)
     ctx.save(); ctx.translate(ox, oy); ctx.scale(sc, sc); ctx.translate(-ox, -oy)
 
-    def P(c):
-        rrect(c, bx, by, bw, bh, 22)
+    def tail_(c):
         if tail == "left":
-            c.move_to(bx, y - 12); c.line_to(bx - 26, y + 6); c.line_to(bx, y + 14)
+            c.move_to(bx + 2, y - 14); c.line_to(bx - 24, y + 6); c.line_to(bx + 2, y + 16); c.close_path()
         else:
-            c.move_to(bx + 40, y); c.line_to(bx + 52, y + 26); c.line_to(bx + 74, y)
-    ctx.save(); rrect(ctx, bx, by, bw, bh, 22); ctx.set_source_rgba(*BG, 0.92 * a); ctx.fill(); ctx.restore()
-    glow_stroke(ctx, P, a, 3.2)
+            c.move_to(bx + 38, y - 2); c.line_to(bx + 50, y + 24); c.line_to(bx + 76, y - 2); c.close_path()
+    ios_card(ctx, tail_, a)
+    ios_card(ctx, lambda c: rrect(c, bx, by, bw, bh, 26), a)
+    ios_card(ctx, lambda c: c.rectangle(bx + 36, y - 6, 44, 5) if tail != "left" else c.rectangle(bx - 1, y - 12, 5, 26),
+             a, hair=False)                                  # hide the hairline where the tail joins
     ctx.set_source_rgba(*WHITE, a)
     for i, l in enumerate(lines_):
         ctx.move_to(bx + 28, by + 52 + i * 46); ctx.show_text(l)
@@ -1135,12 +1155,10 @@ def follow(ctx, at, t, gt):
         return
     tap = clamp((t - at - 0.55) / 0.25)
     x, y, w, h = TEXT_CX, FOLLOW_Y, 470, 84
-    col = ACCENT if tap >= 1 else WHITE
+    col = ACCENT_INK if tap >= 1 else WHITE               # the Studio's orange button once tapped
     sc = 1.0 - 0.06 * math.sin(math.pi * tap)
     ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc); ctx.translate(-x, -y)
-    if tap >= 1:
-        ctx.save(); rrect(ctx, x - w / 2, y - h / 2, w, h, h / 2); ctx.set_source_rgba(ACCENT[0], ACCENT[1], ACCENT[2], 0.16 * p); ctx.fill(); ctx.restore()
-    glow_stroke(ctx, lambda c: rrect(c, x - w / 2, y - h / 2, w, h, h / 2), p, 3.4, col)
+    ios_card(ctx, lambda c: rrect(c, x - w / 2, y - h / 2, w, h, 24), p, ACCENT if tap >= 1 else CARD_2, hair=tap < 1)
     label(ctx, ("FOLLOWING" if tap >= 1 else "FOLLOW") + " GRANDPA", x, y + 11, 30, p, col, track=0.16)
     ctx.restore()
     if 0 < tap < 1 or (t - at - 0.8) < 0.3:     # the finger: a small glowing tap ring

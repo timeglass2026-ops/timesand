@@ -40,7 +40,7 @@ The full playbook in Hungarian is `elemzes/PLATFORMOK.md`. Apply it like this:
 - Money videos: at most 1 in 6 (data 2026-12-01: 32% stayed and 1 view vs 45-56% for time videos); open them on the
   family/time cost, not on dollars.
 These do NOT replace the anti-repetition rules below or the fixed comparison font/style (`engine/SCRIPT_FORMAT.md`,
-MONO look: Poppins white + gold): they stay exactly as they are.
+MONO look: the Studio look since 2026-12-14, Inter white + Studio orange): they stay exactly as they are.
 
 ### 0c. WATCH TO THE END (owner 2026-12-03: "10,000 YouTube views this week, much more interesting videos, people must be forced to watch to the end") - HARD RULE, checked by `pipeline/vegignezes.py`
 Our data: the winner "10 minutes at bedtime. Who wins?" (25 s MONO race, a question + two labelled sides on frame 0)
@@ -325,7 +325,7 @@ snowball, towers, buckets, calendar, lanterns, marbles; 1-3 `items` with label (
 **TYPE:** story and AGES videos get their own typeface automatically (engine/typo.py, picked from the title); a
 script may force one with `"font": "poster" | "bold" | "warm" | "elegant" | "retro" | "comic" | "street" | "marker" |
 "slab" | "friendly" | "tall" | "brush"`. **Owner 2026-11-30 20:13: COMPARISON-type videos (compare, summary, metaphor,
-allegory, mono) ALWAYS use the SAME type and colours** (theme "mono": Poppins, white + one warm gold accent). This is
+allegory, mono) ALWAYS use the SAME type and colours** (theme "mono", the Studio look since 2026-12-14: Inter, white + the Studio orange #ff9f0a, dark #1c1c1e cards). This is
 automatic; never set "font" on them.
 
 **MONO comparison videos (owner 2026-11-30 20:13, from 6 reference shorts: "this look can go in the new videos").**

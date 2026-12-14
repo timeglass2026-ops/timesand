@@ -132,7 +132,7 @@ def stamp(ctx, txt, x, y, p, col, a):
         return
     s = back(clamp(p / 0.35)) if p < 0.35 else 1.0
     ctx.save(); ctx.translate(x, y); ctx.rotate(-0.06); ctx.scale(s, s)
-    ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(30)
+    ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(30)
     e = ctx.text_extents(txt); w = e.width + 40
     M.rrect(ctx, -w / 2, -26, w, 50, 25); ctx.set_source_rgba(0.98, 0.97, 0.95, 0.96 * a); ctx.fill()
     M.rrect(ctx, -w / 2, -26, w, 50, 25); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.set_line_width(4); ctx.stroke()
@@ -225,7 +225,7 @@ def draw(ctx, scene, t, dur, style, gt):
         cl = scene["clock"]; span = dur * 0.82
         i = min(len(cl) - 1, int(clamp(t / span) * len(cl)))
         pop = back(clamp((t - i * span / len(cl)) / 0.18)) if i else 1.0
-        ctx.save(); ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(40 * (0.9 + 0.1 * pop))
+        ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(40 * (0.9 + 0.1 * pop))
         e = ctx.text_extents(cl[i]); w = e.width + 56
         M.rrect(ctx, W / 2 - w / 2, TOP + PH - 34, w, 68, 34); ctx.set_source_rgba(0.04, 0.04, 0.05, 0.95 * (1 - dk)); ctx.fill_preserve()
         ctx.set_source_rgba(1, 1, 1, 0.8 * (1 - dk)); ctx.set_line_width(3); ctx.stroke()

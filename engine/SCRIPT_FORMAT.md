@@ -183,7 +183,7 @@ button); it should be an empty list.
 
 ## MONO comparison look (owner 2026-11-30)
 `"format": "mono"`: every scene `{"type": "mono"}` drawn by engine/mono.py (black dot-grid stage, white line-art,
-pawn figures under spotlights, Poppins type in white + gold). No automatic host/end card: the last scene shows Grandpa
+pawn figures under spotlights, Inter type in white + the Studio orange, dark Studio cards). No automatic host/end card: the last scene shows Grandpa
 (`figures: [{"who": "grandpa"}]`) with `title` + `slogan`. Fields are documented in the mono.py docstring; model
 script forgatokonyvek/minta/mono-same-2-hours.json. All comparison-type formats use the fixed "mono" type theme.
 Race comparisons (owner refs 2026-12-02): `score` (running scoreboard, leader in gold, lead must change once),
@@ -204,7 +204,7 @@ Auto acting (owner 2026-12-02, all formats): a figure without `act` (mono/legend
 
 
 ## LEGEND: true stories of remarkable people (owner 2026-12-01)
-`"format": "legend"`: every scene `{"type": "legend"}`, drawn by engine/legend.py on the MONO stage (Poppins, white
+`"format": "legend"`: every scene `{"type": "legend"}`, drawn by engine/legend.py on the MONO stage (Inter, white
 line art) with an ember-coloured faceless hero = the real person (never a likeness, no logos). The narration is spoken
 and also shown as big kinetic words on top (2-3 words at a time, `hl` words in the accent colour) instead of bottom
 subtitles. Quick punch-in on every cut, light flash, optional `shake`. No automatic host/end card: Grandpa sits in his
@@ -216,7 +216,7 @@ legend.PROPS), `year` (calendar card with rolling year), `name` (name plate with
 
 
 ## DRAMA: silent mini-drama in speech bubbles, Grandpa's own memory (owner 2026-12-01)
-`"format": "drama"`: every scene `{"type": "drama"}`, drawn by engine/drama.py on the MONO stage (Poppins, white line
+`"format": "drama"`: every scene `{"type": "drama"}`, drawn by engine/drama.py on the MONO stage (Inter, white line
 art, glossy reflective floor). NO narration: music + sound effects; the dialogue is in dark glass `bubbles` whose words
 type in (`{"by": figure index, "text": "...", "at": 0.3, "out": 2.2, "gold": true}`, max 48 chars). Name `tag`s over
 heads, `time` chips (`{"small": "TUESDAY · 1986", "big": "7:40 PM"}`, a time jump fades in softly), `calc` (the one

@@ -48,8 +48,8 @@ WALL = 330                         # wall height
 HW = 450                           # house width
 CENTERS = {"left": 285, "right": 795}
 GF = 1415                          # Grandpa's floor (owner 2026-12-09: above the Shorts bottom band)
-RED = (0.93, 0.30, 0.27)
-BLUE = (0.55, 0.78, 1.0)
+RED = M.RED                        # Studio (iOS) system colours
+BLUE = (0.45, 0.72, 1.0)
 WARM = (1.0, 0.80, 0.45)
 CARRY = ("jar", "pile", "tree", "debt", "boxes", "frames", "light", "tv", "roof", "kid", "num",
          "heap", "heap_kind", "cash", "elder", "gray", "rain", "plate")
@@ -605,7 +605,7 @@ def nameplate(ctx, scene, side, t, dur, lead):
     if not lab:
         return
     gold = side_state(scene, side, t, dur)["roof"] > 0.5          # dark ink on the golden roof
-    col = (0.10, 0.08, 0.05) if gold else (M.ACCENT if lead == side else M.SOFT)
+    col = M.ACCENT_INK if gold else (M.ACCENT if lead == side else M.SOFT)
     y = HF - WALL - 16
     ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(24)
     tw = min(HW * 0.62, sum(ctx.text_extents(ch).x_advance for ch in lab.upper()) + 24 * 0.18 * (len(lab) - 1))
@@ -613,8 +613,8 @@ def nameplate(ctx, scene, side, t, dur, lead):
     cx = CENTERS[side]
     cx += M.nudge(ctx, cx - tw / 2, y - 18, cx + tw / 2, y)   # camera lean: plate and text slide together
     if not gold:                                       # dark plate: a heap that fills the house reaches the gable
-        ctx.save(); M.rrect(ctx, cx - tw / 2 - 14, y - 30, tw + 28, 40, 12)
-        ctx.set_source_rgba(0.07, 0.07, 0.08, 0.88); ctx.fill(); ctx.restore()
+        ctx.save(); M.rrect(ctx, cx - tw / 2 - 14, y - 30, tw + 28, 40, 20)
+        ctx.set_source_rgba(*M.CARD, 0.92); ctx.fill(); ctx.restore()
     M.label(ctx, lab, cx, y, 24, 1.0, col, track=0.18, maxw=HW * 0.62)
 
 
