@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-14 10:23 UTC
+Frissítve: 2026-12-14 17:41 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 28 videó, 18971 megtekintés)
+### YouTube Shorts (adat, 28 videó, 19049 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -44,7 +44,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [adat] compare: aki elkezdte, átlag 19 mp-ig nézte, ezért max. 24 mp.
 - [adat] drama: aki elkezdte, átlag 21 mp-ig nézte, ezért max. 30 mp.
 - [adat] Átlagosan sokan lapoznak el az elején: minden videónál erősebb nyitókép.
-- Posztolás (New York-i idő): 12:30, 19:30
+- Posztolás (New York-i idő): 12:30, 16:00, 19:30
 - Hossz: long 30-47 mp, short 9-14 mp, compare 15-24 mp, ages 35-55 mp, legend 35-55 mp, drama 30-30 mp
 
 ### TikTok (kevés adat, 2 videó, 0 megtekintés)
@@ -116,9 +116,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 922 megtekintés (YouTube Shorts 922), átlag 37% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 730 megtekintés (YouTube Shorts 730), átlag 0% végignézve, ottmaradt az elején: 0%
-- **One big reunion or 52 short calls?** (compare, 20 s): 532 megtekintés (YouTube Shorts 532), átlag 0% végignézve, ottmaradt az elején: 0%
-- **"And then?" The fisherman's question** (drama, 42 s): 374 megtekintés (YouTube Shorts 374), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 733 megtekintés (YouTube Shorts 733), átlag 0% végignézve, ottmaradt az elején: 0%
+- **One big reunion or 52 short calls?** (compare, 20 s): 591 megtekintés (YouTube Shorts 591), átlag 0% végignézve, ottmaradt az elején: 0%
+- **"And then?" The fisherman's question** (drama, 42 s): 388 megtekintés (YouTube Shorts 388), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -145,7 +145,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 19 megtekintés (YouTube Shorts 19), átlag 58% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **12 publishers said no. Number 13 said yes.** (legend, 47 s): 90 megtekintés (YouTube Shorts 90), átlag 0% végignézve, ottmaradt az elején: 0%
+- **12 publishers said no. Number 13 said yes.** (legend, 47 s): 92 megtekintés (YouTube Shorts 92), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
