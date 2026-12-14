@@ -13,7 +13,7 @@ instead; where it says "summary", write a PULSE. Good topics from the archived o
 `forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
 as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
 Mix: legend ~35%, drama ~25%, comparison (house about every 2nd, otherwise mono race) ~25%, pulse ~15%.
-**2026-12-14: `rope` (0k) is now the main direction, ~30% of all videos; the mix in pipeline/napi.py TARGET wins over the line above.**
+**2026-12-14: `rope` (0l) is now the main direction, ~30% of all videos; the mix in pipeline/napi.py TARGET wins over the line above.**
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -185,7 +185,25 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
 
-### 0k. ROPE = GRANDPA'S OWN CLIMB - THE MAIN DIRECTION (owner 2026-12-14: "make ones where these things happened to Grandpa and that's why he became successful", "I want videos like these, let's BE like these", "the turn comes exactly on the drop")
+### 0k. HOOK ORDER: PUNCH FIRST, THEN THE QUESTION, "WHAT IF" FIRST (owner 2026-12-11: "start with something punchy like the swearing, then ask this attention-grabbing question, but What if should be first")
+- **Every video opens in this order:** (1) the punch: Grandpa's short bleeped opener line (the rotating bleeped
+  openers from the new Grandpa voice work, PR #39, once merged; until then a blunt line without swearing) ->
+  (2) right after it, within the first 3 s, ONE curiosity question in the second person -> (3) the story.
+  This owner rule overrides "never in the hook scene" in 0f for the bleeped opener only; titles and captions stay clean.
+- **Question openers, in priority order.** "What if" is the first choice and the most used, about every second video.
+  The others rotate, and none repeats in 3 videos in a row:
+  1. **What if ...?** - "What if every minute on your phone cost you $1?"
+  2. **POV:** - "POV: You're 80 and you finally understand what mattered."
+  3. **The last time you ...** - "The last time your dad carried you, nobody told you it was the last time."
+  4. **Day 1 vs Day 365** - "Day 1 of saving $5 a day. Day 365..."
+  5. **Nobody tells you ...** - "Nobody tells you your parents get old while you're busy."
+  6. **Would you rather ...?** - "Would you rather have $1 million or 10 more years with your family?"
+  7. **Imagine if ...** / **What happens when ...** / **You have 24 hours to ...** / **Everyone has a number ...** /
+     **I wish someone told me ...** / **This is what X looks like** / **Grandpa, why ...?** /
+     **Stop scrolling if ...** / **If you're reading this ...** / **You won't believe what ...**
+- The question also goes into the title (same opener), with ONE number or one instantly pictured idea.
+
+### 0l. ROPE = GRANDPA'S OWN CLIMB - THE MAIN DIRECTION (owner 2026-12-14: "make ones where these things happened to Grandpa and that's why he became successful", "I want videos like these, let's BE like these", "the turn comes exactly on the drop")
 - `"format": "rope"`, engine/rope.py (see its docstring for every key). Studied refs: elemzes/ROPE-REFERENCIAK-2026-12-14.md.
 - **Grandpa tells HIS OWN life** (an invented but believable life, never a real person): born with nothing, the
   couch / TV / friends who said relax, the gold thread that kept pulling him (a goal, a promise, his future, Grandma),
