@@ -1034,6 +1034,12 @@ def actor_state_classic(a, i, n, t, dur, style):
     raise ValueError("unknown action " + act)
 
 def validate(script):
+    if script.get("format") == "whatif":   # WHAT IF has its own scene keys (engine/whatif.py)
+        import whatif
+        errs = whatif.validate(script, [])
+        if errs:
+            raise ValueError("; ".join(errs))
+        return
     errs = []
     sc = script.get("scenes", [])
     if not 1 <= len(sc) <= LIMITS["max_scenes"]:

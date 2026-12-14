@@ -1,6 +1,6 @@
 {
- "stock": 21,
- "checked": "2026-12-14T07:13:21",
+ "stock": 24,
+ "checked": "2026-12-14T12:41:41",
  "platforms": [
   "youtube",
   "facebook",
@@ -1655,11 +1655,21 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-2-v5.mp4",
    "video_sha": "adf0a76739ca6cd8bad901290ffe9a27782b9493",
    "when": "2026-12-14T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/2vAUi2cEfj4",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7719215992493099030]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWWY4QumZHCCg4_Ed-Jgmzd\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-07T00:20:26",
-   "updated": "2026-12-10T11:57:46",
+   "updated": "2026-12-14T12:41:41",
    "duration": 50.0,
    "platform_text": {
     "youtube": "True story. In 1977 a Baltimore station took her off the evening news. Wait for what that demotion turned into.\n\n— Grandpa\n\n#grandpaknows #truestory #oprah #nevergiveup #badday",

@@ -6,22 +6,27 @@ A shot's camera spec (JSON):
                "follow": "young", "follow_offset": [0, -120], "follow_lag": 1.4, "follow_mix": 0.8,
                "shake": [[1.2, 0.8, 18]],          # time, length, strength (px)
                "punch": [[2.0, 0.08]]}             # zoom punch on a beat: time, amount
+Centres are world units (the sets are laid out around a 1080x1920 frame centred on 540, 960). In 16:9 the
+zooms are multiplied by "wide_zoom" (default 0.68), so a portrait camera spec also frames a landscape shot.
 """
 import math
 
-from .core import W, H, Track, clamp, lerp, noise, smooth_follow, ease, smoothstep
+from .core import W, H, WIDE, CX0, CY0, Track, clamp, lerp, noise, smooth_follow, ease, smoothstep
 
 
 class Camera:
     def __init__(self, spec, dur, fps, actors=None, anchor=None):
         spec = spec or {}
         self.spec = spec
-        keys = spec.get("keys") or [[0, spec.get("at", [W / 2, H / 2]), spec.get("zoom", 1.0)]]
+        keys = spec.get("keys") or [[0, spec.get("at", [CX0, CY0]), spec.get("zoom", 1.0)]]
         self.cx = Track([(k[0], float(k[1][0]), k[3] if len(k) > 3 else "sine_inout") for k in keys])
         self.cy = Track([(k[0], float(k[1][1]), k[3] if len(k) > 3 else "sine_inout") for k in keys])
         self.z = Track([(k[0], float(k[2]) if len(k) > 2 else 1.0, k[3] if len(k) > 3 else "sine_inout") for k in keys])
         self.rot = Track.of(spec.get("rot", 0.0))
-        self.anchor = anchor or (W / 2, H / 2)
+        self.anchor = anchor or (CX0, CY0)
+        # 16:9: the same keys show more of the world (zoom x 0.68 keeps the figures about as tall in the frame);
+        # "wide_zoom": 1.0 = the keys are already written for 16:9
+        self.zk = float(spec.get("wide_zoom", 0.68)) if WIDE else 1.0
         self.shakes = [tuple(s) for s in spec.get("shake", [])]
         self.punches = [tuple(p) for p in spec.get("punch", [])]
         self.drift = float(spec.get("drift", 1.0))           # handheld breathing, 0 = locked off
@@ -43,7 +48,7 @@ class Camera:
             self.follow = (fx, fy, float(spec.get("follow_mix", 1.0)), off)
 
     def at(self, t):
-        cx, cy, z, r = self.cx(t), self.cy(t), self.z(t), self.rot(t)
+        cx, cy, z, r = self.cx(t), self.cy(t), self.z(t) * self.zk, self.rot(t)
         if self.follow:
             fx, fy, m, off = self.follow
             i = clamp(int(t * self.fps), 0, len(fx) - 1)
@@ -64,7 +69,7 @@ class Camera:
                 u = (t - t0) / 0.45
                 z *= 1 + amt * (1 - u) ** 3
         if not all(map(math.isfinite, (cx, cy, z, r))) or z <= 0.01:
-            cx, cy, z, r = self.cx(t), self.cy(t), max(0.1, self.z(t)), 0.0
+            cx, cy, z, r = self.cx(t), self.cy(t), max(0.1, self.z(t) * self.zk), 0.0
         return cx, cy, z, r
 
     def apply(self, ctx, t, depth=1.0, scale=1.0):

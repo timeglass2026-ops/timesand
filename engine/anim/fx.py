@@ -127,6 +127,14 @@ class Grade:
             m[:, :, i] = self.lut[i][m[:, :, i]]
         surf.mark_dirty()
 
+    def then(self, other):
+        """this grade followed by another one, as one set of tables"""
+        if other is None:
+            return self
+        g = Grade.__new__(Grade)
+        g.lut = [other.lut[i][self.lut[i]] for i in range(3)]
+        return g
+
 
 GRADES = {
     "none": None,
@@ -136,6 +144,18 @@ GRADES = {
     "gold": Grade(lift=(0.04, 0.02, 0.0), gamma=(1.08, 1.0, 0.9), gain=(1.06, 0.99, 0.86), contrast=1.05),
     "den": Grade(lift=(0.03, 0.012, 0.0), gamma=(1.03, 0.98, 0.92), gain=(1.03, 0.97, 0.88), contrast=1.06),
     "past": Grade(lift=(0.03, 0.02, 0.0), gamma=(1.04, 1.0, 0.94), gain=(1.02, 0.98, 0.9), contrast=1.03),
+}
+
+# per-film palettes on top of each set's own grade (owner 2026-12-14: every film in its own light and colour)
+PALETTES = {
+    "classic": None,
+    "golden": Grade(lift=(0.03, 0.02, 0.0), gamma=(1.04, 1.0, 0.93), gain=(1.05, 1.0, 0.9), contrast=1.03),
+    "teal_orange": Grade(lift=(0.0, 0.025, 0.045), gamma=(1.02, 1.0, 0.98), gain=(1.06, 0.98, 0.88), contrast=1.06),
+    "cold": Grade(lift=(0.0, 0.01, 0.04), gamma=(0.96, 0.99, 1.06), gain=(0.94, 0.98, 1.06), contrast=1.05),
+    "rose": Grade(lift=(0.03, 0.0, 0.03), gamma=(1.03, 0.97, 1.02), gain=(1.04, 0.95, 1.02), contrast=1.04),
+    "emerald": Grade(lift=(0.0, 0.03, 0.015), gamma=(0.97, 1.04, 0.98), gain=(0.95, 1.03, 0.95), contrast=1.05),
+    "amber": Grade(lift=(0.04, 0.02, 0.0), gamma=(1.06, 0.99, 0.9), gain=(1.03, 0.96, 0.84), contrast=1.07),
+    "silver": Grade(lift=(0.02, 0.02, 0.025), gamma=(1.0, 1.0, 1.02), gain=(0.97, 0.98, 1.0), contrast=1.12),
 }
 
 _GRAIN = None
@@ -166,7 +186,8 @@ def grain(surf, t, amount=0.035):
 
 
 def vignette(ctx, strength=0.6, inner=0.55):
-    g = cairo.RadialGradient(W / 2, H * 0.46, H * 0.18, W / 2, H * 0.46, H * 0.78)
+    rr = 1.28 * math.hypot(W / 2, H * 0.54)          # = H * 0.78 for 9:16; same falloff to the corners in 16:9
+    g = cairo.RadialGradient(W / 2, H * 0.46, rr * 0.231, W / 2, H * 0.46, rr)
     g.add_color_stop_rgba(0, 0, 0, 0, 0)
     g.add_color_stop_rgba(inner, 0, 0, 0, 0.0)
     g.add_color_stop_rgba(1, 0, 0, 0, strength)
@@ -177,14 +198,15 @@ def letterbox(ctx, k):
     """cinema bars sliding in (k 0..1)"""
     if k <= 0:
         return
-    hh = 150 * k
+    hh = 150 * k * H / 1920.0
     ctx.save(); ctx.identity_matrix(); ctx.set_source_rgb(0, 0, 0)
     ctx.rectangle(0, 0, W, hh); ctx.rectangle(0, H - hh, W, hh); ctx.fill(); ctx.restore()
 
 
 # ------------------------------------------------------------------ light
-def light_cone(ctx, glow, x, y, w_top, w_bot, length, col=(1.0, 0.78, 0.45), a=0.32, angle=0.0, flicker=1.0):
-    """a soft beam from a lamp at (x, y) pointing down (angle in degrees, + = towards +x)"""
+def light_cone(ctx, glow, x, y, w_top, w_bot, length, col=(1.0, 0.78, 0.45), a=0.32, angle=0.0, flicker=1.0, bloom=0.9):
+    """a soft beam from a lamp at (x, y) pointing down (angle in degrees, + = towards +x); bloom = strength of
+    the glow around the bulb (keep it low for lamps that sit right next to a face)"""
     ctx.save()
     ctx.translate(x, y)
     ctx.rotate(-angle * math.pi / 180)
@@ -207,7 +229,7 @@ def light_cone(ctx, glow, x, y, w_top, w_bot, length, col=(1.0, 0.78, 0.45), a=0
     if glow is not None:
         glow.save(); glow.translate(x, y)
         rg = cairo.RadialGradient(0, 0, 0, 0, 0, w_top * 1.6)
-        rg.add_color_stop_rgba(0, col[0], col[1], col[2], 0.9 * flicker)
+        rg.add_color_stop_rgba(0, col[0], col[1], col[2], bloom * flicker)
         rg.add_color_stop_rgba(1, col[0], col[1], col[2], 0)
         glow.set_source(rg); glow.arc(0, 0, w_top * 1.6, 0, 2 * math.pi); glow.fill(); glow.restore()
 
@@ -432,19 +454,22 @@ def debris(ctx, glow, t, t0, origin, n=14, seed=0.0, ground=None, size=26.0, col
             glow.arc(x, y, s, 0, 2 * math.pi); glow.set_source_rgba(col[0], col[1], col[2], 0.35 * al); glow.fill()
 
 
-def coins(ctx, glow, t, t0, n=40, dur=2.6, seed=0.0, x0=-40, x1=1120, y_top=-80, y_bot=2000, size=42.0, spin=1.0):
+def coins(ctx, glow, t, t0, n=40, dur=2.6, seed=0.0, x0=-40, x1=None, y_top=-80, y_bot=None, size=42.0, spin=1.0):
     """money storm (screen space): gold coins tumbling down with flips, glints and a soft glow. t0 = start."""
     age = t - t0
     if age < 0 or age > dur + 1.6:
         return
+    x1 = W + 40 if x1 is None else x1
+    y_bot = H + 80 if y_bot is None else y_bot
+    vk = H / 1920.0                                   # fall speed relative to the frame height
     for i in range(n):
         delay = dur * 0.55 * rand(i, seed + 5)
         a = age - delay
         if a < 0:
             continue
-        vy = 700 + 600 * rand(i, seed + 1)
+        vy = (700 + 600 * rand(i, seed + 1)) * vk
         x = x0 + (x1 - x0) * rand(i, seed) + 40 * math.sin(a * (1.5 + rand(i, seed + 2)) + i)
-        y = y_top + vy * a + 0.5 * 600 * a * a
+        y = y_top + vy * a + 0.5 * 600 * vk * a * a
         if y > y_bot + 60:
             continue
         s = size * (0.6 + 0.7 * rand(i, seed + 3))

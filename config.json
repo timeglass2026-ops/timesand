@@ -1,14 +1,18 @@
 {
  "app_name": "TimeGlass Studio",
  "channel_name": "Grandpa Knows",
- "videos_per_day": 2,
+ "videos_per_day": 3,
  "post_times": [
   "12:30",
+  "16:00",
   "19:30"
  ],
  "auto_approve": false,
  "voice": true,
  "timezone": "America/New_York",
  "claude_runs": "reggel 4 és délután 4 körül",
- "host_name": "Grandpa"
+ "host_name": "Grandpa",
+ "vary_days": true,
+ "two_day_pct": 40,
+ "jitter_min": 12
 }

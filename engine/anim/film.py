@@ -7,17 +7,22 @@ tracks: 0 = full mix, 1 = voice + effects only).
 
 Film spec (JSON):
 {
-  "format": "film", "title": "...", "fps": 30, "seed": 3,
+  "format": "film", "title": "...", "fps": 60, "seed": 3,
   "turn": 3,                        # index of the shot where the story turns (TikTok drop sync), or a time in s
+  "aspect": "9:16",                 # or "16:9" = 1920x1080 long video (render() switches process by itself)
+  "wide_zoom": 0.68,                # 16:9 only: camera zooms x this (1.0 = zooms already written for 16:9)
+  "tight": true,                    # narrated shots last exactly line + natural pause (no dead air)
+  "palette": "golden",              # colour palette (fx.PALETTES), default picked from the title
   "shots": [
     {"set": {"name": "den", "fire": true},
-     "dur": 3.4,                    # minimum length; grows to fit the voice
+     "dur": 3.4,                    # length of a shot without narration; with narration only for the turn shot,
+                                    # the last shot and "keep": true shots (then it is a minimum)
      "narration": "At twenty-five, I didn't have a dime.",
-     "voice_at": 0.25,
+     "voice_at": 0.06,              # line starts this long after the cut (negative = J-cut), "pause", "hold", "mood"
      "actors": [ {actor spec, see anim/acts.py} ],
      "camera": {camera spec, see anim/camera.py},
      "text": [ {"t": 0.3, "dur": 2.6, "box": "BROKE AT 25.", "gold": ["25."]} ],
-     "trans": {"type": "bubble", "dur": 0.9, "at": [430, 700]},     # how this shot comes in
+     "trans": {"type": "bubble", "dur": 0.9},     # how this shot comes in (bubble: cloud over Grandpa's head)
      "fx": {"smoke": true},
      "sfx": [[1.2, "boom", 0.6]], "beds": [["fire", 0.12]],
      "grade": "den", "mblur": 1, "speed": 1.0}
@@ -38,14 +43,14 @@ import time
 import cairo
 import numpy as np
 
-from .core import W, H, clamp, lerp, ease, smoothstep, rand, noise, Track
+from .core import W, H, WIDE, TS, ASPECT, map_xy, clamp, lerp, ease, smoothstep, rand, noise, Track
 from . import thread, fx, sets, text, audio
 from . import rig
 from .acts import Actor
 from .camera import Camera
 from .frame import Frame, new_surfaces, clear
 
-FPS = 30
+FPS = 60          # owner 2026-12-14: smoother motion (a spec may still ask for 30 with "fps_lock": true)
 
 
 class Shot:
@@ -98,7 +103,10 @@ class Shot:
 
     def finalize(self, dur):
         self.dur = dur
-        self.cam = Camera(self.spec.get("camera"), dur + 2.0, self.fps, self.actors)
+        cs = dict(self.spec.get("camera") or {})
+        if WIDE and getattr(self, "wide_zoom", None) is not None:
+            cs.setdefault("wide_zoom", self.wide_zoom)
+        self.cam = Camera(cs, dur + 2.0, self.fps, self.actors)
         # time remap (slow motion / speed ramps for edits): shot time = integral of speed
         n = int((dur + 2.5) * self.fps) + 2
         tm, acc = [], 0.0
@@ -130,13 +138,13 @@ class Shot:
                 if a.spec.get("behind_front", True):
                     ap = float(Track.of(a.spec.get("alpha", 1.0))(t))
                     if ap > 0.01:
-                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=self._extra(a))
+                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=self._extra(a, t))
                         drawn.append((a, J, p, ex))
         self.set.front(F)
         with F.layer(1.0) as (c, g):
             for a in order:
                 if not a.spec.get("behind_front", True):
-                    J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a))
+                    J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a, t))
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
                 self._smoke(c, g, a, t, ex)
@@ -151,8 +159,8 @@ class Shot:
             with F.screen() as (c, g):
                 for item in self.fx["coins"]:
                     it = item if isinstance(item, dict) else {"t": item}
-                    fx.coins(c, g, t, float(it.get("t", 0)), n=int(it.get("n", 40)), dur=float(it.get("dur", 2.4)),
-                             seed=float(it.get("seed", 1.0)), size=float(it.get("size", 42)))
+                    fx.coins(c, g, t, float(it.get("t", 0)), n=int(int(it.get("n", 40)) * max(1.0, W / 1350.0)),
+                             dur=float(it.get("dur", 2.4)), seed=float(it.get("seed", 1.0)), size=float(it.get("size", 42)) * TS)
         if post:
             fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", 1.0)), flash=F.flash,
                      exposure=float(Track.of(self.spec.get("exposure", 1.0))(t)))
@@ -167,9 +175,46 @@ class Shot:
             self.overlay(surf, t_out)
         return F
 
-    def _extra(self, a):
-        """per-actor painter hooks: a sitter "in_chair" gets the chair's armrest drawn between body and near arm"""
+    GRANDPA_LOOKS = ("grandpa", "grandpa_cane", "grandpa_free", "grandpa_bare")
+
+    def speaker(self):
+        """who moves his lips to the narration in this shot: an actor with "talks": true, else old Grandpa when
+        he is on screen (never in a voice-over shot: "voiceover": true)"""
+        if getattr(self, "_spk", 0) != 0:
+            return self._spk
+        self._spk = None
+        if self.spec.get("narration") and not self.spec.get("voiceover"):
+            for a in self.actors.values():
+                if a.spec.get("talks"):
+                    self._spk = a.id
+                    break
+            else:
+                for a in self.actors.values():
+                    if a.spec.get("look") in self.GRANDPA_LOOKS and a.spec.get("talks") is not False:
+                        self._spk = a.id
+                        break
+        return self._spk
+
+    talk_env = None
+
+    def talk_at(self, t):
+        """mouth opening 0..1 from the voice envelope (100 Hz), shot time"""
+        env = self.talk_env
+        if env is None:
+            return 0.0
+        i = (t - self.v_at) * 100.0
+        if i < 0 or i >= len(env) - 1:
+            return 0.0
+        k = int(i)
+        u = i - k
+        return float(env[k] * (1 - u) + env[k + 1] * u)
+
+    def _extra(self, a, t=None):
+        """per-actor painter hooks: a sitter "in_chair" gets the chair's armrest drawn between body and near arm;
+        the speaker's mouth follows the voice"""
         ex = {}
+        if t is not None and self.speaker() == a.id:
+            ex["talk"] = self.talk_at(t)
         nm = a.spec.get("in_chair")
         if nm:
             sp = (self.set.seats() if hasattr(self.set, "seats") else {}).get(nm if isinstance(nm, str) else "chair")
@@ -182,12 +227,18 @@ class Shot:
         text.draw_items(c, self.texts, t_out)
         if self.spec.get("narration") and self.spec.get("subtitles", True):
             words = self.spec["narration"].split()
-            va = float(self.spec.get("voice_at", 0.25))
+            va = self.v_at
             vd = self.voice_len if self.voice_len else max(1.2, len(words) * 0.33)
-            text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1385)), lead=0.0,
-                          gold=self.spec.get("sub_gold", ()))
+            if WIDE:      # 16:9: low on the frame like film subtitles, a little bigger, wider lines
+                y = map_xy(540, self.spec["sub_y"])[1] if "sub_y" in self.spec else H - 112
+                text.subtitle(c, words, t_out - va, vd, y=y, size=48, max_w=1500, lead=0.0,
+                              gold=self.spec.get("sub_gold", ()))
+            else:
+                text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1385)), lead=0.0,
+                              gold=self.spec.get("sub_gold", ()))
 
     voice_len = 0.0
+    v_at = 0.25
 
     def _smoke(self, c, g, a, t, ex):
         props = a.props_at(t)
@@ -311,34 +362,93 @@ def composite(out, A, B, kind, u, spec, t_in):
 
 
 # ------------------------------------------------------------------ the film
+TIME_RE = None
+_NO_TIME_KEYS = {"narration", "box", "big", "label", "title", "sign", "name", "say", "words", "gold", "sub_gold",
+                 "caption", "line", "kind", "do", "look", "style", "seat", "type", "voice", "mood", "id", "ease"}
+
+
+def resolve_times(obj, ctx, key=None):
+    """shot-relative time strings -> seconds: "v0" (the line starts), "v1" (the line ends), "d" (the shot ends),
+    each with an optional offset ("v1-0.3", "v0+0.2", "d-0.5"), or "40%" of the shot. Lets a script say
+    "point when he finishes the sentence" without knowing how long the voice will be."""
+    import re
+    global TIME_RE
+    if TIME_RE is None:
+        TIME_RE = re.compile(r"^(v0|v1|d)([+-]\d*\.?\d+)?$|^(\d*\.?\d+)%$")
+    if isinstance(obj, dict):
+        return {k: (v if k in _NO_TIME_KEYS and isinstance(v, str) else resolve_times(v, ctx, k)) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [resolve_times(v, ctx, key) for v in obj]
+    if isinstance(obj, str) and key not in _NO_TIME_KEYS:
+        m = TIME_RE.match(obj.strip())
+        if m:
+            if m.group(3) is not None:
+                return round(ctx["d"] * float(m.group(3)) / 100.0, 4)
+            return round(ctx[m.group(1)] + float(m.group(2) or 0.0), 4)
+    return obj
+
+
+def talk_envelope(a, sr=24000):
+    """lip-sync curve at 100 Hz from a raw line: loud syllables open the mouth, quick open, softer close"""
+    a = np.asarray(a, np.float64)
+    hop = sr // 100
+    n = len(a) // hop
+    if n < 2:
+        return None
+    rms = np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1))
+    ref = np.percentile(rms, 90) or 1.0
+    o = np.clip((rms / ref - 0.12) / 0.88, 0, 1) ** 0.8
+    out = np.zeros(n)
+    v = 0.0
+    for i in range(n):
+        v = o[i] if o[i] > v else v + (o[i] - v) * 0.35
+        out[i] = v
+    return np.concatenate([out * 0.62, [0.0, 0.0]])
+
+
 class Film:
+    """Shot lengths follow the voice (owner 2026-12-14: "a hang ... darabos"): the lines sit on ONE track,
+    one after the other with natural pauses (anim.voice.pause_after), and a cut comes just before each new line
+    (or a little after it with a negative "voice_at" = J-cut). A shot is never shorter than its "dur";
+    "hold" adds time after the line for an action beat. The whole narration goes through one voice chain."""
+
     def __init__(self, spec, voice=True, cache=None, fps=None, voice_fn=None):
         self.spec = spec
-        self.fps = int(fps or spec.get("fps", FPS))
+        if spec_aspect(spec) != ASPECT:
+            raise RuntimeError("this film is %s but anim was imported for %s: use film.render() (it switches by itself) "
+                               "or set ANIM_ASPECT=%s before importing anim" % (spec_aspect(spec), ASPECT, spec_aspect(spec)))
+        self.fps = int(fps or (spec.get("fps", FPS) if spec.get("fps_lock") else max(int(spec.get("fps", FPS)), FPS)))
         self.seed = int(spec.get("seed", 1))
-        self.shots = [Shot(s, i, self.seed, self.fps) for i, s in enumerate(spec["shots"])]
+        raw = spec["shots"]
         self.cache = cache or (tempfile.mkdtemp(prefix="anim-hang-") if voice else None)
         if self.cache:
             os.makedirs(self.cache, exist_ok=True)
-        self.voices = [None] * len(self.shots)
+        self.vpreset = spec.get("voice")
+        self.lines = [None] * len(raw)
+        self.has_voice = False
         if voice:
-            self._make_voices(voice_fn)
-        durs = []
-        for sh in self.shots:
-            d = sh.dur
-            if sh.spec.get("narration") and self.voices[sh.idx] is not None:
-                vl = len(self.voices[sh.idx]) / audio.SR
-                sh.voice_len = vl
-                d = max(d, float(sh.spec.get("voice_at", 0.25)) + vl + float(sh.spec.get("tail", 0.35)))
-            elif sh.spec.get("narration"):
-                sh.voice_len = max(1.2, len(sh.spec["narration"].split()) * 0.36)
-                d = max(d, sh.voice_len + 0.6)
-            durs.append(d)
-        self.durs = durs
-        for sh, d in zip(self.shots, durs):
+            self._make_lines()
+        plan = self._plan(raw)
+        self.shots = []
+        for i, (s, (d, va, vl)) in enumerate(zip(raw, plan)):
+            s2 = resolve_times(s, {"v0": va, "v1": va + vl, "d": d})
+            sh = Shot(s2, i, self.seed, self.fps)
+            sh.v_at, sh.voice_len = va, vl
+            self.shots.append(sh)
+        self.durs = [d for d, _, _ in plan]
+        self.palette = self._palette()
+        for sh, d in zip(self.shots, self.durs):
+            sh.wide_zoom = spec.get("wide_zoom")
             sh.finalize(d)
-        self.starts = list(np.cumsum([0.0] + durs[:-1]))
-        self.total = float(sum(durs))
+            if self.palette and "palette" not in sh.spec:
+                sh.grade = sh.grade.then(fx.PALETTES[self.palette]) if sh.grade else fx.PALETTES[self.palette]
+            elif sh.spec.get("palette") in fx.PALETTES and fx.PALETTES[sh.spec["palette"]]:
+                pg = fx.PALETTES[sh.spec["palette"]]
+                sh.grade = sh.grade.then(pg) if sh.grade else pg
+            if self.lines[sh.idx] is not None:
+                sh.talk_env = talk_envelope(self.lines[sh.idx])
+        self.starts = list(np.cumsum([0.0] + self.durs[:-1]))
+        self.total = float(sum(self.durs))
         tv = spec.get("turn")
         if isinstance(tv, int) and 0 <= tv < len(self.shots):
             self.turn_time = self.starts[tv] + float(self.shots[tv].spec.get("turn_at", 0.0))
@@ -348,26 +458,100 @@ class Film:
             self.turn_time = next((self.starts[i] + float(s.spec.get("turn_at", 0.0)) for i, s in enumerate(self.shots)
                                    if s.spec.get("turn")), None)
 
-    def _make_voices(self, voice_fn):
-        if voice_fn is None:
+    def _palette(self):
+        """the film's own colour (spec "palette"), else one picked from the title so films differ"""
+        p = self.spec.get("palette")
+        if p in fx.PALETTES:
+            return p if fx.PALETTES[p] else None
+        if p is None:
+            names = sorted(k for k in fx.PALETTES if fx.PALETTES[k] is not None)
+            key = str(self.spec.get("title") or self.spec.get("slug") or self.seed)
+            return names[int(hashlib.sha1(key.encode()).hexdigest(), 16) % len(names)]
+        return None
+
+    def _make_lines(self):
+        try:
+            from . import voice as V
+        except Exception as e:
+            print("nincs hang (anim.voice):", e)
+            return
+        shots = self.spec["shots"]
+        if hasattr(V, "lines") and not any((sh.get("voice") or {}) for sh in shots):
+            # the voice thread's lines(): a sentence that runs across shots is spoken as ONE utterance, then cut
             try:
-                import grandpa_voice
-                voice_fn = grandpa_voice.grandpa
-            except Exception as e:
-                print("nincs hang (grandpa_voice):", e)
+                got = V.lines([(sh.get("narration") or "").strip() for sh in shots], preset=self.vpreset,
+                              moods=[sh.get("mood") for sh in shots], cache=self.cache)
+                self.lines = [None if a is None or len(a) == 0 else a for a in got]
+                self.has_voice = any(a is not None for a in self.lines)
                 return
-        for sh in self.shots:
-            txt = (sh.spec.get("narration") or "").strip()
+            except Exception as e:
+                print("lines() nem ment, soronként:", repr(e))
+        for i, sh in enumerate(shots):
+            txt = (sh.get("narration") or "").strip()
             if not txt:
                 continue
-            key = hashlib.sha1((txt + "|" + json.dumps(sh.spec.get("voice", {}), sort_keys=True)).encode()).hexdigest()[:12]
-            path = os.path.join(self.cache, "v-%s.wav" % key)
-            if not os.path.exists(path):
-                try:
-                    voice_fn(txt, path, seed=sh.idx, **sh.spec.get("voice", {}))
-                except TypeError:
-                    voice_fn(txt, path)
-            self.voices[sh.idx] = audio.decode(path)
+            o = sh.get("voice") or {}
+            try:
+                self.lines[i] = V.line(txt, o.get("preset", self.vpreset), sh.get("mood"), o.get("speed"),
+                                       cache=self.cache, seed=i)
+                self.has_voice = True
+            except Exception as e:
+                print("hang hiba (%d. snitt): %r" % (i + 1, e))
+                self.lines[i] = None
+
+    def _plan(self, raw):
+        """[(dur, voice_at, voice_len)] per shot"""
+        try:
+            from .voice import pause_after, KSR
+        except Exception:
+            KSR = 24000
+            def pause_after(t, nxt=None):
+                return 0.3
+        out = []
+        n = len(raw)
+        lens = []
+        for i, s in enumerate(raw):
+            txt = (s.get("narration") or "").strip()
+            if self.lines[i] is not None:
+                lens.append(len(self.lines[i]) / KSR)
+            elif txt:
+                lens.append(max(0.9, len(txt.split()) * 0.34))      # no voice (preview): a speaking-rate estimate
+            else:
+                lens.append(0.0)
+        cut = 0.0
+        prev_end = -1e9          # when the previous line (and its pause) is over, film time
+        # tight (default): a narrated shot lasts as long as its line and the natural pause after it, so the voice
+        # never stops for dead air (owner 2026-12-14: "darabos"). "dur" then only counts for shots without a
+        # line, for the turn shot (the drop needs its beat) and for shots marked "keep": true (an action that
+        # has to finish). "tight": false on the film = the old rule (dur is a minimum everywhere).
+        tight = bool(self.spec.get("tight", True))
+        for i, s in enumerate(raw):
+            txt = (s.get("narration") or "").strip()
+            mind = float(s.get("dur", 1.4 if txt else 2.0))
+            if txt and tight and not (s.get("keep") or s.get("turn") or i == n - 1):
+                mind = min(mind, 1.0)
+            if txt:
+                va = float(s.get("voice_at", 0.3 if i == 0 else 0.06))
+                if "voice_at" in s or i == 0:
+                    start = max(cut + va, prev_end)   # never on top of the previous line
+                else:                                 # J-cut: after a long action beat the line may start up to
+                    start = max(cut + va - 0.25, prev_end)    # 0.25 s before its cut, so the air never goes dead
+                va = start - cut
+                vl = lens[i]
+                pause = float(s.get("pause", pause_after(txt)))
+                prev_end = start + vl + pause
+                if i + 1 < n and (raw[i + 1].get("narration") or "").strip():
+                    nva = float(raw[i + 1].get("voice_at", 0.06))
+                    need = prev_end - nva - cut           # the next cut comes just before the next line
+                else:
+                    need = va + vl + (float(s.get("tail", 0.9)) if i == n - 1 else pause + 0.25)
+                d = max(mind, need + float(s.get("hold", 0.0)))
+            else:
+                va, vl = 0.0, 0.0
+                d = mind
+            out.append((round(d, 4), va, vl))
+            cut += d
+        return out
 
     # ------------------------------------------------------------------ frames
     def shot_at(self, gt):
@@ -392,10 +576,40 @@ class Film:
             ta = self.durs[k - 1] + t
             self._paint_mb(prev, bufs["a"], bufs["ga"], ta, gt, sub, bufs)
             self._paint_mb(sh, bufs["b"], bufs["gb"], t, gt, sub, bufs)
+            if tr.get("type") in ("bubble", "unbubble"):
+                tr = self._cloud_spec(prev if tr.get("type") == "bubble" else sh,
+                                      ta if tr.get("type") == "bubble" else t, tr)
             composite(out, bufs["a"], bufs["b"], tr.get("type"), t / td, tr, t)
         else:
             self._paint_mb(sh, out, bufs["g"], t, gt, sub, bufs)
         return out
+
+    def _cloud_spec(self, sh, t, tr):
+        """the thought cloud grows out of Grandpa's real head: "head" (screen point) follows him from the camera,
+        and "at" (the cloud's centre) defaults to above and beside his head. Spec values win; "at" in a spec is
+        in portrait screen units and is mapped for 16:9."""
+        tr = dict(tr)
+        hd = None
+        for a in sh.actors.values():
+            if a.spec.get("look") in Shot.GRANDPA_LOOKS:
+                try:
+                    lt = sh.local(t)
+                    J = rig.fk(a.body, a.pose_at(lt))
+                    hx, hy = J["head"]
+                    hd = sh.cam.to_screen(lt, hx, hy - a.body.head_r * 0.9)
+                except Exception:
+                    hd = None
+                break
+        if "at" in tr:
+            tr["at"] = list(text.map_xy(*tr["at"]))
+        elif hd is not None:
+            side = 1 if hd[0] < W * 0.55 else -1
+            tr["at"] = [clamp(hd[0] + side * W * 0.2, W * 0.28, W * 0.72), clamp(hd[1] - H * 0.2, H * 0.17, H * 0.40)]
+        if "head" in tr and not isinstance(tr["head"], str):
+            tr["head"] = list(text.map_xy(*tr["head"]))
+        elif hd is not None:
+            tr["head"] = [hd[0], hd[1]]
+        return tr
 
     def _paint_mb(self, sh, surf, gsurf, t, gt, sub, bufs):
         if sub <= 1:
@@ -419,13 +633,21 @@ class Film:
         voice = np.zeros(n)
         foley = np.zeros(n)
         amb = np.zeros(n)
-        for sh, st, d in zip(self.shots, self.starts, self.durs):
-            v = self.voices[sh.idx]
-            if v is not None:
-                i0 = int((st + float(sh.spec.get("voice_at", 0.25))) * audio.SR)
-                m = min(len(v), n - i0)
+        if self.has_voice:
+            from . import voice as V
+            tr = np.zeros(int((self.total + 0.5) * V.KSR), np.float32)
+            for sh, st in zip(self.shots, self.starts):
+                a = self.lines[sh.idx]
+                if a is None:
+                    continue
+                i0 = int(round((st + sh.v_at) * V.KSR))
+                m = min(len(a), len(tr) - i0)
                 if m > 0:
-                    voice[i0:i0 + m] += v[:m]
+                    tr[i0:i0 + m] += a[:m]
+            y = V.chain(tr, self.vpreset)
+            m = min(n, len(y))
+            voice[:m] = y[:m]
+        for sh, st, d in zip(self.shots, self.starts, self.durs):
             # foley from what the actors do
             for a in sh.actors.values():
                 for (te, name, data) in a.events:
@@ -511,8 +733,8 @@ class Film:
         with open(path, "w") as f:
             for sh, st, d in zip(self.shots, self.starts, self.durs):
                 if sh.spec.get("narration"):
-                    a = st + float(sh.spec.get("voice_at", 0.25))
-                    f.write("%d\n%s --> %s\n%s\n\n" % (k, ts(a), ts(min(st + d, a + sh.voice_len + 0.2)), sh.spec["narration"]))
+                    a = st + sh.v_at
+                    f.write("%d\n%s --> %s\n%s\n\n" % (k, ts(a), ts(a + sh.voice_len + 0.15), sh.spec["narration"]))
                     k += 1
 
 
@@ -559,9 +781,41 @@ def _worker(args):
     return path
 
 
+def spec_aspect(spec):
+    return "16:9" if str(spec.get("aspect", "9:16")).strip().lower() in ("16:9", "wide", "landscape") else "9:16"
+
+
+def _render_other_aspect(spec, out_mp4, aspect, **kw):
+    """W / H are fixed when anim is imported, so a film in the other aspect renders in a child process"""
+    import sys
+    tmpd = tempfile.mkdtemp(prefix="anim-asp-")
+    sp, ip = os.path.join(tmpd, "spec.json"), os.path.join(tmpd, "info.json")
+    with open(sp, "w") as f:
+        json.dump(spec, f)
+    env = dict(os.environ, ANIM_ASPECT=aspect)
+    eng = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    env["PYTHONPATH"] = eng + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
+    code = ("import json, sys\nfrom anim import film\n"
+            "kw = json.loads(sys.argv[3])\n"
+            "info = film.render(json.load(open(sys.argv[1])), sys.argv[2], **kw)\n"
+            "json.dump(info, open(sys.argv[4], 'w'))\n")
+    subprocess.run([sys.executable, "-c", code, sp, os.path.abspath(out_mp4), json.dumps(kw), ip], env=env, check=True)
+    with open(ip) as f:
+        info = json.load(f)
+    shutil.rmtree(tmpd, ignore_errors=True)
+    return info
+
+
 def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=False, voice_fn=None, frames=None):
-    """render a film spec to out_mp4 (+ .srt). Returns info for the studio pipeline."""
+    """render a film spec to out_mp4 (+ .srt). Returns info for the studio pipeline.
+    "aspect": "16:9" in the spec renders a 1920x1080 long-video film (in a child process when needed)."""
     global _FILM
+    want = spec_aspect(spec)
+    if want != ASPECT:
+        if voice_fn is not None:
+            raise ValueError("voice_fn can't cross into the %s render process" % want)
+        return _render_other_aspect(spec, out_mp4, want, voice=voice, cache=cache, workers=workers, crf=crf,
+                                    preview=preview, frames=frames)
     text.ensure_fonts()
     t0 = time.time()
     film = Film(spec, voice=voice, cache=cache, voice_fn=voice_fn)
@@ -602,6 +856,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
     took = time.time() - t0
     print("film kész: %.1f s, %d képkocka, %.0f s alatt (%d szál)" % (film.total, nfr, took, len(chunks)))
     return dict(path=out_mp4, duration=film.total, scene_durations=film.durs, zone_hits=[], look={"anim": True},
+                aspect=ASPECT, size=[W, H],
                 turn_time=None if film.turn_time is None else round(float(film.turn_time), 2),
                 timeline=[dict(type="film", set=sh.set.name, dur=round(d, 2),
                                words=len(str(sh.spec.get("narration") or "").split()), hook=i == 0,
@@ -611,7 +866,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
 TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble")
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
 SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh")
-PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", None)
+PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", None)
 TEXT_KEYS = ("box", "counter", "year", "big")
 
 
@@ -622,8 +877,10 @@ def validate(spec):
     from .audio import make as _snd
     out = []
     shots = spec.get("shots") or []
-    if not 4 <= len(shots) <= 16:
-        out.append("film: %d shots (want 4-16)" % len(shots))
+    long_film = spec_aspect(spec) == "16:9"          # 16:9 = the long YouTube video (5-8 min)
+    lo, hi = (40, 90) if long_film else (4, 16)
+    if not lo <= len(shots) <= hi:
+        out.append("film: %d shots (want %d-%d)" % (len(shots), lo, hi))
     words = 0
     grandpa = False
     for i, sh in enumerate(shots):
@@ -682,7 +939,9 @@ def validate(spec):
             out.append("Grandpa (look grandpa / grandpa_cane) must be on screen (owner: Grandpa in every video)")
         if spec.get("turn") is None and not any(s.get("turn") for s in shots):
             out.append("no turn: set \"turn\" (shot index) for the TikTok drop sync")
-    if not 45 <= words <= 140:
+    if long_film and not 600 <= words <= 1100:
+        out.append("narration %d words in total (want 600-1100 for a long film, about 5-8 min)" % words)
+    elif not long_film and not 45 <= words <= 140:
         out.append("narration %d words in total (want 45-140, about 25-60 s)" % words)
     return out
 

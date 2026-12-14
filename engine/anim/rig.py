@@ -249,6 +249,7 @@ class Look:
 
 SUIT = (0.165, 0.155, 0.175)
 GOLD = (1.0, 0.80, 0.38)
+TIE = (0.48, 0.09, 0.13)          # deep wine silk tie with a gold tie bar
 LOOKS = {
     # white hero with a dark outline (the look of the reference films, our own drawing)
     "hero": Look("pure"),
@@ -262,12 +263,15 @@ LOOKS = {
     # young Grandpa: the white hero + his flat cap (the cap is how you know him at every age)
     "young_grandpa": Look("pure", cap=True),
     # Grandpa now (owner 2026-12-14): rich, cool, wise boss - dark suit, flat cap, white beard, gold, cigar
-    # owner 2026-12-14 14:46: + sunglasses and an expensive gold watch on the wrist
-    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, shades=True),
-    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, cane=True,
-                         shades=True),
-    # the same boss without the glasses (indoors at night, a tender moment)
-    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD),
+    # owner 2026-12-14: sunglasses (black frame) + expensive gold watch; a gentleman in a three-piece pinstripe suit;
+    # his walking cane always in hand ("legyen a papa kezében a sétabotja, mert nem tűnik nagypapának")
+    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True, cane=True),
+    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True,
+                         cane=True),
+    # both hands busy (e.g. lifting, climbing): no cane
+    "grandpa_free": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True),
+    # the same boss without the glasses (a tender moment)
+    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, cane=True),
     "kid": Look("pure", fill=(0.96, 0.96, 0.95)),
     "woman": Look("pure", hair="bun"),
 }
@@ -346,7 +350,8 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
     _prop(ctx, glow, body, J, f, props.get("l"), "l", behind=True, extra=extra)
     arm("l", limb_far, farf)
     leg("l", limb_far)
-    if look.cane:
+    seated = (max(J["l_ankle"][1], J["r_ankle"][1]) - J["pelvis"][1]) < body.h * 0.36
+    if look.cane and not seated:
         _cane(ctx, glow, body, J, f, extra)
     # torso
     _seg(ctx, [J["pelvis"], J["chest"]], tw, limb_fill, edge, elw)
@@ -361,12 +366,17 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
         _seg(ctx, [J["neck"], (J["neck"][0] * 0.5 + hx * 0.5, J["neck"][1] * 0.5 + hy * 0.5)], w * 0.8, fill, line, lw)
         ctx.arc(hx, hy, r + lw, 0, 2 * math.pi); ctx.set_source_rgb(*line); ctx.fill()
         ctx.arc(hx, hy, r, 0, 2 * math.pi); ctx.set_source_rgb(*fill); ctx.fill()
+    faced = look.style == "pure" and look.face is not False
+    if faced:
+        _ear_nose(ctx, body, J, f, look, lw)
     if look.hair:
         _hair(ctx, body, J, f, look)
     if look.beard:
         _beard(ctx, body, J, f, look, lw)
-    if look.face:
-        _face(ctx, body, J, f, look.face, extra)
+    if faced:
+        if isinstance(look.face, str) and "face" not in extra:
+            extra = dict(extra, face=expression(look.face))
+        _face2(ctx, body, J, f, look, extra, lw)
     if look.cap:
         _cap(ctx, body, J, f, look, lw)
     if look.hat:
@@ -375,6 +385,8 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
         _shades(ctx, glow, body, J, f)
     # near side
     leg("r", limb_fill)
+    if look.cane and seated:            # seated: the cane is planted in front of his shins, far hand on the knob
+        _cane(ctx, glow, body, J, f, dict(extra, cane_front=True))
     hook = extra.get("before_near_arm")
     if hook:
         hook(ctx)
@@ -536,18 +548,17 @@ def _beard(ctx, body, J, f, look, lw):
 
 
 def _shades(ctx, glow, body, J, f):
-    """boss sunglasses in profile: dark gradient lens, thin gold frame + brow bar, gold temple to the ear, a glint"""
+    """boss sunglasses in profile: dark gradient lens in a thick black frame (owner 2026-12-14: "fekete tokkal"),
+    black temple to the ear, a glint"""
     hx, hy = J["head"]
     r = body.head_r
     a = J["head_a"] * D2R
     ctx.save()
     ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
-    gold = (1.0, 0.80, 0.38)
+    frame = (0.03, 0.03, 0.035)
     # temple arm back to the ear (under the cap edge)
     ctx.move_to(r * 0.40, -r * 0.10); ctx.line_to(-r * 0.42, -r * 0.16)
-    ctx.set_source_rgb(0.10, 0.08, 0.06); ctx.set_line_width(r * 0.10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
-    ctx.move_to(r * 0.40, -r * 0.10); ctx.line_to(-r * 0.42, -r * 0.16)
-    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.05); ctx.stroke()
+    ctx.set_source_rgb(*frame); ctx.set_line_width(r * 0.10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
     # lens
     ctx.new_path()
     ctx.move_to(r * 0.36, -r * 0.17)
@@ -561,20 +572,18 @@ def _shades(ctx, glow, body, J, f):
     g.add_color_stop_rgb(0, 0.02, 0.02, 0.03); g.add_color_stop_rgb(1, 0.20, 0.16, 0.22)
     ctx.set_source(g); ctx.fill()
     ctx.append_path(lens)
-    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.045); ctx.stroke()
-    # brow bar
+    ctx.set_source_rgb(*frame); ctx.set_line_width(r * 0.09); ctx.stroke()
+    # thick black brow bar with a faint sheen
     ctx.move_to(r * 0.33, -r * 0.18); ctx.line_to(r * 1.10, -r * 0.20)
-    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.08); ctx.stroke()
+    ctx.set_source_rgb(*frame); ctx.set_line_width(r * 0.13); ctx.stroke()
+    ctx.move_to(r * 0.42, -r * 0.215); ctx.line_to(r * 0.95, -r * 0.23)
+    ctx.set_source_rgba(1, 1, 1, 0.22); ctx.set_line_width(r * 0.025); ctx.stroke()
     # glint
     ctx.move_to(r * 0.56, r * 0.12); ctx.line_to(r * 0.80, -r * 0.10)
     ctx.set_source_rgba(1, 1, 1, 0.60); ctx.set_line_width(r * 0.07); ctx.stroke()
     ctx.move_to(r * 0.74, r * 0.14); ctx.line_to(r * 0.86, r * 0.03)
     ctx.set_source_rgba(1, 1, 1, 0.35); ctx.set_line_width(r * 0.04); ctx.stroke()
     ctx.restore()
-    if glow is not None:
-        gx = hx + f * r * 0.72 * math.cos(a) - r * 0.0 * math.sin(a)
-        gy = hy + r * 0.72 * math.sin(a * f) * f
-        glow.arc(gx, gy, r * 0.30, 0, 2 * math.pi); glow.set_source_rgba(1.0, 0.85, 0.55, 0.18); glow.fill()
 
 
 def _hair(ctx, body, J, f, look):
@@ -633,8 +642,144 @@ def _face(ctx, body, J, f, kind, extra):
     ctx.restore()
 
 
+# ------------------------------------------------------------------ faces (owner 2026-12-14: "mimikájuk még életszerűbb")
+# A face is a few numbers, blended over time: brow (-1 lowered .. 1 raised), tilt (-1 sad/worried: the front end up ..
+# 1 angry: the front end down), smile (-1 frown .. 1 smile), open (mouth 0..1), eye (lid opening, 1 = normal),
+# teeth (0/1), asym (a smirk: only the back corner moves). Talking (lip-sync to the voice) and blinking come on top.
+EXPRESSIONS = {
+    "neutral":   dict(brow=0.0, tilt=0.0, smile=0.0, open=0.0, eye=1.0, teeth=0.0, asym=0.0),
+    "smile":     dict(brow=0.15, tilt=0.0, smile=0.75, open=0.0, eye=0.9, teeth=0.0, asym=0.0),
+    "grin":      dict(brow=0.2, tilt=0.0, smile=0.95, open=0.32, eye=0.8, teeth=1.0, asym=0.0),
+    "laugh":     dict(brow=0.35, tilt=-0.2, smile=1.0, open=0.75, eye=0.45, teeth=1.0, asym=0.0),
+    "smirk":     dict(brow=-0.1, tilt=0.2, smile=0.55, open=0.0, eye=0.8, teeth=0.0, asym=1.0),
+    "cool":      dict(brow=-0.25, tilt=0.15, smile=0.25, open=0.0, eye=0.62, teeth=0.0, asym=0.6),
+    "angry":     dict(brow=-0.9, tilt=1.0, smile=-0.45, open=0.0, eye=0.85, teeth=0.0, asym=0.0),
+    "shout":     dict(brow=-0.9, tilt=1.0, smile=-0.3, open=0.85, eye=1.0, teeth=1.0, asym=0.0),
+    "sad":       dict(brow=0.2, tilt=-1.0, smile=-0.65, open=0.0, eye=0.7, teeth=0.0, asym=0.0),
+    "cry":       dict(brow=0.3, tilt=-1.0, smile=-0.8, open=0.25, eye=0.3, teeth=0.0, asym=0.0),
+    "worried":   dict(brow=0.35, tilt=-0.7, smile=-0.25, open=0.0, eye=1.05, teeth=0.0, asym=0.0),
+    "surprised": dict(brow=1.0, tilt=-0.2, smile=0.0, open=0.55, eye=1.3, teeth=0.0, asym=0.0),
+    "scared":    dict(brow=0.8, tilt=-0.7, smile=-0.35, open=0.4, eye=1.35, teeth=1.0, asym=0.0),
+    "focused":   dict(brow=-0.45, tilt=0.35, smile=0.0, open=0.0, eye=0.8, teeth=0.0, asym=0.0),
+    "tired":     dict(brow=-0.1, tilt=-0.3, smile=-0.2, open=0.0, eye=0.42, teeth=0.0, asym=0.0),
+    "proud":     dict(brow=0.25, tilt=0.0, smile=0.5, open=0.0, eye=0.75, teeth=0.0, asym=0.0),
+    "bored":     dict(brow=-0.2, tilt=0.0, smile=-0.1, open=0.0, eye=0.55, teeth=0.0, asym=0.0),
+    "hopeful":   dict(brow=0.45, tilt=-0.3, smile=0.35, open=0.0, eye=1.05, teeth=0.0, asym=0.0),
+}
+FACE_KEYS = ("brow", "tilt", "smile", "open", "eye", "teeth", "asym")
+
+
+def expression(name_or_dict):
+    if isinstance(name_or_dict, dict):
+        d = dict(EXPRESSIONS["neutral"]); d.update(name_or_dict)
+        return d
+    return dict(EXPRESSIONS.get(name_or_dict or "neutral", EXPRESSIONS["neutral"]))
+
+
+def _ear_nose(ctx, body, J, f, look, lw):
+    """profile nose on the front of the head and an ear at the side: the head stops being a ball"""
+    hx, hy = J["head"]
+    r = body.head_r
+    a = J["head_a"] * D2R
+    ctx.save()
+    ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
+    fill, line = look.fill, look.line
+    # nose: outline first, then the head is filled again over its root so no seam shows, then the nose fill
+    def nose():
+        ctx.new_path()
+        ctx.move_to(r * 0.90, -r * 0.16)
+        ctx.curve_to(r * 1.04, -r * 0.04, r * 1.16, r * 0.10, r * 1.12, r * 0.17)
+        ctx.curve_to(r * 1.08, r * 0.24, r * 0.98, r * 0.25, r * 0.90, r * 0.22)
+        ctx.close_path()
+    nose(); ctx.set_source_rgb(*line); ctx.set_line_width(lw * 2); ctx.stroke()
+    ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.set_source_rgb(*fill); ctx.fill()
+    nose(); ctx.set_source_rgb(*fill); ctx.fill()
+    # ear: a small C at the back of the head (an outline only, so it never reads as an eye)
+    ex, ey, er = -r * 0.16, r * 0.10, r * 0.15
+    ctx.new_path()
+    ctx.save(); ctx.translate(ex, ey); ctx.scale(0.75, 1.0)
+    ctx.arc(0, 0, er, -math.pi * 0.55, math.pi * 0.55); ctx.restore()
+    ctx.set_source_rgba(*line, 0.55); ctx.set_line_width(max(0.9, lw * 0.75)); ctx.stroke()
+    ctx.restore()
+
+
+def _face2(ctx, body, J, f, look, extra, lw):
+    """eye, brow, mouth (smile, frown, smirk, open, teeth), the cheek fold; talking and blinking on top.
+    Hidden parts are skipped: under sunglasses no eye, under a flat cap no brow."""
+    hx, hy = J["head"]
+    r = body.head_r
+    a = J["head_a"] * D2R
+    e = extra.get("face") or EXPRESSIONS["neutral"]
+    blink = float(extra.get("blink", 0.0))
+    talk = float(extra.get("talk", 0.0))
+    ink = (0.09, 0.08, 0.10) if look.fill[0] > 0.6 else _shade(look.line, 0.6)
+    ctx.save()
+    ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    smile, op, asym = e["smile"], max(e["open"], talk), e["asym"]
+    old = bool(look.beard)
+    # cheek fold (age line / smile line): from beside the nose down towards the mouth corner
+    if old or smile > 0.3:
+        k = max(0.0, smile)
+        ctx.move_to(r * 0.80, r * 0.12 - r * 0.05 * k)
+        ctx.curve_to(r * 0.66, r * 0.22 - r * 0.05 * k, r * 0.60, r * 0.32, r * 0.62, r * 0.44 - r * 0.08 * k)
+        ctx.set_source_rgba(*ink, 0.35 if old else 0.25 * k); ctx.set_line_width(max(0.8, r * 0.035)); ctx.stroke()
+    # eye (not under sunglasses)
+    if not look.shades:
+        ex, ey = r * 0.56, -r * 0.03
+        h = r * 0.115 * max(0.0, e["eye"]) * (1 - clamp(blink))
+        w = r * 0.10 * (1 + 0.15 * max(0.0, e["eye"] - 1))
+        if h > r * 0.012:
+            ctx.save(); ctx.translate(ex, ey); ctx.scale(1.0, h / w)
+            ctx.arc(0, 0, w, 0, 2 * math.pi); ctx.restore()
+            ctx.set_source_rgb(*ink); ctx.fill()
+            ctx.arc(ex + w * 0.35, ey - h * 0.35, max(0.6, r * 0.022), 0, 2 * math.pi)
+            ctx.set_source_rgba(1, 1, 1, 0.85); ctx.fill()
+        else:                                        # closed lid
+            ctx.move_to(ex - w, ey); ctx.line_to(ex + w, ey + r * 0.01)
+            ctx.set_source_rgb(*ink); ctx.set_line_width(max(0.8, r * 0.035)); ctx.stroke()
+        if e["eye"] < 0.8:                           # heavy upper lid: cool, tired, laughing
+            ctx.move_to(ex - w * 1.2, ey - h - r * 0.01); ctx.line_to(ex + w * 1.2, ey - h + r * 0.005)
+            ctx.set_source_rgba(*ink, 0.9); ctx.set_line_width(max(0.8, r * 0.03)); ctx.stroke()
+    # brow (not under a flat cap or hat brim)
+    if not look.cap and not look.hat:
+        by = -r * 0.24 - r * 0.09 * e["brow"]
+        tilt = e["tilt"] * r * 0.08
+        bx0, bx1 = r * 0.40, r * 0.74
+        ctx.move_to(bx0, by - tilt * 0.6); ctx.line_to(bx1, by + tilt)
+        col = (0.85, 0.85, 0.87) if old else ink
+        if old:
+            ctx.set_source_rgb(*look.line); ctx.set_line_width(r * 0.11); ctx.stroke()
+            ctx.move_to(bx0, by - tilt * 0.6); ctx.line_to(bx1, by + tilt)
+        ctx.set_source_rgb(*col); ctx.set_line_width(r * (0.085 if old else 0.08)); ctx.stroke()
+    # mouth: corners at the back (x 0.60) and the front (x 0.90); lips open by `op`
+    my = r * (0.50 if old else 0.42)
+    bx, fx_ = r * 0.60, r * 0.90
+    lift = -smile * r * 0.10
+    bcy = my + lift * (1.0 + 0.6 * asym)              # the back corner carries the smile (and the smirk)
+    fcy = my + lift * (0.35 * (1 - asym))
+    if op > 0.04:
+        gap = r * 0.20 * op
+        ctx.move_to(bx, bcy)
+        ctx.curve_to(r * 0.70, my - r * 0.02 + lift * 0.3, r * 0.82, my - r * 0.02, fx_, fcy)
+        ctx.curve_to(r * 0.84, fcy + gap * 0.9, r * 0.70, my + gap + lift * 0.2, bx, bcy)
+        ctx.close_path()
+        ctx.set_source_rgb(0.24, 0.05, 0.07); ctx.fill_preserve()
+        ctx.set_source_rgb(*ink); ctx.set_line_width(max(0.8, r * 0.035)); ctx.stroke()
+        if e["teeth"] > 0.5 and op > 0.15:
+            ctx.move_to(bx + r * 0.04, bcy + r * 0.015)
+            ctx.line_to(fx_ - r * 0.04, fcy + r * 0.015)
+            ctx.set_source_rgb(0.97, 0.96, 0.92); ctx.set_line_width(max(0.8, r * 0.05)); ctx.stroke()
+    else:
+        ctx.move_to(bx, bcy)
+        ctx.curve_to(r * 0.70, my + lift * 0.35, r * 0.80, my + lift * 0.1, fx_, fcy)
+        ctx.set_source_rgb(*ink); ctx.set_line_width(max(0.9, r * 0.055)); ctx.stroke()
+    ctx.restore()
+
+
 def _suit_details(ctx, glow, body, J, p, f, look):
-    """white shirt V, lapel and a gold tie over the dark suit torso"""
+    """a gentleman's three-piece suit on the torso: pinstripes, white shirt + collar, silk tie with a gold bar,
+    satin peaked lapel, waistcoat with buttons and a gold pocket-watch chain, a white pocket square"""
     px, py = J["pelvis"]
     cx, cy = J["chest"]
     L = math.hypot(cx - px, cy - py) or 1.0
@@ -646,38 +791,91 @@ def _suit_details(ctx, glow, body, J, p, f, look):
     def at(up, side):
         return cx - ux * T * up + nx * tw * side, cy - uy * T * up + ny * tw * side
 
-    ctx.move_to(*at(-0.02, 0.05)); ctx.line_to(*at(-0.02, 0.98)); ctx.line_to(*at(0.40, 0.62)); ctx.close_path()
-    ctx.set_source_rgb(0.93, 0.93, 0.92); ctx.fill()
-    if look.tie:
-        a0, a1 = at(0.02, 0.62), at(0.38, 0.66)
+    # pinstripes, clipped to the torso stroke
+    ctx.save()
+    path_w = body.torso_w
+    ctx.move_to(*at(-0.25, -1.0)); ctx.line_to(*at(-0.25, 1.0)); ctx.line_to(*at(1.25, 1.0)); ctx.line_to(*at(1.25, -1.0))
+    ctx.close_path(); ctx.clip()
+    for k in (-0.62, -0.22, 0.18, 0.58):
+        a0, a1 = at(-0.2, k), at(1.2, k)
         ctx.move_to(*a0); ctx.line_to(*a1)
-        ctx.set_source_rgb(*_shade(look.tie, 0.62)); ctx.set_line_width(tw * 0.30); ctx.stroke()
-        gx, gy = at(0.17, 0.64)
-        ctx.arc(gx, gy, tw * 0.11, 0, 2 * math.pi); ctx.set_source_rgb(*look.tie); ctx.fill()
+    ctx.set_source_rgba(0.75, 0.73, 0.78, 0.16); ctx.set_line_width(max(0.8, path_w * 0.025)); ctx.stroke()
+    ctx.restore()
+    # waistcoat: a charcoal panel down the front with three buttons
+    ctx.move_to(*at(0.0, 0.18)); ctx.line_to(*at(0.0, 0.96)); ctx.line_to(*at(0.86, 0.90)); ctx.line_to(*at(0.92, 0.40))
+    ctx.close_path(); ctx.set_source_rgb(0.24, 0.22, 0.25); ctx.fill()
+    for k, up in enumerate((0.30, 0.50, 0.70)):
+        bx, by = at(up, 0.80)
+        ctx.arc(bx, by, max(1.2, tw * 0.055), 0, 2 * math.pi); ctx.set_source_rgb(0.08, 0.07, 0.08); ctx.fill()
+    # pocket-watch chain from the middle button to the waistcoat pocket
+    b0 = at(0.50, 0.80); b1 = at(0.62, 0.28)
+    mx, my = (b0[0] + b1[0]) / 2 + ux * T * 0.06, (b0[1] + b1[1]) / 2 + uy * T * 0.06
+    ctx.move_to(*b0); ctx.curve_to(mx, my, mx, my, *b1)
+    ctx.set_source_rgb(*GOLD); ctx.set_line_width(max(1.0, tw * 0.045)); ctx.stroke()
+    # white shirt V + collar points
+    ctx.move_to(*at(-0.02, 0.10)); ctx.line_to(*at(-0.02, 0.98)); ctx.line_to(*at(0.34, 0.70)); ctx.close_path()
+    ctx.set_source_rgb(0.95, 0.95, 0.94); ctx.fill()
+    ctx.move_to(*at(-0.04, 0.40)); ctx.line_to(*at(0.10, 0.66)); ctx.line_to(*at(-0.04, 0.80)); ctx.close_path()
+    ctx.set_source_rgb(1.0, 1.0, 1.0); ctx.fill()
+    # silk tie: knot + blade, with a gold tie bar
+    if look.tie:
+        k0, k1 = at(0.02, 0.70), at(0.08, 0.72)
+        ctx.move_to(*k0); ctx.line_to(*k1)
+        ctx.set_source_rgb(*_shade(look.tie, 0.85)); ctx.set_line_width(tw * 0.22); ctx.stroke()
+        ctx.move_to(*at(0.08, 0.68)); ctx.line_to(*at(0.06, 0.80)); ctx.line_to(*at(0.42, 0.80)); ctx.line_to(*at(0.48, 0.72))
+        ctx.line_to(*at(0.42, 0.64)); ctx.close_path()
+        ctx.set_source_rgb(*look.tie); ctx.fill()
+        ctx.move_to(*at(0.12, 0.70)); ctx.line_to(*at(0.40, 0.72))
+        ctx.set_source_rgba(1, 1, 1, 0.18); ctx.set_line_width(max(0.8, tw * 0.04)); ctx.stroke()
+        t0, t1 = at(0.26, 0.58), at(0.26, 0.86)
+        ctx.move_to(*t0); ctx.line_to(*t1)
+        ctx.set_source_rgb(*GOLD); ctx.set_line_width(max(1.0, tw * 0.06)); ctx.stroke()
         if glow is not None:
-            glow.arc(gx, gy, tw * 0.32, 0, 2 * math.pi); glow.set_source_rgba(*look.tie, 0.30); glow.fill()
-    ctx.move_to(*at(-0.02, -0.05)); ctx.line_to(*at(0.48, 0.42))
-    ctx.set_source_rgba(*look.edge, 0.55); ctx.set_line_width(max(1.0, tw * 0.07)); ctx.stroke()
-    # pocket square
-    qx, qy = at(0.30, -0.15)
-    ctx.move_to(qx - nx * 2 - ux * 4, qy - ny * 2 - uy * 4)
-    ctx.line_to(qx + nx * tw * 0.3, qy + ny * tw * 0.3)
-    ctx.line_to(qx + nx * tw * 0.1 + ux * tw * 0.3, qy + ny * tw * 0.1 + uy * tw * 0.3)
-    ctx.close_path(); ctx.set_source_rgba(*GOLD, 0.9); ctx.fill()
+            gx, gy = at(0.26, 0.72)
+            glow.arc(gx, gy, tw * 0.22, 0, 2 * math.pi); glow.set_source_rgba(*GOLD, 0.18); glow.fill()
+    # satin peaked lapel: a lighter band from the collar down to the waistcoat, with the notch
+    ctx.move_to(*at(-0.06, 0.08)); ctx.line_to(*at(0.06, 0.30)); ctx.line_to(*at(-0.02, 0.36))   # peak
+    ctx.line_to(*at(0.52, 0.52)); ctx.line_to(*at(0.56, 0.40)); ctx.line_to(*at(0.08, 0.14)); ctx.close_path()
+    ctx.set_source_rgb(0.30, 0.28, 0.32); ctx.fill_preserve()
+    ctx.set_source_rgba(*look.edge, 0.65); ctx.set_line_width(max(1.0, tw * 0.035)); ctx.stroke()
+    # white pocket square (folded points) on the breast pocket
+    qx, qy = at(0.30, -0.20)
+    ctx.move_to(qx - nx * tw * 0.20, qy - ny * tw * 0.20)
+    ctx.line_to(qx - nx * tw * 0.08 + ux * tw * 0.30, qy - ny * tw * 0.08 + uy * tw * 0.30)
+    ctx.line_to(qx + nx * tw * 0.04 + ux * tw * 0.16, qy + ny * tw * 0.04 + uy * tw * 0.16)
+    ctx.line_to(qx + nx * tw * 0.14 + ux * tw * 0.28, qy + ny * tw * 0.14 + uy * tw * 0.28)
+    ctx.line_to(qx + nx * tw * 0.24, qy + ny * tw * 0.24)
+    ctx.close_path(); ctx.set_source_rgb(0.97, 0.97, 0.96); ctx.fill()
 
 
 def _cane(ctx, glow, body, J, f, extra):
-    """walking cane in the far hand; the tip rests on the ground if extra['ground'] is set"""
+    """gentleman's walking cane in the far hand: black lacquer, gold knob, gold ring; the tip rests on the ground
+    if extra['ground'] is set"""
     hx, hy = J["l_hand"]
     g = extra.get("ground")
-    tip = (hx + f * body.h * 0.04, g if g is not None else hy + body.h * 0.42)
-    ctx.move_to(hx, hy - body.limb_w * 0.3); ctx.line_to(*tip)
-    ctx.set_source_rgb(0.10, 0.07, 0.06); ctx.set_line_width(body.limb_w * 0.32); ctx.stroke()
-    ctx.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.38, 0, 2 * math.pi)
+    if extra.get("cane_front"):
+        kx = max(J["l_knee"][0], J["r_knee"][0]) if f > 0 else min(J["l_knee"][0], J["r_knee"][0])
+        tip = (kx + f * body.h * 0.03, g if g is not None else hy + body.h * 0.42)
+    else:
+        tip = (hx + f * body.h * 0.04, g if g is not None else hy + body.h * 0.42)
+    top = (hx, hy - body.limb_w * 0.3)
+    lw = body.limb_w * 0.30
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.move_to(*top); ctx.line_to(*tip)
+    ctx.set_source_rgb(0.02, 0.02, 0.03); ctx.set_line_width(lw + 2.0); ctx.stroke()
+    ctx.move_to(*top); ctx.line_to(*tip)
+    ctx.set_source_rgb(0.07, 0.06, 0.07); ctx.set_line_width(lw); ctx.stroke()
+    ctx.move_to(top[0] + lw * 0.2, top[1]); ctx.line_to(tip[0] + lw * 0.2, tip[1])      # lacquer highlight
+    ctx.set_source_rgba(1, 1, 1, 0.16); ctx.set_line_width(max(0.8, lw * 0.22)); ctx.stroke()
+    rx, ry = top[0] + (tip[0] - top[0]) * 0.86, top[1] + (tip[1] - top[1]) * 0.86      # gold ferrule ring
+    ctx.arc(rx, ry, lw * 0.62, 0, 2 * math.pi); ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.40, 0, 2 * math.pi)
     ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(hx - body.limb_w * 0.12, hy - body.limb_w * 0.48, body.limb_w * 0.12, 0, 2 * math.pi)
+    ctx.set_source_rgb(1.0, 0.95, 0.80); ctx.fill()
     if glow is not None:
-        glow.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.9, 0, 2 * math.pi)
-        glow.set_source_rgba(*GOLD, 0.25); glow.fill()
+        glow.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.8, 0, 2 * math.pi)
+        glow.set_source_rgba(*GOLD, 0.18); glow.fill()
 
 
 def mouth(body, J, f):
@@ -738,6 +936,17 @@ def _prop(ctx, glow, body, J, f, kind, side, behind, extra):
         ctx.restore()
     elif kind == "block":
         gold_block(ctx, glow, hx + f * 6 * s, hy - 6 * s, 30 * s, 1.0)
+    elif kind == "ball":
+        # a kid's play ball: red with a white band, dark rim and a highlight, held in the palm
+        r = 17 * s
+        ctx.save(); ctx.translate(hx + f * 8 * s, hy - 6 * s)
+        ctx.arc(0, 0, r + 2 * s, 0, 2 * math.pi); ctx.set_source_rgb(0.10, 0.06, 0.05); ctx.fill()
+        ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.set_source_rgb(0.86, 0.18, 0.14); ctx.fill()
+        ctx.save(); ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.clip()
+        ctx.rectangle(-r, -r * 0.24, 2 * r, r * 0.48); ctx.set_source_rgb(0.97, 0.94, 0.88); ctx.fill()
+        ctx.restore()
+        ctx.arc(-r * 0.35, -r * 0.4, r * 0.22, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.55); ctx.fill()
+        ctx.restore()
     elif kind == "briefcase":
         ctx.save(); ctx.translate(hx, hy + 18 * s)
         _rr(ctx, -20 * s, -14 * s, 40 * s, 28 * s, 4 * s); ctx.set_source_rgb(0.28, 0.17, 0.10); ctx.fill()

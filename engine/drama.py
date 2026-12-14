@@ -268,7 +268,7 @@ def _wrap(ctx, txt, maxw):
 
 
 def bubble(ctx, b, hx, hy, t):
-    """dark glass bubble with a white rim; the words type in."""
+    """Studio card bubble (dark, hairline; the key line gets an orange rim); the words type in."""
     at = b.get("at", 0.3)
     q = (t - at) / 0.32
     if q <= 0:
@@ -294,9 +294,9 @@ def bubble(ctx, b, hx, hy, t):
     def P(c):
         M.rrect(c, bx, by, bw, bh, 28)
         c.move_to(tx - 18, by + bh); c.line_to(tx, tail_y); c.line_to(tx + 18, by + bh)
-    ctx.save(); P(ctx); ctx.set_source_rgba(0.06, 0.06, 0.075, 0.94 * a); ctx.fill(); ctx.restore()
-    rim = GOLD if b.get("gold") else (1, 1, 1)
-    M.glow_stroke(ctx, P, a, 3.0, rim)
+    M.ios_card(ctx, P, a, hair=not b.get("gold"))      # 2026-12-14: the Studio card (dark #1c1c1e, hairline)
+    if b.get("gold"):                                  # the key line: a thin Studio-orange rim
+        ctx.save(); P(ctx); ctx.set_source_rgba(GOLD[0], GOLD[1], GOLD[2], 0.9 * a); ctx.set_line_width(2.4); ctx.stroke(); ctx.restore()
     # typewriter: ~26 characters a second, starting with the pop
     n = int(max(0.0, t - at - 0.05) * 26) + 1
     left = n

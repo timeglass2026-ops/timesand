@@ -13,6 +13,7 @@ Actor script (JSON-friendly):
              {"t": 6.0, "do": "stand_up"}, {"do": "run", "to": 1400} ]}
 """
 import math
+import random
 
 from .core import clamp, lerp, ease, smoothstep, noise, fbm, rand, Track
 from . import rig
@@ -123,8 +124,15 @@ class Walk(Action):
         return self.st.copy(x=self.x1, f=self.f, posture="stand")
 
     def ground_at(self, x):
+        """the hips follow a SMOOTH ground: a triangle-weighted average over about one stride, so on stairs the
+        body glides up instead of jumping at every step edge (the feet still land on the real steps)"""
         S = self.S
-        return sum(self.gy(x + k * S * 0.12) for k in (-2, -1, 0, 1, 2)) / 5.0
+        tot, wsum = 0.0, 0.0
+        for k in range(-8, 9):
+            w = 9 - abs(k)
+            tot += w * self.gy(x + k * S * 0.075)
+            wsum += w
+        return tot / wsum
 
     def pose(self, tl):
         b = self.body
@@ -169,6 +177,17 @@ class Walk(Action):
                 ank = (gx, gyy - b.ankle_h - lift * amp)
                 fa = lerp(58.0, 100.0, w) if w < 0.85 else lerp(100.0, 90.0, (w - 0.85) / 0.15)
                 fa = lerp(90.0, fa, amp)
+                # toe-off: the stance ended with the heel up (ankle raised over the toe); start the swing from
+                # exactly there and ease into the swing path, so the foot never pops (owner 2026-12-14: smoother)
+                heel_end = 32.0 * amp
+                if heel_end > 0.5:
+                    g0p = self.gy(x_from)
+                    toe0 = (x_from + f * b.foot, g0p - b.ankle_h * 0.6)
+                    ddx, ddy = dir_down(90.0 - heel_end, f)
+                    a0 = (toe0[0] - ddx * b.foot, toe0[1] - ddy * b.foot)
+                    k = smoothstep(0.0, 0.35, w)
+                    ank = (lerp(a0[0], ank[0], k), lerp(a0[1], ank[1], k))
+                    fa = lerp(90.0 - heel_end, fa, smoothstep(0.0, 0.25, w))
             # standing still between strides: feet under the hips
             if amp < 1:
                 still = (x + f * (-0.06 if s == "l" else 0.06) * b.h * 0.5, self.gy(x) - b.ankle_h)
@@ -463,22 +482,29 @@ class Drop(Keyed):
     def end_state(self):
         return self.st.copy(x=self.xl, f=self.f, posture="back", y=self.yland)
 
-    def pose(self, tl):
-        b = self.body
+    def _air(self, tl):
         air = P(rot=-35, lean=-10, neck=22, l_hip=60, r_hip=30, l_knee=70, r_knee=40, l_sh=160, r_sh=150, l_el=30,
                 r_el=20)
+        u = tl / max(1e-6, self.t_hit)
+        p = mix(STAND, air, ease("quad_out", clamp(tl / 0.25)))
+        p["rot"] = lerp(-10, -80, ease("quad_in", u))
+        # flail
+        p["l_sh"] += 18 * math.sin(tl * 21)
+        p["r_sh"] += 18 * math.sin(tl * 19 + 1)
+        return p
+
+    def pose(self, tl):
+        b = self.body
         if tl < self.t_hit:
             u = tl / max(1e-6, self.t_hit)
-            p = mix(STAND, air, ease("quad_out", clamp(tl / 0.25)))
-            p["rot"] = lerp(-10, -80, ease("quad_in", u))
-            # flail
-            p["l_sh"] += 18 * math.sin(tl * 21)
-            p["r_sh"] += 18 * math.sin(tl * 19 + 1)
+            p = self._air(tl)
             y = self.ystart + 0.5 * self.g * tl * tl
             x = self.x0 + self.f * self.drift * ease("sine_out", u)
         else:
             k = tl - self.t_hit
-            p = mix(dict(LIE_BACK, neck=-6, l_sh=40, r_sh=30), LIE_BACK, ease("quad_out", clamp(k / 0.35)))
+            lie = mix(dict(LIE_BACK, neck=-6, l_sh=40, r_sh=30), LIE_BACK, ease("quad_out", clamp(k / 0.35)))
+            # the limbs slam down over 0.16 s instead of teleporting (owner 2026-12-14: smoother)
+            p = mix(self._air(self.t_hit), lie, ease("quad_out", clamp(k / 0.16)))
             bounce = b.h * 0.05 * math.exp(-k * 9) * abs(math.sin(k * 16))
             y = self.yland - bounce
             x = self.xl
@@ -905,11 +931,102 @@ class Gesture(Sit):
         return p
 
 
+class StandGesture(Idle):
+    """the same boss gestures standing up (street, bar, office): point, wave_off, lean_in, open, count.
+    The cane hand stays down on the cane; the near hand (cigar) talks."""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self.kind = spec.get("kind", "point")
+        self.dur = float(spec.get("dur", 1.6))
+
+    def pose(self, tl):
+        p = Idle.pose(self, tl)
+        b = self.body
+        u = clamp(tl / self.dur)
+        k = self.kind
+        inn = ease("back_out", smoothstep(0.0, 0.3, u))
+        out = 1 - smoothstep(0.78, 1.0, u)
+        w = inn * out
+        if k == "point":
+            at = self.spec.get("at")
+            q = dict(p)
+            if at:
+                solve_arm(b, q, "r", (float(at[0]), float(at[1])), pole=90)
+            else:
+                q["r_sh"], q["r_el"] = 82, 10
+            jab = 0.06 * math.sin(clamp((u - 0.35) / 0.3) * math.pi) if 0.35 < u < 0.65 else 0
+            p["r_sh"] = lerp(p["r_sh"], q["r_sh"] + jab * 60, w)
+            p["r_el"] = lerp(p["r_el"], q["r_el"], w)
+            p["lean"] += 3 * w
+            p["neck"] += 4 * w
+        elif k == "wave_off":
+            sw = math.sin(clamp((u - 0.2) / 0.5) * math.pi)
+            p["r_sh"] = lerp(p["r_sh"], 55 + 35 * sw, w)
+            p["r_el"] = lerp(p["r_el"], 70 - 40 * sw, w)
+            p["neck"] -= 8 * w * sw
+        elif k == "lean_in":
+            p["lean"] = lerp(p["lean"], 10, w)
+            p["r_sh"] = lerp(p["r_sh"], 40, w)
+            p["r_el"] = lerp(p["r_el"], 80, w)
+        elif k == "open":
+            p["r_sh"] = lerp(p["r_sh"], 45, w)
+            p["r_el"] = lerp(p["r_el"], 70, w)
+            p["neck"] = lerp(p["neck"], -5, w)
+        elif k == "count":
+            tap = abs(math.sin(clamp(u) * math.pi * 4))
+            p["r_sh"] = lerp(p["r_sh"], 35, w)
+            p["r_el"] = lerp(p["r_el"], 75 + 10 * tap, w)
+        return ground_pose(b, p, self.gy(self.x0))
+
+
+class StandPuff(Idle):
+    """a slow pull on the cigar standing up (street, bar): hand to mouth, ember flares, smoke out"""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self.dur = float(spec.get("dur", 2.4))
+        self.events.append((self.dur * 0.62, "exhale", {}))
+        self.events.append((self.dur * 0.25, "puff", {}))
+
+    def pose(self, tl):
+        p = Idle.pose(self, tl)
+        b = self.body
+        u = clamp(tl / self.dur)
+        w = smoothstep(0.05, 0.28, u) * (1 - smoothstep(0.48, 0.66, u))
+        if w > 0:
+            J = fk(b, p)
+            mx, my = rig.mouth(b, J, self.f)
+            q = dict(p)
+            solve_arm(b, q, "r", (mx - self.f * b.h * 0.045, my + b.h * 0.02), pole=20.0)
+            p["r_sh"] = lerp(p["r_sh"], q["r_sh"], ease("sine_inout", w))
+            p["r_el"] = lerp(p["r_el"], q["r_el"], ease("sine_inout", w))
+            p["neck"] += -6 * w
+        p["_ember"] = 0.55 + 0.45 * smoothstep(0.22, 0.32, u) * (1 - smoothstep(0.45, 0.75, u))
+        p["_cig_angle"] = lerp(p.get("_cig_angle", -25), -8, w)
+        return p
+
+
+def _puff(actor, st, spec):
+    if st.posture == "sit":
+        return Puff(actor, st, spec)
+    return StandPuff(actor, st, spec)
+
+
+def _gesture(actor, st, spec):
+    """boss gestures: seated in the chair, or standing"""
+    if st.posture == "sit":
+        return Gesture(actor, st, spec)
+    return StandGesture(actor, st, spec)
+
+
 ACTIONS = {
     "walk": Walk, "brisk": Walk, "trudge": Walk, "sneak": Walk, "run": Walk, "old": Walk, "stairs": Stairs,
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
-    "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": Puff, "gesture": Gesture,
+    "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
     "drop": Drop,
 }
 
@@ -1018,7 +1135,11 @@ class Actor:
         p = a.pose(min(tl, a.dur) if not a.loops else tl)
         if i > 0 and tl < a.blend:
             _, tp0, ap = self.segs[i - 1]
+            # the outgoing action sees the world as it was when the new one began: a step breaking under his
+            # feet at that moment must not pop the pose we blend from (owner 2026-12-14: smoother)
+            self.t_global = t0 - 1e-3
             q = ap.pose(min(t - tp0, ap.dur) if not ap.loops else t - tp0)
+            self.t_global = t
             u = ease("sine_inout", tl / max(1e-6, a.blend))
             p = mix(q, p, u)
             if q.get("f") != p.get("f"):
@@ -1032,9 +1153,55 @@ class Actor:
                 pr = dict(d)
         return pr
 
+    # ------------------------------------------------------------------ face (owner 2026-12-14: lifelike mimics)
+    def _face_keys(self):
+        if getattr(self, "_fk", None) is None:
+            f = self.spec.get("face")
+            keys = []
+            if isinstance(f, (str, dict)):
+                keys = [(-1e9, rig.expression(f))]
+            elif isinstance(f, list):
+                for k in f:
+                    keys.append((float(k[0]), rig.expression(k[1])))
+            if not keys:
+                keys = [(-1e9, rig.expression(self.spec.get("mood_face", "neutral")))]
+            keys.sort(key=lambda k: k[0])
+            self._fk = keys
+            rng = random.Random(int(self.seed * 7919 + 17))
+            bl, tb = [], -1.0 + rng.uniform(0, 1.5)
+            while tb < 120:
+                bl.append(tb)
+                tb += rng.uniform(2.0, 4.6)
+            self._blinks = bl
+        return self._fk
+
+    def face_at(self, t):
+        """expression at time t: each key fades in over 0.28 s from the one before"""
+        keys = self._face_keys()
+        cur = keys[0][1]
+        for i in range(1, len(keys)):
+            tk, e = keys[i]
+            if t < tk:
+                break
+            u = smoothstep(0.0, 1.0, (t - tk) / 0.28)
+            cur = {k: lerp(cur[k], e[k], u) for k in rig.FACE_KEYS}
+        return cur
+
+    def blink_at(self, t):
+        self._face_keys()
+        for tb in self._blinks:
+            if tb <= t < tb + 0.16:
+                u = (t - tb) / 0.16
+                return 1.0 - abs(2 * u - 1) ** 1.6
+            if tb > t:
+                break
+        return 0.0
+
     def draw(self, ctx, t, glow=None, alpha=1.0, extra=None):
         p = self.pose_at(t)
         ex = dict(extra or {})
+        ex.setdefault("face", self.face_at(t))
+        ex.setdefault("blink", self.blink_at(t))
         ex.setdefault("ground", self.ground(p["x"]))
         if "_ember" in p:
             ex["ember"] = p["_ember"]

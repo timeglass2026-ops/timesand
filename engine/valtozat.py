@@ -15,7 +15,7 @@ On top of the look, every video gets
     into one, and his talking scenes show a small cloud with what he is remembering;
   - auto animation of the narration: concrete words in the sentence (phone, coffee, money, home, clock, love,
     book ...) pop in as glowing line-art icons the moment they are said, so what he says is shown, not only told.
-Text type and colours stay exactly the MONO rule (Poppins, white + gold): only the picture changes.
+Text type and colours stay exactly the MONO rule (the Studio look since 2026-12-14: Inter, white + Studio orange): only the picture changes.
 A script can pin parts of the look with "look": {"sky": "snow", ...}; "look": false gives the classic stage.
 """
 import json
