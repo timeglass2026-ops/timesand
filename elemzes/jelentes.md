@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-14 02:22 UTC
+Frissítve: 2026-12-14 10:23 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 27 videó, 18402 megtekintés)
+### YouTube Shorts (adat, 28 videó, 18971 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -116,13 +116,15 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 922 megtekintés (YouTube Shorts 922), átlag 37% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 715 megtekintés (YouTube Shorts 715), átlag 0% végignézve, ottmaradt az elején: 0%
-- **"And then?" The fisherman's question** (drama, 42 s): 352 megtekintés (YouTube Shorts 352), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Why didn't the big rocks fit in the jar?** (drama, 42 s): 730 megtekintés (YouTube Shorts 730), átlag 0% végignézve, ottmaradt az elején: 0%
+- **One big reunion or 52 short calls?** (compare, 20 s): 532 megtekintés (YouTube Shorts 532), átlag 0% végignézve, ottmaradt az elején: 0%
+- **"And then?" The fisherman's question** (drama, 42 s): 374 megtekintés (YouTube Shorts 374), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Henry Ford's first two car companies failed** (legend, 51 s): 86 megtekintés (YouTube Shorts 86), átlag 47% végignézve, ottmaradt az elején: 116%; itt mennek el a legtöbben: 2. jelenet (jelenet, 5-9 s)
+- **Henry Ford's first two car companies failed** (legend, 51 s): 86 megtekintés (YouTube Shorts 86), átlag 47% végignézve, ottmaradt az elején: 117%; itt mennek el a legtöbben: 2. jelenet (jelenet, 5-9 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
+  - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Nearly broke. He said no to a fortune.** (legend, 39 s): 123 megtekintés (YouTube Shorts 123), átlag 35% végignézve, ottmaradt az elején: 112%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
