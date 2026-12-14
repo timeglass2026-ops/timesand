@@ -798,6 +798,17 @@ class Stairs(Set):
 
 
 # ------------------------------------------------------------------ city sets (2026-12-14, owner: "we are getting there")
+NEON = {"pink": (1.0, 0.25, 0.55), "gold": (1.0, 0.78, 0.30), "teal": (0.25, 0.85, 1.0), "red": (1.0, 0.18, 0.15),
+        "blue": (0.30, 0.50, 1.0), "green": (0.35, 1.0, 0.55), "purple": (0.75, 0.35, 1.0), "white": (1.0, 0.96, 0.90)}
+
+
+def neon_color(v):
+    """a neon colour by name (pink, gold, teal, red, blue, green, purple, white) or as [r, g, b]"""
+    if isinstance(v, str):
+        return NEON.get(v.lower(), NEON["pink"])
+    return tuple(float(c) for c in v)
+
+
 def neon_text(ctx, glow, x, y, text, size, col, t, seed=0.0, flicker=True, a=1.0):
     """a neon sign: glass tube letters with a hot core, a coloured glow and the odd flicker"""
     on = 1.0
@@ -820,7 +831,9 @@ def neon_text(ctx, glow, x, y, text, size, col, t, seed=0.0, flicker=True, a=1.0
         glow.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
         glow.set_font_size(size)
         glow.move_to(x - e.x_advance / 2, y); glow.text_path(text)
-        glow.set_source_rgba(col[0], col[1], col[2], 0.9 * on * a); glow.set_line_width(size * 0.35); glow.stroke()
+        lum = 0.3 * col[0] + 0.59 * col[1] + 0.11 * col[2]          # bright colours (gold, white) bloom less
+        ga = 0.9 * min(1.0, 0.42 / max(lum, 0.2))
+        glow.set_source_rgba(col[0], col[1], col[2], ga * on * a); glow.set_line_width(size * 0.30); glow.stroke()
         glow.restore()
     return on, e.x_advance
 
@@ -952,7 +965,7 @@ class Street(Set):
 
     def back(self, F):
         t = F.t
-        neon = tuple(self.opt("neon", (1.0, 0.25, 0.55)))
+        neon = neon_color(self.opt("neon", (1.0, 0.25, 0.55)))
         with F.screen() as (c, g):
             _fill_grad(c, 0, 0, 0, H, [(0, 0.02, 0.025, 0.06), (0.6, 0.07, 0.06, 0.12), (1, 0.16, 0.09, 0.14)])
             c.paint()
@@ -1073,7 +1086,7 @@ class Bar(Set):
 
     def back(self, F):
         t = F.t
-        neon = tuple(self.opt("neon", (0.25, 0.85, 1.0)))
+        neon = neon_color(self.opt("neon", (0.25, 0.85, 1.0)))
         rich = self.opt("era", "now") == "now"
         with F.layer(0.85) as (c, g):
             _fill_grad(c, 0, 0, 0, 1400, [(0, 0.05, 0.03, 0.025), (1, 0.12, 0.07, 0.04)])

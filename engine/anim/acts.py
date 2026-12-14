@@ -905,11 +905,102 @@ class Gesture(Sit):
         return p
 
 
+class StandGesture(Idle):
+    """the same boss gestures standing up (street, bar, office): point, wave_off, lean_in, open, count.
+    The cane hand stays down on the cane; the near hand (cigar) talks."""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self.kind = spec.get("kind", "point")
+        self.dur = float(spec.get("dur", 1.6))
+
+    def pose(self, tl):
+        p = Idle.pose(self, tl)
+        b = self.body
+        u = clamp(tl / self.dur)
+        k = self.kind
+        inn = ease("back_out", smoothstep(0.0, 0.3, u))
+        out = 1 - smoothstep(0.78, 1.0, u)
+        w = inn * out
+        if k == "point":
+            at = self.spec.get("at")
+            q = dict(p)
+            if at:
+                solve_arm(b, q, "r", (float(at[0]), float(at[1])), pole=90)
+            else:
+                q["r_sh"], q["r_el"] = 82, 10
+            jab = 0.06 * math.sin(clamp((u - 0.35) / 0.3) * math.pi) if 0.35 < u < 0.65 else 0
+            p["r_sh"] = lerp(p["r_sh"], q["r_sh"] + jab * 60, w)
+            p["r_el"] = lerp(p["r_el"], q["r_el"], w)
+            p["lean"] += 3 * w
+            p["neck"] += 4 * w
+        elif k == "wave_off":
+            sw = math.sin(clamp((u - 0.2) / 0.5) * math.pi)
+            p["r_sh"] = lerp(p["r_sh"], 55 + 35 * sw, w)
+            p["r_el"] = lerp(p["r_el"], 70 - 40 * sw, w)
+            p["neck"] -= 8 * w * sw
+        elif k == "lean_in":
+            p["lean"] = lerp(p["lean"], 10, w)
+            p["r_sh"] = lerp(p["r_sh"], 40, w)
+            p["r_el"] = lerp(p["r_el"], 80, w)
+        elif k == "open":
+            p["r_sh"] = lerp(p["r_sh"], 45, w)
+            p["r_el"] = lerp(p["r_el"], 70, w)
+            p["neck"] = lerp(p["neck"], -5, w)
+        elif k == "count":
+            tap = abs(math.sin(clamp(u) * math.pi * 4))
+            p["r_sh"] = lerp(p["r_sh"], 35, w)
+            p["r_el"] = lerp(p["r_el"], 75 + 10 * tap, w)
+        return ground_pose(b, p, self.gy(self.x0))
+
+
+class StandPuff(Idle):
+    """a slow pull on the cigar standing up (street, bar): hand to mouth, ember flares, smoke out"""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self.dur = float(spec.get("dur", 2.4))
+        self.events.append((self.dur * 0.62, "exhale", {}))
+        self.events.append((self.dur * 0.25, "puff", {}))
+
+    def pose(self, tl):
+        p = Idle.pose(self, tl)
+        b = self.body
+        u = clamp(tl / self.dur)
+        w = smoothstep(0.05, 0.28, u) * (1 - smoothstep(0.48, 0.66, u))
+        if w > 0:
+            J = fk(b, p)
+            mx, my = rig.mouth(b, J, self.f)
+            q = dict(p)
+            solve_arm(b, q, "r", (mx - self.f * b.h * 0.045, my + b.h * 0.02), pole=20.0)
+            p["r_sh"] = lerp(p["r_sh"], q["r_sh"], ease("sine_inout", w))
+            p["r_el"] = lerp(p["r_el"], q["r_el"], ease("sine_inout", w))
+            p["neck"] += -6 * w
+        p["_ember"] = 0.55 + 0.45 * smoothstep(0.22, 0.32, u) * (1 - smoothstep(0.45, 0.75, u))
+        p["_cig_angle"] = lerp(p.get("_cig_angle", -25), -8, w)
+        return p
+
+
+def _puff(actor, st, spec):
+    if st.posture == "sit":
+        return Puff(actor, st, spec)
+    return StandPuff(actor, st, spec)
+
+
+def _gesture(actor, st, spec):
+    """boss gestures: seated in the chair, or standing"""
+    if st.posture == "sit":
+        return Gesture(actor, st, spec)
+    return StandGesture(actor, st, spec)
+
+
 ACTIONS = {
     "walk": Walk, "brisk": Walk, "trudge": Walk, "sneak": Walk, "run": Walk, "old": Walk, "stairs": Stairs,
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
-    "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": Puff, "gesture": Gesture,
+    "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
     "drop": Drop,
 }
 

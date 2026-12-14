@@ -249,6 +249,7 @@ class Look:
 
 SUIT = (0.165, 0.155, 0.175)
 GOLD = (1.0, 0.80, 0.38)
+TIE = (0.48, 0.09, 0.13)          # deep wine silk tie with a gold tie bar
 LOOKS = {
     # white hero with a dark outline (the look of the reference films, our own drawing)
     "hero": Look("pure"),
@@ -262,12 +263,15 @@ LOOKS = {
     # young Grandpa: the white hero + his flat cap (the cap is how you know him at every age)
     "young_grandpa": Look("pure", cap=True),
     # Grandpa now (owner 2026-12-14): rich, cool, wise boss - dark suit, flat cap, white beard, gold, cigar
-    # owner 2026-12-14 14:46: + sunglasses and an expensive gold watch on the wrist
-    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, shades=True),
-    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD, cane=True,
-                         shades=True),
-    # the same boss without the glasses (indoors at night, a tender moment)
-    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=GOLD),
+    # owner 2026-12-14: sunglasses (black frame) + expensive gold watch; a gentleman in a three-piece pinstripe suit;
+    # his walking cane always in hand ("legyen a papa kezében a sétabotja, mert nem tűnik nagypapának")
+    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True, cane=True),
+    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True,
+                         cane=True),
+    # both hands busy (e.g. lifting, climbing): no cane
+    "grandpa_free": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True),
+    # the same boss without the glasses (a tender moment)
+    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, cane=True),
     "kid": Look("pure", fill=(0.96, 0.96, 0.95)),
     "woman": Look("pure", hair="bun"),
 }
@@ -346,7 +350,8 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
     _prop(ctx, glow, body, J, f, props.get("l"), "l", behind=True, extra=extra)
     arm("l", limb_far, farf)
     leg("l", limb_far)
-    if look.cane:
+    seated = (max(J["l_ankle"][1], J["r_ankle"][1]) - J["pelvis"][1]) < body.h * 0.36
+    if look.cane and not seated:
         _cane(ctx, glow, body, J, f, extra)
     # torso
     _seg(ctx, [J["pelvis"], J["chest"]], tw, limb_fill, edge, elw)
@@ -375,6 +380,8 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
         _shades(ctx, glow, body, J, f)
     # near side
     leg("r", limb_fill)
+    if look.cane and seated:            # seated: the cane is planted in front of his shins, far hand on the knob
+        _cane(ctx, glow, body, J, f, dict(extra, cane_front=True))
     hook = extra.get("before_near_arm")
     if hook:
         hook(ctx)
@@ -536,18 +543,17 @@ def _beard(ctx, body, J, f, look, lw):
 
 
 def _shades(ctx, glow, body, J, f):
-    """boss sunglasses in profile: dark gradient lens, thin gold frame + brow bar, gold temple to the ear, a glint"""
+    """boss sunglasses in profile: dark gradient lens in a thick black frame (owner 2026-12-14: "fekete tokkal"),
+    black temple to the ear, a glint"""
     hx, hy = J["head"]
     r = body.head_r
     a = J["head_a"] * D2R
     ctx.save()
     ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
-    gold = (1.0, 0.80, 0.38)
+    frame = (0.03, 0.03, 0.035)
     # temple arm back to the ear (under the cap edge)
     ctx.move_to(r * 0.40, -r * 0.10); ctx.line_to(-r * 0.42, -r * 0.16)
-    ctx.set_source_rgb(0.10, 0.08, 0.06); ctx.set_line_width(r * 0.10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
-    ctx.move_to(r * 0.40, -r * 0.10); ctx.line_to(-r * 0.42, -r * 0.16)
-    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.05); ctx.stroke()
+    ctx.set_source_rgb(*frame); ctx.set_line_width(r * 0.10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
     # lens
     ctx.new_path()
     ctx.move_to(r * 0.36, -r * 0.17)
@@ -561,20 +567,18 @@ def _shades(ctx, glow, body, J, f):
     g.add_color_stop_rgb(0, 0.02, 0.02, 0.03); g.add_color_stop_rgb(1, 0.20, 0.16, 0.22)
     ctx.set_source(g); ctx.fill()
     ctx.append_path(lens)
-    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.045); ctx.stroke()
-    # brow bar
+    ctx.set_source_rgb(*frame); ctx.set_line_width(r * 0.09); ctx.stroke()
+    # thick black brow bar with a faint sheen
     ctx.move_to(r * 0.33, -r * 0.18); ctx.line_to(r * 1.10, -r * 0.20)
-    ctx.set_source_rgb(*gold); ctx.set_line_width(r * 0.08); ctx.stroke()
+    ctx.set_source_rgb(*frame); ctx.set_line_width(r * 0.13); ctx.stroke()
+    ctx.move_to(r * 0.42, -r * 0.215); ctx.line_to(r * 0.95, -r * 0.23)
+    ctx.set_source_rgba(1, 1, 1, 0.22); ctx.set_line_width(r * 0.025); ctx.stroke()
     # glint
     ctx.move_to(r * 0.56, r * 0.12); ctx.line_to(r * 0.80, -r * 0.10)
     ctx.set_source_rgba(1, 1, 1, 0.60); ctx.set_line_width(r * 0.07); ctx.stroke()
     ctx.move_to(r * 0.74, r * 0.14); ctx.line_to(r * 0.86, r * 0.03)
     ctx.set_source_rgba(1, 1, 1, 0.35); ctx.set_line_width(r * 0.04); ctx.stroke()
     ctx.restore()
-    if glow is not None:
-        gx = hx + f * r * 0.72 * math.cos(a) - r * 0.0 * math.sin(a)
-        gy = hy + r * 0.72 * math.sin(a * f) * f
-        glow.arc(gx, gy, r * 0.30, 0, 2 * math.pi); glow.set_source_rgba(1.0, 0.85, 0.55, 0.18); glow.fill()
 
 
 def _hair(ctx, body, J, f, look):
@@ -634,7 +638,8 @@ def _face(ctx, body, J, f, kind, extra):
 
 
 def _suit_details(ctx, glow, body, J, p, f, look):
-    """white shirt V, lapel and a gold tie over the dark suit torso"""
+    """a gentleman's three-piece suit on the torso: pinstripes, white shirt + collar, silk tie with a gold bar,
+    satin peaked lapel, waistcoat with buttons and a gold pocket-watch chain, a white pocket square"""
     px, py = J["pelvis"]
     cx, cy = J["chest"]
     L = math.hypot(cx - px, cy - py) or 1.0
@@ -646,38 +651,91 @@ def _suit_details(ctx, glow, body, J, p, f, look):
     def at(up, side):
         return cx - ux * T * up + nx * tw * side, cy - uy * T * up + ny * tw * side
 
-    ctx.move_to(*at(-0.02, 0.05)); ctx.line_to(*at(-0.02, 0.98)); ctx.line_to(*at(0.40, 0.62)); ctx.close_path()
-    ctx.set_source_rgb(0.93, 0.93, 0.92); ctx.fill()
-    if look.tie:
-        a0, a1 = at(0.02, 0.62), at(0.38, 0.66)
+    # pinstripes, clipped to the torso stroke
+    ctx.save()
+    path_w = body.torso_w
+    ctx.move_to(*at(-0.25, -1.0)); ctx.line_to(*at(-0.25, 1.0)); ctx.line_to(*at(1.25, 1.0)); ctx.line_to(*at(1.25, -1.0))
+    ctx.close_path(); ctx.clip()
+    for k in (-0.62, -0.22, 0.18, 0.58):
+        a0, a1 = at(-0.2, k), at(1.2, k)
         ctx.move_to(*a0); ctx.line_to(*a1)
-        ctx.set_source_rgb(*_shade(look.tie, 0.62)); ctx.set_line_width(tw * 0.30); ctx.stroke()
-        gx, gy = at(0.17, 0.64)
-        ctx.arc(gx, gy, tw * 0.11, 0, 2 * math.pi); ctx.set_source_rgb(*look.tie); ctx.fill()
+    ctx.set_source_rgba(0.75, 0.73, 0.78, 0.16); ctx.set_line_width(max(0.8, path_w * 0.025)); ctx.stroke()
+    ctx.restore()
+    # waistcoat: a charcoal panel down the front with three buttons
+    ctx.move_to(*at(0.0, 0.18)); ctx.line_to(*at(0.0, 0.96)); ctx.line_to(*at(0.86, 0.90)); ctx.line_to(*at(0.92, 0.40))
+    ctx.close_path(); ctx.set_source_rgb(0.24, 0.22, 0.25); ctx.fill()
+    for k, up in enumerate((0.30, 0.50, 0.70)):
+        bx, by = at(up, 0.80)
+        ctx.arc(bx, by, max(1.2, tw * 0.055), 0, 2 * math.pi); ctx.set_source_rgb(0.08, 0.07, 0.08); ctx.fill()
+    # pocket-watch chain from the middle button to the waistcoat pocket
+    b0 = at(0.50, 0.80); b1 = at(0.62, 0.28)
+    mx, my = (b0[0] + b1[0]) / 2 + ux * T * 0.06, (b0[1] + b1[1]) / 2 + uy * T * 0.06
+    ctx.move_to(*b0); ctx.curve_to(mx, my, mx, my, *b1)
+    ctx.set_source_rgb(*GOLD); ctx.set_line_width(max(1.0, tw * 0.045)); ctx.stroke()
+    # white shirt V + collar points
+    ctx.move_to(*at(-0.02, 0.10)); ctx.line_to(*at(-0.02, 0.98)); ctx.line_to(*at(0.34, 0.70)); ctx.close_path()
+    ctx.set_source_rgb(0.95, 0.95, 0.94); ctx.fill()
+    ctx.move_to(*at(-0.04, 0.40)); ctx.line_to(*at(0.10, 0.66)); ctx.line_to(*at(-0.04, 0.80)); ctx.close_path()
+    ctx.set_source_rgb(1.0, 1.0, 1.0); ctx.fill()
+    # silk tie: knot + blade, with a gold tie bar
+    if look.tie:
+        k0, k1 = at(0.02, 0.70), at(0.08, 0.72)
+        ctx.move_to(*k0); ctx.line_to(*k1)
+        ctx.set_source_rgb(*_shade(look.tie, 0.85)); ctx.set_line_width(tw * 0.22); ctx.stroke()
+        ctx.move_to(*at(0.08, 0.68)); ctx.line_to(*at(0.06, 0.80)); ctx.line_to(*at(0.42, 0.80)); ctx.line_to(*at(0.48, 0.72))
+        ctx.line_to(*at(0.42, 0.64)); ctx.close_path()
+        ctx.set_source_rgb(*look.tie); ctx.fill()
+        ctx.move_to(*at(0.12, 0.70)); ctx.line_to(*at(0.40, 0.72))
+        ctx.set_source_rgba(1, 1, 1, 0.18); ctx.set_line_width(max(0.8, tw * 0.04)); ctx.stroke()
+        t0, t1 = at(0.26, 0.58), at(0.26, 0.86)
+        ctx.move_to(*t0); ctx.line_to(*t1)
+        ctx.set_source_rgb(*GOLD); ctx.set_line_width(max(1.0, tw * 0.06)); ctx.stroke()
         if glow is not None:
-            glow.arc(gx, gy, tw * 0.32, 0, 2 * math.pi); glow.set_source_rgba(*look.tie, 0.30); glow.fill()
-    ctx.move_to(*at(-0.02, -0.05)); ctx.line_to(*at(0.48, 0.42))
-    ctx.set_source_rgba(*look.edge, 0.55); ctx.set_line_width(max(1.0, tw * 0.07)); ctx.stroke()
-    # pocket square
-    qx, qy = at(0.30, -0.15)
-    ctx.move_to(qx - nx * 2 - ux * 4, qy - ny * 2 - uy * 4)
-    ctx.line_to(qx + nx * tw * 0.3, qy + ny * tw * 0.3)
-    ctx.line_to(qx + nx * tw * 0.1 + ux * tw * 0.3, qy + ny * tw * 0.1 + uy * tw * 0.3)
-    ctx.close_path(); ctx.set_source_rgba(*GOLD, 0.9); ctx.fill()
+            gx, gy = at(0.26, 0.72)
+            glow.arc(gx, gy, tw * 0.22, 0, 2 * math.pi); glow.set_source_rgba(*GOLD, 0.18); glow.fill()
+    # satin peaked lapel: a lighter band from the collar down to the waistcoat, with the notch
+    ctx.move_to(*at(-0.06, 0.08)); ctx.line_to(*at(0.06, 0.30)); ctx.line_to(*at(-0.02, 0.36))   # peak
+    ctx.line_to(*at(0.52, 0.52)); ctx.line_to(*at(0.56, 0.40)); ctx.line_to(*at(0.08, 0.14)); ctx.close_path()
+    ctx.set_source_rgb(0.30, 0.28, 0.32); ctx.fill_preserve()
+    ctx.set_source_rgba(*look.edge, 0.65); ctx.set_line_width(max(1.0, tw * 0.035)); ctx.stroke()
+    # white pocket square (folded points) on the breast pocket
+    qx, qy = at(0.30, -0.20)
+    ctx.move_to(qx - nx * tw * 0.20, qy - ny * tw * 0.20)
+    ctx.line_to(qx - nx * tw * 0.08 + ux * tw * 0.30, qy - ny * tw * 0.08 + uy * tw * 0.30)
+    ctx.line_to(qx + nx * tw * 0.04 + ux * tw * 0.16, qy + ny * tw * 0.04 + uy * tw * 0.16)
+    ctx.line_to(qx + nx * tw * 0.14 + ux * tw * 0.28, qy + ny * tw * 0.14 + uy * tw * 0.28)
+    ctx.line_to(qx + nx * tw * 0.24, qy + ny * tw * 0.24)
+    ctx.close_path(); ctx.set_source_rgb(0.97, 0.97, 0.96); ctx.fill()
 
 
 def _cane(ctx, glow, body, J, f, extra):
-    """walking cane in the far hand; the tip rests on the ground if extra['ground'] is set"""
+    """gentleman's walking cane in the far hand: black lacquer, gold knob, gold ring; the tip rests on the ground
+    if extra['ground'] is set"""
     hx, hy = J["l_hand"]
     g = extra.get("ground")
-    tip = (hx + f * body.h * 0.04, g if g is not None else hy + body.h * 0.42)
-    ctx.move_to(hx, hy - body.limb_w * 0.3); ctx.line_to(*tip)
-    ctx.set_source_rgb(0.10, 0.07, 0.06); ctx.set_line_width(body.limb_w * 0.32); ctx.stroke()
-    ctx.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.38, 0, 2 * math.pi)
+    if extra.get("cane_front"):
+        kx = max(J["l_knee"][0], J["r_knee"][0]) if f > 0 else min(J["l_knee"][0], J["r_knee"][0])
+        tip = (kx + f * body.h * 0.03, g if g is not None else hy + body.h * 0.42)
+    else:
+        tip = (hx + f * body.h * 0.04, g if g is not None else hy + body.h * 0.42)
+    top = (hx, hy - body.limb_w * 0.3)
+    lw = body.limb_w * 0.30
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.move_to(*top); ctx.line_to(*tip)
+    ctx.set_source_rgb(0.02, 0.02, 0.03); ctx.set_line_width(lw + 2.0); ctx.stroke()
+    ctx.move_to(*top); ctx.line_to(*tip)
+    ctx.set_source_rgb(0.07, 0.06, 0.07); ctx.set_line_width(lw); ctx.stroke()
+    ctx.move_to(top[0] + lw * 0.2, top[1]); ctx.line_to(tip[0] + lw * 0.2, tip[1])      # lacquer highlight
+    ctx.set_source_rgba(1, 1, 1, 0.16); ctx.set_line_width(max(0.8, lw * 0.22)); ctx.stroke()
+    rx, ry = top[0] + (tip[0] - top[0]) * 0.86, top[1] + (tip[1] - top[1]) * 0.86      # gold ferrule ring
+    ctx.arc(rx, ry, lw * 0.62, 0, 2 * math.pi); ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.40, 0, 2 * math.pi)
     ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(hx - body.limb_w * 0.12, hy - body.limb_w * 0.48, body.limb_w * 0.12, 0, 2 * math.pi)
+    ctx.set_source_rgb(1.0, 0.95, 0.80); ctx.fill()
     if glow is not None:
-        glow.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.9, 0, 2 * math.pi)
-        glow.set_source_rgba(*GOLD, 0.25); glow.fill()
+        glow.arc(hx, hy - body.limb_w * 0.35, body.limb_w * 0.8, 0, 2 * math.pi)
+        glow.set_source_rgba(*GOLD, 0.18); glow.fill()
 
 
 def mouth(body, J, f):
