@@ -721,6 +721,48 @@ DRAW = {"steps": shot_steps, "chair": shot_chair, "couch": shot_couch, "letgo": 
 
 
 # ================================================================ overlays
+def karaoke(ctx, line, t, dur, a=1.0):
+    """words light up while they are said; *a few words* = the gold key phrase (spans may cover several words)."""
+    if not line:
+        return
+    toks, on_span = [], False
+    for wd in line.split(" "):
+        st = wd.startswith("*"); en = wd.rstrip(".,!?:;'\"").endswith("*") or wd.endswith("*")
+        if st:
+            on_span = True
+        toks.append((wd.replace("*", ""), on_span))
+        if en and on_span:
+            on_span = False
+    ctx.save(); ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    size, ksize, maxw = 48, 64, 900
+    sp = 14
+    lines = [[]]; wcur = 0
+    for wd, key in toks:
+        ctx.set_font_size(ksize if key else size)
+        ww = ctx.text_extents(wd).x_advance
+        if wcur + ww > maxw and lines[-1]:
+            lines.append([]); wcur = 0
+        lines[-1].append((wd, ww, ksize if key else size, key)); wcur += ww + sp
+    y = 300; n = len(toks); i = 0; speed = max(0.6, dur * 0.7)
+    for ln in lines:
+        tw = sum(w for _, w, _, _ in ln) + sp * (len(ln) - 1)
+        x = W / 2 - tw / 2; lh = max(z for _, _, z, _ in ln)
+        for wd, ww, z, key in ln:
+            on = clamp((t - 0.1 - i / n * speed) / 0.15)
+            ctx.set_font_size(z); ctx.move_to(x, y + lh * 0.8)
+            if key:
+                ctx.set_source_rgba(GOLD[0], GOLD[1], GOLD[2], a * (0.25 + 0.75 * on))
+            else:
+                c = 0.42 + 0.58 * on; ctx.set_source_rgba(c, c, c, a)
+            ctx.show_text(wd)
+            if key and on > 0:
+                ctx.rectangle(x, y + lh * 0.95, (ww + (sp if wd != ln[-1][0] else 0)) * on, 5); ctx.set_source_rgba(GOLD[0], GOLD[1], GOLD[2], a); ctx.fill()
+            x += ww + sp; i += 1
+        y += lh * 1.15
+    ctx.restore()
+
+
+
 def stamp(ctx, st, t):
     q = clamp((t - st.get("at", 1.0)) / 0.25)
     if q <= 0:
@@ -773,7 +815,7 @@ def draw(ctx, scene, t, dur, style, gt):
         for i, ln in enumerate(scene["title"]):
             M.display(ctx, ln, W / 2, 380 + i * 92, 78, 1.0 if scene.get("hook") else ease(t / 0.4), maxw=980)
     elif scene.get("line") and not scene.get("punch"):
-        E.karaoke(ctx, scene["line"], t, dur, 1.0)
+        karaoke(ctx, scene["line"], t, dur, 1.0)
     if scene.get("punch"):
         for i, ln in enumerate(scene["punch"]):
             a = ease((t - scene.get("punch_at", 0.3) - i * 0.7) / 0.45)
