@@ -79,12 +79,20 @@ class Shot:
         """set-relative shortcuts in actor specs: "seat": "chair" = the set's armchair (Grandpa's wingback),
         hand rest on its armrest, armrest drawn over his hips"""
         a = json.loads(json.dumps(a))
+        seats = self.set.seats() if hasattr(self.set, "seats") else {}
         for item in a.get("do", []):
-            if item.get("seat") == "chair" and hasattr(self.set, "seat"):
-                item["seat"] = list(self.set.seat())
-                if hasattr(self.set, "armrest"):
-                    item.setdefault("rest", list(self.set.armrest()))
-                a["in_chair"] = True
+            nm = item.get("seat")
+            if isinstance(nm, str):
+                sp = seats.get(nm)
+                if sp is None:
+                    raise ValueError("set %s has no seat %r (has %s)" % (self.set.name, nm, ", ".join(seats) or "none"))
+                item["seat"] = list(sp["seat"])
+                if sp.get("rest"):
+                    item.setdefault("rest", list(sp["rest"]))
+                if sp.get("desk"):
+                    item.setdefault("desk", list(sp["desk"]))
+                if sp.get("front"):
+                    a["in_chair"] = nm
                 a.setdefault("x", item["seat"][0])
         return a
 
@@ -159,8 +167,11 @@ class Shot:
     def _extra(self, a):
         """per-actor painter hooks: a sitter "in_chair" gets the chair's armrest drawn between body and near arm"""
         ex = {}
-        if a.spec.get("in_chair") and hasattr(self.set, "chair_front"):
-            ex["before_near_arm"] = self.set.chair_front
+        nm = a.spec.get("in_chair")
+        if nm:
+            sp = (self.set.seats() if hasattr(self.set, "seats") else {}).get(nm if isinstance(nm, str) else "chair")
+            if sp and sp.get("front"):
+                ex["before_near_arm"] = sp["front"]
         return ex
 
     def overlay(self, surf, t_out):
@@ -645,8 +656,11 @@ def validate(spec):
                     out.append("%s: unknown gesture %r" % (where, it.get("kind")))
                 if d == "sit" and it.get("style", "idle") not in SIT_STYLES:
                     out.append("%s: unknown sit style %r" % (where, it.get("style")))
-                if it.get("seat") == "chair" and st != "den":
-                    out.append("%s: seat 'chair' only exists in the den" % where)
+                if isinstance(it.get("seat"), str):
+                    cls = sets.SETS.get(st)
+                    names = list(cls(sh.get("set") if isinstance(sh.get("set"), dict) else {}).seats()) if cls and hasattr(cls, "seats") else []
+                    if it["seat"] not in names:
+                        out.append("%s: seat %r does not exist in %s (seats: %s)" % (where, it["seat"], st, ", ".join(names) or "none"))
         for tx in sh.get("text", []):
             if not any(k in tx for k in TEXT_KEYS):
                 out.append("%s: text item needs one of %s" % (where, TEXT_KEYS))
