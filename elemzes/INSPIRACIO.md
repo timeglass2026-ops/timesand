@@ -6,6 +6,30 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-14
+
+(A Mac Chrome-ja ma sem volt elérhető: csak YouTube-adatokból.)
+
+### Saját számaink
+- "Why didn't the big rocks fit in the jar?" (DRÁMA, 42 s, kérdés-cím): 995 nézés/48 óra, 1,4x – a kérdés-cím a drámát is felhúzta.
+- "12 publishers said no. Number 13 said yes." (LEGENDA, 47 s): 100 – a legenda negyedszer is gyenge; 47 mp túl hosszú.
+- Kérdés-cím medián 1002 vs kijelentő 66 nézés/48 óra: 15x különbség. 30 mp alatt 852 vs fölötte 106.
+
+### YouTube Shorts – a hét nyertesei
+- "Mother and Son: What Mom Held for 20 Years" (316K egy nap alatt, 55 s): egyetlen tárgy-metafora (kő, amit az anya
+  20 évig cipelt), a végén kiderül, mi volt az. Szomorú, néma, tárgy-központú.
+- "Did your mom say 'wait till your dad gets home'?" (Stick With It, 82K egy nap alatt): a "Did your mom…?" sorozat
+  harmadik nagy találata: közös gyerekkori emlék kérdésként.
+- "Your mom finds your shoes in 2 seconds" (18 s): apró, mindenki által ismert szülői "szuperképesség".
+
+### Mit csinálunk ebből (író)
+1. TÁRGY-METAFORA dráma: Grandpa egy tárgyat cipel/őriz évtizedeken át (kulcs, bőrönd, óra), a végén kiderül, mit jelent
+   – néma, 30-40 mp, kérdés-címmel ("What was Grandpa carrying for 40 years?").
+2. "Did your grandpa ever…?" kérdés-sorozat: mindenki által ismert nagyszülő-szokás (zsebből előkerülő cukor, "back in my
+   day"), aztán a csavar: miért csinálta.
+3. LEGENDA csak kérdés-címmel ÉS 30 mp alatt – ha a következő kettő is gyenge, a legenda szünetel, amíg az adat meg nem fordul.
+4. Kijelentő cím helyett mindig kérdés vagy "Watch…" (15x különbség a mi adatunkban).
+
 ## 2026-12-13
 
 (A Mac Chrome-ja tegnap és ma sem volt elérhető: csak YouTube-adatokból. 12-12 kimaradt.)
