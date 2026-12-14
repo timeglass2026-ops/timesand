@@ -39,7 +39,7 @@ import cairo
 import numpy as np
 
 from .core import W, H, clamp, lerp, ease, smoothstep, rand, noise, Track
-from . import fx, sets, text, audio
+from . import thread, fx, sets, text, audio
 from . import rig
 from .acts import Actor
 from .camera import Camera
@@ -132,6 +132,9 @@ class Shot:
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
                 self._smoke(c, g, a, t, ex)
+        if self.spec.get("threads"):                 # ROPE: the gold thread between hands (anim/thread.py)
+            with F.layer(1.0) as (c, g):
+                thread.paint(c, g, self, t, drawn)
         self.set.light(F)
         with F.layer(1.0) as (c, g):
             for item in self.fx.get("sparks", []):

@@ -78,3 +78,9 @@ gold, night), `bloom`, `vignette`, `grain`.
 `{"year": [1987, 2026], "x", "y", "size"}`, `{"big": "1976", "sub": "AGE 25"}`. Subtitles come from the narration
 (`sub_gold` words in gold). `fx`: `{"coins": [{"t": 2.2, "n": 34, "dur": 1.4}]}` money storm, `"sparks"`,
 `"smoke": false`. Foley comes from what the actors do; set ambience is automatic; `sfx` adds more.
+
+### Threads (ROPE, owner 2026-12-14)
+`"threads": [{"from": "young:r_hand" | [x, y], "to": "gm:l_hand" | [x, y], "t": [t0, t1], "sag": 40, "tension": 1.0,
+"drop": t, "grow": 0.6, "a": 1.0, "w": 4.0}]` - the glowing gold thread of the ROPE stories (anim/thread.py), drawn
+after the actors; endpoints follow actor joints; `drop` = the holder lets go and it falls. Example:
+`examples/rope-nobody-bet-on-us.json` (Grandpa + Grandma climb together, turn = the summit).
