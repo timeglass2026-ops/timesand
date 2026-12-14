@@ -366,12 +366,17 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
         _seg(ctx, [J["neck"], (J["neck"][0] * 0.5 + hx * 0.5, J["neck"][1] * 0.5 + hy * 0.5)], w * 0.8, fill, line, lw)
         ctx.arc(hx, hy, r + lw, 0, 2 * math.pi); ctx.set_source_rgb(*line); ctx.fill()
         ctx.arc(hx, hy, r, 0, 2 * math.pi); ctx.set_source_rgb(*fill); ctx.fill()
+    faced = look.style == "pure" and look.face is not False
+    if faced:
+        _ear_nose(ctx, body, J, f, look, lw)
     if look.hair:
         _hair(ctx, body, J, f, look)
     if look.beard:
         _beard(ctx, body, J, f, look, lw)
-    if look.face:
-        _face(ctx, body, J, f, look.face, extra)
+    if faced:
+        if isinstance(look.face, str) and "face" not in extra:
+            extra = dict(extra, face=expression(look.face))
+        _face2(ctx, body, J, f, look, extra, lw)
     if look.cap:
         _cap(ctx, body, J, f, look, lw)
     if look.hat:
@@ -634,6 +639,141 @@ def _face(ctx, body, J, f, kind, extra):
     else:
         ctx.move_to(r * 0.42, r * 0.40); ctx.line_to(r * 0.74, r * 0.40)
     ctx.stroke()
+    ctx.restore()
+
+
+# ------------------------------------------------------------------ faces (owner 2026-12-14: "mimikájuk még életszerűbb")
+# A face is a few numbers, blended over time: brow (-1 lowered .. 1 raised), tilt (-1 sad/worried: the front end up ..
+# 1 angry: the front end down), smile (-1 frown .. 1 smile), open (mouth 0..1), eye (lid opening, 1 = normal),
+# teeth (0/1), asym (a smirk: only the back corner moves). Talking (lip-sync to the voice) and blinking come on top.
+EXPRESSIONS = {
+    "neutral":   dict(brow=0.0, tilt=0.0, smile=0.0, open=0.0, eye=1.0, teeth=0.0, asym=0.0),
+    "smile":     dict(brow=0.15, tilt=0.0, smile=0.75, open=0.0, eye=0.9, teeth=0.0, asym=0.0),
+    "grin":      dict(brow=0.2, tilt=0.0, smile=0.95, open=0.32, eye=0.8, teeth=1.0, asym=0.0),
+    "laugh":     dict(brow=0.35, tilt=-0.2, smile=1.0, open=0.75, eye=0.45, teeth=1.0, asym=0.0),
+    "smirk":     dict(brow=-0.1, tilt=0.2, smile=0.55, open=0.0, eye=0.8, teeth=0.0, asym=1.0),
+    "cool":      dict(brow=-0.25, tilt=0.15, smile=0.25, open=0.0, eye=0.62, teeth=0.0, asym=0.6),
+    "angry":     dict(brow=-0.9, tilt=1.0, smile=-0.45, open=0.0, eye=0.85, teeth=0.0, asym=0.0),
+    "shout":     dict(brow=-0.9, tilt=1.0, smile=-0.3, open=0.85, eye=1.0, teeth=1.0, asym=0.0),
+    "sad":       dict(brow=0.2, tilt=-1.0, smile=-0.65, open=0.0, eye=0.7, teeth=0.0, asym=0.0),
+    "cry":       dict(brow=0.3, tilt=-1.0, smile=-0.8, open=0.25, eye=0.3, teeth=0.0, asym=0.0),
+    "worried":   dict(brow=0.35, tilt=-0.7, smile=-0.25, open=0.0, eye=1.05, teeth=0.0, asym=0.0),
+    "surprised": dict(brow=1.0, tilt=-0.2, smile=0.0, open=0.55, eye=1.3, teeth=0.0, asym=0.0),
+    "scared":    dict(brow=0.8, tilt=-0.7, smile=-0.35, open=0.4, eye=1.35, teeth=1.0, asym=0.0),
+    "focused":   dict(brow=-0.45, tilt=0.35, smile=0.0, open=0.0, eye=0.8, teeth=0.0, asym=0.0),
+    "tired":     dict(brow=-0.1, tilt=-0.3, smile=-0.2, open=0.0, eye=0.42, teeth=0.0, asym=0.0),
+    "proud":     dict(brow=0.25, tilt=0.0, smile=0.5, open=0.0, eye=0.75, teeth=0.0, asym=0.0),
+    "bored":     dict(brow=-0.2, tilt=0.0, smile=-0.1, open=0.0, eye=0.55, teeth=0.0, asym=0.0),
+    "hopeful":   dict(brow=0.45, tilt=-0.3, smile=0.35, open=0.0, eye=1.05, teeth=0.0, asym=0.0),
+}
+FACE_KEYS = ("brow", "tilt", "smile", "open", "eye", "teeth", "asym")
+
+
+def expression(name_or_dict):
+    if isinstance(name_or_dict, dict):
+        d = dict(EXPRESSIONS["neutral"]); d.update(name_or_dict)
+        return d
+    return dict(EXPRESSIONS.get(name_or_dict or "neutral", EXPRESSIONS["neutral"]))
+
+
+def _ear_nose(ctx, body, J, f, look, lw):
+    """profile nose on the front of the head and an ear at the side: the head stops being a ball"""
+    hx, hy = J["head"]
+    r = body.head_r
+    a = J["head_a"] * D2R
+    ctx.save()
+    ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
+    fill, line = look.fill, look.line
+    # nose: outline first, then the head is filled again over its root so no seam shows, then the nose fill
+    def nose():
+        ctx.new_path()
+        ctx.move_to(r * 0.90, -r * 0.16)
+        ctx.curve_to(r * 1.04, -r * 0.04, r * 1.16, r * 0.10, r * 1.12, r * 0.17)
+        ctx.curve_to(r * 1.08, r * 0.24, r * 0.98, r * 0.25, r * 0.90, r * 0.22)
+        ctx.close_path()
+    nose(); ctx.set_source_rgb(*line); ctx.set_line_width(lw * 2); ctx.stroke()
+    ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.set_source_rgb(*fill); ctx.fill()
+    nose(); ctx.set_source_rgb(*fill); ctx.fill()
+    # ear: a small C at the back of the head (an outline only, so it never reads as an eye)
+    ex, ey, er = -r * 0.16, r * 0.10, r * 0.15
+    ctx.new_path()
+    ctx.save(); ctx.translate(ex, ey); ctx.scale(0.75, 1.0)
+    ctx.arc(0, 0, er, -math.pi * 0.55, math.pi * 0.55); ctx.restore()
+    ctx.set_source_rgba(*line, 0.55); ctx.set_line_width(max(0.9, lw * 0.75)); ctx.stroke()
+    ctx.restore()
+
+
+def _face2(ctx, body, J, f, look, extra, lw):
+    """eye, brow, mouth (smile, frown, smirk, open, teeth), the cheek fold; talking and blinking on top.
+    Hidden parts are skipped: under sunglasses no eye, under a flat cap no brow."""
+    hx, hy = J["head"]
+    r = body.head_r
+    a = J["head_a"] * D2R
+    e = extra.get("face") or EXPRESSIONS["neutral"]
+    blink = float(extra.get("blink", 0.0))
+    talk = float(extra.get("talk", 0.0))
+    ink = (0.09, 0.08, 0.10) if look.fill[0] > 0.6 else _shade(look.line, 0.6)
+    ctx.save()
+    ctx.translate(hx, hy); ctx.rotate(a * f); ctx.scale(f, 1)
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    smile, op, asym = e["smile"], max(e["open"], talk), e["asym"]
+    old = bool(look.beard)
+    # cheek fold (age line / smile line): from beside the nose down towards the mouth corner
+    if old or smile > 0.3:
+        k = max(0.0, smile)
+        ctx.move_to(r * 0.80, r * 0.12 - r * 0.05 * k)
+        ctx.curve_to(r * 0.66, r * 0.22 - r * 0.05 * k, r * 0.60, r * 0.32, r * 0.62, r * 0.44 - r * 0.08 * k)
+        ctx.set_source_rgba(*ink, 0.35 if old else 0.25 * k); ctx.set_line_width(max(0.8, r * 0.035)); ctx.stroke()
+    # eye (not under sunglasses)
+    if not look.shades:
+        ex, ey = r * 0.56, -r * 0.03
+        h = r * 0.115 * max(0.0, e["eye"]) * (1 - clamp(blink))
+        w = r * 0.10 * (1 + 0.15 * max(0.0, e["eye"] - 1))
+        if h > r * 0.012:
+            ctx.save(); ctx.translate(ex, ey); ctx.scale(1.0, h / w)
+            ctx.arc(0, 0, w, 0, 2 * math.pi); ctx.restore()
+            ctx.set_source_rgb(*ink); ctx.fill()
+            ctx.arc(ex + w * 0.35, ey - h * 0.35, max(0.6, r * 0.022), 0, 2 * math.pi)
+            ctx.set_source_rgba(1, 1, 1, 0.85); ctx.fill()
+        else:                                        # closed lid
+            ctx.move_to(ex - w, ey); ctx.line_to(ex + w, ey + r * 0.01)
+            ctx.set_source_rgb(*ink); ctx.set_line_width(max(0.8, r * 0.035)); ctx.stroke()
+        if e["eye"] < 0.8:                           # heavy upper lid: cool, tired, laughing
+            ctx.move_to(ex - w * 1.2, ey - h - r * 0.01); ctx.line_to(ex + w * 1.2, ey - h + r * 0.005)
+            ctx.set_source_rgba(*ink, 0.9); ctx.set_line_width(max(0.8, r * 0.03)); ctx.stroke()
+    # brow (not under a flat cap or hat brim)
+    if not look.cap and not look.hat:
+        by = -r * 0.24 - r * 0.09 * e["brow"]
+        tilt = e["tilt"] * r * 0.08
+        bx0, bx1 = r * 0.40, r * 0.74
+        ctx.move_to(bx0, by - tilt * 0.6); ctx.line_to(bx1, by + tilt)
+        col = (0.85, 0.85, 0.87) if old else ink
+        if old:
+            ctx.set_source_rgb(*look.line); ctx.set_line_width(r * 0.11); ctx.stroke()
+            ctx.move_to(bx0, by - tilt * 0.6); ctx.line_to(bx1, by + tilt)
+        ctx.set_source_rgb(*col); ctx.set_line_width(r * (0.085 if old else 0.08)); ctx.stroke()
+    # mouth: corners at the back (x 0.60) and the front (x 0.90); lips open by `op`
+    my = r * (0.50 if old else 0.42)
+    bx, fx_ = r * 0.60, r * 0.90
+    lift = -smile * r * 0.10
+    bcy = my + lift * (1.0 + 0.6 * asym)              # the back corner carries the smile (and the smirk)
+    fcy = my + lift * (0.35 * (1 - asym))
+    if op > 0.04:
+        gap = r * 0.20 * op
+        ctx.move_to(bx, bcy)
+        ctx.curve_to(r * 0.70, my - r * 0.02 + lift * 0.3, r * 0.82, my - r * 0.02, fx_, fcy)
+        ctx.curve_to(r * 0.84, fcy + gap * 0.9, r * 0.70, my + gap + lift * 0.2, bx, bcy)
+        ctx.close_path()
+        ctx.set_source_rgb(0.24, 0.05, 0.07); ctx.fill_preserve()
+        ctx.set_source_rgb(*ink); ctx.set_line_width(max(0.8, r * 0.035)); ctx.stroke()
+        if e["teeth"] > 0.5 and op > 0.15:
+            ctx.move_to(bx + r * 0.04, bcy + r * 0.015)
+            ctx.line_to(fx_ - r * 0.04, fcy + r * 0.015)
+            ctx.set_source_rgb(0.97, 0.96, 0.92); ctx.set_line_width(max(0.8, r * 0.05)); ctx.stroke()
+    else:
+        ctx.move_to(bx, bcy)
+        ctx.curve_to(r * 0.70, my + lift * 0.35, r * 0.80, my + lift * 0.1, fx_, fcy)
+        ctx.set_source_rgb(*ink); ctx.set_line_width(max(0.9, r * 0.055)); ctx.stroke()
     ctx.restore()
 
 

@@ -45,7 +45,7 @@ from .acts import Actor
 from .camera import Camera
 from .frame import Frame, new_surfaces, clear
 
-FPS = 30
+FPS = 60          # owner 2026-12-14: smoother motion (a spec may still ask for 30 with "fps_lock": true)
 
 
 class Shot:
@@ -130,13 +130,13 @@ class Shot:
                 if a.spec.get("behind_front", True):
                     ap = float(Track.of(a.spec.get("alpha", 1.0))(t))
                     if ap > 0.01:
-                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=self._extra(a))
+                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=self._extra(a, t))
                         drawn.append((a, J, p, ex))
         self.set.front(F)
         with F.layer(1.0) as (c, g):
             for a in order:
                 if not a.spec.get("behind_front", True):
-                    J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a))
+                    J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a, t))
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
                 self._smoke(c, g, a, t, ex)
@@ -167,9 +167,46 @@ class Shot:
             self.overlay(surf, t_out)
         return F
 
-    def _extra(self, a):
-        """per-actor painter hooks: a sitter "in_chair" gets the chair's armrest drawn between body and near arm"""
+    GRANDPA_LOOKS = ("grandpa", "grandpa_cane", "grandpa_free", "grandpa_bare")
+
+    def speaker(self):
+        """who moves his lips to the narration in this shot: an actor with "talks": true, else old Grandpa when
+        he is on screen (never in a voice-over shot: "voiceover": true)"""
+        if getattr(self, "_spk", 0) != 0:
+            return self._spk
+        self._spk = None
+        if self.spec.get("narration") and not self.spec.get("voiceover"):
+            for a in self.actors.values():
+                if a.spec.get("talks"):
+                    self._spk = a.id
+                    break
+            else:
+                for a in self.actors.values():
+                    if a.spec.get("look") in self.GRANDPA_LOOKS and a.spec.get("talks") is not False:
+                        self._spk = a.id
+                        break
+        return self._spk
+
+    talk_env = None
+
+    def talk_at(self, t):
+        """mouth opening 0..1 from the voice envelope (100 Hz), shot time"""
+        env = self.talk_env
+        if env is None:
+            return 0.0
+        i = (t - self.v_at) * 100.0
+        if i < 0 or i >= len(env) - 1:
+            return 0.0
+        k = int(i)
+        u = i - k
+        return float(env[k] * (1 - u) + env[k + 1] * u)
+
+    def _extra(self, a, t=None):
+        """per-actor painter hooks: a sitter "in_chair" gets the chair's armrest drawn between body and near arm;
+        the speaker's mouth follows the voice"""
         ex = {}
+        if t is not None and self.speaker() == a.id:
+            ex["talk"] = self.talk_at(t)
         nm = a.spec.get("in_chair")
         if nm:
             sp = (self.set.seats() if hasattr(self.set, "seats") else {}).get(nm if isinstance(nm, str) else "chair")
@@ -338,6 +375,24 @@ def resolve_times(obj, ctx, key=None):
     return obj
 
 
+def talk_envelope(a, sr=24000):
+    """lip-sync curve at 100 Hz from a raw line: loud syllables open the mouth, quick open, softer close"""
+    a = np.asarray(a, np.float64)
+    hop = sr // 100
+    n = len(a) // hop
+    if n < 2:
+        return None
+    rms = np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1))
+    ref = np.percentile(rms, 90) or 1.0
+    o = np.clip((rms / ref - 0.12) / 0.88, 0, 1) ** 0.8
+    out = np.zeros(n)
+    v = 0.0
+    for i in range(n):
+        v = o[i] if o[i] > v else v + (o[i] - v) * 0.35
+        out[i] = v
+    return np.concatenate([out * 0.62, [0.0, 0.0]])
+
+
 class Film:
     """Shot lengths follow the voice (owner 2026-12-14: "a hang ... darabos"): the lines sit on ONE track,
     one after the other with natural pauses (anim.voice.pause_after), and a cut comes just before each new line
@@ -346,7 +401,7 @@ class Film:
 
     def __init__(self, spec, voice=True, cache=None, fps=None, voice_fn=None):
         self.spec = spec
-        self.fps = int(fps or spec.get("fps", FPS))
+        self.fps = int(fps or (spec.get("fps", FPS) if spec.get("fps_lock") else max(int(spec.get("fps", FPS)), FPS)))
         self.seed = int(spec.get("seed", 1))
         raw = spec["shots"]
         self.cache = cache or (tempfile.mkdtemp(prefix="anim-hang-") if voice else None)
@@ -365,8 +420,16 @@ class Film:
             sh.v_at, sh.voice_len = va, vl
             self.shots.append(sh)
         self.durs = [d for d, _, _ in plan]
+        self.palette = self._palette()
         for sh, d in zip(self.shots, self.durs):
             sh.finalize(d)
+            if self.palette and "palette" not in sh.spec:
+                sh.grade = sh.grade.then(fx.PALETTES[self.palette]) if sh.grade else fx.PALETTES[self.palette]
+            elif sh.spec.get("palette") in fx.PALETTES and fx.PALETTES[sh.spec["palette"]]:
+                pg = fx.PALETTES[sh.spec["palette"]]
+                sh.grade = sh.grade.then(pg) if sh.grade else pg
+            if self.lines[sh.idx] is not None:
+                sh.talk_env = talk_envelope(self.lines[sh.idx])
         self.starts = list(np.cumsum([0.0] + self.durs[:-1]))
         self.total = float(sum(self.durs))
         tv = spec.get("turn")
@@ -377,6 +440,17 @@ class Film:
         else:
             self.turn_time = next((self.starts[i] + float(s.spec.get("turn_at", 0.0)) for i, s in enumerate(self.shots)
                                    if s.spec.get("turn")), None)
+
+    def _palette(self):
+        """the film's own colour (spec "palette"), else one picked from the title so films differ"""
+        p = self.spec.get("palette")
+        if p in fx.PALETTES:
+            return p if fx.PALETTES[p] else None
+        if p is None:
+            names = sorted(k for k in fx.PALETTES if fx.PALETTES[k] is not None)
+            key = str(self.spec.get("title") or self.spec.get("slug") or self.seed)
+            return names[int(hashlib.sha1(key.encode()).hexdigest(), 16) % len(names)]
+        return None
 
     def _make_lines(self):
         try:

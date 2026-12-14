@@ -619,11 +619,19 @@ class Stairs(Set):
         """the top of the block under x (staircase); far left = the dark ground"""
         i = int(math.floor((x - self.X0 + self.STEP_W / 2) / self.STEP_W))
         t = self._t if t is None else t
-        n = self.visible(t)
+        k = float(self.grow(t))
+        n = int(k)
         if i < 0:
             return self.Y0 + self.STEP_H * 0.5
         if self.summit and i >= self.summit:
             return self.block_xy(self.summit)[1] - self.STEP_H * 0.5
+        if i >= n and n < self.n:
+            # past the last placed block: stand on it, and rise with the block being placed right now, so a
+            # runner glides up instead of popping 64 px when the next block appears (owner 2026-12-14: smoother)
+            base = self.block_xy(n - 1)[1] - self.STEP_H * 0.5 if n >= 1 else self.Y0 + self.STEP_H * 0.5
+            nxt = self.block_xy(n)[1] - self.STEP_H * 0.5
+            if self.broken(n - 1, t) is None:
+                return lerp(base, nxt, smoothstep(0.0, 1.0, k - n))
         i = min(i, n - 1)
         while i >= 0 and self.broken(i, t) is not None:
             i -= 1
@@ -845,8 +853,8 @@ def banker_lamp(ctx, glow, x, y, on=1.0):
     ctx.move_to(x - 50, y - 64); ctx.curve_to(x - 44, y - 96, x + 44, y - 96, x + 50, y - 64); ctx.close_path()
     ctx.set_source_rgb(0.06, 0.32, 0.18); ctx.fill()
     if on > 0:
-        fx.light_cone(ctx, glow, x, y - 66, 90, 210, 70, col=(1.0, 0.85, 0.55), a=0.30 * on)
-        fx.light_pool(ctx, x, y - 2, 140, 12, a=0.55 * on)
+        fx.light_cone(ctx, glow, x, y - 66, 90, 190, 66, col=(1.0, 0.85, 0.55), a=0.17 * on, bloom=0.32 * on)
+        fx.light_pool(ctx, x, y - 2, 120, 10, a=0.32 * on)
 
 
 def crt_monitor(ctx, glow, x, y, t, col=(0.35, 1.0, 0.55), on=1.0, seed=0.0):
@@ -1075,7 +1083,9 @@ class Street(Set):
 class Bar(Set):
     """a bar at night: backlit bottle shelves, mirror, neon on the wall, pendant lamps over the counter, stools,
     and a leather booth (Grandpa's table). Counter front x 120-1300 (top y 1070); stools at 330 / 640 / 950
-    (seat y 1188 for h 480); booth seat [1750, 1262] with the table to his right (top y 1190)."""
+    (seat y 1188 for h 480); booth seat [1750, 1262] with the table to his right (top y 1190).
+    Options: era now|old, sign (wall neon, default WHISKEY / BAR), neon (its colour), booth_sign (neon over the
+    booth, default GRANDPA'S when era is now; "" for none), booth_neon (its colour, default pink)."""
     name = "bar"
     grade = "den"
     floor = 1400.0
@@ -1106,12 +1116,19 @@ class Bar(Set):
                     _rect(c, bxx + 9, sy - hh - 22, 12, 24, col, 0.75)
                     _rect(c, bxx + 4, sy - hh + 8, 5, hh - 16, (1, 1, 1), 0.18)
                 fx.glow_dot(g, 710, sy - 60, 520, (1.0, 0.70, 0.35), 0.12)
-            on, w = neon_text(c, g, 710, 360, str(self.opt("sign", "GRANDPA'S" if rich else "BAR")), 92, neon, t, seed=7.0)
+            on, w = neon_text(c, g, 710, 360, str(self.opt("sign", "WHISKEY" if rich else "BAR")), 92, neon, t, seed=7.0)
             fx.room_light(c, 710, 340, 700, neon, 0.07 * on)
-            # framed photos by the booth
+            # framed photos by the booth (higher up, so the booth sign sits between them and Grandpa's head)
             for i in range(3):
-                rr(c, 1560 + i * 190, 520 + 40 * (i % 2), 150, 190, 4); c.set_source_rgb(0.55, 0.42, 0.20) if rich else c.set_source_rgb(0.25, 0.18, 0.12); c.fill()
-                rr(c, 1572 + i * 190, 532 + 40 * (i % 2), 126, 166, 2); c.set_source_rgb(0.12, 0.10, 0.10); c.fill()
+                rr(c, 1600 + i * 170, 430 + 30 * (i % 2), 130, 160, 4); c.set_source_rgb(0.55, 0.42, 0.20) if rich else c.set_source_rgb(0.25, 0.18, 0.12); c.fill()
+                rr(c, 1610 + i * 170, 440 + 30 * (i % 2), 110, 140, 2); c.set_source_rgb(0.12, 0.10, 0.10); c.fill()
+            # the booth sign: the name over the boss's table, readable in every close-up of him (x is in this
+            # far layer's coordinates: with the 0.85 parallax it lands above the booth when the camera is on him)
+            bs = self.opt("booth_sign", "GRANDPA'S" if rich else None)
+            if bs:
+                bcol = neon_color(self.opt("booth_neon", "pink" if rich else "red"))
+                bon, bw = neon_text(c, g, 1610, 880, str(bs), 58, bcol, t, seed=11.0)
+                fx.room_light(c, 1610, 860, 420, bcol, 0.06 * bon)
         with F.layer(1.0) as (c, g):
             _fill_grad(c, 0, 1400, 0, 2000, [(0, 0.16, 0.09, 0.05), (1, 0.03, 0.02, 0.015)])
             c.rectangle(-900, 1400, 3600, 700); c.fill()
@@ -1149,9 +1166,9 @@ class Bar(Set):
             c.save(); c.translate(1990, 1182); c.scale(1, 0.4); c.arc(0, 0, 30, 0, 2 * math.pi); c.set_source_rgb(0.35, 0.35, 0.38); c.fill(); c.restore()
             fl = 0.8 + 0.2 * noise(F.t * 6, 3.0)
             _line(c, [(2030, 1186), (2030, 1150)], (0.95, 0.90, 0.80), 10)
-            fx.glow_dot(g, 2030, 1138, 70, (1.0, 0.7, 0.35), 0.8 * fl)
+            fx.glow_dot(g, 2030, 1138, 44, (1.0, 0.7, 0.35), 0.5 * fl)
             c.arc(2030, 1140, 6, 0, 2 * math.pi); c.set_source_rgb(1.0, 0.85, 0.5); c.fill()
-            fx.light_pool(c, 2000, 1190, 120, 14, a=0.4 * fl)
+            fx.light_pool(c, 2000, 1190, 110, 12, a=0.26 * fl)
             if rich:
                 _line(c, [(1840, 1186), (2060, 1186)], GOLD, 2, 0.8)
 
