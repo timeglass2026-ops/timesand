@@ -434,6 +434,8 @@ def kind_of(v):
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
     if f == "rope": return "rope"                     # owner 2026-12-14: ROPE (engine/anim + threads), main direction
+    if f == "film" and str(v.get("title") or v.get("script", {}).get("title", "")).lower().startswith("what if"):
+        return "whatif"                               # owner 2026-12-14: What if now made in the new FILM look
     if f in ("drama", "film"): return "drama"        # film = animated mini film (engine/anim), a story like drama
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
