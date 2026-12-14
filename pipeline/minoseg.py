@@ -530,11 +530,18 @@ def film_problems(v):
         q = " ".join(str(s.get("narration") or "") for s in shots[:2]).lower()
         if "?" not in q:
             out.append("film: shots 1-2 = punch line, then ONE curiosity question (0k: What if ... ?)")
-    def _setname(s):
-        st = s.get("set", "den")
-        return st.get("name", "den") if isinstance(st, dict) else st
-    if shots and not any(_setname(s) == "den" for s in shots[:2]):
-        out.append("film: open on Grandpa in his den (boss look, cigar) - the face of the channel")
+    def _boss(s):
+        return any(str(a.get("look", "")).startswith("grandpa") for a in s.get("actors", []))
+    if shots and not any(_boss(s) for s in shots[:2]):
+        out.append("film: open on boss Grandpa (look grandpa: shades, suit, cane, cigar) in shot 1 or 2 - the face of the channel")
+    long_film = str(v.get("script", {}).get("aspect", "")) == "16:9"
+    if not long_film:
+        title = str(v.get("title") or "")
+        if title and not title.rstrip().endswith("?"):
+            out.append("film: title as a question (data 2026-12-14: question titles ~15x the views)")
+        words = sum(len(str(s.get("narration") or "").split()) for s in shots)
+        if words > 95:
+            out.append("film: %d words = over ~32 s; keep it 60-90 words (data: videos under 30 s ~8x the views)" % words)
     return out
 
 

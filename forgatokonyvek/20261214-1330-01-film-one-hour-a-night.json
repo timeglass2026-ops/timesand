@@ -162,7 +162,6 @@
     },
     "dur": 3.3,
     "narration": "What if one hour a night made you rich?",
-    "voice_at": 0.2,
     "sub_gold": [
      "one",
      "hour",
@@ -281,7 +280,6 @@
     },
     "dur": 5.0,
     "narration": "Nineteen seventy-six. Twenty-five years old. Broke.",
-    "voice_at": 0.45,
     "sub_gold": [
      "Broke."
     ],
@@ -609,7 +607,6 @@
     },
     "dur": 4.3,
     "narration": "Every hour, one more step.",
-    "voice_at": 0.5,
     "actors": [
      {
       "id": "young",
@@ -712,7 +709,6 @@
     },
     "dur": 4.0,
     "narration": "Eighty-seven. The crash. I lost everything.",
-    "voice_at": 0.3,
     "sub_gold": [
      "everything."
     ],
@@ -833,7 +829,6 @@
     },
     "dur": 4.2,
     "narration": "So I got up. Same table. Same hour.",
-    "voice_at": 0.3,
     "actors": [
      {
       "id": "young",
@@ -947,7 +942,6 @@
     },
     "dur": 4.7,
     "narration": "Forty years later...",
-    "voice_at": 0.6,
     "actors": [
      {
       "id": "young",
@@ -1087,7 +1081,6 @@
     },
     "dur": 2.9,
     "narration": "I own that bar now.",
-    "voice_at": 0.5,
     "sub_gold": [
      "own"
     ],
@@ -1176,7 +1169,6 @@
     },
     "dur": 5.2,
     "narration": "One hour a night is fifteen days a year. Don't waste it.",
-    "voice_at": 0.25,
     "tail": 0.7,
     "sub_gold": [
      "fifteen",
