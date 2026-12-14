@@ -113,6 +113,7 @@ def make_video(v: dict, name: str, test=False) -> str:
         v["timeline"] = tl
         if info.get("turn_time") is not None:      # the story's turn: TikTok drop sync (owner 2026-12-14)
             v["turn_time"] = info["turn_time"]
+            v["drop_at"] = info["turn_time"]       # same field as ROPE: studio toast + TikTok sound hint
         return mp4
     if fmt_of(v) == "whatif":     # owner 2026-12-11: WHAT IF format (engine/whatif.py); the studio gets the 9:16 Short
         import whatif
