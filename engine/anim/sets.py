@@ -378,6 +378,9 @@ class Den(Set):
         """where a sitter's pelvis goes in the wingback"""
         return self.chair_x - 30 * self.chair_s, self.floor - 168 * self.chair_s
 
+    def seats(self):
+        return {"chair": {"seat": list(self.seat()), "rest": list(self.armrest()), "front": self.chair_front}}
+
     def armrest(self):
         """where the sitter's near hand rests: the top of the rolled armrest front"""
         return self.chair_x + 62 * self.chair_s, self.floor - 296 * self.chair_s
@@ -794,7 +797,364 @@ class Stairs(Set):
                 F.flash = max(F.flash, fx.lightning(c, g, t, st, x - 300 + 200 * rand(i, 2), y - 1500, x, y - 20, seed=i + 1.0))
 
 
-SETS = {"den": Den, "apartment": Apartment, "stairs": Stairs}
+# ------------------------------------------------------------------ city sets (2026-12-14, owner: "we are getting there")
+def neon_text(ctx, glow, x, y, text, size, col, t, seed=0.0, flicker=True, a=1.0):
+    """a neon sign: glass tube letters with a hot core, a coloured glow and the odd flicker"""
+    on = 1.0
+    if flicker:
+        n = noise(t * 3.1, seed)
+        on = 0.25 if n > 0.82 else (0.85 + 0.15 * math.sin(t * 40 + seed))
+    ctx.save()
+    ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(size)
+    e = ctx.text_extents(text)
+    ctx.move_to(x - e.x_advance / 2, y)
+    ctx.text_path(text)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    ctx.set_source_rgba(col[0], col[1], col[2], 0.35 * on * a); ctx.set_line_width(size * 0.16); ctx.stroke_preserve()
+    ctx.set_source_rgba(min(1, col[0] * 0.5 + 0.6), min(1, col[1] * 0.5 + 0.6), min(1, col[2] * 0.5 + 0.6), on * a)
+    ctx.set_line_width(size * 0.05); ctx.stroke()
+    ctx.restore()
+    if glow is not None:
+        glow.save()
+        glow.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        glow.set_font_size(size)
+        glow.move_to(x - e.x_advance / 2, y); glow.text_path(text)
+        glow.set_source_rgba(col[0], col[1], col[2], 0.9 * on * a); glow.set_line_width(size * 0.35); glow.stroke()
+        glow.restore()
+    return on, e.x_advance
+
+
+def banker_lamp(ctx, glow, x, y, on=1.0):
+    """green-shaded desk lamp standing on a desk top at y"""
+    _rect(ctx, x - 26, y - 8, 52, 8, (0.55, 0.42, 0.20))
+    _line(ctx, [(x, y - 8), (x, y - 70)], (0.62, 0.48, 0.24), 5)
+    ctx.move_to(x - 50, y - 64); ctx.curve_to(x - 44, y - 96, x + 44, y - 96, x + 50, y - 64); ctx.close_path()
+    ctx.set_source_rgb(0.06, 0.32, 0.18); ctx.fill()
+    if on > 0:
+        fx.light_cone(ctx, glow, x, y - 66, 90, 210, 70, col=(1.0, 0.85, 0.55), a=0.30 * on)
+        fx.light_pool(ctx, x, y - 2, 140, 12, a=0.55 * on)
+
+
+def crt_monitor(ctx, glow, x, y, t, col=(0.35, 1.0, 0.55), on=1.0, seed=0.0):
+    """a beige 80s computer on a desk top at y (x = centre); the screen glows and scrolls"""
+    rr(ctx, x - 70, y - 130, 140, 118, 10); ctx.set_source_rgb(0.62, 0.58, 0.50); ctx.fill()
+    _rect(ctx, x - 90, y - 14, 180, 14, (0.55, 0.52, 0.45))
+    rr(ctx, x - 56, y - 118, 112, 86, 8); ctx.set_source_rgb(0.03, 0.05, 0.04); ctx.fill()
+    if on > 0:
+        for i in range(7):
+            ln = 20 + 70 * rand(i + int(t * 2), seed)
+            _rect(ctx, x - 48, y - 110 + i * 11, ln, 4, col, 0.75 * on)
+        fx.glow_dot(glow, x, y - 76, 90, col, 0.30 * on)
+
+
+def swivel_chair(ctx, x, floor, f=1, s=1.0):
+    ctx.save(); ctx.translate(x, floor); ctx.scale(s * f, s)
+    _line(ctx, [(0, 0), (0, -120)], (0.15, 0.15, 0.17), 8)
+    for dx in (-40, 40):
+        _line(ctx, [(0, -6), (dx, 0)], (0.15, 0.15, 0.17), 6)
+    rr(ctx, -62, -142, 124, 26, 10); ctx.set_source_rgb(0.12, 0.12, 0.14); ctx.fill()
+    rr(ctx, -74, -330, 26, 200, 10); ctx.set_source_rgb(0.12, 0.12, 0.14); ctx.fill()
+    ctx.restore()
+
+
+class Office(Set):
+    """1984 office at night: window wall with blinds on the city, desks with green lamps and glowing computers,
+    a fluorescent tube that flickers. Desks at x 360 / 1160 / 1960 (top y 1200), chairs face right."""
+    name = "office"
+    grade = "night"
+    floor = 1400.0
+    DESKS = (360.0, 1160.0, 1960.0)
+
+    def seats(self):
+        out = {}
+        for i, dx in enumerate(self.DESKS):
+            out["desk%d" % (i + 1)] = {"seat": [dx - 150, 1262], "desk": [dx - 40, 1192]}
+        return out
+
+    def back(self, F):
+        t = F.t
+        lit = self.opt("lamps", [1, 0, 0])
+        with F.layer(0.55) as (c, g):
+            for i in range(4):
+                wx = -260 + i * 640
+                city_window(c, g, wx, 260, 560, 820, t, seed=4.0 + i, rain=float(self.opt("rain", 0.0)), moon=(i == 1),
+                            frame=(0.10, 0.11, 0.13))
+        with F.layer(0.85) as (c, g):
+            # blinds over the windows: half open slats
+            for i in range(4):
+                wx = -260 + i * 640
+                for k in range(26):
+                    sy = 270 + k * 31
+                    _rect(c, wx, sy, 560, 17, (0.16, 0.16, 0.19), 0.88)
+                    _rect(c, wx, sy + 17, 560, 2, (0.35, 0.38, 0.45), 0.5)
+                _line(c, [(wx + 80, 262), (wx + 80, 1080)], (0.7, 0.7, 0.75), 1.5, 0.5)
+            # wall under the windows, columns
+            _fill_grad(c, 0, 1090, 0, 1400, [(0, 0.10, 0.11, 0.13), (1, 0.06, 0.06, 0.08)])
+            c.rectangle(-900, 1090, 3600, 320); c.fill()
+            for i in range(5):
+                _rect(c, -330 + i * 640, 180, 70, 1230, (0.08, 0.085, 0.10))
+            _rect(c, -900, 150, 3600, 110, (0.07, 0.075, 0.09))
+            # wall clock on a column
+            wall_clock(c, 950, 330, t * 50 + 23 * 3600 + 1800, speed=1.0)
+        with F.layer(1.0) as (c, g):
+            _fill_grad(c, 0, 1400, 0, 2000, [(0, 0.12, 0.13, 0.16), (1, 0.03, 0.03, 0.04)])
+            c.rectangle(-900, 1400, 3600, 700); c.fill()
+            # filing cabinet + water cooler
+            rr(c, 2260, 1000, 170, 400, 6); c.set_source_rgb(0.30, 0.31, 0.33); c.fill()
+            for k in range(4):
+                _rect(c, 2275, 1015 + k * 96, 140, 84, (0.36, 0.37, 0.40)); _rect(c, 2325, 1050 + k * 96, 40, 8, (0.6, 0.6, 0.62))
+            for i, dx in enumerate(self.DESKS):
+                on = float(lit[i]) if i < len(lit) else 0.0
+                soft_shadow(c, dx, 1405, 230, 26, 0.5)
+                swivel_chair(c, dx - 160, 1400, 1, 0.92)
+                crt_monitor(c, g, dx + 60, 1200, t, on=on if self.opt("screens", True) else 0.0, seed=i * 3.0,
+                            col=(1.0, 0.72, 0.25) if self.opt("screen") == "amber" else (0.35, 1.0, 0.55))
+                banker_lamp(c, g, dx - 120, 1200, on=on)
+
+    def front(self, F):
+        with F.layer(1.0) as (c, g):
+            for i, dx in enumerate(self.DESKS):
+                _rect(c, dx - 220, 1196, 440, 22, (0.30, 0.20, 0.12))
+                _rect(c, dx - 220, 1218, 440, 8, (0.20, 0.13, 0.08))
+                _rect(c, dx + 120, 1226, 100, 174, (0.24, 0.16, 0.10))
+                _rect(c, dx - 214, 1226, 16, 174, (0.22, 0.15, 0.09))
+                # paper stack
+                for k in range(5):
+                    _rect(c, dx - 40 + k * 2, 1186 - k * 4, 90, 4, (0.92, 0.90, 0.84))
+
+    def light(self, F):
+        t = F.t
+        with F.layer(1.0) as (c, g):
+            # moonlight through the blinds: slanted stripes on the floor
+            c.save(); c.set_operator(cairo.OPERATOR_ADD)
+            for k in range(9):
+                y0 = 1420 + k * 34
+                c.move_to(-200 + k * 60, y0); c.line_to(2400 + k * 60, y0); c.line_to(2440 + k * 60, y0 + 14)
+                c.line_to(-160 + k * 60, y0 + 14); c.close_path()
+                c.set_source_rgba(0.45, 0.55, 0.85, 0.05); c.fill()
+            c.restore()
+            # one fluorescent tube that flickers
+            fl = 0.15 if noise(t * 4.0, 2.0) > 0.7 else 1.0
+            for i, tx in enumerate((500, 1500)):
+                k = fl if i == 1 else 1.0
+                _rect(c, tx - 160, 160, 320, 14, (0.9, 0.95, 1.0), 0.5 + 0.5 * k)
+                fx.light_cone(c, g, tx, 174, 300, 900, 1200, col=(0.75, 0.85, 1.0), a=0.05 * k)
+            fx.dust(c, t, 0, 300, 2200, 1350, n=30, a=0.25, seed=12)
+
+
+class Street(Set):
+    """a rainy night street: skyline, brick facades with lit windows, streetlamps, the bar's neon sign, wet sidewalk
+    with reflections and puddles, steam from the road. The sidewalk (y 1400) runs from x -1500 to 4500."""
+    name = "street"
+    grade = "night"
+    floor = 1400.0
+
+    def back(self, F):
+        t = F.t
+        neon = tuple(self.opt("neon", (1.0, 0.25, 0.55)))
+        with F.screen() as (c, g):
+            _fill_grad(c, 0, 0, 0, H, [(0, 0.02, 0.025, 0.06), (0.6, 0.07, 0.06, 0.12), (1, 0.16, 0.09, 0.14)])
+            c.paint()
+        with F.layer(0.3) as (c, g):
+            for i in range(30):
+                bx = -1600 + i * 170
+                bh = 380 + 520 * rand(i, 31.0)
+                _rect(c, bx, 1250 - bh, 160, bh + 400, (0.04, 0.045, 0.08))
+                for k in range(int(bh // 40)):
+                    if rand(i * 13 + k, 32.0) > 0.78:
+                        _rect(c, bx + 20 + 40 * (k % 3), 1250 - bh + 20 + k * 36, 14, 18, (1, 0.8, 0.5), 0.35)
+        with F.layer(0.65) as (c, g):
+            for i in range(16):
+                bx = -1400 + i * 400
+                bh = 620 + 260 * rand(i, 33.0)
+                col = mixc((0.13, 0.07, 0.06), (0.09, 0.08, 0.10), rand(i, 34.0))
+                _rect(c, bx, 1400 - bh, 390, bh, col)
+                for r in range(int((bh - 120) // 110)):
+                    for q in range(3):
+                        lit = rand(i * 31 + r * 7 + q, 35.0)
+                        wc = (1.0, 0.78, 0.45) if lit > 0.55 else (0.05, 0.05, 0.08)
+                        _rect(c, bx + 40 + q * 115, 1400 - bh + 50 + r * 110, 70, 80, wc, 0.65 if lit > 0.55 else 1.0)
+                # fire escape
+                if rand(i, 36.0) > 0.5:
+                    for r in range(3):
+                        _line(c, [(bx + 30, 1400 - bh + 170 + r * 220), (bx + 260, 1400 - bh + 170 + r * 220)], (0.02, 0.02, 0.03), 6)
+                        _line(c, [(bx + 40, 1400 - bh + 170 + r * 220), (bx + 240, 1400 - bh + 380 + r * 220)], (0.02, 0.02, 0.03), 4)
+        with F.layer(1.0) as (c, g):
+            # the front row of shops along the sidewalk
+            for i in range(9):
+                sx = -1500 + i * 700
+                _rect(c, sx, 700, 690, 700, (0.16, 0.09, 0.07) if i % 2 else (0.11, 0.10, 0.12))
+                _rect(c, sx + 60, 1010, 420, 300, (0.95, 0.70, 0.40), 0.18 + 0.10 * rand(i, 40.0))
+                _rect(c, sx + 60, 1010, 420, 300, (0.0, 0.0, 0.0), 0.35)
+                _rect(c, sx + 520, 1060, 110, 340, (0.07, 0.05, 0.04))
+                _rect(c, sx, 960, 690, 26, (0.05, 0.04, 0.04))
+            # the bar: neon sign over its door
+            bx = float(self.opt("bar_x", 1520))
+            _rect(c, bx - 120, 1050, 240, 350, (0.28, 0.16, 0.08))
+            _rect(c, bx - 100, 1070, 200, 330, (1.0, 0.72, 0.38), 0.45)
+            on, w = neon_text(c, g, bx, 920, str(self.opt("sign", "BAR")), 120, neon, t, seed=3.0)
+            fx.room_light(c, bx, 900, 520, neon, 0.10 * on)
+            # sidewalk + wet street
+            _fill_grad(c, 0, 1400, 0, 2100, [(0, 0.10, 0.10, 0.13), (0.25, 0.05, 0.05, 0.07), (1, 0.01, 0.01, 0.02)])
+            c.rectangle(-1600, 1400, 6400, 700); c.fill()
+            _rect(c, -1600, 1468, 6400, 10, (0.20, 0.20, 0.22))
+            # reflections of the sign and the shop windows on the wet ground
+            c.save(); c.set_operator(cairo.OPERATOR_ADD)
+            lg = cairo.LinearGradient(0, 1405, 0, 1800)
+            lg.add_color_stop_rgba(0, neon[0], neon[1], neon[2], 0.22 * on); lg.add_color_stop_rgba(1, neon[0], neon[1], neon[2], 0)
+            c.set_source(lg); c.rectangle(bx - w / 2, 1405, w, 400); c.fill()
+            for i in range(9):
+                sx = -1500 + i * 700
+                lg = cairo.LinearGradient(0, 1405, 0, 1700)
+                lg.add_color_stop_rgba(0, 1.0, 0.7, 0.4, 0.10); lg.add_color_stop_rgba(1, 1.0, 0.7, 0.4, 0)
+                c.set_source(lg); c.rectangle(sx + 60, 1405, 420, 300); c.fill()
+            c.restore()
+            # puddles with ripples
+            rain = float(self.opt("rain", 0.9))
+            for i in range(10):
+                px = -1200 + i * 560 + 120 * rand(i, 41.0)
+                c.save(); c.translate(px, 1440 + 30 * rand(i, 42.0)); c.scale(1, 0.12)
+                c.arc(0, 0, 120, 0, 2 * math.pi); c.set_source_rgba(0.55, 0.60, 0.75, 0.10); c.fill()
+                for k in range(2):
+                    ph = (t * 0.9 + rand(i * 3 + k, 43.0)) % 1.0
+                    c.arc(0, 0, 20 + 90 * ph, 0, 2 * math.pi)
+                    c.set_source_rgba(0.8, 0.85, 1.0, 0.25 * (1 - ph) * rain); c.set_line_width(5); c.stroke()
+                c.restore()
+            # streetlamps
+            for i in range(6):
+                lx = -1100 + i * 1100
+                _line(c, [(lx, 1400), (lx, 820), (lx + 60, 780), (lx + 110, 790)], (0.06, 0.06, 0.07), 12)
+                rr(c, lx + 88, 786, 56, 22, 6); c.set_source_rgb(0.10, 0.10, 0.11); c.fill()
+                fx.glow_dot(g, lx + 116, 808, 90, (1.0, 0.78, 0.45), 0.9)
+
+    def front(self, F):
+        car = self.opt("car")
+        if car is None:
+            return
+        with F.layer(1.15) as (c, g):
+            x = float(car)
+            c.save(); c.translate(x, 1560)
+            c.move_to(-330, 0); c.curve_to(-330, -90, -260, -110, -170, -120)
+            c.curve_to(-120, -200, 110, -200, 170, -120); c.curve_to(290, -110, 340, -80, 340, 0); c.close_path()
+            c.set_source_rgb(0.04, 0.04, 0.05); c.fill()
+            for wx in (-200, 200):
+                c.arc(wx, 0, 62, 0, 2 * math.pi); c.set_source_rgb(0.01, 0.01, 0.01); c.fill()
+            _line(c, [(-160, -124), (160, -124)], (0.5, 0.55, 0.7), 3, 0.5)
+            c.restore()
+
+    def light(self, F):
+        t = F.t
+        rain = float(self.opt("rain", 0.9))
+        with F.layer(1.0) as (c, g):
+            for i in range(6):
+                lx = -1100 + i * 1100
+                fx.light_cone(c, g, lx + 116, 806, 50, 520, 600, col=(1.0, 0.78, 0.45), a=0.16)
+                fx.light_pool(c, lx + 116, 1410, 260, 22, a=0.35)
+            fx.smoke(c, t, (float(self.opt("steam_x", 600)), 1500), rate=3.0, life=4.0, rise=160, spread=60, size=50,
+                     a=0.06, seed=5.0, wind=14)
+            fx.splashes(c, t, -1400, 4400, 1408, strength=rain, seed=6.0, n=120)
+        with F.screen() as (c, g):
+            if rain > 0:
+                fx.rain(c, t, rain, wind=-0.15, cam_x=F.cam.at(t)[0])
+
+
+class Bar(Set):
+    """a bar at night: backlit bottle shelves, mirror, neon on the wall, pendant lamps over the counter, stools,
+    and a leather booth (Grandpa's table). Counter front x 120-1300 (top y 1070); stools at 330 / 640 / 950
+    (seat y 1188 for h 480); booth seat [1750, 1262] with the table to his right (top y 1190)."""
+    name = "bar"
+    grade = "den"
+    floor = 1400.0
+
+    def seats(self):
+        return {"booth": {"seat": [1750, 1262], "rest": [1880, 1186]},
+                "stool1": {"seat": [330, 1188]}, "stool2": {"seat": [640, 1188]}, "stool3": {"seat": [950, 1188]}}
+
+    def back(self, F):
+        t = F.t
+        neon = tuple(self.opt("neon", (0.25, 0.85, 1.0)))
+        rich = self.opt("era", "now") == "now"
+        with F.layer(0.85) as (c, g):
+            _fill_grad(c, 0, 0, 0, 1400, [(0, 0.05, 0.03, 0.025), (1, 0.12, 0.07, 0.04)])
+            c.rectangle(-900, -300, 3600, 1800); c.fill()
+            # mirror + shelves with backlit bottles
+            _rect(c, 120, 420, 1180, 560, (0.10, 0.09, 0.10))
+            _fill_grad(c, 120, 420, 1300, 980, [(0, 0.18, 0.16, 0.20, 0.5), (0.5, 0.06, 0.06, 0.08, 0.2), (1, 0.16, 0.14, 0.18, 0.5)])
+            c.rectangle(120, 420, 1180, 560); c.fill()
+            for sh in range(3):
+                sy = 560 + sh * 170
+                _rect(c, 110, sy, 1200, 12, (0.30, 0.20, 0.10) if not rich else (0.70, 0.52, 0.22))
+                for i in range(22):
+                    bxx = 140 + i * 52 + 10 * rand(i + sh * 30, 50.0)
+                    hh = 80 + 50 * rand(i + sh * 30, 51.0)
+                    col = [(0.85, 0.55, 0.15), (0.30, 0.55, 0.25), (0.75, 0.75, 0.80), (0.55, 0.15, 0.10)][int(rand(i + sh, 52.0) * 4)]
+                    rr(c, bxx, sy - hh, 30, hh, 6); c.set_source_rgba(col[0], col[1], col[2], 0.75); c.fill()
+                    _rect(c, bxx + 9, sy - hh - 22, 12, 24, col, 0.75)
+                    _rect(c, bxx + 4, sy - hh + 8, 5, hh - 16, (1, 1, 1), 0.18)
+                fx.glow_dot(g, 710, sy - 60, 520, (1.0, 0.70, 0.35), 0.12)
+            on, w = neon_text(c, g, 710, 360, str(self.opt("sign", "GRANDPA'S" if rich else "BAR")), 92, neon, t, seed=7.0)
+            fx.room_light(c, 710, 340, 700, neon, 0.07 * on)
+            # framed photos by the booth
+            for i in range(3):
+                rr(c, 1560 + i * 190, 520 + 40 * (i % 2), 150, 190, 4); c.set_source_rgb(0.55, 0.42, 0.20) if rich else c.set_source_rgb(0.25, 0.18, 0.12); c.fill()
+                rr(c, 1572 + i * 190, 532 + 40 * (i % 2), 126, 166, 2); c.set_source_rgb(0.12, 0.10, 0.10); c.fill()
+        with F.layer(1.0) as (c, g):
+            _fill_grad(c, 0, 1400, 0, 2000, [(0, 0.16, 0.09, 0.05), (1, 0.03, 0.02, 0.015)])
+            c.rectangle(-900, 1400, 3600, 700); c.fill()
+            for i in range(-10, 40):
+                _line(c, [(i * 90, 1400), (i * 90 - 300, 2000)], (0, 0, 0), 2, 0.15)
+            # the booth: tall leather back
+            col = (0.38, 0.08, 0.06) if rich else (0.20, 0.14, 0.10)
+            rr(c, 1600, 940, 120, 460, 30); c.set_source_rgb(*col); c.fill()
+            for k in range(4):
+                _line(c, [(1615, 990 + k * 90), (1705, 990 + k * 90)], (0, 0, 0), 3, 0.3)
+            rr(c, 1640, 1268, 260, 50, 16); c.set_source_rgb(*col); c.fill()
+            _rect(c, 1650, 1318, 240, 82, tuple(x * 0.6 for x in col))
+            # the counter, front face to us (customers sit in front of it in profile)
+            _fill_grad(c, 0, 1070, 0, 1400, [(0, 0.30, 0.17, 0.09), (0.08, 0.22, 0.12, 0.065), (1, 0.09, 0.05, 0.03)])
+            c.rectangle(120, 1070, 1180, 330); c.fill()
+            _rect(c, 100, 1052, 1220, 22, (0.42, 0.25, 0.12) if not rich else (0.36, 0.20, 0.10))
+            _line(c, [(100, 1052), (1320, 1052)], GOLD if rich else (0.6, 0.45, 0.3), 3, 0.8)
+            for k in range(6):
+                _rect(c, 150 + k * 195, 1110, 150, 230, (0, 0, 0), 0.12)
+            _line(c, [(120, 1340), (1300, 1340)], (0.70, 0.55, 0.30) if rich else (0.35, 0.35, 0.37), 8)
+            # stools in front of it
+            for sx in (330, 640, 950):
+                _line(c, [(sx, 1210), (sx, 1400)], (0.65, 0.55, 0.35) if rich else (0.25, 0.25, 0.27), 8)
+                _line(c, [(sx - 40, 1330), (sx + 40, 1330)], (0.65, 0.55, 0.35) if rich else (0.25, 0.25, 0.27), 5)
+                rr(c, sx - 50, 1196, 100, 22, 10); c.set_source_rgb(*col); c.fill()
+
+    def front(self, F):
+        rich = self.opt("era", "now") == "now"
+        with F.layer(1.0) as (c, g):
+            # booth table with candle, whiskey and an ashtray
+            _rect(c, 1840, 1186, 220, 16, (0.30, 0.18, 0.10))
+            _rect(c, 1940, 1202, 20, 198, (0.20, 0.12, 0.07))
+            rr(c, 1880, 1150, 30, 36, 4); c.set_source_rgba(0.9, 0.85, 0.8, 0.5); c.fill()
+            _rect(c, 1883, 1166, 24, 18, (0.85, 0.50, 0.15), 0.85)
+            c.save(); c.translate(1990, 1182); c.scale(1, 0.4); c.arc(0, 0, 30, 0, 2 * math.pi); c.set_source_rgb(0.35, 0.35, 0.38); c.fill(); c.restore()
+            fl = 0.8 + 0.2 * noise(F.t * 6, 3.0)
+            _line(c, [(2030, 1186), (2030, 1150)], (0.95, 0.90, 0.80), 10)
+            fx.glow_dot(g, 2030, 1138, 70, (1.0, 0.7, 0.35), 0.8 * fl)
+            c.arc(2030, 1140, 6, 0, 2 * math.pi); c.set_source_rgb(1.0, 0.85, 0.5); c.fill()
+            fx.light_pool(c, 2000, 1190, 120, 14, a=0.4 * fl)
+            if rich:
+                _line(c, [(1840, 1186), (2060, 1186)], GOLD, 2, 0.8)
+
+    def light(self, F):
+        t = F.t
+        with F.layer(1.0) as (c, g):
+            for lx in (300, 700, 1100):
+                _line(c, [(lx, -200), (lx, 820)], (0.05, 0.05, 0.05), 3)
+                c.move_to(lx - 50, 860); c.line_to(lx - 22, 820); c.line_to(lx + 22, 820); c.line_to(lx + 50, 860); c.close_path()
+                c.set_source_rgb(0.65, 0.48, 0.20); c.fill()
+                fx.light_cone(c, g, lx, 860, 90, 380, 260, col=(1.0, 0.78, 0.45), a=0.22)
+            fx.light_pool(c, 700, 1074, 640, 20, a=0.25)
+            fx.smoke(c, t, (900, 900), rate=2.0, life=7.0, rise=30, spread=200, size=70, a=0.035, seed=9.0, wind=8)
+
+
+SETS = {"den": Den, "apartment": Apartment, "stairs": Stairs, "office": Office, "street": Street, "bar": Bar}
 
 
 def make(spec, seed=0):
