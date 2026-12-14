@@ -48,4 +48,4 @@ Ezen felül a motorban: a fekete összehasonlítók jelenetváltásánál eddig 
 
 ## Ami nem változik
 
-Az ismétlés elleni szabályok (`CLAUDE_FELADAT.md`), a fekete összehasonlítók fix betűtípusa és stílusa (Poppins, fehér + arany, MONO), Grandpa minden videóban, a szlogen.
+Az ismétlés elleni szabályok (`CLAUDE_FELADAT.md`), a fekete összehasonlítók fix betűtípusa és stílusa (Inter, fehér + a Stúdió narancsa, sötét Stúdió-kártyák, MONO; 2026-12-14), Grandpa minden videóban, a szlogen.
