@@ -75,7 +75,25 @@ _WARM = ("equalizer=f=120:t=q:w=1.2:g=3,equalizer=f=3000:t=q:w=1.5:g=-1.5,highpa
          "aecho=0.88:0.4:30:0.06,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5")
 
 def grandpa(text, out_wav, seed=0, **kw):
-    """Grandpa's own voice for every narrated video (Kokoro bm_lewis, deep British, clean)."""
+    """Grandpa's own voice for every narrated video. Since 2026-12-14 this is the film voice (anim/voice.py: the
+    deep boss voice, pitch lowered inside the model, one chain), so every format sounds the same. kw: preset
+    (a name from anim.voice.PRESETS), mood. Falls back to the old clean bm_lewis voice if anim.voice can't run."""
+    try:
+        import soundfile as sf
+        from anim import voice as V
+        p = kw.get("preset")
+        a = V.line(text, p, kw.get("mood"), seed=seed)
+        tail = np.zeros(int(0.15 * V.KSR), np.float32)
+        y = V.chain(np.concatenate([a, tail]), p, target_db=-17.0)     # about the old -16 LUFS per line
+        sf.write(out_wav, y, V.OUT_SR)
+        return out_wav
+    except Exception as e:
+        print("anim.voice nem ment, régi hang:", repr(e))
+    return grandpa_old(text, out_wav, seed=seed, **{k: v for k, v in kw.items() if k in GRANDPA_VOICE})
+
+
+def grandpa_old(text, out_wav, seed=0, **kw):
+    """the 2026-12-10 voice (Kokoro bm_lewis, deep British, clean)"""
     import soundfile as sf
     o = dict(GRANDPA_VOICE); o.update(kw)
     a, sr = _model().create(text, voice=o["voice"], speed=o["speed"], lang=o["lang"])
