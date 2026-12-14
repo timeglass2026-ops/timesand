@@ -1,0 +1,246 @@
+"""anim.text: on-screen words - boxed caps captions (2-4 words, top), word-by-word subtitles for the voice,
+rolling counters and year ticks. Everything stays inside the Shorts/TikTok safe zone (no text under the buttons).
+
+Text items in a shot (times are shot-local seconds):
+    {"t": 0.4, "dur": 2.4, "box": "ONE HOUR.", "gold": ["HOUR"]}          boxed caption (top third)
+    {"t": 1.0, "dur": 3.0, "counter": [1, 365], "prefix": "NIGHT ", "y": 520}
+    {"t": 0.0, "dur": 4.0, "year": [1976, 2016]}                           small year tick, top right
+    {"t": 0.5, "dur": 3.0, "big": "15 DAYS", "sub": "A YEAR"}               big number card
+"""
+import glob
+import math
+import os
+import shutil
+import subprocess
+
+import cairo
+
+from .core import W, H, clamp, lerp, ease, smoothstep
+
+SAFE_TOP, SAFE_BOTTOM, SAFE_L, SAFE_R, COL_X, COL_TOP = 190, 1490, 40, 1040, 950, 700
+GOLD = (1.0, 0.80, 0.38)
+WHITE = (0.97, 0.97, 0.96)
+FONT = "Poppins"
+_FONTS_OK = False
+
+
+def ensure_fonts():
+    global _FONTS_OK
+    if _FONTS_OK:
+        return
+    try:
+        out = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True, timeout=20).stdout
+    except Exception:
+        out = ""
+    if "Poppins" not in out:
+        fd = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts")
+        src = glob.glob(os.path.join(fd, "*.otf")) + glob.glob(os.path.join(fd, "*.ttf"))
+        for d in ("~/.local/share/fonts", "~/.fonts", "~/Library/Fonts"):
+            d = os.path.expanduser(d)
+            try:
+                os.makedirs(d, exist_ok=True)
+                for f in src:
+                    shutil.copy(f, d)
+            except Exception:
+                pass
+        try:
+            subprocess.run(["fc-cache", "-f"], capture_output=True, timeout=120)
+        except Exception:
+            pass
+    _FONTS_OK = True
+
+
+def _font(ctx, size, weight="black"):
+    ctx.select_font_face(FONT + (" Black" if weight == "black" else ""), cairo.FONT_SLANT_NORMAL,
+                         cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(size)
+
+
+def _tracked_width(ctx, s, track):
+    w = 0.0
+    for ch in s:
+        w += ctx.text_extents(ch).x_advance + track
+    return w - track if s else 0.0
+
+
+def _show_tracked(ctx, s, x, y, track, colours=None):
+    for i, ch in enumerate(s):
+        if colours:
+            ctx.set_source_rgba(*colours[i])
+        ctx.move_to(x, y)
+        ctx.show_text(ch)
+        x += ctx.text_extents(ch).x_advance + track
+    return x
+
+
+def box(ctx, text, t, dur, y=330, gold=(), size=44, style="box"):
+    """boxed caption like a film title card: dark box, thin light frame, white caps, key words in gold.
+    pops in (scale + fade), holds, fades out."""
+    if t < 0 or t > dur:
+        return
+    ensure_fonts()
+    a_in = smoothstep(0.0, 0.16, t)
+    a_out = 1 - smoothstep(dur - 0.28, dur, t)
+    a = a_in * a_out
+    if a <= 0:
+        return
+    s = lerp(0.88, 1.0, ease("back_out", clamp(t / 0.28)))
+    text = text.upper()
+    _font(ctx, size)
+    track = size * 0.10
+    words = text.split(" ")
+    golds = {g.upper() for g in gold}
+    cols = []
+    for wi, w_ in enumerate(words):
+        g = w_.strip(".,!?:;") in golds
+        c = GOLD if g else WHITE
+        cols += [(c[0], c[1], c[2], a)] * len(w_)
+        if wi < len(words) - 1:
+            cols.append((1, 1, 1, a))
+    tw = _tracked_width(ctx, text, track)
+    fe = ctx.font_extents()
+    padx, pady = size * 0.55, size * 0.36
+    bw, bh = tw + padx * 2, fe[0] * 0.78 + pady * 2
+    maxw = (COL_X - SAFE_L - 20) if y > COL_TOP else (SAFE_R - SAFE_L)
+    cx = W / 2 if bw < maxw - 40 else (SAFE_L + maxw / 2)
+    ctx.save()
+    ctx.translate(cx, y)
+    ctx.scale(s, s)
+    if bw > maxw:
+        k = maxw / bw
+        ctx.scale(k, k)
+    x0, y0 = -bw / 2, -bh / 2
+    _rr(ctx, x0 + 6, y0 + 8, bw, bh, 6); ctx.set_source_rgba(0, 0, 0, 0.35 * a); ctx.fill()
+    _rr(ctx, x0, y0, bw, bh, 6)
+    ctx.set_source_rgba(0.035, 0.035, 0.04, 0.90 * a); ctx.fill_preserve()
+    ctx.set_source_rgba(0.95, 0.93, 0.88, 0.85 * a); ctx.set_line_width(3.0); ctx.stroke()
+    _show_tracked(ctx, text, x0 + padx, y0 + pady + fe[0] * 0.76, track, cols)
+    ctx.restore()
+
+
+def subtitle(ctx, words, t, dur, y=1385, size=40, max_w=820, hi=GOLD, lead=0.25, gold=()):
+    """the narration, a few words at a time (two lines max), the spoken word lit in gold"""
+    if t < 0 or t > dur + 0.25 or not words:
+        return
+    ensure_fonts()
+    n = len(words)
+    speak = max(0.4, dur - lead - 0.15)
+    k = clamp((t - lead) / speak) * n
+    cur = min(n - 1, int(k))
+    # chunk the words into small groups (3-5 words) - show the group that holds the current word
+    groups, g = [], []
+    for w_ in words:
+        g.append(w_)
+        if len(g) >= 4 or w_.endswith((".", ",", "?", "!")) and len(g) >= 2:
+            groups.append(g); g = []
+    if g:
+        groups.append(g)
+    idx, acc = 0, 0
+    for gi, gg in enumerate(groups):
+        if cur < acc + len(gg):
+            idx = gi
+            break
+        acc += len(gg)
+    grp = groups[idx]
+    a = smoothstep(0, 0.12, t) * (1 - smoothstep(dur, dur + 0.25, t))
+    _font(ctx, size, "bold")
+    line = " ".join(grp)
+    e = ctx.text_extents(line)
+    sc = min(1.0, max_w / max(1.0, e.x_advance))
+    ctx.save()
+    ctx.translate(min(W / 2, (SAFE_L + COL_X) / 2 + 20), y)
+    ctx.scale(sc, sc)
+    x = -e.x_advance / 2
+    golds = {gw.upper() for gw in gold}
+    for j, w_ in enumerate(grp):
+        wi = acc + j
+        we = ctx.text_extents(w_ + " ")
+        spoken = wi <= cur
+        col = hi if (wi == cur or w_.upper().strip(".,!?") in golds) else WHITE
+        al = a * (1.0 if spoken else 0.45)
+        pop = 1.0 + 0.08 * (1 - clamp((t - lead - wi * speak / n) / 0.15)) if wi == cur else 1.0
+        ctx.save(); ctx.translate(x, 0); ctx.scale(pop, pop)
+        ctx.move_to(3, 4); ctx.text_path(w_); ctx.set_source_rgba(0, 0, 0, 0.55 * al); ctx.fill()
+        ctx.move_to(0, 0); ctx.text_path(w_)
+        ctx.set_source_rgba(0, 0, 0, 0.6 * al); ctx.set_line_width(5); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke_preserve()
+        ctx.set_source_rgba(col[0], col[1], col[2], al); ctx.fill()
+        ctx.restore()
+        x += we.x_advance
+    ctx.restore()
+
+
+def counter(ctx, t, dur, v0, v1, y=560, prefix="", suffix="", size=64, col=GOLD, ease_name="quad_out", x=None):
+    if t < 0 or t > dur:
+        return
+    ensure_fonts()
+    a = smoothstep(0, 0.2, t) * (1 - smoothstep(dur - 0.3, dur, t))
+    v = v0 + (v1 - v0) * ease(ease_name, clamp(t / max(0.1, dur - 0.4)))
+    s = prefix + "{:,}".format(int(round(v))) + suffix
+    _font(ctx, size)
+    e = ctx.text_extents(s)
+    xx = (x if x is not None else W / 2) - e.x_advance / 2
+    ctx.move_to(xx + 3, y + 5); ctx.set_source_rgba(0, 0, 0, 0.5 * a); ctx.show_text(s)
+    ctx.move_to(xx, y); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.show_text(s)
+
+
+def year(ctx, t, dur, y0, y1, x=880, y=300, size=34, label="YEAR"):
+    if t < 0 or t > dur:
+        return
+    ensure_fonts()
+    a = smoothstep(0, 0.2, t) * (1 - smoothstep(dur - 0.3, dur, t))
+    v = int(round(lerp(y0, y1, ease("sine_inout", clamp(t / max(0.1, dur - 0.3))))))
+    _font(ctx, max(18, size * 0.36), "bold")
+    ctx.set_source_rgba(0.75, 0.75, 0.75, a)
+    lab = label
+    e = ctx.text_extents(lab); ctx.move_to(x - e.x_advance / 2, y - size * 0.95); ctx.show_text(lab)
+    _font(ctx, size)
+    s = str(v)
+    e = ctx.text_extents(s)
+    ctx.move_to(x - e.x_advance / 2, y); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(s)
+
+
+def big(ctx, t, dur, text, sub="", y=760, size=120, col=GOLD):
+    if t < 0 or t > dur:
+        return
+    ensure_fonts()
+    a = smoothstep(0, 0.15, t) * (1 - smoothstep(dur - 0.3, dur, t))
+    s = lerp(1.25, 1.0, ease("expo_out", clamp(t / 0.35)))
+    _font(ctx, size)
+    e = ctx.text_extents(text)
+    k = min(1.0, (SAFE_R - SAFE_L - 40) / max(1, e.x_advance))
+    ctx.save(); ctx.translate(W / 2, y); ctx.scale(s * k, s * k)
+    ctx.move_to(-e.x_advance / 2 + 4, 6); ctx.set_source_rgba(0, 0, 0, 0.55 * a); ctx.show_text(text)
+    ctx.move_to(-e.x_advance / 2, 0); ctx.set_source_rgba(col[0], col[1], col[2], a); ctx.show_text(text)
+    ctx.restore()
+    if sub:
+        _font(ctx, size * 0.32, "bold")
+        e = ctx.text_extents(sub)
+        ctx.move_to(W / 2 - e.x_advance / 2, y + size * 0.55); ctx.set_source_rgba(1, 1, 1, a * 0.9); ctx.show_text(sub)
+
+
+def _rr(ctx, x, y, w, h, r):
+    ctx.new_sub_path()
+    ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0)
+    ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi)
+    ctx.arc(x + r, y + r, r, math.pi, 1.5 * math.pi)
+    ctx.close_path()
+
+
+def draw_items(ctx, items, t):
+    for it in items:
+        t0 = float(it.get("t", 0.0))
+        d = float(it.get("dur", 2.5))
+        tl = t - t0
+        if "box" in it:
+            box(ctx, it["box"], tl, d, y=float(it.get("y", 330)), gold=it.get("gold", ()), size=float(it.get("size", 44)))
+        elif "counter" in it:
+            v0, v1 = it["counter"]
+            counter(ctx, tl, d, v0, v1, y=float(it.get("y", 560)), prefix=it.get("prefix", ""), suffix=it.get("suffix", ""),
+                    size=float(it.get("size", 64)), x=it.get("x"))
+        elif "year" in it:
+            y0, y1 = it["year"]
+            year(ctx, tl, d, y0, y1, x=float(it.get("x", 880)), y=float(it.get("y", 300)), size=float(it.get("size", 34)),
+                 label=it.get("label", "YEAR"))
+        elif "big" in it:
+            big(ctx, tl, d, it["big"], it.get("sub", ""), y=float(it.get("y", 760)), size=float(it.get("size", 120)))

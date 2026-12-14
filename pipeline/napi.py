@@ -102,6 +102,18 @@ def write_status():
 def make_video(v: dict, name: str, test=False) -> str:
     import grandpa_engine as ge
     OUT.mkdir(exist_ok=True)
+    if fmt_of(v) == "film":       # owner 2026-12-14: pro animation toolkit (engine/anim): acting characters, camera, edit
+        from anim import film as anim_film
+        mp4 = str(OUT / f"{name}.mp4")
+        info = anim_film.render(v["script"], mp4, voice=(not test and VOICE), cache=str(OUT / f"{name}-hang"))
+        v["duration"] = round(info["duration"], 1)
+        acc = 0.0; tl = []
+        for i, x in enumerate(info["timeline"]):
+            tl.append(dict(x, i=i, start=round(acc, 2), end=round(acc + x["dur"], 2))); acc += x["dur"]
+        v["timeline"] = tl
+        if info.get("turn_time") is not None:      # the story's turn: TikTok drop sync (owner 2026-12-14)
+            v["turn_time"] = info["turn_time"]
+        return mp4
     if fmt_of(v) == "whatif":     # owner 2026-12-11: WHAT IF format (engine/whatif.py); the studio gets the 9:16 Short
         import whatif
         mp4 = str(OUT / f"{name}.mp4")
@@ -378,7 +390,7 @@ KINDS = ("short", "compare", "legend", "drama", "whatif")      # owner 2026-12-0
 TARGET = {"compare": 0.18, "long": 0.0, "legend": 0.28, "drama": 0.20, "short": 0.09, "whatif": 0.25}   # owner 2026-12-11: What if in the Shorts often ("very interesting")
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film")
 OLD_DIR = "regi-grafika"
 
 
@@ -420,7 +432,7 @@ def kind_of(v):
     f = v.get("format") or v.get("script", {}).get("format") or ""
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
     if f == "legend": return "legend"
-    if f == "drama": return "drama"
+    if f in ("drama", "film"): return "drama"        # film = animated mini film (engine/anim), a story like drama
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
     return "long"
@@ -497,6 +509,11 @@ def take_scripts(n):
             if fmt_of(v) == "whatif":
                 import whatif
                 e = whatif.validate(v["script"], [])
+                if e:
+                    raise ValueError("; ".join(e))
+            elif fmt_of(v) == "film":
+                from anim import film as anim_film
+                e = anim_film.validate(v["script"])
                 if e:
                     raise ValueError("; ".join(e))
             else:

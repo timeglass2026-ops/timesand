@@ -1,0 +1,1338 @@
+{
+ "title": "What if one hour a night made you rich?",
+ "caption": "Broke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.",
+ "hashtags": [
+  "discipline",
+  "selfmade",
+  "money",
+  "motivation",
+  "grandpaknows"
+ ],
+ "topic": "money_discipline",
+ "format": "film",
+ "elsobbseg": true,
+ "fejlesztes": "first FILM made with the new animation toolkit (engine/anim, owner 2026-12-14 'animate properly, max effort'): characters act out every line, film camera, beat cuts, foley; motion 3.6 (refs 2.5 / 5.1, our legend 1.5), 99% moving frames; new boss Grandpa (cigar, suit, wingback); punch -> What if question (0k); turn at the lightning = TikTok drop",
+ "note": "1 óra x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): ~24,0 mp (villám, 1987).",
+ "script": {
+  "format": "film",
+  "title": "One hour a night",
+  "slug": "one-hour-a-night",
+  "fps": 30,
+  "seed": 7,
+  "turn": 6,
+  "notes": "Grandpa's own story (ROPE line): broke at 25 in 1976, one hour a night at the kitchen table, the '87 crash, got up, 40 years later he owns the bar his buddies drank in. Boss Grandpa in the wingback with a cigar. Turn = the lightning / crash (TikTok drop).",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 2.6,
+    "narration": "Put the phone down, kid.",
+    "voice_at": 0.35,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.75,
+        "do": "puff"
+       },
+       {
+        "t": 1.45,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.5
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.9,
+        0
+       ],
+       [
+        2.3,
+        -26,
+        "back_out"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       2.6,
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       1.95,
+       0.06
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.05,
+      "riser",
+      0.12
+     ]
+    ],
+    "text": [
+     {
+      "t": 1.7,
+      "dur": 0.9,
+      "box": "PUT IT DOWN.",
+      "gold": [
+       "DOWN."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 3.3,
+    "narration": "What if one hour a night made you rich?",
+    "voice_at": 0.2,
+    "sub_gold": [
+     "one",
+     "hour",
+     "rich?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       },
+       {
+        "t": 1.8,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       3.4,
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.5,
+      "dur": 2.8,
+      "box": "1 HOUR A NIGHT.",
+      "gold": [
+       "1",
+       "HOUR"
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 2.2,
+       "n": 34,
+       "dur": 1.4,
+       "seed": 2
+      }
+     ]
+    }
+   },
+   {
+    "name": "broke",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "door": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.7,
+       1.0,
+       "back_out"
+      ],
+      [
+       3.4,
+       1.0
+      ],
+      [
+       4.0,
+       0.15
+      ]
+     ],
+     "book_glow": 0.0
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "dur": 5.0,
+    "narration": "Nineteen seventy-six. Twenty-five years old. Broke.",
+    "voice_at": 0.45,
+    "sub_gold": [
+     "Broke."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 40,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.55,
+        "do": "trudge",
+        "to": 400,
+        "speed": 150
+       },
+       {
+        "do": "sit_down",
+        "seat": [
+         492,
+         1262
+        ]
+       },
+       {
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1130
+       ],
+       1.3
+      ],
+      [
+       3.0,
+       [
+        470,
+        1140
+       ],
+       1.4
+      ],
+      [
+       5.0,
+       [
+        540,
+        1150
+       ],
+       1.5
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.3,
+      "door",
+      0.3
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.35,
+      "dur": 2.1,
+      "big": "1976",
+      "sub": "AGE 25",
+      "y": 620,
+      "size": 150
+     },
+     {
+      "t": 2.6,
+      "dur": 2.5,
+      "box": "25. BROKE.",
+      "gold": [
+       "BROKE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the table",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "book_glow": [
+      [
+       0,
+       0.15
+      ],
+      [
+       4.4,
+       0.95
+      ]
+     ]
+    },
+    "trans": {
+     "type": "zoom",
+     "dur": 0.45,
+     "at": [
+      560,
+      1040
+     ]
+    },
+    "dur": 4.4,
+    "narration": "Every night, one hour at this table. Learning money.",
+    "sub_gold": [
+     "one",
+     "hour"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        530,
+        1135
+       ],
+       1.7
+      ],
+      [
+       4.6,
+       [
+        600,
+        1120
+       ],
+       2.05
+      ]
+     ],
+     "rot": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       4.6,
+       1.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 3.9,
+      "box": "EVERY NIGHT. 1 HOUR.",
+      "gold": [
+       "1",
+       "HOUR."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "buddies",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "book_glow": 0.95
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "dur": 3.0,
+    "narration": "My buddies? TV and beer.",
+    "actors": [
+     {
+      "id": "f1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1480,
+      "f": 1,
+      "props": {
+       "r": "bottle"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1480,
+         1270
+        ]
+       }
+      ]
+     },
+     {
+      "id": "f2",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1730,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1730,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1135
+       ],
+       1.15
+      ],
+      [
+       3.2,
+       [
+        1745,
+        1140
+       ],
+       1.32
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.25,
+      "dur": 2.6,
+      "box": "TV AND BEER.",
+      "gold": [
+       "BEER."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "steps",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": 0.0,
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       0.55,
+       0
+      ],
+      [
+       0.75,
+       1
+      ],
+      [
+       2.55,
+       1
+      ],
+      [
+       2.75,
+       2
+      ],
+      [
+       3.3,
+       2
+      ],
+      [
+       4.3,
+       11
+      ]
+     ]
+    },
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "dur": 4.3,
+    "narration": "Every hour, one more step.",
+    "voice_at": 0.5,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 30,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.1,
+        "do": "place",
+        "at": [
+         120,
+         1468
+        ]
+       },
+       {
+        "t": 1.3,
+        "do": "walk",
+        "to": 125,
+        "speed": 150
+       },
+       {
+        "t": 2.05,
+        "do": "place",
+        "at": [
+         240,
+         1404
+        ]
+       },
+       {
+        "t": 3.25,
+        "do": "walk",
+        "to": 250,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        140,
+        1390
+       ],
+       1.75
+      ],
+      [
+       2.6,
+       [
+        220,
+        1330
+       ],
+       1.5
+      ],
+      [
+       4.3,
+       [
+        540,
+        1110
+       ],
+       0.95,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.6,
+      "dur": 1.7,
+      "counter": [
+       1,
+       365
+      ],
+      "prefix": "NIGHT ",
+      "y": 560
+     }
+    ]
+   },
+   {
+    "name": "crash",
+    "turn": true,
+    "turn_at": 1.02,
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.33,
+     "grow": 12,
+     "strikes": [
+      1.0
+     ],
+     "break": [
+      1.05,
+      7,
+      5
+     ]
+    },
+    "dur": 4.0,
+    "narration": "Eighty-seven. The crash. I lost everything.",
+    "voice_at": 0.3,
+    "sub_gold": [
+     "everything."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 820,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1075,
+        "speed": 230
+       },
+       {
+        "t": 1.05,
+        "do": "drop",
+        "to": 860,
+        "dx": -0.62,
+        "lie": 0.8
+       },
+       {
+        "do": "lie",
+        "style": "none"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        930,
+        980
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1000,
+        960
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        930,
+        1010
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       4.0,
+       [
+        920,
+        1015
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       1.02,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       1.02,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.55,
+      "dur": 2.4,
+      "box": "LOST EVERYTHING.",
+      "gold": [
+       "EVERYTHING."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "get up",
+    "set": {
+     "name": "stairs",
+     "storm": 0.6,
+     "sky": 0.3,
+     "grow": [
+      [
+       0,
+       7
+      ],
+      [
+       2.95,
+       7
+      ],
+      [
+       3.15,
+       8
+      ]
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "dur": 4.2,
+    "narration": "So I got up. Same table. Same hour.",
+    "voice_at": 0.3,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 855,
+      "f": 1,
+      "posture": "back",
+      "y": 1071,
+      "do": [
+       {
+        "t": 0.25,
+        "do": "getup",
+        "dur": 2.0
+       },
+       {
+        "t": 2.45,
+        "do": "place",
+        "at": [
+         960,
+         1020
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        860,
+        1030
+       ],
+       1.8
+      ],
+      [
+       2.4,
+       [
+        880,
+        990
+       ],
+       1.5
+      ],
+      [
+       4.2,
+       [
+        900,
+        985
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.45,
+      "dur": 2.0,
+      "box": "GET UP.",
+      "gold": [
+       "UP."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "forty years",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.5
+      ],
+      [
+       1.2,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.3
+      ],
+      [
+       3.4,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       8
+      ],
+      [
+       3.2,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "dur": 4.7,
+    "narration": "Forty years later...",
+    "voice_at": 0.6,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 965,
+      "f": 1,
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        3.65,
+        1
+       ],
+       [
+        4.05,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3060,
+        "speed": 600
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 330,
+      "look": "grandpa_cane",
+      "x": 3060,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        3.65,
+        0
+       ],
+       [
+        4.05,
+        1
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1100,
+        900
+       ],
+       1.12
+      ],
+      [
+       3.4,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.7,
+       [
+        3150,
+        -120
+       ],
+       1.28
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 3.7,
+      "year": [
+       1987,
+       2026
+      ],
+      "x": 540,
+      "y": 640,
+      "size": 86
+     },
+     {
+      "t": 0.6,
+      "dur": 3.4,
+      "box": "40 YEARS.",
+      "gold": [
+       "40"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the bar",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "dur": 2.9,
+    "narration": "I own that bar now.",
+    "voice_at": 0.5,
+    "sub_gold": [
+     "own"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.35,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.3
+       },
+       {
+        "t": 1.55,
+        "do": "puff",
+        "dur": 2.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       2.9,
+       [
+        305,
+        1110
+       ],
+       2.1
+      ]
+     ],
+     "punch": [
+      [
+       0.85,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.55,
+      "dur": 2.3,
+      "box": "I OWN THAT BAR.",
+      "gold": [
+       "OWN"
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.8,
+       "n": 44,
+       "dur": 1.8,
+       "seed": 5
+      }
+     ]
+    }
+   },
+   {
+    "name": "fifteen days",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 5.2,
+    "narration": "One hour a night is fifteen days a year. Don't waste it.",
+    "voice_at": 0.25,
+    "tail": 0.7,
+    "sub_gold": [
+     "fifteen",
+     "days",
+     "waste"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 3.1,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "neck_add": [
+       [
+        0,
+        -26
+       ],
+       [
+        0.7,
+        -26
+       ],
+       [
+        1.1,
+        0
+       ],
+       [
+        3.0,
+        0
+       ],
+       [
+        3.4,
+        -22,
+        "back_out"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.9,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ],
+        "props": {
+         "r": "book"
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       3.0,
+       [
+        440,
+        1150
+       ],
+       1.42
+      ],
+      [
+       5.2,
+       [
+        330,
+        1118
+       ],
+       1.95
+      ]
+     ],
+     "punch": [
+      [
+       3.35,
+       0.07
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.5,
+      "box": "1 HOUR A NIGHT",
+      "gold": [
+       "1",
+       "HOUR"
+      ]
+     },
+     {
+      "t": 0.9,
+      "dur": 2.2,
+      "counter": [
+       0,
+       15
+      ],
+      "suffix": " DAYS / YEAR",
+      "y": 560
+     },
+     {
+      "t": 3.2,
+      "dur": 2.0,
+      "box": "DON'T WASTE IT.",
+      "gold": [
+       "WASTE"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

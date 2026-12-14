@@ -489,7 +489,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "film")   # owner 2026-12-03: only the new graphics
 
 
 def whatif_problems(v):
@@ -516,13 +516,35 @@ def whatif_problems(v):
     return out
 
 
+def film_problems(v):
+    """FILM (owner 2026-12-14: animate properly, like the reference films): engine/anim validate + house rules"""
+    import os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    try:
+        from anim import film
+    except ImportError:                             # no cairo on this machine: the renderer will still check
+        return []
+    out = ["RENDERER REJECTS IT: " + e for e in film.validate(v.get("script", {}))]
+    shots = v.get("script", {}).get("shots", [])
+    if len(shots) > 1:
+        q = " ".join(str(s.get("narration") or "") for s in shots[:2]).lower()
+        if "?" not in q:
+            out.append("film: shots 1-2 = punch line, then ONE curiosity question (0k: What if ... ?)")
+    def _setname(s):
+        st = s.get("set", "den")
+        return st.get("name", "den") if isinstance(st, dict) else st
+    if shots and not any(_setname(s) == "den" for s in shots[:2]):
+        out.append("film: open on Grandpa in his den (boss look, cigar) - the face of the channel")
+    return out
+
+
 def engine_problems(v):
     """The same check napi.py runs before rendering (grandpa_engine.validate). Without it the writer saw
     "minőség hibás: 0" while the renderer moved the script to forgatokonyvek/hibas/ (nightly 2026-12-13:
     act "hug" / "sit_phone", score label over 16 chars)."""
     f = v.get("format") or v.get("script", {}).get("format") or "story"
-    if f == "whatif":
-        return []                                   # whatif_problems runs whatif.validate itself
+    if f in ("whatif", "film"):
+        return []                                   # whatif_problems / film_problems run their own validate
     import os
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
     try:
@@ -566,6 +588,8 @@ def format_problems(v):
         return pulse_problems(v)
     if f == "whatif":
         return whatif_problems(v)
+    if f == "film":
+        return film_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

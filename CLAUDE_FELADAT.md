@@ -202,6 +202,24 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
      **Stop scrolling if ...** / **If you're reading this ...** / **You won't believe what ...**
 - The question also goes into the title (same opener), with ONE number or one instantly pictured idea.
 
+### 0l. FILM: REALLY ANIMATED MINI FILMS + THE NEW BOSS GRANDPA (owner 2026-12-14: "animate it properly, max effort, we are still behind these; build yourself a pro editing and animation add-on"; "Grandpa from now on: nonchalant, rich and wise, smokes a cigar, sits cool, points, mafia-boss swagger")
+- **The toolkit:** `engine/anim/` (read `engine/anim/README.md`). Characters act out every line (walk in, sit down,
+  write, fall when the steps break, get up, climb), the camera moves like a film camera, cuts sit on the story beats,
+  foley comes from what they do. Script: `"format": "film"`, the film spec in `"script"`. Model:
+  `engine/anim/examples/one-hour-a-night.json` (never copy its story).
+- **Grandpa = the boss.** Den, leather wingback (`"seat": "chair"`), dark suit, flat cap, white beard, gold watch,
+  cigar (`puff`, `gesture` point / wave_off / lean_in / open). Blunt, few words, a flex now and then ("I own that bar
+  now."). Young Grandpa = `young_grandpa` (white hero, same flat cap). His own stories: why he is rich (ROPE line).
+- **Shape:** shot 1 punch in the den (2-9 words, 0k) -> shot 2 the question (0k) -> `bubble` into the memory
+  (apartment 1976 / the stairs world) -> one hard TURN (`"turn"`: lightning, steps break, `drop`) -> get up -> payoff
+  (years tick, the summit) -> `unbubble` back to the den -> the felt number (counter) -> a short closing order.
+  35-48 s, 10-12 shots, max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money
+  moments get the money storm (`"fx": {"coins": [...]}`).
+- **Positions:** use the coordinates in the README table (chair, table, couch, block i). Change the story, the
+  narration, captions, numbers, years, props and timings; do not invent new sets. `python -c "from anim import film;
+  ..."` `film.validate(spec)` must return `[]` (napi moves failures to hibas/); `minoseg.film_problems` checks the rest.
+- **Mix:** about 1 in 5 videos while the analyzer measures it (napi counts it with drama). Data decides after that.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
