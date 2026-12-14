@@ -104,8 +104,18 @@ def make_video(v: dict, name: str, test=False) -> str:
     OUT.mkdir(exist_ok=True)
     if fmt_of(v) in ("film", "rope"):       # owner 2026-12-14: pro animation toolkit; ROPE = Grandpa's own climb with gold threads, same engine (engine/anim): acting characters, camera, edit
         from anim import film as anim_film
+        import subprocess
         mp4 = str(OUT / f"{name}.mp4")
-        info = anim_film.render(v["script"], mp4, voice=(not test and VOICE), cache=str(OUT / f"{name}-hang"))
+        spec = v["long_script"] if v.get("long") and v.get("long_script") else v["script"]   # owner 2026-12-14: long 16:9 film too
+        info = anim_film.render(spec, mp4, voice=(not test and VOICE), cache=str(OUT / f"{name}-hang"))
+        if v.get("long"):                          # YouTube long video: a still from shot 2 (the What if question) as thumbnail
+            v["_thumb"] = str(OUT / f"{name}-thumb.png")
+            at = info["timeline"][0]["dur"] + min(2.0, info["timeline"][1]["dur"] * 0.7) if len(info["timeline"]) > 1 else 2.0
+            try:
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "%.2f" % at, "-i", mp4, "-frames:v", "1",
+                                v["_thumb"]], check=True, timeout=120)
+            except Exception as e:
+                print("bélyegkép hiba:", e); v.pop("_thumb", None)
         v["duration"] = round(info["duration"], 1)
         acc = 0.0; tl = []
         for i, x in enumerate(info["timeline"]):
@@ -555,6 +565,8 @@ def take_scripts(n):
             elif fmt_of(v) in ("film", "rope"):
                 from anim import film as anim_film
                 e = anim_film.validate(v["script"])
+                if v.get("long_script"):              # the 16:9 long film of the same story
+                    e += ["long: " + x for x in anim_film.validate(v["long_script"])]
                 if e:
                     raise ValueError("; ".join(e))
             else:
@@ -608,7 +620,8 @@ def gyart(test=False):
                 print("kulcs foglalt lett közben:", old, "->", key)
             it = dict(v, key=key, version=1, status="new", created=now().strftime("%Y-%m-%dT%H:%M:%S"))
             offer(it, mp4)
-            if fmt_of(v) == "whatif" and v["script"].get("long_video", True) and not v.get("long"):
+            if ((fmt_of(v) == "whatif" and v["script"].get("long_video", True)) or (fmt_of(v) == "film" and v.get("long_script"))) \
+                    and not v.get("long"):
                 n += 1; lkey = f"{today}-{n}"
                 while key_taken(lkey, fresh=True):
                     n += 1; lkey = f"{today}-{n}"
