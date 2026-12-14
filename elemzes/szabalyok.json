@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13 13:50 UTC",
- "based_on": 14,
+ "updated": "2026-12-14 10:23 UTC",
+ "based_on": 16,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.067,
-  "short": 0.114,
-  "compare": 0.316,
+  "long": 0.062,
+  "short": 0.126,
+  "compare": 0.317,
   "ages": 0.05,
   "legend": 0.35,
-  "drama": 0.103
+  "drama": 0.096
  },
  "max_seconds": {
   "long": 47,
@@ -23,15 +23,15 @@
   "parents_grandparents"
  ],
  "avoid_topics": [
-  "kids"
+  "work_life"
  ],
  "notes": [],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 26,
-   "views": 18014,
+   "videos": 28,
+   "views": 18971,
    "times_et": [
     "12:30",
     "19:30"
@@ -138,11 +138,15 @@
     },
     {
      "kind": "adat",
-     "text": "'Same job. 2 free hours a night. Who's ahead in year 5?': átlag 54% végignézve, vagyis kb. 16 mp után mennek el."
+     "text": "'Same job. 2 free hours a night. Who's ahead in year 5?': átlag 55% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'Nearly broke. He said no to a fortune.': átlag 37% végignézve, vagyis kb. 14 mp után mennek el."
+     "text": "'Nearly broke. He said no to a fortune.': átlag 35% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'$12,000 beat $38,400. Watch how.': átlag 61% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -155,6 +159,10 @@
     {
      "kind": "adat",
      "text": "'2,920 bedtime stories. Then never again.': átlag 50% végignézve, vagyis kb. 9 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'You have about 4,000 weeks. Watch where they go.': átlag 37% végignézve, vagyis kb. 12 mp után mennek el."
     },
     {
      "kind": "adat",

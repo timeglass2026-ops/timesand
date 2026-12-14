@@ -606,5 +606,24 @@
   ],
   "mirror": true,
   "key": "2026-12-13-2-v1"
+ },
+ {
+  "sky": "leaves",
+  "grandpa": "rain_window",
+  "house": "cabin",
+  "places": {
+   "living": "living_window",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "push",
+   "clock",
+   "iris"
+  ],
+  "mirror": false,
+  "key": "2026-12-14-2-v1"
  }
 ]

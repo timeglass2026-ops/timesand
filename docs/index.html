@@ -110,6 +110,9 @@ nav#tabs .n{position:absolute;top:0;left:calc(50% + 7px)}
 
 /* ---- cards */
 .card{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
+/* mentés közben a kártya nem kattintható, hogy ne lehessen két döntést küldeni egyszerre */
+.saving{opacity:.55;pointer-events:none;transition:opacity .2s}
+.saving [aria-busy=true]{cursor:progress}
 .card .body{padding:18px;min-width:0}
 .vcard{display:grid;grid-template-columns:1fr}
 @media (min-width:640px){.vcard{grid-template-columns:250px minmax(0,1fr)}}
@@ -363,6 +366,7 @@ const OPEN = new Set();   // expanded list rows survive redraws
 // clicks are saved at once, but the summary file is rewritten by the next background run (1-10 min):
 // until then show the clicked state, not the old one
 let LOCAL = {}; try { LOCAL = JSON.parse(store.get("hs_local") || "{}") } catch(e){ LOCAL = {} }
+const SAVING = new Set();  // kulcsok, amelyek döntése épp mentés alatt van
 function remember(x){ LOCAL[x.key] = {...x, _at: Date.now()}; store.set("hs_local", JSON.stringify(LOCAL)) }
 function overlay(){
   const vids = IDX.videos || (IDX.videos = []);
@@ -522,7 +526,7 @@ function shareRow(x){
 // pending: the big card, watch + decide
 function videoCard(x){
   const b = badgeOf(x), f = fmtName(x), k = esc(x.key);
-  return `<article class="card vcard fade">
+  return `<article class="card vcard fade${SAVING.has(x.key)?" saving":""}" data-card="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
     ${player(x)}
     <div class="body">
       <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span></div>
@@ -551,7 +555,7 @@ function rowItem(x, lead){
   if (x.status==="approved") extra = `<div class="note">Kikerül: <b>${esc(fmtWhen(x.when))}</b></div><div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Visszavonás</button></div>`;
   if (x.status==="rejected") extra = `<div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégis megnézem újra</button></div>`;
   const sub = [f, x.duration ? `${Math.round(x.duration)} mp` : "", x.status==="posted" && x.when ? fmtWhen(x.when).split(" · ")[0] : "", ["approved","posted"].includes(x.status) ? "" : b[0]].filter(Boolean).join(" · ");
-  return `<div class="item" data-row="${k}">
+  return `<div class="item${SAVING.has(x.key)?" saving":""}" data-row="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
     <button class="row-head" data-open="${k}" aria-expanded="${open}">
       ${lead || `<span class="thumb ${grad(x)}">${HG}</span>`}
       <span class="rt"><b>${esc(x.title || x.key)}</b><small>${esc(sub)}</small></span>
@@ -799,9 +803,12 @@ async function act(a, key, btn){
   if (!change) return;
   if (a==="edit" && !document.getElementById("fb-"+key).value.trim()) { toast("Írd be, mit változtassak."); return }
   btn.disabled = true;
+  const box = btn.closest("[data-card],[data-row]"); SAVING.add(key); if (box) { box.classList.add("saving"); box.setAttribute("aria-busy","true") }
+  // a háttérfrissítés közben újrarajzolhatta a kártyát: a jelölést mindenhonnan levesszük
+  const done = () => { SAVING.delete(key); document.querySelectorAll(`[data-card="${CSS.escape(key)}"],[data-row="${CSS.escape(key)}"]`).forEach(n => { n.classList.remove("saving"); n.removeAttribute("aria-busy") }) };
   try {
     const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
-    if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
+    if (!res){ done(); toast("Ez közben már megváltozott, frissítek."); return load() }
     // the saved file is the truth: fields it dropped (undo removes "when" and "feedback") must not stay on the card
     const apply = v => { for (const k of ["when","feedback"]) if (!(k in res)) delete v[k]; Object.assign(v, res) };
     apply(x); remember(x);
@@ -810,8 +817,8 @@ async function act(a, key, btn){
     runWorkflow("feldolgozo.yml").catch(e=>{ if (!store.get("hs_dispwarn")) { store.set("hs_dispwarn","1"); setTimeout(()=>toast("Mentve. Az azonnali indításhoz a kulcsnak Actions: Read and write jog kell, így most max. 10 perc."), 3400) } });
     toast({ok:"Jóváhagyva. Pár percen belül beütemezem.", no:"Rendben, ez nem kerül ki.", edit:"Elküldve, Claude átírja.", undo:"Visszavonva, újra jóváhagyásra vár."}[a]);
     if (a==="edit") { const t = document.getElementById("fb-"+key); if (t) t.value = ""; const e = document.getElementById("ed-"+key); if (e) e.hidden = true }
-    render();
-  } catch(e){ toast("Hiba: " + e.message); btn.disabled=false }
+    done(); render();
+  } catch(e){ done(); toast("Hiba: " + e.message); btn.disabled=false }
 }
 
 function bindSettings(){

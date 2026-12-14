@@ -1,6 +1,6 @@
 {
- "stock": 17,
- "checked": "2026-12-13T07:18:30",
+ "stock": 21,
+ "checked": "2026-12-14T07:13:21",
  "platforms": [
   "youtube",
   "facebook",
@@ -1437,7 +1437,7 @@
   },
   {
    "key": "2026-12-04-2",
-   "status": "approved",
+   "status": "posted",
    "title": "\"And then?\" The fisherman's question",
    "caption": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.",
    "hashtags": [
@@ -1451,11 +1451,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-04-2-v5.mp4",
    "video_sha": "d2c27f0a563a0a0888c2e8d977c2de0bd3ff2343",
    "when": "2026-12-13T12:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fqB9g7sa294",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718848760633133058]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AEfumklBWS0sV2IcN1CLetp\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "drama",
    "created": "2026-12-04T00:10:07",
-   "updated": "2026-12-10T11:55:53",
+   "updated": "2026-12-13T15:15:15",
+   "posted_at": "2026-12-13T15:15:12",
    "duration": 41.9,
    "platform_text": {
     "youtube": "Grandpa once told a fisherman how to get rich. The fisherman had one question, and it took Grandpa 11 years to answer it.\n\n— Grandpa\n\n#grandpaknows #parable #worklifebalance #fishing #familyfirst",
@@ -1591,7 +1602,7 @@
   },
   {
    "key": "2026-12-07-1",
-   "status": "approved",
+   "status": "posted",
    "title": "One big reunion or 52 short calls?",
    "caption": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?",
    "hashtags": [
@@ -1605,11 +1616,22 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v5.mp4",
    "video_sha": "d5af40fc7e706bafe10cd18c20ddd47135696143",
    "when": "2026-12-13T19:30:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/fRPQDf3JNC0",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7718978898515560450]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AV7gHCzlhDfsEIjg9q6UlEf\"}}"
+    }
+   },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "mono",
    "created": "2026-12-07T00:18:45",
-   "updated": "2026-12-10T11:56:29",
+   "updated": "2026-12-14T00:56:43",
+   "posted_at": "2026-12-14T00:56:41",
    "duration": 19.8,
    "platform_text": {
     "youtube": "Two old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nWhat would you plan for this weekend?\n\n#oldfriends #stayconnected #lifelessons #grandpaknows #friendship",
@@ -2223,6 +2245,57 @@
     "youtube": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\n#nevertoolate #startnow #grandpaknows #truestory #verawang",
     "tiktok": "Missed the Olympics. Too late at 40? What will you say yes to this week?\n\n#truestory #verawang #nevertoolate #startnow #fyp",
     "facebook": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\nWhat will you say yes to this week?\n\n#truestory #verawang #nevertoolate"
+   }
+  },
+  {
+   "key": "2026-12-14-1",
+   "status": "pending",
+   "title": "45 hours a year on the walk to school",
+   "caption": "She talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year.",
+   "hashtags": [
+    "schoolrun",
+    "phonefree",
+    "parenting",
+    "presentparent",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-14-1-v1.mp4",
+   "video_sha": "ea474d679da4fb3822dc6e846c7332971da12494",
+   "note": "15 perc/reggel x 180 tanítási nap = 2,700 perc = 45 óra/tanév (45/24 = 1,9 nap, 'ALMOST 2 FULL DAYS').",
+   "format": "pulse",
+   "created": "2026-12-14T00:46:38",
+   "updated": "2026-12-14T00:46:49",
+   "duration": 17.9,
+   "platform_text": {
+    "youtube": "She talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year. Who would you call tonight?\n\n#presentparent #grandpaknows #schoolrun #phonefree #parenting",
+    "tiktok": "45 hours a year on the walk to school What will you say yes to this week?\n\n#schoolrun #phonefree #parenting #presentparent #fyp",
+    "facebook": "45 hours a year on the walk to school\n\nShe talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year.\n\nWhat will you say yes to this week?\n\n#schoolrun #phonefree #parenting"
+   }
+  },
+  {
+   "key": "2026-12-14-2",
+   "status": "pending",
+   "title": "Ben Franklin's strangest gift: 200 years to wait",
+   "caption": "True story. He left about $4,000 and one rule: wait. Stay for what it became.",
+   "hashtags": [
+    "truestory",
+    "benjaminfranklin",
+    "patience",
+    "compoundinterest",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-14-2-v1.mp4",
+   "video_sha": "662f353a60a94ceb9c4f1e46c0685e738eed7857",
+   "format": "legend",
+   "created": "2026-12-14T00:48:10",
+   "updated": "2026-12-14T00:48:20",
+   "duration": 51.0,
+   "platform_text": {
+    "youtube": "True story. He left about $4,000 and one rule: wait. Stay for what it became.\n\n#truestory #benjaminfranklin #patience #compoundinterest #grandpaknows",
+    "tiktok": "Ben Franklin's strangest gift: 200 years to wait Who taught you this?\n\n#truestory #benjaminfranklin #patience #compoundinterest #fyp",
+    "facebook": "Ben Franklin's strangest gift: 200 years to wait\n\nTrue story. He left about $4,000 and one rule: wait. Stay for what it became.\n\nWho taught you this?\n\n#truestory #benjaminfranklin #patience"
    }
   }
  ]
