@@ -13,7 +13,7 @@ instead; where it says "summary", write a PULSE. Good topics from the archived o
 `forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
 as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
 Mix: legend ~35%, drama ~25%, comparison (house about every 2nd, otherwise mono race) ~25%, pulse ~15%.
-**2026-12-14: `rope` (0l) is now the main direction, ~30% of all videos; the mix in pipeline/napi.py TARGET wins over the line above.**
+**2026-12-14: `rope` (0m) is now the main direction, ~30% of all videos; the mix in pipeline/napi.py TARGET wins over the line above.**
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -203,7 +203,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
      **Stop scrolling if ...** / **If you're reading this ...** / **You won't believe what ...**
 - The question also goes into the title (same opener), with ONE number or one instantly pictured idea.
 
-### 0l. ROPE = GRANDPA'S OWN CLIMB - THE MAIN DIRECTION (owner 2026-12-14: "make ones where these things happened to Grandpa and that's why he became successful", "I want videos like these, let's BE like these", "the turn comes exactly on the drop")
+### 0m. ROPE = GRANDPA'S OWN CLIMB - THE MAIN DIRECTION (owner 2026-12-14: "make ones where these things happened to Grandpa and that's why he became successful", "I want videos like these, let's BE like these", "the turn comes exactly on the drop")
 - `"format": "rope"`, engine/rope.py (see its docstring for every key). Studied refs: elemzes/ROPE-REFERENCIAK-2026-12-14.md.
 - **Grandpa tells HIS OWN life** (an invented but believable life, never a real person): born with nothing, the
   couch / TV / friends who said relax, the gold thread that kept pulling him (a goal, a promise, his future, Grandma),
