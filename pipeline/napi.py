@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at")
 
 
 def write_status():
@@ -136,6 +136,12 @@ def make_video(v: dict, name: str, test=False) -> str:
         for i, x in enumerate(info["timeline"]):
             tl.append(dict(x, i=i, start=round(acc, 2), end=round(acc + x["dur"], 2))); acc += x["dur"]
         v["timeline"] = tl
+        # owner 2026-12-14: the turn must land on the music drop. The scene marked "drop": true is the turn; the TikTok
+        # copy has no music, the owner adds a trending sound in the app and starts it so its drop hits this second.
+        sc = v["script"].get("scenes", [])
+        di = next((i for i, s in enumerate(sc) if s.get("drop")), None)
+        if di is not None and di < len(tl):
+            v["drop_at"] = tl[di]["start"]
     return mp4
 
 
@@ -370,15 +376,15 @@ def publish_due():
 
 
 # ---------------------------------------------------------------- commands
-KINDS = ("short", "compare", "legend", "drama", "whatif")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
+KINDS = ("short", "compare", "legend", "drama", "whatif", "rope")      # owner 2026-12-03: no more old-look "long" cine stories      # owner 2026-11-29: always mixed: long story, short, comparison
 # owner 2026-12-01: + "legend" = Grandpa tells a TRUE story of a remarkable person (engine/legend.py)
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"compare": 0.18, "long": 0.0, "legend": 0.28, "drama": 0.20, "short": 0.09, "whatif": 0.25}   # owner 2026-12-11: What if in the Shorts often ("very interesting")
+TARGET = {"compare": 0.15, "long": 0.0, "legend": 0.12, "drama": 0.13, "short": 0.07, "whatif": 0.23, "rope": 0.30}   # owner 2026-12-14: "legyünk ilyenek" -> ROPE = main direction   # owner 2026-12-11: What if in the Shorts often ("very interesting")
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "rope")
 OLD_DIR = "regi-grafika"
 
 
@@ -422,6 +428,7 @@ def kind_of(v):
     if f == "legend": return "legend"
     if f == "drama": return "drama"
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
+    if f == "rope": return "rope"                     # owner 2026-12-14: Grandpa's own climb (engine/rope.py)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
     return "long"
 
@@ -446,6 +453,7 @@ def mix_order(paths, n):
         if rl.get("based_on", 0) >= 3:
             w = dict(rl.get("kind_weights", {})); w["long"] = w.get("long", 0) + w.pop("ages", 0)
             w.setdefault("whatif", TARGET["whatif"])     # new format: explore until the analyzer measures it
+            w.setdefault("rope", TARGET["rope"])
             learned = w
     except Exception:
         pass

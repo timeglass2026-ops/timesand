@@ -21,7 +21,7 @@ RULES_FROM = "20261203"
 
 # max seconds per format: the length people actually finish (winner 25 s; legends were 50-60 s)
 MAX_S = {"mono": 30, "house": 36, "quad": 30, "escape": 36, "legend": 42, "drama": 42, "pulse": 30, "summary": 16, "ages": 45, "metaphor": 32,
-         "allegory": 32, "compare": 22, "whatif": 62}
+         "allegory": 32, "compare": 22, "whatif": 62, "rope": 45}
 OPEN_LOOP = re.compile(r"\b(watch|wait|guess|look at|until|who wins|which one|which house|the last|ending|then this|"
                        r"count)\b|\?", re.I)
 FAMOUS_TIME = re.compile(r"\b(\d+|one|two|three|four|five|ten)\b", re.I)

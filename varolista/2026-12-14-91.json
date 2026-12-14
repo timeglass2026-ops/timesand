@@ -1,0 +1,150 @@
+{
+ "title": "I was born with nothing. Then something started pulling me.",
+ "caption": "Grandpa's own story: a couch, a TV, and a gold thread he never let go of. Wait for who was pulling.",
+ "hashtags": [
+  "selfimprovement",
+  "discipline",
+  "motivation",
+  "storytime",
+  "grandpaknows"
+ ],
+ "topic": "discipline",
+ "format": "rope",
+ "fejlesztes": "owner refs 2026-12-14 (rope/cliff, steps, glowing essays): first ROPE video - full-frame places, real limbs (walk/climb/slip/pull), one gold thread, twist on the music drop (drop_at), loop back to the chair",
+ "note": "4 év x 365 éjszaka = 1460 éjszaka. Grandpa saját (kitalált) élettörténete, nem valós személy. ROPE minta (tulaj 2026-12-14), a stúdióba jóváhagyásra.",
+ "script": {
+  "title": "I was born with nothing. Then something started pulling me.",
+  "format": "rope",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "rope",
+    "shot": "chair",
+    "duration": 3.6,
+    "hook": true,
+    "title": [
+     "I WAS BORN WITH *NOTHING.*",
+     "THEN SOMETHING PULLED ME."
+    ],
+    "say": "Phone down, kiddo. True story.",
+    "say_at": 1.0,
+    "phone": true,
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "narration": "I was born with nothing, kiddo. Then something started pulling me."
+   },
+   {
+    "type": "rope",
+    "shot": "couch",
+    "duration": 4.2,
+    "pill": "1968",
+    "line": "At twenty-two I had a couch, a TV, and friends who said: *relax.*",
+    "narration": "At twenty-two I had a couch, a TV, and friends who said: relax.",
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   {
+    "type": "rope",
+    "shot": "couch",
+    "duration": 3.2,
+    "rise_at": 0.2,
+    "line": "But something kept *pulling* me.",
+    "narration": "But something kept pulling me.",
+    "zoom": [
+     1.1,
+     1.18
+    ]
+   },
+   {
+    "type": "rope",
+    "shot": "letgo",
+    "duration": 3.6,
+    "pill": "EVERYONE HAS ONE",
+    "line": "Everyone has one. *Most* let go.",
+    "letgo": [
+     0.9,
+     1.6,
+     2.3
+    ],
+    "narration": "Everyone has one. Most let go."
+   },
+   {
+    "type": "rope",
+    "shot": "desk",
+    "duration": 3.8,
+    "line": "So I worked nights. One hour a day. *Four years.*",
+    "days": 4,
+    "counter": {
+     "label": "NIGHTS",
+     "from": 1,
+     "to": 1460
+    },
+    "narration": "So I worked nights. One hour a day. Four years."
+   },
+   {
+    "type": "rope",
+    "shot": "cliff",
+    "duration": 3.6,
+    "line": "Then I lost *everything.*",
+    "slip_at": 1.2,
+    "stamp": {
+     "text": "FIRED",
+     "sub": "1974",
+     "at": 1.5
+    },
+    "narration": "Then I lost everything."
+   },
+   {
+    "type": "rope",
+    "shot": "cliff",
+    "duration": 3.0,
+    "line": "But I didn't *let go.*",
+    "narration": "But I didn't let go."
+   },
+   {
+    "type": "rope",
+    "shot": "summit",
+    "duration": 4.2,
+    "line": "And guess who was pulling me the whole time? *Me.*",
+    "reveal_at": 2.7,
+    "tag": "ME, 1974",
+    "tag_old": "ME, TODAY",
+    "narration": "And guess who was pulling me the whole time? Me.",
+    "drop": true
+   },
+   {
+    "type": "rope",
+    "shot": "chair",
+    "duration": 5.2,
+    "thread_at": 0.5,
+    "phone": true,
+    "down_at": 1.4,
+    "punch": [
+     "SOMEONE IN YOUR FUTURE",
+     "*IS PULLING YOU TOO.*"
+    ],
+    "punch_at": 0.4,
+    "slogan_at": 2.4,
+    "say": "Don't you d*mn let go, kiddo.",
+    "say_at": 1.2,
+    "narration": "Somebody in your future is pulling you too. Don't let go.",
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ },
+ "key": "2026-12-14-91",
+ "version": 0,
+ "status": "rerender",
+ "created": "2026-12-14T12:40:00"
+}

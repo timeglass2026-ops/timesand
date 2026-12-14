@@ -1,0 +1,154 @@
+{
+ "title": "Nobody bet on us. So we bet on each other.",
+ "caption": "Grandpa and Grandma: two broke kids, one tiny flat, and a bank that said no. Watch how they climbed.",
+ "hashtags": [
+  "love",
+  "relationshipgoals",
+  "motivation",
+  "storytime",
+  "grandpaknows"
+ ],
+ "topic": "family",
+ "format": "rope",
+ "fejlesztes": "owner ref 2026-12-14 'make this but with Grandma' (YOU+BRO giant steps): Grandpa + Grandma boost and pull each other up the steps, setback stamp, home at the top on the drop",
+ "note": "Grandpa és Grandma saját (kitalált) története.",
+ "script": {
+  "title": "Nobody bet on us. So we bet on each other.",
+  "format": "rope",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "rope",
+    "shot": "chair",
+    "duration": 3.6,
+    "hook": true,
+    "title": [
+     "NOBODY BET ON US.",
+     "*SO WE BET ON EACH OTHER.*"
+    ],
+    "say": "Your grandma and me? Zero odds.",
+    "say_at": 1.0,
+    "phone": true,
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "narration": "Nobody bet on me and your grandma, kiddo. Nobody."
+   },
+   {
+    "type": "rope",
+    "shot": "couch",
+    "duration": 4.0,
+    "pill": "1971",
+    "line": "Two broke kids. One tiny flat. Everyone said: it won't *last.*",
+    "narration": "Two broke kids. One tiny flat. Everyone said: it won't last.",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "pair": [
+     "young",
+     "grandma"
+    ]
+   },
+   {
+    "type": "rope",
+    "shot": "letgo",
+    "duration": 3.6,
+    "pill": "EVERYONE QUITS",
+    "line": "Our friends chased the easy life. *One by one,* they quit.",
+    "letgo": [
+     0.9,
+     1.6,
+     2.3
+    ],
+    "narration": "Our friends chased the easy life. One by one, they quit."
+   },
+   {
+    "type": "rope",
+    "shot": "steps",
+    "duration": 4.2,
+    "steps": [
+     0,
+     2
+    ],
+    "pair": [
+     "young",
+     "grandma"
+    ],
+    "tag": "GRANDPA + GRANDMA",
+    "line": "So she lifted me. And I *pulled her up.*",
+    "narration": "So she lifted me. And I pulled her up."
+   },
+   {
+    "type": "rope",
+    "shot": "desk",
+    "duration": 3.8,
+    "days": 6,
+    "line": "Two jobs each. One dream. *Ten years.*",
+    "counter": {
+     "label": "YEARS",
+     "from": 1,
+     "to": 10
+    },
+    "narration": "Two jobs each. One dream. Ten years."
+   },
+   {
+    "type": "rope",
+    "shot": "cliff",
+    "duration": 3.6,
+    "slip_at": 1.1,
+    "line": "Then the bank said *no.*",
+    "stamp": {
+     "text": "NO",
+     "sub": "THE BANK, 1979",
+     "at": 1.4
+    },
+    "narration": "Then the bank said no."
+   },
+   {
+    "type": "rope",
+    "shot": "steps",
+    "duration": 4.6,
+    "steps": [
+     2,
+     4
+    ],
+    "pair": [
+     "grandma",
+     "young"
+    ],
+    "rain": true,
+    "home_at": 2.8,
+    "drop": true,
+    "line": "So we kept climbing. *Together.* And we built it ourselves.",
+    "narration": "So we kept climbing. Together. And we built it ourselves."
+   },
+   {
+    "type": "rope",
+    "shot": "chair",
+    "duration": 5.2,
+    "thread_at": 0.5,
+    "phone": true,
+    "down_at": 1.4,
+    "punch": [
+     "FIND SOMEONE WHO",
+     "*CLIMBS WITH YOU.*"
+    ],
+    "punch_at": 0.4,
+    "slogan_at": 2.4,
+    "say": "She still pulls me up, d*mn it.",
+    "say_at": 1.2,
+    "narration": "Find someone who climbs with you, kiddo. And never let go.",
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

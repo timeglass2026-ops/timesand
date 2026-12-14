@@ -13,6 +13,7 @@ instead; where it says "summary", write a PULSE. Good topics from the archived o
 `forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
 as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
 Mix: legend ~35%, drama ~25%, comparison (house about every 2nd, otherwise mono race) ~25%, pulse ~15%.
+**2026-12-14: `rope` (0k) is now the main direction, ~30% of all videos; the mix in pipeline/napi.py TARGET wins over the line above.**
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -183,6 +184,26 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
 - About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
+
+### 0k. ROPE = GRANDPA'S OWN CLIMB - THE MAIN DIRECTION (owner 2026-12-14: "make ones where these things happened to Grandpa and that's why he became successful", "I want videos like these, let's BE like these", "the turn comes exactly on the drop")
+- `"format": "rope"`, engine/rope.py (see its docstring for every key). Studied refs: elemzes/ROPE-REFERENCIAK-2026-12-14.md.
+- **Grandpa tells HIS OWN life** (an invented but believable life, never a real person): born with nothing, the
+  couch / TV / friends who said relax, the gold thread that kept pulling him (a goal, a promise, his future, Grandma),
+  everyone has one and most let go, nights of work with a counter, a hard setback (`stamp`: FIRED / BROKE / NO with a
+  year), he does not let go, the payoff + twist (who was pulling: himself, Grandma, the grandchild), back to the chair,
+  the thread goes into the grandchild's hand. Money stories: how he became financially independent (a small amount
+  every month, started early) with an "EXAMPLE ... NOT PROMISED. NOT ADVICE." note.
+- **Grandma** (owner: "not bro but grandma"): `"shot": "steps"` with `"pair": ["young", "grandma"]` - the two boost
+  and pull each other up giant steps out of a grey crowd ("Nobody bet on us. So we bet on each other."). About 1 in 3
+  rope videos is a Grandpa + Grandma story.
+- Shots: chair (open + close, the loop), couch, letgo, desk, cliff (`slip_at`), steps, summit (`reveal_at`). 7-14
+  scenes, 26-48 s, 4+ different shots, a new picture every ~3-4 s, every scene a word-by-word `line` (= narration).
+- **The drop:** exactly ONE scene has `"drop": true` = the turn (the reveal, the home at the top, the payoff). It
+  flashes and punches in. The TikTok copy has no music: the studio shows "drop at X s", the owner starts a trending
+  sound so its drop hits that second. Put the turn at 55-70% of the video (where drops usually sit).
+- Mix (napi.TARGET): rope ~30% of all videos (the main direction), the rest stays mixed.
+- Models: `forgatokonyvek/minta/rope-born-with-nothing.json`, `forgatokonyvek/minta/rope-nobody-bet-on-us.json`
+  (never copy them: new life events, new years, new setbacks, new twist every time).
 
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:

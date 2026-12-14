@@ -51,6 +51,7 @@ def kind(it):
     f = it.get("script", {}).get("format") or it.get("format") or ""
     if f == "ages": return "ages"
     if f == "escape": return "short"
+    if f == "rope": return "rope"
     if f == "quad": return "compare"
     if f == "legend": return "legend"
     if f == "drama": return "drama"

@@ -426,6 +426,32 @@ def escape_problems(v):
     return out
 
 
+def rope_problems(v):
+    """ROPE format (owner 2026-12-14 references + "Grandpa's own success story", engine/rope.py): Grandpa tells
+    what happened to HIM and why he made it; full-frame places, real movement, one gold thread, a twist on the drop."""
+    s = v.get("script", {}); sc = s.get("scenes", []); out = []
+    if any(x.get("type") != "rope" for x in sc): out.append('rope: every scene is {"type": "rope"}')
+    if not 7 <= len(sc) <= 14: out.append(f"rope: {len(sc)} scenes (want 7-14)")
+    total = sum(float(x.get("duration", 3)) for x in sc)
+    if not 26 <= total <= 48: out.append(f"rope: {total:.0f} s (want 26-48)")
+    shots = [x.get("shot", "chair") for x in sc]
+    if len(set(shots)) < 4: out.append("rope: use 4+ different shots (couch, letgo, desk, cliff, steps, summit)")
+    if not (shots and shots[0] == "chair" and shots[-1] == "chair"): out.append("rope: open and close in Grandpa's chair (the loop)")
+    if sc and not (sc[0].get("hook") and sc[0].get("title")): out.append("rope: scene 1 = hook with a title")
+    if sum(1 for x in sc if x.get("drop")) != 1: out.append('rope: exactly one scene is the turn with "drop": true (the music drop lands there)')
+    if sum(1 for x in sc[1:] if x.get("line")) < len(sc) - 3: out.append("rope: (almost) every scene has a word-by-word `line`")
+    if not any(x.get("stamp") for x in sc): out.append("rope: Grandpa's story needs a setback (`stamp`: FIRED / BROKE / NO)")
+    if sc and not (sc[-1].get("punch") and sc[-1].get("slogan")): out.append("rope: last scene = punch + slogan")
+    import re as _re
+    for x in sc:
+        for k in ("line", "narration"):
+            if _re.search(r"\b(shit|damn|fuck\w*|bitch|hell)\b|[a-z]\*[a-z]", x.get(k, "") or "", _re.I):
+                out.append(f"rope: swear words only masked and only in `say`, never voiced ({k})")
+    if _re.search(r"[a-z]\*[a-z]", (v.get("title", "") + " " + v.get("caption", "")), _re.I):
+        out.append("rope: no swearing in the title or caption (YouTube limits ads)")
+    return out
+
+
 def drama_problems(v):
     """DRAMA format (owner 2026-12-01, from a reference short): a silent mini-drama in speech bubbles that is
     Grandpa's own memory. Rocking chair opens and closes it; young Grandpa (flat cap) acts in the flashback; time chips
@@ -489,7 +515,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "rope")   # owner 2026-12-03: only the new graphics
 
 
 def whatif_problems(v):
@@ -564,6 +590,8 @@ def format_problems(v):
         return escape_problems(v)
     if s.get("format") == "pulse" or v.get("format") == "pulse":
         return pulse_problems(v)
+    if s.get("format") == "rope" or v.get("format") == "rope":
+        return rope_problems(v)
     if f == "whatif":
         return whatif_problems(v)
     if s.get("format") == "allegory" or v.get("format") == "allegory":

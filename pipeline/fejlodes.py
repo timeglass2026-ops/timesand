@@ -18,7 +18,7 @@ AGE_H = 48            # compare every video at this age
 MIN_AGE_H = 24        # no lesson before this
 WINDOW = 5            # compared with the 5 videos before it
 FMT_HU = {"mono": "MONO verseny", "house": "HÁZ", "legend": "LEGENDA", "drama": "DRÁMA", "pulse": "PULSE",
-          "quad": "QUAD", "escape": "ESCAPE"}
+          "quad": "QUAD", "escape": "ESCAPE", "rope": "ROPE (Grandpa élete)"}
 
 
 def _t(s):

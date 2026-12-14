@@ -28,6 +28,7 @@ import house as HOUSE
 import valtozat as VARI
 import quad as QUAD
 import escape as ESCAPE
+import rope as ROPE
 import pulse as PULSE
 import sfx as SFX
 import music as MUSIC
@@ -1046,7 +1047,7 @@ def validate(script):
             errs.append(p + "era must be then or today")
         if s.get("type") == "tell" and s.get("part", "open") not in ("open", "end"):
             errs.append(p + "tell part must be open or end")
-        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(ESCAPE.TYPES) + tuple(PULSE.TYPES):
+        if s.get("type", "room") not in ("room", "text", "cine", "tell", "split", "result", "ages") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(ESCAPE.TYPES) + tuple(ROPE.TYPES) + tuple(PULSE.TYPES):
             errs.append(p + "type must be room, text, cine, tell, split, result, race, define, big or goal")
         if s.get("type") == "split":
             for half in ("top", "bottom"):
@@ -1093,6 +1094,7 @@ def validate(script):
     HOUSE.validate(script, errs)
     QUAD.validate(script, errs)
     ESCAPE.validate(script, errs)
+    ROPE.validate(script, errs)
     PULSE.validate(script, errs)
     if errs:
         raise ValueError("; ".join(errs))
@@ -2116,6 +2118,8 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         QUAD.draw(ctx, scene, t, dur, style, gt)
     elif stype in ESCAPE.TYPES:
         ESCAPE.draw(ctx, scene, t, dur, style, gt)
+    elif stype in ROPE.TYPES:
+        ROPE.draw(ctx, scene, t, dur, style, gt)
     elif stype in PULSE.TYPES:
         PULSE.draw(ctx, scene, t, dur, style, gt)
     elif stype == "split":
@@ -2199,7 +2203,7 @@ def draw_frame(ctx, bg, vig, scene, t, dur, style, gt, total, fade, narr=None, b
         if ca > 0:
             spaced_text(ctx, scene["cta"], W / 2, 1420 if narr is None else 830, 32, style.accent, alpha=ca, spacing=0.1)
     ctx.set_source_surface(vig); ctx.paint()
-    if stype not in LEGEND.TYPES + ESCAPE.TYPES:      # legend + escape scenes show the narration as words at the top themselves
+    if stype not in LEGEND.TYPES + ESCAPE.TYPES + ROPE.TYPES:      # legend + escape scenes show the narration as words at the top themselves
       subtitle(ctx, scene.get("narration", ""), ease((t + 0.06) / 0.12), t, dur, y0=1530 if (narr is None or stype == "room") else 1665)
     if getattr(style, "brand", ""):
         spaced_text(ctx, style.brand, W / 2, 1830 if (narr is None or stype == "room") else 1870, 22, (0.6, 0.55, 0.5), bold=False, alpha=0.7)
@@ -2403,6 +2407,8 @@ def scene_sfx(sc, d, first, money):
         return QUAD.sfx_events(sc, d, first)
     if sc.get("type") in ESCAPE.TYPES:
         return ESCAPE.sfx_events(sc, d, first)
+    if sc.get("type") in ROPE.TYPES:
+        return ROPE.sfx_events(sc, d, first)
     if sc.get("type") in PULSE.TYPES:
         return PULSE.sfx_events(sc, d, first)
     j = json.dumps(sc)
@@ -2539,12 +2545,12 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
     style.money = '"prefix": "$"' in json.dumps(script) or "invest" in json.dumps(script).lower()
     style.grain = bool(script.get("grain", False))
     style.host = str(script.get("host_name", HOST_NAME)).upper()
-    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "quad", "escape", "pulse") and not any(x.get("type") == "host" for x in scenes):
+    if script.get("host", True) and fmt not in ("story", "mono", "legend", "drama", "house", "quad", "escape", "rope", "pulse") and not any(x.get("type") == "host" for x in scenes):
         line = script.get("host_line") or HOST_LINE["summary" if fmt == "summary" else ("money" if style.money else "time")]
         scenes = scenes + [{"type": "host", "duration": 2.8, "line": line,
                             "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
-    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house", "quad", "escape", "pulse")))
+    has_end = bool(script.get("end_card", fmt not in ("mono", "legend", "drama", "house", "quad", "escape", "rope", "pulse")))
     if has_end:      # mono/legend videos close on their own Grandpa scene
         scenes = scenes + [{"type": "end", "duration": 3.6, "slogan": script.get("slogan", ["YOU ONLY HAVE ONE LIFE.", "*DON'T MISS IT.*"])}]
         voices = voices + [None]
@@ -2569,7 +2575,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
     mtheme = script.get("music")
     # owner 2026-12-02 12:50: trendy, copyright-free music -> the mood is picked per format from engine/music.py
     mfmt = "money" if style.money and fmt not in ("legend", "drama") else \
-        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare", "house": "compare", "quad": "compare", "escape": "story",
+        {"compare": "compare", "mono": "compare", "allegory": "compare", "metaphor": "compare", "summary": "compare", "house": "compare", "quad": "compare", "escape": "story", "rope": "story",
          "legend": "legend", "drama": "drama"}.get(fmt, "story")
     if mtheme == "classic":
         music = make_music(total, style, style.rng)
@@ -2689,7 +2695,7 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None):
                      (nxt_t == "tell" and scenes[k + 1].get("part") == "end")
         from_cloud = k > 0 and ((scenes[k - 1].get("type") == "tell" and scenes[k - 1].get("part") != "end") or
                                 (scenes[k].get("type") == "tell" and scenes[k].get("part") == "end"))
-        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(ESCAPE.TYPES) + tuple(PULSE.TYPES)
+        CUT = ("cine", "split", "result") + tuple(ALLEG.TYPES) + tuple(META.TYPES) + tuple(MONOLOOK.TYPES) + tuple(LEGEND.TYPES) + tuple(DRAMA.TYPES) + tuple(HOUSE.TYPES) + tuple(QUAD.TYPES) + tuple(ESCAPE.TYPES) + tuple(ROPE.TYPES) + tuple(PULSE.TYPES)
         cine_cut_in = k > 0 and scenes[k].get("type") in CUT and scenes[k - 1].get("type") in CUT
         cine_cut_out = scenes[k].get("type") in CUT and nxt_t in CUT
         from_cloud = from_cloud or cine_cut_in
