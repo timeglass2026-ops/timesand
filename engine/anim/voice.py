@@ -74,7 +74,7 @@ PRESETS = {
     "lewis": {"prosody": [("bm_lewis", 1.0)], "timbre": [("bm_lewis", 1.0)], "lang": "en-gb",
               "speed": 0.86, "pitch": 0.96, "spread": 1.0, "husk": 0.0, "accent": 0, "pause": {}},
 }
-DEFAULT = "boss"              # until the owner picks; config.json "grandpa_voice" overrides it (see default_preset)
+DEFAULT = "don"               # recommended until the owner picks; config.json "grandpa_voice" overrides it
 
 
 def default_preset():
