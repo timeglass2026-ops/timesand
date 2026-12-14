@@ -9,7 +9,7 @@ where characters really act, the camera moves like a film camera and the edit is
 | `core.py` | easing (30+ curves), keyframe `Track`, noise, critically damped follow |
 | `rig.py` | 2D skeleton (FK + 2-bone IK), body kinds (adult/old/kid/woman), looks (hero, extra, grandpa ...), props |
 | `acts.py` | acting: walk/run/stairs with planted feet, climb, fall, drop, get up, sit (boss/write/laugh ...), puff, gestures |
-| `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch |
+| `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch, cut-in |
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
@@ -33,6 +33,10 @@ the den (`"seat": "chair"`) or in the booth of his own bar (`"seat": "booth"`), 
 cigar (`gesture` point), waves it off, leans in; standing he can `gesture` and `puff` too. Young Grandpa
 (`young_grandpa`) is the white hero with the same flat cap, so you know him at any age. His mouth moves with the
 voice (lip-sync) in every shot where he is on screen (`"talks": false` to stop it, `"voiceover": true` on the shot).
+He also moves with his words (talk beats, automatic): a slow nod, chin-up or lean on the stressed words (gold
+subtitle words, numbers, long words, phrase starts; at most one per 0.85 s), the cigar hand marks the beat a moment
+earlier, and his head drifts a little while the line runs. Off during puffs and walks; the hand stays out of
+explicit gestures. `"beats": false` on a shot turns it off.
 
 ## Faces (owner 2026-12-14: "more lifelike mimics")
 Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track
@@ -55,7 +59,9 @@ only known at render time. Actor times are shot-local seconds (negative = alread
 `turn` = the shot index where the story turns (TikTok drop sync, reported as `turn_time`). Films render at 60 fps.
 `palette`: golden, teal_orange, cold, rose, emerald, amber, silver, classic (default: picked from the title).
 `"aspect": "16:9"` = a 1920x1080 long video (camera zooms x `wide_zoom` 0.68, text mapped, long limits in
-`validate`: 40-90 shots, 600-1100 words).
+`validate`: 40-90 shots, 600-1100 words). In 16:9 a talking shot of 3.8 s or more gets an editor's punch-in: one
+hard cut to a 16% tighter frame on Grandpa's strongest word (not in the first 1.3 s or the last 1.1 s, not on a
+follow camera or a shot that already zooms a lot). `"punch_in": false|true` on the film or a shot overrides it.
 
 ### Sets and their coordinates (world px, floor/ground y)
 - `den` floor 1400. Wingback at x 300 (`"seat": "chair"` puts the sitter in it, hand on the armrest, armrest drawn
@@ -95,7 +101,8 @@ wave_off, lean_in, open, count). A `"props"` key on an action switches props fro
 
 ### Camera
 `{"keys": [[t, [x, y], zoom, ease]], "rot": track, "follow": "id", "follow_offset": [dx, dy], "follow_lag": 2-6,
-"shake": [[t, len, px]], "punch": [[t, amount]], "drift": 1}`
+"shake": [[t, len, px]], "punch": [[t, amount]], "cut_in": [[t, 0.16, [x, y]]], "drift": 1}` (`cut_in` = a hard
+punch-in that stays, zooming about the world point [x, y])
 
 ### Edit
 `trans`: cut, fade, flash, whip (`dir`), iris (`at`), zoom (`at`), bubble / unbubble (the thought cloud grows out of
