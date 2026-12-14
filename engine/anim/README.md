@@ -73,7 +73,8 @@ only known at render time. Actor times are shot-local seconds (negative = alread
   `slump`). Options: `lamps` [1, 0, 0], `rain`, `screens`, `screen` (green / amber).
 - `street` floor 1400, rainy night: facades, streetlamps, wet sidewalk x -1500..4500, the bar's neon sign over its
   door at `bar_x` (1520). Options: `sign` (default BAR), `neon` (colour name: pink, gold, teal, red, blue, green,
-  purple, white), `car`, `steam_x`, `rain`.
+  purple, white), `car` (x of a parked car in front), `car_col` (red, pink, gold, white, blue, black = a shiny
+  show-off car), `steam_x`, `rain`.
 - `bar` floor 1400: backlit bottles, mirror, counter x 120-1300 with stools `stool1`-`stool3` (330 / 640 / 950),
   Grandpa's leather booth `"seat": "booth"` ([1750, 1262], table to his right) under the pink "GRANDPA'S" neon.
   Options: `era` now (rich) | old, `sign` (wall neon, default WHISKEY / BAR), `neon`, `booth_sign`, `booth_neon`.
@@ -84,7 +85,7 @@ only known at render time. Actor times are shot-local seconds (negative = alread
 
 Looks: `grandpa`, `grandpa_cane`, `grandpa_free`, `grandpa_bare`, `young_grandpa`, `hero`, `extra` (grey people),
 `dim`, `kid`, `woman`, `line`, `silhouette`. Props: cigar, cigar_mouth, phone, glass, bottle, book, block,
-briefcase, ball.
+briefcase, ball, cup (take-away coffee).
 
 Actions (`"do"`): `walk|brisk|trudge|sneak|run|old` (`to`, `speed` px/s; follows stairs), `stairs`, `climb`,
 `idle`, `pose`, `turn`, `fall`, `slip`, `drop` (`to`: the ground gives way, gravity fall), `getup`, `sit_down` (`seat`),

@@ -3,16 +3,17 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
-## !! ONLY THE NEW GRAPHICS (owner 2026-12-03: "a stúdióban csak az új grafika kell nekem") !!
-Every new script MUST be one of these formats: `mono` (comparisons, races and MONO stories with Grandpa narrating),
-`legend`, `drama`, `house`, `pulse`. NEVER write the old looks again: cine/tell story scenes, `compare` (split),
-`summary`, `allegory`, `metaphor`, `ages`. `pipeline/napi.py` moves any old-look script to
-`forgatokonyvek/regi-grafika/` without rendering it, and `minoseg.py` flags it as OLD GRAPHICS.
-Everything below that describes the old formats is history: where it says "long story", write a MONO story or a DRAMA
-instead; where it says "summary", write a PULSE. Good topics from the archived old stories (in
-`forgatokonyvek/regi-grafika/` and the queue items with status `archived`) may be retold in a new format, never copied
-as they are. Keep the stock at 10+ new-format scripts (the old stock was archived on 2026-12-03, so it starts empty).
-Mix: legend ~35%, drama ~25%, comparison (house about every 2nd, otherwise mono race) ~25%, pulse ~15%.
+## !! ONLY FILM + ROPE NOW (owner 2026-12-14 18:19 Budapest: "from now on make ONLY this graphics, the long videos too, max effort"; 13:46: "replace all the videos with these, both kinds, varied, eventful") !!
+Every new script MUST be `"format": "film"` (0l) or `"format": "rope"` (0m): an engine/anim film spec with the boss
+Grandpa. The 12-03 new-graphics formats (`mono`, `legend`, `drama`, `house`, `quad`, `escape`, `pulse`, `whatif`) are
+retired like the older looks: `pipeline/napi.py` does not render them (`NEW_FORMATS` = film, rope) and `minoseg.py`
+flags them as OLD GRAPHICS. The one-shot `varolista/_csere.json` archives every waiting old-graphics video and moves
+the old-format stock to `forgatokonyvek/regi-grafika/` at the next production run: do NOT rewrite old-format stock
+scripts, write new films instead. Good topics from the old stories may be retold as a film, never copied.
+Everything below that describes the old formats is history; the hook (0k), the data rules (0, 0b, 0c, 0g), the mood
+rule (0e: time = very sad, money = very spectacular) and the anti-repetition rules still apply to films.
+Keep the stock at 12+ film/rope scripts. Mix: film ~60%, rope ~40% (napi TARGET; the analyzer shifts it with data).
+Long 16:9 videos: a film spec with `"aspect": "16:9"` (the What if thread builds those).
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -160,6 +161,8 @@ videos must look more spectacular than the day before: more motion, bigger numbe
 Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
 
 ### 0j. WHAT IF (owner 2026-12-11: "let's make videos like this, try long ones too, the What if topic is hot right now") - studied, see elemzes/WHATIF-IFVERSE-2026-12-11.md
+- **2026-12-14: the `whatif` engine look is retired.** "What if ...?" lives on as the hook and title of FILMS (0k, 0l);
+  the long 16:9 What if videos are engine/anim films with `"aspect": "16:9"`. The rest of 0j is history.
 - `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
   present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).
 - **Title = "What If ...?" with ONE number or one instantly pictured idea** ("What If Every Minute on Your Phone Cost
@@ -202,23 +205,34 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
      **Stop scrolling if ...** / **If you're reading this ...** / **You won't believe what ...**
 - The question also goes into the title (same opener), with ONE number or one instantly pictured idea.
 
-### 0l. FILM: REALLY ANIMATED MINI FILMS + THE NEW BOSS GRANDPA (owner 2026-12-14: "animate it properly, max effort, we are still behind these; build yourself a pro editing and animation add-on"; "Grandpa from now on: nonchalant, rich and wise, smokes a cigar, sits cool, points, mafia-boss swagger")
-- **The toolkit:** `engine/anim/` (read `engine/anim/README.md`). Characters act out every line (walk in, sit down,
-  write, fall when the steps break, get up, climb), the camera moves like a film camera, cuts sit on the story beats,
-  foley comes from what they do. Script: `"format": "film"`, the film spec in `"script"`. Model:
-  `engine/anim/examples/one-hour-a-night.json` (never copy its story).
-- **Grandpa = the boss.** Den, leather wingback (`"seat": "chair"`), dark suit, flat cap, white beard, gold watch,
-  cigar (`puff`, `gesture` point / wave_off / lean_in / open). Blunt, few words, a flex now and then ("I own that bar
-  now."). Young Grandpa = `young_grandpa` (white hero, same flat cap). His own stories: why he is rich (ROPE line).
-- **Shape:** shot 1 punch in the den (2-9 words, 0k) -> shot 2 the question (0k) -> `bubble` into the memory
-  (apartment 1976 / the stairs world) -> one hard TURN (`"turn"`: lightning, steps break, `drop`) -> get up -> payoff
-  (years tick, the summit) -> `unbubble` back to the den -> the felt number (counter) -> a short closing order.
-  35-48 s, 10-12 shots, max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money
-  moments get the money storm (`"fx": {"coins": [...]}`).
-- **Positions:** use the coordinates in the README table (chair, table, couch, block i). Change the story, the
-  narration, captions, numbers, years, props and timings; do not invent new sets. `python -c "from anim import film;
-  ..."` `film.validate(spec)` must return `[]` (napi moves failures to hibas/); `minoseg.film_problems` checks the rest.
-- **Mix:** about 1 in 5 videos while the analyzer measures it (napi counts it with drama). Data decides after that.
+### 0l. FILM: REALLY ANIMATED MINI FILMS + THE BOSS GRANDPA (owner 2026-12-14: "animate it properly, max effort, build yourself a pro editing and animation add-on"; "Grandpa: nonchalant, rich and wise, cigar, sits cool, points, mafia-boss swagger"; + black sunglasses, gold watch, gentleman's suit, walking cane, lifelike faces, smoother motion)
+- **The toolkit:** `engine/anim/` (read `engine/anim/README.md` first: sets, seats, coordinates, actions, faces,
+  palettes, timing). Characters act out every line, the camera moves like a film camera, cuts sit on the story beats,
+  foley comes from what they do. Script: `"format": "film"`, the film spec in `"script"`. Models (never copy their
+  stories): `engine/anim/examples/name-your-price.json` (the owner's latest sample), `one-hour-a-night.json`.
+- **Grandpa = the boss.** Look `grandpa` (black shades, three-piece suit, gold watch, cane, cigar). He sits in his
+  den wingback (`"seat": "chair"`) or in the booth of HIS OWN bar under the GRANDPA'S neon (`"set": {"name": "bar"},
+  "seat": "booth"`); `puff`, `gesture` point / wave_off / lean_in / open / count. Blunt, few words, a flex now and
+  then ("Tony pours my whiskey now."), tender when it is about family. Young Grandpa = `young_grandpa`.
+- **Faces:** give every actor a `"face"` track that follows the story (`[[0, "hopeful"], ["v1-0.4", "sad"]]`;
+  names in the README). The mouth of whoever talks moves with the voice by itself.
+- **Timing = the voice.** Do NOT set `voice_at` (only shot 1 may) and do not pad `dur`: a narrated shot lasts its line
+  plus the natural pause, so the voice flows with no dead air (owner: "darabos", "akadozik"). Use `"keep": true` only
+  for a visual beat that must finish. Write action / text / camera times relative to the line: `"v0"`, `"v1"`,
+  `"d"` with offsets (`"v1-0.3"`, `"d-0.2"`).
+- **Shape:** shot 1 punch (2-9 words, 0k) -> shot 2 the question (0k) -> `bubble` into the memory (office 1978, the
+  apartment, the rainy street, the stairs) -> one hard TURN (`"turn"`: coin storm, lightning, a door, a decision) ->
+  payoff (years tick on the stairs, the summit) -> `unbubble` back to Grandpa -> the felt number (counter) -> a short
+  closing order to the kid. 8-10 shots, 50-75 words (about 25-30 s with the boss voice; data: under 30 s ~8x the
+  views), max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money moments get the money
+  storm (`"fx": {"coins": [...]}`), money stories carry "EXAMPLE. NOT ADVICE." (small box, `"size": 28, "y": 250`).
+- **Every film looks different:** rotate sets (den, bar, office, street, apartment, stairs), the film `"palette"`
+  (golden, teal_orange, cold, rose, emerald, amber, silver), neon words/colours (`sign`, `neon`), props (cup, ball,
+  briefcase, glass, phone, book), the street car (`car`, `car_col`), years and the type of story (his own past, a
+  rival, Grandma, his son, a test for the kid). Titles: prefer questions (What if ... / Would you rather ...?) inside
+  the title-shape rotation limits (ismetles: max ~35% of the stock per shape).
+- **Check:** `film.validate(spec)` must return `[]` (napi moves failures to hibas/); `python3 pipeline/minoseg.py
+  <file>` checks the rest. A quick look: `film.still(spec, shot_index, t, "out.png")`.
 
 ### 0m. ROPE = GRANDPA'S OWN CLIMB WITH THE GOLD THREAD - MAIN DIRECTION (owner 2026-12-14: "things that happened to Grandpa and that's why he became successful", "let's BE like these", "not bro but grandma", "the turn lands on the drop")
 - `"format": "rope"`; the script is a FILM spec (0l, engine/anim/README.md) and renders through anim.film. Never the
@@ -250,7 +264,7 @@ For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Of the "short" slots in the mix, about 2 in 3 should be PULSE videos.
 First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing story it flags must be REWRITTEN in
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
-If there are fewer than 21, write new ones until there are 21.
+If there are fewer than 12 film/rope scripts, write new films until there are 12 (2026-12-14: films are richer, 12 is the floor).
 - One file per video, named `YYYYMMDD-HHMM-NN-short-slug.json` (time of writing, so they sort oldest first).
 - Content: `{"title": ..., "caption": ..., "hashtags": [...], "script": {...}}`
   - `title`: max 60 chars. `caption`: 1-2 warm sentences, no hashtags. `hashtags`: 4-6 words without `#`.

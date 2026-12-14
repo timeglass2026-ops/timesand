@@ -122,15 +122,25 @@ def box(ctx, text, t, dur, y=330, gold=(), size=44, style="box"):
     ctx.restore()
 
 
-def subtitle(ctx, words, t, dur, y=1385, size=40, max_w=820, hi=GOLD, lead=0.25, gold=()):
-    """the narration, a few words at a time (two lines max), the spoken word lit in gold"""
+def subtitle(ctx, words, t, dur, y=1385, size=40, max_w=820, hi=GOLD, lead=0.25, gold=(), times=None):
+    """the narration, a few words at a time (two lines max), the spoken word lit in gold.
+    times = [(word, t0, t1), ...] from the voice (seconds from the line's start): the gold follows the real voice;
+    without it the words are spread evenly over the line."""
     if t < 0 or t > dur + 0.25 or not words:
         return
     ensure_fonts()
     n = len(words)
     speak = max(0.4, dur - lead - 0.15)
-    k = clamp((t - lead) / speak) * n
-    cur = min(n - 1, int(k))
+    if times:
+        cur = 0
+        for j, w_ in enumerate(times):
+            if t - lead >= float(w_[1]) - 0.04:
+                cur = j
+        starts = [float(w_[1]) for w_ in times]
+    else:
+        k = clamp((t - lead) / speak) * n
+        cur = min(n - 1, int(k))
+        starts = [wi * speak / n for wi in range(n)]
     # chunk the words into small groups (3-5 words) - show the group that holds the current word
     groups, g = [], []
     for w_ in words:
@@ -162,7 +172,7 @@ def subtitle(ctx, words, t, dur, y=1385, size=40, max_w=820, hi=GOLD, lead=0.25,
         spoken = wi <= cur
         col = hi if (wi == cur or w_.upper().strip(".,!?") in golds) else WHITE
         al = a * (1.0 if spoken else 0.45)
-        pop = 1.0 + 0.08 * (1 - clamp((t - lead - wi * speak / n) / 0.15)) if wi == cur else 1.0
+        pop = 1.0 + 0.08 * (1 - clamp((t - lead - starts[wi]) / 0.15)) if wi == cur else 1.0
         ctx.save(); ctx.translate(x, 0); ctx.scale(pop, pop)
         ctx.move_to(3, 4); ctx.text_path(w_); ctx.set_source_rgba(0, 0, 0, 0.55 * al); ctx.fill()
         ctx.move_to(0, 0); ctx.text_path(w_)

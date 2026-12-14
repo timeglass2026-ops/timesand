@@ -936,6 +936,16 @@ def _prop(ctx, glow, body, J, f, kind, side, behind, extra):
         ctx.restore()
     elif kind == "block":
         gold_block(ctx, glow, hx + f * 6 * s, hy - 6 * s, 30 * s, 1.0)
+    elif kind == "cup":
+        # a take-away coffee cup: white paper, brown sleeve, dark lid, held upright in the fist
+        ctx.save(); ctx.translate(hx + f * 4 * s, hy - 14 * s)
+        ctx.move_to(-11 * s, -16 * s); ctx.line_to(11 * s, -16 * s); ctx.line_to(8 * s, 16 * s); ctx.line_to(-8 * s, 16 * s)
+        ctx.close_path(); ctx.set_source_rgb(0.95, 0.93, 0.89); ctx.fill_preserve()
+        ctx.set_source_rgb(0.10, 0.08, 0.07); ctx.set_line_width(2.2 * s); ctx.stroke()
+        ctx.move_to(-10.2 * s, -6 * s); ctx.line_to(10.2 * s, -6 * s); ctx.line_to(9.0 * s, 8 * s); ctx.line_to(-9.0 * s, 8 * s)
+        ctx.close_path(); ctx.set_source_rgb(0.55, 0.36, 0.20); ctx.fill()
+        _rr(ctx, -13 * s, -21 * s, 26 * s, 6 * s, 2 * s); ctx.set_source_rgb(0.16, 0.13, 0.12); ctx.fill()
+        ctx.restore()
     elif kind == "ball":
         # a kid's play ball: red with a white band, dark rim and a highlight, held in the palm
         r = 17 * s

@@ -229,16 +229,18 @@ class Shot:
             words = self.spec["narration"].split()
             va = self.v_at
             vd = self.voice_len if self.voice_len else max(1.2, len(words) * 0.33)
+            wt = self.word_times if self.word_times and len(self.word_times) == len(words) else None
             if WIDE:      # 16:9: low on the frame like film subtitles, a little bigger, wider lines
                 y = map_xy(540, self.spec["sub_y"])[1] if "sub_y" in self.spec else H - 112
                 text.subtitle(c, words, t_out - va, vd, y=y, size=48, max_w=1500, lead=0.0,
-                              gold=self.spec.get("sub_gold", ()))
+                              gold=self.spec.get("sub_gold", ()), times=wt)
             else:
                 text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1385)), lead=0.0,
-                              gold=self.spec.get("sub_gold", ()))
+                              gold=self.spec.get("sub_gold", ()), times=wt)
 
     voice_len = 0.0
     v_at = 0.25
+    word_times = None
 
     def _smoke(self, c, g, a, t, ex):
         props = a.props_at(t)
@@ -425,6 +427,7 @@ class Film:
             os.makedirs(self.cache, exist_ok=True)
         self.vpreset = spec.get("voice")
         self.lines = [None] * len(raw)
+        self.words = [None] * len(raw)
         self.has_voice = False
         if voice:
             self._make_lines()
@@ -447,6 +450,7 @@ class Film:
                 sh.grade = sh.grade.then(pg) if sh.grade else pg
             if self.lines[sh.idx] is not None:
                 sh.talk_env = talk_envelope(self.lines[sh.idx])
+            sh.word_times = self.words[sh.idx]
         self.starts = list(np.cumsum([0.0] + self.durs[:-1]))
         self.total = float(sum(self.durs))
         tv = spec.get("turn")
@@ -483,6 +487,9 @@ class Film:
                               moods=[sh.get("mood") for sh in shots], cache=self.cache)
                 self.lines = [None if a is None or len(a) == 0 else a for a in got]
                 self.has_voice = any(a is not None for a in self.lines)
+                wd = getattr(got, "words", None)        # [(word, t0, t1), ...] per clip: word-synced subtitles
+                if wd and len(wd) == len(shots):
+                    self.words = [list(w) if w else None for w in wd]
                 return
             except Exception as e:
                 print("lines() nem ment, soronként:", repr(e))
@@ -866,7 +873,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
 TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble")
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
 SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh")
-PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", None)
+PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", "cup", None)
 TEXT_KEYS = ("box", "counter", "year", "big")
 
 

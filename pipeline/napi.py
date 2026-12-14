@@ -448,7 +448,7 @@ def archive_old(dry=False, note=None):
     the video file stays) and move old-look scripts out of the stock into forgatokonyvek/regi-grafika/."""
     done = []
     for it in items():
-        if it.get("status") in ("posted", "archived") or is_new_graphics(it):
+        if it.get("status") in ("posted", "archived", "rejected") or is_new_graphics(it):
             continue
         done.append((it["key"], it.get("status"), it.get("title")))
         if dry:
