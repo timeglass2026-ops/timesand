@@ -14,10 +14,10 @@
     "fire": true
    },
    "dur": 3.0,
-   "narration": "Nobody bet on me and your grandma, kid.",
+   "narration": "Nobody bet on me and your grandma.",
    "voice_at": 0.35,
    "sub_gold": [
-    "grandma,"
+    "grandma."
    ],
    "actors": [
     {
@@ -236,7 +236,7 @@
     ]
    },
    "dur": 4.6,
-   "narration": "Nineteen seventy-one. Two broke kids. One tiny flat.",
+   "narration": "Nineteen seventy-one. Two broke kids.",
    "sub_gold": [
     "broke"
    ],
@@ -440,10 +440,10 @@
     ]
    },
    "dur": 4.2,
-   "narration": "Our friends chased the easy life. One by one, they let go.",
+   "narration": "Our friends quit. One by one.",
    "sub_gold": [
-    "let",
-    "go."
+    "One",
+    "one."
    ],
    "actors": [
     {
@@ -667,7 +667,7 @@
     "dur": 0.35
    },
    "dur": 4.4,
-   "narration": "Two jobs each. Ten years. One more step every night.",
+   "narration": "Two jobs each. Ten years.",
    "sub_gold": [
     "Ten",
     "years."
@@ -775,7 +775,7 @@
     ]
    },
    "dur": 3.8,
-   "narration": "Then the bank said no. We lost everything.",
+   "narration": "Then the bank said no.",
    "sub_gold": [
     "no."
    ],
@@ -1046,7 +1046,7 @@
     "dur": 0.3
    },
    "dur": 4.6,
-   "narration": "So we kept climbing. Together. And we built it ourselves.",
+   "narration": "We kept climbing. Together.",
    "sub_gold": [
     "Together."
    ],
@@ -1185,10 +1185,10 @@
     ]
    },
    "dur": 5.4,
-   "narration": "Find someone who climbs with you, kid. And never let go.",
+   "narration": "Find someone who climbs with you. Never let go.",
    "tail": 0.7,
    "sub_gold": [
-    "never",
+    "Never",
     "let",
     "go."
    ],
