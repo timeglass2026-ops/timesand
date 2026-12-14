@@ -352,7 +352,7 @@
  ],
  "key": "2026-12-07-1",
  "version": 5,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-07T00:18:45",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-07-1-v5.mp4",
  "video_sha": "d5af40fc7e706bafe10cd18c20ddd47135696143",
@@ -361,7 +361,7 @@
   "tiktok": "One big reunion or 52 short calls? Be honest: which one are you?\n\n#friendship #oldfriends #stayconnected #lifelessons #fyp",
   "facebook": "One big reunion or 52 short calls?\n\nTwo old friends. One waits for the big reunion, one calls every Tuesday. Five years later, who is still close?\n\nBe honest: which one are you?\n\n#friendship #oldfriends #stayconnected"
  },
- "updated": "2026-12-13T23:08:50",
+ "updated": "2026-12-14T00:56:43",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
  "look": {
@@ -389,8 +389,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Av-q9C_NwhuPVrmSq79_ADc\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AV7gHCzlhDfsEIjg9q6UlEf\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-14T00:56:41"
 }
