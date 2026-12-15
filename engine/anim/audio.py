@@ -46,8 +46,9 @@ _CACHE = {}
 # every sound make() knows (shot "sfx": [[t, name, gain]]); BEDS loop (shot "beds": [[name, gain]])
 NAMES = ("step", "step_soft", "thud", "place", "crumble", "thunder", "rain", "fire", "tv", "exhale", "puff",
          "whoosh", "boom", "riser", "heart", "tick", "pop", "clink", "wind", "sparkle", "write", "door",
-         "phone_ring", "phone_buzz", "click", "fizz", "clock")
-BEDS = ("rain", "fire", "tv", "wind", "write", "clock")
+         "phone_ring", "phone_buzz", "click", "fizz", "clock", "bleep",
+         "beep", "flatline", "whistle", "train", "birds", "crickets", "waves", "gulls", "cafe", "hum")
+BEDS = ("rain", "fire", "tv", "wind", "write", "clock", "train", "birds", "crickets", "waves", "cafe", "hum")
 
 
 def make(name, seed=0.0):
@@ -250,6 +251,101 @@ def make(name, seed=0.0):
             i = int(j * SR)
             out[i:i + ln] += hit * (1.0 if j % 2 == 0 else 0.8)
         out += _lp_np(_noise(n, seed + 9), 200) * 0.02
+    # ---- the places (anim.places, 2026-12-15): hospital, station, park, beach, diner
+    elif name == "beep":                       # the heart monitor: one soft beep
+        n = int(0.16 * SR)
+        tt = _t(0.16)
+        env = np.clip(tt / 0.004, 0, 1) * np.clip((0.13 - tt) / 0.012, 0, 1)
+        out = (np.sin(2 * math.pi * 988 * tt) * 0.8 + np.sin(2 * math.pi * 1976 * tt) * 0.08) * env * 0.55
+    elif name == "flatline":                   # the monitor's long flat tone (4 s, fades at the end)
+        n = int(4.0 * SR)
+        tt = _t(4.0)
+        env = np.clip(tt / 0.01, 0, 1) * np.clip((4.0 - tt) / 0.9, 0, 1)
+        out = (np.sin(2 * math.pi * 988 * tt) * 0.8 + np.sin(2 * math.pi * 1976 * tt) * 0.08) * env * 0.5
+    elif name == "whistle":                    # an old train whistle: three pipes in a chord, a breath of steam
+        n = int(1.6 * SR)
+        tt = _t(1.6)
+        bend = 1 - 0.04 * np.exp(-tt * 8)
+        out = np.zeros(n)
+        for f, a in ((370.0, 0.5), (466.0, 0.4), (554.0, 0.34)):
+            ph = 2 * math.pi * np.cumsum(f * bend) / SR
+            out += a * (np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph))
+        out = out / (np.abs(out).max() + 1e-9) * 0.7 + _hp_np(_lp_np(_noise(n, seed), 3000), 300) * 0.2
+        out *= np.clip(tt / 0.08, 0, 1) * np.clip((1.6 - tt) / 0.35, 0, 1) * 0.6
+    elif name == "train":                      # wheels over the rail joints (ta-dum ... ta-dum) + rumble, 2 s loop
+        n = int(2.0 * SR)
+        out = _lp_np(_noise(n, seed), 160) * 1.6 + _lp_np(_noise(n, seed + 1), 900) * 0.12
+        for d0 in (0.0, 0.17, 1.0, 1.17):
+            ln = int(0.09 * SR)
+            hit = (_lp_np(_noise(ln, seed + 2 + d0), 1800) * 0.9 + np.sin(2 * math.pi * 90 * _t(0.09)) * 0.6) * _env(ln, 0.001, 0.025)
+            i = int(d0 * SR)
+            out[i:i + ln] += hit
+        out *= 0.5
+    elif name == "birds":                      # songbirds in the trees, 6 s loop
+        n = int(6 * SR)
+        out = np.zeros(n)
+        for k in range(14):
+            t0 = r.random() * 5.2
+            f0 = 2600 + 2200 * r.random()
+            up = r.random() > 0.5
+            for j in range(2 + int(r.random() * 4)):
+                ln = int((0.05 + 0.06 * r.random()) * SR)
+                u = np.arange(ln) / ln
+                ph = 2 * math.pi * np.cumsum(f0 * (1 + (0.35 if up else -0.25) * u)) / SR
+                i = int((t0 + j * 0.11) * SR)
+                m = min(ln, n - i)
+                if m > 0:
+                    out[i:i + m] += (np.sin(ph) * np.sin(math.pi * u) ** 2)[:m] * (0.08 + 0.07 * r.random())
+        out += _lp_np(_noise(n, seed + 3), 400) * 0.05
+    elif name == "crickets":                   # a summer night, 6 s loop
+        n = int(6 * SR)
+        tt = _t(6)
+        out = np.zeros(n)
+        for k, (f, per, ph0) in enumerate(((4400, 0.6, 0.0), (4900, 0.75, 0.3), (4100, 0.5, 0.17))):
+            gate = ((np.sin(2 * math.pi * 28 * tt) > 0.2) & (((tt + ph0) % per) < 0.14)).astype(float)
+            out += np.sin(2 * math.pi * f * tt) * np.convolve(gate, np.ones(60) / 60, "same") * (0.06 - 0.015 * k)
+        out += _lp_np(_noise(n, seed), 300) * 0.04
+    elif name == "waves":                      # the surf: two waves break and pull back, 8 s loop
+        n = int(8 * SR)
+        tt = _t(8)
+        sw = np.zeros(n)
+        for c0 in (-7.4, -3.6, 0.6, 4.4):      # the waves of the loop before too, so the loop is seamless
+            x = tt - c0
+            sw += np.clip(x / 0.5, 0, 1) ** 2 * np.exp(-np.clip(x, 0, None) / 1.6) * (x > 0)
+        out = _lp_np(_noise(n, seed), 600) * (0.35 + 1.1 * sw) + _hp_np(_lp_np(_noise(n, seed + 1), 5000), 800) * (0.04 + 0.32 * sw)
+        out *= 0.7
+    elif name == "gulls":                      # two or three seagull cries
+        n = int(1.3 * SR)
+        out = np.zeros(n)
+        for j, t0 in enumerate((0.0, 0.32, 0.62)):
+            ln = int(0.26 * SR)
+            tc = np.arange(ln) / SR
+            u = tc / (ln / SR)
+            ph = 2 * math.pi * np.cumsum(1100 + 900 * np.sin(math.pi * u) ** 0.6 - 300 * u) / SR
+            tone = np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph) + 0.15 * np.sin(4 * ph)
+            i = int(t0 * SR)
+            m = min(ln, n - i)
+            out[i:i + m] += (tone * (1 + 0.3 * np.sin(2 * math.pi * 70 * tc)) * np.sin(math.pi * u) ** 1.5)[:m] * (0.2 - 0.05 * j)
+    elif name == "cafe":                       # a diner full of people: murmur, cups and forks, 6 s loop
+        n = int(6 * SR)
+        tt = _t(6)
+        out = np.zeros(n)
+        for k in range(6):
+            v = _hp_np(_lp_np(_noise(n, seed + k), 1300 + 250 * k), 250)
+            syl = (0.5 + 0.5 * np.sin(2 * math.pi * (3.0 + 0.5 * k) * tt + 1.7 * k)) ** 2
+            out += v * syl * (0.5 + 0.5 * np.sin(2 * math.pi * tt / 6.0 * (k % 3 + 1) + k)) * 0.25
+        for k in range(5):
+            ln = int(0.5 * SR)
+            tc = _t(0.5)
+            f = 2600 + 1800 * r.random()
+            ding = (np.sin(2 * math.pi * f * tc) * 0.5 + np.sin(2 * math.pi * f * 1.52 * tc) * 0.25) * np.exp(-tc * 14)
+            i = int(r.random() * 5.4 * SR)
+            out[i:i + ln] += ding * (0.05 + 0.05 * r.random())
+    elif name == "hum":                        # a hospital room at night: air vent + the lights' hum, 6 s loop
+        n = int(6 * SR)
+        tt = _t(6)
+        out = (np.sin(2 * math.pi * 100 * tt) * 0.04 + np.sin(2 * math.pi * 200 * tt) * 0.02
+               + _lp_np(_noise(n, seed), 500) * 0.35 + _hp_np(_noise(n, seed + 1), 4000) * 0.012)
     else:
         out = np.zeros(int(0.1 * SR))
     out = np.asarray(out, dtype=np.float64)

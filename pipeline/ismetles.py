@@ -186,6 +186,11 @@ def order_score(v, recent):
     if title_shape(v.get("title")) in [title_shape(x.get("title")) for x in recent[-2:]]: sc += 2
     if topic_of(v) in [topic_of(x) for x in recent[-2:]]: sc += 2
     if child_name(v) and child_name(v) in [child_name(x) for x in recent[-6:]]: sc += 1
+    try:                                  # owner 2026-12-15: the story places always different (pipeline/helyszin.py)
+        import helyszin
+        sc += helyszin.order_penalty(v, recent)
+    except Exception:
+        pass
     return sc
 
 
