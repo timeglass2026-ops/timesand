@@ -424,7 +424,7 @@
       -40,
       -80
      ],
-     "follow_lag": 4.0,
+     "follow_lag": 4,
      "keys": [
       [
        0,
@@ -490,7 +490,7 @@
     "name": "setback",
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.25,
      "grow": 14,
      "strikes": [
@@ -541,7 +541,7 @@
         "lie": 0.6
        },
        {
-        "t": 2.0,
+        "t": 2,
         "do": "getup",
         "dur": 1.2
        }
@@ -632,8 +632,8 @@
        0.3
       ],
       [
-       1.0,
-       0.0
+       1,
+       0
       ]
      ],
      "sky": [
@@ -642,7 +642,7 @@
        0.35
       ],
       [
-       3.0,
+       3,
        0.97
       ]
      ],
@@ -692,7 +692,7 @@
       160,
       -60
      ],
-     "follow_lag": 5.0,
+     "follow_lag": 5,
      "keys": [
       [
        0,
@@ -729,7 +729,7 @@
     "text": [
      {
       "t": 1.2,
-      "dur": 3.0,
+      "dur": 3,
       "box": "1986. MY FIRST BAR.",
       "gold": [
        "BAR."
@@ -766,7 +766,7 @@
     "name": "too late",
     "set": {
      "name": "apartment",
-     "rain": 1.0,
+     "rain": 1,
      "book_glow": 0,
      "empty_chair": true,
      "bulb_out": 1.6
@@ -790,7 +790,7 @@
         1
        ],
        [
-        2.0,
+        2,
         0
        ]
       ],
@@ -1006,7 +1006,7 @@
         "worried"
        ],
        [
-        1.0,
+        1,
         "hopeful"
        ]
       ],
@@ -1061,7 +1061,7 @@
       "from": "gp:r_hand",
       "to": "kid:r_hand",
       "t": [
-       1.0,
+       1,
        99
       ],
       "sag": 60,
@@ -1091,7 +1091,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.13
   },
   {
@@ -1198,7 +1198,7 @@
  "drop_at": 31.34,
  "key": "2026-12-15-15",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T11:04:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-15-v1.mp4",
  "video_sha": "10da450f376f015da570d0097dd1b10b513f9c21",
@@ -1208,5 +1208,5 @@
   "facebook": "POV: your dad says you'll never make it\n\nGrandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.\n\nWhat will you say yes to this week?\n\n#dad #fathersandsons #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T11:05:41"
+ "updated": "2026-12-15T12:30:42"
 }
