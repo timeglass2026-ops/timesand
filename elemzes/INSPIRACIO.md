@@ -6,6 +6,29 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-15
+
+(A Mac Chrome-ja ma sem volt elérhető: csak YouTube-adatokból. Mostantól csak FILM + ROPE készül: az ötletek ehhez szólnak.)
+
+### Saját számaink
+- "One big reunion or 52 short calls?" (MONO, 20 s, kérdés-cím): 820 nézés/48 óra – a rövid kérdéses verseny továbbra is a legbiztosabb.
+- A 42 mp-es drámák 433-740 között, a 47 mp-es legenda 92. A 30 mp alattiak medián 911 vs fölötte 102 (9x).
+- Kérdés-cím medián 911 vs kijelentő 87.
+
+### YouTube Shorts – a hét nyertesei
+- "Mother and Son: What Mom Held for 20 Years" most 1,4M (55 s), napi 944K: a tárgy-metafora szomorú történet a hét legerősebbje.
+- "Did your mom get shampoo in your eyes?" (550K egy nap alatt, 31 s): a "Did your mom…?" sorozat újabb nagy találata.
+- "Ego vs Talent vs Motivation vs Obsession: Who survives the spikes?" (126K, 16 s): 4 megszemélyesített tulajdonság, akadálypálya, kiesés.
+- "When your mom counts to THREE" (19 s): apró közös szülői pillanat, feszültség a "3"-ig.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. FILM, tárgy-metafora: a boss Grandpa egy tárgyat (kopott bőrönd, kulcs, zsebóra) őriz, a film végén kiderül, mit jelent;
+   kérdés-cím ("What was in Grandpa's suitcase for 50 years?"), 30 mp alatt, szomorú.
+2. FILM, "Did your grandpa…?" kérdés-sorozat: közös nagyszülő-pillanat (cukor a zsebből, "count to three"), a csavar a végén.
+3. ROPE, kiesős akadálypálya: Grandpa mászása közben 3-4 megszemélyesített kísértés/tulajdonság (Phone, Later, Excuses)
+   próbálja lehúzni, egyenként leesnek – "Who reaches the top?" kérdés-címmel, 16-25 mp.
+4. Minden új film 30 mp alatt és kérdés-címmel (9x és 10x különbség a mi adatunkban).
+
 ## 2026-12-14
 
 (A Mac Chrome-ja ma sem volt elérhető: csak YouTube-adatokból.)
