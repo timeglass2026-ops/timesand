@@ -863,6 +863,129 @@
    }
   ],
   "format": "film",
-  "title": "What if someone else teaches your son to throw?"
- }
+  "title": "What if someone else teaches your son to throw?",
+  "opener": {
+   "pre": "Oh, for",
+   "word": "f*ck's",
+   "post": "sake. Put the phone down, kid.",
+   "kind": "time"
+  }
+ },
+ "duration": 29.3,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.77,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.77
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.93,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.77,
+   "end": 6.7
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.59,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.7,
+   "end": 9.29
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.4,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.29,
+   "end": 12.69
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.99,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 12.69,
+   "end": 15.68
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 3.52,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 15.68,
+   "end": 19.2
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.83,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.2,
+   "end": 22.03
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.47,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 22.03,
+   "end": 25.5
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.78,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 25.5,
+   "end": 29.28
+  }
+ ],
+ "turn_time": 22.23,
+ "drop_at": 22.23,
+ "key": "2026-12-15-18",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T15:53:14",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-18-v1.mp4",
+ "video_sha": "e713fc43dcd1267a77621e69c69e91a1e30ae82f",
+ "platform_text": {
+  "youtube": "Every Saturday the boy asked Grandpa to play catch. Every Saturday Grandpa had one more thing to finish. Who taught you this?\n\n#dadlife #son #grandpaknows #saturday #catch #parenting",
+  "tiktok": "What if someone else teaches your son to throw? Who would you call tonight?\n\n#parenting #dadlife #son #grandpaknows #fyp",
+  "facebook": "What if someone else teaches your son to throw?\n\nEvery Saturday the boy asked Grandpa to play catch. Every Saturday Grandpa had one more thing to finish.\n\nWho would you call tonight?\n\n#parenting #dadlife #son",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T15:53:41"
 }

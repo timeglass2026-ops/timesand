@@ -872,6 +872,140 @@
    }
   ],
   "format": "film",
-  "title": "Two men. Same office. One went home at six."
- }
+  "title": "Two men. Same office. One went home at six.",
+  "opener": {
+   "pre": "Don't give me that",
+   "word": "cr*p.",
+   "post": "'Next year.' I heard that for forty years.",
+   "kind": "any"
+  }
+ },
+ "duration": 34.1,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.67,
+   "words": 13,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.67
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.05,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.67,
+   "end": 7.72
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.93,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.72,
+   "end": 10.65
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.65,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.65,
+   "end": 14.3
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 2.49,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.3,
+   "end": 16.79
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.51,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 16.79,
+   "end": 20.3
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.19,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.3,
+   "end": 23.49
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.52,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 23.49,
+   "end": 27.01
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.5,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 27.01,
+   "end": 30.51
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.55,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 30.51,
+   "end": 34.06
+  }
+ ],
+ "turn_time": 27.21,
+ "drop_at": 27.21,
+ "key": "2026-12-15-20",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T16:03:50",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-20-v1.mp4",
+ "video_sha": "a14432567e9221e4a560c2ee2edfe6afc43b8ece",
+ "platform_text": {
+  "youtube": "Two men. Same office. One went home at six.\n\nTony stayed till ten every night and got the corner office. Grandpa went home at six. Look who came to the party.\n\n#overtime #grandpaknows #family #worklifebalance #dad",
+  "tiktok": "Two men. Same office. One went home at six. What would you do with that hour?\n\n#worklifebalance #dad #overtime #grandpaknows #fyp",
+  "facebook": "Two men. Same office. One went home at six.\n\nTony stayed till ten every night and got the corner office. Grandpa went home at six. Look who came to the party.\n\nWhat would you do with that hour?\n\n#worklifebalance #dad #overtime",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T16:04:16"
 }

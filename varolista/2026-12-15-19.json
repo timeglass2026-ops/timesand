@@ -1154,6 +1154,140 @@
    }
   ],
   "format": "rope",
-  "title": "What did Grandma keep in the coffee jar?"
- }
+  "title": "What did Grandma keep in the coffee jar?",
+  "opener": {
+   "pre": "Holy",
+   "word": "f*ck,",
+   "post": "a thousand bucks for a phone? Sit down.",
+   "kind": "money"
+  }
+ },
+ "duration": 34.4,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.51,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.51
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.75,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.51,
+   "end": 7.26
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 1.86,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.26,
+   "end": 9.12
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 4.67,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.12,
+   "end": 13.79
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.8,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.79,
+   "end": 17.59
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.4,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.59,
+   "end": 20.99
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.39,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.99,
+   "end": 23.38
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 23.38,
+   "end": 27.98
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.69,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 27.98,
+   "end": 30.67
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.7,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 30.67,
+   "end": 34.37
+  }
+ ],
+ "turn_time": 27.98,
+ "drop_at": 27.98,
+ "key": "2026-12-15-19",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T15:58:39",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-19-v1.mp4",
+ "video_sha": "27f776239a2eeb502002bcb48acc71f93df62a3b",
+ "platform_text": {
+  "youtube": "In 1968 Grandpa shined shoes and Grandma waited tables. Every night one dime went into an old coffee jar. When did you last do this?\n\n#together #marriage #grandma #love #savings #grandpaknows",
+  "tiktok": "What did Grandma keep in the coffee jar? What will you say yes to this week?\n\n#grandma #love #savings #grandpaknows #fyp",
+  "facebook": "What did Grandma keep in the coffee jar?\n\nIn 1968 Grandpa shined shoes and Grandma waited tables. Every night one dime went into an old coffee jar.\n\nWhat will you say yes to this week?\n\n#grandma #love #savings",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T15:59:06"
 }
