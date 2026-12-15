@@ -25,7 +25,7 @@
   "2009 Hall of Fame speech: he named Leroy Smith and the coach who picked Leroy over him",
   "later won 6 NBA championships"
  ],
- "note": "Fiatal élő személy: csak a széles körben dokumentált tények (JV, nem 'kirúgták'); 6 NBA-bajnoki cím: 1991-93, 1996-98.",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Not on the list at 15. Watch the next morning.",
   "format": "legend",
@@ -646,7 +646,7 @@
  ],
  "key": "2026-12-10-1",
  "version": 3,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-10T00:43:01",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-1-v3.mp4",
  "video_sha": "3e0f4bf7fb5a2594fea98b66306ff2189492c022",
@@ -655,7 +655,7 @@
   "tiktok": "Not on the list at 15. Watch the next morning. Who would you call tonight?\n\n#truestory #michaeljordan #basketball #neverquit #fyp",
   "facebook": "Not on the list at 15. Watch the next morning.\n\nTrue story, 1978: a 15-year-old found the team list on the gym wall and his name wasn't on it. Wait for what Grandpa says about the mornings after.\n\nWho would you call tonight?\n\n#truestory #michaeljordan #basketball"
  },
- "updated": "2026-12-10T12:07:41",
+ "updated": "2026-12-15T02:00:35",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "look": {
   "sky": "moon",
@@ -675,5 +675,5 @@
   ],
   "mirror": false
  },
- "when": "2026-12-18T19:30:00"
+ "archived_from": "approved"
 }

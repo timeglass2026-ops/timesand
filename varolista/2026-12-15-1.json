@@ -488,7 +488,7 @@
  ],
  "key": "2026-12-15-1",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-15T00:39:14",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-1-v1.mp4",
  "video_sha": "8fcff6f7e1dc4cca790504df93b47f0d4d1bcb90",
@@ -497,5 +497,7 @@
   "tiktok": "The 10th invite from his best friend What would you do with that hour?\n\n#bestfriend #friendship #sayyes #nextime #fyp",
   "facebook": "The 10th invite from his best friend\n\nGrandpa said 'next time' to his best friend 9 times. Wait for invite number 10.\n\nWhat would you do with that hour?\n\n#bestfriend #friendship #sayyes"
  },
- "updated": "2026-12-15T00:39:28"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope)."
 }

@@ -579,7 +579,7 @@
  ],
  "key": "2026-12-09-2",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-09T00:29:32",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-2-v5.mp4",
  "video_sha": "49ce65d2ec32d848561bcb77365fa0dda5fb9b30",
@@ -588,8 +588,8 @@
   "tiktok": "It snowed for one day. He almost missed it. Who is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories #workfromhome #fyp",
   "facebook": "It snowed for one day. He almost missed it.\n\nGrandpa's own snow day in 1988: a report, a little girl at the window. Watch what one afternoon did.\n\nWho is waiting for you to look up?\n\n#snowday #dadlife #childhoodmemories"
  },
- "updated": "2026-12-10T12:02:23",
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "updated": "2026-12-15T02:00:35",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
  "look": {
@@ -610,5 +610,5 @@
   ],
   "mirror": false
  },
- "when": "2026-12-16T12:30:00"
+ "archived_from": "approved"
 }

@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-23",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-03T09:32:00",
  "title": "They took his character. On the train home, he drew a mouse.",
  "caption": "True story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.",
@@ -470,7 +470,7 @@
    "*I MISSED SOME.*"
   ]
  },
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 45.9,
  "timeline": [
@@ -626,7 +626,7 @@
   "tiktok": "They took his character. On the train home, he drew a mouse. When did you last do this?\n\n#truestory #waltdisney #comeback #animation #fyp",
   "facebook": "They took his character. On the train home, he drew a mouse.\n\nTrue story. His studio went bust, then a distributor took his cartoon character and his artists. What he drew on the train ride home is the most famous mouse on Earth. Wait for the last part.\n\nWhen did you last do this?\n\n#truestory #waltdisney #comeback"
  },
- "updated": "2026-12-10T15:37:46",
+ "updated": "2026-12-15T02:00:35",
  "zone_hits": [
   "*MICKEY.*",
   "*TOOK*"
@@ -649,5 +649,5 @@
   ],
   "mirror": false
  },
- "when": "2026-12-20T12:30:00"
+ "archived_from": "approved"
 }

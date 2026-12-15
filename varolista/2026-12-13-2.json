@@ -23,7 +23,7 @@
   "her father suggested her own business; her words: 'I thought maybe it's just too late for me'",
   "1990: opened her bridal salon in New York, aged about 40"
  ],
- "note": "1949 + 6 = 1955 (korcsolya), 1949 + 23 = 1972 (Vogue szerkesztő), 1990 - 1949 = 41/40 éves (a CNBC '40'-et mond). Élő személy: csak a két forrásban szereplő, általa is elmondott tények; nincs arc, nincs logó.",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "fejlesztes": "trend writer_rules: question titles 35% vs ours 20% -> question title with an open loop ('Too late at 40?'), answered by the gold 40 at the end; 12 scenes ~37 s (cut from 42) and lines <=7 words for our narrated-scene pacing",
  "script": {
   "title": "Missed the Olympics. Too late at 40?",
@@ -731,7 +731,7 @@
  ],
  "key": "2026-12-13-2",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-13T01:02:36",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-13-2-v1.mp4",
  "video_sha": "11268751eba0478311b210859c9b6fb2d4d9e1c0",
@@ -740,5 +740,6 @@
   "tiktok": "Missed the Olympics. Too late at 40? What will you say yes to this week?\n\n#truestory #verawang #nevertoolate #startnow #fyp",
   "facebook": "Missed the Olympics. Too late at 40?\n\nTrue story: she missed the Olympic team, waited 17 years for a job she never got, and thought 40 was too late. Wait for Grandpa's number at the end.\n\nWhat will you say yes to this week?\n\n#truestory #verawang #nevertoolate"
  },
- "updated": "2026-12-13T01:02:45"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }
