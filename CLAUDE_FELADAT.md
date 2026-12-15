@@ -236,7 +236,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   the shocking number gold), two cards = BEFORE / AFTER of the story (each a single film shot without narration,
   the figure big in frame), badges = the two numbers that clash. engine/filmthumb.py puts boss Grandpa pointing at
   them. Check it: `python3 engine/filmthumb.py <script.json> /tmp/t.png` and look at it.
-- **Long cadence:** 2 long videos a week, Tuesday + Saturday 14:00 channel time (config `long_weekdays`, `long_time`);
+- **Long cadence:** 2 long videos a week, Tuesday + Saturday 20:00 channel time (main evening prime) (config `long_weekdays`, `long_time`);
   write about 2 long What if scripts a week, not more. Model:
   `forgatokonyvek/20261214-1800-film-whatif-woke-up-at-80.json`.
 - `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
