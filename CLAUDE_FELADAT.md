@@ -15,6 +15,26 @@ rule (0e: time = very sad, money = very spectacular) and the anti-repetition rul
 Keep the stock at 12+ film/rope scripts. Mix: film ~60%, rope ~40% (napi TARGET; the analyzer shifts it with data).
 Long 16:9 videos: a film spec with `"aspect": "16:9"` (the What if thread builds those).
 
+## !! MAKE MORE OF WHAT PEOPLE WATCH (owner 2026-12-15: "elemzések alapján csináld a videókat, amit sokan néznek abból többet") !!
+Our own YouTube numbers (elemzes/jelentes.md, 2026-12-15, ~19,400 views over 30 Shorts) - the top ten are ALL one
+of three kinds; write most new films in these shapes:
+1. TWO LIVES, SAME START (about half of new films): two people with the same pay / hours / evenings, ONE different
+   habit, then years later. Titles "Same pay. One new phone every year." (2,113 views, our best), "Same 2 hours. Two
+   lives." (1,500), "One hour of overtime. Every day." (1,313), "Same evenings. 3 hours. Two different dads."
+   (1,298), "10 minutes at bedtime. Who wins?" (1,130), "Same job. 2 free hours a night. Who's ahead in year 5?"
+   (1,012). In a film: Grandpa tells about two men he knew (Tony and him, two brothers, two neighbours), a split
+   or back-to-back shots, a year counter, the gap made visible; the winner is the one who spent time on family or
+   bought assets, the loser is never mocked, just sad.
+2. KIDS, FAMILY TIME, "LATER" (about a third): "What if your kid says 'later' back?" (1,339), "She shouted: did you
+   see?" (1,299), "40 visits left. Count again." (900, 66% watched), "Your phone will take 8 years" (973).
+   A child asking, a parent on the phone or at work, a number of times left, the regret, the turn.
+3. QUESTION / "WHO WINS?" TITLES: question titles get ~15x the views of statements; "Same X." comparisons too.
+What flops (write rarely): money with no people ("A coffee a day. Or $89,000." got 0 views, "Same raise. Two
+futures." lost 68% at the start), famous-people success stories (legends: 43-122 views). Money works only as a
+two-person comparison with a family or time angle (a phone, a car, a Friday evening). Grandpa's own climb (ROPE)
+is new, no data yet: keep it at the napi mix until numbers come in. Keep films 25-35 s (videos under 30 s got ~8x
+the views). Re-read elemzes/jelentes.md before each writing run and move toward whatever is on top now.
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
@@ -117,7 +137,7 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   lines ("Later is a liar.", "Nobody cares about your sh*tty excuses."), a dry joke, then one quiet, tender beat
   (grandma, the last visit, the kid's face) - and back to gruff for the lesson. Give each narrated scene a
   `"voice_mood"`: `gruff` (default for short hard lines), `wry` (dry joke), `tender` / `sad` (the soft beat, at least
-  one per video), `neutral`, `hot` (snapping). Missing = guessed by `grandpa_voice.auto_moods`.
+  one per video), `neutral`, `hot` (snapping). Missing = guessed by `grandpa_voice.auto_moods`. The voice itself is the channel preset (anim.voice, owner pick 2026-12-15 "nagyapa").
 - **BLEEPED OPENER in EVERY video** (owner 2026-12-11, replaces "never in the first seconds"): the video starts with
   Grandpa snapping a funny line with ONE swear word, BLEEPED in the audio and masked on screen. Top level
   `"opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}`

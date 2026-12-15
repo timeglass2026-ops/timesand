@@ -267,6 +267,6 @@ Models: forgatokonyvek/minta/pulse-five-dollars.json, pulse-eight-years.json.
   Script: `"opener": {"pre", "word" (masked), "post", "kind"}` or `"opener": false`. Missing = picked from `nyito.LINES`.
   `render(..., opener_audio=(wav, beep_start, beep_len))` from `grandpa_voice.grandpa_bleeped`; the swear word is never
   synthesised, so it can never be heard. Without a voice the bleep comes from the effects track.
-- Voice: `grandpa_voice.grandpa2(text, out, mood=...)` with the preset `VOICE_NAME` (Kokoro voice blends in `VOICES`)
-  and per-line moods `MOODS` (hot, gruff, neutral, wry, tender, sad: tempo, loudness and grit change). Scene field
-  `"voice_mood"`; missing = `auto_moods` (gruff hook, wry joke, tender/sad on the heavy beat, one soft beat per video).
+- Voice: the channel preset (anim.voice, owner pick 2026-12-15 "nagyapa") via `grandpa_voice.grandpa(text, out, mood=...)`.
+  Scene field `"voice_mood"` (hot, gruff, neutral, wry, tender, sad); missing = `grandpa_voice.auto_moods`
+  (gruff hook, wry joke, tender/sad on the heavy beat, one soft beat per video).

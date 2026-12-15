@@ -76,8 +76,9 @@ _WARM = ("equalizer=f=120:t=q:w=1.2:g=3,equalizer=f=3000:t=q:w=1.5:g=-1.5,highpa
 
 def grandpa(text, out_wav, seed=0, **kw):
     """Grandpa's own voice for every narrated video. Since 2026-12-14 this is the film voice (anim/voice.py: the
-    deep boss voice, pitch lowered inside the model, one chain), so every format sounds the same. kw: preset
-    (a name from anim.voice.PRESETS), mood. Falls back to the old clean bm_lewis voice if anim.voice can't run."""
+    channel preset, owner pick 2026-12-15 "nagyapa", pitch set inside the model, one chain), so every format sounds
+    the same. kw: preset (a name from anim.voice.PRESETS), mood. Falls back to the old clean bm_lewis voice if
+    anim.voice can't run."""
     try:
         import soundfile as sf
         from anim import voice as V
@@ -108,47 +109,8 @@ def grandpa_old(text, out_wav, seed=0, **kw):
 
 # ---------------------------------------------------------------- owner 2026-12-11: blunt, raw, moody Grandpa
 # "Egy szókimondó nagypapa legyen, aki kemény, nyers nagyon - de olykor érzékeny, amikor kell.
-#  Hangulat ingadozása legyen, mint egy tényleges nagypapának."
-# A voice = a blend of Kokoro voices + pitch + a little grit. The MOOD of each line changes tempo, loudness and grit,
-# so Grandpa snaps, grumbles, then goes quiet and soft like a real old man.
-VOICES = {
-    "lewis":   {"mix": [("bm_lewis", 1.0)], "lang": "en-gb", "speed": 0.86, "pitch": 0.96, "grit": 0.0},   # 2026-12-10 pick
-    "morcos":  {"mix": [("bm_george", 0.6), ("bm_lewis", 0.4)], "lang": "en-gb", "speed": 0.9, "pitch": 0.93, "grit": 0.35},
-    "kemeny":  {"mix": [("bm_lewis", 0.55), ("am_onyx", 0.45)], "lang": "en-gb", "speed": 0.9, "pitch": 0.91, "grit": 0.45},
-    "nyers":   {"mix": [("am_onyx", 0.5), ("am_fenrir", 0.5)], "lang": "en-us", "speed": 0.9, "pitch": 0.9, "grit": 0.55},
-    "medve":   {"mix": [("am_fenrir", 0.55), ("bm_george", 0.45)], "lang": "en-gb", "speed": 0.88, "pitch": 0.87, "grit": 0.7},
-    "tengeresz": {"mix": [("bm_daniel", 0.5), ("am_adam", 0.5)], "lang": "en-gb", "speed": 0.9, "pitch": 0.9, "grit": 0.5},
-}
-# owner 2026-12-11 14:50 "cigis rekedt mély idős hang" (smoky, raspy, deep, old): rasp = smoker's creak + gravel
-VOICES.update({
-    "cigis":    {"mix": [("bm_lewis", 0.55), ("am_onyx", 0.45)], "lang": "en-gb", "speed": 0.86, "pitch": 0.88, "grit": 0.5, "rasp": 0.55},
-    "whiskey":  {"mix": [("am_onyx", 0.6), ("am_fenrir", 0.4)], "lang": "en-us", "speed": 0.86, "pitch": 0.87, "grit": 0.6, "rasp": 0.65},
-    "kocsma":   {"mix": [("bm_george", 0.6), ("am_onyx", 0.4)], "lang": "en-gb", "speed": 0.85, "pitch": 0.86, "grit": 0.55, "rasp": 0.75},
-    "kavics":   {"mix": [("am_fenrir", 0.5), ("bm_lewis", 0.5)], "lang": "en-gb", "speed": 0.84, "pitch": 0.84, "grit": 0.7, "rasp": 0.85},
-    "oreg_cowboy": {"mix": [("am_adam", 0.5), ("am_onyx", 0.5)], "lang": "en-us", "speed": 0.85, "pitch": 0.88, "grit": 0.5, "rasp": 0.6},
-    "lewis_rekedt": {"mix": [("bm_lewis", 1.0)], "lang": "en-gb", "speed": 0.85, "pitch": 0.9, "grit": 0.45, "rasp": 0.6},
-})
-# second round 2026-12-11 16:47 (owner: "csinálj még hangokat")
-VOICES.update({
-    "mely_lassu":   {"mix": [("am_onyx", 0.7), ("bm_george", 0.3)], "lang": "en-us", "speed": 0.8, "pitch": 0.82, "grit": 0.5, "rasp": 0.5},
-    "brit_lord":    {"mix": [("bm_george", 0.7), ("bm_fable", 0.3)], "lang": "en-gb", "speed": 0.85, "pitch": 0.89, "grit": 0.4, "rasp": 0.45},
-    "texas":        {"mix": [("am_fenrir", 0.6), ("am_adam", 0.4)], "lang": "en-us", "speed": 0.82, "pitch": 0.86, "grit": 0.6, "rasp": 0.7},
-    "suttogo":      {"mix": [("bm_daniel", 0.6), ("bm_lewis", 0.4)], "lang": "en-gb", "speed": 0.84, "pitch": 0.9, "grit": 0.3, "rasp": 0.9},
-    "veteran":      {"mix": [("am_eric", 0.5), ("am_michael", 0.5)], "lang": "en-us", "speed": 0.85, "pitch": 0.85, "grit": 0.55, "rasp": 0.65},
-    "echo_mely":    {"mix": [("am_echo", 0.5), ("am_onyx", 0.5)], "lang": "en-us", "speed": 0.84, "pitch": 0.84, "grit": 0.6, "rasp": 0.6},
-})
-VOICE_NAME = "cigis"        # current Grandpa voice (owner picks from the 2026-12-11 samples)
-
-# mood -> tempo x, pitch x, loudness dB, grit x
-MOODS = {
-    "hot":     (1.10, 0.985, 2.5, 1.6),   # snaps, swears (the bleeped opener)
-    "gruff":   (1.04, 0.99, 1.2, 1.25),   # blunt, rough
-    "neutral": (1.00, 1.00, 0.0, 1.0),
-    "wry":     (0.97, 1.00, -0.5, 0.9),   # dry joke, a smirk
-    "tender":  (0.88, 1.012, -3.0, 0.45), # soft, close, sensitive
-    "sad":     (0.84, 1.006, -4.0, 0.35), # quiet, slow, heavy
-}
-
+#  Hangulat ingadozása legyen, mint egy tényleges nagypapának."  The VOICE itself is the channel preset
+# (anim.voice, owner pick 2026-12-15 "nagyapa"); here: per-line moods + the bleeped opener line.
 _TENDER = ("love", "miss", "grandma", "your grandmother", "mother", "mom", "mum", "hug", "held", "hand", "tears", "cried",
            "sorry", "wish", "last time", "funeral", "goodbye", "waited", "window", "her smile", "his smile", "lost",
            "never came", "too late", "empty chair", "remember")
@@ -167,112 +129,6 @@ def detect_mood(text):
     if hard >= 2:
         return "gruff"
     return "neutral"
-
-def _style(mix):
-    k = _model()
-    return sum(k.get_voice_style(v) * w for v, w in mix).astype(np.float32)
-
-def _raw(text, preset, mood, seed=0):
-    """Kokoro audio (float32, 24 kHz) for one line in a preset + mood, before the room/grit chain."""
-    p = VOICES[preset] if isinstance(preset, str) else preset
-    sp, _, _, _ = MOODS.get(mood, MOODS["neutral"])
-    rng = np.random.default_rng(seed + 7)
-    sp = sp * (1 + rng.uniform(-0.025, 0.025))     # never exactly the same tempo twice: a person, not a machine
-    a, sr = _model().create(text, voice=_style(p["mix"]), speed=float(np.clip(p["speed"] * sp, 0.5, 1.6)), lang=p["lang"])
-    return a.astype(np.float32), sr
-
-def _finish(a, sr, out_wav, preset, mood):
-    import soundfile as sf
-    p = VOICES[preset] if isinstance(preset, str) else preset
-    _, pm, db, gm = MOODS.get(mood, MOODS["neutral"])
-    # owner 2026-12-11 16:57 "miért recseg, jó minőségű hang legyen": NO added noise, creak or clipping any more.
-    # The deep, rough character comes from the voice blend, a clean pitch shift (rubberband, formants kept) and EQ only.
-    g = p["grit"] * gm
-    tmp = tempfile.mktemp(suffix=".wav")
-    sf.write(tmp, a, sr)
-    pitch = p["pitch"] * pm
-    af = (_pitch_filter(pitch, sr) if abs(pitch - 1) > 1e-3 else "")
-    af += ("highpass=f=70,"
-           f"equalizer=f=120:t=q:w=1.0:g={2.5 + 1.5 * g:.1f},"      # chest
-           "equalizer=f=380:t=q:w=1.2:g=-2,"                         # less mud
-           f"equalizer=f=2800:t=q:w=1.4:g={1.5 + 0.5 * g:.1f},"     # clear words
-           "lowpass=f=11500,"
-           "acompressor=threshold=0.15:ratio=2.2:attack=12:release=220,"
-           "aecho=0.9:0.35:24:0.04,apad=pad_dur=0.15,loudnorm=I=-16:TP=-2,"
-           f"volume={db:.1f}dB,alimiter=limit=0.89")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
-    os.remove(tmp)
-    return out_wav
-
-def rasp(a, sr, r, seed=0):
-    """Smoker's voice. r 0..1.
-    creak: the voice is amplitude-modulated by irregular low pulses (vocal fry, ~35-70 Hz, jittered);
-    gravel: band-passed noise (900-4500 Hz) that follows the voice loudness, so it only sits ON the words."""
-    rng = np.random.default_rng(seed)
-    n = len(a); t = np.arange(n) / sr
-    env = np.convolve(np.abs(a), np.ones(int(sr * 0.012)) / int(sr * 0.012), "same")
-    # irregular fry pulses: a frequency that wanders 35-70 Hz
-    f = 52 + 14 * np.convolve(rng.normal(0, 1, n), np.ones(int(sr * 0.05)) / int(sr * 0.05), "same") * 6
-    ph = np.cumsum(np.clip(f, 30, 75)) / sr
-    pulse = 0.5 + 0.5 * np.cos(2 * np.pi * ph)
-    pulse = pulse ** 3
-    creak = 1 - 0.55 * r + 0.55 * r * (0.35 + 0.65 * pulse) * (1 + 0.25 * rng.normal(0, 1, n).clip(-2, 2) * r)
-    a = a * creak
-    # breathy gravel
-    nz = rng.normal(0, 1, n)
-    k1, k2 = max(1, int(sr / 4500)), max(2, int(sr / 900))
-    band = np.convolve(nz, np.ones(k1) / k1, "same") - np.convolve(nz, np.ones(k2) / k2, "same")
-    band *= 0.5 + 0.5 * pulse          # the noise crackles with the fry
-    a = a + band * env * (0.9 * r)
-    return a.astype(np.float32)
-
-_RB = None
-def _pitch_filter(pitch, sr):
-    """rubberband (clean, formant-preserving) where ffmpeg has it, else the old resample trick"""
-    global _RB
-    if _RB is None:
-        try:
-            _RB = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True).stdout
-        except Exception:
-            _RB = False
-    if _RB:
-        return f"rubberband=pitch={pitch:.4f}:formant=preserved:transients=smooth:window=long,"
-    return f"asetrate={int(sr * pitch)},aresample={sr},atempo={1 / pitch:.4f},"
-
-def grandpa2(text, out_wav, seed=0, mood=None, preset=None):
-    """The 2026-12-11 Grandpa: blunt and raw, soft when it matters. mood None = guessed from the words."""
-    mood = mood or detect_mood(text)
-    a, sr = _raw(text, preset or VOICE_NAME, mood, seed)
-    return _finish(a, sr, out_wav, preset or VOICE_NAME, mood)
-
-def bleep(sec, sr, f=1000.0):
-    """The TV censor tone."""
-    n = int(sec * sr); t = np.arange(n) / sr
-    env = np.minimum(1, np.minimum(t / 0.008, (sec - t) / 0.008))
-    return (0.55 * np.sin(2 * np.pi * f * t) * env).astype(np.float32)
-
-def grandpa_bleeped(pre, post, out_wav, seed=0, mood="hot", preset=None, beep=0.42):
-    """Opener line with the swear word BLEEPED. The word itself is never synthesised, so it can never be heard:
-    audio = pre + beep + post. Returns (wav, beep_start_s, beep_len_s) in the final file's time."""
-    preset = preset or VOICE_NAME
-    parts, sr = [], 24000
-    if pre.strip():
-        a, sr = _raw(pre.strip(), preset, mood, seed); parts.append(_trim(a))
-    t0 = sum(len(x) for x in parts) / sr + (0.03 if parts else 0)
-    parts.append(np.zeros(int(0.03 * sr), np.float32) if len(parts) else np.zeros(0, np.float32))
-    parts.append(bleep(beep, sr) * 0.3)
-    if post.strip():
-        a, sr2 = _raw(post.strip(), preset, mood, seed + 1); parts.append(np.zeros(int(0.04 * sr), np.float32)); parts.append(_trim(a))
-    a = np.concatenate(parts)
-    _finish(a, sr, out_wav, preset, mood)
-    return out_wav, t0, beep      # asetrate+atempo keep the length, so the times hold
-
-def _trim(a, th=0.01):
-    """cut the silence Kokoro leaves around a phrase, so the beep sits tight between the words"""
-    idx = np.where(np.abs(a) > th)[0]
-    if not len(idx):
-        return a
-    return a[max(0, idx[0] - 240): idx[-1] + 480]
 
 _HEAVY = ("fail", "quit", "alone", "lost", "died", "dead", "bomb", "fire", "burn", "gone", "broke", "cancer", "hospital",
           "never saw", "too late", "last", "cried", "tears", "funeral", "missed", "empty", "flattened", "shook", "fell")
@@ -305,3 +161,41 @@ def auto_moods(lines, given=None):
     if spoken and not any(out[i] in ("tender", "sad") for i in spoken) and len(spoken) >= 4:
         out[spoken[-1]] = "tender"            # every video has one soft moment, usually the lesson at the end
     return out
+
+
+def bleep(sec, sr, f=1000.0):
+    """The TV censor tone."""
+    n = int(sec * sr); t = np.arange(n) / sr
+    env = np.minimum(1, np.minimum(t / 0.008, (sec - t) / 0.008))
+    return (0.55 * np.sin(2 * np.pi * f * t) * env).astype(np.float32)
+
+
+def grandpa_bleeped(pre, post, out_wav, seed=0, mood="hot", preset=None, beep=0.42):
+    """Opener line with the swear word BLEEPED, in the channel voice. The word itself is never synthesised, so it can
+    never be heard: audio = pre + beep + post through one chain. Returns (wav, beep_start_s, beep_len_s)."""
+    import soundfile as sf
+    from anim import voice as V
+    sr = V.KSR
+    parts = []
+    if pre.strip():
+        parts.append(_trim(V.line(pre.strip(), preset, mood, seed=seed)))
+        parts.append(np.zeros(int(0.03 * sr), np.float32))
+    t0 = sum(len(x) for x in parts) / sr
+    peak = max([float(np.abs(x).max()) for x in parts if len(x)] or [0.5])
+    parts.append(bleep(beep, sr) * (0.6 * peak / 0.55))
+    if post.strip():
+        parts.append(np.zeros(int(0.04 * sr), np.float32))
+        parts.append(_trim(V.line(post.strip(), preset, mood, seed=seed + 1)))
+    a = np.concatenate(parts + [np.zeros(int(0.15 * sr), np.float32)]).astype(np.float32)
+    y = V.chain(a, preset, target_db=-17.0)
+    sf.write(out_wav, y, V.OUT_SR)
+    return out_wav, t0, beep
+
+
+def _trim(a, th=0.01):
+    """cut the silence around a phrase, so the beep sits tight between the words"""
+    a = np.asarray(a, np.float32)
+    idx = np.where(np.abs(a) > th)[0]
+    if not len(idx):
+        return a
+    return a[max(0, idx[0] - 240): idx[-1] + 480]
