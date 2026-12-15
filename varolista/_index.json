@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-15T07:26:20",
+ "checked": "2026-12-15T07:27:28",
  "platforms": [
   "youtube",
   "facebook",
@@ -2397,7 +2397,7 @@
   },
   {
    "key": "2026-12-15-12",
-   "status": "pending",
+   "status": "approved",
    "title": "How many calls does your dad have left?",
    "caption": "In 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.",
    "hashtags": [
@@ -2410,10 +2410,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-12-v1.mp4",
    "video_sha": "17faf9334962f3a82e2232d717310108a6292ddf",
+   "when": "2026-12-16T19:33:00",
    "note": "Kitalált történet. 40 -> 3 hívás: heti egy vasárnapi hívás, kb. 10 hónap kihagyás.",
    "format": "film",
    "created": "2026-12-15T07:02:26",
-   "updated": "2026-12-15T07:02:51",
+   "updated": "2026-12-15T07:27:28",
    "duration": 29.3,
    "platform_text": {
     "youtube": "In 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWhat would you plan for this weekend?\n\n#family #time #grandpaknows #regret #dad",

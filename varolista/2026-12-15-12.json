@@ -995,7 +995,7 @@
  "drop_at": 23.41,
  "key": "2026-12-15-12",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-15T07:02:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-12-v1.mp4",
  "video_sha": "17faf9334962f3a82e2232d717310108a6292ddf",
@@ -1005,5 +1005,6 @@
   "facebook": "How many calls does your dad have left?\n\nIn 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWho is waiting for you to look up?\n\n#dad #family #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T07:27:13"
+ "updated": "2026-12-15T07:27:28",
+ "when": "2026-12-16T19:33:00"
 }
