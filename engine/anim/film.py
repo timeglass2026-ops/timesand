@@ -540,7 +540,7 @@ class Film:
         raw = list(spec["shots"])
         # owner 2026-12-11: EVERY video opens with Grandpa's funny line, the swear word BLEEPED + masked (engine/nyito.py)
         self.opener = None
-        if spec_aspect(spec) == "9:16":
+        if True:          # 9:16 Shorts and (owner 2026-12-15 "ezeket is tedd bele") the long 16:9 films too
             try:
                 import nyito
                 self.opener = nyito.film_opener(spec)
