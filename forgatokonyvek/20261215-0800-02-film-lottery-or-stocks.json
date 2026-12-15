@@ -1,0 +1,1068 @@
+{
+ "title": "Same $50 a week. Two brothers. 40 years.",
+ "caption": "Grandpa and his brother Sal both had $50 a week in 1975. One bought tickets, one bought boring stocks.",
+ "hashtags": [
+  "money",
+  "investing",
+  "brothers",
+  "grandpaknows",
+  "compoundinterest"
+ ],
+ "topic": "money_lottery_vs_stocks",
+ "format": "film",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "pro storyteller rules (0o) for money: two brothers, same start, one habit; the money storm in 4 shots, year ticker 1975-2015, rolling counters $104,000 spent vs $519,000 grown, summit turn with the big number; the loser is never mocked (Sal drinks free, family is family); 65 words",
+ "note": "Példa: heti $50 = évi $2,600. 40 év alatt a lottóra összesen $104,000. Ugyanez évi 7%-kal (példa, nem ígéret): 2600 x ((1.07^40 - 1)/0.07) = kb. $519,000. Fordulat (TikTok drop): a csúcs + pénzeső.",
+ "script": {
+  "format": "film",
+  "title": "Same $50 a week. Two brothers. 40 years.",
+  "seed": 57,
+  "palette": "emerald",
+  "turn": 6,
+  "notes": "Two brothers, $50 a week each in 1975; Sal buys lottery tickets, Grandpa buys stocks; 40 years on the stairs; Sal spent $104k; Grandpa's became ~$519k; Sal drinks free in Grandpa's bar.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "My brother bought luck. Every week.",
+    "mood": "gruff",
+    "sub_gold": [
+     "luck."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "dur": 1.7
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.4",
+      "dur": "d-0.2",
+      "box": "HE BOUGHT LUCK.",
+      "gold": [
+       "LUCK."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Same fifty bucks. Who do you think won?",
+    "sub_gold": [
+     "fifty",
+     "won?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.8
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 18,
+       "dur": 1.2,
+       "seed": 4
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "SAME $50. WHO WON?",
+      "gold": [
+       "$50."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "1975",
+    "set": {
+     "name": "street",
+     "sign": "LOTTO",
+     "neon": "red",
+     "rain": 0.4
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen seventy-five. Sal and me. Fifty a week each.",
+    "mood": "tender",
+    "sub_gold": [
+     "Fifty"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 1150,
+      "f": -1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1020,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1040,
+        1130
+       ],
+       1.55
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1975",
+      "sub": "$50 A WEEK",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "split",
+    "set": {
+     "name": "street",
+     "sign": "LOTTO",
+     "neon": "red",
+     "rain": 0.4
+    },
+    "narration": "He bought tickets. I bought stocks. Boring.",
+    "sub_gold": [
+     "tickets.",
+     "stocks."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0.3,
+        "do": "brisk",
+        "to": 300,
+        "speed": 260
+       }
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 1150,
+      "f": 1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0.2,
+        "do": "walk",
+        "to": 1520,
+        "speed": 220
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1020,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1040,
+        1120
+       ],
+       1.1,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TICKETS VS STOCKS",
+      "gold": [
+       "STOCKS"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "years",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4.0,
+       0.5
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1.5,
+       3
+      ],
+      [
+       2.6,
+       6
+      ],
+      [
+       3.8,
+       10
+      ]
+     ]
+    },
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "dur": 4.0,
+    "keep": true,
+    "narration": "Every single week. Forty years.",
+    "sub_gold": [
+     "Forty"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 30,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.1,
+        "do": "place",
+        "at": [
+         120,
+         1468
+        ]
+       },
+       {
+        "t": 1.3,
+        "do": "walk",
+        "to": 125,
+        "speed": 150
+       },
+       {
+        "t": 2.05,
+        "do": "place",
+        "at": [
+         240,
+         1404
+        ]
+       },
+       {
+        "t": 3.0,
+        "do": "place",
+        "at": [
+         360,
+         1340
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        140,
+        1390
+       ],
+       1.75
+      ],
+      [
+       2.6,
+       [
+        240,
+        1330
+       ],
+       1.5
+      ],
+      [
+       4.0,
+       [
+        420,
+        1180
+       ],
+       1.1,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 1.6,
+       "n": 16,
+       "dur": 1.4,
+       "seed": 6
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 3.6,
+      "year": [
+       1975,
+       2015
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     },
+     {
+      "t": 1.0,
+      "dur": 2.9,
+      "counter": [
+       0,
+       260000
+      ],
+      "prefix": "$",
+      "y": 700
+     }
+    ]
+   },
+   {
+    "name": "sal",
+    "set": {
+     "name": "apartment",
+     "rain": 0.7,
+     "book_glow": 0.0,
+     "year": 2015
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Sal spent a hundred and four grand on luck.",
+    "mood": "sad",
+    "sub_gold": [
+     "hundred",
+     "four"
+    ],
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 1560,
+      "f": 1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        1150
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        1640,
+        1160
+       ],
+       1.7
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.2,
+      "tv",
+      0.2
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       104000
+      ],
+      "prefix": "$",
+      "suffix": " SPENT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "summit",
+    "turn": true,
+    "turn_at": 0.6,
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1.0
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       10
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "dur": 4.4,
+    "keep": true,
+    "narration": "Mine turned into half a million.",
+    "sub_gold": [
+     "half",
+     "million."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        3.0,
+        1
+       ],
+       [
+        3.4,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3060,
+        "speed": 900
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 330,
+      "look": "grandpa_cane",
+      "x": 3060,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        3.0,
+        0
+       ],
+       [
+        3.4,
+        1
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 3.5,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        800
+       ],
+       1.12
+      ],
+      [
+       3.0,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.4,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 9
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       260000,
+       519000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.2,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ]
+   },
+   {
+    "name": "family",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "Sal drinks here free now. Family is family.",
+    "mood": "tender",
+    "sub_gold": [
+     "Family"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "box": "$519,000 VS $104,000",
+      "gold": [
+       "$519,000"
+      ]
+     },
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "box": "7% A YEAR. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "tail": 1.0,
+    "narration": "Don't buy luck, kid. Buy time.",
+    "mood": "cold",
+    "sub_gold": [
+     "luck,",
+     "time."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1900,
+        1100
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1880,
+        1090
+       ],
+       1.75
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.4",
+       0.06
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 20,
+       "dur": 1.2,
+       "seed": 2
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BUY TIME.",
+      "gold": [
+       "TIME."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
