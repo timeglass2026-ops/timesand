@@ -252,6 +252,11 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   closing order to the kid. 8-10 shots, 50-75 words (about 25-30 s with the boss voice; data: under 30 s ~8x the
   views), max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money moments get the money
   storm (`"fx": {"coins": [...]}`), money stories carry "EXAMPLE. NOT ADVICE." (small box, `"size": 28, "y": 250`).
+- **Sad beats have props now (2026-12-15):** in `den` / `apartment` sets: `"empty_chair": true` (Grandma's chair,
+  shawl, glasses; seat `"chair2"` + the actor's `"alpha"` fading to 0 = she is gone, the chair stays), `"coat": {"on":
+  [[0, 1], [1.2, 0]]}` (his coat leaves the stand), `"lamp_out": t` / `"bulb_out": t` (the light flickers and dies),
+  `"phone": true, "ring": [t0, t1]` (it rings, nobody answers; `"mobile"` = a phone lighting up), bed `"clock"`.
+  Use them for the TIME stories (very sad), one or two per film, never all at once. Details: engine/anim/README.md.
 - **Every film looks different:** rotate sets (den, bar, office, street, apartment, stairs), the film `"palette"`
   (golden, teal_orange, cold, rose, emerald, amber, silver), neon words/colours (`sign`, `neon`), props (cup, ball,
   briefcase, glass, phone, book), the street car (`car`, `car_col`), years and the type of story (his own past, a
