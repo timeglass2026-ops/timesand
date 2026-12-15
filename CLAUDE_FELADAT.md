@@ -170,12 +170,6 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
   stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
   Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
-- **Grandpa is blunt, raw and moody - but soft when it matters** (owner 2026-12-11: "szókimondó nagypapa, kemény,
-  nyers nagyon, de olykor érzékeny, amikor kell; hangulata ingadozzon, mint egy tényleges nagypapának"). Short, hard
-  lines ("Later is a liar.", "Nobody cares about your sh*tty excuses."), a dry joke, then one quiet, tender beat
-  (grandma, the last visit, the kid's face) - and back to gruff for the lesson. Give each narrated scene a
-  `"voice_mood"`: `gruff` (default for short hard lines), `wry` (dry joke), `tender` / `sad` (the soft beat, at least
-  one per video), `neutral`, `hot` (snapping). Missing = guessed by `grandpa_voice.auto_moods`. The voice itself is the channel preset (anim.voice, owner pick 2026-12-15 "nagyapa").
 - **BLEEPED OPENER in EVERY video** (owner 2026-12-11, replaces "never in the first seconds"): the video starts with
   Grandpa snapping a funny line with ONE swear word, BLEEPED in the audio and masked on screen. Top level
   `"opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}`

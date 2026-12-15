@@ -26,13 +26,10 @@ def speak(text: str, out_mp3: str) -> str:
     return out_mp3
 
 
-def speak_scenes(narrations: list[str], folder: str, key: str, moods: list | None = None) -> list[str | None]:
-    """moods[i] = the scene's "voice_mood" (hot/gruff/neutral/wry/tender/sad) or None = guessed from the words
-    (owner 2026-12-11: blunt and raw, soft when it matters, moods swing like a real grandpa's)."""
+def speak_scenes(narrations: list[str], folder: str, key: str) -> list[str | None]:
     eleven = bool(os.environ.get("ELEVENLABS_API_KEY"))
     if not eleven:
         import grandpa_voice
-        moods = grandpa_voice.auto_moods([(t or "").strip() for t in narrations], moods)
     out = []
     for i, t in enumerate(narrations):
         t = (t or "").strip()
@@ -42,7 +39,7 @@ def speak_scenes(narrations: list[str], folder: str, key: str, moods: list | Non
         if eleven:
             out.append(speak(t, base + ".mp3"))
         else:
-            grandpa_voice.grandpa(t, base + ".wav", seed=i, mood=moods[i] if moods and i < len(moods) else None)
+            grandpa_voice.grandpa(t, base + ".wav", seed=i)
             out.append(base + ".wav")
     return out
 

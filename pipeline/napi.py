@@ -151,8 +151,7 @@ def make_video(v: dict, name: str, test=False) -> str:
     op_audio = None
     if not test and VOICE:
         from hang import speak_scenes, speak_opener
-        audio = speak_scenes([s.get("narration", "") for s in v["script"]["scenes"]], str(OUT), name,
-                             moods=[s.get("voice_mood") for s in v["script"]["scenes"]])
+        audio = speak_scenes([s.get("narration", "") for s in v["script"]["scenes"]], str(OUT), name)
         op_audio = speak_opener(v["script"].get("opener"), str(OUT), name)
     mp4 = str(OUT / f"{name}.mp4")
     info = ge.render(v["script"], mp4, scene_audio=audio, seed=random.randint(0, 10**6), opener_audio=op_audio)

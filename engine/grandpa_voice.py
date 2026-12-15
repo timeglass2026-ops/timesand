@@ -107,61 +107,7 @@ def grandpa_old(text, out_wav, seed=0, **kw):
     return out_wav
 
 
-# ---------------------------------------------------------------- owner 2026-12-11: blunt, raw, moody Grandpa
-# "Egy szókimondó nagypapa legyen, aki kemény, nyers nagyon - de olykor érzékeny, amikor kell.
-#  Hangulat ingadozása legyen, mint egy tényleges nagypapának."  The VOICE itself is the channel preset
-# (anim.voice, owner pick 2026-12-15 "nagyapa"); here: per-line moods + the bleeped opener line.
-_TENDER = ("love", "miss", "grandma", "your grandmother", "mother", "mom", "mum", "hug", "held", "hand", "tears", "cried",
-           "sorry", "wish", "last time", "funeral", "goodbye", "waited", "window", "her smile", "his smile", "lost",
-           "never came", "too late", "empty chair", "remember")
-_GRUFF = ("listen", "kid", "nonsense", "stop", "put it down", "put that", "phone", "nobody", "excuse", "lazy", "idiot",
-          "damn", "d*mn", "sh*t", "h*ll", "crap", "cr*p", "rubbish", "bull", "wake up", "never", "now.", "!")
-
-def detect_mood(text):
-    """A guess when the script gives no "mood": soft words -> tender, short sharp lines -> gruff."""
-    t = " " + (text or "").lower() + " "
-    soft = sum(w in t for w in _TENDER)
-    hard = sum(w in t for w in _GRUFF) + (1 if len(t.split()) <= 7 else 0)
-    if soft >= 2 and soft > hard:
-        return "sad" if any(w in t for w in ("funeral", "last time", "too late", "empty chair", "goodbye")) else "tender"
-    if soft > hard:
-        return "tender"
-    if hard >= 2:
-        return "gruff"
-    return "neutral"
-
-_HEAVY = ("fail", "quit", "alone", "lost", "died", "dead", "bomb", "fire", "burn", "gone", "broke", "cancer", "hospital",
-          "never saw", "too late", "last", "cried", "tears", "funeral", "missed", "empty", "flattened", "shook", "fell")
-
-def auto_moods(lines, given=None):
-    """One mood per line, swinging like a real grandpa: blunt and gruff most of the time, quiet and soft on the heavy
-    beat, a dry joke now and then. A mood the script gives always wins."""
-    given = list(given or [None] * len(lines)) + [None] * len(lines)
-    out = []
-    for i, t in enumerate(lines):
-        if given[i]:
-            out.append(given[i]); continue
-        m = detect_mood(t)
-        if m == "neutral" and t:
-            import re
-            low = t.lower()
-            has = lambda ws: any(re.search(r"\b" + w, low) for w in ws)
-            if i == next((j for j, x in enumerate(lines) if x), -1):
-                m = "gruff"                    # the hook right after the opener: still snapping
-            elif has(("quit", "would quit")) and ("didn't" in low or "did not" in low):
-                m = "gruff"
-            elif "?" in t or has(("chuckl", "laugh", "funny", "joke", "grinn", "smirk")):
-                m = "wry"
-            elif has(_HEAVY):
-                m = "sad" if has(("died", "dead", "funeral", "too late", "last time", "cried")) else "tender"
-            elif len(t.split()) <= 8:
-                m = "gruff"
-        out.append(m)
-    spoken = [i for i, t in enumerate(lines) if t]
-    if spoken and not any(out[i] in ("tender", "sad") for i in spoken) and len(spoken) >= 4:
-        out[spoken[-1]] = "tender"            # every video has one soft moment, usually the lesson at the end
-    return out
-
+# ---------------------------------------------------------------- owner 2026-12-11: the bleeped opener line
 
 def bleep(sec, sr, f=1000.0):
     """The TV censor tone."""
