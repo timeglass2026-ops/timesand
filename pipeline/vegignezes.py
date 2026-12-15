@@ -21,7 +21,7 @@ RULES_FROM = "20261203"
 
 # max seconds per format: the length people actually finish (winner 25 s; legends were 50-60 s)
 MAX_S = {"mono": 30, "house": 36, "quad": 30, "escape": 36, "legend": 42, "drama": 42, "pulse": 30, "summary": 16, "ages": 45, "metaphor": 32,
-         "allegory": 32, "compare": 22}
+         "allegory": 32, "compare": 22, "whatif": 62}
 OPEN_LOOP = re.compile(r"\b(watch|wait|guess|look at|until|who wins|which one|which house|the last|ending|then this|"
                        r"count)\b|\?", re.I)
 FAMOUS_TIME = re.compile(r"\b(\d+|one|two|three|four|five|ten)\b", re.I)
@@ -66,6 +66,9 @@ def frame0_event(h):
         return True
     if h.get("type") == "pulse" and h.get("counter"):
         return True
+    if any(f.get("tag") and f["tag"].get("from") not in (None, f["tag"].get("to")) and float(f["tag"].get("at", 0)) <= 0.2
+           for f in h.get("figures", [])):          # whatif: the number above YOUR head rolls from frame 0
+        return True
     labels = [f for f in h.get("figures", []) if f.get("label")]
     return len(labels) >= 2
 
@@ -84,10 +87,18 @@ def rehook(x):
     return bool(re.search(r"\b(but|then|until|flips?|suddenly|plot twist)\b", t, re.I))
 
 
+def short_view(sc):
+    """WHAT IF: one script holds the long 16:9 video and the Short; the Short is what is posted and checked."""
+    return [dict(x, narration=x.get("short_narration", x.get("narration", ""))) for x in sc
+            if x.get("short") is not False and x.get("only") != "long"]
+
+
 def end_problems(name, v):
     s = v.get("script", v)
     sc = s.get("scenes", [])
     f = fmt(v)
+    if f == "whatif":
+        sc = short_view(sc)
     out = []
     if not sc:
         return [], []

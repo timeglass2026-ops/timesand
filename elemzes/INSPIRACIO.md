@@ -1,0 +1,106 @@
+# Napi inspiráció (YouTube, TikTok, Facebook, Instagram)
+
+Tulajdonos 2026-12-10 (állandó parancs): "nyűgözz le a videóiddal, legyenek nagyon érdekesek és látványosak, fejleszd
+magad minden nap, szedj információt és inspirációt mindenhonnan: YT, Facebook, Insta, TikTok".
+Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok automatikusan: TREND-FIGYELO.md).
+A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
+Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
+
+## 2026-12-14
+
+(A Mac Chrome-ja ma sem volt elérhető: csak YouTube-adatokból.)
+
+### Saját számaink
+- "Why didn't the big rocks fit in the jar?" (DRÁMA, 42 s, kérdés-cím): 995 nézés/48 óra, 1,4x – a kérdés-cím a drámát is felhúzta.
+- "12 publishers said no. Number 13 said yes." (LEGENDA, 47 s): 100 – a legenda negyedszer is gyenge; 47 mp túl hosszú.
+- Kérdés-cím medián 1002 vs kijelentő 66 nézés/48 óra: 15x különbség. 30 mp alatt 852 vs fölötte 106.
+
+### YouTube Shorts – a hét nyertesei
+- "Mother and Son: What Mom Held for 20 Years" (316K egy nap alatt, 55 s): egyetlen tárgy-metafora (kő, amit az anya
+  20 évig cipelt), a végén kiderül, mi volt az. Szomorú, néma, tárgy-központú.
+- "Did your mom say 'wait till your dad gets home'?" (Stick With It, 82K egy nap alatt): a "Did your mom…?" sorozat
+  harmadik nagy találata: közös gyerekkori emlék kérdésként.
+- "Your mom finds your shoes in 2 seconds" (18 s): apró, mindenki által ismert szülői "szuperképesség".
+
+### Mit csinálunk ebből (író)
+1. TÁRGY-METAFORA dráma: Grandpa egy tárgyat cipel/őriz évtizedeken át (kulcs, bőrönd, óra), a végén kiderül, mit jelent
+   – néma, 30-40 mp, kérdés-címmel ("What was Grandpa carrying for 40 years?").
+2. "Did your grandpa ever…?" kérdés-sorozat: mindenki által ismert nagyszülő-szokás (zsebből előkerülő cukor, "back in my
+   day"), aztán a csavar: miért csinálta.
+3. LEGENDA csak kérdés-címmel ÉS 30 mp alatt – ha a következő kettő is gyenge, a legenda szünetel, amíg az adat meg nem fordul.
+4. Kijelentő cím helyett mindig kérdés vagy "Watch…" (15x különbség a mi adatunkban).
+
+## 2026-12-13
+
+(A Mac Chrome-ja tegnap és ma sem volt elérhető: csak YouTube-adatokból. 12-12 kimaradt.)
+
+### Saját számaink – 3 javuló videó egymás után (▲ ▲ ▲)
+- "Same job. 2 free hours a night. Who's ahead in year 5?" (HÁZ, 30 s): 1009 nézés/48 óra = 11,6x, 54% végignézés (előtte 37%).
+- "You have about 4,000 weeks. Watch where they go." (ESCAPE, 33 s): 1199 nézés/48 óra, 1,7x.
+- "$12,000 beat $38,400. Watch how." (MONO, 27 s): 6,5x.
+- Közös: 27-33 mp, kérdés vagy "Watch…" nyitott hurok a címben, egy nagy szám. A 30 mp alattiak 5x jobbak (488 vs 99).
+- LEGENDA 51 mp-esen továbbra is gyenge (87) -> csak 30 mp alatt és kérdés-címmel.
+
+### YouTube Shorts – a hét nyertesei
+- "Strict vs chill parents" sorozat tovább nő (3,1M + 2,3M + egy 16 mp-es változat 173K): a 16 mp-es rövid változat is működik.
+- "Shared dreams… Two couples, two mindsets" (727K, 11 s): két pár, egy kép, 11 mp.
+- "Yelling MOM x1 vs x1,000,000,000" (160K): skálázás-vicc, a szám ugrál egyre nagyobbra.
+- "Overthinker vs Doer" (16 s): két típus, egy döntés.
+
+### Mit csinálunk ebből (író)
+1. "Watch…" / "Who's ahead in year N?" nyitott hurok MINDEN címben, ami nem kérdés (a 3 nyertes mind ilyen).
+2. 11-16 mp-es mini-verseny: két pár / két típus egy képen, egy döntés, egy szám (pl. "Two couples. Same Friday night.").
+3. Skálázó szám-poén: "1 hour on the phone x 365 x 50 years" – a szám ugrásszerűen nő, a végén mit ér ez Grandpa idejében.
+4. HÁZ formátumból több (11,6x): "Who's ahead in year 5?" kérdéssel, 30 mp-en belül.
+
+## 2026-12-11
+
+(A Mac Chrome-ja ma nem volt elérhető: csak a YouTube-adatokból, TREND-FIGYELO.md + FEJLODESI-NAPLO.md.)
+
+### YouTube Shorts – a hét nyertesei
+- "Strict parents vs chill parents" most YouTube-on is tarol: 2,8M (64 s) és 1,9M (54 s), "Same party, different ending"
+  / "The difference is INSANE" – ugyanaz a helyzet, két kimenet, két szülőtípus. Folytatásos sorozat (több rész ugyanazzal a fejléccel).
+- "Which mom did you have?" (565K, 41 s) és "Did your mom … ?" (Stick With It, 485K és 198K, 31 s): második személyű
+  kérdés-cím, a néző saját gyerekkorára kérdez rá -> kommentek.
+- "I Love You Mom" (6,7M, 20 s) animációs mém: rövid, egyetlen érzelmi poén.
+- "Day 1 vs Day 365: … vs Phone Addiction" (39 s): két út egy év alatt, napszámláló.
+- A nyertesek 61%-a idő/család téma, 39%-ában "ki nyer / melyik" és kérdés a címben; nálunk csak 10% és 20%.
+
+### Saját számaink (fejlődési napló)
+- MONO verseny a legjobb: "Two grandsons. Same grandpa. Who wins?" 1002 nézés/48 óra = 4,5x az átlag.
+- LEGENDA a leggyengébb mostanában (44 és 111 nézés/48 óra): rövidebb kell, és kérdés/verseny-keret nélkül nem megy.
+
+### Mit csinálunk ebből (író)
+1. "WHICH GRANDPA DID YOU HAVE?" sorozat: két nagypapa, ugyanaz a helyzet (unoka hív, unoka hibázik), két kimenet,
+   osztott kép, a végén "Which one did you have?" – sorozat-fejléccel, rész-számmal (PART 1, PART 2…).
+2. "Did your dad ever…?" második személyű kérdés-cím a szomorú idő-videóknál (a néző saját emléke).
+3. DAY 1 vs DAY 365 kétutas verseny (pl. 10 perc olvasás vs 10 perc görgetés), napszámláló + bélyeg a végén.
+4. LEGENDA csak "Who wins?"/kérdés-kerettel és 30 mp alatt (pl. "Fired at 30 vs hired at 30: who wins?").
+
+## 2026-12-10
+
+### TikTok – idő/család (szomorú)
+- "What your mom/dad did [when / the night you were born / after your first heartbreak]" sorozat (3D, 400K-6,4M):
+  második személy, a szülő titkos áldozata, amit sosem láttál; felül fix sorozat-cím, alul kis számláló (pl. "hours without
+  sleep 16"). Nálunk: "What Grandpa did when you…" mini-sorozat, HOUSE `away`/`plate` vagy DRAMA, mindig ugyanaz a fejléc.
+- "Strict parents vs chill parents" (3,1M) és "Same kid. Same mistake. Two different parents" (945K): képernyő kettévágva,
+  NEON izzó pálcikafigurák sötét szobában, óra a sarokban (9:30 PM), ugyanaz a jelenet két kimenettel. Nálunk: MONO
+  osztott verseny neon-izzással (fehér + egy színes fény), a végén "Which one did you have?" vitakérdés.
+- "One day there won't be a next time" (pasztell, 2,2M): lassú, egyetlen mondat, erős zene.
+
+### TikTok – pénz (látványos)
+- "Same salary, 4 money mindsets… who hits $100K first?" (2x2 panel, spotlight, pénz-kupacok) – ez a mi QUAD formátumunk, jó irány.
+- "$1,000 every minute or $10 every second?" (would-you-rather, élénk lila háttér, két kártya, nagy szám) – 6-15 mp-es
+  vitakérdés, kommentet hoz. Nálunk: rövid PULSE/MONO "Which would you take?" két ajánlattal, a végén a valódi matek.
+- "Greed vs Charity – match 07" (sorozat-mérkőzés plakát): visszatérő "bajnokság" keret -> sorozatnézés.
+- "Talent fell asleep. Money ran out. Hard work…" (pálcika-verseny kiesőkkel): egymás után kiesnek a szereplők, egy marad.
+
+### Facebook Reels
+- Pálcika-irodahumor ("Salary arrived… and it's gone", 163K reakció; "two jobs for one salary"): rövid, felismerhető
+  hétköznapi fájdalom, vicces. Facebookon a felismerhető munka/fizetés-helyzet viszi a megosztást.
+
+### Mit csinálunk ebből (író)
+1. Új visszatérő sorozat-fejléc: "WHAT GRANDPA DID…" (szomorú, második személy, számláló) – hetente 2.
+2. Neon-izzás az osztott MONO jelenetekben (két kimenet, ugyanaz a hely, óra a sarokban), vége vitakérdés.
+3. Hetente 1 "Which would you take?" 10-15 mp-es pénzes vitakérdés (nagy szám két kártyán, a végén a valódi számítás).
+4. Kieséses verseny: 4 típus indul, sorban kiesnek (stamp), a "unalmas" nyer.

@@ -101,12 +101,19 @@ async function persona(browser, i) {
       } else {
         const tab = { ok: 'pending', no: 'pending', edit: 'pending', emptyedit: 'pending', play: 'pending', save: pick(['approved', 'posted']), copy: pick(['approved', 'posted']), undo: pick(['approved', 'rejected', 'edit']) }[a];
         await goTab(tab);
-        const btns = await p.$$(a === 'emptyedit' || a === 'edit' ? '[data-act=showedit]' : `[data-act=${a}]`);
+        // a mentés alatt álló (.saving) kártyát a valódi felhasználó sem tudja megnyomni
+        const act = a === 'emptyedit' || a === 'edit' ? 'showedit' : a;
+        const btns = await p.$$(`[data-card]:not(.saving) [data-act=${act}], [data-row]:not(.saving) [data-act=${act}]`);
         if (!btns.length) continue;
         const b = pick(btns); const key = await b.getAttribute('data-key');
         const sel = (a === 'edit' || a === 'emptyedit') ? `[data-act=showedit][data-key="${key}"]` : `[data-act=${a}][data-key="${key}"]`;
         const open = (a === 'edit' || a === 'emptyedit') && await p.evaluate(k => { const e = document.getElementById('ed-' + k); return e && !e.hidden }, key);
-        if (!open) { await expand(key); await clk(sel, { timeout: 5000 }) }  // locator click re-finds the button after a redraw
+        if (!open) {
+          await expand(key);
+          // a kiválasztás óta befejeződött egy korábbi mentés, és a videó átkerült másik fülre: ez nem hiba, a végén ellenőrizzük az állapotot
+          if (!(await p.locator(sel).count())) continue;
+          await clk(sel, { timeout: 5000 })  // locator click re-finds the button after a redraw
+        }
         if (a === 'edit' || a === 'emptyedit') {
           await p.fill(`#fb-${key}`, a === 'edit' ? pick(['legyen boldogabb a vége', 'rövidebb 😀', 'más "zene"\nés új sor', '<script>x</script>']) : '');
           await clk(`[data-act=edit][data-key="${key}"]`);

@@ -1,0 +1,199 @@
+{
+ "title": "$4 can after school. Watch the pile.",
+ "caption": "Same afternoons. One buys a $4 can, one brews iced tea at home. Who's ahead in year 10? Be honest: which one are you?",
+ "hashtags": [
+  "energydrink",
+  "moneyhabits",
+  "teenmoney",
+  "investing",
+  "grandpaknows"
+ ],
+ "topic": "money",
+ "format": "house",
+ "note": "Can: $4 x 14 = $56 (week 2), x 182 = $728 (month 6), x 365 = $1,460 (year 1), x 3,650 = $14,600 (year 10). Tea at home ~$0.50, so $3.50 kept a day: $49, $637, $1,278 (year 1). Invested: $3.50 x 365 / 12 = $106.46 a month at 7%/12 for 120 months = $18,426 (example, not promised). Gap in year 10: $0 vs $18,426.",
+ "fejlesztes": "no fejlodes.json yet (analyzer 403), so 0c/0e: HEAP house with a teen habit (13-17 = our biggest group), 20 s, $ number on frame 0, the wrong side leads until 60% ('way ahead... right?'), debate question in the caption",
+ "script": {
+  "title": "$4 can after school. Watch the pile.",
+  "format": "house",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "$4 ENERGY DRINK. EVERY DAY.",
+     "*WHO'S AHEAD IN YEAR 10?*"
+    ],
+    "labels": [
+     "BUYS A CAN",
+     "BREWS ICED TEA"
+    ],
+    "lead": "left",
+    "clock": [
+     "DAY 1",
+     "DAY 2",
+     "DAY 5",
+     "WEEK 2"
+    ],
+    "child": "phone",
+    "left": {
+     "act": "jump",
+     "face": "happy",
+     "heap_kind": "can",
+     "heap": 0.08,
+     "num": {
+      "to": 56,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "work",
+     "num": {
+      "to": 49,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "Four bucks. Tastes like a win.",
+    "say_at": 0.5
+   },
+   {
+    "type": "house",
+    "duration": 3.6,
+    "lead": "left",
+    "clock": [
+     "MONTH 1",
+     "MONTH 3",
+     "MONTH 6"
+    ],
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "face": "tired",
+     "heap": 0.5,
+     "num": {
+      "to": 728,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "point",
+     "cash": 0.3,
+     "num": {
+      "to": 637,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "One can after school. Every single day.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "lead": "left",
+    "focus": "left",
+    "clock": [
+     "MONTH 9",
+     "YEAR 1"
+    ],
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "face": "shock",
+     "heap": 1.18,
+     "light": 0.4,
+     "num": {
+      "to": 1460,
+      "prefix": "$",
+      "label": "SPENT"
+     }
+    },
+    "right": {
+     "act": "cheer",
+     "cash": 0.6,
+     "fx": "cashrain",
+     "fx_at": 2.2,
+     "num": {
+      "to": 1278,
+      "prefix": "$",
+      "label": "KEPT"
+     }
+    },
+    "say": "Can guy's way ahead... right?",
+    "say_at": 0.4
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "lead": "right",
+    "focus": "right",
+    "clock": [
+     "YEAR 3",
+     "YEAR 5",
+     "YEAR 10"
+    ],
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "face": "cry",
+     "num": {
+      "to": 14600,
+      "prefix": "$",
+      "label": "GONE"
+     }
+    },
+    "right": {
+     "act": "dance",
+     "face": "proud",
+     "cash": 1.0,
+     "roof": "gold",
+     "fx": "cashrain",
+     "fx_at": 2.0,
+     "num": {
+      "to": 18426,
+      "prefix": "$",
+      "label": "IF INVESTED"
+     }
+    },
+    "say": "Tea guy put his $3.50 in an index fund.",
+    "say_at": 0.3,
+    "note": "EXAMPLE: $3.50 A DAY AT 7% A YEAR. NOT PROMISED. NOT ADVICE."
+   },
+   {
+    "type": "house",
+    "duration": 4.6,
+    "lead": "right",
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump",
+     "face": "sad"
+    },
+    "right": {
+     "act": "cheer",
+     "face": "proud"
+    },
+    "punch": [
+     "SAME AFTERNOONS.",
+     "*$18,426 APART.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Thirsty? The tap is free, kiddo.",
+    "say_at": 1.4,
+    "slogan_at": 2.6,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

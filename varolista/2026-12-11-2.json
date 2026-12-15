@@ -462,6 +462,192 @@
     "slogan_at": 2.8,
     "follow": true
    }
+  ],
+  "host_line": [
+   "ASK ME HOW I KNOW.",
+   "*I MISSED SOME.*"
   ]
- }
+ },
+ "duration": 41.1,
+ "look": {
+  "sky": "dust",
+  "grandpa": "porch",
+  "house": "cabin",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "flash",
+   "blinds",
+   "ink"
+  ],
+  "mirror": true
+ },
+ "zone_hits": [
+  "*AGAIN.*",
+  "*DIDN'T.*",
+  "*SHOOK.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.37,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.37
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.62,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.37,
+   "end": 7.99
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.99,
+   "end": 10.39
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.22,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.39,
+   "end": 13.61
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.15,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 13.61,
+   "end": 16.76
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 16.76,
+   "end": 19.76
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.51,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 19.76,
+   "end": 23.27
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.09,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 23.27,
+   "end": 26.36
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.51,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 26.36,
+   "end": 29.87
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.2,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 29.87,
+   "end": 33.07
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.47,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 33.07,
+   "end": 36.54
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 36.54,
+   "end": 41.14
+  }
+ ],
+ "key": "2026-12-11-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-11T00:37:06",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-2-v1.mp4",
+ "video_sha": "a09dc7b7b8fbb296d78313f8d45f53ede2d5de86",
+ "platform_text": {
+  "youtube": "True story: his factory was destroyed twice, and he started over anyway. Wait for the number Grandpa gives Mila at the end.\n\n#truestory #soichirohonda #startagain #neverquit #grandpaknows",
+  "tiktok": "Bombed. Then shaken. Then he built Honda. Who is waiting for you to look up?\n\n#truestory #soichirohonda #startagain #neverquit #fyp",
+  "facebook": "Bombed. Then shaken. Then he built Honda.\n\nTrue story: his factory was destroyed twice, and he started over anyway. Wait for the number Grandpa gives Mila at the end.\n\nWho is waiting for you to look up?\n\n#truestory #soichirohonda #startagain"
+ },
+ "updated": "2026-12-11T00:37:14"
 }

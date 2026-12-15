@@ -1,0 +1,339 @@
+{
+ "title": "Same car ride. Two sons. Who wins?",
+ "caption": "Same dad, same 20-minute ride to school. One son scrolls, one talks. Watch the score flip on the last ride...",
+ "hashtags": [
+  "dadlife",
+  "schoolrun",
+  "screentime",
+  "fatherandson",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "format": "mono",
+ "fejlesztes": "inspiracio 2026-12-11 #3: DAY 1 vs DAY 365 two-path race with a day counter (RIDE 1 -> 180); experiment: the scoreboard LABEL flips mid-race (VIDEOS SEEN 5,400 -> REMEMBERED 4) as the re-hook; favoured topic phone, mono 23 s like our 1002-view winner",
+ "note": "20 perces út = kb. 30 rövid videó (40 mp). 30 x 180 iskolanap = 5 400 videó. 1 történet útonként x 180 = 180 történet.",
+ "script": {
+  "title": "Same car ride. Two sons. Who wins?",
+  "format": "mono",
+  "slogan_fixed": true,
+  "slogan": [
+   "THE RIDES RUN OUT.",
+   "*TALK WHILE YOU CAN.*"
+  ],
+  "end_card": false,
+  "host_line": [
+   "EARBUDS OUT,",
+   "*ONE RIDE A DAY.*"
+  ],
+  "scenes": [
+   {
+    "type": "mono",
+    "duration": 2.8,
+    "place": "car",
+    "hook": true,
+    "title": [
+     "SAME CAR. 180 RIDES.",
+     "*WHO WINS?*"
+    ],
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 470,
+      "label": "EARBUDS SON",
+      "act": "phone",
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "TALKING SON",
+      "act": "talk",
+      "face": "happy",
+      "hero": true
+     }
+    ],
+    "counters": [
+     {
+      "label": "RIDES TO SCHOOL",
+      "from": 999,
+      "to": 180,
+      "roll": true,
+      "at": 0.0,
+      "dur": 1.0,
+      "x": 640,
+      "y": 640,
+      "size": 110
+     }
+    ],
+    "say": "Same dad. Same car. Watch."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "street",
+    "tick": {
+     "label": "RIDE",
+     "from": 1,
+     "to": 30
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "EARBUDS SON",
+      "act": "phone",
+      "face": "happy"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "TALKING SON",
+      "act": "talk",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "phone",
+      "x": 430,
+      "y": 780,
+      "badge": "",
+      "at": 0.5,
+      "label": "30 A RIDE"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "VIDEOS SEEN",
+       "from": 0,
+       "to": 900
+      },
+      {
+       "x": 830,
+       "label": "DAD'S STORIES",
+       "from": 0,
+       "to": 30
+      }
+     ],
+     "suffix": "",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "caption": "The videos *take the lead.*",
+    "fx": [
+     {
+      "kind": "burst",
+      "x": 470,
+      "y": 1000,
+      "at": 1.0
+     }
+    ],
+    "say": "Thirty videos a ride. Easy win."
+   },
+   {
+    "type": "mono",
+    "duration": 3.6,
+    "place": "school",
+    "tick": {
+     "label": "RIDE",
+     "from": 30,
+     "to": 100
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "EARBUDS SON",
+      "act": "phone",
+      "face": "tired"
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "TALKING SON",
+      "act": "cheer",
+      "face": "happy",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "heart",
+      "x": 830,
+      "y": 780,
+      "badge": "",
+      "at": 0.5,
+      "label": "HOW HE MET MOM"
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "VIDEOS SEEN",
+       "from": 900,
+       "to": 3000
+      },
+      {
+       "x": 830,
+       "label": "DAD'S STORIES",
+       "from": 30,
+       "to": 100
+      }
+     ],
+     "suffix": "",
+     "at": 0.4,
+     "dur": 1.8
+    },
+    "grid": {
+     "y": 700,
+     "at": 0.3,
+     "rows": [
+      {
+       "label": "SCHOOL WEEK",
+       "fill": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "icon": "phone",
+       "icon2": "heart"
+      }
+     ]
+    },
+    "caption": "His rule: *earbuds out in the car.*",
+    "say": "Stories don't buzz. They wait."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "car",
+    "tick": {
+     "label": "RIDE",
+     "from": 100,
+     "to": 180
+    },
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "EARBUDS SON",
+      "act": "slump",
+      "face": "confused",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 850,
+      "label": "TALKING SON",
+      "act": "cheer",
+      "face": "proud",
+      "hero": true
+     }
+    ],
+    "score": {
+     "items": [
+      {
+       "x": 470,
+       "label": "REMEMBERED",
+       "from": 5400,
+       "to": 4
+      },
+      {
+       "x": 830,
+       "label": "DAD'S STORIES",
+       "from": 100,
+       "to": 180
+      }
+     ],
+     "suffix": "",
+     "at": 0.3,
+     "dur": 1.8
+    },
+    "caption": "But how many *does he remember?*",
+    "note": "30 VIDEOS x 180 SCHOOL DAYS = 5,400. 1 STORY A RIDE x 180 = 180.",
+    "say": "Ask him one. He can't."
+   },
+   {
+    "type": "mono",
+    "duration": 4.0,
+    "place": "street",
+    "tick": {
+     "label": "RIDE",
+     "from": 180,
+     "to": 180
+    },
+    "title": [
+     "THEN HE GOT HIS LICENSE.",
+     "*THE RIDES STOPPED.*"
+    ],
+    "title_at": 0.6,
+    "figures": [
+     {
+      "who": "pawn",
+      "x": 430,
+      "label": "EARBUDS SON",
+      "act": "idle",
+      "face": "sad",
+      "dim": true
+     },
+     {
+      "who": "pawn",
+      "x": 830,
+      "label": "TALKING SON",
+      "act": "walk",
+      "face": "happy",
+      "hero": true
+     }
+    ],
+    "cards": [
+     {
+      "icon": "car",
+      "x": 640,
+      "y": 800,
+      "badge": "x",
+      "at": 0.8,
+      "label": "LAST RIDE"
+     }
+    ],
+    "say": "One day the passenger seat stays empty."
+   },
+   {
+    "type": "mono",
+    "duration": 4.6,
+    "place": "lake",
+    "title": [
+     "4 VIDEOS.",
+     "*OR 180 STORIES?*"
+    ],
+    "figures": [
+     {
+      "who": "grandpa",
+      "x": 430,
+      "label": "GRANDPA",
+      "hero": true,
+      "act": "point"
+     },
+     {
+      "who": "child",
+      "x": 700,
+      "act": "dance"
+     }
+    ],
+    "slogan": [
+     "THE RIDES RUN OUT.",
+     "*TALK WHILE YOU CAN.*"
+    ],
+    "slogan_at": 1.2,
+    "follow": true,
+    "follow_at": 3.0
+   }
+  ]
+ }
+}

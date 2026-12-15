@@ -197,12 +197,12 @@
   ]
  },
  "key": "2026-12-09-3",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T12:03:09",
+ "updated": "2026-12-10T14:15:51",
  "source": "20261209-2100-01-coffee-every-morning",
- "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 19.2,
  "zone_hits": [],
  "timeline": [
@@ -267,30 +267,30 @@
    "end": 19.2
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v4.mp4",
- "video_sha": "5d159e50c7303567dc042170f6ba0a850fd2e6cd",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-3-v5.mp4",
+ "video_sha": "3d2adffbe09076ea26e9b1c68531090c1af7b55f",
  "platform_text": {
   "youtube": "Same coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #coffee",
   "tiktok": "Coffee every morning. Who wins? Be honest: which one are you?\n\n#grandpaknows #money #investing #coffee #fyp",
   "facebook": "Coffee every morning. Who wins?\n\nSame coffee, two choices. Watch the cups pile up. Who wins at year 10?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
  },
  "look": {
-  "sky": "rain",
-  "grandpa": "garden",
-  "house": "modern",
+  "sky": "stars",
+  "grandpa": "library",
+  "house": "aframe",
   "places": {
-   "living": "living",
-   "office": "office",
-   "kitchen": "kitchen",
-   "street": "street_rain",
-   "park": "park"
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
   },
   "trans": [
-   "ink",
-   "flash",
-   "blinds"
+   "sand",
+   "zoom",
+   "iris"
   ],
-  "mirror": true
+  "mirror": false
  },
  "when": "2026-12-16T19:30:00"
 }

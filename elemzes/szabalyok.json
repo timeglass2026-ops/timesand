@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-10 16:45 UTC",
- "based_on": 13,
+ "updated": "2026-12-15 06:31 UTC",
+ "based_on": 17,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.07,
-  "short": 0.119,
-  "compare": 0.302,
+  "long": 0.06,
+  "short": 0.123,
+  "compare": 0.308,
   "ages": 0.05,
   "legend": 0.35,
-  "drama": 0.108
+  "drama": 0.109
  },
  "max_seconds": {
   "long": 47,
@@ -19,21 +19,22 @@
  "cut_scene_types": [],
  "hook_rule": "",
  "favour_topics": [
-  "phone",
-  "parents_grandparents"
+  "parents_grandparents",
+  "phone"
  ],
  "avoid_topics": [
-  "kids"
+  "work_life"
  ],
  "notes": [],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 20,
-   "views": 15482,
+   "videos": 30,
+   "views": 19389,
    "times_et": [
     "12:30",
+    "16:00",
     "19:30"
    ],
    "length": {
@@ -78,7 +79,7 @@
    "notes": [
     {
      "kind": "adat",
-     "text": "Legtöbb megtekintés: 'Same pay. One new phone every year.' (compare, 41 mp), 2112."
+     "text": "Legtöbb megtekintés: 'Same pay. One new phone every year.' (compare, 41 mp), 2113."
     },
     {
      "kind": "adat",
@@ -138,6 +139,22 @@
     },
     {
      "kind": "adat",
+     "text": "'Same job. 2 free hours a night. Who's ahead in year 5?': átlag 55% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Nearly broke. He said no to a fortune.': átlag 35% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'$12,000 beat $38,400. Watch how.': átlag 61% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Why didn't the big rocks fit in the jar?': átlag 49% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
      "text": "'40 visits left. Count again.': átlag 66% végignézve, vagyis kb. 12 mp után mennek el."
     },
     {
@@ -146,7 +163,11 @@
     },
     {
      "kind": "adat",
-     "text": "'2,920 bedtime stories. Then never again.': átlag 51% végignézve, vagyis kb. 9 mp után mennek el."
+     "text": "'2,920 bedtime stories. Then never again.': átlag 50% végignézve, vagyis kb. 9 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 13 mp után mennek el."
     },
     {
      "kind": "adat",

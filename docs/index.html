@@ -110,10 +110,17 @@ nav#tabs .n{position:absolute;top:0;left:calc(50% + 7px)}
 
 /* ---- cards */
 .card{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);margin:0 0 16px;overflow:hidden}
+/* mentés közben a kártya nem kattintható, hogy ne lehessen két döntést küldeni egyszerre */
+.saving{opacity:.55;pointer-events:none;transition:opacity .2s}
+.saving [aria-busy=true]{cursor:progress}
 .card .body{padding:18px;min-width:0}
 .vcard{display:grid;grid-template-columns:1fr}
 @media (min-width:640px){.vcard{grid-template-columns:250px minmax(0,1fr)}}
 .eyebrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--muted);font-size:13px;font-weight:500;margin-bottom:6px}
+.eyebrow .wait{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums}
+.eyebrow .wait.old{color:#b25000;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .eyebrow .wait.old{color:#ffb35c}}
+:root[data-theme="dark"] .eyebrow .wait.old{color:#ffb35c}
 .title{font-size:21px;font-weight:700;margin:0 0 6px;letter-spacing:-.02em;line-height:1.25}
 .cap{white-space:pre-wrap;margin:0 0 6px;color:var(--ink);font-size:15px}
 .tags{color:var(--info);font-size:14px}
@@ -136,6 +143,10 @@ label{display:block;font-size:13px;font-weight:500;color:var(--muted);margin:0 0
 .note{background:var(--info-soft);color:var(--ink);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
 .note b{color:var(--info)}
 .err{background:var(--no-soft);color:var(--no);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+.err-why{margin-top:4px;line-height:1.35}
+.err details{margin-top:6px;font-size:12px}
+.err summary{cursor:pointer;opacity:.8}
+.err code{display:block;white-space:pre-wrap;word-break:break-word;margin-top:4px;opacity:.8}
 .links{font-size:14px;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
 .links a,.links span{display:inline-flex;align-items:center;gap:5px;background:var(--fill);border-radius:999px;padding:5px 11px;font-weight:500;color:var(--ink)}
 .links a::after{content:"↗";color:var(--muted);font-size:12px}
@@ -143,6 +154,7 @@ label{display:block;font-size:13px;font-weight:500;color:var(--muted);margin:0 0
 /* ---- player */
 .player{background:#000;position:relative;display:flex;justify-content:center;align-items:center;min-height:0}
 video{width:100%;aspect-ratio:9/16;max-height:min(68vh,560px);background:#000;display:block;object-fit:contain}
+.player.wide video{aspect-ratio:16/9;max-height:none}
 .poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:20px 18px;color:#fff;pointer-events:none}
 .poster i{position:absolute;top:14px;left:14px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .poster b{font-size:19px;line-height:1.22;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.5)}
@@ -156,6 +168,7 @@ video{width:100%;aspect-ratio:9/16;max-height:min(68vh,560px);background:#000;di
 .g-default{background:radial-gradient(120% 70% at 50% 100%,rgba(255,159,10,.55),transparent 60%),linear-gradient(180deg,#1b1233,#3a2352 55%,#7a3b3b)}
 .g-mono{background:radial-gradient(90% 60% at 50% 40%,#2a2a2a,#050505)}
 .g-legend{background:radial-gradient(120% 70% at 50% 100%,rgba(255,196,80,.55),transparent 60%),linear-gradient(180deg,#1a1408,#3d2c0c 60%,#6b4a12)}
+.g-whatif{background:radial-gradient(110% 70% at 50% 100%,rgba(255,150,60,.45),transparent 60%),linear-gradient(180deg,#0b0820,#2a1446 60%,#5a2a4a)}
 .g-drama{background:radial-gradient(120% 70% at 50% 100%,rgba(255,99,132,.45),transparent 60%),linear-gradient(180deg,#160f2e,#2f1d55 60%,#5a2a5e)}
 .g-house{background:radial-gradient(120% 70% at 50% 100%,rgba(48,209,88,.4),transparent 60%),linear-gradient(180deg,#07171a,#0f3036 60%,#1b4d3b)}
 .g-pulse{background:linear-gradient(180deg,#0b0b0b,#3a3a3a 60%,#8a8a8a)}
@@ -289,7 +302,7 @@ let REPO = normRepo(store.get("hs_repo") || guessRepo());
 let TOKEN = store.get("hs_token") || "";
 let BRANCH = store.get("hs_branch:" + REPO) || "";
 const GH = "https://api.github.com";
-const FORMATS = {mono:"MONO", legend:"LEGENDA", drama:"DRÁMA", house:"HÁZ", pulse:"PULSE"};
+const FORMATS = {mono:"MONO", legend:"LEGENDA", drama:"DRÁMA", house:"HÁZ", pulse:"PULSE", whatif:"WHAT IF"};
 async function gh(path, opt={}){
   if (!navigator.onLine) { const e = new Error("nincs internetkapcsolat"); e.status = 0; throw e }
   const r = await fetch(GH + path, {...opt, headers:{ "Authorization": `Bearer ${TOKEN}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opt.body?{"Content-Type":"application/json"}:{}) }, cache:"no-store"});
@@ -357,6 +370,7 @@ const OPEN = new Set();   // expanded list rows survive redraws
 // clicks are saved at once, but the summary file is rewritten by the next background run (1-10 min):
 // until then show the clicked state, not the old one
 let LOCAL = {}; try { LOCAL = JSON.parse(store.get("hs_local") || "{}") } catch(e){ LOCAL = {} }
+const SAVING = new Set();  // kulcsok, amelyek döntése épp mentés alatt van
 function remember(x){ LOCAL[x.key] = {...x, _at: Date.now()}; store.set("hs_local", JSON.stringify(LOCAL)) }
 function overlay(){
   const vids = IDX.videos || (IDX.videos = []);
@@ -396,7 +410,12 @@ function fmtWhen(iso){
 }
 function ago(iso){ if (!iso) return ""; const h = huOf(iso); const now = new Date().toLocaleString("sv-SE",{timeZone:"Europe/Budapest"}).slice(0,16);
   const mins = Math.round((Date.parse(now.replace(" ","T")+"Z") - Date.parse(h.replace(" ","T")+"Z"))/60000);
-  if (isNaN(mins)) return ""; if (mins < 1) return "épp most"; if (mins < 60) return `${mins} perce`; if (mins < 24*60) return `${Math.round(mins/60)} órája`; return h.slice(5).replace("-",".") }
+  if (isNaN(mins)) return ""; if (mins < 1) return "épp most"; if (mins < 60) return `${mins} perce`; if (mins < 24*60) return `${Math.round(mins/60)} órája`;
+  const days = Math.floor(mins/1440); if (days === 1) return "tegnap"; if (days < 7) return `${days} napja`; return h.slice(5,10).replace("-",".") + "." }
+// how long a video has been waiting for a decision (only shown from 1 day on, so the owner sees what is old)
+function waitLabel(x){ const t = x.updated || x.created; if (!t) return ""; const h = huOf(t); const now = new Date().toLocaleString("sv-SE",{timeZone:"Europe/Budapest"}).slice(0,16);
+  const days = Math.floor((Date.parse(now.replace(" ","T")+"Z") - Date.parse(h.replace(" ","T")+"Z"))/86400000);
+  return isNaN(days) || days < 1 ? "" : `<span class="wait${days>=3?" old":""}">${days} napja vár</span>` }
 
 // ---- navigation: 5 main tabs; two of them have a segmented control (pending|edit, posted|rejected)
 const MAIN = {
@@ -462,7 +481,7 @@ function applyName(){ if (CFG && CFG.app_name){ $("#appname").textContent = CFG.
 
 // ---- pieces
 const HG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg>';
-const fmtName = x => FORMATS[x.format] || "";
+const fmtName = x => (FORMATS[x.format] || "") + (x.long ? " · HOSSZÚ 16:9" : "");
 const grad = x => "g-" + (FORMATS[x.format] ? x.format : "default");
 function badgeOf(x){
   const b = { pending:["Jóváhagyásra vár","p-pend"], ok_req:["Beütemezés…","p-ok"], approved:["Beütemezve","p-ok"], posted:["Kint van","p-ok"],
@@ -472,18 +491,35 @@ function badgeOf(x){
   return b;
 }
 function player(x){
-  if (!x.video_sha) return `<div class="player"><video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video></div>` +
+  if (!x.video_sha) return `<div class="player${x.long?" wide":""}"><video src="${esc(safeUrl(x.video_url))}" controls playsinline preload="metadata"></video></div>` +
     (/releases\/download/.test(x.video_url||"") ? `<p class="hint" style="margin:8px 14px 0">A telefonon lejátszható változat még készül (kb. 1 órán belül). Addig gépen nézhető.</p>` : "");
   const ready = BLOBS[x.video_sha], f = fmtName(x), p = PROG[x.video_sha];
-  return `<div class="player">
+  return `<div class="player${x.long?" wide":""}">
     <video data-sha="${esc(x.video_sha)}" ${ready ? `src="${ready}"` : ""} controls playsinline preload="${ready?"metadata":"none"}"></video>
     ${ready ? "" : `<div class="poster ${grad(x)}" aria-hidden="true">${f?`<i>${f}</i>`:""}<b>${esc(x.title)}</b><span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${x.version||1}</span></div>
     <button class="play${INFLIGHT[x.video_sha]?" loading":""}" data-act="play" data-key="${esc(x.key)}" data-sha="${esc(x.video_sha)}" aria-label="Lejátszás">${I.play}<svg class="ring" viewBox="0 0 78 78" aria-hidden="true"><circle cx="39" cy="39" r="36" stroke-dasharray="226" style="stroke-dashoffset:${226*(1-(p||0))}"/></svg></button>`}
   </div>`;
 }
+// Ismert platformhibák emberi nyelven (a nyers üzenet a „Részletek" alatt marad).
+function platName(p){ return ({youtube:"YouTube",facebook:"Facebook",tiktok:"TikTok",instagram:"Instagram"})[p] || p; }
+function errHint(p, msg){
+  const m = String(msg||"");
+  if (/on behalf of user|OAuthException|code"?:\s*(190|200)\b|Invalid OAuth|access token/i.test(m))
+    return "A kapcsolat jogosultsága nem jó vagy lejárt: kösd össze újra a fiókot, és mentsd el az új kulcsot a GitHubon.";
+  if (/invalid_grant|refresh token|unauthorized|401/i.test(m))
+    return "A bejelentkezés lejárt: kérj új kulcsot, és cseréld le a GitHub titkok között.";
+  if (/quota|rate.?limit|429|spam_risk/i.test(m))
+    return "Túl sok kérés ment ki rövid idő alatt: a rendszer később magától újrapróbálja.";
+  if (/timed? ?out|ECONN|5\d\d\b/i.test(m))
+    return "Átmeneti hálózati vagy szerverhiba: a következő körben újrapróbálja.";
+  return "";
+}
 function infoBlock(x){
   const tags = (x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"")).join(" ");
-  const errs = Object.entries(x.errors||{}).map(([p,e])=>`<div class="err">${esc(p)} (${esc(e.tries)}. próbálkozás): ${esc(e.last)}</div>`).join("");
+  const errs = Object.entries(x.errors||{}).map(([p,e])=>{
+    const why = errHint(p, e.last);
+    return `<div class="err"><b>${esc(platName(p))}</b> · ${esc(e.tries)}. próbálkozás${why?`<div class="err-why">${esc(why)}</div>`:""}<details><summary>Részletek</summary><code>${esc(e.last)}</code></details></div>`;
+  }).join("");
   return `${x.caption ? `<p class="cap">${esc(x.caption)}</p>` : ""}${tags ? `<div class="tags">${esc(tags)}</div>` : ""}
     ${x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : ""}
     ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}`;
@@ -499,10 +535,10 @@ function shareRow(x){
 // pending: the big card, watch + decide
 function videoCard(x){
   const b = badgeOf(x), f = fmtName(x), k = esc(x.key);
-  return `<article class="card vcard fade">
+  return `<article class="card vcard fade${SAVING.has(x.key)?" saving":""}" data-card="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
     ${player(x)}
     <div class="body">
-      <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span></div>
+      <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span>${x.status==="pending"?waitLabel(x):""}</div>
       <h2 class="title">${esc(x.title)}</h2>
       ${infoBlock(x)}
       <div class="actions">
@@ -528,7 +564,7 @@ function rowItem(x, lead){
   if (x.status==="approved") extra = `<div class="note">Kikerül: <b>${esc(fmtWhen(x.when))}</b></div><div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Visszavonás</button></div>`;
   if (x.status==="rejected") extra = `<div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégis megnézem újra</button></div>`;
   const sub = [f, x.duration ? `${Math.round(x.duration)} mp` : "", x.status==="posted" && x.when ? fmtWhen(x.when).split(" · ")[0] : "", ["approved","posted"].includes(x.status) ? "" : b[0]].filter(Boolean).join(" · ");
-  return `<div class="item" data-row="${k}">
+  return `<div class="item${SAVING.has(x.key)?" saving":""}" data-row="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
     <button class="row-head" data-open="${k}" aria-expanded="${open}">
       ${lead || `<span class="thumb ${grad(x)}">${HG}</span>`}
       <span class="rt"><b>${esc(x.title || x.key)}</b><small>${esc(sub)}</small></span>
@@ -776,9 +812,12 @@ async function act(a, key, btn){
   if (!change) return;
   if (a==="edit" && !document.getElementById("fb-"+key).value.trim()) { toast("Írd be, mit változtassak."); return }
   btn.disabled = true;
+  const box = btn.closest("[data-card],[data-row]"); SAVING.add(key); if (box) { box.classList.add("saving"); box.setAttribute("aria-busy","true") }
+  // a háttérfrissítés közben újrarajzolhatta a kártyát: a jelölést mindenhonnan levesszük
+  const done = () => { SAVING.delete(key); document.querySelectorAll(`[data-card="${CSS.escape(key)}"],[data-row="${CSS.escape(key)}"]`).forEach(n => { n.classList.remove("saving"); n.removeAttribute("aria-busy") }) };
   try {
     const res = await writeFile(`varolista/${key}.json`, d => { const n = change(d); if (n) n.updated = nowIso().slice(0,19); return n }, `Pult: ${a} ${key}`);
-    if (!res){ toast("Ez közben már megváltozott, frissítek."); return load() }
+    if (!res){ done(); toast("Ez közben már megváltozott, frissítek."); return load() }
     // the saved file is the truth: fields it dropped (undo removes "when" and "feedback") must not stay on the card
     const apply = v => { for (const k of ["when","feedback"]) if (!(k in res)) delete v[k]; Object.assign(v, res) };
     apply(x); remember(x);
@@ -787,8 +826,8 @@ async function act(a, key, btn){
     runWorkflow("feldolgozo.yml").catch(e=>{ if (!store.get("hs_dispwarn")) { store.set("hs_dispwarn","1"); setTimeout(()=>toast("Mentve. Az azonnali indításhoz a kulcsnak Actions: Read and write jog kell, így most max. 10 perc."), 3400) } });
     toast({ok:"Jóváhagyva. Pár percen belül beütemezem.", no:"Rendben, ez nem kerül ki.", edit:"Elküldve, Claude átírja.", undo:"Visszavonva, újra jóváhagyásra vár."}[a]);
     if (a==="edit") { const t = document.getElementById("fb-"+key); if (t) t.value = ""; const e = document.getElementById("ed-"+key); if (e) e.hidden = true }
-    render();
-  } catch(e){ toast("Hiba: " + e.message); btn.disabled=false }
+    done(); render();
+  } catch(e){ done(); toast("Hiba: " + e.message); btn.disabled=false }
 }
 
 function bindSettings(){
@@ -850,12 +889,12 @@ function demo(){
   const mk = (key, status, title, extra={}) => ({ key, status, title, version:1, duration:36.5, video_url:"demo.mp4", video_sha:"demo-"+key, caption:"What if your phone showed the time it takes from you?", hashtags:["whatif","family","time"], updated:key, ...extra });
   const d0 = todayHu(), [Y,M,D] = d0.split("-").map(Number), day = n => new Date(Date.UTC(Y,M-1,D+n)).toISOString().slice(0,10);
   IDX = { stock: 19, checked: nowIso(), platforms:["youtube","facebook","tiktok"], videos:[
-    mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend"}), mk("d-2","pending","Same pay. One new phone.",{format:"house"}),
+    mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend",updated:day(-4)+"T08:00:00"}), mk("d-2","pending","Same pay. One new phone.",{format:"house",updated:day(-1)+"T07:00:00"}),
     mk("d-3","revise","Paid in time",{feedback:"legyen boldogabb a vége",format:"drama"}),
     mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
     mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),
     mk("d-6","approved","40 visits left",{when:day(1)+"T19:30:00",format:"pulse"}),
-    mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"}}) ]};
+    mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"},errors:{facebook:{tries:3,last:'Facebook start error 400: {"error":{"message":"Cannot call API for app 1 on behalf of user 2","type":"OAuthException","code":200}}'}}}) ]};
   CFG = { app_name:"TimeGlass Studio", videos_per_day:2, post_times:["12:30","19:30"], timezone:"America/New_York", auto_approve:false, voice:true, claude_runs:"reggel 4 és délután 4 körül" };
   REPO = "demo/timesand"; TOKEN = "demo"; LAST_OK = Date.now(); applyName();
   writeFile = async (path, mutate) => { const key = path.split("/").pop().replace(".json",""); const x = IDX.videos.find(v=>v.key===key) || CFG; return mutate({...x}) };

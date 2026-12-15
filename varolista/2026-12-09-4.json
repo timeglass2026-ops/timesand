@@ -186,12 +186,12 @@
   ]
  },
  "key": "2026-12-09-4",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T12:03:58",
+ "updated": "2026-12-10T14:16:35",
  "source": "20261209-2100-02-sundays-left",
- "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 21.6,
  "zone_hits": [],
  "timeline": [
@@ -256,30 +256,30 @@
    "end": 21.6
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-4-v4.mp4",
- "video_sha": "476b78b6f565af6668a2b0d9ba088903cb5e5a38",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-4-v5.mp4",
+ "video_sha": "6eed98828f095f8f3e38df5f1cc9f423ea41ef30",
  "platform_text": {
   "youtube": "Your mom is 70. Count the Sundays left before it's too late. Wait for the last number.\n\n#grandpaknows #mom #family #time #fyp",
   "tiktok": "Your mom is 70. How many Sundays are left? Be honest: which one are you?\n\n#grandpaknows #mom #family #time #fyp",
   "facebook": "Your mom is 70. How many Sundays are left?\n\nYour mom is 70. Count the Sundays left before it's too late. Wait for the last number.\n\nBe honest: which one are you?\n\n#grandpaknows #mom #family"
  },
  "look": {
-  "sky": "dust",
-  "grandpa": "porch",
+  "sky": "petals",
+  "grandpa": "rain_window",
   "house": "cottage",
   "places": {
-   "living": "living_fire",
-   "office": "office_city",
-   "kitchen": "kitchen_night",
-   "street": "street",
-   "park": "park_pond"
+   "living": "living_window",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
   },
   "trans": [
-   "zoom",
-   "sand",
+   "clock",
+   "push",
    "iris"
   ],
-  "mirror": false
+  "mirror": true
  },
  "when": "2026-12-17T12:30:00"
 }

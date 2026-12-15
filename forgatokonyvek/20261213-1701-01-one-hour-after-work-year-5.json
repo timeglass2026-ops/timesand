@@ -1,0 +1,193 @@
+{
+ "title": "What if you took back one hour after work?",
+ "caption": "Same job, same tired evenings. One hour a night on your own thing. Watch where it gets you by year 5...",
+ "hashtags": [
+  "afterwork",
+  "sidehustle",
+  "discipline",
+  "9to5",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "format": "escape",
+ "fejlesztes": "last video (ESCAPE 33 s, work_life) was 1.67x better -> same format + topic, 31 s; inspiracio 2026-12-13 #1: 'Where are you in year 5?' open loop in the title like our 3 winners; the chart is HOURS, not dollars (money keeps fewer viewers)",
+ "note": "1 óra x 365 nap = 365 óra/év; 5 év = 1 825 óra (kb. a 'mesterszint' felé vezető út első harmada). Hét: 52 x 5 = 260 hét.",
+ "script": {
+  "title": "What if you took back one hour after work?",
+  "format": "escape",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "ONE HOUR A NIGHT.",
+     "*WHERE ARE YOU IN YEAR 5?*"
+    ],
+    "wheels": [
+     "$2,940",
+     "$2,940",
+     "$2,940"
+    ],
+    "week": [
+     1,
+     260
+    ],
+    "child": "phone",
+    "face": "tired",
+    "say": "I worked late. Every single night.",
+    "say_at": 0.8
+   },
+   {
+    "type": "escape",
+    "shot": "wheel",
+    "duration": 3.2,
+    "pill": "CLOCK IN. CLOCK OUT. COUCH.",
+    "line": "Work. Couch. Phone. *Repeat.*",
+    "narration": "Work. Couch. Phone. Repeat.",
+    "wheels": [
+     "$2,940",
+     "$2,940",
+     "$2,940"
+    ],
+    "week": [
+     260,
+     260
+    ],
+    "out": 1.8,
+    "child": "phone",
+    "say": "Then my buddy quit the couch.",
+    "say_at": 1.2
+   },
+   {
+    "type": "escape",
+    "shot": "crowd",
+    "duration": 3.2,
+    "line": "Everyone laughed: *you're tired.*",
+    "narration": "Everyone laughed: you're tired.",
+    "voices": [
+     "YOU'RE TIRED",
+     "JUST RELAX",
+     "ONE MORE SHOW",
+     "WHY BOTHER?"
+    ],
+    "mute": 2.0,
+    "child": "sit",
+    "face": "confused",
+    "say": "Tired is not a reason, kiddo.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.2,
+    "line": "He crossed out *someday.*",
+    "narration": "He crossed out someday.",
+    "cards": [
+     "SOMEDAY",
+     "AFTER THE HOLIDAYS",
+     "WHEN I'M LESS BUSY"
+    ],
+    "child": "sit",
+    "say": "Someday isn't on any d*mn calendar.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "choice",
+    "duration": 3.0,
+    "line": "One hour. *Tonight.*",
+    "narration": "One hour. Tonight.",
+    "toggle": 1.0,
+    "child": "sit",
+    "face": "proud",
+    "say": "Phone in the drawer. Laptop open.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "climb",
+    "duration": 3.6,
+    "line": "But he failed. *Nine* times.",
+    "narration": "But he failed. Nine times.",
+    "progress": [
+     0.1,
+     0.5
+    ],
+    "fails": [
+     1,
+     9
+    ],
+    "boulder": "TIRED",
+    "boulder_at": 1.2,
+    "rain": true,
+    "child": "sit",
+    "face": "worried",
+    "say": "Every fall taught him something.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "calendar",
+    "duration": 3.4,
+    "line": "One hour a night. *365* nights.",
+    "narration": "One hour a night. Three hundred sixty five nights.",
+    "days": [
+     1,
+     365
+    ],
+    "cal_label": "NIGHT",
+    "bars": 12,
+    "bars_label": "12 MONTHS",
+    "child": "sit",
+    "say": "That's 365 hours a year.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "chart",
+    "duration": 3.6,
+    "line": "Year 5: *1,825 hours.* The couch: zero.",
+    "narration": "Year five. Eighteen hundred hours. The couch? Zero.",
+    "chart": {
+     "from": 0,
+     "to": 1825,
+     "prefix": "",
+     "label": "HOURS ON HIS OWN THING",
+     "other": 0,
+     "gap": "1,825 H GAP"
+    },
+    "child": "sit",
+    "note": "EXAMPLE: 1 HOUR A NIGHT. RESULTS NOT PROMISED.",
+    "say": "Same job. Same pay. Different man.",
+    "say_at": 0.4
+   },
+   {
+    "type": "escape",
+    "shot": "top",
+    "duration": 4.6,
+    "big": "YEAR 5",
+    "child": "down",
+    "dim_at": 2.6,
+    "punch": [
+     "THE JOB PAYS THE BILLS.",
+     "*THE HOUR BUILDS YOUR LIFE.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Start tonight. One hour.",
+    "say_at": 1.2,
+    "slogan_at": 2.8,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

@@ -269,12 +269,12 @@
   ]
  },
  "key": "2026-12-09-5",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T12:04:38",
+ "updated": "2026-12-10T14:17:14",
  "source": "20261209-2200-01-four-friends-100k",
- "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
+ "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 24.4,
  "zone_hits": [
   "GRANDPA"
@@ -365,30 +365,30 @@
    "end": 24.4
   }
  ],
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-5-v4.mp4",
- "video_sha": "9a96fb7bdac80c183630a2e086dd06b44bbe1270",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-5-v5.mp4",
+ "video_sha": "a6af3d3d074ff0209dc480c5c5a58bd22a68f166",
  "platform_text": {
   "youtube": "Same pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\n— Grandpa\n\n#fyp #grandpaknows #money #investing #indexfund",
   "tiktok": "4 friends. Same pay. Watch the lead flip at year 4. Be honest: which one are you?\n\n#grandpaknows #money #investing #indexfund #fyp",
   "facebook": "4 friends. Same pay. Watch the lead flip at year 4.\n\nSame pay, 4 friends, one jar each. Watch the lead flip at year 4. Who would YOU be?\n\nBe honest: which one are you?\n\n#grandpaknows #money #investing"
  },
  "look": {
-  "sky": "leaves",
-  "grandpa": "campfire",
-  "house": "aframe",
+  "sky": "aurora",
+  "grandpa": "attic",
+  "house": "townhouse",
   "places": {
-   "living": "living_window",
-   "office": "office",
-   "kitchen": "kitchen",
-   "street": "street_rain",
-   "park": "park"
+   "living": "living",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
   },
   "trans": [
-   "push",
-   "clock",
-   "iris"
+   "ink",
+   "blinds",
+   "flash"
   ],
-  "mirror": true
+  "mirror": false
  },
  "when": "2026-12-17T19:30:00"
 }

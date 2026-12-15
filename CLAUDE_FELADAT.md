@@ -40,7 +40,7 @@ The full playbook in Hungarian is `elemzes/PLATFORMOK.md`. Apply it like this:
 - Money videos: at most 1 in 6 (data 2026-12-01: 32% stayed and 1 view vs 45-56% for time videos); open them on the
   family/time cost, not on dollars.
 These do NOT replace the anti-repetition rules below or the fixed comparison font/style (`engine/SCRIPT_FORMAT.md`,
-MONO look: Poppins white + gold): they stay exactly as they are.
+MONO look: the Studio look since 2026-12-14, Inter white + Studio orange): they stay exactly as they are.
 
 ### 0c. WATCH TO THE END (owner 2026-12-03: "10,000 YouTube views this week, much more interesting videos, people must be forced to watch to the end") - HARD RULE, checked by `pipeline/vegignezes.py`
 Our data: the winner "10 minutes at bedtime. Who wins?" (25 s MONO race, a question + two labelled sides on frame 0)
@@ -151,6 +151,57 @@ What YOU must do so this works:
 - Pin parts of the look only for a reason: "look": {"sky": "snow"} (a winter story); "transition": false on a scene keeps
   a hard cut; "auto_anim": false on a scene turns the illustrations off.
 
+### 0i. INSPIRATION FROM EVERYWHERE, MORE SPECTACULAR EVERY DAY (owner 2026-12-10, standing order: "impress me, very interesting and spectacular videos, improve every day, collect information and inspiration from everywhere: YT, Facebook, Insta, TikTok")
+Read the newest day in `elemzes/INSPIRACIO.md` (TikTok / Facebook / Instagram / YouTube notes, collected daily in the
+owner's Chrome, read-only) next to `elemzes/TREND-FIGYELO.md`. Every run, at least ONE new script must take an idea from
+the newest day's "Mit csinálunk ebből" list (a series header, a new look like neon split screens, a would-you-rather, an
+elimination race...) and say so in `fejlesztes` ("inspiracio 2026-12-10 #2: neon split, two endings"). Each day's
+videos must look more spectacular than the day before: more motion, bigger numbers, a visual you have not used yet.
+Never copy a title, a character, a series name or a picture; build the SHAPE with our engine and our Grandpa.
+
+### 0j. WHAT IF (owner 2026-12-11: "let's make videos like this, try long ones too, the What if topic is hot right now") - studied, see elemzes/WHATIF-IFVERSE-2026-12-11.md
+- `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
+  present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).
+- **Title = "What If ...?" with ONE number or one instantly pictured idea** ("What If Every Minute on Your Phone Cost
+  $1?", "What If You Woke Up at 80 With All Your Memories?"). No PART 2 / sequels (they lost half the views each time).
+- **Arc:** hook (the number above YOUR head on frame 0) -> Grandpa sits the grandchild down -> the power feels great
+  (small wins, then bigger: work, money) -> the hidden cost (`bars` of the 24 hours, the felt calculation) -> a person
+  at stake with a hard number (MOM: 10 DAYS LEFT) -> `"stamp": "THE TWIST."` (the rule measures something else) ->
+  the turn (calendar with names, phone in a drawer, $X a day invested, 7% NOT PROMISED note) -> back to Grandpa, the
+  grandchild puts the phone down -> one gold calculation -> slogan + a cliffhanger question for the next What if.
+- **One script = two videos, both go to the studio automatically** (owner 2026-12-11): the 9:16 Short (scenes with
+  `"short": true`, `short_narration` <= 10 words, 10-14 scenes, 45-60 s, item `title` = short title) and the long
+  16:9 YouTube video (ALL scenes, 55-70 scenes, 850-1000 words = 6-7 min, `long_title` = "What If ...?", posted as a
+  normal video with `script.thumb`, own soft music `script.music`, e.g. "memory"). Model:
+  `forgatokonyvek/minta/whatif-woke-up-at-80.json`.
+- **People move like an animated cartoon** (owner 2026-12-11, engine/toon.py): every figure has arms and legs; use
+  walks (`from`/`to`, `move_at`, `move_dur`, `end_dir`), act timelines (`"acts": [[0, "phone"], [1.6, "hug"]]`),
+  `hold` (phone, cup, ball, briefcase, balloon, flower), kinds you / you_old / pawn / mom / child / girl / teen / old.
+  Acts: idle walk run jump cheer wave point phone work talk slump cry sit sit_phone dance hug carry shrug think sleep
+  kneel clap. Every scene should have movement or an act change; `rewind` = time runs backwards.
+- Sky moods: happy memory = `warm` (bright), phone / overwork = `dark` or `red`, normal = `night` / `dusk`.
+  Every scene acts out its sentence (`act`, faces on YOU and the pawns), a new place or picture every 2-5 s.
+- About 1 whatif in every 4 videos (owner 2026-12-11: "What if can go into the Shorts too, very interesting"). Model:
+  `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
+
+### 0k. HOOK ORDER: PUNCH FIRST, THEN THE QUESTION, "WHAT IF" FIRST (owner 2026-12-11: "start with something punchy like the swearing, then ask this attention-grabbing question, but What if should be first")
+- **Every video opens in this order:** (1) the punch: Grandpa's short bleeped opener line (the rotating bleeped
+  openers from the new Grandpa voice work, PR #39, once merged; until then a blunt line without swearing) ->
+  (2) right after it, within the first 3 s, ONE curiosity question in the second person -> (3) the story.
+  This owner rule overrides "never in the hook scene" in 0f for the bleeped opener only; titles and captions stay clean.
+- **Question openers, in priority order.** "What if" is the first choice and the most used, about every second video.
+  The others rotate, and none repeats in 3 videos in a row:
+  1. **What if ...?** - "What if every minute on your phone cost you $1?"
+  2. **POV:** - "POV: You're 80 and you finally understand what mattered."
+  3. **The last time you ...** - "The last time your dad carried you, nobody told you it was the last time."
+  4. **Day 1 vs Day 365** - "Day 1 of saving $5 a day. Day 365..."
+  5. **Nobody tells you ...** - "Nobody tells you your parents get old while you're busy."
+  6. **Would you rather ...?** - "Would you rather have $1 million or 10 more years with your family?"
+  7. **Imagine if ...** / **What happens when ...** / **You have 24 hours to ...** / **Everyone has a number ...** /
+     **I wish someone told me ...** / **This is what X looks like** / **Grandpa, why ...?** /
+     **Stop scrolling if ...** / **If you're reading this ...** / **You won't believe what ...**
+- The question also goes into the title (same opener), with ONE number or one instantly pictured idea.
+
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 - Read `"feedback"`: the producer's change request, often in Hungarian. Apply it faithfully to
@@ -165,7 +216,7 @@ For every file `varolista/20*.json` whose `"status"` is `"revise"`:
 **GRAPHICS + MUSIC RULE FOR EVERY FORMAT (owner 2026-12-02 12:50, after the PULSE samples: "every video should have this much graphics; the music should be trendy, no copyright").**
 - Every scene shows at least 2 moving graphic elements besides the text (icons, counters, props, figures, fx, chart, stack...), and the picture changes at least every 2-3 s. No scene is just a line of text on a background.
 - Every number the viewer should feel gets a counter or a visual (stack, chart, calendar, clock), never only words.
-- Music: never set `"music"` to a real song or a downloaded track. Leave it empty and the engine picks one of our own trendy compositions for the format (engine/music.py: drift phonk, lo-fi, epic trailer, vault trap, plus the piano/strings themes), different every video. The engine also punches the picture on the beat, flashes hard cuts and adds fine film grain (script `"finish": false` turns it off).
+- Music: never set `"music"` to a real song or a downloaded track. Leave it empty and the engine picks one of our own trendy compositions for the format (engine/zene2.py, real sampled instruments: slowed, phonk, succession, memory, lofi, hybrid; old engine/music.py names are ignored except PULSE `vault`), different every video. The engine also punches the picture on the beat, flashes hard cuts and adds fine film grain (script `"finish": false` turns it off).
 - Of the "short" slots in the mix, about 2 in 3 should be PULSE videos.
 First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing story it flags must be REWRITTEN in
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
@@ -345,7 +396,7 @@ snowball, towers, buckets, calendar, lanterns, marbles; 1-3 `items` with label (
 **TYPE:** story and AGES videos get their own typeface automatically (engine/typo.py, picked from the title); a
 script may force one with `"font": "poster" | "bold" | "warm" | "elegant" | "retro" | "comic" | "street" | "marker" |
 "slab" | "friendly" | "tall" | "brush"`. **Owner 2026-11-30 20:13: COMPARISON-type videos (compare, summary, metaphor,
-allegory, mono) ALWAYS use the SAME type and colours** (theme "mono": Poppins, white + one warm gold accent). This is
+allegory, mono) ALWAYS use the SAME type and colours** (theme "mono", the Studio look since 2026-12-14: Inter, white + the Studio orange #ff9f0a, dark #1c1c1e cards). This is
 automatic; never set "font" on them.
 
 **MONO comparison videos (owner 2026-11-30 20:13, from 6 reference shorts: "this look can go in the new videos").**
