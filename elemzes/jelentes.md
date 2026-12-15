@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-15 06:31 UTC
+Frissítve: 2026-12-15 12:35 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 30 videó, 19389 megtekintés)
+### YouTube Shorts (adat, 30 videó, 19474 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -39,7 +39,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [adat] '40 visits left. Count again.': átlag 66% végignézve, vagyis kb. 12 mp után mennek el.
 - [adat] 'A CEO quit his job. Because of a list.': átlag 42% végignézve, vagyis kb. 18 mp után mennek el.
 - [adat] '2,920 bedtime stories. Then never again.': átlag 50% végignézve, vagyis kb. 9 mp után mennek el.
-- [adat] 'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 13 mp után mennek el.
+- [adat] 'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 12 mp után mennek el.
 - [adat] long: aki elkezdte, átlag 37 mp-ig nézte, ezért max. 47 mp.
 - [adat] short: aki elkezdte, átlag 11 mp-ig nézte, ezért max. 14 mp.
 - [adat] compare: aki elkezdte, átlag 19 mp-ig nézte, ezért max. 24 mp.
@@ -121,8 +121,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 968 megtekintés (YouTube Shorts 968), átlag 38% végignézve, ottmaradt az elején: 105%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **One big reunion or 52 short calls?** (compare, 20 s): 607 megtekintés (YouTube Shorts 607), átlag 0% végignézve, ottmaradt az elején: 0%
-- **"And then?" The fisherman's question** (drama, 42 s): 404 megtekintés (YouTube Shorts 404), átlag 0% végignézve, ottmaradt az elején: 0%
+- **One big reunion or 52 short calls?** (compare, 20 s): 609 megtekintés (YouTube Shorts 609), átlag 0% végignézve, ottmaradt az elején: 0%
+- **"And then?" The fisherman's question** (drama, 42 s): 409 megtekintés (YouTube Shorts 409), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you asked your 80-year-old self?** (legend, 43 s): 317 megtekintés (YouTube Shorts 317), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -149,14 +150,13 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 19 megtekintés (YouTube Shorts 19), átlag 58% végignézve, ottmaradt az elején: 0%
+- **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 19 megtekintés (YouTube Shorts 19), átlag 59% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **What if you asked your 80-year-old self?** (legend, 43 s): 239 megtekintés (YouTube Shorts 239), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Oprah at 22: pulled off the evening news** (legend, 50 s): 21 megtekintés (YouTube Shorts 21), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 6%, short 12%, compare 31%, ages 5%, legend 35%, drama 11%
+- Formátum-arányok a következő videóknál: long 3%, short 6%, compare 15%, ages 2%, legend 18%, drama 6%, film 30%, rope 20%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, drama 30 s
 - Ezek a témák mennek a legjobban, ezekből több lesz: parents_grandparents, phone

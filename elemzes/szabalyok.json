@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-15 06:31 UTC",
+ "updated": "2026-12-15 12:35 UTC",
  "based_on": 17,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.06,
-  "short": 0.123,
-  "compare": 0.308,
-  "ages": 0.05,
-  "legend": 0.35,
-  "drama": 0.109
+  "long": 0.03,
+  "short": 0.062,
+  "compare": 0.154,
+  "ages": 0.025,
+  "legend": 0.175,
+  "drama": 0.055,
+  "film": 0.3,
+  "rope": 0.2
  },
  "max_seconds": {
   "long": 47,
@@ -31,7 +33,7 @@
    "name": "YouTube Shorts",
    "status": "adat",
    "videos": 30,
-   "views": 19389,
+   "views": 19474,
    "times_et": [
     "12:30",
     "16:00",
@@ -167,7 +169,7 @@
     },
     {
      "kind": "adat",
-     "text": "'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 13 mp után mennek el."
+     "text": "'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 12 mp után mennek el."
     },
     {
      "kind": "adat",
