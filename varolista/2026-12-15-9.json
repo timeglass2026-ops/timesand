@@ -360,7 +360,7 @@
      "rain": 0.7,
      "screen": "green"
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "Nine to five. Then nine to nine.",
     "mood": "gruff",
     "sub_gold": [
@@ -516,7 +516,7 @@
       120,
       -230
      ],
-     "follow_lag": 3.0,
+     "follow_lag": 3,
      "keys": [
       [
        0,
@@ -588,7 +588,7 @@
        {
         "t": 0.4,
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ]
      },
@@ -662,7 +662,7 @@
      "type": "flash",
      "dur": 0.25
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "His money worked the other twenty-two.",
     "mood": "slow",
     "sub_gold": [
@@ -785,7 +785,7 @@
       ],
       [
        "40%",
-       0.0
+       0
       ]
      ],
      "sky": [
@@ -851,7 +851,7 @@
       180,
       -80
      ],
-     "follow_lag": 4.0,
+     "follow_lag": 4,
      "keys": [
       [
        0,
@@ -935,7 +935,7 @@
        {
         "t": 1.6,
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -990,7 +990,7 @@
     "text": [
      {
       "t": "v0+0.3",
-      "dur": 2.0,
+      "dur": 2,
       "box": "I OWN THE BAR.",
       "gold": [
        "OWN"
@@ -1006,7 +1006,7 @@
      "neon": "gold"
     },
     "dur": 4.2,
-    "tail": 1.0,
+    "tail": 1,
     "narration": "One hour a day bought back? Fifteen days a year. Name your price.",
     "mood": "cold",
     "sub_gold": [
@@ -1138,7 +1138,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.67
   },
   {
@@ -1199,7 +1199,7 @@
   {
    "type": "film",
    "set": "bar",
-   "dur": 3.0,
+   "dur": 3,
    "words": 6,
    "hook": false,
    "turn": true,
@@ -1241,11 +1241,11 @@
    "end": 32.25
   }
  ],
- "turn_time": 18.0,
- "drop_at": 18.0,
+ "turn_time": 18,
+ "drop_at": 18,
  "key": "2026-12-15-9",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T02:57:28",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-9-v1.mp4",
  "video_sha": "8b970c18457d339e50537e01ed4a2478f252ff96",
@@ -1255,5 +1255,5 @@
   "facebook": "What if your price is 8 hours a day?\n\nGrandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.\n\nWhat will you say yes to this week?\n\n#money #time #discipline",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T02:57:51"
+ "updated": "2026-12-15T06:47:45"
 }
