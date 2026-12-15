@@ -1,6 +1,6 @@
 {
- "stock": 4,
- "checked": "2026-12-15T07:08:28",
+ "stock": 0,
+ "checked": "2026-12-15T07:26:20",
  "platforms": [
   "youtube",
   "facebook",
@@ -2452,6 +2452,34 @@
    "drop_at": 16.36
   },
   {
+   "key": "2026-12-15-14",
+   "status": "pending",
+   "title": "Same $50 a week. Two brothers. 40 years.",
+   "caption": "Grandpa and his brother Sal both had $50 a week in 1975. One bought tickets, one bought boring stocks.",
+   "hashtags": [
+    "money",
+    "investing",
+    "brothers",
+    "grandpaknows",
+    "compoundinterest"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-14-v1.mp4",
+   "video_sha": "d68f8942b3279d08c0a1758222bc7537f228b77e",
+   "note": "Példa: heti $50 = évi $2,600. 40 év alatt a lottóra összesen $104,000. Ugyanez évi 7%-kal (példa, nem ígéret): 2600 x ((1.07^40 - 1)/0.07) = kb. $519,000. Fordulat (TikTok drop): a csúcs + pénzeső.",
+   "format": "film",
+   "created": "2026-12-15T07:25:46",
+   "updated": "2026-12-15T07:26:18",
+   "duration": 35.5,
+   "platform_text": {
+    "youtube": "Grandpa and his brother Sal both had $50 a week in 1975. One bought tickets, one bought boring stocks. Who would you call tonight?\n\n#grandpaknows #compoundinterest #money #investing #brothers",
+    "tiktok": "Same $50 a week. Two brothers. 40 years. What will you say yes to this week?\n\n#money #investing #brothers #grandpaknows #fyp",
+    "facebook": "Same $50 a week. Two brothers. 40 years.\n\nGrandpa and his brother Sal both had $50 a week in 1975. One bought tickets, one bought boring stocks.\n\nWhat will you say yes to this week?\n\n#money #investing #brothers",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.8-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 24.75
+  },
+  {
    "key": "2026-12-15-2",
    "status": "archived",
    "title": "Grandma: one summer visit or 26 Sundays?",
@@ -2505,7 +2533,7 @@
   },
   {
    "key": "2026-12-15-4",
-   "status": "ok_req",
+   "status": "approved",
    "title": "41 years of Fridays. Best deal I ever made.",
    "caption": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.",
    "hashtags": [
@@ -2522,7 +2550,7 @@
    "note": "41 év x 52 péntek = 2132 péntek.",
    "format": "film",
    "created": "2026-12-15T02:11:24",
-   "updated": "2026-12-15T06:49:07",
+   "updated": "2026-12-15T06:50:45",
    "duration": 28,
    "platform_text": {
     "youtube": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\n#love #marriage #time #grandpaknows #relationshipgoals",
@@ -2633,7 +2661,7 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-8-v1.mp4",
    "video_sha": "b438e455cda6b22c52360d0e7c5d5f0728efa81f",
-   "when": "2026-12-16T19:33:00",
+   "when": "2026-12-15T20:00:00",
    "note": "50 év x 52 = 2600 vasárnap; ~2000 = reális maradék egy 30-asnak. Fordulat (TikTok drop): ~24,0 mp (villám).",
    "format": "film",
    "created": "2026-12-15T02:52:18",
