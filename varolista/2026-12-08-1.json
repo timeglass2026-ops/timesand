@@ -555,7 +555,7 @@
  ],
  "key": "2026-12-08-1",
  "version": 5,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-08T00:05:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-1-v5.mp4",
  "video_sha": "afe4c5a35e1fb833a86cc982c9c6405bd8635cf1",
@@ -564,7 +564,7 @@
   "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-14T22:11:27",
+ "updated": "2026-12-14T23:57:10",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
   "*NEVER*",
@@ -595,8 +595,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AtHqabMzs9UAQAxYBCfTL2M\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"An1tA42vpNvDzyeHbOCUIbi\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-14T23:57:09"
 }

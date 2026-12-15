@@ -1,6 +1,6 @@
 {
  "stock": 24,
- "checked": "2026-12-14T22:11:27",
+ "checked": "2026-12-14T23:57:10",
  "platforms": [
   "youtube",
   "facebook",
@@ -1680,7 +1680,7 @@
   },
   {
    "key": "2026-12-08-1",
-   "status": "approved",
+   "status": "posted",
    "title": "What if you asked your 80-year-old self?",
    "caption": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.",
    "hashtags": [
@@ -1700,15 +1700,16 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AtHqabMzs9UAQAxYBCfTL2M\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"An1tA42vpNvDzyeHbOCUIbi\"}}"
     }
    },
    "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
    "note": "Új Grandpa hang (A: meleg, mély idős hang)",
    "format": "legend",
    "created": "2026-12-08T00:05:04",
-   "updated": "2026-12-14T22:11:27",
+   "updated": "2026-12-14T23:57:10",
+   "posted_at": "2026-12-14T23:57:09",
    "duration": 43.0,
    "platform_text": {
     "youtube": "True story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for your time?\n\n#jeffbezos #noregrets #bigdecision #grandpaknows #truestory",
