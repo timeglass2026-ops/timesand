@@ -351,7 +351,7 @@
        600
       ],
       "t": [
-       1.0,
+       1,
        99
       ],
       "sag": 70,
@@ -443,7 +443,7 @@
         "speed": 110
        },
        {
-        "t": 2.0,
+        "t": 2,
         "do": "turn"
        },
        {
@@ -494,7 +494,7 @@
     },
     "text": [
      {
-      "t": 1.0,
+      "t": 1,
       "dur": "d-0.2",
       "box": "THEY LET GO.",
       "gold": [
@@ -653,7 +653,7 @@
     "name": "flood",
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.3,
      "grow": 16,
      "strikes": [
@@ -680,7 +680,7 @@
         "proud"
        ],
        [
-        1.0,
+        1,
         "scared"
        ]
       ],
@@ -802,7 +802,7 @@
        {
         "t": 0,
         "do": "reach",
-        "dur": 2.0
+        "dur": 2
        },
        {
         "t": 2.2,
@@ -879,7 +879,7 @@
        99
       ],
       "sag": 5,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "trans": {
@@ -898,8 +898,8 @@
        0.4
       ],
       [
-       1.0,
-       0.0
+       1,
+       0
       ]
      ],
      "sky": [
@@ -908,7 +908,7 @@
        0.35
       ],
       [
-       3.0,
+       3,
        0.97
       ]
      ],
@@ -978,7 +978,7 @@
       160,
       -60
      ],
-     "follow_lag": 5.0,
+     "follow_lag": 5,
      "keys": [
       [
        0,
@@ -1024,7 +1024,7 @@
       "y": 560
      },
      {
-      "t": 1.0,
+      "t": 1,
       "dur": 3.4,
       "box": "EXAMPLE. NOT ADVICE.",
       "size": 28,
@@ -1060,7 +1060,7 @@
       {
        "t": 1.2,
        "n": 44,
-       "dur": 2.0,
+       "dur": 2,
        "seed": 3
       }
      ]
@@ -1165,7 +1165,7 @@
     },
     "text": [
      {
-      "t": 1.0,
+      "t": 1,
       "dur": "d-0.2",
       "box": "KEEP THE THREAD.",
       "gold": [
@@ -1181,7 +1181,7 @@
       "from": "gp:r_hand",
       "to": "kid:r_hand",
       "t": [
-       1.0,
+       1,
        99
       ],
       "sag": 60,
@@ -1215,7 +1215,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.47
   },
   {
@@ -1322,7 +1322,7 @@
  "drop_at": 28.88,
  "key": "2026-12-15-17",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T11:16:15",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-17-v1.mp4",
  "video_sha": "35492a529160e32e18157ad1bf7a308b8fb5dff0",
@@ -1332,5 +1332,5 @@
   "facebook": "Fired at 30. Watch what he built.\n\nIn 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.\n\nWhat would you do with that hour?\n\n#comeback #motivation #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T11:16:48"
+ "updated": "2026-12-15T14:27:05"
 }
