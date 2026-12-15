@@ -11,7 +11,7 @@
  "topic": "time",
  "format": "whatif",
  "fejlesztes": "Ifverse study 2026-12-11: one numeric premise in second person, power -> hidden cost -> person at stake -> twist -> quotable refrain -> cliffhanger; long 16:9 + a Shorts teaser from the same script",
- "note": "Számítás: 30 évesen ~47 év van hátra = 412 000 óra. 3 óra/nap = 1095 óra = 45,6 nap/év. Anya: 10 év = 87 600 óra; havi 2 óra = 24 óra/év -> 240 óra = 10 nap. $10/nap = $3650/év, 7%, 30 év, évi kamatozás: 3650*((1.07^30-1)/0.07) = $344 800 -> 'about $345,000'.",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "What If You Could See How Many Hours You Have Left?",
   "format": "whatif",
@@ -1122,7 +1122,7 @@
  ],
  "key": "2026-12-11-3",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-11T10:58:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-3-v1.mp4",
  "video_sha": "55e8b4304c1d60faa2eeed153fce19ac183bba98",
@@ -1131,5 +1131,6 @@
   "tiktok": "What if you could see your hours left? Who taught you this?\n\n#whatif #time #life #grandpaknows #fyp",
   "facebook": "What if you could see your hours left?\n\nGrandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\nWho taught you this?\n\n#whatif #time #life"
  },
- "updated": "2026-12-11T10:58:19"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }

@@ -10,7 +10,7 @@
  ],
  "topic": "parents_grandparents",
  "format": "mono",
- "note": "Vasárnapos: 3 óra x 26 vasárnap x 4 év = 312 óra. Nyári: 2 nyár x 10 nap x 10 óra = 200 óra (a 2. és 3. nyár elmaradt).",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Grandma: one summer visit or 26 Sundays?",
   "format": "mono",
@@ -288,5 +288,100 @@
     "follow_at": 2.9
    }
   ]
- }
+ },
+ "duration": 19.8,
+ "look": {
+  "sky": "city",
+  "grandpa": "campfire",
+  "house": "cottage",
+  "places": {
+   "living": "living_fire",
+   "office": "office_city",
+   "kitchen": "kitchen_night",
+   "street": "street",
+   "park": "park_pond"
+  },
+  "trans": [
+   "sand",
+   "zoom",
+   "iris"
+  ],
+  "mirror": false
+ },
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.0,
+   "end": 7.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 7.0,
+   "end": 11.0
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.0,
+   "end": 15.4
+  },
+  {
+   "type": "mono",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 15.4,
+   "end": 19.8
+  }
+ ],
+ "key": "2026-12-15-2",
+ "version": 1,
+ "status": "archived",
+ "created": "2026-12-15T00:40:05",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-2-v1.mp4",
+ "video_sha": "10a6f8eb45eaf32c1f76211b4263eb7cdfffebe3",
+ "platform_text": {
+  "youtube": "One grandson saves it all for a long summer visit. The other comes for lunch every second Sunday. Watch the score.\n\nWhat will you say yes to this week?\n\n#familytime #visitgrandma #grandparents #grandpaknows #grandma",
+  "tiktok": "Grandma: one summer visit or 26 Sundays? Which side are you on tonight?\n\n#grandma #familytime #visitgrandma #grandparents #fyp",
+  "facebook": "Grandma: one summer visit or 26 Sundays?\n\nOne grandson saves it all for a long summer visit. The other comes for lunch every second Sunday. Watch the score.\n\nWhich side are you on tonight?\n\n#grandma #familytime #visitgrandma"
+ },
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }

@@ -24,7 +24,7 @@
   "established manufacturers did not take his design",
   "1993: launched his own vacuum, DC01"
  ],
- "note": "5,127 próba / (5 év x 365 nap = 1,825 nap) = 2.8 -> 'kb. 3 naponta'. Élő személy: csak széles körben dokumentált tények, nincs kitalált idézet.",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "5,126 failures. Then one vacuum.",
   "format": "legend",
@@ -666,7 +666,7 @@
  ],
  "key": "2026-12-10-2",
  "version": 3,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-10T00:44:23",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-10-2-v3.mp4",
  "video_sha": "036cd6a07c86ad7d9c59bd8a9a3f702af3e1dd9d",
@@ -675,7 +675,7 @@
   "tiktok": "5,126 failures. Then one vacuum. Who would you call tonight?\n\n#truestory #jamesdyson #inventor #neverquit #fyp",
   "facebook": "5,126 failures. Then one vacuum.\n\nTrue story: an inventor failed over five thousand times in his shed. Wait for the last part: the number Grandpa gives his granddaughter.\n\nWho would you call tonight?\n\n#truestory #jamesdyson #inventor"
  },
- "updated": "2026-12-10T12:08:54",
+ "updated": "2026-12-15T02:00:35",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "look": {
   "sky": "city",
@@ -695,5 +695,5 @@
   ],
   "mirror": true
  },
- "when": "2026-12-19T12:30:00"
+ "archived_from": "approved"
 }

@@ -10,7 +10,7 @@
  ],
  "topic": "family_time",
  "format": "house",
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Every Sunday you said: next week. She set your plate anyway.",
   "format": "house",
@@ -200,9 +200,9 @@
  },
  "key": "2026-12-09-6",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T14:17:58",
+ "updated": "2026-12-15T02:00:35",
  "source": "20261209-2200-02-her-sundays",
  "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 24.4,
@@ -306,5 +306,5 @@
   ],
   "mirror": true
  },
- "when": "2026-12-18T12:30:00"
+ "archived_from": "approved"
 }

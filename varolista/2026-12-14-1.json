@@ -10,7 +10,7 @@
  ],
  "topic": "phone",
  "format": "pulse",
- "note": "15 perc/reggel x 180 tanítási nap = 2,700 perc = 45 óra/tanév (45/24 = 1,9 nap, 'ALMOST 2 FULL DAYS').",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "45 hours a year on the walk to school",
   "format": "pulse",
@@ -312,7 +312,7 @@
  ],
  "key": "2026-12-14-1",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-14T00:46:38",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-14-1-v1.mp4",
  "video_sha": "ea474d679da4fb3822dc6e846c7332971da12494",
@@ -321,5 +321,6 @@
   "tiktok": "45 hours a year on the walk to school What will you say yes to this week?\n\n#schoolrun #phonefree #parenting #presentparent #fyp",
   "facebook": "45 hours a year on the walk to school\n\nShe talked the whole way to school. He answered his phone. Wait for what that adds up to in one school year.\n\nWhat will you say yes to this week?\n\n#schoolrun #phonefree #parenting"
  },
- "updated": "2026-12-14T00:46:49"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }

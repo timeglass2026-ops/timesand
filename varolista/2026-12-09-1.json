@@ -597,7 +597,7 @@
  ],
  "key": "2026-12-09-1",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-09T00:28:25",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-09-1-v5.mp4",
  "video_sha": "15b462a4ea2737c4b4bf7af63e03e9419f6ae989",
@@ -606,8 +606,8 @@
   "tiktok": "He had months to live. He gave a lecture. What would you do with that hour?\n\n#truestory #lastlecture #randypausch #timewithkids #fyp",
   "facebook": "He had months to live. He gave a lecture.\n\nTrue story. Professor Randy Pausch's last lecture reached millions. Watch what Grandpa did with his laptop.\n\nWhat would you do with that hour?\n\n#truestory #lastlecture #randypausch"
  },
- "updated": "2026-12-10T12:01:18",
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "updated": "2026-12-15T02:00:35",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [],
  "look": {
@@ -628,5 +628,5 @@
   ],
   "mirror": true
  },
- "when": "2026-12-15T19:30:00"
+ "archived_from": "approved"
 }

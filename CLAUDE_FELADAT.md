@@ -163,6 +163,12 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 ### 0j. WHAT IF (owner 2026-12-11: "let's make videos like this, try long ones too, the What if topic is hot right now") - studied, see elemzes/WHATIF-IFVERSE-2026-12-11.md
 - **2026-12-14: the `whatif` engine look is retired.** "What if ...?" lives on as the hook and title of FILMS (0k, 0l);
   the long 16:9 What if videos are engine/anim films with `"aspect": "16:9"`. The rest of 0j is history.
+- **Long What if = one item, two films** (owner 2026-12-14: "the long ones too, only this graphics, max effort"): the
+  item is the 9:16 Short (`"format": "film"`, `script`) plus `"long_script"` (the same story as a 16:9 film:
+  `"aspect": "16:9"`, 40-90 shots, 600-1100 words, all six sets, `"keep": true` on visual beats; aim 900+ words for
+  6-7 min because shots follow the voice) and `"long_title"` ("What If ...?"). Napi offers the long one as its own
+  studio item (YouTube only, normal video, a still from shot 2 as thumbnail). Model:
+  `forgatokonyvek/20261214-1800-film-whatif-woke-up-at-80.json`.
 - `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
   present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).
 - **Title = "What If ...?" with ONE number or one instantly pictured idea** ("What If Every Minute on Your Phone Cost
