@@ -414,7 +414,7 @@
         380,
         1130
        ],
-       2.0
+       2
       ]
      ]
     },
@@ -436,7 +436,7 @@
     "set": {
      "name": "apartment",
      "rain": 0.6,
-     "book_glow": 0.0,
+     "book_glow": 0,
      "year": 1979,
      "phone": "rotary"
     },
@@ -531,7 +531,7 @@
     "set": {
      "name": "apartment",
      "rain": 0.9,
-     "book_glow": 0.0,
+     "book_glow": 0,
      "year": 1979,
      "phone": "rotary",
      "ring": [
@@ -622,7 +622,7 @@
        {
         "t": "v1-0.6",
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -672,7 +672,7 @@
     "name": "turn",
     "turn": true,
     "turn_at": 0.2,
-    "dur": 3.0,
+    "dur": 3,
     "set": {
      "name": "den",
      "fire": true,
@@ -803,7 +803,7 @@
      "fire": true,
      "rain": 0.6
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Your dad still picks up. Call him.",
     "mood": "cold",
     "sub_gold": [
@@ -899,7 +899,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.04
   },
   {
@@ -971,7 +971,7 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 3.0,
+   "dur": 3,
    "words": 7,
    "hook": false,
    "turn": true,
@@ -995,7 +995,7 @@
  "drop_at": 23.41,
  "key": "2026-12-15-12",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T07:02:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-12-v1.mp4",
  "video_sha": "17faf9334962f3a82e2232d717310108a6292ddf",
@@ -1005,5 +1005,5 @@
   "facebook": "How many calls does your dad have left?\n\nIn 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWho is waiting for you to look up?\n\n#dad #family #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T07:02:51"
+ "updated": "2026-12-15T07:27:13"
 }
