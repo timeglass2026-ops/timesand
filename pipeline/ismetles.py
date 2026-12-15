@@ -252,3 +252,26 @@ def rotate_host_line(script, recent_scripts, seed):
     free = [x for x in pool if slogan_key(x) not in used] or pool
     script["host_line"] = free[int(hashlib.sha1(str(seed).encode()).hexdigest(), 16) % len(free)]
     return script["host_line"]
+
+
+def rotate_opener(script, recent_scripts, seed):
+    """owner 2026-12-11: every video opens with Grandpa's bleeped swear line (engine/nyito.py). Never the same line or the
+    same swear word as the last videos (anti-repetition). A writer's own opener stays unless it repeats a recent line."""
+    import sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    import nyito
+    op = script.get("opener")
+    if op is False:
+        return None
+    if script.get("format") not in nyito.FORMATS and not op:
+        return None
+    used = [nyito.line_text(s["opener"]) for s in recent_scripts if isinstance(s.get("opener"), dict)]
+    last_words = [nyito.mask(s["opener"].get("word", "")).lower().strip(".,!?'") for s in recent_scripts[-2:]
+                  if isinstance(s.get("opener"), dict)]
+    if isinstance(op, dict) and op.get("word") and nyito.line_text(op) not in used and nyito.clean_parts(op):
+        op["word"] = nyito.mask(op["word"])
+        return op
+    pool = [l for l in nyito.LINES if nyito.line_text(l) not in used
+            and nyito.mask(l["word"]).lower().strip(".,!?'") not in last_words]
+    script["opener"] = nyito.pick(script, used + [nyito.line_text(l) for l in nyito.LINES if l not in pool], str(seed))
+    return script["opener"]

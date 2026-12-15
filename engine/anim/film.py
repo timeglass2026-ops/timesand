@@ -547,7 +547,22 @@ class Film:
         self.fps = int(fps or (spec.get("fps", FPS) if spec.get("fps_lock") else max(int(spec.get("fps", FPS)), FPS)))
         self.seed = int(spec.get("seed", 1))
         text.set_style(spec.get("captions", "vintage"))      # owner 2026-12-15: old-style captions like Grandpa
-        raw = spec["shots"]
+        raw = list(spec["shots"])
+        # owner 2026-12-11: EVERY video opens with Grandpa's funny line, the swear word BLEEPED + masked (engine/nyito.py)
+        self.opener = None
+        if True:          # 9:16 Shorts and (owner 2026-12-15 "ezeket is tedd bele") the long 16:9 films too
+            try:
+                import nyito
+                self.opener = nyito.film_opener(spec)
+            except ImportError:
+                self.opener = None
+        if self.opener:
+            raw = [self.opener["shot"]] + raw
+            if isinstance(spec.get("turn"), int):
+                spec = dict(spec, turn=spec["turn"] + 1)
+                self.spec = spec
+            spec = dict(spec, shots=raw)
+            self.spec = spec
         self.cache = cache or (tempfile.mkdtemp(prefix="anim-hang-") if voice else None)
         if self.cache:
             os.makedirs(self.cache, exist_ok=True)
@@ -557,6 +572,8 @@ class Film:
         self.has_voice = False
         if voice:
             self._make_lines()
+        if self.opener:
+            self._opener_line(raw, voice)
         plan = self._plan(raw)
         self.shots = []
         for i, (s, (d, va, vl)) in enumerate(zip(raw, plan)):
@@ -589,6 +606,26 @@ class Film:
         else:
             self.turn_time = next((self.starts[i] + float(s.spec.get("turn_at", 0.0)) for i, s in enumerate(self.shots)
                                    if s.spec.get("turn")), None)
+
+    def _opener_line(self, raw, voice):
+        """the opener shot: its narration was left empty so the swear word is never synthesised; now put in the
+        bleeped line (pre + BEEP + post, channel voice) and the masked text for the captions and the .srt"""
+        import nyito
+        op = self.opener
+        a = None
+        if voice:
+            try:
+                from . import voice as V
+                a, words, beep_t = nyito.film_bleeped_line(op, V, self.vpreset, cache=self.cache)
+                self.lines[0] = a
+                self.words[0] = words
+                self.has_voice = True
+            except Exception as e:
+                print("nyitó hang kihagyva:", repr(e))
+                a = None
+        raw[0] = dict(op["shot"], narration=op["text"])     # rebuilt with the real bleep time
+        if a is None:                      # no voice: the bleep comes from the effects track
+            raw[0] = dict(raw[0], sfx=list(raw[0].get("sfx", [])) + [["v0+%.2f" % op["beep_est"], "bleep", 0.5]])
 
     def _palette(self):
         """the film's own colour (spec "palette"), else one picked from the title so films differ"""

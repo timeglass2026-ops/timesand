@@ -42,3 +42,19 @@ def speak_scenes(narrations: list[str], folder: str, key: str) -> list[str | Non
             grandpa_voice.grandpa(t, base + ".wav", seed=i)
             out.append(base + ".wav")
     return out
+
+
+def speak_opener(op: dict, folder: str, key: str):
+    """The bleeped opener line (engine/nyito.py) in the channel voice. The swear word is never synthesised:
+    pre + BEEP + post. Returns (wav, beep_start_s, beep_len_s) for grandpa_engine.render(opener_audio=...),
+    or None (silent opener: the engine plays the bleep from the effects track)."""
+    if not op:
+        return None
+    try:
+        import grandpa_voice
+        n = len(op.get("word", "").replace("*", "x").strip(".,!?'"))
+        return grandpa_voice.grandpa_bleeped(op.get("pre", ""), op.get("post", ""), os.path.join(folder, f"{key}-nyito.wav"),
+                                             mood=op.get("mood", "hot"), beep=0.32 + 0.03 * min(n, 8))
+    except Exception as e:
+        print("nyitó hang kihagyva:", e)
+        return None

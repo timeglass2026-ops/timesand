@@ -258,3 +258,14 @@ Grandpa (`"shot": "grandpa"`, rocking chair + grandchild, `phone`/`down`, `say`,
 Shots: number, grandpa, icon (+ `times`), machine (money counter, `counter` in its display), head (X-ray head full of
 coins and clocks), rain (falling notes of time), stack, chart (mono chart), bill (close-up of our banknote of time), slam.
 Models: forgatokonyvek/minta/pulse-five-dollars.json, pulse-eight-years.json.
+
+## Bleeped opener (owner 2026-12-11)
+
+- Every video starts with the opener. anim films (film, rope; 9:16 and 16:9): `nyito.film_opener` adds a first shot
+  (Grandpa in the den with his cigar, the kid jumps at the bleep, a #@$%! box). Old formats (mono, legend, drama,
+  house, quad, escape, pulse) get an `opener` scene
+  (`engine/nyito.py`): Grandpa in his rocking chair snaps a funny line, the swear word is BLEEPED (1 kHz censor tone)
+  and shown masked in a red censor box, a `#@$%!` burst pops, the grandchild jumps and drops the phone.
+  Script: `"opener": {"pre", "word" (masked), "post", "kind"}` or `"opener": false`. Missing = picked from `nyito.LINES`.
+  `render(..., opener_audio=(wav, beep_start, beep_len))` from `grandpa_voice.grandpa_bleeped`; the swear word is never
+  synthesised, so it can never be heard. Without a voice the bleep comes from the effects track.

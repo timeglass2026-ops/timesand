@@ -105,3 +105,43 @@ def grandpa_old(text, out_wav, seed=0, **kw):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, "-ar", "44100", "-ac", "1", out_wav], check=True)
     os.remove(tmp)
     return out_wav
+
+
+# ---------------------------------------------------------------- owner 2026-12-11: the bleeped opener line
+
+def bleep(sec, sr, f=1000.0):
+    """The TV censor tone."""
+    n = int(sec * sr); t = np.arange(n) / sr
+    env = np.minimum(1, np.minimum(t / 0.008, (sec - t) / 0.008))
+    return (0.55 * np.sin(2 * np.pi * f * t) * env).astype(np.float32)
+
+
+def grandpa_bleeped(pre, post, out_wav, seed=0, mood="hot", preset=None, beep=0.42):
+    """Opener line with the swear word BLEEPED, in the channel voice. The word itself is never synthesised, so it can
+    never be heard: audio = pre + beep + post through one chain. Returns (wav, beep_start_s, beep_len_s)."""
+    import soundfile as sf
+    from anim import voice as V
+    sr = V.KSR
+    parts = []
+    if pre.strip():
+        parts.append(_trim(V.line(pre.strip(), preset, mood, seed=seed)))
+        parts.append(np.zeros(int(0.03 * sr), np.float32))
+    t0 = sum(len(x) for x in parts) / sr
+    peak = max([float(np.abs(x).max()) for x in parts if len(x)] or [0.5])
+    parts.append(bleep(beep, sr) * (0.6 * peak / 0.55))
+    if post.strip():
+        parts.append(np.zeros(int(0.04 * sr), np.float32))
+        parts.append(_trim(V.line(post.strip(), preset, mood, seed=seed + 1)))
+    a = np.concatenate(parts + [np.zeros(int(0.15 * sr), np.float32)]).astype(np.float32)
+    y = V.chain(a, preset, target_db=-17.0)
+    sf.write(out_wav, y, V.OUT_SR)
+    return out_wav, t0, beep
+
+
+def _trim(a, th=0.01):
+    """cut the silence around a phrase, so the beep sits tight between the words"""
+    a = np.asarray(a, np.float32)
+    idx = np.where(np.abs(a) > th)[0]
+    if not len(idx):
+        return a
+    return a[max(0, idx[0] - 240): idx[-1] + 480]
