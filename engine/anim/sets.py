@@ -6,7 +6,11 @@ shot spec ("set": {"name": "den", "fire": true, "rain": 0.6, ...}) so the same p
 
 Sets: den (Grandpa's boss room: leather wingback, fireplace, city window, books, whiskey), apartment (1976 cutaway:
 kitchen with a bare bulb | wall | TV room with the friends), stairs (the metaphor world: gold blocks from a stormy
-night up through the clouds into a sunrise).
+night up through the clouds into a sunrise), office, street, bar.
+
+Story props for the sad beats (den + apartment): "empty_chair" (seat "chair2"), "coat" (a stand with his coat and
+hat; fade "on" to 0 = gone), "lamp_out" / "lamp_off" / "lamp_on" (+ "bulb_*" in the apartment kitchen), "phone"
+(rotary | wall | mobile) + "ring" times. The set plays their sounds itself (Set.sounds).
 """
 import math
 
@@ -228,12 +232,14 @@ def floor_lamp(ctx, glow, x, floor, t, top=760, on=True, flick=1.0):
     ctx.set_source_rgb(0.45, 0.33, 0.18); ctx.fill()
     # shade
     ctx.move_to(x - 48, top + 70); ctx.line_to(x - 30, top); ctx.line_to(x + 30, top); ctx.line_to(x + 48, top + 70); ctx.close_path()
+    on = clamp(float(on), 0.0, 1.0)                 # 0..1: a lamp can dim or die (sets' "lamp" / "lamp_out")
+    edge, mid = mixc((0.26, 0.19, 0.11), (0.55, 0.38, 0.18), on), mixc((0.36, 0.28, 0.18), (0.98, 0.80, 0.50), on)
     lg = cairo.LinearGradient(x - 48, 0, x + 48, 0)
-    lg.add_color_stop_rgb(0, 0.55, 0.38, 0.18); lg.add_color_stop_rgb(0.5, 0.98, 0.80, 0.50); lg.add_color_stop_rgb(1, 0.55, 0.38, 0.18)
+    lg.add_color_stop_rgb(0, *edge); lg.add_color_stop_rgb(0.5, *mid); lg.add_color_stop_rgb(1, *edge)
     ctx.set_source(lg); ctx.fill()
-    if on:
-        fx.light_cone(ctx, glow, x, top + 70, 96, 520, floor - top - 70, col=(1.0, 0.76, 0.45), a=0.16 * flick)
-        fx.glow_dot(glow, x, top + 40, 110, (1.0, 0.75, 0.42), 0.75 * flick)
+    if on > 0.01:
+        fx.light_cone(ctx, glow, x, top + 70, 96, 520, floor - top - 70, col=(1.0, 0.76, 0.45), a=0.16 * flick * on)
+        fx.glow_dot(glow, x, top + 40, 110, (1.0, 0.75, 0.42), 0.75 * flick * on)
 
 
 def fireplace(ctx, glow, x, floor, t, w=420, h=360, on=True):
@@ -282,8 +288,10 @@ def bare_bulb(ctx, glow, x, y_ceiling, y_bulb, t, sway=True, on=1.0):
     dx = 6 * math.sin(t * 0.9) if sway else 0
     _line(ctx, [(x, y_ceiling), (x + dx, y_bulb - 18)], (0.05, 0.05, 0.05), 3)
     _rect(ctx, x + dx - 9, y_bulb - 22, 18, 12, (0.25, 0.22, 0.2))
-    ctx.arc(x + dx, y_bulb, 16, 0, 2 * math.pi); ctx.set_source_rgba(1.0, 0.92, 0.7, on); ctx.fill()
-    fx.glow_dot(glow, x + dx, y_bulb, 70, (1.0, 0.78, 0.45), 0.8 * on)
+    ctx.arc(x + dx, y_bulb, 16, 0, 2 * math.pi); ctx.set_source_rgba(0.42, 0.40, 0.37, 0.9); ctx.fill()   # dead glass
+    if on > 0.01:
+        ctx.arc(x + dx, y_bulb, 16, 0, 2 * math.pi); ctx.set_source_rgba(1.0, 0.92, 0.7, on); ctx.fill()
+        fx.glow_dot(glow, x + dx, y_bulb, 70, (1.0, 0.78, 0.45), 0.8 * on)
     return x + dx
 
 
@@ -336,6 +344,241 @@ def wall_clock(ctx, x, y, t, r=38, speed=1.0):
         _line(ctx, [(x, y), (x + math.sin(a) * ln, y - math.cos(a) * ln)], (0.1, 0.1, 0.1) if k < 2 else (0.7, 0.1, 0.1), w)
 
 
+# ------------------------------------------------------------------ story props (sad beats: the empty chair, the
+# coat nobody takes, the lamp that goes out, the phone that rings)
+_DIE = (0.35, 1.0, 0.12, 0.9, 0.0, 0.7, 0.05, 0.45, 0.0, 0.2, 0.0, 0.0)     # a bulb dying: 12 steps over 0.5 s
+_WAKE = (0.0, 0.6, 0.0, 1.0, 0.45, 1.0)                                   # a lamp switched on: 6 steps over 0.25 s
+
+
+def light_switch(spec=1.0, out=None, on=None, off=None):
+    """brightness 0..1 of a lamp over shot time: spec = 1 / 0 or a [[t, v], ...] track; out = the bulb flickers
+    and dies, dark from that time; off = somebody switches it off at that time; on = dark until then, then it is
+    switched on and flickers up. Returns k(t) (k.out / k.on / k.off for the sounds)."""
+    tr = Track.of(1.0 if spec is None else (float(spec) if isinstance(spec, bool) else spec))
+    o, n, f = (None if v is None else float(v) for v in (out, on, off))
+
+    def k(t):
+        v = float(tr(t))
+        if n is not None:
+            if t < n:
+                v = 0.0
+            elif t < n + 0.25:
+                v *= _WAKE[min(len(_WAKE) - 1, int((t - n) / 0.25 * len(_WAKE)))]
+        if f is not None and t >= f and (n is None or f > n):
+            v = 0.0
+        if o is not None and (n is None or o > n):
+            if t >= o:
+                v = 0.0
+            elif t > o - 0.5:
+                v *= _DIE[min(len(_DIE) - 1, int((t - (o - 0.5)) / 0.5 * len(_DIE)))]
+        return clamp(v, 0.0, 1.0)
+    k.out, k.on, k.off = o, n, f
+    return k
+
+
+RING_CYCLE = {"rotary": 2.2, "wall": 2.2, "mobile": 1.1}      # brr-brr + pause | buzz + pause
+
+
+def ring_spans(spec):
+    """"ring": 1.2 (one call from 1.2 s, rings 4.4 s) | [1.2, 5] | [[1.2, 5], [8, 9.5]] -> [(t0, t1), ...]"""
+    if spec is None or spec is False:
+        return []
+    if isinstance(spec, (int, float)):
+        return [(float(spec), float(spec) + 4.4)]
+    if len(spec) == 2 and not any(isinstance(v, (list, tuple)) for v in spec):
+        return [(float(spec[0]), float(spec[1]))]
+    return [(float(a), float(b)) for a, b in spec]
+
+
+def ring_at(spans, t, kind="rotary"):
+    """how hard the phone shakes at t: 1 while the bell (or the buzzer) sounds, 0 in the pauses"""
+    cyc = RING_CYCLE.get(kind, 2.2)
+    for t0, t1 in spans:
+        if t0 <= t < t1:
+            u = (t - t0) % cyc
+            if kind == "mobile":
+                return 1.0 if u < 0.45 else 0.0
+            return 1.0 if (u < 0.4 or 0.6 <= u < 1.0) else 0.0
+    return 0.0
+
+
+def _ring_marks(ctx, x, y, t, k, r0=34, col=(1.0, 0.93, 0.75)):
+    """the little curved shake lines on both sides of a ringing phone"""
+    if k <= 0:
+        return
+    for side in (-1, 1):
+        for i in range(2):
+            r = r0 + i * 16 + 3 * math.sin(t * 40 + i)
+            a0 = math.pi * (0.78 if side < 0 else -0.22)
+            ctx.new_sub_path()
+            ctx.arc(x, y, r, a0, a0 + math.pi * 0.44)
+            ctx.set_source_rgba(col[0], col[1], col[2], 0.85 * k * (1 - 0.35 * i)); ctx.set_line_width(3.2 - i)
+            ctx.stroke()
+
+
+def rotary_phone(ctx, glow, x, y, t, ring=0.0, s=1.0, col=(0.06, 0.055, 0.05)):
+    """a heavy black desk telephone standing on a table top at y; ring 0..1 = the handset jumps on its cradle"""
+    jx = 1.6 * math.sin(t * 2 * math.pi * 17) * ring
+    jy = -abs(math.sin(t * 2 * math.pi * 21)) * 5 * ring
+    ctx.save(); ctx.translate(x + jx, y); ctx.scale(s, s)
+    # body: a rounded trapezoid with the dial on its face
+    ctx.move_to(-46, 0); ctx.line_to(-36, -44); ctx.curve_to(-30, -52, 30, -52, 36, -44); ctx.line_to(46, 0); ctx.close_path()
+    lg = cairo.LinearGradient(0, -52, 0, 0)
+    lg.add_color_stop_rgb(0, col[0] + 0.16, col[1] + 0.15, col[2] + 0.14); lg.add_color_stop_rgb(0.35, *col); lg.add_color_stop_rgb(1, *col)
+    ctx.set_source(lg); ctx.fill()
+    ctx.arc(0, -22, 15, 0, 2 * math.pi); ctx.set_source_rgb(0.82, 0.78, 0.68); ctx.fill()
+    for i in range(10):
+        a = math.pi * (0.75 + 1.5 * i / 9.0)
+        ctx.arc(10.5 * math.cos(a), -22 + 10.5 * math.sin(a), 2.4, 0, 2 * math.pi); ctx.set_source_rgb(0.12, 0.11, 0.1); ctx.fill()
+    ctx.arc(0, -22, 4, 0, 2 * math.pi); ctx.set_source_rgb(0.75, 0.6, 0.3); ctx.fill()
+    # handset on the cradle: two cups and the grip
+    ctx.translate(0, jy)
+    for cx in (-34, 34):
+        ctx.save(); ctx.translate(cx, -58); ctx.scale(1, 0.55); ctx.arc(0, 0, 15, 0, 2 * math.pi); ctx.restore()
+        ctx.set_source_rgb(*col); ctx.fill()
+    ctx.move_to(-38, -66); ctx.curve_to(-20, -80, 20, -80, 38, -66); ctx.line_to(30, -58); ctx.curve_to(14, -68, -14, -68, -30, -58)
+    ctx.close_path(); ctx.set_source_rgb(col[0] + 0.05, col[1] + 0.05, col[2] + 0.05); ctx.fill()
+    _line(ctx, [(-30, -73), (30, -73)], (1, 1, 1), 2, 0.18)
+    ctx.restore()
+    _ring_marks(ctx, x, y - 60 * s, t, ring, r0=58 * s)
+
+
+def wall_phone(ctx, glow, x, y, t, ring=0.0, col=(0.62, 0.52, 0.30)):
+    """a 1970s kitchen wall telephone (mustard plastic, rotary dial, curly cord); (x, y) = top centre"""
+    jy = -abs(math.sin(t * 2 * math.pi * 21)) * 4 * ring
+    dark = tuple(c * 0.62 for c in col)
+    rr(ctx, x - 38, y, 76, 120, 12); ctx.set_source_rgb(*col); ctx.fill()
+    rr(ctx, x - 38, y, 76, 120, 12); ctx.set_source_rgba(0, 0, 0, 0.35); ctx.set_line_width(2.5); ctx.stroke()
+    ctx.arc(x + 4, y + 70, 22, 0, 2 * math.pi); ctx.set_source_rgb(0.92, 0.88, 0.76); ctx.fill()
+    for i in range(10):
+        a = math.pi * (0.75 + 1.5 * i / 9.0)
+        ctx.arc(x + 4 + 15 * math.cos(a), y + 70 + 15 * math.sin(a), 3.1, 0, 2 * math.pi); ctx.set_source_rgb(*dark); ctx.fill()
+    # handset hanging on the left side, the cord curling down under it
+    hx = x - 52
+    ctx.save(); ctx.translate(0, jy)
+    rr(ctx, hx - 11, y - 6, 22, 140, 10); ctx.set_source_rgb(*col); ctx.fill()
+    for cy in (y + 2, y + 122):
+        ctx.save(); ctx.translate(hx, cy); ctx.scale(0.75, 1); ctx.arc(0, 0, 15, 0, 2 * math.pi); ctx.restore()
+        ctx.set_source_rgb(*dark); ctx.fill()
+    ctx.restore()
+    pts = [(hx + 2 + 9 * math.sin(i * 1.1), y + 135 + i * 7.5 + 3 * math.sin(t * 2 + i * 0.4) * (1 + 2 * ring)) for i in range(18)]
+    _line(ctx, pts, dark, 3.4)
+    _ring_marks(ctx, x, y + 30, t, ring, r0=62)
+
+
+def mobile_phone(ctx, glow, x, y, t, ring=0.0):
+    """a smartphone lying face up on a table top at y: the screen lights the room and it buzzes when it rings"""
+    jx = 2.2 * math.sin(t * 2 * math.pi * 31) * ring
+    ctx.save(); ctx.translate(x + jx, y)
+    ctx.move_to(-38, -4); ctx.line_to(30, -4); ctx.line_to(40, -13); ctx.line_to(-28, -13); ctx.close_path()
+    ctx.set_source_rgb(0.05, 0.05, 0.06); ctx.fill()
+    _rect(ctx, -38, -4, 68, 4, (0.12, 0.12, 0.14))
+    if ring > 0:
+        ctx.move_to(-33, -6); ctx.line_to(27, -6); ctx.line_to(35, -12); ctx.line_to(-25, -12); ctx.close_path()
+        ctx.set_source_rgba(0.80, 0.90, 1.0, 0.95 * ring); ctx.fill()
+    ctx.restore()
+    if ring > 0:
+        fx.glow_dot(glow, x, y - 14, 70, (0.7, 0.85, 1.0), 0.6 * ring)
+        fx.room_light(ctx, x, y - 40, 260, (0.55, 0.7, 1.0), 0.12 * ring)
+        for i in range(3):                                   # buzz lines
+            yy = y - 8 - i * 7
+            _line(ctx, [(x - 54 - i * 3, yy), (x - 46 - i * 3, yy)], (0.85, 0.92, 1.0), 2, 0.7 * ring)
+            _line(ctx, [(x + 50 + i * 3, yy), (x + 58 + i * 3, yy)], (0.85, 0.92, 1.0), 2, 0.7 * ring)
+
+
+def coat_stand(ctx, x, floor, coat=1.0, hat=True, scarf=False, s=1.0, col=(0.30, 0.27, 0.26), t=0.0):
+    """a bentwood coat stand; coat 0..1 = the overcoat (and the hat) still hanging on it - fade it to 0 and the
+    stand is empty: somebody left and is not coming back"""
+    wood, hi = (0.20, 0.12, 0.07), (0.42, 0.28, 0.15)
+    ctx.save(); ctx.translate(x, floor); ctx.scale(s, s)
+    for fx_ in (-1, 1):                                       # three curved feet
+        ctx.move_to(0, -70); ctx.curve_to(fx_ * 20, -30, fx_ * 50, -6, fx_ * 78, 0)
+        ctx.set_source_rgb(*wood); ctx.set_line_width(9); ctx.stroke()
+    ctx.move_to(0, -70); ctx.line_to(4, 0); ctx.set_line_width(8); ctx.stroke()
+    _rect(ctx, -6, -600, 12, 540, wood)
+    _rect(ctx, -2, -600, 3, 540, hi, 0.6)
+    for side in (-1, 1):                                      # hooks at the top
+        ctx.move_to(0, -575); ctx.curve_to(side * 30, -580, side * 52, -560, side * 50, -536)
+        ctx.curve_to(side * 49, -526, side * 40, -526, side * 40, -534)
+        ctx.set_source_rgb(*wood); ctx.set_line_width(7); ctx.stroke()
+    ctx.arc(0, -608, 11, 0, 2 * math.pi); ctx.set_source_rgb(*wood); ctx.fill()
+    if scarf:                                                 # a red knitted scarf on the right hook
+        ctx.move_to(40, -536); ctx.curve_to(56, -470, 30, -420, 52, -330); ctx.line_to(70, -334)
+        ctx.curve_to(52, -420, 76, -470, 52, -540); ctx.close_path()
+        ctx.set_source_rgb(0.62, 0.10, 0.10); ctx.fill()
+        for i in range(6):
+            _line(ctx, [(54 + i * 3, -336), (54 + i * 3, -318)], (0.62, 0.10, 0.10), 2.2)
+    coat = clamp(float(coat), 0.0, 1.0)
+    if coat > 0.01:
+        ctx.push_group()
+        ctx.save()
+        sway = 0.8 * math.sin(t * 0.9)
+        ctx.translate(-40, -534); ctx.rotate(math.radians(sway))
+        dark, light = tuple(c * 0.6 for c in col), tuple(min(1, c * 1.45 + 0.03) for c in col)
+        # the overcoat: shoulders off the hook, long body, a sleeve hanging in front
+        ctx.move_to(-4, 0); ctx.curve_to(-40, 6, -58, 22, -60, 52); ctx.line_to(-70, 380); ctx.line_to(66, 380)
+        ctx.line_to(58, 52); ctx.curve_to(56, 22, 38, 6, 4, 0); ctx.close_path()
+        lg = cairo.LinearGradient(-70, 0, 66, 0)
+        lg.add_color_stop_rgb(0, *dark); lg.add_color_stop_rgb(0.45, *col); lg.add_color_stop_rgb(1, *dark)
+        ctx.set_source(lg); ctx.fill()
+        ctx.move_to(58, 52); ctx.line_to(66, 380)                                         # rim light on the wool
+        ctx.set_source_rgba(1.0, 0.85, 0.6, 0.30); ctx.set_line_width(3); ctx.stroke()
+        ctx.move_to(-14, 4); ctx.line_to(-2, 150); ctx.line_to(12, 4)                     # lapels
+        ctx.set_source_rgb(*light); ctx.set_line_width(3); ctx.stroke()
+        _line(ctx, [(-2, 150), (-4, 378)], dark, 2.5)
+        for by in (180, 240, 300):
+            ctx.arc(8, by, 4.5, 0, 2 * math.pi); ctx.set_source_rgb(*dark); ctx.fill()
+        ctx.move_to(40, 50); ctx.curve_to(58, 120, 52, 230, 50, 300); ctx.line_to(28, 302)    # sleeve
+        ctx.curve_to(30, 230, 34, 130, 20, 60); ctx.close_path(); ctx.set_source_rgb(*dark); ctx.fill()
+        ctx.restore()
+        if hat:                                               # a fedora on the top knob
+            hc = (0.30, 0.25, 0.21)
+            ctx.save(); ctx.translate(0, -614); ctx.scale(1, 0.22); ctx.arc(0, 0, 56, 0, 2 * math.pi); ctx.restore()
+            ctx.set_source_rgb(*hc); ctx.fill()
+            ctx.move_to(-33, -616); ctx.curve_to(-33, -654, -20, -660, 0, -651); ctx.curve_to(20, -660, 33, -654, 33, -616)
+            ctx.close_path()
+            hg = cairo.LinearGradient(0, -660, 0, -616)
+            hg.add_color_stop_rgb(0, 0.46, 0.39, 0.32); hg.add_color_stop_rgb(1, *hc)
+            ctx.set_source(hg); ctx.fill()
+            _rect(ctx, -33, -630, 66, 10, (0.12, 0.08, 0.07))
+        ctx.pop_group_to_source(); ctx.paint_with_alpha(coat)
+    ctx.restore()
+
+
+def knit_shawl(ctx):
+    """a cream knitted shawl draped over the top corner of a wingback's back (in the chair's own coordinates)"""
+    ctx.move_to(-186, -446)
+    ctx.curve_to(-190, -500, -178, -548, -146, -556)          # up the outer side to the top
+    ctx.curve_to(-118, -562, -98, -540, -92, -512)            # over the top
+    ctx.line_to(-76, -396)                                    # down the seat side
+    ctx.curve_to(-112, -400, -150, -416, -186, -446)          # the folded lower edge
+    ctx.close_path()
+    lg = cairo.LinearGradient(-190, -560, -76, -400)
+    lg.add_color_stop_rgb(0, 0.70, 0.64, 0.52); lg.add_color_stop_rgb(0.45, 0.90, 0.84, 0.70); lg.add_color_stop_rgb(1, 0.66, 0.60, 0.48)
+    ctx.set_source(lg); ctx.fill()
+    for r in range(4):                                        # knit rows
+        y = -530 + r * 26
+        for c in range(3 - (r == 0)):
+            px = -170 + c * 24 + r * 9
+            ctx.move_to(px, y); ctx.line_to(px + 6, y + 8); ctx.line_to(px + 12, y)
+            ctx.set_source_rgba(0.45, 0.40, 0.32, 0.55); ctx.set_line_width(1.8); ctx.stroke()
+    for i in range(11):                                       # fringe hanging from the lower edge
+        u = i / 10.0
+        px = -78 + (-184 + 78) * u
+        py = -397 + (-445 + 397) * u - 10 * math.sin(math.pi * u)
+        _line(ctx, [(px, py), (px + 1, py + 20)], (0.80, 0.74, 0.60), 2.2)
+
+
+def reading_glasses(ctx, x, y, s=1.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    for cx in (-14, 14):
+        ctx.save(); ctx.translate(cx, 0); ctx.scale(1, 0.45); ctx.arc(0, 0, 11, 0, 2 * math.pi); ctx.restore()
+        ctx.set_source_rgba(0.85, 0.9, 1.0, 0.25); ctx.fill_preserve()
+        ctx.set_source_rgb(0.75, 0.6, 0.3); ctx.set_line_width(2); ctx.stroke()
+    _line(ctx, [(-4, -1), (4, -1)], (0.75, 0.6, 0.3), 2)
+    ctx.restore()
+
+
 # ------------------------------------------------------------------ sets
 class Set:
     name = "set"
@@ -345,9 +588,47 @@ class Set:
     def __init__(self, spec=None, seed=0):
         self.spec = dict(spec or {})
         self.seed = seed
+        self.occupied = set()          # seats an actor sits in (the film fills it): their fronts come with the sitter
 
     def ground(self, x, t=None):
         return self.floor
+
+    def sounds(self, dur):
+        """[(t, sound, gain)] the set makes by itself in a shot of this length (lamp clicks, a ringing phone)"""
+        out = []
+        for k in getattr(self, "_switches", ()):
+            if k.out is not None and 0 <= k.out <= dur + 0.5:
+                out.append((max(0.0, k.out - 0.5), "fizz", 0.3))         # the dying bulb crackles
+            for tt in (k.on, k.off):
+                if tt is not None and 0 <= tt <= dur:
+                    out.append((tt, "click", 0.4))
+        kind = getattr(self, "phone", None)
+        for t0, t1 in getattr(self, "rings", ()):
+            cyc = RING_CYCLE.get(kind or "rotary", 2.2)
+            tt = t0
+            while tt < min(t1, dur) - 0.05:
+                out.append((tt, "phone_buzz" if kind == "mobile" else "phone_ring", 0.3 if kind == "mobile" else 0.34))
+                tt += cyc
+        return out
+
+    def _props_opts(self):
+        """the shared story-prop options: coat (stand), phone + ring"""
+        c = self.opt("coat")
+        self.coat = None
+        if c is not None and c is not False:
+            d = c if isinstance(c, dict) else {"on": c}
+            on = d.get("on", 1.0)
+            self.coat = dict(x=d.get("x"), on=Track.of(1.0 if on is True else on), hat=d.get("hat", True),
+                             scarf=d.get("scarf", False), col=tuple(d.get("col", (0.30, 0.27, 0.26))))
+        p = self.opt("phone")
+        self.phone = None if not p else ("rotary" if p is True else str(p))
+        self.rings = ring_spans(self.opt("ring")) if self.phone else []
+
+    def _coat(self, c, t, x_default):
+        if self.coat:
+            coat_stand(c, float(self.coat["x"] if self.coat["x"] is not None else x_default), self.floor,
+                       coat=float(self.coat["on"](t)), hat=self.coat["hat"], scarf=self.coat["scarf"],
+                       col=self.coat["col"], t=t)
 
     def back(self, F):
         pass
@@ -373,13 +654,29 @@ class Den(Set):
         self.chair_x = float(self.opt("chair_x", 300))
         self.chair_s = float(self.opt("chair_s", 0.78))
         self.fire_on = bool(self.opt("fire", True))
+        self.lamp = light_switch(self.opt("lamp", 1.0), self.opt("lamp_out"), self.opt("lamp_on"), self.opt("lamp_off"))
+        self._switches = (self.lamp,)
+        self._props_opts()
+        ec = self.opt("empty_chair")
+        self.chair2 = None
+        if ec is not None and ec is not False:            # Grandma's chair across the rug (true | x | {..})
+            d = ec if isinstance(ec, dict) else ({} if ec is True else {"x": ec})
+            self.chair2 = dict(x=float(d.get("x", 860)), s=float(d.get("s", 0.74)), f=-1 if float(d.get("f", -1)) < 0 else 1,
+                               col=tuple(d.get("col", (0.25, 0.13, 0.23))), shawl=d.get("shawl", True),
+                               glasses=d.get("glasses", True))
 
     def seat(self):
         """where a sitter's pelvis goes in the wingback"""
         return self.chair_x - 30 * self.chair_s, self.floor - 168 * self.chair_s
 
     def seats(self):
-        return {"chair": {"seat": list(self.seat()), "rest": list(self.armrest()), "front": self.chair_front}}
+        out = {"chair": {"seat": list(self.seat()), "rest": list(self.armrest()), "front": self.chair_front, "f": 1}}
+        c2 = self.chair2
+        if c2:
+            out["chair2"] = {"seat": [c2["x"] - 30 * c2["s"] * c2["f"], self.floor - 168 * c2["s"]],
+                             "rest": [c2["x"] + 62 * c2["s"] * c2["f"], self.floor - 296 * c2["s"]],
+                             "front": self.chair2_front, "f": c2["f"]}
+        return out
 
     def armrest(self):
         """where the sitter's near hand rests: the top of the rolled armrest front"""
@@ -387,6 +684,23 @@ class Den(Set):
 
     def chair_front(self, ctx):
         wingback(ctx, self.chair_x, self.floor, self.chair_s, 1, "front")
+
+    def chair2_front(self, ctx):
+        c2 = self.chair2
+        wingback(ctx, c2["x"], self.floor, c2["s"], c2["f"], "front", col=c2["col"])
+
+    def _chair2(self, c):
+        """the empty chair: her velvet wingback with the knitted shawl still on it, her glasses on the armrest"""
+        c2 = self.chair2
+        x, s, f = c2["x"], c2["s"], c2["f"]
+        soft_shadow(c, x, self.floor + 5, 230 * s, 30, 0.55)
+        wingback(c, x, self.floor, s, f, "back", col=c2["col"])
+        if c2["shawl"]:
+            c.save(); c.translate(x, self.floor); c.scale(s * f, s); knit_shawl(c); c.restore()
+        if "chair2" not in self.occupied:
+            wingback(c, x, self.floor, s, f, "front", col=c2["col"])
+            if c2["glasses"]:
+                reading_glasses(c, x + 8 * s * f, self.floor - 299 * s, s * 1.1)
 
     def back(self, F):
         t = F.t
@@ -428,11 +742,23 @@ class Den(Set):
             c.arc(0, 0, 600, 0, 2 * math.pi); c.set_source_rgba(0.75, 0.55, 0.25, 0.8); c.set_line_width(10); c.stroke()
             c.arc(0, 0, 420, 0, 2 * math.pi); c.set_source_rgba(0.75, 0.55, 0.25, 0.4); c.set_line_width(6); c.stroke()
             c.restore()
-            floor_lamp(c, g, self.chair_x - 210, 1400, t, top=700, flick=0.8)
+            floor_lamp(c, g, self.chair_x - 210, 1400, t, top=700, flick=0.8, on=self.lamp(t))
+            self._coat(c, t, 1130)
+            if self.chair2:
+                self._chair2(c)
             soft_shadow(c, self.chair_x, 1405, 260 * self.chair_s, 34, 0.6)
             wingback(c, self.chair_x, 1400, self.chair_s, 1, "back")
+            if "chair" not in self.occupied:     # nobody in his chair: its arm comes with the set, not a sitter
+                wingback(c, self.chair_x, 1400, self.chair_s, 1, "front")
             if self.opt("table", True):
-                side_table(c, g, self.chair_x + 250, 1400, t)
+                tx = self.chair_x + 250
+                side_table(c, g, tx, 1400, t, ashtray=not self.phone)
+                if self.phone:
+                    rk = ring_at(self.rings, t, self.phone)
+                    if self.phone == "mobile":
+                        mobile_phone(c, g, tx + 30, 1097, t, rk)
+                    else:
+                        rotary_phone(c, g, tx + 30, 1097, t, rk, s=0.95)
             if self.opt("desk"):
                 dx = float(self.opt("desk"))
                 _rect(c, dx - 200, 1400 - 300, 400, 22, (0.24, 0.14, 0.08))
@@ -464,12 +790,25 @@ class Den(Set):
 
     def light(self, F):
         t = F.t
+        k = self.lamp(t)
         with F.layer(1.0) as (c, g):
+            if k < 0.999:                    # the lamp is out: the room sinks into the dark and the moon takes over
+                d = 1.0 - k
+                lx = self.chair_x - 210
+                rg = cairo.RadialGradient(lx, 1000, 0, lx, 1000, 1600)
+                rg.add_color_stop_rgba(0, 0.0, 0.0, 0.02, 0.66 * d)
+                rg.add_color_stop_rgba(0.55, 0.0, 0.0, 0.02, 0.50 * d)
+                rg.add_color_stop_rgba(1, 0.0, 0.0, 0.02, 0.34 * d)
+                c.save(); c.set_source(rg); c.rectangle(-4000, -3000, 9000, 7000); c.fill(); c.restore()
             fl = 0.85 + 0.15 * noise(t * 5, 2.0) if self.fire_on else 0
             if self.fire_on:
                 fx.room_light(c, -100, 1250, 900, (1.0, 0.45, 0.15), 0.10 * fl)
-            fx.room_light(c, 740, 900, 700, (0.45, 0.55, 0.9), 0.05)
-            fx.dust(c, t, self.chair_x - 330, 700, self.chair_x - 120, 1380, n=26, a=0.35, seed=5)
+            fx.room_light(c, 740, 900, 700, (0.45, 0.55, 0.9), 0.05 + 0.06 * (1 - k))
+            if self.chair2 and k < 0.999:    # moonlight finds the empty chair
+                x2 = self.chair2["x"]
+                fx.room_light(c, x2, 1150, 380, (0.55, 0.65, 1.0), 0.09 * (1 - k))
+                fx.light_pool(c, x2, 1405, 250, 26, col=(0.6, 0.7, 1.0), a=0.22 * (1 - k))
+            fx.dust(c, t, self.chair_x - 330, 700, self.chair_x - 120, 1380, n=26, a=0.35 * (0.2 + 0.8 * k), seed=5)
 
 
 class Apartment(Set):
@@ -479,6 +818,26 @@ class Apartment(Set):
     floor = 1400.0
     TABLE_X = 640.0
     TV_X = 2140.0
+
+    def __init__(self, spec=None, seed=0):
+        super().__init__(spec, seed)
+        self.bulb = light_switch(self.opt("bulb", 1.0), self.opt("bulb_out"), self.opt("bulb_on"), self.opt("bulb_off"))
+        self.lamp = light_switch(self.opt("lamp", 1.0), self.opt("lamp_out"), self.opt("lamp_on"), self.opt("lamp_off"))
+        self._switches = (self.bulb, self.lamp)
+        self._props_opts()
+        if self.phone == "rotary":
+            self.phone = "wall"                       # the kitchen has a wall telephone
+        ec = self.opt("empty_chair")
+        self.chair2 = None
+        if ec is not None and ec is not False:       # a second chair across the kitchen table, nobody in it
+            d = ec if isinstance(ec, dict) else {}
+            self.chair2 = dict(x=float(d.get("x", self.TABLE_X + 150)), plate=d.get("plate", True))
+
+    def seats(self):
+        out = {"chair": {"seat": [self.TABLE_X - 148, 1262], "f": 1}}
+        if self.chair2:
+            out["chair2"] = {"seat": [self.chair2["x"] - 2, 1262], "f": -1}
+        return out
 
     def back(self, F):
         t = F.t
@@ -535,9 +894,12 @@ class Apartment(Set):
             door(c, -60, 1400, open_k=float(Track.of(self.opt("door", 0.0))(t)))
             wall_calendar(c, 840, 560, str(self.opt("year", "1976")))
             wall_clock(c, 1000, 470, t + 3600 * 23, speed=60.0)
+            if self.phone == "wall":
+                wall_phone(c, g, 930, 800, t, ring_at(self.rings, t, "wall"))
             # fridge
             rr(c, 140, 900, 160, 500, 26); c.set_source_rgb(0.62, 0.60, 0.52); c.fill()
             _rect(c, 140, 1060, 160, 4, (0.3, 0.3, 0.28)); _rect(c, 270, 960, 8, 70, (0.4, 0.4, 0.38))
+            self._coat(c, t, 372)
             # counter + sink
             _rect(c, 960, 1080, 220, 320, (0.22, 0.18, 0.13)); _rect(c, 950, 1068, 240, 16, (0.48, 0.45, 0.40))
             # wall between the rooms (thick)
@@ -547,23 +909,37 @@ class Apartment(Set):
             couch(c, 1400, 1400, w=470, col=(0.36, 0.22, 0.13), seat_h=80)
             # side table + lamp at the couch end
             _rect(c, 1290, 1250, 90, 150, (0.20, 0.12, 0.07))
+            kl = self.lamp(t)
             c.move_to(1300, 1130); c.line_to(1370, 1130); c.line_to(1385, 1060); c.line_to(1285, 1060); c.close_path()
-            c.set_source_rgb(0.85, 0.62, 0.30); c.fill()
+            c.set_source_rgb(*mixc((0.34, 0.26, 0.15), (0.85, 0.62, 0.30), kl)); c.fill()
             _rect(c, 1330, 1130, 10, 120, (0.4, 0.3, 0.2))
-            fx.glow_dot(g, 1335, 1095, 150, (1.0, 0.7, 0.35), 0.45)
+            fx.glow_dot(g, 1335, 1095, 150, (1.0, 0.7, 0.35), 0.45 * kl)
             crt_tv(c, g, self.TV_X, 1400, t)
             # coffee table + bottles
             _rect(c, 1930, 1280, 150, 14, (0.25, 0.16, 0.09)); _rect(c, 1940, 1294, 10, 106, (0.18, 0.11, 0.06)); _rect(c, 2060, 1294, 10, 106, (0.18, 0.11, 0.06))
             for i, bx in enumerate((1945, 1985, 2030)):
                 rr(c, bx, 1210, 18, 70, 6); c.set_source_rgba(0.25, 0.45, 0.2, 0.9); c.fill()
                 _rect(c, bx + 5, 1192, 8, 20, (0.25, 0.45, 0.2), 0.9)
-            # kitchen table + chair, under the bulb
+            # kitchen table + chair, under the bulb (and the second chair nobody sits in any more)
             chair(c, self.TABLE_X - 150, 1400, f=1, s=0.92)
+            if self.chair2:
+                chair(c, self.chair2["x"], 1400, f=-1, s=0.92)
 
     def front(self, F):
         t = F.t
         with F.layer(1.0) as (c, g):
             kitchen_table(c, self.TABLE_X, 1400, w=300, h=200)
+            if self.chair2 and self.chair2["plate"]:        # her place is still laid
+                px = self.chair2["x"] - 62
+                c.save(); c.translate(px, 1197); c.scale(1, 0.24)
+                c.arc(0, 0, 36, 0, 2 * math.pi); c.set_source_rgb(0.90, 0.88, 0.82); c.fill()
+                c.arc(0, 0, 24, 0, 2 * math.pi); c.set_source_rgba(0.55, 0.52, 0.48, 0.5); c.set_line_width(3); c.stroke()
+                c.restore()
+                _line(c, [(px - 48, 1196), (px - 48, 1170)], (0.75, 0.75, 0.78), 3)       # fork
+                c.move_to(px + 40, 1196); c.line_to(px + 36, 1162); c.line_to(px + 56, 1162); c.line_to(px + 52, 1196)
+                c.close_path(); c.set_source_rgba(0.85, 0.9, 1.0, 0.35); c.fill()             # empty glass
+            if self.phone == "mobile":
+                mobile_phone(c, g, self.TABLE_X + 40, 1192, t, ring_at(self.rings, t, "mobile"))
             if self.opt("book", True):
                 c.save(); c.translate(self.TABLE_X - 30, 1196); c.scale(1, 0.32)
                 rr(c, -60, -40, 120, 80, 4); c.set_source_rgb(0.92, 0.88, 0.78); c.fill(); c.restore()
@@ -578,15 +954,27 @@ class Apartment(Set):
 
     def light(self, F):
         t = F.t
+        kb, kl = self.bulb(t), self.lamp(t)
         with F.layer(1.0) as (c, g):
-            bx = bare_bulb(c, g, self.TABLE_X - 20, -200, 860, t)
-            fx.light_cone(c, g, bx, 880, 60, 560, 520, col=(1.0, 0.80, 0.50), a=0.22)
-            fx.light_pool(c, self.TABLE_X, 1200, 260, 26, a=0.45)
-            fx.dust(c, t, bx - 200, 900, bx + 200, 1380, n=30, seed=8)
+            for k, (lx, ly, r, a) in ((kb, (self.TABLE_X, 1000, 1100, 0.64)), (kl, (1335, 1100, 900, 0.48))):
+                if k < 0.999:               # a light is out: its side of the flat goes dark, the rainy night comes in
+                    rg = cairo.RadialGradient(lx, ly, 0, lx, ly, r)
+                    rg.add_color_stop_rgba(0, 0.0, 0.0, 0.02, a * (1 - k))
+                    rg.add_color_stop_rgba(0.6, 0.0, 0.0, 0.02, a * 0.8 * (1 - k))
+                    rg.add_color_stop_rgba(1, 0.0, 0.0, 0.02, 0)
+                    c.save(); c.set_source(rg); c.arc(lx, ly, r, 0, 2 * math.pi); c.fill(); c.restore()
+            bx = bare_bulb(c, g, self.TABLE_X - 20, -200, 860, t, on=kb)
+            if kb > 0.01:
+                fx.light_cone(c, g, bx, 880, 60, 560, 520, col=(1.0, 0.80, 0.50), a=0.22 * kb)
+                fx.light_pool(c, self.TABLE_X, 1200, 260, 26, a=0.45 * kb)
+            else:
+                fx.room_light(c, 400, 700, 520, (0.45, 0.55, 0.9), 0.06)       # only the window's grey light
+            fx.dust(c, t, bx - 200, 900, bx + 200, 1380, n=30, a=0.35 * (0.15 + 0.85 * kb), seed=8)
             k = 0.6 + 0.4 * (0.5 + 0.5 * noise(t * 7, 4.0))
             fx.room_light(c, self.TV_X - 17, 1160, 820, (0.45, 0.6, 1.0), 0.16 * k)
-            fx.room_light(c, 1335, 1100, 620, (1.0, 0.62, 0.30), 0.10)
-            fx.light_pool(c, 1335, 1250, 70, 10, a=0.4)
+            if kl > 0.01:
+                fx.room_light(c, 1335, 1100, 620, (1.0, 0.62, 0.30), 0.10 * kl)
+                fx.light_pool(c, 1335, 1250, 70, 10, a=0.4 * kl)
             # cigarette haze in the TV room
             fx.smoke(c, t, (1700, 1150), rate=2.0, life=6.0, rise=40, spread=80, size=40, a=0.05, seed=3.0, wind=10)
 

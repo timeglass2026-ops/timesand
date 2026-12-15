@@ -66,11 +66,11 @@ follow camera or a shot that already zooms a lot). `"punch_in": false|true` on t
 ### Sets and their coordinates (world px, floor/ground y)
 - `den` floor 1400. Wingback at x 300 (`"seat": "chair"` puts the sitter in it, hand on the armrest, armrest drawn
   over the hips). Rug centre 560, side table 550, window 540-940, bookshelf 1060-1530. Kid on the rug: `x 700, f -1,
-  sit floor_phone seat [700, 1382]`. Options: `fire`, `chair_x`, `chair_s`, `desk` (x), `rain`.
+  sit floor_phone seat [700, 1382]`. Options: `fire`, `chair_x`, `chair_s`, `desk` (x), `rain`, story props below.
 - `apartment` floor 1400, 1976 at night, rain. Kitchen x 0-1080: door at the left (`door`: 0..1 or a track), table
   x 490-790 (top y 1200), chair seat `[492, 1262]`, desk point `[610, 1192]`, book on the table (`book_glow` track).
   Wall 1100-1200. TV room x 1200-2300: couch 1400-1870 (seat y 1270), lamp 1335, coffee table with bottles 1930-2080,
-  TV 2140. Adults h 480 fit the furniture.
+  TV 2140. Adults h 480 fit the furniture. Seats `chair` (and `chair2` with `empty_chair`). Story props below.
 - `stairs` the metaphor world: block i at `(120 + 120 i, 1500 - 64 i)`, its top = y - 32; ground left of block 0 = 1532.
   `grow` (blocks visible, track), `break` [t, first, count], `strikes` [t ...], `storm` 0..1, `sky` 0 night .. 1
   sunrise (track), `summit` index (a rock plateau above the clouds), `sun_screen` [x, y]. Characters h 320.
@@ -84,6 +84,26 @@ follow camera or a shot that already zooms a lot). `"punch_in": false|true` on t
 - `bar` floor 1400: backlit bottles, mirror, counter x 120-1300 with stools `stool1`-`stool3` (330 / 640 / 950),
   Grandpa's leather booth `"seat": "booth"` ([1750, 1262], table to his right) under the pink "GRANDPA'S" neon.
   Options: `era` now (rich) | old, `sign` (wall neon, default WHISKEY / BAR), `neon`, `booth_sign`, `booth_neon`.
+
+### Story props: the sad beats (2026-12-15, for the storyteller: time stories very sad)
+Set options on `den` and `apartment` (times are shot time, `"v1-0.3"` style works):
+- `"empty_chair": true` - den: Grandma's plum velvet wingback across the rug (x 860, facing Grandpa), her knitted
+  shawl over the back, her reading glasses on the armrest (`{"x", "shawl", "glasses", "col"}`); apartment: a second
+  chair across the kitchen table, her place still laid (`{"plate": false}` to clear it). Seat `"chair2"`: sit
+  somebody in it and fade them out with the actor's `"alpha"` track (`[[0, 1], [0.8, 1], [2.2, 0]]`) = she is gone,
+  the chair stays (its arm is drawn solid over a fading sitter). When the den lamp is off, moonlight finds the chair.
+- `"coat": true` - a bentwood coat stand with his overcoat and fedora (den x 1130, apartment x 372). `{"on": track,
+  "x", "hat", "scarf": true (a red scarf), "col"}`: fade `on` to 0 = the coat is gone, the stand stays empty.
+- `"lamp_out": t` (den floor lamp, apartment TV-room lamp) / `"bulb_out": t` (apartment kitchen bulb): the bulb
+  flickers for 0.5 s and dies at t, the room sinks into the dark (crackle sound by itself). `"lamp_off": t` = somebody
+  switches it off (click), `"lamp_on": t` = dark until t, then switched on. `"lamp": 0..1 | track` = direct.
+- `"phone": true | "rotary" | "wall" | "mobile"` + `"ring": t | [t0, t1] | [[t0, t1], ...]` - den: a black rotary
+  telephone on the side table (or a smartphone that lights up and buzzes); apartment: the mustard wall telephone by
+  the calendar (or a smartphone on the table). While it rings the handset jumps, shake marks show and the bell
+  (brr-brr every 2.2 s) or the buzz (every 1.1 s) plays by itself. Nobody picks up = the saddest beat.
+- Sounds for `"sfx"` (`[[t, name, gain]]`): `audio.NAMES` (also `phone_ring`, `phone_buzz`, `click`, `fizz`,
+  `heart`, `tick`); loop beds for `"beds"` (`[[name, gain]]`): `audio.BEDS` (`clock` = a slow tick-tock, time
+  running out; rain, fire, tv, wind, write). `validate` rejects unknown names.
 
 ### Actors
 `{"id", "kind": adult|old|kid|woman, "h", "look", "x", "f": 1 right | -1 left, "props": {"r": "cigar"}, "z",

@@ -16,7 +16,8 @@ Film spec (JSON):
   "punch_in": true,                 # editor's punch-in on the strongest word of long talking shots (default: 16:9)
   "captions": "vintage",            # caption look: vintage (old Hollywood / art deco, default) or modern (Poppins)
   "shots": [
-    {"set": {"name": "den", "fire": true},
+    {"set": {"name": "den", "fire": true},   # + story props: "empty_chair", "coat", "lamp_out", "phone" + "ring"
+                                    # (anim/README.md "Story props"); the set plays their sounds itself
      "dur": 3.4,                    # length of a shot without narration; with narration only for the turn shot,
                                     # the last shot and "keep": true shots (then it is a minimum)
      "narration": "At twenty-five, I didn't have a dime.",
@@ -26,7 +27,7 @@ Film spec (JSON):
      "text": [ {"t": 0.3, "dur": 2.6, "box": "BROKE AT 25.", "gold": ["25."]} ],
      "trans": {"type": "bubble", "dur": 0.9},     # how this shot comes in (bubble: cloud over Grandpa's head)
      "fx": {"smoke": true},
-     "sfx": [[1.2, "boom", 0.6]], "beds": [["fire", 0.12]],
+     "sfx": [[1.2, "boom", 0.6]], "beds": [["fire", 0.12]],   # names: audio.NAMES / audio.BEDS
      "grade": "den", "mblur": 1, "speed": 1.0,
      "beats": true,                 # the speaker nods / leans / marks the stressed words with his hand (default on)
      "punch_in": false}             # this shot only
@@ -102,7 +103,11 @@ class Shot:
                     item.setdefault("desk", list(sp["desk"]))
                 if sp.get("front"):
                     a["in_chair"] = nm
+                if sp.get("f"):
+                    a.setdefault("f", sp["f"])          # the chair decides which way its sitter faces
                 a.setdefault("x", item["seat"][0])
+                if hasattr(self.set, "occupied"):
+                    self.set.occupied.add(nm)
         return a
 
     def finalize(self, dur):
@@ -141,9 +146,14 @@ class Shot:
             for a in order:
                 if a.spec.get("behind_front", True):
                     ap = float(Track.of(a.spec.get("alpha", 1.0))(t))
+                    ex = self._extra(a, t)
+                    # a sitter fading away (a memory, a ghost): the chair stays solid, its arm is drawn after her
+                    front = ex.pop("before_near_arm", None) if ap < 0.999 else None
                     if ap > 0.01:
-                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=self._extra(a, t))
+                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=ex)
                         drawn.append((a, J, p, ex))
+                    if front is not None:
+                        front(c)
         self.set.front(F)
         with F.layer(1.0) as (c, g):
             for a in order:
@@ -833,6 +843,8 @@ class Film:
                 for j in range(6):
                     audio.play(foley, st + tc + 0.12 + j * 0.27, "clink", 0.16, seed=tc + j)
                 audio.play(foley, st + tc, "sparkle", 0.25, seed=tc)
+            for (t0, name, gain) in sh.set.sounds(d):      # lamp clicks, a dying bulb, a ringing phone
+                audio.play(foley, st + float(t0), name, float(gain), seed=t0)
             for (t0, name, gain) in sh.spec.get("sfx", []):
                 audio.play(foley, st + float(t0), name, float(gain), seed=t0)
             for b in sh.spec.get("beds", []):
@@ -995,11 +1007,42 @@ PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "b
 TEXT_KEYS = ("box", "counter", "year", "big")
 
 
+# story props for sad beats (sets.py): which sets have them
+STORY_OPTS = {"den": ("empty_chair", "coat", "phone", "ring", "lamp", "lamp_out", "lamp_on", "lamp_off"),
+              "apartment": ("empty_chair", "coat", "phone", "ring", "bulb", "bulb_out", "bulb_on", "bulb_off",
+                            "lamp", "lamp_out", "lamp_on", "lamp_off")}
+PHONES = ("rotary", "wall", "mobile")
+
+
+def _set_problems(where, name, opts):
+    out = []
+    opts = resolve_times(opts, {"v0": 0.5, "v1": 2.5, "d": 3.0})     # "v1-0.3" etc. are fine in set options too
+    have = STORY_OPTS.get(name, ())
+    every = set(STORY_OPTS["apartment"]) | set(STORY_OPTS["den"])
+    for k in opts:
+        if k in every and k not in have:
+            out.append("%s: set %s has no %r (story props: den %s; apartment %s)"
+                       % (where, name, k, ", ".join(STORY_OPTS["den"]), ", ".join(STORY_OPTS["apartment"])))
+    ph = opts.get("phone")
+    if ph not in (None, False, True) and ph not in PHONES:
+        out.append("%s: phone %r (want true or one of %s)" % (where, ph, ", ".join(PHONES)))
+    if opts.get("ring") is not None and not ph:
+        out.append("%s: \"ring\" needs \"phone\" in the set" % where)
+    for k in ("lamp_out", "lamp_on", "lamp_off", "bulb_out", "bulb_on", "bulb_off"):
+        if k in opts and not isinstance(opts[k], (int, float)):
+            out.append("%s: %s must be a time in seconds (shot time)" % (where, k))
+    try:
+        sets.ring_spans(opts.get("ring"))
+        sets.make(opts)
+    except Exception as e:
+        out.append("%s: set %s options: %s" % (where, name, e))
+    return out
+
+
 def validate(spec):
     """problems of a film script (empty list = renderable). Checks names, required fields and the house rules:
     Grandpa (boss look) on screen, a punch line first, a turn for the TikTok drop, 25-60 s of narration."""
     from .acts import ACTIONS
-    from .audio import make as _snd
     out = []
     shots = spec.get("shots") or []
     long_film = spec_aspect(spec) == "16:9"          # 16:9 = the long YouTube video (5-8 min)
@@ -1016,6 +1059,8 @@ def validate(spec):
         st = st.get("name") if isinstance(st, dict) else st
         if st not in sets.SETS:
             out.append("%s: unknown set %r (have %s)" % (where, st, ", ".join(sets.SETS)))
+        elif isinstance(sh.get("set"), dict):
+            out += _set_problems(where, st, sh["set"])
         tr = sh.get("trans") or "cut"
         tr = tr.get("type") if isinstance(tr, dict) else tr
         if tr not in TRANSITIONS:
@@ -1045,7 +1090,8 @@ def validate(spec):
                     out.append("%s: unknown sit style %r" % (where, it.get("style")))
                 if isinstance(it.get("seat"), str):
                     cls = sets.SETS.get(st)
-                    names = list(cls(sh.get("set") if isinstance(sh.get("set"), dict) else {}).seats()) if cls and hasattr(cls, "seats") else []
+                    so = resolve_times(sh.get("set"), {"v0": 0.5, "v1": 2.5, "d": 3.0}) if isinstance(sh.get("set"), dict) else {}
+                    names = list(cls(so).seats()) if cls and hasattr(cls, "seats") else []
                     if it["seat"] not in names:
                         out.append("%s: seat %r does not exist in %s (seats: %s)" % (where, it["seat"], st, ", ".join(names) or "none"))
         for tx in sh.get("text", []):
@@ -1054,10 +1100,11 @@ def validate(spec):
             if "box" in tx and len(tx["box"]) > 26:
                 out.append("%s: caption box %r too long (max 26 characters)" % (where, tx["box"]))
         for item in sh.get("sfx", []):
-            try:
-                _snd(item[1], 0.0)
-            except Exception:
-                out.append("%s: unknown sound %r" % (where, item[1]))
+            if not isinstance(item, (list, tuple)) or len(item) != 3 or item[1] not in audio.NAMES:
+                out.append("%s: sfx %r: want [t, sound, gain], sounds: %s" % (where, item, ", ".join(audio.NAMES)))
+        for item in sh.get("beds", []):
+            if not isinstance(item, (list, tuple)) or len(item) != 2 or item[0] not in audio.BEDS:
+                out.append("%s: bed %r: want [sound, gain], beds: %s" % (where, item, ", ".join(audio.BEDS)))
     if shots:
         first = len(str(shots[0].get("narration") or "").split())
         if not 2 <= first <= 9:
