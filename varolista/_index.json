@@ -1,6 +1,6 @@
 {
- "stock": 1,
- "checked": "2026-12-15T07:07:16",
+ "stock": 4,
+ "checked": "2026-12-15T07:08:28",
  "platforms": [
   "youtube",
   "facebook",
@@ -2098,7 +2098,9 @@
     "youtube": "Grandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\n#whatif #time #life #grandpaknows #animation",
     "tiktok": "What If You Could See How Many Hours You Have Left? What would you do with that hour?\n\n#whatif #time #life #grandpaknows #fyp",
     "facebook": "What If You Could See How Many Hours You Have Left?\n\nGrandpa asks: what if you woke up and saw a number above your head? Watch till the twist.\n\nWhat would you do with that hour?\n\n#whatif #time #life"
-   }
+   },
+   "long": true,
+   "thumb_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-4-v1-thumb.png"
   },
   {
    "key": "2026-12-11-5",
@@ -2150,7 +2152,9 @@
     "youtube": "Grandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.\n\n#whatif #time #family #grandpaknows #animation",
     "tiktok": "What If You Woke Up at 80 With All Your Memories? What would you do with that hour?\n\n#whatif #time #family #grandpaknows #fyp",
     "facebook": "What If You Woke Up at 80 With All Your Memories?\n\nGrandpa asks: what if you fell asleep at 30 and woke up at 80, remembering every day you skipped? Watch till the twist.\n\nWhat would you do with that hour?\n\n#whatif #time #family"
-   }
+   },
+   "long": true,
+   "thumb_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-6-v1-thumb.png"
   },
   {
    "key": "2026-12-12-1",
@@ -2349,11 +2353,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-10-v1.mp4",
    "video_sha": "9969574cffcb3766fc9c550451e5808608e002d1",
-   "when": "2026-12-15T16:02:00",
+   "when": "2026-12-15T12:41:00",
    "note": "Nincs konkrét hozamígéret: 'EXAMPLE. NOT ADVICE.' felirat a részvényes snittben.",
    "format": "film",
    "created": "2026-12-15T03:00:33",
-   "updated": "2026-12-15T06:49:14",
+   "updated": "2026-12-15T07:08:28",
    "duration": 25.8,
    "platform_text": {
     "youtube": "Same paycheck in 1978. Who's the boss now?\n\nSame desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)\n\n#wealth #grandpaknows #mindset #money #investing",
@@ -2641,7 +2645,9 @@
     "facebook": "What If You Woke Up at 80 With All Your Memories?\n\nEvery night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\nWho is waiting for you to look up?\n\n#whatif #life #time",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 2:08.4-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 128.42
+   "drop_at": 128.42,
+   "long": true,
+   "thumb_url": "https://raw.githubusercontent.com/timeglass2026-ops/timesand/main/docs/thumbs/2026-12-15-8.png"
   },
   {
    "key": "2026-12-15-9",
