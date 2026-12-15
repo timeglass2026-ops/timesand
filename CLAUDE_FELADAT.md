@@ -225,7 +225,15 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   item is the 9:16 Short (`"format": "film"`, `script`) plus `"long_script"` (the same story as a 16:9 film:
   `"aspect": "16:9"`, 40-90 shots, 600-1100 words, all six sets, `"keep": true` on visual beats; aim 900+ words for
   6-7 min because shots follow the voice) and `"long_title"` ("What If ...?"). Napi offers the long one as its own
-  studio item (YouTube only, normal video, a still from shot 2 as thumbnail). Model:
+  studio item (YouTube only, normal video, own thumbnail).
+- **Clickbait thumbnail for every long film** (owner 2026-12-15: "the long videos need a good clickbait picture, max
+  effort"): `long_script.thumb` = `{"text": ["WOKE UP", "AT 80."], "gold": ["80."], "cards": [{"shot": {...}, "t": 1.0,
+  "badge": "30"}, {"shot": {...}, "t": 1.0, "badge": "80"}]}`. 1-3 giant words (max 2 lines, max 11 characters a line,
+  the shocking number gold), two cards = BEFORE / AFTER of the story (each a single film shot without narration,
+  the figure big in frame), badges = the two numbers that clash. engine/filmthumb.py puts boss Grandpa pointing at
+  them. Check it: `python3 engine/filmthumb.py <script.json> /tmp/t.png` and look at it.
+- **Long cadence:** 2 long videos a week, Tuesday + Saturday 14:00 channel time (config `long_weekdays`, `long_time`);
+  write about 2 long What if scripts a week, not more. Model:
   `forgatokonyvek/20261214-1800-film-whatif-woke-up-at-80.json`.
 - `"format": "whatif"`, engine/whatif.py (see its docstring for every scene key). Second person ("What if YOU ..."),
   present tense, Grandpa tells it from the rocking chair (scene 2, one scene in the middle, the last scene).

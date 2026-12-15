@@ -14,5 +14,15 @@
  "host_name": "Grandpa",
  "vary_days": true,
  "two_day_pct": 40,
- "jitter_min": 12
+ "jitter_min": 12,
+ "long_weekdays": [
+  1,
+  5
+ ],
+ "long_time": "14:00",
+ "long_per_week": 2,
+ "long_days": [
+  "kedd",
+  "szombat"
+ ]
 }

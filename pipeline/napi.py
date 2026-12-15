@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at", "long", "thumb_url")
 
 
 def write_status():
@@ -112,8 +112,12 @@ def make_video(v: dict, name: str, test=False) -> str:
             v["_thumb"] = str(OUT / f"{name}-thumb.png")
             at = info["timeline"][0]["dur"] + min(2.0, info["timeline"][1]["dur"] * 0.7) if len(info["timeline"]) > 1 else 2.0
             try:
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "%.2f" % at, "-i", mp4, "-frames:v", "1",
-                                v["_thumb"]], check=True, timeout=120)
+                if spec.get("thumb"):              # owner 2026-12-15: clickbait thumbnail (engine/filmthumb.py)
+                    import filmthumb
+                    filmthumb.make(spec, v["_thumb"])
+                else:
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "%.2f" % at, "-i", mp4, "-frames:v", "1",
+                                    v["_thumb"]], check=True, timeout=120)
             except Exception as e:
                 print("bélyegkép hiba:", e); v.pop("_thumb", None)
         v["duration"] = round(info["duration"], 1)
@@ -357,13 +361,32 @@ def next_slot():
     return None  # every slot of the next 30 days is booked
 
 
+LONG_DAYS = CFG.get("long_weekdays", [1, 5])   # owner 2026-12-15: long 16:9 videos twice a week (Tue + Sat, channel time)
+LONG_TIME = CFG.get("long_time", "14:00")
+
+
+def next_long_slot():
+    """A long 16:9 video gets its own track: one per long day at LONG_TIME, the Shorts' slots stay as they are."""
+    n = now()
+    taken = {i["when"][:10] for i in items() if i.get("long") and i.get("status") in ("approved", "posted") and i.get("when")}
+    h, m = map(int, LONG_TIME.split(":"))
+    for day in range(0, 60):
+        d = n + dt.timedelta(days=day)
+        if d.weekday() not in LONG_DAYS:
+            continue
+        t = d.replace(hour=h, minute=m, second=0, microsecond=0)
+        if t >= n + dt.timedelta(minutes=5) and t.strftime("%Y-%m-%d") not in taken:
+            return t.strftime("%Y-%m-%dT%H:%M:%S")
+    return None
+
+
 FULL_NOTE = "Nincs szabad időpont a következő 30 napban. Adj meg több időpontot a Beállításokban, vagy várd meg, amíg kikerülnek az előzők."
 
 
 def approve(it):
     """Book the next free time slot. feldolgoz publishes it when that time comes.
     When the next 30 days are full the item waits as "ok_req" (booked on a later run) instead of crashing the run."""
-    when = next_slot()
+    when = next_long_slot() if it.get("long") else next_slot()
     if when is None:
         first = it.get("note") != FULL_NOTE
         it["status"], it["note"] = "ok_req", FULL_NOTE

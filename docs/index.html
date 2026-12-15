@@ -154,6 +154,7 @@ label{display:block;font-size:13px;font-weight:500;color:var(--muted);margin:0 0
 /* ---- player */
 .player{background:#000;position:relative;display:flex;justify-content:center;align-items:center;min-height:0}
 video{width:100%;aspect-ratio:9/16;max-height:min(68vh,560px);background:#000;display:block;object-fit:contain}
+.lthumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px 14px 0 0}
 .player.wide video{aspect-ratio:16/9;max-height:none}
 .poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:20px 18px;color:#fff;pointer-events:none}
 .poster i{position:absolute;top:14px;left:14px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
@@ -421,6 +422,7 @@ function waitLabel(x){ const t = x.updated || x.created; if (!t) return ""; cons
 const MAIN = {
   pending:  { name:"Jóváhagyás", short:"Jóváhagyás", icon:ICON('<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/>'), segs:["pending","edit"] },
   approved: { name:"Ütemezés", short:"Ütemezés", icon:I.cal, segs:["approved"] },
+  hosszu:   { name:"Hosszú videók", short:"Hosszú", icon:ICON('<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M10 9.5l4.5 2.5-4.5 2.5z"/>'), segs:["hosszu"] },
   posted:   { name:"Kikerült", short:"Kikerült", icon:ICON('<path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>'), segs:["posted","rejected"] },
   elemzes:  { name:"Elemzés", short:"Elemzés", icon:ICON('<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>'), segs:["elemzes"] },
   settings: { name:"Beállítások", short:"Beállítás", icon:ICON('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>', 1.8), segs:["settings"] },
@@ -428,14 +430,16 @@ const MAIN = {
 const GROUPS = {
   pending: { name:"Vár", st:["pending"] }, edit: { name:"Módosul", st:["revise","rerender"] },
   approved: { name:"Beütemezve", st:["ok_req","approved"] }, posted: { name:"Kint", st:["posted"] }, rejected: { name:"Elutasítva", st:["rejected"] },
+  hosszu: { name:"Hosszú", st:["pending","revise","rerender","ok_req","approved","posted"], long:true },   // owner 2026-12-15: own tab for the 16:9 videos
   elemzes: { st:[] }, settings: { st:[] },
 };
 const mainOf = t => Object.keys(MAIN).find(k => MAIN[k].segs.includes(t)) || "pending";
-const count = t => (IDX.videos||[]).filter(x => GROUPS[t].st.includes(x.status)).length;
+const inGroup = (g, x) => g.st.includes(x.status) && (g.long ? !!x.long : !x.long);   // long 16:9 videos live only in their own tab
+const count = t => (IDX.videos||[]).filter(x => inGroup(GROUPS[t], x)).length;
 function setTab(t){ if (!GROUPS[t]) t = "pending"; const same = t === TAB; TAB = t; store.set("hs_tab", t); render(); if (!same) window.scrollTo({ top: 0 }) }
 
 function nav(){
-  const badge = { pending: count("pending") + count("edit"), approved: 0 };
+  const badge = { pending: count("pending") + count("edit"), approved: 0, hosszu: (IDX.videos||[]).filter(x => x.long && x.status==="pending").length };
   $("#tabs").innerHTML = `<div class="nav-brand"><span class="logo" aria-hidden="true">${$(".brand .logo").innerHTML}</span><span>${esc((CFG && CFG.app_name) || "TimeGlass Studio")}</span></div>` +
     Object.entries(MAIN).map(([k,g]) => `<button class="${k===mainOf(TAB)?"on":""}" data-tab="${k}" aria-label="${g.name}"${k===mainOf(TAB)?' aria-current="page"':""}>${g.icon}<span class="l">${window.innerWidth >= 900 ? g.name : g.short}</span>${badge[k] ? `<span class="n">${badge[k]}</span>` : ""}</button>`).join("");
   const m = MAIN[mainOf(TAB)];
@@ -536,6 +540,7 @@ function shareRow(x){
 function videoCard(x){
   const b = badgeOf(x), f = fmtName(x), k = esc(x.key);
   return `<article class="card vcard fade${SAVING.has(x.key)?" saving":""}" data-card="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
+    ${x.long && x.thumb_url ? `<img class="lthumb" src="${esc(safeUrl(x.thumb_url))}" alt="Bélyegkép" loading="lazy">` : ""}
     ${player(x)}
     <div class="body">
       <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span>${x.status==="pending"?waitLabel(x):""}</div>
@@ -759,14 +764,21 @@ function render(){
   if (TAB==="settings"){ $("#main").innerHTML = settings(); bindSettings(); return }
   if (TAB==="elemzes"){ renderAnalysis(); return }
   const g = GROUPS[TAB];
-  let list = (IDX.videos||[]).filter(x=>g.st.includes(x.status));
-  list.sort((a,b)=> TAB==="approved" ? (a.when||"~").localeCompare(b.when||"~") : (b.updated||b.key).localeCompare(a.updated||a.key));
+  let list = (IDX.videos||[]).filter(x=>inGroup(g, x));
+  list.sort((a,b)=> TAB==="approved" || TAB==="hosszu" && a.when && b.when ? (a.when||"~").localeCompare(b.when||"~") : (b.updated||b.key).localeCompare(a.updated||a.key));
   if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 40);
   // keep half-written change requests when the list is redrawn
   const drafts = {}; document.querySelectorAll("[id^=ed-]").forEach(e=>{ const k=e.id.slice(3), t=document.getElementById("fb-"+k); if (!e.hidden || (t && t.value)) drafts[k] = t ? t.value : "" });
   const focused = document.activeElement && document.activeElement.id;
   let html = "";
   if (TAB==="pending") html = statsBar() + gapBanner() + (list.length ? list.map(videoCard).join("") : empty("pending"));
+  else if (TAB==="hosszu"){   // waiting ones as full cards (thumbnail + player), the rest as rows
+    const wait = list.filter(x => x.status==="pending"), rest = list.filter(x => x.status!=="pending");
+    html = `<div class="note" style="margin:0 0 14px">Hosszú 16:9 videók YouTube-ra (rendes videó, saját bélyegképpel). Ütem: heti ${esc((CFG && CFG.long_per_week) || 2)} (${esc(((CFG && CFG.long_days) || ["kedd","szombat"]).join(", "))}).</div>` +
+      (wait.length ? wait.map(videoCard).join("") : "") +
+      (rest.length ? `<div class="list fade">${rest.map(x => rowItem(x)).join("")}</div>` : "") +
+      (!list.length ? `<div class="empty"><p>Még nincs hosszú videó.</p></div>` : "");
+  }
   else if (TAB==="approved"){
     html = gapBanner();
     if (!list.length) html += empty("approved");
