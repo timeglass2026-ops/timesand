@@ -370,7 +370,7 @@ def next_slot():
 
 
 LONG_DAYS = CFG.get("long_weekdays", [1, 5])   # owner 2026-12-15: long 16:9 videos twice a week (Tue + Sat, channel time)
-LONG_TIME = CFG.get("long_time", "14:00")
+LONG_TIME = CFG.get("long_time", "20:00")   # owner 2026-12-15: long ones at the main evening prime time
 
 
 def next_long_slot():
