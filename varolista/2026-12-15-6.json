@@ -252,23 +252,23 @@
       ],
       [
        0.7,
-       1.0,
+       1,
        "back_out"
       ],
       [
        3.4,
-       1.0
+       1
       ],
       [
-       4.0,
+       4,
        0.15
       ]
      ],
-     "book_glow": 0.0
+     "book_glow": 0
     },
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -278,7 +278,7 @@
       860
      ]
     },
-    "dur": 5.0,
+    "dur": 5,
     "narration": "Nineteen seventy-six. Twenty-five years old. Broke.",
     "sub_gold": [
      "Broke."
@@ -331,7 +331,7 @@
        1.3
       ],
       [
-       3.0,
+       3,
        [
         470,
         1140
@@ -339,7 +339,7 @@
        1.4
       ],
       [
-       5.0,
+       5,
        [
         540,
         1150
@@ -455,7 +455,7 @@
       ],
       [
        4.6,
-       1.0
+       1
       ]
      ]
     },
@@ -483,7 +483,7 @@
      "dur": 0.35,
      "dir": 1
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "My buddies? TV and beer.",
     "actors": [
      {
@@ -564,8 +564,8 @@
     "name": "steps",
     "set": {
      "name": "stairs",
-     "storm": 0.0,
-     "sky": 0.0,
+     "storm": 0,
+     "sky": 0,
      "grow": [
       [
        0,
@@ -695,11 +695,11 @@
     "turn_at": 1.02,
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.33,
      "grow": 12,
      "strikes": [
-      1.0
+      1
      ],
      "break": [
       1.05,
@@ -707,7 +707,7 @@
       5
      ]
     },
-    "dur": 4.0,
+    "dur": 4,
     "narration": "Eighty-seven. The crash. I lost everything.",
     "sub_gold": [
      "everything."
@@ -752,7 +752,7 @@
        1.3
       ],
       [
-       1.0,
+       1,
        [
         1000,
         960
@@ -769,7 +769,7 @@
        "expo_out"
       ],
       [
-       4.0,
+       4,
        [
         920,
         1015
@@ -843,7 +843,7 @@
        {
         "t": 0.25,
         "do": "getup",
-        "dur": 2.0
+        "dur": 2
        },
        {
         "t": 2.45,
@@ -887,7 +887,7 @@
     "text": [
      {
       "t": 0.45,
-      "dur": 2.0,
+      "dur": 2,
       "box": "GET UP.",
       "gold": [
        "UP."
@@ -906,7 +906,7 @@
       ],
       [
        1.2,
-       0.0
+       0
       ]
      ],
      "sky": [
@@ -1011,7 +1011,7 @@
       190,
       -60
      ],
-     "follow_lag": 5.0,
+     "follow_lag": 5,
      "keys": [
       [
        0,
@@ -1227,7 +1227,7 @@
         0
        ],
        [
-        3.0,
+        3,
         0
        ],
        [
@@ -1272,7 +1272,7 @@
        1.5
       ],
       [
-       3.0,
+       3,
        [
         440,
         1150
@@ -1317,7 +1317,7 @@
      },
      {
       "t": 3.2,
-      "dur": 2.0,
+      "dur": 2,
       "box": "DON'T WASTE IT.",
       "gold": [
        "WASTE"
@@ -1337,7 +1337,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.47
   },
   {
@@ -1376,7 +1376,7 @@
   {
    "type": "film",
    "set": "apartment",
-   "dur": 2.0,
+   "dur": 2,
    "words": 5,
    "hook": false,
    "turn": false,
@@ -1398,7 +1398,7 @@
   {
    "type": "film",
    "set": "stairs",
-   "dur": 4.0,
+   "dur": 4,
    "words": 6,
    "hook": false,
    "turn": true,
@@ -1455,7 +1455,7 @@
  "drop_at": 17.04,
  "key": "2026-12-15-6",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T02:19:01",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-6-v1.mp4",
  "video_sha": "c68638b70bf2cebaeb1964beaffc29873634c901",
@@ -1465,5 +1465,5 @@
   "facebook": "What if one hour a night made you rich?\n\nBroke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\nWho is waiting for you to look up?\n\n#discipline #selfmade #money",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T02:19:23"
+ "updated": "2026-12-15T06:46:22"
 }
