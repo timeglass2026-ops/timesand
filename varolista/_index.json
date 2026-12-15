@@ -1,6 +1,6 @@
 {
- "stock": 6,
- "checked": "2026-12-15T16:04:18",
+ "stock": 9,
+ "checked": "2026-12-15T16:09:10",
  "platforms": [
   "youtube",
   "facebook",
@@ -2789,10 +2789,20 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-6-v1.mp4",
    "video_sha": "c68638b70bf2cebaeb1964beaffc29873634c901",
    "when": "2026-12-15T16:02:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/PL7wCOuGHpw",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7719640562076534806]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ABX3MLm6X2Im1yJsGfGikZ6\"}}"
+    }
+   },
    "note": "1 óra x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): ~24,0 mp (villám, 1987).",
    "format": "film",
    "created": "2026-12-15T02:19:01",
-   "updated": "2026-12-15T06:47:52",
+   "updated": "2026-12-15T16:09:10",
    "duration": 32.4,
    "platform_text": {
     "youtube": "Broke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\n— Grandpa\n\n#grandpaknows #discipline #selfmade #money #motivation",
