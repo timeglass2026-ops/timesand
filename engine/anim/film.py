@@ -14,6 +14,7 @@ Film spec (JSON):
   "tight": true,                    # narrated shots last exactly line + natural pause (no dead air)
   "palette": "golden",              # colour palette (fx.PALETTES), default picked from the title
   "punch_in": true,                 # editor's punch-in on the strongest word of long talking shots (default: 16:9)
+  "captions": "vintage",            # caption look: vintage (old Hollywood / art deco, default) or modern (Poppins)
   "shots": [
     {"set": {"name": "den", "fire": true},
      "dur": 3.4,                    # length of a shot without narration; with narration only for the turn shot,
@@ -535,6 +536,7 @@ class Film:
                                "or set ANIM_ASPECT=%s before importing anim" % (spec_aspect(spec), ASPECT, spec_aspect(spec)))
         self.fps = int(fps or (spec.get("fps", FPS) if spec.get("fps_lock") else max(int(spec.get("fps", FPS)), FPS)))
         self.seed = int(spec.get("seed", 1))
+        text.set_style(spec.get("captions", "vintage"))      # owner 2026-12-15: old-style captions like Grandpa
         raw = spec["shots"]
         self.cache = cache or (tempfile.mkdtemp(prefix="anim-hang-") if voice else None)
         if self.cache:
@@ -1004,6 +1006,8 @@ def validate(spec):
     lo, hi = (40, 90) if long_film else (4, 16)
     if not lo <= len(shots) <= hi:
         out.append("film: %d shots (want %d-%d)" % (len(shots), lo, hi))
+    if spec.get("captions") not in (None,) + text.STYLES:
+        out.append("film: unknown captions %r (have %s)" % (spec.get("captions"), ", ".join(text.STYLES)))
     words = 0
     grandpa = False
     for i, sh in enumerate(shots):
