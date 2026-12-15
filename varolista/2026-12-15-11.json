@@ -1327,5 +1327,133 @@
     ]
    }
   ]
- }
+ },
+ "duration": 30.6,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.09,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.09
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.06,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.09,
+   "end": 6.15
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.16,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.15,
+   "end": 9.31
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.04,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.31,
+   "end": 11.35
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.46,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.35,
+   "end": 13.81
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.52,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 13.81,
+   "end": 16.33
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 1.77,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 16.33,
+   "end": 18.1
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.49,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 18.1,
+   "end": 20.59
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 4,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 20.59,
+   "end": 25.19
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 5.4,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 25.19,
+   "end": 30.59
+  }
+ ],
+ "turn_time": 20.69,
+ "drop_at": 20.69,
+ "key": "2026-12-15-11",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T06:57:16",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-11-v1.mp4",
+ "video_sha": "cb508f66e20a23d9e30b4257b510586b7277cc27",
+ "platform_text": {
+  "youtube": "Nobody bet on us. So we bet on each other.\n\nGrandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.\n\n#motivation #storytime #grandpaknows #love #relationshipgoals",
+  "tiktok": "Nobody bet on us. So we bet on each other. Who would you call tonight?\n\n#love #relationshipgoals #motivation #storytime #fyp",
+  "facebook": "Nobody bet on us. So we bet on each other.\n\nGrandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.\n\nWho would you call tonight?\n\n#love #relationshipgoals #motivation",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.7-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T06:57:46"
 }

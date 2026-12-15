@@ -888,5 +888,122 @@
     ]
    }
   ]
- }
+ },
+ "duration": 29.3,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.04,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.04
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.08,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.04,
+   "end": 6.12
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 4.15,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.12,
+   "end": 10.27
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.23,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.27,
+   "end": 13.5
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.79,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.5,
+   "end": 17.29
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.29,
+   "end": 19.69
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.52,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.69,
+   "end": 23.21
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.0,
+   "words": 7,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 23.21,
+   "end": 26.21
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.12,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 26.21,
+   "end": 29.33
+  }
+ ],
+ "turn_time": 23.41,
+ "drop_at": 23.41,
+ "key": "2026-12-15-12",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T07:02:26",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-12-v1.mp4",
+ "video_sha": "17faf9334962f3a82e2232d717310108a6292ddf",
+ "platform_text": {
+  "youtube": "In 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWhat would you plan for this weekend?\n\n#family #time #grandpaknows #regret #dad",
+  "tiktok": "How many calls does your dad have left? Who is waiting for you to look up?\n\n#dad #family #time #grandpaknows #fyp",
+  "facebook": "How many calls does your dad have left?\n\nIn 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWho is waiting for you to look up?\n\n#dad #family #time",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T07:02:51"
 }
