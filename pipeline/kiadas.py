@@ -7,6 +7,7 @@ So before each upload we make a high-bitrate copy that the platforms treat as a 
   higher bitrate; phones playing 1080p get a visibly sharper picture.
 - Facebook / Instagram Reels: 1080x1920 at ~12 Mbit/s (above that Meta just compresses harder).
 - TikTok: 1080x1920 at ~15 Mbit/s (same as the hand-made "-HQ.mp4" files).
+Landscape (16:9 long) sources keep 16:9: YouTube 2560x1440, others 1920x1080; over 2 min max 16 Mbit/s.
 All: H.264 High, 30 fps, 1 s keyframes, BT.709, AAC 320k 48 kHz, faststart.
 If ffmpeg is missing or fails, the master is uploaded unchanged (never blocks a post)."""
 import os
@@ -29,12 +30,30 @@ def _ffmpeg():
     return bool(shutil.which("ffmpeg"))
 
 
+def probe(src):
+    """(width, height, seconds) of the source; (1080, 1920, 60) if ffprobe can't tell."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                            "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", src],
+                           capture_output=True, text=True, timeout=60).stdout.split()
+        return int(r[0]), int(r[1]), float(r[2])
+    except Exception:
+        return 1080, 1920, 60.0
+
+
 def command(src, out, platform):
-    p = PROFILES[platform]
+    p = dict(PROFILES[platform])
     r = p["rate"]
+    w, h, secs = probe(src)
+    preset = "slow"
+    if w > h:   # 16:9 long video (WHAT IF --long, 2026-12-11): same quality, landscape frame
+        p["w"], p["h"] = p["h"], p["w"]
+    if secs > 120:   # long videos: keep the file and the encode time sane on the 2-core runner
+        r = min(r, 16)
+        preset = "medium"
     return ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
             "-vf", f"scale={p['w']}:{p['h']}:flags=lanczos+accurate_rnd+full_chroma_int:out_color_matrix=bt709,fps=30,format=yuv420p",
-            "-c:v", "libx264", "-preset", "slow", "-profile:v", "high", "-level", "5.1",
+            "-c:v", "libx264", "-preset", preset, "-profile:v", "high", "-level", "5.1",
             "-b:v", f"{r}M", "-minrate", f"{int(r * 0.8)}M", "-maxrate", f"{int(r * 1.25)}M", "-bufsize", f"{r * 2}M",
             "-x264-params", "aq-mode=3:aq-strength=1.0:deblock=-1,-1",
             "-g", "30", "-keyint_min", "30", "-sc_threshold", "0", "-bf", "2",
