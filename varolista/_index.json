@@ -1,6 +1,6 @@
 {
- "stock": 9,
- "checked": "2026-12-15T16:09:10",
+ "stock": 6,
+ "checked": "2026-12-15T17:00:40",
  "platforms": [
   "youtube",
   "facebook",
@@ -2795,14 +2795,14 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ABX3MLm6X2Im1yJsGfGikZ6\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AwmLaTHebwjUFc6XGasOYZr\"}}"
     }
    },
    "note": "1 óra x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): ~24,0 mp (villám, 1987).",
    "format": "film",
    "created": "2026-12-15T02:19:01",
-   "updated": "2026-12-15T16:09:10",
+   "updated": "2026-12-15T17:00:40",
    "duration": 32.4,
    "platform_text": {
     "youtube": "Broke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\n— Grandpa\n\n#grandpaknows #discipline #selfmade #money #motivation",
