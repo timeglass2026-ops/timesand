@@ -55,13 +55,13 @@ _BOSS_P = [("am_onyx", 0.5), ("am_michael", 0.5)]                    # how he ta
 _BOSS_T = [("am_onyx", 0.7), ("bm_george", 0.3)]                     # what he sounds like: deep, dark, chesty
 _PAUSE = {".": 0.16, "?": 0.20, "!": 0.10, "…": 0.60, ",": 0.02, ":": 0.10, ";": 0.10}   # Kokoro barely pauses at "…"
 PRESETS = {
-    # default: the deep American boss. Low (~77 Hz), slow, calm, a little husky, never shouting.
+    # the deep American boss. Low (~77 Hz), slow, calm, a little husky, never shouting.
     "boss": {"prosody": _BOSS_P, "timbre": _BOSS_T, "lang": "en-us", "speed": 0.84, "pitch": 0.78, "spread": 1.5,
              "husk": 0.15, "accent": 0, "pause": _PAUSE},
     # the same boss from the old neighbourhood: a hint of New York ("dat", "dis", non-rhotic, -in')
     "boss_ny": {"prosody": _BOSS_P, "timbre": _BOSS_T, "lang": "en-us", "speed": 0.84, "pitch": 0.78, "spread": 1.5,
                 "husk": 0.15, "accent": 2, "pause": _PAUSE},
-    # older and heavier: the Don. Slower, smokier, long deliberate pauses.
+    # older and heavier: the Don. Slower, smokier, long deliberate pauses (owner: "nem tetszik", 2026-12-15).
     "don": {"prosody": [("am_michael", 0.7), ("bm_george", 0.3)], "timbre": [("am_onyx", 0.8), ("bm_george", 0.2)],
             "lang": "en-us", "speed": 0.82, "pitch": 0.66, "spread": 1.35, "husk": 0.25, "accent": 1,
             "pause": {".": 0.22, "?": 0.25, "!": 0.12, "…": 0.70, ",": 0.04, ":": 0.12, ";": 0.12}},
@@ -73,8 +73,13 @@ PRESETS = {
     # the old clean British grandpa voice (owner pick 2026-12-10), kept for comparison
     "lewis": {"prosody": [("bm_lewis", 1.0)], "timbre": [("bm_lewis", 1.0)], "lang": "en-gb",
               "speed": 0.86, "pitch": 0.96, "spread": 1.0, "husk": 0.0, "accent": 0, "pause": {}},
+    # THE CHANNEL VOICE (owner pick 2026-12-15, "5 os mehet az kell nekem", no. 5 "Meleg nagyapa" of the voice menu):
+    # warm, deep American grandpa. Friendly michael melody, michael + onyx body, clean (no husk), flowing.
+    "nagyapa": {"prosody": [("am_michael", 1.0)], "timbre": [("am_michael", 0.5), ("am_onyx", 0.5)],
+                "lang": "en-us", "speed": 0.88, "pitch": 0.84, "spread": 1.2, "husk": 0.0, "accent": 0,
+                "pause": _PAUSE},
 }
-DEFAULT = "don"               # recommended until the owner picks; config.json "grandpa_voice" overrides it
+DEFAULT = "nagyapa"           # the owner's pick (2026-12-15); config.json "grandpa_voice" can still override it
 
 
 def default_preset():

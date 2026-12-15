@@ -76,8 +76,9 @@ _WARM = ("equalizer=f=120:t=q:w=1.2:g=3,equalizer=f=3000:t=q:w=1.5:g=-1.5,highpa
 
 def grandpa(text, out_wav, seed=0, **kw):
     """Grandpa's own voice for every narrated video. Since 2026-12-14 this is the film voice (anim/voice.py: the
-    deep boss voice, pitch lowered inside the model, one chain), so every format sounds the same. kw: preset
-    (a name from anim.voice.PRESETS), mood. Falls back to the old clean bm_lewis voice if anim.voice can't run."""
+    channel preset, owner pick 2026-12-15 "nagyapa", pitch set inside the model, one chain), so every format sounds
+    the same. kw: preset (a name from anim.voice.PRESETS), mood. Falls back to the old clean bm_lewis voice if
+    anim.voice can't run."""
     try:
         import soundfile as sf
         from anim import voice as V
