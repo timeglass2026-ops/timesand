@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 11:46 UTC",
+ "updated": "2026-12-15 11:47 UTC",
  "units": 516,
  "errors": [
   "youtube comments 1EpwkEYt7GU: 403",
@@ -25,8 +25,7 @@
   "reddit r/financialindependence: 403",
   "reddit r/Fire: 403",
   "reddit r/personalfinance: 403",
-  "reddit r/povertyfinance: 403",
-  "news regret working too much family: 429"
+  "reddit r/povertyfinance: 403"
  ],
  "ideas": [
   {
@@ -38,12 +37,29 @@
    "kivonat": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion. - Yahoo Finance. Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Millio",
    "szomoru": 3.0,
    "latvanyos": 22.0,
-   "engagement": 30,
-   "pont": 48.5,
+   "engagement": 25,
+   "pont": 48.2,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "8e86927d0e",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXhaSTNtcHBzS1ExY3k0QlFoLTFpYlgwalEzcGtIQkp5SUUtQUJ4X21fNjB0NDlPMmpud1lDdWRIS3Fyc3NCYUYzUTZCVHVEclFLeWZpQUxiM1BJU3ZxRVZwaFNiOEtSaHZScGZUQ3NUV3lkMUdScW9aNUFYcDRDV0x4NkY0QWljRlUtbGZSZkNzUW55OFE?oc=5",
+   "tema": "ido",
+   "cim": "\"I Just Assume All Men Regret Having Kids At This Point\": 27 Older People Who Never Had Kids Are Revealing Whether Or Not They Regret It, An",
+   "kivonat": "\"I Just Assume All Men Regret Having Kids At This Point\": 27 Older People Who Never Had Kids Are Revealing Whether Or Not They Regret It, And It's So Eye-Opening - BuzzFeed. \"I Just Assume All Men Regret Having Kids At This Point\": 27 Older People Who Never Had Kids Are Revealing Whether Or Not They Regret It, And It's So Eye-Opening BuzzFeed",
+   "szomoru": 16.5,
+   "latvanyos": 0.0,
+   "engagement": 50,
+   "pont": 38.1,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
    "felhasznalva": false
@@ -57,8 +73,8 @@
    "kivonat": "Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent",
    "szomoru": 0.0,
    "latvanyos": 15.0,
-   "engagement": 30,
-   "pont": 34.5,
+   "engagement": 35,
+   "pont": 34.7,
    "szog": [
     "a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
@@ -119,6 +135,23 @@
    "felhasznalva": false
   },
   {
+   "id": "f2401d75e4",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS1hVT3JIZTAwSUhWeVkwYWZJRFBKcnFjc0EzSGRHbENPd1gzR3VQSHN4TExOZHE5TnJYQWRLdVB5bGxzUVBoa1l0OXMzR3F4X01PdHlSd1EyekVhZ3d2QWpLLVVoSlNNRW1mMm9aTXR0OExmLVdGM0tOLXItVDJHTXd4Y0dqQWt5YVJRNlp0T0NBNlIwVmlxS1V4SjFTQ3NxQjVMMU1iQmNwZlUxQXhEdEE0YkgwU0x3ZHFJTQ?oc=5",
+   "tema": "ido",
+   "cim": "11 career decisions high-performers regret making too late - Fast Company",
+   "kivonat": "11 career decisions high-performers regret making too late - Fast Company. 11 career decisions high-performers regret making too late Fast Company",
+   "szomoru": 11.0,
+   "latvanyos": 0.0,
+   "engagement": 55,
+   "pont": 27.2,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
    "id": "a95b44cf07",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQT2plYlB0VHdhVUJfU2hrMjlPMER1Ql9UNmVSZGRWV2pQYjdVR0pnU3Viak5ZWUJ5OFlOc29GM2ozdzRyMTliUFJ5QUxBZjlZTXZNR0M3NVFLS0pqSjJmYXg3aUY0U2JtckJJdW1adC1tVzM0eUtJMnVsdE9FSklBVEpmbEE5SEFCM3lEZV90d21qWFVSTnF3ME1Dc2wzanFVOXZlMkpaOXFRcVR5XzZhMkhXOXRlSmFYalVRN1FHNXl6NHczbWViNUhlN1FNbFR0RDlvSHBpUW5mWnB2N3AxMWVNVXNDX0NkOXRKX2dwTmJYNXIyT0o1RU5sZ2IwOFpxaXliNw?oc=5",
@@ -127,25 +160,8 @@
    "kivonat": "Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio - WKYC. Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio WKYC",
    "szomoru": 0.0,
    "latvanyos": 10.0,
-   "engagement": 45,
-   "pont": 25.0,
-   "szog": [
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "127154d9a3",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVHM4LUxlVWw0U0V3TGRxOGhhczBRQU04N1RNM0VLZHR1SUplMWdLVWNrT2NhWHRJWnQwTHR5a2p1MUw2YjVreHdqUUVGeDN6QlJ4emczRDBGMlR6NTVDcG9FdUZmWmxJNUtPSnJaTWNqdGlpakNaZFV3SXp1Zk0xdmQ0cEF3NVNDSkxULXpSMnFHTEpUbmhGS2U0SHdPcXBxYTR1TW9zaEl1bHJUU09xb19ieThvRWVhM2xTWEtab25MTFdUQ3hiYVU1YVZ6VUVIa2Z2Z2lBWWlpdjBRS0tKamNNZGx4MzBp?oc=5",
-   "tema": "penz",
-   "cim": "A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista",
-   "kivonat": "A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista. A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife El Cronista",
-   "szomoru": 0.0,
-   "latvanyos": 10.0,
-   "engagement": 10,
-   "pont": 23.1,
+   "engagement": 40,
+   "pont": 24.8,
    "szog": [
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
@@ -171,6 +187,23 @@
    "felhasznalva": false
   },
   {
+   "id": "127154d9a3",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVHM4LUxlVWw0U0V3TGRxOGhhczBRQU04N1RNM0VLZHR1SUplMWdLVWNrT2NhWHRJWnQwTHR5a2p1MUw2YjVreHdqUUVGeDN6QlJ4emczRDBGMlR6NTVDcG9FdUZmWmxJNUtPSnJaTWNqdGlpakNaZFV3SXp1Zk0xdmQ0cEF3NVNDSkxULXpSMnFHTEpUbmhGS2U0SHdPcXBxYTR1TW9zaEl1bHJUU09xb19ieThvRWVhM2xTWEtab25MTFdUQ3hiYVU1YVZ6VUVIa2Z2Z2lBWWlpdjBRS0tKamNNZGx4MzBp?oc=5",
+   "tema": "penz",
+   "cim": "A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista",
+   "kivonat": "A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista. A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife El Cronista",
+   "szomoru": 0.0,
+   "latvanyos": 10.0,
+   "engagement": 5,
+   "pont": 22.3,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
    "id": "9b0b60bd7c",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUXFtYkVBeVhKRzlOeUYwVi1aemVJRG53Z0Vpc08tMDBMMHVZcW5mZk5reVRSUnBzU19ud0dEUEpIRWdPekRvN2lMTmw5LWt5dmtrdTlSc3BxcmQtUmlTcGtvbGZGRnAxUkxtRDFFTTFucnhkdXpxNHNTSnZpUG85X3dWTDM0T3E3LTRpdWZ3bWpja2JRQWlhT2psVVJRVDhYMHpKVmxCUm5mcXJybnpmZTI0b0tKc2JKYzFxeHB2ZDhqeDR5VjFRRnRoNTY4UUNmNTI3YTBoQ3hLWjJVUmdrSmlZRnowaDdwTkZJckhR?oc=5",
@@ -179,26 +212,8 @@
    "kivonat": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This 24/7 Wall St.",
    "szomoru": 0.0,
    "latvanyos": 9.0,
-   "engagement": 25,
-   "pont": 22.2,
-   "szog": [
-    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "ccbd495686",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa1F2clNvcS1JLTFJS0R4M2dkVnNjd0tIeWN4RWFWWGRCX2ViSlgwNkx6R3RfR18tcFNEOUlEb3JELUx1dk53eUk4RGdWT3pzdTRSZ05ucGdFeFNwczFwTHh3ZElfdmFWWDQ5QTJ3c0xJajI5RlNicHZHVGpVaEdmejlxc25tWTNfcEVsOXA5R2NyN0xqczBjbkpiQmhKRkpycXhNSms3N093VzNFZkdfc2pGaWY2U1JPTXZiR05WYzU1RS1XMm1JXzJyS09YRWp3djZFZXpkaWM1SjJrVm12RVdGUQ?oc=5",
-   "tema": "penz",
-   "cim": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This - 24/7 Wall St.",
-   "kivonat": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This 24/7 Wall St.",
-   "szomoru": 0.0,
-   "latvanyos": 9.0,
-   "engagement": 15,
-   "pont": 21.6,
+   "engagement": 20,
+   "pont": 22.0,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
@@ -225,18 +240,53 @@
    "felhasznalva": false
   },
   {
-   "id": "fca770c8c7",
+   "id": "ccbd495686",
    "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NSWdaVVBiR3Y5cGNwX1QtbU95dFVNS3l3ckcxTTd1Z1ZEQTdQOGYya2YzNVloWHBPLXJxOHhMdkFBZzNpcF9KQmV5b0ttSnRfMnFaUUQtZ3k5QjVmU0pIY0Nn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa1F2clNvcS1JLTFJS0R4M2dkVnNjd0tIeWN4RWFWWGRCX2ViSlgwNkx6R3RfR18tcFNEOUlEb3JELUx1dk53eUk4RGdWT3pzdTRSZ05ucGdFeFNwczFwTHh3ZElfdmFWWDQ5QTJ3c0xJajI5RlNicHZHVGpVaEdmejlxc25tWTNfcEVsOXA5R2NyN0xqczBjbkpiQmhKRkpycXhNSms3N093VzNFZkdfc2pGaWY2U1JPTXZiR05WYzU1RS1XMm1JXzJyS09YRWp3djZFZXpkaWM1SjJrVm12RVdGUQ?oc=5",
    "tema": "penz",
-   "cim": "Minnesota Lottery Winners In Newport And Wheaton As Mega Millions Climbs To $781M - WJON",
-   "kivonat": "Minnesota Lottery Winners In Newport And Wheaton As Mega Millions Climbs To $781M - WJON. Minnesota Lottery Winners In Newport And Wheaton As Mega Millions Climbs To $781M WJON",
+   "cim": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This - 24/7 Wall St.",
+   "kivonat": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This 24/7 Wall St.",
    "szomoru": 0.0,
-   "latvanyos": 8.0,
+   "latvanyos": 9.0,
    "engagement": 5,
-   "pont": 18.3,
+   "pont": 20.3,
    "szog": [
-    "a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik",
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "3fc86e691d",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmdpNHJtWEh1QUl1QjZGckFFSFZNU21CdGlBd3VIa3poOWkzTGctMzd3QVUxM0NmMURMSldTSnVWUnRLY2h6dURMWVlXUmxTbEJoYllIMWdJMWxDejFXLTF5TTZUaEtIUzg3SnE1VmxMaDB5N1NYTkxkTk1sbzFGUXFHSGN0RVBhRExjZEJ4c196T2xvNGtNNTdwakRwbVFvTnBwMWxrWmI0dUU?oc=5",
+   "tema": "ido",
+   "cim": "Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle - E! News",
+   "kivonat": "Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle E! News",
+   "szomoru": 7.0,
+   "latvanyos": 0.0,
+   "engagement": 30,
+   "pont": 18.5,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "5bdc484855",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUwzZDdsUnlvUU5zNWcxdFkwdVJ0OXRIdkdRdU85V2NhYW1MM3cwUjQ2Y1IyTnZpdXFZbmpFYWtmMnNwbS03NGxvS3NwVEFyV2xTWTZHV1NsZkl1MnEtY2ZiZmZELTZobXNEVGFwc3laQU5VMVBsNTZQMEFWaXJwZjRfOHNMQQ?oc=5",
+   "tema": "penz",
+   "cim": "A24 Raises To $5B Valuation After XN Investment On Golden Globe Noms AM; Studio Worth More Than Lionsgate - Deadline",
+   "kivonat": "A24 Raises To $5B Valuation After XN Investment On Golden Globe Noms AM; Studio Worth More Than Lionsgate - Deadline. A24 Raises To $5B Valuation After XN Investment On Golden Globe Noms AM; Studio Worth More Than Lionsgate Deadline",
+   "szomoru": 0.0,
+   "latvanyos": 7.0,
+   "engagement": 30,
+   "pont": 18.5,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
    "talalt": "2026-12-15",
@@ -260,23 +310,6 @@
    "felhasznalva": false
   },
   {
-   "id": "7249467bd7",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTlIRkVQSjROWm50S3FxZTU3THI1V0NPYThFRVpENThMZTlpLWc3VXdfYVcxTlFZeWhwc1ZxbTZKb0U2d3lXUEZuZFlEQm1RVGZxeW84V2dvb1BLVllIQU11SldhR0xOaF84RkNaOWFSeTFraFpYcm1UMFpDcFBsZnNzcU5CU1c1SWs1bVl6Ykw4bWRKVWUwRHdpR1M5Z3RrX1ZrcllWTzlwb0pYMXpVTE80WUlBX0o0TjlOSVU5X0RnZXlhZHBRemVOV1JJR01HZlF0M05iN1NCelBDMXN6UWN1bG1lVm1a?oc=5",
-   "tema": "ido",
-   "cim": "Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1",
-   "kivonat": "Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ myTalk 107.1",
-   "szomoru": 6.0,
-   "latvanyos": 0.0,
-   "engagement": 50,
-   "pont": 17.1,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
    "id": "18242920e9",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3BGanotMVl3aUZiZDBNRWNVdkM0Z2o1T1BWb255V25SUUNRSFZGNThPUm9zY0lKb0N1SWg4YUNmRnlmTzByckc0cHhnN2dKMmVFck92UFhQYUpYQUJCcnN1a0dsS2xwaW1yYXhiOUk5Z2ZNeUV0Y1pUZVhJOW1rT2FLZ0tVUkQ3aUVYdnhhUU1xWUV1ZFVUNlpZVzhxZjVm?oc=5",
@@ -285,8 +318,8 @@
    "kivonat": "Professor and His Wife’s $50K Bet with Warren Buffett in the 1960s Grew to a $800M Fortune - People.com. Professor and His Wife’s $50K Bet with Warren Buffett in the 1960s Grew to a $800M Fortune People.com",
    "szomoru": 0.0,
    "latvanyos": 6.0,
-   "engagement": 45,
-   "pont": 17.0,
+   "engagement": 50,
+   "pont": 17.1,
    "szog": [
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
@@ -294,12 +327,65 @@
    "felhasznalva": false
   },
   {
-   "id": "22395c7652",
+   "id": "7249467bd7",
    "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjIwZ0tuOXFjZkNZcGU5aFI4V09xWEsxNlI0UUM4anAxUHNJV1hHNkZvaGFhbGxvUEpOWkJiMXh6NTBuNGE0NFNoMHZfbEZzeFFPc0hneDVpT25CdnZERjYtWXdqTGhRN0hDckVmd0dIMVpzdm5xWnBEc2YwTDFsbHFVVlV5cnpZbjR4bl9vVjR1bkNzVUZhM3dPVzBURExMc2x6MHBUXzItTFNvdWRqeFJOMzRlLUxBZGNGbG1R0gHDAUFVX3lxTE9CWXNpR1FtVTVEUkRrb2k2QUloNDRxVUc4WU5kLWhsOFN5VXpVZ1FxSUthRVVvQTB6aEo1Ykt4X1FVTHpsRTgyNS05N1NzOG1yMnpTMFRjQjZBdjlNRlZWXzJhSEI5c09aeFE2LURwSERnb1ZnWndYOG1aNGNuN1FUSHJ1MHhsZU1Kd0tKVzBfcEs4QzA0bVJqcmVBUWt0ZzZxZ3laclNUUDNZNG5HY0hzTVhrelBpOXBIRWY5MkpyT01yVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTlIRkVQSjROWm50S3FxZTU3THI1V0NPYThFRVpENThMZTlpLWc3VXdfYVcxTlFZeWhwc1ZxbTZKb0U2d3lXUEZuZFlEQm1RVGZxeW84V2dvb1BLVllIQU11SldhR0xOaF84RkNaOWFSeTFraFpYcm1UMFpDcFBsZnNzcU5CU1c1SWs1bVl6Ykw4bWRKVWUwRHdpR1M5Z3RrX1ZrcllWTzlwb0pYMXpVTE80WUlBX0o0TjlOSVU5X0RnZXlhZHBRemVOV1JJR01HZlF0M05iN1NCelBDMXN6UWN1bG1lVm1a?oc=5",
+   "tema": "ido",
+   "cim": "Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1",
+   "kivonat": "Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ myTalk 107.1",
+   "szomoru": 6.0,
+   "latvanyos": 0.0,
+   "engagement": 45,
+   "pont": 17.0,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "c69008e657",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1JRN1U4QzZybFpzZnhsQjd3bVlBZkNOWEFLajJaNzhvbU9oYW9SQlg0QXlRN05RSERJREdIdkRUejhfX3A1VnhBbzQ0WHZCT2czTk5xYjhVb1dQNl9Xck53TTM0WnplTGNSYWVrcjQ2ZWlpc0lGbWZ5NnZFLV9nS1VCS0t1bmJONHV3bEVJclBSZVdlcjhBVl9seE92MFZ0WmtucVl1N0cwc2pZSGFYZmxEYXNHWXhVVkR6YnQ5dG5XVTg?oc=5",
+   "tema": "ido",
+   "cim": "Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen",
+   "kivonat": "Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen. Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry The Online Citizen",
+   "szomoru": 6.6,
+   "latvanyos": 0.0,
+   "engagement": 15,
+   "pont": 16.8,
+   "szog": [
+    "a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)",
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "062ecec567",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHdxQVkzNlUtam4tMGR4cEt3VXozZFlwcEF1c3UzYk5jWFE4VmdrVVNtOVM4bzZ5LWdGOTB0R1JMcnhzUWVXRktWSG1td2VrR0ZmcW1OaGxVRzUxTUFQUHVxTjJoeVB5bHNQejg1N0MtcXZLaE55dElyY3I0QXdxb0hVemRSV2JKYXdXeDZNRGJDVVo1bEhMSVNQMU1jbzRfc3paWERqNmV1NUdoeTY0cTdXaklqY3RybUxETU5RU0w?oc=5",
+   "tema": "ido",
+   "cim": "It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 - Daily Mail",
+   "kivonat": "It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 - Daily Mail. It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 Daily Mail",
+   "szomoru": 6.6,
+   "latvanyos": 0.0,
+   "engagement": 10,
+   "pont": 16.3,
+   "szog": [
+    "a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)",
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "365bfe3a1b",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZk9nRk95SmdHRTdrNnhZSHhPa2VuVmJQVVhqcGZfZmtwazBEWVIzc2hpbVZIN1E3MW1BalVYSG5qQnN4LWpmdkFoZExYSlpzX0NzUnlvOUE4RmhpNGVhN0tDcGNuclVlNS1aZDFocVBvTzdqRlhxZjBkS01lNGo3NG1tZTBabmRRWURObzdPeGxicnpUa00wWHZsRVJ3MHhBSThiajNnRU5zSmVPVktiRXUzbEQ4ZXA4d0VLMWlLS0hCX1ZyWnNVQ01NTV9RQdIB1gFBVV95cUxQNURNb3NTUnRaVE9hWEk5NW5XdTdhcm05WkFOMU8xNVdzdmV3OUdUeGpNUUdBd3ROdmgtNWdpWU9TanJ2YTFzYUlEcDRndXNja21NVW9XeUVucXNWTnBJeFhqckhOYk04RDAyR0MwTE1FY1VlU3Y5RVNyb3E3WjFiNXpSWEVIME9sNklrUjBEczlmUWhDdVo4V1YxcHZjWTljV3JXeFJpZXFJMEJHRklETTVuWExVVGtMcUQtYl9BN1ZPYUNtcDMxMlV5RGREbklMVUJpUnNR?oc=5",
    "tema": "penz",
-   "cim": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18",
-   "kivonat": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18. Retire in your 40s: Why starting investments early is only part of the plan CNBC TV18",
+   "cim": "26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan - NDTV",
+   "kivonat": "26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan - NDTV. 26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan NDTV",
    "szomoru": 0.0,
    "latvanyos": 6.0,
    "engagement": 20,
@@ -312,12 +398,12 @@
    "felhasznalva": false
   },
   {
-   "id": "365bfe3a1b",
+   "id": "22395c7652",
    "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZk9nRk95SmdHRTdrNnhZSHhPa2VuVmJQVVhqcGZfZmtwazBEWVIzc2hpbVZIN1E3MW1BalVYSG5qQnN4LWpmdkFoZExYSlpzX0NzUnlvOUE4RmhpNGVhN0tDcGNuclVlNS1aZDFocVBvTzdqRlhxZjBkS01lNGo3NG1tZTBabmRRWURObzdPeGxicnpUa00wWHZsRVJ3MHhBSThiajNnRU5zSmVPVktiRXUzbEQ4ZXA4d0VLMWlLS0hCX1ZyWnNVQ01NTV9RQdIB1gFBVV95cUxQNURNb3NTUnRaVE9hWEk5NW5XdTdhcm05WkFOMU8xNVdzdmV3OUdUeGpNUUdBd3ROdmgtNWdpWU9TanJ2YTFzYUlEcDRndXNja21NVW9XeUVucXNWTnBJeFhqckhOYk04RDAyR0MwTE1FY1VlU3Y5RVNyb3E3WjFiNXpSWEVIME9sNklrUjBEczlmUWhDdVo4V1YxcHZjWTljV3JXeFJpZXFJMEJHRklETTVuWExVVGtMcUQtYl9BN1ZPYUNtcDMxMlV5RGREbklMVUJpUnNR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjIwZ0tuOXFjZkNZcGU5aFI4V09xWEsxNlI0UUM4anAxUHNJV1hHNkZvaGFhbGxvUEpOWkJiMXh6NTBuNGE0NFNoMHZfbEZzeFFPc0hneDVpT25CdnZERjYtWXdqTGhRN0hDckVmd0dIMVpzdm5xWnBEc2YwTDFsbHFVVlV5cnpZbjR4bl9vVjR1bkNzVUZhM3dPVzBURExMc2x6MHBUXzItTFNvdWRqeFJOMzRlLUxBZGNGbG1R0gHDAUFVX3lxTE9CWXNpR1FtVTVEUkRrb2k2QUloNDRxVUc4WU5kLWhsOFN5VXpVZ1FxSUthRVVvQTB6aEo1Ykt4X1FVTHpsRTgyNS05N1NzOG1yMnpTMFRjQjZBdjlNRlZWXzJhSEI5c09aeFE2LURwSERnb1ZnWndYOG1aNGNuN1FUSHJ1MHhsZU1Kd0tKVzBfcEs4QzA0bVJqcmVBUWt0ZzZxZ3laclNUUDNZNG5HY0hzTVhrelBpOXBIRWY5MkpyT01yVQ?oc=5",
    "tema": "penz",
-   "cim": "26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan - NDTV",
-   "kivonat": "26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan - NDTV. 26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan NDTV",
+   "cim": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18",
+   "kivonat": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18. Retire in your 40s: Why starting investments early is only part of the plan CNBC TV18",
    "szomoru": 0.0,
    "latvanyos": 6.0,
    "engagement": 15,
@@ -338,11 +424,79 @@
    "kivonat": "See what £10,000 invested in Nvidia shares 10 years ago is worth after last week’s madness - Yahoo Finance UK. See what £10,000 invested in Nvidia shares 10 years ago is worth after last week’s madness Yahoo Finance UK",
    "szomoru": 0.0,
    "latvanyos": 5.0,
-   "engagement": 50,
-   "pont": 15.1,
+   "engagement": 55,
+   "pont": 15.2,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "6b8b8d1025",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZnQxM1gzRWVNaTdzUXJCUHp4Z1YxTFJpR1hGNl9IcjZsLS1jWlUydW1uMmZrN0JEY1pKZmUwSTR6dUlROTh0dzlOSmpqem1HamFCOHpqVEhEM3ZKVnNsU2xQRmlWMU9TcnE5RGIyeV9MX1l0NEJjaFc0XzdsbjJiT053eDdwRjYwWDAxdEVOejMtWnpKRmJLSU9KdEpxdw?oc=5",
+   "tema": "ido",
+   "cim": "‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Shares Her Biggest ‘Regret’ After Watching Film for the First Time as an Adult (Excl",
+   "kivonat": "‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Shares Her Biggest ‘Regret’ After Watching Film for the First Time as an Adult (Exclusive) - People.com. ‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Shares Her Biggest ‘Regret’ After Watching Film for the First Time as an Adult (Exclusive) People.com",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
+   "engagement": 45,
+   "pont": 15.0,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "612083bbcd",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYzBBTGxlTzQtTnJpSGNoX1NhRnRoZldGQ0hScGNja0tJdG5ET2trNG54QTBmbEM5aDZJOEZYeHJVQk1XTnRFdi0waEUyVEVvTEhJVzl0MGQ5MFVEaGNlbkpsOXI2UGM2YUhubjlpanRMdHpack5jU1ZFa2tNTi1mRHlUQmZFVHpQX2d5NTFBeUlBWXA4?oc=5",
+   "tema": "ido",
+   "cim": "#NairaLife: This 32-Year-Old Regrets What Marriage Has Done to Her Finances - Zikoko!",
+   "kivonat": "#NairaLife: This 32-Year-Old Regrets What Marriage Has Done to Her Finances - Zikoko!. #NairaLife: This 32-Year-Old Regrets What Marriage Has Done to Her Finances Zikoko!",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
+   "engagement": 35,
+   "pont": 14.7,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "2e5edcbc58",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWV9xZWVOX29wblAzVktVYkZPM1FySjFEQUozUjcwU0VybEFoN1QzRGlBYmR1Z0FBNVZFc3RDOFNlR3lHdTQzZVRlOXNvRjNxbS1WM0ZfNy11LVpMOWxJWGZjdklxU1VWVkV5ZHR4UWxrMTFjNFRpcXNlZk5HRmFPb3JpaktZY3R4T29MU3h2bk15UlJZclJjSXlB?oc=5",
+   "tema": "ido",
+   "cim": "Ed Byrne: I don’t regret any jokes – but I was harsh to Alanis Morissette - The i Paper",
+   "kivonat": "Ed Byrne: I don’t regret any jokes – but I was harsh to Alanis Morissette - The i Paper. Ed Byrne: I don’t regret any jokes – but I was harsh to Alanis Morissette The i Paper",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
+   "engagement": 25,
+   "pont": 14.2,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "ca4e29e751",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnc4RmlaV2FMMVdqeXBtU3NkOVNFUHltdVg5bVNXSmNhRDU5dElLOEUtc2ZPWGJNZ1BjUjJBdW5IWC1lUEtQcVI5YlMyYlFsQnpSMHEwZ1FIMEtfbHpNTFhMRWtzZkFDdk1iWDJ0WnFvM3BuZHF3cjgxam4wdzJ4LVBR?oc=5",
+   "tema": "ido",
+   "cim": "\"I Always Wondered Why She Left Me Out Of Her Will\" — People Are Sharing Things They Regret Learning, And Strap In, Because This Is A Roller",
+   "kivonat": "\"I Always Wondered Why She Left Me Out Of Her Will\" — People Are Sharing Things They Regret Learning, And Strap In, Because This Is A Rollercoaster - BuzzFeed. \"I Always Wondered Why She Left Me Out Of Her Will\" — People Are Sharing Things They Regret Learning, And Strap In, Because This Is A Rollercoaster BuzzFeed",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
+   "engagement": 20,
+   "pont": 14.0,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
    "felhasznalva": false
@@ -417,19 +571,18 @@
    "felhasznalva": false
   },
   {
-   "id": "fde1652230",
+   "id": "d02c645884",
    "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnlXYUdsbWJOWFFSS29JYWhjOFYwYzVZVVpXYjNKTERmTEhJWHgxRjc2NlRRUDFORmhWU2xjakdjUk1NR1h3ZmRBQVlJWGNockJ3RXJVMTZNYWo5R1VvWjZrQ3d1eGF0dTdZbk9SV2pFeGx3RE53dGR5OHFpYjRLRFNGTG82cnhLUGlMRFdkSzZsTVFGOERVeDgzTkJidjRlVzJ5WdIBqgFBVV95cUxNS09nVjJnSktmNFZjUE1MZ2J0aTNQdXZTMTIyWDdhZGVsWDRQQ0N3LU56VWRzMFBLLTRXa2ZQbVRTQ2k0STFMcnh5UEZOQ0s0OThubGNnTnZXRjRQWlZ0TTg3RnpSOTZGSEk0Y0dGeXBfV0drQVlfamVRd3JfRG5yT0libWxvTWxuOHlfRHZnSmZGekpvTFdxbEpPZnBMZ3IxaTViU01xcDdQdw?oc=5",
-   "tema": "penz",
-   "cim": "A major NFT marketplace is shutting down—5 years after the boom, there's a lesson for investors - CNBC",
-   "kivonat": "A major NFT marketplace is shutting down—5 years after the boom, there's a lesson for investors - CNBC. A major NFT marketplace is shutting down—5 years after the boom, there's a lesson for investors CNBC",
-   "szomoru": 0.0,
-   "latvanyos": 5.0,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGJLVm9nVXBBUFlDUWRFbkYybE0wX3B2OFVMRW9MZ3NYWHFmQ0dwSmxDR05RSFV1N1E3RWxmZ1lZVjZoUlc4OUQzeGRZWTk5Yk5tU0V3azVZTDdJX1JGdmlFVmZScFlWTE10ZF9hWG5CLTBZLTVWR29Id2M5dmRXQjJzS1l4OE1yRmdIdFA5U1NwNTJ1Yk05WWlXaUY0UFNMS0ZndlBrQ21DUGNvaXRCNTNfcw?oc=5",
+   "tema": "ido",
+   "cim": "6 Things Men Over 50 Regret Not Doing Sooner - NewsBreak: Local News & Alerts",
+   "kivonat": "6 Things Men Over 50 Regret Not Doing Sooner - NewsBreak: Local News & Alerts. 6 Things Men Over 50 Regret Not Doing Sooner NewsBreak: Local News & Alerts",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
    "engagement": 5,
    "pont": 12.3,
    "szog": [
-    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
    "felhasznalva": false
@@ -448,23 +601,6 @@
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "c35e5cfe78",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUFrRC1ibHpjaU01MGpYQWZwcjIxckNfSXZkZS1QTmU5bmMzYi1fSklZYmUwTWx3RmktSHVNOURNNWptWjNRQW1xd3U0VFh5UjJiUDFPZGdpcGQ5ZzdMX1M1OEpRcHdwRW5lNk1kcHNGQzJCLXZLR2U2NEk0TldzV01ST1l4RU1DZTBGWEFtZ2VFSEJmQlNNQ3JvTTdRcURyaTlj?oc=5",
-   "tema": "ido",
-   "cim": "Father remembers son killed in Milwaukee mosque shooting - NPR",
-   "kivonat": "Father remembers son killed in Milwaukee mosque shooting - NPR. Father remembers son killed in Milwaukee mosque shooting NPR",
-   "szomoru": 3.0,
-   "latvanyos": 0.0,
-   "engagement": 45,
-   "pont": 11.0,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
    "felhasznalva": false
@@ -499,6 +635,40 @@
    "pont": 11.0,
    "szog": [
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "726ffcbc18",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNklpM1V5aXhSZlljMmU0M3hySHBlOXB3YXg3Z1RmVTFTVldoQXJ3cjEwSDhsd1ZPUzJsenZQY0FOTFFjcGJ4QVhtYllpQnNCUDlsUW5WeTNLMnIzOE50Q29UaGRGSzlfakU1Qk90MkVpZVo4OUpYUlJXa3ljcEpPajZ5YTBPcVdXWmVnUEl5cFlRN09WSEtNdlR3THhidHozclR6SWwwdw?oc=5",
+   "tema": "penz",
+   "cim": "4 Downsizing Mistakes Retirees Regret After Getting Rid of Things - MoneyLion",
+   "kivonat": "4 Downsizing Mistakes Retirees Regret After Getting Rid of Things - MoneyLion. 4 Downsizing Mistakes Retirees Regret After Getting Rid of Things MoneyLion",
+   "szomoru": 5.0,
+   "latvanyos": 3.0,
+   "engagement": 40,
+   "pont": 10.8,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "c35e5cfe78",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUFrRC1ibHpjaU01MGpYQWZwcjIxckNfSXZkZS1QTmU5bmMzYi1fSklZYmUwTWx3RmktSHVNOURNNWptWjNRQW1xd3U0VFh5UjJiUDFPZGdpcGQ5ZzdMX1M1OEpRcHdwRW5lNk1kcHNGQzJCLXZLR2U2NEk0TldzV01ST1l4RU1DZTBGWEFtZ2VFSEJmQlNNQ3JvTTdRcURyaTlj?oc=5",
+   "tema": "ido",
+   "cim": "Father remembers son killed in Milwaukee mosque shooting - NPR",
+   "kivonat": "Father remembers son killed in Milwaukee mosque shooting - NPR. Father remembers son killed in Milwaukee mosque shooting NPR",
+   "szomoru": 3.0,
+   "latvanyos": 0.0,
+   "engagement": 40,
+   "pont": 10.8,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
    "felhasznalva": false
@@ -564,8 +734,8 @@
    "kivonat": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach - CNBC. Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach CNBC",
    "szomoru": 0.0,
    "latvanyos": 3.0,
-   "engagement": 20,
-   "pont": 10.0,
+   "engagement": 15,
+   "pont": 9.6,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
@@ -591,23 +761,6 @@
    "felhasznalva": false
   },
   {
-   "id": "c6e9a801f0",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVN5Sk9aTUYxUG9xYmVTU2pQcGQxSnZnSWRYdGVReG5kc1BmbXBud25QVUphaXJKdlZBaWJSS1ZYbVhvZU82c24xeHFLblNvdVN1eVhxM1hGT296RkwzN3YzSFMyaTNoWmh0MUJFVmQwNjBfRHczaGg2MlBCeWlFMmE5QzNiclZiaUdUa3VPX3IzSndyMHBBdjlmOEpXcjdPUl9KWWlBaHpCMHF3VWwtb1Z3MzFGQk5O?oc=5",
-   "tema": "ido",
-   "cim": "Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past - International Documentary Association",
-   "kivonat": "Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past - International Documentary Association. Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past International Documentary Association",
-   "szomoru": 2.0,
-   "latvanyos": 0.0,
-   "engagement": 40,
-   "pont": 8.8,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
    "id": "cefaef416a",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXVKNEtxbWpSOC1Qd002V0RMNndBdXllS3dVS2U2SWlCWUtTWVNwM2FaLVU5eDYzVnNnT2ppRGk5cUx5eTRjWHZLRFZwbDN4cUJid0syZnY0U084QXFKckJVYkVMSUZ3ZlVJZ0V0UFRQUVZ3SmtGUHFkRjZOUlBVS2szUUx1aE5ZSXNiN21LZmVVUTdRR3ZHZ3ZlOF9CMkY0aVVDWWw2bEJteDM2ME04Wk5aSDJJUQ?oc=5",
@@ -625,33 +778,16 @@
    "felhasznalva": false
   },
   {
-   "id": "07bb4e925b",
+   "id": "c6e9a801f0",
    "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXNDOXRzQkxOa29iWHNrZHI0SGQyTWxNV2JTNVB2THJIQUlDQ0hobTF0RTJ2akVOZ0dDQkZRNkI0bTRZVDNsNzloMU51bFY5akQwM3dkM25iUmpsRUluanpXQzhGZnd2N2I0T2VqMGplNDEtQk1wZ2NKSk1DNzhCVTcwckJIajRiMTd6dE53WWhTWW1ZTDlkTk5UdVNsSm1oRWRnc0Znc0ItZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVN5Sk9aTUYxUG9xYmVTU2pQcGQxSnZnSWRYdGVReG5kc1BmbXBud25QVUphaXJKdlZBaWJSS1ZYbVhvZU82c24xeHFLblNvdVN1eVhxM1hGT296RkwzN3YzSFMyaTNoWmh0MUJFVmQwNjBfRHczaGg2MlBCeWlFMmE5QzNiclZiaUdUa3VPX3IzSndyMHBBdjlmOEpXcjdPUl9KWWlBaHpCMHF3VWwtb1Z3MzFGQk5O?oc=5",
    "tema": "ido",
-   "cim": "Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ - New York Post",
-   "kivonat": "Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ - New York Post. Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ New York Post",
+   "cim": "Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past - International Documentary Association",
+   "kivonat": "Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past - International Documentary Association. Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past International Documentary Association",
    "szomoru": 2.0,
    "latvanyos": 0.0,
    "engagement": 35,
    "pont": 8.7,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "1c91cf484f",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNanlHbVpoTDB3MlRVM3B2NS11UkdXb3IxSjVsZ1ZqUks1ZmFOMGpDcWxGVm8yX2JSc0RNSDNWa2x3cmJhQUNOWmdQd3hSRjdtMGlzRGNiUXJyc0F2SC1YcWUwMWpOZTFHc29KUVV1cWNwTmtjWm1vdjAwNEd6U3pPZnhCemNZN3pVWWdOb043MlJ3bnkyNmJZOEU4OWhtbTVfSUJLSFN4al9ETWM3RWVvaTdockE5WVA0QjcwRXpBUW9nRE40UVQ2dUxqZktiQWFuZW80?oc=5",
-   "tema": "ido",
-   "cim": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life",
-   "kivonat": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life has been for him following the death of his father, Jorge, in August. Read the details about his vulnerable interview in the comments. - Facebook. Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how diffic",
-   "szomoru": 2.0,
-   "latvanyos": 0.0,
-   "engagement": 30,
-   "pont": 8.5,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
@@ -676,6 +812,23 @@
    "felhasznalva": false
   },
   {
+   "id": "07bb4e925b",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXNDOXRzQkxOa29iWHNrZHI0SGQyTWxNV2JTNVB2THJIQUlDQ0hobTF0RTJ2akVOZ0dDQkZRNkI0bTRZVDNsNzloMU51bFY5akQwM3dkM25iUmpsRUluanpXQzhGZnd2N2I0T2VqMGplNDEtQk1wZ2NKSk1DNzhCVTcwckJIajRiMTd6dE53WWhTWW1ZTDlkTk5UdVNsSm1oRWRnc0Znc0ItZw?oc=5",
+   "tema": "ido",
+   "cim": "Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ - New York Post",
+   "kivonat": "Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ - New York Post. Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ New York Post",
+   "szomoru": 2.0,
+   "latvanyos": 0.0,
+   "engagement": 25,
+   "pont": 8.2,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
    "id": "9887fb67e4",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWhwM2Y0cWFCVHU3OE1JVlNqdnhmb1RKX19nd1plcTNJYVN1cWNMSi1QYWthQ3lGa1djSmNXa21TMEFkbC1CbTZsZWpZbTZjWjM4TzVtOE14TEVvM0dhMEl0WFJtYVFVWklUNGlxOFM5VTJJM3RVSlRCYms4NVdleXM3emJueVJWckhlRDVReUt5dmd2M0phbGp4MHAtY2U3Y0NUSmVxZkZKUTlpcTlDbUdhZjF3ZngxcEZzYl9hbnVJeERwcUZydjBXSmROQQ?oc=5",
@@ -686,6 +839,23 @@
    "latvanyos": 0.0,
    "engagement": 25,
    "pont": 8.2,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "1c91cf484f",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNanlHbVpoTDB3MlRVM3B2NS11UkdXb3IxSjVsZ1ZqUks1ZmFOMGpDcWxGVm8yX2JSc0RNSDNWa2x3cmJhQUNOWmdQd3hSRjdtMGlzRGNiUXJyc0F2SC1YcWUwMWpOZTFHc29KUVV1cWNwTmtjWm1vdjAwNEd6U3pPZnhCemNZN3pVWWdOb043MlJ3bnkyNmJZOEU4OWhtbTVfSUJLSFN4al9ETWM3RWVvaTdockE5WVA0QjcwRXpBUW9nRE40UVQ2dUxqZktiQWFuZW80?oc=5",
+   "tema": "ido",
+   "cim": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life",
+   "kivonat": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life has been for him following the death of his father, Jorge, in August. Read the details about his vulnerable interview in the comments. - Facebook. Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how diffic",
+   "szomoru": 2.0,
+   "latvanyos": 0.0,
+   "engagement": 20,
+   "pont": 8.0,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],

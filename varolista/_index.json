@@ -1,6 +1,6 @@
 {
  "stock": 4,
- "checked": "2026-12-15T06:46:39",
+ "checked": "2026-12-15T06:47:52",
  "platforms": [
   "youtube",
   "facebook",
@@ -2336,7 +2336,7 @@
   },
   {
    "key": "2026-12-15-10",
-   "status": "pending",
+   "status": "approved",
    "title": "Same paycheck in 1978. Who's the boss now?",
    "caption": "Same desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)",
    "hashtags": [
@@ -2349,10 +2349,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-10-v1.mp4",
    "video_sha": "9969574cffcb3766fc9c550451e5808608e002d1",
+   "when": "2026-12-15T12:41:00",
    "note": "Nincs konkrét hozamígéret: 'EXAMPLE. NOT ADVICE.' felirat a részvényes snittben.",
    "format": "film",
    "created": "2026-12-15T03:00:33",
-   "updated": "2026-12-15T03:00:53",
+   "updated": "2026-12-15T06:47:52",
    "duration": 25.8,
    "platform_text": {
     "youtube": "Same paycheck in 1978. Who's the boss now?\n\nSame desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)\n\n#wealth #grandpaknows #mindset #money #investing",
@@ -2485,11 +2486,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-6-v1.mp4",
    "video_sha": "c68638b70bf2cebaeb1964beaffc29873634c901",
-   "when": "2026-12-15T12:41:00",
+   "when": "2026-12-15T16:02:00",
    "note": "1 óra x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): ~24,0 mp (villám, 1987).",
    "format": "film",
    "created": "2026-12-15T02:19:01",
-   "updated": "2026-12-15T06:46:39",
+   "updated": "2026-12-15T06:47:52",
    "duration": 32.4,
    "platform_text": {
     "youtube": "Broke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\n— Grandpa\n\n#grandpaknows #discipline #selfmade #money #motivation",

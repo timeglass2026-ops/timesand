@@ -1,43 +1,45 @@
 # ÖTLETBANK - a profi történetíró nyersanyaga
 
-Frissítve: 2026-12-15 11:46 UTC · 39 ötlet · felhasználatlan: 39
+Frissítve: 2026-12-15 11:47 UTC · 49 ötlet · felhasználatlan: 49
 
 Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-filmmé alakítja (soha nem a valódi embert, a szavait vagy a nevét), és a mag `id`-ját beírja a forgatókönyv `"otlet"` mezőjébe.
 
 ## IDŐ - nagyon szomorú
 
+- `8e86927d0e` **38.1** (szomorú 16.5, látványos 0.0, hír): "I Just Assume All Men Regret Having Kids At This Point": 27 Older People Who Never Had Kids Are Revealing Whether Or Not They Regret It, And It's So Eye-Opening - BuzzFeed. "I Just Assume All Men Regret Having Kids At T
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `f2401d75e4` **27.2** (szomorú 11.0, látványos 0.0, hír): 11 career decisions high-performers regret making too late - Fast Company. 11 career decisions high-performers regret making too late Fast Company
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `3fc86e691d` **18.5** (szomorú 7.0, látványos 0.0, hír): Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle E! News
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `4dcdce07f0` **17.4** (szomorú 6.0, látványos 0.0, hír): Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts - People.com. Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts People.com
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `7249467bd7` **17.1** (szomorú 6.0, látványos 0.0, hír): Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘rese
+- `7249467bd7` **17.0** (szomorú 6.0, látványos 0.0, hír): Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘rese
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `c69008e657` **16.8** (szomorú 6.6, látványos 0.0, hír): Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen. Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry The Online Citizen
+  - szög: a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `062ecec567` **16.3** (szomorú 6.6, látványos 0.0, hír): It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 - Daily Mail. It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 Daily Mail
+  - szög: a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `6b8b8d1025` **15.0** (szomorú 5.0, látványos 0.0, hír): ‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Shares Her Biggest ‘Regret’ After Watching Film for the First Time as an Adult (Exclusive) - People.com. ‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Sha
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `612083bbcd` **14.7** (szomorú 5.0, látványos 0.0, hír): #NairaLife: This 32-Year-Old Regrets What Marriage Has Done to Her Finances - Zikoko!. #NairaLife: This 32-Year-Old Regrets What Marriage Has Done to Her Finances Zikoko!
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `2e5edcbc58` **14.2** (szomorú 5.0, látványos 0.0, hír): Ed Byrne: I don’t regret any jokes – but I was harsh to Alanis Morissette - The i Paper. Ed Byrne: I don’t regret any jokes – but I was harsh to Alanis Morissette The i Paper
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `ca4e29e751` **14.0** (szomorú 5.0, látványos 0.0, hír): "I Always Wondered Why She Left Me Out Of Her Will" — People Are Sharing Things They Regret Learning, And Strap In, Because This Is A Rollercoaster - BuzzFeed. "I Always Wondered Why She Left Me Out Of Her Will" — People
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `f8c56e9a8c` **14.0** (szomorú 5.0, látványos 0.0, hír): Proud new grandpa Gordon Ramsay arrives at Portland Hospital - Daily Mail. Proud new grandpa Gordon Ramsay arrives at Portland Hospital Daily Mail
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `7bea2fb49d` **13.4** (szomorú 4.0, látványos 10.0, hír): He looked after a New Hampshire trailer park and lived simply for decades. When he died, he left $3.8 mill - The Economic Times. He looked after a New Hampshire trailer park and lived simply for decades. When he died, he
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `c35e5cfe78` **11.0** (szomorú 3.0, látványos 0.0, hír): Father remembers son killed in Milwaukee mosque shooting - NPR. Father remembers son killed in Milwaukee mosque shooting NPR
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `1203479e1d` **11.0** (szomorú 3.0, látványos 0.0, hír): ‘Before becoming someone’s granddaughter, she became our daughter’: Father’s decision to keep the newborn - The Times of India. ‘Before becoming someone’s granddaughter, she became our daughter’: Father’s decision to kee
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `65d40e8ad4` **9.2** (szomorú 2.0, látványos 0.0, hír): My Husband Is Planning a Hard Talk With His Father at Thanksgiving. Help! - The New York Times. My Husband Is Planning a Hard Talk With His Father at Thanksgiving. Help! The New York Times
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `c6e9a801f0` **8.8** (szomorú 2.0, látványos 0.0, hír): Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past - International Documentary Association. Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Fat
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `cefaef416a` **8.8** (szomorú 2.0, látványos 0.0, hír): Sally Yeh traces family roots in Nanjing, thrilled to find photo of mother aged 14 - 联合早报. Sally Yeh traces family roots in Nanjing, thrilled to find photo of mother aged 14 联合早报
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `07bb4e925b` **8.7** (szomorú 2.0, látványos 0.0, hír): Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will always be my little girl’ - New York Post. Dad of slain NYC jogger Katie Suarez fights back tears detailing final chat: ‘She will alw
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `1c91cf484f` **8.5** (szomorú 2.0, látványos 0.0, hír): Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life has been for him following the death of his father, Jorge, in August. Read the 
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `7c8326aa2e` **8.5** (szomorú 2.0, látványos 0.0, hír): Adam Peaty's estranged dad looks downcast after Holly Ramsay welcomes baby girl - Metro.co.uk. Adam Peaty's estranged dad looks downcast after Holly Ramsay welcomes baby girl Metro.co.uk
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 
 ## PÉNZ - nagyon látványos
 
-- `0dfbd3b8f2` **48.5** (szomorú 3.0, látványos 22.0, hír): Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion. 
+- `0dfbd3b8f2` **48.2** (szomorú 3.0, látványos 22.0, hír): Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion. 
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `77a6645054` **34.5** (szomorú 0.0, látványos 15.0, hír): Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent
+- `77a6645054` **34.7** (szomorú 0.0, látványos 15.0, hír): Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `e9bda492d2` **31.6** (szomorú 0.0, látványos 14.0, hír): Illinois Lottery player wins $1 million on ticket in Freeport - Freeport Journal-Standard. Illinois Lottery player wins $1 million on ticket in Freeport Freeport Journal-Standard
@@ -47,24 +49,24 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `f1b49c29cb` **29.1** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $3 Million? - SmartAsset. What Percentage of Retirees Have $3 Million? SmartAsset
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `a95b44cf07` **25.0** (szomorú 0.0, látványos 10.0, hír): Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio - WKYC. Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio WKYC
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `127154d9a3` **23.1** (szomorú 0.0, látványos 10.0, hír): A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista. A Michigan man won an $80 million jackpot in the middle of his divorce. A court orde
+- `a95b44cf07` **24.8** (szomorú 0.0, látványos 10.0, hír): Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio - WKYC. Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio WKYC
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `1183e2ba26` **22.8** (szomorú 0.0, látványos 9.0, hír): If You Invested $10,000 in Nvidia 20 Years Ago, How Much Could You Have Now? - SmartAsset. If You Invested $10,000 in Nvidia 20 Years Ago, How Much Could You Have Now? SmartAsset
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `9b0b60bd7c` **22.2** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Inv
-  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
+- `127154d9a3` **22.3** (szomorú 0.0, látványos 10.0, hír): A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista. A Michigan man won an $80 million jackpot in the middle of his divorce. A court orde
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `ccbd495686` **21.6** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then i
+- `9b0b60bd7c` **22.0** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Inv
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `b24418c10d` **21.1** (szomorú 0.0, látványos 9.0, hír): $1,000 Invested in Eli Lilly 10 Years Ago Would Be Worth a Fortune Today - Yahoo Finance. $1,000 Invested in Eli Lilly 10 Years Ago Would Be Worth a Fortune Today Yahoo Finance
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `fca770c8c7` **18.3** (szomorú 0.0, látványos 8.0, hír): Minnesota Lottery Winners In Newport And Wheaton As Mega Millions Climbs To $781M - WJON. Minnesota Lottery Winners In Newport And Wheaton As Mega Millions Climbs To $781M WJON
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
+- `ccbd495686` **20.3** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year - $5,000 Invested Then i
+  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `5bdc484855` **18.5** (szomorú 0.0, látványos 7.0, hír): A24 Raises To $5B Valuation After XN Investment On Golden Globe Noms AM; Studio Worth More Than Lionsgate - Deadline. A24 Raises To $5B Valuation After XN Investment On Golden Globe Noms AM; Studio Worth More Than Lionsg
+  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 
 ## IDŐ + PÉNZ
