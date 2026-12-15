@@ -10,23 +10,98 @@
  "youtube_comment_videos_from_trends": 6,
  "comments_per_video": 25,
  "reddit": [
-  {"sub": "AskOldPeople", "tema": "ido"},
-  {"sub": "Parenting", "tema": "ido"},
-  {"sub": "daddit", "tema": "ido"},
-  {"sub": "simpleliving", "tema": "ido"},
-  {"sub": "financialindependence", "tema": "penz"},
-  {"sub": "Fire", "tema": "penz"},
-  {"sub": "personalfinance", "tema": "penz"},
-  {"sub": "povertyfinance", "tema": "penz"}
+  {
+   "sub": "AskOldPeople",
+   "tema": "ido"
+  },
+  {
+   "sub": "Parenting",
+   "tema": "ido"
+  },
+  {
+   "sub": "daddit",
+   "tema": "ido"
+  },
+  {
+   "sub": "simpleliving",
+   "tema": "ido"
+  },
+  {
+   "sub": "financialindependence",
+   "tema": "penz"
+  },
+  {
+   "sub": "Fire",
+   "tema": "penz"
+  },
+  {
+   "sub": "personalfinance",
+   "tema": "penz"
+  },
+  {
+   "sub": "povertyfinance",
+   "tema": "penz"
+  }
  ],
  "news_queries": [
-  {"q": "regret working too much family", "tema": "ido"},
-  {"q": "last conversation with father", "tema": "ido"},
-  {"q": "grandparents time left visits", "tema": "ido"},
-  {"q": "secret millionaire janitor left fortune", "tema": "penz"},
-  {"q": "invested small amount decades later worth", "tema": "penz"},
-  {"q": "lottery winner lost everything", "tema": "penz"},
-  {"q": "retired early saving habit", "tema": "penz"}
+  {
+   "q": "regret working too much family",
+   "tema": "ido"
+  },
+  {
+   "q": "last conversation with father",
+   "tema": "ido"
+  },
+  {
+   "q": "grandparents time left visits",
+   "tema": "ido"
+  },
+  {
+   "q": "secret millionaire janitor left fortune",
+   "tema": "penz"
+  },
+  {
+   "q": "invested small amount decades later worth",
+   "tema": "penz"
+  },
+  {
+   "q": "lottery winner lost everything",
+   "tema": "penz"
+  },
+  {
+   "q": "retired early saving habit",
+   "tema": "penz"
+  },
+  {
+   "q": "dying regrets nurse wish spent more time",
+   "tema": "ido"
+  },
+  {
+   "q": "father missed childhood working regret",
+   "tema": "ido"
+  },
+  {
+   "q": "empty nest parents miss kids",
+   "tema": "ido"
+  },
+  {
+   "q": "grandmother last letter grandson",
+   "tema": "ido"
+  },
+  {
+   "q": "modest saver left millions surprise",
+   "tema": "penz"
+  },
+  {
+   "q": "brothers same salary different retirement",
+   "tema": "penz"
+  },
+  {
+   "q": "paid off mortgage early family",
+   "tema": "penz"
+  }
  ],
- "keep": 400
+ "keep": 400,
+ "youtube_comments": false,
+ "_youtube_megjegyzes": "A YouTube-kommentekhez youtube.force-ssl jogú kulcs kell; a mostani (readonly) 403-at kap. Ha egyszer lesz ilyen kulcs, állítsd true-ra."
 }
