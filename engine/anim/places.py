@@ -719,6 +719,29 @@ class Hospital(Set):
                 out.append((self.flat, "flatline", 0.22))
         return out
 
+    def _door_light(self, F, c, g):
+        """the corridor light under the door at night: a thin bright slit where the floor meets the door and a
+        spill on the floor along the floor's slant. The door hangs on the 0.9 wall layer, so its edges are found
+        on screen and brought into this floor layer (no round blob, and it stays under the door when the camera moves)"""
+        xs = []
+        for wx in (1916, 2184):
+            sx, sy = F.cam.to_screen(F.t, wx, 1400, 0.9)
+            xs.append(c.device_to_user(sx, sy)[0])
+        x0, x1 = min(xs), max(xs)
+        col = (1.0, 0.88, 0.62)
+        c.save(); c.set_operator(cairo.OPERATOR_ADD)
+        lg = cairo.LinearGradient(0, 1400, 0, 1630)
+        lg.add_color_stop_rgba(0, *col, 0.17); lg.add_color_stop_rgba(1, *col, 0)
+        c.move_to(x0, 1400); c.line_to(x1, 1400); c.line_to(x1 - 115 + 70, 1630); c.line_to(x0 - 115 - 70, 1630)
+        c.close_path(); c.set_source(lg); c.fill()
+        c.rectangle(x0, 1400, x1 - x0, 7); c.set_source_rgba(*col, 0.55); c.fill()
+        c.restore()
+        cx = (x0 + x1) / 2
+        g.save(); g.translate(cx, 1402); g.scale(1, 0.12)
+        rg = cairo.RadialGradient(0, 0, 0, 0, 0, (x1 - x0) * 0.8)
+        rg.add_color_stop_rgba(0, *col, 0.4); rg.add_color_stop_rgba(1, *col, 0)
+        g.set_source(rg); g.arc(0, 0, (x1 - x0) * 0.8, 0, 2 * math.pi); g.fill(); g.restore()
+
     def back(self, F):
         t, m = F.t, self.mode
         day = m in ("day", "golden")
@@ -761,8 +784,6 @@ class Hospital(Set):
             _rect(c, 1916, 576, 268, 824, door)
             _rect(c, 1990, 640, 120, 170, (0.75, 0.85, 0.90) if day else (0.55, 0.62, 0.48))
             _rect(c, 2140, 980, 26, 10, (0.80, 0.82, 0.84))
-            if not day:
-                fx.glow_dot(g, 2050, 1396, 160, (0.85, 0.80, 0.55), 0.25)
             _rect(c, 1380, 300, 900, 10, (0.75, 0.77, 0.80))
             cur = (0.62, 0.78, 0.80) if day else (0.24, 0.34, 0.36)
             for k in range(9):
@@ -777,6 +798,8 @@ class Hospital(Set):
             c.rectangle(-1800, 1400, 5600, 1400); c.fill()
             for i in range(-14, 30):
                 _line(c, [(i * 140, 1400), (i * 140 - 500, 2400)], (0, 0, 0), 2, 0.1)
+            if not day:
+                self._door_light(F, c, g)
             # visitor chair (faces the bed)
             cc = (0.30, 0.42, 0.48)
             rr(c, 390, 1060, 40, 220, 12); c.set_source_rgb(*cc); c.fill()
