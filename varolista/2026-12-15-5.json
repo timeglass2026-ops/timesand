@@ -1104,7 +1104,7 @@
  "drop_at": 14.15,
  "key": "2026-12-15-5",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-15T02:15:01",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-5-v1.mp4",
  "video_sha": "3f31254e84a9938a6e35f9a405b428e105d69e07",
@@ -1114,5 +1114,6 @@
   "facebook": "He asked to play. I said later.\n\nEvery night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.\n\nWhat will you say yes to this week?\n\n#family #parenting #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T06:48:31"
+ "updated": "2026-12-15T06:49:14",
+ "when": "2026-12-15T19:24:00"
 }

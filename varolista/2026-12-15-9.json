@@ -1245,7 +1245,7 @@
  "drop_at": 18,
  "key": "2026-12-15-9",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-15T02:57:28",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-9-v1.mp4",
  "video_sha": "8b970c18457d339e50537e01ed4a2478f252ff96",
@@ -1255,5 +1255,6 @@
   "facebook": "What if your price is 8 hours a day?\n\nGrandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.\n\nWhat will you say yes to this week?\n\n#money #time #discipline",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T06:47:45"
+ "updated": "2026-12-15T06:49:14",
+ "when": "2026-12-16T19:33:00"
 }
