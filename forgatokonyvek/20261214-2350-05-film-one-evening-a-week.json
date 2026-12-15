@@ -1,0 +1,929 @@
+{
+ "title": "41 years of Fridays. Best deal I ever made.",
+ "caption": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.",
+ "hashtags": [
+  "love",
+  "marriage",
+  "time",
+  "grandpaknows",
+  "relationshipgoals"
+ ],
+ "topic": "time_partner",
+ "format": "film",
+ "fejlesztes": "tender time story with Grandma: she waits by the door, he reaches for her hand at the turn, dancing street with pink neon, Fridays counter; rose palette; faces + lip-sync",
+ "note": "41 év x 52 péntek = 2132 péntek.",
+ "script": {
+  "format": "film",
+  "title": "41 years of Fridays. Best deal I ever made.",
+  "seed": 58,
+  "palette": "rose",
+  "turn": 4,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Your grandma wanted one thing from me.",
+    "mood": "gruff",
+    "sub_gold": [
+     "one",
+     "thing"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.3
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.9",
+      "dur": "d-0.2",
+      "box": "ONE THING.",
+      "gold": [
+       "ONE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "What if it was one evening a week?",
+    "mood": "tender",
+    "sub_gold": [
+     "one",
+     "evening"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "smile"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONE EVENING A WEEK?",
+      "gold": [
+       "ONE",
+       "EVENING"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "door",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "door": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.6,
+       1.0,
+       "back_out"
+      ]
+     ],
+     "book_glow": 0.7
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen eighty. Every Friday, she waited by the door.",
+    "mood": "tender",
+    "sub_gold": [
+     "Friday,"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 120,
+      "f": 1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0.4,
+        "do": "walk",
+        "to": 280,
+        "speed": 140
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1140
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        400,
+        1140
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1980",
+      "sub": "AGE 29",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "next week",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "door": 1.0,
+     "book_glow": 0.7
+    },
+    "narration": "Next week, I said. For two years.",
+    "mood": "sad",
+    "sub_gold": [
+     "Next",
+     "two"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       },
+       {
+        "t": 0.15,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.0
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 280,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.7,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "turn"
+       },
+       {
+        "do": "trudge",
+        "to": 0,
+        "speed": 110
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1150
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1160
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEXT WEEK. 2 YEARS.",
+      "gold": [
+       "2"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "closed the books",
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 3.4,
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "book_glow": [
+      [
+       0,
+       0.7
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "One Friday, I closed the books and took her hand.",
+    "mood": "neutral",
+    "sub_gold": [
+     "closed",
+     "hand."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up"
+       },
+       {
+        "do": "brisk",
+        "to": 1420,
+        "speed": 380
+       },
+       {
+        "do": "reach",
+        "at": [
+         1600,
+         1150
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 1610,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.8",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1610,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1450,
+        1130
+       ],
+       1.3,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.3,
+       0.08
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.32,
+      "thud",
+      0.45
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.3",
+      "box": "CLOSED THE BOOKS.",
+      "gold": [
+       "CLOSED"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dancing",
+    "set": {
+     "name": "street",
+     "sign": "DANCING",
+     "neon": "pink",
+     "rain": 0.3
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "narration": "Every Friday after that, we went dancing.",
+    "mood": "tender",
+    "sub_gold": [
+     "dancing."
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 560,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 210
+       },
+       {
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 395,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.12,
+        "do": "walk",
+        "to": 1360,
+        "speed": 196
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "gm",
+     "follow_offset": [
+      0,
+      -220
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1170
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1400,
+        1160
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "EVERY FRIDAY.",
+      "gold": [
+       "FRIDAY."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "fridays",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "Forty-one years of Fridays. Best deal I ever made.",
+    "mood": "tender",
+    "sub_gold": [
+     "Best",
+     "deal"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "proud"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        305,
+        1110
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       2132
+      ],
+      "suffix": " FRIDAYS",
+      "y": 470
+     }
+    ]
+   },
+   {
+    "name": "give her",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.0,
+    "narration": "Give her the evening, kid.",
+    "mood": "cold",
+    "sub_gold": [
+     "evening,"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.1",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.3",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "props": {}
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ],
+       [
+        0.7,
+        -26
+       ],
+       [
+        1.1,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.4",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "GIVE HER THE EVENING.",
+      "gold": [
+       "EVENING."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

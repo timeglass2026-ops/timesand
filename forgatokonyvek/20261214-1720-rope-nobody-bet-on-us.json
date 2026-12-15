@@ -1,0 +1,1331 @@
+{
+ "title": "Nobody bet on us. So we bet on each other.",
+ "caption": "Grandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.",
+ "hashtags": [
+  "love",
+  "relationshipgoals",
+  "motivation",
+  "storytime",
+  "grandpaknows"
+ ],
+ "topic": "family",
+ "format": "rope",
+ "fejlesztes": "ROPE ported to engine/anim (owner 2026-12-14): boss Grandpa, Grandma = woman look, gold thread between their hands, letgo crowd, bank crash on the stairs, summit turn = TikTok drop",
+ "note": "Grandpa és Grandma saját (kitalált) története.",
+ "script": {
+  "format": "rope",
+  "title": "Nobody bet on us. So we bet on each other.",
+  "slug": "nobody-bet-on-us",
+  "fps": 30,
+  "seed": 11,
+  "turn": 8,
+  "notes": "ROPE on engine/anim: Grandpa + Grandma's own climb (owner 2026-12-14 'not bro but grandma'), gold thread between them, turn = the summit (TikTok drop).",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 3.0,
+    "narration": "Nobody bet on me and your grandma.",
+    "voice_at": 0.35,
+    "sub_gold": [
+     "grandma."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.6,
+        "do": "puff"
+       },
+       {
+        "t": 1.6,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        2.0,
+        0
+       ],
+       [
+        2.4,
+        -26,
+        "back_out"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.6
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       3.0,
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       2.0,
+       0.06
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.05,
+      "riser",
+      0.12
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.7,
+      "box": "NOBODY BET ON US.",
+      "gold": [
+       "US."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 3.3,
+    "narration": "What if one person believing in you is enough?",
+    "sub_gold": [
+     "one",
+     "person",
+     "enough?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       },
+       {
+        "t": 1.8,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       3.4,
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.5,
+      "dur": 2.8,
+      "box": "WHAT IF ONE IS ENOUGH?",
+      "gold": [
+       "ONE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "two kids",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "dur": 4.6,
+    "narration": "Nineteen seventy-one. Two broke kids.",
+    "sub_gold": [
+     "broke"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1480,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1480,
+         1270
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 1740,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1740,
+         1270
+        ]
+       },
+       {
+        "t": 2.2,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2700,
+       700
+      ],
+      "t": [
+       1.4,
+       99
+      ],
+      "sag": 70,
+      "tension": 0.6
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1560,
+        1140
+       ],
+       1.25
+      ],
+      [
+       4.6,
+       [
+        1600,
+        1130
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.35,
+      "dur": 2.2,
+      "big": "1971",
+      "sub": "TWO BROKE KIDS",
+      "y": 620,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "it won't last",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": -1
+    },
+    "dur": 3.0,
+    "narration": "Everyone said: it won't last.",
+    "sub_gold": [
+     "last."
+    ],
+    "actors": [
+     {
+      "id": "f1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1480,
+      "f": 1,
+      "props": {
+       "r": "bottle"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1480,
+         1270
+        ]
+       }
+      ]
+     },
+     {
+      "id": "f2",
+      "kind": "woman",
+      "h": 460,
+      "look": "extra",
+      "x": 1730,
+      "f": -1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1730,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1620,
+        1135
+       ],
+       1.15
+      ],
+      [
+       3.0,
+       [
+        1610,
+        1140
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.6,
+      "box": "IT WON'T LAST.",
+      "gold": [
+       "LAST."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "they let go",
+    "set": {
+     "name": "stairs",
+     "storm": 0.25,
+     "sky": 0.05,
+     "grow": 12
+    },
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "dur": 4.2,
+    "narration": "Our friends quit. One by one.",
+    "sub_gold": [
+     "One",
+     "one."
+    ],
+    "actors": [
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 320,
+      "look": "extra",
+      "x": 120,
+      "f": 1,
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.6,
+        1
+       ],
+       [
+        2.4,
+        0.25
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 200,
+        "speed": 120
+       },
+       {
+        "t": 1.2,
+        "do": "turn"
+       },
+       {
+        "t": 1.4,
+        "do": "walk",
+        "to": 60,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "woman",
+      "h": 300,
+      "look": "extra",
+      "x": 260,
+      "f": 1,
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        2.3,
+        1
+       ],
+       [
+        3.1,
+        0.25
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 330,
+        "speed": 110
+       },
+       {
+        "t": 2.0,
+        "do": "turn"
+       },
+       {
+        "t": 2.2,
+        "do": "walk",
+        "to": 180,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 380,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 560,
+        "speed": 60
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 470,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 660,
+        "speed": 62
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "e1:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "drop": 1.1,
+      "a": 0.8
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "drop": 1.9,
+      "a": 0.8
+     },
+     {
+      "from": "gm:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1280
+       ],
+       1.35
+      ],
+      [
+       4.2,
+       [
+        520,
+        1220
+       ],
+       1.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.0,
+      "dur": 3.1,
+      "box": "ONE BY ONE.",
+      "gold": [
+       "ONE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ten years",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       6
+      ],
+      [
+       4.2,
+       14
+      ]
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "dur": 4.4,
+    "narration": "Two jobs each. Ten years.",
+    "sub_gold": [
+     "Ten",
+     "years."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 175
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 650,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1390,
+        "speed": 175
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1000
+       ],
+       1.5
+      ],
+      [
+       4.4,
+       [
+        1500,
+        600
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 3.9,
+      "counter": [
+       1,
+       10
+      ],
+      "prefix": "YEAR ",
+      "y": 560
+     }
+    ]
+   },
+   {
+    "name": "the bank",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.3,
+     "grow": 16,
+     "strikes": [
+      1.0
+     ],
+     "break": [
+      1.05,
+      13,
+      3
+     ]
+    },
+    "dur": 3.8,
+    "narration": "Then the bank said no.",
+    "sub_gold": [
+     "no."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1600,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1720,
+        "speed": 200
+       },
+       {
+        "t": 1.05,
+        "do": "drop",
+        "to": 1560,
+        "dx": -0.5,
+        "lie": 0.8
+       },
+       {
+        "do": "lie",
+        "style": "none"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1500,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 120
+       },
+       {
+        "t": 1.6,
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        520
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1640,
+        500
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1580,
+        560
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       3.8,
+       [
+        1570,
+        560
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       1.02,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       1.02,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.5,
+      "dur": 2.3,
+      "box": "THE BANK SAID NO.",
+      "gold": [
+       "NO."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "she pulled",
+    "set": {
+     "name": "stairs",
+     "storm": 0.6,
+     "sky": 0.3,
+     "grow": 13
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "dur": 3.6,
+    "narration": "She didn't let go. She pulled me up.",
+    "sub_gold": [
+     "pulled"
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1520,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "reach",
+        "dur": 2.0
+       },
+       {
+        "t": 2.2,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1680,
+      "f": -1,
+      "posture": "back",
+      "do": [
+       {
+        "t": 0.3,
+        "do": "getup",
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 5,
+      "tension": 1.0
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1560,
+        600
+       ],
+       1.7
+      ],
+      [
+       3.6,
+       [
+        1560,
+        580
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 3.1,
+      "box": "SHE DIDN'T LET GO.",
+      "gold": [
+       "GO."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "summit",
+    "turn": true,
+    "turn_at": 0.1,
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.4
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       13
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "dur": 4.6,
+    "narration": "We kept climbing. Together.",
+    "sub_gold": [
+     "Together."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.6,
+      "dur": 2.9,
+      "box": "TOGETHER.",
+      "gold": [
+       "TOGETHER."
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 3.3,
+       "n": 40,
+       "dur": 1.6,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "never let go",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "dur": 5.4,
+    "narration": "Find someone who climbs with you. Never let go.",
+    "tail": 0.7,
+    "sub_gold": [
+     "Never",
+     "let",
+     "go."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       },
+       {
+        "t": 3.2,
+        "do": "puff",
+        "dur": 2.0
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "neck_add": [
+       [
+        0,
+        -26
+       ],
+       [
+        0.8,
+        -26
+       ],
+       [
+        1.2,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 1.1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "props": {}
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.3,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       5.4,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.2,
+      "dur": 3.1,
+      "box": "NEVER LET GO.",
+      "gold": [
+       "LET",
+       "GO."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

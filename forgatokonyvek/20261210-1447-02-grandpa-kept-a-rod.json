@@ -1,0 +1,187 @@
+{
+ "title": "Grandpa is 78. He kept a rod for you.",
+ "caption": "Two grandsons, one old fisherman, ten years of Saturdays. Count the trips left. Send this to your grandpa.",
+ "hashtags": [
+  "grandpa",
+  "fishingtrip",
+  "familytime",
+  "timeflies",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "format": "house",
+ "note": "Grandpa 78 -> 88 = 10 years. 'Next time' grandson: 2 trips a year = 20 left (80: 16, 84: 8, 88: 0). Goes fishing: 12 spring-summer Saturdays a year = 120 left (80: 96, 84: 48, 88: 0).",
+ "fejlesztes": "no fejlodes.json yet (analyzer 403), so 0e LOSS shape: countdown on frame 0, second person for the teen viewer, the loved one leaves on BOTH sides, last line turns to the host's own grandchild (loop to the phone in the first frame)",
+ "script": {
+  "title": "Grandpa is 78. He kept a rod for you.",
+  "format": "house",
+  "music": "heirloom",
+  "slogan_fixed": true,
+  "slogan": [
+   "YOU ONLY HAVE ONE LIFE.",
+   "*DON'T MISS IT.*"
+  ],
+  "scenes": [
+   {
+    "type": "house",
+    "duration": 3.2,
+    "hook": true,
+    "title": [
+     "GRANDPA IS 78.",
+     "*20 FISHING TRIPS LEFT. OR 120?*"
+    ],
+    "labels": [
+     "NEXT TIME",
+     "GOES FISHING"
+    ],
+    "year": 78,
+    "year_label": "GRANDPA'S AGE",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "elder": true,
+     "elder_face": "happy",
+     "num": {
+      "to": 20,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "right": {
+     "act": "wave",
+     "x": 0.62,
+     "elder": true,
+     "elder_face": "happy",
+     "num": {
+      "to": 120,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "say": "Two grandsons. One old fisherman.",
+    "say_at": 0.6
+   },
+   {
+    "type": "house",
+    "duration": 3.8,
+    "year": 80,
+    "year_label": "GRANDPA'S AGE",
+    "child": "phone",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "light": 0.5,
+     "elder_face": "sad",
+     "num": {
+      "to": 16,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "right": {
+     "act": "jump",
+     "x": 0.5,
+     "frames": 2,
+     "fx": "hearts",
+     "fx_at": 0.6,
+     "num": {
+      "to": 96,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "say": "One kept texting: next time, Grandpa.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.0,
+    "year": 84,
+    "year_label": "GRANDPA'S AGE",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "phone",
+     "x": 0.62,
+     "light": 0.3,
+     "gray": 0.4,
+     "rain": true,
+     "elder_face": "cry",
+     "num": {
+      "to": 8,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "right": {
+     "act": "talk",
+     "x": 0.5,
+     "frames": 5,
+     "num": {
+      "to": 48,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "say": "He kept two rods by the door. Just in case.",
+    "say_at": 0.3
+   },
+   {
+    "type": "house",
+    "duration": 4.4,
+    "year": 88,
+    "year_label": "GRANDPA'S AGE",
+    "focus": "left",
+    "child": "sit",
+    "left": {
+     "act": "slump",
+     "x": 0.62,
+     "elder": false,
+     "elder_at": 0.6,
+     "gray": 0.85,
+     "light": 0.15,
+     "face": "cry",
+     "num": {
+      "to": 0,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "right": {
+     "act": "slump",
+     "x": 0.5,
+     "elder": false,
+     "elder_at": 1.2,
+     "frames": 6,
+     "face": "sad",
+     "num": {
+      "to": 0,
+      "label": "TRIPS LEFT"
+     }
+    },
+    "say": "Then the rods stayed by the door.",
+    "say_at": 2.0
+   },
+   {
+    "type": "house",
+    "duration": 5.6,
+    "child": "down",
+    "dim_at": 0.2,
+    "left": {
+     "act": "slump",
+     "face": "cry"
+    },
+    "right": {
+     "act": "idle",
+     "face": "sad"
+    },
+    "punch": [
+     "20 TRIPS TO REMEMBER.",
+     "*OR 120.*"
+    ],
+    "punch_at": 0.4,
+    "say": "Fishing on Saturday, kiddo? I've got a spare rod.",
+    "say_at": 2.0,
+    "slogan_at": 3.4,
+    "slogan": [
+     "YOU ONLY HAVE ONE LIFE.",
+     "*DON'T MISS IT.*"
+    ]
+   }
+  ]
+ }
+}

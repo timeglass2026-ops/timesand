@@ -49,6 +49,8 @@ def platform_copy(mp4, platform):
 def publish(it, mp4, platform):
     text, tags = texts(it)
     mp4 = platform_copy(mp4, platform)
+    import kiadas   # owner 2026-12-09: Full HD, high-bitrate upload copy per platform
+    mp4 = kiadas.for_platform(mp4, platform)
     if platform == "youtube":
         import youtube
         if it.get("long"):            # 16:9 What if video (2026-12-11): normal video + our thumbnail, no #shorts

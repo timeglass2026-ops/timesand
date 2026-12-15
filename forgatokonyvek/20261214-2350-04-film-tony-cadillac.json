@@ -1,0 +1,839 @@
+{
+ "title": "Same paycheck in 1978. Who's the boss now?",
+ "caption": "Same desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)",
+ "hashtags": [
+  "money",
+  "investing",
+  "wealth",
+  "grandpaknows",
+  "mindset"
+ ],
+ "topic": "money_investing",
+ "format": "film",
+ "fejlesztes": "rival story with a boss-flex punch line (Tony pours his whiskey); new shiny red Cadillac on the street set; emerald palette; mafia-boss swagger (point, wave off, puff); 52 words",
+ "note": "Nincs konkrét hozamígéret: 'EXAMPLE. NOT ADVICE.' felirat a részvényes snittben.",
+ "script": {
+  "format": "film",
+  "title": "Same paycheck in 1978. Who's the boss now?",
+  "seed": 47,
+  "palette": "emerald",
+  "turn": 5,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Tony pours my whiskey now.",
+    "mood": "wry",
+    "sub_gold": [
+     "Tony",
+     "whiskey"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2060,
+         1080
+        ],
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "tony",
+      "kind": "old",
+      "h": 520,
+      "look": "extra",
+      "x": 2080,
+      "f": -1,
+      "props": {
+       "r": "glass"
+      },
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1880,
+        1060
+       ],
+       2.05
+      ],
+      [
+       "d",
+       [
+        1905,
+        1075
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "TONY POURS MY WHISKEY.",
+      "gold": [
+       "WHISKEY."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "What if he'd bought shares, not a Cadillac?",
+    "sub_gold": [
+     "shares,",
+     "Cadillac?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.8
+       }
+      ],
+      "face": "cool"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1820,
+        1080
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1800,
+        1070
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "SHARES OR A CADILLAC?",
+      "gold": [
+       "SHARES",
+       "CADILLAC?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.6,
+     "screen": "green"
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen seventy-eight. Same desk. Same pay.",
+    "sub_gold": [
+     "Same",
+     "pay."
+    ],
+    "mood": "neutral",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1130
+       ],
+       1.05
+      ],
+      [
+       "d",
+       [
+        740,
+        1120
+       ],
+       1.18
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1978",
+      "sub": "SAME PAY",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "cadillac",
+    "set": {
+     "name": "street",
+     "sign": "BAR",
+     "neon": "pink",
+     "rain": 0.2,
+     "car": 1250,
+     "car_col": "red"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Tony bought the Cadillac.",
+    "mood": "wry",
+    "sub_gold": [
+     "Cadillac."
+    ],
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 980,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "pose",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "face": "smirk",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "walk",
+        "to": 760,
+        "speed": 150
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1200
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1060,
+        1210
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TONY: THE CADILLAC.",
+      "gold": [
+       "CADILLAC."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "shares",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       "d",
+       0.8
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       6
+      ],
+      [
+       "d",
+       18
+      ]
+     ],
+     "summit": 22,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "I bought shares. Every paycheck. Boring.",
+    "mood": "gruff",
+    "sub_gold": [
+     "shares.",
+     "Boring."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "brisk",
+        "to": 2300,
+        "speed": 500
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      180,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        850,
+        1000
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        2400,
+        200
+       ],
+       1.15
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.2",
+      "year": [
+       1978,
+       1998
+      ],
+      "x": 540,
+      "y": 640,
+      "size": 86
+     },
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.4",
+      "box": "EVERY PAYCHECK.",
+      "gold": [
+       "PAYCHECK."
+      ]
+     },
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.4",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ]
+   },
+   {
+    "name": "more than his job",
+    "turn": true,
+    "turn_at": 0.12,
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": 0.97,
+     "grow": 24,
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "dur": 3.0,
+    "narration": "Twenty years later, mine paid more than his job.",
+    "mood": "slow",
+    "sub_gold": [
+     "more",
+     "job."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 3000,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        1.0,
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "pose",
+        "pose": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        3060,
+        50
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        3080,
+        20
+       ],
+       1.25,
+       "expo_out"
+      ]
+     ],
+     "punch": [
+      [
+       0.12,
+       0.12
+      ]
+     ],
+     "shake": [
+      [
+       0.12,
+       0.5,
+       22
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.12,
+       "n": 80,
+       "dur": 2.6,
+       "seed": 9
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.3",
+      "box": "MORE THAN HIS JOB.",
+      "gold": [
+       "MORE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "my bar",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "Now he works my bar.",
+    "mood": "wry",
+    "sub_gold": [
+     "my",
+     "bar."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       },
+       {
+        "t": 1.5,
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        1.4,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "tony",
+      "kind": "old",
+      "h": 520,
+      "look": "extra",
+      "x": 2080,
+      "f": -1,
+      "props": {
+       "r": "glass"
+      },
+      "face": [
+       [
+        0,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1880,
+        1060
+       ],
+       1.85
+      ],
+      [
+       "d",
+       [
+        1880,
+        1070
+       ],
+       2.15,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v0+0.4",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "NOW HE WORKS MY BAR.",
+      "gold": [
+       "MY"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "buy what pays",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "tail": 1.0,
+    "narration": "Buy what pays you, kid. Not what shows off.",
+    "mood": "cold",
+    "sub_gold": [
+     "pays",
+     "shows"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2075,
+         1120
+        ],
+        "dur": 1.8
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.8",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1950,
+        1110
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1850,
+        1085
+       ],
+       2.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BUY WHAT PAYS YOU.",
+      "gold": [
+       "PAYS"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

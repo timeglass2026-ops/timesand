@@ -20,7 +20,7 @@ MIN_VIEWS = 300          # per platform, per video: below this a number is noise
 # TikTok and Facebook are posted by hand / by the cross-posting task: use the platform's own scheduler for these hours.
 PROFILES = {
     "youtube": {
-        "times_et": ["12:30", "19:30"],
+        "times_et": ["12:30", "16:00", "19:30"],
         "length": {"long": [35, 50], "short": [10, 16], "compare": [16, 24], "ages": [35, 55], "legend": [35, 55], "drama": [35, 55]},
         "hook_s": 1.0,
         "hashtags": [2, 3],
@@ -184,7 +184,7 @@ def platform_numbers(rec, api, manual):
     return out
 
 
-MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30, "drama": 30}
+MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30, "drama": 30, "film": 20, "rope": 20}
 
 
 def stayer_seconds(x, dur):
@@ -279,4 +279,8 @@ def all_texts(it):
             out[p] = platform_text(it, p)
         except Exception:
             pass
+    if it.get("drop_at") is not None:       # owner 2026-12-14: TikTok trending sound, the drop lands on the turn
+        d = float(it["drop_at"])
+        out["tiktok_zene"] = (f"ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában "
+                              f"úgy állítsd a kezdést, hogy a drop {int(d // 60)}:{d % 60:04.1f}-nél szóljon (itt jön a fordulat).")
     return out

@@ -117,6 +117,10 @@ nav#tabs .n{position:absolute;top:0;left:calc(50% + 7px)}
 .vcard{display:grid;grid-template-columns:1fr}
 @media (min-width:640px){.vcard{grid-template-columns:250px minmax(0,1fr)}}
 .eyebrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--muted);font-size:13px;font-weight:500;margin-bottom:6px}
+.eyebrow .wait{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums}
+.eyebrow .wait.old{color:#b25000;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .eyebrow .wait.old{color:#ffb35c}}
+:root[data-theme="dark"] .eyebrow .wait.old{color:#ffb35c}
 .title{font-size:21px;font-weight:700;margin:0 0 6px;letter-spacing:-.02em;line-height:1.25}
 .cap{white-space:pre-wrap;margin:0 0 6px;color:var(--ink);font-size:15px}
 .tags{color:var(--info);font-size:14px}
@@ -406,7 +410,12 @@ function fmtWhen(iso){
 }
 function ago(iso){ if (!iso) return ""; const h = huOf(iso); const now = new Date().toLocaleString("sv-SE",{timeZone:"Europe/Budapest"}).slice(0,16);
   const mins = Math.round((Date.parse(now.replace(" ","T")+"Z") - Date.parse(h.replace(" ","T")+"Z"))/60000);
-  if (isNaN(mins)) return ""; if (mins < 1) return "épp most"; if (mins < 60) return `${mins} perce`; if (mins < 24*60) return `${Math.round(mins/60)} órája`; return h.slice(5).replace("-",".") }
+  if (isNaN(mins)) return ""; if (mins < 1) return "épp most"; if (mins < 60) return `${mins} perce`; if (mins < 24*60) return `${Math.round(mins/60)} órája`;
+  const days = Math.floor(mins/1440); if (days === 1) return "tegnap"; if (days < 7) return `${days} napja`; return h.slice(5,10).replace("-",".") + "." }
+// how long a video has been waiting for a decision (only shown from 1 day on, so the owner sees what is old)
+function waitLabel(x){ const t = x.updated || x.created; if (!t) return ""; const h = huOf(t); const now = new Date().toLocaleString("sv-SE",{timeZone:"Europe/Budapest"}).slice(0,16);
+  const days = Math.floor((Date.parse(now.replace(" ","T")+"Z") - Date.parse(h.replace(" ","T")+"Z"))/86400000);
+  return isNaN(days) || days < 1 ? "" : `<span class="wait${days>=3?" old":""}">${days} napja vár</span>` }
 
 // ---- navigation: 5 main tabs; two of them have a segmented control (pending|edit, posted|rejected)
 const MAIN = {
@@ -529,7 +538,7 @@ function videoCard(x){
   return `<article class="card vcard fade${SAVING.has(x.key)?" saving":""}" data-card="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
     ${player(x)}
     <div class="body">
-      <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span></div>
+      <div class="eyebrow"><span class="pill ${b[1]}">${b[0]}</span>${f?`<span class="pill p-fmt">${f}</span>`:""}<span>${x.duration?`${Math.round(x.duration)} mp · `:""}v${esc(x.version||1)}</span>${x.status==="pending"?waitLabel(x):""}</div>
       <h2 class="title">${esc(x.title)}</h2>
       ${infoBlock(x)}
       <div class="actions">
@@ -793,7 +802,7 @@ async function act(a, key, btn){
     return }
   if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }
   if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
-    let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
+    let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!" + (x.drop_at!=null ? ` Zene: a drop ${Number(x.drop_at).toFixed(1)} mp-nél jöjjön (fordulat).` : "")) } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
     ok:   d => d.status==="pending" ? {...d, status:"ok_req"} : null,
     no:   d => d.status==="pending" ? {...d, status:"rejected"} : null,
@@ -880,7 +889,7 @@ function demo(){
   const mk = (key, status, title, extra={}) => ({ key, status, title, version:1, duration:36.5, video_url:"demo.mp4", video_sha:"demo-"+key, caption:"What if your phone showed the time it takes from you?", hashtags:["whatif","family","time"], updated:key, ...extra });
   const d0 = todayHu(), [Y,M,D] = d0.split("-").map(Number), day = n => new Date(Date.UTC(Y,M-1,D+n)).toISOString().slice(0,10);
   IDX = { stock: 19, checked: nowIso(), platforms:["youtube","facebook","tiktok"], videos:[
-    mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend"}), mk("d-2","pending","Same pay. One new phone.",{format:"house"}),
+    mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend",updated:day(-4)+"T08:00:00"}), mk("d-2","pending","Same pay. One new phone.",{format:"house",updated:day(-1)+"T07:00:00"}),
     mk("d-3","revise","Paid in time",{feedback:"legyen boldogabb a vége",format:"drama"}),
     mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
     mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),

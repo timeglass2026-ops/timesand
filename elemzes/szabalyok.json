@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-14 10:23 UTC",
- "based_on": 16,
+ "updated": "2026-12-15 06:31 UTC",
+ "based_on": 17,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.062,
-  "short": 0.126,
-  "compare": 0.317,
+  "long": 0.06,
+  "short": 0.123,
+  "compare": 0.308,
   "ages": 0.05,
   "legend": 0.35,
-  "drama": 0.096
+  "drama": 0.109
  },
  "max_seconds": {
   "long": 47,
@@ -19,8 +19,8 @@
  "cut_scene_types": [],
  "hook_rule": "",
  "favour_topics": [
-  "phone",
-  "parents_grandparents"
+  "parents_grandparents",
+  "phone"
  ],
  "avoid_topics": [
   "work_life"
@@ -30,10 +30,11 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 28,
-   "views": 18971,
+   "videos": 30,
+   "views": 19389,
    "times_et": [
     "12:30",
+    "16:00",
     "19:30"
    ],
    "length": {
@@ -78,7 +79,7 @@
    "notes": [
     {
      "kind": "adat",
-     "text": "Legtöbb megtekintés: 'Same pay. One new phone every year.' (compare, 41 mp), 2112."
+     "text": "Legtöbb megtekintés: 'Same pay. One new phone every year.' (compare, 41 mp), 2113."
     },
     {
      "kind": "adat",
@@ -150,6 +151,10 @@
     },
     {
      "kind": "adat",
+     "text": "'Why didn't the big rocks fit in the jar?': átlag 49% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
      "text": "'40 visits left. Count again.': átlag 66% végignézve, vagyis kb. 12 mp után mennek el."
     },
     {
@@ -162,7 +167,7 @@
     },
     {
      "kind": "adat",
-     "text": "'You have about 4,000 weeks. Watch where they go.': átlag 37% végignézve, vagyis kb. 12 mp után mennek el."
+     "text": "'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 13 mp után mennek el."
     },
     {
      "kind": "adat",

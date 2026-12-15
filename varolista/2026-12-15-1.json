@@ -350,6 +350,152 @@
     ],
     "slogan_at": 2.4
    }
+  ],
+  "host_line": [
+   "I WISH SOMEONE",
+   "*HAD TOLD ME THIS.*"
   ]
- }
+ },
+ "duration": 32.7,
+ "look": {
+  "sky": "petals",
+  "grandpa": "garden",
+  "house": "modern",
+  "places": {
+   "living": "living",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "flash",
+   "blinds",
+   "ink"
+  ],
+  "mirror": true
+ },
+ "zone_hits": [],
+ "timeline": [
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.4,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 3.4,
+   "end": 6.2
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 6.2,
+   "end": 10.0
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 10.0,
+   "end": 14.4
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.4,
+   "end": 17.0
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 17.0,
+   "end": 21.6
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.7,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 21.6,
+   "end": 25.3
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 25.3,
+   "end": 28.3
+  },
+  {
+   "type": "drama",
+   "set": "",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 28.3,
+   "end": 32.7
+  }
+ ],
+ "key": "2026-12-15-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T00:39:14",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-1-v1.mp4",
+ "video_sha": "8fcff6f7e1dc4cca790504df93b47f0d4d1bcb90",
+ "platform_text": {
+  "youtube": "Grandpa said 'next time' to his best friend 9 times. Wait for invite number 10. Who is waiting for your time?\n\n#nextime #grandpaknows #bestfriend #friendship #sayyes",
+  "tiktok": "The 10th invite from his best friend What would you do with that hour?\n\n#bestfriend #friendship #sayyes #nextime #fyp",
+  "facebook": "The 10th invite from his best friend\n\nGrandpa said 'next time' to his best friend 9 times. Wait for invite number 10.\n\nWhat would you do with that hour?\n\n#bestfriend #friendship #sayyes"
+ },
+ "updated": "2026-12-15T00:39:28"
 }

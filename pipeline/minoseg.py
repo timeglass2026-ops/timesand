@@ -489,7 +489,7 @@ def pulse_problems(v):
     return out
 
 
-NEW_FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif")   # owner 2026-12-03: only the new graphics
+NEW_FORMATS = ("film", "rope")   # owner 2026-12-14 18:19: ONLY engine/anim (film + rope) from now on; 12-03 list retired
 
 
 def whatif_problems(v):
@@ -516,13 +516,39 @@ def whatif_problems(v):
     return out
 
 
+def film_problems(v):
+    """FILM (owner 2026-12-14: animate properly, like the reference films): engine/anim validate + house rules"""
+    import os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+    try:
+        from anim import film
+    except ImportError:                             # no cairo on this machine: the renderer will still check
+        return []
+    out = ["RENDERER REJECTS IT: " + e for e in film.validate(v.get("script", {}))]
+    shots = v.get("script", {}).get("shots", [])
+    if len(shots) > 1:
+        q = " ".join(str(s.get("narration") or "") for s in shots[:2]).lower()
+        if "?" not in q:
+            out.append("film: shots 1-2 = punch line, then ONE curiosity question (0k: What if ... ?)")
+    def _boss(s):
+        return any(str(a.get("look", "")).startswith("grandpa") for a in s.get("actors", []))
+    if shots and not any(_boss(s) for s in shots[:2]):
+        out.append("film: open on boss Grandpa (look grandpa: shades, suit, cane, cigar) in shot 1 or 2 - the face of the channel")
+    long_film = str(v.get("script", {}).get("aspect", "")) == "16:9"
+    if not long_film:
+        words = sum(len(str(s.get("narration") or "").split()) for s in shots)
+        if words > 80:
+            out.append("film: %d words = over ~32 s with the boss voice; keep it 50-75 words (data: videos under 30 s ~8x the views)" % words)
+    return out
+
+
 def engine_problems(v):
     """The same check napi.py runs before rendering (grandpa_engine.validate). Without it the writer saw
     "minőség hibás: 0" while the renderer moved the script to forgatokonyvek/hibas/ (nightly 2026-12-13:
     act "hug" / "sit_phone", score label over 16 chars)."""
     f = v.get("format") or v.get("script", {}).get("format") or "story"
-    if f == "whatif":
-        return []                                   # whatif_problems runs whatif.validate itself
+    if f in ("whatif", "film", "rope"):
+        return []                                   # whatif_problems / film_problems run their own validate
     import os
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
     try:
@@ -543,9 +569,9 @@ def problems(v):
 def format_problems(v):
     out = []
     f = v.get("format") or v.get("script", {}).get("format") or "story"
-    if f not in NEW_FORMATS:
-        return [f"OLD GRAPHICS ({f}): the owner wants only the new graphics (mono/legend/drama/house/pulse); "
-                "rewrite it in one of those formats, napi.py will not render it"]
+    if f not in NEW_FORMATS and (v.get("engine") or v.get("script", {}).get("engine")) != "anim":
+        return [f"OLD GRAPHICS ({f}): the owner wants only the engine/anim graphics now (2026-12-14: film + rope, boss "
+                "Grandpa); rewrite it as a FILM or ROPE (CLAUDE_FELADAT 0l / 0m), napi.py will not render it"]
     s = v.get("script", {})
     sc = s.get("scenes", [])
     if s.get("format") == "ages" or v.get("format") == "ages":
@@ -566,6 +592,14 @@ def format_problems(v):
         return pulse_problems(v)
     if f == "whatif":
         return whatif_problems(v)
+    if f == "film":
+        return film_problems(v)
+    if f == "rope":                                  # ROPE = a film with the gold thread (owner 2026-12-14)
+        out = film_problems(v)
+        sh = v.get("script", {}).get("shots", [])
+        if sum(1 for x in sh if x.get("threads")) < 3: out.append("rope: the gold thread (`threads`) in at least 3 shots")
+        if not any(x.get("turn") for x in sh) and v.get("script", {}).get("turn") is None: out.append("rope: mark the turn (drop)")
+        return out
     if s.get("format") == "allegory" or v.get("format") == "allegory":
         return allegory_problems(v)
     if s.get("format") == "metaphor" or v.get("format") == "metaphor":

@@ -7,7 +7,7 @@ lands a two-line punch (white line + gold line) and the slogan. Our own drawings
 
 Scene {"type": "house", "duration": 4,
   "hook": true, "title": ["SAME PAY.", "*ONE NEW PHONE A YEAR.*"],   headline on top (*word* = gold), hook scene only
-  "labels": ["UPGRADES", "KEEPS IT"],                                 caps labels under the houses (carried forward)
+  "labels": ["UPGRADES", "KEEPS IT"],                                 caps labels in the roof gables (carried forward)
   "lead": "left"|"right"|"",                                          that house's label + number turn gold
   "year": 3, "year_label": "YEAR",                                    counter rolls from the previous scene's value
   "focus": "left"|"right"|"",                                         camera leans into one house (smooth)
@@ -48,8 +48,8 @@ WALL = 330                         # wall height
 HW = 450                           # house width
 CENTERS = {"left": 285, "right": 795}
 GF = 1415                          # Grandpa's floor (owner 2026-12-09: above the Shorts bottom band)
-RED = (0.93, 0.30, 0.27)
-BLUE = (0.55, 0.78, 1.0)
+RED = M.RED                        # Studio (iOS) system colours
+BLUE = (0.45, 0.72, 1.0)
 WARM = (1.0, 0.80, 0.45)
 CARRY = ("jar", "pile", "tree", "debt", "boxes", "frames", "light", "tv", "roof", "kid", "num",
          "heap", "heap_kind", "cash", "elder", "gray", "rain", "plate")
@@ -659,7 +659,7 @@ def draw_house(ctx, scene, side, t, dur, gt, lead):
 
 
 def draw_tags(ctx, scene, side, t, dur, lead):
-    """running number above the roof + label under the house: drawn outside the camera so they never collide."""
+    """running number above the roof: drawn outside the camera so it never collides with the year counter."""
     s = side_state(scene, side, t, dur)
     hero = lead == side
     if s["num"]:
@@ -668,9 +668,26 @@ def draw_tags(ctx, scene, side, t, dur, lead):
         M.display(ctx, ("*" + txt + "*") if hero else txt, CENTERS[side], HF - WALL - 150, 58, 1.0, maxw=420)
         if n.get("label"):
             M.label(ctx, n["label"], CENTERS[side], HF - WALL - 214, 20, 0.9, M.ACCENT if hero else M.SOFT, track=0.18)
+
+
+def nameplate(ctx, scene, side, t, dur, lead):
+    """the caps label sits in the roof gable (owner 2026-12-10: under the house it hid behind Grandpa's bubble).
+    Drawn inside the camera so it stays on its house when the view leans in."""
     lab = scene["_labels"][0 if side == "left" else 1]
-    if lab:
-        M.label(ctx, lab, CENTERS[side], HF + 34, 24, 1.0, M.ACCENT if hero else M.SOFT)   # 2026-12-10: clear of the say bubble
+    if not lab:
+        return
+    gold = side_state(scene, side, t, dur)["roof"] > 0.5          # dark ink on the golden roof
+    col = M.ACCENT_INK if gold else (M.ACCENT if lead == side else M.SOFT)
+    y = HF - WALL - 16
+    ctx.save(); ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(24)
+    tw = min(HW * 0.62, sum(ctx.text_extents(ch).x_advance for ch in lab.upper()) + 24 * 0.18 * (len(lab) - 1))
+    ctx.restore()
+    cx = CENTERS[side]
+    cx += M.nudge(ctx, cx - tw / 2, y - 18, cx + tw / 2, y)   # camera lean: plate and text slide together
+    if not gold:                                       # dark plate: a heap that fills the house reaches the gable
+        ctx.save(); M.rrect(ctx, cx - tw / 2 - 14, y - 30, tw + 28, 40, 20)
+        ctx.set_source_rgba(*M.CARD, 0.92); ctx.fill(); ctx.restore()
+    M.label(ctx, lab, cx, y, 24, 1.0, col, track=0.18, maxw=HW * 0.62)
 
 
 def draw(ctx, scene, t, dur, style, gt):
@@ -692,6 +709,8 @@ def draw(ctx, scene, t, dur, style, gt):
     house_yard(ctx, 1.0, gt)
     for side in ("left", "right"):
         draw_house(ctx, scene, side, t, dur, gt, lead)
+    for side in ("left", "right"):
+        nameplate(ctx, scene, side, t, dur, lead)
     ctx.restore()
     for side in ("left", "right"):
         draw_tags(ctx, scene, side, t, dur, lead)
@@ -745,7 +764,7 @@ def draw(ctx, scene, t, dur, style, gt):
             if sa > 0:
                 M.display(ctx, ln, W / 2, slogan_top(scene) + i * 70, 58, sa, maxw=960)
     if scene.get("note"):
-        M.note(ctx, scene["note"], 0.8)
+        M.note(ctx, scene["note"], 0.8, left=290)   # the GRANDPA label sits on the same row (x ~95-255)
 
 
 def slogan_top(scene):
