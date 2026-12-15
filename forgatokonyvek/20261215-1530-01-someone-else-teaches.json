@@ -1,0 +1,868 @@
+{
+ "title": "What if someone else teaches your son to throw?",
+ "caption": "Every Saturday the boy asked Grandpa to play catch. Every Saturday Grandpa had one more thing to finish.",
+ "hashtags": [
+  "parenting",
+  "dadlife",
+  "son",
+  "grandpaknows",
+  "saturday",
+  "catch"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "0k: What if title + hook (What if is our first choice); data: kids/'later' third of our top ten; one object (the ball) carries it, counter of Saturdays running DOWN, surprise = the neighbour taught him; rose palette; 58 words",
+ "script": {
+  "seed": 62,
+  "palette": "rose",
+  "turn": 6,
+  "notes": "Grandpa's son asked every Saturday to learn to throw; Grandpa said next Saturday; the neighbour taught him; Grandpa watched from the window; the grandkid puts the phone down and goes outside with a ball.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "My son learned to throw. Not from me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "dur": "d-0.2",
+      "box": "NOT FROM ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Not",
+     "me."
+    ],
+    "mood": "gruff",
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "What if someone else teaches yours?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT IF SOMEONE ELSE?",
+      "gold": [
+       "ELSE?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "someone",
+     "else"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "saturday",
+    "set": {
+     "name": "apartment",
+     "rain": 0.3,
+     "book_glow": 1
+    },
+    "narration": "Every Saturday he asked. Dad, throw with me?",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 640,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 900,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 820,
+        "speed": 120
+       },
+       {
+        "t": "v1-0.9",
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        760,
+        1150
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1983",
+      "sub": "HE WAS SIX",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "throw"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "next saturday",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "book_glow": 1
+    },
+    "narration": "I said: next Saturday. I had papers.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 640,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 820,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.9,
+        "do": "turn"
+       },
+       {
+        "t": 1.1,
+        "do": "trudge",
+        "to": 1200,
+        "speed": 110
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        740,
+        1130
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        860,
+        1140
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       52,
+       0
+      ],
+      "suffix": " SATURDAYS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "next",
+     "Saturday."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "neighbour",
+    "set": {
+     "name": "street",
+     "sign": "HARDWARE",
+     "neon": "gold",
+     "rain": 0
+    },
+    "narration": "One day he came home throwing. The neighbor taught him.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 700,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1250,
+        "speed": 260
+       },
+       {
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "nb",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 1500,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1120
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        1200,
+        1120
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE NEIGHBOR TAUGHT HIM.",
+      "gold": [
+       "NEIGHBOR"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "neighbor"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "window",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "bulb_out": 1.6
+    },
+    "narration": "I watched from the window. Too late.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 300,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1100
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        340,
+        1080
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOO LATE.",
+      "gold": [
+       "LATE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Too",
+     "late."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "mood": "tender",
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "My grandson grabbed the old ball. Went outside.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.4,
+        "do": "run",
+        "to": 1300,
+        "speed": 300
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE WENT OUTSIDE.",
+      "gold": [
+       "OUTSIDE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ball."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "Teach him yourself. This Saturday.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.3",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THIS SATURDAY.",
+      "gold": [
+       "SATURDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "yourself."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "What if someone else teaches your son to throw?"
+ }
+}

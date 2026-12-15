@@ -1,0 +1,1159 @@
+{
+ "title": "What did Grandma keep in the coffee jar?",
+ "caption": "In 1968 Grandpa shined shoes and Grandma waited tables. Every night one dime went into an old coffee jar.",
+ "hashtags": [
+  "grandma",
+  "love",
+  "savings",
+  "grandpaknows",
+  "together",
+  "marriage"
+ ],
+ "topic": "partner",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "fejlesztes": "ROPE with Grandma (owner: about 1 in 3 ropes, 'not bro but grandma'); inspiracio 2026-12-15 #1 object metaphor (the jar, its secret at the end); the thread hand to hand; sad sting = her chair is empty now, 'too late' line; coin storm at the summit; 62 words",
+ "note": "Kitalált történet. 12 év x 365 éj = 4,380 tízcentes (kb. $438 + amit mellé tettek). A '$1,000,000 TODAY' a mai üzletek értéke a történetben, nem ígéret.",
+ "script": {
+  "seed": 72,
+  "palette": "rose",
+  "turn": 7,
+  "notes": "1968: a dime a night into the coffee jar; the jar got stolen; Grandma never stopped; they bought their first shop with it; at the bottom a note: we made it, Sal; she's gone now, the jar stays on the shelf; the thread to the grandkid.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Your grandma saved one dime a night.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "ONE DIME A NIGHT.",
+      "gold": [
+       "DIME"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "dime"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Want to know what that jar bought?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         860,
+         1200
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT DID THE JAR BUY?",
+      "gold": [
+       "JAR"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "jar"
+    ]
+   },
+   {
+    "name": "1968",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6,
+     "book_glow": 0.8
+    },
+    "narration": "Nineteen sixty-eight. I shined shoes. She poured coffee.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "chair"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 820,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 700,
+        "speed": 100
+       },
+       {
+        "t": "v1-0.8",
+        "do": "place",
+        "at": [
+         640,
+         1192
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        640,
+        1150
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1968",
+      "sub": "TWO BROKE KIDS",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "shoes.",
+     "coffee."
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       1.2,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "years",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.6,
+       12
+      ]
+     ]
+    },
+    "narration": "A dime a night. Twelve years.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1200,
+        "speed": 175
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 450,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1090,
+        "speed": 175
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1200,
+        760
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       4380
+      ],
+      "suffix": " DIMES",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "Twelve"
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.8
+   },
+   {
+    "name": "stolen",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.3,
+     "grow": 12,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      9,
+      3
+     ]
+    },
+    "narration": "Then somebody stole the jar.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1200,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1300,
+        "speed": 200
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1130,
+        "dx": -0.5,
+        "lie": 0.8
+       },
+       {
+        "do": "lie",
+        "style": "none"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1080,
+      "f": 1,
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1100,
+        "speed": 100
+       },
+       {
+        "t": 1.5,
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        800
+       ],
+       1.3
+      ],
+      [
+       0.9,
+       [
+        1220,
+        780
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1160,
+        820
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1150,
+        820
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.92,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.92,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": "d-0.2",
+      "box": "STOLEN.",
+      "gold": [
+       "STOLEN."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "stole"
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.4,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.9,
+      "thunder",
+      0.6
+     ]
+    ]
+   },
+   {
+    "name": "again",
+    "set": {
+     "name": "stairs",
+     "storm": 0.5,
+     "sky": 0.3,
+     "grow": 10
+    },
+    "narration": "She put a new jar out. Same night.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1100,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "reach",
+        "dur": 2.0
+       },
+       {
+        "t": 2.2,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1260,
+      "f": -1,
+      "posture": "back",
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.8,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.3,
+        "do": "getup",
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1140,
+        860
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1140,
+        840
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SAME NIGHT.",
+      "gold": [
+       "NIGHT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "new",
+     "jar"
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 5,
+      "tension": 1.0
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       10
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "That jar bought our first shop.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.4,
+      "dur": 3.0,
+      "box": "OUR FIRST SHOP.",
+      "gold": [
+       "SHOP."
+      ]
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     },
+     {
+      "t": 0.6,
+      "dur": 3.6,
+      "counter": [
+       0,
+       1000000
+      ],
+      "prefix": "$",
+      "suffix": " TODAY",
+      "y": 700
+     }
+    ],
+    "sub_gold": [
+     "first",
+     "shop."
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 1.0,
+       "n": 44,
+       "dur": 2.0,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "too late",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "rain": 0.6
+    },
+    "narration": "She's gone now. Too late to thank her.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.5",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        640,
+        1150
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HER LAST DIME.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Too",
+     "late"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Find your jar. And someone who fills it.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        0.6,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.0,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "FIND YOUR JAR.",
+      "gold": [
+       "JAR."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "jar."
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "What did Grandma keep in the coffee jar?"
+ }
+}

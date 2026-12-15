@@ -1,0 +1,877 @@
+{
+ "title": "Two men. Same office. One went home at six.",
+ "caption": "Tony stayed till ten every night and got the corner office. Grandpa went home at six. Look who came to the party.",
+ "hashtags": [
+  "worklifebalance",
+  "dad",
+  "overtime",
+  "grandpaknows",
+  "family"
+ ],
+ "topic": "work_life",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "data 2026-12-15: TWO LIVES SAME START is our top shape (Same pay / Same evenings 1,300-2,100 views) -> two men, same desk, one habit; dinners counter DOWN (0o), lamps go out, sub-30 s target, 62 words",
+ "script": {
+  "seed": 61,
+  "palette": "teal_orange",
+  "turn": 7,
+  "notes": "1981: Grandpa and Tony at the same office; Tony stays till ten, Grandpa leaves at six; Tony's son stops waiting at the window; Tony gets the corner office; at Tony's retirement party nobody from his family comes, Grandpa's whole family fills his bar.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Tony got the corner office. I got dinner.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "CORNER OFFICE VS DINNER",
+      "gold": [
+       "DINNER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "dinner."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Same desk. Same pay. Who do you think won?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SAME DESK. WHO WON?",
+      "gold": [
+       "WON?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "won?"
+    ]
+   },
+   {
+    "name": "1981",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.6,
+     "screen": "green"
+    },
+    "narration": "Nineteen eighty-one. Tony stayed till ten.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       },
+       {
+        "t": "v1-0.8",
+        "do": "stand_up"
+       },
+       {
+        "do": "walk",
+        "to": -200,
+        "speed": 220
+       }
+      ]
+     },
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 1160,
+      "f": -1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1120
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        820,
+        1130
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1981",
+      "sub": "SAME DESK",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "ten."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "mood": "cold"
+   },
+   {
+    "name": "six",
+    "set": {
+     "name": "street",
+     "sign": "DINER",
+     "neon": "teal",
+     "rain": 0.5
+    },
+    "narration": "I walked out at six. Every night.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "smile",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "brisk",
+        "to": 1500,
+        "speed": 300
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      120,
+      -260
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1100
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1500,
+        1100
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "OUT AT SIX.",
+      "gold": [
+       "SIX."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "six."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "window",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "book_glow": 0,
+     "lamp_off": "v1-0.3"
+    },
+    "narration": "His boy waited by the window. Then stopped waiting.",
+    "actors": [
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 540,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.9",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        520,
+        1160
+       ],
+       1.9
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       365,
+       0
+      ],
+      "suffix": " DINNERS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "stopped"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "corner office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      0,
+      1
+     ],
+     "rain": 0.9,
+     "screen": "amber"
+    },
+    "narration": "Thirty years. Tony got the big office.",
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 1960,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "desk3"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1900,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1960,
+        1150
+       ],
+       1.8
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "year": [
+       1981,
+       2011
+      ],
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "big"
+    ]
+   },
+   {
+    "name": "empty party",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "neon": "red"
+    },
+    "narration": "At his party, his family never came.",
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 640,
+      "f": 1,
+      "props": {
+       "r": "glass"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "stool2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        640,
+        1120
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        620,
+        1140
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOBODY CAME.",
+      "gold": [
+       "NOBODY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never",
+     "came."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "mood": "sad",
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Mine filled this whole bar. Twice.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.0,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.9,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "A FULL BAR.",
+      "gold": [
+       "FULL"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "whole",
+     "bar."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "mood": "tender",
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Clock out at six, kid. Go home.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "GO HOME AT SIX.",
+      "gold": [
+       "HOME"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "six,",
+     "home."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Two men. Same office. One went home at six."
+ }
+}

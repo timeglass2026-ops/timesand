@@ -1,0 +1,893 @@
+{
+ "title": "What was in Grandpa's briefcase for 50 years?",
+ "caption": "Grandpa carried the same briefcase to work every day. He only opened the side pocket when he retired.",
+ "hashtags": [
+  "daughter",
+  "dadlife",
+  "grandpaknows",
+  "workaholic",
+  "family",
+  "regret"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "inspiracio 2026-12-15 #1 exactly: object metaphor (the briefcase) with a question title, the answer only at the end (like the 1.4M 'What Mom Held for 20 Years'); counter of notes DOWN to the last one; cold palette; 60 words",
+ "script": {
+  "seed": 66,
+  "palette": "cold",
+  "turn": 7,
+  "notes": "Every morning his daughter slipped a note into his briefcase: come home early, Daddy. He never opened that pocket. At retirement he found 600 notes; the last one said: it's okay Daddy. The kid hugs his dad after work.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "desk": 900
+    },
+    "narration": "I carried this briefcase fifty years. Never opened it.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "dur": "d-0.2",
+      "box": "50 YEARS. NEVER OPENED.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Never"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Guess what my daughter hid inside?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT WAS INSIDE?",
+      "gold": [
+       "INSIDE?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "hid"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "morning",
+    "set": {
+     "name": "apartment",
+     "rain": 0.2,
+     "book_glow": 1
+    },
+    "narration": "Every morning, a little note. In the side pocket.",
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "x": 560,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sneak",
+        "to": 700,
+        "speed": 90
+       },
+       {
+        "t": "v1-0.9",
+        "do": "crouch",
+        "at": [
+         760,
+         1400
+        ]
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1140
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        760,
+        1160
+       ],
+       1.55
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1979",
+      "sub": "SHE WAS FIVE",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "note."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "never read",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.8,
+     "screen": "green"
+    },
+    "narration": "I never checked that pocket. I was busy.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "props": {
+       "l": "briefcase"
+      },
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "year": [
+       1979,
+       2016
+      ],
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "busy."
+    ],
+    "mood": "cold"
+   },
+   {
+    "name": "retired",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0.6
+    },
+    "narration": "I retired. I opened it. Six hundred notes.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "grandpa_bare",
+      "x": 492,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        520,
+        1150
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       600
+      ],
+      "suffix": " NOTES",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Six",
+     "hundred"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    }
+   },
+   {
+    "name": "last note",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0.3,
+     "bulb_out": 1.7
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "grandpa_bare",
+      "x": 492,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "face": "cry",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        520,
+        1160
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.0,
+      "box": "COME HOME EARLY, DADDY.",
+      "gold": [
+       "EARLY,"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "dur": 2.4,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "the last",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "The last one said: it's okay, Daddy.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE LAST NOTE.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "okay,"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "My grandson ran to the door. His dad was home.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.3,
+        "do": "run",
+        "to": 1400,
+        "speed": 320
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HIS DAD WAS HOME.",
+      "gold": [
+       "HOME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "home."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "Check your pockets. Go home early.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.3",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "GO HOME EARLY.",
+      "gold": [
+       "EARLY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "early."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "What was in Grandpa's briefcase for 50 years?"
+ }
+}

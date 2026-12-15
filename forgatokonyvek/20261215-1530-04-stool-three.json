@@ -1,0 +1,880 @@
+{
+ "title": "Why does nobody sit on stool three?",
+ "caption": "Grandpa's best friend Eddie asked him fishing every Sunday for thirty years. Grandpa kept saying next month.",
+ "hashtags": [
+  "friendship",
+  "bestfriend",
+  "grandpaknows",
+  "regret",
+  "fishing"
+ ],
+ "topic": "friends",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "question title (15x our statements) + inspiracio 2026-12-15 #1 object metaphor (the empty stool, the answer only at the end); surprise = he bought the bar for Eddie's stool; counter of Sundays DOWN; 59 words",
+ "script": {
+  "seed": 65,
+  "palette": "amber",
+  "turn": 7,
+  "notes": "Grandpa's bar: stool three stays empty. Eddie, his best friend, asked him fishing every Sunday; Grandpa said next month for years; Eddie's last invitation; Grandpa bought Eddie's favourite bar so his stool stays his; the kid texts his best friend.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold",
+     "sign": "WHISKEY"
+    },
+    "narration": "Nobody sits on stool three. Ever.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "angry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "NOBODY SITS THERE.",
+      "gold": [
+       "NOBODY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "three."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold",
+     "sign": "WHISKEY"
+    },
+    "narration": "Want to know whose it is?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHOSE STOOL?",
+      "gold": [
+       "STOOL?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "whose"
+    ]
+   },
+   {
+    "name": "eddie",
+    "set": {
+     "name": "street",
+     "sign": "BAIT",
+     "neon": "teal",
+     "rain": 0
+    },
+    "narration": "Eddie. Best friend since we were nine.",
+    "actors": [
+     {
+      "id": "eddie",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 900,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1150,
+        "speed": 150
+       },
+       {
+        "t": 1.6,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1350,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1100,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1150,
+        1120
+       ],
+       1.55
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1974",
+      "sub": "BEST FRIENDS",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Best",
+     "friend"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "next month",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.7,
+     "screen": "green"
+    },
+    "narration": "Every Sunday he called. Fishing? I said: next month.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": "desk1"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 0.9
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       1560,
+       0
+      ],
+      "suffix": " SUNDAYS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "next",
+     "month."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "last call",
+    "set": {
+     "name": "street",
+     "sign": "BAIT",
+     "neon": "teal",
+     "rain": 0.9
+    },
+    "narration": "Thirty years. Then his last call never came.",
+    "actors": [
+     {
+      "id": "eddie",
+      "kind": "old",
+      "h": 460,
+      "look": "extra",
+      "x": 1300,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1700,
+        "speed": 80
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        "v1-0.4",
+        1
+       ],
+       [
+        "d",
+        0.1
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1400,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1600,
+        1150
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HIS LAST CALL.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never",
+     "came."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "mood": "sad",
+    "beds": [
+     [
+      "rain",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "empty stool",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "neon": "red",
+     "sign": "EDDIE'S"
+    },
+    "narration": "",
+    "actors": [],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        950,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        950,
+        1180
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 1.9,
+      "box": "STOOL THREE. EMPTY.",
+      "gold": [
+       "EMPTY."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
+    "dur": 2.4,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "bought",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold",
+     "sign": "WHISKEY"
+    },
+    "narration": "So I bought his bar. His stool stays his.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I BOUGHT HIS BAR.",
+      "gold": [
+       "BAR."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "bought"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold",
+     "sign": "WHISKEY"
+    },
+    "narration": "The kid texted his best friend. Right there.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.9,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE TEXTED HIM.",
+      "gold": [
+       "TEXTED"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "best",
+     "friend."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold",
+     "sign": "WHISKEY"
+    },
+    "narration": "Go fishing this Sunday. Not next month.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOT NEXT MONTH.",
+      "gold": [
+       "NOT"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "this",
+     "Sunday."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Why does nobody sit on stool three?"
+ }
+}

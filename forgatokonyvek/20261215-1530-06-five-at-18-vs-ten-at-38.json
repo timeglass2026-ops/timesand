@@ -1,0 +1,1025 @@
+{
+ "title": "$5 a day at 18 vs $10 a day at 38",
+ "caption": "Grandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.",
+ "hashtags": [
+  "investing",
+  "startearly",
+  "money",
+  "grandpaknows",
+  "compounding"
+ ],
+ "topic": "money",
+ "format": "film",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "data: '$12,000 beat $38,400. Watch how.' 61% watched -> early vs late race with a lead flip (Vince puts in double, looks like winning, still loses); 3 coin storms, $601,000 vs $272,000 counters; family angle = Grandpa paid his daughter's college; equation title for the shape rotation; 62 words",
+ "note": "Példa, évi 7% (nem ígéret): Grandpa $5/nap = $1,825/év, 18-65 = 47 év: 1825 x ((1.07^47 - 1)/0.07) = 1825 x 329.2 = kb. $601,000. Vince $10/nap = $3,650/év, 38-65 = 27 év: 3650 x ((1.07^27 - 1)/0.07) = 3650 x 74.5 = kb. $272,000. Befizetve: Grandpa $85,775, Vince $98,550.",
+ "script": {
+  "seed": 67,
+  "palette": "emerald",
+  "turn": 6,
+  "notes": "1961: Grandpa saves $5 a day from 18; Vince laughs, buys a guitar and a car; at 38 Vince starts with $10 a day; at 65: Grandpa ~$601k, Vince ~$272k; Grandpa paid his daughter's college from it.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "green"
+    },
+    "narration": "Five bucks a day. Starting at eighteen.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "$5 A DAY AT 18.",
+      "gold": [
+       "$5"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Five",
+     "eighteen."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "green"
+    },
+    "narration": "Or ten a day at thirty-eight. Which wins?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$10 AT 38. WHICH WINS?",
+      "gold": [
+       "WINS?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ten",
+     "wins?"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 16,
+       "dur": 1.1,
+       "seed": 4
+      }
+     ]
+    }
+   },
+   {
+    "name": "1961",
+    "set": {
+     "name": "street",
+     "sign": "RECORDS",
+     "neon": "purple",
+     "car": 1200,
+     "car_col": "pink",
+     "rain": 0
+    },
+    "narration": "Nineteen sixty-one. Cousin Vince bought a guitar. I bought stocks.",
+    "actors": [
+     {
+      "id": "vince",
+      "kind": "adult",
+      "h": 460,
+      "look": "extra",
+      "x": 1100,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.2,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 460,
+      "look": "young_grandpa",
+      "x": 650,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0.3,
+        "do": "brisk",
+        "to": 300,
+        "speed": 200
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        820,
+        1120
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1961",
+      "sub": "AGE 18",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "guitar.",
+     "stocks."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "vince starts",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      0
+     ],
+     "screen": "amber"
+    },
+    "narration": "At thirty-eight he started. Double my money.",
+    "actors": [
+     {
+      "id": "vince",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 1160,
+      "f": -1,
+      "face": "proud",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1160,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1180,
+        1130
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "VINCE: $10 A DAY",
+      "gold": [
+       "$10"
+      ]
+     },
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Double"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 22,
+       "dur": 1.2,
+       "seed": 6
+      }
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    }
+   },
+   {
+    "name": "race",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.6
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       2
+      ],
+      [
+       1.2,
+       6
+      ],
+      [
+       2.6,
+       12
+      ],
+      [
+       3.8,
+       16
+      ]
+     ]
+    },
+    "narration": "Easy win for Vince. Right?",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 840,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 170
+       }
+      ]
+     },
+     {
+      "id": "vince",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 200,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1100,
+        "speed": 260
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -200,
+      -80
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1100
+       ],
+       1.3
+      ],
+      [
+       4,
+       [
+        1300,
+        700
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "year": [
+       1981,
+       2008
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "Right?"
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 4
+   },
+   {
+    "name": "vince",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6,
+     "book_glow": 0
+    },
+    "narration": "Sixty-five. Vince had two hundred seventy grand.",
+    "actors": [
+     {
+      "id": "vince",
+      "kind": "old",
+      "h": 460,
+      "look": "extra",
+      "x": 1560,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        1150
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        1640,
+        1160
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       272000
+      ],
+      "prefix": "$",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "seventy"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    }
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       16
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Mine? Six hundred thousand. Twenty years did it.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3.4,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3060,
+        "speed": 900
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 330,
+      "look": "grandpa_cane",
+      "x": 3060,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3.4,
+        1
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 3.5,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        800
+       ],
+       1.12
+      ],
+      [
+       3,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.6,
+      "counter": [
+       272000,
+       601000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 1,
+      "dur": 3.3,
+      "box": "7% A YEAR. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Twenty",
+     "years"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 9
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "college",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "green"
+    },
+    "narration": "Paid my girl's college with it. Cash.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$601,000 VS $272,000",
+      "gold": [
+       "$601,000"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "college"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "green"
+    },
+    "narration": "Start at eighteen, kid. Not at forty.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "START AT 18.",
+      "gold": [
+       "18."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "eighteen,"
+    ],
+    "tail": 1,
+    "mood": "cold",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 20,
+       "dur": 1.2,
+       "seed": 2
+      }
+     ]
+    }
+   }
+  ],
+  "format": "film",
+  "title": "$5 a day at 18 vs $10 a day at 38"
+ }
+}

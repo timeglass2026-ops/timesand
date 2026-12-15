@@ -1,0 +1,1078 @@
+{
+ "title": "POV: your dad says you'll never make it",
+ "caption": "Grandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.",
+ "hashtags": [
+  "dad",
+  "fathersandsons",
+  "grandpaknows",
+  "nevergiveup",
+  "regret"
+ ],
+ "topic": "parents_grandparents",
+ "format": "rope",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "0k question rotation: POV opener (not used in the last videos); ROPE climb + a time loss (dad gone before the opening, LAST caption); surprise = dad kept every clipping; rain and silver; 60 words",
+ "script": {
+  "seed": 73,
+  "palette": "silver",
+  "turn": 8,
+  "notes": "1966: dad says you'll never make it; Grandpa leaves home; climbs; they stop talking for 20 years; dad dies the week before Grandpa's first opening; in his drawer: every newspaper clipping about his son; the thread to the grandkid.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "My father said I'd never make it.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "angry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "YOU'LL NEVER MAKE IT.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "POV: do you believe him? Or climb?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BELIEVE HIM OR CLIMB?",
+      "gold": [
+       "CLIMB?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "climb."
+    ]
+   },
+   {
+    "name": "1966",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "door": [
+      [
+       0,
+       0
+      ],
+      [
+       1.6,
+       1
+      ]
+     ]
+    },
+    "narration": "Nineteen sixty-six. I slammed the door.",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 1500,
+      "f": -1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         200,
+         1100
+        ],
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 460,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "angry",
+      "do": [
+       {
+        "t": 0.2,
+        "do": "brisk",
+        "to": 60,
+        "speed": 260
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1140
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        520,
+        1140
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1966",
+      "sub": "AGE 19",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "slammed"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       -600,
+       500
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "sfx": [
+     [
+      1.6,
+      "door",
+      0.6
+     ]
+    ],
+    "mood": "cold"
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0.2,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       14
+      ]
+     ]
+    },
+    "narration": "Twenty years. Not one call. Just climbing.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1400,
+        "speed": 210
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1400,
+        700
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       20,
+       0
+      ],
+      "suffix": " YEARS LEFT",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "Not",
+     "one"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.9
+   },
+   {
+    "name": "setback",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      0.8
+     ],
+     "break": [
+      0.85,
+      11,
+      3
+     ]
+    },
+    "narration": "Banks laughed. I fell. Got up.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1440,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "scared"
+       ],
+       [
+        2.4,
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 200
+       },
+       {
+        "t": 0.85,
+        "do": "drop",
+        "to": 1380,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.0,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1440,
+        700
+       ],
+       1.3
+      ],
+      [
+       0.85,
+       [
+        1460,
+        680
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1400,
+        720
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1400,
+        720
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.82,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.82,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.3,
+      "dur": "d-0.2",
+      "box": "I FELL. GOT UP.",
+      "gold": [
+       "UP."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Got",
+     "up."
+    ],
+    "dur": 3.6,
+    "keep": true,
+    "sfx": [
+     [
+      0.8,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen eighty-six. My first bar opened.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.4,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": 3.0,
+      "box": "1986. MY FIRST BAR.",
+      "gold": [
+       "BAR."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "first",
+     "bar"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3600,
+       -600
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "dur": 4.4,
+    "keep": true
+   },
+   {
+    "name": "too late",
+    "set": {
+     "name": "apartment",
+     "rain": 1.0,
+     "book_glow": 0,
+     "empty_chair": true,
+     "bulb_out": 1.6
+    },
+    "narration": "He died that week. Too late.",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "seat": "chair2",
+      "face": "sad",
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.6,
+        1
+       ],
+       [
+        2.0,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": -2,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1140
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        760,
+        1160
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE LAST WEEK.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Too",
+     "late."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
+    "mood": "sad",
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ],
+    "keep": true,
+    "dur": 2.8
+   },
+   {
+    "name": "drawer",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "In his drawer: every newspaper clipping about me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.6",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE KEPT EVERY ONE.",
+      "gold": [
+       "EVERY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "every"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "turn": true,
+    "turn_at": 0.2,
+    "mood": "tender",
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "Make it anyway. Then call him.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        0.6,
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.0,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "THEN CALL HIM.",
+      "gold": [
+       "CALL"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "anyway."
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "POV: your dad says you'll never make it"
+ }
+}

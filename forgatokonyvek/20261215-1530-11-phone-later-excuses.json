@@ -1,0 +1,1229 @@
+{
+ "title": "Phone, Later, Excuses - watch who falls first",
+ "caption": "Three climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.",
+ "hashtags": [
+  "motivation",
+  "discipline",
+  "phone",
+  "grandpaknows",
+  "procrastination"
+ ],
+ "topic": "phone",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "fejlesztes": "inspiracio 2026-12-15 #3 exactly: ROPE elimination climb, three personified temptations (PHONE, LATER, EXCUSES) climb with Grandpa and drop one by one ('Who survives the spikes?' 126K shape); experiment (10%); 52 words",
+ "note": "Kitalált történet. 3 óra/nap x 365 = 1,095 óra/év; 20 év alatt 21,900 óra, amit Grandpa visszanyert. Pénz-rész: érmezápor a csúcson (az órák értéke).",
+ "script": {
+  "seed": 75,
+  "palette": "teal_orange",
+  "turn": 7,
+  "notes": "Grandpa climbs with three companions labelled PHONE, LATER, EXCUSES; each one tries to pull him down and drops; the kid's own three are waiting; the thread to the kid.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "Three guys climbed with me. All liars.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "THREE LIARS.",
+      "gold": [
+       "LIARS."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "liars."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "Want to guess who fell first?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO FELL FIRST?",
+      "gold": [
+       "FIRST?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "first?"
+    ]
+   },
+   {
+    "name": "start",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": 10
+    },
+    "narration": "Phone. Later. Excuses. They wanted my hours.",
+    "actors": [
+     {
+      "id": "p",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 150,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 330,
+        "speed": 90
+       }
+      ]
+     },
+     {
+      "id": "l",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 300,
+      "f": 1,
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 470,
+        "speed": 90
+       }
+      ]
+     },
+     {
+      "id": "e",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 450,
+      "f": 1,
+      "face": "smirk",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 610,
+        "speed": 90
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 620,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 780,
+        "speed": 90
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        460,
+        1260
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        560,
+        1220
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "box": "PHONE. LATER. EXCUSES.",
+      "gold": [
+       "PHONE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Phone.",
+     "Later.",
+     "Excuses."
+    ],
+    "threads": [
+     {
+      "from": "p:r_hand",
+      "to": [
+       1900,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "a": 0.6
+     },
+     {
+      "from": "l:r_hand",
+      "to": [
+       1900,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "a": 0.6
+     },
+     {
+      "from": "e:r_hand",
+      "to": [
+       1900,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "a": 0.6
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       1900,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "phone falls",
+    "set": {
+     "name": "stairs",
+     "storm": 0.3,
+     "sky": 0.1,
+     "grow": 12
+    },
+    "narration": "Phone fell first. Three hours a night, gone.",
+    "actors": [
+     {
+      "id": "p",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 720,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        1.0,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 780,
+        "speed": 80
+       },
+       {
+        "t": 0.9,
+        "do": "slip"
+       },
+       {
+        "t": 1.2,
+        "do": "fall"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.4,
+        1
+       ],
+       [
+        2.4,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1100,
+        "speed": 90
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        820,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        920,
+        1100
+       ],
+       1.4
+      ]
+     ],
+     "shake": [
+      [
+       1.2,
+       0.5,
+       18
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       1095,
+       0
+      ],
+      "suffix": " HOURS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "gone."
+    ],
+    "threads": [
+     {
+      "from": "p:r_hand",
+      "to": [
+       2200,
+       100
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "drop": 0.9,
+      "a": 0.7
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       2200,
+       100
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "keep": true,
+    "dur": 3.4,
+    "sfx": [
+     [
+      1.2,
+      "thud",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "later falls",
+    "set": {
+     "name": "stairs",
+     "storm": 0.6,
+     "sky": 0.15,
+     "grow": 15
+    },
+    "narration": "Later let go. He always does.",
+    "actors": [
+     {
+      "id": "l",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 1200,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        0.8,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.7,
+        "do": "turn"
+       },
+       {
+        "t": 0.9,
+        "do": "walk",
+        "to": 1000,
+        "speed": 100
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.4,
+        1
+       ],
+       [
+        2.4,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1480,
+        "speed": 90
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        900
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1380,
+        860
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.2",
+      "box": "LATER LET GO.",
+      "gold": [
+       "LATER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Later"
+    ],
+    "threads": [
+     {
+      "from": "l:r_hand",
+      "to": [
+       2600,
+       0
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "drop": 0.8,
+      "a": 0.7
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       0
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.3
+    }
+   },
+   {
+    "name": "excuses",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.2,
+     "grow": 17,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      14,
+      2
+     ]
+    },
+    "narration": "Excuses grabbed my leg. In the storm.",
+    "actors": [
+     {
+      "id": "e",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 1700,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        1.0,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "reach",
+        "dur": 0.9
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1600,
+        "dx": -0.4,
+        "lie": 0.6
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.6,
+        1
+       ],
+       [
+        2.6,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1840,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "scared"
+       ],
+       [
+        1.6,
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.4,
+        "do": "climb_up"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1780,
+        520
+       ],
+       1.3
+      ],
+      [
+       0.9,
+       [
+        1800,
+        500
+       ],
+       1.38
+      ],
+      [
+       "d",
+       [
+        1800,
+        520
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.92,
+       0.9,
+       32
+      ]
+     ],
+     "punch": [
+      [
+       0.92,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.3,
+      "dur": "d-0.2",
+      "box": "EXCUSES FELL.",
+      "gold": [
+       "FELL."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Excuses"
+    ],
+    "threads": [
+     {
+      "from": "e:r_hand",
+      "to": [
+       3000,
+       -200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "drop": 0.95,
+      "a": 0.7
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       3000,
+       -200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.4,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.9,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       17
+      ],
+      [
+       2.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "I made the top alone. Rich in hours.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1900,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 2.8,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1900,
+        400
+       ],
+       1.12
+      ],
+      [
+       2.6,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.2,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 3.4,
+      "counter": [
+       0,
+       21900
+      ],
+      "suffix": " HOURS WON",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "top",
+     "hours."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3600,
+       -700
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.2,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.8,
+       "n": 40,
+       "dur": 1.8,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "Yours are waiting at the bottom. Climb.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        0.6,
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.0,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 1.6,
+        "do": "stand_up"
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "CLIMB.",
+      "gold": [
+       "CLIMB."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Climb."
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "Phone, Later, Excuses - watch who falls first"
+ }
+}
