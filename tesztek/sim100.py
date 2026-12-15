@@ -203,6 +203,8 @@ def run(p: Persona):
     sys.path[:] = [str(WORK / "pipeline"), str(WORK / "engine")] + [x for x in sys.path if "timesand-sim" not in x]
     for m in ("napi", "github", "posztolo", "youtube", "meta", "hang", "grandpa_engine", "cine", "front_grandpa", "grandpa_voice", "whatif"):
         sys.modules.pop(m, None)
+    for m in [m for m in sys.modules if m == "anim" or m.startswith("anim.")]:
+        sys.modules.pop(m, None)
     import grandpa_engine as ge, hang, github, meta
     meta.time = types.SimpleNamespace(sleep=lambda s: None); github.time = types.SimpleNamespace(sleep=lambda s: None)
 
@@ -219,6 +221,14 @@ def run(p: Persona):
     whatif.render = fake_whatif
     whatif.thumbnail = lambda script, out: pathlib.Path(out).write_bytes(b"PNG")
     hang.speak_scenes = lambda narr, folder, key: [None] * len(narr)
+    from anim import film as anim_film   # 2026-12-14: films (engine/anim) are stubbed too, a real render takes minutes
+
+    def fake_film(spec, out, voice=True, cache=None, **k):
+        if r.random() < p.render_fail: raise RuntimeError("simulated render crash")
+        pathlib.Path(out).write_bytes(b"MP4" + os.urandom(8))
+        long = spec.get("aspect") == "16:9"
+        return {"duration": 300.0 if long else 40.0, "timeline": [{"dur": 2.0}, {"dur": 3.0}], "turn_time": 20.0}
+    anim_film.render = fake_film
 
     class FakeDT(dt.datetime):
         @classmethod

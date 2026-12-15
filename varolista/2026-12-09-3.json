@@ -10,7 +10,7 @@
  ],
  "topic": "money_habits",
  "format": "house",
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Coffee every morning. Who wins?",
   "format": "house",
@@ -198,9 +198,9 @@
  },
  "key": "2026-12-09-3",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T14:15:51",
+ "updated": "2026-12-15T02:00:35",
  "source": "20261209-2100-01-coffee-every-morning",
  "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 19.2,
@@ -292,5 +292,5 @@
   ],
   "mirror": false
  },
- "when": "2026-12-16T19:30:00"
+ "archived_from": "approved"
 }

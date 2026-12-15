@@ -1,6 +1,6 @@
 """PULSE look (owner 2026-12-02, from a black-and-white "money edit" reference short): a beat-cut montage.
 No narrator: every picture cuts ON THE BEAT of our own "vault" track (engine/music.py: quiet eerie intro, riser,
-hard drop with 808s). Black & white like an old film (grain, flicker, vignette), white glowing line art, Poppins,
+hard drop with 808s). Black & white like an old film (grain, flicker, vignette), white glowing line art, Inter (Studio look),
 one gold accent. Before the drop the shots breathe slowly; from the drop every beat punches the picture.
 Grandpa (rocking chair, flat cap, beard, cane) and the grandchild open and close every video.
 
@@ -9,7 +9,7 @@ Scene {"type": "pulse", "beats": 2,                    length in beats (1-8); th
   "shot": "number"|"grandpa"|"icon"|"machine"|"head"|"rain"|"stack"|"chart"|"bill"|"slam",
   "drop": true,                                         the first scene of the drop (exactly one per video)
   "hook": true,                                         scene 1: visible from the first frame
-  "text": ["SMALL CAPS LINE", "*BIG LINE*"],            big words slammed in (Poppins Black, *gold*)
+  "text": ["SMALL CAPS LINE", "*BIG LINE*"],            big words slammed in (Inter Display Black, *orange*)
   "tag": "THE PRICE OF ONE COFFEE A DAY",               small caps line
   "counter": {"to": 576790, "from": 0, "prefix": "$", "suffix": "", "dur": 1.2},
   "icon": "cup",  "times": "x 365",                    shot icon: a big icon + the multiplier slammed in
@@ -109,7 +109,7 @@ def banknote(ctx, cx, cy, w, rot=0.0, a=1.0, value="ONE HOUR", detail=1.0, col=G
     ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1], M.ACCENT[2], 0.8 * a)
     ctx.move_to(-s * 0.7, s * 1.45); ctx.line_to(s * 0.7, s * 1.45); ctx.line_to(0, s * 0.6); ctx.close_path(); ctx.fill()
     if detail > 0.3:
-        ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
         for txt, fy, fs, xx in (("THE BANK OF TIME", -h / 2 + w * 0.1, w * 0.04, 0), (value, h / 2 - w * 0.085, w * 0.045, -w * 0.27),
                                 ("1", -h / 2 + w * 0.12, w * 0.07, -w * 0.38), ("1", -h / 2 + w * 0.12, w * 0.07, w * 0.38),
                                 ("NO REFUNDS", h / 2 - w * 0.085, w * 0.022, w * 0.3), ("TG 000001", -h / 2 + w * 0.19, w * 0.022, w * 0.3)):
@@ -153,7 +153,7 @@ def machine(ctx, t, value, gt, prefix="$", suffix=""):
     M.rrect(ctx, cx - 250, cy - 70, 500, 140, 14); ctx.set_source_rgba(0.0, 0.0, 0.0, 1); ctx.fill()
     M.glow_stroke(ctx, lambda c: M.rrect(c, cx - 250, cy - 70, 500, 140, 14), 1, 3.0, GREY)
     txt = M.fmt_num(value, prefix, suffix)
-    ctx.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(78)
+    ctx.select_font_face(M.LABEL, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(78)
     e = ctx.text_extents(txt)
     ctx.move_to(cx - e.x_advance / 2, cy + 28); ctx.text_path(txt)
     ctx.set_line_width(10); ctx.set_source_rgba(M.ACCENT[0], M.ACCENT[1], M.ACCENT[2], 0.18); ctx.stroke_preserve()

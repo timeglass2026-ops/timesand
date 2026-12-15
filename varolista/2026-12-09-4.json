@@ -10,7 +10,7 @@
  ],
  "topic": "family_time",
  "format": "house",
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Your mom is 70. How many Sundays are left?",
   "format": "house",
@@ -187,9 +187,9 @@
  },
  "key": "2026-12-09-4",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-09T21:38:33",
- "updated": "2026-12-10T14:16:35",
+ "updated": "2026-12-15T02:00:35",
  "source": "20261209-2100-02-sundays-left",
  "last_feedback": "Új zene (valódi hangszerek) a régi helyett.",
  "duration": 21.6,
@@ -281,5 +281,5 @@
   ],
   "mirror": true
  },
- "when": "2026-12-17T12:30:00"
+ "archived_from": "approved"
 }

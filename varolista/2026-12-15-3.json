@@ -421,6 +421,204 @@
     ],
     "slogan_at": 2.8
    }
+  ],
+  "host_line": [
+   "TIME DOES THE HEAVY",
+   "*LIFTING, KIDDO.*"
   ]
- }
+ },
+ "duration": 53.5,
+ "look": {
+  "sky": "stars",
+  "grandpa": "lake",
+  "house": "gable",
+  "places": {
+   "living": "living_window",
+   "office": "office",
+   "kitchen": "kitchen",
+   "street": "street_rain",
+   "park": "park"
+  },
+  "trans": [
+   "push",
+   "clock",
+   "iris"
+  ],
+  "mirror": true
+ },
+ "zone_hits": [
+  "*AGAIN.*"
+ ],
+ "timeline": [
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.66,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "era": "",
+   "i": 0,
+   "start": 0.0,
+   "end": 4.66
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.22,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 1,
+   "start": 4.66,
+   "end": 8.88
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 2.4,
+   "words": 2,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 2,
+   "start": 8.88,
+   "end": 11.28
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.58,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 3,
+   "start": 11.28,
+   "end": 14.86
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.1,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 4,
+   "start": 14.86,
+   "end": 19.96
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.94,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 5,
+   "start": 19.96,
+   "end": 25.9
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.97,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 6,
+   "start": 25.9,
+   "end": 29.87
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.71,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 7,
+   "start": 29.87,
+   "end": 33.58
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.38,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 8,
+   "start": 33.58,
+   "end": 36.96
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 4.43,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 9,
+   "start": 36.96,
+   "end": 41.39
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.72,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 10,
+   "start": 41.39,
+   "end": 45.11
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 3.28,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 11,
+   "start": 45.11,
+   "end": 48.39
+  },
+  {
+   "type": "legend",
+   "set": "",
+   "dur": 5.14,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "era": "",
+   "i": 12,
+   "start": 48.39,
+   "end": 53.53
+  }
+ ],
+ "key": "2026-12-15-3",
+ "version": 1,
+ "status": "archived",
+ "created": "2026-12-15T00:41:42",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-3-v1.mp4",
+ "video_sha": "11a1692ade9db2c6601356e744eec16a208cce3c",
+ "platform_text": {
+  "youtube": "True story. Milton Hershey's first two candy businesses went under. Wait for the third one. What would you plan for this weekend?\n\n#nevergiveup #grandpaknows #truestory #miltonhershey #chocolate",
+  "tiktok": "Failed twice. Then a $1 million sale. Who would you call tonight?\n\n#truestory #miltonhershey #chocolate #nevergiveup #fyp",
+  "facebook": "Failed twice. Then a $1 million sale.\n\nTrue story. Milton Hershey's first two candy businesses went under. Wait for the third one.\n\nWho would you call tonight?\n\n#truestory #miltonhershey #chocolate"
+ },
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope)."
 }

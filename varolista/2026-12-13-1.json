@@ -24,7 +24,7 @@
   "Lucas had him read lines with auditioning actors; then he was cast as Han Solo",
   "Star Wars released 1977"
  ],
- "note": "1964 -> 1977 = 13 év. Nem 'ajtót javított', hanem bejáratot épített Coppola irodájánál (Ford saját szavai). Nincs fizetés-szám (forrás nem egyezik). Élő személy: csak a listán lévő, általa is elmondott tények.",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "13 years of small roles. Watch what the carpenter did.",
   "format": "legend",
@@ -687,7 +687,7 @@
  ],
  "key": "2026-12-13-1",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-13T01:00:19",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-13-1-v1.mp4",
  "video_sha": "6d2d6f6fbc9bbeb8a6fd6c951cb6e27c405ac42b",
@@ -696,5 +696,6 @@
   "tiktok": "13 years of small roles. Watch what the carpenter did. Who is waiting for you to look up?\n\n#truestory #harrisonford #keepgoing #patience #fyp",
   "facebook": "13 years of small roles. Watch what the carpenter did.\n\nTrue story: he was building an office entrance when his big chance walked in. Wait for Grandpa's number at the end.\n\nWho is waiting for you to look up?\n\n#truestory #harrisonford #keepgoing"
  },
- "updated": "2026-12-13T01:00:35"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }

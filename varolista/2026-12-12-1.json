@@ -10,7 +10,7 @@
  ],
  "topic": "partner",
  "format": "mono",
- "note": "Csütörtökös: 1 óra x 52 x 4 év = 208 óra. Utazós: 2 út x 5 nap x 14 óra = 140 óra (a 2. és 3. évben elmaradt).",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Same marriage. 52 Thursdays.",
   "format": "mono",
@@ -376,7 +376,7 @@
  ],
  "key": "2026-12-12-1",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-12T00:19:24",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-12-1-v1.mp4",
  "video_sha": "9069dcaba98abcc0df031f5af9f1c5127d57cef4",
@@ -385,5 +385,6 @@
   "tiktok": "Same marriage. 52 Thursdays. Which one are you?\n\n#marriage #datenight #relationshipgoals #husbandandwife #fyp",
   "facebook": "Same marriage. 52 Thursdays.\n\nOne husband plans the big anniversary trip. The other walks with his wife every Thursday. Who is closer after 4 years?\n\nWhich one are you?\n\n#marriage #datenight #relationshipgoals"
  },
- "updated": "2026-12-12T00:19:34"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }

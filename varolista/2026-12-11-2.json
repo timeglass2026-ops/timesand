@@ -22,7 +22,7 @@
   "1 Sep 1946: Honda Technical Research Institute",
   "24 Sep 1948: Honda Motor Co. founded with 1 million yen"
  ],
- "note": "1936 -> 1948 = 12 év. Nincs 'Toyota 47/50' részlet (forrás nem erősíti meg). Elhunyt személy, csak a listán ellenőrzött tények.",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "script": {
   "title": "Bombed. Then shaken. Then he built Honda.",
   "format": "legend",
@@ -640,7 +640,7 @@
  ],
  "key": "2026-12-11-2",
  "version": 1,
- "status": "rerender",
+ "status": "archived",
  "created": "2026-12-11T00:37:06",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-11-2-v1.mp4",
  "video_sha": "a09dc7b7b8fbb296d78313f8d45f53ede2d5de86",
@@ -649,6 +649,6 @@
   "tiktok": "Bombed. Then shaken. Then he built Honda. Who is waiting for you to look up?\n\n#truestory #soichirohonda #startagain #neverquit #fyp",
   "facebook": "Bombed. Then shaken. Then he built Honda.\n\nTrue story: his factory was destroyed twice, and he started over anyway. Wait for the number Grandpa gives Mila at the end.\n\nWho is waiting for you to look up?\n\n#truestory #soichirohonda #startagain"
  },
- "updated": "2026-12-11T00:37:14",
- "feedback_note": "2026-12-11: új rekedt Grandpa-hang + kisípolt nyitás (tulaj kérése)"
+ "updated": "2026-12-15T02:00:35",
+ "archived_from": "pending"
 }

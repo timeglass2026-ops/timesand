@@ -21,7 +21,8 @@ THEMES = {
 }
 NAMES = sorted(THEMES)
 # owner 2026-11-30 20:13: comparison-type videos ALWAYS use the same type and colour (the MONO look): Poppins, white + gold
-THEMES["mono"] = dict(display="Poppins Black", caption="Poppins Black", label="Poppins", serif="DM Serif Display")
+# owner 2026-12-14: ... now in the Studio's look: Inter (SF-like) + the Studio orange (mono.py)
+THEMES["mono"] = dict(display="Inter Display Black", caption="Inter Display Black", label="Inter", serif="DM Serif Display")
 FIXED = ("compare", "summary", "metaphor", "allegory", "mono", "legend", "drama", "house", "pulse")
 
 

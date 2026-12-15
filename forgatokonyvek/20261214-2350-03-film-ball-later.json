@@ -1,0 +1,1000 @@
+{
+ "title": "He asked to play. I said later.",
+ "caption": "Every night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.",
+ "hashtags": [
+  "family",
+  "parenting",
+  "time",
+  "grandpaknows",
+  "dad"
+ ],
+ "topic": "time_kids",
+ "format": "film",
+ "fejlesztes": "time = very sad (0e): the boy at the door with the ball, the wave-off, the empty couch; then the turn (he shuts the books) and the run under the streetlights; faces carry it (hopeful -> sad -> laugh); new ball prop; amber palette; tender boss Grandpa",
+ "note": "18 nyár: születéstől 18 éves korig.",
+ "script": {
+  "format": "film",
+  "title": "He asked to play. I said later.",
+  "seed": 33,
+  "palette": "amber",
+  "turn": 5,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "My son asked me to play. I said later.",
+    "mood": "gruff",
+    "sub_gold": [
+     "later."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.3
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "dur": "d-0.2",
+      "box": "I SAID LATER.",
+      "gold": [
+       "LATER."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "What if he stops asking?",
+    "mood": "sad",
+    "sub_gold": [
+     "stops"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT IF HE STOPS ASKING?",
+      "gold": [
+       "STOPS"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "door",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "door": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.6,
+       1.0,
+       "back_out"
+      ]
+     ],
+     "book_glow": 0.6
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen eighty-four. Every night, a ball at the door.",
+    "mood": "tender",
+    "sub_gold": [
+     "ball"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 60,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0.5,
+        "do": "walk",
+        "to": 300,
+        "speed": 160
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1140
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        400,
+        1140
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1984",
+      "sub": "AGE 33",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "later",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "door": 1.0,
+     "book_glow": 0.6
+    },
+    "narration": "Later, kiddo. Later.",
+    "mood": "gruff",
+    "sub_gold": [
+     "Later."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.0
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 300,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.6,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "turn"
+       },
+       {
+        "do": "trudge",
+        "to": 0,
+        "speed": 120
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1150
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1160
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LATER, KIDDO.",
+      "gold": [
+       "LATER,"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "alone",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "book_glow": 0.6
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Then one night, he didn't ask.",
+    "mood": "sad",
+    "sub_gold": [
+     "didn't"
+    ],
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 1560,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1560,
+         1300
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        1150
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        1640,
+        1160
+       ],
+       1.7
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.2,
+      "tv",
+      0.2
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE STOPPED ASKING.",
+      "gold": [
+       "STOPPED"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "knock",
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3.2,
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "book_glow": [
+      [
+       0,
+       0.6
+      ],
+      [
+       0.6,
+       0.0
+      ]
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "narration": "So I shut the books and knocked on his door.",
+    "mood": "neutral",
+    "sub_gold": [
+     "shut",
+     "knocked"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       },
+       {
+        "t": 0.25,
+        "do": "stand_up"
+       },
+       {
+        "do": "brisk",
+        "to": 1050,
+        "speed": 320
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        900,
+        1120
+       ],
+       1.35,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.22,
+      "thud",
+      0.5
+     ],
+     [
+      "v1-0.2",
+      "door",
+      0.35
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.3",
+      "box": "SHUT THE BOOKS.",
+      "gold": [
+       "SHUT"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "streetlights",
+    "set": {
+     "name": "street",
+     "sign": "OPEN",
+     "neon": "gold",
+     "rain": 0.0
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "narration": "We played till the streetlights went out.",
+    "mood": "tender",
+    "sub_gold": [
+     "played"
+    ],
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 700,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 1500,
+        "speed": 330
+       },
+       {
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 420,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.2,
+        "do": "run",
+        "to": 1250,
+        "speed": 300
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      -60,
+      -200
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1180
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1400,
+        1170
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TILL THE LIGHTS WENT OUT.",
+      "gold": [
+       "LIGHTS"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "sunday",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "He's fifty now. Still calls me every Sunday.",
+    "mood": "tender",
+    "sub_gold": [
+     "every",
+     "Sunday."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "proud"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        305,
+        1110
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "EVERY SUNDAY.",
+      "gold": [
+       "SUNDAY."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eighteen",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.0,
+    "narration": "You get eighteen summers with them, kid. Say yes.",
+    "mood": "cold",
+    "sub_gold": [
+     "eighteen",
+     "summers",
+     "yes."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.4",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.4",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "props": {
+         "r": "ball"
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ],
+       [
+        0.7,
+        -26
+       ],
+       [
+        1.1,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.4",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "v1-0.2",
+      "counter": [
+       0,
+       18
+      ],
+      "suffix": " SUMMERS",
+      "y": 470
+     },
+     {
+      "t": "v1-0.2",
+      "dur": "d-0.2",
+      "box": "SAY YES.",
+      "gold": [
+       "YES."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

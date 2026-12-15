@@ -576,7 +576,7 @@
  ],
  "key": "2026-12-08-2",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-08T00:06:46",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-08-2-v5.mp4",
  "video_sha": "3eae76b832bb289292bb841cac3f5f94526201d6",
@@ -585,8 +585,8 @@
   "tiktok": "His factory burned at 67. He called his family. What will you say yes to this week?\n\n#truestory #thomasedison #startover #resilience #fyp",
   "facebook": "His factory burned at 67. He called his family.\n\nTrue story, December 1914. Watch what Thomas Edison told his son while it burned.\n\nWhat will you say yes to this week?\n\n#truestory #thomasedison #startover"
  },
- "updated": "2026-12-10T12:00:16",
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "updated": "2026-12-15T02:00:35",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
   "*NEVER*"
@@ -609,5 +609,5 @@
   ],
   "mirror": false
  },
- "when": "2026-12-15T12:30:00"
+ "archived_from": "approved"
 }

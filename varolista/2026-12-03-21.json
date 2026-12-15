@@ -1,7 +1,7 @@
 {
  "key": "2026-12-03-21",
  "version": 5,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-03T09:30:00",
  "title": "Fired from his own company at 30. Then this.",
  "caption": "True story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.",
@@ -439,7 +439,7 @@
    "*I MISSED SOME.*"
   ]
  },
- "note": "Új Grandpa hang (A: meleg, mély idős hang)",
+ "note": "Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "duration": 45.6,
  "timeline": [
@@ -583,7 +583,7 @@
   "tiktok": "Fired from his own company at 30. Then this. Who would you call tonight?\n\n#truestory #stevejobs #neverquit #grandpaknows #fyp",
   "facebook": "Fired from his own company at 30. Then this.\n\nTrue story. At 30 he was thrown out of the company he started in a garage. What he did with the next five years changed everything. Wait for the last part.\n\nWho would you call tonight?\n\n#truestory #stevejobs #neverquit"
  },
- "updated": "2026-12-10T15:38:55",
+ "updated": "2026-12-15T02:00:35",
  "zone_hits": [
   "*FIRED*",
   "*OUT.*",
@@ -607,5 +607,5 @@
   ],
   "mirror": false
  },
- "when": "2026-12-20T19:30:00"
+ "archived_from": "approved"
 }
