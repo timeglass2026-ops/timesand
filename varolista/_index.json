@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-15T11:16:50",
+ "checked": "2026-12-15T12:30:58",
  "platforms": [
   "youtube",
   "facebook",
@@ -2484,7 +2484,7 @@
   },
   {
    "key": "2026-12-15-15",
-   "status": "pending",
+   "status": "approved",
    "title": "POV: your dad says you'll never make it",
    "caption": "Grandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.",
    "hashtags": [
@@ -2497,9 +2497,10 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-15-v1.mp4",
    "video_sha": "10da450f376f015da570d0097dd1b10b513f9c21",
+   "when": "2026-12-18T19:24:00",
    "format": "rope",
    "created": "2026-12-15T11:04:54",
-   "updated": "2026-12-15T11:05:41",
+   "updated": "2026-12-15T12:30:58",
    "duration": 34.8,
    "platform_text": {
     "youtube": "Grandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.\n\nWhat will you say yes to this week?\n\n#fathersandsons #grandpaknows #nevergiveup #regret #dad",
