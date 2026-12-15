@@ -1,0 +1,884 @@
+{
+ "title": "Would you rather have the coffee or $74,000?",
+ "caption": "Grandpa skipped the $5 coffee in 1979 and put it to work instead. Twenty years later the cafe pays him rent. (Example, not advice.)",
+ "hashtags": [
+  "money",
+  "investing",
+  "savingmoney",
+  "grandpaknows",
+  "motivation"
+ ],
+ "topic": "money_coffee",
+ "format": "film",
+ "fejlesztes": "money = very spectacular (0e): balance counter climbs with the years on the stairs, jackpot turn with an 80-coin storm + big $74,800; new street cafe neon; golden palette; boss flex payoff in his own bar; 52 words, under 30 s",
+ "note": "5 $ x 365 = 1825 $/év; 20 év, évi 7% (éves kamatos kamat) = 1825 x 41,0 = kb. 74 800 $. Példa, nem tanács.",
+ "script": {
+  "format": "film",
+  "title": "Would you rather have the coffee or $74,000?",
+  "seed": 21,
+  "palette": "golden",
+  "turn": 5,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Five bucks for coffee, kid?",
+    "mood": "gruff",
+    "sub_gold": [
+     "Five",
+     "coffee,"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2075,
+         1120
+        ],
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.3",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "$5 COFFEE?",
+      "gold": [
+       "$5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "What if that cup is worth seventy-four grand?",
+    "sub_gold": [
+     "seventy-four",
+     "grand?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.8
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "$74,000?",
+      "gold": [
+       "$74,000?"
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 22,
+       "dur": 1.2,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.5,
+     "screen": "amber"
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen seventy-nine. Everybody bought the coffee.",
+    "sub_gold": [
+     "coffee."
+    ],
+    "mood": "neutral",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.8",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "mate",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1350,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": "smile",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "brisk",
+        "to": 820
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        640,
+        1125
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        560,
+        1120
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1979",
+      "sub": "AGE 28",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.1",
+      "dur": 1.3,
+      "box": "EVERYBODY BOUGHT IT.",
+      "gold": [
+       "BOUGHT"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "street",
+    "set": {
+     "name": "street",
+     "sign": "CAFE",
+     "neon": "teal",
+     "rain": 0.4
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "I brewed mine. Five a day went into stocks.",
+    "sub_gold": [
+     "Five",
+     "stocks."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1900,
+        "speed": 260
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      100,
+      -230
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1170
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1700,
+        1150
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "$5 A DAY INTO STOCKS.",
+      "gold": [
+       "$5",
+       "STOCKS."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": [
+      [
+       0,
+       0.4
+      ],
+      [
+       "d",
+       0.85
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       6
+      ],
+      [
+       "d",
+       18
+      ]
+     ],
+     "summit": 22,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Every single day. For twenty years.",
+    "sub_gold": [
+     "twenty"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "brisk",
+        "to": 2300,
+        "speed": 500
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      180,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        850,
+        1000
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        2400,
+        200
+       ],
+       1.15
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.2",
+      "year": [
+       1979,
+       1999
+      ],
+      "x": 540,
+      "y": 640,
+      "size": 86
+     },
+     {
+      "t": 0.3,
+      "dur": "d-0.4",
+      "counter": [
+       0,
+       74800
+      ],
+      "prefix": "$",
+      "y": 470,
+      "size": 70
+     },
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.4",
+      "box": "7% A YEAR. NOT ADVICE.",
+      "gold": [
+       "7%"
+      ],
+      "size": 32,
+      "y": 250
+     }
+    ]
+   },
+   {
+    "name": "jackpot",
+    "turn": true,
+    "turn_at": 0.12,
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": 0.97,
+     "grow": 24,
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "dur": 3.0,
+    "narration": "Seventy-four thousand dollars. From coffee.",
+    "mood": "slow",
+    "sub_gold": [
+     "Seventy-four",
+     "coffee."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 3000,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.9,
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "pose",
+        "pose": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        3060,
+        50
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        3080,
+        20
+       ],
+       1.25,
+       "expo_out"
+      ]
+     ],
+     "punch": [
+      [
+       0.12,
+       0.12
+      ]
+     ],
+     "shake": [
+      [
+       0.12,
+       0.5,
+       22
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.12,
+       "n": 80,
+       "dur": 2.6,
+       "seed": 5
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "big": "$74,800",
+      "sub": "FROM COFFEE",
+      "y": 330,
+      "size": 130
+     }
+    ]
+   },
+   {
+    "name": "rent",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "Today, the cafe pays me rent.",
+    "mood": "wry",
+    "sub_gold": [
+     "pays",
+     "rent."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       },
+       {
+        "t": 1.6,
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        1.4,
+        "cool"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1820,
+        1080
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1800,
+        1070
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v0+0.5",
+       0.06
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v0+0.6",
+       "n": 36,
+       "dur": 1.6,
+       "seed": 7
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "THE CAFE PAYS ME RENT.",
+      "gold": [
+       "PAYS"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "your call",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "tail": 1.0,
+    "narration": "Small cup. Big price. Your call, kid.",
+    "mood": "cold",
+    "sub_gold": [
+     "Big",
+     "price.",
+     "call,"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2075,
+         1120
+        ],
+        "dur": 1.8
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.6",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1950,
+        1110
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1850,
+        1085
+       ],
+       2.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "YOUR CALL.",
+      "gold": [
+       "CALL."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

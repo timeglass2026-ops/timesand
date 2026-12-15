@@ -802,7 +802,7 @@ async function act(a, key, btn){
     return }
   if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }
   if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
-    let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
+    let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!" + (x.drop_at!=null ? ` Zene: a drop ${Number(x.drop_at).toFixed(1)} mp-nél jöjjön (fordulat).` : "")) } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
     ok:   d => d.status==="pending" ? {...d, status:"ok_req"} : null,
     no:   d => d.status==="pending" ? {...d, status:"rejected"} : null,

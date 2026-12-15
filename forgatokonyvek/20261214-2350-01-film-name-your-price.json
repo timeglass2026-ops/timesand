@@ -1,0 +1,1131 @@
+{
+ "title": "What if your price is 8 hours a day?",
+ "caption": "Grandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.",
+ "hashtags": [
+  "money",
+  "time",
+  "discipline",
+  "grandpaknows",
+  "motivation"
+ ],
+ "topic": "money_time_price",
+ "format": "film",
+ "elsobbseg": true,
+ "fejlesztes": "first film in the owner's new boss look (black shades, gentleman suit, cane, gold watch) with lifelike faces + lip-sync, 60 fps, tight voice timing (no dead air), word-synced subtitles; new bar set with the GRANDPA'S neon; question title (data: ~15x views), under 30 s",
+ "note": "1 óra/nap x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): a pénzeső a régi bárban.",
+ "script": {
+  "format": "film",
+  "title": "What if your price is 8 hours a day?",
+  "seed": 11,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "Boss Grandpa in his own bar. 1976 he sold his hours (night office, rain), saw the old bar owner whose money worked for him (turn = coin storm), bought his hours back (stairs), now owns the bar. Lesson: 1 hour a day = 15 days a year.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "dur": 2.2,
+    "narration": "Everybody's got a price, kid.",
+    "mood": "gruff",
+    "sub_gold": [
+     "price,"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "dur": 1.7
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        24
+       ],
+       [
+        "v1-0.5",
+        24
+       ],
+       [
+        "v1-0.2",
+        0,
+        "back_out"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.5",
+      "dur": 1.6,
+      "box": "EVERYONE HAS A PRICE.",
+      "gold": [
+       "PRICE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "dur": 2.4,
+    "narration": "What if yours is eight hours a day?",
+    "sub_gold": [
+     "eight",
+     "hours"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.8
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2120,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 2.2,
+      "box": "8 HOURS A DAY?",
+      "gold": [
+       "8",
+       "HOURS"
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.4",
+       "n": 18,
+       "dur": 1.2,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.7,
+     "screen": "green"
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "dur": 3.2,
+    "narration": "Nineteen seventy-six. I sold mine for a paycheck.",
+    "mood": "cold",
+    "sub_gold": [
+     "sold"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        380,
+        1110
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1976",
+      "sub": "AGE 25",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.0",
+      "dur": 1.2,
+      "box": "SOLD MY HOURS.",
+      "gold": [
+       "HOURS."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "boss",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.7,
+     "screen": "green"
+    },
+    "dur": 3.0,
+    "narration": "Nine to five. Then nine to nine.",
+    "mood": "gruff",
+    "sub_gold": [
+     "nine."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.4,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "boss",
+      "kind": "adult",
+      "h": 500,
+      "look": "extra",
+      "x": 1150,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "angry"
+       ]
+      ],
+      "props": {
+       "r": "briefcase"
+      },
+      "do": [
+       {
+        "t": 0.05,
+        "do": "brisk",
+        "to": 600
+       },
+       {
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         330,
+         1150
+        ],
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1110
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        480,
+        1120
+       ],
+       1.45
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      "v0+0.1",
+      "door",
+      0.25
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": 2.4,
+      "box": "9 TO 9.",
+      "gold": [
+       "9."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "rain",
+    "set": {
+     "name": "street",
+     "sign": "BAR",
+     "neon": "pink"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "dur": 3.4,
+    "narration": "Every night, too tired to live.",
+    "mood": "sad",
+    "sub_gold": [
+     "tired"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 430,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1700,
+        "speed": 170
+       },
+       {
+        "do": "pose",
+        "pose": "lookup"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      120,
+      -230
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        880,
+        1170
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1560,
+        1150
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.4",
+      "dur": 2.2,
+      "box": "TOO TIRED TO LIVE.",
+      "gold": [
+       "LIVE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "owner",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "neon": "teal"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "dur": 2.8,
+    "narration": "The owner worked two hours a day.",
+    "sub_gold": [
+     "two"
+    ],
+    "actors": [
+     {
+      "id": "owner",
+      "kind": "old",
+      "h": 520,
+      "look": "hero",
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.4,
+        "do": "puff",
+        "dur": 2.0
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1380,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.2,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1560,
+        1080
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1660,
+        1090
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 2.2,
+      "box": "2 HOURS A DAY.",
+      "gold": [
+       "2",
+       "HOURS"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "money works",
+    "turn": true,
+    "turn_at": 0.15,
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "neon": "teal"
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "dur": 3.0,
+    "narration": "His money worked the other twenty-two.",
+    "mood": "slow",
+    "sub_gold": [
+     "money",
+     "twenty-two."
+    ],
+    "actors": [
+     {
+      "id": "owner",
+      "kind": "old",
+      "h": 520,
+      "look": "hero",
+      "props": {
+       "r": "cigar"
+      },
+      "face": "grin",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 2.4
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1380,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        1.6,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1060
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1560,
+        1080
+       ],
+       1.45,
+       "expo_out"
+      ]
+     ],
+     "punch": [
+      [
+       0.15,
+       0.12
+      ]
+     ],
+     "shake": [
+      [
+       0.15,
+       0.5,
+       24
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.15,
+       "n": 70,
+       "dur": 2.6,
+       "seed": 5
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 2.4,
+      "box": "HIS MONEY WORKED.",
+      "gold": [
+       "MONEY"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.6
+      ],
+      [
+       "40%",
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       "d",
+       0.95
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       6
+      ],
+      [
+       "d",
+       22
+      ]
+     ],
+     "summit": 22,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "dur": 3.8,
+    "narration": "So I bought my hours back. Dollar by dollar.",
+    "mood": "neutral",
+    "sub_gold": [
+     "bought",
+     "back."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "brisk",
+        "to": 2600,
+        "speed": 520
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      180,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        850,
+        1000
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        2700,
+        30
+       ],
+       1.15
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": "d-0.2",
+      "year": [
+       1976,
+       2016
+      ],
+      "x": 540,
+      "y": 640,
+      "size": 86
+     },
+     {
+      "t": "v0+0.4",
+      "dur": 2.6,
+      "box": "BOUGHT MY HOURS BACK.",
+      "gold": [
+       "BACK."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "now",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "dur": 2.6,
+    "narration": "Now I own the bar.",
+    "mood": "wry",
+    "sub_gold": [
+     "own"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       },
+       {
+        "t": 1.6,
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        1.4,
+        "cool"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1820,
+        1080
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1800,
+        1070
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v0+0.5",
+       0.06
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v0+0.6",
+       "n": 40,
+       "dur": 1.8,
+       "seed": 7
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 2.0,
+      "box": "I OWN THE BAR.",
+      "gold": [
+       "OWN"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "price",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "dur": 4.2,
+    "tail": 1.0,
+    "narration": "One hour a day bought back? Fifteen days a year. Name your price.",
+    "mood": "cold",
+    "sub_gold": [
+     "Fifteen",
+     "days",
+     "price."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-1.6",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2120,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.9",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "idle",
+        "props": {}
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1950,
+        1110
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1840,
+        1080
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 2.4,
+      "counter": [
+       0,
+       15
+      ],
+      "suffix": " DAYS / YEAR",
+      "y": 450
+     },
+     {
+      "t": "v1-1.4",
+      "dur": 1.5,
+      "box": "NAME YOUR PRICE.",
+      "gold": [
+       "PRICE."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

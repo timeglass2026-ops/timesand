@@ -1,0 +1,245 @@
+"""anim.audio: the sound of a film - Grandpa's voice per shot, foley synced to the animation (footsteps on every
+planted foot, the thud of a fall, the exhale of a cigar), room tone and weather beds, transition whooshes.
+All effects are synthesised here with numpy: our own sounds, no licences, no downloads.
+"""
+import math
+import os
+import subprocess
+import wave
+
+import numpy as np
+
+SR = 44100
+
+
+def _t(sec):
+    return np.arange(int(sec * SR)) / SR
+
+
+def _noise(n, seed):
+    return np.random.default_rng(int(seed * 1000) % (2 ** 31)).uniform(-1, 1, n)
+
+
+def _lp_np(x, cutoff, order=1):
+    """low-pass via FFT (one-pole magnitude response, zero phase) - vectorised, no scipy needed"""
+    x = np.asarray(x, dtype=np.float64)
+    n = len(x)
+    if n < 4:
+        return x
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    Hm = 1.0 / np.sqrt(1.0 + (f / max(1.0, cutoff)) ** (2 * order))
+    return np.fft.irfft(X * Hm, n)
+
+
+def _hp_np(x, cutoff):
+    return x - _lp_np(x, cutoff)
+
+
+def _env(n, attack, decay):
+    t = np.arange(n) / SR
+    return np.clip(t / max(1e-4, attack), 0, 1) * np.exp(-t / max(1e-4, decay))
+
+
+_CACHE = {}
+
+
+def make(name, seed=0.0):
+    key = (name, round(seed, 2))
+    if key in _CACHE:
+        return _CACHE[key]
+    r = np.random.default_rng(int(abs(seed) * 977 + len(name) * 31))
+    if name == "step":
+        n = int(0.16 * SR)
+        x = _lp_np(_noise(n, seed + 1), 700 + 400 * r.random()) * _env(n, 0.002, 0.03)
+        x += np.sin(2 * math.pi * (70 + 20 * r.random()) * _t(0.16)) * _env(n, 0.001, 0.02) * 0.6
+        out = x * 0.9
+    elif name == "step_soft":
+        n = int(0.12 * SR)
+        out = _lp_np(_noise(n, seed + 2), 500) * _env(n, 0.004, 0.025) * 0.7
+    elif name == "thud":
+        n = int(0.9 * SR)
+        tt = _t(0.9)
+        out = np.sin(2 * math.pi * (55 * np.exp(-tt * 3) + 38) * tt) * _env(n, 0.002, 0.18)
+        out += _lp_np(_noise(n, seed), 300) * _env(n, 0.001, 0.08) * 1.5
+        out *= 1.1
+    elif name == "place":                      # heavy block set down + a small golden chime
+        n = int(1.1 * SR)
+        tt = _t(1.1)
+        out = np.sin(2 * math.pi * 90 * tt) * _env(n, 0.002, 0.07) * 0.9
+        out += _lp_np(_noise(n, seed), 900) * _env(n, 0.001, 0.03) * 0.8
+        f0 = 880 * (1.0 + 0.5 * (int(seed) % 3) / 2)
+        ch = sum(a * np.sin(2 * math.pi * f0 * m * tt) * np.exp(-tt * (3 + m)) for m, a in ((1, 0.35), (2.01, 0.12), (3.0, 0.06)))
+        out += ch * np.clip((tt - 0.03) / 0.01, 0, 1)
+    elif name == "crumble":
+        n = int(1.8 * SR)
+        x = np.zeros(n)
+        for k in range(40):
+            i0 = int(r.random() * 1.4 * SR)
+            ln = int((0.02 + 0.08 * r.random()) * SR)
+            seg = _lp_np(_noise(ln, seed + k), 600 + 1500 * r.random()) * _env(ln, 0.001, 0.03)
+            x[i0:i0 + ln] += seg[:max(0, min(ln, n - i0))] * (0.3 + 0.7 * r.random())
+        out = x * 0.8
+    elif name == "thunder":
+        n = int(4.5 * SR)
+        tt = _t(4.5)
+        x = _lp_np(_noise(n, seed), 160) * 6
+        crack = _hp_np(_noise(n, seed + 3), 1500) * _env(n, 0.002, 0.12) * 0.6
+        rum = np.clip(tt / 0.15, 0, 1) * np.exp(-tt / 1.4) * (1 + 0.6 * np.sin(tt * 7 + seed))
+        out = x * rum + crack
+        out /= (np.abs(out).max() + 1e-9)
+        out *= 0.9
+    elif name == "rain":                       # a 6 s loopable rain bed
+        n = int(6 * SR)
+        x = _lp_np(_hp_np(_noise(n, seed), 400), 5000) * 0.25
+        drops = np.zeros(n)
+        idx = r.integers(0, n - 400, 900)
+        for i in idx:
+            drops[i:i + 200] += _env(200, 0.0003, 0.002) * (r.random() - 0.5) * 0.6
+        out = x + _hp_np(drops, 2000)
+    elif name == "fire":                       # fireplace crackle bed, 6 s
+        n = int(6 * SR)
+        x = _lp_np(_noise(n, seed), 400) * 0.25
+        for k in range(160):
+            i0 = int(r.random() * (n - 800))
+            ln = int((0.002 + 0.01 * r.random()) * SR)
+            x[i0:i0 + ln] += _hp_np(_noise(ln, seed + k), 1500) * _env(ln, 0.0002, 0.003) * (0.3 + r.random())
+        out = x
+    elif name == "tv":                         # muffled TV voices + laugh track, 6 s
+        n = int(6 * SR)
+        tt = _t(6)
+        x = _lp_np(_noise(n, seed), 900)
+        mod = 0.5 + 0.5 * np.sin(2 * math.pi * 3.3 * tt + np.sin(tt * 1.7) * 3)
+        laugh = np.clip(np.sin(2 * math.pi * tt / 3.1), 0, 1) ** 6 * (0.6 + 0.4 * np.sin(2 * math.pi * 9 * tt))
+        out = x * (mod * 0.6 + laugh * 1.2) * 0.6
+    elif name == "exhale":
+        n = int(1.4 * SR)
+        x = _lp_np(_hp_np(_noise(n, seed), 300), 2200)
+        e = np.sin(np.linspace(0, math.pi, n)) ** 1.5
+        out = x * e * 0.5
+    elif name == "puff":                       # a slow pull on the cigar: soft crackle + inhale
+        n = int(0.9 * SR)
+        x = _lp_np(_hp_np(_noise(n, seed), 600), 3000) * np.sin(np.linspace(0, math.pi, n)) * 0.18
+        for k in range(30):
+            i0 = int(r.random() * (n - 300))
+            x[i0:i0 + 120] += _hp_np(_noise(120, seed + k), 2500) * _env(120, 0.0002, 0.0015) * 0.6
+        out = x
+    elif name == "whoosh":
+        n = int(0.55 * SR)
+        x = _noise(n, seed)
+        lo, hi = _lp_np(x, 500), _lp_np(x, 4000)
+        k = np.sin(np.linspace(0, math.pi, n)) ** 2
+        out = (lo * (1 - k) + hi * k) * k * 0.9
+    elif name == "boom":
+        n = int(2.2 * SR)
+        tt = _t(2.2)
+        out = np.sin(2 * math.pi * (48 + 30 * np.exp(-tt * 6)) * tt) * _env(n, 0.003, 0.6)
+        out += _lp_np(_noise(n, seed), 120) * _env(n, 0.002, 0.3) * 2
+        out *= 0.9
+    elif name == "riser":
+        n = int(2.0 * SR)
+        tt = _t(2.0)
+        f = 200 + 1400 * (tt / 2.0) ** 2
+        ph = 2 * math.pi * np.cumsum(f) / SR
+        out = (np.sin(ph) * 0.2 + _hp_np(_noise(n, seed), 2000) * 0.3) * (tt / 2.0) ** 2
+    elif name == "heart":
+        n = int(0.9 * SR)
+        tt = _t(0.9)
+        b = lambda d: np.sin(2 * math.pi * 52 * (tt - d)) * np.exp(-np.clip(tt - d, 0, None) * 18) * (tt >= d)
+        out = (b(0.0) + 0.7 * b(0.22)) * 0.9
+    elif name == "tick":
+        n = int(0.05 * SR)
+        out = _hp_np(_noise(n, seed), 3000) * _env(n, 0.0002, 0.004) * 0.6
+    elif name == "pop":                        # caption box appears
+        n = int(0.12 * SR)
+        tt = _t(0.12)
+        out = np.sin(2 * math.pi * (900 - 2500 * tt) * tt) * _env(n, 0.001, 0.025) * 0.35
+    elif name == "clink":
+        n = int(0.8 * SR)
+        tt = _t(0.8)
+        out = sum(a * np.sin(2 * math.pi * f * tt) * np.exp(-tt * d) for f, a, d in ((2400, 0.3, 9), (3650, 0.2, 12), (5200, 0.12, 15)))
+    elif name == "wind":
+        n = int(6 * SR)
+        tt = _t(6)
+        x = _lp_np(_noise(n, seed), 500)
+        out = x * (0.6 + 0.4 * np.sin(2 * math.pi * tt / 6.0 * 2 + seed)) * 1.2
+    elif name == "sparkle":
+        n = int(1.2 * SR)
+        tt = _t(1.2)
+        out = np.zeros(n)
+        for k in range(9):
+            d = 0.06 * k
+            f = 1800 + 2200 * r.random()
+            out += np.sin(2 * math.pi * f * tt) * np.exp(-np.clip(tt - d, 0, None) * 9) * (tt >= d) * 0.12
+    elif name == "write":                      # pen on paper, 3 s loop
+        n = int(3 * SR)
+        x = _hp_np(_noise(n, seed), 2500) * 0.12
+        tt = _t(3)
+        out = x * (0.5 + 0.5 * np.sin(2 * math.pi * 3.1 * tt) ** 2) * (np.sin(2 * math.pi * 0.35 * tt) > -0.6)
+    elif name == "door":
+        n = int(1.0 * SR)
+        tt = _t(1.0)
+        f = 300 + 200 * np.sin(tt * 9)
+        ph = 2 * math.pi * np.cumsum(f) / SR
+        out = np.sin(ph) * 0.08 * np.sin(np.linspace(0, math.pi, n)) + _lp_np(_noise(n, seed), 400) * _env(n, 0.6, 0.1) * 0.0
+    else:
+        out = np.zeros(int(0.1 * SR))
+    out = np.asarray(out, dtype=np.float64)
+    _CACHE[key] = out
+    return out
+
+
+def play(track, t, name, gain=0.5, seed=0.0):
+    x = make(name, seed)
+    i = int(t * SR)
+    if i < 0:
+        x = x[-i:]; i = 0
+    n = min(len(x), len(track) - i)
+    if n > 0:
+        track[i:i + n] += x[:n] * gain
+
+
+def bed(track, t0, t1, name, gain=0.2, fade=0.6, seed=0.0):
+    """loop an ambience bed between t0 and t1 with fades"""
+    x = make(name, seed)
+    i0, i1 = max(0, int(t0 * SR)), min(len(track), int(t1 * SR))
+    if i1 <= i0:
+        return
+    n = i1 - i0
+    reps = int(math.ceil(n / len(x))) + 1
+    y = np.tile(x, reps)[:n]
+    env = np.ones(n)
+    fl = int(fade * SR)
+    if fl > 0:
+        k = min(fl, n // 2)
+        env[:k] = np.linspace(0, 1, k)
+        env[-k:] = np.linspace(1, 0, k)
+    track[i0:i1] += y * env * gain
+
+
+def decode(path):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float64) / 32768.0
+
+
+def write_wav(path, x):
+    x = np.asarray(x)
+    if x.ndim == 1:
+        x = np.repeat(x[:, None], 2, 1)
+    pk = np.abs(x).max()
+    if pk > 0.98:
+        x = x * (0.98 / pk)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((x * 32767).astype(np.int16).tobytes())
+
+
+def loudnorm(path, target=-14.0):
+    tmp = path + ".n.wav"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af", f"loudnorm=I={target}:TP=-1.5:LRA=9",
+                        "-ar", "48000", tmp], check=True, timeout=300)
+        os.replace(tmp, path)
+    except Exception as e:
+        print("loudnorm kihagyva:", e)

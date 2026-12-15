@@ -24,7 +24,7 @@ OUT = ROOT / "elemzes"
 QUEUE = ROOT / "varolista"
 MIN_VIEWS = 300
 EXPLORE = 0.10
-KINDS = ("long", "short", "compare", "ages", "legend", "drama")
+KINDS = ("long", "short", "compare", "ages", "legend", "drama", "film", "rope")   # 12-14: production = film + rope
 TYPE_HU = {"tell_open": "Grandpa bevezető", "tell_end": "Grandpa tanulság", "whatif": "'What if' kép", "then": "régen jelenet",
            "today": "ma jelenet", "turn": "fordulópont", "payoff": "boldog vég", "cards": "kártyák", "chart": "grafikon",
            "counters": "számláló", "grid": "naptárrács", "lesson": "zárókép", "figures": "figurák", "scene": "jelenet",
@@ -51,6 +51,8 @@ def kind(it):
     f = it.get("script", {}).get("format") or it.get("format") or ""
     if f == "ages": return "ages"
     if f == "escape": return "short"
+    if f == "rope": return "rope"
+    if f == "film": return "film"
     if f == "quad": return "compare"
     if f == "legend": return "legend"
     if f == "drama": return "drama"
@@ -293,7 +295,8 @@ def aggregate(recs, field):
 def rules(recs):
     ok = [r for r in recs if r["views"] >= MIN_VIEWS and (r.get("curve") or r.get("avg_pct") is not None)]
     out = dict(updated=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M UTC"), based_on=len(ok), min_views=MIN_VIEWS,
-               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.18, "ages": 0.05, "legend": 0.35, "drama": 0.25}, max_seconds={},
+               kind_weights={"long": 0.05, "short": 0.12, "compare": 0.18, "ages": 0.05, "legend": 0.35, "drama": 0.25,
+                             "film": 0.6, "rope": 0.4}, max_seconds={},
                cut_scene_types=[], hook_rule="", favour_topics=[], avoid_topics=[], notes=[],
                platforms=platformok.platform_rules(recs))
     if len(ok) < 3:
