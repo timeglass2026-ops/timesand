@@ -1455,7 +1455,7 @@
  "drop_at": 17.04,
  "key": "2026-12-15-6",
  "version": 1,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-15T02:19:01",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-6-v1.mp4",
  "video_sha": "c68638b70bf2cebaeb1964beaffc29873634c901",
@@ -1465,7 +1465,7 @@
   "facebook": "What if one hour a night made you rich?\n\nBroke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\nWho is waiting for you to look up?\n\n#discipline #selfmade #money",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T17:00:40",
+ "updated": "2026-12-15T18:13:14",
  "when": "2026-12-15T16:02:00",
  "published": {
   "youtube": "https://youtube.com/shorts/PL7wCOuGHpw",
@@ -1473,8 +1473,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AwmLaTHebwjUFc6XGasOYZr\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWzqX0-tOZiCPKuWF1cpgFA\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-15T18:11:33"
 }
