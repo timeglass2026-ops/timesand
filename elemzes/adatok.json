@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 19:29 UTC",
+ "updated": "2026-12-15 19:31 UTC",
  "error": "",
  "videos": [
   {
@@ -13946,7 +13946,7 @@
    "duration": 19.8,
    "posted_at": "2026-12-14T00:56:41",
    "youtube_id": "fRPQDf3JNC0",
-   "views": 617,
+   "views": 618,
    "avg_pct": null,
    "avg_s": null,
    "likes": 2,
@@ -13956,7 +13956,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 617,
+     "views": 618,
      "source": "api"
     }
    },
@@ -14602,7 +14602,7 @@
   },
   "compare": {
    "n": 11,
-   "views": 10667,
+   "views": 10668,
    "score": 0.465
   },
   "drama": {
@@ -14654,7 +14654,7 @@
   },
   "friends": {
    "n": 1,
-   "views": 617,
+   "views": 618,
    "score": 0.0
   }
  },
@@ -14671,7 +14671,7 @@
   },
   "15-30 s": {
    "n": 10,
-   "views": 8195,
+   "views": 8196,
    "score": 0.474
   }
  },
@@ -14683,7 +14683,7 @@
   },
   "question": {
    "n": 6,
-   "views": 4746,
+   "views": 4747,
    "score": 0.395
   },
   "two_beat": {
@@ -14713,7 +14713,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-15 19:29 UTC",
+  "updated": "2026-12-15 19:31 UTC",
   "based_on": 17,
   "min_views": 300,
   "kind_weights": {
@@ -14747,7 +14747,7 @@
     "name": "YouTube Shorts",
     "status": "adat",
     "videos": 30,
-    "views": 19516,
+    "views": 19517,
     "times_et": [
      "12:30",
      "16:00",

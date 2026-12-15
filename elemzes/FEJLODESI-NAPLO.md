@@ -1,6 +1,6 @@
 # Fejlődési napló
 
-Frissítve: 2026-12-15 19:29 UTC. Minden videót ugyanannyi idősen (48 óra) mérünk az előző 5-höz. Ebből jön, mit csinál jobban a következő.
+Frissítve: 2026-12-15 19:31 UTC. Minden videót ugyanannyi idősen (48 óra) mérünk az előző 5-höz. Ebből jön, mit csinál jobban a következő.
 
 ## A következő videóknál
 
@@ -72,22 +72,22 @@ Az utolsó 10 videó iránya: ◆ ▲ ▲ ◆ ◆ ▼ ▼ ▼ • ▼
   - átlag végignézés: 33% (előtte 56%, -23)
   - ami más volt: más formátum (LEGENDA), hosszabb (43 mp vs 19 mp), új címforma (dash)
 - **2,920 bedtime stories. Then never again.** (PULSE, 18 mp, 199 órás): ROSSZABB
-  - 108 nézés 48 óra alatt (becslés), az előző 5 medián 244: 0.44x
+  - 108 nézés 48 óra alatt (becslés), az előző 5 medián 243: 0.44x
   - ottmaradt az elején: 108% (előtte medián 112%, -4)
   - átlag végignézés: 50% (előtte 58%, -8)
   - ami más volt: más formátum (PULSE), rövidebb (18 mp vs 25 mp)
-- **A CEO quit his job. Because of a list.** (DRÁMA, 42 mp, 215 órás): ROSSZABB
+- **A CEO quit his job. Because of a list.** (DRÁMA, 42 mp, 216 órás): ROSSZABB
   - 257 nézés 48 óra alatt (becslés), az előző 5 medián 230: 1.12x
   - ottmaradt az elején: 107% (előtte medián 112%, -5)
   - átlag végignézés: 42% (előtte 58%, -16)
   - ami más volt: más formátum (DRÁMA), hosszabb (42 mp vs 25 mp)
 - **40 visits left. Count again.** (PULSE, 18 mp, 222 órás): VEGYES
-  - 194 nézés 48 óra alatt (becslés), az előző 5 medián 244: 0.8x
+  - 194 nézés 48 óra alatt (becslés), az előző 5 medián 243: 0.8x
   - ottmaradt az elején: 117% (előtte medián 109%, +8)
   - átlag végignézés: 66% (előtte 57%, +9)
   - ami más volt: más formátum (PULSE), rövidebb (18 mp vs 41 mp)
 - **Your phone will take 8 years** (PULSE, 19 mp, 239 órás): VEGYES
-  - 195 nézés 48 óra alatt (becslés), az előző 5 medián 244: 0.8x
+  - 195 nézés 48 óra alatt (becslés), az előző 5 medián 243: 0.8x
   - ottmaradt az elején: 113% (előtte medián 109%, +4)
   - átlag végignézés: 65% (előtte 56%, +9)
   - ami más volt: más formátum (PULSE), rövidebb (19 mp vs 41 mp), új címforma (statement)
@@ -97,17 +97,17 @@ Az utolsó 10 videó iránya: ◆ ▲ ▲ ◆ ◆ ▼ ▼ ▼ • ▼
   - átlag végignézés: 56% (előtte 56%, +0)
   - ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 41 mp), új címforma (number)
 - **What if your kid says "later" back?** (DRÁMA, 44 mp, 264 órás): VEGYES
-  - 244 nézés 48 óra alatt (becslés), az előző 5 medián 174: 1.4x
+  - 243 nézés 48 óra alatt (becslés), az előző 5 medián 174: 1.4x
   - ottmaradt az elején: 105% (előtte medián 110%, -5)
   - átlag végignézés: 58% (előtte 54%, +4)
   - ami más volt: más formátum (DRÁMA), új címforma (what_if)
 - **Same evenings. 3 hours. Two different dads.** (HÁZ, 41 mp, 271 órás): VEGYES
-  - 230 nézés 48 óra alatt (becslés), az előző 5 medián 56: 4.11x
+  - 230 nézés 48 óra alatt (becslés), az előző 5 medián 55: 4.18x
   - ottmaradt az elején: 108% (előtte medián 110%, -2)
   - átlag végignézés: 46% (előtte 54%, -8)
   - ami más volt: más formátum (HÁZ)
 - **Same pay. One new phone every year.** (HÁZ, 41 mp, 287 órás): JOBB
-  - 353 nézés 48 óra alatt (becslés), az előző 5 medián 56: 6.3x
+  - 353 nézés 48 óra alatt (becslés), az előző 5 medián 55: 6.42x
   - ottmaradt az elején: 109% (előtte medián 110%, -1)
   - átlag végignézés: 57% (előtte 52%, +5)
   - ami más volt: más formátum (HÁZ)
@@ -117,12 +117,12 @@ Az utolsó 10 videó iránya: ◆ ▲ ▲ ◆ ◆ ▼ ▼ ▼ • ▼
   - átlag végignézés: 56% (előtte 52%, +4)
   - ami más volt: más formátum (LEGENDA), hosszabb (60 mp vs 25 mp)
 - **10 minutes at bedtime. Who wins?** (MONO verseny, 25 mp, 312 órás): JOBB
-  - 174 nézés 48 óra alatt (becslés), az előző 5 medián 56: 3.11x
+  - 174 nézés 48 óra alatt (becslés), az előző 5 medián 55: 3.16x
   - ottmaradt az elején: 110% (előtte medián 107%, +3)
   - átlag végignézés: 54% (előtte 49%, +5)
   - ami más volt: rövidebb (25 mp vs 38 mp), új címforma (question)
 - **He said next weekend. Every weekend.** (MONO verseny, 38 mp, 318 órás): VEGYES
-  - 56 nézés 48 óra alatt (becslés), az előző 5 medián 79: 0.71x
+  - 55 nézés 48 óra alatt (becslés), az előző 5 medián 79: 0.7x
   - ottmaradt az elején: 115% (előtte medián 107%, +8)
   - átlag végignézés: 49% (előtte 46%, +3)
   - ami más volt: más formátum (MONO verseny), rövidebb (38 mp vs 47 mp)

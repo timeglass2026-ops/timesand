@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-15 19:29 UTC
+Frissítve: 2026-12-15 19:31 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 30 videó, 19516 megtekintés)
+### YouTube Shorts (adat, 30 videó, 19517 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -121,7 +121,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 968 megtekintés (YouTube Shorts 968), átlag 38% végignézve, ottmaradt az elején: 105%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **One big reunion or 52 short calls?** (compare, 20 s): 617 megtekintés (YouTube Shorts 617), átlag 0% végignézve, ottmaradt az elején: 0%
+- **One big reunion or 52 short calls?** (compare, 20 s): 618 megtekintés (YouTube Shorts 618), átlag 0% végignézve, ottmaradt az elején: 0%
 - **"And then?" The fisherman's question** (drama, 42 s): 411 megtekintés (YouTube Shorts 411), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What if you asked your 80-year-old self?** (legend, 43 s): 350 megtekintés (YouTube Shorts 350), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)

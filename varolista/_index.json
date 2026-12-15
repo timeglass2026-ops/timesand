@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-15T14:28:50",
+ "checked": "2026-12-15T14:31:22",
  "platforms": [
   "youtube",
   "facebook",
@@ -2361,13 +2361,13 @@
    "errors": {
     "facebook": {
      "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AxykzD-hwmRSWXFw91SUHjO\"}}"
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AU_99lhZ5d14qDIOKV1oxRU\"}}"
     }
    },
    "note": "Nincs konkrét hozamígéret: 'EXAMPLE. NOT ADVICE.' felirat a részvényes snittben.",
    "format": "film",
    "created": "2026-12-15T03:00:33",
-   "updated": "2026-12-15T14:28:50",
+   "updated": "2026-12-15T14:31:22",
    "duration": 25.8,
    "platform_text": {
     "youtube": "Same paycheck in 1978. Who's the boss now?\n\nSame desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)\n\n#wealth #grandpaknows #mindset #money #investing",
@@ -2522,7 +2522,7 @@
   },
   {
    "key": "2026-12-15-16",
-   "status": "pending",
+   "status": "approved",
    "title": "Phone, Later, Excuses - watch who falls first",
    "caption": "Three climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.",
    "hashtags": [
@@ -2535,10 +2535,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-16-v1.mp4",
    "video_sha": "298354633db145e7c87bcb88f42a8c07701c1bf5",
+   "when": "2026-12-19T12:37:00",
    "note": "Kitalált történet. 3 óra/nap x 365 = 1,095 óra/év; 20 év alatt 21,900 óra, amit Grandpa visszanyert. Pénz-rész: érmezápor a csúcson (az órák értéke).",
    "format": "rope",
    "created": "2026-12-15T11:10:13",
-   "updated": "2026-12-15T11:10:41",
+   "updated": "2026-12-15T14:29:45",
    "duration": 29.9,
    "platform_text": {
     "youtube": "Three climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.\n\nWhat would you plan for this weekend?\n\n#discipline #phone #grandpaknows #procrastination #motivation",
@@ -2563,11 +2564,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-17-v1.mp4",
    "video_sha": "35492a529160e32e18157ad1bf7a308b8fb5dff0",
-   "when": "2026-12-19T12:37:00",
+   "when": "2026-12-19T19:31:00",
    "note": "Kitalált történet. A $2,400,000 a három bár becsült értéke a történetben, nem ígéret. Ido-rész: 'took it' veszteség, rain, csökkenés nincs - a vihar a veszteség.",
    "format": "rope",
    "created": "2026-12-15T11:16:15",
-   "updated": "2026-12-15T14:27:18",
+   "updated": "2026-12-15T14:29:45",
    "duration": 36.3,
    "platform_text": {
     "youtube": "Fired at 30. Watch what he built.\n\nIn 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.\n\n#grandpaknows #selfmade #family #comeback #motivation",

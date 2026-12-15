@@ -1338,7 +1338,7 @@
  "drop_at": 26.27,
  "key": "2026-12-15-16",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-15T11:10:13",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-16-v1.mp4",
  "video_sha": "298354633db145e7c87bcb88f42a8c07701c1bf5",
@@ -1348,5 +1348,6 @@
   "facebook": "Phone, Later, Excuses - watch who falls first\n\nThree climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.\n\nWhat will you say yes to this week?\n\n#motivation #discipline #phone",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T14:27:32"
+ "updated": "2026-12-15T14:29:45",
+ "when": "2026-12-19T12:37:00"
 }
