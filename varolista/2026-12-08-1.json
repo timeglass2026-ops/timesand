@@ -564,7 +564,7 @@
   "tiktok": "What if you asked your 80-year-old self? Who is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets #bigdecision #fyp",
   "facebook": "What if you asked your 80-year-old self?\n\nTrue story. In 1994 a 30-year-old left a great job because of one question. Wait for the question.\n\nWho is waiting for you to look up?\n\n#truestory #jeffbezos #noregrets"
  },
- "updated": "2026-12-14T20:27:53",
+ "updated": "2026-12-14T22:11:27",
  "last_feedback": "Tulaj 2026-12-10: minden videóban más grafika, helyszín, ház, átmenetek, gondolatfelhők, animált mesélés.",
  "zone_hits": [
   "*NEVER*",
@@ -595,8 +595,8 @@
  },
  "errors": {
   "facebook": {
-   "tries": 1,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AND6wimWz_dAf9Oz7mI-UIo\"}}"
+   "tries": 2,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AtHqabMzs9UAQAxYBCfTL2M\"}}"
   }
  }
 }
