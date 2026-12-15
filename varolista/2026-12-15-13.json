@@ -402,7 +402,7 @@
       100,
       -230
      ],
-     "follow_lag": 3.0,
+     "follow_lag": 3,
      "keys": [
       [
        0,
@@ -438,7 +438,7 @@
     "name": "climb",
     "set": {
      "name": "stairs",
-     "storm": 0.0,
+     "storm": 0,
      "sky": [
       [
        0,
@@ -499,7 +499,7 @@
       180,
       -80
      ],
-     "follow_lag": 4.0,
+     "follow_lag": 4,
      "keys": [
       [
        0,
@@ -560,7 +560,7 @@
     "turn_at": 0.12,
     "set": {
      "name": "stairs",
-     "storm": 0.0,
+     "storm": 0,
      "sky": 0.97,
      "grow": 24,
      "summit": 24,
@@ -573,7 +573,7 @@
      "type": "flash",
      "dur": 0.25
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "Seventy-four thousand dollars. From coffee.",
     "mood": "slow",
     "sub_gold": [
@@ -704,7 +704,7 @@
        {
         "t": 1.6,
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -774,7 +774,7 @@
      "era": "now",
      "neon": "gold"
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Small cup. Big price. Your call, kid.",
     "mood": "cold",
     "sub_gold": [
@@ -891,7 +891,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.68
   },
   {
@@ -976,7 +976,7 @@
  "drop_at": 16.36,
  "key": "2026-12-15-13",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-12-15T07:06:48",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-13-v1.mp4",
  "video_sha": "965f2022a719264b9b8c71853fbf9dd9935f6ae3",
@@ -986,5 +986,5 @@
   "facebook": "Would you rather have the coffee or $74,000?\n\nGrandpa skipped the $5 coffee in 1979 and put it to work instead. Twenty years later the cafe pays him rent. (Example, not advice.)\n\nWhen did you last do this?\n\n#money #investing #savingmoney",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T07:07:14"
+ "updated": "2026-12-15T07:41:54"
 }
