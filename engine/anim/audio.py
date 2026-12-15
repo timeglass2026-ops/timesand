@@ -150,6 +150,10 @@ def make(name, seed=0.0):
     elif name == "tick":
         n = int(0.05 * SR)
         out = _hp_np(_noise(n, seed), 3000) * _env(n, 0.0002, 0.004) * 0.6
+    elif name == "bleep":                      # TV censor tone for the opener's swear word (owner 2026-12-11)
+        n = int(0.42 * SR)
+        tt = _t(0.42)
+        out = np.sin(2 * math.pi * 1000 * tt) * np.clip(np.minimum(tt, 0.42 - tt) / 0.008, 0, 1) * 0.5
     elif name == "pop":                        # caption box appears
         n = int(0.12 * SR)
         tt = _t(0.12)

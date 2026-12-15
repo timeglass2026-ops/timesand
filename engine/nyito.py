@@ -24,7 +24,7 @@ import legend as LEGEND
 
 W, H, FLOOR = M.W, M.H, M.FLOOR
 TYPES = ("opener",)
-FORMATS = ("mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "ages")   # the new-graphics formats
+FORMATS = ("film", "rope", "mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "ages")   # the new-graphics formats
 RED = (0.93, 0.18, 0.2)
 
 # kind: time / money / any. Short (max ~12 words), funny, Grandpa-voiced, leads into the story.
@@ -220,3 +220,80 @@ def sfx_events(scene, dur, first=False, voiced=True):
         ev.append((scene["beep_at"], "bleep", 0.6))
     ev.append((scene["beep_at"] + 0.02, "pop", 0.3))
     return ev
+
+
+# ---------------------------------------------------------------- the opener inside an anim film (owner 2026-12-14:
+# all new videos are engine/anim films). Same lines, same rules; the shot is drawn with the film's own Grandpa.
+def film_opener(spec):
+    """{"op", "text", "beep_est", "shot"} for a 9:16 film, or None ("opener": false)."""
+    op = spec.get("opener")
+    if op is False:
+        return None
+    if not isinstance(op, dict) or not op.get("word"):
+        op = pick(spec, name=str(spec.get("title", "")))
+    op = dict(op, word=mask(op["word"]))
+    if not clean_parts(op):
+        return None
+    beep_est = len(op.get("pre", "").split()) * 0.3
+    return {"op": op, "text": line_text(op), "beep_est": beep_est, "shot": film_opener_shot(op, beep_est)}
+
+
+def film_opener_shot(op, beep_t):
+    """Grandpa in the den with his cigar snaps the line; at the bleep the kid jumps, drops the phone, a #@$%! box
+    pops and the camera punches in. Times are shot-relative to the line start (v0)."""
+    B = lambda dt=0.0: "v0+%.2f" % max(0.0, beep_t + dt)
+    w = op["word"]
+    return {
+        "name": "opener", "set": {"name": "den", "fire": True}, "narration": "", "mood": op.get("mood", "hot"),
+        "voice_at": 0.2, "dur": 1.0, "pause": 0.25,
+        "sub_gold": [w], "beats": True,
+        "actors": [
+            {"id": "gp", "kind": "old", "h": 540, "look": "grandpa", "props": {"r": "cigar"},
+             "do": [{"t": -4, "do": "sit", "style": "boss", "seat": "chair"},
+                    {"t": B(-0.05), "do": "gesture", "kind": "wave_off", "dur": 1.1}],
+             "face": [[0, "cool"], [B(-0.1), "shout"], [B(0.6), "smirk"]]},
+            {"id": "kid", "kind": "kid", "h": 300, "look": "kid", "x": 700, "f": -1, "props": {"r": "phone"},
+             "face": [[0, "bored"], [B(0.02), "surprised"], [B(0.9), "scared"]],
+             "do": [{"t": 0, "do": "sit", "style": "floor_phone", "seat": [700, 1382]}],
+             "neck_add": [[0, 0], [B(), 0], [B(0.12), -34, "back_out"], [B(0.7), -10]]},
+        ],
+        "camera": {"keys": [[0, [470, 1160], 1.25], [B(), [460, 1160], 1.3], [B(0.18), [380, 1130], 1.75, "expo_out"],
+                            ["d", [370, 1125], 1.8]]},
+        "text": [{"t": B(0.02), "dur": 1.1, "box": "#@$%!", "gold": ["#@$%!"]}],
+        "sfx": [[0.0, "boom", 0.35], [B(0.02), "pop", 0.4]],
+    }
+
+
+def film_bleeped_line(o, V, preset=None, cache=None):
+    """24 kHz clip (before the film's voice chain): pre + BEEP + post. The word is never synthesised.
+    Returns (clip, [(word, t0, t1)...] with the masked word, beep_t)."""
+    import numpy as np
+    op = o["op"]
+    sr = V.KSR
+    mood = op.get("mood", "hot")
+    pre_t, post_t = op.get("pre", "").strip(), op.get("post", "").strip()
+    pre = V.line(pre_t, preset, mood, cache=cache) if pre_t else np.zeros(0, np.float32)
+    post = V.line(post_t, preset, mood, cache=cache, seed=1) if post_t else np.zeros(0, np.float32)
+    n = len(op["word"].replace("*", "x").strip(".,!?'"))
+    beep = 0.32 + 0.03 * min(n, 8)
+    gap1 = np.zeros(int(0.03 * sr), np.float32) if len(pre) else np.zeros(0, np.float32)
+    beep_t = (len(pre) + len(gap1)) / sr
+    peak = float(max([np.abs(pre).max() if len(pre) else 0, np.abs(post).max() if len(post) else 0, 0.3]))
+    tt = np.arange(int(beep * sr)) / sr
+    tone = (np.sin(2 * np.pi * 1000 * tt) * np.clip(np.minimum(tt, beep - tt) / 0.008, 0, 1) * 0.5 * peak).astype(np.float32)
+    gap2 = np.zeros(int(0.05 * sr), np.float32)
+    clip = np.concatenate([pre, gap1, tone, gap2, post]).astype(np.float32)
+    words = []
+    pw = pre_t.split()
+    for i, w_ in enumerate(pw):
+        a = len(pre) / sr * i / len(pw); b = len(pre) / sr * (i + 1) / len(pw)
+        words.append((w_, a, b))
+    words.append((op["word"], beep_t, beep_t + beep))
+    p0 = beep_t + beep + len(gap2) / sr
+    qw = post_t.split()
+    for i, w_ in enumerate(qw):
+        a = p0 + len(post) / sr * i / len(qw); b = p0 + len(post) / sr * (i + 1) / len(qw)
+        words.append((w_, a, b))
+    o["beep_t"] = beep_t
+    o["shot"] = film_opener_shot(op, beep_t)
+    return clip, words, beep_t

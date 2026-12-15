@@ -102,6 +102,12 @@ def write_status():
 def make_video(v: dict, name: str, test=False) -> str:
     import grandpa_engine as ge
     OUT.mkdir(exist_ok=True)
+    import ismetles
+    # owner 2026-12-11: every video opens with Grandpa's bleeped swear line; never one of the last 8 (engine/nyito.py)
+    ismetles.rotate_opener(v["script"], [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", ""))
+                                         if i.get("status") != "rejected"][-8:], name)
+    if v.get("long_script") and isinstance(v["script"].get("opener"), dict):
+        v["long_script"].setdefault("opener", v["script"]["opener"])
     if fmt_of(v) in ("film", "rope"):       # owner 2026-12-14: pro animation toolkit; ROPE = Grandpa's own climb with gold threads, same engine (engine/anim): acting characters, camera, edit
         from anim import film as anim_film
         import subprocess
@@ -140,8 +146,6 @@ def make_video(v: dict, name: str, test=False) -> str:
     recent = [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", "")) if i.get("status") != "rejected"][-5:]
     ismetles.rotate_closer(v["script"], recent, name)   # anti-repetition: never the same closing line as the last 5
     ismetles.rotate_host_line(v["script"], recent, name)
-    ismetles.rotate_opener(v["script"], [i.get("script", {}) for i in sorted(items(), key=lambda i: i.get("created", ""))
-                                         if i.get("status") != "rejected"][-8:], name)   # owner 2026-12-11: bleeped opener
     ge.validate(v["script"])  # before spending time on the voice
     audio = None
     op_audio = None
