@@ -1022,7 +1022,7 @@
  "drop_at": 13.69,
  "key": "2026-12-15-4",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-15T02:11:24",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-4-v1.mp4",
  "video_sha": "95d5aa9e45d0104b6af7d6b10624c18833ba242c",
@@ -1032,5 +1032,6 @@
   "facebook": "41 years of Fridays. Best deal I ever made.\n\nAll Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\nWho would you call tonight?\n\n#love #marriage #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T06:49:07"
+ "updated": "2026-12-15T06:50:45",
+ "when": "2026-12-15T19:24:00"
 }

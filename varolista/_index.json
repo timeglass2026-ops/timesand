@@ -1,6 +1,6 @@
 {
  "stock": 4,
- "checked": "2026-12-15T06:49:14",
+ "checked": "2026-12-15T06:50:45",
  "platforms": [
   "youtube",
   "facebook",
@@ -2417,7 +2417,7 @@
   },
   {
    "key": "2026-12-15-4",
-   "status": "pending",
+   "status": "approved",
    "title": "41 years of Fridays. Best deal I ever made.",
    "caption": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.",
    "hashtags": [
@@ -2430,11 +2430,12 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-4-v1.mp4",
    "video_sha": "95d5aa9e45d0104b6af7d6b10624c18833ba242c",
+   "when": "2026-12-15T19:24:00",
    "note": "41 év x 52 péntek = 2132 péntek.",
    "format": "film",
    "created": "2026-12-15T02:11:24",
-   "updated": "2026-12-15T02:11:44",
-   "duration": 28.0,
+   "updated": "2026-12-15T06:50:45",
+   "duration": 28,
    "platform_text": {
     "youtube": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\n#love #marriage #time #grandpaknows #relationshipgoals",
     "tiktok": "41 years of Fridays. Best deal I ever made. Who would you call tonight?\n\n#love #marriage #time #grandpaknows #fyp",
@@ -2458,11 +2459,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-5-v1.mp4",
    "video_sha": "3f31254e84a9938a6e35f9a405b428e105d69e07",
-   "when": "2026-12-15T19:24:00",
+   "when": "2026-12-16T12:36:00",
    "note": "18 nyár: születéstől 18 éves korig.",
    "format": "film",
    "created": "2026-12-15T02:15:01",
-   "updated": "2026-12-15T06:49:14",
+   "updated": "2026-12-15T06:50:45",
    "duration": 28.2,
    "platform_text": {
     "youtube": "Every night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.\n\nWhat will you say yes to this week?\n\n#parenting #time #grandpaknows #dad #family",
@@ -2503,7 +2504,7 @@
   },
   {
    "key": "2026-12-15-7",
-   "status": "pending",
+   "status": "rejected",
    "title": "What if you woke up at 80 tomorrow?",
    "caption": "Every night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.",
    "hashtags": [
@@ -2519,7 +2520,7 @@
    "note": "50 év x 52 = 2600 vasárnap; ~2000 = reális maradék egy 30-asnak. Fordulat (TikTok drop): ~24,0 mp (villám).",
    "format": "film",
    "created": "2026-12-15T02:22:32",
-   "updated": "2026-12-15T02:22:52",
+   "updated": "2026-12-15T06:49:12",
    "duration": 28.2,
    "platform_text": {
     "youtube": "Every night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\n#whatif #life #time #family #grandpaknows",
@@ -2544,11 +2545,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-8-v1.mp4",
    "video_sha": "b438e455cda6b22c52360d0e7c5d5f0728efa81f",
-   "when": "2026-12-16T12:36:00",
+   "when": "2026-12-16T19:33:00",
    "note": "50 év x 52 = 2600 vasárnap; ~2000 = reális maradék egy 30-asnak. Fordulat (TikTok drop): ~24,0 mp (villám).",
    "format": "film",
    "created": "2026-12-15T02:52:18",
-   "updated": "2026-12-15T06:49:14",
+   "updated": "2026-12-15T06:50:45",
    "duration": 262.8,
    "platform_text": {
     "youtube": "What If You Woke Up at 80 With All Your Memories?\n\nEvery night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\n#time #family #grandpaknows #whatif #life",
@@ -2573,11 +2574,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-9-v1.mp4",
    "video_sha": "8b970c18457d339e50537e01ed4a2478f252ff96",
-   "when": "2026-12-16T19:33:00",
+   "when": "2026-12-17T12:32:00",
    "note": "1 óra/nap x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): a pénzeső a régi bárban.",
    "format": "film",
    "created": "2026-12-15T02:57:28",
-   "updated": "2026-12-15T06:49:14",
+   "updated": "2026-12-15T06:50:45",
    "duration": 32.2,
    "platform_text": {
     "youtube": "Grandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.\n\n#money #time #discipline #grandpaknows #motivation",
