@@ -239,7 +239,7 @@
       ],
       [
        0.6,
-       1.0,
+       1,
        "back_out"
       ]
      ],
@@ -336,7 +336,7 @@
     "set": {
      "name": "apartment",
      "rain": 0.5,
-     "door": 1.0,
+     "door": 1,
      "book_glow": 0.7
     },
     "narration": "Next week, I said. For two years.",
@@ -372,7 +372,7 @@
         "t": 0.15,
         "do": "gesture",
         "kind": "wave_off",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -456,7 +456,7 @@
       ],
       [
        0.5,
-       0.0
+       0
       ]
      ]
     },
@@ -660,7 +660,7 @@
       0,
       -220
      ],
-     "follow_lag": 3.0,
+     "follow_lag": 3,
      "keys": [
       [
        0,
@@ -732,7 +732,7 @@
        {
         "t": "v1-0.4",
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -786,7 +786,7 @@
      "name": "den",
      "fire": true
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Give her the evening, kid.",
     "mood": "cold",
     "sub_gold": [
@@ -927,7 +927,7 @@
   ]
  },
  "elsobbseg": true,
- "duration": 28.0,
+ "duration": 28,
  "timeline": [
   {
    "type": "film",
@@ -937,7 +937,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.8
   },
   {
@@ -960,7 +960,7 @@
    "turn": false,
    "i": 2,
    "start": 5.46,
-   "end": 10.0
+   "end": 10
   },
   {
    "type": "film",
@@ -970,7 +970,7 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.0,
+   "start": 10,
    "end": 13.39
   },
   {
@@ -1022,7 +1022,7 @@
  "drop_at": 13.69,
  "key": "2026-12-15-4",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T02:11:24",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-4-v1.mp4",
  "video_sha": "95d5aa9e45d0104b6af7d6b10624c18833ba242c",
@@ -1032,5 +1032,5 @@
   "facebook": "41 years of Fridays. Best deal I ever made.\n\nAll Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\nWho would you call tonight?\n\n#love #marriage #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T02:11:44"
+ "updated": "2026-12-15T06:49:07"
 }
