@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-15T07:35:09",
+ "checked": "2026-12-15T07:41:13",
  "platforms": [
   "youtube",
   "facebook",
@@ -2369,7 +2369,7 @@
   },
   {
    "key": "2026-12-15-11",
-   "status": "pending",
+   "status": "approved",
    "title": "Nobody bet on us. So we bet on each other.",
    "caption": "Grandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.",
    "hashtags": [
@@ -2382,10 +2382,11 @@
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-11-v1.mp4",
    "video_sha": "cb508f66e20a23d9e30b4257b510586b7277cc27",
+   "when": "2026-12-18T12:29:00",
    "note": "Grandpa és Grandma saját (kitalált) története.",
    "format": "rope",
    "created": "2026-12-15T06:57:16",
-   "updated": "2026-12-15T06:57:46",
+   "updated": "2026-12-15T07:41:13",
    "duration": 30.6,
    "platform_text": {
     "youtube": "Nobody bet on us. So we bet on each other.\n\nGrandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.\n\n#motivation #storytime #grandpaknows #love #relationshipgoals",

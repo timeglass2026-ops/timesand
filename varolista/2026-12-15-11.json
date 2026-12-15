@@ -1445,7 +1445,7 @@
  "drop_at": 20.69,
  "key": "2026-12-15-11",
  "version": 1,
- "status": "ok_req",
+ "status": "approved",
  "created": "2026-12-15T06:57:16",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-11-v1.mp4",
  "video_sha": "cb508f66e20a23d9e30b4257b510586b7277cc27",
@@ -1455,5 +1455,6 @@
   "facebook": "Nobody bet on us. So we bet on each other.\n\nGrandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.\n\nWho would you call tonight?\n\n#love #relationshipgoals #motivation",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T07:40:56"
+ "updated": "2026-12-15T07:41:13",
+ "when": "2026-12-18T12:29:00"
 }
