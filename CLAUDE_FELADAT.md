@@ -35,6 +35,44 @@ two-person comparison with a family or time angle (a phone, a car, a Friday even
 is new, no data yet: keep it at the napi mix until numbers come in. Keep films 25-35 s (videos under 30 s got ~8x
 the views). Re-read elemzes/jelentes.md before each writing run and move toward whatever is on top now.
 
+## !! 0o. PRO STORYTELLER: TIME = HEARTBREAKING, MONEY = JAW-DROPPING, EVERY STORY PUNCHY (owner 2026-12-15: "build a thread that writes very sad, very atmospheric stories like a pro, collects ideas from the sites it can read; time very sad, money spectacular, every story punchy") !!
+Checked by `pipeline/tortenetiro.py` (inside `minoseg.py`) for every film/rope named 20261215 or later.
+**1. Start from a REAL seed, never from a blank page.** `pipeline/otletgyujto.py` collects every day (feldolgozo)
+what real people say about time and money: top YouTube comments under the most watched time/money Shorts ("I always
+told my dad 'next week'..."), Reddit (r/AskOldPeople, r/Parenting, r/daddit, r/Fire, r/personalfinance ...) and news
+headlines (the secret millionaire janitor, the lottery that ruined a family). Read `tortenetek/OTLETBANK.md` (top
+seeds by sadness / spectacle / engagement, with angle hints) and take ONE unused seed per film. Keep only the TRUTH of
+it (the situation, the feeling, the number); invent everything else as Grandpa's own life or someone he knew. Never
+the real person, their words, their name, their city or anything that identifies them. Put the seed id in the script:
+`"otlet": "3fa9c01b2e"` (own idea: `"sajat"`), and `"tema": "ido" | "penz" | "mindketto"`.
+**2. TIME stories must HURT (tema ido).** The craft:
+- ONE person you will lose (a dad, Grandma, a son), ONE object that carries them (the ball, his coat, her cup, the
+  voicemail, the chair), ONE habit that steals the time (the phone, "one more email", "later").
+- The LAST TIME nobody knew was the last: show an ordinary moment, then say it ("That was the last Sunday. I wasn't there.").
+- A number RUNNING OUT on screen: a counter going down (`{"counter": [52, 9], "suffix": " SUNDAYS LEFT"}`) or a
+  "... LEFT" / "LAST ..." caption. Down, never up.
+- Atmosphere: rain on the window/street, the `cold`, `silver` or `rose` palette, the `night`/`past`/`storm` grade,
+  the lamps going out (`"lamps": [1, 0, 0]`), slow camera, silence after the hard line (a shot with no narration and `keep`).
+- Faces: the kid's hopeful -> sad, young Grandpa's tired, the waiting one's worried. Grandpa himself stays cool, but his
+  voice drops ("mood": "tender") and he takes off the shades once (`grandpa_bare`) on the saddest line.
+- Understate. Never say "sad", "heartbreaking", "precious"; never cheesy, never graphic. The loss is an empty chair,
+  a dimmed room, a counter at 0, a phone that keeps ringing out.
+- The sting first, the turn LATE (shot 7-9): the kid can still do what Grandpa didn't. The order is 2-4 words
+  ("Call her. Now." / "Go. Catch the ball.").
+**3. MONEY stories must LOOK huge (tema penz).** The craft:
+- Two people, same start, ONE different habit (the data winner): a tiny number on the left that becomes a monster on
+  the right. Show it physically: the money storm (`fx coins`) in 2+ shots, a counter rolling to 1,000+ (`{"counter":
+  [0, 74000], "prefix": "$"}`), the year ticker racing (`{"year": [1979, 2026]}`), the briefcase, the car, the bar he owns.
+- The flex is quiet: Grandpa never brags, he states ("Tony drives a Cadillac. I own the street.").
+- Always a cost in time or family on the other side (data: money with no people flops).
+- The small box "EXAMPLE. NOT ADVICE." on the money moment; honest arithmetic in `"note"`; never promise returns.
+**4. Every story PUNCHY.** Shot 1 = max 9 words that slap (0k). Each line max 16 words, most 5-10: short, concrete,
+spoken. One surprise per story that the viewer did not see coming (the janitor's millions, the dad who WAS at every
+game, the voicemail he never deleted). The last line = the kicker, max 10 words, the one people comment back.
+No preaching (`you should`, `remember to`, `the lesson is` are rejected): show it, Grandpa orders it.
+**5. Before you keep it: the read-aloud test.** Read the narration aloud in the boss voice. Every line that does not
+make you see a picture or feel a pull gets cut. If the hook would not stop YOUR thumb, rewrite it first.
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
@@ -292,7 +330,7 @@ First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing st
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
 If there are fewer than 12 film/rope scripts, write new films until there are 12 (2026-12-14: films are richer, 12 is the floor).
 - One file per video, named `YYYYMMDD-HHMM-NN-short-slug.json` (time of writing, so they sort oldest first).
-- Content: `{"title": ..., "caption": ..., "hashtags": [...], "script": {...}}`
+- Content: `{"title": ..., "caption": ..., "hashtags": [...], "tema": "ido|penz|mindketto", "otlet": "<seed id from tortenetek/OTLETBANK.md or sajat>", "script": {...}}` (0o)
   - `title`: max 60 chars. `caption`: 1-2 warm sentences, no hashtags. `hashtags`: 4-6 words without `#`.
   - `script`: the grandpa_engine format in `engine/SCRIPT_FORMAT.md` (cine scenes, see Style below).
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in
