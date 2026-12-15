@@ -1073,6 +1073,140 @@
    }
   ],
   "format": "rope",
-  "title": "POV: your dad says you'll never make it"
- }
+  "title": "POV: your dad says you'll never make it",
+  "opener": {
+   "pre": "That's",
+   "word": "b*llsh*t",
+   "post": "and you know it. Nobody's 'too busy'.",
+   "kind": "time"
+  }
+ },
+ "duration": 34.8,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.13,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.13
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.17,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.13,
+   "end": 6.3
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.68,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.3,
+   "end": 8.98
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.76,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.98,
+   "end": 12.74
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.9,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 12.74,
+   "end": 16.64
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.6,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 16.64,
+   "end": 20.24
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.4,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.24,
+   "end": 24.64
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.97,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 24.64,
+   "end": 27.61
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.73,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 27.61,
+   "end": 31.34
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.43,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 31.34,
+   "end": 34.77
+  }
+ ],
+ "turn_time": 31.34,
+ "drop_at": 31.34,
+ "key": "2026-12-15-15",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T11:04:54",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-15-v1.mp4",
+ "video_sha": "10da450f376f015da570d0097dd1b10b513f9c21",
+ "platform_text": {
+  "youtube": "Grandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.\n\nWhat will you say yes to this week?\n\n#fathersandsons #grandpaknows #nevergiveup #regret #dad",
+  "tiktok": "POV: your dad says you'll never make it What will you say yes to this week?\n\n#dad #fathersandsons #grandpaknows #nevergiveup #fyp",
+  "facebook": "POV: your dad says you'll never make it\n\nGrandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.\n\nWhat will you say yes to this week?\n\n#dad #fathersandsons #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.3-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T11:05:41"
 }

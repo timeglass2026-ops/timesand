@@ -1197,6 +1197,140 @@
    }
   ],
   "format": "rope",
-  "title": "Fired at 30. Watch what he built."
- }
+  "title": "Fired at 30. Watch what he built.",
+  "opener": {
+   "pre": "Holy",
+   "word": "sh*t,",
+   "post": "look at your bank app. Sit. Let me teach you.",
+   "kind": "money"
+  }
+ },
+ "duration": 36.3,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.47,
+   "words": 12,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.47
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.35,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.47,
+   "end": 7.82
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.96,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.82,
+   "end": 10.78
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 3.72,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.78,
+   "end": 14.5
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.6,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.5,
+   "end": 18.1
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.95,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 18.1,
+   "end": 21.05
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.8,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 21.05,
+   "end": 24.85
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.93,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 24.85,
+   "end": 28.78
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 28.78,
+   "end": 33.38
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.96,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 33.38,
+   "end": 36.34
+  }
+ ],
+ "turn_time": 28.88,
+ "drop_at": 28.88,
+ "key": "2026-12-15-17",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T11:16:15",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-17-v1.mp4",
+ "video_sha": "35492a529160e32e18157ad1bf7a308b8fb5dff0",
+ "platform_text": {
+  "youtube": "Fired at 30. Watch what he built.\n\nIn 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.\n\n#grandpaknows #selfmade #family #comeback #motivation",
+  "tiktok": "Fired at 30. Watch what he built. What would you do with that hour?\n\n#comeback #motivation #grandpaknows #selfmade #fyp",
+  "facebook": "Fired at 30. Watch what he built.\n\nIn 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.\n\nWhat would you do with that hour?\n\n#comeback #motivation #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.9-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T11:16:48"
 }
