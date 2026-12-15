@@ -1,23 +1,23 @@
 {
- "title": "He asked to play. I said later.",
- "caption": "Every night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.",
+ "title": "41 years of Fridays. Best deal I ever made.",
+ "caption": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.",
  "hashtags": [
-  "family",
-  "parenting",
+  "love",
+  "marriage",
   "time",
   "grandpaknows",
-  "dad"
+  "relationshipgoals"
  ],
- "topic": "time_kids",
+ "topic": "time_partner",
  "format": "film",
- "fejlesztes": "time = very sad (0e): the boy at the door with the ball, the wave-off, the empty couch; then the turn (he shuts the books) and the run under the streetlights; faces carry it (hopeful -> sad -> laugh); new ball prop; amber palette; tender boss Grandpa",
- "note": "18 nyár: születéstől 18 éves korig.",
+ "fejlesztes": "tender time story with Grandma: she waits by the door, he reaches for her hand at the turn, dancing street with pink neon, Fridays counter; rose palette; faces + lip-sync",
+ "note": "41 év x 52 péntek = 2132 péntek.",
  "script": {
   "format": "film",
-  "title": "He asked to play. I said later.",
-  "seed": 33,
-  "palette": "amber",
-  "turn": 5,
+  "title": "41 years of Fridays. Best deal I ever made.",
+  "seed": 58,
+  "palette": "rose",
+  "turn": 4,
   "shots": [
    {
     "name": "punch",
@@ -25,10 +25,11 @@
      "name": "den",
      "fire": true
     },
-    "narration": "My son asked me to play. I said later.",
+    "narration": "Your grandma wanted one thing from me.",
     "mood": "gruff",
     "sub_gold": [
-     "later."
+     "one",
+     "thing"
     ],
     "actors": [
      {
@@ -63,8 +64,8 @@
         "cool"
        ],
        [
-        "v1-0.6",
-        "sad"
+        "v1-0.5",
+        "smile"
        ]
       ]
      },
@@ -147,11 +148,11 @@
     },
     "text": [
      {
-      "t": "v1-1.0",
+      "t": "v1-0.9",
       "dur": "d-0.2",
-      "box": "I SAID LATER.",
+      "box": "ONE THING.",
       "gold": [
-       "LATER."
+       "ONE"
       ]
      }
     ]
@@ -162,10 +163,11 @@
      "name": "den",
      "fire": true
     },
-    "narration": "What if he stops asking?",
-    "mood": "sad",
+    "narration": "What if it was one evening a week?",
+    "mood": "tender",
     "sub_gold": [
-     "stops"
+     "one",
+     "evening"
     ],
     "actors": [
      {
@@ -190,7 +192,7 @@
         "dur": 1.6
        }
       ],
-      "face": "sad"
+      "face": "smile"
      }
     ],
     "camera": {
@@ -217,9 +219,10 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "WHAT IF HE STOPS ASKING?",
+      "box": "ONE EVENING A WEEK?",
       "gold": [
-       "STOPS"
+       "ONE",
+       "EVENING"
       ]
      }
     ]
@@ -240,16 +243,16 @@
        "back_out"
       ]
      ],
-     "book_glow": 0.6
+     "book_glow": 0.7
     },
     "trans": {
      "type": "bubble",
      "dur": 0.9
     },
-    "narration": "Nineteen eighty-four. Every night, a ball at the door.",
+    "narration": "Nineteen eighty. Every Friday, she waited by the door.",
     "mood": "tender",
     "sub_gold": [
-     "ball"
+     "Friday,"
     ],
     "actors": [
      {
@@ -277,22 +280,19 @@
       ]
      },
      {
-      "id": "son",
-      "kind": "kid",
-      "h": 280,
-      "look": "kid",
-      "x": 60,
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 120,
       "f": 1,
-      "props": {
-       "r": "ball"
-      },
       "face": "hopeful",
       "do": [
        {
-        "t": 0.5,
+        "t": 0.4,
         "do": "walk",
-        "to": 300,
-        "speed": 160
+        "to": 280,
+        "speed": 140
        },
        {
         "do": "idle"
@@ -324,25 +324,26 @@
      {
       "t": 0.15,
       "dur": 1.7,
-      "big": "1984",
-      "sub": "AGE 33",
+      "big": "1980",
+      "sub": "AGE 29",
       "y": 600,
       "size": 150
      }
     ]
    },
    {
-    "name": "later",
+    "name": "next week",
     "set": {
      "name": "apartment",
      "rain": 0.5,
      "door": 1.0,
-     "book_glow": 0.6
+     "book_glow": 0.7
     },
-    "narration": "Later, kiddo. Later.",
-    "mood": "gruff",
+    "narration": "Next week, I said. For two years.",
+    "mood": "sad",
     "sub_gold": [
-     "Later."
+     "Next",
+     "two"
     ],
     "actors": [
      {
@@ -352,12 +353,7 @@
       "look": "young_grandpa",
       "x": 492,
       "f": 1,
-      "face": [
-       [
-        0,
-        "tired"
-       ]
-      ],
+      "face": "tired",
       "do": [
        {
         "t": 0,
@@ -373,7 +369,7 @@
         ]
        },
        {
-        "t": 0.2,
+        "t": 0.15,
         "do": "gesture",
         "kind": "wave_off",
         "dur": 1.0
@@ -381,22 +377,19 @@
       ]
      },
      {
-      "id": "son",
-      "kind": "kid",
-      "h": 280,
-      "look": "kid",
-      "x": 300,
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 280,
       "f": 1,
-      "props": {
-       "r": "ball"
-      },
       "face": [
        [
         0,
         "hopeful"
        ],
        [
-        0.6,
+        0.7,
         "sad"
        ]
       ],
@@ -406,13 +399,13 @@
         "do": "idle"
        },
        {
-        "t": "v1-0.2",
+        "t": "v1-0.6",
         "do": "turn"
        },
        {
         "do": "trudge",
         "to": 0,
-        "speed": 120
+        "speed": 110
        }
       ]
      }
@@ -441,121 +434,41 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "LATER, KIDDO.",
+      "box": "NEXT WEEK. 2 YEARS.",
       "gold": [
-       "LATER,"
+       "2"
       ]
      }
     ]
    },
    {
-    "name": "alone",
-    "set": {
-     "name": "apartment",
-     "rain": 0.5,
-     "book_glow": 0.6
-    },
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
-    },
-    "narration": "Then one night, he didn't ask.",
-    "mood": "sad",
-    "sub_gold": [
-     "didn't"
-    ],
-    "actors": [
-     {
-      "id": "son",
-      "kind": "kid",
-      "h": 280,
-      "look": "kid",
-      "x": 1560,
-      "f": 1,
-      "props": {
-       "r": "ball"
-      },
-      "face": "sad",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": [
-         1560,
-         1300
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1700,
-        1150
-       ],
-       1.45
-      ],
-      [
-       "d",
-       [
-        1640,
-        1160
-       ],
-       1.7
-      ]
-     ]
-    },
-    "sfx": [
-     [
-      0.2,
-      "tv",
-      0.2
-     ]
-    ],
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HE STOPPED ASKING.",
-      "gold": [
-       "STOPPED"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "knock",
+    "name": "closed the books",
     "turn": true,
-    "turn_at": 0.2,
-    "dur": 3.2,
+    "turn_at": 0.3,
+    "dur": 3.4,
     "set": {
      "name": "apartment",
      "rain": 0.5,
      "book_glow": [
       [
        0,
-       0.6
+       0.7
       ],
       [
-       0.6,
+       0.5,
        0.0
       ]
      ]
     },
     "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": -1
+     "type": "fade",
+     "dur": 0.35
     },
-    "narration": "So I shut the books and knocked on his door.",
+    "narration": "One Friday, I closed the books and took her hand.",
     "mood": "neutral",
     "sub_gold": [
-     "shut",
-     "knocked"
+     "closed",
+     "hand."
     ],
     "actors": [
      {
@@ -571,8 +484,8 @@
         "focused"
        ],
        [
-        1.0,
-        "hopeful"
+        1.2,
+        "smile"
        ]
       ],
       "do": [
@@ -590,13 +503,49 @@
         ]
        },
        {
-        "t": 0.25,
+        "t": 0.3,
         "do": "stand_up"
        },
        {
         "do": "brisk",
-        "to": 1050,
-        "speed": 320
+        "to": 1420,
+        "speed": 380
+       },
+       {
+        "do": "reach",
+        "at": [
+         1600,
+         1150
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 1610,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.8",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1610,
+         1270
+        ]
        }
       ]
      }
@@ -606,86 +555,78 @@
       [
        0,
        [
-        520,
+        560,
         1140
        ],
-       1.7
+       1.6
       ],
       [
        "d",
        [
-        900,
-        1120
+        1450,
+        1130
        ],
-       1.35,
+       1.3,
        "cubic_inout"
       ]
      ],
      "punch": [
       [
-       0.2,
+       0.3,
        0.08
       ]
      ]
     },
     "sfx": [
      [
-      0.22,
+      0.32,
       "thud",
-      0.5
-     ],
-     [
-      "v1-0.2",
-      "door",
-      0.35
+      0.45
      ]
     ],
     "text": [
      {
       "t": "v0+0.2",
       "dur": "d-0.3",
-      "box": "SHUT THE BOOKS.",
+      "box": "CLOSED THE BOOKS.",
       "gold": [
-       "SHUT"
+       "CLOSED"
       ]
      }
     ]
    },
    {
-    "name": "streetlights",
+    "name": "dancing",
     "set": {
      "name": "street",
-     "sign": "OPEN",
-     "neon": "gold",
-     "rain": 0.0
+     "sign": "DANCING",
+     "neon": "pink",
+     "rain": 0.3
     },
     "trans": {
      "type": "flash",
      "dur": 0.25
     },
-    "narration": "We played till the streetlights went out.",
+    "narration": "Every Friday after that, we went dancing.",
     "mood": "tender",
     "sub_gold": [
-     "played"
+     "dancing."
     ],
     "actors": [
      {
-      "id": "son",
-      "kind": "kid",
-      "h": 280,
-      "look": "kid",
-      "x": 700,
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 560,
       "f": 1,
-      "props": {
-       "r": "ball"
-      },
       "face": "laugh",
       "do": [
        {
-        "t": 0.05,
-        "do": "run",
+        "t": 0,
+        "do": "walk",
         "to": 1500,
-        "speed": 330
+        "speed": 210
        },
        {
         "do": "cheer"
@@ -697,15 +638,15 @@
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 420,
+      "x": 395,
       "f": 1,
       "face": "laugh",
       "do": [
        {
-        "t": 0.2,
-        "do": "run",
-        "to": 1250,
-        "speed": 300
+        "t": 0.12,
+        "do": "walk",
+        "to": 1360,
+        "speed": 196
        },
        {
         "do": "idle"
@@ -714,18 +655,18 @@
      }
     ],
     "camera": {
-     "follow": "son",
+     "follow": "gm",
      "follow_offset": [
-      -60,
-      -200
+      0,
+      -220
      ],
      "follow_lag": 3.0,
      "keys": [
       [
        0,
        [
-        800,
-        1180
+        700,
+        1170
        ],
        1.3
       ],
@@ -733,7 +674,7 @@
        "d",
        [
         1400,
-        1170
+        1160
        ],
        1.35
       ]
@@ -743,15 +684,15 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "TILL THE LIGHTS WENT OUT.",
+      "box": "EVERY FRIDAY.",
       "gold": [
-       "LIGHTS"
+       "FRIDAY."
       ]
      }
     ]
    },
    {
-    "name": "sunday",
+    "name": "fridays",
     "set": {
      "name": "den",
      "fire": true
@@ -760,11 +701,11 @@
      "type": "unbubble",
      "dur": 0.85
     },
-    "narration": "He's fifty now. Still calls me every Sunday.",
+    "narration": "Forty-one years of Fridays. Best deal I ever made.",
     "mood": "tender",
     "sub_gold": [
-     "every",
-     "Sunday."
+     "Best",
+     "deal"
     ],
     "actors": [
      {
@@ -828,28 +769,28 @@
     },
     "text": [
      {
-      "t": "v0+0.3",
-      "dur": "d-0.3",
-      "box": "EVERY SUNDAY.",
-      "gold": [
-       "SUNDAY."
-      ]
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       2132
+      ],
+      "suffix": " FRIDAYS",
+      "y": 470
      }
     ]
    },
    {
-    "name": "eighteen",
+    "name": "give her",
     "set": {
      "name": "den",
      "fire": true
     },
     "tail": 1.0,
-    "narration": "You get eighteen summers with them, kid. Say yes.",
+    "narration": "Give her the evening, kid.",
     "mood": "cold",
     "sub_gold": [
-     "eighteen",
-     "summers",
-     "yes."
+     "evening,"
     ],
     "actors": [
      {
@@ -868,7 +809,7 @@
         "seat": "chair"
        },
        {
-        "t": "v1-1.4",
+        "t": "v0+0.1",
         "do": "gesture",
         "kind": "point",
         "at": [
@@ -884,7 +825,7 @@
         "cool"
        ],
        [
-        "v1-0.5",
+        "v1-0.4",
         "smile"
        ]
       ]
@@ -905,7 +846,7 @@
         "worried"
        ],
        [
-        "v1-0.5",
+        "v1-0.4",
         "hopeful"
        ]
       ],
@@ -920,16 +861,14 @@
         ]
        },
        {
-        "t": "v1-0.4",
+        "t": "v1-0.3",
         "do": "sit",
         "style": "floor",
         "seat": [
          700,
          1382
         ],
-        "props": {
-         "r": "ball"
-        }
+        "props": {}
        }
       ],
       "neck_add": [
@@ -976,26 +915,122 @@
     },
     "text": [
      {
-      "t": 0.2,
-      "dur": "v1-0.2",
-      "counter": [
-       0,
-       18
-      ],
-      "suffix": " SUMMERS",
-      "y": 470
-     },
-     {
-      "t": "v1-0.2",
+      "t": "v0+0.1",
       "dur": "d-0.2",
-      "box": "SAY YES.",
+      "box": "GIVE HER THE EVENING.",
       "gold": [
-       "YES."
+       "EVENING."
       ]
      }
     ]
    }
   ]
  },
- "elsobbseg": true
+ "elsobbseg": true,
+ "duration": 28.0,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.8,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.66,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.8,
+   "end": 5.46
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 4.54,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.46,
+   "end": 10.0
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.39,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.0,
+   "end": 13.39
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.68,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 4,
+   "start": 13.39,
+   "end": 17.07
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 3.34,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.07,
+   "end": 20.41
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.93,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.41,
+   "end": 25.34
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.7,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 25.34,
+   "end": 28.04
+  }
+ ],
+ "turn_time": 13.69,
+ "drop_at": 13.69,
+ "key": "2026-12-15-4",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T02:11:24",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-4-v1.mp4",
+ "video_sha": "95d5aa9e45d0104b6af7d6b10624c18833ba242c",
+ "platform_text": {
+  "youtube": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\n#love #marriage #time #grandpaknows #relationshipgoals",
+  "tiktok": "41 years of Fridays. Best deal I ever made. Who would you call tonight?\n\n#love #marriage #time #grandpaknows #fyp",
+  "facebook": "41 years of Fridays. Best deal I ever made.\n\nAll Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\nWho would you call tonight?\n\n#love #marriage #time",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.7-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T02:11:44"
 }

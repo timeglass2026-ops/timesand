@@ -1,0 +1,6488 @@
+{
+ "title": "What if you woke up at 80 tomorrow?",
+ "caption": "Every night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.",
+ "hashtags": [
+  "whatif",
+  "life",
+  "time",
+  "family",
+  "grandpaknows"
+ ],
+ "topic": "time_whatif",
+ "format": "film",
+ "elsobbseg": true,
+ "fejlesztes": "What if in the new FILM look (owner 2026-12-14: 'only this graphics from now, max effort'): boss Grandpa punch -> What if question -> bubble into the couch/phone memory -> she leaves -> stairs everyone else climbs -> lightning = 50 years gone (turn, TikTok drop) -> 2,000 Sundays left -> call her.",
+ "note": "50 év x 52 = 2600 vasárnap; ~2000 = reális maradék egy 30-asnak. Fordulat (TikTok drop): ~24,0 mp (villám).",
+ "script": {
+  "format": "film",
+  "title": "What if you woke up at 80 tomorrow?",
+  "slug": "whatif-80-film",
+  "fps": 30,
+  "seed": 11,
+  "turn": 6,
+  "notes": "What if in the new FILM look (owner 2026-12-14). Punch -> What if question -> memory: couch + phone, she waited, she left, others climbed, blink = 50 years (turn) -> den: not yet, 2000 Sundays, call her.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 2.4,
+    "narration": "Look at me, kid. Now.",
+    "voice_at": 0.3,
+    "sub_gold": [
+     "Now."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.75,
+        "do": "puff"
+       },
+       {
+        "t": 1.2,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.3
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.6,
+        0
+       ],
+       [
+        2.0,
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.0,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       2.4,
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       1.7,
+       0.06
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.05,
+      "riser",
+      0.12
+     ]
+    ],
+    "text": [
+     {
+      "t": 1.4,
+      "dur": 1.0,
+      "box": "LOOK AT ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 3.4,
+    "narration": "What if you woke up at eighty tomorrow?",
+    "voice_at": 0.2,
+    "sub_gold": [
+     "eighty",
+     "tomorrow?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.7
+       },
+       {
+        "t": 1.9,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       3.4,
+       [
+        288,
+        1108
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 3.0,
+      "box": "WHAT IF YOU WOKE UP AT 80?",
+      "gold": [
+       "80?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "couch",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "dur": 4.4,
+    "narration": "Every memory. Every night on this couch.",
+    "voice_at": 0.5,
+    "sub_gold": [
+     "couch."
+    ],
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1620,
+        1120
+       ],
+       1.25
+      ],
+      [
+       4.4,
+       [
+        1590,
+        1150
+       ],
+       1.6
+      ]
+     ],
+     "rot": [
+      [
+       0,
+       -1
+      ],
+      [
+       4.4,
+       1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 1.8,
+      "year": [
+       2026,
+       2031
+      ],
+      "x": 540,
+      "y": 620,
+      "size": 86
+     },
+     {
+      "t": 2.2,
+      "dur": 2.2,
+      "box": "EVERY NIGHT. THE PHONE.",
+      "gold": [
+       "PHONE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "she waited",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6,
+     "book_glow": 0.0
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": -1
+    },
+    "dur": 4.2,
+    "narration": "She waited at that table. You kept scrolling.",
+    "voice_at": 0.3,
+    "sub_gold": [
+     "waited",
+     "scrolling."
+    ],
+    "actors": [
+     {
+      "id": "her",
+      "kind": "woman",
+      "h": 470,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1130
+       ],
+       1.6
+      ],
+      [
+       2.1,
+       [
+        620,
+        1130
+       ],
+       1.65
+      ],
+      [
+       2.5,
+       [
+        1600,
+        1130
+       ],
+       1.4,
+       "expo_out"
+      ],
+      [
+       4.2,
+       [
+        1600,
+        1140
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.0,
+      "box": "SHE WAITED.",
+      "gold": [
+       "WAITED."
+      ]
+     },
+     {
+      "t": 2.4,
+      "dur": 1.8,
+      "box": "YOU SCROLLED.",
+      "gold": [
+       "SCROLLED."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "she left",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "door": [
+      [
+       0,
+       0.1
+      ],
+      [
+       1.6,
+       0.1
+      ],
+      [
+       2.2,
+       1.0,
+       "back_out"
+      ],
+      [
+       3.6,
+       1.0
+      ],
+      [
+       4.1,
+       0.15
+      ]
+     ]
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "dur": 4.2,
+    "narration": "One night, she just left.",
+    "voice_at": 0.4,
+    "sub_gold": [
+     "left."
+    ],
+    "actors": [
+     {
+      "id": "her",
+      "kind": "woman",
+      "h": 470,
+      "look": "woman",
+      "x": 492,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "stand_up"
+       },
+       {
+        "t": 0.9,
+        "do": "walk",
+        "to": -60,
+        "speed": 170
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1130
+       ],
+       1.45
+      ],
+      [
+       4.2,
+       [
+        260,
+        1130
+       ],
+       1.55
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      2.0,
+      "door",
+      0.35
+     ]
+    ],
+    "text": [
+     {
+      "t": 2.3,
+      "dur": 1.9,
+      "box": "SHE LEFT.",
+      "gold": [
+       "LEFT."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "everyone climbed",
+    "set": {
+     "name": "stairs",
+     "storm": 0.2,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.6,
+       11
+      ]
+     ]
+    },
+    "trans": {
+     "type": "iris",
+     "dur": 0.6,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "dur": 4.0,
+    "narration": "Everyone else climbed. You stayed down.",
+    "voice_at": 0.3,
+    "sub_gold": [
+     "stayed"
+    ],
+    "actors": [
+     {
+      "id": "o1",
+      "kind": "adult",
+      "h": 320,
+      "look": "extra",
+      "x": 130,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 900,
+        "speed": 220
+       }
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 40,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         40,
+         1532
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        200,
+        1350
+       ],
+       1.6
+      ],
+      [
+       4.0,
+       [
+        480,
+        1150
+       ],
+       1.0,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.0,
+      "dur": 2.0,
+      "box": "YOU STAYED DOWN.",
+      "gold": [
+       "DOWN."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "blink",
+    "turn": true,
+    "turn_at": 1.0,
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.3,
+     "grow": 11,
+     "strikes": [
+      1.0
+     ]
+    },
+    "dur": 4.4,
+    "narration": "Then you blinked. Fifty years. Gone.",
+    "voice_at": 0.3,
+    "sub_gold": [
+     "Gone."
+    ],
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 40,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.0,
+        1
+       ],
+       [
+        1.4,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         40,
+         1532
+        ]
+       }
+      ]
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 310,
+      "look": "hero",
+      "x": 60,
+      "f": 1,
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1.0,
+        0
+       ],
+       [
+        1.5,
+        1
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 2.2,
+        "do": "old",
+        "to": 160,
+        "speed": 40
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        140,
+        1380
+       ],
+       1.7
+      ],
+      [
+       1.0,
+       [
+        150,
+        1380
+       ],
+       1.85
+      ],
+      [
+       4.4,
+       [
+        180,
+        1360
+       ],
+       1.6
+      ]
+     ],
+     "shake": [
+      [
+       1.0,
+       0.9,
+       34
+      ]
+     ],
+     "punch": [
+      [
+       1.0,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.1,
+      "dur": 2.0,
+      "year": [
+       2026,
+       2076
+      ],
+      "x": 540,
+      "y": 620,
+      "size": 96
+     },
+     {
+      "t": 3.0,
+      "dur": 1.4,
+      "box": "50 YEARS. GONE.",
+      "gold": [
+       "GONE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "not yet",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "dur": 3.0,
+    "narration": "But you're not eighty. Not yet.",
+    "voice_at": 0.45,
+    "sub_gold": [
+     "yet."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       },
+       {
+        "t": 1.7,
+        "do": "puff",
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       3.0,
+       [
+        305,
+        1110
+       ],
+       2.1
+      ]
+     ],
+     "punch": [
+      [
+       1.6,
+       0.07
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 2.4,
+      "box": "NOT YET.",
+      "gold": [
+       "YET."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "sundays",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 5.2,
+    "narration": "You've got about two thousand Sundays left. Spend one with her.",
+    "voice_at": 0.25,
+    "tail": 0.5,
+    "sub_gold": [
+     "Sundays",
+     "her."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 3.0,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 1.0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ],
+        "props": {}
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ],
+       [
+        0.7,
+        -26
+       ],
+       [
+        1.1,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       3.0,
+       [
+        440,
+        1150
+       ],
+       1.42
+      ],
+      [
+       5.2,
+       [
+        330,
+        1118
+       ],
+       1.95
+      ]
+     ],
+     "punch": [
+      [
+       3.2,
+       0.07
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.6,
+      "counter": [
+       0,
+       2000
+      ],
+      "suffix": " SUNDAYS LEFT",
+      "y": 560
+     },
+     {
+      "t": 3.1,
+      "dur": 2.1,
+      "box": "SPEND ONE WITH HER.",
+      "gold": [
+       "HER."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "close",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "dur": 3.0,
+    "narration": "Call her. Tonight.",
+    "voice_at": 0.3,
+    "tail": 0.8,
+    "sub_gold": [
+     "Tonight."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "puff",
+        "dur": 1.6
+       },
+       {
+        "t": 1.6,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       2.0
+      ],
+      [
+       3.0,
+       [
+        290,
+        1110
+       ],
+       2.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 2.6,
+      "box": "CALL HER. TONIGHT.",
+      "gold": [
+       "TONIGHT."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "long_script": {
+  "format": "film",
+  "aspect": "16:9",
+  "title": "What If You Woke Up at 80 With All Your Memories?",
+  "slug": "whatif-80-long-film",
+  "fps": 60,
+  "seed": 21,
+  "turn": 30,
+  "music": "memory",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Look at me, kid. Put it down.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.75,
+        "do": "puff"
+       },
+       {
+        "t": "v0+0.6",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.4",
+        0
+       ],
+       [
+        "v1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.0,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v0+0.8",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.6",
+      "box": "PUT IT DOWN.",
+      "gold": [
+       "DOWN."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "voice_at": 0.3,
+    "sfx": [
+     [
+      0.05,
+      "riser",
+      0.12
+     ]
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "What if you went to sleep tonight at thirty... and woke up at eighty?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 2.0
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        290,
+        1105
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "box": "WHAT IF YOU WOKE UP AT 80?",
+      "gold": [
+       "80?"
+      ],
+      "dur": 3.6
+     }
+    ],
+    "sub_gold": [
+     "eighty?"
+    ]
+   },
+   {
+    "name": "strange",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "This one is strange. But it might save you forty years.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.3",
+        "do": "puff"
+       },
+       {
+        "t": "v1-1.5",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.6",
+      "box": "SAVE 40 YEARS.",
+      "gold": [
+       "40"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "forty"
+    ]
+   },
+   {
+    "name": "scroll",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "It starts like any other night. You scroll on the couch until one a.m.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1620,
+        1120
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        1590,
+        1150
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": 2.0,
+      "big": "1:07 AM",
+      "sub": "AGE 30",
+      "y": 620,
+      "size": 130
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "scroll"
+    ]
+   },
+   {
+    "name": "asleep",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Your eyes close. The phone slips. You fall asleep.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1560,
+         1270
+        ]
+       },
+       {
+        "t": "v0+1.4",
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1560,
+         1270
+        ],
+        "props": {}
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1580,
+        1150
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "box": "YOU FALL ASLEEP.",
+      "gold": [
+       "ASLEEP."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sfx": [
+     [
+      "v0+1.4",
+      "thud",
+      0.2
+     ]
+    ]
+   },
+   {
+    "name": "fifty years",
+    "set": {
+     "name": "stairs",
+     "storm": 0.9,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      1.0
+     ]
+    },
+    "narration": "And the clock starts spinning. Fifty years. In one night.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 60,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "lie",
+        "style": "none"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.1,
+        1
+       ],
+       [
+        1.6,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 310,
+      "look": "hero",
+      "x": 60,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "lie",
+        "style": "none"
+       },
+       {
+        "t": 2.3,
+        "do": "getup",
+        "dur": 1.8
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1.1,
+        0
+       ],
+       [
+        1.6,
+        1
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        150,
+        1400
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        200,
+        1380
+       ],
+       1.6
+      ]
+     ],
+     "shake": [
+      [
+       1.0,
+       0.9,
+       30
+      ]
+     ],
+     "punch": [
+      [
+       1.0,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.9,
+      "dur": 2.6,
+      "year": [
+       2026,
+       2076
+      ],
+      "x": 540,
+      "y": 620,
+      "size": 96
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "turn_at": 1.0,
+    "keep": true,
+    "dur": 4.6,
+    "sub_gold": [
+     "Fifty"
+    ]
+   },
+   {
+    "name": "mirror",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4,
+     "door": 0.1
+    },
+    "narration": "You wake up. Your back hurts. White beard. Eighty years old.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "old",
+        "to": 520,
+        "speed": 45
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1120
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        480,
+        1110
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.4",
+      "box": "80 YEARS OLD.",
+      "gold": [
+       "80"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "sub_gold": [
+     "Eighty"
+    ]
+   },
+   {
+    "name": "remember",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "And here is the strange part. You remember everything.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 2.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        290,
+        1105
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "YOU REMEMBER EVERYTHING.",
+      "gold": [
+       "EVERYTHING."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "everything."
+    ]
+   },
+   {
+    "name": "the life",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Every day of the fifty years you skipped. If you change nothing.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.5",
+        "do": "puff"
+       },
+       {
+        "t": "v1-1.4",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.8",
+        0
+       ],
+       [
+        "v1",
+        -24,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.8",
+      "box": "IF YOU CHANGE NOTHING.",
+      "gold": [
+       "NOTHING."
+      ],
+      "dur": 2.0
+     }
+    ],
+    "sub_gold": [
+     "nothing."
+    ]
+   },
+   {
+    "name": "office 35",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.3
+    },
+    "narration": "Thirty five. The office. The last light on the whole floor is yours.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 210,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": [
+         210,
+         1262
+        ],
+        "desk": [
+         320,
+         1192
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1050
+       ],
+       0.9
+      ],
+      [
+       "d",
+       [
+        330,
+        1140
+       ],
+       1.6,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.8,
+      "big": "35",
+      "sub": "THE OFFICE",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.4",
+      "box": "THE LAST LIGHT ON.",
+      "gold": [
+       "LAST"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "yours."
+    ]
+   },
+   {
+    "name": "just for now",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.3
+    },
+    "narration": "Your inbox never ends. You tell yourself: it's just for now.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 210,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": [
+         210,
+         1262
+        ],
+        "desk": [
+         320,
+         1192
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1140
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        320,
+        1130
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.3",
+      "box": "JUST FOR NOW.",
+      "gold": [
+       "NOW."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "now."
+    ]
+   },
+   {
+    "name": "anniversary",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Forty. Your anniversary. A table for two. You answer emails under the table.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1750,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1750,
+         1262
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 1950,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1950,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1850,
+        1120
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1830,
+        1140
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.7,
+      "big": "40",
+      "sub": "ANNIVERSARY",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.6",
+      "box": "EMAILS. UNDER THE TABLE.",
+      "gold": [
+       "EMAILS."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "emails"
+    ]
+   },
+   {
+    "name": "she notices",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "She notices. She always notices.",
+    "actors": [
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 1950,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1950,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1950,
+        1120
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        1950,
+        1110
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "box": "SHE NOTICES.",
+      "gold": [
+       "NOTICES."
+      ],
+      "dur": 2.4
+     }
+    ]
+   },
+   {
+    "name": "ball",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Forty two. Your son runs in with a ball. Dad, play with me?",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.2,
+        "do": "run",
+        "to": 1380,
+        "speed": 420
+       },
+       {
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1250,
+        1140
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        1460,
+        1140
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.6,
+      "big": "42",
+      "sub": "YOUR SON",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.4",
+      "box": "DAD, PLAY WITH ME?",
+      "gold": [
+       "ME?"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "play"
+    ]
+   },
+   {
+    "name": "later buddy",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Later, buddy. Later. He walks away. After a while, he stops asking.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1380,
+      "f": -1,
+      "do": [
+       {
+        "t": "v0+1.2",
+        "do": "trudge",
+        "to": 800,
+        "speed": 110
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1450,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1150,
+        1140
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "HE STOPS ASKING.",
+      "gold": [
+       "STOPS"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "Later.",
+     "stops"
+    ]
+   },
+   {
+    "name": "friend",
+    "set": {
+     "name": "street",
+     "rain": 0.7
+    },
+    "narration": "Forty five. Your best friend calls. One beer, like the old days? Next month, man.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1500,
+        "speed": 170
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "follow": "you",
+     "follow_offset": [
+      120,
+      -260
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.6,
+      "big": "45",
+      "sub": "YOUR BEST FRIEND",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.4",
+      "box": "NEXT MONTH, MAN.",
+      "gold": [
+       "NEXT",
+       "MONTH,"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "Next",
+     "month,"
+    ]
+   },
+   {
+    "name": "moves away",
+    "set": {
+     "name": "street",
+     "rain": 0.7
+    },
+    "narration": "He moves away. You never call him back.",
+    "actors": [
+     {
+      "id": "friend",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.3,
+        "do": "trudge",
+        "to": 2300,
+        "speed": 130
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        1140
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1900,
+        1140
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.4",
+      "box": "YOU NEVER CALL BACK.",
+      "gold": [
+       "NEVER"
+      ],
+      "dur": 2.4
+     }
+    ]
+   },
+   {
+    "name": "mom",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.3
+    },
+    "narration": "Fifty two. Mom's seventy fifth birthday. You're stuck at work. You send a heart emoji.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1010,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1010,
+         1262
+        ],
+        "desk": [
+         1120,
+         1192
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1080,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1100,
+        1130
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.8,
+      "big": "52",
+      "sub": "MOM TURNS 75",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.3",
+      "box": "❤ SENT.",
+      "gold": [
+       "SENT."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "heart"
+    ]
+   },
+   {
+    "name": "last birthday",
+    "set": {
+     "name": "stairs",
+     "storm": 0.4,
+     "sky": 0.1,
+     "grow": 6
+    },
+    "narration": "It was her last birthday.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 240,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.0,
+        "do": "crouch"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        240,
+        1360
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        240,
+        1330
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.4",
+      "box": "HER LAST ONE.",
+      "gold": [
+       "LAST"
+      ],
+      "dur": 2.8
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "keep": true,
+    "dur": 3.6,
+    "sub_gold": [
+     "last"
+    ],
+    "tail": 0.8
+   },
+   {
+    "name": "retirement",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      1
+     ],
+     "rain": 0.3
+    },
+    "narration": "Sixty five. A cake. A gold watch. Thirty years, in one handshake.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 460,
+      "look": "hero",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+1.5",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.2
+       }
+      ]
+     },
+     {
+      "id": "boss",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1150,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1020,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1030,
+        1110
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.8,
+      "big": "65",
+      "sub": "RETIRED",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.6",
+      "box": "30 YEARS. 1 HANDSHAKE.",
+      "gold": [
+       "1"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "handshake."
+    ]
+   },
+   {
+    "name": "money",
+    "set": {
+     "name": "street",
+     "rain": 0.7
+    },
+    "narration": "You did make money. A big house. Two cars. One point two million in the bank.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "old",
+        "to": 1150,
+        "speed": 40
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1130
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1100,
+        1130
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.6",
+      "dur": 2.6,
+      "counter": [
+       0,
+       1200000
+      ],
+      "prefix": "$",
+      "y": 560
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v0+1.0",
+       "n": 40,
+       "dur": 1.8,
+       "seed": 3
+      }
+     ]
+    },
+    "sub_gold": [
+     "million"
+    ]
+   },
+   {
+    "name": "photos",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "But look at the photos on the wall. You're not in most of them.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 820,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+1.0",
+        "do": "reach",
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1080
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        900,
+        1060
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "YOU'RE NOT IN THEM.",
+      "gold": [
+       "NOT"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "sub_gold": [
+     "not"
+    ]
+   },
+   {
+    "name": "seventy",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "cyan"
+    },
+    "narration": "Seventy. Finally, all the time in the world. But nobody needs your time anymore.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 460,
+      "look": "hero",
+      "x": 950,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         950,
+         1188
+        ]
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1060
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        930,
+        1080
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.6,
+      "big": "70",
+      "sub": "ALL THE TIME",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": "v1-1.4",
+      "box": "NOBODY NEEDS IT.",
+      "gold": [
+       "NOBODY"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "nobody"
+    ]
+   },
+   {
+    "name": "camera",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Birthdays. Holidays. Weddings. You were holding the camera. Or you weren't there.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 820,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+1.6",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1060
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        800,
+        1110
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.6",
+      "box": "OR YOU WEREN'T THERE.",
+      "gold": [
+       "WEREN'T"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "weren't"
+    ]
+   },
+   {
+    "name": "math",
+    "set": {
+     "name": "stairs",
+     "storm": 0.2,
+     "sky": 0.15,
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       "d",
+       50
+      ]
+     ]
+    },
+    "narration": "So you do the math. Fifty years. Six on a phone. Two with your people.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 310,
+      "look": "hero",
+      "x": 60,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1300
+       ],
+       1.0
+      ],
+      [
+       "d",
+       [
+        1700,
+        500
+       ],
+       0.75,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.6",
+      "dur": 1.6,
+      "counter": [
+       0,
+       6
+      ],
+      "suffix": " YEARS ON A PHONE",
+      "y": 540
+     },
+     {
+      "t": "v1-1.8",
+      "dur": 1.9,
+      "counter": [
+       0,
+       2
+      ],
+      "suffix": " YEARS WITH THEM",
+      "y": 640
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "Six",
+     "Two"
+    ]
+   },
+   {
+    "name": "two years",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Two years, kid. Out of fifty. And nobody even notices it happening.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       },
+       {
+        "t": "v1-1.2",
+        "do": "puff"
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v0+0.5",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "box": "2 OUT OF 50.",
+      "gold": [
+       "2"
+      ],
+      "dur": 2.6
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "Two"
+    ]
+   },
+   {
+    "name": "doorbell",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4,
+     "door": [
+      [
+       0,
+       0.1
+      ],
+      [
+       "v0+0.6",
+       1.0,
+       "back_out"
+      ]
+     ]
+    },
+    "narration": "The doorbell rings. Your daughter. She is fifty now.",
+    "actors": [
+     {
+      "id": "dau",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": -40,
+      "f": 1,
+      "do": [
+       {
+        "t": "v0+0.6",
+        "do": "walk",
+        "to": 300,
+        "speed": 150
+       }
+      ]
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 600,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1130
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        400,
+        1130
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.4",
+      "box": "SHE IS 50 NOW.",
+      "gold": [
+       "50"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sfx": [
+     [
+      0.3,
+      "door",
+      0.3
+     ]
+    ],
+    "sub_gold": [
+     "fifty"
+    ]
+   },
+   {
+    "name": "polite hug",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "She hugs you. Polite. Quick. The way you hug someone at work.",
+    "actors": [
+     {
+      "id": "dau",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 420,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.6",
+        "do": "reach",
+        "dur": 1.0
+       }
+      ]
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 560,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        490,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        490,
+        1110
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.8",
+      "box": "POLITE. QUICK.",
+      "gold": [
+       "QUICK."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "Polite.",
+     "Quick."
+    ]
+   },
+   {
+    "name": "grandson",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Her son walks in behind her. Eyes on his screen. He doesn't even look up.",
+    "actors": [
+     {
+      "id": "gs",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "x": -40,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.2,
+        "do": "walk",
+        "to": 250,
+        "speed": 100
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "dau",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 420,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        200,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        300,
+        1150
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "HE DOESN'T LOOK UP.",
+      "gold": [
+       "LOOK"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "screen."
+    ]
+   },
+   {
+    "name": "stay",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "You ask her to stay for dinner. And she says the word. Later, Dad. Later.",
+    "actors": [
+     {
+      "id": "dau",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 420,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.0
+       }
+      ]
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 600,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.3",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        510,
+        1120
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        440,
+        1110
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.4",
+      "box": "LATER, DAD.",
+      "gold": [
+       "LATER,"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "Later,",
+     "Later."
+    ]
+   },
+   {
+    "name": "your word",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Your word. Your exact word. She learned it from you.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.6
+       },
+       {
+        "t": "v1-1.0",
+        "do": "puff"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        290,
+        1105
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.6",
+      "box": "SHE LEARNED IT FROM YOU.",
+      "gold": [
+       "YOU."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "you."
+    ],
+    "turn": true
+   },
+   {
+    "name": "quiet",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9
+    },
+    "narration": "They leave after forty minutes. The house is so quiet, you can hear the clock.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1140
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1560,
+        1150
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.6",
+      "box": "40 MINUTES.",
+      "gold": [
+       "40"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sfx": [
+     [
+      "v1-1.0",
+      "clock",
+      0.3
+     ]
+    ],
+    "sub_gold": [
+     "quiet,"
+    ]
+   },
+   {
+    "name": "too late",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Everybody gets that moment, kid. Most people get it at eighty. When it's too late.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.3",
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 2.0
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -20
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.2",
+      "box": "TOO LATE.",
+      "gold": [
+       "LATE."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "late."
+    ]
+   },
+   {
+    "name": "nobody told",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "But here is what nobody told you.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        310,
+        1120
+       ],
+       2.2
+      ],
+      [
+       "d",
+       [
+        300,
+        1110
+       ],
+       2.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "box": "NOBODY TOLD YOU.",
+      "gold": [
+       "NOBODY"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "nobody"
+    ]
+   },
+   {
+    "name": "rewind",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.8
+      ],
+      [
+       "d",
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       "d",
+       0.6
+      ]
+     ],
+     "grow": 14,
+     "strikes": [
+      0.8
+     ]
+    },
+    "narration": "That night, the clock spins backwards. Beep. Beep. Seven a.m. You're thirty. It's this morning.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 310,
+      "look": "hero",
+      "x": 300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.6,
+        1
+       ],
+       [
+        2.2,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "cheer"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1.6,
+        0
+       ],
+       [
+        2.2,
+        1
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1320
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        320,
+        1300
+       ],
+       1.5
+      ]
+     ],
+     "shake": [
+      [
+       0.8,
+       0.8,
+       24
+      ]
+     ],
+     "punch": [
+      [
+       "v1-1.2",
+       0.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 2.6,
+      "year": [
+       2076,
+       2026
+      ],
+      "x": 540,
+      "y": 620,
+      "size": 96
+     },
+     {
+      "t": "v1-1.6",
+      "box": "YOU'RE 30. IT'S TODAY.",
+      "gold": [
+       "TODAY."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "keep": true,
+    "dur": 6.0,
+    "sfx": [
+     [
+      0.6,
+      "whoosh",
+      0.4
+     ]
+    ],
+    "sub_gold": [
+     "thirty.",
+     "morning."
+    ]
+   },
+   {
+    "name": "only one",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "You're the only person alive who knows how your life ends. So you change everything.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1560,
+         1270
+        ]
+       },
+       {
+        "t": "v1-1.6",
+        "do": "stand_up"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1580,
+        1120
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1560,
+        1100
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.8",
+      "box": "SO YOU CHANGE EVERYTHING.",
+      "gold": [
+       "EVERYTHING."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "sub_gold": [
+     "everything."
+    ]
+   },
+   {
+    "name": "drawer",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "The phone goes in a drawer. First thing. Every morning.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 700,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.4",
+        "do": "reach",
+        "dur": 1.2,
+        "props": {}
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1100
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        740,
+        1110
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.6",
+      "box": "PHONE: DRAWER.",
+      "gold": [
+       "DRAWER."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sfx": [
+     [
+      "v0+0.9",
+      "thud",
+      0.2
+     ]
+    ]
+   },
+   {
+    "name": "call mom",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "You call your mom. No reason. Just to talk. She cries a little. The good kind.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1120
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        520,
+        1110
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.9",
+      "box": "JUST TO TALK.",
+      "gold": [
+       "TALK."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": -1
+    },
+    "sub_gold": [
+     "mom.",
+     "good"
+    ]
+   },
+   {
+    "name": "five pm",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      1
+     ],
+     "rain": 0.3
+    },
+    "narration": "At work, you leave at five. Your boss frowns. And the world does not end.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1010,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": [
+         1010,
+         1262
+        ],
+        "desk": [
+         1120,
+         1192
+        ]
+       },
+       {
+        "t": "v0+0.9",
+        "do": "stand_up"
+       },
+       {
+        "do": "brisk",
+        "to": 2300,
+        "speed": 200
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     },
+     {
+      "id": "boss",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1800,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "you",
+     "follow_offset": [
+      150,
+      -250
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        1100,
+        1150
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 1.6,
+      "big": "5:00 PM",
+      "y": 600,
+      "size": 130
+     },
+     {
+      "t": "v1-1.7",
+      "box": "THE WORLD DOES NOT END.",
+      "gold": [
+       "NOT"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "five."
+    ]
+   },
+   {
+    "name": "right now",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Your son runs in. Dad, play with me? This time you say: right now.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1560,
+         1270
+        ]
+       },
+       {
+        "t": "v1-1.4",
+        "do": "stand_up"
+       },
+       {
+        "do": "run",
+        "to": 1100,
+        "speed": 360
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.2,
+        "do": "run",
+        "to": 1360,
+        "speed": 420
+       },
+       {
+        "t": "v1-1.2",
+        "do": "cheer"
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1250,
+        1140
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        1300,
+        1140
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.2",
+      "box": "RIGHT NOW.",
+      "gold": [
+       "NOW."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "right",
+     "now."
+    ]
+   },
+   {
+    "name": "he laughs",
+    "set": {
+     "name": "stairs",
+     "sky": 0.8,
+     "grow": 6,
+     "storm": 0.0
+    },
+    "narration": "You're terrible at football. He laughs so hard he falls over.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 120,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 600,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 200,
+      "look": "kid",
+      "x": 400,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 800,
+        "speed": 230
+       },
+       {
+        "t": "v1-1.4",
+        "do": "fall"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1400
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        650,
+        1380
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.6",
+      "box": "HE FALLS OVER LAUGHING.",
+      "gold": [
+       "LAUGHING."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "laughs"
+    ]
+   },
+   {
+    "name": "thursdays",
+    "set": {
+     "name": "street",
+     "rain": 0.7,
+     "neon": "gold"
+    },
+    "narration": "Your wife gets Thursdays. No phones. A slow walk.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 700,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 80
+       }
+      ]
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 800,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1600,
+        "speed": 80
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "you",
+     "follow_offset": [
+      80,
+      -260
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.4",
+      "box": "THURSDAYS: HER.",
+      "gold": [
+       "HER."
+      ],
+      "dur": 3.0
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "Thursdays."
+    ]
+   },
+   {
+    "name": "tonight",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Your best friend calls. One beer, like the old days? You say: tonight.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 330,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         330,
+         1188
+        ]
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     },
+     {
+      "id": "friend",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 640,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         640,
+         1188
+        ]
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1080
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        490,
+        1090
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "box": "TONIGHT.",
+      "gold": [
+       "TONIGHT."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "sub_gold": [
+     "tonight."
+    ]
+   },
+   {
+    "name": "now not later",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "See, kid? Nothing magic. He said now instead of later. A thousand times.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.3",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
+       },
+       {
+        "t": "v1-1.6",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v0+0.2",
+        -24,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-2.0",
+      "box": "NOW. NOT LATER.",
+      "gold": [
+       "NOW."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "now",
+     "later."
+    ]
+   },
+   {
+    "name": "cake",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Mom's seventy fifth birthday. This time you're there. Holding the cake. In every photo.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+1.4",
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "mom",
+      "kind": "old",
+      "h": 440,
+      "look": "woman",
+      "x": 350,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+1.8",
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        480,
+        1110
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.4",
+      "box": "IN EVERY PHOTO.",
+      "gold": [
+       "EVERY"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": -1
+    },
+    "sub_gold": [
+     "there."
+    ]
+   },
+   {
+    "name": "sundays",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Your daughter grows up. Every Sunday, she calls. Not because she has to.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1120
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        520,
+        1110
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.2",
+      "box": "EVERY SUNDAY.",
+      "gold": [
+       "SUNDAY."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "Sunday,"
+    ]
+   },
+   {
+    "name": "money again",
+    "set": {
+     "name": "street",
+     "rain": 0.7,
+     "neon": "gold"
+    },
+    "narration": "And the money? Fifteen dollars a day you stopped wasting. Forty years at seven percent.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1400,
+        "speed": 120
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        950,
+        1130
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1350,
+        1120
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.0",
+      "dur": 3.0,
+      "counter": [
+       0,
+       1100000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": "v1-1.4",
+      "dur": 1.4,
+      "box": "7% IS NOT PROMISED.",
+      "gold": []
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v0+1.4",
+       "n": 40,
+       "dur": 2.0,
+       "seed": 8
+      }
+     ]
+    },
+    "sub_gold": [
+     "Fifteen",
+     "seven"
+    ]
+   },
+   {
+    "name": "you were there",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Almost the same money. But this time, you were there.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "puff"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        290,
+        1105
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.6",
+      "box": "THIS TIME, YOU WERE THERE.",
+      "gold": [
+       "THERE."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "there."
+    ]
+   },
+   {
+    "name": "full years",
+    "set": {
+     "name": "stairs",
+     "sky": [
+      [
+       0,
+       0.4
+      ],
+      [
+       "d",
+       1.0
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       6
+      ],
+      [
+       "d",
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "The years still fly. Forty. Fifty. Sixty. But now they are full.",
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 120,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 3000,
+        "speed": 500
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "you",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1300
+       ],
+       1.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0",
+      "dur": 3.0,
+      "year": [
+       2026,
+       2076
+      ],
+      "x": 540,
+      "y": 640,
+      "size": 86
+     },
+     {
+      "t": "v1-1.4",
+      "box": "FULL YEARS.",
+      "gold": [
+       "FULL"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "keep": true,
+    "dur": 4.8,
+    "sub_gold": [
+     "full."
+    ]
+   },
+   {
+    "name": "calendar",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Your calendar fills up with names. Sunday: Mom. Friday: the guys. Saturday: the lake.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.4",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 2.6
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        290,
+        1105
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.1",
+      "box": "SUNDAY: MOM.",
+      "gold": [
+       "MOM."
+      ],
+      "dur": 1.3
+     },
+     {
+      "t": "v0+2.5",
+      "box": "FRIDAY: THE GUYS.",
+      "gold": [
+       "GUYS."
+      ],
+      "dur": 1.3
+     },
+     {
+      "t": "v0+3.9",
+      "box": "SATURDAY: THE LAKE.",
+      "gold": [
+       "LAKE."
+      ],
+      "dur": 1.6
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "names."
+    ]
+   },
+   {
+    "name": "doctor",
+    "set": {
+     "name": "street",
+     "rain": 0.7,
+     "neon": "gold"
+    },
+    "narration": "At seventy, the doctor says: take it easy. You laugh. You have grandkids to chase.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 700,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 70
+       }
+      ]
+     },
+     {
+      "id": "gk",
+      "kind": "kid",
+      "h": 260,
+      "look": "kid",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1700,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "old",
+     "follow_offset": [
+      150,
+      -250
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "GRANDKIDS TO CHASE.",
+      "gold": [
+       "CHASE."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 1.0,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "sub_gold": [
+     "laugh."
+    ]
+   },
+   {
+    "name": "loud house",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "And one morning, you wake up at eighty again. But this time, the house is loud.",
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gk1",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 1300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1100,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "dau",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 1750,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1750,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        1120
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        1450,
+        1130
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "THE HOUSE IS LOUD.",
+      "gold": [
+       "LOUD."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "sub_gold": [
+     "loud."
+    ]
+   },
+   {
+    "name": "fishing",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Your grandson puts his phone away. Grandpa, let's go fishing.",
+    "actors": [
+     {
+      "id": "gk1",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.6",
+        "do": "cheer",
+        "props": {}
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 1560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1400,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1420,
+        1120
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.4",
+      "box": "LET'S GO FISHING.",
+      "gold": [
+       "FISHING."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "fishing."
+    ]
+   },
+   {
+    "name": "tell a story",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "Your daughter puts her phone face down. Dad, tell us a story.",
+    "actors": [
+     {
+      "id": "dau",
+      "kind": "woman",
+      "h": 480,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ],
+        "desk": [
+         610,
+         1192
+        ]
+       }
+      ]
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 820,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         820,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        640,
+        1110
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "box": "DAD, TELL US A STORY.",
+      "gold": [
+       "STORY."
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": -1
+    },
+    "sub_gold": [
+     "story."
+    ]
+   },
+   {
+    "name": "why",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Grandpa, why are you telling me this?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1180
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        600,
+        1200
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "box": "WHY, GRANDPA?",
+      "gold": [
+       "WHY,"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9,
+     "at": [
+      650,
+      560
+     ],
+     "head": [
+      450,
+      860
+     ]
+    },
+    "voice_mood": "kid"
+   },
+   {
+    "name": "because",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Because I woke up at eighty once, kid. And I'm not letting you wait that long.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.3",
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 2.0
+       },
+       {
+        "t": "v1-1.4",
+        "do": "puff"
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        290,
+        1105
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.6",
+      "box": "DON'T WAIT THAT LONG.",
+      "gold": [
+       "WAIT"
+      ],
+      "dur": 2.4
+     }
+    ],
+    "sub_gold": [
+     "eighty",
+     "wait"
+    ]
+   },
+   {
+    "name": "six years",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Three hours a day on a phone, thirty to eighty, is six years.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.6",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.5
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 3.0,
+      "counter": [
+       0,
+       6
+      ],
+      "suffix": " YEARS",
+      "y": 560
+     },
+     {
+      "t": "v0+0.2",
+      "box": "3 HOURS A DAY.",
+      "gold": [
+       "3"
+      ],
+      "dur": 2.2
+     }
+    ],
+    "sub_gold": [
+     "six",
+     "years"
+    ]
+   },
+   {
+    "name": "slogan",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "You only have one life. Don't miss it.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "puff",
+        "dur": 1.6
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        290,
+        1110
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.4",
+      "box": "DON'T MISS IT.",
+      "gold": [
+       "MISS"
+      ],
+      "dur": 3.0
+     }
+    ],
+    "tail": 0.6,
+    "sub_gold": [
+     "one",
+     "life."
+    ]
+   },
+   {
+    "name": "next",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Next time: what if every minute on your phone cost one dollar?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.3",
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        310,
+        1120
+       ],
+       2.2
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.4",
+      "box": "NEXT: $1 A MINUTE?",
+      "gold": [
+       "$1"
+      ],
+      "dur": 3.0
+     }
+    ],
+    "keep": true,
+    "dur": 4.5,
+    "tail": 1.0
+   }
+  ]
+ },
+ "long_title": "What If You Woke Up at 80 With All Your Memories?",
+ "engine": "anim",
+ "duration": 28.2,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.1,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 1.86,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.1,
+   "end": 3.96
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.96,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 3.96,
+   "end": 6.92
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.05,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 6.92,
+   "end": 9.97
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 1.78,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 9.97,
+   "end": 11.75
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.67,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 11.75,
+   "end": 14.42
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.4,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 14.42,
+   "end": 18.82
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.5,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 18.82,
+   "end": 21.32
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.9,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 21.32,
+   "end": 25.22
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.0,
+   "words": 3,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 25.22,
+   "end": 28.22
+  }
+ ],
+ "turn_time": 15.42,
+ "drop_at": 15.42,
+ "key": "2026-12-15-7",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T02:22:32",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-7-v1.mp4",
+ "video_sha": "00a99e1a8b8123d1c057f1911a649e291d6529be",
+ "platform_text": {
+  "youtube": "Every night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\n#whatif #life #time #family #grandpaknows",
+  "tiktok": "What if you woke up at 80 tomorrow? What would you do with that hour?\n\n#whatif #life #time #family #fyp",
+  "facebook": "What if you woke up at 80 tomorrow?\n\nEvery night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\nWhat would you do with that hour?\n\n#whatif #life #time",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T02:22:52"
+}

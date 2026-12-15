@@ -1326,5 +1326,144 @@
     ]
    }
   ]
- }
+ },
+ "duration": 32.4,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.47,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.47
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.43,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.47,
+   "end": 4.9
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 4.07,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 4.9,
+   "end": 8.97
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.9,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.97,
+   "end": 11.87
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.87,
+   "end": 13.87
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.15,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 13.87,
+   "end": 16.02
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.0,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 16.02,
+   "end": 20.02
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.37,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 20.02,
+   "end": 23.39
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 1.72,
+   "words": 3,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 23.39,
+   "end": 25.11
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.04,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 25.11,
+   "end": 27.15
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 5.2,
+   "words": 12,
+   "hook": false,
+   "turn": false,
+   "i": 10,
+   "start": 27.15,
+   "end": 32.35
+  }
+ ],
+ "turn_time": 17.04,
+ "drop_at": 17.04,
+ "key": "2026-12-15-6",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T02:19:01",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-6-v1.mp4",
+ "video_sha": "c68638b70bf2cebaeb1964beaffc29873634c901",
+ "platform_text": {
+  "youtube": "Broke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\n— Grandpa\n\n#grandpaknows #discipline #selfmade #money #motivation",
+  "tiktok": "What if one hour a night made you rich? Who is waiting for you to look up?\n\n#discipline #selfmade #money #motivation #fyp",
+  "facebook": "What if one hour a night made you rich?\n\nBroke at 25. One hour a night at the kitchen table while his buddies had the TV and the beer. Then 1987 took everything... Grandpa got up. 1 hour a night = 15 days a year.\n\nWho is waiting for you to look up?\n\n#discipline #selfmade #money",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T02:19:23"
 }

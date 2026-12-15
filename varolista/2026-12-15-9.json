@@ -1127,5 +1127,133 @@
     ]
    }
   ]
- }
+ },
+ "duration": 32.2,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.67,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.67
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.36,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.67,
+   "end": 5.03
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 4.79,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.03,
+   "end": 9.82
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 2.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.82,
+   "end": 12.42
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 2.93,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 12.42,
+   "end": 15.35
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.5,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 15.35,
+   "end": 17.85
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 17.85,
+   "end": 20.85
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.42,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 20.85,
+   "end": 24.27
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 1.86,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 24.27,
+   "end": 26.13
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 6.12,
+   "words": 13,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 26.13,
+   "end": 32.25
+  }
+ ],
+ "turn_time": 18.0,
+ "drop_at": 18.0,
+ "key": "2026-12-15-9",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T02:57:28",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-9-v1.mp4",
+ "video_sha": "8b970c18457d339e50537e01ed4a2478f252ff96",
+ "platform_text": {
+  "youtube": "Grandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.\n\n#money #time #discipline #grandpaknows #motivation",
+  "tiktok": "What if your price is 8 hours a day? What will you say yes to this week?\n\n#money #time #discipline #grandpaknows #fyp",
+  "facebook": "What if your price is 8 hours a day?\n\nGrandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.\n\nWhat will you say yes to this week?\n\n#money #time #discipline",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T02:57:51"
 }
