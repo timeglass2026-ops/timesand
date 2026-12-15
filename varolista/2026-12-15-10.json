@@ -932,7 +932,7 @@
  "drop_at": 15.21,
  "key": "2026-12-15-10",
  "version": 1,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-15T03:00:33",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-10-v1.mp4",
  "video_sha": "9969574cffcb3766fc9c550451e5808608e002d1",
@@ -942,7 +942,7 @@
   "facebook": "Same paycheck in 1978. Who's the boss now?\n\nSame desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)\n\nWhat would you do with that hour?\n\n#money #investing #wealth",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T14:31:22",
+ "updated": "2026-12-15T14:46:59",
  "when": "2026-12-15T12:41:00",
  "published": {
   "youtube": "https://youtube.com/shorts/yspG_3bI8tg",
@@ -950,8 +950,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AU_99lhZ5d14qDIOKV1oxRU\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AZV7hP8aVfQ6FRbNonIfWjM\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-15T14:45:34"
 }
