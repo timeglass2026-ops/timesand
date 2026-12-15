@@ -1,0 +1,32 @@
+{
+ "_megjegyzes": "Ötletgyűjtő források (pipeline/otletgyujto.py, naponta egyszer a feldolgozóban). Csak ÖTLETET veszünk (helyzet, érzés, szám), soha nem másolunk szöveget, nevet, valódi személyes történetet. Bővíthető: új subreddit, új keresőszó.",
+ "youtube_comment_queries": [
+  "regret not spending time with parents",
+  "grandpa last words life advice",
+  "dad worked too much animation",
+  "how compound interest made me rich",
+  "spender vs saver who wins"
+ ],
+ "youtube_comment_videos_from_trends": 6,
+ "comments_per_video": 25,
+ "reddit": [
+  {"sub": "AskOldPeople", "tema": "ido"},
+  {"sub": "Parenting", "tema": "ido"},
+  {"sub": "daddit", "tema": "ido"},
+  {"sub": "simpleliving", "tema": "ido"},
+  {"sub": "financialindependence", "tema": "penz"},
+  {"sub": "Fire", "tema": "penz"},
+  {"sub": "personalfinance", "tema": "penz"},
+  {"sub": "povertyfinance", "tema": "penz"}
+ ],
+ "news_queries": [
+  {"q": "regret working too much family", "tema": "ido"},
+  {"q": "last conversation with father", "tema": "ido"},
+  {"q": "grandparents time left visits", "tema": "ido"},
+  {"q": "secret millionaire janitor left fortune", "tema": "penz"},
+  {"q": "invested small amount decades later worth", "tema": "penz"},
+  {"q": "lottery winner lost everything", "tema": "penz"},
+  {"q": "retired early saving habit", "tema": "penz"}
+ ],
+ "keep": 400
+}

@@ -239,7 +239,7 @@
       ],
       [
        0.6,
-       1.0,
+       1,
        "back_out"
       ]
      ],
@@ -336,7 +336,7 @@
     "set": {
      "name": "apartment",
      "rain": 0.5,
-     "door": 1.0,
+     "door": 1,
      "book_glow": 0.7
     },
     "narration": "Next week, I said. For two years.",
@@ -372,7 +372,7 @@
         "t": 0.15,
         "do": "gesture",
         "kind": "wave_off",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -456,7 +456,7 @@
       ],
       [
        0.5,
-       0.0
+       0
       ]
      ]
     },
@@ -660,7 +660,7 @@
       0,
       -220
      ],
-     "follow_lag": 3.0,
+     "follow_lag": 3,
      "keys": [
       [
        0,
@@ -732,7 +732,7 @@
        {
         "t": "v1-0.4",
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -786,7 +786,7 @@
      "name": "den",
      "fire": true
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Give her the evening, kid.",
     "mood": "cold",
     "sub_gold": [
@@ -926,5 +926,112 @@
    }
   ]
  },
- "elsobbseg": true
+ "elsobbseg": true,
+ "duration": 28,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.8,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0,
+   "end": 2.8
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.66,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.8,
+   "end": 5.46
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 4.54,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.46,
+   "end": 10
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.39,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10,
+   "end": 13.39
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.68,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 4,
+   "start": 13.39,
+   "end": 17.07
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 3.34,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.07,
+   "end": 20.41
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.93,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.41,
+   "end": 25.34
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.7,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 25.34,
+   "end": 28.04
+  }
+ ],
+ "turn_time": 13.69,
+ "drop_at": 13.69,
+ "key": "2026-12-15-4",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-15T02:11:24",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-4-v1.mp4",
+ "video_sha": "95d5aa9e45d0104b6af7d6b10624c18833ba242c",
+ "platform_text": {
+  "youtube": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\n#love #marriage #time #grandpaknows #relationshipgoals",
+  "tiktok": "41 years of Fridays. Best deal I ever made. Who would you call tonight?\n\n#love #marriage #time #grandpaknows #fyp",
+  "facebook": "41 years of Fridays. Best deal I ever made.\n\nAll Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\nWho would you call tonight?\n\n#love #marriage #time",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.7-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T06:50:45",
+ "when": "2026-12-15T19:24:00"
 }

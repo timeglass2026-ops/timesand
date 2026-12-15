@@ -43,6 +43,12 @@ def _env(n, attack, decay):
 
 _CACHE = {}
 
+# every sound make() knows (shot "sfx": [[t, name, gain]]); BEDS loop (shot "beds": [[name, gain]])
+NAMES = ("step", "step_soft", "thud", "place", "crumble", "thunder", "rain", "fire", "tv", "exhale", "puff",
+         "whoosh", "boom", "riser", "heart", "tick", "pop", "clink", "wind", "sparkle", "write", "door",
+         "phone_ring", "phone_buzz", "click", "fizz", "clock")
+BEDS = ("rain", "fire", "tv", "wind", "write", "clock")
+
 
 def make(name, seed=0.0):
     key = (name, round(seed, 2))
@@ -186,6 +192,64 @@ def make(name, seed=0.0):
         f = 300 + 200 * np.sin(tt * 9)
         ph = 2 * math.pi * np.cumsum(f) / SR
         out = np.sin(ph) * 0.08 * np.sin(np.linspace(0, math.pi, n)) + _lp_np(_noise(n, seed), 400) * _env(n, 0.6, 0.1) * 0.0
+    elif name == "phone_ring":                 # an old bell telephone: brr-brr (0.4 s, 0.2 s gap, 0.4 s)
+        n = int(1.25 * SR)
+        out = np.zeros(n)
+        tb = _t(0.22)
+        bells = []
+        for f0 in (1175.0, 1405.0):            # the clapper hits two bells in turn
+            b = sum(a * np.sin(2 * math.pi * f0 * m * tb + m) * np.exp(-tb * d)
+                    for m, a, d in ((1.0, 0.5, 14), (2.76, 0.22, 22), (5.40, 0.10, 30), (8.93, 0.05, 40)))
+            bells.append(b * np.clip(tb / 0.0015, 0, 1))
+        for b0 in (0.0, 0.6):
+            for j in range(int(0.4 * 40)):    # 40 strikes a second
+                i = int((b0 + j / 40.0) * SR)
+                b = bells[j % 2] * (0.75 + 0.25 * r.random())
+                m = min(len(b), n - i)
+                out[i:i + m] += b[:m]
+        out = out / (np.abs(out).max() + 1e-9) * 0.8
+    elif name == "phone_buzz":                 # a phone vibrating on a wooden table top
+        n = int(0.5 * SR)
+        tt = _t(0.5)
+        motor = np.sign(np.sin(2 * math.pi * 172 * tt)) * 0.5 + np.sin(2 * math.pi * 344 * tt) * 0.3
+        rattle = _lp_np(_noise(n, seed), 2400) * (0.5 + 0.5 * np.sign(np.sin(2 * math.pi * 43 * tt)))
+        env = np.clip(tt / 0.02, 0, 1) * np.clip((0.45 - tt) / 0.03, 0, 1)
+        out = _lp_np(motor * 0.6 + rattle * 0.5, 3000) * env * 0.7
+    elif name == "click":                      # a lamp switch
+        n = int(0.12 * SR)
+        tt = _t(0.12)
+        out = _hp_np(_noise(n, seed), 2500) * _env(n, 0.0002, 0.004) * 0.9
+        out += np.sin(2 * math.pi * 180 * tt) * _env(n, 0.0005, 0.012) * 0.5
+        tail = int(0.035 * SR)
+        out[tail:] += (_hp_np(_noise(n - tail, seed + 1), 3000) * _env(n - tail, 0.0002, 0.003) * 0.45)
+    elif name == "fizz":                       # a dying bulb: crackle and buzz for half a second, then a tiny tink
+        n = int(0.62 * SR)
+        tt = _t(0.62)
+        hum = np.sin(2 * math.pi * 100 * tt) * 0.25 + np.sin(2 * math.pi * 200 * tt) * 0.12
+        gate = np.zeros(n)
+        for j, v in enumerate((0.35, 1.0, 0.12, 0.9, 0.0, 0.7, 0.05, 0.45, 0.0, 0.2, 0.0, 0.0)):
+            i0, i1 = int(j * 0.5 / 12 * SR), int((j + 1) * 0.5 / 12 * SR)
+            gate[i0:i1] = v
+        gate = np.convolve(gate, np.ones(80) / 80, "same")
+        crackle = np.zeros(n)
+        for k in range(60):
+            i0 = int(r.random() * 0.48 * SR)
+            ln = int(0.002 * SR)
+            crackle[i0:i0 + ln] += _hp_np(_noise(ln, seed + k), 2000) * (0.3 + 0.7 * r.random())
+        out = (hum + crackle * 0.8) * gate * 0.7
+        i = int(0.5 * SR)
+        m = n - i
+        out[i:] += np.sin(2 * math.pi * 3900 * tt[:m]) * np.exp(-tt[:m] * 60) * 0.25
+    elif name == "clock":                      # a slow tick-tock bed, 6 s loop (time running out)
+        n = int(6 * SR)
+        out = np.zeros(n)
+        for j in range(6):
+            ln = int(0.05 * SR)
+            f = 2600 if j % 2 == 0 else 2100
+            hit = (_hp_np(_noise(ln, seed + j), 1500) * 0.5 + np.sin(2 * math.pi * f * _t(0.05)) * 0.35) * _env(ln, 0.0002, 0.006)
+            i = int(j * SR)
+            out[i:i + ln] += hit * (1.0 if j % 2 == 0 else 0.8)
+        out += _lp_np(_noise(n, seed + 9), 200) * 0.02
     else:
         out = np.zeros(int(0.1 * SR))
     out = np.asarray(out, dtype=np.float64)

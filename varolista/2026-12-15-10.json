@@ -385,7 +385,7 @@
     "name": "shares",
     "set": {
      "name": "stairs",
-     "storm": 0.0,
+     "storm": 0,
      "sky": [
       [
        0,
@@ -448,7 +448,7 @@
       180,
       -80
      ],
-     "follow_lag": 4.0,
+     "follow_lag": 4,
      "keys": [
       [
        0,
@@ -503,7 +503,7 @@
     "turn_at": 0.12,
     "set": {
      "name": "stairs",
-     "storm": 0.0,
+     "storm": 0,
      "sky": 0.97,
      "grow": 24,
      "summit": 24,
@@ -516,7 +516,7 @@
      "type": "flash",
      "dur": 0.25
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "Twenty years later, mine paid more than his job.",
     "mood": "slow",
     "sub_gold": [
@@ -537,7 +537,7 @@
         "surprised"
        ],
        [
-        1.0,
+        1,
         "proud"
        ]
       ],
@@ -647,7 +647,7 @@
        {
         "t": 1.5,
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -730,7 +730,7 @@
      "era": "now",
      "neon": "gold"
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Buy what pays you, kid. Not what shows off.",
     "mood": "cold",
     "sub_gold": [
@@ -836,5 +836,112 @@
    }
   ]
  },
- "elsobbseg": true
+ "elsobbseg": true,
+ "duration": 25.8,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.82,
+   "words": 5,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0,
+   "end": 2.82
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.9,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.82,
+   "end": 5.72
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 4.34,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.72,
+   "end": 10.06
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 1.63,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.06,
+   "end": 11.69
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.4,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.69,
+   "end": 15.09
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.48,
+   "words": 9,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 15.09,
+   "end": 19.57
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.17,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.57,
+   "end": 21.74
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 4.03,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 21.74,
+   "end": 25.77
+  }
+ ],
+ "turn_time": 15.21,
+ "drop_at": 15.21,
+ "key": "2026-12-15-10",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-15T03:00:33",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-10-v1.mp4",
+ "video_sha": "9969574cffcb3766fc9c550451e5808608e002d1",
+ "platform_text": {
+  "youtube": "Same paycheck in 1978. Who's the boss now?\n\nSame desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)\n\n#wealth #grandpaknows #mindset #money #investing",
+  "tiktok": "Same paycheck in 1978. Who's the boss now? What would you do with that hour?\n\n#money #investing #wealth #grandpaknows #fyp",
+  "facebook": "Same paycheck in 1978. Who's the boss now?\n\nSame desk, same paycheck in 1978. Tony bought the Cadillac, Grandpa bought shares. Guess who pours the whiskey now. (Example, not advice.)\n\nWhat would you do with that hour?\n\n#money #investing #wealth",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T06:49:14",
+ "when": "2026-12-15T16:02:00"
 }

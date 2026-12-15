@@ -236,7 +236,7 @@
       ],
       [
        0.6,
-       1.0,
+       1,
        "back_out"
       ]
      ],
@@ -336,7 +336,7 @@
     "set": {
      "name": "apartment",
      "rain": 0.5,
-     "door": 1.0,
+     "door": 1,
      "book_glow": 0.6
     },
     "narration": "Later, kiddo. Later.",
@@ -376,7 +376,7 @@
         "t": 0.2,
         "do": "gesture",
         "kind": "wave_off",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -542,7 +542,7 @@
       ],
       [
        0.6,
-       0.0
+       0
       ]
      ]
     },
@@ -571,7 +571,7 @@
         "focused"
        ],
        [
-        1.0,
+        1,
         "hopeful"
        ]
       ],
@@ -657,7 +657,7 @@
      "name": "street",
      "sign": "OPEN",
      "neon": "gold",
-     "rain": 0.0
+     "rain": 0
     },
     "trans": {
      "type": "flash",
@@ -719,7 +719,7 @@
       -60,
       -200
      ],
-     "follow_lag": 3.0,
+     "follow_lag": 3,
      "keys": [
       [
        0,
@@ -791,7 +791,7 @@
        {
         "t": "v1-0.4",
         "do": "puff",
-        "dur": 2.0
+        "dur": 2
        }
       ],
       "face": [
@@ -843,7 +843,7 @@
      "name": "den",
      "fire": true
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "You get eighteen summers with them, kid. Say yes.",
     "mood": "cold",
     "sub_gold": [
@@ -997,5 +997,123 @@
    }
   ]
  },
- "elsobbseg": true
+ "elsobbseg": true,
+ "duration": 28.2,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.1,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0,
+   "end": 3.1
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.4,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.1,
+   "end": 5.5
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 4.47,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.5,
+   "end": 9.97
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 1.85,
+   "words": 3,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.97,
+   "end": 11.82
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.13,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.82,
+   "end": 13.95
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.2,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 13.95,
+   "end": 17.15
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 2.44,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 17.15,
+   "end": 19.59
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.09,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 19.59,
+   "end": 23.68
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.5,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 23.68,
+   "end": 28.18
+  }
+ ],
+ "turn_time": 14.15,
+ "drop_at": 14.15,
+ "key": "2026-12-15-5",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-15T02:15:01",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-5-v1.mp4",
+ "video_sha": "3f31254e84a9938a6e35f9a405b428e105d69e07",
+ "platform_text": {
+  "youtube": "Every night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.\n\nWhat will you say yes to this week?\n\n#parenting #time #grandpaknows #dad #family",
+  "tiktok": "He asked to play. I said later. What will you say yes to this week?\n\n#family #parenting #time #grandpaknows #fyp",
+  "facebook": "He asked to play. I said later.\n\nEvery night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.\n\nWhat will you say yes to this week?\n\n#family #parenting #time",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T06:50:45",
+ "when": "2026-12-16T12:36:00"
 }
