@@ -462,7 +462,7 @@
         "grin"
        ],
        [
-        1.0,
+        1,
         "scared"
        ]
       ],
@@ -748,7 +748,7 @@
     "name": "excuses",
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.2,
      "grow": 17,
      "strikes": [
@@ -775,7 +775,7 @@
         "smirk"
        ],
        [
-        1.0,
+        1,
         "scared"
        ]
       ],
@@ -918,7 +918,7 @@
        99
       ],
       "sag": 10,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "dur": 3.4,
@@ -942,8 +942,8 @@
        0.3
       ],
       [
-       1.0,
-       0.0
+       1,
+       0
       ]
      ],
      "sky": [
@@ -952,7 +952,7 @@
        0.35
       ],
       [
-       3.0,
+       3,
        0.97
       ]
      ],
@@ -1002,7 +1002,7 @@
       160,
       -60
      ],
-     "follow_lag": 5.0,
+     "follow_lag": 5,
      "keys": [
       [
        0,
@@ -1146,7 +1146,7 @@
         "worried"
        ],
        [
-        1.0,
+        1,
         "focused"
        ]
       ],
@@ -1208,7 +1208,7 @@
       "from": "gp:r_hand",
       "to": "kid:r_hand",
       "t": [
-       1.0,
+       1,
        99
       ],
       "sag": 60,
@@ -1242,7 +1242,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.51
   },
   {
@@ -1338,7 +1338,7 @@
  "drop_at": 26.27,
  "key": "2026-12-15-16",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-15T11:10:13",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-16-v1.mp4",
  "video_sha": "298354633db145e7c87bcb88f42a8c07701c1bf5",
@@ -1348,5 +1348,5 @@
   "facebook": "Phone, Later, Excuses - watch who falls first\n\nThree climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.\n\nWhat will you say yes to this week?\n\n#motivation #discipline #phone",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T11:10:41"
+ "updated": "2026-12-15T14:27:32"
 }
