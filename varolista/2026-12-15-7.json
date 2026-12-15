@@ -97,7 +97,7 @@
         0
        ],
        [
-        2.0,
+        2,
         -26,
         "back_out"
        ]
@@ -115,7 +115,7 @@
        2.7
       ],
       [
-       1.0,
+       1,
        [
         430,
         1150
@@ -149,7 +149,7 @@
     "text": [
      {
       "t": 1.4,
-      "dur": 1.0,
+      "dur": 1,
       "box": "LOOK AT ME.",
       "gold": [
        "ME."
@@ -224,7 +224,7 @@
     "text": [
      {
       "t": 0.4,
-      "dur": 3.0,
+      "dur": 3,
       "box": "WHAT IF YOU WOKE UP AT 80?",
       "gold": [
        "80?"
@@ -240,7 +240,7 @@
     },
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -337,7 +337,7 @@
     "set": {
      "name": "apartment",
      "rain": 0.6,
-     "book_glow": 0.0
+     "book_glow": 0
     },
     "trans": {
      "type": "whip",
@@ -434,7 +434,7 @@
     "text": [
      {
       "t": 0.3,
-      "dur": 2.0,
+      "dur": 2,
       "box": "SHE WAITED.",
       "gold": [
        "WAITED."
@@ -466,12 +466,12 @@
       ],
       [
        2.2,
-       1.0,
+       1,
        "back_out"
       ],
       [
        3.6,
-       1.0
+       1
       ],
       [
        4.1,
@@ -532,7 +532,7 @@
     },
     "sfx": [
      [
-      2.0,
+      2,
       "door",
       0.35
      ]
@@ -573,7 +573,7 @@
       1000
      ]
     },
-    "dur": 4.0,
+    "dur": 4,
     "narration": "Everyone else climbed. You stayed down.",
     "voice_at": 0.3,
     "sub_gold": [
@@ -630,20 +630,20 @@
        1.6
       ],
       [
-       4.0,
+       4,
        [
         480,
         1150
        ],
-       1.0,
+       1,
        "cubic_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 2.0,
-      "dur": 2.0,
+      "t": 2,
+      "dur": 2,
       "box": "YOU STAYED DOWN.",
       "gold": [
        "DOWN."
@@ -654,14 +654,14 @@
    {
     "name": "blink",
     "turn": true,
-    "turn_at": 1.0,
+    "turn_at": 1,
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.3,
      "grow": 11,
      "strikes": [
-      1.0
+      1
      ]
     },
     "dur": 4.4,
@@ -687,7 +687,7 @@
         1
        ],
        [
-        1.0,
+        1,
         1
        ],
        [
@@ -720,7 +720,7 @@
         0
        ],
        [
-        1.0,
+        1,
         0
        ],
        [
@@ -753,7 +753,7 @@
        1.7
       ],
       [
-       1.0,
+       1,
        [
         150,
         1380
@@ -771,14 +771,14 @@
      ],
      "shake": [
       [
-       1.0,
+       1,
        0.9,
        34
       ]
      ],
      "punch": [
       [
-       1.0,
+       1,
        0.14
       ]
      ]
@@ -786,7 +786,7 @@
     "text": [
      {
       "t": 1.1,
-      "dur": 2.0,
+      "dur": 2,
       "year": [
        2026,
        2076
@@ -796,7 +796,7 @@
       "size": 96
      },
      {
-      "t": 3.0,
+      "t": 3,
       "dur": 1.4,
       "box": "50 YEARS. GONE.",
       "gold": [
@@ -823,7 +823,7 @@
       860
      ]
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "But you're not eighty. Not yet.",
     "voice_at": 0.45,
     "sub_gold": [
@@ -870,7 +870,7 @@
        1.9
       ],
       [
-       3.0,
+       3,
        [
         305,
         1110
@@ -927,7 +927,7 @@
         "seat": "chair"
        },
        {
-        "t": 3.0,
+        "t": 3,
         "do": "gesture",
         "kind": "point",
         "at": [
@@ -959,7 +959,7 @@
         ]
        },
        {
-        "t": 1.0,
+        "t": 1,
         "do": "sit",
         "style": "floor_phone",
         "seat": [
@@ -996,7 +996,7 @@
        1.5
       ],
       [
-       3.0,
+       3,
        [
         440,
         1150
@@ -1046,7 +1046,7 @@
      "name": "den",
      "fire": true
     },
-    "dur": 3.0,
+    "dur": 3,
     "narration": "Call her. Tonight.",
     "voice_at": 0.3,
     "tail": 0.8,
@@ -1091,10 +1091,10 @@
         300,
         1120
        ],
-       2.0
+       2
       ],
       [
-       3.0,
+       3,
        [
         290,
         1110
@@ -1214,7 +1214,7 @@
        2.7
       ],
       [
-       1.0,
+       1,
        [
         430,
         1150
@@ -1284,7 +1284,7 @@
         "t": 0.1,
         "do": "gesture",
         "kind": "lean_in",
-        "dur": 2.0
+        "dur": 2
        },
        {
         "t": "v1-1.2",
@@ -1484,7 +1484,7 @@
     "text": [
      {
       "t": "v0+0.2",
-      "dur": 2.0,
+      "dur": 2,
       "big": "1:07 AM",
       "sub": "AGE 30",
       "y": 620,
@@ -1493,7 +1493,7 @@
     ],
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -1595,7 +1595,7 @@
      "sky": 0.25,
      "grow": 14,
      "strikes": [
-      1.0
+      1
      ]
     },
     "narration": "And the clock starts spinning. Fifty years. In one night.",
@@ -1685,14 +1685,14 @@
      ],
      "shake": [
       [
-       1.0,
+       1,
        0.9,
        30
       ]
      ],
      "punch": [
       [
-       1.0,
+       1,
        0.12
       ]
      ]
@@ -1714,7 +1714,7 @@
      "type": "flash",
      "dur": 0.25
     },
-    "turn_at": 1.0,
+    "turn_at": 1,
     "keep": true,
     "dur": 4.6,
     "sub_gold": [
@@ -1763,7 +1763,7 @@
         480,
         1110
        ],
-       2.0,
+       2,
        "sine_inout"
       ]
      ]
@@ -1970,7 +1970,7 @@
       "gold": [
        "NOTHING."
       ],
-      "dur": 2.0
+      "dur": 2
      }
     ],
     "sub_gold": [
@@ -2055,7 +2055,7 @@
     ],
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -2280,7 +2280,7 @@
         1950,
         1120
        ],
-       2.0
+       2
       ],
       [
        "d",
@@ -2734,7 +2734,7 @@
         "do": "idle"
        },
        {
-        "t": 1.0,
+        "t": 1,
         "do": "crouch"
        }
       ]
@@ -2748,7 +2748,7 @@
         240,
         1360
        ],
-       2.0
+       2
       ],
       [
        "d",
@@ -3134,7 +3134,7 @@
         900,
         1060
        ],
-       2.0
+       2
       ],
       [
        "d",
@@ -3203,7 +3203,7 @@
         300,
         1300
        ],
-       1.0
+       1
       ],
       [
        "d",
@@ -3376,7 +3376,7 @@
       ],
       [
        "v0+0.6",
-       1.0,
+       1,
        "back_out"
       ]
      ]
@@ -3447,7 +3447,7 @@
     ],
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -3491,7 +3491,7 @@
        {
         "t": "v0+0.6",
         "do": "reach",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -3647,7 +3647,7 @@
         "t": "v1-1.2",
         "do": "gesture",
         "kind": "wave_off",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -3857,7 +3857,7 @@
     ],
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -3905,7 +3905,7 @@
         "t": "v0+0.3",
         "do": "gesture",
         "kind": "lean_in",
-        "dur": 2.0
+        "dur": 2
        }
       ]
      },
@@ -4067,7 +4067,7 @@
       ],
       [
        "d",
-       0.0
+       0
       ]
      ],
      "sky": [
@@ -4207,7 +4207,7 @@
      "dur": 0.25
     },
     "keep": true,
-    "dur": 6.0,
+    "dur": 6,
     "sfx": [
      [
       0.6,
@@ -4271,7 +4271,7 @@
         1560,
         1100
        ],
-       2.0,
+       2,
        "sine_inout"
       ]
      ]
@@ -4655,7 +4655,7 @@
      "name": "stairs",
      "sky": 0.8,
      "grow": 6,
-     "storm": 0.0
+     "storm": 0
     },
     "narration": "You're terrible at football. He laughs so hard he falls over.",
     "actors": [
@@ -4798,7 +4798,7 @@
       "gold": [
        "HER."
       ],
-      "dur": 3.0
+      "dur": 3
      }
     ],
     "trans": {
@@ -5231,7 +5231,7 @@
     "text": [
      {
       "t": "v0+1.0",
-      "dur": 3.0,
+      "dur": 3,
       "counter": [
        0,
        1100000
@@ -5248,7 +5248,7 @@
     ],
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -5263,7 +5263,7 @@
       {
        "t": "v0+1.4",
        "n": 40,
-       "dur": 2.0,
+       "dur": 2,
        "seed": 8
       }
      ]
@@ -5371,7 +5371,7 @@
       ],
       [
        "d",
-       1.0
+       1
       ]
      ],
      "grow": [
@@ -5430,7 +5430,7 @@
     "text": [
      {
       "t": "v0",
-      "dur": 3.0,
+      "dur": 3,
       "year": [
        2026,
        2076
@@ -5625,7 +5625,7 @@
     ],
     "trans": {
      "type": "bubble",
-     "dur": 1.0,
+     "dur": 1,
      "at": [
       650,
       560
@@ -5989,7 +5989,7 @@
         600,
         1200
        ],
-       2.0,
+       2,
        "sine_inout"
       ]
      ]
@@ -6045,7 +6045,7 @@
         "t": "v0+0.3",
         "do": "gesture",
         "kind": "lean_in",
-        "dur": 2.0
+        "dur": 2
        },
        {
         "t": "v1-1.4",
@@ -6190,7 +6190,7 @@
     "text": [
      {
       "t": "v0+0.3",
-      "dur": 3.0,
+      "dur": 3,
       "counter": [
        0,
        6
@@ -6257,7 +6257,7 @@
         300,
         1120
        ],
-       2.0
+       2
       ],
       [
        "d",
@@ -6277,7 +6277,7 @@
       "gold": [
        "MISS"
       ],
-      "dur": 3.0
+      "dur": 3
      }
     ],
     "tail": 0.6,
@@ -6346,12 +6346,12 @@
       "gold": [
        "$1"
       ],
-      "dur": 3.0
+      "dur": 3
      }
     ],
     "keep": true,
     "dur": 4.5,
-    "tail": 1.0
+    "tail": 1
    }
   ]
  },
@@ -6367,7 +6367,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 2.1
   },
   {
@@ -6461,7 +6461,7 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 3.0,
+   "dur": 3,
    "words": 3,
    "hook": false,
    "turn": false,
@@ -6474,7 +6474,7 @@
  "drop_at": 15.42,
  "key": "2026-12-15-7",
  "version": 1,
- "status": "pending",
+ "status": "rejected",
  "created": "2026-12-15T02:22:32",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-7-v1.mp4",
  "video_sha": "00a99e1a8b8123d1c057f1911a649e291d6529be",
@@ -6484,5 +6484,5 @@
   "facebook": "What if you woke up at 80 tomorrow?\n\nEvery night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\nWhat would you do with that hour?\n\n#whatif #life #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T02:22:52"
+ "updated": "2026-12-15T06:49:12"
 }
