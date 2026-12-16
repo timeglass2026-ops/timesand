@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-16 01:55 UTC
+Frissítve: 2026-12-16 08:38 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 33 videó, 19868 megtekintés)
+### YouTube Shorts (adat, 34 videó, 21066 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -124,8 +124,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 991 megtekintés (YouTube Shorts 991), átlag 38% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **One big reunion or 52 short calls?** (compare, 20 s): 619 megtekintés (YouTube Shorts 619), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if you asked your 80-year-old self?** (legend, 43 s): 357 megtekintés (YouTube Shorts 357), átlag 0% végignézve, ottmaradt az elején: 0%
+- **41 years of Fridays. Best deal I ever made.** (film, 28 s): 1085 megtekintés (YouTube Shorts 1085), átlag 0% végignézve, ottmaradt az elején: 0%
+- **One big reunion or 52 short calls?** (compare, 20 s): 629 megtekintés (YouTube Shorts 629), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you asked your 80-year-old self?** (legend, 43 s): 383 megtekintés (YouTube Shorts 383), átlag 0% végignézve, ottmaradt az elején: 0%
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -155,8 +156,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 19 megtekintés (YouTube Shorts 19), átlag 59% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **What if one hour a night made you rich?** (film, 32 s): 230 megtekintés (YouTube Shorts 230), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Same paycheck in 1978. Who's the boss now?** (film, 26 s): 41 megtekintés (YouTube Shorts 41), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if one hour a night made you rich?** (film, 32 s): 296 megtekintés (YouTube Shorts 296), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same paycheck in 1978. Who's the boss now?** (film, 26 s): 52 megtekintés (YouTube Shorts 52), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Oprah at 22: pulled off the evening news** (legend, 50 s): 20 megtekintés (YouTube Shorts 20), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 0%
 
