@@ -875,6 +875,140 @@
    }
   ],
   "format": "film",
-  "title": "Why does nobody sit on stool three?"
- }
+  "title": "Why does nobody sit on stool three?",
+  "opener": {
+   "pre": "Hey!",
+   "word": "Sh*t!",
+   "post": "Did you just say you're BORED? At your age?",
+   "kind": "time"
+  }
+ },
+ "duration": 32.7,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.16,
+   "words": 11,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.16
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.77,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.16,
+   "end": 6.93
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 1.61,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.93,
+   "end": 8.54
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 2.65,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.54,
+   "end": 11.19
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.55,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.19,
+   "end": 14.74
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 4.46,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 14.74,
+   "end": 19.2
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.2,
+   "end": 21.6
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.62,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 21.6,
+   "end": 25.22
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.23,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 25.22,
+   "end": 28.45
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 4.21,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 28.45,
+   "end": 32.66
+  }
+ ],
+ "turn_time": 25.42,
+ "drop_at": 25.42,
+ "key": "2026-12-15-23",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T23:51:32",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-23-v1.mp4",
+ "video_sha": "dc20e512080cffadb691959bb1817239f3041bdf",
+ "platform_text": {
+  "youtube": "Grandpa's best friend Eddie asked him fishing every Sunday for thirty years. Grandpa kept saying next month. Who is waiting for your time?\n\n#regret #fishing #friendship #bestfriend #grandpaknows",
+  "tiktok": "Why does nobody sit on stool three? Who is waiting for you to look up?\n\n#friendship #bestfriend #grandpaknows #regret #fyp",
+  "facebook": "Why does nobody sit on stool three?\n\nGrandpa's best friend Eddie asked him fishing every Sunday for thirty years. Grandpa kept saying next month.\n\nWho is waiting for you to look up?\n\n#friendship #bestfriend #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T23:51:55"
 }

@@ -906,6 +906,140 @@
    }
   ],
   "format": "film",
-  "title": "What if the last dance was yesterday?"
- }
+  "title": "What if the last dance was yesterday?",
+  "opener": {
+   "pre": "Ah,",
+   "word": "d*mn it,",
+   "post": "the Wi-Fi is down. Good. Now we talk.",
+   "kind": "time"
+  }
+ },
+ "duration": 31.9,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.4,
+   "words": 11,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.4
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.87,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.4,
+   "end": 7.27
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.91,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.27,
+   "end": 10.18
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.25,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.18,
+   "end": 12.43
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.7,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 12.43,
+   "end": 16.13
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.22,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 16.13,
+   "end": 19.35
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.35,
+   "end": 21.95
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.07,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 21.95,
+   "end": 25.02
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.4,
+   "words": 9,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 25.02,
+   "end": 28.42
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.49,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 28.42,
+   "end": 31.91
+  }
+ ],
+ "turn_time": 25.22,
+ "drop_at": 25.22,
+ "key": "2026-12-15-21",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T23:44:48",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-21-v1.mp4",
+ "video_sha": "a23b2bfcea5f1e9edcc94bf81b0e91c9624506b1",
+ "platform_text": {
+  "youtube": "Every Friday Grandma put on her record and asked Grandpa for one dance. He was always on the phone with work.\n\n#grandma #marriage #love #grandpaknows #dance",
+  "tiktok": "What if the last dance was yesterday? Who would you call tonight?\n\n#grandma #marriage #love #grandpaknows #fyp",
+  "facebook": "What if the last dance was yesterday?\n\nEvery Friday Grandma put on her record and asked Grandpa for one dance. He was always on the phone with work.\n\nWho would you call tonight?\n\n#grandma #marriage #love",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T23:45:12"
 }

@@ -1154,6 +1154,140 @@
    }
   ],
   "format": "rope",
-  "title": "$40 and a baby in 1976. Then this."
- }
+  "title": "$40 and a baby in 1976. Then this.",
+  "opener": {
+   "pre": "",
+   "word": "D*mn",
+   "post": "kids. Forty dollars on snacks?",
+   "kind": "money"
+  }
+ },
+ "duration": 34.9,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.99,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.99
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.61,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.99,
+   "end": 5.6
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.56,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.6,
+   "end": 8.16
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 5.15,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.16,
+   "end": 13.31
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.9,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.31,
+   "end": 16.21
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.9,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 16.21,
+   "end": 20.11
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.61,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.11,
+   "end": 23.72
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 23.72,
+   "end": 28.32
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.09,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 28.32,
+   "end": 31.41
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.45,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 31.41,
+   "end": 34.86
+  }
+ ],
+ "turn_time": 28.32,
+ "drop_at": 28.32,
+ "key": "2026-12-15-22",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-15T23:48:16",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-22-v1.mp4",
+ "video_sha": "1f370cc36aa6b3bc96092f8f292ef4903a28e905",
+ "platform_text": {
+  "youtube": "Grandpa worked nights, Grandma worked days, and the baby got handed over at the door every morning at six.\n\nWhat would you plan for this weekend?\n\n#hustle #grandma #family #parents #newparents #grandpaknows",
+  "tiktok": "$40 and a baby in 1976. Then this. Who is waiting for you to look up?\n\n#parents #newparents #grandpaknows #hustle #fyp",
+  "facebook": "$40 and a baby in 1976. Then this.\n\nGrandpa worked nights, Grandma worked days, and the baby got handed over at the door every morning at six.\n\nWho is waiting for you to look up?\n\n#parents #newparents #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.3-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-15T23:48:40"
 }

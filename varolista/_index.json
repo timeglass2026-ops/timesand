@@ -1,6 +1,6 @@
 {
- "stock": 6,
- "checked": "2026-12-15T21:25:35",
+ "stock": 3,
+ "checked": "2026-12-15T23:51:58",
  "platforms": [
   "youtube",
   "facebook",
@@ -2688,6 +2688,89 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.2-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 27.21
+  },
+  {
+   "key": "2026-12-15-21",
+   "status": "pending",
+   "title": "What if the last dance was yesterday?",
+   "caption": "Every Friday Grandma put on her record and asked Grandpa for one dance. He was always on the phone with work.",
+   "hashtags": [
+    "grandma",
+    "marriage",
+    "love",
+    "grandpaknows",
+    "dance"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-21-v1.mp4",
+   "video_sha": "a23b2bfcea5f1e9edcc94bf81b0e91c9624506b1",
+   "format": "film",
+   "created": "2026-12-15T23:44:48",
+   "updated": "2026-12-15T23:45:12",
+   "duration": 31.9,
+   "platform_text": {
+    "youtube": "Every Friday Grandma put on her record and asked Grandpa for one dance. He was always on the phone with work.\n\n#grandma #marriage #love #grandpaknows #dance",
+    "tiktok": "What if the last dance was yesterday? Who would you call tonight?\n\n#grandma #marriage #love #grandpaknows #fyp",
+    "facebook": "What if the last dance was yesterday?\n\nEvery Friday Grandma put on her record and asked Grandpa for one dance. He was always on the phone with work.\n\nWho would you call tonight?\n\n#grandma #marriage #love",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.2-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 25.22
+  },
+  {
+   "key": "2026-12-15-22",
+   "status": "pending",
+   "title": "$40 and a baby in 1976. Then this.",
+   "caption": "Grandpa worked nights, Grandma worked days, and the baby got handed over at the door every morning at six.",
+   "hashtags": [
+    "parents",
+    "newparents",
+    "grandpaknows",
+    "hustle",
+    "grandma",
+    "family"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-22-v1.mp4",
+   "video_sha": "1f370cc36aa6b3bc96092f8f292ef4903a28e905",
+   "note": "Kitalált történet. $40 -> $31,000 megtakarítás 9 év alatt (kb. $65/hét). A $1,200,000 a diner mai értéke a történetben, nem ígéret.",
+   "format": "rope",
+   "created": "2026-12-15T23:48:16",
+   "updated": "2026-12-15T23:48:40",
+   "duration": 34.9,
+   "platform_text": {
+    "youtube": "Grandpa worked nights, Grandma worked days, and the baby got handed over at the door every morning at six.\n\nWhat would you plan for this weekend?\n\n#hustle #grandma #family #parents #newparents #grandpaknows",
+    "tiktok": "$40 and a baby in 1976. Then this. Who is waiting for you to look up?\n\n#parents #newparents #grandpaknows #hustle #fyp",
+    "facebook": "$40 and a baby in 1976. Then this.\n\nGrandpa worked nights, Grandma worked days, and the baby got handed over at the door every morning at six.\n\nWho is waiting for you to look up?\n\n#parents #newparents #grandpaknows",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.3-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 28.32
+  },
+  {
+   "key": "2026-12-15-23",
+   "status": "pending",
+   "title": "Why does nobody sit on stool three?",
+   "caption": "Grandpa's best friend Eddie asked him fishing every Sunday for thirty years. Grandpa kept saying next month.",
+   "hashtags": [
+    "friendship",
+    "bestfriend",
+    "grandpaknows",
+    "regret",
+    "fishing"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-23-v1.mp4",
+   "video_sha": "dc20e512080cffadb691959bb1817239f3041bdf",
+   "format": "film",
+   "created": "2026-12-15T23:51:32",
+   "updated": "2026-12-15T23:51:55",
+   "duration": 32.7,
+   "platform_text": {
+    "youtube": "Grandpa's best friend Eddie asked him fishing every Sunday for thirty years. Grandpa kept saying next month. Who is waiting for your time?\n\n#regret #fishing #friendship #bestfriend #grandpaknows",
+    "tiktok": "Why does nobody sit on stool three? Who is waiting for you to look up?\n\n#friendship #bestfriend #grandpaknows #regret #fyp",
+    "facebook": "Why does nobody sit on stool three?\n\nGrandpa's best friend Eddie asked him fishing every Sunday for thirty years. Grandpa kept saying next month.\n\nWho is waiting for you to look up?\n\n#friendship #bestfriend #grandpaknows",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 25.42
   },
   {
    "key": "2026-12-15-3",
