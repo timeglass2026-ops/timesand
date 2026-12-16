@@ -1,6 +1,6 @@
 {
  "stock": 3,
- "checked": "2026-12-16T13:22:32",
+ "checked": "2026-12-16T14:12:53",
  "platforms": [
   "youtube",
   "facebook",
@@ -2840,7 +2840,7 @@
   },
   {
    "key": "2026-12-15-5",
-   "status": "approved",
+   "status": "posted",
    "title": "He asked to play. I said later.",
    "caption": "Every night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.",
    "hashtags": [
@@ -2860,14 +2860,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A1f3Ijolz-tmryfbmDymnwn\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A9BFp79d3FoXLbgmrtG86pS\"}}"
     }
    },
    "note": "18 nyár: születéstől 18 éves korig.",
    "format": "film",
    "created": "2026-12-15T02:15:01",
-   "updated": "2026-12-16T13:22:32",
+   "updated": "2026-12-16T14:12:53",
+   "posted_at": "2026-12-16T14:11:33",
    "duration": 28.2,
    "platform_text": {
     "youtube": "Every night his son waited at the door with a ball, and every night Grandpa said later. Until the night he stopped asking.\n\nWhat will you say yes to this week?\n\n#parenting #time #grandpaknows #dad #family",
