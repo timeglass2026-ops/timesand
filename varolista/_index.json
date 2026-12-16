@@ -1,6 +1,6 @@
 {
  "stock": 6,
- "checked": "2026-12-15T20:55:11",
+ "checked": "2026-12-15T21:25:35",
  "platforms": [
   "youtube",
   "facebook",
@@ -2717,7 +2717,7 @@
   },
   {
    "key": "2026-12-15-4",
-   "status": "approved",
+   "status": "posted",
    "title": "41 years of Fridays. Best deal I ever made.",
    "caption": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.",
    "hashtags": [
@@ -2737,14 +2737,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ab24-GZSCKu8COx-vawHlQz\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ay15iwxz3qjttkGP5RwYRPJ\"}}"
     }
    },
    "note": "41 év x 52 péntek = 2132 péntek.",
    "format": "film",
    "created": "2026-12-15T02:11:24",
-   "updated": "2026-12-15T20:40:59",
+   "updated": "2026-12-15T21:25:35",
+   "posted_at": "2026-12-15T21:23:58",
    "duration": 28,
    "platform_text": {
     "youtube": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\n#love #marriage #time #grandpaknows #relationshipgoals",
