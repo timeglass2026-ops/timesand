@@ -1,6 +1,6 @@
 {
  "stock": 6,
- "checked": "2026-12-15T19:30:56",
+ "checked": "2026-12-15T20:55:11",
  "platforms": [
   "youtube",
   "facebook",
@@ -2737,14 +2737,14 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A41gcLCzza89Pjtv8kFAnDT\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ab24-GZSCKu8COx-vawHlQz\"}}"
     }
    },
    "note": "41 év x 52 péntek = 2132 péntek.",
    "format": "film",
    "created": "2026-12-15T02:11:24",
-   "updated": "2026-12-15T19:30:55",
+   "updated": "2026-12-15T20:40:59",
    "duration": 28,
    "platform_text": {
     "youtube": "All Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\n#love #marriage #time #grandpaknows #relationshipgoals",
@@ -2853,7 +2853,7 @@
   },
   {
    "key": "2026-12-15-8",
-   "status": "approved",
+   "status": "posted",
    "title": "What If You Woke Up at 80 With All Your Memories?",
    "caption": "Every night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.",
    "hashtags": [
@@ -2867,10 +2867,15 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-8-v1.mp4",
    "video_sha": "b438e455cda6b22c52360d0e7c5d5f0728efa81f",
    "when": "2026-12-15T20:00:00",
+   "published": {
+    "youtube": "https://youtu.be/MR0TSM-OvJo"
+   },
+   "errors": {},
    "note": "50 év x 52 = 2600 vasárnap; ~2000 = reális maradék egy 30-asnak. Fordulat (TikTok drop): ~24,0 mp (villám).",
    "format": "film",
    "created": "2026-12-15T02:52:18",
-   "updated": "2026-12-15T06:50:45",
+   "updated": "2026-12-15T20:55:11",
+   "posted_at": "2026-12-15T20:39:22",
    "duration": 262.8,
    "platform_text": {
     "youtube": "What If You Woke Up at 80 With All Your Memories?\n\nEvery night on the couch. She waited at the table. You kept scrolling. Then you blinked, and 50 years were gone. You're not 80. Not yet. Call her tonight.\n\n#time #family #grandpaknows #whatif #life",

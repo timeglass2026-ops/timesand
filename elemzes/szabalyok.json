@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15 19:31 UTC",
- "based_on": 17,
+ "updated": "2026-12-16 01:55 UTC",
+ "based_on": 18,
  "min_views": 300,
  "kind_weights": {
   "long": 0.03,
-  "short": 0.062,
-  "compare": 0.154,
+  "short": 0.061,
+  "compare": 0.151,
   "ages": 0.025,
   "legend": 0.175,
-  "drama": 0.055,
+  "drama": 0.059,
   "film": 0.3,
   "rope": 0.2
  },
@@ -32,8 +32,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 30,
-   "views": 19517,
+   "videos": 33,
+   "views": 19868,
    "times_et": [
     "12:30",
     "16:00",
@@ -153,7 +153,11 @@
     },
     {
      "kind": "adat",
-     "text": "'Why didn't the big rocks fit in the jar?': átlag 49% végignézve, vagyis kb. 21 mp után mennek el."
+     "text": "'Why didn't the big rocks fit in the jar?': átlag 50% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'\"And then?\" The fisherman's question': átlag 44% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -185,7 +189,7 @@
     },
     {
      "kind": "adat",
-     "text": "drama: aki elkezdte, átlag 21 mp-ig nézte, ezért max. 30 mp."
+     "text": "drama: aki elkezdte, átlag 20 mp-ig nézte, ezért max. 30 mp."
     },
     {
      "kind": "adat",

@@ -1032,7 +1032,7 @@
   "facebook": "41 years of Fridays. Best deal I ever made.\n\nAll Grandma ever asked for was one evening a week. It took Grandpa two years to say yes, and 41 years of Fridays to call it his best deal.\n\nWho would you call tonight?\n\n#love #marriage #time",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T19:30:55",
+ "updated": "2026-12-15T20:40:59",
  "when": "2026-12-15T19:24:00",
  "published": {
   "youtube": "https://youtube.com/shorts/XlxIVYxnIa4",
@@ -1040,8 +1040,8 @@
  },
  "errors": {
   "facebook": {
-   "tries": 1,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A41gcLCzza89Pjtv8kFAnDT\"}}"
+   "tries": 2,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ab24-GZSCKu8COx-vawHlQz\"}}"
   }
  }
 }
