@@ -1,21 +1,22 @@
 {
- "updated": "2026-12-16 15:15 UTC",
- "based_on": 18,
+ "updated": "2026-12-16 21:43 UTC",
+ "based_on": 19,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.03,
-  "short": 0.061,
-  "compare": 0.151,
-  "ages": 0.025,
-  "legend": 0.175,
-  "drama": 0.059,
-  "film": 0.3,
-  "rope": 0.2
+  "long": 0.046,
+  "short": 0.088,
+  "compare": 0.22,
+  "ages": 0.024,
+  "legend": 0.046,
+  "drama": 0.088,
+  "film": 0.292,
+  "rope": 0.195
  },
  "max_seconds": {
   "long": 47,
   "short": 14,
   "compare": 24,
+  "legend": 30,
   "drama": 30
  },
  "cut_scene_types": [],
@@ -32,8 +33,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 34,
-   "views": 21112,
+   "videos": 35,
+   "views": 21481,
    "times_et": [
     "12:30",
     "16:00",
@@ -57,8 +58,8 @@
      55
     ],
     "legend": [
-     35,
-     55
+     30,
+     30
     ],
     "drama": [
      30,
@@ -157,7 +158,7 @@
     },
     {
      "kind": "adat",
-     "text": "'\"And then?\" The fisherman's question': átlag 44% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'\"And then?\" The fisherman's question': átlag 46% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -170,6 +171,10 @@
     {
      "kind": "adat",
      "text": "'2,920 bedtime stories. Then never again.': átlag 50% végignézve, vagyis kb. 9 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you asked your 80-year-old self?': átlag 40% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -186,6 +191,10 @@
     {
      "kind": "adat",
      "text": "compare: aki elkezdte, átlag 19 mp-ig nézte, ezért max. 24 mp."
+    },
+    {
+     "kind": "adat",
+     "text": "legend: aki elkezdte, átlag 17 mp-ig nézte, ezért max. 30 mp."
     },
     {
      "kind": "adat",
