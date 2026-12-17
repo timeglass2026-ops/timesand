@@ -1,33 +1,33 @@
 {
- "title": "Same pay. A new car every 3 years. Who's richer?",
- "caption": "Tony drove a new Cadillac every three years. Grandpa drove the same old Ford and put the difference away.",
+ "title": "$5 a day at 18 vs $10 a day at 38",
+ "caption": "Grandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.",
  "hashtags": [
-  "money",
   "investing",
-  "cars",
+  "startearly",
+  "money",
   "grandpaknows",
-  "compoundinterest"
+  "compounding"
  ],
  "topic": "money",
  "format": "film",
  "tema": "penz",
  "otlet": "sajat",
- "fejlesztes": "data: 'Same pay. One new phone every year.' is our best video (2,113) -> same shape with a car; money only as two people + family angle; money storm in 3 shots, $718,000 counter, Tony never mocked; 60 words",
- "note": "Példa: havi $300 = évi $3,600, 40 év, évi 7% (példa, nem ígéret): 3600 x ((1.07^40 - 1)/0.07) = 3600 x 199.6 = kb. $718,600. Tony 14 autója ma kb. semmit nem ér (a $610,000 -> 0 számláló az elköltött autóárak érzékeltetése: 14 x kb. $43,500).",
+ "fejlesztes": "data: '$12,000 beat $38,400. Watch how.' 61% watched -> early vs late race with a lead flip (Vince puts in double, looks like winning, still loses); 3 coin storms, $601,000 vs $272,000 counters; family angle = Grandpa paid his daughter's college; equation title for the shape rotation; 62 words",
+ "note": "Példa, évi 7% (nem ígéret): Grandpa $5/nap = $1,825/év, 18-65 = 47 év: 1825 x ((1.07^47 - 1)/0.07) = 1825 x 329.2 = kb. $601,000. Vince $10/nap = $3,650/év, 38-65 = 27 év: 3650 x ((1.07^27 - 1)/0.07) = 3650 x 74.5 = kb. $272,000. Befizetve: Grandpa $85,775, Vince $98,550.",
  "script": {
-  "seed": 63,
-  "palette": "golden",
+  "seed": 67,
+  "palette": "emerald",
   "turn": 6,
-  "notes": "Grandpa and Tony, same pay in 1980; Tony buys a new Cadillac every 3 years; Grandpa keeps his old Ford and invests $300 a month; 40 years; Tony has a garage full of old cars, Grandpa ~$718,000 and the bar; Tony parks his car at Grandpa's bar.",
+  "notes": "1961: Grandpa saves $5 a day from 18; Vince laughs, buys a guitar and a car; at 38 Vince starts with $10 a day; at 65: Grandpa ~$601k, Vince ~$272k; Grandpa paid his daughter's college from it.",
   "shots": [
    {
     "name": "punch",
     "set": {
      "name": "bar",
      "era": "now",
-     "neon": "gold"
+     "neon": "green"
     },
-    "narration": "Tony bought a new Cadillac. Every three years.",
+    "narration": "Five bucks a day. Starting at eighteen.",
     "actors": [
      {
       "id": "gp",
@@ -45,7 +45,7 @@
         "seat": "booth"
        },
        {
-        "t": 0.25,
+        "t": 0.3,
         "do": "gesture",
         "kind": "count",
         "dur": 1.6
@@ -121,14 +121,15 @@
      {
       "t": "v0+0.3",
       "dur": "d-0.2",
-      "box": "NEW CAR. EVERY 3 YEARS.",
+      "box": "$5 A DAY AT 18.",
       "gold": [
-       "3"
+       "$5"
       ]
      }
     ],
     "sub_gold": [
-     "Cadillac."
+     "Five",
+     "eighteen."
     ],
     "mood": "gruff"
    },
@@ -137,9 +138,9 @@
     "set": {
      "name": "bar",
      "era": "now",
-     "neon": "gold"
+     "neon": "green"
     },
-    "narration": "Same pay as me. Who's richer now?",
+    "narration": "Or ten a day at thirty-eight. Which wins?",
     "actors": [
      {
       "id": "gp",
@@ -159,12 +160,8 @@
        {
         "t": 0.1,
         "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
+        "kind": "open",
+        "dur": 1.6
        }
       ],
       "face": "cool"
@@ -221,14 +218,15 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "SAME PAY. WHO'S RICHER?",
+      "box": "$10 AT 38. WHICH WINS?",
       "gold": [
-       "RICHER?"
+       "WINS?"
       ]
      }
     ],
     "sub_gold": [
-     "richer"
+     "ten",
+     "wins?"
     ],
     "fx": {
      "coins": [
@@ -236,34 +234,34 @@
        "t": "v1-0.5",
        "n": 16,
        "dur": 1.1,
-       "seed": 3
+       "seed": 4
       }
      ]
     }
    },
    {
-    "name": "shiny",
+    "name": "1961",
     "set": {
      "name": "street",
-     "sign": "MOTORS",
-     "neon": "pink",
-     "car": 900,
-     "car_col": "red",
-     "rain": 0.2
+     "sign": "RECORDS",
+     "neon": "purple",
+     "car": 1200,
+     "car_col": "pink",
+     "rain": 0
     },
-    "narration": "Nineteen eighty. Tony's car shined. Mine rattled.",
+    "narration": "Nineteen sixty-one. Cousin Vince bought a guitar. I bought stocks.",
     "actors": [
      {
-      "id": "tony",
+      "id": "vince",
       "kind": "adult",
-      "h": 470,
+      "h": 460,
       "look": "extra",
-      "x": 1150,
+      "x": 1100,
       "f": -1,
-      "face": "grin",
+      "face": "laugh",
       "do": [
        {
-        "t": 0.3,
+        "t": 0.2,
         "do": "cheer"
        }
       ]
@@ -271,15 +269,20 @@
      {
       "id": "young",
       "kind": "adult",
-      "h": 480,
+      "h": 460,
       "look": "young_grandpa",
-      "x": 600,
+      "x": 650,
       "f": 1,
-      "face": "smirk",
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "focused",
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": 0.3,
+        "do": "brisk",
+        "to": 300,
+        "speed": 200
        }
       ]
      }
@@ -297,10 +300,10 @@
       [
        "d",
        [
-        960,
+        820,
         1120
        ],
-       1.55
+       1.5
       ]
      ]
     },
@@ -308,14 +311,15 @@
      {
       "t": 0.15,
       "dur": 1.8,
-      "big": "1980",
-      "sub": "SAME PAY",
+      "big": "1961",
+      "sub": "AGE 18",
       "y": 600,
       "size": 150
      }
     ],
     "sub_gold": [
-     "shined."
+     "guitar.",
+     "stocks."
     ],
     "trans": {
      "type": "bubble",
@@ -323,32 +327,32 @@
     }
    },
    {
-    "name": "300",
+    "name": "vince starts",
     "set": {
      "name": "office",
      "lamps": [
-      1,
       0,
+      1,
       0
      ],
      "screen": "amber"
     },
-    "narration": "I put three hundred a month into stocks instead.",
+    "narration": "At thirty-eight he started. Double my money.",
     "actors": [
      {
-      "id": "young",
+      "id": "vince",
       "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
-      "face": "focused",
+      "h": 470,
+      "look": "extra",
+      "x": 1160,
+      "f": -1,
+      "face": "proud",
       "do": [
        {
         "t": 0,
         "do": "sit",
         "style": "write",
-        "seat": "desk1"
+        "seat": "desk2"
        }
       ]
      }
@@ -358,18 +362,18 @@
       [
        0,
        [
-        400,
+        1160,
         1140
        ],
-       1.7
+       1.6
       ],
       [
        "d",
        [
-        380,
+        1180,
         1130
        ],
-       2.0
+       1.85
       ]
      ]
     },
@@ -377,9 +381,9 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "$300 A MONTH",
+      "box": "VINCE: $10 A DAY",
       "gold": [
-       "$300"
+       "$10"
       ]
      },
      {
@@ -391,22 +395,26 @@
      }
     ],
     "sub_gold": [
-     "three",
-     "hundred"
+     "Double"
     ],
     "fx": {
      "coins": [
       {
        "t": "v1-0.6",
-       "n": 18,
+       "n": 22,
        "dur": 1.2,
-       "seed": 5
+       "seed": 6
       }
      ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
     }
    },
    {
-    "name": "years",
+    "name": "race",
     "set": {
      "name": "stairs",
      "storm": 0,
@@ -423,85 +431,80 @@
      "grow": [
       [
        0,
-       0
-      ],
-      [
-       0.6,
        2
       ],
       [
-       1.8,
+       1.2,
        6
       ],
       [
-       3.2,
+       2.6,
        12
+      ],
+      [
+       3.8,
+       16
       ]
      ]
     },
-    "narration": "Forty years. Fourteen new cars for Tony.",
+    "narration": "Easy win for Vince. Right?",
     "actors": [
      {
       "id": "young",
       "kind": "adult",
       "h": 320,
       "look": "young_grandpa",
-      "x": 30,
+      "x": 840,
       "f": 1,
       "do": [
        {
-        "t": 0.1,
-        "do": "place",
-        "at": [
-         120,
-         1468
-        ]
-       },
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 170
+       }
+      ]
+     },
+     {
+      "id": "vince",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 200,
+      "f": 1,
+      "do": [
        {
-        "t": 1.2,
-        "do": "place",
-        "at": [
-         360,
-         1340
-        ]
-       },
-       {
-        "t": 2.4,
-        "do": "place",
-        "at": [
-         600,
-         1212
-        ]
+        "t": 0,
+        "do": "run",
+        "to": 1100,
+        "speed": 260
        }
       ]
      }
     ],
     "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -200,
+      -80
+     ],
+     "follow_lag": 4,
      "keys": [
       [
        0,
        [
-        160,
-        1380
+        700,
+        1100
        ],
-       1.7
+       1.3
       ],
       [
-       2.4,
+       4,
        [
-        420,
-        1280
+        1300,
+        700
        ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        620,
-        1120
-       ],
-       1.1,
-       "cubic_inout"
+       1.3
       ]
      ]
     },
@@ -510,26 +513,16 @@
       "t": 0.2,
       "dur": "d-0.3",
       "year": [
-       1980,
-       2020
+       1981,
+       2008
       ],
       "x": 540,
       "y": 520,
       "size": 86
-     },
-     {
-      "t": 0.8,
-      "dur": "d-0.4",
-      "counter": [
-       0,
-       14
-      ],
-      "suffix": " CARS",
-      "y": 700
      }
     ],
     "sub_gold": [
-     "Fourteen"
+     "Right?"
     ],
     "trans": {
      "type": "iris",
@@ -543,31 +536,40 @@
     "dur": 4
    },
    {
-    "name": "tony now",
+    "name": "vince",
     "set": {
-     "name": "street",
-     "sign": "SCRAP",
-     "neon": "red",
-     "car": 1300,
-     "car_col": "black",
-     "rain": 0.7
+     "name": "apartment",
+     "rain": 0.6,
+     "book_glow": 0
     },
-    "narration": "All of them worth nothing now.",
+    "narration": "Sixty-five. Vince had two hundred seventy grand.",
     "actors": [
      {
-      "id": "tony",
+      "id": "vince",
       "kind": "old",
-      "h": 470,
+      "h": 460,
       "look": "extra",
-      "x": 1000,
+      "x": 1560,
       "f": 1,
-      "face": "sad",
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ]
+      ],
       "do": [
        {
         "t": 0,
-        "do": "trudge",
-        "to": 1200,
-        "speed": 90
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1560,
+         1270
+        ]
        }
       ]
      }
@@ -577,42 +579,40 @@
       [
        0,
        [
-        1150,
-        1130
+        1700,
+        1150
        ],
-       1.5
+       1.45
       ],
       [
        "d",
        [
-        1180,
-        1150
+        1640,
+        1160
        ],
-       1.75
+       1.7
       ]
      ]
     },
     "text": [
      {
-      "t": 0.2,
+      "t": 0.3,
       "dur": "d-0.2",
       "counter": [
-       610000,
-       0
+       0,
+       272000
       ],
       "prefix": "$",
-      "suffix": " LEFT",
       "y": 520
      }
     ],
     "sub_gold": [
-     "nothing"
+     "seventy"
     ],
     "trans": {
      "type": "fade",
      "dur": 0.4
-    },
-    "mood": "sad"
+    }
    },
    {
     "name": "summit",
@@ -632,7 +632,7 @@
      "grow": [
       [
        0,
-       12
+       16
       ],
       [
        1.6,
@@ -645,7 +645,7 @@
       700
      ]
     },
-    "narration": "My boring money grew to seven hundred grand.",
+    "narration": "Mine? Six hundred thousand. Twenty years did it.",
     "actors": [
      {
       "id": "young",
@@ -738,7 +738,7 @@
        1.12
       ],
       [
-       4.4,
+       4.6,
        [
         3150,
         -120
@@ -763,25 +763,25 @@
     "text": [
      {
       "t": 0.7,
-      "dur": 3.5,
+      "dur": 3.6,
       "counter": [
-       0,
-       718000
+       272000,
+       601000
       ],
       "prefix": "$",
       "y": 560
      },
      {
       "t": 1,
-      "dur": 3.2,
+      "dur": 3.3,
       "box": "7% A YEAR. NOT ADVICE.",
       "size": 28,
       "y": 250
      }
     ],
     "sub_gold": [
-     "seven",
-     "hundred"
+     "Twenty",
+     "years"
     ],
     "trans": {
      "type": "whip",
@@ -790,7 +790,7 @@
     },
     "turn": true,
     "turn_at": 0.6,
-    "dur": 4.4,
+    "dur": 4.6,
     "keep": true,
     "fx": {
      "coins": [
@@ -811,13 +811,13 @@
     ]
    },
    {
-    "name": "family",
+    "name": "college",
     "set": {
      "name": "bar",
      "era": "now",
-     "neon": "gold"
+     "neon": "green"
     },
-    "narration": "Tony parks out front now. I own the lot.",
+    "narration": "Paid my girl's college with it. Cash.",
     "actors": [
      {
       "id": "gp",
@@ -847,7 +847,7 @@
        ],
        [
         "v1-0.6",
-        "smirk"
+        "smile"
        ]
       ]
      }
@@ -876,14 +876,14 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "$718,000 VS 14 CARS",
+      "box": "$601,000 VS $272,000",
       "gold": [
-       "$718,000"
+       "$601,000"
       ]
      }
     ],
     "sub_gold": [
-     "own"
+     "college"
     ],
     "trans": {
      "type": "unbubble",
@@ -896,9 +896,9 @@
     "set": {
      "name": "bar",
      "era": "now",
-     "neon": "gold"
+     "neon": "green"
     },
-    "narration": "Drive it old, kid. Get rich slow.",
+    "narration": "Start at eighteen, kid. Not at forty.",
     "actors": [
      {
       "id": "gp",
@@ -996,15 +996,14 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "DRIVE IT OLD.",
+      "box": "START AT 18.",
       "gold": [
-       "OLD."
+       "18."
       ]
      }
     ],
     "sub_gold": [
-     "old,",
-     "slow."
+     "eighteen,"
     ],
     "tail": 1,
     "mood": "cold",
@@ -1021,6 +1020,140 @@
    }
   ],
   "format": "film",
-  "title": "Same pay. A new car every 3 years. Who's richer?"
- }
+  "title": "$5 a day at 18 vs $10 a day at 38",
+  "opener": {
+   "pre": "Christmas",
+   "word": "cr*p",
+   "post": "on credit again? Oh, kid.",
+   "kind": "money"
+  }
+ },
+ "duration": 35.3,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.63,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.63
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.57,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.63,
+   "end": 6.2
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.53,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.2,
+   "end": 8.73
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 4.8,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.73,
+   "end": 13.53
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 2.71,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.53,
+   "end": 16.24
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.0,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 16.24,
+   "end": 20.24
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.49,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.24,
+   "end": 23.73
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 23.73,
+   "end": 28.33
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.19,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 28.33,
+   "end": 31.52
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.75,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 31.52,
+   "end": 35.27
+  }
+ ],
+ "turn_time": 24.33,
+ "drop_at": 24.33,
+ "key": "2026-12-16-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-16T23:53:14",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-2-v1.mp4",
+ "video_sha": "3cd9cdececd7412d720fa9c0bb8c7762b16fd9a9",
+ "platform_text": {
+  "youtube": "$5 a day at 18 vs $10 a day at 38\n\nGrandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.\n\n#money #grandpaknows #compounding #investing #startearly",
+  "tiktok": "$5 a day at 18 vs $10 a day at 38 Who taught you this?\n\n#investing #startearly #money #grandpaknows #fyp",
+  "facebook": "$5 a day at 18 vs $10 a day at 38\n\nGrandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.\n\nWho taught you this?\n\n#investing #startearly #money",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-16T23:53:45"
 }

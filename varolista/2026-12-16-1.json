@@ -888,6 +888,140 @@
    }
   ],
   "format": "film",
-  "title": "What was in Grandpa's briefcase for 50 years?"
- }
+  "title": "What was in Grandpa's briefcase for 50 years?",
+  "opener": {
+   "pre": "What the",
+   "word": "h*ll",
+   "post": "is a 'story'? In my day we just talked.",
+   "kind": "time"
+  }
+ },
+ "duration": 35.0,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.44,
+   "words": 12,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.44
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.2,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.44,
+   "end": 8.64
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.05,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 8.64,
+   "end": 11.69
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 3.24,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 11.69,
+   "end": 14.93
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.33,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.93,
+   "end": 18.26
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 4.25,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 18.26,
+   "end": 22.51
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 22.51,
+   "end": 24.91
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.74,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 24.91,
+   "end": 27.65
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.55,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 27.65,
+   "end": 31.2
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.75,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 31.2,
+   "end": 34.95
+  }
+ ],
+ "turn_time": 27.85,
+ "drop_at": 27.85,
+ "key": "2026-12-16-1",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-16T23:47:36",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-1-v1.mp4",
+ "video_sha": "f0c8e1b569893814c5c6eff59e83f4f068a2efd2",
+ "platform_text": {
+  "youtube": "Grandpa carried the same briefcase to work every day. He only opened the side pocket when he retired.\n\nWho would you call tonight?\n\n#daughter #dadlife #grandpaknows #workaholic #family #regret",
+  "tiktok": "What was in Grandpa's briefcase for 50 years? When did you last do this?\n\n#daughter #dadlife #grandpaknows #workaholic #fyp",
+  "facebook": "What was in Grandpa's briefcase for 50 years?\n\nGrandpa carried the same briefcase to work every day. He only opened the side pocket when he retired.\n\nWhen did you last do this?\n\n#daughter #dadlife #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-16T23:48:09"
 }

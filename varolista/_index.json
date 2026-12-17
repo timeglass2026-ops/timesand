@@ -1,6 +1,6 @@
 {
- "stock": 3,
- "checked": "2026-12-16T21:23:10",
+ "stock": 0,
+ "checked": "2026-12-16T23:59:29",
  "platforms": [
   "youtube",
   "facebook",
@@ -3021,6 +3021,90 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 18
+  },
+  {
+   "key": "2026-12-16-1",
+   "status": "pending",
+   "title": "What was in Grandpa's briefcase for 50 years?",
+   "caption": "Grandpa carried the same briefcase to work every day. He only opened the side pocket when he retired.",
+   "hashtags": [
+    "daughter",
+    "dadlife",
+    "grandpaknows",
+    "workaholic",
+    "family",
+    "regret"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-1-v1.mp4",
+   "video_sha": "f0c8e1b569893814c5c6eff59e83f4f068a2efd2",
+   "format": "film",
+   "created": "2026-12-16T23:47:36",
+   "updated": "2026-12-16T23:48:09",
+   "duration": 35.0,
+   "platform_text": {
+    "youtube": "Grandpa carried the same briefcase to work every day. He only opened the side pocket when he retired.\n\nWho would you call tonight?\n\n#daughter #dadlife #grandpaknows #workaholic #family #regret",
+    "tiktok": "What was in Grandpa's briefcase for 50 years? When did you last do this?\n\n#daughter #dadlife #grandpaknows #workaholic #fyp",
+    "facebook": "What was in Grandpa's briefcase for 50 years?\n\nGrandpa carried the same briefcase to work every day. He only opened the side pocket when he retired.\n\nWhen did you last do this?\n\n#daughter #dadlife #grandpaknows",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 27.85
+  },
+  {
+   "key": "2026-12-16-2",
+   "status": "pending",
+   "title": "$5 a day at 18 vs $10 a day at 38",
+   "caption": "Grandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.",
+   "hashtags": [
+    "investing",
+    "startearly",
+    "money",
+    "grandpaknows",
+    "compounding"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-2-v1.mp4",
+   "video_sha": "3cd9cdececd7412d720fa9c0bb8c7762b16fd9a9",
+   "note": "Példa, évi 7% (nem ígéret): Grandpa $5/nap = $1,825/év, 18-65 = 47 év: 1825 x ((1.07^47 - 1)/0.07) = 1825 x 329.2 = kb. $601,000. Vince $10/nap = $3,650/év, 38-65 = 27 év: 3650 x ((1.07^27 - 1)/0.07) = 3650 x 74.5 = kb. $272,000. Befizetve: Grandpa $85,775, Vince $98,550.",
+   "format": "film",
+   "created": "2026-12-16T23:53:14",
+   "updated": "2026-12-16T23:53:45",
+   "duration": 35.3,
+   "platform_text": {
+    "youtube": "$5 a day at 18 vs $10 a day at 38\n\nGrandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.\n\n#money #grandpaknows #compounding #investing #startearly",
+    "tiktok": "$5 a day at 18 vs $10 a day at 38 Who taught you this?\n\n#investing #startearly #money #grandpaknows #fyp",
+    "facebook": "$5 a day at 18 vs $10 a day at 38\n\nGrandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.\n\nWho taught you this?\n\n#investing #startearly #money",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 24.33
+  },
+  {
+   "key": "2026-12-16-3",
+   "status": "pending",
+   "title": "Same pay. A new car every 3 years. Who's richer?",
+   "caption": "Tony drove a new Cadillac every three years. Grandpa drove the same old Ford and put the difference away.",
+   "hashtags": [
+    "money",
+    "investing",
+    "cars",
+    "grandpaknows",
+    "compoundinterest"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-3-v1.mp4",
+   "video_sha": "18016e013017d3c0f12578d69a64d3c4e0168bbe",
+   "note": "Példa: havi $300 = évi $3,600, 40 év, évi 7% (példa, nem ígéret): 3600 x ((1.07^40 - 1)/0.07) = 3600 x 199.6 = kb. $718,600. Tony 14 autója ma kb. semmit nem ér (a $610,000 -> 0 számláló az elköltött autóárak érzékeltetése: 14 x kb. $43,500).",
+   "format": "film",
+   "created": "2026-12-16T23:58:56",
+   "updated": "2026-12-16T23:59:27",
+   "duration": 35.8,
+   "platform_text": {
+    "youtube": "Tony drove a new Cadillac every three years. Grandpa drove the same old Ford and put the difference away.\n\n— Grandpa\n\n#compoundinterest #money #investing #cars #grandpaknows",
+    "tiktok": "Same pay. A new car every 3 years. Who's richer? When did you last do this?\n\n#money #investing #cars #grandpaknows #fyp",
+    "facebook": "Same pay. A new car every 3 years. Who's richer?\n\nTony drove a new Cadillac every three years. Grandpa drove the same old Ford and put the difference away.\n\nWhen did you last do this?\n\n#money #investing #cars",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.9-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 24.89
   }
  ]
 }
