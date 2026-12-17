@@ -1,6 +1,6 @@
 {
  "stock": 3,
- "checked": "2026-12-16T19:46:10",
+ "checked": "2026-12-16T20:39:51",
  "platforms": [
   "youtube",
   "facebook",
@@ -2429,14 +2429,14 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AmUjD9xp9-SPZKFX3QwNhzY\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A8QtxhjO8RCqNT-ejMamHKK\"}}"
     }
    },
    "note": "Kitalált történet. 40 -> 3 hívás: heti egy vasárnapi hívás, kb. 10 hónap kihagyás.",
    "format": "film",
    "created": "2026-12-15T07:02:26",
-   "updated": "2026-12-16T19:46:10",
+   "updated": "2026-12-16T20:39:50",
    "duration": 29.3,
    "platform_text": {
     "youtube": "In 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWhat would you plan for this weekend?\n\n#family #time #grandpaknows #regret #dad",
