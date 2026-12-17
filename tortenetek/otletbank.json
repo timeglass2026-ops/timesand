@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16 08:38 UTC",
+ "updated": "2026-12-17 05:15 UTC",
  "units": 516,
  "errors": [
   "youtube comments 1EpwkEYt7GU: 403",
   "youtube comments Z6EPPB4Su20: 403",
+  "youtube comments JVaVcdOA0EI: 403",
   "youtube comments 2HvsGCxyM04: 403",
   "youtube comments Pc2-QrLieNA: 403",
-  "youtube comments vvGtt4RdRE4: 403",
-  "youtube comments x1CGeEFGTXs: 403",
+  "youtube comments V_FIUa2S1Wc: 403",
   "youtube comments oli7g4wr1JY: 403",
   "youtube comments g9DOqvStAnQ: 403",
   "youtube comments BQqc4GKHoEI: 403",
@@ -37,8 +37,8 @@
    "kivonat": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion. - Yahoo Finance. Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Millio",
    "szomoru": 3.0,
    "latvanyos": 22.0,
-   "engagement": 25,
-   "pont": 48.2,
+   "engagement": 30,
+   "pont": 48.5,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik",
@@ -65,6 +65,24 @@
    "felhasznalva": false
   },
   {
+   "id": "65edcbd589",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOMnFNU3luYXB0VlhfOC05akpfZjNvVWQ4cVBybEk0SU5zUEFkdFRmdzl2YUF0VVgwNnEyMXhiY3ZxUkx0WjVsUnYwZ2JEaXhpNlEyWE41cFRzWXZHMlFOTFJxSEc3N3M5aTFxZW9UR2JhQVJFbXRidkF0eUVsalBTRVR1bEJuZERJRUVKTjZraUt3N0Z5WWJvUS1BZWNQTTMxVm5fa3dIalB2cHJUbXpwWDY2Z21BT3d4V0xROVNfOXA5X0dvb2g5WXI3N3ZfQ3ZpM2VSNC1HNmM5NG5samYtZy1vM1gxcWI5UTFVWXdLV0YycUN0REFQYktFdlBPcWE0Y0tyVzB0aDA1bmFNbjZmX2Joa1hnYzNzYXdhZDNTS1lfRV9iTXpTMGIxc2V3UkVUVklQM21RNl9wWGMwX3U1dEhYdHl5cGZZOFFZ?oc=5",
+   "tema": "penz",
+   "cim": "In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy",
+   "kivonat": "In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. - 24/7 Wall St.. In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. 24/7 Wall St.",
+   "szomoru": 3.0,
+   "latvanyos": 14.5,
+   "engagement": 20,
+   "pont": 33.0,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
    "id": "77a6645054",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlJUbVUtZ0NCbzVvX3VQZlRzZVloNkRQYzc4ZDBQcmJDbU5qX1g0TWVtdV9ka0pRSzJoN05wZ1lNV25BVm5EcXd6OFdlUUk4MDlReFp6d2xMaEJoZ1B2UU5BQ2s5Mm9LYk1FSFBsakZMZE5mN1U5Qy02U3hfWlItVldoeVlGM1RNUE9JLWpkRklhVWljWXRvWmhJWHBuZW1pUUItRWJfSEo?oc=5",
@@ -73,13 +91,30 @@
    "kivonat": "Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent",
    "szomoru": 0.0,
    "latvanyos": 15.0,
-   "engagement": 40,
-   "pont": 34.8,
+   "engagement": 30,
+   "pont": 34.5,
    "szog": [
     "a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
    "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "abd9e343f5",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlJ3RXNvN0hQb0hkUUxVN1JaVXhyVER5clBCVkNfb3U5RzhSU3RhRU1SYTlta19JMmVfY2lvQXBTWlp3VDRXdUFDQUJVVXdtYURVY21oT1FHbFpNOExKT0JLUlNWc0tlNmFHNUl5Mkl2Ylh1TnhMR1R3OURVYWh6LUhqdFFQT2ZXUGdMOQ?oc=5",
+   "tema": "penz",
+   "cim": "What Percentage of Retirees Have $3 Million? - SmartAsset.com",
+   "kivonat": "What Percentage of Retirees Have $3 Million? - SmartAsset.com. What Percentage of Retirees Have $3 Million? SmartAsset.com",
+   "szomoru": 0.0,
+   "latvanyos": 13.0,
+   "engagement": 55,
+   "pont": 31.2,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -91,8 +126,8 @@
    "kivonat": "ICE arrests Massachusetts lottery winner days after $1 million prize claim - KFOX. ICE arrests Massachusetts lottery winner days after $1 million prize claim KFOX",
    "szomoru": 0.0,
    "latvanyos": 14.0,
-   "engagement": 20,
-   "pont": 32.0,
+   "engagement": 10,
+   "pont": 31.1,
    "szog": [
     "a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
@@ -178,8 +213,8 @@
    "kivonat": "Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio - WKYC. Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio WKYC",
    "szomoru": 0.0,
    "latvanyos": 10.0,
-   "engagement": 45,
-   "pont": 25.0,
+   "engagement": 40,
+   "pont": 24.8,
    "szog": [
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
@@ -205,6 +240,24 @@
    "felhasznalva": false
   },
   {
+   "id": "9b0b60bd7c",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUXFtYkVBeVhKRzlOeUYwVi1aemVJRG53Z0Vpc08tMDBMMHVZcW5mZk5reVRSUnBzU19ud0dEUEpIRWdPekRvN2lMTmw5LWt5dmtrdTlSc3BxcmQtUmlTcGtvbGZGRnAxUkxtRDFFTTFucnhkdXpxNHNTSnZpUG85X3dWTDM0T3E3LTRpdWZ3bWpja2JRQWlhT2psVVJRVDhYMHpKVmxCUm5mcXJybnpmZTI0b0tKc2JKYzFxeHB2ZDhqeDR5VjFRRnRoNTY4UUNmNTI3YTBoQ3hLWjJVUmdrSmlZRnowaDdwTkZJckhR?oc=5",
+   "tema": "penz",
+   "cim": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.",
+   "kivonat": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This 24/7 Wall St.",
+   "szomoru": 0.0,
+   "latvanyos": 9.0,
+   "engagement": 35,
+   "pont": 22.7,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
    "id": "127154d9a3",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVHM4LUxlVWw0U0V3TGRxOGhhczBRQU04N1RNM0VLZHR1SUplMWdLVWNrT2NhWHRJWnQwTHR5a2p1MUw2YjVreHdqUUVGeDN6QlJ4emczRDBGMlR6NTVDcG9FdUZmWmxJNUtPSnJaTWNqdGlpakNaZFV3SXp1Zk0xdmQ0cEF3NVNDSkxULXpSMnFHTEpUbmhGS2U0SHdPcXBxYTR1TW9zaEl1bHJUU09xb19ieThvRWVhM2xTWEtab25MTFdUQ3hiYVU1YVZ6VUVIa2Z2Z2lBWWlpdjBRS0tKamNNZGx4MzBp?oc=5",
@@ -222,21 +275,39 @@
    "felhasznalva": false
   },
   {
-   "id": "9b0b60bd7c",
+   "id": "ca71bbad63",
    "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUXFtYkVBeVhKRzlOeUYwVi1aemVJRG53Z0Vpc08tMDBMMHVZcW5mZk5reVRSUnBzU19ud0dEUEpIRWdPekRvN2lMTmw5LWt5dmtrdTlSc3BxcmQtUmlTcGtvbGZGRnAxUkxtRDFFTTFucnhkdXpxNHNTSnZpUG85X3dWTDM0T3E3LTRpdWZ3bWpja2JRQWlhT2psVVJRVDhYMHpKVmxCUm5mcXJybnpmZTI0b0tKc2JKYzFxeHB2ZDhqeDR5VjFRRnRoNTY4UUNmNTI3YTBoQ3hLWjJVUmdrSmlZRnowaDdwTkZJckhR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGg3dUZCWEJlSEtELUlobWFfYUlKeFZyQkxUZC1zU1JJOERaM2JFQU9GV0o0Vl83anZnMGdtUXJqMm01bm5kcXV0UGJ4ZTR6MjAzV0oxNUNxYkczdXM0cUhHSDNySVhxdWI3LWpRZ1hzbThpX3hQT3diTVdBSWh3VnQxQTlWQXhfQW1QMDN1MUFOZEJrcDdOREt3?oc=5",
    "tema": "penz",
-   "cim": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.",
-   "kivonat": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This 24/7 Wall St.",
+   "cim": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - Yahoo Finance",
+   "kivonat": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - Yahoo Finance. Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This Yahoo Finance",
    "szomoru": 0.0,
    "latvanyos": 9.0,
-   "engagement": 25,
-   "pont": 22.2,
+   "engagement": 10,
+   "pont": 21.1,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
-   "talalt": "2026-12-15",
+   "talalt": "2026-12-16",
+   "felhasznalva": false
+  },
+  {
+   "id": "cd278c33df",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTdQMjJyb19CY19MbFFVcGhpS3BvelotUG9LbC1NLWVuaXVFb2Y1cHJVb2MydUgzNDZUOHNaakV6NGNiZTBsQ01Eb1RBTWRQODdpN2V2Qk14SG5pNmR3YTRrUUVIaTdNQ2sxWkxVXzdGVmdQc21KZFRNa0hWMFZxTWJRWlJZTTA3NFJ5U0Q5aDJHMzc0Tm5sQ2hFc0tVV0xFOTB3VmRLNEZzS2o3TWVCV1h2aTI2Rk5qaFFxVWlkdmZZR0dvZGJV?oc=5",
+   "tema": "penz",
+   "cim": "Visa Just Posted Record Revenue. Here's What $1,000 Invested 10 Years Ago Is Worth Today - 24/7 Wall St.",
+   "kivonat": "Visa Just Posted Record Revenue. Here's What $1,000 Invested 10 Years Ago Is Worth Today - 24/7 Wall St.. Visa Just Posted Record Revenue. Here's What $1,000 Invested 10 Years Ago Is Worth Today 24/7 Wall St.",
+   "szomoru": 0.0,
+   "latvanyos": 9.0,
+   "engagement": 5,
+   "pont": 20.3,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -276,24 +347,6 @@
    "felhasznalva": false
   },
   {
-   "id": "ca71bbad63",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGg3dUZCWEJlSEtELUlobWFfYUlKeFZyQkxUZC1zU1JJOERaM2JFQU9GV0o0Vl83anZnMGdtUXJqMm01bm5kcXV0UGJ4ZTR6MjAzV0oxNUNxYkczdXM0cUhHSDNySVhxdWI3LWpRZ1hzbThpX3hQT3diTVdBSWh3VnQxQTlWQXhfQW1QMDN1MUFOZEJrcDdOREt3?oc=5",
-   "tema": "penz",
-   "cim": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - Yahoo Finance",
-   "kivonat": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - Yahoo Finance. Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This Yahoo Finance",
-   "szomoru": 0.0,
-   "latvanyos": 9.0,
-   "engagement": 5,
-   "pont": 20.3,
-   "szog": [
-    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-16",
-   "felhasznalva": false
-  },
-  {
    "id": "fca770c8c7",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NSWdaVVBiR3Y5cGNwX1QtbU95dFVNS3l3ckcxTTd1Z1ZEQTdQOGYya2YzNVloWHBPLXJxOHhMdkFBZzNpcF9KQmV5b0ttSnRfMnFaUUQtZ3k5QjVmU0pIY0Nn?oc=5",
@@ -329,6 +382,41 @@
    "felhasznalva": false
   },
   {
+   "id": "6be2db791b",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOTBxaHZCTnlaeWszdDZ4YmJQSXNDNHAzeDczX202cHd5VWZqak9DdGJ4QlRtS3VGMUJORnR1U1RJOHJPNlZoM2RQamprU2hVTmlvLVdiVHRZUnMyWGo4R0U5VmRmeXZyamxObXdLeTRRUFctQ04wUzJZcXl0Z2c3cVJFcTRGRm43dFpSajdQSVV6UlFYdm1ZOGcydXpnZlVsbWtmbElWTzdmNXIxMkxkX0VaM0NxbmZ5Wnp5RlRGaE9CMFYtUFZJUTQtcWRCNVExU19WNA?oc=5",
+   "tema": "penz",
+   "cim": "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. - 24/7 Wall St.",
+   "kivonat": "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. - 24/7 Wall St.. Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. 24/7 Wall St.",
+   "szomoru": 0.0,
+   "latvanyos": 7.0,
+   "engagement": 15,
+   "pont": 17.6,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
+   "id": "3fc86e691d",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmdpNHJtWEh1QUl1QjZGckFFSFZNU21CdGlBd3VIa3poOWkzTGctMzd3QVUxM0NmMURMSldTSnVWUnRLY2h6dURMWVlXUmxTbEJoYllIMWdJMWxDejFXLTF5TTZUaEtIUzg3SnE1VmxMaDB5N1NYTkxkTk1sbzFGUXFHSGN0RVBhRExjZEJ4c196T2xvNGtNNTdwakRwbVFvTnBwMWxrWmI0dUU?oc=5",
+   "tema": "ido",
+   "cim": "Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle - E! News",
+   "kivonat": "Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle E! News",
+   "szomoru": 7.0,
+   "latvanyos": 0.0,
+   "engagement": 35,
+   "pont": 18.7,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
    "id": "cab797f6b7",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHZMVFZDajFMR090NjU0R1hqMXpPcXZVUEdDZGlJbnNRdUVMT3FueHd4OEtZbDFOdU5xTFc4bFNoV0p1X2Z0b2QwNXpMT2lNNC1VT081SDdxT2c3MnlJc2ROMVI0YXVzQ1d3YTJaRHEyenE4V1pOcjVOa01TVkJjQTExa2lMR2tzT1hHNFA1akhHT05fQ2VYYmZoOXl4dw?oc=5",
@@ -344,23 +432,6 @@
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
    "talalt": "2026-12-16",
-   "felhasznalva": false
-  },
-  {
-   "id": "3fc86e691d",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmdpNHJtWEh1QUl1QjZGckFFSFZNU21CdGlBd3VIa3poOWkzTGctMzd3QVUxM0NmMURMSldTSnVWUnRLY2h6dURMWVlXUmxTbEJoYllIMWdJMWxDejFXLTF5TTZUaEtIUzg3SnE1VmxMaDB5N1NYTkxkTk1sbzFGUXFHSGN0RVBhRExjZEJ4c196T2xvNGtNNTdwakRwbVFvTnBwMWxrWmI0dUU?oc=5",
-   "tema": "ido",
-   "cim": "Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle - E! News",
-   "kivonat": "Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over \"Intimate\" Photo of Dad Bruce Willis Amid Dementia Battle E! News",
-   "szomoru": 7.0,
-   "latvanyos": 0.0,
-   "engagement": 30,
-   "pont": 18.5,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-15",
    "felhasznalva": false
   },
   {
@@ -399,6 +470,24 @@
    "felhasznalva": false
   },
   {
+   "id": "c69008e657",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1JRN1U4QzZybFpzZnhsQjd3bVlBZkNOWEFLajJaNzhvbU9oYW9SQlg0QXlRN05RSERJREdIdkRUejhfX3A1VnhBbzQ0WHZCT2czTk5xYjhVb1dQNl9Xck53TTM0WnplTGNSYWVrcjQ2ZWlpc0lGbWZ5NnZFLV9nS1VCS0t1bmJONHV3bEVJclBSZVdlcjhBVl9seE92MFZ0WmtucVl1N0cwc2pZSGFYZmxEYXNHWXhVVkR6YnQ5dG5XVTg?oc=5",
+   "tema": "ido",
+   "cim": "Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen",
+   "kivonat": "Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen. Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry The Online Citizen",
+   "szomoru": 6.6,
+   "latvanyos": 0.0,
+   "engagement": 20,
+   "pont": 17.2,
+   "szog": [
+    "a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)",
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
    "id": "18242920e9",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3BGanotMVl3aUZiZDBNRWNVdkM0Z2o1T1BWb255V25SUUNRSFZGNThPUm9zY0lKb0N1SWg4YUNmRnlmTzByckc0cHhnN2dKMmVFck92UFhQYUpYQUJCcnN1a0dsS2xwaW1yYXhiOUk5Z2ZNeUV0Y1pUZVhJOW1rT2FLZ0tVUkQ3aUVYdnhhUU1xWUV1ZFVUNlpZVzhxZjVm?oc=5",
@@ -416,24 +505,6 @@
    "felhasznalva": false
   },
   {
-   "id": "c69008e657",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1JRN1U4QzZybFpzZnhsQjd3bVlBZkNOWEFLajJaNzhvbU9oYW9SQlg0QXlRN05RSERJREdIdkRUejhfX3A1VnhBbzQ0WHZCT2czTk5xYjhVb1dQNl9Xck53TTM0WnplTGNSYWVrcjQ2ZWlpc0lGbWZ5NnZFLV9nS1VCS0t1bmJONHV3bEVJclBSZVdlcjhBVl9seE92MFZ0WmtucVl1N0cwc2pZSGFYZmxEYXNHWXhVVkR6YnQ5dG5XVTg?oc=5",
-   "tema": "ido",
-   "cim": "Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen",
-   "kivonat": "Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen. Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry The Online Citizen",
-   "szomoru": 6.6,
-   "latvanyos": 0.0,
-   "engagement": 15,
-   "pont": 16.8,
-   "szog": [
-    "a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)",
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
    "id": "7249467bd7",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTlIRkVQSjROWm50S3FxZTU3THI1V0NPYThFRVpENThMZTlpLWc3VXdfYVcxTlFZeWhwc1ZxbTZKb0U2d3lXUEZuZFlEQm1RVGZxeW84V2dvb1BLVllIQU11SldhR0xOaF84RkNaOWFSeTFraFpYcm1UMFpDcFBsZnNzcU5CU1c1SWs1bVl6Ykw4bWRKVWUwRHdpR1M5Z3RrX1ZrcllWTzlwb0pYMXpVTE80WUlBX0o0TjlOSVU5X0RnZXlhZHBRemVOV1JJR01HZlF0M05iN1NCelBDMXN6UWN1bG1lVm1a?oc=5",
@@ -442,8 +513,8 @@
    "kivonat": "Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ myTalk 107.1",
    "szomoru": 6.0,
    "latvanyos": 0.0,
-   "engagement": 35,
-   "pont": 16.7,
+   "engagement": 40,
+   "pont": 16.8,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
@@ -469,12 +540,82 @@
    "felhasznalva": false
   },
   {
+   "id": "d3fc31607d",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHljTV92ZjdDQlpNWlNRT2h5RzNHYzZJR29FTTRrM3NvbkQ2MjQxcWpNWlU2NlNOa0ZrNEdTYWozR25KbmtYNVZ6YzFXZ3lDV09uYl9mbVJWcGxGUlQ1TlhxMy16eHRMcllZNkZXMXFoWl9ESVVOak5tQTFJLVdnLV9UNXZRNnhrX2FTMkR3V09TYU5kQTl5VTVHSGI?oc=5",
+   "tema": "penz",
+   "cim": "Spending 6 million VND on wedding gifts in one week, I regret my overly sociable youth. - Vietnam.vn",
+   "kivonat": "Spending 6 million VND on wedding gifts in one week, I regret my overly sociable youth. - Vietnam.vn. Spending 6 million VND on wedding gifts in one week, I regret my overly sociable youth. Vietnam.vn",
+   "szomoru": 5.0,
+   "latvanyos": 6.0,
+   "engagement": 15,
+   "pont": 15.6,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-16",
+   "felhasznalva": false
+  },
+  {
+   "id": "369c4b8611",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObl94Y2xxTU9aV0tZZkhsTXh0UHh1S2ZMbWpPcUNsNHM3aEVYYWlHQUNFY19qZDVBTDIwR2RYRTdPTjVnMVlZbDlTVXd5dTRpQzk5eHJTWEd2cGw4bXNwMW9oZFozdzk1M3NZb1l3eWVZRFE0SExjMnNVNWtWSnJOYW1LX1ZJc0t6OXpBQ1F1dXd6dTIxY3M5OXRoYw?oc=5",
+   "tema": "ido",
+   "cim": "80% of Homeowners Have Regrets About Buying a Home - MoneyLion",
+   "kivonat": "80% of Homeowners Have Regrets About Buying a Home - MoneyLion. 80% of Homeowners Have Regrets About Buying a Home MoneyLion",
+   "szomoru": 5.0,
+   "latvanyos": 3.0,
+   "engagement": 45,
+   "pont": 15.0,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
    "id": "365bfe3a1b",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZk9nRk95SmdHRTdrNnhZSHhPa2VuVmJQVVhqcGZfZmtwazBEWVIzc2hpbVZIN1E3MW1BalVYSG5qQnN4LWpmdkFoZExYSlpzX0NzUnlvOUE4RmhpNGVhN0tDcGNuclVlNS1aZDFocVBvTzdqRlhxZjBkS01lNGo3NG1tZTBabmRRWURObzdPeGxicnpUa00wWHZsRVJ3MHhBSThiajNnRU5zSmVPVktiRXUzbEQ4ZXA4d0VLMWlLS0hCX1ZyWnNVQ01NTV9RQdIB1gFBVV95cUxQNURNb3NTUnRaVE9hWEk5NW5XdTdhcm05WkFOMU8xNVdzdmV3OUdUeGpNUUdBd3ROdmgtNWdpWU9TanJ2YTFzYUlEcDRndXNja21NVW9XeUVucXNWTnBJeFhqckhOYk04RDAyR0MwTE1FY1VlU3Y5RVNyb3E3WjFiNXpSWEVIME9sNklrUjBEczlmUWhDdVo4V1YxcHZjWTljV3JXeFJpZXFJMEJHRklETTVuWExVVGtMcUQtYl9BN1ZPYUNtcDMxMlV5RGREbklMVUJpUnNR?oc=5",
    "tema": "penz",
    "cim": "26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan - NDTV",
    "kivonat": "26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan - NDTV. 26-Year-Old Google Employee Earns Rs 3 Crore, But Spends Under 10% To Retire Early. Here's His Plan NDTV",
+   "szomoru": 0.0,
+   "latvanyos": 6.0,
+   "engagement": 20,
+   "pont": 16.0,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "25f6a9ad17",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWFLVC10eFZ3QTZ5eVhCd1pfMkY3UEtZX2JEZW5sLURPcHV2M3BpUk8yR21nYzRmRS1xMGp0Z3ZQd25pVkVIeWJXTV9ZeHlWNnJVbFVmam10enZsT1FqQzRVdVdHcWxOQ3c4VW9vUVhNRTRfcG93WUhTTEhpcl92MlQxV09wa0NiQTFVZy1iSWpEbVpUbTByNVBkUGRPYjRNS3NDa2RSVVhVS08zUENnY0lXOVJKZFYwYmpJLUl0c3lKLWhRQTdrZzlB?oc=5",
+   "tema": "penz",
+   "cim": "Warren Buffett Said His Third-Best Investment Lost to the Stock Market. He Kept It for 68 Years Anyway - Money Talks News",
+   "kivonat": "Warren Buffett Said His Third-Best Investment Lost to the Stock Market. He Kept It for 68 Years Anyway - Money Talks News. Warren Buffett Said His Third-Best Investment Lost to the Stock Market. He Kept It for 68 Years Anyway Money Talks News",
+   "szomoru": 0.0,
+   "latvanyos": 5.0,
+   "engagement": 40,
+   "pont": 14.8,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
+   "id": "22395c7652",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjIwZ0tuOXFjZkNZcGU5aFI4V09xWEsxNlI0UUM4anAxUHNJV1hHNkZvaGFhbGxvUEpOWkJiMXh6NTBuNGE0NFNoMHZfbEZzeFFPc0hneDVpT25CdnZERjYtWXdqTGhRN0hDckVmd0dIMVpzdm5xWnBEc2YwTDFsbHFVVlV5cnpZbjR4bl9vVjR1bkNzVUZhM3dPVzBURExMc2x6MHBUXzItTFNvdWRqeFJOMzRlLUxBZGNGbG1R0gHDAUFVX3lxTE9CWXNpR1FtVTVEUkRrb2k2QUloNDRxVUc4WU5kLWhsOFN5VXpVZ1FxSUthRVVvQTB6aEo1Ykt4X1FVTHpsRTgyNS05N1NzOG1yMnpTMFRjQjZBdjlNRlZWXzJhSEI5c09aeFE2LURwSERnb1ZnWndYOG1aNGNuN1FUSHJ1MHhsZU1Kd0tKVzBfcEs4QzA0bVJqcmVBUWt0ZzZxZ3laclNUUDNZNG5HY0hzTVhrelBpOXBIRWY5MkpyT01yVQ?oc=5",
+   "tema": "penz",
+   "cim": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18",
+   "kivonat": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18. Retire in your 40s: Why starting investments early is only part of the plan CNBC TV18",
    "szomoru": 0.0,
    "latvanyos": 6.0,
    "engagement": 15,
@@ -504,6 +645,23 @@
    "felhasznalva": false
   },
   {
+   "id": "61a3980377",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlFUMUdQOFU0SmxyVkRRS0ZWWXlVQWRGb2RERk5zSUtUVHFrUXR4TFhUOGNXV01wU0IyX3MxZi13OWUtNkJZcHdsb05ZVFhyS3JpVC1OVU9rVUhyQjBZNE9oUFFuaHE1cWtQQTFOY0xPUDF3MWVKa3A2cTZOR1FGVkxLZ3Q?oc=5",
+   "tema": "ido",
+   "cim": "Karolyn Grimes, Star of 'It’s a Wonderful Life,' Regrets Not Watching the Film Sooner - AOL.com",
+   "kivonat": "Karolyn Grimes, Star of 'It’s a Wonderful Life,' Regrets Not Watching the Film Sooner - AOL.com. Karolyn Grimes, Star of 'It’s a Wonderful Life,' Regrets Not Watching the Film Sooner AOL.com",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
+   "engagement": 30,
+   "pont": 14.5,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
    "id": "166809bd38",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaS1JQ3JHc0wyZEhoQURkWXNnanZWQ3BSRmNuT3d0RkNVS2hSY0ppZU50eXpkMUhyN044WXRyWk5lYzJYT2ZwdThHMDNRUS00b1EzdG02Q093WXJ6bzNLZlBIZnZ6YndNMWdsNWJUWVltVXRaVUExYkhQZF9iRlBReQ?oc=5",
@@ -512,26 +670,8 @@
    "kivonat": "See what £10,000 invested in Nvidia shares 10 years ago is worth after last week’s madness - Yahoo Finance UK. See what £10,000 invested in Nvidia shares 10 years ago is worth after last week’s madness Yahoo Finance UK",
    "szomoru": 0.0,
    "latvanyos": 5.0,
-   "engagement": 55,
-   "pont": 15.2,
-   "szog": [
-    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "22395c7652",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjIwZ0tuOXFjZkNZcGU5aFI4V09xWEsxNlI0UUM4anAxUHNJV1hHNkZvaGFhbGxvUEpOWkJiMXh6NTBuNGE0NFNoMHZfbEZzeFFPc0hneDVpT25CdnZERjYtWXdqTGhRN0hDckVmd0dIMVpzdm5xWnBEc2YwTDFsbHFVVlV5cnpZbjR4bl9vVjR1bkNzVUZhM3dPVzBURExMc2x6MHBUXzItTFNvdWRqeFJOMzRlLUxBZGNGbG1R0gHDAUFVX3lxTE9CWXNpR1FtVTVEUkRrb2k2QUloNDRxVUc4WU5kLWhsOFN5VXpVZ1FxSUthRVVvQTB6aEo1Ykt4X1FVTHpsRTgyNS05N1NzOG1yMnpTMFRjQjZBdjlNRlZWXzJhSEI5c09aeFE2LURwSERnb1ZnWndYOG1aNGNuN1FUSHJ1MHhsZU1Kd0tKVzBfcEs4QzA0bVJqcmVBUWt0ZzZxZ3laclNUUDNZNG5HY0hzTVhrelBpOXBIRWY5MkpyT01yVQ?oc=5",
-   "tema": "penz",
-   "cim": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18",
-   "kivonat": "Retire in your 40s: Why starting investments early is only part of the plan - CNBC TV18. Retire in your 40s: Why starting investments early is only part of the plan CNBC TV18",
-   "szomoru": 0.0,
-   "latvanyos": 6.0,
-   "engagement": 10,
-   "pont": 15.1,
+   "engagement": 60,
+   "pont": 15.4,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
@@ -554,23 +694,6 @@
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "d3fc31607d",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHljTV92ZjdDQlpNWlNRT2h5RzNHYzZJR29FTTRrM3NvbkQ2MjQxcWpNWlU2NlNOa0ZrNEdTYWozR25KbmtYNVZ6YzFXZ3lDV09uYl9mbVJWcGxGUlQ1TlhxMy16eHRMcllZNkZXMXFoWl9ESVVOak5tQTFJLVdnLV9UNXZRNnhrX2FTMkR3V09TYU5kQTl5VTVHSGI?oc=5",
-   "tema": "penz",
-   "cim": "Spending 6 million VND on wedding gifts in one week, I regret my overly sociable youth. - Vietnam.vn",
-   "kivonat": "Spending 6 million VND on wedding gifts in one week, I regret my overly sociable youth. - Vietnam.vn. Spending 6 million VND on wedding gifts in one week, I regret my overly sociable youth. Vietnam.vn",
-   "szomoru": 5.0,
-   "latvanyos": 6.0,
-   "engagement": 5,
-   "pont": 14.3,
-   "szog": [
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-16",
    "felhasznalva": false
   },
   {
@@ -694,6 +817,23 @@
    "felhasznalva": false
   },
   {
+   "id": "1e6531531a",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZTBZSEdFZU0yZktBUmhnOHJrS2dFdmZPTTE2UzViRktXSkN2dDUzVkJjMDB2aWFGLXNmbHlRRGN0cjJKT2diNzdaRjdLR1ZtYTRIcTRoSmJ6RDFBUXJFWVNNa1NoMEdEM3pkWGpfZTZkSjZBbDFPQnFuMUhXRjZSc2FRUG5KeXRrUzJEWU1vV0x4UF85TThQeFV0b2pwM3MxX28ySEdySEtDSGVpVlVWeEd6dk1mb3J3TE40VlBTQ3FqNmFibkg5UE52N2U0d0Q2SVlBMkh5MHRiZzY2N3Fpcw?oc=5",
+   "tema": "ido",
+   "cim": "‘You’ll regret not doing it, so have faith in yourself’ Women support women at Preston business event - Lancashire Evening Post",
+   "kivonat": "‘You’ll regret not doing it, so have faith in yourself’ Women support women at Preston business event - Lancashire Evening Post. ‘You’ll regret not doing it, so have faith in yourself’ Women support women at Preston business event Lancashire Evening Post",
+   "szomoru": 5.0,
+   "latvanyos": 0.0,
+   "engagement": 5,
+   "pont": 12.3,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
    "id": "ca4e29e751",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnc4RmlaV2FMMVdqeXBtU3NkOVNFUHltdVg5bVNXSmNhRDU5dElLOEUtc2ZPWGJNZ1BjUjJBdW5IWC1lUEtQcVI5YlMyYlFsQnpSMHEwZ1FIMEtfbHpNTFhMRWtzZkFDdk1iWDJ0WnFvM3BuZHF3cjgxam4wdzJ4LVBR?oc=5",
@@ -708,6 +848,23 @@
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "5102b63abe",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJSR2d3Wjc5VVd3SjIyRDJVczB1dnVxRlRnMnl0T0dRZmE3X2FUc1d5VnVSV09MSmdGblRJMlBjVlY0Rm4xVVp4RHlZRE1faTdtNXJ1Mk91azBGREJ6M0NKdkRDTm9zVkt0OGpENm14TldMLUg4aHA1VmFYVzhYWG8ybEJXRVNyd2kw?oc=5",
+   "tema": "penz",
+   "cim": "5 Retirement Regrets Current Retirees Want You To Avoid - AOL.co.uk",
+   "kivonat": "5 Retirement Regrets Current Retirees Want You To Avoid - AOL.co.uk. 5 Retirement Regrets Current Retirees Want You To Avoid AOL.co.uk",
+   "szomoru": 5.0,
+   "latvanyos": 4.5,
+   "engagement": 10,
+   "pont": 12.1,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -745,6 +902,23 @@
    "felhasznalva": false
   },
   {
+   "id": "2bbdd968a9",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHFkemdQSm5QcS1FanZHME5IWnlKb0hRTGVRUEZwanpCeWlMVFRhMXVCbzhGSWx1NXoxU1BCV3BTbEh1OXc2TUxGS2dDTzB5bXctQ21pMnV2WDNKb2FsVzJiS2JVUDB1d3dsS2dGY25raHJiVWtXa2xyMkVjTDlQNXNuTlRMUkFUYXN0bg?oc=5",
+   "tema": "penz",
+   "cim": "Retirement Budget Mistakes That Quietly Drain Elder Savings - MoneyLion",
+   "kivonat": "Retirement Budget Mistakes That Quietly Drain Elder Savings - MoneyLion. Retirement Budget Mistakes That Quietly Drain Elder Savings MoneyLion",
+   "szomoru": 0.0,
+   "latvanyos": 3.0,
+   "engagement": 50,
+   "pont": 11.1,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
+   "felhasznalva": false
+  },
+  {
    "id": "bd006b5848",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNeWU5YWF6QUIyYmpZdjBzRXpnd1V6ZzRuNWdxeUw2bnFudVdrUERpNlNRYW5EWFhURnpmbXNmZktPVnBkYXNqZUhjWXp4enVOY3E2c1cyNl90ZWdUM3I4dzNneWo0TzRKNzRkbGpsX29zYk4wZDJDLXh5X0YxMDNqTTVJYmlnRVM2LVo2b2Z2ZkpzY1JnZEhycVo3QnVpa25lODFoNjBZTl9Hd0ExQzJLWERrSHBCa1kyZzNNbXAwWDZJRkxqQUdndFVQTDBVZ0JqY1FBVWJIaXJjTzZwVkotVDlHbHZNQ0NYVjVqZUtHVk1YTUFKOHB1R2lDbXc2eHZFX0NOZE00cXN0TFFGaGlPalVwVG1mN0NPS3ZTRXhCS21VNEdqR1FpM3FmZG9nakhfUkdlQVhlempERjFVNi1VOFlLVy1jS25MdHlVcDg2XznSAdYCQVVfeXFMT251UEZmbW96NEJucG1jMUJLYWRhams5bzhtWW5ISFZWQnVDLVVRSWNUaUlJbGZ3RGtZZVAxNUExQXVuNHQtOTZOM3JKejc5RDE3QmxUZWVGbGRIdmxiZ0FHcmR5RUJzODNLRjlROXJXc3A1aWFuRXNzcTZGR2U5dWFDRU9LMHRaU3JYaUlUdldqT0M2RUxWT3RyYTUwSHZXQnJ1V09kb3ctRU1fa1I4QnR3QXYyVmFNX19SN1ViVzA4ZjhLOXBFYXlJd2hKSmc1NTNaUHJDMzdFa050TTBrTUdZUXRJcHAzWWgxSGxYaHF0cWQtUTh5bl84X001Z3VMT3oxaWRBYVpCd3FMVVNBQWQ2TVlaWmRidG50SDROX1ZEUTRvZGc2bWRNVnVpYVNpdDVicnhZTjZDS3JCczY0Z0V5Q0QwUW5hbUhVSTJabEgwN1hpV1JR?oc=5",
@@ -777,6 +951,23 @@
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
    "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "c170c4fca3",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EQzhrSm1lSzFUWC1PMUVwMnhQMmdwQXlYX2NBSmJNRkZJaXhKUFBjQWJkVVE0a1U3emtZUGVWRXdLSHU3ZlBHLTZSeEFYVDFIZmwxSGNhcjlvd25yRHprUFhtd2ZteGpVMUh6aWxueUlmRzM5ZDlvV0stVVU4QQ?oc=5",
+   "tema": "penz",
+   "cim": "How Much You Should Save Every Paycheck on a $100K Salary - AOL.com",
+   "kivonat": "How Much You Should Save Every Paycheck on a $100K Salary - AOL.com. How Much You Should Save Every Paycheck on a $100K Salary AOL.com",
+   "szomoru": 0.0,
+   "latvanyos": 4.0,
+   "engagement": 5,
+   "pont": 10.3,
+   "szog": [
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -822,12 +1013,47 @@
    "kivonat": "Laid Off Near Retirement: How to Bridge the Gap - Britannica. Laid Off Near Retirement: How to Bridge the Gap Britannica",
    "szomoru": 0.0,
    "latvanyos": 3.0,
-   "engagement": 40,
-   "pont": 10.8,
+   "engagement": 45,
+   "pont": 11.0,
    "szog": [
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
    "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "dfd6376c60",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4d1QydGl0SnFQM3BRa0NFYnI3dlV6V0JPU0hoVDBuQ3dUZnhvQ3NSbUJ1a0d1azNJM3h5dTdkbnNHUEFfMzQ1SXlNQUwzbzd6Z3JMcVZhYnJoYmFsb1dVNGJucVhaX3gySGItMTJ5NkRxTkZIcHpidkswWTR3QdIBgwFBVV95cUxQb0tiWjFYd3RaNDVSa2E1Ul9TRGE1cnJmWVVxNDJxQXdnaTJUcDVoeXZBeXNPdHpuWWRnSFBPandWNU1SdVd3TFk1MUt1eDBtdkxzUVQzNThWaGYwLXNtak1xVW1zR1k5S2JmNldETkpEZk80QUx4Qm9VZlF3eWgxZmNpaw?oc=5",
+   "tema": "penz",
+   "cim": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach - CNBC",
+   "kivonat": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach - CNBC. Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach CNBC",
+   "szomoru": 0.0,
+   "latvanyos": 3.0,
+   "engagement": 45,
+   "pont": 11.0,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "173420d771",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWU14cmNOb08yY2pRc055dmxwbFBzWlFiTlJ4THhNVmpmZ1BYTWp3Uks3Q2hfeERYamdpWGpZV0lNSXdCVUJNWUprUy01TnhHN0lPcFhYa1B0V25XUEhKZTZxQVN4dXhWa3JhRFA0b1A1OUZoeUFfSVdGYktGQVRaeFFFUUlRTWtJZjBua2MwVHlQaTJmVVZhSy1pOGxabFlNQXU2RVJqS0xtdTI1b1padzdqcGxuNFVMTzVV?oc=5",
+   "tema": "ido",
+   "cim": "Eamonn Holmes son Declan reveals touching final podcast conversation with late father - Geo News",
+   "kivonat": "Eamonn Holmes son Declan reveals touching final podcast conversation with late father - Geo News. Eamonn Holmes son Declan reveals touching final podcast conversation with late father Geo News",
+   "szomoru": 3.0,
+   "latvanyos": 0.0,
+   "engagement": 25,
+   "pont": 10.2,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -848,24 +1074,6 @@
    "felhasznalva": false
   },
   {
-   "id": "dfd6376c60",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4d1QydGl0SnFQM3BRa0NFYnI3dlV6V0JPU0hoVDBuQ3dUZnhvQ3NSbUJ1a0d1azNJM3h5dTdkbnNHUEFfMzQ1SXlNQUwzbzd6Z3JMcVZhYnJoYmFsb1dVNGJucVhaX3gySGItMTJ5NkRxTkZIcHpidkswWTR3QdIBgwFBVV95cUxQb0tiWjFYd3RaNDVSa2E1Ul9TRGE1cnJmWVVxNDJxQXdnaTJUcDVoeXZBeXNPdHpuWWRnSFBPandWNU1SdVd3TFk1MUt1eDBtdkxzUVQzNThWaGYwLXNtak1xVW1zR1k5S2JmNldETkpEZk80QUx4Qm9VZlF3eWgxZmNpaw?oc=5",
-   "tema": "penz",
-   "cim": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach - CNBC",
-   "kivonat": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach - CNBC. Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach CNBC",
-   "szomoru": 0.0,
-   "latvanyos": 3.0,
-   "engagement": 35,
-   "pont": 10.7,
-   "szog": [
-    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
-    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
    "id": "c35e5cfe78",
    "source": "hír",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUFrRC1ibHpjaU01MGpYQWZwcjIxckNfSXZkZS1QTmU5bmMzYi1fSklZYmUwTWx3RmktSHVNOURNNWptWjNRQW1xd3U0VFh5UjJiUDFPZGdpcGQ5ZzdMX1M1OEpRcHdwRW5lNk1kcHNGQzJCLXZLR2U2NEk0TldzV01ST1l4RU1DZTBGWEFtZ2VFSEJmQlNNQ3JvTTdRcURyaTlj?oc=5",
@@ -874,8 +1082,8 @@
    "kivonat": "Father remembers son killed in Milwaukee mosque shooting - NPR. Father remembers son killed in Milwaukee mosque shooting NPR",
    "szomoru": 3.0,
    "latvanyos": 0.0,
-   "engagement": 30,
-   "pont": 10.5,
+   "engagement": 35,
+   "pont": 10.7,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
@@ -891,8 +1099,8 @@
    "kivonat": "What Is the FIRE Movement (and Can You Really Retire by 30)? (2026) - Shopify. What Is the FIRE Movement (and Can You Really Retire by 30)? (2026) Shopify",
    "szomoru": 0.0,
    "latvanyos": 3.0,
-   "engagement": 20,
-   "pont": 10.0,
+   "engagement": 25,
+   "pont": 10.2,
    "szog": [
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
@@ -908,13 +1116,31 @@
    "kivonat": "Warren Buffett, the billionaire sage of investing, dies at age 96 - CNBC. Warren Buffett, the billionaire sage of investing, dies at age 96 CNBC",
    "szomoru": 0.0,
    "latvanyos": 3.0,
-   "engagement": 15,
-   "pont": 9.6,
+   "engagement": 25,
+   "pont": 10.2,
    "szog": [
     "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
     "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
    ],
    "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "862fd5e00d",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYTNvY3lxcEdEaTZjWkx6ZkZlYW5hVVp3V29fU0hZSEdGaXRFYUpMTUd5SkNHemt2OWllOFBTTDY5SkVPUy1Kcl9xOWpQQTJMR0VhWGhua2ZERmxLek1YSTJhNlJGalZPYWVMN2xLSUVXSEY3bzVyZC1kcUxORlM3eTU0WjFqQ09sbV91Z2hmbzg2bWxaZkpYaE9PX0VFR1h5cmRhTTAyT0pfZEswejI4SUVTUTFMYl9KdmZpcDBjTjFMdmxmV2dKbllvcUNnSHFrcHZreWNQV0syMW5ZYlZuMXFXbzF6M2Q1?oc=5",
+   "tema": "penz",
+   "cim": "After an S&P 500 Correction, Your Money Could Double in 4 Years. Stock Market History Shows Reasons for Hope. - The Motley Fool",
+   "kivonat": "After an S&P 500 Correction, Your Money Could Double in 4 Years. Stock Market History Shows Reasons for Hope. - The Motley Fool. After an S&P 500 Correction, Your Money Could Double in 4 Years. Stock Market History Shows Reasons for Hope. The Motley Fool",
+   "szomoru": 0.0,
+   "latvanyos": 2.0,
+   "engagement": 50,
+   "pont": 9.1,
+   "szog": [
+    "évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám",
+    "két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -944,8 +1170,8 @@
    "kivonat": "Heath Ledger's father opens up about the family's last conversation with Heath - Entertainment.ie. Heath Ledger's father opens up about the family's last conversation with Heath Entertainment.ie",
    "szomoru": 2.0,
    "latvanyos": 0.0,
-   "engagement": 40,
-   "pont": 8.8,
+   "engagement": 45,
+   "pont": 9.0,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
@@ -995,12 +1221,63 @@
    "kivonat": "S’pore ultramarathoner, 73, takes on 217km Brazil challenge to raise funds for needy kids in Thailand - The Straits Times. S’pore ultramarathoner, 73, takes on 217km Brazil challenge to raise funds for needy kids in Thailand The Straits Times",
    "szomoru": 2.0,
    "latvanyos": 0.0,
-   "engagement": 35,
-   "pont": 8.7,
+   "engagement": 30,
+   "pont": 8.5,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "1c91cf484f",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNanlHbVpoTDB3MlRVM3B2NS11UkdXb3IxSjVsZ1ZqUks1ZmFOMGpDcWxGVm8yX2JSc0RNSDNWa2x3cmJhQUNOWmdQd3hSRjdtMGlzRGNiUXJyc0F2SC1YcWUwMWpOZTFHc29KUVV1cWNwTmtjWm1vdjAwNEd6U3pPZnhCemNZN3pVWWdOb043MlJ3bnkyNmJZOEU4OWhtbTVfSUJLSFN4al9ETWM3RWVvaTdockE5WVA0QjcwRXpBUW9nRE40UVQ2dUxqZktiQWFuZW80?oc=5",
+   "tema": "ido",
+   "cim": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life",
+   "kivonat": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life has been for him following the death of his father, Jorge, in August. Read the details about his vulnerable interview in the comments. - Facebook. Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how diffic",
+   "szomoru": 2.0,
+   "latvanyos": 0.0,
+   "engagement": 30,
+   "pont": 8.5,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-15",
+   "felhasznalva": false
+  },
+  {
+   "id": "f47a3dd0ff",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjgyYkdiMUJFZ3M4cHQzTzNHS3pDRW9YZXhjX0pkcUQ5SEE2cWl5a05CSzRWZ2puMHFGc0R0RFcwMnNQV01Hbm02R3FBaUxCM2RidmVxRG1vYV9rZGtGTFIwN09UdGhUYkNRUGhLSUo5RjZ6YWRHeWRWY1pkWG8tRVFEWUJialhQLUFSWG5UemJ0NzJ3MHlTWmlBY1o2bWxzUXNxS0psSDJMcUlQUzgtZG4zTXoydklMOEg4b1Bza3Q?oc=5",
+   "tema": "ido",
+   "cim": "Maryland woman lost $13,500 to a lottery scam. Her daughter stopped another $18,000. - WMAR 2 News Baltimore",
+   "kivonat": "Maryland woman lost $13,500 to a lottery scam. Her daughter stopped another $18,000. - WMAR 2 News Baltimore. Maryland woman lost $13,500 to a lottery scam. Her daughter stopped another $18,000. WMAR 2 News Baltimore",
+   "szomoru": 2.0,
+   "latvanyos": 10.0,
+   "engagement": 20,
+   "pont": 8.0,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-16",
+   "felhasznalva": false
+  },
+  {
+   "id": "e39f6f4901",
+   "source": "hír",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRW1jd28ydFNObXJVR0hzRFV0S2t3WUEwNUJGcVRhUHVTdER0a3RzNUhQS0xkVkFta3MtalQ3WUNYMklLVFhab0JUUG5rNEszYVhJbEQwQkZXODJUOHJNaVFKQm0tNmlZZGZpdk9qakY4UzNLVURjWE5mWGxVeWhVYUhTYlU0ZFdlUmNUWDZyVXRzNEJUTlBxZW1DdndGMmJ2Z2Vid3diN1JOVzFSU29UeXE4LW5Bc2I5RTc2S2J3TWpRd0Y0dTBvaC1lb0pxa1VtSkVjMWExNl9oZw?oc=5",
+   "tema": "ido",
+   "cim": "Musician Interview: A Letter to a Father He'd Never Met - How Devon Allman Became Keeper of the Allman Brothers Flame - The Arts Fuse",
+   "kivonat": "Musician Interview: A Letter to a Father He'd Never Met - How Devon Allman Became Keeper of the Allman Brothers Flame - The Arts Fuse. Musician Interview: A Letter to a Father He'd Never Met - How Devon Allman Became Keeper of the Allman Brothers Flame The Arts Fuse",
+   "szomoru": 2.0,
+   "latvanyos": 0.0,
+   "engagement": 15,
+   "pont": 7.6,
+   "szog": [
+    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
+   ],
+   "talalt": "2026-12-17",
    "felhasznalva": false
   },
   {
@@ -1012,8 +1289,8 @@
    "kivonat": "Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past - International Documentary Association. Blunt Trauma: Ashley Da-Lê Duong on Using Her Film, ‘Ba’s Book,’ to Confront Her Father’s Past International Documentary Association",
    "szomoru": 2.0,
    "latvanyos": 0.0,
-   "engagement": 25,
-   "pont": 8.2,
+   "engagement": 20,
+   "pont": 8.0,
    "szog": [
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
@@ -1035,40 +1312,6 @@
     "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
    ],
    "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "1c91cf484f",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNanlHbVpoTDB3MlRVM3B2NS11UkdXb3IxSjVsZ1ZqUks1ZmFOMGpDcWxGVm8yX2JSc0RNSDNWa2x3cmJhQUNOWmdQd3hSRjdtMGlzRGNiUXJyc0F2SC1YcWUwMWpOZTFHc29KUVV1cWNwTmtjWm1vdjAwNEd6U3pPZnhCemNZN3pVWWdOb043MlJ3bnkyNmJZOEU4OWhtbTVfSUJLSFN4al9ETWM3RWVvaTdockE5WVA0QjcwRXpBUW9nRE40UVQ2dUxqZktiQWFuZW80?oc=5",
-   "tema": "ido",
-   "cim": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life",
-   "kivonat": "Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how difficult life has been for him following the death of his father, Jorge, in August. Read the details about his vulnerable interview in the comments. - Facebook. Lionel Messi has revealed a rare glimpse behind his granite exterior. In his remarkable ESPN interview, Messi spoke about how diffic",
-   "szomoru": 2.0,
-   "latvanyos": 0.0,
-   "engagement": 20,
-   "pont": 8.0,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-15",
-   "felhasznalva": false
-  },
-  {
-   "id": "f47a3dd0ff",
-   "source": "hír",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjgyYkdiMUJFZ3M4cHQzTzNHS3pDRW9YZXhjX0pkcUQ5SEE2cWl5a05CSzRWZ2puMHFGc0R0RFcwMnNQV01Hbm02R3FBaUxCM2RidmVxRG1vYV9rZGtGTFIwN09UdGhUYkNRUGhLSUo5RjZ6YWRHeWRWY1pkWG8tRVFEWUJialhQLUFSWG5UemJ0NzJ3MHlTWmlBY1o2bWxzUXNxS0psSDJMcUlQUzgtZG4zTXoydklMOEg4b1Bza3Q?oc=5",
-   "tema": "ido",
-   "cim": "Maryland woman lost $13,500 to a lottery scam. Her daughter stopped another $18,000. - WMAR 2 News Baltimore",
-   "kivonat": "Maryland woman lost $13,500 to a lottery scam. Her daughter stopped another $18,000. - WMAR 2 News Baltimore. Maryland woman lost $13,500 to a lottery scam. Her daughter stopped another $18,000. WMAR 2 News Baltimore",
-   "szomoru": 2.0,
-   "latvanyos": 10.0,
-   "engagement": 15,
-   "pont": 7.6,
-   "szog": [
-    "Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el"
-   ],
-   "talalt": "2026-12-16",
    "felhasznalva": false
   },
   {
