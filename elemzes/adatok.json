@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:43 UTC",
+ "updated": "2026-12-17 03:47 UTC",
  "error": "",
  "videos": [
   {
@@ -2500,7 +2500,7 @@
    "posted_at": "2026-12-05T12:39:08",
    "youtube_id": "8sVQd4au1R4",
    "views": 1313,
-   "avg_pct": 55.83,
+   "avg_pct": 55.88000000000001,
    "avg_s": 13,
    "likes": 25,
    "comments": 0,
@@ -2511,7 +2511,7 @@
     "youtube": {
      "views": 1313,
      "source": "api",
-     "avg_pct": 55.83,
+     "avg_pct": 55.88000000000001,
      "avg_s": 13.0
     }
    },
@@ -7219,7 +7219,7 @@
    "posted_at": "2026-12-10T23:12:24",
    "youtube_id": "l1IrMkeutJs",
    "views": 1014,
-   "avg_pct": 55.17999999999999,
+   "avg_pct": 54.99000000000001,
    "avg_s": 17,
    "likes": 4,
    "comments": 1,
@@ -7230,7 +7230,7 @@
     "youtube": {
      "views": 1014,
      "source": "api",
-     "avg_pct": 55.17999999999999,
+     "avg_pct": 54.99000000000001,
      "avg_s": 17.0
     }
    },
@@ -9031,7 +9031,7 @@
    "posted_at": "2026-12-11T15:02:17",
    "youtube_id": "5ss8QWiI570",
    "views": 715,
-   "avg_pct": 61.3,
+   "avg_pct": 61.199999999999996,
    "avg_s": 17,
    "likes": 8,
    "comments": 0,
@@ -9042,7 +9042,7 @@
     "youtube": {
      "views": 715,
      "source": "api",
-     "avg_pct": 61.3,
+     "avg_pct": 61.199999999999996,
      "avg_s": 17.0
     }
    },
@@ -10810,7 +10810,7 @@
    "posted_at": "2026-12-12T23:10:43",
    "youtube_id": "ccQxDSsZCuY",
    "views": 743,
-   "avg_pct": 49.76,
+   "avg_pct": 49.82,
    "avg_s": 20,
    "likes": 8,
    "comments": 0,
@@ -10821,7 +10821,7 @@
     "youtube": {
      "views": 743,
      "source": "api",
-     "avg_pct": 49.76,
+     "avg_pct": 49.82,
      "avg_s": 20.0
     }
    },
@@ -15722,7 +15722,7 @@
    "posted_at": "2026-12-11T22:55:35",
    "youtube_id": "bw7yvYchjhU",
    "views": 991,
-   "avg_pct": 37.53,
+   "avg_pct": 37.48,
    "avg_s": 12,
    "likes": 3,
    "comments": 0,
@@ -15733,7 +15733,7 @@
     "youtube": {
      "views": 991,
      "source": "api",
-     "avg_pct": 37.53,
+     "avg_pct": 37.48,
      "avg_s": 12.0
     }
    },
@@ -16302,7 +16302,7 @@
    "duration": 25.8,
    "posted_at": "2026-12-15T14:45:34",
    "youtube_id": "yspG_3bI8tg",
-   "views": 67,
+   "views": 70,
    "avg_pct": null,
    "avg_s": null,
    "likes": 2,
@@ -16312,7 +16312,32 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 67,
+     "views": 70,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-15-12",
+   "title": "How many calls does your dad have left?",
+   "kind": "film",
+   "topic": "parents_grandparents",
+   "title_shape": "question",
+   "duration": 29.3,
+   "posted_at": "2026-12-16T21:21:26",
+   "youtube_id": "2_2jgiqv0rM",
+   "views": 692,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 10,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 692,
      "source": "api"
     }
    },
@@ -16327,7 +16352,7 @@
    "duration": 28.0,
    "posted_at": "2026-12-15T21:23:58",
    "youtube_id": "XlxIVYxnIa4",
-   "views": 1096,
+   "views": 1101,
    "avg_pct": null,
    "avg_s": null,
    "likes": 15,
@@ -16337,7 +16362,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 1096,
+     "views": 1101,
      "source": "api"
     }
    },
@@ -16352,17 +16377,17 @@
    "duration": 28.2,
    "posted_at": "2026-12-16T14:11:33",
    "youtube_id": "s-aiwUxQTKw",
-   "views": 906,
+   "views": 1156,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 17,
+   "likes": 15,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 906,
+     "views": 1156,
      "source": "api"
     }
    },
@@ -16377,7 +16402,7 @@
    "duration": 32.4,
    "posted_at": "2026-12-15T18:11:33",
    "youtube_id": "PL7wCOuGHpw",
-   "views": 360,
+   "views": 405,
    "avg_pct": null,
    "avg_s": null,
    "likes": 5,
@@ -16387,7 +16412,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 360,
+     "views": 405,
      "source": "api"
     }
    },
@@ -16446,16 +16471,16 @@
    "score": 0.55
   },
   "film": {
-   "n": 5,
-   "views": 2429,
+   "n": 6,
+   "views": 3424,
    "score": 0.0
   }
  },
  "by_topic": {
   "parents_grandparents": {
-   "n": 7,
-   "views": 3366,
-   "score": 0.318
+   "n": 8,
+   "views": 4308,
+   "score": 0.279
   },
   "kids": {
    "n": 7,
@@ -16464,13 +16489,13 @@
   },
   "money": {
    "n": 7,
-   "views": 3905,
+   "views": 3953,
    "score": 0.353
   },
   "work_life": {
    "n": 8,
    "views": 4271,
-   "score": 0.453
+   "score": 0.452
   },
   "phone": {
    "n": 3,
@@ -16479,7 +16504,7 @@
   },
   "partner": {
    "n": 2,
-   "views": 1139,
+   "views": 1144,
    "score": 0.178
   },
   "friends": {
@@ -16496,34 +16521,34 @@
   },
   "30-45 s": {
    "n": 14,
-   "views": 10318,
+   "views": 10363,
    "score": 0.448
   },
   "15-30 s": {
-   "n": 13,
-   "views": 9724,
-   "score": 0.422
+   "n": 14,
+   "views": 10674,
+   "score": 0.392
   }
  },
  "by_title": {
   "number": {
    "n": 7,
-   "views": 4756,
+   "views": 4761,
    "score": 0.448
   },
   "question": {
-   "n": 7,
-   "views": 4337,
-   "score": 0.447
+   "n": 8,
+   "views": 5032,
+   "score": 0.391
   },
   "two_beat": {
    "n": 11,
-   "views": 9101,
+   "views": 9351,
    "score": 0.437
   },
   "what_if": {
    "n": 4,
-   "views": 2012,
+   "views": 2057,
    "score": 0.258
   },
   "statement": {
@@ -16543,7 +16568,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-16 21:43 UTC",
+  "updated": "2026-12-17 03:47 UTC",
   "based_on": 19,
   "min_views": 300,
   "kind_weights": {
@@ -16577,8 +16602,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 35,
-    "views": 21481,
+    "videos": 36,
+    "views": 22476,
     "times_et": [
      "12:30",
      "16:00",
@@ -16722,7 +16747,7 @@
      },
      {
       "kind": "adat",
-      "text": "'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 12 mp után mennek el."
+      "text": "'You have about 4,000 weeks. Watch where they go.': átlag 37% végignézve, vagyis kb. 12 mp után mennek el."
      },
      {
       "kind": "adat",
