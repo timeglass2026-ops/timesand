@@ -1,29 +1,30 @@
 {
- "updated": "2026-12-17 16:46 UTC",
- "based_on": 19,
+ "updated": "2026-12-17 22:50 UTC",
+ "based_on": 21,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.046,
-  "short": 0.088,
-  "compare": 0.22,
+  "long": 0.074,
+  "short": 0.126,
+  "compare": 0.313,
   "ages": 0.024,
-  "legend": 0.046,
-  "drama": 0.088,
-  "film": 0.292,
-  "rope": 0.195
+  "legend": 0.074,
+  "drama": 0.125,
+  "film": 0.075,
+  "rope": 0.19
  },
  "max_seconds": {
   "long": 47,
   "short": 14,
   "compare": 24,
   "legend": 30,
-  "drama": 30
+  "drama": 30,
+  "film": 21
  },
  "cut_scene_types": [],
  "hook_rule": "",
  "favour_topics": [
-  "parents_grandparents",
-  "phone"
+  "partner",
+  "parents_grandparents"
  ],
  "avoid_topics": [
   "work_life"
@@ -33,8 +34,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 36,
-   "views": 22809,
+   "videos": 37,
+   "views": 23231,
    "times_et": [
     "12:30",
     "16:00",
@@ -174,11 +175,19 @@
     },
     {
      "kind": "adat",
-     "text": "'What if you asked your 80-year-old self?': átlag 40% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'What if you asked your 80-year-old self?': átlag 41% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
      "text": "'You have about 4,000 weeks. Watch where they go.': átlag 37% végignézve, vagyis kb. 12 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'41 years of Fridays. Best deal I ever made.': átlag 60% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if one hour a night made you rich?': átlag 49% végignézve, vagyis kb. 16 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -194,7 +203,7 @@
     },
     {
      "kind": "adat",
-     "text": "legend: aki elkezdte, átlag 17 mp-ig nézte, ezért max. 30 mp."
+     "text": "legend: aki elkezdte, átlag 18 mp-ig nézte, ezért max. 30 mp."
     },
     {
      "kind": "adat",
