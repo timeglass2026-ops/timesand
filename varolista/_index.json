@@ -1,6 +1,6 @@
 {
  "stock": 3,
- "checked": "2026-12-16T14:12:53",
+ "checked": "2026-12-16T19:46:10",
  "platforms": [
   "youtube",
   "facebook",
@@ -2423,10 +2423,20 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-12-v1.mp4",
    "video_sha": "17faf9334962f3a82e2232d717310108a6292ddf",
    "when": "2026-12-16T19:33:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/2_2jgiqv0rM",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7720067739297138710]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AmUjD9xp9-SPZKFX3QwNhzY\"}}"
+    }
+   },
    "note": "Kitalált történet. 40 -> 3 hívás: heti egy vasárnapi hívás, kb. 10 hónap kihagyás.",
    "format": "film",
    "created": "2026-12-15T07:02:26",
-   "updated": "2026-12-15T07:27:28",
+   "updated": "2026-12-16T19:46:10",
    "duration": 29.3,
    "platform_text": {
     "youtube": "In 1979 Grandpa let his father's Sunday calls ring out for the office. He still keeps the last voicemail.\n\nWhat would you plan for this weekend?\n\n#family #time #grandpaknows #regret #dad",
