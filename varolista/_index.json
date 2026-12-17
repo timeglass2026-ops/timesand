@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-17T12:59:47",
+ "checked": "2026-12-17T13:29:28",
  "platforms": [
   "youtube",
   "facebook",
@@ -3015,14 +3015,14 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ALYMjT2w2Deb0AcALGTH6Tc\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AeNgiYeUlNkfcvh_lKmABpH\"}}"
     }
    },
    "note": "1 óra/nap x 365 = 365 óra = 15,2 nap/év. Fordulat (TikTok drop): a pénzeső a régi bárban.",
    "format": "film",
    "created": "2026-12-15T02:57:28",
-   "updated": "2026-12-17T12:59:47",
+   "updated": "2026-12-17T13:29:28",
    "duration": 32.2,
    "platform_text": {
     "youtube": "Grandpa sold his hours for a paycheck in 1976, until he met a man whose money worked the other 22. One hour a day bought back is 15 days a year.\n\n#money #time #discipline #grandpaknows #motivation",
