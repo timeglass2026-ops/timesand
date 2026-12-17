@@ -1,12 +1,14 @@
 # Elemzés
 
-Frissítve: 2026-12-17 10:13 UTC
+Frissítve: 2026-12-17 16:46 UTC
+
+⚠️ Adatletöltés: 500 backendError: Internal error encountered.
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 36 videó, 22781 megtekintés)
+### YouTube Shorts (adat, 36 videó, 22809 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -130,10 +132,10 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 991 megtekintés (YouTube Shorts 991), átlag 37% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **He asked to play. I said later.** (film, 28 s): 1217 megtekintés (YouTube Shorts 1217), átlag 0% végignézve, ottmaradt az elején: 0%
-- **41 years of Fridays. Best deal I ever made.** (film, 28 s): 1101 megtekintés (YouTube Shorts 1101), átlag 0% végignézve, ottmaradt az elején: 0%
-- **How many calls does your dad have left?** (film, 29 s): 921 megtekintés (YouTube Shorts 921), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if one hour a night made you rich?** (film, 32 s): 408 megtekintés (YouTube Shorts 408), átlag 0% végignézve, ottmaradt az elején: 0%
+- **He asked to play. I said later.** (film, 28 s): 1224 megtekintés (YouTube Shorts 1224), átlag 0% végignézve, ottmaradt az elején: 0%
+- **41 years of Fridays. Best deal I ever made.** (film, 28 s): 1100 megtekintés (YouTube Shorts 1100), átlag 0% végignézve, ottmaradt az elején: 0%
+- **How many calls does your dad have left?** (film, 29 s): 933 megtekintés (YouTube Shorts 933), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if one hour a night made you rich?** (film, 32 s): 415 megtekintés (YouTube Shorts 415), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 65 megtekintés (YouTube Shorts 65), átlag 78% végignézve, ottmaradt az elején: 123%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -167,7 +169,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
 - **Oprah at 22: pulled off the evening news** (legend, 50 s): 20 megtekintés (YouTube Shorts 20), átlag 22% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 11 mp-ig nézte, a 4. jelenetnél (jelenet, 10-16 s) lapoz tovább
-- **Same paycheck in 1978. Who's the boss now?** (film, 26 s): 82 megtekintés (YouTube Shorts 82), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same paycheck in 1978. Who's the boss now?** (film, 26 s): 85 megtekintés (YouTube Shorts 85), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
