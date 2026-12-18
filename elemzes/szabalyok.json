@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18 17:43 UTC",
- "based_on": 21,
+ "updated": "2026-12-18 23:54 UTC",
+ "based_on": 23,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.074,
-  "short": 0.126,
-  "compare": 0.313,
+  "long": 0.073,
+  "short": 0.113,
+  "compare": 0.281,
   "ages": 0.024,
-  "legend": 0.074,
-  "drama": 0.125,
-  "film": 0.075,
-  "rope": 0.19
+  "legend": 0.073,
+  "drama": 0.112,
+  "film": 0.137,
+  "rope": 0.188
  },
  "max_seconds": {
   "long": 47,
@@ -34,8 +34,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 38,
-   "views": 24151,
+   "videos": 39,
+   "views": 24954,
    "times_et": [
     "12:30",
     "16:00",
@@ -175,7 +175,7 @@
     },
     {
      "kind": "adat",
-     "text": "'What if you asked your 80-year-old self?': átlag 41% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'What if you asked your 80-year-old self?': átlag 41% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -183,11 +183,19 @@
     },
     {
      "kind": "adat",
+     "text": "'How many calls does your dad have left?': átlag 47% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
      "text": "'41 years of Fridays. Best deal I ever made.': átlag 60% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'What if one hour a night made you rich?': átlag 49% végignézve, vagyis kb. 16 mp után mennek el."
+     "text": "'He asked to play. I said later.': átlag 69% végignézve, vagyis kb. 20 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if one hour a night made you rich?': átlag 53% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -203,7 +211,7 @@
     },
     {
      "kind": "adat",
-     "text": "legend: aki elkezdte, átlag 18 mp-ig nézte, ezért max. 30 mp."
+     "text": "legend: aki elkezdte, átlag 17 mp-ig nézte, ezért max. 30 mp."
     },
     {
      "kind": "adat",
