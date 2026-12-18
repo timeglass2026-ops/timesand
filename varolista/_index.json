@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-17T14:18:45",
+ "checked": "2026-12-17T20:40:34",
  "platforms": [
   "youtube",
   "facebook",
@@ -2491,10 +2491,20 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-14-v1.mp4",
    "video_sha": "d68f8942b3279d08c0a1758222bc7537f228b77e",
    "when": "2026-12-17T19:35:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/8PDfGrAEz_g",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7720452817328146454]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AYiU9lYY6uOjbIt6trDNLT2\"}}"
+    }
+   },
    "note": "Példa: heti $50 = évi $2,600. 40 év alatt a lottóra összesen $104,000. Ugyanez évi 7%-kal (példa, nem ígéret): 2600 x ((1.07^40 - 1)/0.07) = kb. $519,000. Fordulat (TikTok drop): a csúcs + pénzeső.",
    "format": "film",
    "created": "2026-12-15T07:25:46",
-   "updated": "2026-12-15T07:35:09",
+   "updated": "2026-12-17T20:40:34",
    "duration": 35.5,
    "platform_text": {
     "youtube": "Grandpa and his brother Sal both had $50 a week in 1975. One bought tickets, one bought boring stocks. Who would you call tonight?\n\n#grandpaknows #compoundinterest #money #investing #brothers",

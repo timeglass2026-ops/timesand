@@ -1,6 +1,6 @@
 # ÖTLETBANK - a profi történetíró nyersanyaga
 
-Frissítve: 2026-12-17 05:15 UTC · 76 ötlet · felhasználatlan: 76
+Frissítve: 2026-12-18 01:40 UTC · 85 ötlet · felhasználatlan: 85
 
 Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-filmmé alakítja (soha nem a valódi embert, a szavait vagy a nevét), és a mag `id`-ját beírja a forgatókönyv `"otlet"` mezőjébe.
 
@@ -8,29 +8,29 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
 
 - `8e86927d0e` **38.1** (szomorú 16.5, látványos 0.0, hír): "I Just Assume All Men Regret Having Kids At This Point": 27 Older People Who Never Had Kids Are Revealing Whether Or Not They Regret It, And It's So Eye-Opening - BuzzFeed. "I Just Assume All Men Regret Having Kids At T
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `79adf128a3` **26.2** (szomorú 11.0, látványos 0.0, hír): Prince William Thinks Prince Harry’s Regret Is ‘Too Little, Too Late’ — Source - AOL.ca. Prince William Thinks Prince Harry’s Regret Is ‘Too Little, Too Late’ — Source AOL.ca
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `f2401d75e4` **27.2** (szomorú 11.0, látványos 0.0, hír): 11 career decisions high-performers regret making too late - Fast Company. 11 career decisions high-performers regret making too late Fast Company
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `3717a0e1d2` **18.8** (szomorú 7.0, látványos 0.0, hír): Quote Of The Day By Valerie Bertinelli: 'I Regret Not Asking More Questions And Opening Up With My Mom. I Was...' - TVLine. Quote Of The Day By Valerie Bertinelli: 'I Regret Not Asking More Questions And Opening Up With 
+- `3717a0e1d2` **19.1** (szomorú 7.0, látványos 0.0, hír): Quote Of The Day By Valerie Bertinelli: 'I Regret Not Asking More Questions And Opening Up With My Mom. I Was...' - TVLine. Quote Of The Day By Valerie Bertinelli: 'I Regret Not Asking More Questions And Opening Up With 
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `3fc86e691d` **18.7** (szomorú 7.0, látványos 0.0, hír): Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle E! News
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `4dcdce07f0` **17.4** (szomorú 6.0, látványos 0.0, hír): Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts - People.com. Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts People.com
+- `3fc86e691d` **19.0** (szomorú 7.0, látványos 0.0, hír): Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle E! News
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `c69008e657` **17.2** (szomorú 6.6, látványos 0.0, hír): Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen. Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry The Online Citizen
   - szög: a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `7249467bd7` **16.8** (szomorú 6.0, látványos 0.0, hír): Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘rese
+- `4dcdce07f0` **17.0** (szomorú 6.0, látványos 0.0, hír): Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts - People.com. Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts People.com
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `062ecec567` **16.3** (szomorú 6.6, látványos 0.0, hír): It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 - Daily Mail. It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 Daily Mail
   - szög: a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `369c4b8611` **15.0** (szomorú 5.0, látványos 3.0, hír): 80% of Homeowners Have Regrets About Buying a Home - MoneyLion. 80% of Homeowners Have Regrets About Buying a Home MoneyLion
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `a1c5dbe153` **14.5** (szomorú 5.0, látványos 0.0, hír): Techie with Rs 50 LPA remote job regrets staying in India for family: 'Want to leave but market is so... - Moneycontrol.com. Techie with Rs 50 LPA remote job regrets staying in India for family: 'Want to leave but market
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `84dbd27cea` **15.0** (szomorú 5.0, látványos 3.0, hír): 80% of Homeowners Have Buyer's Remorse: Here Are Some Regrets They Didn't Expect - AOL.com. 80% of Homeowners Have Buyer's Remorse: Here Are Some Regrets They Didn't Expect AOL.com
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `61a3980377` **14.5** (szomorú 5.0, látványos 0.0, hír): Karolyn Grimes, Star of 'It’s a Wonderful Life,' Regrets Not Watching the Film Sooner - AOL.com. Karolyn Grimes, Star of 'It’s a Wonderful Life,' Regrets Not Watching the Film Sooner AOL.com
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `6b8b8d1025` **15.0** (szomorú 5.0, látványos 0.0, hír): ‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Shares Her Biggest ‘Regret’ After Watching Film for the First Time as an Adult (Exclusive) - People.com. ‘It’s a Wonderful Life’ Child Actor Karolyn Grimes, 86, Sha
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 
 ## PÉNZ - nagyon látványos
@@ -39,10 +39,15 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `cddf155fef` **33.2** (szomorú 3.0, látványos 14.5, hír): In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. - 24/7 Wall St.. In 1963, A 3
+  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `65edcbd589` **33.0** (szomorú 3.0, látványos 14.5, hír): In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. - 24/7 Wall St.. In 1963, A 3
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `77a6645054` **34.5** (szomorú 0.0, látványos 15.0, hír): Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent
+- `fb38f4090d` **31.2** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $4 Million? - SmartAsset.com. What Percentage of Retirees Have $4 Million? SmartAsset.com
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `77a6645054` **34.0** (szomorú 0.0, látványos 15.0, hír): Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `abd9e343f5` **31.2** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $3 Million? - SmartAsset.com. What Percentage of Retirees Have $3 Million? SmartAsset.com
@@ -57,15 +62,10 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `f1b49c29cb` **28.3** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $3 Million? - SmartAsset. What Percentage of Retirees Have $3 Million? SmartAsset
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `a95b44cf07` **24.8** (szomorú 0.0, látványos 10.0, hír): Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio - WKYC. Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio WKYC
+- `a95b44cf07` **25.0** (szomorú 0.0, látványos 10.0, hír): Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio - WKYC. Winning Powerball numbers for the $92 million jackpot on Nov. 18, 2026: See all the prizes hit in Ohio WKYC
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `1183e2ba26` **22.8** (szomorú 0.0, látványos 9.0, hír): If You Invested $10,000 in Nvidia 20 Years Ago, How Much Could You Have Now? - SmartAsset.com. If You Invested $10,000 in Nvidia 20 Years Ago, How Much Could You Have Now? SmartAsset.com
+- `9b0b60bd7c` **23.2** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Inv
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `9b0b60bd7c` **22.7** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This - 24/7 Wall St.. Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Inv
-  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `127154d9a3` **22.3** (szomorú 0.0, látványos 10.0, hír): A Michigan man won an $80 million jackpot in the middle of his divorce. A court ordered him to share it with his ex-wife - El Cronista. A Michigan man won an $80 million jackpot in the middle of his divorce. A court orde
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 
 ## IDŐ + PÉNZ
@@ -79,7 +79,7 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
 - youtube comments Z6EPPB4Su20: 403
 - youtube comments JVaVcdOA0EI: 403
 - youtube comments 2HvsGCxyM04: 403
-- youtube comments Pc2-QrLieNA: 403
+- youtube comments bcsq79vqxDI: 403
 - youtube comments V_FIUa2S1Wc: 403
 - youtube comments oli7g4wr1JY: 403
 - youtube comments g9DOqvStAnQ: 403
