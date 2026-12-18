@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-18T10:51:34",
+ "checked": "2026-12-18T12:42:52",
  "platforms": [
   "youtube",
   "facebook",
@@ -2394,10 +2394,20 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-11-v1.mp4",
    "video_sha": "cb508f66e20a23d9e30b4257b510586b7277cc27",
    "when": "2026-12-18T12:29:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/keKIXr_79oE",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7720700576987891734]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"An-8Ob_8Dj82S0GPhUZM8is\"}}"
+    }
+   },
    "note": "Grandpa és Grandma saját (kitalált) története.",
    "format": "rope",
    "created": "2026-12-15T06:57:16",
-   "updated": "2026-12-15T07:42:34",
+   "updated": "2026-12-18T12:42:52",
    "duration": 30.6,
    "platform_text": {
     "youtube": "Nobody bet on us. So we bet on each other.\n\nGrandpa and Grandma: two broke kids, a bank that said no, and a gold thread they never let go of.\n\n#motivation #storytime #grandpaknows #love #relationshipgoals",

@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-18 11:29 UTC
+Frissítve: 2026-12-18 17:43 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 38 videó, 24082 megtekintés)
+### YouTube Shorts (adat, 38 videó, 24151 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -107,12 +107,12 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **10 minutes at bedtime. Who wins?** (compare, 25 s): 1130 megtekintés (YouTube Shorts 1130), átlag 54% végignézve, ottmaradt az elején: 110%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
   - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
-- **Same 2 hours. Two lives.** (compare, 25 s): 1500 megtekintés (YouTube Shorts 1234, TikTok 0, Facebook Reels 266), átlag 52% végignézve, ottmaradt az elején: 107%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
-  - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
-  - jobb jelenet kell: 3. (számláló): egyetlen szám, gyors pörgés; két szám már sok
 - **"And then?" The fisherman's question** (drama, 42 s): 413 megtekintés (YouTube Shorts 413), átlag 46% végignézve, ottmaradt az elején: 108%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-6 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
+- **Same 2 hours. Two lives.** (compare, 25 s): 1500 megtekintés (YouTube Shorts 1234, TikTok 0, Facebook Reels 266), átlag 52% végignézve, ottmaradt az elején: 107%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
+  - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
+  - jobb jelenet kell: 3. (számláló): egyetlen szám, gyors pörgés; két szám már sok
 - **2,920 bedtime stories. Then never again.** (short, 18 s): 446 megtekintés (YouTube Shorts 446), átlag 50% végignézve, ottmaradt az elején: 108%; itt mennek el a legtöbben: 4. jelenet (jelenet, 5-6 s)
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -139,10 +139,10 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 991 megtekintés (YouTube Shorts 991), átlag 37% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **He asked to play. I said later.** (film, 28 s): 1252 megtekintés (YouTube Shorts 1252), átlag 0% végignézve, ottmaradt az elején: 0%
-- **How many calls does your dad have left?** (film, 29 s): 1154 megtekintés (YouTube Shorts 1154), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if your price is 8 hours a day?** (film, 32 s): 710 megtekintés (YouTube Shorts 710), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Same $50 a week. Two brothers. 40 years.** (film, 36 s): 366 megtekintés (YouTube Shorts 366), átlag 0% végignézve, ottmaradt az elején: 0%
+- **He asked to play. I said later.** (film, 28 s): 1253 megtekintés (YouTube Shorts 1253), átlag 0% végignézve, ottmaradt az elején: 0%
+- **How many calls does your dad have left?** (film, 29 s): 1155 megtekintés (YouTube Shorts 1155), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if your price is 8 hours a day?** (film, 32 s): 773 megtekintés (YouTube Shorts 773), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same $50 a week. Two brothers. 40 years.** (film, 36 s): 370 megtekintés (YouTube Shorts 370), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 91 megtekintés (YouTube Shorts 91), átlag 68% végignézve, ottmaradt az elején: 116%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
