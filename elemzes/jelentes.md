@@ -1,12 +1,14 @@
 # Elemzés
 
-Frissítve: 2026-12-19 05:58 UTC
+Frissítve: 2026-12-19 12:32 UTC
+
+⚠️ Adatletöltés: 500 backendError: Internal error encountered.
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 40 videó, 25825 megtekintés)
+### YouTube Shorts (adat, 40 videó, 26007 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -148,9 +150,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 37% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **POV: your dad says you'll never make it** (rope, 35 s): 845 megtekintés (YouTube Shorts 845), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Nobody bet on us. So we bet on each other.** (rope, 31 s): 836 megtekintés (YouTube Shorts 836), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if your price is 8 hours a day?** (film, 32 s): 815 megtekintés (YouTube Shorts 815), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if your price is 8 hours a day?** (film, 32 s): 992 megtekintés (YouTube Shorts 992), átlag 0% végignézve, ottmaradt az elején: 0%
+- **POV: your dad says you'll never make it** (rope, 35 s): 849 megtekintés (YouTube Shorts 849), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Nobody bet on us. So we bet on each other.** (rope, 31 s): 837 megtekintés (YouTube Shorts 837), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Same $50 a week. Two brothers. 40 years.** (film, 36 s): 373 megtekintés (YouTube Shorts 373), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 68% végignézve, ottmaradt az elején: 116%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
