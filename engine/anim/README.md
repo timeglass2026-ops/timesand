@@ -105,6 +105,38 @@ Set options on `den` and `apartment` (times are shot time, `"v1-0.3"` style work
   `heart`, `tick`); loop beds for `"beds"` (`[[name, gain]]`): `audio.BEDS` (`clock` = a slow tick-tock, time
   running out; rain, fire, tv, wind, write). `validate` rejects unknown names.
 
+### Story places: where the stories happen (2026-12-15, owner: "Grandpa may always tell it from the same place, but in the stories and the comparison videos the place must always be different, always varied")
+Grandpa narrates from the `den` (always the same room: the brand). The story shots go somewhere else every video
+(`pipeline/helyszin.py` checks it). Six places in `anim/places.py` on top of apartment / office / street / bar /
+stairs. Every one takes `"time"`: `day` | `golden` | `dusk` | `night` (evening, sunset, morning work too) and the
+outdoor ones `"season"`: `summer` | `autumn` | `winter` (snow falls) and `"rain"`: 0..1, so the same place never
+looks the same twice. Each one has its own sound bed (birds or crickets, the surf, a diner's murmur, the room hum).
+Floor y 1400 everywhere; seats by name like the den's chair (`"seat": "bench"`):
+- `park` (default golden autumn): trees in the season's colours (bare + snow in winter), skyline, lamp posts that
+  light up at dusk, a bench at x 380 (`bench` [320, 1278], `bench2` [450, 1278]), a swing set at x 1060 (`swing`
+  [1088, 1262]) and a slide at 1760. `"swing": 0..1 | track` swings the EMPTY swing (somebody used to sit there).
+- `home` (default dusk): today's family living room, cool grey-blue walls (never like the warm den): big window on
+  the street (the season outside), terracotta sofa facing the TV (`sofa` [400, 1262], `sofa2` [600, 1262]), family
+  photos, floor lamp, rug with toys (a kid on the floor at about x 980). `"christmas": true` (tree with twinkling
+  lights, star, gifts; season winter), `"tv"`: true (default, a show plays and lights the room), `"toys"`,
+  `"lamp"`: true, `"sofa_col"`.
+- `diner` (default night): 1960s diner: the window booth (`booth` [170, 1262] facing right, `booth2` [560, 1262]
+  facing left, table with steaming mugs between), the counter with chrome stools (`stool1`..`stool4` at x 980 /
+  1210 / 1440 / 1670), pie case, coffee machine, menu board, jukebox, checkered floor, the neon over the window
+  (`"sign"`: default DINER, `"neon"`: colour), OPEN sign, `"rain"` on the window, `"empty": true` (no murmur).
+- `hospital` (default night): bed at x 960, head to the left: `{"do": "lie", "style": "none", "at": "bed"}` lies
+  somebody in it under the blanket; visitor chair (`chair` [470, 1262]); heart monitor over the bed beeps by itself
+  (`"monitor": false` = off) and `"flatline": t` = the line goes flat, the long tone sounds; IV stand, blinds,
+  flowers (`"flowers": false`), privacy curtain, the door with light under it.
+- `beach` (default golden): the sun on the sea, its glitter path, waves, palm, pier, two loungers (`lounger`
+  [660, 1300], `lounger2` [930, 1300]) under a red umbrella (`"umbrella": false`), seagulls (their cries play by
+  day), `"yacht": true`, `"castle": true` (a kid's sandcastle, bucket and spade at x 1220, `"castle_x"`),
+  `"footprints": true` (two people walked here once).
+- `station` (default dusk): platform with benches (`bench` [420, 1278], `bench2` [1500, 1278] facing left), the
+  big station clock at x 960, lamp posts, posters and canopy across the tracks. `"train": "arrive" | "leave" |
+  "pass" | "stand"` with `"train_t": [t0, t1]` (shot time): lit windows with passengers, wheels on the rails, the
+  whistle before it leaves. Winter: snow on the platform.
+
 ### Actors
 `{"id", "kind": adult|old|kid|woman, "h", "look", "x", "f": 1 right | -1 left, "props": {"r": "cigar"}, "z",
 "alpha": track, "neck_add"/"lean_add": acting tracks, "do": [...]}`

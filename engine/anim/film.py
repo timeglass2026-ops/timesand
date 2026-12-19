@@ -92,10 +92,21 @@ class Shot:
         seats = self.set.seats() if hasattr(self.set, "seats") else {}
         for item in a.get("do", []):
             nm = item.get("seat")
+            if item.get("do") == "lie" and isinstance(item.get("at"), str):
+                nm = item.pop("at")                   # "lie" "at": "bed" = in the hospital bed (pelvis on the mattress)
             if isinstance(nm, str):
                 sp = seats.get(nm)
                 if sp is None:
                     raise ValueError("set %s has no seat %r (has %s)" % (self.set.name, nm, ", ".join(seats) or "none"))
+                if item.get("do") == "lie":
+                    item.pop("seat", None)
+                    item["at"] = list(sp["seat"])
+                    if sp.get("f"):
+                        a.setdefault("f", sp["f"])
+                    a.setdefault("x", item["at"][0])
+                    if hasattr(self.set, "occupied"):
+                        self.set.occupied.add(nm)
+                    continue
                 item["seat"] = list(sp["seat"])
                 if sp.get("rest"):
                     item.setdefault("rest", list(sp["rest"]))
@@ -882,6 +893,8 @@ class Film:
                 audio.play(foley, st + tc, "sparkle", 0.25, seed=tc)
             for (t0, name, gain) in sh.set.sounds(d):      # lamp clicks, a dying bulb, a ringing phone
                 audio.play(foley, st + float(t0), name, float(gain), seed=t0)
+            for (name, gain) in sh.set.ambience(d):        # birds in the park, the surf, a diner's murmur
+                audio.bed(amb, st, st + d, name, float(gain), fade=0.3, seed=11)
             for (t0, name, gain) in sh.spec.get("sfx", []):
                 audio.play(foley, st + float(t0), name, float(gain), seed=t0)
             for b in sh.spec.get("beds", []):
@@ -1054,10 +1067,12 @@ PHONES = ("rotary", "wall", "mobile")
 def _set_problems(where, name, opts):
     out = []
     opts = resolve_times(opts, {"v0": 0.5, "v1": 2.5, "d": 3.0})     # "v1-0.3" etc. are fine in set options too
-    have = STORY_OPTS.get(name, ())
+    from . import places
+    have = STORY_OPTS.get(name, ()) + tuple(places.OPTIONS.get(name, ()))
     every = set(STORY_OPTS["apartment"]) | set(STORY_OPTS["den"])
+    out += ["%s: %s" % (where, x) for x in places.problems(name, opts)]
     for k in opts:
-        if k in every and k not in have:
+        if k in every and k not in have and name not in places.OPTIONS:
             out.append("%s: set %s has no %r (story props: den %s; apartment %s)"
                        % (where, name, k, ", ".join(STORY_OPTS["den"]), ", ".join(STORY_OPTS["apartment"])))
     ph = opts.get("phone")
@@ -1125,12 +1140,13 @@ def validate(spec):
                     out.append("%s: unknown gesture %r" % (where, it.get("kind")))
                 if d == "sit" and it.get("style", "idle") not in SIT_STYLES:
                     out.append("%s: unknown sit style %r" % (where, it.get("style")))
-                if isinstance(it.get("seat"), str):
+                spot = it.get("seat") if isinstance(it.get("seat"), str) else (it.get("at") if d == "lie" and isinstance(it.get("at"), str) else None)
+                if spot is not None:
                     cls = sets.SETS.get(st)
                     so = resolve_times(sh.get("set"), {"v0": 0.5, "v1": 2.5, "d": 3.0}) if isinstance(sh.get("set"), dict) else {}
                     names = list(cls(so).seats()) if cls and hasattr(cls, "seats") else []
-                    if it["seat"] not in names:
-                        out.append("%s: seat %r does not exist in %s (seats: %s)" % (where, it["seat"], st, ", ".join(names) or "none"))
+                    if spot not in names:
+                        out.append("%s: seat %r does not exist in %s (seats: %s)" % (where, spot, st, ", ".join(names) or "none"))
         for tx in sh.get("text", []):
             if not any(k in tx for k in TEXT_KEYS):
                 out.append("%s: text item needs one of %s" % (where, TEXT_KEYS))
