@@ -21,6 +21,10 @@ RSS = """<rss><channel>
 </channel></rss>"""
 
 
+ATOM = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Saved $500 a month for 20 years, now worth $260,000</title>
+<link href="https://www.reddit.com/r/Fire/x"/><content>I invested every month since 2006, compound interest did the rest.</content></entry></feed>"""
+
+
 def fake_get(url, params=None, headers=None, timeout=30):
     if "commentThreads" in url:
         return R(200, {"items": [{"snippet": {"topLevelComment": {"snippet": {
@@ -31,6 +35,8 @@ def fake_get(url, params=None, headers=None, timeout=30):
     if "reddit.com" in url:
         if "old.reddit" in url:
             return R(403)
+        if url.endswith(".rss"):
+            return R(200, text=ATOM) if "Fire" in url else R(403)
         return R(403) if "Fire" in url else R(200, {"data": {"children": [{"data": {
             "title": "What do you regret most?", "selftext": "Working overtime every Sunday instead of visiting my mother. Too late now.",
             "permalink": "/r/AskOldPeople/x", "score": 900, "num_comments": 300}}]}})
@@ -46,7 +52,7 @@ assert any(x["source"] == "youtube-komment" and x["tema"] == "ido" and x["szomor
 assert any(x["source"].startswith("reddit") and x["tema"] == "ido" for x in ideas)
 jan = [x for x in ideas if "Janitor" in x["cim"]]
 assert jan and jan[0]["tema"] == "penz" and jan[0]["latvanyos"] >= 6, jan
-assert any("r/Fire" in e for e in errs), errs
+assert any(x["source"] == "reddit r/Fire" and x["tema"] == "penz" for x in ideas), ideas
 bank = og.merge([], ideas, used={jan[0]["id"]})
 assert [x for x in bank if x["id"] == jan[0]["id"]][0]["felhasznalva"]
 md = og.report(bank, errs)
@@ -54,7 +60,12 @@ assert "IDŐ" in md and "PÉNZ" in md
 print("ötletgyűjtő OK:", len(ideas), "mag,", len(errs), "hiba,", units, "kvóta")
 
 # gate: old names untouched, new names need tema/otlet + the mood rules
-v = json.load(open(ROOT / "forgatokonyvek" / "20261214-2350-03-film-ball-later.json"))
+v = {"format": "film", "script": {"format": "film", "palette": "amber", "shots": [
+    {"narration": "My son asked me to play. I said later.", "set": {"name": "den"},
+     "actors": [{"look": "grandpa"}, {"look": "kid", "face": [[0, "hopeful"], [1, "sad"]], "props": {"r": "ball"}}]},
+    {"narration": "What if he stops asking?", "set": {"name": "den", "rain": 0.5}},
+    {"narration": "Then one night, he didn't ask.", "set": {"name": "apartment"}},
+    {"narration": "Say yes.", "set": {"name": "den"}, "text": [{"box": "SAY YES."}]}]}}
 assert tw.problems("forgatokonyvek/20261214-2350-03-x.json", v) == []
 v["tema"] = "ido"; v["otlet"] = "sajat"
 pr = tw.problems("forgatokonyvek/20261216-0000-01-x.json", v)

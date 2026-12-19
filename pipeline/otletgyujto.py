@@ -48,6 +48,8 @@ SPECTACLE = [  # what makes a money story LOOK big
 ]
 TIME_HINT = r"\b(?:time|hours?|years?|kids?|dad|mom|father|mother|grand(?:pa|ma|parents?)|family|visit|phone|work)\b"
 MONEY_HINT = r"\b(?:\$|money|invest\w*|sav\w+|debt|salary|pay|rich|broke|million\w*|stocks?|retire\w*|fortune)\b"
+# news noise: draws, listicles, stock tips - no story in them
+NOISE = r"winning (?:powerball|mega millions|lottery|lotto)? ?numbers|\bpercentage of\b|\bstock to buy\b|\bbest .* to buy\b|\bprice prediction\b|\bjackpot (?:rises|grows)\b|\bresults for\b"
 # what we never build a story on (privacy, harm, monetization)
 BLOCK = r"\b(?:suicid\w*|self[- ]harm|abuse\w*|rape|overdose|murder\w*|porn|nsfw|crypto pump|onlyfans)\b"
 
@@ -94,7 +96,7 @@ def angles(tema, text):
 
 def seed(source, url, title, body, engagement, hint=None, extra=None):
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", f"{title}. {body}"))).strip()
-    if len(text) < 40 or re.search(BLOCK, text.lower()):
+    if len(text) < 40 or re.search(BLOCK, text.lower()) or re.search(NOISE, text.lower()):
         return None
     tema = classify(text, hint)
     sad, spec = _score(text, SAD), _score(text, SPECTACLE)
@@ -128,13 +130,15 @@ def youtube_comments(conf, get=None, tok=None, trends=None):
     API = "https://www.googleapis.com/youtube/v3/"
     hdr = {"Authorization": f"Bearer {tok}"}
     ids = []
+    if not conf.get("youtube_comments", True):
+        return out, [], 0
     for v in (trends or {}).get("top", []):
         f = v.get("f", {})
         if (f.get("time") or f.get("money")) and v.get("comments", 0) >= 20 and v.get("id") not in ids:
             ids.append((v["id"], v.get("title", "")))
         if len(ids) >= conf.get("youtube_comment_videos_from_trends", 6):
             break
-    for q in conf.get("youtube_comment_queries", []):
+    for q in (conf.get("youtube_comment_queries", []) if conf.get("youtube_comments", True) else []):
         try:
             r = _get(API + "search", dict(part="snippet", q=q, type="video", order="viewCount", maxResults=2,
                                           relevanceLanguage="en"), hdr, get)
@@ -148,6 +152,9 @@ def youtube_comments(conf, get=None, tok=None, trends=None):
         except Exception as e:
             errs.append(f"youtube search {q}: {e}")
     for vid, vtitle in ids:
+        if any("403" in e and "comments" in e for e in errs):
+            errs.append("youtube kommentek: a kulcs nem olvashat kommentet (403, youtube.force-ssl jogosultság kell) - kihagyva")
+            break
         try:
             r = _get(API + "commentThreads", dict(part="snippet", videoId=vid, order="relevance", textFormat="plainText",
                                                   maxResults=conf.get("comments_per_video", 25)), hdr, get)
@@ -177,7 +184,18 @@ def reddit(conf, get=None):
             if r.status_code != 200:
                 r = _get(f"https://old.reddit.com/r/{sub}/top.json", dict(t="week", limit=40), get=get)
             if r.status_code != 200:
-                errs.append(f"reddit r/{sub}: {r.status_code}"); continue
+                rss = _get(f"https://www.reddit.com/r/{sub}/top/.rss", dict(t="week", limit=40), get=get)
+                if rss.status_code != 200:
+                    errs.append(f"reddit r/{sub}: {r.status_code}"); continue
+                ns = {"a": "http://www.w3.org/2005/Atom"}
+                root = ET.fromstring(rss.content if hasattr(rss, "content") else rss.text.encode())
+                for i, e in enumerate(root.findall("a:entry", ns)):
+                    link = e.find("a:link", ns)
+                    s = seed("reddit r/" + sub, link.get("href") if link is not None else "", e.findtext("a:title", "", ns),
+                             (e.findtext("a:content", "", ns) or "")[:1500], max(1, 200 - 5 * i), r_.get("tema"))
+                    if s:
+                        out.append(s)
+                continue
             for ch in r.json().get("data", {}).get("children", []):
                 p = ch.get("data", {})
                 if p.get("over_18") or p.get("stickied"):
@@ -230,7 +248,7 @@ def used_ids():
 
 
 def merge(old, new, keep=400, used=None):
-    by = {x["id"]: x for x in old}
+    by = {x["id"]: x for x in old if not re.search(NOISE, (x.get("kivonat") or "").lower())}
     for x in new:
         if x["id"] in by:
             x["talalt"] = by[x["id"]].get("talalt", x["talalt"])
