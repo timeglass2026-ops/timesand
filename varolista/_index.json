@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-18T13:55:46",
+ "checked": "2026-12-18T19:36:25",
  "platforms": [
   "youtube",
   "facebook",
@@ -2542,9 +2542,19 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-15-v1.mp4",
    "video_sha": "10da450f376f015da570d0097dd1b10b513f9c21",
    "when": "2026-12-18T19:24:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/KY_7zCUckvk",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7720806637174507542]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ASd2n211NCJau_lQoIUsmDy\"}}"
+    }
+   },
    "format": "rope",
    "created": "2026-12-15T11:04:54",
-   "updated": "2026-12-15T12:30:58",
+   "updated": "2026-12-18T19:36:25",
    "duration": 34.8,
    "platform_text": {
     "youtube": "Grandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.\n\nWhat will you say yes to this week?\n\n#fathersandsons #grandpaknows #nevergiveup #regret #dad",
