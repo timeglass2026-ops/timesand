@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-19T13:23:51",
+ "checked": "2026-12-19T14:08:19",
  "platforms": [
   "youtube",
   "facebook",
@@ -2567,7 +2567,7 @@
   },
   {
    "key": "2026-12-15-16",
-   "status": "approved",
+   "status": "posted",
    "title": "Phone, Later, Excuses - watch who falls first",
    "caption": "Three climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.",
    "hashtags": [
@@ -2587,14 +2587,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AimUxkpwqKUQNiGrrmdVzcU\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A3G2nMGP035OlsAoZT_N1Ec\"}}"
     }
    },
    "note": "Kitalált történet. 3 óra/nap x 365 = 1,095 óra/év; 20 év alatt 21,900 óra, amit Grandpa visszanyert. Pénz-rész: érmezápor a csúcson (az órák értéke).",
    "format": "rope",
    "created": "2026-12-15T11:10:13",
-   "updated": "2026-12-19T13:23:51",
+   "updated": "2026-12-19T14:08:19",
+   "posted_at": "2026-12-19T14:06:28",
    "duration": 29.9,
    "platform_text": {
     "youtube": "Three climbers went up with Grandpa. Every one of them had a name. Only one made it to the top.\n\nWhat would you plan for this weekend?\n\n#discipline #phone #grandpaknows #procrastination #motivation",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 12:32 UTC",
- "error": "500 backendError: Internal error encountered.",
+ "updated": "2026-12-19 19:08 UTC",
+ "error": "",
  "videos": [
   {
    "key": "2026-11-29-11",
@@ -17259,7 +17259,7 @@
    "duration": 30.6,
    "posted_at": "2026-12-18T13:54:10",
    "youtube_id": "keKIXr_79oE",
-   "views": 837,
+   "views": 835,
    "avg_pct": null,
    "avg_s": null,
    "likes": 23,
@@ -17269,7 +17269,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 837,
+     "views": 835,
      "source": "api"
     }
    },
@@ -17890,7 +17890,7 @@
    "duration": 34.8,
    "posted_at": "2026-12-18T21:17:33",
    "youtube_id": "KY_7zCUckvk",
-   "views": 849,
+   "views": 848,
    "avg_pct": null,
    "avg_s": null,
    "likes": 7,
@@ -17900,7 +17900,32 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 849,
+     "views": 848,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-15-16",
+   "title": "Phone, Later, Excuses - watch who falls first",
+   "kind": "rope",
+   "topic": "phone",
+   "title_shape": "dash",
+   "duration": 29.9,
+   "posted_at": "2026-12-19T14:06:28",
+   "youtube_id": "VFehWCeUdNM",
+   "views": 682,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 8,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 682,
      "source": "api"
     }
    },
@@ -19710,7 +19735,7 @@
    "duration": 32.2,
    "posted_at": "2026-12-17T14:16:46",
    "youtube_id": "DiUYUmLjXF0",
-   "views": 992,
+   "views": 997,
    "avg_pct": null,
    "avg_s": null,
    "likes": 8,
@@ -19720,7 +19745,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 992,
+     "views": 997,
      "source": "api"
     }
    },
@@ -19755,19 +19780,19 @@
   },
   "film": {
    "n": 8,
-   "views": 5101,
+   "views": 5106,
    "score": 0.382
   },
   "rope": {
-   "n": 2,
-   "views": 1686,
+   "n": 3,
+   "views": 2365,
    "score": 0.0
   }
  },
  "by_topic": {
   "parents_grandparents": {
    "n": 9,
-   "views": 5446,
+   "views": 5445,
    "score": 0.387
   },
   "kids": {
@@ -19777,7 +19802,7 @@
   },
   "money": {
    "n": 9,
-   "views": 5338,
+   "views": 5343,
    "score": 0.402
   },
   "work_life": {
@@ -19786,13 +19811,13 @@
    "score": 0.48
   },
   "phone": {
-   "n": 3,
-   "views": 3216,
-   "score": 0.546
+   "n": 4,
+   "views": 3898,
+   "score": 0.409
   },
   "partner": {
    "n": 3,
-   "views": 1986,
+   "views": 1984,
    "score": 0.335
   },
   "friends": {
@@ -19809,13 +19834,13 @@
   },
   "30-45 s": {
    "n": 18,
-   "views": 13556,
+   "views": 13558,
    "score": 0.38
   },
   "15-30 s": {
-   "n": 14,
-   "views": 11012,
-   "score": 0.564
+   "n": 15,
+   "views": 11694,
+   "score": 0.526
   }
  },
  "by_title": {
@@ -19831,12 +19856,12 @@
   },
   "two_beat": {
    "n": 13,
-   "views": 10620,
+   "views": 10618,
    "score": 0.427
   },
   "what_if": {
    "n": 5,
-   "views": 3190,
+   "views": 3195,
    "score": 0.322
   },
   "statement": {
@@ -19845,18 +19870,18 @@
    "score": 0.507
   },
   "dash": {
-   "n": 1,
-   "views": 50,
-   "score": 0.388
+   "n": 2,
+   "views": 732,
+   "score": 0.194
   },
   "colon": {
    "n": 2,
-   "views": 869,
+   "views": 868,
    "score": 0.17
   }
  },
  "rules": {
-  "updated": "2026-12-19 12:32 UTC",
+  "updated": "2026-12-19 19:08 UTC",
   "based_on": 23,
   "min_views": 300,
   "kind_weights": {
@@ -19891,8 +19916,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 40,
-    "views": 26007,
+    "videos": 41,
+    "views": 26691,
     "times_et": [
      "12:30",
      "16:00",
