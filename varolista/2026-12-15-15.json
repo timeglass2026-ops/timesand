@@ -1208,7 +1208,7 @@
   "facebook": "POV: your dad says you'll never make it\n\nGrandpa's father told him he'd never amount to anything. Forty years later Grandpa found out what his father had kept in a drawer.\n\nWhat will you say yes to this week?\n\n#dad #fathersandsons #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-18T19:36:25",
+ "updated": "2026-12-18T20:36:43",
  "when": "2026-12-18T19:24:00",
  "published": {
   "youtube": "https://youtube.com/shorts/KY_7zCUckvk",
@@ -1216,8 +1216,8 @@
  },
  "errors": {
   "facebook": {
-   "tries": 1,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ASd2n211NCJau_lQoIUsmDy\"}}"
+   "tries": 2,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Asws4jbVuAKOItCcvwQrfIF\"}}"
   }
  }
 }
