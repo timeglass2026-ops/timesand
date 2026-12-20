@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-19T14:08:19",
+ "checked": "2026-12-19T19:40:29",
  "platforms": [
   "youtube",
   "facebook",
@@ -2621,10 +2621,20 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-17-v1.mp4",
    "video_sha": "35492a529160e32e18157ad1bf7a308b8fb5dff0",
    "when": "2026-12-19T19:31:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/ROqfsL2N0hI",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721178738211309571]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AEq_ZJDQndJ7hh-NH6hfdXp\"}}"
+    }
+   },
    "note": "Kitalált történet. A $2,400,000 a három bár becsült értéke a történetben, nem ígéret. Ido-rész: 'took it' veszteség, rain, csökkenés nincs - a vihar a veszteség.",
    "format": "rope",
    "created": "2026-12-15T11:16:15",
-   "updated": "2026-12-15T14:29:45",
+   "updated": "2026-12-19T19:40:29",
    "duration": 36.3,
    "platform_text": {
     "youtube": "Fired at 30. Watch what he built.\n\nIn 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.\n\n#grandpaknows #selfmade #family #comeback #motivation",
