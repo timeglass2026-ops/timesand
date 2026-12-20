@@ -1,0 +1,925 @@
+{
+ "title": "POV: your daughter stops showing you her drawings",
+ "caption": "Every night she brought him a drawing. He always said later. Years later he found the box.",
+ "hashtags": [
+  "dad",
+  "daughter",
+  "parenting",
+  "grandpaknows",
+  "busydad"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "3717a0e1d2",
+ "fejlesztes": "kids/'later' is our 2nd best shape (1,339 'What if your kid says later back'); POV opener (0k #2) after two what_if videos; DRAWINGS LEFT counter running down + surprise twist (every drawing was him at a desk); 60 words",
+ "script": {
+  "format": "film",
+  "title": "POV: your daughter stops showing you her drawings",
+  "seed": 106,
+  "palette": "silver",
+  "turn": 7,
+  "notes": "1984 Grandpa's daughter (the kid's mom) brought him a drawing every night; he said later; at twelve she stopped; years later he found her box: every drawing showed him at a desk. Turn: she still draws, in the kitchen.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
+    },
+    "narration": "Your mom drew me every night.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.5
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE DREW ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "every",
+     "night."
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
+    },
+    "narration": "POV: you're too busy to look. Then what?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "lean_in",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOO BUSY TO LOOK?",
+      "gold": [
+       "LOOK?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "busy"
+    ]
+   },
+   {
+    "name": "look",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8
+    },
+    "narration": "Nineteen eighty-four. Look, Daddy! Look!",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       }
+      ],
+      "face": "tired"
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 200,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 820,
+        "speed": 360
+       }
+      ],
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        1.2,
+        "hopeful"
+       ]
+      ],
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        600,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1984",
+      "sub": "AGE 6",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Look!"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "later",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8
+    },
+    "narration": "Not now, sweetheart. Later.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.4
+       }
+      ],
+      "face": "tired"
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 820,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.9,
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1180
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        740,
+        1170
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LATER.",
+      "gold": [
+       "LATER."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Later."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "fewer",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.9
+    },
+    "narration": "Three hundred drawings. Then fewer. Then fewer.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ],
+      "face": "tired"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        460,
+        1130
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       300,
+       0
+      ],
+      "y": 560,
+      "suffix": " DRAWINGS LEFT"
+     }
+    ],
+    "sub_gold": [
+     "fewer."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "stopped",
+    "set": {
+     "name": "apartment",
+     "rain": 1.0,
+     "door": [
+      [
+       0,
+       0
+      ],
+      [
+       1.6,
+       1
+      ],
+      [
+       3.0,
+       0
+      ]
+     ],
+     "bulb_out": 3.2
+    },
+    "narration": "At twelve, she stopped asking. That was the last.",
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "do": [
+       {
+        "t": 0.4,
+        "do": "trudge",
+        "to": 80,
+        "speed": 160
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.4,
+        "cry"
+       ]
+      ],
+      "props": {
+       "r": "book"
+      }
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       }
+      ],
+      "face": "tired"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        450,
+        1150
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        490,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE LAST ONE.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "last."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "grade": "night",
+    "mood": "sad",
+    "keep": true
+   },
+   {
+    "name": "box",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6,
+     "lamp_out": 3.0
+    },
+    "narration": "I found her box. Every drawing was me. At a desk.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "EVERY ONE: ME AT A DESK",
+      "gold": [
+       "DESK"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "desk."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "She's in the kitchen right now. Still drawing.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         1150,
+         1100
+        ],
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "STILL DRAWING.",
+      "gold": [
+       "DRAWING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Still"
+    ],
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 3.6
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Go look, kid. Really look.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "wave_off",
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.6,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.6,
+        "do": "walk",
+        "to": 1150,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "REALLY LOOK.",
+      "gold": [
+       "LOOK."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Really"
+    ],
+    "mood": "cold",
+    "tail": 1
+   }
+  ]
+ }
+}

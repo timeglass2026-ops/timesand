@@ -1,0 +1,1176 @@
+{
+ "title": "$1 a day in a shoebox - watch what it bought",
+ "caption": "Grandma's idea in 1972: one dollar a day in a shoebox under the bed. Everyone laughed.",
+ "hashtags": [
+  "grandma",
+  "savingmoney",
+  "compoundinterest",
+  "grandpaknows",
+  "couplegoals"
+ ],
+ "topic": "partner",
+ "format": "rope",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "rope with Grandma (owner: 1 in 3 ropes) + 'watch what...' open loop (inspiracio 2026-12-13 #1); a tiny $1 that becomes $148,000 on the summit, 3 money storms, Grandma saves the box when he loses his job",
+ "note": "Példa: napi $1 = évi $365, 50 év, évi 7% (példa, nem ígéret): 365 x 406.5 = kb. $148,400 (a dobozt 1980-tól indexalapba tették).",
+ "script": {
+  "format": "film",
+  "title": "$1 a day in a shoebox - watch what it bought",
+  "seed": 109,
+  "palette": "golden",
+  "turn": 6,
+  "notes": "1972 Grandma puts a dollar a day in a shoebox; friends laugh; Grandpa loses his job and wants to spend it, she says no; 50 years -> ~$148,000: paid the kid's mom's wedding and the den chair.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Grandma kept a shoebox under the bed.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         860,
+         1300
+        ],
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE SHOEBOX.",
+      "gold": [
+       "SHOEBOX."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "shoebox"
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "What do you think was inside?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "lean_in",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT WAS INSIDE?",
+      "gold": [
+       "INSIDE?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "inside?"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.4",
+       "n": 10,
+       "dur": 0.9,
+       "seed": 11
+      }
+     ]
+    }
+   },
+   {
+    "name": "dollar",
+    "set": {
+     "name": "apartment",
+     "rain": 0.3
+    },
+    "narration": "Nineteen seventy-two. One dollar a day. Her idea.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair"
+       },
+       {
+        "t": 0.8,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": "smile"
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 860,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        660,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        700,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1972",
+      "sub": "$1 A DAY",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "dollar"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 12,
+       "dur": 1.0,
+       "seed": 12
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0.6,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.7,
+      "grow": 0.6
+     }
+    ]
+   },
+   {
+    "name": "laughed",
+    "set": {
+     "name": "apartment",
+     "rain": 0.3
+    },
+    "narration": "Our friends laughed. A dollar? Buy a beer.",
+    "actors": [
+     {
+      "id": "f1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1480,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1480,
+         1270
+        ]
+       }
+      ],
+      "face": "laugh",
+      "props": {
+       "r": "bottle"
+      }
+     },
+     {
+      "id": "f2",
+      "kind": "woman",
+      "h": 460,
+      "look": "extra",
+      "x": 1730,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1730,
+         1270
+        ]
+       }
+      ],
+      "face": "laugh"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1610,
+        1140
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1650,
+        1130
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "A DOLLAR? HA!",
+      "gold": [
+       "HA!"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "beer."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "threads": [
+     {
+      "from": "f1:r_hand",
+      "to": [
+       1580,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.5,
+      "drop": 1.4
+     }
+    ]
+   },
+   {
+    "name": "job",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.15,
+     "grow": 12,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      8,
+      2
+     ]
+    },
+    "narration": "Then I lost my job. I wanted to spend it.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1040,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1160,
+        "speed": 160
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1060,
+        "dx": -0.4,
+        "lie": 0.7
+       },
+       {
+        "t": 2.6,
+        "do": "getup",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.0,
+        "scared"
+       ]
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.3,
+        "do": "trudge",
+        "to": 960,
+        "speed": 120
+       },
+       {
+        "t": 1.2,
+        "do": "reach",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.4,
+        "focused"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1080,
+        760
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1110,
+        740
+       ],
+       1.38
+      ],
+      [
+       "d",
+       [
+        1060,
+        800
+       ],
+       1.25,
+       "expo_out"
+      ]
+     ],
+     "shake": [
+      [
+       0.95,
+       0.8,
+       32
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1979",
+      "sub": "LAID OFF",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "spend"
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "sfx": [
+     [
+      0.9,
+      "thunder",
+      0.6
+     ]
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 5,
+      "tension": 1.0
+     }
+    ]
+   },
+   {
+    "name": "no",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.2
+      ],
+      [
+       4,
+       0.5
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       8
+      ],
+      [
+       4,
+       14
+      ]
+     ]
+    },
+    "narration": "She said no. Not the box.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 160
+       }
+      ],
+      "face": "angry"
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1020,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1620,
+        "speed": 160
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.4,
+        "smirk"
+       ]
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        900
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1600,
+        600
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOT THE BOX.",
+      "gold": [
+       "BOX."
+      ]
+     },
+     {
+      "t": 0.6,
+      "dur": "d-0.4",
+      "year": [
+       1979,
+       2022
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "no."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.8
+     }
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       14
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Fifty years. A hundred forty-eight thousand.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 620
+       },
+       {
+        "t": 3.2,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 620
+       },
+       {
+        "t": 3.2,
+        "do": "cheer"
+       }
+      ],
+      "face": "laugh"
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.15
+      ],
+      [
+       4.4,
+       [
+        3080,
+        -120
+       ],
+       1.2
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       1,
+       148000
+      ],
+      "y": 560,
+      "prefix": "$"
+     },
+     {
+      "t": 1,
+      "dur": 3.2,
+      "box": "EXAMPLE. 7%. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "hundred",
+     "forty-eight"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.4,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 13
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "wedding",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "It paid for your mom's wedding. And this chair.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.6",
+        "dur": 2,
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "MOM'S WEDDING. THIS CHAIR.",
+      "gold": [
+       "WEDDING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "wedding."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Start a shoebox, kid. Today.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "START A SHOEBOX.",
+      "gold": [
+       "SHOEBOX."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Today."
+    ],
+    "mood": "cold",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 18,
+       "dur": 1.1,
+       "seed": 2
+      }
+     ]
+    },
+    "tail": 1,
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       0.5,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

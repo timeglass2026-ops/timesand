@@ -1,0 +1,1033 @@
+{
+ "title": "Two couples. Same Friday night. Who's ahead in year 10?",
+ "caption": "Vic and Donna ate out every Friday. Grandpa and Grandma cooked at home and danced in the kitchen.",
+ "hashtags": [
+  "couples",
+  "budgeting",
+  "datenight",
+  "grandpaknows",
+  "investing"
+ ],
+ "topic": "money",
+ "format": "rope",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "inspiracio 2026-12-13 #2 'Two couples. Same Friday night.' + #1 'Who's ahead in year N?' open loop; rope with Grandma; money with a family angle (they still dance), 520 FRIDAYS counter, $43,000 summit, 3 money storms",
+ "note": "Példa: heti $60 = évi $3,120, 10 év, évi 7% (példa, nem ígéret): 3120 x 13.8 = kb. $43,100.",
+ "script": {
+  "format": "film",
+  "title": "Two couples. Same Friday night. Who's ahead in year 10?",
+  "seed": 110,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "1981 Vic and Donna eat out every Friday ($80); Grandpa and Grandma cook at home, dance in the kitchen and invest $60 a week; ten years, 520 Fridays -> ~$43,000; they still dance every Friday.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Two couples. Every Friday. Different plan.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "kind": "count",
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SAME FRIDAY NIGHT.",
+      "gold": [
+       "FRIDAY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Different"
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Who's ahead in year ten, kid?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "t": 0.1,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO'S AHEAD IN YEAR 10?",
+      "gold": [
+       "10?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ten,"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 12,
+       "dur": 1.0,
+       "seed": 14
+      }
+     ]
+    }
+   },
+   {
+    "name": "vic",
+    "set": {
+     "name": "street",
+     "sign": "STEAKS",
+     "neon": "pink",
+     "car": 700,
+     "car_col": "gold",
+     "rain": 0.2
+    },
+    "narration": "Nineteen eighty-one. Vic and Donna ate out. Eighty bucks.",
+    "actors": [
+     {
+      "id": "vic",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1450,
+        "speed": 150
+       }
+      ],
+      "face": "grin"
+     },
+     {
+      "id": "donna",
+      "kind": "woman",
+      "h": 460,
+      "look": "extra",
+      "x": 780,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1330,
+        "speed": 150
+       }
+      ],
+      "face": "laugh"
+     }
+    ],
+    "camera": {
+     "follow": "vic",
+     "follow_offset": [
+      0,
+      -120
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1400,
+        1120
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1981",
+      "sub": "$80 A FRIDAY",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Eighty"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "dance",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4
+    },
+    "narration": "We cooked at home. Danced in the kitchen.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.2,
+        "do": "cheer"
+       }
+      ],
+      "face": "grin"
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 820,
+      "f": -1,
+      "do": [
+       {
+        "t": 0.5,
+        "do": "cheer"
+       }
+      ],
+      "face": "laugh"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1160
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        740,
+        1150
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOME. MUSIC. US.",
+      "gold": [
+       "US."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Danced"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "threads": [
+     {
+      "from": "gm:l_hand",
+      "to": "young:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "60",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      1
+     ],
+     "screen": "green"
+    },
+    "narration": "Sixty a week into stocks. Every Friday.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1160,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk2"
+       }
+      ],
+      "face": "focused"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1180,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1160,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$60 A WEEK",
+      "gold": [
+       "$60"
+      ]
+     },
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Sixty"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 18,
+       "dur": 1.2,
+       "seed": 15
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1500,
+       260
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.9
+     }
+    ]
+   },
+   {
+    "name": "520",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.15
+      ],
+      [
+       4.4,
+       0.5
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       4.4,
+       14
+      ]
+     ]
+    },
+    "narration": "Ten years. Five hundred twenty Fridays.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 190
+       }
+      ],
+      "face": "smile",
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 390,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1190,
+        "speed": 190
+       }
+      ],
+      "face": "smile"
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        700
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       520
+      ],
+      "y": 560,
+      "suffix": " FRIDAYS"
+     }
+    ],
+    "sub_gold": [
+     "Ten"
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 4.2,
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       14
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Vic had receipts. We had forty-three grand.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 620
+       },
+       {
+        "t": 3.2,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 620
+       },
+       {
+        "t": 3.2,
+        "do": "cheer"
+       }
+      ],
+      "face": "laugh"
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.15
+      ],
+      [
+       4.4,
+       [
+        3080,
+        -120
+       ],
+       1.2
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       0,
+       43000
+      ],
+      "y": 560,
+      "prefix": "$"
+     },
+     {
+      "t": 1,
+      "dur": 3.2,
+      "box": "7% A YEAR. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "forty-three"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.4,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 16
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "still",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "And we danced every Friday. Forty more years.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "dur": 2,
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "STILL DANCING.",
+      "gold": [
+       "DANCING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "danced"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Cook at home, kid. Dance anyway.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "DANCE ANYWAY.",
+      "gold": [
+       "DANCE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Dance"
+    ],
+    "mood": "cold",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 18,
+       "dur": 1.1,
+       "seed": 2
+      }
+     ]
+    },
+    "tail": 1,
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       0.5,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1008 @@
+{
+ "title": "Would you rather: a pool or your kid's college?",
+ "caption": "Ray built a pool in 1982. Grandpa put $100 a month away for his son instead.",
+ "hashtags": [
+  "parenting",
+  "collegefund",
+  "investing",
+  "grandpaknows",
+  "neighbors"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "would-you-rather debate question (inspiracio 2026-12-10 #3) on our best shape: two neighbours, same pay, one habit, money only with a family angle (the son); $40,800 counter + 3 money storms; 62 words",
+ "note": "Példa: havi $100 = évi $1,200, 18 év, évi 7% (példa, nem ígéret): 1200 x 34.0 = kb. $40,800.",
+ "script": {
+  "format": "film",
+  "title": "Would you rather: a pool or your kid's college?",
+  "seed": 104,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "1982 same street same pay: Ray built a pool on a loan, Grandpa saved $100 a month for his son; pool cracked; son went to college paid in full; Ray's son paid loans till 40.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Ray built a pool. I built a fund.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.5
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "POOL OR FUND?",
+      "gold": [
+       "FUND?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "fund."
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Which one would you pick, kid?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.1,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHICH WOULD YOU PICK?",
+      "gold": [
+       "PICK?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "pick,"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 12,
+       "dur": 1.0,
+       "seed": 4
+      }
+     ]
+    }
+   },
+   {
+    "name": "street",
+    "set": {
+     "name": "street",
+     "sign": "POOLS",
+     "neon": "teal",
+     "car": 900,
+     "car_col": "blue",
+     "rain": 0
+    },
+    "narration": "Nineteen eighty-two. Same street. Same pay.",
+    "actors": [
+     {
+      "id": "ray",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1200,
+      "f": -1,
+      "do": [
+       {
+        "t": 0.4,
+        "do": "cheer"
+       }
+      ],
+      "face": "grin"
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 650,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 820,
+        "speed": 110
+       }
+      ],
+      "face": "smirk",
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        950,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        990,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1982",
+      "sub": "SAME PAY",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Same"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "splash",
+    "set": {
+     "name": "street",
+     "sign": "POOLS",
+     "neon": "teal",
+     "car": 1500,
+     "car_col": "red"
+    },
+    "narration": "Ray's kids splashed all summer. Mine asked why.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "ball"
+      }
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": "worried"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        820,
+        1160
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        860,
+        1150
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHY NOT US, DAD?",
+      "gold": [
+       "US,"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "why."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "100",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "screen": "green"
+    },
+    "narration": "A hundred a month. For my son's college.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       }
+      ],
+      "face": "focused"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        440,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$100 A MONTH",
+      "gold": [
+       "$100"
+      ]
+     },
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "college."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 18,
+       "dur": 1.2,
+       "seed": 5
+      }
+     ]
+    }
+   },
+   {
+    "name": "years",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.6
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       0.6,
+       2
+      ],
+      [
+       1.8,
+       6
+      ],
+      [
+       3.2,
+       12
+      ]
+     ]
+    },
+    "narration": "Eighteen years. The pool cracked. Then drained.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 30,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.1,
+        "do": "place",
+        "at": [
+         120,
+         1468
+        ]
+       },
+       {
+        "t": 1.2,
+        "do": "place",
+        "at": [
+         360,
+         1340
+        ]
+       },
+       {
+        "t": 2.4,
+        "do": "place",
+        "at": [
+         600,
+         1212
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        160,
+        1380
+       ],
+       1.7
+      ],
+      [
+       2.4,
+       [
+        420,
+        1280
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        620,
+        1120
+       ],
+       1.1,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "year": [
+       1982,
+       2000
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "cracked."
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 4
+   },
+   {
+    "name": "college",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "My boy walked into college. Paid in full.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 310,
+      "look": "hero",
+      "x": 1500,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3000,
+        "speed": 900
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "face": "proud",
+      "props": {
+       "r": "book"
+      },
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        700
+       ],
+       1.12
+      ],
+      [
+       3,
+       [
+        3100,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.4,
+       [
+        3100,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       0,
+       40800
+      ],
+      "y": 560,
+      "prefix": "$"
+     },
+     {
+      "t": 1,
+      "dur": 3.2,
+      "box": "7% A YEAR. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "full."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.4,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 44,
+       "dur": 2.2,
+       "seed": 8
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "ray",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Ray's boy paid off loans till forty.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.5",
+        "dur": 2,
+        "do": "puff"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LOANS TILL 40.",
+      "gold": [
+       "40."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "forty."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Build the boring thing, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BUILD THE BORING THING.",
+      "gold": [
+       "BORING"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "boring"
+    ],
+    "mood": "cold",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 16,
+       "dur": 1.1,
+       "seed": 2
+      }
+     ]
+    },
+    "tail": 1
+   }
+  ]
+ }
+}
