@@ -1,0 +1,1166 @@
+{
+ "title": "Quit at 41 - the whole factory laughed",
+ "caption": "Grandpa quit a safe factory job at 41 with three kids at home. The guys on the line gave it six months.",
+ "hashtags": [
+  "career",
+  "quitmyjob",
+  "grandpaknows",
+  "neverquit",
+  "dreambig",
+  "midlife"
+ ],
+ "topic": "work_life",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "f2401d75e4",
+ "fejlesztes": "ROPE is our best format lately (median 1,128 views at 48 h): more rope; work_life is weak, so the hook changes: a dash title + the laugh on screen, and his thread vs the others' dropped threads; 72 words",
+ "script": {
+  "seed": 85,
+  "palette": "amber",
+  "turn": 6,
+  "notes": "1977, age 41, 20 years at the same machine; quits, the boys laugh and let their own threads go; 36 months of savings running out; the bank pulls the loan; 1986 twelve shops; the same men ask him for work. Not advice.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.2
+    },
+    "narration": "Forty-one. I quit the factory. They laughed.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "QUIT AT 41.",
+      "gold": [
+       "41."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "laughed."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.2
+    },
+    "narration": "Would you jump at forty-one? Three kids at home?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WOULD YOU JUMP?",
+      "gold": [
+       "JUMP?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "jump"
+    ]
+   },
+   {
+    "name": "machine",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      1
+     ],
+     "rain": 0.5,
+     "screen": "amber"
+    },
+    "narration": "Nineteen seventy-seven. Twenty years. Same machine. Same chair.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       1.9
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1977",
+      "sub": "AGE 41",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Same"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       500
+      ],
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.6,
+      "grow": 0.8
+     }
+    ]
+   },
+   {
+    "name": "laugh",
+    "set": {
+     "name": "street",
+     "rain": 0.6,
+     "sign": "TAVERN",
+     "neon": "red"
+    },
+    "narration": "The boys laughed. Their own dreams? They let go.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1250,
+        "speed": 110
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     },
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1500,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        2.0,
+        "bored"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1660,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        2.2,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1250,
+        1120
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1350,
+        1130
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "box": "THEY LAUGHED.",
+      "gold": [
+       "LAUGHED."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "let",
+     "go."
+    ],
+    "threads": [
+     {
+      "from": "young:l_hand",
+      "to": [
+       2300,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.9
+     },
+     {
+      "from": "e1:r_hand",
+      "to": [
+       2300,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.6,
+      "a": 0.7,
+      "drop": "v1-1.2"
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       2300,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.6,
+      "a": 0.7,
+      "drop": "v1-0.8"
+     }
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       14
+      ]
+     ]
+    },
+    "narration": "Night shifts. Weekend jobs. Every dollar into the shop.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 200
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        740
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       36,
+       0
+      ],
+      "suffix": " MONTHS OF CASH LEFT",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "shop."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.9,
+      "grow": 0.6
+     }
+    ],
+    "keep": true,
+    "dur": 3.9,
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 1.5,
+       "n": 18,
+       "dur": 1.4,
+       "seed": 6
+      }
+     ]
+    }
+   },
+   {
+    "name": "storm",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      0.8
+     ],
+     "break": [
+      0.85,
+      11,
+      3
+     ]
+    },
+    "narration": "Then the bank pulled the loan. Too late to turn back.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1440,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "scared"
+       ],
+       [
+        2.4,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 200
+       },
+       {
+        "t": 0.85,
+        "do": "drop",
+        "to": 1380,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1440,
+        700
+       ],
+       1.3
+      ],
+      [
+       0.85,
+       [
+        1460,
+        680
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1400,
+        720
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1400,
+        720
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.82,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.82,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": "d-0.2",
+      "box": "THE BANK SAID NO.",
+      "gold": [
+       "NO."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "late"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 15,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.6,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.8,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen eighty-six. Twelve shops. The same boys wanted jobs.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.3,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "counter": [
+       0,
+       1200000
+      ],
+      "prefix": "$",
+      "suffix": " A YEAR",
+      "t": 0.8,
+      "dur": 3.6,
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     },
+     {
+      "t": 1.4,
+      "dur": 3.0,
+      "box": "12 SHOPS.",
+      "gold": [
+       "12"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Twelve"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 1.0,
+       "n": 44,
+       "dur": 2.0,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "not lazy",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.2
+    },
+    "narration": "They weren't lazy. They were scared.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THEY WERE SCARED.",
+      "gold": [
+       "SCARED."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "scared."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.2
+    },
+    "narration": "Hold your thread. Don't let go.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         700,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        600,
+        1120
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "DON'T LET GO.",
+      "gold": [
+       "GO."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Hold"
+    ],
+    "tail": 1,
+    "mood": "cold",
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ]
+   }
+  ],
+  "format": "rope",
+  "title": "Quit at 41 - the whole factory laughed"
+ }
+}

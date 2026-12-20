@@ -1,0 +1,1374 @@
+{
+ "title": "11 of us held on. Then 2.",
+ "caption": "Eleven boys on one corner with one dream. Grandpa counts who was still holding the rope in year twelve.",
+ "hashtags": [
+  "friends",
+  "bestfriend",
+  "grandpaknows",
+  "discipline",
+  "dreams"
+ ],
+ "topic": "friends",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "fejlesztes": "ROPE (best format lately) with the reference move 'everyone has a thread, most let go': the climbers counter runs DOWN 11 -> 2 while threads drop; number + two beats title; 65 words",
+ "script": {
+  "seed": 89,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "1968 eleven boys, one dream (their own trucks); year 1: 3 let go (11 -> 8), year 5: 4 more (8 -> 4), year 9 broke, year 12 Grandpa + Eddie: 40 trucks. Revenue counter = example, not advice.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Eleven friends. One dream. Two made it.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "11 FRIENDS. 2 MADE IT.",
+      "gold": [
+       "2"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Two"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Would you have held on? Or let go?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOLD ON OR LET GO?",
+      "gold": [
+       "HOLD"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "held",
+     "on?"
+    ]
+   },
+   {
+    "name": "corner",
+    "set": {
+     "name": "street",
+     "rain": 0.1,
+     "sign": "POOL",
+     "neon": "green",
+     "car": 2100,
+     "car_col": "blue"
+    },
+    "narration": "Nineteen sixty-eight. Eleven boys. One corner. Our own trucks someday.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1100,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1350,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "eddie",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1250,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1600,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1780,
+      "f": -1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1400,
+        1120
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        1500,
+        1130
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1968",
+      "sub": "11 BOYS",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "trucks"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       300
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.8,
+      "grow": 0.6
+     },
+     {
+      "from": "eddie:r_hand",
+      "to": [
+       2600,
+       300
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.8,
+      "grow": 0.6
+     },
+     {
+      "from": "e1:r_hand",
+      "to": [
+       2600,
+       300
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.8,
+      "grow": 0.6
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       2600,
+       300
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       14
+      ]
+     ]
+    },
+    "narration": "Year one. Three let go. Girls, cars, cards.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 300,
+      "look": "extra",
+      "x": 300,
+      "f": 1,
+      "z": 0,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0999999999999999,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 800,
+        "speed": 170
+       },
+       {
+        "t": 1.4,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 300,
+      "look": "extra",
+      "x": 180,
+      "f": 1,
+      "z": 0,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.7,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 680,
+        "speed": 170
+       },
+       {
+        "t": 2.0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        740
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       11,
+       8
+      ],
+      "suffix": " STILL HOLDING",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "let",
+     "go."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.9,
+      "grow": 0.6
+     },
+     {
+      "from": "e1:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.7,
+      "a": 0.7,
+      "drop": 1.4
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.7,
+      "a": 0.7,
+      "drop": 2.0
+     }
+    ],
+    "keep": true,
+    "dur": 3.9,
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    }
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       8
+      ],
+      [
+       3.8,
+       18
+      ]
+     ]
+    },
+    "narration": "Year five. Four more gone. Too hard.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "eddie",
+      "kind": "adult",
+      "h": 300,
+      "look": "extra",
+      "x": 420,
+      "f": 1,
+      "z": 0,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 920,
+        "speed": 170
+       }
+      ]
+     },
+     {
+      "id": "e3",
+      "kind": "adult",
+      "h": 300,
+      "look": "extra",
+      "x": 250,
+      "f": 1,
+      "z": 0,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.8999999999999999,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 750,
+        "speed": 170
+       },
+       {
+        "t": 1.2,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "e4",
+      "kind": "adult",
+      "h": 300,
+      "look": "extra",
+      "x": 120,
+      "f": 1,
+      "z": 0,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.5,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 620,
+        "speed": 170
+       },
+       {
+        "t": 1.8,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        740
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       8,
+       4
+      ],
+      "suffix": " STILL HOLDING",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "gone."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.9,
+      "grow": 0.6
+     },
+     {
+      "from": "eddie:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.7,
+      "a": 0.7
+     },
+     {
+      "from": "e3:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.7,
+      "a": 0.7,
+      "drop": 1.2
+     },
+     {
+      "from": "e4:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.7,
+      "a": 0.7,
+      "drop": 1.8
+     }
+    ],
+    "keep": true,
+    "dur": 3.9,
+    "mood": "sad"
+   },
+   {
+    "name": "storm",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      0.8
+     ],
+     "break": [
+      0.85,
+      11,
+      3
+     ]
+    },
+    "narration": "Year nine. Eddie and me. Broke. Too late to quit.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1440,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "scared"
+       ],
+       [
+        2.4,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 200
+       },
+       {
+        "t": 0.85,
+        "do": "drop",
+        "to": 1380,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1440,
+        700
+       ],
+       1.3
+      ],
+      [
+       0.85,
+       [
+        1460,
+        680
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1400,
+        720
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1400,
+        720
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.82,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.82,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": "d-0.2",
+      "box": "BROKE. YEAR 9.",
+      "gold": [
+       "BROKE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Broke."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 15,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.6,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.8,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Year twelve. Our own trucking company. Forty trucks.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.3,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "counter": [
+       0,
+       4000000
+      ],
+      "prefix": "$",
+      "t": 0.8,
+      "dur": 3.6,
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     },
+     {
+      "t": 1.4,
+      "dur": 3.0,
+      "box": "40 TRUCKS.",
+      "gold": [
+       "40"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Forty"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 1.0,
+       "n": 44,
+       "dur": 2.0,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "the nine",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "The other nine? They still ask: what if.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THEY STILL ASK: WHAT IF.",
+      "gold": [
+       "WHAT",
+       "IF."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "nine?"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Pick two friends. Never let go.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "NEVER LET GO.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Never"
+    ],
+    "tail": 1,
+    "mood": "cold",
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ]
+   }
+  ],
+  "format": "rope",
+  "title": "11 of us held on. Then 2."
+ }
+}

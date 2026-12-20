@@ -1,0 +1,1188 @@
+{
+ "title": "35, two kids, night school. Who held the light?",
+ "caption": "Grandpa went back to school at 35 with two babies at home. Grandma kept the kitchen light on for four years.",
+ "hashtags": [
+  "nightschool",
+  "neverstoplearning",
+  "grandpaknows",
+  "grandma",
+  "parents"
+ ],
+ "topic": "kids",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "fejlesztes": "ROPE with Grandma (best format lately, 1 in 3 ropes); the nights counter runs DOWN 1,460 -> 0, the failed exam on the stairs, 'again' as the re-hook; 63 words",
+ "script": {
+  "seed": 90,
+  "palette": "golden",
+  "turn": 6,
+  "notes": "1973 age 35, two babies; night school 4 years = 1,460 nights; failed the big exam; Grandma: again; 1977 engineer, then his own firm. Firm value counter is an example, not advice.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "Thirty-five. Two kids. Back to school.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "35. TWO KIDS. SCHOOL.",
+      "gold": [
+       "35."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "school."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "Too old? Guess who kept the light on.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOO OLD?",
+      "gold": [
+       "OLD?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "light"
+    ]
+   },
+   {
+    "name": "kitchen",
+    "set": {
+     "name": "apartment",
+     "rain": 0.7,
+     "book_glow": 1
+    },
+    "narration": "Nineteen seventy-three. Kids asleep. Grandma left the kitchen light on.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ],
+      "props": {
+       "r": "book"
+      }
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 900,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 720,
+        "speed": 80
+       },
+       {
+        "t": "v1-0.9",
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        640,
+        1140
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        600,
+        1150
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1973",
+      "sub": "AGE 35",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "light"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       1.4,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       14
+      ]
+     ]
+    },
+    "narration": "Four years of nights. Books and cold coffee.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 450,
+      "f": 1,
+      "z": 0,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1190,
+        "speed": 200
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        740
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       1460,
+       0
+      ],
+      "suffix": " NIGHTS LEFT",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "nights."
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "keep": true,
+    "dur": 3.9,
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    }
+   },
+   {
+    "name": "storm",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      0.8
+     ],
+     "break": [
+      0.85,
+      11,
+      3
+     ]
+    },
+    "narration": "Then I failed the big exam. I wanted out.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1440,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "scared"
+       ],
+       [
+        2.4,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 200
+       },
+       {
+        "t": 0.85,
+        "do": "drop",
+        "to": 1380,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1300,
+      "f": 1,
+      "z": 0,
+      "face": "worried",
+      "do": [
+       {
+        "t": 1.4,
+        "do": "reach",
+        "dur": 1.6
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1440,
+        700
+       ],
+       1.3
+      ],
+      [
+       0.85,
+       [
+        1460,
+        680
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1400,
+        720
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1400,
+        720
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.82,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.82,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": "d-0.2",
+      "box": "FAILED.",
+      "gold": [
+       "FAILED."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "failed"
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.6,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.8,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       10
+      ],
+      [
+       3.8,
+       20
+      ]
+     ]
+    },
+    "narration": "She said: again. So, again.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 450,
+      "f": 1,
+      "z": 0,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1190,
+        "speed": 200
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        740
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 3.0,
+      "box": "AGAIN.",
+      "gold": [
+       "AGAIN."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "again."
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "keep": true,
+    "dur": 3.9
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen seventy-seven. Engineer. Then my own firm.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.3,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "z": 0,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.3,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "counter": [
+       0,
+       2000000
+      ],
+      "prefix": "$",
+      "t": 0.8,
+      "dur": 3.6,
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "own",
+     "firm."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 1.0,
+       "n": 44,
+       "dur": 2.0,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "her diploma",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4,
+     "empty_chair": true
+    },
+    "narration": "She never got a diploma. She earned mine.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        600,
+        1120
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE EARNED MINE.",
+      "gold": [
+       "MINE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "mine."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.4
+    },
+    "narration": "Hold the light for someone.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         700,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "HOLD THE LIGHT.",
+      "gold": [
+       "LIGHT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "light"
+    ],
+    "tail": 1,
+    "mood": "cold",
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ]
+   }
+  ],
+  "format": "rope",
+  "title": "35, two kids, night school. Who held the light?"
+ }
+}

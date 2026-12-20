@@ -1,0 +1,824 @@
+{
+ "title": "Two brothers. $20 a week. Who wins?",
+ "caption": "Sal bought lottery tickets every Friday for forty years. Grandpa put the same twenty in a boring fund.",
+ "hashtags": [
+  "brothers",
+  "lottery",
+  "grandpaknows",
+  "investing",
+  "compoundinterest"
+ ],
+ "topic": "money",
+ "format": "film",
+ "tema": "penz",
+ "otlet": "8b18faca7b",
+ "fejlesztes": "money only as a two-person comparison with a family cost (data: money with no people flops); question title 'Who wins?' + $20 on frame 0; coin storm in 3 shots, $207,000 counter; 61 words",
+ "script": {
+  "seed": 83,
+  "palette": "emerald",
+  "turn": 5,
+  "notes": "EXAMPLE math (7% a year, not promised): $20/week = $1,040/year. Tickets: 1,040 x 40 = $41,600 spent. Fund: 1,040 x ((1.07^40 - 1) / 0.07) = 1,040 x 199.6 = $207,600 (~$207,000). Not advice.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Twenty bucks a week. Two brothers.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "$20 A WEEK. 2 BROTHERS.",
+      "gold": [
+       "$20"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Twenty"
+    ],
+    "mood": "gruff",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 10,
+       "dur": 0.9,
+       "seed": 2
+      }
+     ]
+    }
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Tickets or a fund. Who's richer at sixty?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO WINS AT 60?",
+      "gold": [
+       "WINS"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "richer"
+    ]
+   },
+   {
+    "name": "tickets",
+    "set": {
+     "name": "street",
+     "rain": 0.5,
+     "sign": "LOTTO",
+     "neon": "gold",
+     "car": 600,
+     "car_col": "white"
+    },
+    "narration": "Sal bought tickets every Friday. Forty years.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1100,
+      "f": 1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1480,
+        "speed": 150
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1480,
+        1130
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       41600
+      ],
+      "prefix": "$",
+      "suffix": " ON TICKETS",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Friday."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "fund",
+    "set": {
+     "name": "apartment",
+     "rain": 0.2,
+     "book_glow": 1
+    },
+    "narration": "Me? Same twenty into an index fund. Boring.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ],
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        560,
+        1150
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "year": [
+       1986,
+       2026
+      ],
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "Boring."
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 1.2,
+       "n": 16,
+       "dur": 1.2,
+       "seed": 5
+      }
+     ]
+    }
+   },
+   {
+    "name": "sal lost",
+    "set": {
+     "name": "street",
+     "rain": 1.0,
+     "sign": "LOTTO",
+     "neon": "gold"
+    },
+    "narration": "Sal won fifty bucks. Twice. Then nothing.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1200,
+        "speed": 70
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1350,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1250,
+        1160
+       ],
+       1.8
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.2",
+      "box": "$100 BACK.",
+      "gold": [
+       "$100"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "nothing."
+    ],
+    "mood": "sad",
+    "trans": {
+     "type": "whip",
+     "dur": 0.3
+    }
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.4
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Year forty. My boring fund: two hundred seven thousand.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.0,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 3.8,
+      "counter": [
+       1040,
+       207000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "thousand."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.8,
+       "n": 48,
+       "dur": 2.2,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "cost",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Sal worked Saturdays to buy more tickets. Missed his kids.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE MISSED HIS KIDS.",
+      "gold": [
+       "KIDS."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "kids."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Skip the ticket. Keep your Saturdays.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         2090,
+         1100
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SKIP THE TICKET.",
+      "gold": [
+       "SKIP"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Saturdays."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Two brothers. $20 a week. Who wins?"
+ }
+}

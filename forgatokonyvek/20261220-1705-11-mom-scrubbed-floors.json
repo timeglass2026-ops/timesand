@@ -1,0 +1,1101 @@
+{
+ "title": "Mom scrubbed floors. I bought her a house.",
+ "caption": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.",
+ "hashtags": [
+  "mom",
+  "mothersacrifice",
+  "grandpaknows",
+  "visitmom",
+  "success"
+ ],
+ "topic": "parents_grandparents",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "8e86927d0e",
+ "fejlesztes": "parents_grandparents (best topic lately) as a ROPE (best format): the thread from his mother at the bottom of the stairs, calls a year running DOWN 52 -> 6, the twist after the summit (the house, 4 visits); 71 words",
+ "script": {
+  "seed": 91,
+  "palette": "amber",
+  "turn": 5,
+  "notes": "1955 his mother cleans offices at night, he does homework under the desk (her thread holds him); he climbs; weekly calls shrink 52 -> 6 a year; 1980 he buys her a house; 3 years there, he visits 4 times (36 months, 4 visits). Not advice.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Mom scrubbed office floors for thirty years.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "30 YEARS OF FLOORS.",
+      "gold": [
+       "30"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "floors"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Guess what my first million bought her?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT DID I BUY HER?",
+      "gold": [
+       "BUY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "million?"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 12,
+       "dur": 1.0,
+       "seed": 4
+      }
+     ]
+    }
+   },
+   {
+    "name": "1955",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.6,
+     "screen": "green"
+    },
+    "narration": "Nineteen fifty-five. She cleaned. I did homework under her desk.",
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 900,
+      "f": -1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "crouch",
+        "at": [
+         860,
+         1400
+        ]
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "kid",
+      "h": 280,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "focused",
+      "props": {
+       "r": "book"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        640,
+        1150
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        600,
+        1160
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1955",
+      "sub": "AGE 9",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "homework"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "threads": [
+     {
+      "from": "mom:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   },
+   {
+    "name": "climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       14
+      ]
+     ]
+    },
+    "narration": "She held the rope. I climbed. Night school. Sales.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "z": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 200
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1300,
+        740
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "year": [
+       1964,
+       1979
+      ],
+      "y": 560,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "climbed."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       200,
+       1532
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.9,
+      "grow": 0.6
+     }
+    ],
+    "keep": true,
+    "dur": 3.9,
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 1.5,
+       "n": 18,
+       "dur": 1.4,
+       "seed": 6
+      }
+     ]
+    }
+   },
+   {
+    "name": "storm",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      0.8
+     ],
+     "break": [
+      0.85,
+      11,
+      3
+     ]
+    },
+    "narration": "I got busy. The calls got shorter.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1440,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "scared"
+       ],
+       [
+        2.4,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 200
+       },
+       {
+        "t": 0.85,
+        "do": "drop",
+        "to": 1380,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1440,
+        700
+       ],
+       1.3
+      ],
+      [
+       0.85,
+       [
+        1460,
+        680
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1400,
+        720
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1400,
+        720
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.82,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.82,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": "d-0.2",
+      "box": "52 CALLS. THEN 6.",
+      "gold": [
+       "6."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "shorter."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       200,
+       1532
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 15,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.6,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.8,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen eighty. I bought her a house with a garden.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.3,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "counter": [
+       0,
+       1000000
+      ],
+      "prefix": "$",
+      "t": 0.8,
+      "dur": 3.6,
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "house"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 1.0,
+       "n": 44,
+       "dur": 2.0,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "four visits",
+    "set": {
+     "name": "apartment",
+     "rain": 1.0,
+     "empty_chair": true,
+     "bulb_out": "v1-0.3",
+     "clock": true
+    },
+    "narration": "Three years in that house. I visited four times. Then, gone.",
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "old",
+      "h": 440,
+      "look": "woman",
+      "x": 1100,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        "v1-0.5",
+        1
+       ],
+       [
+        "d",
+        0.2
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        760,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       36,
+       4
+      ],
+      "suffix": " VISITS. LAST ONE.",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "four"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad",
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "wanted me",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "She didn't want the house. She wanted me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE WANTED ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "me."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Skip the gift. Visit your mother.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         2090,
+         1100
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "VISIT YOUR MOTHER.",
+      "gold": [
+       "VISIT"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Visit"
+    ],
+    "tail": 1,
+    "mood": "cold",
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ]
+   }
+  ],
+  "format": "rope",
+  "title": "Mom scrubbed floors. I bought her a house."
+ }
+}
