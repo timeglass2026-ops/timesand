@@ -1,0 +1,1245 @@
+{
+ "title": "Four partners - only one kept Sunday dinner",
+ "caption": "In 1977 four friends started one tiny firm. Ninety-hour weeks, a warehouse fire, and one man who never skipped Sunday dinner.",
+ "hashtags": [
+  "business",
+  "family",
+  "success",
+  "grandpaknows",
+  "worklife"
+ ],
+ "topic": "work_life",
+ "tema": "mindketto",
+ "otlet": "9cd4fef811",
+ "note": "Kitalált történet. A $9,000,000 eladási ár a történet része, nem ígéret, nem tanács.",
+ "fejlesztes": "ROPE (Grandpa's own climb): seed = high earner regrets the family trade-off -> partners drop the home thread; warehouse fire setback; turn = sale; sad sting 3 divorces, partners-at-home counter down; Sunday dinner = the thread",
+ "format": "rope",
+ "script": {
+  "format": "rope",
+  "seed": 109,
+  "palette": "amber",
+  "turn": 6,
+  "notes": "1977: four partners, one tiny firm; ninety-hour weeks, the others let go of home; 1979 the warehouse burns; Grandpa still sits down for Sunday dinner; they rebuild and sell for nine million; three divorces, their kids never call.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Four partners. Only I kept Sunday dinner.",
+    "sub_gold": [
+     "Sunday",
+     "dinner."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONLY I KEPT SUNDAYS.",
+      "gold": [
+       "SUNDAYS."
+      ]
+     }
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Guess which of us is still married?",
+    "sub_gold": [
+     "married?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": "cool",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO'S STILL MARRIED?",
+      "gold": [
+       "MARRIED?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "1977",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      1
+     ],
+     "rain": 0.4,
+     "screen": "green"
+    },
+    "narration": "Nineteen seventy-seven. Four of us. One tiny firm.",
+    "sub_gold": [
+     "tiny",
+     "firm."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 480,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "p1",
+      "kind": "adult",
+      "look": "extra",
+      "h": 480,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     },
+     {
+      "id": "p2",
+      "kind": "adult",
+      "look": "extra",
+      "h": 480,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk3"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1160,
+        1120
+       ],
+       0.95
+      ],
+      [
+       "d",
+       [
+        900,
+        1120
+       ],
+       1.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1977",
+      "sub": "ONE TINY FIRM",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       -200,
+       900
+      ],
+      "t": [
+       0.6,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "ninety hours",
+    "set": {
+     "name": "stairs",
+     "storm": 0.2,
+     "sky": 0.05,
+     "grow": 12
+    },
+    "narration": "Ninety-hour weeks. They let go of home.",
+    "sub_gold": [
+     "let",
+     "go"
+    ],
+    "actors": [
+     {
+      "id": "e1",
+      "kind": "adult",
+      "look": "extra",
+      "h": 320,
+      "x": 200,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 300,
+        "speed": 120
+       },
+       {
+        "t": 1.2,
+        "do": "turn"
+       },
+       {
+        "t": 1.4,
+        "do": "walk",
+        "to": 80,
+        "speed": 110
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        1.6,
+        1
+       ],
+       [
+        2.4,
+        0.25
+       ]
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "look": "extra",
+      "h": 320,
+      "x": 330,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 420,
+        "speed": 110
+       },
+       {
+        "t": 2.0,
+        "do": "turn"
+       },
+       {
+        "t": 2.2,
+        "do": "walk",
+        "to": 200,
+        "speed": 110
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        2.3,
+        1
+       ],
+       [
+        3.1,
+        0.25
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 470,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 680,
+        "speed": 65
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1280
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        520,
+        1220
+       ],
+       1.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.0,
+      "dur": "d-0.2",
+      "box": "THEY LET GO OF HOME.",
+      "gold": [
+       "HOME."
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "e1:r_hand",
+      "to": [
+       -300,
+       1000
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "drop": 1.1,
+      "a": 0.8
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       -300,
+       1000
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "drop": 1.9,
+      "a": 0.8
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       -300,
+       1000
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "tension": 0.9
+     }
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.8
+   },
+   {
+    "name": "fire",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.2,
+     "grow": 12,
+     "strikes": [
+      0.6,
+      1.5
+     ],
+     "break": [
+      0.7,
+      8,
+      4
+     ]
+    },
+    "narration": "Nineteen seventy-nine. The warehouse burned down.",
+    "sub_gold": [
+     "burned"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 1050,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.8,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1100,
+        "speed": 150
+       },
+       {
+        "t": 0.75,
+        "do": "fall"
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1100,
+        840
+       ],
+       1.3
+      ],
+      [
+       0.7,
+       [
+        1120,
+        830
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1060,
+        860
+       ],
+       1.3,
+       "expo_out"
+      ]
+     ],
+     "shake": [
+      [
+       0.7,
+       1.0,
+       40
+      ]
+     ],
+     "punch": [
+      [
+       0.7,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.9,
+      "dur": "d-0.2",
+      "box": "BURNED DOWN.",
+      "gold": [
+       "BURNED"
+      ]
+     }
+    ],
+    "fx": {
+     "sparks": [
+      {
+       "t": 0.7,
+       "n": 40
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       -300,
+       1000
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 5,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.4,
+    "keep": true,
+    "mood": "cold",
+    "sfx": [
+     [
+      0.65,
+      "boom",
+      0.6
+     ]
+    ]
+   },
+   {
+    "name": "still dinner",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6
+    },
+    "narration": "Sunday, I still sat down for dinner.",
+    "sub_gold": [
+     "Sunday,",
+     "dinner."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 480,
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "look": "woman",
+      "h": 460,
+      "x": 900,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 720,
+        "speed": 110
+       },
+       {
+        "t": "v1-0.8",
+        "do": "place",
+        "at": [
+         640,
+         1192
+        ]
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "look": "kid",
+      "h": 280,
+      "x": 1000,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 850,
+        "speed": 100
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        650,
+        1140
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        680,
+        1150
+       ],
+       1.55
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "STILL SUNDAY DINNER.",
+      "gold": [
+       "DINNER."
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       10
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "We rebuilt. Sold it for nine million.",
+    "sub_gold": [
+     "nine",
+     "million."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 1650,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        3.2,
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 3.6,
+      "counter": [
+       0,
+       9000000
+      ],
+      "y": 700,
+      "prefix": "$"
+     },
+     {
+      "t": 1.0,
+      "dur": "d-0.2",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250,
+      "gold": []
+     },
+     {
+      "t": 1.4,
+      "dur": 3.0,
+      "box": "SOLD.",
+      "gold": [
+       "SOLD."
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3300,
+       -300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "tension": 0.9
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.9,
+       "n": 70,
+       "dur": 2.6,
+       "seed": 5
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.1,
+      "riser",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "three",
+    "set": {
+     "name": "den",
+     "fire": false,
+     "rain": 0.6,
+     "lamp_out": "v1-0.2"
+    },
+    "narration": "Three divorces. Their kids never call. Too late now.",
+    "sub_gold": [
+     "divorces.",
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "puff",
+        "dur": 2.0
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        600,
+        1150
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       3,
+       0
+      ],
+      "y": 520,
+      "suffix": " MARRIAGES LEFT"
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Get rich, kid. Keep Sunday.",
+    "sub_gold": [
+     "Keep",
+     "Sunday."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        0.6,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.0,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": "d-0.2",
+      "box": "KEEP SUNDAY.",
+      "gold": [
+       "SUNDAY."
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "title": "Four partners - only one kept Sunday dinner"
+ }
+}

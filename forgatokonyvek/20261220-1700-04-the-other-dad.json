@@ -1,0 +1,908 @@
+{
+ "title": "Two dads. Same street. Which one was Grandpa?",
+ "caption": "Mike ran behind his boy's bike. The other dad watched the game and said tomorrow. Grandpa knows which one he was.",
+ "hashtags": [
+  "dad",
+  "son",
+  "fatherhood",
+  "grandpaknows",
+  "family"
+ ],
+ "topic": "kids",
+ "tema": "ido",
+ "otlet": "062ecec567",
+ "fejlesztes": "data 2026-12-20: TWO LIVES SAME START (Same evenings. Two different dads 1,298) + KIDS/LATER; evenings-left counter down, lamp dies; surprise = Grandpa was the couch dad; sad kicker on birthdays vs Sundays",
+ "format": "film",
+ "script": {
+  "format": "film",
+  "seed": 105,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "1988: two dads, same bikes; Mike runs behind his son's bike; the other dad says tomorrow 700 times; that boy learns alone and leaves; the other dad was Grandpa; his son calls on birthdays, Mike's son every Sunday.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Two dads on my street. Same bikes.",
+    "sub_gold": [
+     "Same",
+     "bikes."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 330,
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SAME STREET. SAME BIKE.",
+      "gold": [
+       "BIKE."
+      ]
+     }
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Which kid still comes home on Sundays?",
+    "sub_gold": [
+     "Sundays?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": "cool",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 330,
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO COMES HOME?",
+      "gold": [
+       "HOME?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "1988",
+    "set": {
+     "name": "street",
+     "sign": "GARAGE",
+     "neon": "blue",
+     "rain": 0.0,
+     "car": 2400,
+     "car_col": "red"
+    },
+    "narration": "Nineteen eighty-eight. Mike ran behind his boy's bike.",
+    "sub_gold": [
+     "ran"
+    ],
+    "actors": [
+     {
+      "id": "boy",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1900,
+        "speed": 330
+       }
+      ]
+     },
+     {
+      "id": "mike",
+      "kind": "adult",
+      "look": "hero",
+      "h": 430,
+      "x": 520,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1700,
+        "speed": 320
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "boy",
+     "follow_offset": [
+      0,
+      -200
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1150
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1750,
+        1150
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1988",
+      "sub": "SAME STREET",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "tomorrow",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5
+    },
+    "narration": "The other dad watched the game. 'Tomorrow, son.'",
+    "sub_gold": [
+     "Tomorrow,"
+    ],
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 480,
+      "x": 1600,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "bored"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1600,
+         1270
+        ]
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.0
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 1300,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        1150
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1460,
+        1140
+       ],
+       1.85
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.4",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOMORROW, SON.",
+      "gold": [
+       "TOMORROW,"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "beds": [
+     [
+      "tv",
+      0.3
+     ]
+    ],
+    "mood": "cold"
+   },
+   {
+    "name": "700 times",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "lamp_out": "v1-0.2"
+    },
+    "narration": "Tomorrow came seven hundred times.",
+    "sub_gold": [
+     "seven",
+     "hundred"
+    ],
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 1250,
+      "f": -1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 600,
+        "speed": 140
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      120,
+      -230
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        1150,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        700,
+        1150
+       ],
+       1.3499999999999999
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       700,
+       0
+      ],
+      "y": 520,
+      "suffix": " EVENINGS LEFT"
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "alone",
+    "set": {
+     "name": "street",
+     "sign": "GARAGE",
+     "neon": "blue",
+     "rain": 0.8
+    },
+    "narration": "His boy learned alone. Then he left home.",
+    "sub_gold": [
+     "alone."
+    ],
+    "actors": [
+     {
+      "id": "son",
+      "kind": "adult",
+      "look": "extra",
+      "h": 430,
+      "x": 900,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1800,
+        "speed": 190
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      120,
+      -230
+     ],
+     "follow_lag": 3.0,
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1150
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1700,
+        1150
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LEARNED ALONE.",
+      "gold": [
+       "ALONE."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "was me",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "That other dad? Was me.",
+    "sub_gold": [
+     "me."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa_bare",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 330,
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.3",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THAT DAD WAS ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "turn": true,
+    "turn_at": 0.15,
+    "dur": 2.8,
+    "mood": "tender",
+    "sfx": [
+     [
+      0.2,
+      "boom",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "birthdays",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "My son calls on birthdays. Mike's comes every Sunday.",
+    "sub_gold": [
+     "birthdays.",
+     "Sunday."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa_bare",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 330,
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BIRTHDAYS ONLY.",
+      "gold": [
+       "ONLY."
+      ]
+     }
+    ],
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Get off the couch. Go.",
+    "sub_gold": [
+     "couch.",
+     "Go."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": "cool",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 330,
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.9,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.5,
+      "dur": "d-0.2",
+      "box": "GET OFF THE COUCH.",
+      "gold": [
+       "COUCH."
+      ]
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "title": "Two dads. Same street. Which one was Grandpa?"
+ }
+}

@@ -1,0 +1,1236 @@
+{
+ "title": "Her father said I'd never be enough",
+ "caption": "1958, in the rain, her father slammed the door on Grandpa. Grandma took his hand and said: then we'll climb.",
+ "hashtags": [
+  "grandma",
+  "lovestory",
+  "marriage",
+  "grandpaknows",
+  "together"
+ ],
+ "topic": "partner",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "ROPE with Grandma (1 in 3 ropes): new setback (factory closed, $48 left counter down), turn = their own house/porch at the summit (no money flex, time story); sad sting = 52 summers counter down, Grandma fades from her chair",
+ "format": "rope",
+ "script": {
+  "format": "rope",
+  "seed": 111,
+  "palette": "rose",
+  "turn": 6,
+  "notes": "1958: her father slams the door on Grandpa in the rain; Grandma takes his hand: then we'll climb; 1964 the factory closes, $48 left; she pulls him up; 1970 their own house with her porch; 52 summers on it, then the last one.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "rain": 0.4
+    },
+    "narration": "Her father said I'd never be enough.",
+    "sub_gold": [
+     "never",
+     "enough."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.1
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEVER ENOUGH.",
+      "gold": [
+       "ENOUGH."
+      ]
+     }
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "rain": 0.4
+    },
+    "narration": "Want to know what Grandma said back?",
+    "sub_gold": [
+     "back?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": "cool",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT DID SHE SAY?",
+      "gold": [
+       "SAY?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "1958",
+    "set": {
+     "name": "street",
+     "sign": "HOTEL",
+     "neon": "purple",
+     "rain": 0.9
+    },
+    "narration": "Nineteen fifty-eight. Rain. Her father slammed the door.",
+    "sub_gold": [
+     "slammed"
+    ],
+    "actors": [
+     {
+      "id": "fa",
+      "kind": "old",
+      "look": "hero",
+      "h": 470,
+      "x": 1550,
+      "f": -1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         1100,
+         1150
+        ],
+        "dur": 1.4
+       },
+       {
+        "t": 1.6,
+        "do": "brisk",
+        "to": 1900,
+        "speed": 200
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 430,
+      "x": 1000,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "look": "woman",
+      "h": 410,
+      "x": 1180,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "walk",
+        "to": 1100,
+        "speed": 80
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1250,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1150,
+        1150
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1958",
+      "sub": "AGE 20",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:l_hand",
+      "to": "young:r_hand",
+      "t": [
+       "v1-0.4",
+       99
+      ],
+      "sag": 40,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "sfx": [
+     [
+      "v1-0.4",
+      "door",
+      0.4
+     ]
+    ],
+    "mood": "cold"
+   },
+   {
+    "name": "we'll climb",
+    "set": {
+     "name": "stairs",
+     "storm": 0.1,
+     "sky": 0.15,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.6,
+       12
+      ]
+     ]
+    },
+    "narration": "She said: 'Then we'll climb.' And we climbed.",
+    "sub_gold": [
+     "climb.'",
+     "climbed."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 560,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1200,
+        "speed": 175
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "look": "woman",
+      "h": 300,
+      "x": 450,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1090,
+        "speed": 175
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1200,
+        760
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.2",
+      "box": "\"THEN WE'LL CLIMB.\"",
+      "gold": [
+       "CLIMB.\""
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.8,
+    "mood": "tender"
+   },
+   {
+    "name": "closed",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.3,
+     "grow": 12,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      9,
+      3
+     ]
+    },
+    "narration": "Nineteen sixty-four. The factory closed. Zero.",
+    "sub_gold": [
+     "closed.",
+     "Zero."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 1200,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1300,
+        "speed": 200
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1130,
+        "dx": -0.5,
+        "lie": 0.8
+       },
+       {
+        "do": "lie",
+        "style": "none"
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "look": "woman",
+      "h": 300,
+      "x": 1080,
+      "f": 1,
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1100,
+        "speed": 100
+       },
+       {
+        "t": 1.5,
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        800
+       ],
+       1.3
+      ],
+      [
+       0.9,
+       [
+        1220,
+        780
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1160,
+        820
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1150,
+        820
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.92,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.92,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": "d-0.2",
+      "box": "FACTORY CLOSED.",
+      "gold": [
+       "CLOSED."
+      ]
+     },
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       48,
+       0
+      ],
+      "y": 560,
+      "suffix": " DOLLARS LEFT"
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.4,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.9,
+      "thunder",
+      0.6
+     ]
+    ]
+   },
+   {
+    "name": "pulled",
+    "set": {
+     "name": "stairs",
+     "storm": 0.5,
+     "sky": 0.3,
+     "grow": 10
+    },
+    "narration": "She pulled. I got up.",
+    "sub_gold": [
+     "pulled."
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "look": "woman",
+      "h": 300,
+      "x": 1100,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "reach",
+        "dur": 2.0
+       },
+       {
+        "t": 2.2,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 1260,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.8,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.3,
+        "do": "getup",
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1140,
+        860
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1140,
+        840
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE PULLED.",
+      "gold": [
+       "PULLED."
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 5,
+      "tension": 1.0
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "keep": true,
+    "dur": 3.0,
+    "mood": "tender"
+   },
+   {
+    "name": "porch",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       10
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen seventy. Our own house. Her porch.",
+    "sub_gold": [
+     "own",
+     "porch."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "look": "young_grandpa",
+      "h": 320,
+      "x": 1650,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "look": "woman",
+      "h": 300,
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.4,
+      "dur": 3.0,
+      "box": "HER PORCH.",
+      "gold": [
+       "PORCH."
+      ]
+     },
+     {
+      "t": 0.15,
+      "dur": "d-0.2",
+      "year": [
+       1964,
+       1970
+      ],
+      "x": 540,
+      "y": 560,
+      "size": 86
+     }
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "sparks": [
+      {
+       "t": 1.0,
+       "n": 50
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.1,
+      "riser",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summers",
+    "set": {
+     "name": "den",
+     "fire": false,
+     "rain": 0.7,
+     "empty_chair": true
+    },
+    "narration": "Fifty-two summers on that porch. Then the last one.",
+    "sub_gold": [
+     "last"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa_bare",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "old",
+      "look": "woman",
+      "h": 440,
+      "x": 860,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        2.4,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        640,
+        1150
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       52,
+       0
+      ],
+      "y": 520,
+      "suffix": " SUMMERS LEFT"
+     }
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "mood": "tender",
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Find the one who says: we'll climb.",
+    "sub_gold": [
+     "climb."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "look": "grandpa",
+      "h": 540,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        0.6,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "look": "kid",
+      "h": 300,
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.0,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "FIND YOUR CLIMBER.",
+      "gold": [
+       "CLIMBER."
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "title": "Her father said I'd never be enough"
+ }
+}
