@@ -710,7 +710,9 @@ def sync_latest():
     import subprocess
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
     try:
-        if run("status", "--porcelain").stdout.strip():
+        # -uno: the napi-videok workflow restores the voice model cache into kokoro/ (untracked); counting it
+        # as a "local change" skipped this sync in EVERY daily production run (seen 2026-12-20)
+        if run("status", "--porcelain", "--untracked-files=no").stdout.strip():
             print("friss állapot kihagyva: van helyi változás")
             return
         f = run("fetch", "--depth=1", "origin", "main")
