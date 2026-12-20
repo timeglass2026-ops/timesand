@@ -1,0 +1,849 @@
+{
+ "title": "Let's grab a beer soon - 30 years ago",
+ "caption": "Grandpa and his best friend Sal kept saying they would grab a beer soon. Soon became thirty years, and Sal's stool is still empty.",
+ "hashtags": [
+  "friendship",
+  "bestfriend",
+  "oldfriends",
+  "grandpaknows",
+  "callthem"
+ ],
+ "topic": "friends",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "7249467bd7",
+ "fejlesztes": "data: friends topic under-used (2 of 20) + stool 3 mystery title did well -> Sal's empty stool at Grandpa's bar, BEERS LEFT countdown, rain street; dash title; 60 words",
+ "note": "Időtörténet. Havi 1 sör 30 évig = 360 alkalom; a 360 -> 0 számláló az elmaradt találkozók.",
+ "script": {
+  "format": "film",
+  "title": "Let's grab a beer soon - 30 years ago",
+  "seed": 171,
+  "turn": 6,
+  "palette": "silver",
+  "notes": "Grandpa and his best friend Sal kept saying they would grab a beer soon. Soon became thirty years, and Sal's stool is still empty.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "white",
+     "sign": "TAP"
+    },
+    "narration": "Sal and I said: a beer soon.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "A BEER SOON.",
+      "gold": [
+       "SOON."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "soon."
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "white",
+     "sign": "TAP"
+    },
+    "narration": "How long is soon, Kai? Guess.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.6,
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOW LONG IS SOON?",
+      "gold": [
+       "SOON?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "soon,"
+    ]
+   },
+   {
+    "name": "young",
+    "set": {
+     "name": "street",
+     "sign": "TAVERN",
+     "neon": "gold",
+     "rain": 0.1
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen seventy. Sal and me. Every Friday at the tavern.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.5",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1500,
+        "speed": 120
+       }
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1150,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1380,
+        "speed": 130
+       },
+       {
+        "t": 2.0,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1350,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1450,
+        1130
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1970",
+      "sub": "EVERY FRIDAY",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Friday"
+    ]
+   },
+   {
+    "name": "busy",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.7
+    },
+    "narration": "Then work. Kids. Busy. Soon, Sal. Soon.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SOON, SAL.",
+      "gold": [
+       "SOON,"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Soon,"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "sfx": [
+     [
+      0.5,
+      "phone_buzz",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "sal waits",
+    "set": {
+     "name": "street",
+     "sign": "TAVERN",
+     "neon": "gold",
+     "rain": 1.0
+    },
+    "narration": "Sal kept asking. Then he stopped asking.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1450,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.6,
+        "do": "trudge",
+        "to": 1100,
+        "speed": 80
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1420,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1250,
+        1140
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       360,
+       1
+      ],
+      "suffix": " BEERS LEFT",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "stopped"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "years",
+    "set": {
+     "name": "stairs",
+     "storm": 0.2,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       12
+      ]
+     ]
+    },
+    "narration": "Thirty years of soon.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 30,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "place",
+        "at": [
+         120,
+         1468
+        ]
+       },
+       {
+        "t": 1.2,
+        "do": "place",
+        "at": [
+         480,
+         1276
+        ]
+       },
+       {
+        "t": 2.4,
+        "do": "place",
+        "at": [
+         840,
+         1084
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        160,
+        1380
+       ],
+       1.7
+      ],
+      [
+       2.4,
+       [
+        480,
+        1260
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        840,
+        1084
+       ],
+       1.1,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "year": [
+       1970,
+       2000
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "soon."
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.4
+   },
+   {
+    "name": "stool",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "sign": "TAP",
+     "neon": "white"
+    },
+    "narration": "I bought the tavern. His stool stays empty.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 950,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool3"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        2.2,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1100
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1300,
+        1100
+       ],
+       1.35
+      ]
+     ],
+     "punch": [
+      [
+       0.4,
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "0 BEERS LEFT.",
+      "gold": [
+       "0"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "empty."
+    ],
+    "turn": true,
+    "turn_at": 0.4,
+    "dur": 4.2,
+    "keep": true,
+    "mood": "tender",
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "beds": [
+     [
+      "clock",
+      0.45
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "white",
+     "sign": "TAP"
+    },
+    "narration": "Text your buddy. Pick a Friday.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "PICK A FRIDAY.",
+      "gold": [
+       "FRIDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Friday."
+    ],
+    "mood": "tender",
+    "tail": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,1035 @@
+{
+ "title": "Same $2,000 bonus in 1985. A boat or this?",
+ "caption": "Sal and Grandpa got the same bonus in 1985. Sal bought a little boat, Grandpa let his money sit for forty years.",
+ "hashtags": [
+  "investing",
+  "compoundinterest",
+  "moneytips",
+  "grandpaknows",
+  "patience"
+ ],
+ "topic": "money",
+ "format": "film",
+ "tema": "penz",
+ "otlet": "0dfbd3b8f2",
+ "fejlesztes": "data: money only works as TWO PEOPLE + family angle -> Sal's boat vs Grandpa's untouched $2,000; coins in 3 shots, $62,800 counter, Sal never mocked; 58 words",
+ "note": "Példa: $2,000 egyszeri befektetés, 40 év, évi 9% (példa, nem ígéret): 2000 x 1.09^40 = 2000 x 31.41 = kb. $62,800. A csónak értéke ma kb. $0.",
+ "script": {
+  "format": "film",
+  "title": "Same $2,000 bonus in 1985. A boat or this?",
+  "seed": 129,
+  "turn": 6,
+  "palette": "amber",
+  "notes": "Sal and Grandpa got the same bonus in 1985. Sal bought a little boat, Grandpa let his money sit for forty years.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Sal bought a boat. I bought patience.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "A BOAT OR PATIENCE?",
+      "gold": [
+       "PATIENCE?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "patience."
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Same two grand. Who's laughing now, Finn?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SAME $2,000. WHO WON?",
+      "gold": [
+       "WON?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "laughing"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 16,
+       "dur": 1.1,
+       "seed": 4
+      }
+     ]
+    }
+   },
+   {
+    "name": "bonus",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "screen": "green"
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen eighty-five. Same bonus. Two thousand each.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1160,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v1-0.5",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1140
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        760,
+        1130
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1985",
+      "sub": "$2,000 EACH",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Two",
+     "thousand"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 22,
+       "dur": 1.2,
+       "seed": 6
+      }
+     ]
+    }
+   },
+   {
+    "name": "boat",
+    "set": {
+     "name": "street",
+     "sign": "MARINA",
+     "neon": "teal",
+     "car": 1300,
+     "car_col": "white",
+     "rain": 0.1
+    },
+    "narration": "Sal bought a shiny boat. Weekends on the lake.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1100,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v1-0.4",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1150,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1200,
+        1130
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONE SHINY BOAT.",
+      "gold": [
+       "BOAT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "boat."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "sit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.6
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       3.2,
+       14
+      ]
+     ]
+    },
+    "narration": "Mine sat in stocks. Forty years. Never touched.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 30,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "place",
+        "at": [
+         120,
+         1468
+        ]
+       },
+       {
+        "t": 1.2,
+        "do": "place",
+        "at": [
+         480,
+         1276
+        ]
+       },
+       {
+        "t": 2.4,
+        "do": "place",
+        "at": [
+         960,
+         1020
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        160,
+        1380
+       ],
+       1.7
+      ],
+      [
+       2.4,
+       [
+        480,
+        1260
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        960,
+        1020
+       ],
+       1.1,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "year": [
+       1985,
+       2025
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     },
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Forty"
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 4
+   },
+   {
+    "name": "rust",
+    "set": {
+     "name": "street",
+     "sign": "SCRAP",
+     "neon": "red",
+     "rain": 0.8
+    },
+    "narration": "The boat rotted in his yard.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 1000,
+      "f": 1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1200,
+        "speed": 80
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1100,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1180,
+        1150
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       2000,
+       0
+      ],
+      "prefix": "$",
+      "suffix": " LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "rotted"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       14
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "My two grand grew to sixty-two thousand.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "face": "proud",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3060,
+        "speed": 900
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3.4,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 330,
+      "look": "grandpa_cane",
+      "x": 3060,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3.4,
+        1
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 3.5,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        800
+       ],
+       1.12
+      ],
+      [
+       3,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.4,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       2000,
+       62800
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 1,
+      "dur": 3.2,
+      "box": "9% A YEAR. EXAMPLE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "sixty-two"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.4,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 9
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "back",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Sal fishes off my dock now. Free.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$62,800 VS ONE BOAT",
+      "gold": [
+       "$62,800"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Free."
+    ],
+    "mood": "tender",
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Bonus comes? Let it sit, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LET IT SIT.",
+      "gold": [
+       "SIT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "sit,"
+    ],
+    "mood": "cold",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 20,
+       "dur": 1.2,
+       "seed": 12
+      }
+     ]
+    },
+    "tail": 1
+   }
+  ]
+ }
+}
