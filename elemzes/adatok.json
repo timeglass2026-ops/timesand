@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 07:31 UTC",
+ "updated": "2026-12-20 13:42 UTC",
  "error": "",
  "videos": [
   {
@@ -14538,8 +14538,8 @@
    "duration": 19.8,
    "posted_at": "2026-12-14T00:56:41",
    "youtube_id": "fRPQDf3JNC0",
-   "views": 93,
-   "avg_pct": 68.83,
+   "views": 92,
+   "avg_pct": 69.9,
    "avg_s": 13,
    "likes": 0,
    "comments": 0,
@@ -14548,9 +14548,9 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 93,
+     "views": 92,
      "source": "api",
-     "avg_pct": 68.83,
+     "avg_pct": 69.9,
      "avg_s": 13.0
     }
    },
@@ -15059,8 +15059,8 @@
    "posted_at": "2026-12-14T15:26:08",
    "youtube_id": "2vAUi2cEfj4",
    "views": 20,
-   "avg_pct": 21.97,
-   "avg_s": 10,
+   "avg_pct": 18.83,
+   "avg_s": 9,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -15070,11 +15070,11 @@
     "youtube": {
      "views": 20,
      "source": "api",
-     "avg_pct": 21.97,
-     "avg_s": 10.0
+     "avg_pct": 18.83,
+     "avg_s": 9.0
     }
    },
-   "stayer_s": 10.0,
+   "stayer_s": 9.0,
    "hook_keep": 1.0,
    "end_keep": 0.1,
    "curve": [
@@ -15480,7 +15480,7 @@
    "posted_at": "2026-12-14T23:57:09",
    "youtube_id": "Suakbg1UF8k",
    "views": 450,
-   "avg_pct": 40.65,
+   "avg_pct": 40.8,
    "avg_s": 17,
    "likes": 5,
    "comments": 0,
@@ -15491,7 +15491,7 @@
     "youtube": {
      "views": 450,
      "source": "api",
-     "avg_pct": 40.65,
+     "avg_pct": 40.8,
      "avg_s": 17.0
     }
    },
@@ -16110,7 +16110,7 @@
    "posted_at": "2026-12-11T22:55:35",
    "youtube_id": "bw7yvYchjhU",
    "views": 990,
-   "avg_pct": 37.48,
+   "avg_pct": 37.53,
    "avg_s": 12,
    "likes": 3,
    "comments": 0,
@@ -16121,7 +16121,7 @@
     "youtube": {
      "views": 990,
      "source": "api",
-     "avg_pct": 37.48,
+     "avg_pct": 37.53,
      "avg_s": 12.0
     }
    },
@@ -16690,8 +16690,8 @@
    "duration": 25.8,
    "posted_at": "2026-12-15T14:45:34",
    "youtube_id": "yspG_3bI8tg",
-   "views": 92,
-   "avg_pct": 53.67999999999999,
+   "views": 90,
+   "avg_pct": 53.52,
    "avg_s": 13,
    "likes": 2,
    "comments": 0,
@@ -16700,9 +16700,9 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 92,
+     "views": 90,
      "source": "api",
-     "avg_pct": 53.67999999999999,
+     "avg_pct": 53.52,
      "avg_s": 13.0
     }
    },
@@ -17259,7 +17259,7 @@
    "duration": 30.6,
    "posted_at": "2026-12-18T13:54:10",
    "youtube_id": "keKIXr_79oE",
-   "views": 837,
+   "views": 1042,
    "avg_pct": null,
    "avg_s": null,
    "likes": 24,
@@ -17269,7 +17269,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 837,
+     "views": 1042,
      "source": "api"
     }
    },
@@ -18458,7 +18458,7 @@
    "duration": 34.8,
    "posted_at": "2026-12-18T21:17:33",
    "youtube_id": "KY_7zCUckvk",
-   "views": 1010,
+   "views": 1018,
    "avg_pct": null,
    "avg_s": null,
    "likes": 8,
@@ -18468,7 +18468,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 1010,
+     "views": 1018,
      "source": "api"
     }
    },
@@ -18508,7 +18508,7 @@
    "duration": 36.3,
    "posted_at": "2026-12-19T21:06:24",
    "youtube_id": "ROqfsL2N0hI",
-   "views": 728,
+   "views": 956,
    "avg_pct": null,
    "avg_s": null,
    "likes": 12,
@@ -18518,7 +18518,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 728,
+     "views": 956,
      "source": "api"
     }
    },
@@ -18533,8 +18533,8 @@
    "duration": 28.0,
    "posted_at": "2026-12-15T21:23:58",
    "youtube_id": "XlxIVYxnIa4",
-   "views": 1107,
-   "avg_pct": 59.9,
+   "views": 1101,
+   "avg_pct": 59.81999999999999,
    "avg_s": 17,
    "likes": 15,
    "comments": 0,
@@ -18543,9 +18543,9 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 1107,
+     "views": 1101,
      "source": "api",
-     "avg_pct": 59.9,
+     "avg_pct": 59.81999999999999,
      "avg_s": 17.0
     }
    },
@@ -19696,8 +19696,8 @@
    "duration": 32.4,
    "posted_at": "2026-12-15T18:11:33",
    "youtube_id": "PL7wCOuGHpw",
-   "views": 428,
-   "avg_pct": 53.239999999999995,
+   "views": 427,
+   "avg_pct": 53.25,
    "avg_s": 17,
    "likes": 5,
    "comments": 0,
@@ -19706,9 +19706,9 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 428,
+     "views": 427,
      "source": "api",
-     "avg_pct": 53.239999999999995,
+     "avg_pct": 53.25,
      "avg_s": 17.0
     }
    },
@@ -20921,8 +20921,8 @@
   },
   "compare": {
    "n": 11,
-   "views": 10161,
-   "score": 0.526
+   "views": 10160,
+   "score": 0.527
   },
   "drama": {
    "n": 4,
@@ -20932,7 +20932,7 @@
   "legend": {
    "n": 8,
    "views": 921,
-   "score": 0.458
+   "score": 0.456
   },
   "short": {
    "n": 4,
@@ -20941,19 +20941,19 @@
   },
   "film": {
    "n": 8,
-   "views": 5108,
-   "score": 0.535
+   "views": 5099,
+   "score": 0.534
   },
   "rope": {
    "n": 4,
-   "views": 3394,
+   "views": 3835,
    "score": 0.0
   }
  },
  "by_topic": {
   "parents_grandparents": {
    "n": 9,
-   "views": 5878,
+   "views": 5886,
    "score": 0.386
   },
   "kids": {
@@ -20963,13 +20963,13 @@
   },
   "money": {
    "n": 9,
-   "views": 5073,
+   "views": 5070,
    "score": 0.54
   },
   "work_life": {
    "n": 9,
-   "views": 5140,
-   "score": 0.427
+   "views": 5368,
+   "score": 0.425
   },
   "phone": {
    "n": 4,
@@ -20978,51 +20978,51 @@
   },
   "partner": {
    "n": 3,
-   "views": 1987,
+   "views": 2186,
    "score": 0.334
   },
   "friends": {
    "n": 1,
-   "views": 93,
-   "score": 0.681
+   "views": 92,
+   "score": 0.686
   }
  },
  "by_len": {
   "45+ s": {
    "n": 8,
    "views": 1748,
-   "score": 0.388
+   "score": 0.386
   },
   "30-45 s": {
    "n": 19,
-   "views": 14174,
+   "views": 14614,
    "score": 0.425
   },
   "15-30 s": {
    "n": 15,
-   "views": 12112,
-   "score": 0.525
+   "views": 12103,
+   "score": 0.526
   }
  },
  "by_title": {
   "number": {
    "n": 7,
-   "views": 4770,
+   "views": 4764,
    "score": 0.54
   },
   "question": {
    "n": 8,
-   "views": 5546,
-   "score": 0.517
+   "views": 5543,
+   "score": 0.518
   },
   "two_beat": {
    "n": 14,
-   "views": 11373,
+   "views": 11806,
    "score": 0.436
   },
   "what_if": {
    "n": 5,
-   "views": 2929,
+   "views": 2928,
    "score": 0.457
   },
   "statement": {
@@ -21037,12 +21037,12 @@
   },
   "colon": {
    "n": 2,
-   "views": 1030,
-   "score": 0.17
+   "views": 1038,
+   "score": 0.162
   }
  },
  "rules": {
-  "updated": "2026-12-20 07:31 UTC",
+  "updated": "2026-12-20 13:42 UTC",
   "based_on": 25,
   "min_views": 300,
   "kind_weights": {
@@ -21052,7 +21052,7 @@
    "ages": 0.023,
    "legend": 0.073,
    "drama": 0.106,
-   "film": 0.167,
+   "film": 0.166,
    "rope": 0.187
   },
   "max_seconds": {
@@ -21078,7 +21078,7 @@
     "name": "YouTube Shorts",
     "status": "adat",
     "videos": 42,
-    "views": 27725,
+    "views": 28156,
     "times_et": [
      "12:30",
      "16:00",
@@ -21218,11 +21218,11 @@
      },
      {
       "kind": "adat",
-      "text": "'What if you asked your 80-year-old self?': átlag 41% végignézve, vagyis kb. 17 mp után mennek el."
+      "text": "'What if you asked your 80-year-old self?': átlag 41% végignézve, vagyis kb. 18 mp után mennek el."
      },
      {
       "kind": "adat",
-      "text": "'You have about 4,000 weeks. Watch where they go.': átlag 37% végignézve, vagyis kb. 12 mp után mennek el."
+      "text": "'You have about 4,000 weeks. Watch where they go.': átlag 38% végignézve, vagyis kb. 12 mp után mennek el."
      },
      {
       "kind": "adat",
