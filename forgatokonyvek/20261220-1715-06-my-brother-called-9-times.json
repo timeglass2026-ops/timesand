@@ -1,0 +1,926 @@
+{
+ "title": "My brother called 9 times. I let it ring.",
+ "caption": "Two brothers, one old car, twenty years of silence. Grandpa still hears that phone.",
+ "hashtags": [
+  "brothers",
+  "family",
+  "forgiveness",
+  "grandpaknows",
+  "regrets"
+ ],
+ "topic": "friends",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "79adf128a3",
+ "fejlesztes": "0o craft: the phone that rings out (den rotary 'ring' prop, first use in a hook) + calls counter DOWN 9->0; surprise = the car they fought over rusted out in '86; number title; teal_orange palette; 60 words",
+ "note": "A mag igazsága: két testvér között túl késő a megbánás. Minden más kitalált.",
+ "script": {
+  "seed": 86,
+  "palette": "teal_orange",
+  "turn": 7,
+  "notes": "1979: Grandpa and his brother fight over their father's old car; Grandpa takes it; twenty years of silence; the brother calls every birthday, nine calls, Grandpa never picks up; the ninth was the last; the car rusted out in 1986; the granddaughter texts her sister tonight.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": "rotary",
+     "ring": [
+      0.2,
+      3.6
+     ]
+    },
+    "narration": "My brother called nine times. I let it ring.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         550,
+         1180
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "9 CALLS. NEVER ANSWERED.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ring."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": "rotary"
+    },
+    "narration": "Want to know what we fought about?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT WAS THE FIGHT?",
+      "gold": [
+       "FIGHT?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "fought"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "the car",
+    "set": {
+     "name": "street",
+     "sign": "GARAGE",
+     "neon": "red",
+     "rain": 0.3,
+     "car": 1150,
+     "car_col": "red"
+    },
+    "narration": "Nineteen seventy-nine. Our dad's old car. Who gets it.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 800,
+      "f": 1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0.3,
+        "do": "point",
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "bro",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1500,
+      "f": -1,
+      "face": "shout",
+      "do": [
+       {
+        "t": 0.8,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1150,
+        1110
+       ],
+       1.2
+      ],
+      [
+       "v1-0.5",
+       [
+        1150,
+        1100
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1150,
+        1100
+       ],
+       1.5
+      ]
+     ],
+     "shake": [
+      [
+       "v1-0.5",
+       0.4,
+       10
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1979",
+      "sub": "ONE CAR. TWO SONS.",
+      "y": 600,
+      "size": 130
+     }
+    ],
+    "sub_gold": [
+     "car."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "drove off",
+    "set": {
+     "name": "street",
+     "sign": "GARAGE",
+     "neon": "red",
+     "rain": 0.8,
+     "car": 1150,
+     "car_col": "red"
+    },
+    "narration": "I took the car. We stopped talking.",
+    "actors": [
+     {
+      "id": "bro",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1500,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.0,
+        "do": "trudge",
+        "to": 1900,
+        "speed": 90
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1400,
+        1130
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1600,
+        1140
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "year": [
+       1979,
+       1999
+      ],
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "stopped"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "mood": "cold"
+   },
+   {
+    "name": "birthdays",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "phone": "wall",
+     "ring": [
+      0.2,
+      3.6
+     ]
+    },
+    "narration": "He called every birthday. I never picked up.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1500,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1110
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        1150,
+        1120
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       9,
+       0
+      ],
+      "suffix": " CALLS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "last call",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "bulb_out": 0.6,
+     "phone": "wall"
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1500,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1250,
+        1150
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.0,
+      "box": "THE 9TH WAS THE LAST.",
+      "gold": [
+       "LAST."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "dur": 2.4,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "rusted",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": "rotary"
+    },
+    "narration": "The car rusted out in eighty-six.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE CAR? RUST.",
+      "gold": [
+       "RUST."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "rusted"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "My granddaughter texted her sister. Seven days of silence. Over.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.9,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.4,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.5,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "7 DAYS. OVER.",
+      "gold": [
+       "OVER."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Over."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3,
+     "phone": "rotary"
+    },
+    "narration": "Pick up the phone. Tonight.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         550,
+         1180
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "PICK UP. TONIGHT.",
+      "gold": [
+       "TONIGHT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Tonight."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "My brother called 9 times. I let it ring."
+ }
+}

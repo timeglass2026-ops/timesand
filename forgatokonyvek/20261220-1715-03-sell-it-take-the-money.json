@@ -1,0 +1,1283 @@
+{
+ "title": "\"Sell it. Take the money.\" I didn't.",
+ "caption": "Three friends, two grand each, 1983. Two sold early. Grandpa held on and kept Grandma waiting for that car.",
+ "hashtags": [
+  "investing",
+  "patience",
+  "compoundinterest",
+  "grandpaknows",
+  "longterm",
+  "money"
+ ],
+ "topic": "money",
+ "format": "rope",
+ "tema": "penz",
+ "otlet": "0dfbd3b8f2",
+ "fejlesztes": "next_rules: rope is our best format (1128) + inspiracio 2026-12-20 #1: a known painful sentence as the rope title ('Sell it. Take the money.'); money with a family cost (Grandma's car), friends drop their threads, $130,000 counter + coins x3",
+ "note": "Példa: $2,000 1983-ban, 40 év, átlag kb. évi 11% (osztalékkal; példa, nem ígéret): 2000 x 1.11^40 = 2000 x 65 = kb. $130,000. 1987-es összeomlás: kb. -33% ($2,900 -> $1,900 a számlálón).",
+ "script": {
+  "seed": 83,
+  "palette": "golden",
+  "turn": 6,
+  "notes": "1983: Grandpa, Sal and Vic put $2,000 each into stocks; Sal sold in year two, Vic in year five; Grandma wanted a car, Grandpa said not yet; the 1987 crash took a third; forty years later ~$130,000; Sal tends Grandpa's bar now; the thread goes to the kid.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Everybody said sell. Take the money.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "SELL IT. TAKE THE MONEY.",
+      "gold": [
+       "SELL"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "sell."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Would you take two grand, or wait forty years?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$2,000 NOW. OR WAIT?",
+      "gold": [
+       "WAIT?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "forty"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 14,
+       "dur": 1.0,
+       "seed": 4
+      }
+     ]
+    }
+   },
+   {
+    "name": "three friends",
+    "set": {
+     "name": "street",
+     "sign": "STOCKS",
+     "neon": "green",
+     "rain": 0.2,
+     "car": 2200,
+     "car_col": "white"
+    },
+    "narration": "Nineteen eighty-three. Three friends. Two grand each.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0.3,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1150,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "vic",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1380,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1130,
+        1100
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        1130,
+        1080
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1983",
+      "sub": "$2,000 EACH",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Two",
+     "grand"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1000,
+       400
+      ],
+      "t": [
+       0.4,
+       99
+      ],
+      "sag": 20,
+      "grow": 0.6
+     },
+     {
+      "from": "sal:r_hand",
+      "to": [
+       1150,
+       400
+      ],
+      "t": [
+       0.6,
+       99
+      ],
+      "sag": 20,
+      "grow": 0.6
+     },
+     {
+      "from": "vic:r_hand",
+      "to": [
+       1300,
+       400
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 20,
+      "grow": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "they sold",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.4
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       2
+      ],
+      [
+       3.6,
+       9
+      ]
+     ]
+    },
+    "narration": "Sal sold in year two. Vic in year five.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 900,
+        "speed": 160
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 250,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.0,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 450,
+        "speed": 160
+       },
+       {
+        "t": 1.2,
+        "do": "turn"
+       },
+       {
+        "t": 1.4,
+        "do": "walk",
+        "to": 0,
+        "speed": 220
+       }
+      ]
+     },
+     {
+      "id": "vic",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 150,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 600,
+        "speed": 160
+       },
+       {
+        "t": 2.6,
+        "do": "turn"
+       },
+       {
+        "t": 2.8,
+        "do": "walk",
+        "to": 200,
+        "speed": 220
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        450,
+        1250
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        760,
+        1100
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "year": [
+       1983,
+       1988
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "sold"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1100,
+       500
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     },
+     {
+      "from": "sal:r_hand",
+      "to": [
+       700,
+       500
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "drop": 1.1
+     },
+     {
+      "from": "vic:r_hand",
+      "to": [
+       850,
+       500
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "drop": 2.5
+     }
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.8
+   },
+   {
+    "name": "grandma",
+    "set": {
+     "name": "apartment",
+     "rain": 0.3,
+     "book_glow": 0.5
+    },
+    "narration": "Grandma wanted a car. I said: not yet.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        590,
+        1130
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOT YET.",
+      "gold": [
+       "YET."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "not",
+     "yet."
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    }
+   },
+   {
+    "name": "crash",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 14,
+     "strikes": [
+      0.8
+     ],
+     "break": [
+      0.85,
+      11,
+      3
+     ]
+    },
+    "narration": "Eighty-seven. The crash. A third gone overnight.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1440,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1540,
+        "speed": 200
+       },
+       {
+        "t": 0.85,
+        "do": "drop",
+        "to": 1380,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1440,
+        700
+       ],
+       1.3
+      ],
+      [
+       0.85,
+       [
+        1460,
+        680
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1400,
+        720
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1400,
+        720
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.82,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.82,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.0,
+      "dur": "d-0.2",
+      "counter": [
+       2900,
+       1900
+      ],
+      "prefix": "$",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "crash."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "dur": 3.6,
+    "keep": true,
+    "mood": "sad",
+    "sfx": [
+     [
+      0.8,
+      "thunder",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Forty years later. One hundred thirty grand.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "z": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": 3.6,
+      "counter": [
+       1900,
+       130000
+      ],
+      "y": 560,
+      "prefix": "$"
+     },
+     {
+      "t": 1.0,
+      "dur": 3.4,
+      "box": "EXAMPLE. 11%. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "thirty",
+     "grand."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 1.0,
+       "n": 44,
+       "dur": 2.0,
+       "seed": 7
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.1,
+      "boom",
+      0.5
+     ]
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "sal",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Sal tends my bar now. Good guy.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 640,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        720,
+        1100
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1650,
+        1090
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "$130,000 VS $4,000",
+      "gold": [
+       "$130,000"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "my",
+     "bar"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 16,
+       "dur": 1.0,
+       "seed": 5
+      }
+     ]
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Hold the thread, kid. Let time work.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.2",
+      "box": "LET TIME WORK.",
+      "gold": [
+       "TIME"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "time"
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "\"Sell it. Take the money.\" I didn't."
+ }
+}

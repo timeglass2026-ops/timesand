@@ -1,0 +1,905 @@
+{
+ "title": "What would you ask your mom tonight?",
+ "caption": "Grandpa's mother sang the same song every night. He never asked where it came from.",
+ "hashtags": [
+  "mom",
+  "family",
+  "regret",
+  "grandpaknows",
+  "callyourmom"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "3717a0e1d2",
+ "fejlesztes": "inspiracio 2026-12-20 #4 + next_rules: parents_grandparents is our best topic (1183) -> mother story, question title, object = her song; Sundays counter DOWN 52->4, silent beat, under 30 s (63 words)",
+ "note": "Saját kitalált történet a mag igazságából (valaki bánja, hogy nem kérdezte többet az anyját); semmi a valódi személyből.",
+ "script": {
+  "seed": 81,
+  "palette": "rose",
+  "turn": 7,
+  "notes": "Grandpa's mother hummed one song every night over the dishes; he got busy, Sundays dropped to four a year; she died; nobody knows where the song came from; the grandson calls his mom and asks her everything.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "My mother sang one song. Every single night.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "ONE SONG. EVERY NIGHT.",
+      "gold": [
+       "SONG."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "song."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Know what I never asked her?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT DID HE NEVER ASK?",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "kitchen",
+    "set": {
+     "name": "apartment",
+     "rain": 0.2,
+     "book_glow": 0.4
+    },
+    "narration": "Nineteen sixty-two. She hummed it over the dishes.",
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 640,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 560,
+        "speed": 60
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 260,
+      "look": "kid",
+      "x": 380,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.5",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair"
+       }
+      ],
+      "props": {
+       "r": "cup"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1120
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        540,
+        1140
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1962",
+      "sub": "SHE WAS 30",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "hummed"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "busy",
+    "set": {
+     "name": "street",
+     "sign": "TAXI",
+     "neon": "blue",
+     "rain": 0.7,
+     "car": 1700,
+     "car_col": "black"
+    },
+    "narration": "I got busy. Twelve Sundays a year. Then four.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1450,
+        "speed": 170
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      60,
+      -120
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        950,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1400,
+        1120
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       52,
+       4
+      ],
+      "suffix": " SUNDAYS A YEAR",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "four."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "mood": "cold"
+   },
+   {
+    "name": "the call",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "empty_chair": true,
+     "phone": "wall",
+     "ring": [
+      0.2,
+      2.4
+     ],
+     "bulb_out": "v1-0.3"
+    },
+    "narration": "Then the phone rang. Too late to ask.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "chair"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        560,
+        1150
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOO LATE TO ASK.",
+      "gold": [
+       "LATE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "late"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "her chair",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "empty_chair": true,
+     "bulb_out": 0.2
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "slump",
+        "seat": "chair"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        760,
+        1160
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.0,
+      "box": "WHERE DID SHE LEARN IT?",
+      "gold": [
+       "LEARN"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "dur": 2.4,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "nobody knows",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Nobody alive knows where that song came from.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE LAST ONE WHO KNEW.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Nobody"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "My grandson called his mom. He asked her everything.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.4,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE ASKED HER EVERYTHING.",
+      "gold": [
+       "EVERYTHING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "everything."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Call her tonight. Ask about the song.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.3",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ASK HER TONIGHT.",
+      "gold": [
+       "TONIGHT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "tonight."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "What would you ask your mom tonight?"
+ }
+}

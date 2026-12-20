@@ -1,0 +1,880 @@
+{
+ "title": "My son texted 'You coming?' 31 times.",
+ "caption": "Every recital, every game, the same two words. Grandpa typed back the same two words too.",
+ "hashtags": [
+  "dadlife",
+  "kids",
+  "phone",
+  "grandpaknows",
+  "showup"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "4dcdce07f0",
+ "fejlesztes": "data: KIDS + 'later' is our 2nd best shape ('What if your kid says later back?' 1,339) -> the texts version: a mobile buzzing on frame 0 (den mobile prop), chances counter DOWN 31->0, silent beat 'NO MORE TEXTS', the turn = YES; 53 words (short = more views)",
+ "note": "A mag igazsága: egy apa őrzi a gyereke utolsó üzeneteit. Itt nincs haláleset: a fiú egyszerűen abbahagyta a kérdezést. Minden kitalált.",
+ "script": {
+  "seed": 88,
+  "palette": "cold",
+  "turn": 7,
+  "notes": "1996-2004: his son texted 'Dad, you coming?' before every recital and game; Grandpa typed 'next time' 31 times; at sixteen the texts stopped; Grandpa still keeps all 31; tonight the grandson's mom asked 'you coming?' and he said yes.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6,
+     "phone": "mobile",
+     "ring": [
+      0.4,
+      2.6
+     ]
+    },
+    "narration": "Thirty-one texts. Same two words.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         550,
+         1180
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "31 TEXTS. 2 WORDS.",
+      "gold": [
+       "31"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Thirty-one"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6,
+     "phone": "mobile"
+    },
+    "narration": "Can you guess the two words?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHICH 2 WORDS?",
+      "gold": [
+       "2"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "two"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.6,
+     "screen": "green"
+    },
+    "narration": "Nineteen ninety-six. 'Dad, you coming?' Every recital. Every game.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ],
+      "props": {
+       "l": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1996",
+      "sub": "\"YOU COMING?\"",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "coming?"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "next time",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.8,
+     "screen": "amber"
+    },
+    "narration": "I typed back: next time. Thirty-one times.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1160,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": "desk2"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1180,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       31,
+       0
+      ],
+      "suffix": " CHANCES LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "next",
+     "time."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "mood": "cold"
+   },
+   {
+    "name": "stopped",
+    "set": {
+     "name": "street",
+     "sign": "SCHOOL",
+     "neon": "white",
+     "rain": 0.8
+    },
+    "narration": "At sixteen, he stopped asking.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 900,
+      "f": 1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1300,
+        "speed": 110
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      40,
+      -100
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1180
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1250,
+        1180
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THEN THEY STOPPED.",
+      "gold": [
+       "STOPPED."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "stopped."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "no more",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "phone": "mobile",
+     "bulb_out": 0.8
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "slump",
+        "seat": "chair"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        560,
+        1160
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.0,
+      "box": "NO MORE TEXTS.",
+      "gold": [
+       "NO"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "dur": 2.4,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "kept",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
+    },
+    "narration": "I still have them. All thirty-one.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ALL 31. KEPT.",
+      "gold": [
+       "31."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "thirty-one."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "Tonight your mom asked: you coming? You said yes.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.3,
+        "do": "run",
+        "to": 1400,
+        "speed": 320
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "YOU SAID YES.",
+      "gold": [
+       "YES."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "yes."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "Answer yes. Every time.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.2,
+        "at": [
+         1300,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ANSWER YES.",
+      "gold": [
+       "YES."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "yes."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "My son texted 'You coming?' 31 times."
+ }
+}

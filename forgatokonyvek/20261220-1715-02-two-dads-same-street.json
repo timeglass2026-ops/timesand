@@ -1,0 +1,910 @@
+{
+ "title": "Two dads. Same street. Who did the kid wait for?",
+ "caption": "Frank was home by six. Grandpa was home by nine. Guess who the boy waited for.",
+ "hashtags": [
+  "dad",
+  "parenting",
+  "worklifebalance",
+  "grandpaknows",
+  "fatherhood"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "8e86927d0e",
+ "fejlesztes": "data: TWO LIVES SAME START is our best shape (2,113) + two_beat titles best (1046) -> two dads on one street, evenings counter DOWN 3650->0, surprise = the wedding toast; 66 words, cold palette",
+ "note": "A mag igazsága: valaki elkésett a saját gyereke életéből. Grandpa és a szomszéd Frank kitalált.",
+ "script": {
+  "seed": 82,
+  "palette": "cold",
+  "turn": 7,
+  "notes": "1981: neighbour Frank home at six, playing catch on the street; young Grandpa working upstairs till nine; his son waited by the fence with the ball; at the wedding the son thanked Frank; now Grandpa made sure the grandson's dad is home at six.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Frank was home by six. Me? Nine.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "HOME AT 6 VS HOME AT 9",
+      "gold": [
+       "6",
+       "9"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "six.",
+     "Nine."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Which dad did my son wait for?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO DID HE WAIT FOR?",
+      "gold": [
+       "WAIT"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "wait"
+    ]
+   },
+   {
+    "name": "catch",
+    "set": {
+     "name": "street",
+     "sign": "DINER",
+     "neon": "gold",
+     "rain": 0.1,
+     "car": 2300,
+     "car_col": "blue"
+    },
+    "narration": "Nineteen eighty-one. Frank played catch every evening.",
+    "actors": [
+     {
+      "id": "frank",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1300,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.7",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.2,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "fkid",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 900,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1080,
+        "speed": 160
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1080,
+        1130
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1110,
+        1120
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1981",
+      "sub": "SAME STREET",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "catch"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "upstairs",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.8,
+     "screen": "green"
+    },
+    "narration": "One more report. Ten years of evenings. Gone.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       3650,
+       0
+      ],
+      "suffix": " EVENINGS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Gone."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "mood": "cold"
+   },
+   {
+    "name": "fence",
+    "set": {
+     "name": "street",
+     "sign": "DINER",
+     "neon": "gold",
+     "rain": 0.6
+    },
+    "narration": "My son waited by the fence. With the ball.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 1000,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1000,
+         1400
+        ]
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1180
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1010,
+        1220
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE WAITED.",
+      "gold": [
+       "WAITED."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ball."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "wedding",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "neon": "pink",
+     "sign": "WEDDING"
+    },
+    "narration": "At his wedding, he thanked Frank. Not me.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 640,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     },
+     {
+      "id": "young",
+      "kind": "old",
+      "h": 470,
+      "look": "grandpa_bare",
+      "x": 1000,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1100
+       ],
+       1.4
+      ],
+      [
+       "v1-0.7",
+       [
+        960,
+        1080
+       ],
+       1.9,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        980,
+        1080
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE THANKED FRANK.",
+      "gold": [
+       "FRANK."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Not",
+     "me."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "sfx": [
+     [
+      "v1-0.7",
+      "heart",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "paid",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "I paid for the house. Frank got the boy.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FRANK GOT THE BOY.",
+      "gold": [
+       "BOY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "boy."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Your dad's home at six now. I made sure.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.0,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.3,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOME BY SIX. NOW.",
+      "gold": [
+       "SIX."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "six"
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal"
+    },
+    "narration": "Be home by six. Catch the ball.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "CATCH THE BALL.",
+      "gold": [
+       "BALL."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "six."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Two dads. Same street. Who did the kid wait for?"
+ }
+}

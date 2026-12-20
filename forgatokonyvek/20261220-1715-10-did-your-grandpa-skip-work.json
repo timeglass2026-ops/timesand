@@ -1,0 +1,938 @@
+{
+ "title": "Did your grandpa ever skip work for you?",
+ "caption": "Grandpa's grandpa gave up a full day's pay every first snow. Grandpa never did the same for his son.",
+ "hashtags": [
+  "grandpa",
+  "childhood",
+  "familytime",
+  "grandpaknows",
+  "firstsnow"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "062ecec567",
+ "fejlesztes": "inspiracio 2026-12-20 #2: 'DID YOUR GRANDPA...?' series header as the title (no part number); 3 generations; first-snows counter DOWN 18->0; warm 1958 memory vs cold office; silver palette; 64 words",
+ "note": "A mag igazsága: valaki késő felnőttként választja a családot a munka helyett. Három generáció, minden kitalált.",
+ "script": {
+  "seed": 90,
+  "palette": "silver",
+  "turn": 7,
+  "notes": "1958: Grandpa's grandpa called in sick every first snow and walked with him all day, a full day's pay; Grandpa's own son asked the same and Grandpa never called in, 18 first snows; the son is forty and busy; tomorrow Grandpa calls in sick for the grandkid.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.7
+    },
+    "narration": "My grandpa skipped work once a year.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "ONCE A YEAR.",
+      "gold": [
+       "ONCE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "skipped"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.7
+    },
+    "narration": "Know what it cost him every time?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT DID IT COST?",
+      "gold": [
+       "COST?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "cost"
+    ]
+   },
+   {
+    "name": "first snow",
+    "set": {
+     "name": "apartment",
+     "rain": 0.0,
+     "book_glow": 0.8,
+     "door": [
+      [
+       0,
+       0.0
+      ],
+      [
+       1.2,
+       1
+      ]
+     ]
+    },
+    "narration": "Nineteen fifty-eight. First snow. He called in sick.",
+    "actors": [
+     {
+      "id": "ggp",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 300,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 420,
+        "speed": 80
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 250,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        1.0,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.6,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        500,
+        1140
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1958",
+      "sub": "FIRST SNOW",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "sick."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "grade": "warm"
+   },
+   {
+    "name": "walk",
+    "set": {
+     "name": "street",
+     "sign": "BAKERY",
+     "neon": "gold",
+     "rain": 0.0,
+     "steam_x": 1300
+    },
+    "narration": "A full day's pay. For one walk with me.",
+    "actors": [
+     {
+      "id": "ggp",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 800,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "old",
+        "to": 1250,
+        "speed": 90
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 250,
+      "look": "kid",
+      "x": 950,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1500,
+        "speed": 160
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "follow": "ggp",
+     "follow_offset": [
+      120,
+      -150
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1300,
+        1150
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONE DAY'S PAY.",
+      "gold": [
+       "PAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "one",
+     "walk"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "grade": "warm"
+   },
+   {
+    "name": "never",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.8,
+     "screen": "green"
+    },
+    "narration": "My son asked the same. I never called in.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I NEVER CALLED IN.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "cold"
+   },
+   {
+    "name": "snows",
+    "set": {
+     "name": "street",
+     "sign": "BAKERY",
+     "neon": "gold",
+     "rain": 0.8
+    },
+    "narration": "Eighteen first snows. I worked every one.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "x": 1100,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1100,
+         1400
+        ]
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1100,
+        1180
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1110,
+        1220
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       18,
+       0
+      ],
+      "suffix": " FIRST SNOWS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Eighteen"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "forty",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.7
+    },
+    "narration": "He's forty now. Busy. Like me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BUSY. LIKE ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Like",
+     "me."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.7
+    },
+    "narration": "So tomorrow, I'm calling in sick. You too.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.2,
+        "at": [
+         700,
+         1250
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.0,
+        "grin"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.3,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOMORROW: SNOW DAY.",
+      "gold": [
+       "SNOW"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "tomorrow,"
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.7
+    },
+    "narration": "Skip one day. Keep it forever.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         700,
+         1250
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SKIP ONE DAY.",
+      "gold": [
+       "ONE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "forever."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Did your grandpa ever skip work for you?"
+ }
+}
