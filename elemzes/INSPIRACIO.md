@@ -6,6 +6,30 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-20
+
+(12-16..12-19 kimaradt; a Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (FILM + ROPE)
+- ROPE a legjobb formátum: medián 1128 nézés/48 óra ("POV: your dad says you'll never make it" 1209, "Nobody bet on us…" 1046).
+- FILM "Same $50 a week. Two brothers. 40 years." (36 s, pénz) csak 273 – a pénz-film és a 36 mp gyengébb.
+- Szülő/nagyszülő téma a legerősebb (medián 1183); 30 mp alatt 1129 vs fölötte 424.
+- "What if your price is 8 hours a day?" nyitóképe tartotta a legjobban (129%).
+
+### YouTube Shorts – a hét nyertesei
+- "Because I'm your mother. End of discussion." (1,6M, 44 s, Two Kinds of Parents): egy ismert szülői MONDAT a cím,
+  két szülőtípus reakciója.
+- "Did your mom…?" (Stick With It) már 5+ videó 100K-600K között: a sorozat-formula működik, mindig ugyanaz a fejléc.
+- "Hard Work Beats Money Every Time" (2,7M, 38 s): egyszerű életlecke, kontraszt két ember között.
+- "What Mom Held for 20 Years" 3,2M: a tárgy-metafora továbbra is óriási.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. ROPE-ból több (a legjobb formátum): minden ROPE címe egy ismert, fájó MONDAT ("Get a real job.", "You'll never make it.")
+   – Grandpa ezen a mondaton mászik túl.
+2. FILM-sorozat fix fejléccel: "DID YOUR GRANDPA…?" – rész-szám nélkül, minden rész egy közös nagyszülő-pillanat, 25-30 mp.
+3. Pénz-téma csak ROPE-ban vagy szülői keretben (a pénz-FILM 0,25x lett), 30 mp alatt.
+4. Ismert szülői/nagyszülői mondat mint cím ("Because I said so.", "Back in my day…"), két reakcióval.
+
 ## 2026-12-15
 
 (A Mac Chrome-ja ma sem volt elérhető: csak YouTube-adatokból. Mostantól csak FILM + ROPE készül: az ötletek ehhez szólnak.)
