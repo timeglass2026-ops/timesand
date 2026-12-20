@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20 13:42 UTC",
- "based_on": 25,
+ "updated": "2026-12-20 20:21 UTC",
+ "based_on": 27,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.073,
-  "short": 0.106,
-  "compare": 0.265,
+  "long": 0.088,
+  "short": 0.117,
+  "compare": 0.291,
   "ages": 0.023,
-  "legend": 0.073,
-  "drama": 0.106,
-  "film": 0.166,
-  "rope": 0.187
+  "legend": 0.088,
+  "drama": 0.116,
+  "film": 0.189,
+  "rope": 0.088
  },
  "max_seconds": {
   "long": 47,
@@ -18,13 +18,14 @@
   "compare": 24,
   "legend": 30,
   "drama": 30,
-  "film": 22
+  "film": 21,
+  "rope": 21
  },
  "cut_scene_types": [],
  "hook_rule": "",
  "favour_topics": [
-  "partner",
-  "parents_grandparents"
+  "parents_grandparents",
+  "money"
  ],
  "avoid_topics": [
   "work_life"
@@ -35,7 +36,7 @@
    "name": "YouTube Shorts",
    "status": "adat",
    "videos": 42,
-   "views": 28156,
+   "views": 28071,
    "times_et": [
     "12:30",
     "16:00",
@@ -183,11 +184,19 @@
     },
     {
      "kind": "adat",
+     "text": "'Nobody bet on us. So we bet on each other.': átlag 40% végignézve, vagyis kb. 12 mp után mennek el."
+    },
+    {
+     "kind": "adat",
      "text": "'How many calls does your dad have left?': átlag 45% végignézve, vagyis kb. 13 mp után mennek el."
     },
     {
      "kind": "adat",
      "text": "'Same $50 a week. Two brothers. 40 years.': átlag 49% végignézve, vagyis kb. 18 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'POV: your dad says you'll never make it': átlag 64% végignézve, vagyis kb. 22 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -203,7 +212,7 @@
     },
     {
      "kind": "adat",
-     "text": "'What if your price is 8 hours a day?': átlag 61% végignézve, vagyis kb. 20 mp után mennek el."
+     "text": "'What if your price is 8 hours a day?': átlag 54% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
