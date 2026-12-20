@@ -34,7 +34,11 @@ Film spec (JSON):
   ]
 }
 Transitions: cut, fade, flash, whip, iris, zoom, bubble (story grows out of a thought cloud over Grandpa's head),
-unbubble (the story shrinks back into the cloud).
+unbubble (the story shrinks back into the cloud), smoke (the story comes out of Grandpa's cigar smoke), unsmoke (the
+story goes back into the smoke and the cigar). A bubble / unbubble next to a den shot where Grandpa holds a cigar is
+played as smoke / unsmoke (owner 2026-12-15); "style": "cloud" in the trans keeps the cloud.
+Grandpa coughs now and then (owner 2026-12-15): a shot's "cough": "before" | "after" puts a smoker's cough before or
+after its line (the voice waits for it); with none written, about every second film gets one by itself.
 """
 import hashlib
 import json
@@ -49,7 +53,7 @@ import cairo
 import numpy as np
 
 from .core import W, H, WIDE, TS, ASPECT, map_xy, clamp, lerp, ease, smoothstep, rand, noise, Track
-from . import thread, fx, sets, text, audio
+from . import thread, fx, sets, text, audio, smoke
 from . import rig
 from .acts import Actor
 from .camera import Camera
@@ -324,6 +328,13 @@ class Shot:
                 J = rig.fk(a.body, p)
                 m = rig.mouth(a.body, J, p.get("f", 1))
                 fx.puff(c, t, te, m, direction=p.get("f", 1), n=18, a=0.2, seed=te, size=a.body.h * 0.03)
+            elif name == "cough_burst" and has and te - 0.05 <= t <= te + 3.3:     # a smoker coughs out smoke
+                p = a.pose_at(te + 0.03)
+                J = rig.fk(a.body, p)
+                m = rig.mouth(a.body, J, p.get("f", 1))
+                amp = float(data.get("amp", 1.0))
+                fx.puff(c, t, te + 0.02, m, direction=p.get("f", 1), n=9, a=0.15 * amp, seed=te * 3.1,
+                        size=a.body.h * 0.021)
         a.pose_at(t)
 
 
@@ -358,6 +369,9 @@ def cloud_path(ctx, cx, cy, r):
 
 def composite(out, A, B, kind, u, spec, t_in):
     """mix outgoing frame A and incoming frame B into out. u = 0..1 progress."""
+    if kind in ("smoke", "unsmoke"):                # owner 2026-12-15: the story comes out of the cigar smoke
+        smoke.composite(out, A, B, kind, u, spec)
+        return
     c = cairo.Context(out)
     c.set_operator(cairo.OPERATOR_SOURCE)
     if kind == "fade":
@@ -544,6 +558,53 @@ def talk_beats(times, gold=(), seed=0):
     return out
 
 
+def _grandpa_index(shot):
+    """index of old Grandpa (any grandpa* look) among a shot's actors, or None"""
+    for k, a in enumerate(shot.get("actors") or []):
+        lk = a.get("look")
+        if isinstance(lk, str) and lk.startswith("grandpa") and lk != "grandpa_young":
+            return k
+    return None
+
+
+def _cigar_grandpa(shot):
+    """is Grandpa in this shot holding a cigar (at its start)?"""
+    k = _grandpa_index(shot)
+    if k is None:
+        return False
+    pr = (shot["actors"][k].get("props") or {})
+    return any(v in ("cigar", "cigar_mouth") for v in pr.values())
+
+
+def _place_cough(s):
+    """put the planned cough into Grandpa's timeline, in time order (its time is a number by now)"""
+    item = s.get("_cough_item")
+    if not item:
+        return s
+    s = dict(s)
+    item = dict(item)
+    k = item.pop("_actor")
+    actors = [dict(a) for a in s.get("actors", [])]
+    a = actors[k]
+    do = [dict(it) for it in (a.get("do") or [])]
+    t = float(item["t"])
+    pos = len(do)
+    for j, it in enumerate(do):
+        if isinstance(it.get("t"), (int, float)) and float(it["t"]) > t:
+            pos = j
+            break
+    from . import audio
+    t_end = t + float(audio.cough_pattern(item.get("variant", 0))["len"]) + 0.3
+    for it in do[pos:]:                      # what he was going to do during the fit waits until it is over
+        if isinstance(it.get("t"), (int, float)) and float(it["t"]) < t_end:
+            it["t"] = t_end
+    a["do"] = do[:pos] + [item] + do[pos:]
+    actors[k] = a
+    s["actors"] = actors
+    s.pop("_cough_item", None)
+    return s
+
+
 class Film:
     """Shot lengths follow the voice (owner 2026-12-14: "a hang ... darabos"): the lines sit on ONE track,
     one after the other with natural pauses (anim.voice.pause_after), and a cut comes just before each new line
@@ -585,10 +646,13 @@ class Film:
             self._make_lines()
         if self.opener:
             self._opener_line(raw, voice)
+        raw = self._smoke_trans(raw)
+        raw = self._coughs(raw)
         plan = self._plan(raw)
         self.shots = []
         for i, (s, (d, va, vl)) in enumerate(zip(raw, plan)):
             s2 = resolve_times(s, {"v0": va, "v1": va + vl, "d": d})
+            s2 = _place_cough(s2)
             sh = Shot(s2, i, self.seed, self.fps)
             sh.v_at, sh.voice_len = va, vl
             self.shots.append(sh)
@@ -617,6 +681,70 @@ class Film:
         else:
             self.turn_time = next((self.starts[i] + float(s.spec.get("turn_at", 0.0)) for i, s in enumerate(self.shots)
                                    if s.spec.get("turn")), None)
+
+    def _smoke_trans(self, raw):
+        """owner 2026-12-15 ("a cigi füstből menjen az a kép a storyba"): a thought-cloud transition next to a den
+        shot where Grandpa holds a cigar becomes the smoke one (bubble -> smoke, unbubble -> unsmoke), a little
+        longer so the smoke can breathe. "style": "cloud" keeps the cloud; "smoke": false on the film = never."""
+        if self.spec.get("smoke") is False:
+            return raw
+        out = list(raw)
+        for i in range(1, len(out)):
+            tr = out[i].get("trans")
+            if not tr:
+                continue
+            tr = {"type": tr} if isinstance(tr, str) else dict(tr)
+            kind = tr.get("type")
+            if kind not in ("bubble", "unbubble") or tr.get("style") == "cloud":
+                continue
+            if not _cigar_grandpa(out[i - 1] if kind == "bubble" else out[i]):
+                continue
+            tr["type"] = "smoke" if kind == "bubble" else "unsmoke"
+            tr["dur"] = max(float(tr.get("dur", 0.9)), 1.25 if kind == "bubble" else 1.05)
+            out[i] = dict(out[i], trans=tr)
+        return out
+
+    def _coughs(self, raw):
+        """owner 2026-12-15 ("köhögjön is néha a papa, hogy még életű legyen"): Grandpa coughs now and then.
+        A shot with "cough": "before" (or true) / "after" gets an old smoker's cough fit (anim.audio.COUGHS)
+        before / after its line, and the voice waits for it. With no cough written anywhere, about every second
+        film gets one by itself: in the first den shot that comes back from the story (after the opener and the
+        hook, never the turn or the last shot), before the line. "cough": false on the film = none."""
+        from . import audio
+        fc = self.spec.get("cough", "auto")
+        if fc is False:
+            return raw
+        out = [dict(s) for s in raw]
+        key = str(self.spec.get("title") or self.spec.get("slug") or self.seed)
+        h = int(hashlib.sha1(("cough|" + key).encode()).hexdigest(), 16)
+        marked = [i for i, s in enumerate(out) if s.get("cough")]
+        if not marked and fc in ("auto", True) and (h % 2 == 0 or fc is True):
+            for i, s in enumerate(out):
+                tr = s.get("trans")
+                kind = tr.get("type") if isinstance(tr, dict) else tr
+                if (i >= 3 and not s.get("turn") and i < len(out) - 1 and kind in ("unbubble", "unsmoke")
+                        and (s.get("narration") or "").strip() and _grandpa_index(s) is not None):
+                    out[i]["cough"] = "before"
+                    marked = [i]
+                    break
+        for i in marked:
+            s = out[i]
+            gi = _grandpa_index(s)
+            mode = "after" if s.get("cough") == "after" else "before"
+            if gi is None or not (s.get("narration") or "").strip():
+                continue
+            v = int(s.get("cough_variant", (h >> 8) % len(audio.COUGHS)))
+            L = float(audio.cough_pattern(v)["len"])
+            if mode == "before":
+                tr = s.get("trans")
+                td = float(tr.get("dur", 0.0)) if isinstance(tr, dict) and tr.get("type", "cut") != "cut" else 0.0
+                s["_pre"] = L + 0.18
+                s["_after_trans"] = max(0.0, td - 0.15)
+                s["_cough_item"] = {"t": "v0-%.3f" % (L + 0.18), "do": "cough", "variant": v, "_actor": gi}
+            else:
+                s["_post"] = L + 0.3
+                s["_cough_item"] = {"t": "v1+0.15", "do": "cough", "variant": v, "_actor": gi}
+        return out
 
     def _opener_line(self, raw, voice):
         """the opener shot: its narration was left empty so the swear word is never synthesised; now put in the
@@ -715,19 +843,22 @@ class Film:
                 mind = min(mind, 1.0)
             if txt:
                 va = float(s.get("voice_at", 0.3 if i == 0 else 0.06))
-                if "voice_at" in s or i == 0:
+                pre = float(s.get("_pre", 0.0))
+                if pre > 0:                           # Grandpa coughs first: the fit starts when the voice is free
+                    start = max(cut + va, prev_end, cut + float(s.get("_after_trans", 0.0))) + pre
+                elif "voice_at" in s or i == 0:
                     start = max(cut + va, prev_end)   # never on top of the previous line
                 else:                                 # J-cut: after a long action beat the line may start up to
                     start = max(cut + va - 0.25, prev_end)    # 0.25 s before its cut, so the air never goes dead
                 va = start - cut
                 vl = lens[i]
-                pause = float(s.get("pause", pause_after(txt)))
+                pause = float(s.get("pause", pause_after(txt))) + float(s.get("_post", 0.0))
                 prev_end = start + vl + pause
                 if i + 1 < n and (raw[i + 1].get("narration") or "").strip():
                     nva = float(raw[i + 1].get("voice_at", 0.06))
                     need = prev_end - nva - cut           # the next cut comes just before the next line
                 else:
-                    need = va + vl + (float(s.get("tail", 0.9)) if i == n - 1 else pause + 0.25)
+                    need = va + vl + (float(s.get("tail", 0.9)) + float(s.get("_post", 0.0)) if i == n - 1 else pause + 0.25)
                 d = max(mind, need + float(s.get("hold", 0.0)))
             else:
                 va, vl = 0.0, 0.0
@@ -762,6 +893,9 @@ class Film:
             if tr.get("type") in ("bubble", "unbubble"):
                 tr = self._cloud_spec(prev if tr.get("type") == "bubble" else sh,
                                       ta if tr.get("type") == "bubble" else t, tr)
+            elif tr.get("type") in ("smoke", "unsmoke"):
+                tr = self._smoke_spec(prev if tr.get("type") == "smoke" else sh,
+                                      ta if tr.get("type") == "smoke" else t, tr)
             composite(out, bufs["a"], bufs["b"], tr.get("type"), t / td, tr, t)
         else:
             self._paint_mb(sh, out, bufs["g"], t, gt, sub, bufs)
@@ -794,6 +928,30 @@ class Film:
             tr["head"] = [hd[0], hd[1]]
         return tr
 
+    def _smoke_spec(self, sh, t, tr):
+        """where the smoke comes from: the tip of Grandpa's cigar on screen (his head if he has none in hand,
+        the middle of the frame if he is not in the picture)"""
+        tr = dict(tr)
+        src = None
+        for a in sh.actors.values():
+            if a.spec.get("look") in Shot.GRANDPA_LOOKS:
+                try:
+                    lt = sh.local(t)
+                    if any(v in ("cigar", "cigar_mouth") for v in a.props_at(lt).values()):
+                        x, y = cigar_tip(a, lt)
+                    else:
+                        J = rig.fk(a.body, a.pose_at(lt))
+                        x, y = J["head"]
+                    src = sh.cam.to_screen(lt, x, y)
+                except Exception:
+                    src = None
+                break
+        if src is None or not (-0.05 * W < src[0] < 1.05 * W and -0.05 * H < src[1] < 1.05 * H):
+            src = (W * 0.42, H * 0.55)
+        tr["src"] = [clamp(src[0], W * 0.04, W * 0.96), clamp(src[1], H * 0.04, H * 0.96)]
+        tr["seed"] = (self.seed * 7 + sh.idx * 13) % 97
+        return tr
+
     def _paint_mb(self, sh, surf, gsurf, t, gt, sub, bufs):
         if sub <= 1:
             sh.paint(surf, gsurf, t, gt)
@@ -816,6 +974,12 @@ class Film:
         voice = np.zeros(n)
         foley = np.zeros(n)
         amb = np.zeros(n)
+        coughs = []                                   # Grandpa's coughs go through his voice chain (same mic, room)
+        for sh, st, d in zip(self.shots, self.starts, self.durs):
+            for a in sh.actors.values():
+                for (te, name, data) in a.events:
+                    if name == "cough" and te <= d + 0.05:
+                        coughs.append((st + te, int(data.get("variant", 0))))
         if self.has_voice:
             from . import voice as V
             tr = np.zeros(int((self.total + 0.5) * V.KSR), np.float32)
@@ -827,6 +991,12 @@ class Film:
                 m = min(len(a), len(tr) - i0)
                 if m > 0:
                     tr[i0:i0 + m] += a[:m]
+            for (T, v) in coughs:
+                x = audio.resample(audio.make("cough", v), V.KSR) * 0.82
+                i0 = int(round(T * V.KSR))
+                m = min(len(x), len(tr) - i0)
+                if m > 0 and i0 >= 0:
+                    tr[i0:i0 + m] += x[:m].astype(np.float32)
             y = V.chain(tr, self.vpreset)
             m = min(n, len(y))
             voice[:m] = y[:m]
@@ -842,10 +1012,12 @@ class Film:
                         audio.play(foley, T, "step", 0.22 if data.get("gait") != "run" else 0.3, seed=te)
                     elif name == "impact":
                         audio.play(foley, T, "thud", 0.55, seed=te)
-                    elif name == "exhale":
-                        audio.play(foley, T, "exhale", 0.30, seed=te)
+                    elif name == "exhale":                  # owner 2026-12-15: the cigar is heard
+                        audio.play(foley, T, "exhale", 0.78, seed=te)
                     elif name == "puff":
-                        audio.play(foley, T, "puff", 0.35, seed=te)
+                        audio.play(foley, T, "puff", 0.88, seed=te)
+                    elif name == "cough" and not self.has_voice:
+                        audio.play(foley, T, "cough", 0.9, seed=int(data.get("variant", 0)))
                     elif name == "place":
                         audio.play(foley, T, "place", 0.30, seed=te)
                     elif name == "grab":
@@ -854,6 +1026,10 @@ class Film:
             tr = sh.trans.get("type", "cut")
             if sh.idx > 0 and tr in ("whip", "bubble", "unbubble", "zoom", "iris"):
                 audio.play(foley, st - 0.1, "whoosh", 0.35, seed=st)
+            elif sh.idx > 0 and tr == "smoke":            # the cigar smoke swells into the story
+                audio.play(foley, st - 0.12, "smoke", 0.95, seed=st)
+            elif sh.idx > 0 and tr == "unsmoke":          # the story drawn back into the cigar
+                audio.play(foley, st - 0.35, "smoke_in", 0.95, seed=st)
             if tr == "flash":
                 audio.play(foley, st, "boom", 0.45, seed=st)
             # caption pops
@@ -1050,7 +1226,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
                                turn=bool(sh.spec.get("turn"))) for i, (sh, d) in enumerate(zip(film.shots, film.durs))])
 
 
-TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble")
+TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble", "smoke", "unsmoke")
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
 SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh")
 PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", "cup", None)
@@ -1117,6 +1293,10 @@ def validate(spec):
         tr = tr.get("type") if isinstance(tr, dict) else tr
         if tr not in TRANSITIONS:
             out.append("%s: unknown transition %r" % (where, tr))
+        if sh.get("cough") not in (None, False, True, "before", "after"):
+            out.append("%s: \"cough\" must be \"before\" or \"after\" (Grandpa coughs before / after the line)" % where)
+        elif sh.get("cough") and _grandpa_index(sh) is None:
+            out.append("%s: \"cough\" needs Grandpa on screen" % where)
         n = len(str(sh.get("narration") or "").split())
         words += n
         if n > 16:

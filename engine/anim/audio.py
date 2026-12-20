@@ -41,13 +41,231 @@ def _env(n, attack, decay):
     return np.clip(t / max(1e-4, attack), 0, 1) * np.exp(-t / max(1e-4, decay))
 
 
+
+# ------------------------------------------------------------------ Grandpa's cigar and his cough
+# (owner 2026-12-15: "A szivarnak is legyen hangja és köhögjön is néha a papa, hogy még életű legyen")
+# A cigar on screen is heard: two short draws (the lips, the air pulled through the leaf, the ember crackling), a
+# long relaxed exhale. An old smoker's cough: a quick gasp, two or three coughs (the burst, the rush of air through
+# the throat, the voiced "uh" as the cords close, a little rattle), sometimes a throat clear. Built like a voice:
+# noise through formant peaks (a vocal tract) and voiced parts as harmonics under the same peaks. No samples.
+def _fenv(f, formants):
+    H = np.zeros_like(np.asarray(f, dtype=np.float64))
+    for F, B, g in formants:
+        H = H + g / (1.0 + ((f - F) / (0.5 * B)) ** 2)
+    return H
+
+
+def _shape(x, formants, hi=None, lo=None):
+    """noise through a vocal tract: zero-phase FFT filter with formant peaks, optional soft high / low cut"""
+    x = np.asarray(x, dtype=np.float64)
+    n = len(x)
+    if n < 8:
+        return x
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    H = _fenv(f, formants)
+    if hi:
+        H = H / np.sqrt(1.0 + (f / hi) ** 4)
+    if lo:
+        H = H * (f / lo) ** 2 / (1.0 + (f / lo) ** 2)
+    return np.fft.irfft(X * H, n)
+
+
+def _unit(x):
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def _voiced(dur, f0a, f0b, formants, seed, jitter=0.02, fry=0.0):
+    """a voiced sound as harmonics under a formant envelope; f0 glides f0a -> f0b with a little jitter, and
+    "fry" adds the creak of an old voice (every other pulse weaker)"""
+    n = int(dur * SR)
+    if n < 8:
+        return np.zeros(max(n, 0))
+    tt = np.arange(n) / SR
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 17) % (2 ** 31))
+    jit = _unit(_lp_np(rg.standard_normal(n), 25.0))
+    f0 = (f0a + (f0b - f0a) * tt / dur) * (1.0 + jitter * jit)
+    ph = 2 * math.pi * np.cumsum(f0) / SR
+    out = np.zeros(n)
+    for k in range(1, int(4200 / max(40.0, min(f0a, f0b))) + 1):
+        out += _fenv(f0 * k, formants) / k ** 0.8 * np.sin(k * ph + 0.7 * k)
+    if fry > 0:
+        out *= 1.0 - fry * 0.45 * (1.0 + np.sin(ph * 0.5))
+    return out
+
+
+def _add(dst, i, x):
+    if i < 0:
+        x = x[-i:]
+        i = 0
+    m = min(len(x), len(dst) - i)
+    if m > 0:
+        dst[i:i + m] += x[:m]
+
+
+def _cigar_draw(seed):
+    """two short draws on a cigar: lips close on it (a soft wet smack), air pulled through the leaf (a low tube
+    hiss), the ember crackling while it is pulled, the lips letting go (a small 'p')"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 5) % (2 ** 31))
+    n = int(1.0 * SR)
+    out = np.zeros(n)
+    for k, (t0, a) in enumerate(((0.04, 1.0), (0.33, 0.85))):
+        i0 = int(t0 * SR)
+        ln = int(0.022 * SR)
+        smack = _shape(rg.standard_normal(ln), [(1500, 1400, 1.0), (3300, 1600, 0.45)]) * _env(ln, 0.0007, 0.0045)
+        _add(out, i0, _unit(smack) * 0.42 * a)
+        dl = 0.24
+        m = int(dl * SR)
+        u = np.linspace(0, 1, m)
+        air = _shape(rg.standard_normal(m), [(650, 520, 1.0), (1400, 900, 0.55), (2600, 1200, 0.2)], hi=3800)
+        env = np.sin(math.pi * u) ** 1.3 * (0.75 + 0.25 * u)
+        _add(out, i0 + int(0.01 * SR), _unit(air) * env * 0.30 * a)
+        cr = np.zeros(m)
+        for j in range(26):                      # the ember: tiny dry crackles, denser in the middle of the draw
+            pos = int(m * (0.08 + 0.84 * rg.beta(2.0, 2.0)))
+            ln2 = int((0.0012 + 0.0022 * rg.random()) * SR)
+            if pos + ln2 < m:
+                cr[pos:pos + ln2] += _hp_np(rg.standard_normal(ln2), 2600) * _env(ln2, 0.0002, 0.0009) * (0.25 + 0.75 * rg.random())
+        _add(out, i0 + int(0.01 * SR), _lp_np(cr, 9000) * env * 0.55 * a)
+        lp = int(0.018 * SR)
+        pop = _lp_np(rg.standard_normal(lp), 1100) * _env(lp, 0.001, 0.005)
+        _add(out, i0 + int(0.01 * SR) + m - int(0.01 * SR), _unit(pop) * 0.22 * a)
+    return out * 0.95
+
+
+def _exhale2(seed, big=False):
+    """a long relaxed exhale of smoke through slightly parted lips: the breath through the vocal tract ('hhh')
+    with a little lip hiss at the start; a big one (blowing the smoke into the room) is longer and fuller"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 9) % (2 ** 31))
+    dur = 2.1 if big else 1.55
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    body = _unit(_shape(rg.standard_normal(n), [(560, 420, 1.0), (1250, 650, 0.65), (2450, 900, 0.30)], hi=3600))
+    lips = _unit(_shape(rg.standard_normal(n), [(4200, 3000, 1.0)], lo=1800))
+    tau = 0.80 if big else 0.55
+    env = np.clip(tt / 0.07, 0, 1) ** 1.5 * np.exp(-np.clip(tt - 0.07, 0, None) / tau)
+    env *= np.clip((dur - tt) / 0.15, 0, 1)
+    flutter = 1.0 + 0.14 * _unit(_lp_np(rg.standard_normal(n), 9.0))
+    out = (body * 0.85 + lips * 0.22 * np.exp(-tt / 0.28)) * env * flutter
+    if big:                                       # a soft push of air at the start (the smoke rolls out)
+        out += _lp_np(rg.standard_normal(n), 220) * 3.0 * np.exp(-tt / 0.35) * np.clip(tt / 0.05, 0, 1)
+    return out * 0.62
+
+
+def _smoke_swell(seed, reverse=False):
+    """the smoke filling the frame: an airy swell (a rumble under it, the band of air opening up, a faint shimmer);
+    reverse = the story drawn back into the cigar, ending on a small ember crackle"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 13) % (2 ** 31))
+    dur = 1.7
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    x = rg.standard_normal(n)
+    k = np.clip(tt / dur, 0, 1)
+    band = _lp_np(x, 700) * (1 - k) + _lp_np(x, 3200) * k
+    rum = _lp_np(rg.standard_normal(n), 180) * 2.2
+    air = _shape(rg.standard_normal(n), [(2600, 2600, 1.0)], lo=900)
+    env = np.sin(math.pi * np.clip(tt / dur, 0, 1)) ** 1.3 * (0.6 + 0.4 * np.clip(tt / (dur * 0.55), 0, 1))
+    out = (_unit(band) * 0.62 + _unit(rum) * 0.30 + _unit(air) * 0.10) * env
+    if reverse:
+        out = out[::-1].copy()
+        ln = int(0.3 * SR)
+        cr = np.zeros(ln)
+        for j in range(14):
+            pos = int(rg.random() * (ln - 200))
+            l2 = int(0.0018 * SR)
+            cr[pos:pos + l2] += _hp_np(rg.standard_normal(l2), 2600) * _env(l2, 0.0002, 0.001) * (0.3 + 0.7 * rg.random())
+        _add(out, n - ln - int(0.05 * SR), cr * 0.35)
+    return out * 0.55
+
+
+# the coughs (times in seconds from the start of the fit): the act (anim.acts.Cough) moves the body on the
+# same bursts. bursts = [(t, strength)], clear = a throat clear at t (or None), len = the whole fit
+COUGHS = (
+    {"gasp": 0.15, "bursts": [(0.17, 1.0), (0.50, 0.80)], "clear": 0.92, "len": 1.32},
+    {"gasp": 0.17, "bursts": [(0.19, 1.0), (0.49, 0.84), (0.76, 0.62)], "clear": None, "len": 1.18},
+    {"gasp": 0.13, "bursts": [(0.15, 0.95)], "clear": 0.52, "len": 0.98},
+)
+
+
+def cough_pattern(variant):
+    return COUGHS[int(variant) % len(COUGHS)]
+
+
+def _cough_burst(seed, amp=1.0, f0=96.0):
+    """one cough of an old smoker: the explosive opening (a click + a chest thump), the rush of air through the
+    throat (noise through the vocal tract, a little wet rattle in it), the voiced 'uh' as the cords close"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 21) % (2 ** 31))
+    dur = 0.34
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    F = [(540 + 80 * rg.random(), 180, 1.0), (1150 + 150 * rg.random(), 240, 0.72),
+         (2420 + 120 * rg.random(), 320, 0.40), (3350, 420, 0.18)]
+    rush = _unit(_shape(rg.standard_normal(n), F, hi=4200, lo=160))
+    env = np.clip(tt / 0.0035, 0, 1) * np.exp(-np.clip(tt - 0.0035, 0, None) / 0.072)
+    rattle = 1.0 + 0.30 * np.sin(2 * math.pi * (31 + 9 * rg.random()) * tt + 6 * rg.random()) * np.clip(tt / 0.03, 0, 1)
+    x = rush * env * rattle
+    lb = int(0.010 * SR)
+    burst = _unit(_hp_np(rg.standard_normal(lb), 900)) * _env(lb, 0.0005, 0.0032)
+    x[:lb] += burst * 0.55
+    thump = np.sin(2 * math.pi * (112 - 45 * tt) * tt) * np.clip(tt / 0.003, 0, 1) * np.exp(-tt / 0.05)
+    x += thump * 0.50
+    vd = 0.17
+    v = _unit(_voiced(vd, f0 * 1.06, f0 * 0.86, [(500, 130, 1.0), (1300, 220, 0.45), (2350, 320, 0.20)],
+                      seed + 3.3, jitter=0.035, fry=0.65))
+    u = np.linspace(0, 1, len(v))
+    v *= np.clip(u / 0.15, 0, 1) * np.exp(-u * 2.2) * 0.40
+    _add(x, int(0.095 * SR), v)
+    x *= np.clip((dur - tt) / 0.04, 0, 1)
+    return x * amp
+
+
+def _gasp(seed, dur=0.16):
+    """the quick breath in before a cough"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 31) % (2 ** 31))
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    x = _unit(_shape(rg.standard_normal(n), [(1700, 1100, 1.0), (3000, 1500, 0.5)], lo=500))
+    return x * (tt / dur) ** 1.6 * np.clip((dur - tt) / 0.015, 0, 1) * 0.16
+
+
+def _throat_clear(seed):
+    """'khm-khm': a scrape in the throat with a little rattle and a low, irregular hum under it, twice"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 41) % (2 ** 31))
+    out = np.zeros(int(0.45 * SR))
+    for j, (t0, d, f0, a) in enumerate(((0.0, 0.14, 100.0, 1.0), (0.20, 0.18, 90.0, 0.8))):
+        n = int(d * SR)
+        u = np.linspace(0, 1, n)
+        tt = u * d
+        scr = _unit(_shape(rg.standard_normal(n), [(1500, 700, 1.0), (2600, 900, 0.5)], lo=400))
+        rat = 1.0 + 0.45 * np.sin(2 * math.pi * (26 + 6 * rg.random()) * tt + 6 * rg.random())
+        v = _unit(_voiced(d, f0, f0 * 0.9, [(260, 110, 1.0), (850, 300, 0.2), (2300, 420, 0.04)], seed + j, 0.07, 0.0))
+        irr = 0.55 + 0.45 * _unit(_lp_np(rg.standard_normal(n), 60.0))
+        env = np.clip(u / 0.1, 0, 1) * np.clip((1 - u) / 0.4, 0, 1)
+        _add(out, int(t0 * SR), (scr * rat * 0.55 * np.exp(-u * 2.5) + v * irr * 0.42) * env * a)
+    return out
+
+
+def _cough(variant):
+    pat = cough_pattern(variant)
+    sd = int(variant) * 1.37 + 0.5
+    out = np.zeros(int((pat["len"] + 0.3) * SR))
+    g = _gasp(sd, pat["gasp"])
+    _add(out, int((pat["bursts"][0][0] - pat["gasp"]) * SR), g)
+    for k, (tb, a) in enumerate(pat["bursts"]):
+        _add(out, int(tb * SR), _cough_burst(sd + k * 0.71, a, f0=96.0 - 4 * k))
+    if pat.get("clear") is not None:
+        _add(out, int(pat["clear"] * SR), _throat_clear(sd + 5) * 0.55)
+    return out * 0.62
+
+
 _CACHE = {}
 
 # every sound make() knows (shot "sfx": [[t, name, gain]]); BEDS loop (shot "beds": [[name, gain]])
 NAMES = ("step", "step_soft", "thud", "place", "crumble", "thunder", "rain", "fire", "tv", "exhale", "puff",
          "whoosh", "boom", "riser", "heart", "tick", "pop", "clink", "wind", "sparkle", "write", "door",
          "phone_ring", "phone_buzz", "click", "fizz", "clock", "bleep",
-         "beep", "flatline", "whistle", "train", "birds", "crickets", "waves", "gulls", "cafe", "hum")
+         "beep", "flatline", "whistle", "train", "birds", "crickets", "waves", "gulls", "cafe", "hum",
+         "smoke", "smoke_in", "cough", "exhale_big")
 BEDS = ("rain", "fire", "tv", "wind", "write", "clock", "train", "birds", "crickets", "waves", "cafe", "hum")
 
 
@@ -119,18 +337,18 @@ def make(name, seed=0.0):
         mod = 0.5 + 0.5 * np.sin(2 * math.pi * 3.3 * tt + np.sin(tt * 1.7) * 3)
         laugh = np.clip(np.sin(2 * math.pi * tt / 3.1), 0, 1) ** 6 * (0.6 + 0.4 * np.sin(2 * math.pi * 9 * tt))
         out = x * (mod * 0.6 + laugh * 1.2) * 0.6
-    elif name == "exhale":
-        n = int(1.4 * SR)
-        x = _lp_np(_hp_np(_noise(n, seed), 300), 2200)
-        e = np.sin(np.linspace(0, math.pi, n)) ** 1.5
-        out = x * e * 0.5
-    elif name == "puff":                       # a slow pull on the cigar: soft crackle + inhale
-        n = int(0.9 * SR)
-        x = _lp_np(_hp_np(_noise(n, seed), 600), 3000) * np.sin(np.linspace(0, math.pi, n)) * 0.18
-        for k in range(30):
-            i0 = int(r.random() * (n - 300))
-            x[i0:i0 + 120] += _hp_np(_noise(120, seed + k), 2500) * _env(120, 0.0002, 0.0015) * 0.6
-        out = x
+    elif name == "exhale":                     # the smoke breathed out (owner 2026-12-15: the cigar is heard)
+        out = _exhale2(seed)
+    elif name == "exhale_big":                 # a big plume blown into the room
+        out = _exhale2(seed, big=True)
+    elif name == "puff":                       # two short draws on the cigar: lips, air through the leaf, ember
+        out = _cigar_draw(seed)
+    elif name == "smoke":                      # the cigar smoke fills the frame (the story comes out of it)
+        out = _smoke_swell(seed)
+    elif name == "smoke_in":                   # the story drawn back into the cigar
+        out = _smoke_swell(seed, reverse=True)
+    elif name == "cough":                      # an old smoker's cough; seed = the variant (COUGHS)
+        out = _cough(int(round(seed)))
     elif name == "whoosh":
         n = int(0.55 * SR)
         x = _noise(n, seed)
@@ -351,6 +569,17 @@ def make(name, seed=0.0):
     out = np.asarray(out, dtype=np.float64)
     _CACHE[key] = out
     return out
+
+
+def resample(x, sr_to, sr_from=SR):
+    """linear resampling after a gentle low-pass (for effects that go onto the 24 kHz voice track)"""
+    x = np.asarray(x, dtype=np.float64)
+    if sr_to == sr_from or len(x) < 4:
+        return x
+    if sr_to < sr_from:
+        x = _lp_np(x, 0.45 * sr_to, order=4)
+    n = int(round(len(x) * sr_to / sr_from))
+    return np.interp(np.arange(n) * (sr_from / sr_to), np.arange(len(x)), x)
 
 
 def play(track, t, name, gain=0.5, seed=0.0):

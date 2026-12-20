@@ -52,6 +52,15 @@ the views). Re-read elemzes/jelentes.md before each writing run and move toward 
 - Comparisons: each life in its own places (one man's diner booth vs the other's hospital bed; the beach he never saw
   vs the platform he left from), not two halves of the same room.
 
+## !! GRANDPA'S CIGAR IS HEARD, HE COUGHS NOW AND THEN, THE STORY COMES OUT OF THE SMOKE (owner 2026-12-15 16:40 Budapest: "A szivarnak is legyen hangja és köhögjön is néha a papa hogy még életű legyen és a cigi fustből menjen az a kép a storyba az vagány lenne") !!
+- Den -> story: write `"trans": {"type": "smoke"}` on the first story shot and `{"type": "unsmoke"}` on the den shot
+  that comes back (the engine also turns a bubble / unbubble next to Grandpa with a cigar into smoke by itself).
+  Grandpa holds his cigar (`"props": {"r": "cigar"}`) in those den shots, otherwise there is no smoke to come from.
+- Give him one `puff` per film where it fits (end of a line, a pause): it is heard now (draws, ember, exhale).
+- Cough: about every second film the engine puts an old smoker's cough before the first line back from the story by
+  itself. Write it yourself when a moment asks for it: `"cough": "before"` or `"after"` on a den shot (the voice
+  waits for it). Never in the opener or the hook (first 3 s), never on the turn or the kicker, at most one per Short.
+
 ## !! 0o. PRO STORYTELLER: TIME = HEARTBREAKING, MONEY = JAW-DROPPING, EVERY STORY PUNCHY (owner 2026-12-15: "build a thread that writes very sad, very atmospheric stories like a pro, collects ideas from the sites it can read; time very sad, money spectacular, every story punchy") !!
 Checked by `pipeline/tortenetiro.py` (inside `minoseg.py`) for every film/rope named 20261215 or later.
 **1. Start from a REAL seed, never from a blank page.** `pipeline/otletgyujto.py` collects every day (feldolgozo)

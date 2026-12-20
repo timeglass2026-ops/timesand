@@ -12,8 +12,9 @@ where characters really act, the camera moves like a film camera and the edit is
 | `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch, cut-in |
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
+| `smoke.py` | the smoke transition: the story comes out of Grandpa's cigar smoke and goes back into it |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
-| `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, puff, whoosh, coins ...) |
+| `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, cigar draw + exhale, cough, smoke swell, whoosh, coins ...) |
 | `film.py` | the editor: shots, transitions, voice, foley, parallel render, `validate()` |
 | `qa.py` | motion report vs the references + contact sheet |
 
@@ -37,6 +38,21 @@ He also moves with his words (talk beats, automatic): a slow nod, chin-up or lea
 subtitle words, numbers, long words, phrase starts; at most one per 0.85 s), the cigar hand marks the beat a moment
 earlier, and his head drifts a little while the line runs. Off during puffs and walks; the hand stays out of
 explicit gestures. `"beats": false` on a shot turns it off.
+
+### The cigar is heard, Grandpa coughs, the story comes out of the smoke (owner 2026-12-15: "A szivarnak is legyen hangja és köhögjön is néha a papa, hogy még életű legyen, és a cigi füstből menjen az a kép a storyba, az vagány lenne")
+- Cigar sound: every `puff` plays two short draws (the lips on the cigar, air pulled through the leaf, the ember
+  crackling) and a long relaxed exhale, about 8 dB under the voice (it used to be 18 dB under and nobody heard it).
+- Cough: `{"do": "cough"}` (seated or standing; `"variant"` 0-2, else picked) = an old smoker's fit: a quick gasp,
+  two or three coughs (variant 2: one cough and a throat clear), the near hand comes up as a fist in front of the
+  mouth with the cigar turned away (its ember dims), the body jerks forward on every cough, the face screws up,
+  small puffs of smoke come out when he holds a cigar. The sound goes through his voice chain (same mic and room).
+  Easiest from the shot: `"cough": "before"` (the fit right before his line, after the shot's transition; the
+  line waits for it) or `"cough": "after"` (after the line; the next line waits). With no cough written anywhere,
+  about every second film gets one by itself: in the first den shot that comes back from the story (not the
+  opener, the hook, the turn or the last shot). `"cough": false` on the film = never. At most one per Short.
+- Smoke transition: `trans` `smoke` (into the story) / `unsmoke` (back to the den). A `bubble` / `unbubble` next
+  to a den shot where Grandpa holds a cigar is played as smoke automatically; `{"type": "bubble", "style": "cloud"}`
+  keeps the thought cloud, `"smoke": false` on the film turns it off. Smoke: 1.25 s, unsmoke 1.05 s (at least).
 
 ## Faces (owner 2026-12-14: "more lifelike mimics")
 Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track
@@ -148,8 +164,8 @@ briefcase, ball, cup (take-away coffee).
 Actions (`"do"`): `walk|brisk|trudge|sneak|run|old` (`to`, `speed` px/s; follows stairs), `stairs`, `climb`,
 `idle`, `pose`, `turn`, `fall`, `slip`, `drop` (`to`: the ground gives way, gravity fall), `getup`, `sit_down` (`seat`),
 `sit` (`style`: idle, write, type, slump, phone, boss, floor, floor_phone, laugh; `seat`, `desk`), `stand_up`, `lie`,
-`crouch` / `place` (`at`), `cheer`, `point`, `reach`, `climb_up`, `puff` (cigar), `gesture` (`kind`: point (`at`),
-wave_off, lean_in, open, count). A `"props"` key on an action switches props from that moment.
+`crouch` / `place` (`at`), `cheer`, `point`, `reach`, `climb_up`, `puff` (cigar), `cough` (`variant`), `gesture`
+(`kind`: point (`at`), wave_off, lean_in, open, count). A `"props"` key on an action switches props from that moment.
 
 ### Camera
 `{"keys": [[t, [x, y], zoom, ease]], "rot": track, "follow": "id", "follow_offset": [dx, dy], "follow_lag": 2-6,
@@ -158,7 +174,8 @@ punch-in that stays, zooming about the world point [x, y])
 
 ### Edit
 `trans`: cut, fade, flash, whip (`dir`), iris (`at`), zoom (`at`), bubble / unbubble (the thought cloud grows out of
-Grandpa's real head on screen; `at` / `head` only to override). `speed`: time remap track (slow motion, ramps). `letterbox`, `grade` (den, past, storm, warm,
+Grandpa's real head on screen; `at` / `head` only to override), smoke / unsmoke (the story comes out of the cigar
+smoke and goes back into it; a bubble next to Grandpa with a cigar becomes smoke by itself). `speed`: time remap track (slow motion, ramps). `letterbox`, `grade` (den, past, storm, warm,
 gold, night), `bloom`, `vignette`, `grain`.
 
 ### Text and effects
