@@ -1,0 +1,1207 @@
+{
+ "format": "rope",
+ "title": "One book every Friday. 50 years later, this.",
+ "caption": "Grandpa's father gave him one library book every Friday. He never stopped.",
+ "hashtags": [
+  "readingbooks",
+  "fatherandson",
+  "habits",
+  "dad",
+  "grandpaknows"
+ ],
+ "topic": "parents_grandparents",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "fejlesztes": "data: parents_grandparents best topic + rope best format; the thread starts in his father's hand (a habit outlives the person), FRIDAYS LEFT counter down then 2,600 BOOKS up, money storm at the summit, Grandpa passes a book + the thread to the kid; 66 words",
+ "script": {
+  "seed": 112,
+  "palette": "classic",
+  "turn": 7,
+  "notes": "ROPE: 1958, age 10, his father (a mechanic) hands him one library book every Friday: read it by next Friday. They talk about it on Friday nights. His father dies at forty-four; the Fridays stop. He keeps the habit: 2,600 books. Broke at thirty, still buys the book. 1996 he buys the bookstore, then eleven more. Every Friday he still gives one away.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "blue",
+     "sign": "BOOKS & BOURBON"
+    },
+    "narration": "My father gave me a book. Every Friday.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "ONE BOOK. EVERY FRIDAY.",
+      "gold": [
+       "FRIDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Friday."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "blue",
+     "sign": "BOOKS & BOURBON"
+    },
+    "narration": "What if one habit outlives him?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT IF IT OUTLIVES HIM?",
+      "gold": [
+       "OUTLIVES"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "outlives"
+    ]
+   },
+   {
+    "name": "library",
+    "set": {
+     "name": "street",
+     "sign": "LIBRARY",
+     "neon": "green",
+     "rain": 0.2
+    },
+    "narration": "Nineteen fifty-eight. 'Read it by Friday, son.'",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1000,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.4,
+        "do": "reach",
+        "dur": 1.6
+       }
+      ],
+      "props": {
+       "r": "book"
+      }
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 760,
+      "f": 1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 860,
+        "speed": 100
+       },
+       {
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        920,
+        1140
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1958",
+      "sub": "AGE 10",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Friday,"
+    ],
+    "threads": [
+     {
+      "from": "dad:r_hand",
+      "to": "boy:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.7
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "friday nights",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4,
+     "book_glow": 1
+    },
+    "narration": "Friday nights, we talked about it. Every page.",
+    "actors": [
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1560,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "book"
+      }
+     },
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1760,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1760,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1620,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1650,
+        1140
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       260,
+       0
+      ],
+      "suffix": " FRIDAYS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "page."
+    ],
+    "threads": [
+     {
+      "from": "dad:r_hand",
+      "to": "boy:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.7
+     }
+    ],
+    "mood": "tender"
+   },
+   {
+    "name": "gone",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "book_glow": 0,
+     "lamp_out": "v1-0.3"
+    },
+    "narration": "He was gone at forty-four. The Fridays stopped.",
+    "actors": [
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1560,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1560,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1580,
+        1130
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        1560,
+        1150
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE LAST FRIDAY.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "gone"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "mood": "tender",
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ],
+    "threads": [
+     {
+      "from": "boy:r_hand",
+      "to": [
+       1900,
+       700
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.4,
+      "a": 0.7
+     }
+    ]
+   },
+   {
+    "name": "kept going",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.4
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       2
+      ],
+      [
+       3.6,
+       12
+      ]
+     ]
+    },
+    "narration": "I kept going. One book. Every Friday.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 120,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1100,
+        "speed": 260
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1300
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1100,
+        900
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       2600
+      ],
+      "suffix": " BOOKS",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Every"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "keep": true,
+    "dur": 3.8,
+    "trans": {
+     "type": "iris",
+     "dur": 0.6,
+     "at": [
+      540,
+      1000
+     ]
+    }
+   },
+   {
+    "name": "setback",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 16,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      13,
+      3
+     ]
+    },
+    "narration": "Broke at thirty. Still bought the book.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1600,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1720,
+        "speed": 200
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1560,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        520
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1640,
+        500
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1580,
+        560
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1570,
+        560
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.92,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.92,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BROKE AT 30.",
+      "gold": [
+       "30."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Still"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "keep": true,
+    "dur": 3.8,
+    "mood": "gruff"
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       13
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen ninety-six. I bought the bookstore. Then eleven more.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.5,
+      "dur": 3.6,
+      "counter": [
+       1,
+       12
+      ],
+      "suffix": " STORES",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "bookstore."
+    ],
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "sfx": [
+     [
+      0.1,
+      "boom",
+      0.5
+     ]
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.1,
+       "n": 40,
+       "dur": 2.0,
+       "seed": 8
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3300,
+       -300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "give away",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "blue",
+     "sign": "BOOKS & BOURBON"
+    },
+    "narration": "Every Friday, I still give one away.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
+       },
+       {
+        "t": "v1-0.5",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.5",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONE BOOK. EVERY FRIDAY.",
+      "gold": [
+       "FRIDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "away."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "blue",
+     "sign": "BOOKS & BOURBON"
+    },
+    "narration": "Here. By Friday, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.6,
+        "do": "reach",
+        "dur": 1.4,
+        "props": {
+         "r": "book"
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BY FRIDAY.",
+      "gold": [
+       "FRIDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Friday,"
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "One book every Friday. 50 years later, this."
+ }
+}

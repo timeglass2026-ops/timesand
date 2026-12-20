@@ -1,0 +1,1178 @@
+{
+ "format": "rope",
+ "title": "A shoeshine box at 12 - look where it sits now",
+ "caption": "At twelve, Grandpa shined shoes under the bank sign. The bankers laughed. He kept the box.",
+ "hashtags": [
+  "selfmade",
+  "nevergiveup",
+  "success",
+  "motivation",
+  "grandpaknows"
+ ],
+ "topic": "work_life",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "data: rope is our best format lately (median 1128 views at 48 h); work_life hook changed to a kid-age underdog object (the shoeshine box) instead of an office; money storm in 3 shots, $1.2 MILLION summit; 62 words",
+ "note": "Kitalált történet (Grandpa saját élete). Nikkelek: 9 év x kb. $470/év = kb. $4,200 megtakarítás 1961-re. 1979: az épület ára $1.2 millió, bankhitellel és társakkal (nem tanács).",
+ "script": {
+  "seed": 108,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "ROPE: 1952, age 12, Grandpa shines shoes under the bank sign; gold thread to the bank. Bankers laugh: shoeshine boy for life. Nine years of nickels ($4,200). A storm takes the stand. He gets up. 1979 he buys the bank building. The box sits on his shelf; the thread goes into the kid's hand.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Twelve years old. A shoeshine box. Five cents.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.6,
+        "do": "puff"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "5 CENTS A SHINE.",
+      "gold": [
+       "5"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Five",
+     "cents."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Ever been told you'll never get out?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEVER GET OUT?",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ]
+   },
+   {
+    "name": "bank sign",
+    "set": {
+     "name": "street",
+     "sign": "BANK",
+     "neon": "blue",
+     "rain": 0.2
+    },
+    "narration": "Nineteen fifty-two. I shined shoes under the bank sign.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 360,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "crouch",
+        "at": [
+         1420,
+         1400
+        ]
+       }
+      ]
+     },
+     {
+      "id": "banker",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1480,
+      "f": -1,
+      "face": "smirk",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1400,
+        1100
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1460,
+        1000
+       ],
+       1.15
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1952",
+      "sub": "AGE 12",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "bank"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1520,
+       760
+      ],
+      "t": [
+       1.2,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "laughed",
+    "set": {
+     "name": "street",
+     "sign": "BANK",
+     "neon": "blue",
+     "rain": 0.4
+    },
+    "narration": "The bankers laughed. 'Shoeshine boy for life.'",
+    "actors": [
+     {
+      "id": "b1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1250,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         1450,
+         1300
+        ]
+       }
+      ]
+     },
+     {
+      "id": "b2",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1650,
+      "f": -1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0.2,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 360,
+      "look": "young_grandpa",
+      "x": 1450,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "crouch",
+        "at": [
+         1450,
+         1400
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1450,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1450,
+        1130
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FOR LIFE.",
+      "gold": [
+       "LIFE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "laughed."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1520,
+       760
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.5
+     }
+    ]
+   },
+   {
+    "name": "nickels",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.05
+      ],
+      [
+       4,
+       0.3
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       2
+      ],
+      [
+       3.6,
+       12
+      ]
+     ]
+    },
+    "narration": "Every nickel saved. Nine years of nights.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 120,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1100,
+        "speed": 260
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1300
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1100,
+        900
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       4200
+      ],
+      "prefix": "$",
+      "y": 520
+     },
+     {
+      "t": 0.6,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "nickel"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.6,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.8,
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 18,
+       "dur": 1.2,
+       "seed": 4
+      }
+     ]
+    }
+   },
+   {
+    "name": "setback",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.25,
+     "grow": 16,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      13,
+      3
+     ]
+    },
+    "narration": "Then a storm took the stand. Everything.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1600,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1720,
+        "speed": 200
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1560,
+        "dx": -0.5,
+        "lie": 0.6
+       },
+       {
+        "t": 2.2,
+        "do": "getup",
+        "dur": 1.2
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        520
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1640,
+        500
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1580,
+        560
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1570,
+        560
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.92,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.92,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "EVERYTHING. GONE.",
+      "gold": [
+       "GONE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Everything."
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "keep": true,
+    "dur": 3.8,
+    "mood": "gruff"
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       13
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Nineteen seventy-nine. I bought the bank building.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "box": "$1.2 MILLION. MINE.",
+      "gold": [
+       "MINE."
+      ]
+     },
+     {
+      "t": 1.0,
+      "dur": 3.2,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "bank"
+    ],
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "sfx": [
+     [
+      0.1,
+      "boom",
+      0.5
+     ]
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.1,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 9
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3300,
+       -300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "shelf",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "The box still sits on my shelf.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         1250,
+         1000
+        ]
+       },
+       {
+        "t": "v1-0.5",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.5",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "STILL ON MY SHELF.",
+      "gold": [
+       "SHELF."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "shelf."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Pick your building, kid. Pull.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "PICK YOUR BUILDING.",
+      "gold": [
+       "BUILDING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Pull."
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "A shoeshine box at 12 - look where it sits now"
+ }
+}

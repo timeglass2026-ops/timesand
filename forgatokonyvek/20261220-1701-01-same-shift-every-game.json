@@ -1,0 +1,938 @@
+{
+ "format": "film",
+ "title": "Same shift. One dad made every game.",
+ "caption": "Frankie and Grandpa worked the same plant for the same pay. Only one of them left at six.",
+ "hashtags": [
+  "dads",
+  "baseball",
+  "fatherandson",
+  "worklifebalance",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "data: best title shape two_beat + two lives same start (our top 'Same pay.' shape), kids/family time; counter GAMES LEFT down, rain, sad Frankie, surprise toast; ~66 words, under 30 s",
+ "script": {
+  "seed": 101,
+  "palette": "teal_orange",
+  "turn": 6,
+  "notes": "Grandpa and Frankie, same plant, same pay 1979. Frankie takes every overtime shift, Grandpa leaves at six for his boy's games. Twelve seasons. At Frankie's son's wedding the toast thanks Grandpa, the man who drove him to games.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal",
+     "sign": "BALLGAME"
+    },
+    "narration": "Frankie and me. Same plant. Same pay.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.25,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "SAME PAY. SAME SHIFT.",
+      "gold": [
+       "SAME"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "pay."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal",
+     "sign": "BALLGAME"
+    },
+    "narration": "Two dads. Guess which son still calls?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHICH SON STILL CALLS?",
+      "gold": [
+       "CALLS?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "calls?"
+    ]
+   },
+   {
+    "name": "plant",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "screen": "amber"
+    },
+    "narration": "Nineteen seventy-nine. Overtime paid double.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "stand_up"
+       }
+      ]
+     },
+     {
+      "id": "frankie",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1160,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1140
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        760,
+        1130
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1979",
+      "sub": "DOUBLE TIME",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "double."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "six sharp",
+    "set": {
+     "name": "street",
+     "sign": "BALLPARK",
+     "neon": "gold",
+     "rain": 0
+    },
+    "narration": "Six sharp, I ran. My boy had a game.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 760,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 1500,
+        "speed": 320
+       },
+       {
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 420,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.15,
+        "do": "run",
+        "to": 1300,
+        "speed": 300
+       },
+       {
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      -60,
+      -200
+     ],
+     "follow_lag": 3,
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1180
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1400,
+        1170
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SIX SHARP.",
+      "gold": [
+       "SIX"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "game."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "frankie stayed",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      0
+     ],
+     "rain": 0.7,
+     "screen": "green"
+    },
+    "narration": "Frankie stayed. His boy waited in the stands. Alone.",
+    "actors": [
+     {
+      "id": "frankie",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1160,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       },
+       {
+        "t": "v1-0.8",
+        "do": "sit",
+        "style": "slump",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1180,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1160,
+        1150
+       ],
+       2.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       180,
+       0
+      ],
+      "suffix": " GAMES LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Alone."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "tender",
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "twelve seasons",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.5
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       2
+      ],
+      [
+       3.4,
+       12
+      ]
+     ]
+    },
+    "narration": "Twelve seasons. Frankie bought a boat.",
+    "actors": [
+     {
+      "id": "frankie",
+      "kind": "adult",
+      "h": 320,
+      "look": "extra",
+      "x": 120,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 900,
+        "speed": 230
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "frankie",
+     "follow_offset": [
+      -30,
+      -90
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1300
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        900,
+        1000
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "year": [
+       1979,
+       1991
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "boat."
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.6,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 3.8
+   },
+   {
+    "name": "the toast",
+    "set": {
+     "name": "street",
+     "sign": "CHAPEL",
+     "neon": "white",
+     "rain": 0.8,
+     "steam_x": 900
+    },
+    "narration": "His son's wedding toast? To me. I drove him to games.",
+    "actors": [
+     {
+      "id": "frankie",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 1150,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.0,
+        "do": "turn"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 650,
+      "f": 1,
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1050,
+        1110
+       ],
+       1.7,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.09
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE TOAST WAS FOR ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "me."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "never back",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal",
+     "sign": "BALLGAME"
+    },
+    "narration": "Frankie sold the boat. Never got one inning back.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "cool"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOT ONE INNING BACK.",
+      "gold": [
+       "INNING"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Never"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "teal",
+     "sign": "BALLGAME"
+    },
+    "narration": "Leave at six, kid. Catch the game.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         2080,
+         1150
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.3",
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LEAVE AT SIX.",
+      "gold": [
+       "SIX."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "six,"
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Same shift. One dad made every game."
+ }
+}

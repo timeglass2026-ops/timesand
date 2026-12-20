@@ -1,0 +1,865 @@
+{
+ "format": "film",
+ "title": "POV: you filmed every recital and saw none",
+ "caption": "Grandpa never missed one of her recitals. He just never really saw one.",
+ "hashtags": [
+  "parenting",
+  "phonefree",
+  "daughter",
+  "bepresent",
+  "grandpaknows"
+ ],
+ "topic": "phone",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "new phone angle (filming instead of watching, the camcorder = today's phone) for the weakest-covered topic; surprise line from the grown daughter; counter RECITALS LEFT down; silver palette; 62 words",
+ "script": {
+  "seed": 105,
+  "palette": "silver",
+  "turn": 6,
+  "notes": "Grandpa filmed all fourteen of his daughter's dance recitals through a camcorder. She looked for his eyes and found a lens. Fourteen tapes, never played. At thirty she told him: you only watched the camera. The grandson pockets his phone at his sister's recital.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Fourteen recitals. I saw every one. Through a lens.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "dur": "d-0.2",
+      "box": "14 RECITALS.",
+      "gold": [
+       "14"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "lens."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Ever filmed something you never watched?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FILMED IT. NEVER SAW IT.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ]
+   },
+   {
+    "name": "stage",
+    "set": {
+     "name": "street",
+     "sign": "RECITAL",
+     "neon": "purple",
+     "rain": 0
+    },
+    "narration": "Nineteen eighty-eight. She danced. I held the camera.",
+    "actors": [
+     {
+      "id": "ella",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 1050,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "cheer"
+       },
+       {
+        "t": 1.4,
+        "do": "turn"
+       },
+       {
+        "t": 1.8,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.2,
+        "do": "reach",
+        "dur": 2.6
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1150
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        880,
+        1140
+       ],
+       1.55
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1988",
+      "sub": "RECITAL NO. 1",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "danced."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "found a lens",
+    "set": {
+     "name": "street",
+     "sign": "RECITAL",
+     "neon": "purple",
+     "rain": 0.4
+    },
+    "narration": "She looked for my eyes. Found a lens.",
+    "actors": [
+     {
+      "id": "ella",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 1050,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "reach",
+        "dur": 3
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1000,
+        1080
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        960,
+        1090
+       ],
+       2.3
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       14,
+       0
+      ],
+      "suffix": " RECITALS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "lens."
+    ],
+    "mood": "tender"
+   },
+   {
+    "name": "tapes",
+    "set": {
+     "name": "apartment",
+     "rain": 0.7,
+     "book_glow": 0,
+     "lamp_out": "v1-0.4"
+    },
+    "narration": "Fourteen tapes. Still in a box. Never played.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1500,
+         1270
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1650,
+        1130
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1600,
+        1150
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEVER PLAYED.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Never"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "tender",
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "at thirty",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "At thirty she said: 'You only watched the camera, Dad.'",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "YOU WATCHED THE CAMERA.",
+      "gold": [
+       "CAMERA."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "camera,"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Last night, my grandson pocketed his phone. Waved at his sister.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.4,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "props": {}
+       },
+       {
+        "t": 1.2,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.9,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1120
+       ],
+       1.9,
+       "cubic_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "PHONE AWAY. EYES UP.",
+      "gold": [
+       "EYES"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Waved"
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Watch her, kid. Not the screen.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.3",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.5,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WATCH HER.",
+      "gold": [
+       "HER."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Watch"
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "POV: you filmed every recital and saw none"
+ }
+}

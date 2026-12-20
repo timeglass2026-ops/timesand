@@ -1,0 +1,1301 @@
+{
+ "format": "rope",
+ "title": "1987: everyone let go. Grandpa held on.",
+ "caption": "Black Monday, 1987. Everyone Grandpa knew sold. He kept buying, $200 a month.",
+ "hashtags": [
+  "investing",
+  "stockmarket",
+  "longterm",
+  "blackmonday",
+  "grandpaknows"
+ ],
+ "topic": "money",
+ "tema": "penz",
+ "otlet": "cddf155fef",
+ "fejlesztes": "rope (best format lately) + the 'extras drop their thread' beat = the crash; big number moves ($13,800 -> -22% -> $479,000) and money storm in 3 shots; family payoff (paid for your dad's college) so money has people; 59 words",
+ "note": "Példa: havi $200 = évi $2,400, 40 év (1982-2022), évi 7% (példa, nem ígéret): 2400 x ((1.07^40 - 1)/0.07) = 2400 x 199.6 = kb. $479,000. Öt év után: 2400 x 5.75 = kb. $13,800. 1987. október 19.: a Dow egy nap alatt kb. 22,6%-ot esett.",
+ "script": {
+  "seed": 110,
+  "palette": "silver",
+  "turn": 6,
+  "notes": "ROPE: 1982 Grandpa and his buddies put $200 a month into stocks (gold threads). Five good years. October 1987, the market falls 22% in a day: the buddies let go (threads drop). He keeps buying. Forty years: about $479,000 at 7% (example). It paid for the kid's dad's college. Thread into the kid's hand.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "October 1987. Everyone I knew sold.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.6,
+        "do": "puff"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BLACK MONDAY. 1987.",
+      "gold": [
+       "1987."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "sold."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "Would you have let go?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         610,
+         1200
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WOULD YOU LET GO?",
+      "gold": [
+       "GO?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "go?"
+    ]
+   },
+   {
+    "name": "two hundred",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "screen": "green"
+    },
+    "narration": "Nineteen eighty-two. Two hundred a month into stocks.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "buddy",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1160,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1140
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        760,
+        1130
+       ],
+       1.35
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "big": "1982",
+      "sub": "$200 A MONTH",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": 0.6,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Two",
+     "hundred"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1400,
+       300
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.6
+     },
+     {
+      "from": "buddy:r_hand",
+      "to": [
+       1400,
+       300
+      ],
+      "t": [
+       1.2,
+       99
+      ],
+      "sag": 40,
+      "tension": 0.6
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 16,
+       "dur": 1.1,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "buddies",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": 0.15,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.6,
+       12
+      ]
+     ]
+    },
+    "narration": "My buddies did it too. Five good years.",
+    "actors": [
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 320,
+      "look": "extra",
+      "x": 260,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 900,
+        "speed": 170
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 380,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1020,
+        "speed": 170
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1140,
+        "speed": 170
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1250
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1000,
+        1000
+       ],
+       1.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       13800
+      ],
+      "prefix": "$",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Five"
+    ],
+    "threads": [
+     {
+      "from": "e1:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20
+     }
+    ],
+    "keep": true,
+    "dur": 3.8
+   },
+   {
+    "name": "crash",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.2,
+     "grow": 14,
+     "strikes": [
+      0.6,
+      1.8
+     ]
+    },
+    "narration": "Then one Monday, the market fell twenty-two percent.",
+    "actors": [
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 320,
+      "look": "extra",
+      "x": 1240,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.0,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.2,
+        "do": "turn"
+       },
+       {
+        "t": 1.4,
+        "do": "walk",
+        "to": 700,
+        "speed": 160
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        2.0,
+        1
+       ],
+       [
+        2.8,
+        0.2
+       ]
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 310,
+      "look": "extra",
+      "x": 1360,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.2,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.7,
+        "do": "turn"
+       },
+       {
+        "t": 1.9,
+        "do": "walk",
+        "to": 800,
+        "speed": 160
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        2.4,
+        1
+       ],
+       [
+        3.2,
+        0.2
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1480,
+      "f": 1,
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1360,
+        900
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1380,
+        880
+       ],
+       1.45
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.7,
+       30
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.5,
+      "dur": "d-0.6",
+      "big": "-22%",
+      "sub": "ONE DAY",
+      "y": 560,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "twenty-two"
+    ],
+    "threads": [
+     {
+      "from": "e1:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "drop": 1.1,
+      "a": 0.8
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "drop": 1.6,
+      "a": 0.8
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "keep": true,
+    "dur": 3.6,
+    "mood": "gruff"
+   },
+   {
+    "name": "kept buying",
+    "set": {
+     "name": "stairs",
+     "storm": 0.4,
+     "sky": [
+      [
+       0,
+       0.2
+      ],
+      [
+       3.6,
+       0.45
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       14
+      ],
+      [
+       3.4,
+       18
+      ]
+     ]
+    },
+    "narration": "They let go. I kept buying.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1480,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 2050,
+        "speed": 200
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        1480,
+        800
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        2050,
+        500
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I KEPT BUYING.",
+      "gold": [
+       "BUYING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "kept"
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2600,
+       0
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 15,
+      "tension": 0.9
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.4",
+       "n": 14,
+       "dur": 1.0,
+       "seed": 6
+      }
+     ]
+    }
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       13
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Forty years later? Four hundred seventy-nine thousand.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.12
+      ],
+      [
+       3.2,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.6,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.05,
+       0.12
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.5,
+      "dur": 3.6,
+      "counter": [
+       0,
+       479000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 1.0,
+      "dur": 3.2,
+      "box": "7% A YEAR. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "seventy-nine"
+    ],
+    "turn": true,
+    "turn_at": 0.1,
+    "dur": 4.6,
+    "keep": true,
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "sfx": [
+     [
+      0.1,
+      "boom",
+      0.5
+     ]
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.1,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 9
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3300,
+       -300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "college",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "It paid for your dad's college. And this chair.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
+       },
+       {
+        "t": "v1-0.5",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.5",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "YOUR DAD'S COLLEGE.",
+      "gold": [
+       "COLLEGE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "college."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.3
+    },
+    "narration": "When they panic, kid, hold on.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHEN THEY PANIC, HOLD ON.",
+      "gold": [
+       "HOLD"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "hold",
+     "on."
+    ],
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.5
+     }
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "rope",
+  "title": "1987: everyone let go. Grandpa held on."
+ }
+}
