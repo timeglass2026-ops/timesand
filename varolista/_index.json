@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-19T20:30:24",
+ "checked": "2026-12-19T21:08:15",
  "platforms": [
   "youtube",
   "facebook",
@@ -2607,7 +2607,7 @@
   },
   {
    "key": "2026-12-15-17",
-   "status": "approved",
+   "status": "posted",
    "title": "Fired at 30. Watch what he built.",
    "caption": "In 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.",
    "hashtags": [
@@ -2627,14 +2627,15 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AmdH0hWnnMOWfWQ1o5lgw5n\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AgmBQLTDlVDRl58rd-ORfGm\"}}"
     }
    },
    "note": "Kitalált történet. A $2,400,000 a három bár becsült értéke a történetben, nem ígéret. Ido-rész: 'took it' veszteség, rain, csökkenés nincs - a vihar a veszteség.",
    "format": "rope",
    "created": "2026-12-15T11:16:15",
-   "updated": "2026-12-19T20:30:24",
+   "updated": "2026-12-19T21:08:15",
+   "posted_at": "2026-12-19T21:06:24",
    "duration": 36.3,
    "platform_text": {
     "youtube": "Fired at 30. Watch what he built.\n\nIn 1974 the factory let Grandpa go with a baby at home. Everyone said get another job. He held on to one gold thread.\n\n#grandpaknows #selfmade #family #comeback #motivation",
