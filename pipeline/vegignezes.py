@@ -66,7 +66,7 @@ def frame0_event(h):
         return True
     if h.get("type") == "pulse" and h.get("counter"):
         return True
-    if any(f.get("tag") and f["tag"].get("from") not in (None, f["tag"].get("to")) and float(f["tag"].get("at", 0)) <= 0.2
+    if any(isinstance(f, dict) and isinstance(f.get("tag"), dict) and f["tag"].get("from") not in (None, f["tag"].get("to")) and float(f["tag"].get("at", 0)) <= 0.2
            for f in h.get("figures", [])):          # whatif: the number above YOUR head rolls from frame 0
         return True
     labels = [f for f in h.get("figures", []) if f.get("label")]

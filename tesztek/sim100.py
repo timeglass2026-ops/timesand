@@ -199,8 +199,10 @@ def run(p: Persona):
             kind = r.choice(["noscript", "badscene", "garbage"])
             if kind == "noscript": v.pop("script")
             elif kind == "badscene":
-                sc = v["script"].get("scenes") or v["script"].get("shots") or [{}]
-                sc[0]["type"] = "nonsense"; sc[0]["set"] = "nonsense"
+                sc = v["script"]
+                key = "scenes" if sc.get("scenes") else "shots" if sc.get("shots") else None
+                if key: sc[key][0]["type"] = "nonsense"
+                else: sc["scenes"] = [{"type": "nonsense"}]
             else:
                 name = f"20000101-{counter[0]:04d}-garbage.json"; (WORK / "forgatokonyvek" / name).write_text("{not json"); return
         name = (W.clock.strftime("%Y%m%d-%H%M") if W and W.clock else "20000101-0000") + f"-{counter[0]:03d}-s.json"

@@ -1,0 +1,875 @@
+{
+ "title": "Every Sunday she called. I said next week.",
+ "caption": "Grandpa's mother called every Sunday at six. He always had a reason to call back later.",
+ "hashtags": [
+  "mom",
+  "sundaycall",
+  "grandpaknows",
+  "regret",
+  "callyourmom"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "3717a0e1d2",
+ "fejlesztes": "fejlodes next_rules: parents_grandparents is our best topic lately + two_beat title (best shape); counter of Sundays running DOWN 52 -> 0, the rotary phone ringing out; 60 words, under 30 s",
+ "script": {
+  "seed": 81,
+  "palette": "cold",
+  "turn": 7,
+  "notes": "His mother called every Sunday; he said next week for years; one Sunday the phone stayed silent. Turn: the grandson calls his grandma.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": true,
+     "ring": [
+      0.3,
+      2.6
+     ]
+    },
+    "narration": "She called every Sunday. I let it ring.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         560,
+         1180
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "SHE CALLED EVERY SUNDAY.",
+      "gold": [
+       "SUNDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ring."
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "How many Sundays do you think she had left?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOW MANY WERE LEFT?",
+      "gold": [
+       "LEFT?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "left?"
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "1979",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6,
+     "book_glow": 1,
+     "phone": "wall",
+     "ring": [
+      0.4,
+      3.0
+     ]
+    },
+    "narration": "Nineteen seventy-nine. The phone rang. I wrote reports.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ],
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1140
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        560,
+        1150
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1979",
+      "sub": "MOM WAS 61",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "reports."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "next week",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.8,
+     "screen": "amber"
+    },
+    "narration": "Next week, Mom. Always next week.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ],
+      "props": {
+       "l": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       52,
+       9
+      ],
+      "suffix": " SUNDAYS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Always"
+    ],
+    "mood": "cold"
+   },
+   {
+    "name": "silent sunday",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "empty_chair": true,
+     "phone": "wall",
+     "bulb_out": "v1-0.3"
+    },
+    "narration": "Then one Sunday, the phone never rang.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 880,
+        "speed": 80
+       },
+       {
+        "t": 2.2,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        760,
+        1140
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       9,
+       0
+      ],
+      "suffix": " SUNDAYS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad",
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "no callback",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "empty_chair": true,
+     "lamp": 0.3
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         492,
+         1262
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1140
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        520,
+        1160
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.0,
+      "box": "THE LAST SUNDAY.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "dur": 2.5,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "by heart",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": true
+    },
+    "narration": "I still know her number by heart.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "STILL KNOW HER NUMBER.",
+      "gold": [
+       "NUMBER."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "heart."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": true
+    },
+    "narration": "My grandson picked up his phone. And called his nana.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.8,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.4,
+        "do": "stand_up"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        600,
+        1120
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE CALLED HER.",
+      "gold": [
+       "CALLED"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "called"
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Pick up. Every Sunday.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         700,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "PICK UP.",
+      "gold": [
+       "UP."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Pick",
+     "up."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Every Sunday she called. I said next week."
+ }
+}

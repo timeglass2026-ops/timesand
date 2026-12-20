@@ -1,0 +1,1157 @@
+{
+ "title": "Swept floors at 19. Owned the bar at 38.",
+ "caption": "Grandpa swept this bar for three bucks a night. He put half of it in a jar.",
+ "hashtags": [
+  "selfmade",
+  "savingmoney",
+  "smallbusiness",
+  "grandpaknows",
+  "hustle"
+ ],
+ "topic": "money",
+ "format": "rope",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "rope = best format; two_beat title (best shape) with the before/after numbers 19 -> 38; Grandpa's own climb in HIS bar (old era -> now), extras drop their thread, $17,500 jar counter at the auction + 3 money storms",
+ "note": "Példa: a borravaló fele, kb. $1.50 x heti 6 este x 52 = évi kb. $468, 19 év (1970-1989), évi 7% (példa, nem ígéret): 468 x 37.4 = kb. $17,500 - csődárverésen ennyiért vette meg a bárt (kitalált történet).",
+ "script": {
+  "format": "film",
+  "title": "Swept floors at 19. Owned the bar at 38.",
+  "seed": 107,
+  "palette": "amber",
+  "turn": 6,
+  "notes": "1970 Grandpa sweeps the bar for $3 a night in tips, saves half in a jar; the other guys drink theirs; night school; 1989 the owner goes bust and nearly takes him too; the jar (~$17,500) buys the place at the auction; the old guys drink on him now.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "I swept this floor. Every night. Age nineteen.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "kind": "point",
+        "at": [
+         900,
+         1380
+        ],
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I SWEPT THIS FLOOR.",
+      "gold": [
+       "FLOOR."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "nineteen."
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Guess who owns it now, kid?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "kind": "open",
+        "t": 0.1,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO OWNS IT NOW?",
+      "gold": [
+       "OWNS"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "owns"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 12,
+       "dur": 1.0,
+       "seed": 6
+      }
+     ]
+    }
+   },
+   {
+    "name": "sweep",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "sign": "BEER",
+     "neon": "red"
+    },
+    "narration": "Nineteen seventy. Three bucks a night in tips.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "crouch",
+        "at": [
+         760,
+         1400
+        ]
+       },
+       {
+        "t": 2.0,
+        "do": "walk",
+        "to": 980,
+        "speed": 90
+       }
+      ],
+      "face": "tired"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        820,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        860,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1970",
+      "sub": "$3 A NIGHT",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Three"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1750,
+       700
+      ],
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.6,
+      "grow": 0.6
+     }
+    ]
+   },
+   {
+    "name": "jar",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "sign": "BEER",
+     "neon": "red"
+    },
+    "narration": "The guys drank theirs. I jarred half.",
+    "actors": [
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 330,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool1"
+       }
+      ],
+      "face": "laugh",
+      "props": {
+       "r": "glass"
+      }
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 640,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool2"
+       }
+      ],
+      "face": "grin",
+      "props": {
+       "r": "bottle"
+      }
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1100,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": "focused",
+      "props": {
+       "r": "cup"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        720,
+        1120
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        760,
+        1110
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HALF IN THE JAR.",
+      "gold": [
+       "HALF"
+      ]
+     },
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "half."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 16,
+       "dur": 1.1,
+       "seed": 7
+      }
+     ]
+    },
+    "threads": [
+     {
+      "from": "e1:r_hand",
+      "to": [
+       430,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.6,
+      "drop": 1.2
+     },
+     {
+      "from": "e2:r_hand",
+      "to": [
+       740,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 50,
+      "tension": 0.6,
+      "drop": 1.8
+     },
+     {
+      "from": "young:r_hand",
+      "to": [
+       1400,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.9
+     }
+    ]
+   },
+   {
+    "name": "school",
+    "set": {
+     "name": "street",
+     "sign": "NIGHT SCHOOL",
+     "neon": "blue",
+     "rain": 0.8
+    },
+    "narration": "Night school on weekdays. Books, not beers.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1300,
+        "speed": 220
+       }
+      ],
+      "face": "focused",
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      80,
+      -120
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1300,
+        1120
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BOOKS. NOT BEERS.",
+      "gold": [
+       "BOOKS."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Books,"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2200,
+       300
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.9
+     }
+    ]
+   },
+   {
+    "name": "bust",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.15,
+     "grow": 14,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      10,
+      2
+     ]
+    },
+    "narration": "Nineteen eighty-nine. The owner went bust. Almost took me too.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1280,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1400,
+        "speed": 160
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1300,
+        "dx": -0.4,
+        "lie": 0.7
+       },
+       {
+        "t": 2.4,
+        "do": "getup",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "scared"
+       ],
+       [
+        2.6,
+        "angry"
+       ]
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1350,
+        640
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1380,
+        620
+       ],
+       1.38
+      ],
+      [
+       "d",
+       [
+        1330,
+        680
+       ],
+       1.25,
+       "expo_out"
+      ]
+     ],
+     "shake": [
+      [
+       0.95,
+       0.8,
+       32
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1989",
+      "sub": "BUST",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "bust."
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "sfx": [
+     [
+      0.9,
+      "thunder",
+      0.6
+     ]
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1900,
+       150
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ]
+   },
+   {
+    "name": "bought",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       14
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "The jar bought the place at auction. Cash.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3060,
+        "speed": 900
+       }
+      ],
+      "z": 1,
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3.4,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "gp2",
+      "kind": "old",
+      "h": 330,
+      "look": "grandpa_cane",
+      "x": 3060,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 3.5,
+        "do": "cheer"
+       }
+      ],
+      "props": {
+       "r": "cigar"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3.4,
+        1
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        700
+       ],
+       1.12
+      ],
+      [
+       3,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.4,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       0,
+       17500
+      ],
+      "y": 560,
+      "prefix": "$"
+     },
+     {
+      "t": 1,
+      "dur": 3.2,
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Cash."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.4,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 10
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3300,
+       -300
+      ],
+      "t": [
+       0,
+       3.2
+      ],
+      "sag": 20,
+      "tension": 0.9
+     }
+    ]
+   },
+   {
+    "name": "on me",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "The guys still drink here. On me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "dur": 2,
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1760,
+        1100
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1745,
+        1090
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "DRINKS ON ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "me."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "gold"
+    },
+    "narration": "Save half, kid. Own the room.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "kind": "point",
+        "at": [
+         2080,
+         1150
+        ],
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "OWN THE ROOM.",
+      "gold": [
+       "ROOM."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "half,"
+    ],
+    "mood": "cold",
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 20,
+       "dur": 1.2,
+       "seed": 2
+      }
+     ]
+    },
+    "tail": 1,
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       0.5,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

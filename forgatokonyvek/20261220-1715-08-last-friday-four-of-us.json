@@ -1,0 +1,911 @@
+{
+ "title": "The last Friday the four of us played cards",
+ "caption": "Four friends, cards every Friday. Grandpa kept saying next Friday.",
+ "hashtags": [
+  "friendship",
+  "oldfriends",
+  "regret",
+  "grandpaknows",
+  "showup"
+ ],
+ "topic": "friends",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "8e86927d0e",
+ "fejlesztes": "topic rotation (friends, not used lately); 'The last time...' opener (0k #3) after What if/POV; FRIDAYS LEFT counter down, lamp dies on the empty seat, surprise: Sal dealt his hand every week; 60 words",
+ "script": {
+  "format": "film",
+  "title": "The last Friday the four of us played cards",
+  "seed": 108,
+  "palette": "emerald",
+  "turn": 7,
+  "notes": "1979 Sal, Benny, Lou and Grandpa played cards every Friday; Grandpa skipped for overtime; Benny moved, Lou got sick; Sal dealt his hand anyway every week; now Grandpa deals four hands alone. Turn: the kid's friends are playing tonight.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Four friends. Every Friday. Cards till two.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.5
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "4 FRIENDS. EVERY FRIDAY.",
+      "gold": [
+       "FRIDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Cards"
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Guess how many Fridays I skipped?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "lean_in",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOW MANY DID I SKIP?",
+      "gold": [
+       "SKIP?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "skipped?"
+    ]
+   },
+   {
+    "name": "couch",
+    "set": {
+     "name": "apartment",
+     "rain": 0.3
+    },
+    "narration": "Nineteen seventy-nine. Sal, Benny, Lou. And me.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1460,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1460,
+         1270
+        ]
+       }
+      ],
+      "face": "laugh",
+      "props": {
+       "r": "glass"
+      }
+     },
+     {
+      "id": "ben",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1640,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1640,
+         1270
+        ]
+       }
+      ],
+      "face": "grin"
+     },
+     {
+      "id": "lou",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1820,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": [
+         1820,
+         1270
+        ]
+       }
+      ],
+      "face": "laugh",
+      "props": {
+       "r": "bottle"
+      }
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 2060,
+      "f": -1,
+      "do": [
+       {
+        "t": 0.6,
+        "do": "cheer"
+       }
+      ],
+      "face": "grin"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1720,
+        1140
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        1760,
+        1130
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1979",
+      "sub": "FRIDAY NIGHT",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "me."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "overtime",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.9
+    },
+    "narration": "I said next Friday. Overtime.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ],
+      "face": "tired"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        440,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEXT FRIDAY.",
+      "gold": [
+       "NEXT"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "next"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "fridays",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 1.0
+    },
+    "narration": "Forty Fridays. Then Benny moved. Lou got sick.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "desk1"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "worried"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1100
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        540,
+        1090
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       40,
+       0
+      ],
+      "y": 560,
+      "suffix": " FRIDAYS LEFT"
+     }
+    ],
+    "sub_gold": [
+     "sick."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "sal",
+    "set": {
+     "name": "apartment",
+     "rain": 1.0,
+     "lamp_out": 3.0
+    },
+    "narration": "Sal dealt my hand every week. I never came.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1460,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": [
+         1460,
+         1270
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "glass"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1640,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I NEVER CAME.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "grade": "night",
+    "mood": "sad",
+    "keep": true
+   },
+   {
+    "name": "alone",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp_out": 2.4
+    },
+    "narration": "Now I deal four hands. Alone.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FOUR HANDS. ONE MAN.",
+      "gold": [
+       "ONE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Alone."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Your buddies are playing tonight, right?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TONIGHT?",
+      "gold": [
+       "TONIGHT?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "tonight,"
+    ],
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 3.4
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Show up, kid. In person.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "wave_off",
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.6,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.6,
+        "do": "walk",
+        "to": 1150,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHOW UP. IN PERSON.",
+      "gold": [
+       "PERSON."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "person."
+    ],
+    "mood": "cold",
+    "tail": 1
+   }
+  ]
+ }
+}

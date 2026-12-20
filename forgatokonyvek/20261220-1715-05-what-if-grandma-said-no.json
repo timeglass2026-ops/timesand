@@ -1,0 +1,1155 @@
+{
+ "title": "What if Grandma never said yes?",
+ "caption": "Grandpa asked her out eleven times. She held his thread for fifty-one years.",
+ "hashtags": [
+  "lovestory",
+  "grandma",
+  "marriage",
+  "grandpaknows",
+  "couplegoals"
+ ],
+ "topic": "partner",
+ "format": "rope",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "rope = our best format; 1 in 3 ropes = Grandpa + Grandma (owner); What if question kept but with a person + a number (11 TIMES) since plain what_if titles were weakest; sad end: empty chair + HER LAST SPRING",
+ "script": {
+  "format": "film",
+  "title": "What if Grandma never said yes?",
+  "seed": 105,
+  "palette": "rose",
+  "turn": 6,
+  "notes": "1969 he asked her out ten times, the 11th she laughed and took his hand; broke years, night shifts, she pulled him up when he fell; 51 years together; last spring she let go; her chair stays.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "I asked your grandma out. Eleven times.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "11 TIMES.",
+      "gold": [
+       "11"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Eleven"
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "What if she never said yes?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "lean_in",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT IF SHE SAID NO?",
+      "gold": [
+       "NO?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "yes?"
+    ]
+   },
+   {
+    "name": "no",
+    "set": {
+     "name": "street",
+     "sign": "DANCE",
+     "neon": "pink",
+     "rain": 0.6
+    },
+    "narration": "Nineteen sixty-nine. Ten times, she said no.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 950,
+        "speed": 120
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 1250,
+      "f": -1,
+      "do": [
+       {
+        "t": 1.2,
+        "do": "turn"
+       },
+       {
+        "t": 1.4,
+        "do": "walk",
+        "to": 1600,
+        "speed": 120
+       }
+      ],
+      "face": "bored"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1050,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1090,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1969",
+      "sub": "NO. NO. NO.",
+      "y": 600,
+      "size": 150
+     },
+     {
+      "t": 1.2,
+      "dur": "d-0.3",
+      "counter": [
+       1,
+       10
+      ],
+      "y": 760,
+      "prefix": "NO #"
+     }
+    ],
+    "sub_gold": [
+     "no."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1500,
+       250
+      ],
+      "t": [
+       0.4,
+       99
+      ],
+      "sag": 80,
+      "tension": 0.4,
+      "grow": 0.6
+     }
+    ]
+   },
+   {
+    "name": "eleven",
+    "set": {
+     "name": "street",
+     "sign": "DANCE",
+     "neon": "pink",
+     "rain": 0.2
+    },
+    "narration": "Number eleven, she laughed. Then she held on.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 900,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "grin"
+       ]
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 1150,
+      "f": -1,
+      "do": [
+       {
+        "t": 0.8,
+        "do": "reach"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1020,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1060,
+        1120
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NUMBER 11.",
+      "gold": [
+       "11."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "held"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": "gm:l_hand",
+      "t": [
+       1.0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.7,
+      "grow": 0.5
+     }
+    ]
+   },
+   {
+    "name": "broke",
+    "set": {
+     "name": "stairs",
+     "storm": 0.3,
+     "sky": 0.05,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       4,
+       10
+      ]
+     ]
+    },
+    "narration": "Broke years. Night shifts. She never let go.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 300,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 900,
+        "speed": 150
+       }
+      ],
+      "face": "tired",
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 180,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 780,
+        "speed": 150
+       }
+      ],
+      "face": "focused"
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1250
+       ],
+       1.5
+      ],
+      [
+       4,
+       [
+        900,
+        1000
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "counter": [
+       1969,
+       1979
+      ],
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8
+     }
+    ]
+   },
+   {
+    "name": "fell",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.2,
+     "grow": 14,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      0.95,
+      10,
+      2
+     ]
+    },
+    "narration": "When I fell, she pulled harder.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1260,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1380,
+        "speed": 160
+       },
+       {
+        "t": 0.95,
+        "do": "drop",
+        "to": 1300,
+        "dx": -0.4,
+        "lie": 0.7
+       },
+       {
+        "t": 2.3,
+        "do": "getup",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.0,
+        "scared"
+       ]
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1120,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.3,
+        "do": "trudge",
+        "to": 1180,
+        "speed": 120
+       },
+       {
+        "t": 1.2,
+        "do": "reach",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.2,
+        "angry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        640
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1330,
+        620
+       ],
+       1.38
+      ],
+      [
+       "d",
+       [
+        1280,
+        680
+       ],
+       1.25,
+       "expo_out"
+      ]
+     ],
+     "shake": [
+      [
+       0.95,
+       0.8,
+       32
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE PULLED HARDER.",
+      "gold": [
+       "HARDER."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "harder."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "sfx": [
+     [
+      0.9,
+      "thunder",
+      0.6
+     ]
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 5,
+      "tension": 1.0
+     }
+    ]
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.0,
+       0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.35
+      ],
+      [
+       3.0,
+       0.97
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       13
+      ],
+      [
+       2.8,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Fifty-one years. Every step together.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1650,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "x": 1540,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 2980,
+        "speed": 520
+       },
+       {
+        "t": 3.4,
+        "do": "cheer"
+       }
+      ],
+      "face": "laugh"
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      160,
+      -60
+     ],
+     "follow_lag": 5.0,
+     "keys": [
+      [
+       0,
+       [
+        1700,
+        500
+       ],
+       1.15
+      ],
+      [
+       4.6,
+       [
+        3080,
+        -120
+       ],
+       1.2
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 3.6,
+      "counter": [
+       0,
+       51
+      ],
+      "y": 560,
+      "suffix": " YEARS"
+     }
+    ],
+    "sub_gold": [
+     "together."
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 4.6,
+    "keep": true,
+    "sfx": [
+     [
+      0.3,
+      "boom",
+      0.45
+     ]
+    ],
+    "threads": [
+     {
+      "from": "gm:r_hand",
+      "to": "young:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 25,
+      "tension": 0.7
+     }
+    ]
+   },
+   {
+    "name": "gone",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "lamp_out": 2.6
+    },
+    "narration": "Last spring, she let go. Not by choice.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 860,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        2.4,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        500,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HER LAST SPRING.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Last"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender",
+    "keep": true
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Ask again, kid. And hold on.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ASK AGAIN. HOLD ON.",
+      "gold": [
+       "HOLD"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "hold"
+    ],
+    "mood": "cold",
+    "tail": 1,
+    "threads": [
+     {
+      "from": "gp:r_hand",
+      "to": "kid:r_hand",
+      "t": [
+       0.5,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.8,
+      "grow": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

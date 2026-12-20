@@ -1,0 +1,926 @@
+{
+ "title": "His coat stayed on the hook for 9 years.",
+ "caption": "Grandpa's father asked him to go fishing every spring. Grandpa always said next spring.",
+ "hashtags": [
+  "dad",
+  "regret",
+  "fathersandsons",
+  "grandpaknows",
+  "timewithfamily"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "f2401d75e4",
+ "fejlesztes": "next_rules: parents_grandparents is our best topic (1,183 median) -> dad story; ONE object (his coat on the stand) + SPRINGS LEFT counter running down; 59 words, under 30 s",
+ "script": {
+  "format": "film",
+  "title": "His coat stayed on the hook for 9 years.",
+  "seed": 101,
+  "palette": "cold",
+  "turn": 7,
+  "notes": "Grandpa's dad asked him fishing every spring 1979-1987; Grandpa worked; his dad died one March; the coat still hangs in the den. Turn: the kid's dad is free Saturday.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": {
+      "on": 1,
+      "hat": true
+     },
+     "rain": 0.6
+    },
+    "narration": "My father's coat hung there. Nine years.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         1130,
+         1050
+        ],
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        780,
+        1050
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        700,
+        1070
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HIS COAT. 9 YEARS.",
+      "gold": [
+       "9"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "coat"
+    ],
+    "voice_at": 0.35,
+    "sfx": [
+     [
+      0.05,
+      "riser",
+      0.12
+     ]
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": {
+      "on": 1,
+      "hat": true
+     },
+     "rain": 0.6
+    },
+    "narration": "Know why I never moved it, kid?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "lean_in",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHY IS IT STILL THERE?",
+      "gold": [
+       "THERE?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ]
+   },
+   {
+    "name": "ask",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "door": [
+      [
+       0,
+       0
+      ],
+      [
+       0.6,
+       1
+      ]
+     ]
+    },
+    "narration": "Nineteen seventy-nine. Dad asked: fishing Saturday?",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       }
+      ],
+      "face": "tired"
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 120,
+      "f": 1,
+      "do": [
+       {
+        "t": 0.2,
+        "do": "old",
+        "to": 330,
+        "speed": 90
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ]
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        460,
+        1120
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1979",
+      "sub": "DAD, 58",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "fishing"
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "next spring",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "door": [
+      [
+       0,
+       1
+      ],
+      [
+       "d-0.3",
+       0
+      ]
+     ]
+    },
+    "narration": "I said next spring. Work first.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair"
+       }
+      ],
+      "face": "tired"
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 330,
+      "f": -1,
+      "do": [
+       {
+        "t": 0.9,
+        "do": "old",
+        "to": 60,
+        "speed": 90
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.5,
+        "sad"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        450,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        490,
+        1120
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEXT SPRING.",
+      "gold": [
+       "SPRING."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "spring."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    }
+   },
+   {
+    "name": "springs",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.9
+    },
+    "narration": "Every spring, the same answer.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ],
+      "face": "tired"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        460,
+        1130
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       9,
+       0
+      ],
+      "y": 560,
+      "suffix": " SPRINGS LEFT"
+     }
+    ],
+    "sub_gold": [
+     "same"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "phone",
+    "set": {
+     "name": "apartment",
+     "rain": 1.0,
+     "phone": "wall",
+     "ring": [
+      0.2,
+      2.4
+     ]
+    },
+    "narration": "One March night, the phone rang. Too late.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 520,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1090
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOO LATE.",
+      "gold": [
+       "LATE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "late."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "grade": "night",
+    "mood": "sad"
+   },
+   {
+    "name": "never",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": {
+      "on": 1,
+      "hat": true
+     },
+     "rain": 0.6,
+     "lamp_out": 2.2
+    },
+    "narration": "I kept his coat. I never fished with him.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOT ONCE.",
+      "gold": [
+       "ONCE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": {
+      "on": 1,
+      "hat": true
+     },
+     "rain": 0.6
+    },
+    "narration": "Your dad's free Saturday. I checked.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE'S FREE SATURDAY.",
+      "gold": [
+       "SATURDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Saturday."
+    ],
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 3.6
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": {
+      "on": 1,
+      "hat": true
+     },
+     "rain": 0.6
+    },
+    "narration": "Go. Take the rods.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "wave_off",
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.6,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.6,
+        "do": "walk",
+        "to": 1150,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "GO. TAKE THE RODS.",
+      "gold": [
+       "GO."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Go."
+    ],
+    "mood": "cold",
+    "tail": 1
+   }
+  ]
+ }
+}

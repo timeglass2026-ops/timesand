@@ -1,0 +1,802 @@
+{
+ "title": "His last game: seat 14 stayed empty",
+ "caption": "Grandpa's son looked up at seat fourteen before every game. Grandpa always meant to make the next one, until there was no next one.",
+ "hashtags": [
+  "parenting",
+  "sportsdad",
+  "showup",
+  "grandpaknows",
+  "sons"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "c69008e657",
+ "fejlesztes": "data: 'She shouted: did you see?' (best hook, 56%) -> son looking for dad in the stands; GAMES LEFT countdown, phone in hand; colon title; 59 words",
+ "note": "Időtörténet. Évi 12 meccs 8 évig = 96 meccs; a 96 -> 0 számláló az utolsóig.",
+ "script": {
+  "format": "film",
+  "title": "His last game: seat 14 stayed empty",
+  "seed": 178,
+  "turn": 6,
+  "palette": "cold",
+  "notes": "Grandpa's son looked up at seat fourteen before every game. Grandpa always meant to make the next one, until there was no next one.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "My son looked at seat fourteen. Every game.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE LOOKED AT SEAT 14.",
+      "gold": [
+       "14."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "fourteen."
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Want to know who sat there, Hazel?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO SAT THERE?",
+      "gold": [
+       "THERE?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "sat"
+    ]
+   },
+   {
+    "name": "game",
+    "set": {
+     "name": "street",
+     "sign": "STADIUM",
+     "neon": "green",
+     "rain": 0.3
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen eighty-six. Danny ran out. Looked up. Searched.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 330,
+      "look": "extra",
+      "x": 900,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 1300,
+        "speed": 260
+       },
+       {
+        "t": 1.8,
+        "do": "turn"
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "follow": "son",
+     "follow_offset": [
+      0,
+      -120
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1100
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1300,
+        1100
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1986",
+      "sub": "SEAT 14",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Searched."
+    ]
+   },
+   {
+    "name": "office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "screen": "green",
+     "rain": 0.8
+    },
+    "narration": "I was on the phone. Next game, buddy.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "phone",
+        "seat": "desk1"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEXT GAME, BUDDY.",
+      "gold": [
+       "NEXT"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Next",
+     "game,"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    }
+   },
+   {
+    "name": "empty seat",
+    "set": {
+     "name": "street",
+     "sign": "STADIUM",
+     "neon": "green",
+     "rain": 1.0
+    },
+    "narration": "He scored. Looked up. Seat fourteen, empty.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 330,
+      "look": "extra",
+      "x": 1200,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        1.0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "cheer"
+       },
+       {
+        "t": 1.2,
+        "do": "turn"
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        1100
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1220,
+        1130
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       96,
+       1
+      ],
+      "suffix": " GAMES LEFT",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "empty."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "last",
+    "set": {
+     "name": "street",
+     "sign": "STADIUM",
+     "neon": "green",
+     "rain": 0.6
+    },
+    "narration": "His last game. He stopped looking up.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 420,
+      "look": "extra",
+      "x": 1100,
+      "f": -1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 800,
+        "speed": 90
+       }
+      ],
+      "props": {
+       "r": "ball"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1050,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        900,
+        1140
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HIS LAST GAME.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "last"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "ticket",
+    "set": {
+     "name": "den",
+     "lamp": 0.3,
+     "rain": 0.6
+    },
+    "narration": "I still have the ticket. Seat fourteen. Never used.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.4",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1100
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        480,
+        1120
+       ],
+       1.9
+      ]
+     ],
+     "punch": [
+      [
+       0.3,
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "box": "0 GAMES LEFT.",
+      "gold": [
+       "0"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Never"
+    ],
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 4.0,
+    "keep": true,
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender",
+    "beds": [
+     [
+      "clock",
+      0.45
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Be in the seat. Every game.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BE IN THE SEAT.",
+      "gold": [
+       "SEAT."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "seat."
+    ],
+    "mood": "tender",
+    "tail": 1
+   }
+  ]
+ }
+}

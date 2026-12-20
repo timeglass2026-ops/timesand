@@ -1,0 +1,822 @@
+{
+ "title": "Why did Dad's coat hang by the door for 10 years?",
+ "caption": "Grandpa's father kept his coat by the door, ready for a Sunday walk with his son. The walks kept getting moved to next month.",
+ "hashtags": [
+  "fathersandsons",
+  "sundaywalk",
+  "parents",
+  "grandpaknows",
+  "regret"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "3717a0e1d2",
+ "fejlesztes": "data: '40 visits left. Count again.' kept 66% -> WALKS LEFT countdown on a father; coat prop that empties (0l sad props); question title; 60 words",
+ "note": "Időtörténet. Havi 1 séta 10 évig = 120 séta; a 120 -> 0 számláló ezt mutatja.",
+ "script": {
+  "format": "film",
+  "title": "Why did Dad's coat hang by the door for 10 years?",
+  "seed": 115,
+  "turn": 6,
+  "palette": "silver",
+  "notes": "Grandpa's father kept his coat by the door, ready for a Sunday walk with his son. The walks kept getting moved to next month.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": true
+    },
+    "narration": "My father kept his coat by the door.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "focused"
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HIS COAT BY THE DOOR.",
+      "gold": [
+       "DOOR."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "coat"
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": true
+    },
+    "narration": "Why do you think, Nora? For ten years?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.6,
+        "surprised"
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHY? FOR 10 YEARS?",
+      "gold": [
+       "10"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ten"
+    ]
+   },
+   {
+    "name": "door",
+    "set": {
+     "name": "apartment",
+     "rain": 0.4,
+     "coat": true,
+     "door": [
+      [
+       0,
+       0
+      ],
+      [
+       1.2,
+       0.8
+      ]
+     ]
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Every Sunday he asked: walk with your old man?",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 380,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 560,
+        "speed": 80
+       },
+       {
+        "t": 1.6,
+        "do": "gesture",
+        "kind": "open"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        560,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1979",
+      "sub": "EVERY SUNDAY",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "walk"
+    ]
+   },
+   {
+    "name": "next month",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.6
+    },
+    "narration": "Next month, Dad. Big deal at work.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1160,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1180,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1160,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEXT MONTH, DAD.",
+      "gold": [
+       "NEXT"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Next",
+     "month,"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    }
+   },
+   {
+    "name": "waits",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "coat": true,
+     "lamp_out": "v1-0.3"
+    },
+    "narration": "He hung the coat back up. Every Sunday.",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 560,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v0+0.8",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 420,
+        "speed": 70
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       120,
+       3
+      ],
+      "suffix": " WALKS LEFT",
+      "y": 560
+     }
+    ],
+    "sub_gold": [
+     "back"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "the call",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 1.0
+    },
+    "narration": "Then the hospital called. Too late for walks.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.8,
+        "scared"
+       ],
+       [
+        "v1-0.4",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       },
+       {
+        "t": 0.8,
+        "do": "stand_up"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1100
+       ],
+       2.1
+      ]
+     ],
+     "shake": [
+      [
+       0.8,
+       0.6,
+       18
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TOO LATE.",
+      "gold": [
+       "LATE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "late"
+    ],
+    "sfx": [
+     [
+      0.6,
+      "phone_ring",
+      0.5
+     ]
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    }
+   },
+   {
+    "name": "empty stand",
+    "set": {
+     "name": "den",
+     "coat": {
+      "on": [
+       [
+        0,
+        1
+       ],
+       [
+        1.4,
+        1
+       ],
+       [
+        2.8,
+        0
+       ]
+      ],
+      "scarf": true
+     },
+     "lamp": 0.3
+    },
+    "narration": "His coat hangs in my den now.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1100
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1080,
+        1110
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "box": "0 WALKS LEFT",
+      "gold": [
+       "0"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "coat"
+    ],
+    "turn": true,
+    "turn_at": 0.4,
+    "dur": 4.0,
+    "keep": true,
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender",
+    "beds": [
+     [
+      "clock",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "coat": true
+    },
+    "narration": "Your dad asks for a walk? Go.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE ASKS? GO.",
+      "gold": [
+       "GO."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Go."
+    ],
+    "mood": "tender",
+    "tail": 1
+   }
+  ]
+ }
+}

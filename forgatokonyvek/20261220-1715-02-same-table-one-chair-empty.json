@@ -1,0 +1,892 @@
+{
+ "title": "Same table. One chair empty now.",
+ "caption": "Every night Grandma set his plate at six and waited. He came home at ten.",
+ "hashtags": [
+  "grandma",
+  "marriage",
+  "worklifebalance",
+  "grandpaknows",
+  "love"
+ ],
+ "topic": "partner",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "two_beat titles are our best shape (1,046 median) + partner is a favoured topic; empty_chair + fading Grandma + DINNERS LEFT counter down; 61 words",
+ "script": {
+  "format": "film",
+  "title": "Same table. One chair empty now.",
+  "seed": 102,
+  "palette": "rose",
+  "turn": 7,
+  "notes": "1977-84 Grandma kept his plate warm every night, never ate first; he worked till ten; now he's home at six and she's gone.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Her chair. Nobody sits there now.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         860,
+         1150
+        ],
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.3",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1100
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        520,
+        1110
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HER CHAIR.",
+      "gold": [
+       "CHAIR."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Nobody"
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Want to know what she did every night?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "lean_in",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT DID SHE DO?",
+      "gold": [
+       "SHE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "every",
+     "night?"
+    ]
+   },
+   {
+    "name": "six",
+    "set": {
+     "name": "apartment",
+     "empty_chair": true,
+     "rain": 0.5
+    },
+    "narration": "Nineteen seventy-seven. She set my plate. Six o'clock.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1150
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        660,
+        1140
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1977",
+      "sub": "6:00 PM",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "plate."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "office",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.8
+    },
+    "narration": "I was at the office. Till ten.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ],
+      "face": "tired"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        440,
+        1130
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TILL 10 PM.",
+      "gold": [
+       "10"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "ten."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "waited",
+    "set": {
+     "name": "apartment",
+     "empty_chair": true,
+     "rain": 0.5,
+     "bulb_out": 2.6
+    },
+    "narration": "She waited. She never ate first.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1160
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        640,
+        1150
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE NEVER ATE FIRST.",
+      "gold": [
+       "FIRST."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "never"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "cold",
+    "set": {
+     "name": "apartment",
+     "rain": 0.9,
+     "door": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1.4,
+       0
+      ]
+     ]
+    },
+    "narration": "Two thousand cold dinners. I ate every one alone.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 150,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 470,
+        "speed": 150
+       },
+       {
+        "t": 2.4,
+        "do": "sit_down",
+        "seat": "chair"
+       }
+      ],
+      "face": "tired",
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        460,
+        1130
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "2,000",
+      "sub": "COLD DINNERS",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "alone."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "grade": "night"
+   },
+   {
+    "name": "gone",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "lamp_out": 2.4
+    },
+    "narration": "Now I'm home at six. She isn't.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 860,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        2.2,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1100
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        500,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOME AT SIX. TOO LATE.",
+      "gold": [
+       "LATE."
+      ]
+     },
+     {
+      "t": 0.6,
+      "dur": "d-0.3",
+      "counter": [
+       12000,
+       0
+      ],
+      "y": 520,
+      "suffix": " DINNERS LEFT"
+     }
+    ],
+    "sub_gold": [
+     "isn't."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Your mom's cooking tonight. Six sharp.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SIX SHARP.",
+      "gold": [
+       "SIX"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Six"
+    ],
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 3.4
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Be at that table, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         1150,
+         1100
+        ],
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.6,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.6,
+        "do": "walk",
+        "to": 1150,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "BE AT THAT TABLE.",
+      "gold": [
+       "TABLE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "table,"
+    ],
+    "mood": "cold",
+    "tail": 1
+   }
+  ]
+ }
+}

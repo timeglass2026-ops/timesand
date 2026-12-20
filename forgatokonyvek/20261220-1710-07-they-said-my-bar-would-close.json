@@ -1,0 +1,1157 @@
+{
+ "title": "They said my bar would close in a year.",
+ "caption": "In 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.",
+ "hashtags": [
+  "grandpaknows",
+  "smallbusiness",
+  "nevergiveup",
+  "success",
+  "familyfirst"
+ ],
+ "topic": "work_life",
+ "format": "rope",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "fejlesztes": "ROPE (owner main direction ~30%): own climb, gold thread in 4 shots, flood setback on the stairs, summit = turn (TikTok drop); sad cost = his father's last birthday missed; 66 words",
+ "note": "Kitalált saját történet. $8,000 kölcsön 1979-ben; a bár mai értéke a történetben $2,000,000 (nem ígéret, nem tanács).",
+ "script": {
+  "format": "film",
+  "title": "They said my bar would close in a year.",
+  "seed": 150,
+  "turn": 7,
+  "palette": "golden",
+  "notes": "In 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Everybody gave my bar one year.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.6,
+        "do": "puff",
+        "dur": 2
+       },
+       {
+        "t": 1.0,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THEY GAVE IT ONE YEAR.",
+      "gold": [
+       "ONE"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "one",
+     "year."
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "What if they were wrong, Zoe?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.6,
+        "surprised"
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT IF THEY WERE WRONG?",
+      "gold": [
+       "WRONG?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "wrong,"
+    ]
+   },
+   {
+    "name": "opening",
+    "set": {
+     "name": "bar",
+     "era": "old",
+     "sign": "OPEN",
+     "neon": "red"
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen seventy-nine. Eight thousand borrowed. Three stools.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 640,
+      "f": 1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 820,
+        "speed": 90
+       },
+       {
+        "t": 2.0,
+        "do": "gesture",
+        "kind": "open"
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       1700,
+       300
+      ],
+      "t": [
+       0.8,
+       99
+      ],
+      "sag": 60,
+      "tension": 0.6,
+      "grow": 0.8
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        800,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1979",
+      "sub": "$8,000 LOAN",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Eight",
+     "thousand"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.5,
+       "n": 14,
+       "dur": 1.0,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "laughed",
+    "set": {
+     "name": "street",
+     "sign": "GRANDPA'S",
+     "neon": "pink",
+     "rain": 0.6
+    },
+    "narration": "The guys laughed. One year, tops.",
+    "actors": [
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1300,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "point"
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 1500,
+      "f": -1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "cheer"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1000,
+      "f": 1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        1120
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1250,
+        1130
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONE YEAR, TOPS.",
+      "gold": [
+       "TOPS."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "laughed."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    }
+   },
+   {
+    "name": "nights",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": 0.1,
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       4.2,
+       12
+      ]
+     ]
+    },
+    "narration": "Sixteen-hour nights. Seven years. I missed Dad's last birthday.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 400,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "stairs",
+        "to": 1200,
+        "speed": 180
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2200,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 30,
+      "tension": 0.9
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      -40,
+      -80
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1200
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1200,
+        900
+       ],
+       1.5
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.4",
+      "counter": [
+       1,
+       7
+      ],
+      "prefix": "YEAR ",
+      "y": 560
+     },
+     {
+      "t": "v1-1.0",
+      "dur": 1.0,
+      "box": "HIS LAST BIRTHDAY.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "last"
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "mood": "sad"
+   },
+   {
+    "name": "flood",
+    "set": {
+     "name": "stairs",
+     "storm": 1.0,
+     "sky": 0.2,
+     "grow": 12,
+     "strikes": [
+      0.9
+     ],
+     "break": [
+      1.0,
+      9,
+      3
+     ]
+    },
+    "narration": "Then the river flooded the bar. Everything gone.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1180,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.0,
+        "scared"
+       ],
+       [
+        2.0,
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "trudge",
+        "to": 1300,
+        "speed": 160
+       },
+       {
+        "t": 1.0,
+        "do": "drop",
+        "to": 1200,
+        "dx": -0.5,
+        "lie": 0.8
+       },
+       {
+        "do": "lie",
+        "style": "none"
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2200,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 10,
+      "tension": 1.0
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        760
+       ],
+       1.3
+      ],
+      [
+       1.0,
+       [
+        1240,
+        740
+       ],
+       1.38
+      ],
+      [
+       2.2,
+       [
+        1180,
+        800
+       ],
+       1.25,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        1170,
+        800
+       ],
+       1.3
+      ]
+     ],
+     "shake": [
+      [
+       0.98,
+       0.9,
+       36
+      ]
+     ],
+     "punch": [
+      [
+       0.98,
+       0.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.3,
+      "dur": "d-1.4",
+      "box": "EVERYTHING GONE.",
+      "gold": [
+       "GONE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "gone."
+    ],
+    "keep": true,
+    "dur": 3.8,
+    "mood": "sad"
+   },
+   {
+    "name": "getup",
+    "set": {
+     "name": "stairs",
+     "storm": 0.4,
+     "sky": 0.3,
+     "grow": 12
+    },
+    "narration": "I held the thread. Got up. Mopped. Reopened.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1180,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "getup"
+       },
+       {
+        "t": 1.6,
+        "do": "climb_up"
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       2200,
+       200
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 20,
+      "tension": 1.0
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1200,
+        900
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1240,
+        860
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "REOPENED.",
+      "gold": [
+       "REOPENED."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Reopened."
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    }
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       1
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       12
+      ],
+      [
+       1.6,
+       24
+      ]
+     ],
+     "summit": 24,
+     "sun_screen": [
+      700,
+      700
+     ]
+    },
+    "narration": "Forty-five years later? Still open. Worth two million.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": 1,
+      "face": "proud",
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3060,
+        "speed": 900
+       }
+      ],
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3.4,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 330,
+      "look": "grandpa_cane",
+      "x": 3060,
+      "f": 1,
+      "props": {
+       "r": "cigar"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3.4,
+        1
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 3.5,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "young:r_hand",
+      "to": [
+       3400,
+       -400
+      ],
+      "t": [
+       0,
+       3.2
+      ],
+      "sag": 20,
+      "tension": 1.0
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      190,
+      -60
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        1300,
+        800
+       ],
+       1.12
+      ],
+      [
+       3,
+       [
+        3150,
+        -120
+       ],
+       1.12
+      ],
+      [
+       4.4,
+       [
+        3150,
+        -120
+       ],
+       1.3
+      ]
+     ],
+     "punch": [
+      [
+       0.6,
+       0.1
+      ]
+     ],
+     "shake": [
+      [
+       0.6,
+       0.6,
+       20
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.7,
+      "dur": 3.5,
+      "counter": [
+       8000,
+       2000000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 1,
+      "dur": 3.2,
+      "box": "MY STORY. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Still",
+     "open."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "turn": true,
+    "turn_at": 0.6,
+    "dur": 4.4,
+    "keep": true,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.6,
+       "n": 46,
+       "dur": 2.2,
+       "seed": 9
+      }
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "boom",
+      0.5
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Hold your thread. Call your dad.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOLD IT. CALL DAD.",
+      "gold": [
+       "DAD."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "thread."
+    ],
+    "mood": "tender",
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "tail": 1
+   }
+  ]
+ }
+}

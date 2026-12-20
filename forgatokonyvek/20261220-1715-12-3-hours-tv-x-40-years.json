@@ -1,0 +1,893 @@
+{
+ "title": "3 hours of TV a night x 40 years = ?",
+ "caption": "Grandpa watched TV three hours a night while Grandma read alone. He did the math too late.",
+ "hashtags": [
+  "screentime",
+  "marriage",
+  "timemath",
+  "grandpaknows",
+  "putthephonedown"
+ ],
+ "topic": "phone",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "inspiracio 2026-12-13 #3 scaling number joke (1 hour x 365 x years); equation title for rotation (none in recent videos); 1,095 -> 43,800 hours counter, then EVENINGS LEFT down + Grandma fading from her chair; 64 words",
+ "note": "Számítás: 3 óra x 365 = 1,095 óra/év; x 40 év = 43,800 óra = kb. 5 év (43,800 / 8,760).",
+ "script": {
+  "format": "film",
+  "title": "3 hours of TV a night x 40 years = ?",
+  "seed": 112,
+  "palette": "classic",
+  "turn": 7,
+  "notes": "1979 Grandpa on the couch, TV three hours a night, Grandma read alone at the kitchen table; 3 x 365 x 40 = 43,800 hours = 5 years of her evenings; turn: the kid's screen says four hours.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "I watched TV three hours a night.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "count",
+        "t": 0.25,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.5
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "3 HOURS A NIGHT.",
+      "gold": [
+       "3"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "three"
+    ],
+    "voice_at": 0.35
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Times forty years? Do the math, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.1,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "x 40 YEARS = ?",
+      "gold": [
+       "40"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "forty"
+    ]
+   },
+   {
+    "name": "couch",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5
+    },
+    "narration": "Nineteen seventy-nine. Me, the couch, the TV.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1600,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1600,
+         1270
+        ]
+       }
+      ],
+      "face": "bored",
+      "props": {
+       "r": "bottle"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1800,
+        1140
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1840,
+        1130
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.9,
+      "big": "1979",
+      "sub": "PRIME TIME",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "TV."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "beds": [
+     [
+      "tv",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "alone",
+    "set": {
+     "name": "apartment",
+     "rain": 0.6
+    },
+    "narration": "Your grandma read alone. Every night.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1160
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        600,
+        1150
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE READ ALONE.",
+      "gold": [
+       "ALONE."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "alone."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "beds": [
+     [
+      "tv",
+      0.2
+     ]
+    ]
+   },
+   {
+    "name": "year",
+    "set": {
+     "name": "street",
+     "sign": "TV",
+     "neon": "blue",
+     "rain": 0.8
+    },
+    "narration": "One year: a thousand ninety-five hours.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1300,
+      "f": -1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1100,
+        "speed": 100
+       }
+      ],
+      "face": "surprised"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1250,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1290,
+        1110
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       1095
+      ],
+      "y": 560,
+      "suffix": " HOURS"
+     }
+    ],
+    "sub_gold": [
+     "thousand"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    }
+   },
+   {
+    "name": "forty",
+    "set": {
+     "name": "stairs",
+     "storm": 0.3,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4,
+       0.3
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       3.6,
+       16
+      ]
+     ]
+    },
+    "narration": "Forty years: forty-three thousand. Five whole years.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 30,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1100,
+        "speed": 260
+       }
+      ],
+      "face": "worried"
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      40,
+      -100
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1300
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        1100,
+        900
+       ],
+       1.2
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "counter": [
+       1095,
+       43800
+      ],
+      "y": 520,
+      "suffix": " HOURS"
+     },
+     {
+      "t": 2.4,
+      "dur": "d-2.5",
+      "big": "5 YEARS",
+      "sub": "OF HER EVENINGS",
+      "y": 760,
+      "size": 120
+     }
+    ],
+    "sub_gold": [
+     "Five",
+     "whole",
+     "years."
+    ],
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true,
+    "dur": 4.2
+   },
+   {
+    "name": "gone",
+    "set": {
+     "name": "apartment",
+     "empty_chair": true,
+     "rain": 1.0,
+     "bulb_out": 2.8
+    },
+    "narration": "Her evenings. Gone. And then the last ones too.",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 492,
+      "f": 1,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2"
+       }
+      ],
+      "face": "sad",
+      "props": {
+       "r": "book"
+      },
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        2.4,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1160
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        660,
+        1150
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       14600,
+       0
+      ],
+      "y": 560,
+      "suffix": " EVENINGS LEFT"
+     }
+    ],
+    "sub_gold": [
+     "last"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "grade": "night",
+    "mood": "sad",
+    "keep": true
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Your screen says four hours today, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "t": 0.2,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "4 HOURS. TODAY.",
+      "gold": [
+       "4"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "four"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender",
+    "turn": true,
+    "turn_at": 0.3,
+    "dur": 3.6
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true
+    },
+    "narration": "Put it down. Go find your mom.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "kind": "wave_off",
+        "t": 0.3,
+        "dur": 1.6,
+        "do": "gesture"
+       }
+      ],
+      "face": "smirk"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.6,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.6,
+        "do": "walk",
+        "to": 1150,
+        "speed": 160
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1120
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1105
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "PUT IT DOWN.",
+      "gold": [
+       "DOWN."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "down."
+    ],
+    "mood": "cold",
+    "tail": 1
+   }
+  ]
+ }
+}
