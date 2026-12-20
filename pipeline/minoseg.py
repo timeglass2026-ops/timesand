@@ -760,6 +760,12 @@ if __name__ == "__main__":
     bad = 0
     tips = []
     allv = []
+    # an empty folder leaves the shell glob unexpanded ("forgatokonyvek/*.json"): say so instead of a cryptic error
+    paths = [p for p in sys.argv[1:] if os.path.exists(p)]
+    for p in sys.argv[1:]:
+        if p not in paths:
+            print(f"{p}: nincs ilyen fájl (üres a mappa? nincs ellenőrizendő forgatókönyv)")
+    sys.argv[1:] = paths
     for p in sys.argv[1:]:
         try:
             allv.append(json.load(open(p, encoding="utf-8")))
