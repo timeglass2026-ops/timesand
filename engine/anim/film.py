@@ -1613,7 +1613,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
 TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble", "smoke", "unsmoke")
 TRANS_STYLES = {"smoke": ("exhale", "fill"), "unsmoke": ("exhale", "fill"), "bubble": ("cloud",), "unbubble": ("cloud",)}
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
-SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh")
+SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh", "drive")
 PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", "cup", None)
 TEXT_KEYS = ("box", "counter", "year", "big", "say")
 
@@ -1701,6 +1701,10 @@ def validate(spec):
             for side, pr in (a.get("props") or {}).items():
                 if pr not in PROPS:
                     out.append("%s: unknown prop %r" % (where, pr))
+            fe = a.get("feel")
+            for nm in ([fe] if isinstance(fe, str) else [k[1] for k in fe] if isinstance(fe, list) else []):
+                if nm not in Actor.FEELS:
+                    out.append("%s: actor %s: unknown feel %r (have %s)" % (where, a.get("id"), nm, ", ".join(Actor.FEELS)))
             for it in a.get("do", []):
                 d = it.get("do", "idle")
                 if d not in ACTIONS:

@@ -287,3 +287,6 @@ size >= 60 gets a dark art deco plate.
   "broke", "died"...) breaks the picture into the cut.
 - Sounds (owner picked 2026-12-21): cough = K3 (real CC0 recording, sfx/cough-cc0.ogg, 0.84x deeper),
   cigar = S3 (one long calm pull + slow exhale).
+- Body language (acts.Actor feel): actor "feel" = sad | tired | sweat | happy | excited | nervous | angry | proud
+  (or [[t, name], ...]); defaults from the face; out of breath after a run of 1 s+ (hands on knees, panting breath,
+  sweat). "auto_feel": false = off. Sweat beads + flying drops, tears on a crying face (Actor.feel_fx).
