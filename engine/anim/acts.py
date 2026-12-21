@@ -1009,6 +1009,94 @@ class StandPuff(Idle):
         return p
 
 
+# Grandpa's cough (owner 2026-12-15: "köhögjön is néha a papa, hogy még életű legyen") -----------------------
+def _jerk(x):
+    """one cough through the body: a fast pull forward (0.04 s), a slower settle"""
+    if x <= 0.0 or x >= 0.7:
+        return 0.0
+    return smoothstep(0.0, 0.04, x) * math.exp(-max(0.0, x - 0.04) / 0.15)
+
+
+class _CoughMix:
+    """shared by the seated and the standing cough: the sound's pattern (anim.audio.COUGHS) drives the body.
+    A quick breath in (chin up), each cough pulls the body forward and the head down, the near hand (the cigar
+    hand) comes up as a fist in front of the mouth with the cigar turned away, the face screws up, the mouth
+    opens on every cough; small puffs of smoke come out when he holds a cigar (film.Shot._smoke)."""
+
+    def _cough_init(self, spec):
+        from . import audio
+        v = spec.get("variant")
+        if v is None:
+            v = int(self.actor.seed * 5.3) % len(audio.COUGHS)
+        self.variant = int(v) % len(audio.COUGHS)
+        self.pat = audio.cough_pattern(self.variant)
+        self.dur = float(self.pat["len"]) + 0.35
+        self.events.append((0.0, "cough", {"variant": self.variant}))
+        for (tb, a) in self.pat["bursts"]:
+            self.events.append((tb, "cough_burst", {"amp": a}))
+
+    def _cough_pose(self, p, tl, k_lean=10.0, k_neck=16.0):
+        b = self.body
+        pat = self.pat
+        last = pat["bursts"][-1][0]
+        t_end = (pat["clear"] + 0.35) if pat.get("clear") is not None else last + 0.45
+        w = smoothstep(0.02, 0.24, tl) * (1.0 - smoothstep(t_end, t_end + 0.32, tl))
+        g0 = pat["bursts"][0][0] - pat["gasp"]
+        gasp = smoothstep(g0, g0 + pat["gasp"], tl) * (1.0 - smoothstep(pat["bursts"][0][0], pat["bursts"][0][0] + 0.06, tl))
+        j = 0.0
+        for (tb, a) in pat["bursts"]:
+            j += a * _jerk(tl - tb)
+        if pat.get("clear") is not None:
+            j += 0.35 * _jerk(tl - pat["clear"]) + 0.3 * _jerk(tl - pat["clear"] - 0.19)
+        p["neck"] = p.get("neck", 0.0) - 7.0 * gasp + k_neck * j + 5.0 * w
+        p["lean"] = p.get("lean", 0.0) - 3.0 * gasp + k_lean * j + 3.0 * w
+        if w > 0.0:
+            J = fk(b, p)
+            mx, my = rig.mouth(b, J, self.f)
+            q = dict(p)
+            solve_arm(b, q, "r", (mx + self.f * b.h * 0.004, my + b.h * 0.03), pole=20.0)
+            e = ease("sine_inout", w)
+            p["r_sh"] = lerp(p["r_sh"], q["r_sh"], e)
+            p["r_el"] = lerp(p["r_el"], q["r_el"], e)
+            p["_cig_angle"] = lerp(p.get("_cig_angle", -25.0), 38.0, e)
+            p["_ember"] = lerp(p.get("_ember", 0.6), 0.3, e)   # the cigar held away: its ember dims
+        p["_cough"] = clamp(0.25 * w + 0.85 * j)          # mouth open on every cough
+        p["_cough_w"] = w                                  # the face screws up
+        return p
+
+
+class Cough(_CoughMix, Sit):
+    """a seated cough (Grandpa in his chair)"""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        spec = dict(spec, style=spec.get("style") or st.extra.get("sit_style", "boss"))
+        super().__init__(actor, st, spec)
+        self._cough_init(spec)
+
+    def pose(self, tl):
+        return self._cough_pose(Sit.pose(self, tl), tl)
+
+
+class StandCough(_CoughMix, Idle):
+    """a standing cough (street, bar, office): the cane hand stays on the cane"""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self._cough_init(spec)
+
+    def pose(self, tl):
+        p = self._cough_pose(Idle.pose(self, tl), tl, k_lean=7.0, k_neck=13.0)
+        return ground_pose(self.body, p, self.gy(self.x0))
+
+
+def _cough(actor, st, spec):
+    if st.posture == "sit":
+        return Cough(actor, st, spec)
+    return StandCough(actor, st, spec)
+
+
 def _puff(actor, st, spec):
     if st.posture == "sit":
         return Puff(actor, st, spec)
@@ -1027,8 +1115,11 @@ ACTIONS = {
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
     "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
-    "drop": Drop,
+    "drop": Drop, "cough": _cough,
 }
+
+
+COUGH_FACE = dict(brow=-0.7, tilt=0.6, smile=-0.55, open=0.0, eye=0.12, teeth=0.0, asym=0.0)
 
 
 class Actor:
@@ -1297,6 +1388,11 @@ class Actor:
         ex.setdefault("face", face)
         ex.setdefault("blink", self.blink_at(t))
         ex.setdefault("ground", self.ground(p["x"]))
+        if p.get("_cough_w", 0.0) > 0.0:             # a cough screws the face up, the mouth opens on each one
+            w = p["_cough_w"]
+            face = ex["face"]
+            ex["face"] = {k: lerp(face[k], COUGH_FACE[k], w) for k in rig.FACE_KEYS}
+            ex["talk"] = max(float(ex.get("talk", 0.0)) * (1.0 - w), p.get("_cough", 0.0))
         if "_ember" in p:
             ex["ember"] = p["_ember"]
         if "_cig_angle" in p:

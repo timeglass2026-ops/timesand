@@ -1,0 +1,755 @@
+{
+ "title": "Same pay. One went home at six. Who won?",
+ "caption": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.",
+ "hashtags": [
+  "worklifebalance",
+  "family",
+  "overtime",
+  "grandpaknows",
+  "whowins"
+ ],
+ "topic": "work",
+ "format": "film",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "two lives, same start (our top shape) told from the new office; each life in its own places: Tony's car home at dusk + the full Christmas table, Grandpa's empty night office + the rooftop alone",
+ "note": "Kitalált történet. Két élet, ugyanaz a kezdet. Helyszínek: 1976-os iroda, autó szürkületben, otthon karácsonykor, tetőterasz éjjel.",
+ "script": {
+  "format": "film",
+  "title": "Same pay. One went home at six. Who won?",
+  "seed": 52,
+  "palette": "teal_orange",
+  "turn": 7,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "Two men. Same pay. One went home at six.",
+    "sub_gold": [
+     "six."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.1
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "WHO WON?",
+      "gold": [
+       "WON?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "wide",
+    "narration": "Guess whose phone rings on Sundays now?",
+    "sub_gold": [
+     "Sundays"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "WHOSE PHONE RINGS?",
+      "gold": [
+       "RINGS?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "six o'clock",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "rain": 0.4
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Tony grabbed his coat at six. Every night.",
+    "mood": "warm",
+    "sub_gold": [
+     "six."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk2"
+       },
+       {
+        "t": 0.6,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.6,
+        "do": "walk",
+        "to": 1900,
+        "speed": 160
+       }
+      ],
+      "x": 1160
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1100
+       ],
+       1.05
+      ],
+      [
+       "d",
+       [
+        1000,
+        1110
+       ],
+       1.15,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "6:00 PM",
+      "sub": "EVERY NIGHT",
+      "y": 520,
+      "size": 130
+     }
+    ]
+   },
+   {
+    "name": "tony drives home",
+    "set": {
+     "name": "car",
+     "time": "dusk",
+     "rain": 0.0,
+     "speed": 0.8
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Dinner with his kids. Nine thousand dinners.",
+    "mood": "warm",
+    "sub_gold": [
+     "Nine",
+     "thousand"
+    ],
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.0,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "driver"
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "back"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1060
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        700,
+        1050
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       9000
+      ],
+      "suffix": " DINNERS",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "me at night",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.9
+    },
+    "narration": "Me? Overtime. Promotions. A bigger title.",
+    "mood": "cold",
+    "sub_gold": [
+     "Promotions."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.4,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1080
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        380,
+        1090
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       4000
+      ],
+      "prefix": "+$",
+      "suffix": " A YEAR",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "rooftop alone",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "winter"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "narration": "Forty years later, I had the penthouse.",
+    "mood": "sad",
+    "sub_gold": [
+     "penthouse."
+    ],
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa_free",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.4,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       }
+      ],
+      "x": 640
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1060
+       ],
+       1.0
+      ],
+      [
+       "d",
+       [
+        660,
+        1090
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "THE PENTHOUSE.",
+      "gold": [
+       "PENTHOUSE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tony's table",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "christmas": true
+    },
+    "narration": "Tony had a full table. Every Christmas.",
+    "mood": "warm",
+    "sub_gold": [
+     "full",
+     "table."
+    ],
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "sofa"
+       }
+      ],
+      "x": 500
+     },
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "do": "idle"
+       },
+       {
+        "t": 1.0,
+        "do": "cheer"
+       }
+      ],
+      "x": 820
+     },
+     {
+      "id": "gk",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "do": "idle"
+       },
+       {
+        "t": 0.6,
+        "do": "cheer"
+       }
+      ],
+      "x": 680
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        660,
+        1100
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        680,
+        1110
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "A FULL TABLE.",
+      "gold": [
+       "FULL"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "xclose",
+    "narration": "His kids call every Sunday. Mine? Sometimes.",
+    "sub_gold": [
+     "Sometimes."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     }
+    ],
+    "mood": "sad",
+    "trans": {
+     "type": "unsmoke"
+    },
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "MINE? SOMETIMES.",
+      "gold": [
+       "SOMETIMES."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "Go home at six. The money waits. They don't.",
+    "sub_gold": [
+     "They",
+     "don't."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.3
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "GO HOME AT SIX.",
+      "gold": [
+       "SIX."
+      ]
+     }
+    ],
+    "tail": 1.2
+   }
+  ]
+ }
+}

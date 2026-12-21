@@ -549,11 +549,13 @@
    {
     "name": "secret",
     "set": {
-     "name": "lot",
-     "kind": "cars",
+     "name": "street",
      "sign": "MILO MOTORS",
      "neon": "gold",
-     "time": "night"
+     "bar_x": 1520,
+     "car": 1150,
+     "car_col": "red",
+     "rain": 0.8
     },
     "trans": {
      "type": "whip",
@@ -570,14 +572,14 @@
       "kind": "adult",
       "h": 430,
       "look": "hero",
-      "x": 1500,
+      "x": 1900,
       "f": -1,
       "face": "worried",
       "do": [
        {
         "t": 0,
         "do": "walk",
-        "to": 1300,
+        "to": 1650,
         "speed": 90
        }
       ]
@@ -588,18 +590,18 @@
       [
        0,
        [
-        900,
-        900
+        1600,
+        1050
        ],
-       0.95
+       1.05
       ],
       [
        "d",
        [
-        700,
-        1000
+        1450,
+        1100
        ],
-       1.15,
+       1.25,
        "sine_inout"
       ]
      ]

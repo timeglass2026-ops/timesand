@@ -593,6 +593,10 @@ class Set:
     def ground(self, x, t=None):
         return self.floor
 
+    def ambience(self, dur):
+        """[(bed, gain)] the place sounds like by itself all shot long (birds in the park, the surf at the beach)"""
+        return []
+
     def sounds(self, dur):
         """[(t, sound, gain)] the set makes by itself in a shot of this length (lamp clicks, a ringing phone)"""
         out = []
@@ -1614,5 +1618,9 @@ def make(spec, seed=0):
     cls = SETS.get(spec.get("name", "den"), Den)
     return cls(spec, seed)
 
+
+# more story places (park, home, diner, hospital, beach, station) register themselves in SETS
+from . import places  # noqa: E402,F401
+from . import places2  # noqa: E402,F401  (school, car, cemetery, rooftop - 2026-12-21)
 # business places for the BIZ format (car dealership, car wash, coffee shop) register themselves in SETS
 from . import biz  # noqa: E402,F401

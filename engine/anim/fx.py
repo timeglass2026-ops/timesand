@@ -143,6 +143,7 @@ GRADES = {
     "storm": Grade(lift=(0.01, 0.02, 0.04), gamma=(0.92, 0.97, 1.05), gain=(0.9, 0.96, 1.05), contrast=1.08),
     "gold": Grade(lift=(0.04, 0.02, 0.0), gamma=(1.08, 1.0, 0.9), gain=(1.06, 0.99, 0.86), contrast=1.05),
     "den": Grade(lift=(0.03, 0.012, 0.0), gamma=(1.03, 0.98, 0.92), gain=(1.03, 0.97, 0.88), contrast=1.06),
+    "office": Grade(lift=(0.0, -0.01, -0.02), gamma=(1.0, 0.95, 0.88), gain=(1.02, 0.95, 0.84), contrast=1.16),
     "past": Grade(lift=(0.03, 0.02, 0.0), gamma=(1.04, 1.0, 0.94), gain=(1.02, 0.98, 0.9), contrast=1.03),
 }
 

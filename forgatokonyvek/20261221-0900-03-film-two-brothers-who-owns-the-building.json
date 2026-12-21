@@ -1,0 +1,623 @@
+{
+ "title": "Two brothers. Same $200 a month. Who owns the building?",
+ "caption": "Frankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.",
+ "hashtags": [
+  "investing",
+  "money",
+  "brothers",
+  "grandpaknows",
+  "compoundinterest"
+ ],
+ "topic": "money",
+ "format": "film",
+ "tema": "penz",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "money as a two-person comparison with people (data: money without people flops): the brother's shiny car on the wet street vs the diner booth, the gold stairs with a counter to $1.2M and a coin storm, the rooftop where the turn lands; office desk with cash stacks",
+ "note": "Kitalált történet. $200/hó, 40 év, évi ~10% (S&P 500 hosszú távú átlaga osztalékkal, példa, nem tanács): kb. $1.26M. Helyszínek: utca (fényes autó), diner, lépcső-metafora érmékkel, tetőterasz.",
+ "script": {
+  "format": "film",
+  "title": "Two brothers. Same $200 a month. Who owns the building?",
+  "seed": 63,
+  "palette": "golden",
+  "turn": 5,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6,
+     "money": true
+    },
+    "frame": "close",
+    "narration": "My brother bought cars. I bought the building.",
+    "sub_gold": [
+     "building."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "I BOUGHT THE BUILDING.",
+      "gold": [
+       "BUILDING."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "same start",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6,
+     "money": true
+    },
+    "frame": "wide",
+    "narration": "Same two hundred a month. Guess who won?",
+    "sub_gold": [
+     "two",
+     "hundred"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "$200 A MONTH. BOTH.",
+      "gold": [
+       "$200"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "frankie's cars",
+    "set": {
+     "name": "street",
+     "neon": "pink",
+     "sign": "MOTORS",
+     "car": 900,
+     "car_col": "red",
+     "rain": 0.5
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Frankie put his into shiny cars. New one every three years.",
+    "mood": "warm",
+    "sub_gold": [
+     "shiny",
+     "cars."
+    ],
+    "actors": [
+     {
+      "id": "frankie",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 760,
+        "speed": 120
+       },
+       {
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.0
+       }
+      ],
+      "x": 560
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1120
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        820,
+        1130
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.6",
+      "dur": "d-0.1",
+      "box": "NEW CAR. AGAIN.",
+      "gold": [
+       "AGAIN."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "my diner",
+    "set": {
+     "name": "diner",
+     "time": "night",
+     "neon": "teal"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "I put mine in the market. Ate right here. Every night.",
+    "mood": "tender",
+    "sub_gold": [
+     "market."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.2,
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "write",
+        "seat": "booth"
+       }
+      ],
+      "props": {
+       "r": "cup"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        600,
+        1110
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "box": "$200 → THE MARKET",
+      "gold": [
+       "MARKET"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the climb",
+    "set": {
+     "name": "stairs",
+     "grow": [
+      [
+       0,
+       3
+      ],
+      [
+       "d",
+       11
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.2
+      ],
+      [
+       "d",
+       0.9
+      ]
+     ]
+    },
+    "keep": true,
+    "dur": 3.4,
+    "narration": "Forty years. About ten percent a year.",
+    "mood": "warm",
+    "sub_gold": [
+     "ten",
+     "percent"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        2.0,
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "stairs",
+        "to": 9,
+        "speed": 1.0
+       }
+      ],
+      "x": 120
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      80,
+      -160
+     ],
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1300
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        900,
+        1000
+       ],
+       1.0
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 1.6,
+       "n": 46,
+       "dur": 1.8
+      }
+     ]
+    },
+    "sfx": [
+     [
+      1.6,
+      "sparkle",
+      0.5
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       1260000
+      ],
+      "prefix": "$",
+      "y": 470
+     },
+     {
+      "t": 1.0,
+      "dur": "d-1.1",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "gold": [
+       "EXAMPLE."
+      ],
+      "y": 1560
+     }
+    ]
+   },
+   {
+    "name": "the turn",
+    "set": {
+     "name": "rooftop",
+     "time": "golden"
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "turn": true,
+    "narration": "Frankie pays rent now. In my building.",
+    "mood": "gruff",
+    "sub_gold": [
+     "my",
+     "building."
+    ],
+    "actors": [
+     {
+      "id": "frankie",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "seat": "chair1"
+       }
+      ],
+      "x": 520
+     },
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa_free",
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       },
+       {
+        "t": 1.0,
+        "do": "puff"
+       }
+      ],
+      "x": 860,
+      "props": {
+       "r": "cigar"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1080
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        690,
+        1100
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "IN MY BUILDING.",
+      "gold": [
+       "MY"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6,
+     "money": true
+    },
+    "frame": "close",
+    "narration": "Same money. Different habit. Pick one tonight.",
+    "sub_gold": [
+     "Pick",
+     "one"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.1",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "trans": {
+     "type": "unsmoke"
+    },
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "PICK ONE.",
+      "gold": [
+       "ONE."
+      ]
+     }
+    ],
+    "tail": 1.2
+   }
+  ]
+ }
+}

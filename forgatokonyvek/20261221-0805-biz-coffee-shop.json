@@ -440,11 +440,13 @@
    {
     "name": "secret",
     "set": {
-     "name": "lot",
-     "kind": "coffee",
-     "sign": "MILO'S COFFEE",
-     "neon": "pink",
-     "time": "night"
+     "name": "station",
+     "time": "golden",
+     "train": "arrive",
+     "train_t": [
+      0.2,
+      2.4
+     ]
     },
     "trans": {
      "type": "whip",
@@ -461,15 +463,58 @@
       "kind": "adult",
       "h": 430,
       "look": "hero",
-      "x": 1300,
+      "x": 900,
       "f": 1,
-      "face": "worried",
+      "face": "focused",
       "do": [
        {
         "t": 0,
         "do": "walk",
-        "to": 1500,
-        "speed": 70
+        "to": 1050,
+        "speed": 60
+       }
+      ],
+      "props": {
+       "r": "cup"
+      }
+     },
+     {
+      "id": "e1",
+      "kind": "adult",
+      "h": 420,
+      "look": "extra",
+      "x": 1500,
+      "f": -1,
+      "face": "tired",
+      "props": {
+       "r": "cup"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 1250,
+        "speed": 130
+       }
+      ]
+     },
+     {
+      "id": "e2",
+      "kind": "woman",
+      "h": 410,
+      "look": "extra",
+      "x": 1750,
+      "f": -1,
+      "face": "neutral",
+      "props": {
+       "r": "cup"
+      },
+      "do": [
+       {
+        "t": 0.3,
+        "do": "brisk",
+        "to": 1450,
+        "speed": 130
        }
       ]
      }
@@ -479,18 +524,18 @@
       [
        0,
        [
-        950,
-        800
+        1150,
+        1080
        ],
        1.0
       ],
       [
        "d",
        [
-        1100,
-        950
+        1250,
+        1100
        ],
-       1.2,
+       1.15,
        "sine_inout"
       ]
      ]

@@ -510,6 +510,20 @@ def archive_old(dry=False, note=None):
     return done, moved
 
 
+def archive_waiting(note=None):
+    """every not-yet-posted video (pending AND approved) -> status "archived" (nothing deleted, the file stays)"""
+    done = []
+    for it in items():
+        if it.get("status") in ("posted", "archived", "rejected"):
+            continue
+        done.append((it["key"], it.get("status"), it.get("title")))
+        it["archived_from"] = it.get("status"); it["status"] = "archived"; it.pop("when", None)
+        it["note"] = note or "Lecserélve."
+        save_item(it)
+    write_status()
+    return done
+
+
 def kind_of(v):
     f = v.get("format") or v.get("script", {}).get("format") or ""
     if f in ("summary", "pulse"): return "short"      # pulse = short beat-cut montage (owner 2026-12-02)
@@ -637,7 +651,11 @@ def queue_swap():
     if not SWAP_FILE.exists():
         return COUNT
     cfg = load_json(SWAP_FILE, {})
-    done, moved = archive_old(note="Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).")
+    if cfg.get("all"):       # owner 2026-12-21: replace EVERY waiting video (new office + places), not only old looks
+        done = archive_waiting(note=cfg.get("note") or "Lecserélve: új iroda, új helyszínek (a tulaj kérése 2026-12-21).")
+        moved = []
+    else:
+        done, moved = archive_old(note="Lecserélve az új grafikára (a tulaj kérése 2026-12-14: csak film + rope).")
     SWAP_FILE.unlink(missing_ok=True)
     n = max(COUNT, int(cfg.get("count", COUNT)))
     notify(f"🔁 Várólista-csere: {len(done)} régi grafikás videó archiválva, {len(moved)} régi forgatókönyv félretéve. "
