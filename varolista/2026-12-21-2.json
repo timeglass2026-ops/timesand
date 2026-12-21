@@ -1161,9 +1161,9 @@
    }
   ],
   "opener": {
-   "pre": "Don't give me that",
-   "word": "cr*p.",
-   "post": "'Next year.' I heard that for forty years.",
+   "pre": "Well, I'll be",
+   "word": "d*mned.",
+   "post": "You actually looked up. Stay. This is good.",
    "kind": "any"
   }
  },
@@ -1172,13 +1172,13 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 4.67,
-   "words": 13,
+   "dur": 4.68,
+   "words": 12,
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0,
-   "end": 4.67
+   "start": 0.0,
+   "end": 4.68
   },
   {
    "type": "film",
@@ -1188,8 +1188,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.67,
-   "end": 7.56
+   "start": 4.68,
+   "end": 7.57
   },
   {
    "type": "film",
@@ -1199,8 +1199,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.56,
-   "end": 10.56
+   "start": 7.57,
+   "end": 10.57
   },
   {
    "type": "film",
@@ -1210,8 +1210,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.56,
-   "end": 16.67
+   "start": 10.57,
+   "end": 16.68
   },
   {
    "type": "film",
@@ -1221,8 +1221,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 16.67,
-   "end": 20.7
+   "start": 16.68,
+   "end": 20.71
   },
   {
    "type": "film",
@@ -1232,8 +1232,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 20.7,
-   "end": 23.83
+   "start": 20.71,
+   "end": 23.84
   },
   {
    "type": "film",
@@ -1243,8 +1243,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 23.83,
-   "end": 27.43
+   "start": 23.84,
+   "end": 27.44
   },
   {
    "type": "film",
@@ -1254,8 +1254,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 27.43,
-   "end": 30.01
+   "start": 27.44,
+   "end": 30.02
   },
   {
    "type": "film",
@@ -1265,8 +1265,8 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 30.01,
-   "end": 34.21
+   "start": 30.02,
+   "end": 34.22
   },
   {
    "type": "film",
@@ -1276,24 +1276,24 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 34.21,
-   "end": 38.46
+   "start": 34.22,
+   "end": 38.47
   }
  ],
- "turn_time": 34.21,
- "drop_at": 34.21,
+ "turn_time": 34.22,
+ "drop_at": 34.22,
  "key": "2026-12-21-2",
- "version": 2,
- "status": "ok_req",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-21T03:34:53",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v2.mp4",
- "video_sha": "176456edd15b8320b0c91df0e1716c7e10aaded5",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v3.mp4",
+ "video_sha": "4233d1caca22260e349a0d7c545608e553fa0a63",
  "platform_text": {
   "youtube": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat. What's one hour you'd take back?\n\n#grandpaknows #nevergiveup #grandma #lovestory #selfmade",
   "tiktok": "I came with eleven dollars. Nobody waited. What would you do with that hour?\n\n#grandma #lovestory #selfmade #grandpaknows #fyp",
   "facebook": "I came with eleven dollars. Nobody waited.\n\n1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.\n\nWhat would you do with that hour?\n\n#grandma #lovestory #selfmade",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T08:14:28",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-21T08:57:45",
+ "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
 }

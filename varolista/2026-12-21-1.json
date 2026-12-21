@@ -969,24 +969,24 @@
    }
   ],
   "opener": {
-   "pre": "Ah,",
-   "word": "d*mn it,",
-   "post": "the Wi-Fi is down. Good. Now we talk.",
+   "pre": "That's",
+   "word": "b*llsh*t",
+   "post": "and you know it. Nobody's 'too busy'.",
    "kind": "time"
   }
  },
- "duration": 38.2,
+ "duration": 38.0,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.4,
-   "words": 11,
+   "dur": 4.13,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0,
-   "end": 4.4
+   "start": 0.0,
+   "end": 4.13
   },
   {
    "type": "film",
@@ -996,8 +996,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.4,
-   "end": 7.74
+   "start": 4.13,
+   "end": 7.47
   },
   {
    "type": "film",
@@ -1007,8 +1007,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.74,
-   "end": 10.92
+   "start": 7.47,
+   "end": 10.65
   },
   {
    "type": "film",
@@ -1018,8 +1018,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.92,
-   "end": 16.05
+   "start": 10.65,
+   "end": 15.78
   },
   {
    "type": "film",
@@ -1029,8 +1029,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 16.05,
-   "end": 18.96
+   "start": 15.78,
+   "end": 18.69
   },
   {
    "type": "film",
@@ -1040,8 +1040,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 18.96,
-   "end": 21.99
+   "start": 18.69,
+   "end": 21.72
   },
   {
    "type": "film",
@@ -1051,8 +1051,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 21.99,
-   "end": 25.08
+   "start": 21.72,
+   "end": 24.81
   },
   {
    "type": "film",
@@ -1062,8 +1062,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 25.08,
-   "end": 31.37
+   "start": 24.81,
+   "end": 31.1
   },
   {
    "type": "film",
@@ -1073,8 +1073,8 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 31.37,
-   "end": 34.66
+   "start": 31.1,
+   "end": 34.39
   },
   {
    "type": "film",
@@ -1084,24 +1084,24 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 34.66,
-   "end": 38.25
+   "start": 34.39,
+   "end": 37.98
   }
  ],
- "turn_time": 31.57,
- "drop_at": 31.57,
+ "turn_time": 31.3,
+ "drop_at": 31.3,
  "key": "2026-12-21-1",
- "version": 2,
- "status": "ok_req",
+ "version": 3,
+ "status": "pending",
  "created": "2026-12-21T03:29:25",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-1-v2.mp4",
- "video_sha": "d6119a6da3f2f6fd768696e13b32ece0c637f9c4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-1-v3.mp4",
+ "video_sha": "90b6195706fa360099be0eacbca3c45b465005a4",
  "platform_text": {
   "youtube": "In 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\n#dad #familytime #parenting #grandpaknows #later",
   "tiktok": "What if your kid stops asking? What would you do with that hour?\n\n#dad #familytime #parenting #grandpaknows #fyp",
   "facebook": "What if your kid stops asking?\n\nIn 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\nWhat would you do with that hour?\n\n#dad #familytime #parenting",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T08:14:35",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-21T08:14:19",
+ "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
 }

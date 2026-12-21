@@ -1050,24 +1050,24 @@
    }
   ],
   "opener": {
-   "pre": "Holy",
-   "word": "sh*t,",
-   "post": "look at your bank app. Sit. Let me teach you.",
-   "kind": "money"
+   "pre": "You bet I'm",
+   "word": "p*ssed.",
+   "post": "I wasted ten years. You won't.",
+   "kind": "any"
   }
  },
- "duration": 34.4,
+ "duration": 34.0,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.18,
-   "words": 12,
+   "dur": 3.81,
+   "words": 10,
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0,
-   "end": 4.18
+   "start": 0.0,
+   "end": 3.81
   },
   {
    "type": "film",
@@ -1077,8 +1077,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.18,
-   "end": 7.63
+   "start": 3.81,
+   "end": 7.26
   },
   {
    "type": "film",
@@ -1088,8 +1088,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.63,
-   "end": 9.87
+   "start": 7.26,
+   "end": 9.5
   },
   {
    "type": "film",
@@ -1099,8 +1099,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.87,
-   "end": 13.66
+   "start": 9.5,
+   "end": 13.29
   },
   {
    "type": "film",
@@ -1110,8 +1110,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.66,
-   "end": 16.56
+   "start": 13.29,
+   "end": 16.19
   },
   {
    "type": "film",
@@ -1121,8 +1121,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.56,
-   "end": 18.8
+   "start": 16.19,
+   "end": 18.43
   },
   {
    "type": "film",
@@ -1132,8 +1132,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 18.8,
-   "end": 23.56
+   "start": 18.43,
+   "end": 23.19
   },
   {
    "type": "film",
@@ -1143,8 +1143,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 23.56,
-   "end": 26.68
+   "start": 23.19,
+   "end": 26.31
   },
   {
    "type": "film",
@@ -1154,8 +1154,8 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 26.68,
-   "end": 30.74
+   "start": 26.31,
+   "end": 30.37
   },
   {
    "type": "film",
@@ -1165,23 +1165,24 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 30.74,
-   "end": 34.37
+   "start": 30.37,
+   "end": 34.0
   }
  ],
- "turn_time": 16.56,
- "drop_at": 16.56,
+ "turn_time": 16.19,
+ "drop_at": 16.19,
  "key": "2026-12-21-10",
- "version": 1,
- "status": "ok_req",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-21T05:14:13",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v1.mp4",
- "video_sha": "ec0bae233fb26f2e3cc766db53decb113f7c29c5",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v2.mp4",
+ "video_sha": "711cf34bcc2d8538c5165549d250bbbd42ba3a48",
  "platform_text": {
   "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
   "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
   "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T08:14:33"
+ "updated": "2026-12-21T08:28:15",
+ "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
 }
