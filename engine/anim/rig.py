@@ -247,9 +247,12 @@ class Look:
         return n
 
 
-SUIT = (0.165, 0.155, 0.175)
+# old money mafia (owner 2026-12-21, from our profile picture): a near-black chalk-stripe three-piece, crisp white
+# shirt, black silk tie, gold cufflinks, black tweed flat cap; a warm bronze edge reads like the lamp's rim light
+SUIT = (0.078, 0.066, 0.068)
+SUIT_EDGE = (0.50, 0.36, 0.23)
 GOLD = (1.0, 0.80, 0.38)
-TIE = (0.48, 0.09, 0.13)          # deep wine silk tie with a gold tie bar
+TIE = (0.040, 0.036, 0.040)       # black silk tie
 LOOKS = {
     # white hero with a dark outline (the look of the reference films, our own drawing)
     "hero": Look("pure"),
@@ -265,13 +268,13 @@ LOOKS = {
     # Grandpa now (owner 2026-12-14): rich, cool, wise boss - dark suit, flat cap, white beard, gold, cigar
     # owner 2026-12-14: sunglasses (black frame) + expensive gold watch; a gentleman in a three-piece pinstripe suit;
     # his walking cane always in hand ("legyen a papa kezében a sétabotja, mert nem tűnik nagypapának")
-    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True, cane=True),
-    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True,
+    "grandpa": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, edge=SUIT_EDGE, tie=TIE, shades=True, cane=True),
+    "grandpa_cane": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, edge=SUIT_EDGE, tie=TIE, shades=True,
                          cane=True),
     # both hands busy (e.g. lifting, climbing): no cane
-    "grandpa_free": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, shades=True),
+    "grandpa_free": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, edge=SUIT_EDGE, tie=TIE, shades=True),
     # the same boss without the glasses (a tender moment)
-    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, tie=TIE, cane=True),
+    "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, edge=SUIT_EDGE, tie=TIE, cane=True),
     "kid": Look("pure", fill=(0.96, 0.96, 0.95)),
     "woman": Look("pure", hair="bun"),
 }
@@ -420,6 +423,10 @@ def _bling(ctx, glow, body, J, w):
     ctx.line_to(cx - nx * hw + ux * w * 0.14, cy - ny * hw + uy * w * 0.14)
     ctx.line_to(cx + nx * hw + ux * w * 0.14, cy + ny * hw + uy * w * 0.14)
     ctx.close_path(); ctx.set_source_rgb(0.93, 0.91, 0.86); ctx.fill()
+    # gold cufflink with a dark onyx stone on the cuff
+    lx, ly = cx + nx * w * 0.18 + ux * w * 0.02, cy + ny * w * 0.18 + uy * w * 0.02
+    ctx.arc(lx, ly, w * 0.17, 0, 2 * math.pi); ctx.set_source_rgb(*GOLD); ctx.fill()
+    ctx.arc(lx, ly, w * 0.10, 0, 2 * math.pi); ctx.set_source_rgb(0.05, 0.04, 0.05); ctx.fill()
     # bracelet: a wide gold band across the wrist with link lines
     wx, wy = hx - ux * w * 1.12, hy - uy * w * 1.12
     hw = w * 0.60
@@ -503,8 +510,8 @@ def _cap(ctx, body, J, f, look, lw):
     ctx.translate(hx, hy)
     ctx.rotate(a * f)
     ctx.scale(f, 1)
-    col = (0.16, 0.15, 0.17)
-    hi = (0.30, 0.28, 0.31)
+    col = (0.085, 0.078, 0.082)     # black tweed (owner 2026-12-21: like the profile picture)
+    hi = (0.36, 0.30, 0.26)
     ctx.new_path()
     ctx.move_to(-r * 1.04, -r * 0.18)
     ctx.curve_to(-r * 1.10, -r * 0.95, r * 0.25, -r * 1.32, r * 0.86, -r * 0.62)
@@ -515,8 +522,17 @@ def _cap(ctx, body, J, f, look, lw):
     path = ctx.copy_path()
     ctx.set_source_rgb(*look.line); ctx.set_line_width(lw * 2); ctx.stroke_preserve()
     ctx.set_source_rgb(*col); ctx.fill()
-    # stitched highlight
+    # herringbone tweed + stitched highlight
     ctx.append_path(path); ctx.clip()
+    step = max(2.5, r * 0.13)
+    k = -r * 1.6
+    while k < r * 1.6:
+        zig = 1 if int(k / step) % 2 else -1
+        ctx.move_to(k, -r * 1.4); ctx.line_to(k + zig * r * 0.12, -r * 1.2)
+        for j in range(1, 12):
+            ctx.line_to(k + (zig if j % 2 == 0 else -zig) * r * 0.12 * 0 + zig * r * 0.12 * (j % 2), -r * 1.4 + j * r * 0.12)
+        k += step
+    ctx.set_source_rgba(0.55, 0.48, 0.42, 0.08); ctx.set_line_width(max(0.7, r * 0.03)); ctx.stroke()
     ctx.move_to(-r * 0.9, -r * 0.62); ctx.curve_to(-r * 0.2, -r * 1.12, r * 0.5, -r * 0.95, r * 0.95, -r * 0.55)
     ctx.set_source_rgba(*hi, 0.9); ctx.set_line_width(r * 0.12); ctx.stroke()
     ctx.restore()
@@ -799,14 +815,14 @@ def _suit_details(ctx, glow, body, J, p, f, look):
     for k in (-0.62, -0.22, 0.18, 0.58):
         a0, a1 = at(-0.2, k), at(1.2, k)
         ctx.move_to(*a0); ctx.line_to(*a1)
-    ctx.set_source_rgba(0.75, 0.73, 0.78, 0.16); ctx.set_line_width(max(0.8, path_w * 0.025)); ctx.stroke()
+    ctx.set_source_rgba(0.82, 0.66, 0.50, 0.24); ctx.set_line_width(max(0.8, path_w * 0.022)); ctx.stroke()
     ctx.restore()
     # waistcoat: a charcoal panel down the front with three buttons
     ctx.move_to(*at(0.0, 0.18)); ctx.line_to(*at(0.0, 0.96)); ctx.line_to(*at(0.86, 0.90)); ctx.line_to(*at(0.92, 0.40))
-    ctx.close_path(); ctx.set_source_rgb(0.24, 0.22, 0.25); ctx.fill()
+    ctx.close_path(); ctx.set_source_rgb(0.115, 0.098, 0.10); ctx.fill()
     for k, up in enumerate((0.30, 0.50, 0.70)):
         bx, by = at(up, 0.80)
-        ctx.arc(bx, by, max(1.2, tw * 0.055), 0, 2 * math.pi); ctx.set_source_rgb(0.08, 0.07, 0.08); ctx.fill()
+        ctx.arc(bx, by, max(1.2, tw * 0.055), 0, 2 * math.pi); ctx.set_source_rgb(*_shade(GOLD, 0.7)); ctx.fill()
     # pocket-watch chain from the middle button to the waistcoat pocket
     b0 = at(0.50, 0.80); b1 = at(0.62, 0.28)
     mx, my = (b0[0] + b1[0]) / 2 + ux * T * 0.06, (b0[1] + b1[1]) / 2 + uy * T * 0.06
@@ -827,16 +843,12 @@ def _suit_details(ctx, glow, body, J, p, f, look):
         ctx.set_source_rgb(*look.tie); ctx.fill()
         ctx.move_to(*at(0.12, 0.70)); ctx.line_to(*at(0.40, 0.72))
         ctx.set_source_rgba(1, 1, 1, 0.18); ctx.set_line_width(max(0.8, tw * 0.04)); ctx.stroke()
-        t0, t1 = at(0.26, 0.58), at(0.26, 0.86)
-        ctx.move_to(*t0); ctx.line_to(*t1)
-        ctx.set_source_rgb(*GOLD); ctx.set_line_width(max(1.0, tw * 0.06)); ctx.stroke()
-        if glow is not None:
-            gx, gy = at(0.26, 0.72)
-            glow.arc(gx, gy, tw * 0.22, 0, 2 * math.pi); glow.set_source_rgba(*GOLD, 0.18); glow.fill()
+        ctx.move_to(*at(0.16, 0.74)); ctx.line_to(*at(0.40, 0.75))          # silk sheen down the blade
+        ctx.set_source_rgba(1, 0.9, 0.75, 0.14); ctx.set_line_width(max(0.8, tw * 0.05)); ctx.stroke()
     # satin peaked lapel: a lighter band from the collar down to the waistcoat, with the notch
     ctx.move_to(*at(-0.06, 0.08)); ctx.line_to(*at(0.06, 0.30)); ctx.line_to(*at(-0.02, 0.36))   # peak
     ctx.line_to(*at(0.52, 0.52)); ctx.line_to(*at(0.56, 0.40)); ctx.line_to(*at(0.08, 0.14)); ctx.close_path()
-    ctx.set_source_rgb(0.30, 0.28, 0.32); ctx.fill_preserve()
+    ctx.set_source_rgb(0.15, 0.13, 0.135); ctx.fill_preserve()
     ctx.set_source_rgba(*look.edge, 0.65); ctx.set_line_width(max(1.0, tw * 0.035)); ctx.stroke()
     # white pocket square (folded points) on the breast pocket
     qx, qy = at(0.30, -0.20)

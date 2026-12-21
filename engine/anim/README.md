@@ -38,6 +38,16 @@ subtitle words, numbers, long words, phrase starts; at most one per 0.85 s), the
 earlier, and his head drifts a little while the line runs. Off during puffs and walks; the hand stays out of
 explicit gestures. `"beats": false` on a shot turns it off.
 
+## Old money look (owner 2026-12-21, from our profile picture)
+"Ilyen kellene hogy legyen a stílus, minden kiegészítő, minden ilyen old money maffia elegáns." `oldmoney.py` holds
+the props: gilt leather `library` (ornaments globe / lion / clock per shelf), `brass_globe`, `gold_lion`,
+`mantel_clock`, cut-crystal `decanter` + `tumbler`, crystal `ashtray` with a smoking cigar, brass `table_lamp`,
+`chesterfield` diamond tufting + `nailheads`, and the mirror `polished_desk`. Grandpa wears a near-black chalk-stripe
+three-piece with a warm bronze edge (`SUIT_EDGE`, reads like lamp rim light), black silk tie, gold cufflinks, black
+tweed cap. Den options: `library` (default true), `globe` (floor globe by the window), `desk_fg` (foreground desk
+with decanter, glass, ashtray; false = the old blurred sofa). The bar's booth is chesterfield too, with a crystal
+tumbler.
+
 ## Faces (owner 2026-12-14: "more lifelike mimics")
 Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track
 `[[0, "cool"], ["v1-0.3", "smirk"]]` (blends over 0.28 s). Names: neutral, smile, grin, laugh, smirk, cool, angry,
