@@ -25,10 +25,10 @@
    {
     "name": "punch",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "close",
     "narration": "Ten minutes a night. That's all it took.",
     "sub_gold": [
      "Ten",
@@ -95,15 +95,44 @@
        "10"
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    }
    },
    {
     "name": "two dads",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "wide",
     "narration": "Two dads. Same hours. Whose son came back?",
     "sub_gold": [
      "came",
@@ -167,7 +196,27 @@
        "BACK?"
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1125
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        360,
+        1135
+       ],
+       1.9
+      ]
+     ]
+    }
    },
    {
     "name": "eddie reads",
@@ -586,10 +635,10 @@
    {
     "name": "turn",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "xclose",
     "narration": "Mine sends a card. At Christmas.",
     "sub_gold": [
      "a",
@@ -637,15 +686,35 @@
        "CARD."
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    }
    },
    {
     "name": "kicker",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "close",
     "narration": "Ten minutes. Tonight. Read to them.",
     "sub_gold": [
      "Tonight."
@@ -711,7 +780,27 @@
       ]
      }
     ],
-    "tail": 1.2
+    "tail": 1.2,
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       1.85
+      ]
+     ]
+    }
    }
   ],
   "opener": {

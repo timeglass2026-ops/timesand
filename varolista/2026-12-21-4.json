@@ -25,10 +25,10 @@
    {
     "name": "punch",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "close",
     "narration": "One seat stayed empty. It was mine.",
     "sub_gold": [
      "empty."
@@ -98,15 +98,44 @@
        "EMPTY"
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    }
    },
    {
     "name": "question",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "wide",
     "narration": "Want to know what I was doing instead?",
     "sub_gold": [
      "instead?"
@@ -169,7 +198,27 @@
        "DOING?"
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1125
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        360,
+        1135
+       ],
+       1.9
+      ]
+     ]
+    }
    },
    {
     "name": "the play",
@@ -597,10 +646,10 @@
    {
     "name": "she remembers",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "xclose",
     "narration": "She's fifty-two now. She still remembers that seat.",
     "sub_gold": [
      "remembers"
@@ -643,15 +692,35 @@
        "REMEMBERS."
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    }
    },
    {
     "name": "kicker",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "close",
     "narration": "The deal? I forgot it. Be in the seat.",
     "sub_gold": [
      "Be",
@@ -722,7 +791,27 @@
       ]
      }
     ],
-    "tail": 1.2
+    "tail": 1.2,
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       1.85
+      ]
+     ]
+    }
    }
   ],
   "opener": {

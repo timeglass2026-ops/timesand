@@ -25,15 +25,15 @@
    {
     "name": "punch",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.8,
-     "phone": true,
+     "phone": "rotary",
      "ring": [
       0.2,
       2.4
      ]
     },
-    "frame": "close",
     "narration": "My mother called every Sunday. I let it ring.",
     "sub_gold": [
      "ring."
@@ -97,15 +97,44 @@
        "RING."
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    }
    },
    {
     "name": "question",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "wide",
     "narration": "How many calls does yours have left?",
     "sub_gold": [
      "left?"
@@ -170,7 +199,27 @@
        "LEFT?"
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1125
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        360,
+        1135
+       ],
+       1.9
+      ]
+     ]
+    }
    },
    {
     "name": "busy",
@@ -481,10 +530,10 @@
    {
     "name": "kicker",
     "set": {
-     "name": "office_boss",
+     "name": "den",
+     "fire": true,
      "rain": 0.6
     },
-    "frame": "close",
     "narration": "Call your mother. Today. Before Sunday ends.",
     "sub_gold": [
      "Today."
@@ -551,7 +600,27 @@
       ]
      }
     ],
-    "tail": 1.3
+    "tail": 1.3,
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       1.85
+      ]
+     ]
+    }
    }
   ],
   "opener": {
