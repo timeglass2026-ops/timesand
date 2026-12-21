@@ -6,6 +6,27 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-21
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- ROPE négy videóból medián 1057/48 óra, FILM 706. Új csúcs: "Fired at 30. Watch what he built." (ROPE, 1320, 1,3x).
+- "What if" címforma most a leggyengébb (418), pénz téma is (396); szülő/nagyszülő a legjobb (1088).
+- Legerősebb nyitás: "POV: your dad says you'll never make it" (135% maradt).
+
+### YouTube Shorts – a hét nyertesei
+- "Hard Work Beats Money Every Time" már 4,5M (38 s): egyszerű kontraszt-lecke, napi 1,3M.
+- "Did your mom…?" sorozat: most 7 videó 144K-500K – egy fix kérdés-formula, hetente többször.
+- "How to secretly hide your report card from your mom" (1M, 53 s): "how to" + gyerekkori csíny.
+- "Never mock someone's preparation" (228K, 10 s): 10 mp-es fordulat, a kinevetett nyer.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. ROPE "Fired at N. Watch what he built." mintára: kudarc-szám + "Watch…" minden ROPE címben (pl. "Rejected 30 times. Watch the 31st.").
+2. "POV:" nyitás többször (a legjobb nyitóképünk), szülői mondattal ("POV: your mom says 'get a real job'").
+3. "What if" címek szüneteltetése, amíg a FILM-ek nem javulnak; helyette kérdés vagy "POV".
+4. 10-15 mp-es "kinevetett nyer" mini-ROPE: valaki kineveti Grandpa felkészülését, egy vágás, Grandpa a csúcson.
+
 ## 2026-12-20
 
 (12-16..12-19 kimaradt; a Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
