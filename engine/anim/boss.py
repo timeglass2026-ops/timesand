@@ -1413,8 +1413,8 @@ def convert_shot(s, i, seed=0):
 def to_office(raw, spec):
     """film.Film: every den/bar shot with Grandpa becomes an office shot (owner 2026-12-21). "office": false on
     the film keeps the old den."""
-    if spec.get("office") is False:
-        return raw
+    if spec.get("office") is not True:      # owner 2026-12-21 10:18: Grandpa from the side again, the kid facing him
+        return raw                          # (the den is restyled old-money instead); "office": true = front-on office
     out = []
     seed = int(spec.get("seed", 1))
     for i, s in enumerate(raw):

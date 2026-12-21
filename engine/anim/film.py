@@ -668,7 +668,7 @@ class Film:
             self._make_lines()
         if self.opener:
             self._opener_line(raw, voice)
-        raw = boss.to_office(raw, spec)          # owner 2026-12-21: Grandpa tells from his OFFICE, front-on
+        raw = boss.to_office(raw, spec)          # front-on office only with "office": true (owner 2026-12-21 10:18)
         raw = self._smoke_trans(raw)
         raw = self._coughs(raw)
         plan = self._plan(raw)
