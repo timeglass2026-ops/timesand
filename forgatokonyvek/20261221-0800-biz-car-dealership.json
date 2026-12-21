@@ -1,0 +1,1048 @@
+{
+ "title": "What if you opened a car dealership?",
+ "caption": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)",
+ "hashtags": [
+  "business",
+  "sidehustle",
+  "cars",
+  "grandpaknows",
+  "entrepreneur"
+ ],
+ "topic": "money",
+ "format": "film",
+ "biz": "cars",
+ "tema": "penz",
+ "otlet": "sajat",
+ "fejlesztes": "owner 2026-12-21: new BIZ format - Grandpa pitches businesses to the kid (car dealership first); new set lot/cars",
+ "note": "P\u00e9lda: 1 haszn\u00e1lt aut\u00f3 $6,000 aukci\u00f3n, fel\u00faj\u00edtva $8,500-\u00e9rt eladva = ~$2,000 brutt\u00f3; havi 40 aut\u00f3 x $2,000 = $80,000 brutt\u00f3 (p\u00e9lda, nem \u00edg\u00e9ret). A keresked\u00e9sek f\u0151 nyeres\u00e9ge a szerviz (Fortune 2026-08).",
+ "script": {
+  "format": "film",
+  "title": "What if you opened a car dealership?",
+  "seed": 211,
+  "turn": 5,
+  "palette": "golden",
+  "notes": "BIZ: Grandpa pitches a business to the kid - car dealership",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "You want a Ferrari, kid? Don't buy one.",
+    "voice_at": 0.35,
+    "sub_gold": [
+     "Ferrari,"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.75,
+        "do": "puff"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.4
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.6",
+        0
+       ],
+       [
+        "v1-0.2",
+        -26,
+        "back_out"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.05,
+      "riser",
+      0.12
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "DON'T BUY ONE.",
+      "gold": [
+       "BUY"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "What if you opened a car dealership?",
+    "sub_gold": [
+     "car",
+     "dealership?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       },
+       {
+        "t": "v1-0.8",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1120
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        288,
+        1108
+       ],
+       2.25
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT IF YOU SOLD CARS?",
+      "gold": [
+       "SOLD",
+       "CARS?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "one car",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$6,000"
+      }
+     ]
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Start small. One used car. Six grand at auction.",
+    "sub_gold": [
+     "One",
+     "Six"
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 1000,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 170
+       },
+       {
+        "t": "v1-0.9",
+        "do": "reach",
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1450,
+        1120
+       ],
+       0.92
+      ],
+      [
+       "d",
+       [
+        1750,
+        1130
+       ],
+       0.88,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.5",
+      "dur": "d-0.5",
+      "counter": [
+       0,
+       6000
+      ],
+      "prefix": "BUY $",
+      "y": 560
+     }
+    ]
+   },
+   {
+    "name": "sold",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$8,500"
+      }
+     ],
+     "sold": [
+      [
+       "v1-0.3",
+       0
+      ]
+     ]
+    },
+    "narration": "Clean it. Fix it. Sell it for eight and a half.",
+    "sub_gold": [
+     "eight"
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 1450,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.3",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       },
+       {
+        "t": "v1-0.3",
+        "do": "cheer",
+        "dur": 1.2
+       }
+      ]
+     },
+     {
+      "id": "buyer",
+      "kind": "adult",
+      "h": 420,
+      "look": "extra",
+      "x": 2700,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 2500,
+        "speed": 120
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1900,
+        1120
+       ],
+       0.9
+      ],
+      [
+       "d",
+       [
+        2050,
+        1130
+       ],
+       0.98
+      ]
+     ],
+     "shake": [
+      [
+       "v1-0.3",
+       0.3,
+       10
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "$6,000 -> $8,500",
+      "gold": [
+       "$8,500"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "profit",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$8,500"
+      }
+     ],
+     "sold": [
+      [
+       -5,
+       0
+      ]
+     ],
+     "time": "golden"
+    },
+    "narration": "Two grand profit. Then do it again.",
+    "sub_gold": [
+     "Two",
+     "grand"
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 1450,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "cheer",
+        "dur": 1.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1650,
+        1080
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        1700,
+        1100
+       ],
+       1.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       2000
+      ],
+      "prefix": "+$",
+      "suffix": " PROFIT",
+      "y": 560
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.3,
+       "n": 30,
+       "dur": 1.4,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "secret",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "time": "night"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "But here's what nobody tells you.",
+    "sub_gold": [
+     "nobody"
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 1500,
+      "f": -1,
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1300,
+        "speed": 90
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        900
+       ],
+       0.95
+      ],
+      [
+       "d",
+       [
+        700,
+        1000
+       ],
+       1.15,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.0,
+      "whoosh",
+      0.3
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE SECRET",
+      "gold": [
+       "SECRET"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "service",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "time": "night"
+    },
+    "narration": "The car leaves once. The service brings them back for years.",
+    "sub_gold": [
+     "once.",
+     "years."
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 0,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.8",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk"
+       }
+      ]
+     },
+     {
+      "id": "client",
+      "kind": "adult",
+      "h": 420,
+      "look": "extra",
+      "x": 1180,
+      "f": -1,
+      "face": "smile",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "client"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1120
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1000,
+        1140
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "v1-1.6",
+      "box": "1 SALE",
+      "gold": [
+       "1"
+      ]
+     },
+     {
+      "t": "v1-1.5",
+      "dur": 1.6,
+      "box": "40 OIL CHANGES",
+      "gold": [
+       "40"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "forty",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "time": "day",
+     "sold": [
+      [
+       0.5,
+       0
+      ],
+      [
+       1.1,
+       1
+      ],
+      [
+       1.7,
+       2
+      ]
+     ]
+    },
+    "narration": "Forty cars a month, two grand each. Eighty thousand.",
+    "sub_gold": [
+     "Forty",
+     "Eighty"
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 1350,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 120
+       },
+       {
+        "t": "v1-0.5",
+        "do": "cheer",
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1900,
+        1150
+       ],
+       0.85
+      ],
+      [
+       "d",
+       [
+        3200,
+        1150
+       ],
+       0.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "counter": [
+       0,
+       80000
+      ],
+      "prefix": "$",
+      "suffix": " / MONTH",
+      "y": 520
+     },
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.3",
+      "box": "EXAMPLE: 40 x $2,000",
+      "gold": [
+       "$2,000"
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.6",
+       "n": 40,
+       "dur": 1.6,
+       "seed": 5
+      }
+     ]
+    }
+   },
+   {
+    "name": "back",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "Everybody needs a car, kid. Be the one selling it.",
+    "sub_gold": [
+     "selling"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "puff"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.4
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.8,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        330,
+        1118
+       ],
+       1.9
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.4",
+       0.06
+      ]
+     ]
+    }
+   },
+   {
+    "name": "end",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "One car. Start this weekend.",
+    "tail": 0.8,
+    "sub_gold": [
+     "One",
+     "car."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "book"
+      },
+      "face": "proud",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -26
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.1
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "START WITH ONE.",
+      "gold": [
+       "ONE."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "elsobbseg": true
+}

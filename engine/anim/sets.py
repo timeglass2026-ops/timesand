@@ -1613,3 +1613,6 @@ def make(spec, seed=0):
         spec = {"name": spec}
     cls = SETS.get(spec.get("name", "den"), Den)
     return cls(spec, seed)
+
+# business places for the BIZ format (car dealership, car wash, coffee shop) register themselves in SETS
+from . import biz  # noqa: E402,F401
