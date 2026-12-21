@@ -11,6 +11,17 @@ For film/rope scripts named 20261215 or later (older stock is not forced):
   - MONEY = VERY SPECTACULAR: the money storm in 2+ shots, a big number on screen (a counter or $ caption >= 1,000)
     and the "EXAMPLE ... NOT ADVICE" box.
 problems(path, v) -> hard problems (minoseg fails), advice(path, v) -> tips printed with the panel tips.
+
+DEEP (owner 2026-12-21: "sadder and much more interesting videos, a very deep message in every one, the investing
+ones spectacular"), for film/rope named 20261222 or later (CLAUDE_FELADAT 0q):
+  - "mondanivalo": the deep truth in one sentence (8-25 words, no greeting-card cliche),
+  - "motor": the story engine (MOTORS), "csavar": the reveal in words + "csavar_shot": the shot where it lands
+    (second half, never the last shot, a spoken line) - the reveal must change what the whole story meant,
+  - TIME: a wordless beat (a shot with no narration) and the turn late (60%+ of the shots),
+  - MONEY: money storm / money_rain in 3+ shots, a year ticker, a counter that ends at 100,000+ or 10x+ its
+    start, and a second number for the other side (2+ counters, or a $ caption).
+stock_problems(pairs): over the whole film/rope stock from 20261215: one motor max 25% and never in two neighbouring
+files, the "next week / later / soon / I let it ring" excuse in max 30% of the stories, one object ("targy") max 2x.
 """
 import os, re
 
@@ -22,6 +33,24 @@ PREACH = (r"\byou should\b|\bremember to\b|\bit'?s important\b|\bdon'?t forget\b
           r"\bwe all need\b|\balways remember\b")
 SAD_PALETTES = {"cold", "silver", "rose"}
 SAD_GRADES = {"storm", "night", "past"}
+DEEP_FROM = "20261222"
+MOTORS = {
+    "reveal_object": "a thing found late tells the truth (the box of drawings, the unused ticket, the jar)",
+    "role_reversal": "the kid now does to Grandpa exactly what Grandpa did to his own father",
+    "wrong_winner": "the one who 'won' (money, career) turns out to be the one who lost - or the reverse",
+    "secret_sacrifice": "someone paid quietly for years and Grandpa only learns it at the end",
+    "other_side": "the same night told again from the one who waited - we finally see what they did",
+    "the_math": "a small daily habit, multiplied, becomes a number that hits like a truck",
+    "found_letter": "a letter / note / voicemail / diary page read at the end changes everything",
+    "last_chance": "a second chance shows up, and this time someone takes it (or misses it again)",
+    "inheritance": "what you leave behind: the money, the habit or the hurt, passed to the next one",
+    "mirror": "Grandpa sees his younger self in the kid or the kid's father - and stops it in time",
+}
+CLICHE = (r"time is money|life is short|money can'?t buy|cherish every|family (?:is everything|first)|"
+          r"live in the moment|you only live once|time flies|the best things in life|carpe diem|"
+          r"tomorrow is not promised|enjoy the little things|money isn'?t everything")
+EXCUSE = (r"\bnext (?:week|month|friday|sunday|saturday|spring|summer|year|game|time|weekend)\b|"
+          r"(?<!years )(?<!year )\blater\b|\btomorrow\b|\bsoon\b|\bi let it ring\b")
 
 
 def _gated(path, v):
@@ -81,6 +110,10 @@ def flatten(v):
 def problems(path, v):
     if not _gated(path, v):
         return []
+    return base_problems(path, v) + deep_problems(path, v)
+
+
+def base_problems(path, v):
     v = flatten(v)
     out = []
     sp = v.get("script", {})
@@ -127,6 +160,105 @@ def problems(path, v):
             out.append("money = very spectacular (0o): a BIG number on screen (counter up to 1,000+ or a $74,000 caption)")
         if tema == "penz" and "EXAMPLE" not in caps:
             out.append('money (0o): the small "EXAMPLE. NOT ADVICE." box on the money moment')
+    return out
+
+
+def _deep(path, v):
+    f = v.get("format") or v.get("script", {}).get("format")
+    return f in ("film", "rope") and os.path.basename(str(path))[:8] >= DEEP_FROM
+
+
+def _counters(shots):
+    return [t for t in _texts(shots) if isinstance(t.get("counter"), list) and len(t["counter"]) == 2
+            and _num(t["counter"][0]) is not None and _num(t["counter"][1]) is not None]
+
+
+def deep_problems(path, v):
+    """owner 2026-12-21: sadder, much more interesting, a very deep message, spectacular investing (0q)"""
+    if not _deep(path, v):
+        return []
+    out = []
+    silent = bool(v.get("script", {}).get("silent"))
+    v = flatten(v)
+    sp = v.get("script", {})
+    shots = sp.get("shots", [])
+    n = len(shots)
+    m = str(v.get("mondanivalo") or "").strip()
+    if not 8 <= _words(m) <= 25:
+        out.append('mély (0q): "mondanivalo" = the deep truth of the story in ONE sentence, 8-25 words '
+                   '(e.g. "The calls were never for him. They were the only proof I was still his son.")')
+    elif re.search(CLICHE, m.lower()):
+        out.append("mély (0q): the mondanivalo is a greeting-card cliche - find the truth only THIS story can say")
+    if v.get("motor") not in MOTORS:
+        out.append('mély (0q): "motor" = the story engine, one of: ' + ", ".join(sorted(MOTORS)))
+    cs, ci = str(v.get("csavar") or "").strip(), v.get("csavar_shot")
+    if _words(cs) < 6:
+        out.append('mély (0q): "csavar" = the reveal in words (6+): what the viewer learns late that changes the whole story')
+    if not isinstance(ci, int) or not (n // 2 <= ci <= n - 2):
+        out.append(f'mély (0q): "csavar_shot" = index of the reveal shot, in the second half and not the last ({n // 2}..{n - 2})')
+    elif not str(shots[ci].get("narration") or "").strip() and not any(t.get("box") for t in shots[ci].get("text") or []):
+        out.append("mély (0q): the reveal shot must say it (a line or a caption)")
+    tema = v.get("tema")
+    if tema in ("ido", "mindketto"):
+        if not silent and not any(not str(s.get("narration") or "").strip() for s in shots[1:]):
+            out.append('sad (0q): one WORDLESS beat after the hard line (a shot with no narration, "keep": true, 1.8-3 s): the silence hurts more than words')
+        t = sp.get("turn")
+        if isinstance(t, int) and n and t < round(0.6 * (n - 1)):
+            out.append(f"sad (0q): the turn comes too early (shot {t}); let it sting first: turn at shot {round(0.6 * (n - 1))} or later")
+    if tema in ("penz", "mindketto"):
+        need = 3 if tema == "penz" else 2
+        rich = sum(1 for s in shots if (s.get("fx") or {}).get("coins")
+                   or any(x.get("name") == "money_rain" for x in s.get("vfx") or []))
+        if rich < need:
+            out.append(f"money = spectacular (0q): money storm (fx coins) or vfx money_rain in {need}+ shots (now {rich})")
+        if not any(t.get("year") for t in _texts(shots)):
+            out.append('money = spectacular (0q): a racing year ticker ({"year": [1979, 2026], "size": 86}) - the decades must fly by')
+        cs_ = _counters(shots)
+        if not any(_num(c["counter"][1]) >= 100000 or (_num(c["counter"][0]) > 0 and _num(c["counter"][1]) >= 10 * _num(c["counter"][0]))
+                   for c in cs_):
+            out.append("money = spectacular (0q): one counter must END big: 100,000+ or 10x+ where it started (the jaw-drop number)")
+        caps = " ".join(str(t.get("box") or "") for t in _texts(shots))
+        if len(cs_) < 2 and not re.search(r"\$\s?\d", caps):
+            out.append("money = spectacular (0q): show the OTHER side too - a second counter (spent / lost / the boat's value) or a $ caption")
+    return out
+
+
+def stock_problems(pairs):
+    """{path: [problems]} over the film/rope stock from 20261215 on: engines, excuses and objects must vary (0q)"""
+    rows = []
+    for p, v in pairs:
+        f = v.get("format") or v.get("script", {}).get("format")
+        if f in ("film", "rope") and os.path.basename(str(p))[:8] >= FROM:
+            nar = " ".join(str(s.get("narration") or "") for s in v.get("script", {}).get("shots", [])).lower()
+            rows.append((os.path.basename(str(p)), p, v, bool(re.search(EXCUSE, nar))))
+    rows.sort(key=lambda r: r[0])
+    out = {}
+    n = len(rows)
+    if n < 4:
+        return out
+    exc = [r for r in rows if r[3]]
+    cap = int(0.3 * n)
+    for r in exc[:max(0, len(exc) - cap)]:          # the OLDEST excuse stories get rewritten first
+        out.setdefault(r[1], []).append(
+            f"stock (0q): {len(exc)} of {n} stories turn on the same excuse (next week / later / soon / let it ring), "
+            f"max {cap}: rewrite this one on another engine (motor) without that excuse")
+    motors = [r[2].get("motor") for r in rows]
+    for i, r in enumerate(rows):
+        m = r[2].get("motor")
+        if not m:
+            continue
+        if motors.count(m) > max(2, int(0.25 * n)) and motors.index(m) != i:
+            out.setdefault(r[1], []).append(f"stock (0q): motor {m} in {motors.count(m)} stories (max {max(2, int(0.25 * n))}): pick another engine")
+        elif i and motors[i - 1] == m:
+            out.setdefault(r[1], []).append(f"stock (0q): motor {m} twice in a row - the next video must feel different")
+    objs = {}
+    for r in rows:
+        o = str(r[2].get("targy") or "").strip().lower()
+        if o:
+            objs.setdefault(o, []).append(r)
+    for o, rs in objs.items():
+        for r in rs[2:]:
+            out.setdefault(r[1], []).append(f'stock (0q): the object "{o}" already carries {len(rs) - 1} stories - find a new one')
     return out
 
 

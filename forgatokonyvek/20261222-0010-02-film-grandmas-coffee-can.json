@@ -1,0 +1,1100 @@
+{
+ "title": "I laughed at Grandma's coffee can for 45 years",
+ "caption": "Every night Grandma dropped her diner tips into a coffee can and Grandpa called it a joke. After she was gone he found what the can had become, and a note.",
+ "hashtags": [
+  "grandma",
+  "saving",
+  "investing",
+  "grandpaknows",
+  "compoundinterest"
+ ],
+ "topic": "money_time_coffee_can",
+ "format": "film",
+ "tema": "mindketto",
+ "otlet": "sajat",
+ "motor": "the_math",
+ "targy": "coffee can",
+ "mondanivalo": "She grew a fortune three dollars at a time, and the one thing it could not buy back was me.",
+ "csavar": "The coffee can Grandpa mocked became $312,000 in twelve bank books, saved for the day he would finally come home.",
+ "csavar_shot": 7,
+ "fejlesztes": "0q: the_math + found note engine, mindketto (sad + spectacular): diner + office + stairs + hospital + empty apartment, EVENINGS LEFT countdown, year ticker 1962-2007, money_rain + coin storm on the reveal, wordless lamp-out beat",
+ "note": "Példa: napi $3 = évi kb. $1,095, 1962-2007 (45 év) évi 7%-kal (példa, nem ígéret): 1095 x ((1.07^45 - 1)/0.07) = kb. $312,900. 16,400 este = 45 év.",
+ "script": {
+  "format": "film",
+  "title": "I laughed at Grandma's coffee can for 45 years",
+  "seed": 223,
+  "palette": "rose",
+  "turn": 7,
+  "notes": "Grandma saved her diner tips nightly 1962-2007 and invested them; Grandpa laughed and worked late; after her death: $312k in bank books and a note: for when you finally come home.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "I laughed at Grandma's coffee can. Forty-five years.",
+    "mood": "gruff",
+    "sub_gold": [
+     "laughed"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.4,
+      "clink",
+      0.5
+     ]
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "GRANDMA'S COFFEE CAN.",
+      "gold": [
+       "CAN."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Guess what was inside when she died?",
+    "sub_gold": [
+     "inside"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHAT WAS INSIDE?",
+      "gold": [
+       "INSIDE?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "can",
+    "set": {
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0.3
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Nineteen sixty-two. After her diner shift, the tips went in. Clink.",
+    "mood": "tender",
+    "sub_gold": [
+     "Clink."
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 320,
+      "f": 1,
+      "props": {
+       "r": "cup"
+      },
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "bench"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        360,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        380,
+        1150
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      "v1-0.3",
+      "clink",
+      0.6
+     ]
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.5",
+       "n": 10,
+       "dur": 1.0,
+       "seed": 3
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1962",
+      "sub": "$3 A NIGHT",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "laugh",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      1,
+      0
+     ],
+     "screen": "amber",
+     "rain": 0.6
+    },
+    "narration": "Me? Big deals. Late nights. Three bucks? A joke.",
+    "mood": "gruff",
+    "sub_gold": [
+     "joke."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 360,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       16400,
+       0
+      ],
+      "suffix": " EVENINGS LEFT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "years",
+    "set": {
+     "name": "stairs",
+     "storm": 0.0,
+     "sky": [
+      [
+       0,
+       0.1
+      ],
+      [
+       4.2,
+       0.5
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1.5,
+       3
+      ],
+      [
+       2.6,
+       6
+      ],
+      [
+       4.0,
+       11
+      ]
+     ]
+    },
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "dur": 4.2,
+    "keep": true,
+    "narration": "Forty-five years of clinks. I was never home.",
+    "mood": "sad",
+    "sub_gold": [
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 320,
+      "look": "woman",
+      "x": 30,
+      "f": 1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "place",
+        "at": [
+         120,
+         1468
+        ]
+       },
+       {
+        "t": 1.3,
+        "do": "walk",
+        "to": 125,
+        "speed": 150
+       },
+       {
+        "t": 2.05,
+        "do": "place",
+        "at": [
+         240,
+         1404
+        ]
+       },
+       {
+        "t": 3.0,
+        "do": "place",
+        "at": [
+         360,
+         1340
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        140,
+        1390
+       ],
+       1.75
+      ],
+      [
+       2.6,
+       [
+        240,
+        1330
+       ],
+       1.5
+      ],
+      [
+       4.2,
+       [
+        420,
+        1180
+       ],
+       1.1,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 1.4,
+       "n": 18,
+       "dur": 1.6,
+       "seed": 6
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 3.8,
+      "year": [
+       1962,
+       2007
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ]
+   },
+   {
+    "name": "hospital",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flatline": "v1-0.1"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Then one night, her chair was empty.",
+    "mood": "sad",
+    "sub_gold": [
+     "empty."
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 960,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "do": "lie",
+        "style": "none",
+        "at": "bed"
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "old",
+      "h": 480,
+      "look": "grandpa_bare",
+      "x": 470,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "chair"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1150
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        760,
+        1160
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "silence",
+    "set": {
+     "name": "apartment",
+     "rain": 0.8,
+     "book_glow": 0.0,
+     "year": 2007,
+     "empty_chair": true,
+     "lamp_out": 1.4
+    },
+    "dur": 2.4,
+    "keep": true,
+    "actors": [],
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1140
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        560,
+        1170
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.5,
+      "clink",
+      0.25
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 1.9,
+      "box": "THE LAST CLINK.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "reveal",
+    "turn": true,
+    "turn_at": 0.4,
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "Under her bed: twelve bank books. Three hundred twelve grand.",
+    "mood": "neutral",
+    "sub_gold": [
+     "twelve",
+     "grand."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.4",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.4
+      ]
+     ],
+     "punch": [
+      [
+       0.4,
+       0.1
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.4,
+       "n": 40,
+       "dur": 2.0,
+       "seed": 9
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "name": "money_rain",
+      "t": 0.4,
+      "dur": 2.6,
+      "amt": 1
+     }
+    ],
+    "sfx": [
+     [
+      0.4,
+      "boom",
+      0.45
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.3",
+      "counter": [
+       3,
+       312000
+      ],
+      "prefix": "$",
+      "y": 560
+     },
+     {
+      "t": 0.8,
+      "dur": "d-0.3",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ]
+   },
+   {
+    "name": "note",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Her note said: for when you finally come home.",
+    "mood": "tender",
+    "sub_gold": [
+     "finally",
+     "home."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cry"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "book"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FOR WHEN YOU COME HOME.",
+      "gold": [
+       "HOME."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.0,
+    "narration": "Save the change, kid. Spend the evenings.",
+    "mood": "cold",
+    "sub_gold": [
+     "change,",
+     "evenings."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "book"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": "v1-0.2",
+       "n": 14,
+       "dur": 1.0,
+       "seed": 2
+      }
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SPEND THE EVENINGS.",
+      "gold": [
+       "EVENINGS."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
