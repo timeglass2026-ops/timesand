@@ -13,7 +13,7 @@
  "tema": "penz",
  "otlet": "sajat",
  "fejlesztes": "data: 'Same pay. One new phone every year.' is our best video (2,113) -> same shape with a car; money only as two people + family angle; money storm in 3 shots, $718,000 counter, Tony never mocked; 60 words",
- "note": "Példa: havi $300 = évi $3,600, 40 év, évi 7% (példa, nem ígéret): 3600 x ((1.07^40 - 1)/0.07) = 3600 x 199.6 = kb. $718,600. Tony 14 autója ma kb. semmit nem ér (a $610,000 -> 0 számláló az elköltött autóárak érzékeltetése: 14 x kb. $43,500).",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21).",
  "script": {
   "seed": 63,
   "palette": "golden",
@@ -1146,7 +1146,7 @@
  "drop_at": 24.89,
  "key": "2026-12-16-3",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-16T23:58:56",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-3-v1.mp4",
  "video_sha": "18016e013017d3c0f12578d69a64d3c4e0168bbe",
@@ -1156,5 +1156,6 @@
   "facebook": "Same pay. A new car every 3 years. Who's richer?\n\nTony drove a new Cadillac every three years. Grandpa drove the same old Ford and put the difference away.\n\nWhen did you last do this?\n\n#money #investing #cars",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-16T23:59:27"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending"
 }

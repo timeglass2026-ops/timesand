@@ -13,7 +13,7 @@
  "tema": "penz",
  "otlet": "sajat",
  "fejlesztes": "data: '$12,000 beat $38,400. Watch how.' 61% watched -> early vs late race with a lead flip (Vince puts in double, looks like winning, still loses); 3 coin storms, $601,000 vs $272,000 counters; family angle = Grandpa paid his daughter's college; equation title for the shape rotation; 62 words",
- "note": "Példa, évi 7% (nem ígéret): Grandpa $5/nap = $1,825/év, 18-65 = 47 év: 1825 x ((1.07^47 - 1)/0.07) = 1825 x 329.2 = kb. $601,000. Vince $10/nap = $3,650/év, 38-65 = 27 év: 3650 x ((1.07^27 - 1)/0.07) = 3650 x 74.5 = kb. $272,000. Befizetve: Grandpa $85,775, Vince $98,550.",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21).",
  "script": {
   "seed": 67,
   "palette": "emerald",
@@ -1145,7 +1145,7 @@
  "drop_at": 24.33,
  "key": "2026-12-16-2",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-16T23:53:14",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-16-2-v1.mp4",
  "video_sha": "3cd9cdececd7412d720fa9c0bb8c7762b16fd9a9",
@@ -1155,5 +1155,6 @@
   "facebook": "$5 a day at 18 vs $10 a day at 38\n\nGrandpa started with five dollars a day at eighteen. His cousin Vince started twenty years later with double. Guess who caught up.\n\nWho taught you this?\n\n#investing #startearly #money",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-16T23:53:45"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending"
 }

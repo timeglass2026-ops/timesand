@@ -14,7 +14,7 @@
  "tema": "mindketto",
  "otlet": "sajat",
  "fejlesztes": "ROPE with Grandma (owner: about 1 in 3 ropes, 'not bro but grandma'); inspiracio 2026-12-15 #1 object metaphor (the jar, its secret at the end); the thread hand to hand; sad sting = her chair is empty now, 'too late' line; coin storm at the summit; 62 words",
- "note": "Kitalált történet. 12 év x 365 éj = 4,380 tízcentes (kb. $438 + amit mellé tettek). A '$1,000,000 TODAY' a mai üzletek értéke a történetben, nem ígéret.",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21).",
  "script": {
   "seed": 72,
   "palette": "rose",
@@ -1279,7 +1279,7 @@
  "drop_at": 27.98,
  "key": "2026-12-15-19",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-15T15:58:39",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-19-v1.mp4",
  "video_sha": "27f776239a2eeb502002bcb48acc71f93df62a3b",
@@ -1289,5 +1289,6 @@
   "facebook": "What did Grandma keep in the coffee jar?\n\nIn 1968 Grandpa shined shoes and Grandma waited tables. Every night one dime went into an old coffee jar.\n\nWhat will you say yes to this week?\n\n#grandma #love #savings",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T15:59:06"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending"
 }

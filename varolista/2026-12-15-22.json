@@ -14,7 +14,7 @@
  "tema": "mindketto",
  "otlet": "sajat",
  "fejlesztes": "ROPE with Grandma (2nd of 5, owner: 1 in 3); 0e time sad + money spectacular in one: the baby handed at the door (thread hand to hand), the hours together running DOWN, then the summit; inspiracio 2026-12-13 'big number on frame 0' ($40); 63 words",
- "note": "Kitalált történet. $40 -> $31,000 megtakarítás 9 év alatt (kb. $65/hét). A $1,200,000 a diner mai értéke a történetben, nem ígéret.",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21).",
  "script": {
   "seed": 74,
   "palette": "golden",
@@ -1279,7 +1279,7 @@
  "drop_at": 28.32,
  "key": "2026-12-15-22",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-15T23:48:16",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-22-v1.mp4",
  "video_sha": "1f370cc36aa6b3bc96092f8f292ef4903a28e905",
@@ -1289,5 +1289,6 @@
   "facebook": "$40 and a baby in 1976. Then this.\n\nGrandpa worked nights, Grandma worked days, and the baby got handed over at the door every morning at six.\n\nWho is waiting for you to look up?\n\n#parents #newparents #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T23:48:40"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending"
 }

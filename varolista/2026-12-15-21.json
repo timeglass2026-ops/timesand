@@ -1031,7 +1031,7 @@
  "drop_at": 25.22,
  "key": "2026-12-15-21",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-15T23:44:48",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-21-v1.mp4",
  "video_sha": "a23b2bfcea5f1e9edcc94bf81b0e91c9624506b1",
@@ -1041,5 +1041,7 @@
   "facebook": "What if the last dance was yesterday?\n\nEvery Friday Grandma put on her record and asked Grandpa for one dance. He was always on the phone with work.\n\nWho would you call tonight?\n\n#grandma #marriage #love",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T23:45:12"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21)."
 }
