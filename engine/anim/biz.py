@@ -502,6 +502,12 @@ class Lot(Set):
             cx = 560 + 260 * k
             rr(c, cx, 1150, 34, 46, 6); c.set_source_rgb(0.97, 0.95, 0.9); c.fill()
             fx.smoke(c, t, (cx + 17, 1146), rate=2.0, life=1.6, rise=60, spread=6, size=8, a=0.18, seed=k + 6.0)
+        # bar stools in front of the counter (chrome post, red seat)
+        for sx in (520, 780, 1040):
+            _line(c, [(sx, 1210), (sx, 1400)], (0.78, 0.78, 0.82), 8)
+            _line(c, [(sx - 40, 1330), (sx + 40, 1330)], (0.78, 0.78, 0.82), 5)
+            c.save(); c.translate(sx, 1398); c.scale(1, 0.25); c.arc(0, 0, 46, 0, 2 * math.pi); c.set_source_rgb(0.6, 0.6, 0.64); c.fill(); c.restore()
+            rr(c, sx - 52, 1194, 104, 24, 11); c.set_source_rgb(0.72, 0.10, 0.10); c.fill()
         # the sign over the awning
         on, w = sign(c, g, 950, 520, str(self.opt("sign", "MILO'S COFFEE")), 84, self.neon, t, self.tm, seed=8.0)
         fx.room_light(c, 950, 500, 520, self.neon, 0.07 * on)

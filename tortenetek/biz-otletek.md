@@ -10,8 +10,8 @@ Mark a used idea with [x] and the script file name.
       years; EXAMPLE 40 cars x $2,000 = $80,000/month gross. -> 20261221-0800-biz-car-dealership.json
 - [ ] Car wash (lot wash): one tunnel, $15 a wash, monthly membership is the secret (people pay even when it rains);
       EXAMPLE 1,000 members x $30 = $30,000/month.
-- [ ] Coffee shop (lot coffee): a $5 latte costs ~$1 to make; the secret = the morning regulars (same person 250
-      days a year); EXAMPLE 300 cups/day x $4 margin.
+- [x] Coffee shop (lot coffee): a $5 latte costs ~$1 to make; the secret = the morning regulars (same person 250
+      days a year); EXAMPLE 300 cups/day x $4 margin. -> 20261221-0805-biz-coffee-shop.json
 - [ ] Laundromat: machines work while you sleep; quarters every night; the secret = the building/lease.
 - [ ] Vending machines: one machine in a gym; $300/month; the secret = location, not the snack.
 - [ ] Self-storage: people pay to keep stuff they never use; $120/unit/month; nobody moves out.
