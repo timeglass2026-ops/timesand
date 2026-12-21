@@ -975,7 +975,7 @@
    "kind": "time"
   }
  },
- "duration": 38.0,
+ "duration": 38.1,
  "timeline": [
   {
    "type": "film",
@@ -1057,13 +1057,13 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 6.29,
+   "dur": 6.42,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 7,
    "start": 24.81,
-   "end": 31.1
+   "end": 31.23
   },
   {
    "type": "film",
@@ -1073,8 +1073,8 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 31.1,
-   "end": 34.39
+   "start": 31.23,
+   "end": 34.52
   },
   {
    "type": "film",
@@ -1084,31 +1084,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 34.39,
-   "end": 37.98
+   "start": 34.52,
+   "end": 38.11
   }
  ],
- "turn_time": 31.3,
- "drop_at": 31.3,
+ "turn_time": 31.43,
+ "drop_at": 31.43,
  "key": "2026-12-21-1",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-21T03:29:25",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-1-v3.mp4",
- "video_sha": "1cb9660eb8ced2a2bebd745ed89407d1e5a8f05d",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-1-v4.mp4",
+ "video_sha": "56549755bf31e04fbd0c08c279f9a065c7b5ac40",
  "platform_text": {
   "youtube": "In 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\n#dad #familytime #parenting #grandpaknows #later",
   "tiktok": "What if your kid stops asking? What would you do with that hour?\n\n#dad #familytime #parenting #grandpaknows #fyp",
   "facebook": "What if your kid stops asking?\n\nIn 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\nWhat would you do with that hour?\n\n#dad #familytime #parenting",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.3-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look.",
- "save_sha": "77cb7c2eace733f50c8e4e27b619894a5566fde8",
- "when": "2026-12-21T12:38:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-21T12:38:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T09:50:20",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "241a19fa3e98a19ac05c1ea35f6e6024395034a4",
+ "when": "2026-12-21T12:38:00"
 }

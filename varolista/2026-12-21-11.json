@@ -1154,24 +1154,24 @@
    }
   ],
   "opener": {
-   "pre": "Son of a",
-   "word": "b*tch...",
-   "post": "you spent HOW much on coffee?",
+   "pre": "What the",
+   "word": "h*ll",
+   "post": "are you saving for? 'Later'? Later's a liar.",
    "kind": "money"
   }
  },
- "duration": 37.8,
+ "duration": 38.8,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 3.75,
-   "words": 10,
+   "dur": 4.76,
+   "words": 11,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.75
+   "end": 4.76
   },
   {
    "type": "film",
@@ -1181,8 +1181,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.75,
-   "end": 6.33
+   "start": 4.76,
+   "end": 7.34
   },
   {
    "type": "film",
@@ -1192,8 +1192,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.33,
-   "end": 8.23
+   "start": 7.34,
+   "end": 9.24
   },
   {
    "type": "film",
@@ -1203,8 +1203,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 8.23,
-   "end": 13.65
+   "start": 9.24,
+   "end": 14.66
   },
   {
    "type": "film",
@@ -1214,8 +1214,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.65,
-   "end": 16.44
+   "start": 14.66,
+   "end": 17.45
   },
   {
    "type": "film",
@@ -1225,8 +1225,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.44,
-   "end": 22.15
+   "start": 17.45,
+   "end": 23.16
   },
   {
    "type": "film",
@@ -1236,8 +1236,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 22.15,
-   "end": 25.95
+   "start": 23.16,
+   "end": 26.96
   },
   {
    "type": "film",
@@ -1247,8 +1247,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 25.95,
-   "end": 29.41
+   "start": 26.96,
+   "end": 30.42
   },
   {
    "type": "film",
@@ -1258,8 +1258,8 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 29.41,
-   "end": 33.81
+   "start": 30.42,
+   "end": 34.82
   },
   {
    "type": "film",
@@ -1269,29 +1269,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 33.81,
-   "end": 37.82
+   "start": 34.82,
+   "end": 38.83
   }
  ],
- "turn_time": 30.0,
- "drop_at": 30.0,
+ "turn_time": 31.01,
+ "drop_at": 31.01,
  "key": "2026-12-21-11",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "approved",
  "created": "2026-12-21T05:26:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v2.mp4",
- "video_sha": "95f3bd8600042a0a9a1c320e5a4f9d4be1e2a70a",
+ "video_sha": "f5d23831229b3aef22030cc1915d00827d93c60d",
  "platform_text": {
   "youtube": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\n#nevergiveup #success #familyfirst #grandpaknows #smallbusiness",
   "tiktok": "They said my bar would close in a year. Who is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup #success #fyp",
   "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:30.0-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "when": "2026-12-21T19:35:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-21T19:35:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T10:21:47",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "0c022a89985b448445a515c07e9fbbcf3d00536a",
+ "when": "2026-12-21T19:35:00"
 }

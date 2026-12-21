@@ -1194,7 +1194,7 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 3,
+   "dur": 3.0,
    "words": 9,
    "hook": false,
    "turn": false,
@@ -1283,23 +1283,19 @@
  "turn_time": 34.22,
  "drop_at": 34.22,
  "key": "2026-12-21-2",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-21T03:34:53",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v3.mp4",
- "video_sha": "4233d1caca22260e349a0d7c545608e553fa0a63",
+ "video_sha": "443d3df18fd3885834c2a7809553cdec28bb9e28",
  "platform_text": {
   "youtube": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat. What's one hour you'd take back?\n\n#grandpaknows #nevergiveup #grandma #lovestory #selfmade",
   "tiktok": "I came with eleven dollars. Nobody waited. What would you do with that hour?\n\n#grandma #lovestory #selfmade #grandpaknows #fyp",
   "facebook": "I came with eleven dollars. Nobody waited.\n\n1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.\n\nWhat would you do with that hour?\n\n#grandma #lovestory #selfmade",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
- "when": "2026-12-22T12:33:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-22T12:33:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T10:38:03",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "92cfe0207d1e44d3ae5427cd92bb3e519b234da5",
+ "when": "2026-12-22T12:33:00"
 }
