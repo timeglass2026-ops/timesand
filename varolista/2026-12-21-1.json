@@ -1092,7 +1092,7 @@
  "drop_at": 31.3,
  "key": "2026-12-21-1",
  "version": 3,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T03:29:25",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-1-v3.mp4",
  "video_sha": "1cb9660eb8ced2a2bebd745ed89407d1e5a8f05d",
@@ -1102,8 +1102,13 @@
   "facebook": "What if your kid stops asking?\n\nIn 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\nWhat would you do with that hour?\n\n#dad #familytime #parenting",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:25:57",
+ "updated": "2026-12-21T09:32:38",
  "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look.",
  "save_sha": "77cb7c2eace733f50c8e4e27b619894a5566fde8",
- "when": "2026-12-21T12:38:00"
+ "when": "2026-12-21T12:38:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-21T12:38:00"
+ },
+ "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
 }
