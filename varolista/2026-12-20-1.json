@@ -1275,7 +1275,7 @@
  "drop_at": 22.15,
  "key": "2026-12-20-1",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-21T00:01:38",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-20-1-v1.mp4",
  "video_sha": "e3351a69c63a3e8e1cccdb0a5656df1cf62bb076",
@@ -1285,5 +1285,7 @@
   "facebook": "What if Grandma never said yes?\n\nGrandpa asked her out eleven times. She held his thread for fifty-one years.\n\nWho is waiting for you to look up?\n\n#lovestory #grandma #marriage",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T00:02:13"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21)."
 }

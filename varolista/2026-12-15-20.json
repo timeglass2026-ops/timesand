@@ -997,7 +997,7 @@
  "drop_at": 27.21,
  "key": "2026-12-15-20",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-15T16:03:50",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-15-20-v1.mp4",
  "video_sha": "a14432567e9221e4a560c2ee2edfe6afc43b8ece",
@@ -1007,5 +1007,7 @@
   "facebook": "Two men. Same office. One went home at six.\n\nTony stayed till ten every night and got the corner office. Grandpa went home at six. Look who came to the party.\n\nWhat would you do with that hour?\n\n#worklifebalance #dad #overtime",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-15T16:04:16"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21)."
 }

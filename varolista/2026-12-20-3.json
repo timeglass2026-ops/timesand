@@ -1494,7 +1494,7 @@
  "drop_at": 26.36,
  "key": "2026-12-20-3",
  "version": 1,
- "status": "pending",
+ "status": "archived",
  "created": "2026-12-21T00:13:42",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-20-3-v1.mp4",
  "video_sha": "b13b37fcda6611ddc4d3cd20da6ed028e17882c8",
@@ -1504,5 +1504,7 @@
   "facebook": "11 of us held on. Then 2.\n\nEleven boys on one corner with one dream. Grandpa counts who was still holding the rope in year twelve.\n\nWhat will you say yes to this week?\n\n#friends #bestfriend #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T00:14:14"
+ "updated": "2026-12-21T03:20:23",
+ "archived_from": "pending",
+ "note": "Lecserélve: Grandpa új irodája + új helyszínek (a tulaj kérése 2026-12-21)."
 }

@@ -272,8 +272,8 @@
        {
         "t": -4,
         "do": "sit",
-        "style": "write",
-        "seat": "booth"
+        "style": "idle",
+        "seat": "booth2"
        }
       ],
       "props": {
@@ -286,7 +286,7 @@
       [
        0,
        [
-        560,
+        520,
         1120
        ],
        1.5
@@ -294,7 +294,7 @@
       [
        "d",
        [
-        600,
+        560,
         1110
        ],
        1.7,
@@ -306,7 +306,7 @@
      {
       "t": "v0+0.3",
       "dur": "d-0.2",
-      "box": "$200 → THE MARKET",
+      "box": "$200 INTO THE MARKET",
       "gold": [
        "MARKET"
       ]
@@ -618,6 +618,118 @@
     ],
     "tail": 1.2
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Well, I'll be",
+   "word": "d*mned.",
+   "post": "You actually looked up. Stay. This is good.",
+   "kind": "any"
+  }
+ },
+ "duration": 29.6,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 4.68,
+   "words": 12,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.68
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 2.86,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.68,
+   "end": 7.54
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 3.1,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.54,
+   "end": 10.64
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 4.23,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.64,
+   "end": 14.87
+  },
+  {
+   "type": "film",
+   "set": "diner",
+   "dur": 4.56,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.87,
+   "end": 19.43
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.4,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 19.43,
+   "end": 22.83
+  },
+  {
+   "type": "film",
+   "set": "rooftop",
+   "dur": 2.44,
+   "words": 7,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 22.83,
+   "end": 25.27
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 4.28,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 25.27,
+   "end": 29.55
+  }
+ ],
+ "turn_time": 22.83,
+ "drop_at": 22.83,
+ "key": "2026-12-21-8",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-21T04:03:23",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v1.mp4",
+ "video_sha": "78a73ef610998093ce2e1a26fd93484ea91ecfaa",
+ "platform_text": {
+  "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
+  "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
+  "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T04:03:48"
 }
