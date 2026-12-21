@@ -252,3 +252,12 @@ fire (16:9 fireplace), smoke, kid. Grade `office` (deeper blacks), bloom 0.62.
 DAD card), `car` (night, city + street lamps sliding past, `speed`, `rain`, seats driver/back, `phone` + `ring`),
 `cemetery` (dusk autumn default, fog, oak, fence, fresh grave with `flowers`), `rooftop` (skyline, water tower,
 string lights, deck chairs chair1/chair2).
+
+## Director's camera + lens (owner 2026-12-21: "work like Higgsfield") - `cine.py`
+Named camera moves laid over a shot's own camera keys: `"move": "dolly_in" | "dolly_out" | "crash_in" |
+"crash_out" | "crane_up" | "crane_down" | "arc_left" | "arc_right" | "vertigo" | "handheld" | "static"`, a list of
+them, or dicts (`{"name": "crash_in", "t": 2.1, "amt": 0.3}`). Without "move" the film picks one per shot from the
+shot's role (turn = crash zoom with zoom blur, "keep" = vertigo/dolly out, last shot = dolly in, Grandpa = dolly/arc,
+story = crane/arc/vertigo...), never twice in a row, never on a follow camera. Lens pass after the bloom: anamorphic
+streaks on hot lights, light rays from the biggest light ("flare", "rays" 0..1.5), "rack": [[t, dof_px]...] rack focus.
+`"cine": false` on a film or a shot turns it all off.

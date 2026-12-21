@@ -3,6 +3,10 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+> CAMERA (owner 2026-12-21 "work like Higgsfield"): every shot gets a director's move automatically (engine/anim/cine.py).
+> You MAY set "move" yourself for a strong moment: "crash_in" on the reveal, "vertigo" on the loss, "crane_up" on a
+> new place, "arc_left/right" on Grandpa's lesson, "handheld" in panic. Kid sits on the rug FACING Grandpa (side view).
+
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
 - UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
   old-money `den` (oldmoney.py). Write den shots as before; the front-on office below is OFF by default

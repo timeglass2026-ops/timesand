@@ -64,6 +64,7 @@ from . import thread, fx, sets, text, audio, smoke
 from . import rig
 from .acts import Actor
 from .camera import Camera
+from . import cine
 from .frame import Frame, new_surfaces, clear
 from . import boss
 
@@ -154,6 +155,9 @@ class Shot:
         if WIDE and getattr(self, "wide_zoom", None) is not None:
             cs.setdefault("wide_zoom", self.wide_zoom)
         self.cam = Camera(cs, dur + 2.0, self.fps, self.actors)
+        mv = cine.parse(self.spec["move"]) if "move" in self.spec else getattr(self, "auto_move", [])
+        if mv and not self.cam.follow and self.spec.get("cine", getattr(self, "film_cine", True)) is not False:
+            self.cam.cine = cine.Moves(mv, dur)      # Higgsfield-style director's moves (anim/cine.py)
         # time remap (slow motion / speed ramps for edits): shot time = integral of speed
         n = int((dur + 3.5) * self.fps) + 2
         tm, acc = [], 0.0
@@ -179,6 +183,8 @@ class Shot:
         F = Frame(surf, gsurf, self.cam, t, self, gt)
         F.lux = lux.settings(self)                  # owner 2026-12-21: shadows, rim light, soft backgrounds, smoky air
         F.dof_r = float(self.spec.get("dof", lux.dof_radius(F, F.lux))) if F.lux else 0.0
+        if F.lux and self.spec.get("rack"):
+            F.dof_r = cine.rack(self.spec, t, F.dof_r)
         self.set.back(F)
         order = sorted(self.actors.values(), key=lambda a: float(a.spec.get("z", 0)))
         drawn = []
@@ -221,6 +227,11 @@ class Shot:
         if post:
             fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", getattr(self.set, "bloom", 1.0))), flash=F.flash,
                      exposure=float(Track.of(self.spec.get("exposure", 1.0))(t)))
+            if self.spec.get("cine", getattr(self, "film_cine", True)) is not False:
+                cine.lens(surf, gsurf, flare=float(self.spec.get("flare", 1.0)),
+                          rays=float(self.spec.get("rays", cine.RAYS.get(self.set.name, 0.6))))
+                if self.cam.cine is not None:
+                    cine.zoom_blur(surf, self.cam.cine.snap(t))
             if self.grade:
                 self.grade.apply(surf)
             c = cairo.Context(surf)
@@ -814,10 +825,16 @@ class Film:
             self.shots.append(sh)
         self.durs = [d for d, _, _ in plan]
         self.palette = self._palette()
+        prev = None
         for sh, d in zip(self.shots, self.durs):
             sh.wide_zoom = spec.get("wide_zoom")
             sh.film_punch_in = spec.get("punch_in")
             sh.film_lux = spec.get("lux")
+            sh.film_cine = spec.get("cine", True)
+            if "move" not in sh.spec:
+                sh.auto_move = cine.auto(sh.spec, sh.idx, len(self.shots), self.seed, prev)
+            prev = (sh.spec.get("move") if isinstance(sh.spec.get("move"), str) else
+                    (getattr(sh, "auto_move", None) or [{}])[0].get("name"))
             sh.finalize(d)
             if self.palette and "palette" not in sh.spec:
                 sh.grade = sh.grade.then(fx.PALETTES[self.palette]) if sh.grade else fx.PALETTES[self.palette]
@@ -1546,6 +1563,7 @@ def validate(spec):
             out.append("%s: unknown set %r (have %s)" % (where, st, ", ".join(sets.SETS)))
         elif isinstance(sh.get("set"), dict):
             out += _set_problems(where, st, sh["set"])
+        out += ["%s: %s" % (where, e) for e in cine.problems(sh)]
         tr = sh.get("trans") or "cut"
         sty = tr.get("style") if isinstance(tr, dict) else None
         tr = tr.get("type") if isinstance(tr, dict) else tr

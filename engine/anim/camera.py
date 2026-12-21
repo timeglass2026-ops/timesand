@@ -36,6 +36,7 @@ class Camera:
                               for c in spec.get("cut_in", [])], key=lambda c: c[0])
         self.drift = float(spec.get("drift", 1.0))           # handheld breathing, 0 = locked off
         self.overrides = []                                  # framings the film lays over the keys (add_override)
+        self.cine = None                                     # anim/cine.Moves: named director's moves over the keys
         self.fps = fps
         self.dur = dur
         self.follow = None
@@ -81,6 +82,8 @@ class Camera:
             if t0 <= t <= t0 + 0.45:
                 u = (t - t0) / 0.45
                 z *= 1 + amt * (1 - u) ** 3
+        if self.cine is not None:
+            cx, cy, z, r = self.cine.apply(t, cx, cy, z, r)
         for (t0, t1, tx, ty, tz, mode, ez) in self.overrides:
             u = clamp((t - t0) / max(1e-3, t1 - t0))
             w = ease(ez, u) if mode == "in" else 1.0 - ease(ez, u)
@@ -110,6 +113,8 @@ class Camera:
         dcx = ax + (cx - ax) * depth
         dcy = ay + (cy - ay) * depth
         dz = 1 + (z - 1) * depth if depth < 1 else z * (1 + (depth - 1) * 0.15 * (z - 1))
+        if depth < 1 and self.cine is not None:
+            dz *= self.cine.bg_scale(t) ** min(1.0, (1.0 - depth) / 0.45)
         ctx.scale(scale, scale)
         ctx.translate(W / 2, H / 2)
         if r:
@@ -123,6 +128,8 @@ class Camera:
         dcx = ax + (cx - ax) * depth
         dcy = ay + (cy - ay) * depth
         dz = 1 + (z - 1) * depth if depth < 1 else z
+        if depth < 1 and self.cine is not None:
+            dz *= self.cine.bg_scale(t) ** min(1.0, (1.0 - depth) / 0.45)
         dx, dy = (x - dcx) * dz, (y - dcy) * dz
         if r:
             c, s = math.cos(r * math.pi / 180), math.sin(r * math.pi / 180)
