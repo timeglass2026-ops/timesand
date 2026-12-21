@@ -76,6 +76,13 @@ the views). Re-read elemzes/jelentes.md before each writing run and move toward 
 - Den -> story: write `"trans": {"type": "smoke"}` on the first story shot and `{"type": "unsmoke"}` on the den shot
   that comes back (the engine also turns a bubble / unbubble next to Grandpa with a cigar into smoke by itself).
   Grandpa holds his cigar (`"props": {"r": "cigar"}`) in those den shots, otherwise there is no smoke to come from.
+- HOW IT LOOKS NOW (owner 2026-12-21 09:24 Budapest: "Úgy legyen az átmenet ahogy kifújja a füstöt fel néz és ott
+  jelenik meg a füstfelhőben a történet és onnan van vágás a történetre"): he takes a pull, looks up and blows the
+  smoke up, the story appears in the cloud over his head, then a hard cut to the story (2.15 s; the way back 1.35 s:
+  he is still looking up at the fading cloud, then his eyes come down). All automatic, write nothing extra. So:
+  the story shot's first line starts over the cloud, keep it short and visual (a year, a place: "1974. The same
+  park."); do not put an action the viewer must see in the story shot's first 2 s (it plays small in the cloud);
+  the den line before the smoke ends the thought ("...and I never asked why."), the smoke is the answer.
 - Give him one `puff` per film where it fits (end of a line, a pause): it is heard now (draws, ember, exhale).
 - Cough: about every second film the engine puts an old smoker's cough before the first line back from the story by
   itself. Write it yourself when a moment asks for it: `"cough": "before"` or `"after"` on a den shot (the voice
