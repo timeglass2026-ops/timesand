@@ -10,7 +10,10 @@ permissions:
   issues: write
 
 concurrency:
-  group: nagypapa
+  # own group (2026-12-21): in the shared "nagypapa" group every new pending feldolgozo run cancelled the waiting
+  # production run, so new films never reached the studio while re-renders were busy. State commits merge with
+  # pull --rebase -X theirs, so the two can run side by side.
+  group: nagypapa-gyart
   cancel-in-progress: false
 
 jobs:
