@@ -5,8 +5,9 @@ THE DEFAULT (owner 2026-12-21: "Úgy legyen az átmenet ahogy kifújja a füstö
 füstfelhőben a történet és onnan van vágás a történetre"), "style": "exhale":
 smoke   - a quick pull on the cigar, he tips his head back, looks up and blows the smoke UP past his face; it
           billows into a cloud over his head, the story appears inside the cloud (from its heart outwards, smoke
-          round its ragged edge), the camera rises with the smoke and drifts into the cloud - then a hard CUT to
-          the story. His eyes on the cloud, the story's line starts over it (VOICE_IN).
+          round its ragged edge), the camera rises with the smoke and DIVES into the cloud (owner 2026-12-21
+          19:03): the smoke fills the whole frame, then thins away round the story - no cut, the last frame is
+          the story shot. His eyes on the cloud, the story's line starts over it (VOICE_IN).
 unsmoke - the way back mirrors it: a cut to Grandpa still looking up at the cloud, the story fades in the smoke,
           the cloud thins away upwards, his eyes come down to the kid and he goes on (VOICE_BACK).
 The moves are the actor's (anim.acts.BlowUp / LookBack, drawn front-on in the office by anim.boss); the smoke,
@@ -221,8 +222,9 @@ def composite(out, A, B, kind, u, spec):
 
 # ------------------------------------------------------------------ the way in, the way back ("style": "exhale")
 # Times in seconds on the default clock; a longer or shorter transition stretches them all (film: k = dur / default).
-BLOW_DUR = 2.15          # the way in: pull, head back, blow, cloud, story in it, cut
+BLOW_DUR = 2.95          # the way in: pull, head back, blow, cloud, story in it, the dive into the smoke
 BACK_DUR = 1.35          # the way back: Grandpa looking up at the fading cloud, eyes down again
+DIVE_AT = 1.5            # the dive into the cloud starts
 VOICE_IN = 1.05          # the story's line starts here (lips closed again, eyes on the cloud)
 VOICE_BACK = 0.9         # Grandpa's own line after the way back (eyes down on the kid)
 
@@ -239,6 +241,9 @@ def blow_phases(x):
         "cloud": ease("sine_inout", smoothstep(0.62, 1.38, x)),                   # the cloud billows out
         "reveal": ease("sine_inout", smoothstep(0.86, 1.62, x)),                  # the story inside it
         "push": smoothstep(1.3, BLOW_DUR, x),                                     # the camera drifts into it
+        # owner 2026-12-21 19:03 ("nagyíts bele a füstbe, smoothabb, teljesen töltse be a teret a füst"): the
+        # camera dives into the cloud, the smoke fills the whole frame and thins away round the story (no cut)
+        "dive": smoothstep(DIVE_AT, BLOW_DUR, x),
     }
 
 
@@ -397,4 +402,52 @@ def exhale_composite(out, A, B, kind, u, spec):
         rgb = rgb + (np.clip(St, 0.0, 1.0) * 0.12)[..., None]          # the fresh jet is whiter
         alpha = np.maximum(alpha, np.clip(St * 0.95, 0.0, 0.92))
     c.set_source(_up(_surf_argb(np.clip(rgb, 0, 1), alpha)))
+    c.paint()
+    dv = ph.get("dive", 0.0)
+    if dv > 0.0 and rv > 0.002:
+        _dive(out, inner, dv, ccx, ccy, sb, fxp, fyp, tt, seed, col0, story)
+
+
+def _dive(out, inner, dv, ccx, ccy, sb, fxp, fyp, tt, seed, col0, story):
+    """the camera flies into the cloud: the picture (Grandpa, the cloud, the story in it) zooms about the cloud's
+    heart until the story fills the frame at its own size; on the way the smoke rushes past and fills the whole
+    picture, then thins away and leaves the story - the last frame IS the story shot, so there is no cut"""
+    e = ease("sine_inout", clamp(dv / 0.5))         # the dive itself leads, the smoke clears after it
+    tmp = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ct = cairo.Context(tmp); ct.set_source_surface(out); ct.paint()
+    Z = (1.0 / sb) ** e
+    tx, ty = ccx + (fxp - ccx) * e, ccy + (fyp - ccy) * e
+    c = cairo.Context(out)
+    c.set_operator(cairo.OPERATOR_SOURCE)
+    p = cairo.SurfacePattern(tmp)
+    p.set_matrix(cairo.Matrix(xx=1.0 / Z, yy=1.0 / Z, x0=ccx - tx / Z, y0=ccy - ty / Z))
+    p.set_filter(cairo.FILTER_GOOD)
+    p.set_extend(cairo.EXTEND_PAD)
+    c.set_source(p)
+    c.paint()
+    # the sharp story takes over under the thickest smoke
+    c.set_operator(cairo.OPERATOR_OVER)
+    c.set_source_surface(inner)
+    c.paint_with_alpha(smoothstep(0.45, 0.75, dv))
+    # the smoke rushing past: billows that grow as we fly through them, filling the frame at the middle
+    X, Y = _grid()
+    S = float(max(W, H))
+    cover = smoothstep(0.0, 0.4, dv) * (1.0 - smoothstep(0.62, 1.0, dv))
+    if cover < 0.003:
+        return
+    sz = 1.0 + 2.2 * dv + 2.5 * e                     # billows swell past the lens as we fly through
+    nx = (X - W * 0.5) / (S * sz) * 7.0
+    ny = (Y - H * 0.5) / (S * sz) * 7.0
+    wx = fbm(nx + 7.1, ny - tt * 0.35, seed + 31, 3) - 0.5
+    wy = fbm(nx - 2.3, ny - tt * 0.35, seed + 37, 3) - 0.5
+    n = fbm(nx + 1.4 * wx, ny + 1.4 * wy - tt * 0.5, seed + 5, 4)
+    n = np.clip((n - 0.5) * 2.0 + 0.5, 0.0, 1.0)
+    # in the middle of the dive the frame is all smoke (a few soft thin places), at both ends only wisps
+    # thin places open first as it clears (the threshold rises), so the story shows through holes in the smoke
+    alpha = np.clip(2.0 * cover - 0.3 + 1.1 * (n - 0.5), 0.0, 1.0)
+    lit = np.roll(n, 3, axis=0) - np.roll(n, -3, axis=0)
+    shade = (0.42 + 0.75 * n + 1.6 * lit)[..., None]                 # deep billows: dark folds, lit crowns
+    rgb = col0[None, None, :] * shade + (np.array(story) * 0.25)[None, None, :] * (1.0 - n[..., None])
+    rgb = rgb + (0.10 * np.exp(-((X - W * 0.5) ** 2 + (Y - H * 0.42) ** 2) / (2 * (S * 0.22) ** 2)))[..., None]
+    c.set_source(_up(_surf_argb(np.clip(rgb, 0, 1), np.clip(alpha, 0.0, 0.97))))
     c.paint()
