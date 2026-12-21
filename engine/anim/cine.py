@@ -67,13 +67,11 @@ def auto(shot_spec, idx, n, seed, prev=None):
     r = rand(idx * 7 + 3, seed * 0.37 + 1.1)
     grandpa = any(str(a.get("look", "")).startswith("grandpa") for a in s.get("actors", []))
     if s.get("turn"):
-        if not s.get("vfx"):                 # the turn of the story glows: a warm light leak over the snap zoom
-            s["vfx"] = [{"name": "light_leak", "t": float(s.get("turn_at", 0.2)), "dur": 1.3, "auto": True}]
-        return [{"name": "crash_in", "t": float(s.get("turn_at", 0.2)) + 0.05, "amt": 0.22}]
+        return [{"name": "crash_in", "t": float(s.get("turn_at", 0.2)) + 0.05, "amt": 0.28}]
     if s.get("keep"):
         return [{"name": "vertigo" if r < 0.55 else "dolly_out"}]
     if idx == n - 1:
-        return [{"name": "dolly_in", "amt": 0.12}]
+        return [{"name": "dolly_in", "amt": 0.18}]
     if grandpa:
         pool = ["dolly_in", "arc_left", "arc_right", "dolly_in", "crane_down"]
     else:
@@ -102,8 +100,8 @@ class Moves:
             if nm == "static":
                 continue
             u = ease(m.get("ease", "sine_inout"), self._u(m, t))
-            amt = float(m.get("amt", {"dolly_in": 0.10, "dolly_out": 0.10, "crane_up": 90, "crane_down": 90,
-                                      "arc_left": 70, "arc_right": 70, "vertigo": 0.0, "handheld": 1.0,
+            amt = float(m.get("amt", {"dolly_in": 0.16, "dolly_out": 0.15, "crane_up": 140, "crane_down": 140,
+                                      "arc_left": 110, "arc_right": 110, "vertigo": 0.0, "handheld": 1.0,
                                       "crash_in": 0.26, "crash_out": 0.22}.get(nm, 0.1)))
             if nm == "dolly_in":
                 z *= 1.0 + amt * u
@@ -133,7 +131,7 @@ class Moves:
         k = 1.0
         for m in self.moves:
             if m["name"] == "vertigo":
-                k *= 1.0 + float(m.get("amt", 0.16)) * ease("sine_inout", self._u(m, t))
+                k *= 1.0 + float(m.get("amt", 0.24)) * ease("sine_inout", self._u(m, t))
         return k
 
     def snap(self, t):
