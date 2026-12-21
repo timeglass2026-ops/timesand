@@ -1,6 +1,6 @@
 {
- "stock": 32,
- "checked": "2026-12-21T04:41:24",
+ "stock": 29,
+ "checked": "2026-12-21T05:26:40",
  "platforms": [
   "youtube",
   "facebook",
@@ -3291,6 +3291,62 @@
    "drop_at": 30.28
   },
   {
+   "key": "2026-12-21-10",
+   "status": "pending",
+   "title": "What if you opened a coffee shop?",
+   "caption": "A $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)",
+   "hashtags": [
+    "business",
+    "coffee",
+    "sidehustle",
+    "grandpaknows",
+    "entrepreneur"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v1.mp4",
+   "video_sha": "ec0bae233fb26f2e3cc766db53decb113f7c29c5",
+   "note": "Példa: egy kávé ~$1 alapanyag, $5 ár; napi 300 csésze x $4 árrés = $1,200/nap bruttó, bérleti díj és bér előtt (példa, nem ígéret).",
+   "format": "film",
+   "created": "2026-12-21T05:14:13",
+   "updated": "2026-12-21T05:14:45",
+   "duration": 34.4,
+   "platform_text": {
+    "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
+    "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
+    "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 16.56
+  },
+  {
+   "key": "2026-12-21-11",
+   "status": "pending",
+   "title": "They said my bar would close in a year.",
+   "caption": "In 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.",
+   "hashtags": [
+    "grandpaknows",
+    "smallbusiness",
+    "nevergiveup",
+    "success",
+    "familyfirst"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v1.mp4",
+   "video_sha": "fec7e16cd7da70c7be5fa860575e882f059d8a38",
+   "note": "Kitalált saját történet. $8,000 kölcsön 1979-ben; a bár mai értéke a történetben $2,000,000 (nem ígéret, nem tanács).",
+   "format": "rope",
+   "created": "2026-12-21T05:26:04",
+   "updated": "2026-12-21T05:26:38",
+   "duration": 38.8,
+   "platform_text": {
+    "youtube": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\n#nevergiveup #success #familyfirst #grandpaknows #smallbusiness",
+    "tiktok": "They said my bar would close in a year. Who is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup #success #fyp",
+    "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.0-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 31.02
+  },
+  {
    "key": "2026-12-21-2",
    "status": "pending",
    "title": "I came with eleven dollars. Nobody waited.",
@@ -3485,6 +3541,34 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 22.83
+  },
+  {
+   "key": "2026-12-21-9",
+   "status": "pending",
+   "title": "What if you opened a car dealership?",
+   "caption": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)",
+   "hashtags": [
+    "business",
+    "sidehustle",
+    "cars",
+    "grandpaknows",
+    "entrepreneur"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v1.mp4",
+   "video_sha": "6452dda0ef563a0e551c78aabf3564a1036229b3",
+   "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
+   "format": "film",
+   "created": "2026-12-21T05:02:34",
+   "updated": "2026-12-21T05:03:17",
+   "duration": 33.6,
+   "platform_text": {
+    "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",
+    "tiktok": "What if you opened a car dealership? Who taught you this?\n\n#business #sidehustle #cars #grandpaknows #fyp",
+    "facebook": "What if you opened a car dealership?\n\nGrandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\nWho taught you this?\n\n#business #sidehustle #cars",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.2-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 18.18
   }
  ]
 }

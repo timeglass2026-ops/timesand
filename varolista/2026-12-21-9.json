@@ -1,28 +1,28 @@
 {
- "title": "What if you opened a coffee shop?",
- "caption": "A $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)",
+ "title": "What if you opened a car dealership?",
+ "caption": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)",
  "hashtags": [
   "business",
-  "coffee",
   "sidehustle",
+  "cars",
   "grandpaknows",
   "entrepreneur"
  ],
  "topic": "money",
  "format": "film",
- "biz": "coffee",
+ "biz": "cars",
  "tema": "penz",
  "otlet": "sajat",
  "elsobbseg": true,
- "fejlesztes": "owner 2026-12-21: BIZ format, second business (coffee shop) on set lot/coffee",
- "note": "P\u00e9lda: egy k\u00e1v\u00e9 ~$1 alapanyag, $5 \u00e1r; napi 300 cs\u00e9sze x $4 \u00e1rr\u00e9s = $1,200/nap brutt\u00f3, b\u00e9rleti d\u00edj \u00e9s b\u00e9r el\u0151tt (p\u00e9lda, nem \u00edg\u00e9ret).",
+ "fejlesztes": "owner 2026-12-21: new BIZ format - Grandpa pitches businesses to the kid (car dealership first); new set lot/cars",
+ "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
  "script": {
   "format": "film",
-  "title": "What if you opened a coffee shop?",
-  "seed": 223,
-  "turn": 4,
+  "title": "What if you opened a car dealership?",
+  "seed": 211,
+  "turn": 5,
   "palette": "golden",
-  "notes": "BIZ: Grandpa pitches a business to the kid - coffee shop",
+  "notes": "BIZ: Grandpa pitches a business to the kid - car dealership",
   "shots": [
    {
     "name": "punch",
@@ -30,11 +30,10 @@
      "name": "den",
      "fire": true
     },
-    "narration": "Five-dollar coffee? Be the one charging.",
+    "narration": "You want a Ferrari, kid? Don't buy one.",
     "voice_at": 0.35,
     "sub_gold": [
-     "Five-dollar",
-     "charging."
+     "Ferrari,"
     ],
     "actors": [
      {
@@ -57,7 +56,7 @@
         "do": "puff"
        },
        {
-        "t": "v1-1.0",
+        "t": "v1-0.9",
         "do": "gesture",
         "kind": "point",
         "at": [
@@ -163,9 +162,9 @@
      {
       "t": "v0+0.3",
       "dur": "d-0.3",
-      "box": "BE THE ONE CHARGING.",
+      "box": "DON'T BUY ONE.",
       "gold": [
-       "CHARGING."
+       "BUY"
       ]
      }
     ]
@@ -176,10 +175,10 @@
      "name": "den",
      "fire": true
     },
-    "narration": "What if you opened a coffee shop?",
+    "narration": "What if you opened a car dealership?",
     "sub_gold": [
-     "coffee",
-     "shop?"
+     "car",
+     "dealership?"
     ],
     "actors": [
      {
@@ -246,29 +245,37 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "WHAT IF YOU SOLD COFFEE?",
+      "box": "WHAT IF YOU SOLD CARS?",
       "gold": [
-       "COFFEE?"
+       "SOLD",
+       "CARS?"
       ]
      }
     ]
    },
    {
-    "name": "one cup",
+    "name": "one car",
     "set": {
      "name": "lot",
-     "kind": "coffee",
-     "sign": "MILO'S COFFEE",
-     "neon": "pink",
-     "time": "golden"
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$6,000"
+      }
+     ]
     },
     "trans": {
      "type": "bubble",
      "dur": 0.9
     },
-    "narration": "One cup costs you about a dollar to make.",
+    "narration": "Start small. One used car. Six grand.",
     "sub_gold": [
-     "dollar"
+     "One",
+     "Six"
     ],
     "actors": [
      {
@@ -276,26 +283,31 @@
       "kind": "adult",
       "h": 430,
       "look": "hero",
-      "x": 1250,
-      "f": -1,
-      "face": "focused",
+      "x": 1000,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "hopeful"
+       ]
+      ],
       "do": [
        {
         "t": 0,
         "do": "walk",
-        "to": 1150,
-        "speed": 80
+        "to": 1500,
+        "speed": 170
        },
        {
-        "t": "v1-1.0",
-        "do": "gesture",
-        "kind": "count",
-        "dur": 1.2
+        "t": "v1-0.9",
+        "do": "reach",
+        "dur": 1.0
        }
-      ],
-      "props": {
-       "r": "cup"
-      }
+      ]
      }
     ],
     "camera": {
@@ -303,48 +315,59 @@
       [
        0,
        [
-        1150,
-        990
+        1250,
+        1180
        ],
-       1.25
+       1.05
       ],
       [
        "d",
        [
-        1100,
-        1010
+        1700,
+        1200
        ],
-       1.4,
+       1.0,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.4",
-      "dur": "d-0.4",
+      "t": "v0+0.5",
+      "dur": "d-0.5",
       "counter": [
        0,
-       1
+       6000
       ],
-      "prefix": "$",
-      "suffix": " TO MAKE",
-      "y": 780
+      "prefix": "BUY $",
+      "y": 560
      }
     ]
    },
    {
-    "name": "five",
+    "name": "sold",
     "set": {
      "name": "lot",
-     "kind": "coffee",
-     "sign": "MILO'S COFFEE",
-     "neon": "pink",
-     "time": "golden"
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$8,500"
+      }
+     ],
+     "sold": [
+      [
+       "v1-0.3",
+       0
+      ]
+     ]
     },
-    "narration": "You sell it for five. Every single morning.",
+    "narration": "Fix it up. Sell it for eight and a half.",
     "sub_gold": [
-     "five."
+     "eight"
     ],
     "actors": [
      {
@@ -352,15 +375,15 @@
       "kind": "adult",
       "h": 430,
       "look": "hero",
-      "x": 1200,
-      "f": -1,
+      "x": 1450,
+      "f": 1,
       "face": [
        [
         0,
-        "smile"
+        "focused"
        ],
        [
-        "v1-0.5",
+        "v1-0.3",
         "grin"
        ]
       ],
@@ -369,29 +392,29 @@
         "t": 0,
         "do": "gesture",
         "kind": "open",
-        "dur": 1.3
+        "dur": 1.4
        },
        {
-        "t": "v1-0.5",
+        "t": "v1-0.3",
         "do": "cheer",
-        "dur": 1.0
+        "dur": 1.2
        }
       ]
      },
      {
       "id": "buyer",
-      "kind": "woman",
-      "h": 410,
+      "kind": "adult",
+      "h": 420,
       "look": "extra",
-      "x": 300,
-      "f": 1,
+      "x": 2700,
+      "f": -1,
       "face": "smile",
       "do": [
        {
         "t": 0,
         "do": "walk",
-        "to": 780,
-        "speed": 160
+        "to": 2500,
+        "speed": 120
        }
       ]
      }
@@ -401,18 +424,25 @@
       [
        0,
        [
-        900,
-        980
+        1800,
+        1180
        ],
-       1.05
+       1.0
       ],
       [
        "d",
        [
-        1000,
-        990
+        1950,
+        1180
        ],
        1.15
+      ]
+     ],
+     "shake": [
+      [
+       "v1-0.3",
+       0.3,
+       10
       ]
      ]
     },
@@ -420,42 +450,39 @@
      {
       "t": "v0+0.3",
       "dur": "d-0.3",
-      "box": "$1 -> $5",
+      "box": "$6,000 -> $8,500",
       "gold": [
-       "$5"
+       "$8,500"
       ]
      }
-    ],
-    "fx": {
-     "coins": [
-      {
-       "t": "v1-0.5",
-       "n": 22,
-       "dur": 1.2,
-       "seed": 2
-      }
-     ]
-    }
+    ]
    },
    {
-    "name": "secret",
+    "name": "profit",
     "set": {
-     "name": "station",
-     "time": "golden",
-     "train": "arrive",
-     "train_t": [
-      0.2,
-      2.4
-     ]
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$8,500"
+      }
+     ],
+     "sold": [
+      [
+       -5,
+       0
+      ]
+     ],
+     "time": "golden"
     },
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    },
-    "narration": "But the cup isn't the business, kid.",
+    "narration": "Two grand profit. Then do it again.",
     "sub_gold": [
-     "isn't"
+     "Two",
+     "grand"
     ],
     "actors": [
      {
@@ -463,58 +490,14 @@
       "kind": "adult",
       "h": 430,
       "look": "hero",
-      "x": 900,
+      "x": 1450,
       "f": 1,
-      "face": "focused",
+      "face": "laugh",
       "do": [
        {
         "t": 0,
-        "do": "walk",
-        "to": 1050,
-        "speed": 60
-       }
-      ],
-      "props": {
-       "r": "cup"
-      }
-     },
-     {
-      "id": "e1",
-      "kind": "adult",
-      "h": 420,
-      "look": "extra",
-      "x": 1500,
-      "f": -1,
-      "face": "tired",
-      "props": {
-       "r": "cup"
-      },
-      "do": [
-       {
-        "t": 0,
-        "do": "brisk",
-        "to": 1250,
-        "speed": 130
-       }
-      ]
-     },
-     {
-      "id": "e2",
-      "kind": "woman",
-      "h": 410,
-      "look": "extra",
-      "x": 1750,
-      "f": -1,
-      "face": "neutral",
-      "props": {
-       "r": "cup"
-      },
-      "do": [
-       {
-        "t": 0.3,
-        "do": "brisk",
-        "to": 1450,
-        "speed": 130
+        "do": "cheer",
+        "dur": 1.4
        }
       ]
      }
@@ -524,18 +507,101 @@
       [
        0,
        [
-        1150,
-        1080
+        1600,
+        1100
        ],
-       1.0
+       1.35
       ],
       [
        "d",
        [
-        1250,
+        1600,
+        1120
+       ],
+       1.2
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       2000
+      ],
+      "prefix": "+$",
+      "suffix": " PROFIT",
+      "y": 560
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.3,
+       "n": 30,
+       "dur": 1.4,
+       "seed": 3
+      }
+     ]
+    }
+   },
+   {
+    "name": "secret",
+    "set": {
+     "name": "street",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "bar_x": 1520,
+     "car": 1150,
+     "car_col": "red",
+     "rain": 0.8
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "But here's what nobody tells you.",
+    "sub_gold": [
+     "nobody"
+    ],
+    "actors": [
+     {
+      "id": "milo",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "x": 1900,
+      "f": -1,
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1650,
+        "speed": 90
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1050
+       ],
+       1.05
+      ],
+      [
+       "d",
+       [
+        1450,
         1100
        ],
-       1.15,
+       1.25,
        "sine_inout"
       ]
      ]
@@ -559,93 +625,150 @@
     ]
    },
    {
-    "name": "regulars",
+    "name": "service",
     "set": {
      "name": "lot",
-     "kind": "coffee",
-     "sign": "MILO'S COFFEE",
-     "neon": "pink",
-     "time": "day"
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "time": "night"
     },
-    "narration": "The regulars are. Same faces. Two hundred fifty mornings a year.",
+    "narration": "The car leaves once. Service brings them back for years.",
     "sub_gold": [
-     "regulars",
-     "fifty"
+     "once.",
+     "years."
     ],
     "actors": [
      {
-      "id": "c1",
+      "id": "milo",
       "kind": "adult",
-      "h": 420,
-      "look": "extra",
-      "x": 500,
+      "h": 430,
+      "look": "hero",
+      "x": 0,
       "f": 1,
-      "face": "smile",
-      "props": {
-       "r": "cup"
-      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.8",
+        "smirk"
+       ]
+      ],
       "do": [
        {
         "t": -4,
         "do": "sit",
-        "style": "idle",
-        "seat": "stool1"
+        "style": "write",
+        "seat": "desk"
        }
       ]
      },
      {
-      "id": "c2",
-      "kind": "woman",
-      "h": 420,
-      "look": "extra",
-      "x": 500,
-      "f": 1,
-      "face": "laugh",
-      "props": {
-       "r": "cup"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "stool2"
-       }
-      ]
-     },
-     {
-      "id": "c3",
+      "id": "client",
       "kind": "adult",
       "h": 420,
       "look": "extra",
-      "x": 500,
-      "f": 1,
+      "x": 1180,
+      "f": -1,
       "face": "smile",
-      "props": {
-       "r": "phone"
-      },
       "do": [
        {
         "t": -4,
         "do": "sit",
         "style": "idle",
-        "seat": "stool3"
+        "seat": "client"
        }
       ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1120
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1000,
+        1140
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "v1-1.6",
+      "box": "1 SALE",
+      "gold": [
+       "1"
+      ]
      },
+     {
+      "t": "v1-1.5",
+      "dur": 1.6,
+      "box": "40 OIL CHANGES",
+      "gold": [
+       "40"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "forty",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "MILO MOTORS",
+     "neon": "gold",
+     "time": "day",
+     "sold": [
+      [
+       0.5,
+       0
+      ],
+      [
+       1.1,
+       1
+      ],
+      [
+       1.7,
+       2
+      ]
+     ]
+    },
+    "narration": "Forty cars a month. Eighty grand.",
+    "sub_gold": [
+     "Forty",
+     "Eighty"
+    ],
+    "actors": [
      {
       "id": "milo",
       "kind": "adult",
       "h": 430,
       "look": "hero",
       "x": 1350,
-      "f": -1,
-      "face": "proud",
+      "f": 1,
+      "face": "grin",
       "do": [
        {
-        "t": 0.4,
-        "do": "gesture",
-        "kind": "wave_off",
+        "t": 0,
+        "do": "walk",
+        "to": 1500,
+        "speed": 120
+       },
+       {
+        "t": "v1-0.5",
+        "do": "cheer",
         "dur": 1.2
        }
       ]
@@ -656,18 +779,18 @@
       [
        0,
        [
-        800,
-        990
+        1900,
+        1150
        ],
-       1.1
+       0.85
       ],
       [
        "d",
        [
-        1000,
-        990
+        3200,
+        1150
        ],
-       1.0,
+       0.85,
        "sine_inout"
       ]
      ]
@@ -678,153 +801,28 @@
       "dur": "d-0.3",
       "counter": [
        0,
-       250
-      ],
-      "suffix": " MORNINGS / YEAR",
-      "y": 780
-     }
-    ]
-   },
-   {
-    "name": "example",
-    "set": {
-     "name": "lot",
-     "kind": "coffee",
-     "sign": "MILO'S COFFEE",
-     "neon": "pink",
-     "time": "golden"
-    },
-    "narration": "Three hundred cups a day, four bucks each.",
-    "sub_gold": [
-     "Three",
-     "hundred"
-    ],
-    "actors": [
-     {
-      "id": "c1",
-      "kind": "adult",
-      "h": 420,
-      "look": "extra",
-      "x": 500,
-      "f": 1,
-      "face": "smile",
-      "props": {
-       "r": "cup"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "stool1"
-       }
-      ]
-     },
-     {
-      "id": "c2",
-      "kind": "woman",
-      "h": 420,
-      "look": "extra",
-      "x": 500,
-      "f": 1,
-      "face": "smile",
-      "props": {
-       "r": "cup"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "stool2"
-       }
-      ]
-     },
-     {
-      "id": "c3",
-      "kind": "adult",
-      "h": 420,
-      "look": "extra",
-      "x": 500,
-      "f": 1,
-      "face": "laugh",
-      "props": {
-       "r": "cup"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "stool3"
-       }
-      ]
-     },
-     {
-      "id": "milo",
-      "kind": "adult",
-      "h": 430,
-      "look": "hero",
-      "x": 1350,
-      "f": -1,
-      "face": "laugh",
-      "do": [
-       {
-        "t": 0,
-        "do": "cheer",
-        "dur": 1.3
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1000,
-        930
-       ],
-       0.85
-      ],
-      [
-       "d",
-       [
-        950,
-        980
-       ],
-       0.95
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.3",
-      "dur": "d-0.3",
-      "counter": [
-       0,
-       1200
+       80000
       ],
       "prefix": "$",
-      "suffix": " A DAY",
-      "y": 780
+      "suffix": " / MONTH",
+      "y": 520
      },
      {
       "t": "v0+0.3",
       "dur": "d-0.3",
-      "box": "EXAMPLE: 300 x $4",
+      "box": "EXAMPLE: 40 x $2,000",
       "gold": [
-       "$4"
+       "$2,000"
       ]
      }
     ],
     "fx": {
      "coins": [
       {
-       "t": "v1-0.7",
+       "t": "v1-0.6",
        "n": 40,
        "dur": 1.6,
-       "seed": 6
+       "seed": 5
       }
      ]
     }
@@ -839,10 +837,9 @@
      "type": "unbubble",
      "dur": 0.85
     },
-    "narration": "Everybody needs their morning, kid. Own the corner.",
+    "narration": "Everybody needs a car, kid. Sell them.",
     "sub_gold": [
-     "morning,",
-     "corner."
+     "Sell"
     ],
     "actors": [
      {
@@ -947,11 +944,11 @@
      "name": "den",
      "fire": true
     },
-    "narration": "Start with one cart. Then the shop.",
+    "narration": "One car. Start this weekend.",
     "tail": 0.8,
     "sub_gold": [
-     "one",
-     "cart."
+     "One",
+     "car."
     ],
     "actors": [
      {
@@ -995,7 +992,7 @@
       "x": 700,
       "f": -1,
       "props": {
-       "r": "cup"
+       "r": "book"
       },
       "face": "proud",
       "do": [
@@ -1041,13 +1038,158 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "START WITH ONE CART.",
+      "box": "START WITH ONE.",
       "gold": [
-       "ONE"
+       "ONE."
       ]
      }
     ]
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Get your",
+   "word": "a*s",
+   "post": "off that couch. I've got a story.",
+   "kind": "any"
+  }
+ },
+ "duration": 33.6,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.68,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.68
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.24,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.68,
+   "end": 6.92
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.04,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.92,
+   "end": 8.96
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 4.41,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.96,
+   "end": 13.37
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 2.49,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.37,
+   "end": 15.86
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 2.32,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 15.86,
+   "end": 18.18
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 1.99,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 18.18,
+   "end": 20.17
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 3.89,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 20.17,
+   "end": 24.06
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 2.87,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 24.06,
+   "end": 26.93
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.68,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 26.93,
+   "end": 30.61
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.96,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 10,
+   "start": 30.61,
+   "end": 33.57
+  }
+ ],
+ "turn_time": 18.18,
+ "drop_at": 18.18,
+ "key": "2026-12-21-9",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-21T05:02:34",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v1.mp4",
+ "video_sha": "6452dda0ef563a0e551c78aabf3564a1036229b3",
+ "platform_text": {
+  "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",
+  "tiktok": "What if you opened a car dealership? Who taught you this?\n\n#business #sidehustle #cars #grandpaknows #fyp",
+  "facebook": "What if you opened a car dealership?\n\nGrandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\nWho taught you this?\n\n#business #sidehustle #cars",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T05:03:17"
 }
