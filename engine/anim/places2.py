@@ -16,6 +16,7 @@ import cairo
 from .core import clamp, lerp, mixc, rand, noise, Track
 from . import fx
 from .rig import rr
+from .acts import car_motion, wheel_point, WHEEL
 from .sets import Set, SETS, _fill_grad, _rect, _line, soft_shadow
 from .places import Outdoor, sky, skyline, tree, lit, lamp_post, ground_fill, norm_time, OPTIONS
 
@@ -145,7 +146,8 @@ class Car(Set):
         self._props_opts()
 
     def seats(self):
-        return {"driver": {"seat": [760, 1262], "f": 1, "desk": [930, 1120]}, "back": {"seat": [380, 1262], "f": 1}}
+        return {"driver": {"seat": [760, 1262], "f": 1, "desk": [930, 1120], "style": "drive", "car": True},
+                "back": {"seat": [380, 1262], "f": 1, "car": True}}
 
     def back(self, F):
         t = F.t
@@ -166,8 +168,11 @@ class Car(Set):
                 _rect(c, x, 300, 12, 1000, (0.08, 0.08, 0.1))
                 c.arc(x - 40, 300, 22, 0, 2 * math.pi); c.set_source_rgb(1, 0.8, 0.45); c.fill()
                 fx.glow_dot(g, x - 40, 300, 200, (1.0, 0.72, 0.35), 0.7)
+        bump, _ = car_motion(t)
         with F.layer(1.0) as (c, g):
             # the car body around the windows (dark), with the light of the last streetlamp sweeping over it
+            # (owner 2026-12-21: the car rides on the road: the whole body bounces, see acts.car_motion)
+            c.translate(0, bump); g.translate(0, bump)
             c.rectangle(-2500, -800, 6000, 3000)
             rr(c, 150, 620, 560, 420, 40)          # back window
             rr(c, 760, 620, 560, 420, 40)          # front window
@@ -191,10 +196,26 @@ class Car(Set):
 
     def front(self, F):
         t = F.t
+        bump, steer = car_motion(t)
         with F.layer(1.0) as (c, g):
-            # steering wheel (in front of the driver's hands)
-            c.save(); c.translate(960, 1110); c.scale(0.35, 1)
-            c.arc(0, 0, 130, 0, 2 * math.pi); c.set_source_rgb(0.05, 0.05, 0.05); c.set_line_width(40); c.stroke()
+            c.translate(0, bump); g.translate(0, bump)
+            # steering column, then the wheel (in front of the driver's hands), turning as he steers: three spokes
+            # and the leather grip seam go round with it
+            cx, cy, R = WHEEL
+            c.move_to(cx, cy); c.line_to(cx + 120, cy + 40); c.set_source_rgb(0.04, 0.04, 0.05)
+            c.set_line_width(26); c.stroke()
+            for a in (90.0, 180.0, 270.0):
+                x1, y1 = wheel_point(a, steer)
+                c.move_to(cx, cy); c.line_to(lerp(cx, x1, 0.92), lerp(cy, y1, 0.92))
+                c.set_source_rgb(0.09, 0.09, 0.10); c.set_line_width(14); c.stroke()
+            c.arc(cx, cy, 20, 0, 2 * math.pi); c.set_source_rgb(0.12, 0.12, 0.13); c.fill()
+            c.save(); c.translate(cx, cy); c.scale(0.35, 1)
+            c.arc(0, 0, R, 0, 2 * math.pi); c.set_source_rgb(0.05, 0.05, 0.05); c.set_line_width(40); c.stroke()
+            c.restore()
+            sx, sy = wheel_point(0.0, steer)          # the seam at the top shows the turn
+            c.arc(sx, sy, 9, 0, 2 * math.pi); c.set_source_rgb(0.55, 0.42, 0.25); c.fill()
+            c.save(); c.translate(cx, cy); c.scale(0.35, 1)       # dashboard light catching the rim
+            c.arc(0, 0, R + 14, -2.2, -1.2); c.set_source_rgba(0.4, 0.7, 1.0, 0.25); c.set_line_width(5); c.stroke()
             c.restore()
             # the door below the windows
             _fill_grad(c, 0, 1250, 0, 1700, [(0, 0.12, 0.13, 0.16), (1, 0.03, 0.03, 0.04)])

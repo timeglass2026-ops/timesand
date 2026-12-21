@@ -133,6 +133,46 @@ def _cigar_draw(seed, draws=((0.04, 1.0), (0.33, 0.85))):
     return out * 0.95
 
 
+# owner 2026-12-21 picked sample "S3": ONE long, calm pull on the cigar (the lips close on it, the air through the
+# leaf, the ember crackling) and a slow smoky exhale. "puff" / "draw" = the pull, "exhale" / "exhale_big" = the breath.
+def _s3_lips(rg, a=0.35):
+    L = int(0.03 * SR)
+    return _unit(_shape(rg.standard_normal(L), [(1800, 1200, 1.0)])) * _env(L, 0.0005, 0.004) * a
+
+
+def _s3_pull(seed, dur=0.55, crackle=1.4):
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 31) % (2 ** 31))
+    n = int(dur * SR)
+    u = np.linspace(0, 1, n)
+    air = _unit(_shape(rg.standard_normal(n), [(420, 300, 1.0), (1000, 600, 0.35)], hi=2200)) * np.sin(math.pi * u) ** 1.5 * 0.16
+    cr = np.zeros(n)
+    for j in range(int(30 * crackle)):
+        p = int(n * rg.beta(2, 2))
+        L = int((0.0006 + 0.0015 * rg.random()) * SR)
+        if p + L < n:
+            cr[p:p + L] += _hp_np(rg.standard_normal(L), 3000) * _env(L, 0.0001, 0.0005) * rg.random()
+    x = air + cr * 0.6 * np.sin(math.pi * u)
+    k = int(0.03 * SR)
+    x[:k] += _s3_lips(rg)[:k]
+    out = np.zeros(n + int(0.1 * SR))
+    _add(out, int(0.02 * SR), x)
+    return out / (np.sqrt((out ** 2).mean()) + 1e-9) * 0.04          # as loud as the old draws
+
+
+def _s3_exhale(seed, dur=2.0, a=1.0):
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 39) % (2 ** 31))
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    body = _unit(_shape(rg.standard_normal(n), [(480, 380, 1.0), (1100, 600, 0.5), (2300, 900, 0.18)], hi=3000))
+    env = np.clip(tt / 0.12, 0, 1) ** 1.3 * np.exp(-np.clip(tt - 0.12, 0, None) / (dur * 0.38)) * np.clip((dur - tt) / 0.2, 0, 1)
+    fl = 1 + 0.1 * _unit(_lp_np(rg.standard_normal(n), 7))
+    pf = np.zeros(n)
+    L = int(0.025 * SR)
+    pf[:L] = _lp_np(rg.standard_normal(L), 900) * _env(L, 0.001, 0.006) * 1.5
+    x = body * env * fl * 0.45 + pf
+    return x / (np.sqrt((x ** 2).mean()) + 1e-9) * 0.064 * a        # as loud as the old exhale
+
+
 def _blow(seed):
     """the smoke blown UP through pursed lips (the way into the story, owner 2026-12-21): a soft 'p' as the lips
     part, then a focused stream of breath ('fhooo'), higher and steadier than a relaxed exhale, dying away"""
@@ -198,10 +238,13 @@ def _smoke_swell(seed, reverse=False):
 
 # the coughs (times in seconds from the start of the fit): the act (anim.acts.Cough) moves the body on the
 # same bursts. bursts = [(t, strength)], clear = a throat clear at t (or None), len = the whole fit
+# owner 2026-12-21 picked sample "K3": a real recorded cough (CC0, freesound FrostyFrost #348364, anim/sfx/
+# cough-cc0.ogg) played 0.84x slower = a deeper, older chest. The bursts below are measured on that recording.
+COUGH_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx", "cough-cc0.ogg")
+COUGH_DEEPEN = 0.84
+COUGH_LEAD = 0.15                     # silence before the recording (the act takes its breath there)
 COUGHS = (
-    {"gasp": 0.15, "bursts": [(0.17, 1.0), (0.50, 0.80)], "clear": 0.92, "len": 1.32},
-    {"gasp": 0.17, "bursts": [(0.19, 1.0), (0.49, 0.84), (0.76, 0.62)], "clear": None, "len": 1.18},
-    {"gasp": 0.13, "bursts": [(0.15, 0.95)], "clear": 0.52, "len": 0.98},
+    {"gasp": 0.15, "bursts": [(0.17, 1.0), (0.64, 0.64), (1.05, 0.39)], "clear": None, "len": 1.45},
 )
 
 
@@ -264,7 +307,35 @@ def _throat_clear(seed):
 
 
 def _cough(variant):
-    pat = cough_pattern(variant)
+    try:
+        return _cough_k3()
+    except Exception:                 # no soundfile / file missing: the old synthesised fit
+        return _cough_synth(variant)
+
+
+def _cough_k3():
+    import soundfile as sf
+    a, sr = sf.read(COUGH_FILE)
+    a = np.asarray(a, dtype=np.float64)
+    if a.ndim > 1:
+        a = a.mean(1)
+    if sr != SR:
+        a = resample(a, SR, sr)
+    n = int(len(a) / COUGH_DEEPEN)
+    x = np.interp(np.arange(n) * COUGH_DEEPEN, np.arange(len(a)), a)
+    x = x / (np.abs(x).max() + 1e-9) * 0.58
+    return np.concatenate([np.zeros(int(COUGH_LEAD * SR)), x, np.zeros(int(0.15 * SR))])
+
+
+SYNTH_COUGHS = (
+    {"gasp": 0.15, "bursts": [(0.17, 1.0), (0.50, 0.80)], "clear": 0.92, "len": 1.32},
+    {"gasp": 0.17, "bursts": [(0.19, 1.0), (0.49, 0.84), (0.76, 0.62)], "clear": None, "len": 1.18},
+    {"gasp": 0.13, "bursts": [(0.15, 0.95)], "clear": 0.52, "len": 0.98},
+)
+
+
+def _cough_synth(variant):
+    pat = SYNTH_COUGHS[int(variant) % len(SYNTH_COUGHS)]
     sd = int(variant) * 1.37 + 0.5
     out = np.zeros(int((pat["len"] + 0.3) * SR))
     g = _gasp(sd, pat["gasp"])
@@ -356,13 +427,13 @@ def make(name, seed=0.0):
         laugh = np.clip(np.sin(2 * math.pi * tt / 3.1), 0, 1) ** 6 * (0.6 + 0.4 * np.sin(2 * math.pi * 9 * tt))
         out = x * (mod * 0.6 + laugh * 1.2) * 0.6
     elif name == "exhale":                     # the smoke breathed out (owner 2026-12-15: the cigar is heard)
-        out = _exhale2(seed)
+        out = _s3_exhale(seed)
     elif name == "exhale_big":                 # a big plume blown into the room
-        out = _exhale2(seed, big=True)
-    elif name == "puff":                       # two short draws on the cigar: lips, air through the leaf, ember
-        out = _cigar_draw(seed)
-    elif name == "draw":                       # one quick pull on the cigar (the way into the story)
-        out = _cigar_draw(seed, draws=((0.02, 1.0),))[:int(0.45 * SR)]
+        out = _s3_exhale(seed, 2.4, 1.4)
+    elif name == "puff":                       # owner's pick S3: one long, calm pull (lips, leaf, ember crackle)
+        out = _s3_pull(seed)
+    elif name == "draw":                       # the pull on the cigar before the story (S3, a little shorter)
+        out = _s3_pull(seed, 0.45)
     elif name == "blow":                       # the smoke blown up through pursed lips (the way into the story)
         out = _blow(seed)
     elif name == "smoke":                      # the cigar smoke fills the frame (the story comes out of it)

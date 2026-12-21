@@ -21,6 +21,14 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 > EFFECTS (engine/anim/vfx.py): give every film 2-3 "vfx" moments that fit the story: "disintegrate" (+actor) when
 > someone is gone, "frost" on loneliness, "glitch" on phones/rat race, "light_leak" on happy memories, "flash" or
 > "money_rain" on big money, "snow"/"petals"/"embers" for atmosphere, "film_burn" on a hard memory cut.
+> BREAKING (owner 2026-12-21 "nyugodtan törhet szét valami darabokra"): "shatter" (+actor, "from": -1|1) = the
+> figure cracks and breaks into pieces that fall to the floor (a marriage, a dad who is gone, "too late");
+> "glass_break" ("t", "at": [x, y]) = the whole picture cracks like glass and falls apart (the moment everything
+> changes - put it in the last second of the shot before the cut). Use one of them in most sad films.
+> ACTIONS THAT ARE REALLY DONE (owner 2026-12-21 "csinálják is"): when the narration says it, the figures DO it:
+> "dribble" / "toss" / "kick" ("to": x) / "throw" ("to": [x, y], "caught": true) + "catch" (ball play with a real
+> bouncing ball), driving = `car` set + seat "driver" (hands on the turning wheel, the car rides the road),
+> walk/run with "speed" (steps scale by themselves), "turn", "sit_down", "fall", "cheer", "reach", "point".
 
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
 - UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
