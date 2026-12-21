@@ -691,19 +691,24 @@ class Sit(Keyed):
             p["r_sh"], p["r_el"] = 40 + 10 * k, 100 - 20 * k
             p["l_sh"], p["l_el"] = 20 + 30 * k, 60 + 40 * k
         elif st in ("floor", "floor_phone"):
-            p["rot"], p["lean"], p["neck"] = 0, 8 + 1.0 * br, 6 if st == "floor" else 28
+            # owner 2026-12-21 ("rendesen üljön"): a child sitting properly on the rug - back upright, knees up,
+            # feet flat near the hips; listening he looks up at Grandpa, with the phone his head goes down to it
+            p["rot"] = 0
+            p["lean"] = (-3 if st == "floor" else 10) + 1.2 * br
+            p["neck"] = (-10 + 3 * fbm(t * 0.3, sd + 4)) if st == "floor" else 30
         if st in ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh"):
             self._legs(p, st, t, sd)
-        if st == "floor":
+        if st == "floor":                       # arms round the knees, hands clasped on the shins
             J = fk(b, p)
-            for s in ("l", "r"):
-                kx, ky = J[s + "_knee"]
-                solve_arm(b, p, s, (kx + self.f * b.limb_w * 0.3, ky + b.limb_w * (0.2 if s == "l" else 0.6)))
-        elif st == "floor_phone":
+            for s_ in ("l", "r"):
+                kx, ky = J[s_ + "_knee"]
+                solve_arm(b, p, s_, (kx + self.f * b.limb_w * 0.15, ky + b.h * (0.07 if s_ == "l" else 0.09)))
+        elif st == "floor_phone":               # forearms on the knees, the phone held up in both hands
             J = fk(b, p)
             kx, ky = J["r_knee"]
-            solve_arm(b, p, "r", (kx - self.f * b.h * 0.02, ky - b.h * 0.10 + b.h * 0.004 * math.sin(t * 1.3)))
-            solve_arm(b, p, "l", (kx - self.f * b.h * 0.05, ky - b.h * 0.06))
+            bob = b.h * 0.004 * math.sin(t * 1.3)
+            solve_arm(b, p, "r", (kx + self.f * b.h * 0.035, ky - b.h * 0.015 + bob))
+            solve_arm(b, p, "l", (kx + self.f * b.h * 0.005, ky + b.h * 0.005 + bob))
         return p
 
     def _legs(self, p, st, t, sd):
@@ -711,9 +716,10 @@ class Sit(Keyed):
         b = self.body
         g = self.gy(self.seat[0])
         f = self.f
-        if st in ("floor", "floor_phone"):
-            solve_leg(b, p, "l", (self.seat[0] + f * b.h * 0.27, g - b.ankle_h), 90.0)
-            solve_leg(b, p, "r", (self.seat[0] + f * b.h * 0.31, g - b.ankle_h), 90.0)
+        if st in ("floor", "floor_phone"):     # knees up, feet flat on the rug close to him
+            up = (f * 0.55, -0.85)
+            solve_leg(b, p, "l", (self.seat[0] + f * b.h * 0.17, g - b.ankle_h), 90.0, pole=up)
+            solve_leg(b, p, "r", (self.seat[0] + f * b.h * 0.20, g - b.ankle_h), 90.0, pole=up)
             return
         reach = float(self.spec.get("feet", 0.24 if st != "boss" else 0.27))
         solve_leg(b, p, "l", (self.seat[0] + f * b.h * reach, g - b.ankle_h), 90.0)

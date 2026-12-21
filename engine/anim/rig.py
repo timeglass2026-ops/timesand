@@ -164,13 +164,15 @@ def ik2(root, target, a, b, pole):
     return best[1]
 
 
-def solve_leg(body, p, side, ankle, foot_abs=None):
-    """set the leg channels so the ankle reaches `ankle` (knee bends forward). foot_abs: down-based foot angle."""
+def solve_leg(body, p, side, ankle, foot_abs=None, pole=None):
+    """set the leg channels so the ankle reaches `ankle` (knee bends forward). foot_abs: down-based foot angle.
+    pole: (x, y) direction the knee should point to (default forward, a little down)"""
     f = p.get("f", 1)
     hip = (p["x"], p["y"])
     rot = p["rot"]
-    pole = dir_down(90 - rot, f)                      # knees point forward
-    pole = (pole[0] * 1.0, pole[1] * 1.0 + 0.15)
+    if pole is None:
+        pole = dir_down(90 - rot, f)                  # knees point forward
+        pole = (pole[0] * 1.0, pole[1] * 1.0 + 0.15)
     K = ik2(hip, ankle, body.thigh, body.shin, pole)
     a_th = _down_angle(K[0] - hip[0], K[1] - hip[1], f)
     # the real ankle after clamping (target may be out of reach)
