@@ -359,7 +359,7 @@
     "text": [
      {
       "t": 0.2,
-      "dur": 2.0,
+      "dur": 2,
       "big": "1981",
       "sub": "FRIDAY, 6 PM",
       "y": 560,
@@ -504,7 +504,7 @@
         "t": "v1-1.0",
         "do": "gesture",
         "kind": "count",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -710,7 +710,7 @@
         "cool"
        ],
        [
-        1.0,
+        1,
         "smile"
        ]
       ]
@@ -783,7 +783,7 @@
      "fire": true,
      "rain": 0.4
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Take the Friday. Forty bucks won't visit you.",
     "mood": "cold",
     "sub_gold": [
@@ -884,7 +884,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.1
   },
   {
@@ -901,7 +901,7 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 3.0,
+   "dur": 3,
    "words": 8,
    "hook": false,
    "turn": false,
@@ -980,7 +980,7 @@
  "drop_at": 24.28,
  "key": "2026-12-21-3",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T03:39:41",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v2.mp4",
  "video_sha": "56095e5640edc88bc3eaff67cf9d174a61e18040",
@@ -990,6 +990,6 @@
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T06:19:23",
+ "updated": "2026-12-21T08:14:25",
  "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }
