@@ -78,6 +78,10 @@ PRESETS = {
     "nagyapa": {"prosody": [("am_michael", 1.0)], "timbre": [("am_michael", 0.5), ("am_onyx", 0.5)],
                 "lang": "en-us", "speed": 0.88, "pitch": 0.84, "spread": 1.2, "husk": 0.0, "accent": 0,
                 "pause": _PAUSE},
+    # HUNGARIAN channel (owner 2026-12-21): Kokoro has no Hungarian -> Piper hu_HU-imre (anim/voice_hu.py), made older
+    # and deeper by slowed playback (deep = pitch and formants together); chain() adds the same mic, room and level.
+    "nagyapa_hu": {"engine": "piper", "model": "hu_HU-imre-medium", "lang": "hu", "speed": 0.92, "deep": 0.88,
+                   "pitch": 1.0, "noise": 0.6, "noise_w": 0.75, "sentence_gap": 0.12, "pause": _PAUSE},
 }
 DEFAULT = "nagyapa"           # the owner's pick (2026-12-15); config.json "grandpa_voice" can still override it
 
@@ -245,6 +249,7 @@ def preset(p):
 
 # ------------------------------------------------------------------ text -> phonemes
 _SPOKEN = re.compile(r"[A-Za-z0-9]")
+_SPOKEN_ANY = re.compile(r"[^\W_]")                      # any letter or digit (Hungarian too)
 _TH = {"ðə": "də", "ðɪ": "dɪ", "ðiː": "diː", "ðæt": "dæt", "ðɪs": "dɪs", "ðɛm": "dɛm", "ðoʊz": "doʊz",
        "ðiːz": "diːz", "ðeɪ": "deɪ", "ðɛɹ": "dɛɹ", "ðɛn": "dɛn", "ðæn": "dæn"}
 _V = "aeiouæɑɒɔəɚɛɜɪʊʌɐᵻː"
@@ -465,6 +470,12 @@ def lines(texts, preset=None, moods=None, cache=None, seed=0, speed=None):
     texts = [(t or "").strip() for t in texts]
     moods = list(moods or [None] * len(texts))
     moods += [None] * (len(texts) - len(moods))
+    if p.get("engine") == "piper":                          # the Hungarian channel (anim/voice_hu.py)
+        from . import voice_hu
+        q = dict(p, speed=speed or p.get("speed", 0.92))
+        clips, gaps, words = voice_hu.lines(texts, q, moods, cache, MOODS, _fallback_pause, _mark, _word_times,
+                                            _SPOKEN_ANY)
+        return _finish(texts, clips, gaps, words)
     key = None
     if cache:
         key = hashlib.sha1(json.dumps([texts, p, moods, speed, VERSION], sort_keys=True, default=str)
