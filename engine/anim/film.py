@@ -53,6 +53,7 @@ import cairo
 import numpy as np
 
 from .core import W, H, WIDE, TS, ASPECT, map_xy, clamp, lerp, ease, smoothstep, rand, noise, Track
+from . import lux
 from . import thread, fx, sets, text, audio, smoke
 from . import rig
 from .acts import Actor
@@ -170,6 +171,8 @@ class Shot:
         clear(gsurf, (0, 0, 0, 0))
         self.set._t = t
         F = Frame(surf, gsurf, self.cam, t, self, gt)
+        F.lux = lux.settings(self)                  # owner 2026-12-21: shadows, rim light, soft backgrounds, smoky air
+        F.dof_r = float(self.spec.get("dof", lux.dof_radius(F, F.lux))) if F.lux else 0.0
         self.set.back(F)
         order = sorted(self.actors.values(), key=lambda a: float(a.spec.get("z", 0)))
         drawn = []
@@ -183,7 +186,7 @@ class Shot:
                     # a sitter fading away (a memory, a ghost): the chair stays solid, its arm is drawn after her
                     front = ex.pop("before_near_arm", None) if ap < 0.999 else None
                     if ap > 0.01:
-                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=ex)
+                        J, p, ex = self._draw_lit(F, c, g, a, t, ap, ex)
                         drawn.append((a, J, p, ex))
                     if front is not None:
                         front(c)
@@ -191,7 +194,7 @@ class Shot:
         with F.layer(1.0) as (c, g):
             for a in order:
                 if not a.spec.get("behind_front", True) and not getattr(a, "hidden", False):
-                    J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a, t))
+                    J, p, ex = self._draw_lit(F, c, g, a, t, 1.0, self._extra(a, t))
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
                 self._smoke(c, g, a, t, ex)
@@ -199,6 +202,7 @@ class Shot:
             with F.layer(1.0) as (c, g):
                 thread.paint(c, g, self, t, drawn)
         self.set.light(F)
+        lux.air(F, F.lux)
         with F.layer(1.0) as (c, g):
             for item in self.fx.get("sparks", []):
                 fx.sparks(c, g, t, *item)
@@ -223,6 +227,22 @@ class Shot:
         return F
 
     GRANDPA_LOOKS = ("grandpa", "grandpa_cane", "grandpa_free", "grandpa_bare")
+
+    def _draw_lit(self, F, c, g, a, t, ap, ex):
+        """an actor with the light pass (anim/lux.py): cast shadow, contact shadow, rim light"""
+        if F.lux is None or a.spec.get("lux") is False:
+            return a.draw(c, t, glow=g, alpha=ap, extra=ex)
+        contact = None
+        try:
+            J = rig.fk(a.body, a.pose_at(t))
+            low = max(("l_toe", "r_toe", "l_ankle", "r_ankle"), key=lambda k: J[k][1])
+            x = (J["l_toe"][0] + J["r_toe"][0]) * 0.5
+            gy = self.set.ground(x, t)
+            if gy is not None and abs(J[low][1] - gy) < a.body.h * 0.12:
+                contact = (x, gy, a.body.h * 0.30)
+        except Exception:
+            contact = None
+        return lux.lit(F, c, g, lambda cc: a.draw(cc, t, glow=g, alpha=ap, extra=ex), F.lux, contact=contact)
 
     def speaker(self):
         """who moves his lips to the narration in this shot: an actor with "talks": true, else old Grandpa when
@@ -288,6 +308,7 @@ class Shot:
         self.cam.cutins = [(tb - 0.04, 0.16, (hx, hy + a.body.head_r * 0.6))]
 
     film_punch_in = None
+    film_lux = None
 
     talk_env = None
 
@@ -684,6 +705,7 @@ class Film:
         for sh, d in zip(self.shots, self.durs):
             sh.wide_zoom = spec.get("wide_zoom")
             sh.film_punch_in = spec.get("punch_in")
+            sh.film_lux = spec.get("lux")
             sh.finalize(d)
             if self.palette and "palette" not in sh.spec:
                 sh.grade = sh.grade.then(fx.PALETTES[self.palette]) if sh.grade else fx.PALETTES[self.palette]
