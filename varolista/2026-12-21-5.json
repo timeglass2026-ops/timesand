@@ -923,7 +923,7 @@
  "drop_at": 23.94,
  "key": "2026-12-21-5",
  "version": 3,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T03:49:19",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v3.mp4",
  "video_sha": "af25a03bcecc70db8f00d3967d66c98ac732174b",
@@ -933,8 +933,13 @@
   "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T13:39:18",
+ "updated": "2026-12-21T14:32:10",
  "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
  "save_sha": "10b5cbe8cfc041aef7a5b5185b1f488bf0be7ebb",
- "when": "2026-12-23T12:38:00"
+ "when": "2026-12-23T12:38:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-23T12:38:00"
+ },
+ "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon."
 }

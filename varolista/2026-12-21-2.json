@@ -1161,24 +1161,24 @@
    }
   ],
   "opener": {
-   "pre": "Well, I'll be",
-   "word": "d*mned.",
-   "post": "You actually looked up. Stay. This is good.",
-   "kind": "any"
+   "pre": "",
+   "word": "D*mn",
+   "post": "kids. Forty dollars on snacks?",
+   "kind": "money"
   }
  },
- "duration": 38.5,
+ "duration": 36.8,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.68,
-   "words": 12,
+   "dur": 2.99,
+   "words": 6,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.68
+   "end": 2.99
   },
   {
    "type": "film",
@@ -1188,8 +1188,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.68,
-   "end": 7.57
+   "start": 2.99,
+   "end": 5.88
   },
   {
    "type": "film",
@@ -1199,8 +1199,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.57,
-   "end": 10.57
+   "start": 5.88,
+   "end": 8.88
   },
   {
    "type": "film",
@@ -1210,8 +1210,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.57,
-   "end": 16.68
+   "start": 8.88,
+   "end": 14.99
   },
   {
    "type": "film",
@@ -1221,8 +1221,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 16.68,
-   "end": 20.71
+   "start": 14.99,
+   "end": 19.02
   },
   {
    "type": "film",
@@ -1232,8 +1232,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 20.71,
-   "end": 23.84
+   "start": 19.02,
+   "end": 22.15
   },
   {
    "type": "film",
@@ -1243,8 +1243,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 23.84,
-   "end": 27.44
+   "start": 22.15,
+   "end": 25.75
   },
   {
    "type": "film",
@@ -1254,8 +1254,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 27.44,
-   "end": 30.02
+   "start": 25.75,
+   "end": 28.33
   },
   {
    "type": "film",
@@ -1265,8 +1265,8 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 30.02,
-   "end": 34.22
+   "start": 28.33,
+   "end": 32.53
   },
   {
    "type": "film",
@@ -1276,26 +1276,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 34.22,
-   "end": 38.47
+   "start": 32.53,
+   "end": 36.78
   }
  ],
- "turn_time": 34.22,
- "drop_at": 34.22,
+ "turn_time": 32.53,
+ "drop_at": 32.53,
  "key": "2026-12-21-2",
- "version": 3,
+ "version": 4,
  "status": "approved",
  "created": "2026-12-21T03:34:53",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v3.mp4",
- "video_sha": "c7bd00c3f00f1b7602bc4e6558085a4d52f269b7",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v4.mp4",
+ "video_sha": "d44b4fc460411b2fd0b51edfc8b37736519f51a9",
  "platform_text": {
   "youtube": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat. What's one hour you'd take back?\n\n#grandpaknows #nevergiveup #grandma #lovestory #selfmade",
   "tiktok": "I came with eleven dollars. Nobody waited. What would you do with that hour?\n\n#grandma #lovestory #selfmade #grandpaknows #fyp",
   "facebook": "I came with eleven dollars. Nobody waited.\n\n1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.\n\nWhat would you do with that hour?\n\n#grandma #lovestory #selfmade",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.2-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:32.5-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T11:42:34",
- "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
- "save_sha": "2c188e0b100caa5c4fd56aa416022b0f0844b1b5",
+ "updated": "2026-12-21T15:19:56",
+ "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+ "save_sha": "9dbc27970d639e9eebb0b1c859af446aeb550338",
  "when": "2026-12-22T12:33:00"
 }

@@ -739,7 +739,7 @@
  "drop_at": 22.75,
  "key": "2026-12-21-7",
  "version": 3,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T03:59:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v3.mp4",
  "video_sha": "c44a3b088fbe247c46debba0752d1dbc59053b5a",
@@ -749,8 +749,13 @@
   "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T14:06:34",
+ "updated": "2026-12-21T14:32:10",
  "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
  "save_sha": "598844f5bbca6a12bc3bd0ce2fa31ac05ded11b1",
- "when": "2026-12-24T12:36:00"
+ "when": "2026-12-24T12:36:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-24T12:36:00"
+ },
+ "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon."
 }

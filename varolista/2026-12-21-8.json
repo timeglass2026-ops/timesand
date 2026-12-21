@@ -805,7 +805,7 @@
  "drop_at": 23.65,
  "key": "2026-12-21-8",
  "version": 3,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T04:03:23",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v3.mp4",
  "video_sha": "516b057e097747ae23ac50266567054b7355af20",
@@ -815,8 +815,13 @@
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T12:49:02",
+ "updated": "2026-12-21T14:32:10",
  "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
  "save_sha": "f28fc2cdb18042d44927cda3cfc7fd1bbdc85d38",
- "when": "2026-12-24T16:10:00"
+ "when": "2026-12-24T16:10:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-24T16:10:00"
+ },
+ "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon."
 }

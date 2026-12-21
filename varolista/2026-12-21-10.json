@@ -1050,24 +1050,24 @@
    }
   ],
   "opener": {
-   "pre": "Holy",
-   "word": "sh*t,",
-   "post": "look at your bank app. Sit. Let me teach you.",
-   "kind": "money"
+   "pre": "Well, I'll be",
+   "word": "d*mned.",
+   "post": "You actually looked up. Stay. This is good.",
+   "kind": "any"
   }
  },
- "duration": 34.4,
+ "duration": 34.6,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.18,
+   "dur": 4.39,
    "words": 12,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.18
+   "end": 4.39
   },
   {
    "type": "film",
@@ -1077,8 +1077,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.18,
-   "end": 7.63
+   "start": 4.39,
+   "end": 7.84
   },
   {
    "type": "film",
@@ -1088,8 +1088,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.63,
-   "end": 9.87
+   "start": 7.84,
+   "end": 10.08
   },
   {
    "type": "film",
@@ -1099,8 +1099,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.87,
-   "end": 13.66
+   "start": 10.08,
+   "end": 13.87
   },
   {
    "type": "film",
@@ -1110,8 +1110,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.66,
-   "end": 16.56
+   "start": 13.87,
+   "end": 16.77
   },
   {
    "type": "film",
@@ -1121,8 +1121,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.56,
-   "end": 18.8
+   "start": 16.77,
+   "end": 19.01
   },
   {
    "type": "film",
@@ -1132,8 +1132,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 18.8,
-   "end": 23.56
+   "start": 19.01,
+   "end": 23.77
   },
   {
    "type": "film",
@@ -1143,8 +1143,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 23.56,
-   "end": 26.68
+   "start": 23.77,
+   "end": 26.89
   },
   {
    "type": "film",
@@ -1154,8 +1154,8 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 26.68,
-   "end": 30.74
+   "start": 26.89,
+   "end": 30.95
   },
   {
    "type": "film",
@@ -1165,26 +1165,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 30.74,
-   "end": 34.37
+   "start": 30.95,
+   "end": 34.58
   }
  ],
- "turn_time": 16.56,
- "drop_at": 16.56,
+ "turn_time": 16.77,
+ "drop_at": 16.77,
  "key": "2026-12-21-10",
- "version": 2,
+ "version": 3,
  "status": "approved",
  "created": "2026-12-21T05:14:13",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v2.mp4",
- "video_sha": "47062daafc401527ea98f884e6e4a5a221cca8bb",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v3.mp4",
+ "video_sha": "afd277ebf1e439554582f43d17857ae015f56a92",
  "platform_text": {
   "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
   "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
   "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T11:11:21",
- "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
- "save_sha": "cd6449aa5dc263522d53772a1f0db31e0ae064c0",
+ "updated": "2026-12-21T14:48:25",
+ "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+ "save_sha": "d338b384d59d0fc1c5f0b9aa24b280fda1ecc4eb",
  "when": "2026-12-21T15:48:00"
 }
