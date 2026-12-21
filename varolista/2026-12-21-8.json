@@ -704,24 +704,24 @@
    }
   ],
   "opener": {
-   "pre": "Don't give me that",
-   "word": "cr*p.",
-   "post": "'Next year.' I heard that for forty years.",
-   "kind": "any"
+   "pre": "What the",
+   "word": "h*ll",
+   "post": "are you saving for? 'Later'? Later's a liar.",
+   "kind": "money"
   }
  },
- "duration": 31.4,
+ "duration": 31.5,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.67,
-   "words": 13,
+   "dur": 4.76,
+   "words": 11,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.67
+   "end": 4.76
   },
   {
    "type": "film",
@@ -731,8 +731,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.67,
-   "end": 7.53
+   "start": 4.76,
+   "end": 7.62
   },
   {
    "type": "film",
@@ -742,8 +742,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.53,
-   "end": 10.63
+   "start": 7.62,
+   "end": 10.72
   },
   {
    "type": "film",
@@ -753,8 +753,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.63,
-   "end": 15.85
+   "start": 10.72,
+   "end": 15.94
   },
   {
    "type": "film",
@@ -764,8 +764,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.85,
-   "end": 20.41
+   "start": 15.94,
+   "end": 20.5
   },
   {
    "type": "film",
@@ -775,8 +775,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 20.41,
-   "end": 23.81
+   "start": 20.5,
+   "end": 23.9
   },
   {
    "type": "film",
@@ -786,8 +786,8 @@
    "hook": false,
    "turn": true,
    "i": 6,
-   "start": 23.81,
-   "end": 26.25
+   "start": 23.9,
+   "end": 26.34
   },
   {
    "type": "film",
@@ -797,26 +797,26 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 26.25,
-   "end": 31.37
+   "start": 26.34,
+   "end": 31.46
   }
  ],
- "turn_time": 23.81,
- "drop_at": 23.81,
+ "turn_time": 23.9,
+ "drop_at": 23.9,
  "key": "2026-12-21-8",
  "version": 4,
  "status": "approved",
  "created": "2026-12-21T04:03:23",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v4.mp4",
- "video_sha": "33124761ec1e6dac00e2b5465854e89e79b272a2",
+ "video_sha": "919f186066e87f141daa4b2fb7910b6161634661",
  "platform_text": {
   "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
   "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T17:40:58",
+ "updated": "2026-12-21T18:10:19",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "81da78b7c53094ad6957fdf98e09eebb66d9eb9e",
- "when": "2026-12-26T12:24:00"
+ "save_sha": "f5f68f140eb87fcab99d14390494e652687dac84",
+ "when": "2026-12-26T15:58:00"
 }
