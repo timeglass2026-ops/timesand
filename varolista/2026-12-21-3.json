@@ -979,8 +979,8 @@
  "turn_time": 24.65,
  "drop_at": 24.65,
  "key": "2026-12-21-3",
- "version": 3,
- "status": "pending",
+ "version": 2,
+ "status": "rerender",
  "created": "2026-12-21T03:39:41",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v3.mp4",
  "video_sha": "905ea10fd94ab5b64699d5904968c4c305d149f5",
@@ -990,6 +990,12 @@
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:11:15",
- "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
+ "updated": "2026-12-21T09:12:44",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
+ "when": "2026-12-22T16:01:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-22T16:01:00"
+ },
+ "feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
 }

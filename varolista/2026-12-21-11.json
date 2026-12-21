@@ -1276,8 +1276,8 @@
  "turn_time": 30.0,
  "drop_at": 30.0,
  "key": "2026-12-21-11",
- "version": 2,
- "status": "pending",
+ "version": 1,
+ "status": "rerender",
  "created": "2026-12-21T05:26:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v2.mp4",
  "video_sha": "95f3bd8600042a0a9a1c320e5a4f9d4be1e2a70a",
@@ -1287,6 +1287,11 @@
   "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:30.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T08:42:52",
- "last_feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
+ "updated": "2026-12-21T09:12:44",
+ "when": "2026-12-21T19:35:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-21T19:35:00"
+ },
+ "feedback": "Owner 2026-12-21 13:58: approved the spectacular sample - replace all waiting films with the new look."
 }
