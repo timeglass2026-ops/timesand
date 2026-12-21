@@ -1,6 +1,6 @@
 {
  "stock": 29,
- "checked": "2026-12-21T06:46:06",
+ "checked": "2026-12-21T07:50:26",
  "platforms": [
   "youtube",
   "facebook",
@@ -3465,7 +3465,7 @@
   },
   {
    "key": "2026-12-21-6",
-   "status": "rerender",
+   "status": "pending",
    "title": "Same pay. One went home at six. Who won?",
    "caption": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.",
    "hashtags": [
@@ -3475,26 +3475,26 @@
     "grandpaknows",
     "whowins"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v1.mp4",
-   "video_sha": "9aa5a94415431742a22cf94925d8d89da48d7f14",
-   "feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v2.mp4",
+   "video_sha": "20de51dd91016a1a7453df72cd9d9be4861b21db",
+   "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
    "note": "Kitalált történet. Két élet, ugyanaz a kezdet. Helyszínek: 1976-os iroda, autó szürkületben, otthon karácsonykor, tetőterasz éjjel.",
    "format": "film",
    "created": "2026-12-21T03:54:41",
-   "updated": "2026-12-21T05:36:02",
-   "duration": 35.6,
+   "updated": "2026-12-21T07:25:41",
+   "duration": 39.5,
    "platform_text": {
     "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
     "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
     "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.1-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 25.07
+   "drop_at": 27.9
   },
   {
    "key": "2026-12-21-7",
-   "status": "rerender",
+   "status": "pending",
    "title": "How many Sunday calls does your mom have left?",
    "caption": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.",
    "hashtags": [
@@ -3504,26 +3504,26 @@
     "grandpaknows",
     "familytime"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v1.mp4",
-   "video_sha": "1d3ec5378dd6f23110f27e69f6e82586e95acdd6",
-   "feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v2.mp4",
+   "video_sha": "d32eb54e366c0a4ccce6e5c7ca306c0873ed8ade",
+   "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
    "note": "Kitalált történet. 52 vasárnap/év, ~10 év = 520 hívás. Helyszínek: éjszakai autó (csörgő telefon), otthon, kórház, temető ködben.",
    "format": "film",
    "created": "2026-12-21T03:59:08",
-   "updated": "2026-12-21T05:36:02",
-   "duration": 29.9,
+   "updated": "2026-12-21T07:38:02",
+   "duration": 31.9,
    "platform_text": {
     "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
     "tiktok": "How many Sunday calls does your mom have left? Who is waiting for you to look up?\n\n#mom #callyourmom #regret #grandpaknows #fyp",
     "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.8-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 21.76
+   "drop_at": 22.96
   },
   {
    "key": "2026-12-21-8",
-   "status": "rerender",
+   "status": "pending",
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "caption": "Frankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.",
    "hashtags": [
@@ -3533,22 +3533,22 @@
     "grandpaknows",
     "compoundinterest"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v1.mp4",
-   "video_sha": "78a73ef610998093ce2e1a26fd93484ea91ecfaa",
-   "feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v2.mp4",
+   "video_sha": "ba3c71291fe74e44bc9cc470dfd0ee4c437f63aa",
+   "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
    "note": "Kitalált történet. $200/hó, 40 év, évi ~10% (S&P 500 hosszú távú átlaga osztalékkal, példa, nem tanács): kb. $1.26M. Helyszínek: utca (fényes autó), diner, lépcső-metafora érmékkel, tetőterasz.",
    "format": "film",
    "created": "2026-12-21T04:03:23",
-   "updated": "2026-12-21T05:36:02",
-   "duration": 29.6,
+   "updated": "2026-12-21T07:50:25",
+   "duration": 31.4,
    "platform_text": {
     "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
     "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
     "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 22.83
+   "drop_at": 23.81
   },
   {
    "key": "2026-12-21-9",

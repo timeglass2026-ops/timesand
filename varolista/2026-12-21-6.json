@@ -847,57 +847,57 @@
    }
   ],
   "opener": {
-   "pre": "",
-   "word": "D*mn",
-   "post": "kids. Forty dollars on snacks?",
+   "pre": "What the",
+   "word": "f*ck",
+   "post": "is a 'subscription'? You pay every month for WHAT?",
    "kind": "money"
   }
  },
- "duration": 35.6,
+ "duration": 39.5,
  "timeline": [
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 2.99,
-   "words": 6,
+   "set": "den",
+   "dur": 4.83,
+   "words": 12,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 2.99
+   "end": 4.83
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.63,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 2.99,
-   "end": 6.62
+   "start": 4.83,
+   "end": 8.46
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 2.69,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.62,
-   "end": 9.31
+   "start": 8.46,
+   "end": 11.15
   },
   {
    "type": "film",
    "set": "office",
-   "dur": 2.99,
+   "dur": 3.98,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.31,
-   "end": 12.3
+   "start": 11.15,
+   "end": 15.13
   },
   {
    "type": "film",
@@ -907,8 +907,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 12.3,
-   "end": 14.89
+   "start": 15.13,
+   "end": 17.72
   },
   {
    "type": "film",
@@ -918,8 +918,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 14.89,
-   "end": 18.84
+   "start": 17.72,
+   "end": 21.67
   },
   {
    "type": "film",
@@ -929,8 +929,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 18.84,
-   "end": 22.3
+   "start": 21.67,
+   "end": 25.13
   },
   {
    "type": "film",
@@ -940,46 +940,46 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 22.3,
-   "end": 25.07
+   "start": 25.13,
+   "end": 27.9
   },
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 6.03,
+   "set": "den",
+   "dur": 7.17,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 25.07,
-   "end": 31.1
+   "start": 27.9,
+   "end": 35.07
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 4.47,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 31.1,
-   "end": 35.57
+   "start": 35.07,
+   "end": 39.54
   }
  ],
- "turn_time": 25.07,
- "drop_at": 25.07,
+ "turn_time": 27.9,
+ "drop_at": 27.9,
  "key": "2026-12-21-6",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-21T03:54:41",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v1.mp4",
- "video_sha": "9aa5a94415431742a22cf94925d8d89da48d7f14",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v2.mp4",
+ "video_sha": "20de51dd91016a1a7453df72cd9d9be4861b21db",
  "platform_text": {
   "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
   "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
   "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.1-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T05:36:02",
- "feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-21T07:25:41",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }

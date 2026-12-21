@@ -638,57 +638,57 @@
    }
   ],
   "opener": {
-   "pre": "Stop that",
-   "word": "cr*p",
-   "post": "and look at me. I'm eighty. Listen.",
-   "kind": "any"
+   "pre": "Your boss doesn't give a",
+   "word": "d*mn",
+   "post": "about you. Your kids do.",
+   "kind": "time"
   }
  },
- "duration": 29.9,
+ "duration": 31.9,
  "timeline": [
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 3.95,
-   "words": 10,
+   "set": "den",
+   "dur": 4.16,
+   "words": 11,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.95
+   "end": 4.16
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.53,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.95,
-   "end": 7.48
+   "start": 4.16,
+   "end": 7.69
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 2.17,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.48,
-   "end": 9.65
+   "start": 7.69,
+   "end": 9.86
   },
   {
    "type": "film",
    "set": "car",
-   "dur": 3.81,
+   "dur": 4.8,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.65,
-   "end": 13.46
+   "start": 9.86,
+   "end": 14.66
   },
   {
    "type": "film",
@@ -698,8 +698,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.46,
-   "end": 18.36
+   "start": 14.66,
+   "end": 19.56
   },
   {
    "type": "film",
@@ -709,8 +709,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 18.36,
-   "end": 21.76
+   "start": 19.56,
+   "end": 22.96
   },
   {
    "type": "film",
@@ -720,35 +720,35 @@
    "hook": false,
    "turn": true,
    "i": 6,
-   "start": 21.76,
-   "end": 25.28
+   "start": 22.96,
+   "end": 26.48
   },
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 4.6,
+   "set": "den",
+   "dur": 5.44,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 25.28,
-   "end": 29.88
+   "start": 26.48,
+   "end": 31.92
   }
  ],
- "turn_time": 21.76,
- "drop_at": 21.76,
+ "turn_time": 22.96,
+ "drop_at": 22.96,
  "key": "2026-12-21-7",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "pending",
  "created": "2026-12-21T03:59:08",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v1.mp4",
- "video_sha": "1d3ec5378dd6f23110f27e69f6e82586e95acdd6",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v2.mp4",
+ "video_sha": "d32eb54e366c0a4ccce6e5c7ca306c0873ed8ade",
  "platform_text": {
   "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
   "tiktok": "How many Sunday calls does your mom have left? Who is waiting for you to look up?\n\n#mom #callyourmom #regret #grandpaknows #fyp",
   "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T05:36:02",
- "feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-21T07:38:02",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }
