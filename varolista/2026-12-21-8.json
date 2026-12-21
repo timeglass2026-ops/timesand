@@ -50,7 +50,7 @@
         "t": "v1-0.9",
         "do": "gesture",
         "kind": "wave_off",
-        "dur": 1.0
+        "dur": 1
        }
       ],
       "face": [
@@ -243,7 +243,7 @@
        {
         "do": "gesture",
         "kind": "open",
-        "dur": 1.0
+        "dur": 1
        }
       ],
       "x": 560
@@ -406,7 +406,7 @@
         "focused"
        ],
        [
-        2.0,
+        2,
         "proud"
        ]
       ],
@@ -415,7 +415,7 @@
         "t": 0,
         "do": "stairs",
         "to": 9,
-        "speed": 1.0
+        "speed": 1
        }
       ],
       "x": 120
@@ -442,7 +442,7 @@
         900,
         1000
        ],
-       1.0
+       1
       ]
      ]
     },
@@ -474,7 +474,7 @@
       "y": 470
      },
      {
-      "t": 1.0,
+      "t": 1,
       "dur": "d-1.1",
       "box": "EXAMPLE. NOT ADVICE.",
       "gold": [
@@ -540,7 +540,7 @@
         "do": "idle"
        },
        {
-        "t": 1.0,
+        "t": 1,
         "do": "puff"
        }
       ],
@@ -697,7 +697,7 @@
      {
       "name": "flash",
       "t": 0.3,
-      "dur": 1.0,
+      "dur": 1,
       "amt": 0.7
      }
     ]
@@ -720,7 +720,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.67
   },
   {
@@ -805,7 +805,7 @@
  "drop_at": 23.81,
  "key": "2026-12-21-8",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T04:03:23",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v2.mp4",
  "video_sha": "ba3c71291fe74e44bc9cc470dfd0ee4c437f63aa",
@@ -815,6 +815,6 @@
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T07:50:25",
+ "updated": "2026-12-21T08:14:11",
  "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }
