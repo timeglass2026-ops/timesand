@@ -526,7 +526,7 @@ def film_problems(v):
         return []
     out = ["RENDERER REJECTS IT: " + e for e in film.validate(v.get("script", {}))]
     shots = v.get("script", {}).get("shots", [])
-    if len(shots) > 1:
+    if len(shots) > 1 and not v.get("script", {}).get("silent"):     # a silent film asks with its title + pictures
         q = " ".join(str(s.get("narration") or "") for s in shots[:2]).lower()
         if "?" not in q:
             out.append("film: shots 1-2 = punch line, then ONE curiosity question (0k: What if ... ?)")

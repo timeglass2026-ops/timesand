@@ -1,0 +1,1188 @@
+{
+ "title": "Two dads. Same evenings. Who gets visitors?",
+ "caption": "Two dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.",
+ "hashtags": [
+  "dad",
+  "parenting",
+  "phone",
+  "familytime",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "Owner 2026-12-21: wordless comparison (no narration) in the new spectacular look: split screen, year counter, bubbles.",
+ "script": {
+  "format": "film",
+  "silent": true,
+  "title": "Two dads. Same evenings. Who gets visitors?",
+  "seed": 71,
+  "palette": "amber",
+  "shots": [
+   {
+    "name": "grandpa",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "dur": 2.8,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "puff",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        330,
+        1120
+       ],
+       2.1
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.3,
+      "puff",
+      0.4
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 2.3,
+      "box": "TWO DADS. SAME EVENINGS.",
+      "gold": [
+       "SAME"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "play with me",
+    "dur": 3.8,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "home",
+       "time": "night",
+       "tv": true
+      },
+      "actors": [
+       {
+        "id": "a",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "bored",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "sofa"
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "k",
+        "kind": "kid",
+        "h": 300,
+        "look": "kid",
+        "x": 640,
+        "f": -1,
+        "face": "hopeful",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.6,
+          "do": "gesture",
+          "kind": "open",
+          "dur": 1.2
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          500,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          520,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      },
+      "vfx": [
+       {
+        "name": "glitch",
+        "t": 2.6,
+        "dur": 0.4,
+        "amt": 0.5
+       }
+      ]
+     },
+     {
+      "set": {
+       "name": "home",
+       "time": "golden",
+       "lamp": true
+      },
+      "actors": [
+       {
+        "id": "b",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "smile",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": "sofa"
+         },
+         {
+          "t": 1.2,
+          "do": "stand_up"
+         },
+         {
+          "do": "walk",
+          "to": 560,
+          "speed": 90
+         }
+        ]
+       },
+       {
+        "id": "k2",
+        "kind": "kid",
+        "h": 300,
+        "look": "kid",
+        "x": 660,
+        "f": -1,
+        "face": "hopeful",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.6,
+          "do": "gesture",
+          "kind": "open",
+          "dur": 1.0
+         },
+         {
+          "t": 2.2,
+          "do": "cheer"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          500,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          520,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.6,
+      "dur": 1.6,
+      "say": "Play with me?",
+      "at": "k"
+     },
+     {
+      "t": 2.0,
+      "dur": 1.4,
+      "say": "Later.",
+      "at": "a"
+     },
+     {
+      "t": 2.0,
+      "dur": 1.6,
+      "say": "Let's go!",
+      "at": "b"
+     },
+     {
+      "t": 0.2,
+      "dur": 3.4,
+      "year": [
+       1,
+       1
+      ],
+      "label": "YEAR",
+      "x": 540,
+      "y": 1020,
+      "size": 70
+     }
+    ],
+    "sfx": [
+     [
+      0.1,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      2.0,
+      "pop",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "the park",
+    "dur": 3.4,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "park",
+       "time": "dusk",
+       "season": "autumn",
+       "swing": 0.2
+      },
+      "actors": [
+       {
+        "id": "a",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "bored",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "bench"
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "k",
+        "kind": "kid",
+        "h": 300,
+        "look": "kid",
+        "x": 900,
+        "f": -1,
+        "face": "sad",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          640,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          660,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      }
+     },
+     {
+      "set": {
+       "name": "park",
+       "time": "golden",
+       "season": "summer"
+      },
+      "actors": [
+       {
+        "id": "k2",
+        "kind": "kid",
+        "h": 300,
+        "look": "kid",
+        "x": 0,
+        "f": -1,
+        "face": "laugh",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": "swing"
+         }
+        ]
+       },
+       {
+        "id": "b",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.2,
+          "do": "reach",
+          "at": [
+           1060,
+           1180
+          ]
+         }
+        ],
+        "x": 920,
+        "f": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          900,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          920,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.2,
+      "year": [
+       2,
+       8
+      ],
+      "label": "YEAR",
+      "x": 540,
+      "y": 1020,
+      "size": 70
+     }
+    ],
+    "sfx": [
+     [
+      0.2,
+      "birds",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "teen",
+    "dur": 3.4,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "home",
+       "time": "night",
+       "tv": true
+      },
+      "actors": [
+       {
+        "id": "a",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "bored",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "sofa"
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "t",
+        "kind": "adult",
+        "h": 430,
+        "look": "hero",
+        "face": "bored",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "sofa2"
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          500,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          520,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      },
+      "vfx": [
+       {
+        "name": "frost",
+        "t": 1.4,
+        "dur": 1.8,
+        "amt": 0.35
+       }
+      ]
+     },
+     {
+      "set": {
+       "name": "home",
+       "time": "golden",
+       "lamp": true
+      },
+      "actors": [
+       {
+        "id": "b",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "laugh",
+          "seat": "sofa"
+         }
+        ]
+       },
+       {
+        "id": "t2",
+        "kind": "adult",
+        "h": 430,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "laugh",
+          "seat": "sofa2"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          500,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          520,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      },
+      "vfx": [
+       {
+        "name": "light_leak",
+        "t": 0.6,
+        "dur": 1.6,
+        "amt": 0.6
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.2,
+      "year": [
+       9,
+       16
+      ],
+      "label": "YEAR",
+      "x": 540,
+      "y": 1020,
+      "size": 70
+     }
+    ],
+    "sfx": [
+     [
+      1.0,
+      "tick",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "he leaves",
+    "dur": 3.6,
+    "keep": true,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "station",
+       "time": "night",
+       "season": "winter",
+       "train": "stand"
+      },
+      "actors": [
+       {
+        "id": "s",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "cool",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.4,
+          "do": "walk",
+          "to": 1300,
+          "speed": 110
+         }
+        ],
+        "x": 760,
+        "f": 1,
+        "props": {
+         "r": "briefcase"
+        }
+       },
+       {
+        "id": "a",
+        "kind": "adult",
+        "h": 470,
+        "look": "hero",
+        "face": "sad",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 1.0,
+          "do": "reach",
+          "at": [
+           900,
+           1150
+          ]
+         }
+        ],
+        "x": 560,
+        "f": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          760,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          780,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      }
+     },
+     {
+      "set": {
+       "name": "station",
+       "time": "golden",
+       "season": "summer",
+       "train": "stand"
+      },
+      "actors": [
+       {
+        "id": "s2",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.3,
+          "do": "walk",
+          "to": 700,
+          "speed": 120
+         },
+         {
+          "do": "cheer"
+         }
+        ],
+        "x": 820,
+        "f": -1,
+        "props": {
+         "r": "briefcase"
+        }
+       },
+       {
+        "id": "b",
+        "kind": "adult",
+        "h": 470,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.6,
+          "do": "cheer"
+         }
+        ],
+        "x": 560,
+        "f": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          700,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          720,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.4,
+      "year": [
+       17,
+       30
+      ],
+      "label": "YEAR",
+      "x": 540,
+      "y": 1020,
+      "size": 70
+     },
+     {
+      "t": 1.4,
+      "dur": 1.8,
+      "say": "Bye.",
+      "at": "s"
+     },
+     {
+      "t": 0.3,
+      "dur": 3.0,
+      "counter": [
+       52,
+       1
+      ],
+      "suffix": " VISITS LEFT",
+      "y": 300,
+      "size": 52
+     },
+     {
+      "t": 1.2,
+      "dur": 2.0,
+      "say": "Dad! I'm home!",
+      "at": "s2"
+     }
+    ],
+    "sfx": [
+     [
+      0.3,
+      "train",
+      0.3
+     ],
+     [
+      1.3,
+      "step",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "christmas",
+    "dur": 3.8,
+    "turn": true,
+    "turn_at": 0.3,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "home",
+       "time": "night",
+       "christmas": true,
+       "tv": true
+      },
+      "actors": [
+       {
+        "id": "a",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "sad",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "sofa"
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          500,
+          1120
+         ],
+         1.25
+        ],
+        [
+         "d",
+         [
+          520,
+          1120
+         ],
+         1.4
+        ]
+       ]
+      },
+      "vfx": [
+       {
+        "name": "snow",
+        "amt": 0.6
+       },
+       {
+        "name": "frost",
+        "t": 0.5,
+        "dur": 2.5,
+        "amt": 0.5
+       }
+      ]
+     },
+     {
+      "set": {
+       "name": "home",
+       "time": "golden",
+       "christmas": true,
+       "lamp": true
+      },
+      "actors": [
+       {
+        "id": "b",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "laugh",
+          "seat": "sofa"
+         }
+        ]
+       },
+       {
+        "id": "s2",
+        "kind": "adult",
+        "h": 470,
+        "look": "hero",
+        "face": "laugh",
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "laugh",
+          "seat": "sofa2"
+         }
+        ]
+       },
+       {
+        "id": "g",
+        "kind": "kid",
+        "h": 300,
+        "look": "kid",
+        "x": 780,
+        "f": -1,
+        "face": "laugh",
+        "do": [
+         {
+          "t": 0,
+          "do": "idle"
+         },
+         {
+          "t": 0.4,
+          "do": "cheer"
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          560,
+          1120
+         ],
+         1.15
+        ],
+        [
+         "d",
+         [
+          580,
+          1120
+         ],
+         1.25
+        ]
+       ]
+      },
+      "vfx": [
+       {
+        "name": "glow_up",
+        "actor": "b",
+        "t": 0.4,
+        "amt": 0.7
+       },
+       {
+        "name": "embers",
+        "amt": 0.5
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.6,
+      "year": [
+       30,
+       30
+      ],
+      "label": "YEAR",
+      "x": 540,
+      "y": 1020,
+      "size": 70
+     },
+     {
+      "t": 0.5,
+      "dur": 3.2,
+      "box": "WHO GETS VISITORS?",
+      "gold": [
+       "VISITORS?"
+      ],
+      "y": 200
+     }
+    ],
+    "sfx": [
+     [
+      0.3,
+      "riser",
+      0.4
+     ],
+     [
+      0.8,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "dur": 3.2,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        400,
+        1130
+       ],
+       1.8
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "embers",
+      "amt": 0.6
+     }
+    ],
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.8,
+      "box": "PUT THE PHONE DOWN.",
+      "gold": [
+       "PHONE"
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0.4,
+      "clink",
+      0.3
+     ]
+    ]
+   }
+  ],
+  "beds": [
+   [
+    "fire",
+    0.15
+   ]
+  ]
+ }
+}

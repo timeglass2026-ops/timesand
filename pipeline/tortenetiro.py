@@ -55,9 +55,33 @@ def _num(x):
         return None
 
 
+
+def flatten(v):
+    """a silent film (owner 2026-12-21, no narration) as the checks read it: its captions, bubbles and counters are
+    its lines, and each half of a split shot is a shot of its own"""
+    sp = v.get("script", {}) if isinstance(v, dict) else {}
+    if not sp.get("silent"):
+        return v
+    shots = []
+    for s in sp.get("shots", []):
+        words = []
+        for t in s.get("text", []):
+            for k in ("box", "say", "big", "sub"):
+                if t.get(k):
+                    words.append(str(t[k]))
+            if t.get("counter") or t.get("year"):
+                a, b = (t.get("counter") or t.get("year"))[:2]
+                words.append("%s %s %s" % (t.get("prefix", ""), b, t.get("suffix", t.get("label", ""))))
+        line = " ".join(words)
+        for h in (s.get("split") or [s]):
+            shots.append(dict(h, narration=line, text=s.get("text", []) if h is s else s.get("text", [])))
+    return dict(v, script=dict(sp, shots=shots))
+
+
 def problems(path, v):
     if not _gated(path, v):
         return []
+    v = flatten(v)
     out = []
     sp = v.get("script", {})
     shots = sp.get("shots", [])
@@ -109,6 +133,7 @@ def problems(path, v):
 def advice(path, v):
     if not _gated(path, v):
         return []
+    v = flatten(v)
     out = []
     shots = v.get("script", {}).get("shots", [])
     allnar = " ".join(str(s.get("narration") or "") for s in shots)

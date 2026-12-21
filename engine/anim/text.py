@@ -309,6 +309,13 @@ def year(ctx, t, dur, y0, y1, x=880, y=300, size=34, label="YEAR"):
     a = smoothstep(0, 0.2, t) * (1 - smoothstep(dur - 0.3, dur, t))
     v = int(round(lerp(y0, y1, ease("sine_inout", clamp(t / max(0.1, dur - 0.3))))))
     if STYLE == "vintage":
+        if size >= 60:                     # a big counter (silent films): dark art deco plate behind it
+            _face(ctx, V_NUM, size * 1.1)
+            ew = max(ctx.text_extents(str(max(abs(y0), abs(y1)))).x_advance, size * 1.2)
+            pw, ph = ew + size * 0.9, size * 1.75
+            _rr(ctx, x - pw / 2, y - size * 1.32, pw, ph, 10)
+            ctx.set_source_rgba(0.03, 0.03, 0.035, 0.82 * a); ctx.fill_preserve()
+            ctx.set_source_rgba(GOLD[0], GOLD[1], GOLD[2], 0.85 * a); ctx.set_line_width(3); ctx.stroke()
         _face(ctx, V_BOX, max(18, size * 0.40))
         tr = size * 0.05
         lw = _tracked_width(ctx, label, tr)
@@ -406,3 +413,43 @@ def draw_items(ctx, items, t):
             year(ctx, tl, d, y0, y1, x=x, y=y, size=float(it.get("size", 34)) * TS, label=it.get("label", "YEAR"))
         elif "big" in it:
             big(ctx, tl, d, it["big"], it.get("sub", ""), y=_my(it.get("y", 760)), size=float(it.get("size", 120)) * TS)
+
+
+def bubble(ctx, text, t, dur, x, y, size=34, side=1):
+    """a speech bubble (silent films, owner refs 2026-12-21): white rounded card with a dark serif line and a tail
+    pointing down to (x, y) = the speaker's head. Pops in, holds, fades."""
+    if t < 0 or t > dur:
+        return
+    ensure_fonts()
+    a = smoothstep(0.0, 0.15, t) * (1 - smoothstep(dur - 0.25, dur, t))
+    if a <= 0:
+        return
+    s = lerp(0.85, 1.0, ease("back_out", clamp(t / 0.25)))
+    lines = []
+    words, cur = str(text).split(), ""
+    _face(ctx, V_SUB, size)
+    for w_ in words:
+        test = (cur + " " + w_).strip()
+        if ctx.text_extents(test)[4] > 520 and cur:
+            lines.append(cur); cur = w_
+        else:
+            cur = test
+    lines.append(cur)
+    lw = max(ctx.text_extents(l)[4] for l in lines)
+    lh = size * 1.25
+    bw, bh = lw + size * 1.2, lh * len(lines) + size * 0.7
+    bx = clamp(x - bw / 2 + side * bw * 0.18, 40, W - 40 - bw)
+    by = y - 60 - bh
+    ctx.save()
+    ctx.translate(x, y - 40); ctx.scale(s, s); ctx.translate(-x, -(y - 40))
+    _rr(ctx, bx + 5, by + 7, bw, bh, 22); ctx.set_source_rgba(0, 0, 0, 0.35 * a); ctx.fill()
+    _rr(ctx, bx, by, bw, bh, 22)
+    ctx.set_source_rgba(0.98, 0.96, 0.91, 0.97 * a); ctx.fill()
+    tx = clamp(x, bx + 30, bx + bw - 30)
+    ctx.move_to(tx - 16, by + bh - 1); ctx.line_to(x, y - 44); ctx.line_to(tx + 16, by + bh - 1); ctx.close_path(); ctx.fill()
+    ctx.set_source_rgba(0.08, 0.06, 0.05, a)
+    for i, l in enumerate(lines):
+        ew = ctx.text_extents(l)[4]
+        ctx.move_to(bx + (bw - ew) / 2, by + size * 0.35 + lh * (i + 0.78))
+        ctx.show_text(l)
+    ctx.restore()

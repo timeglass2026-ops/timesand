@@ -266,3 +266,9 @@ streaks on hot lights, light rays from the biggest light ("flare", "rays" 0..1.5
 Shot `"vfx": [{"name": ..., "t": s, "dur": s, "amt": 1}]`: light_leak, film_burn, flash (paparazzi), glitch, frost,
 disintegrate (+ "actor": the figure turns to golden ash), glow_up (+ "actor": holy back light), motes (on by default
 indoors, `"motes": false` off), embers, snow, petals, money_rain. The turn shot gets a light leak automatically.
+
+## Silent films (owner 2026-12-21: wordless comparisons) - `"silent": true`
+No opener, no narration; every shot has "dur". `SplitShot` (film.py): shot `"split": [top, bottom]` paints two
+shots and lays their middle bands one above the other with a gold rule; `"labels"`. Text items `{"say": ..., "at":
+actor}` = speech bubble over the head (text.bubble). vfx `"words"` = words fly at a figure and pile up. `year` with
+size >= 60 gets a dark art deco plate.

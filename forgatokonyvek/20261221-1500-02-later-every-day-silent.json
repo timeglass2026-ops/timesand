@@ -1,0 +1,811 @@
+{
+ "title": "He heard \"later\" every day. Then he had a son.",
+ "caption": "Every day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.",
+ "hashtags": [
+  "dad",
+  "parenting",
+  "later",
+  "familytime",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "Owner 2026-12-21 refs (wordless TikToks): flying hurtful words, AGE labels, the cycle breaks with gold words; silent film.",
+ "script": {
+  "format": "film",
+  "silent": true,
+  "title": "He heard 'later' every day. Then he had a son.",
+  "seed": 73,
+  "palette": "rose",
+  "shots": [
+   {
+    "name": "grandpa",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
+    },
+    "dur": 2.8,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "puff",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        330,
+        1120
+       ],
+       2.1
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.3,
+      "puff",
+      0.4
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 2.3,
+      "box": "\"LATER.\" EVERY DAY.",
+      "gold": [
+       "LATER."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "age 6",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": true
+    },
+    "dur": 3.6,
+    "actors": [
+     {
+      "id": "d",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "face": "bored",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "k",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        600,
+        1140
+       ],
+       1.5
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "words",
+      "actor": "k",
+      "words": [
+       "LATER",
+       "NOT NOW",
+       "I'M BUSY"
+      ],
+      "t": 1.1,
+      "every": 0.5,
+      "from": -1
+     }
+    ],
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 3.2,
+      "year": [
+       6,
+       6
+      ],
+      "label": "AGE",
+      "x": 880,
+      "y": 620,
+      "size": 80
+     },
+     {
+      "t": 0.3,
+      "dur": 1.0,
+      "say": "Dad, look!",
+      "at": "k"
+     }
+    ],
+    "sfx": [
+     [
+      1.1,
+      "whoosh",
+      0.3
+     ],
+     [
+      1.6,
+      "whoosh",
+      0.3
+     ],
+     [
+      2.1,
+      "whoosh",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "age 10",
+    "set": {
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "dur": 3.4,
+    "actors": [
+     {
+      "id": "k",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "x": 640,
+      "f": 1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "d",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.3,
+        "do": "walk",
+        "to": 1300,
+        "speed": 140
+       }
+      ],
+      "x": 760,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        720,
+        1130
+       ],
+       1.45
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "words",
+      "actor": "k",
+      "words": [
+       "NEXT WEEK",
+       "MAYBE",
+       "LATER"
+      ],
+      "t": 0.6,
+      "every": 0.5,
+      "from": 1
+     }
+    ],
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 3.0,
+      "year": [
+       10,
+       10
+      ],
+      "label": "AGE",
+      "x": 880,
+      "y": 620,
+      "size": 80
+     }
+    ],
+    "sfx": [
+     [
+      0.6,
+      "whoosh",
+      0.3
+     ],
+     [
+      1.1,
+      "whoosh",
+      0.3
+     ],
+     [
+      1.6,
+      "whoosh",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "age 16",
+    "set": {
+     "name": "park",
+     "time": "night",
+     "season": "winter"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "keep": true,
+    "dur": 3.2,
+    "actors": [
+     {
+      "id": "k",
+      "kind": "adult",
+      "h": 430,
+      "look": "hero",
+      "face": "sad",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "phone",
+        "seat": "bench"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        360,
+        1110
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 2.8,
+      "year": [
+       16,
+       16
+      ],
+      "label": "AGE",
+      "x": 880,
+      "y": 620,
+      "size": 80
+     },
+     {
+      "t": 0.6,
+      "dur": 2.4,
+      "box": "THE LAST TIME HE ASKED.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0.5,
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "age 35",
+    "set": {
+     "name": "home",
+     "time": "golden",
+     "lamp": true
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "dur": 3.6,
+    "actors": [
+     {
+      "id": "me",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "face": "bored",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        520,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "glitch",
+      "t": 2.3,
+      "dur": 0.6,
+      "amt": 0.8
+     }
+    ],
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 3.2,
+      "year": [
+       35,
+       35
+      ],
+      "label": "AGE",
+      "x": 880,
+      "y": 620,
+      "size": 80
+     },
+     {
+      "t": 0.3,
+      "dur": 1.2,
+      "say": "Dad, look!",
+      "at": "son"
+     },
+     {
+      "t": 1.7,
+      "dur": 1.4,
+      "say": "Lat...",
+      "at": "me"
+     }
+    ],
+    "sfx": [
+     [
+      0.1,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      2.3,
+      "bleep",
+      0.2
+     ]
+    ]
+   },
+   {
+    "name": "breaks it",
+    "turn": true,
+    "turn_at": 0.2,
+    "set": {
+     "name": "home",
+     "time": "golden",
+     "lamp": true
+    },
+    "dur": 4.0,
+    "actors": [
+     {
+      "id": "me",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "face": "smile",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa"
+       },
+       {
+        "t": 0.3,
+        "do": "stand_up",
+        "props": {}
+       },
+       {
+        "do": "walk",
+        "to": 600,
+        "speed": 100
+       },
+       {
+        "do": "reach"
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "x": 720,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.6,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        620,
+        1100
+       ],
+       1.8
+      ]
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [
+     {
+      "name": "words",
+      "actor": "son",
+      "words": [
+       "YES",
+       "LET'S GO",
+       "I'M HERE"
+      ],
+      "t": 0.9,
+      "every": 0.45,
+      "from": -1,
+      "col": "gold"
+     },
+     {
+      "name": "light_leak",
+      "t": 0.2,
+      "dur": 1.2,
+      "amt": 0.5
+     },
+     {
+      "name": "motes",
+      "amt": 0.9
+     }
+    ],
+    "text": [
+     {
+      "t": 2.4,
+      "dur": 1.6,
+      "box": "IT ENDS WITH HIM.",
+      "gold": [
+       "ENDS"
+      ],
+      "y": 330
+     }
+    ],
+    "sfx": [
+     [
+      0.3,
+      "riser",
+      0.4
+     ],
+     [
+      0.9,
+      "sparkle",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "dur": 3.0,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        400,
+        1130
+       ],
+       1.8
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "embers",
+      "amt": 0.6
+     }
+    ],
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.6,
+      "box": "SAY YES TODAY.",
+      "gold": [
+       "YES"
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0.4,
+      "clink",
+      0.3
+     ]
+    ]
+   }
+  ],
+  "beds": [
+   [
+    "fire",
+    0.12
+   ]
+  ]
+ }
+}

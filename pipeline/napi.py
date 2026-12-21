@@ -852,8 +852,8 @@ def mark_refresh():
             continue
         if keys and it["key"] not in keys:
             continue
-        if it.get("status") == "approved":
-            it["keep_slot"] = {"status": "approved", "when": it.get("when")}
+        if it.get("status") in ("approved", "ok_req"):     # the owner already said yes: the new look keeps it
+            it["keep_slot"] = {"status": it["status"], "when": it.get("when")}
         it["status"] = "rerender"
         it["feedback"] = req.get("why", "Új látvány: más helyszín, átmenetek, gondolatfelhők, animált mesélés.")
         save_item(it); n += 1
@@ -888,8 +888,13 @@ def modosit():
             keep = nxt.pop("keep_slot", None)
             mp4 = make_video(nxt, f"{nxt['key']}-v{nxt['version']}")
             offer(nxt, mp4)
-            if keep and keep.get("when") and nxt.get("status") == "pending":   # same story, new look: keeps its slot
-                nxt["status"], nxt["when"] = keep["status"], keep["when"]
+            fresh = latest_item(nxt["key"]) or {}        # a dashboard "ok" may have landed while it rendered
+            if fresh.get("status") in ("ok_req", "approved") and fresh.get("version") == it.get("version") and not keep:
+                keep = {"status": fresh["status"], "when": fresh.get("when")}
+            if keep and nxt.get("status") == "pending":   # same story, new look: keeps the owner's yes (and its slot)
+                nxt["status"] = keep["status"]
+                if keep.get("when"):
+                    nxt["when"] = keep["when"]
                 save_item(nxt)
             it = nxt
             if keep:

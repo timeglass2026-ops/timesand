@@ -3,6 +3,18 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+> SILENT FILMS (owner 2026-12-21 14:48: "make the comparison videos, the ones WITHOUT speech, they go big" + 3 wordless
+> TikTok refs: money balls in red pipes from wallet to house/cart/TV; hurtful words flying into a kid across AGE 10..30;
+> a husband digging a tunnel to a diamond while his wife hauls rocks): about 1 in 3 new films is SILENT:
+> "silent": true, NO narration, every shot has "dur", 18-30 s total, told by pictures + short boxes + "say" bubbles
+> ({"say": "Later.", "at": actor id}) + big counters ({"year": [6, 6], "label": "AGE", "size": 80}).
+> Grandpa opens (den, puffs, one box) and closes (points, one box). Two kinds:
+> 1. SPLIT comparison: shot "split": [top half, bottom half] (each {set, actors, camera, vfx}) + "labels": ["DAD 1",
+>    "DAD 2"]; year counter on the gold divider (x 540, y 1020, size 70); same moments, two lives, years pass.
+> 2. METAPHOR: one image carries it - vfx "words" ({"actor": id, "words": ["LATER", "NOT NOW"], "from": -1|1,
+>    "col": "red"|"gold"}) flying in, ages ticking, the cycle breaks at the turn (gold words).
+> Example scripts: forgatokonyvek 20261221-1500-01 (split), -02 (words). Still: one countdown/LEFT/LAST caption (0o).
+
 > CAMERA (owner 2026-12-21 "work like Higgsfield"): every shot gets a director's move automatically (engine/anim/cine.py).
 > You MAY set "move" yourself for a strong moment: "crash_in" on the reveal, "vertigo" on the loss, "crane_up" on a
 > new place, "arc_left/right" on Grandpa's lesson, "handheld" in panic. Kid sits on the rug FACING Grandpa (side view).
