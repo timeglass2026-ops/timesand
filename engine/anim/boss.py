@@ -578,6 +578,9 @@ class GP:
         self.has_cigar = True
         self.exhale = []        # [(t0)] exhale starts (shot time)
         self.lift = 0.0         # the free hand (armrest) lifts on beats
+        self.look_up = 0.0      # head tipped back, eyes on the smoke cloud over him (the way into the story)
+        self.blow = 0.0         # lips round, blowing the smoke up
+        self.glow = 0.0         # the story's light in the cloud (it shows in his sunglasses)
 
 
 def gp_state(actor, shot, t):
@@ -604,6 +607,15 @@ def gp_state(actor, shot, t):
         s.cough = cw
         s.cough_k = float(p.get("_cough", 0.0))
         s.talk = max(s.talk * (1 - cw), s.cough_k)
+    lu = float(p.get("_look_up", 0.0))           # anim.acts.BlowUp / LookBack (the way into / out of the story)
+    if lu > 0.0 or p.get("_blow", 0.0) > 0.0 or p.get("_draw", 0.0) > 0.0:
+        s.look_up = lu
+        s.blow = float(p.get("_blow", 0.0))
+        s.glow = float(p.get("_glow", 0.0))
+        s.puff = max(s.puff, float(p.get("_draw", 0.0)))
+        s.ember = max(s.ember, float(p.get("_flare", 0.0)))
+        s.brow += 0.55 * lu
+        s.talk *= 1.0 - max(lu, s.blow)
     pr = actor.props_at(t)
     s.has_cigar = any(v in ("cigar", "cigar_mouth") for v in pr.values())
     for (item, t0, a) in actor.segs:
@@ -639,7 +651,7 @@ def gp_state(actor, shot, t):
             s.exhale.append(te)
     if face.get("open", 0) > 0.5 and face.get("smile", 0) > 0.8:
         s.laugh = 1.0
-    s.yaw += 0.05 * s.point - 0.12 * s.wave
+    s.yaw += 0.05 * s.point - 0.12 * s.wave - 0.16 * s.look_up      # looking up: toward the cloud (screen left)
     return s
 
 
@@ -658,7 +670,29 @@ class FrontGrandpa:
             y += 18 * s.cough_k * s.cough
         if s.laugh:
             y += 6 * math.sin(t * 22)
+        y -= 12 * s.look_up
         return x, y
+
+    def face_shift(self, s):
+        """(fy, y0, sy): tipping the head back moves the face up the head and foreshortens it; a point y of the
+        face (nose, moustache, mouth; head units) is drawn at fy + y0 + (y - y0) * sy. The beard moves less (its
+        lower edge has to keep covering the jaw): beard_shift."""
+        pu = s.look_up
+        return -HEAD_R * 0.2 * pu, -0.05 * HEAD_R, 1.0 - 0.08 * pu
+
+    def beard_shift(self, s):
+        pu = s.look_up
+        return -HEAD_R * 0.06 * pu, -0.05 * HEAD_R, 1.0 - 0.04 * pu
+
+    def mouth_xy(self, s, t=0.0):
+        """his lips (world), where the blown smoke comes out (the corner toward the cloud when blowing)"""
+        hx, hy = self.head_xy(s, t)
+        fy, y0, sy = self.face_shift(s)
+        yo = s.yaw * HEAD_R * 0.22
+        x = hx + yo * 0.8 - 12.0 * s.blow
+        y = hy + fy + y0 + (HEAD_R * 0.70 - y0) * sy
+        k = self.body_k(s)
+        return 540 + (x - 540) * k, 1400 + (y - 1400) * k
 
     def body_k(self, s):
         return 1.0 + s.lean * 0.006
@@ -923,7 +957,7 @@ class FrontGrandpa:
         f = s.face or {}
         r = HEAD_R
         c.save()
-        c.translate(hx, hy); c.rotate(math.radians(s.roll + 0.4 * s.face.get("tilt", 0) if s.face else s.roll))
+        c.translate(hx, hy); c.rotate(math.radians((s.roll + 0.4 * s.face.get("tilt", 0) if s.face else s.roll) - 3.5 * s.look_up))
         yo = s.yaw * r * 0.22
         # neck shadow
         _radial(c, 0, r * 1.15, r * 0.9, (0, 0, 0), 0.55, scale_y=0.35)
@@ -940,9 +974,15 @@ class FrontGrandpa:
         rg.add_color_stop_rgb(0.7, *mixc(SKIN, SKIN_SH, 0.25))
         rg.add_color_stop_rgb(1, *SKIN_SH)
         c.set_source(rg); c.fill_preserve(); _outline(c, 5)
+        # tipped back (looking up at the smoke cloud): the face moves up the head, the jaw foreshortens
+        fy, y0, sy = self.face_shift(s)
+
+        def ly(y):
+            return fy + y0 + (y - y0) * sy
         # beard: a full white beard from the sideburns round the jaw
+        fyb, _, syb = self.beard_shift(s)
         c.save()
-        c.translate(yo * 0.6, 0)
+        c.translate(yo * 0.6, fyb + y0); c.scale(1.0, syb); c.translate(0, -y0)
         c.move_to(-r * 0.98, -r * 0.05)
         c.curve_to(-r * 1.02, r * 0.55, -r * 0.75, r * 1.12, 0, r * 1.24)
         c.curve_to(r * 0.75, r * 1.12, r * 1.02, r * 0.55, r * 0.98, -r * 0.05)
@@ -975,8 +1015,14 @@ class FrontGrandpa:
         op = clamp(s.talk * 0.9 + (f.get("open", 0.0) if f else 0.0) * 0.6, 0, 1.1)
         mw = 34 + 8 * abs(sm) + 6 * op
         my = r * 0.70 + op * 6
-        c.save(); c.translate(yo * 0.8, my)
-        if op > 0.04:
+        bl = s.blow
+        c.save(); c.translate(yo * 0.8 - 12.0 * bl, ly(my))
+        if bl > 0.05:                   # blowing the smoke up: lips pushed into a small round "o"
+            ow, oh = 15.0 + 5.0 * bl, 7.0 + 11.0 * bl
+            c.save(); c.scale(1.0, oh / ow); c.arc(0, 0, ow * 0.5, 0, 2 * math.pi); c.restore()
+            _src(c, (0.16, 0.035, 0.03)); c.fill_preserve()
+            _src(c, mixc(SKIN_SH, (0.55, 0.25, 0.22), 0.5)); c.set_line_width(4.5); c.stroke()
+        elif op > 0.04:
             c.save(); c.scale(1.0, max(0.16, op * 1.05)); c.arc(0, 0, mw * 0.5, 0, 2 * math.pi); c.restore()
             _src(c, (0.18, 0.04, 0.03)); c.fill()
             if (f or {}).get("teeth", 0) > 0.3 or op > 0.5:
@@ -986,7 +1032,7 @@ class FrontGrandpa:
             _outline(c, 3.2)
         c.restore()
         # moustache (thick, swept, over the mouth)
-        c.save(); c.translate(yo * 0.85, r * 0.50 + op * 2)
+        c.save(); c.translate(yo * 0.85, ly(r * 0.50 + op * 2))
         c.move_to(0, -10)
         c.curve_to(-30, -22, -70, -10, -84, 16 - sm * 6)
         c.curve_to(-64, 22, -30, 20, 0, 8)
@@ -1002,17 +1048,21 @@ class FrontGrandpa:
             _src(c, BEARD_SH, 0.5); c.set_line_width(1.4); c.stroke()
         c.restore()
         # nose
-        c.save(); c.translate(yo, r * 0.30)
+        c.save(); c.translate(yo, ly(r * 0.30))
         c.move_to(-14, -30); c.curve_to(-26, 6, -22, 22, 0, 24); c.curve_to(22, 22, 26, 6, 14, -30)
         lg = cairo.LinearGradient(-22, 0, 22, 0)
         lg.add_color_stop_rgb(0, *SKIN); lg.add_color_stop_rgb(1, *SKIN_SH)
         c.set_source(lg); c.fill_preserve(); _outline(c, 3.2)
+        if s.look_up > 0.2:             # chin up: the nostrils show
+            for sd in (-1, 1):
+                c.save(); c.translate(sd * 8, 17); c.scale(1.0, 0.55); c.arc(0, 0, 5.5, 0, 2 * math.pi); c.restore()
+                _src(c, (0.22, 0.10, 0.08), 0.75 * smoothstep(0.2, 0.7, s.look_up)); c.fill()
         c.restore()
         # eyebrows (above the glasses: the only part of his eyes you get)
         br = (f.get("brow", 0.0) if f else 0.0) + s.brow
         tl = f.get("tilt", 0.0) if f else 0.0
         for sd in (-1, 1):
-            c.save(); c.translate(sd * 46 + yo * 0.9, -r * 0.30 - br * 13)
+            c.save(); c.translate(sd * 46 + yo * 0.9, fy - r * 0.30 - br * 13)
             c.rotate(sd * (tl * 0.22))
             c.move_to(-sd * 4 - 36, 6); c.curve_to(-20, -10, 20, -12, 38, 2)
             c.curve_to(20, -2, -20, 0, -sd * 4 - 36, 6)
@@ -1020,7 +1070,7 @@ class FrontGrandpa:
             _src(c, LINE, 0.6); c.set_line_width(2); c.stroke()
             c.restore()
         # sunglasses
-        c.save(); c.translate(yo, -r * 0.06)
+        c.save(); c.translate(yo, fy - r * 0.06)
         for sd in (-1, 1):
             c.save(); c.translate(sd * 50, 0)
             c.move_to(-46, -28); c.curve_to(-10, -34, 20, -34, 46, -28)
@@ -1039,6 +1089,13 @@ class FrontGrandpa:
             _src(c, (1.0, 0.88, 0.7), 0.45 * light); c.fill()
             c.move_to(-30 - s.yaw * 30, 30); c.line_to(-6 - s.yaw * 30, -30); c.line_to(6 - s.yaw * 30, -30); c.line_to(-18 - s.yaw * 30, 30)
             _src(c, (1, 1, 1), 0.10); c.fill()
+            if s.glow > 0.01:           # the story glowing in the smoke cloud above him, caught in the lenses
+                gx2 = -14 - 6 * sd
+                rg = cairo.RadialGradient(gx2, -22, 2, gx2, -22, 44)
+                rg.add_color_stop_rgba(0, 1.0, 0.94, 0.82, 0.75 * s.glow)
+                rg.add_color_stop_rgba(0.45, 1.0, 0.82, 0.55, 0.32 * s.glow)
+                rg.add_color_stop_rgba(1, 1.0, 0.75, 0.45, 0.0)
+                c.set_source(rg); c.paint()
             c.restore()
             c.restore()
         c.move_to(-8, -22); c.curve_to(-4, -28, 4, -28, 8, -22); _src(c, (0.01, 0.01, 0.01)); c.set_line_width(8); c.stroke()
@@ -1046,9 +1103,12 @@ class FrontGrandpa:
             c.move_to(sd * 96, -24); c.line_to(sd * 116, -20); _src(c, (0.01, 0.01, 0.01)); c.set_line_width(7); c.stroke()
         c.restore()
         g_x = hx - 20 + yo
-        fx.glow_dot(g, g_x - 58, hy - r * 0.2, 7, LAMP, 0.35 * light)
-        # flat cap (newsboy, dark tweed)
-        c.save(); c.translate(yo * 0.3, 0)
+        fx.glow_dot(g, g_x - 58, hy + fy - r * 0.2, 7, LAMP, 0.35 * light)
+        if s.glow > 0.01:
+            for sd in (-1, 1):
+                fx.glow_dot(g, hx + yo + sd * 50 - 14 - 6 * sd, hy + fy - r * 0.06 - 22, 16, (1.0, 0.85, 0.6), 0.35 * s.glow)
+        # flat cap (newsboy, dark tweed); tipped back with the head
+        c.save(); c.translate(yo * 0.3, fy * 0.55)
         c.move_to(-r * 1.07, -r * 0.30)
         c.curve_to(-r * 1.22, -r * 0.95, -r * 0.55, -r * 1.32, r * 0.05, -r * 1.26)
         c.curve_to(r * 0.75, -r * 1.22, r * 1.25, -r * 0.95, r * 1.08, -r * 0.30)
@@ -1078,9 +1138,10 @@ class FrontGrandpa:
         c.curve_to(r * 0.6, -r * 0.48, -r * 0.6, -r * 0.48, -r * 1.07, -r * 0.30)
         c.close_path(); _outline(c, 5)
         # brim (comes forward, shades the forehead)
+        bu = r * 0.09 * s.look_up          # tipped back: more of the brim's underside shows
         c.move_to(-r * 0.86, -r * 0.40)
         c.curve_to(-r * 0.5, -r * 0.62, r * 0.5, -r * 0.62, r * 0.86, -r * 0.40)
-        c.curve_to(r * 0.6, -r * 0.20, -r * 0.6, -r * 0.20, -r * 0.86, -r * 0.40)
+        c.curve_to(r * 0.6, -r * 0.20 + bu, -r * 0.6, -r * 0.20 + bu, -r * 0.86, -r * 0.40)
         c.close_path()
         _fill_grad(c, 0, -r * 0.62, 0, -r * 0.2, [(0, 0.16, 0.15, 0.15), (1, 0.03, 0.03, 0.03)]); c.fill_preserve(); _outline(c, 4)
         c.arc(0, -r * 1.24, 9, 0, 2 * math.pi); _src(c, (0.06, 0.06, 0.06)); c.fill()
@@ -1140,6 +1201,12 @@ class OfficeBoss(Set):
     def head_world(self, t):
         s = self.state(t)
         return self.gp.head_xy(s, t)
+
+    head_r = HEAD_R
+
+    def mouth_world(self, t):
+        s = self.state(t)
+        return self.gp.mouth_xy(s, t)
 
     def cigar_world(self, t):
         s = self.state(t)
@@ -1272,9 +1339,11 @@ class OfficeBoss(Set):
         except Exception:
             nk = 0.0
         cx, cy, z, r = F.cam.at(t)
-        if z / (F.cam.zk or 1.0) > 1.75:       # close-ups are Grandpa's alone
+        ka = 1.0 - smoothstep(1.62, 1.85, z / (F.cam.zk or 1.0))     # close-ups are Grandpa's alone (a camera
+        if ka <= 0.0:                                                 # move in or out fades the kid, no pop)
             return
         with F.screen() as (c, g):
+            c.push_group()
             sc = H / 1920.0 * (0.9 if not WIDE else 1.15)
             x = W * (0.13 if not WIDE else 0.16) - (cx - 540) * 0.35 + 5 * noise(t * 0.4, 9.0)
             y = H * 0.93 + nk * 1.4 * sc
@@ -1293,6 +1362,8 @@ class OfficeBoss(Set):
             c.set_source(rg); c.fill()
             c.arc(0, -20, 138, -2.5, -0.9); _src(c, (1.0, 0.85, 0.6), 0.55); c.set_line_width(6); c.stroke()
             c.restore()
+            c.pop_group_to_source()
+            c.paint_with_alpha(ka)
 
     def light(self, F):
         t = F.t
@@ -1385,6 +1456,8 @@ def convert_shot(s, i, seed=0):
     st = {} if isinstance(st, str) or st is None else dict(st)
     if any(st.get(k) for k in DEN_ONLY):
         return None             # the sad story props of the den (Grandma's empty chair, his coat): keep the den
+    if any(k != gi and a.get("look") != "kid" for k, a in enumerate(s.get("actors") or [])):
+        return None             # Grandpa with somebody else (a friend on a bar stool): a story scene, the set stays
     ns = {"name": "office_boss"}
     for k in KEEP_OPTS + ("kid",):
         if k in st:

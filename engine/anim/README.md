@@ -12,7 +12,7 @@ where characters really act, the camera moves like a film camera and the edit is
 | `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch, cut-in |
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
-| `smoke.py` | the smoke transition: the story comes out of Grandpa's cigar smoke and goes back into it |
+| `smoke.py` | the smoke transition: Grandpa blows the smoke up, looks up, the story appears in the cloud over his head, cut (and the way back) |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
 | `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, cigar draw + exhale, cough, smoke swell, whoosh, coins ...) |
 | `film.py` | the editor: shots, transitions, voice, foley, parallel render, `validate()` |
@@ -50,9 +50,29 @@ explicit gestures. `"beats": false` on a shot turns it off.
   line waits for it) or `"cough": "after"` (after the line; the next line waits). With no cough written anywhere,
   about every second film gets one by itself: in the first den shot that comes back from the story (not the
   opener, the hook, the turn or the last shot). `"cough": false` on the film = never. At most one per Short.
-- Smoke transition: `trans` `smoke` (into the story) / `unsmoke` (back to the den). A `bubble` / `unbubble` next
-  to a den shot where Grandpa holds a cigar is played as smoke automatically; `{"type": "bubble", "style": "cloud"}`
-  keeps the thought cloud, `"smoke": false` on the film turns it off. Smoke: 1.25 s, unsmoke 1.05 s (at least).
+- Smoke transition: `trans` `smoke` (into the story) / `unsmoke` (back to Grandpa). A `bubble` / `unbubble` next
+  to a shot where Grandpa holds a cigar is played as smoke automatically; `{"type": "bubble", "style": "cloud"}`
+  keeps the thought cloud, `"smoke": false` on the film turns it off.
+
+### The way into the story: he blows the smoke up, looks up, the story is in the cloud, cut (owner 2026-12-21: "Úgy legyen az átmenet ahogy kifújja a füstöt, fel néz és ott jelenik meg a füstfelhőben a történet és onnan van vágás a történetre")
+`smoke` / `unsmoke` are played this way ("style": "exhale", the default) whenever Grandpa is in the shot on his side
+of the cut (office front-on or den side-on):
+- Way in (2.15 s): a quick pull on the cigar (the ember flares, one draw is heard), he tips his head back, looks up
+  (the face moves up the head, nostrils, brows up, the cap's brim tips) and blows the smoke UP through round lips: a
+  thin dense jet rises past his face and billows into a cloud over his head. The story appears inside the cloud
+  (from its heart outwards, smoke round its ragged edge; its light catches his sunglasses), the camera rises with
+  the smoke and drifts into the cloud, then a hard CUT to the story. The story's line starts at 1.05 s, over the
+  cloud (his lips are closed again by then); its subtitles stay full size on top.
+- Way back (1.35 s): a cut to Grandpa still looking up at the cloud with the story's last picture fading in it; the
+  cloud thins away upwards, his eyes come down to the kid and the camera eases into the shot's framing; his line at
+  0.9 s (an automatic cough comes after the look down).
+- How: the film puts `blow_up` at the end of Grandpa's shot (way in) or `look_back` at its start (way back) into his
+  timeline (`anim/acts.py`; pose keys `_look_up` `_blow` `_draw` `_flare` `_glow`, also read by the office's
+  front-on Grandpa in `anim/boss.py`), lays two camera moves over his shot (`Camera.add_override`) and draws the jet,
+  the cloud and the story in it in `smoke.exhale_composite` on the same clock (`smoke.blow_phases` /
+  `back_phases`). A longer `"dur"` (up to 1.4x) stretches it all; shorter is not allowed. Sounds: `draw`, `blow`, a
+  soft `smoke` swell.
+- `{"type": "smoke", "style": "fill"}` = the first version (the smoke fills the frame and the story forms in it).
 
 ## Faces (owner 2026-12-14: "more lifelike mimics")
 Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track

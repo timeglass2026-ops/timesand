@@ -103,13 +103,13 @@ def _add(dst, i, x):
         dst[i:i + m] += x[:m]
 
 
-def _cigar_draw(seed):
+def _cigar_draw(seed, draws=((0.04, 1.0), (0.33, 0.85))):
     """two short draws on a cigar: lips close on it (a soft wet smack), air pulled through the leaf (a low tube
     hiss), the ember crackling while it is pulled, the lips letting go (a small 'p')"""
     rg = np.random.default_rng(int(abs(seed) * 1000 + 5) % (2 ** 31))
     n = int(1.0 * SR)
     out = np.zeros(n)
-    for k, (t0, a) in enumerate(((0.04, 1.0), (0.33, 0.85))):
+    for k, (t0, a) in enumerate(draws):
         i0 = int(t0 * SR)
         ln = int(0.022 * SR)
         smack = _shape(rg.standard_normal(ln), [(1500, 1400, 1.0), (3300, 1600, 0.45)]) * _env(ln, 0.0007, 0.0045)
@@ -131,6 +131,24 @@ def _cigar_draw(seed):
         pop = _lp_np(rg.standard_normal(lp), 1100) * _env(lp, 0.001, 0.005)
         _add(out, i0 + int(0.01 * SR) + m - int(0.01 * SR), _unit(pop) * 0.22 * a)
     return out * 0.95
+
+
+def _blow(seed):
+    """the smoke blown UP through pursed lips (the way into the story, owner 2026-12-21): a soft 'p' as the lips
+    part, then a focused stream of breath ('fhooo'), higher and steadier than a relaxed exhale, dying away"""
+    rg = np.random.default_rng(int(abs(seed) * 1000 + 21) % (2 ** 31))
+    dur = 1.2
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    body = _unit(_shape(rg.standard_normal(n), [(820, 360, 1.0), (1650, 700, 0.55), (3000, 1200, 0.25)], hi=5200))
+    lips = _unit(_shape(rg.standard_normal(n), [(3600, 1800, 1.0)], lo=1600))
+    env = np.clip(tt / 0.06, 0, 1) ** 1.4 * (1.0 - np.clip((tt - 0.32) / 0.8, 0, 1)) ** 1.6
+    flutter = 1.0 + 0.08 * _unit(_lp_np(rg.standard_normal(n), 12.0))
+    out = (body * 0.8 + lips * 0.3) * env * flutter
+    ln = int(0.03 * SR)
+    pop = _lp_np(rg.standard_normal(ln), 900) * _env(ln, 0.001, 0.006)
+    _add(out, 0, _unit(pop) * 0.25)
+    return out * 0.6
 
 
 def _exhale2(seed, big=False):
@@ -265,7 +283,7 @@ NAMES = ("step", "step_soft", "thud", "place", "crumble", "thunder", "rain", "fi
          "whoosh", "boom", "riser", "heart", "tick", "pop", "clink", "wind", "sparkle", "write", "door",
          "phone_ring", "phone_buzz", "click", "fizz", "clock", "bleep",
          "beep", "flatline", "whistle", "train", "birds", "crickets", "waves", "gulls", "cafe", "hum",
-         "smoke", "smoke_in", "cough", "exhale_big")
+         "smoke", "smoke_in", "cough", "exhale_big", "draw", "blow")
 BEDS = ("rain", "fire", "tv", "wind", "write", "clock", "train", "birds", "crickets", "waves", "cafe", "hum")
 
 
@@ -343,6 +361,10 @@ def make(name, seed=0.0):
         out = _exhale2(seed, big=True)
     elif name == "puff":                       # two short draws on the cigar: lips, air through the leaf, ember
         out = _cigar_draw(seed)
+    elif name == "draw":                       # one quick pull on the cigar (the way into the story)
+        out = _cigar_draw(seed, draws=((0.02, 1.0),))[:int(0.45 * SR)]
+    elif name == "blow":                       # the smoke blown up through pursed lips (the way into the story)
+        out = _blow(seed)
     elif name == "smoke":                      # the cigar smoke fills the frame (the story comes out of it)
         out = _smoke_swell(seed)
     elif name == "smoke_in":                   # the story drawn back into the cigar
