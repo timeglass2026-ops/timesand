@@ -289,8 +289,8 @@
      "season": "winter",
      "train": "leave",
      "train_t": [
-      1.0,
-      4.0
+      1,
+      4
      ]
     },
     "trans": {
@@ -377,7 +377,7 @@
     "text": [
      {
       "t": 0.2,
-      "dur": 2.0,
+      "dur": 2,
       "big": "1962",
       "sub": "ONE SUITCASE",
       "y": 540,
@@ -466,7 +466,7 @@
       "from": "gm:r_hand",
       "to": "young:l_hand",
       "t": [
-       1.0,
+       1,
        99
       ],
       "sag": 50,
@@ -509,7 +509,7 @@
     "name": "ten years",
     "set": {
      "name": "stairs",
-     "storm": 0.0,
+     "storm": 0,
      "sky": 0.1,
      "grow": [
       [
@@ -588,7 +588,7 @@
       -40,
       -80
      ],
-     "follow_lag": 4.0,
+     "follow_lag": 4,
      "keys": [
       [
        0,
@@ -625,11 +625,11 @@
     "name": "the bank",
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.3,
      "grow": 16,
      "strikes": [
-      1.0
+      1
      ],
      "break": [
       1.05,
@@ -703,7 +703,7 @@
        99
       ],
       "sag": 10,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "camera": {
@@ -717,7 +717,7 @@
        1.3
       ],
       [
-       1.0,
+       1,
        [
         1640,
         500
@@ -769,7 +769,7 @@
     "vfx": [
      {
       "name": "glitch",
-      "t": 1.0,
+      "t": 1,
       "dur": 0.5
      }
     ]
@@ -803,7 +803,7 @@
        {
         "t": 0,
         "do": "reach",
-        "dur": 2.0
+        "dur": 2
        },
        {
         "t": 2.2,
@@ -837,7 +837,7 @@
        99
       ],
       "sag": 5,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "camera": {
@@ -1028,7 +1028,7 @@
      "type": "unbubble",
      "dur": 0.9
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Find the one who pulls. Hold on.",
     "mood": "cold",
     "sub_gold": [
@@ -1177,7 +1177,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.67
   },
   {
@@ -1194,7 +1194,7 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 3.0,
+   "dur": 3,
    "words": 9,
    "hook": false,
    "turn": false,
@@ -1284,7 +1284,7 @@
  "drop_at": 34.21,
  "key": "2026-12-21-2",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T03:34:53",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v2.mp4",
  "video_sha": "176456edd15b8320b0c91df0e1716c7e10aaded5",
@@ -1294,6 +1294,6 @@
   "facebook": "I came with eleven dollars. Nobody waited.\n\n1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.\n\nWhat would you do with that hour?\n\n#grandma #lovestory #selfmade",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T06:06:13",
+ "updated": "2026-12-21T08:14:28",
  "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }
