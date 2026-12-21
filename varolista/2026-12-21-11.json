@@ -51,7 +51,7 @@
         "dur": 2
        },
        {
-        "t": 1.0,
+        "t": 1,
         "do": "gesture",
         "kind": "point",
         "dur": 1.6,
@@ -299,7 +299,7 @@
         "speed": 90
        },
        {
-        "t": 2.0,
+        "t": 2,
         "do": "gesture",
         "kind": "open"
        }
@@ -362,7 +362,7 @@
       {
        "t": 0.5,
        "n": 14,
-       "dur": 1.0,
+       "dur": 1,
        "seed": 3
       }
      ]
@@ -522,7 +522,7 @@
       -40,
       -80
      ],
-     "follow_lag": 4.0,
+     "follow_lag": 4,
      "keys": [
       [
        0,
@@ -555,7 +555,7 @@
      },
      {
       "t": "v1-1.0",
-      "dur": 1.0,
+      "dur": 1,
       "box": "HIS LAST BIRTHDAY.",
       "gold": [
        "LAST"
@@ -579,14 +579,14 @@
     "name": "flood",
     "set": {
      "name": "stairs",
-     "storm": 1.0,
+     "storm": 1,
      "sky": 0.2,
      "grow": 12,
      "strikes": [
       0.9
      ],
      "break": [
-      1.0,
+      1,
       9,
       3
      ]
@@ -606,11 +606,11 @@
         "tired"
        ],
        [
-        1.0,
+        1,
         "scared"
        ],
        [
-        2.0,
+        2,
         "cry"
        ]
       ],
@@ -622,7 +622,7 @@
         "speed": 160
        },
        {
-        "t": 1.0,
+        "t": 1,
         "do": "drop",
         "to": 1200,
         "dx": -0.5,
@@ -647,7 +647,7 @@
        99
       ],
       "sag": 10,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "camera": {
@@ -661,7 +661,7 @@
        1.3
       ],
       [
-       1.0,
+       1,
        [
         1240,
         740
@@ -768,7 +768,7 @@
        99
       ],
       "sag": 20,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "camera": {
@@ -922,7 +922,7 @@
        3.2
       ],
       "sag": 20,
-      "tension": 1.0
+      "tension": 1
      }
     ],
     "camera": {
@@ -1170,7 +1170,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.76
   },
   {
@@ -1277,7 +1277,7 @@
  "drop_at": 31.02,
  "key": "2026-12-21-11",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T05:26:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v1.mp4",
  "video_sha": "fec7e16cd7da70c7be5fa860575e882f059d8a38",
@@ -1287,5 +1287,5 @@
   "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T05:26:38"
+ "updated": "2026-12-21T08:14:32"
 }
