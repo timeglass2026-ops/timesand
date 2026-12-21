@@ -1,0 +1,718 @@
+{
+ "title": "Ten minutes a night. Two dads. Whose son came back?",
+ "caption": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.",
+ "hashtags": [
+  "dad",
+  "bedtimestory",
+  "parenting",
+  "grandpaknows",
+  "whowins"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "two lives same start + kids/'later' (our two best shapes) with the new office; each dad in his own place (Eddie's lamp-lit home, Grandpa's TV-lit home), the night train both boys leave on, the golden beach only one of them comes back to",
+ "note": "Kitalált történet. 10 perc x 365 x 10 év = 36 500 perc (~3650 este). Helyszínek: otthon (este), vasútállomás, tengerpart naplementében.",
+ "script": {
+  "format": "film",
+  "title": "Ten minutes a night. Two dads. Whose son came back?",
+  "seed": 85,
+  "palette": "amber",
+  "turn": 6,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "Ten minutes a night. That's all it took.",
+    "sub_gold": [
+     "Ten",
+     "minutes"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.1
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "10 MINUTES.",
+      "gold": [
+       "10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "two dads",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "wide",
+    "narration": "Two dads. Same hours. Whose son came back?",
+    "sub_gold": [
+     "came",
+     "back?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "WHOSE SON CAME BACK?",
+      "gold": [
+       "BACK?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eddie reads",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "lamp": 1.0
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Eddie read to his boy. Every single night.",
+    "mood": "tender",
+    "sub_gold": [
+     "Every",
+     "single"
+    ],
+    "actors": [
+     {
+      "id": "eddie",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa"
+       }
+      ],
+      "x": 600,
+      "props": {
+       "r": "book"
+      }
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "f": -1,
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       }
+      ],
+      "x": 760
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        660,
+        1120
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        680,
+        1120
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       3650
+      ],
+      "suffix": " NIGHTS",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "me tomorrow",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": true,
+     "lamp": 0.25,
+     "sofa_col": [
+      0.35,
+      0.18,
+      0.12
+     ]
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Me? Phone. Emails. Tomorrow, kid.",
+    "mood": "cold",
+    "sub_gold": [
+     "Tomorrow,",
+     "kid."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "bored"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 0.9
+       }
+      ],
+      "x": 600,
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       },
+       {
+        "t": "v1",
+        "do": "walk",
+        "to": 1200,
+        "speed": 80
+       }
+      ],
+      "x": 820,
+      "props": {
+       "r": "book"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1120
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        720,
+        1130
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "TOMORROW, KID.",
+      "gold": [
+       "TOMORROW,"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "they leave",
+    "set": {
+     "name": "station",
+     "time": "dusk",
+     "season": "autumn",
+     "train": "leave",
+     "train_t": [
+      1.0,
+      3.6
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.45
+    },
+    "narration": "At eighteen, both boys left town.",
+    "mood": "sad",
+    "sub_gold": [
+     "both"
+    ],
+    "actors": [
+     {
+      "id": "s1",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": "neutral",
+      "do": [
+       {
+        "do": "walk",
+        "to": 820,
+        "speed": 90
+       }
+      ],
+      "x": 600,
+      "props": {
+       "r": "briefcase"
+      }
+     },
+     {
+      "id": "s2",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": "cool",
+      "do": [
+       {
+        "do": "walk",
+        "to": 640,
+        "speed": 90
+       }
+      ],
+      "x": 420,
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1110
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        800,
+        1120
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.6,
+      "big": "18",
+      "sub": "BOTH LEFT",
+      "y": 520,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "eddie's summer",
+    "set": {
+     "name": "beach",
+     "time": "golden",
+     "season": "summer",
+     "footprints": true
+    },
+    "narration": "Eddie's son comes home every summer.",
+    "mood": "warm",
+    "sub_gold": [
+     "every",
+     "summer."
+    ],
+    "actors": [
+     {
+      "id": "eddie",
+      "kind": "old",
+      "h": 460,
+      "look": "hero",
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "do": "walk",
+        "to": 700,
+        "speed": 55
+       }
+      ],
+      "x": 500
+     },
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "do": "walk",
+        "to": 840,
+        "speed": 55
+       }
+      ],
+      "x": 640
+     },
+     {
+      "id": "gk",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "do": "run",
+        "to": 1000,
+        "speed": 120
+       }
+      ],
+      "x": 760
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1100
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        820,
+        1110
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "EVERY SUMMER.",
+      "gold": [
+       "SUMMER."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "xclose",
+    "narration": "Mine sends a card. At Christmas.",
+    "sub_gold": [
+     "a",
+     "card."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     }
+    ],
+    "mood": "sad",
+    "trans": {
+     "type": "unsmoke"
+    },
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "A CARD.",
+      "gold": [
+       "CARD."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "Ten minutes. Tonight. Read to them.",
+    "sub_gold": [
+     "Tonight."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "10 MINUTES. TONIGHT.",
+      "gold": [
+       "TONIGHT."
+      ]
+     }
+    ],
+    "tail": 1.2
+   }
+  ]
+ }
+}

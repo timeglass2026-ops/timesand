@@ -12,8 +12,9 @@ where characters really act, the camera moves like a film camera and the edit is
 | `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch, cut-in |
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
+| `smoke.py` | the smoke transition: the story comes out of Grandpa's cigar smoke and goes back into it |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
-| `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, puff, whoosh, coins ...) |
+| `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, cigar draw + exhale, cough, smoke swell, whoosh, coins ...) |
 | `film.py` | the editor: shots, transitions, voice, foley, parallel render, `validate()` |
 | `qa.py` | motion report vs the references + contact sheet |
 
@@ -47,6 +48,21 @@ three-piece with a warm bronze edge (`SUIT_EDGE`, reads like lamp rim light), bl
 tweed cap. Den options: `library` (default true), `globe` (floor globe by the window), `desk_fg` (foreground desk
 with decanter, glass, ashtray; false = the old blurred sofa). The bar's booth is chesterfield too, with a crystal
 tumbler.
+
+### The cigar is heard, Grandpa coughs, the story comes out of the smoke (owner 2026-12-15: "A szivarnak is legyen hangja és köhögjön is néha a papa, hogy még életű legyen, és a cigi füstből menjen az a kép a storyba, az vagány lenne")
+- Cigar sound: every `puff` plays two short draws (the lips on the cigar, air pulled through the leaf, the ember
+  crackling) and a long relaxed exhale, about 8 dB under the voice (it used to be 18 dB under and nobody heard it).
+- Cough: `{"do": "cough"}` (seated or standing; `"variant"` 0-2, else picked) = an old smoker's fit: a quick gasp,
+  two or three coughs (variant 2: one cough and a throat clear), the near hand comes up as a fist in front of the
+  mouth with the cigar turned away (its ember dims), the body jerks forward on every cough, the face screws up,
+  small puffs of smoke come out when he holds a cigar. The sound goes through his voice chain (same mic and room).
+  Easiest from the shot: `"cough": "before"` (the fit right before his line, after the shot's transition; the
+  line waits for it) or `"cough": "after"` (after the line; the next line waits). With no cough written anywhere,
+  about every second film gets one by itself: in the first den shot that comes back from the story (not the
+  opener, the hook, the turn or the last shot). `"cough": false` on the film = never. At most one per Short.
+- Smoke transition: `trans` `smoke` (into the story) / `unsmoke` (back to the den). A `bubble` / `unbubble` next
+  to a den shot where Grandpa holds a cigar is played as smoke automatically; `{"type": "bubble", "style": "cloud"}`
+  keeps the thought cloud, `"smoke": false` on the film turns it off. Smoke: 1.25 s, unsmoke 1.05 s (at least).
 
 ## Faces (owner 2026-12-14: "more lifelike mimics")
 Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track
@@ -115,6 +131,38 @@ Set options on `den` and `apartment` (times are shot time, `"v1-0.3"` style work
   `heart`, `tick`); loop beds for `"beds"` (`[[name, gain]]`): `audio.BEDS` (`clock` = a slow tick-tock, time
   running out; rain, fire, tv, wind, write). `validate` rejects unknown names.
 
+### Story places: where the stories happen (2026-12-15, owner: "Grandpa may always tell it from the same place, but in the stories and the comparison videos the place must always be different, always varied")
+Grandpa narrates from the `den` (always the same room: the brand). The story shots go somewhere else every video
+(`pipeline/helyszin.py` checks it). Six places in `anim/places.py` on top of apartment / office / street / bar /
+stairs. Every one takes `"time"`: `day` | `golden` | `dusk` | `night` (evening, sunset, morning work too) and the
+outdoor ones `"season"`: `summer` | `autumn` | `winter` (snow falls) and `"rain"`: 0..1, so the same place never
+looks the same twice. Each one has its own sound bed (birds or crickets, the surf, a diner's murmur, the room hum).
+Floor y 1400 everywhere; seats by name like the den's chair (`"seat": "bench"`):
+- `park` (default golden autumn): trees in the season's colours (bare + snow in winter), skyline, lamp posts that
+  light up at dusk, a bench at x 380 (`bench` [320, 1278], `bench2` [450, 1278]), a swing set at x 1060 (`swing`
+  [1088, 1262]) and a slide at 1760. `"swing": 0..1 | track` swings the EMPTY swing (somebody used to sit there).
+- `home` (default dusk): today's family living room, cool grey-blue walls (never like the warm den): big window on
+  the street (the season outside), terracotta sofa facing the TV (`sofa` [400, 1262], `sofa2` [600, 1262]), family
+  photos, floor lamp, rug with toys (a kid on the floor at about x 980). `"christmas": true` (tree with twinkling
+  lights, star, gifts; season winter), `"tv"`: true (default, a show plays and lights the room), `"toys"`,
+  `"lamp"`: true, `"sofa_col"`.
+- `diner` (default night): 1960s diner: the window booth (`booth` [170, 1262] facing right, `booth2` [560, 1262]
+  facing left, table with steaming mugs between), the counter with chrome stools (`stool1`..`stool4` at x 980 /
+  1210 / 1440 / 1670), pie case, coffee machine, menu board, jukebox, checkered floor, the neon over the window
+  (`"sign"`: default DINER, `"neon"`: colour), OPEN sign, `"rain"` on the window, `"empty": true` (no murmur).
+- `hospital` (default night): bed at x 960, head to the left: `{"do": "lie", "style": "none", "at": "bed"}` lies
+  somebody in it under the blanket; visitor chair (`chair` [470, 1262]); heart monitor over the bed beeps by itself
+  (`"monitor": false` = off) and `"flatline": t` = the line goes flat, the long tone sounds; IV stand, blinds,
+  flowers (`"flowers": false`), privacy curtain, the door with light under it.
+- `beach` (default golden): the sun on the sea, its glitter path, waves, palm, pier, two loungers (`lounger`
+  [660, 1300], `lounger2` [930, 1300]) under a red umbrella (`"umbrella": false`), seagulls (their cries play by
+  day), `"yacht": true`, `"castle": true` (a kid's sandcastle, bucket and spade at x 1220, `"castle_x"`),
+  `"footprints": true` (two people walked here once).
+- `station` (default dusk): platform with benches (`bench` [420, 1278], `bench2` [1500, 1278] facing left), the
+  big station clock at x 960, lamp posts, posters and canopy across the tracks. `"train": "arrive" | "leave" |
+  "pass" | "stand"` with `"train_t": [t0, t1]` (shot time): lit windows with passengers, wheels on the rails, the
+  whistle before it leaves. Winter: snow on the platform.
+
 ### Actors
 `{"id", "kind": adult|old|kid|woman, "h", "look", "x", "f": 1 right | -1 left, "props": {"r": "cigar"}, "z",
 "alpha": track, "neck_add"/"lean_add": acting tracks, "do": [...]}`
@@ -126,8 +174,8 @@ briefcase, ball, cup (take-away coffee).
 Actions (`"do"`): `walk|brisk|trudge|sneak|run|old` (`to`, `speed` px/s; follows stairs), `stairs`, `climb`,
 `idle`, `pose`, `turn`, `fall`, `slip`, `drop` (`to`: the ground gives way, gravity fall), `getup`, `sit_down` (`seat`),
 `sit` (`style`: idle, write, type, slump, phone, boss, floor, floor_phone, laugh; `seat`, `desk`), `stand_up`, `lie`,
-`crouch` / `place` (`at`), `cheer`, `point`, `reach`, `climb_up`, `puff` (cigar), `gesture` (`kind`: point (`at`),
-wave_off, lean_in, open, count). A `"props"` key on an action switches props from that moment.
+`crouch` / `place` (`at`), `cheer`, `point`, `reach`, `climb_up`, `puff` (cigar), `cough` (`variant`), `gesture`
+(`kind`: point (`at`), wave_off, lean_in, open, count). A `"props"` key on an action switches props from that moment.
 
 ### Camera
 `{"keys": [[t, [x, y], zoom, ease]], "rot": track, "follow": "id", "follow_offset": [dx, dy], "follow_lag": 2-6,
@@ -136,7 +184,8 @@ punch-in that stays, zooming about the world point [x, y])
 
 ### Edit
 `trans`: cut, fade, flash, whip (`dir`), iris (`at`), zoom (`at`), bubble / unbubble (the thought cloud grows out of
-Grandpa's real head on screen; `at` / `head` only to override). `speed`: time remap track (slow motion, ramps). `letterbox`, `grade` (den, past, storm, warm,
+Grandpa's real head on screen; `at` / `head` only to override), smoke / unsmoke (the story comes out of the cigar
+smoke and goes back into it; a bubble next to Grandpa with a cigar becomes smoke by itself). `speed`: time remap track (slow motion, ramps). `letterbox`, `grade` (den, past, storm, warm,
 gold, night), `bloom`, `vignette`, `grain`.
 
 ### Text and effects
@@ -150,3 +199,22 @@ gold, night), `bloom`, `vignette`, `grain`.
 "drop": t, "grow": 0.6, "a": 1.0, "w": 4.0}]` - the glowing gold thread of the ROPE stories (anim/thread.py), drawn
 after the actors; endpoints follow actor joints; `drop` = the holder lets go and it falls. Example:
 `examples/rope-nobody-bet-on-us.json` (Grandpa + Grandma climb together, turn = the summit).
+
+
+## Grandpa's office (owner 2026-12-21) - `boss.py`
+The set `office_boss` is the place Grandpa tells from, drawn after the channel's profile picture (old-money study at
+night). It paints Grandpa FRONT-ON itself: `film.Shot` hides the grandpa actor of an office shot and the set reads
+his timeline (talk envelope -> mouth under the moustache, talk beats -> nods/leans/brows, `face`, `puff` -> cigar to
+the mouth + ember + exhale, `gesture` point (cigar comes at the lens) / wave_off / open / count / lean_in, `cough`
+-> fist to the mouth). Smoke = soft puffs + curling ribbons from the ember. A `kid` actor = the grandchild from behind
+in the foreground (not in close-ups). `film.Film` converts every den/bar shot with old Grandpa into an office shot
+(`boss.to_office`; `"office": false` on the film keeps the den; den shots with `empty_chair`/`coat` stay) and gives
+it an office camera (`boss.auto_camera`: shot `"frame"` wide/medium/close/xclose/desk/hands + a slow move; a
+zoom jump in the old camera becomes a punch-in to xclose). Set options: money, phone + ring, photo, lamp*, rain,
+fire (16:9 fireplace), smoke, kid. Grade `office` (deeper blacks), bloom 0.62.
+
+## More places (2026-12-21) - `places2.py`
+`school` (stage x 700..2300 top 1230, curtains, spotlight `spot`, front-row seats seat1..4, `empty`: n = RESERVED
+DAD card), `car` (night, city + street lamps sliding past, `speed`, `rain`, seats driver/back, `phone` + `ring`),
+`cemetery` (dusk autumn default, fog, oak, fence, fresh grave with `flowers`), `rooftop` (skyline, water tower,
+string lights, deck chairs chair1/chair2).
