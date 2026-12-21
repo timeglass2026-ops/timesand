@@ -59,7 +59,19 @@ of three kinds; write most new films in these shapes:
 What flops (write rarely): money with no people ("A coffee a day. Or $89,000." got 0 views, "Same raise. Two
 futures." lost 68% at the start), famous-people success stories (legends: 43-122 views). Money works only as a
 two-person comparison with a family or time angle (a phone, a car, a Friday evening). Grandpa's own climb (ROPE)
-is new, no data yet: keep it at the napi mix until numbers come in. Keep films 25-35 s (videos under 30 s got ~8x
+now HAS data: 908 views per video but only 29% stay at the start (worst) -> ROPE about 1 in 5 only, and open it
+with the loss, not the backstory.
+UPDATE 2026-12-21 (owner: "az elemzések alapján csináld a videók felosztását"), 42 Shorts, 28,257 views:
+views per video: compare/two lives 924, drama-like silent memory 912, film 675, rope 908 (weak start), legend 115.
+Topics per video: phone 1,044, kids 833, partner 660, parents 635, work 600, money 596 (but money keeps viewers well
+when it is two people). Length: 15-30 s best kept (0.53), 45 s+ worst. Titles: "Same X. Two Y." two-beat 832/video,
+question 694, number 680, "What if" 642, dash titles flop.
+THE SPLIT for every writing run (of the new scripts you add):
+- 45% TWO LIVES, SAME START films ("Same pay. Two dads. Who won?"), at least half of them about the PHONE or KIDS;
+- 30% KIDS / FAMILY TIME / "LATER" sad films with a number left ("40 visits left"), many with the phone in hand;
+- 10% money as a two-person comparison (two brothers, same $200) - never money alone;
+- 15% ROPE (Grandpa's own climb) or BIZ (Grandpa pitches a business), alternating.
+Titles: two-beat or question, a number when possible, max 8 words; films 22-32 s. Keep films 25-35 s (videos under 30 s got ~8x
 the views). Re-read elemzes/jelentes.md before each writing run and move toward whatever is on top now.
 
 ## !! PLACES: GRANDPA'S DEN STAYS, THE STORY PLACES NEVER REPEAT (owner 2026-12-15 13:28 Budapest: "ahol mesél a nagypapa az maradhat mindig ugyan az a helyszín de a történetekben meg az összehasonlító videókban mindig más legyen a helyszín mindig változatos legyen") !!

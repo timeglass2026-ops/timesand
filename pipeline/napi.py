@@ -16,7 +16,7 @@ Scripts are written by a scheduled Claude task (subscription, see CLAUDE_FELADAT
 and change requests are rewritten by the same task. If ANTHROPIC_API_KEY is set, the paid API is used instead.
 Settings: config.json (edited on the dashboard), then env vars.
 """
-import datetime as dt, glob, json, os, pathlib, random, sys, time
+import datetime as dt, glob, json, os, pathlib, random, re, sys, time
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -468,7 +468,9 @@ KINDS = ("film", "rope")
 # owner 2026-11-30 21:27: "more of these (MONO comparison) videos, fewer stories" -> target shares of the mix
 # owner 2026-12-01: + "drama" = silent mini-drama in speech bubbles, Grandpa's own memory (engine/drama.py)
 # owner 2026-12-02: "many true stories" (legend) + "many dramas, each a very well-known story and person"
-TARGET = {"film": 0.6, "rope": 0.4}      # ROPE = Grandpa's own climb (owner 12-14 main direction), FILM = everything else
+# owner 2026-12-21 "az elemzések alapján csináld a videók felosztását": rope keeps only 29% at the start (worst of all
+# kinds), films (two lives / kids) keep 50%+ -> film 80%, rope 20%; the analyzer's weights still lean it further
+TARGET = {"film": 0.8, "rope": 0.2}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
 NEW_FORMATS = ("film", "rope")        # 12-14: only engine/anim; legend/drama/mono/house/quad/escape/pulse/whatif retired
@@ -536,6 +538,12 @@ def kind_of(v):
     return "long"
 
 
+def is_compare(v):
+    """a two-lives / who-wins film (our most watched shape)"""
+    t = str(v.get("title") or v.get("script", {}).get("title") or "")
+    return bool(re.search(r"\b(two|same|who wins|who won|whose|who does|or)\b", t, re.I))
+
+
 def is_money(v):
     t = json.dumps(v).lower()
     return '"prefix": "$"' in t or "investing" in " ".join(v.get("hashtags", [])).lower() or '"money"' in t
@@ -557,7 +565,9 @@ def mix_order(paths, n):
             w = dict(rl.get("kind_weights", {})); w["long"] = w.get("long", 0) + w.pop("ages", 0)
             for k in KINDS:                              # new formats: explore until the analyzer measures them
                 w.setdefault(k, TARGET[k])
-            learned = w
+            # the analyzer's measured weights x the owner's split (geometric mean): data leans, never flips the plan
+            gm = {k: (max(0.0, float(w.get(k, 0))) * TARGET.get(k, 0)) ** 0.5 for k in KINDS}
+            learned = {k: v / (sum(gm.values()) or 1.0) for k, v in gm.items()}
     except Exception:
         pass
     seen = list(recent)
@@ -572,6 +582,10 @@ def mix_order(paths, n):
             hist = [kind_of(x) for x in seen[-10:]]
             want = max(KINDS, key=lambda k: learned.get(k, TARGET.get(k, 0)) - (hist.count(k) / max(1, len(hist))))
         pool = [x for x in left if kind_of(x[1]) == want] or left
+        if want == "film":               # owner 2026-12-21 split: two-lives comparisons ~half of the films (top views)
+            cmp_hist = [is_compare(x) for x in seen[-6:] if kind_of(x) == "film"]
+            if cmp_hist.count(True) <= cmp_hist.count(False):
+                pool = [x for x in pool if is_compare(x[1])] or pool
         time_pool = [x for x in pool if not is_money(x[1])]
         pool = (time_pool or pool) if money_recent >= 1 or len(time_pool) else pool
         # anti-repetition (owner 2026-11-30): not the same title shape / topic / grandchild as the last videos
