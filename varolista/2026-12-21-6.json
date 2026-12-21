@@ -847,24 +847,24 @@
    }
   ],
   "opener": {
-   "pre": "What the",
-   "word": "f*ck",
-   "post": "is a 'subscription'? You pay every month for WHAT?",
+   "pre": "Christmas",
+   "word": "cr*p",
+   "post": "on credit again? Oh, kid.",
    "kind": "money"
   }
  },
- "duration": 39.5,
+ "duration": 38.6,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.83,
-   "words": 12,
+   "dur": 3.63,
+   "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0,
-   "end": 4.83
+   "start": 0.0,
+   "end": 3.63
   },
   {
    "type": "film",
@@ -874,8 +874,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.83,
-   "end": 8.46
+   "start": 3.63,
+   "end": 7.26
   },
   {
    "type": "film",
@@ -885,8 +885,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 8.46,
-   "end": 11.15
+   "start": 7.26,
+   "end": 9.95
   },
   {
    "type": "film",
@@ -896,8 +896,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 11.15,
-   "end": 15.13
+   "start": 9.95,
+   "end": 13.93
   },
   {
    "type": "film",
@@ -907,8 +907,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.13,
-   "end": 17.72
+   "start": 13.93,
+   "end": 16.52
   },
   {
    "type": "film",
@@ -918,8 +918,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.72,
-   "end": 21.67
+   "start": 16.52,
+   "end": 20.47
   },
   {
    "type": "film",
@@ -929,8 +929,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 21.67,
-   "end": 25.13
+   "start": 20.47,
+   "end": 23.93
   },
   {
    "type": "film",
@@ -940,19 +940,19 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 25.13,
-   "end": 27.9
+   "start": 23.93,
+   "end": 26.7
   },
   {
    "type": "film",
    "set": "den",
-   "dur": 7.17,
+   "dur": 7.44,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 27.9,
-   "end": 35.07
+   "start": 26.7,
+   "end": 34.14
   },
   {
    "type": "film",
@@ -962,30 +962,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 35.07,
-   "end": 39.54
+   "start": 34.14,
+   "end": 38.61
   }
  ],
- "turn_time": 27.9,
- "drop_at": 27.9,
+ "turn_time": 26.7,
+ "drop_at": 26.7,
  "key": "2026-12-21-6",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-21T03:54:41",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v2.mp4",
- "video_sha": "20de51dd91016a1a7453df72cd9d9be4861b21db",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v3.mp4",
+ "video_sha": "e26d8017ba698100fb72eaec57b67503938f28bf",
  "platform_text": {
   "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
   "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
   "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
- "when": "2026-12-23T19:18:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-23T19:18:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T12:29:40",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "935b30e2625d50f2ee90ed05a966cee16f242172",
+ "when": "2026-12-23T19:18:00"
 }

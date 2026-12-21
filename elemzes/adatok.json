@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 15:39 UTC",
- "error": "",
+ "updated": "2026-12-21 16:44 UTC",
+ "error": "500 backendError: Internal error encountered.",
  "videos": [
   {
    "key": "2026-11-29-11",
@@ -19632,7 +19632,7 @@
    "duration": 29.9,
    "posted_at": "2026-12-19T14:06:28",
    "youtube_id": "VFehWCeUdNM",
-   "views": 962,
+   "views": 961,
    "avg_pct": null,
    "avg_s": null,
    "likes": 7,
@@ -19642,7 +19642,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 962,
+     "views": 961,
      "source": "api"
     }
    },
@@ -22095,7 +22095,7 @@
   },
   "rope": {
    "n": 4,
-   "views": 3664,
+   "views": 3663,
    "score": 0.269
   }
  },
@@ -22122,7 +22122,7 @@
   },
   "phone": {
    "n": 4,
-   "views": 4178,
+   "views": 4177,
    "score": 0.398
   },
   "partner": {
@@ -22149,7 +22149,7 @@
   },
   "15-30 s": {
    "n": 15,
-   "views": 12256,
+   "views": 12255,
    "score": 0.501
   }
  },
@@ -22181,7 +22181,7 @@
   },
   "dash": {
    "n": 2,
-   "views": 1012,
+   "views": 1011,
    "score": 0.19
   },
   "colon": {
@@ -22191,7 +22191,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-21 15:39 UTC",
+  "updated": "2026-12-21 16:44 UTC",
   "based_on": 27,
   "min_views": 300,
   "kind_weights": {
@@ -22228,7 +22228,7 @@
     "name": "YouTube Shorts",
     "status": "adat",
     "videos": 42,
-    "views": 28289,
+    "views": 28288,
     "times_et": [
      "12:30",
      "16:00",

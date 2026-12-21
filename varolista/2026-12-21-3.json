@@ -868,24 +868,24 @@
    }
   ],
   "opener": {
-   "pre": "Holy",
-   "word": "sh*t,",
-   "post": "look at your bank app. Sit. Let me teach you.",
+   "pre": "Son of a",
+   "word": "b*tch...",
+   "post": "you spent HOW much on coffee?",
    "kind": "money"
   }
  },
- "duration": 32.7,
+ "duration": 32.0,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.47,
-   "words": 12,
+   "dur": 3.75,
+   "words": 10,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.47
+   "end": 3.75
   },
   {
    "type": "film",
@@ -895,19 +895,19 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.47,
-   "end": 8.03
+   "start": 3.75,
+   "end": 7.31
   },
   {
    "type": "film",
    "set": "den",
-   "dur": 3,
+   "dur": 3.0,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 8.03,
-   "end": 11.03
+   "start": 7.31,
+   "end": 10.31
   },
   {
    "type": "film",
@@ -917,8 +917,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 11.03,
-   "end": 15.63
+   "start": 10.31,
+   "end": 14.91
   },
   {
    "type": "film",
@@ -928,8 +928,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.63,
-   "end": 18.07
+   "start": 14.91,
+   "end": 17.35
   },
   {
    "type": "film",
@@ -939,8 +939,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 18.07,
-   "end": 20.98
+   "start": 17.35,
+   "end": 20.26
   },
   {
    "type": "film",
@@ -950,8 +950,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.98,
-   "end": 24.45
+   "start": 20.26,
+   "end": 23.73
   },
   {
    "type": "film",
@@ -961,8 +961,8 @@
    "hook": false,
    "turn": true,
    "i": 7,
-   "start": 24.45,
-   "end": 28.23
+   "start": 23.73,
+   "end": 27.51
   },
   {
    "type": "film",
@@ -972,30 +972,26 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 28.23,
-   "end": 32.72
+   "start": 27.51,
+   "end": 32.0
   }
  ],
- "turn_time": 24.65,
- "drop_at": 24.65,
+ "turn_time": 23.93,
+ "drop_at": 23.93,
  "key": "2026-12-21-3",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-21T03:39:41",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v3.mp4",
- "video_sha": "905ea10fd94ab5b64699d5904968c4c305d149f5",
+ "video_sha": "aea461f59c267f8df52a7d3e84c5787e7600e083",
  "platform_text": {
   "youtube": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\n#worklifebalance #grandpaknows #daughter #fridaynight #dad",
   "tiktok": "Same job. Two Fridays. Who had visitors? Who would you call tonight?\n\n#fridaynight #dad #worklifebalance #grandpaknows #fyp",
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
- "when": "2026-12-22T16:01:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-22T16:01:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T11:56:07",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "81a9015b8e21960b6065e6ed753ae49175d0329f",
+ "when": "2026-12-22T16:01:00"
 }

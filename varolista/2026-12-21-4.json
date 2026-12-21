@@ -823,10 +823,10 @@
    }
   ],
   "opener": {
-   "pre": "Ah,",
-   "word": "d*mn it,",
-   "post": "the Wi-Fi is down. Good. Now we talk.",
-   "kind": "time"
+   "pre": "You bet I'm",
+   "word": "p*ssed.",
+   "post": "I wasted ten years. You won't.",
+   "kind": "any"
   }
  },
  "duration": 36.5,
@@ -834,13 +834,13 @@
   {
    "type": "film",
    "set": "den",
-   "dur": 4.4,
-   "words": 11,
+   "dur": 4.1,
+   "words": 10,
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0,
-   "end": 4.4
+   "start": 0.0,
+   "end": 4.1
   },
   {
    "type": "film",
@@ -850,8 +850,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.4,
-   "end": 7.22
+   "start": 4.1,
+   "end": 6.92
   },
   {
    "type": "film",
@@ -861,8 +861,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.22,
-   "end": 9.74
+   "start": 6.92,
+   "end": 9.44
   },
   {
    "type": "film",
@@ -872,8 +872,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.74,
-   "end": 13.91
+   "start": 9.44,
+   "end": 13.61
   },
   {
    "type": "film",
@@ -883,8 +883,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.91,
-   "end": 17.34
+   "start": 13.61,
+   "end": 17.04
   },
   {
    "type": "film",
@@ -894,8 +894,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.34,
-   "end": 20
+   "start": 17.04,
+   "end": 19.7
   },
   {
    "type": "film",
@@ -905,30 +905,30 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20,
-   "end": 22.66
+   "start": 19.7,
+   "end": 22.36
   },
   {
    "type": "film",
    "set": "school",
-   "dur": 3,
+   "dur": 3.0,
    "words": 5,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 22.66,
-   "end": 25.66
+   "start": 22.36,
+   "end": 25.36
   },
   {
    "type": "film",
    "set": "den",
-   "dur": 7.03,
+   "dur": 7.3,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 25.66,
-   "end": 32.69
+   "start": 25.36,
+   "end": 32.66
   },
   {
    "type": "film",
@@ -938,30 +938,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 32.69,
-   "end": 36.48
+   "start": 32.66,
+   "end": 36.45
   }
  ],
- "turn_time": 25.66,
- "drop_at": 25.66,
+ "turn_time": 25.36,
+ "drop_at": 25.36,
  "key": "2026-12-21-4",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-21T03:44:51",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v2.mp4",
- "video_sha": "e0f7385b83e7b7cae1aea255578a7c1a1adef1a4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v3.mp4",
+ "video_sha": "ea1621a630ffe8f2e5b46c4d000eef963bfb79de",
  "platform_text": {
   "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
   "tiktok": "Why was one seat empty at her school play? What would you do with that hour?\n\n#dad #daughter #familytime #grandpaknows #fyp",
   "facebook": "Why was one seat empty at her school play?\n\n1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\nWhat would you do with that hour?\n\n#dad #daughter #familytime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
- "when": "2026-12-22T19:29:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-22T19:29:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T12:07:08",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "b9d63797364eb0b4d04b97645d9eab35d9bb69a3",
+ "when": "2026-12-22T19:29:00"
 }

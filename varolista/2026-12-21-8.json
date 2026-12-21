@@ -704,24 +704,24 @@
    }
   ],
   "opener": {
-   "pre": "Don't give me that",
-   "word": "cr*p.",
-   "post": "'Next year.' I heard that for forty years.",
-   "kind": "any"
+   "pre": "Holy",
+   "word": "f*ck,",
+   "post": "a thousand bucks for a phone? Sit down.",
+   "kind": "money"
   }
  },
- "duration": 31.4,
+ "duration": 31.2,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.67,
-   "words": 13,
+   "dur": 4.51,
+   "words": 10,
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0,
-   "end": 4.67
+   "start": 0.0,
+   "end": 4.51
   },
   {
    "type": "film",
@@ -731,8 +731,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.67,
-   "end": 7.53
+   "start": 4.51,
+   "end": 7.37
   },
   {
    "type": "film",
@@ -742,8 +742,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.53,
-   "end": 10.63
+   "start": 7.37,
+   "end": 10.47
   },
   {
    "type": "film",
@@ -753,8 +753,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.63,
-   "end": 15.85
+   "start": 10.47,
+   "end": 15.69
   },
   {
    "type": "film",
@@ -764,8 +764,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.85,
-   "end": 20.41
+   "start": 15.69,
+   "end": 20.25
   },
   {
    "type": "film",
@@ -775,8 +775,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 20.41,
-   "end": 23.81
+   "start": 20.25,
+   "end": 23.65
   },
   {
    "type": "film",
@@ -786,8 +786,8 @@
    "hook": false,
    "turn": true,
    "i": 6,
-   "start": 23.81,
-   "end": 26.25
+   "start": 23.65,
+   "end": 26.09
   },
   {
    "type": "film",
@@ -797,30 +797,26 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 26.25,
-   "end": 31.37
+   "start": 26.09,
+   "end": 31.21
   }
  ],
- "turn_time": 23.81,
- "drop_at": 23.81,
+ "turn_time": 23.65,
+ "drop_at": 23.65,
  "key": "2026-12-21-8",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-21T04:03:23",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v2.mp4",
- "video_sha": "ba3c71291fe74e44bc9cc470dfd0ee4c437f63aa",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v3.mp4",
+ "video_sha": "516b057e097747ae23ac50266567054b7355af20",
  "platform_text": {
   "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
   "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T09:32:38",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects.",
- "when": "2026-12-24T16:10:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-24T16:10:00"
- },
- "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt."
+ "updated": "2026-12-21T12:49:02",
+ "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+ "save_sha": "f28fc2cdb18042d44927cda3cfc7fd1bbdc85d38",
+ "when": "2026-12-24T16:10:00"
 }

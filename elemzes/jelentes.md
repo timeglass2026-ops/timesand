@@ -1,12 +1,14 @@
 # Elemzés
 
-Frissítve: 2026-12-21 15:39 UTC
+Frissítve: 2026-12-21 16:44 UTC
+
+⚠️ Adatletöltés: 500 backendError: Internal error encountered.
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 42 videó, 28289 megtekintés)
+### YouTube Shorts (adat, 42 videó, 28288 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -166,7 +168,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Fired at 30. Watch what he built.** (rope, 36 s): 1020 megtekintés (YouTube Shorts 1020), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 962 megtekintés (YouTube Shorts 962), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 961 megtekintés (YouTube Shorts 961), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
