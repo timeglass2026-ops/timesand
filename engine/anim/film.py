@@ -58,6 +58,13 @@ from . import rig
 from .acts import Actor
 from .camera import Camera
 from .frame import Frame, new_surfaces, clear
+from . import boss
+
+boss.register()
+
+
+def is_grandpa_look(lk):
+    return isinstance(lk, str) and lk.startswith("grandpa") and lk != "grandpa_young"
 
 FPS = 60          # owner 2026-12-14: smoother motion (a spec may still ask for 30 with "fps_lock": true)
 
@@ -73,6 +80,14 @@ class Shot:
             a = self._resolve(a)
             act = Actor(a, ground=self._ground, seed=seed + idx)
             self.actors[act.id] = act
+        if getattr(self.set, "hosts", False):        # the office paints Grandpa front-on itself (anim/boss.py)
+            for act in self.actors.values():
+                act.hidden = True
+                if is_grandpa_look(act.spec.get("look")) and self.set.host is None:
+                    self.set.host = act
+                elif act.spec.get("look") == "kid" and self.set.kid is None and self.set.opt("kid", True):
+                    self.set.kid = act
+            self.set.shot = self
         self.dur = float(spec.get("dur", 3.0))
         self.voice = None
         self.texts = spec.get("text", [])
@@ -127,6 +142,7 @@ class Shot:
 
     def finalize(self, dur):
         self.dur = dur
+        boss.fix_auto_camera(self, self.idx, 0)
         cs = dict(self.spec.get("camera") or {})
         if WIDE and getattr(self, "wide_zoom", None) is not None:
             cs.setdefault("wide_zoom", self.wide_zoom)
@@ -159,6 +175,8 @@ class Shot:
         drawn = []
         with F.layer(1.0) as (c, g):
             for a in order:
+                if getattr(a, "hidden", False):
+                    continue
                 if a.spec.get("behind_front", True):
                     ap = float(Track.of(a.spec.get("alpha", 1.0))(t))
                     ex = self._extra(a, t)
@@ -172,7 +190,7 @@ class Shot:
         self.set.front(F)
         with F.layer(1.0) as (c, g):
             for a in order:
-                if not a.spec.get("behind_front", True):
+                if not a.spec.get("behind_front", True) and not getattr(a, "hidden", False):
                     J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a, t))
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
@@ -191,7 +209,7 @@ class Shot:
                     fx.coins(c, g, t, float(it.get("t", 0)), n=int(int(it.get("n", 40)) * max(1.0, W / 1350.0)),
                              dur=float(it.get("dur", 2.4)), seed=float(it.get("seed", 1.0)), size=float(it.get("size", 42)) * TS)
         if post:
-            fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", 1.0)), flash=F.flash,
+            fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", getattr(self.set, "bloom", 1.0))), flash=F.flash,
                      exposure=float(Track.of(self.spec.get("exposure", 1.0))(t)))
             if self.grade:
                 self.grade.apply(surf)
@@ -261,6 +279,10 @@ class Shot:
         if not ok:
             return
         s, _, tb = max(ok)
+        if getattr(a, "hidden", False) and hasattr(self.set, "head_world"):
+            hx, hy = self.set.head_world(tb)
+            self.cam.cutins = [(tb - 0.04, 0.16, (hx, hy + 40))]
+            return
         J = rig.fk(a.body, a.pose_at(tb))
         hx, hy = J["head"]
         self.cam.cutins = [(tb - 0.04, 0.16, (hx, hy + a.body.head_r * 0.6))]
@@ -646,6 +668,7 @@ class Film:
             self._make_lines()
         if self.opener:
             self._opener_line(raw, voice)
+        raw = boss.to_office(raw, spec)          # owner 2026-12-21: Grandpa tells from his OFFICE, front-on
         raw = self._smoke_trans(raw)
         raw = self._coughs(raw)
         plan = self._plan(raw)
@@ -907,7 +930,11 @@ class Film:
         in portrait screen units and is mapped for 16:9."""
         tr = dict(tr)
         hd = None
-        for a in sh.actors.values():
+        if getattr(sh.set, "hosts", False):
+            lt = sh.local(t)
+            hx, hy = sh.set.head_world(lt)
+            hd = sh.cam.to_screen(lt, hx, hy - 110)
+        for a in ([] if hd is not None else sh.actors.values()):
             if a.spec.get("look") in Shot.GRANDPA_LOOKS:
                 try:
                     lt = sh.local(t)
@@ -933,7 +960,11 @@ class Film:
         the middle of the frame if he is not in the picture)"""
         tr = dict(tr)
         src = None
-        for a in sh.actors.values():
+        if getattr(sh.set, "hosts", False):
+            lt = sh.local(t)
+            p = sh.set.cigar_world(lt) or sh.set.head_world(lt)
+            src = sh.cam.to_screen(lt, p[0], p[1])
+        for a in ([] if src is not None else sh.actors.values()):
             if a.spec.get("look") in Shot.GRANDPA_LOOKS:
                 try:
                     lt = sh.local(t)

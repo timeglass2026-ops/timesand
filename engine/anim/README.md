@@ -189,3 +189,22 @@ gold, night), `bloom`, `vignette`, `grain`.
 "drop": t, "grow": 0.6, "a": 1.0, "w": 4.0}]` - the glowing gold thread of the ROPE stories (anim/thread.py), drawn
 after the actors; endpoints follow actor joints; `drop` = the holder lets go and it falls. Example:
 `examples/rope-nobody-bet-on-us.json` (Grandpa + Grandma climb together, turn = the summit).
+
+
+## Grandpa's office (owner 2026-12-21) - `boss.py`
+The set `office_boss` is the place Grandpa tells from, drawn after the channel's profile picture (old-money study at
+night). It paints Grandpa FRONT-ON itself: `film.Shot` hides the grandpa actor of an office shot and the set reads
+his timeline (talk envelope -> mouth under the moustache, talk beats -> nods/leans/brows, `face`, `puff` -> cigar to
+the mouth + ember + exhale, `gesture` point (cigar comes at the lens) / wave_off / open / count / lean_in, `cough`
+-> fist to the mouth). Smoke = soft puffs + curling ribbons from the ember. A `kid` actor = the grandchild from behind
+in the foreground (not in close-ups). `film.Film` converts every den/bar shot with old Grandpa into an office shot
+(`boss.to_office`; `"office": false` on the film keeps the den; den shots with `empty_chair`/`coat` stay) and gives
+it an office camera (`boss.auto_camera`: shot `"frame"` wide/medium/close/xclose/desk/hands + a slow move; a
+zoom jump in the old camera becomes a punch-in to xclose). Set options: money, phone + ring, photo, lamp*, rain,
+fire (16:9 fireplace), smoke, kid. Grade `office` (deeper blacks), bloom 0.62.
+
+## More places (2026-12-21) - `places2.py`
+`school` (stage x 700..2300 top 1230, curtains, spotlight `spot`, front-row seats seat1..4, `empty`: n = RESERVED
+DAD card), `car` (night, city + street lamps sliding past, `speed`, `rain`, seats driver/back, `phone` + `ring`),
+`cemetery` (dusk autumn default, fog, oak, fence, fresh grave with `flowers`), `rooftop` (skyline, water tower,
+string lights, deck chairs chair1/chair2).

@@ -3,6 +3,23 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
+- Grandpa tells EVERY story from his OFFICE: `"set": {"name": "office_boss"}` (engine/anim/boss.py), drawn after the
+  profile picture: old-money study at night, red chesterfield, mahogany desk with decanter + cut-glass tumbler +
+  ashtray, brass lamp, globe, bronze lion, oil painting, rainy windows. Grandpa sits FRONT-ON (flat cap, black
+  sunglasses, white beard, pinstripe three-piece, black tie, pocket square, gold chain + watch, cigar). Write his
+  actor as before (`look` grandpa*, `sit` boss `seat` chair, `puff`, `gesture` point / wave_off / open / count /
+  lean_in, `face`, `cough`); the office paints him from it. Old `den` / `bar` shots with Grandpa become office shots
+  by themselves (the den stays only for Grandma's `empty_chair` / `coat` sad props). Options: `money` (cash + gold
+  coins on the desk: money films), `phone` + `ring` (rotary phone on the desk), `photo`, `lamp_out`, `rain`.
+- Camera: give each office shot a `"frame"`: `wide` | `medium` | `close` | `xclose` | `desk` | `hands`; the engine
+  adds a slow film move (push, pull, truck, crane, arc). Never the same frame twice in a row; xclose for the turn.
+  A `kid` actor in an office shot = the grandchild seen from behind in the foreground (medium / wide frames only).
+- 15 story places now: `school` (stage, RESERVED DAD empty seat), `car` (night drive, rain, phone on the dash),
+  `cemetery` (fog, fresh grave), `rooftop` (skyline, string lights, deck chairs) are NEW (engine/anim/places2.py), plus
+  park, home, diner, hospital, beach, station, apartment, office (1976), street, stairs. 3+ places per film.
+- Samples: forgatokonyvek/20261221-0900-01..05.
+
 ## !! ONLY FILM + ROPE NOW (owner 2026-12-14 18:19 Budapest: "from now on make ONLY this graphics, the long videos too, max effort"; 13:46: "replace all the videos with these, both kinds, varied, eventful") !!
 Every new script MUST be `"format": "film"` (0l) or `"format": "rope"` (0m): an engine/anim film spec with the boss
 Grandpa. The 12-03 new-graphics formats (`mono`, `legend`, `drama`, `house`, `quad`, `escape`, `pulse`, `whatif`) are

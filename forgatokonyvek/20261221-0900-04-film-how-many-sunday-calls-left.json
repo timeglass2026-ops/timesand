@@ -1,0 +1,558 @@
+{
+ "title": "How many Sunday calls does your mom have left?",
+ "caption": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.",
+ "hashtags": [
+  "mom",
+  "callyourmom",
+  "regret",
+  "grandpaknows",
+  "familytime"
+ ],
+ "topic": "parents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "parents/grandparents = our best topic right now (FEJLODESI-NAPLO 12-21); a counter of calls running out across three new places: the rainy night car with the phone buzzing on the dash, her lamp by the phone at home, the hospital flatline, then the cemetery in the fog",
+ "note": "Kitalált történet. 52 vasárnap/év, ~10 év = 520 hívás. Helyszínek: éjszakai autó (csörgő telefon), otthon, kórház, temető ködben.",
+ "script": {
+  "format": "film",
+  "title": "How many Sunday calls does your mom have left?",
+  "seed": 74,
+  "palette": "cold",
+  "turn": 5,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.8,
+     "phone": true,
+     "ring": [
+      0.2,
+      2.4
+     ]
+    },
+    "frame": "close",
+    "narration": "My mother called every Sunday. I let it ring.",
+    "sub_gold": [
+     "ring."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "tired"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "I LET IT RING.",
+      "gold": [
+       "RING."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "wide",
+    "narration": "How many calls does yours have left?",
+    "sub_gold": [
+     "left?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.1
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "worried",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "HOW MANY LEFT?",
+      "gold": [
+       "LEFT?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "busy",
+    "set": {
+     "name": "car",
+     "rain": 0.8,
+     "phone": true,
+     "ring": [
+      0.0,
+      3.5
+     ]
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Sunday. Busy. I'll call her back.",
+    "mood": "cold",
+    "sub_gold": [
+     "back."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.0,
+        "bored"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "driver"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        980,
+        1060
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        900,
+        1070
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       520,
+       312
+      ],
+      "suffix": " CALLS LEFT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "she waits",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "lamp": 0.8
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.45
+    },
+    "narration": "She sat by the phone. Every Sunday. Six o'clock.",
+    "mood": "sad",
+    "sub_gold": [
+     "Six"
+    ],
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "old",
+      "h": 440,
+      "look": "woman",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.6,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ],
+      "x": 640,
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        660,
+        1110
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        650,
+        1120
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "counter": [
+       312,
+       1
+      ],
+      "suffix": " CALLS LEFT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "flatline",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flatline": 2.2
+    },
+    "keep": true,
+    "dur": 3.4,
+    "narration": "Then one Sunday, it didn't ring.",
+    "mood": "sad",
+    "sub_gold": [
+     "didn't",
+     "ring."
+    ],
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "old",
+      "h": 440,
+      "look": "woman",
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": -4,
+        "do": "lie",
+        "at": "bed"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1150
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        700,
+        1160
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.3,
+      "dur": "d-2.4",
+      "box": "0 CALLS LEFT.",
+      "gold": [
+       "0"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the grave",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0.3
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
+    "turn": true,
+    "narration": "I'd give everything I own for one more ring.",
+    "mood": "sad",
+    "sub_gold": [
+     "one",
+     "more",
+     "ring."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.6,
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       }
+      ],
+      "x": 660,
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1100
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        820,
+        1150
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.6",
+      "dur": "d-0.1",
+      "box": "ONE MORE RING.",
+      "gold": [
+       "ONE",
+       "MORE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "Call your mother. Today. Before Sunday ends.",
+    "sub_gold": [
+     "Today."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.8",
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "trans": {
+     "type": "unsmoke"
+    },
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "CALL HER TODAY.",
+      "gold": [
+       "TODAY."
+      ]
+     }
+    ],
+    "tail": 1.3
+   }
+  ]
+ }
+}
