@@ -272,8 +272,8 @@
        {
         "t": -4,
         "do": "sit",
-        "style": "write",
-        "seat": "booth"
+        "style": "idle",
+        "seat": "booth2"
        }
       ],
       "props": {
@@ -286,7 +286,7 @@
       [
        0,
        [
-        560,
+        520,
         1120
        ],
        1.5
@@ -294,7 +294,7 @@
       [
        "d",
        [
-        600,
+        560,
         1110
        ],
        1.7,
@@ -306,7 +306,7 @@
      {
       "t": "v0+0.3",
       "dur": "d-0.2",
-      "box": "$200 → THE MARKET",
+      "box": "$200 INTO THE MARKET",
       "gold": [
        "MARKET"
       ]
