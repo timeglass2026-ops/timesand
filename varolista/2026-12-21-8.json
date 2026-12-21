@@ -25,11 +25,10 @@
    {
     "name": "punch",
     "set": {
-     "name": "office_boss",
-     "rain": 0.6,
-     "money": true
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
     },
-    "frame": "close",
     "narration": "My brother bought cars. I bought the building.",
     "sub_gold": [
      "building."
@@ -99,16 +98,44 @@
        "BUILDING."
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    }
    },
    {
     "name": "same start",
     "set": {
-     "name": "office_boss",
-     "rain": 0.6,
-     "money": true
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
     },
-    "frame": "wide",
     "narration": "Same two hundred a month. Guess who won?",
     "sub_gold": [
      "two",
@@ -152,7 +179,27 @@
        "$200"
       ]
      }
-    ]
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1125
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        360,
+        1135
+       ],
+       1.9
+      ]
+     ]
+    }
    },
    {
     "name": "frankie's cars",
@@ -538,11 +585,10 @@
    {
     "name": "kicker",
     "set": {
-     "name": "office_boss",
-     "rain": 0.6,
-     "money": true
+     "name": "den",
+     "fire": true,
+     "rain": 0.6
     },
-    "frame": "close",
     "narration": "Same money. Different habit. Pick one tonight.",
     "sub_gold": [
      "Pick",
@@ -616,7 +662,45 @@
       ]
      }
     ],
-    "tail": 1.2
+    "tail": 1.2,
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1140
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        380,
+        1130
+       ],
+       1.85
+      ]
+     ]
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.4,
+       "n": 36,
+       "dur": 1.6,
+       "seed": 7
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "name": "flash",
+      "t": 0.3,
+      "dur": 1.0,
+      "amt": 0.7
+     }
+    ]
    }
   ],
   "opener": {

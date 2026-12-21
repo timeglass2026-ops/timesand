@@ -35,6 +35,8 @@ class Camera:
         self.cutins = sorted([(float(c[0]), float(c[1]), tuple(c[2]) if len(c) > 2 and c[2] else None)
                               for c in spec.get("cut_in", [])], key=lambda c: c[0])
         self.drift = float(spec.get("drift", 1.0))           # handheld breathing, 0 = locked off
+        self.overrides = []                                  # framings the film lays over the keys (add_override)
+        self.cine = None                                     # anim/cine.Moves: named director's moves over the keys
         self.fps = fps
         self.dur = dur
         self.follow = None
@@ -80,9 +82,29 @@ class Camera:
             if t0 <= t <= t0 + 0.45:
                 u = (t - t0) / 0.45
                 z *= 1 + amt * (1 - u) ** 3
+        if self.cine is not None:
+            cx, cy, z, r = self.cine.apply(t, cx, cy, z, r)
+        for (t0, t1, tx, ty, tz, mode, ez) in self.overrides:
+            u = clamp((t - t0) / max(1e-3, t1 - t0))
+            w = ease(ez, u) if mode == "in" else 1.0 - ease(ez, u)
+            if w <= 0.0:
+                continue
+            dx = 4.0 * self.drift * noise(t * 0.35, 1.3) / self.zk
+            dy = 3.0 * self.drift * noise(t * 0.30, 7.1) / self.zk
+            cx = lerp(cx, tx + dx, w)
+            cy = lerp(cy, ty + dy, w)
+            z = math.exp(lerp(math.log(max(z, 1e-3)), math.log(tz * self.zk), w))
+            r = r * (1.0 - w)
         if not all(map(math.isfinite, (cx, cy, z, r))) or z <= 0.01:
             cx, cy, z, r = self.cx(t), self.cy(t), max(0.1, self.z(t) * self.zk), 0.0
         return cx, cy, z, r
+
+    def add_override(self, t0, t1, x, y, z, mode="in", ez="sine_inout"):
+        """lay a framing (centre x, y in world units, zoom z in portrait units) over the camera: "in" eases from
+        the shot's own camera to it between t0 and t1 and holds it after; "out" starts on it at t0 and eases back
+        to the shot's camera by t1. Several are applied in the order they were added (the film's transitions:
+        the camera rises with the smoke into the cloud over Grandpa's head, anim/smoke.py)."""
+        self.overrides.append((float(t0), float(t1), float(x), float(y), float(z), mode, ez))
 
     def apply(self, ctx, t, depth=1.0, scale=1.0):
         """set the transform for a layer at `depth` (1 = actors' plane, <1 far away, >1 foreground)"""
@@ -91,6 +113,8 @@ class Camera:
         dcx = ax + (cx - ax) * depth
         dcy = ay + (cy - ay) * depth
         dz = 1 + (z - 1) * depth if depth < 1 else z * (1 + (depth - 1) * 0.15 * (z - 1))
+        if depth < 1 and self.cine is not None:
+            dz *= self.cine.bg_scale(t) ** min(1.0, (1.0 - depth) / 0.45)
         ctx.scale(scale, scale)
         ctx.translate(W / 2, H / 2)
         if r:
@@ -104,6 +128,8 @@ class Camera:
         dcx = ax + (cx - ax) * depth
         dcy = ay + (cy - ay) * depth
         dz = 1 + (z - 1) * depth if depth < 1 else z
+        if depth < 1 and self.cine is not None:
+            dz *= self.cine.bg_scale(t) ** min(1.0, (1.0 - depth) / 0.45)
         dx, dy = (x - dcx) * dz, (y - dcy) * dz
         if r:
             c, s = math.cos(r * math.pi / 180), math.sin(r * math.pi / 180)

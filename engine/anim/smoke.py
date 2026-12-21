@@ -1,6 +1,18 @@
 """anim.smoke: the story comes out of Grandpa's cigar smoke (owner 2026-12-15: "a cigi füstből menjen az a kép a
-storyba, az vagány lenne").
+storyba, az vagány lenne"; 2026-12-21: he blows it up, looks up, the story is in the cloud, cut).
 
+THE DEFAULT (owner 2026-12-21: "Úgy legyen az átmenet ahogy kifújja a füstöt, fel néz és ott jelenik meg a
+füstfelhőben a történet és onnan van vágás a történetre"), "style": "exhale":
+smoke   - a quick pull on the cigar, he tips his head back, looks up and blows the smoke UP past his face; it
+          billows into a cloud over his head, the story appears inside the cloud (from its heart outwards, smoke
+          round its ragged edge), the camera rises with the smoke and drifts into the cloud - then a hard CUT to
+          the story. His eyes on the cloud, the story's line starts over it (VOICE_IN).
+unsmoke - the way back mirrors it: a cut to Grandpa still looking up at the cloud, the story fades in the smoke,
+          the cloud thins away upwards, his eyes come down to the kid and he goes on (VOICE_BACK).
+The moves are the actor's (anim.acts.BlowUp / LookBack, drawn front-on in the office by anim.boss); the smoke,
+the cloud and the story in it are drawn here (exhale_composite) on the same clock (blow_phases / back_phases).
+
+"style": "fill" = the first version (owner 2026-12-15 "a cigi füstből menjen az a kép a storyba"):
 smoke   - the smoke from the cigar tip curls up, swells and fills the frame while the camera drifts into it; the
           story's picture forms inside the smoke (from its heart outwards, through ragged smoky edges), then the
           smoke thins away and leaves the story.
@@ -204,3 +216,185 @@ def composite(out, A, B, kind, u, spec):
         c.arc(src[0], src[1], r, 0, 2 * math.pi)
         c.fill()
         c.restore()
+
+
+
+# ------------------------------------------------------------------ the way in, the way back ("style": "exhale")
+# Times in seconds on the default clock; a longer or shorter transition stretches them all (film: k = dur / default).
+BLOW_DUR = 2.15          # the way in: pull, head back, blow, cloud, story in it, cut
+BACK_DUR = 1.35          # the way back: Grandpa looking up at the fading cloud, eyes down again
+VOICE_IN = 1.05          # the story's line starts here (lips closed again, eyes on the cloud)
+VOICE_BACK = 0.9         # Grandpa's own line after the way back (eyes down on the kid)
+
+
+def blow_phases(x):
+    """the way in, x seconds (default clock) after the cut to the story shot: 0..1 weights"""
+    return {
+        "draw": smoothstep(0.0, 0.16, x) * (1.0 - smoothstep(0.36, 0.56, x)),     # the cigar at his lips
+        "flare": smoothstep(0.12, 0.22, x) * (1.0 - smoothstep(0.34, 0.6, x)),    # the ember glows on the pull
+        "look": ease("sine_inout", smoothstep(0.36, 0.8, x)),                     # head tipped back, eyes up
+        "blow": smoothstep(0.48, 0.58, x) * (1.0 - smoothstep(0.95, 1.12, x)),    # lips round, the smoke goes up
+        "front": ease("sine_out", clamp((x - 0.5) / 0.36)),                       # the stream reaches the cloud
+        "tail": ease("sine_in", clamp((x - 1.0) / 0.55)),                         # ...and lets go of his lips
+        "cloud": ease("sine_inout", smoothstep(0.62, 1.38, x)),                   # the cloud billows out
+        "reveal": ease("sine_inout", smoothstep(0.86, 1.62, x)),                  # the story inside it
+        "push": smoothstep(1.3, BLOW_DUR, x),                                     # the camera drifts into it
+    }
+
+
+def back_phases(x):
+    """the way back, x seconds (default clock) after the cut back to Grandpa"""
+    return {
+        "draw": 0.0, "flare": 0.0, "blow": 0.0, "front": 1.0, "tail": 1.0, "push": 0.0,
+        "look": 1.0 - ease("sine_inout", smoothstep(0.42, 0.95, x)),
+        "reveal": 1.0 - ease("sine_inout", smoothstep(0.0, 0.78, x)),
+        "cloud": 1.0 - ease("sine_inout", smoothstep(0.15, BACK_DUR, x)),
+    }
+
+
+def _bezier(p0, p1, p2, p3, n=24):
+    out = []
+    for i in range(n + 1):
+        u = i / n
+        a, b, c_, d = (1 - u) ** 3, 3 * u * (1 - u) ** 2, 3 * u * u * (1 - u), u ** 3
+        out.append((a * p0[0] + b * p1[0] + c_ * p2[0] + d * p3[0], a * p0[1] + b * p1[1] + c_ * p2[1] + d * p3[1]))
+    return out
+
+
+def _stream(X, Y, pts, w0, w1):
+    """distance of every grid point to the stream's centre line (a polyline) as (d / width, s = 0..1 along it)"""
+    best = np.full(X.shape, 1e9, np.float32)
+    sbest = np.zeros(X.shape, np.float32)
+    n = len(pts) - 1
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    for j in range(n):
+        ax, ay, bx, by = xs[j], ys[j], xs[j + 1], ys[j + 1]
+        vx, vy = bx - ax, by - ay
+        L2 = vx * vx + vy * vy + 1e-6
+        q = np.clip(((X - ax) * vx + (Y - ay) * vy) / L2, 0.0, 1.0)
+        s = (j + q) / n
+        w = w0 + (w1 - w0) * s ** 1.4
+        d = np.sqrt((X - ax - q * vx) ** 2 + (Y - ay - q * vy) ** 2) / w
+        m = d < best
+        best = np.where(m, d, best)
+        sbest = np.where(m, s, sbest)
+    return best, sbest
+
+
+def exhale_composite(out, A, B, kind, u, spec):
+    """the owner's way into the story. smoke: A = Grandpa (pulls on the cigar, looks up, blows the smoke up),
+    B = the story, appearing inside the cloud over his head; then the film cuts to B. unsmoke: A = the story still
+    in the cloud, fading; B = Grandpa looking up at it, then down. spec (screen units): "cloud" [cx, cy, rx, ry],
+    "mouth" [x, y] (his lips), "head" [x, y, r], "seed", "t" (seconds into the transition, for the billows),
+    "focus" (the point of the story frame that sits in the middle of the cloud)."""
+    back = kind == "unsmoke"
+    x = clamp(u) * (BACK_DUR if back else BLOW_DUR)
+    ph = back_phases(x) if back else blow_phases(x)
+    base, inner = (B, A) if back else (A, B)
+    cx, cy, rx, ry = [float(v) for v in spec["cloud"]]
+    hx, hy, hr = [float(v) for v in spec.get("head", (cx, cy + 3.5 * ry / 1.8, ry / 1.8))]
+    mx, my = [float(v) for v in spec.get("mouth", (hx, hy + 0.7 * hr))]
+    seed = int(spec.get("seed", 0))
+    tt = float(spec.get("t", x)) + seed * 0.37
+    X, Y = _grid()
+    S = float(max(W, H))
+    g = ph["cloud"]
+    # the cloud: on the way in it grows out of the top of the stream and rises into place; on the way back it
+    # thins, spreads a little and drifts up
+    if back:
+        gx, gy = 1.0 + 0.16 * (1.0 - g), 1.0 + 0.10 * (1.0 - g)
+        ccx, ccy = cx, cy - ry * 0.35 * (1.0 - g)
+        vis = g
+    else:
+        gx, gy = 0.24 + 0.76 * g, 0.2 + 0.8 * g
+        ccx, ccy = cx, cy + ry * 0.7 * (1.0 - g)
+        vis = smoothstep(0.0, 0.3, g)
+    nx, ny = X / S * 3.4, Y / S * 3.4
+    wx = fbm(nx + 3.1, ny - tt * 0.30, seed + 11, 3) - 0.5
+    wy = fbm(nx - 5.3, ny - tt * 0.30, seed + 23, 3) - 0.5
+    n = fbm(nx + 1.5 * wx, ny + 1.5 * wy - tt * 0.40, seed, 4)
+    n = np.clip((n - 0.5) * 1.9 + 0.5, 0.0, 1.0)
+    ex_ = (X - ccx) / max(1.0, rx * gx)
+    ey_ = (Y - ccy) / max(1.0, ry * gy)
+    d = np.sqrt(ex_ * ex_ + ey_ * ey_)
+    ang = np.arctan2(ey_, ex_)
+    bump = (0.085 * np.sin(ang * 5.0 + tt * 0.7 + seed) + 0.055 * np.sin(ang * 9.0 - tt * 1.1 + seed * 1.7)
+            + 0.05 * np.sin(ang * 3.0 + tt * 0.45))
+    body = 1.0 - _ss(0.52, 1.04, d - bump + (n - 0.5) * 0.62)
+    D = np.clip(body * (0.5 + 0.75 * n), 0.0, 1.0) * vis
+    # the story inside: a ragged window from the cloud's heart outwards, smoke round its edge
+    rv = ph["reveal"]
+    if rv > 0.002:
+        M = _ss(-0.08, 0.08, rv * 0.84 - d + (n - 0.5) * 0.3 + bump * 0.5) * smoothstep(0.0, 0.14, rv)
+    else:
+        M = np.zeros_like(D)
+    # the stream: a thin dense jet out of his rounded lips, straight up past his face (he is looking up), opening
+    # out above his cap into the cloud's belly
+    St = None
+    if not back and ph["front"] > 0.0 and ph["tail"] < 1.0:
+        side = -1.0 if ccx <= hx else 1.0
+        yb = ccy + ry * gy * 0.4
+        p0 = (mx, my)
+        p1 = (mx + side * hr * 0.08, my - hr * 1.0)
+        p2 = (hx + side * hr * 0.3 + (ccx - hx) * 0.3, hy - hr * 2.0)
+        p3 = (ccx, yb)
+        pts = _bezier(p0, p1, p2, p3)
+        pts = [(x_ + hr * 0.14 * (i / 24.0) * math.sin(i / 24.0 * 9.0 - tt * 6.0 + seed), y_)    # it wavers
+               for i, (x_, y_) in enumerate(pts)]
+        dd, ss = _stream(X, Y, pts, hr * 0.1, hr * 0.8)
+        fr, tl = ph["front"], ph["tail"]
+        alive = (1.0 - _ss(fr - 0.1, fr + 0.02, ss)) * _ss(tl - 0.04, tl + 0.12, ss)
+        core = 1.15 - 0.5 * np.clip(ss * 1.5, 0.0, 1.0)           # dense at the lips, thinner as it spreads
+        St = np.exp(-dd * dd * 1.4) * (0.7 + 0.45 * n) * core * alive * (1.0 - 0.35 * smoothstep(0.75, 1.0, tl))
+        if fr < 0.999:                                            # the head of the jet: a little billow
+            j = min(len(pts) - 1, int(fr * (len(pts) - 1)))
+            bx, by = pts[j]
+            br = hr * (0.22 + 0.5 * fr)
+            St = np.maximum(St, np.exp(-((X - bx) ** 2 + (Y - by) ** 2) / (2 * br * br)) * (0.55 + 0.5 * n) * 0.8)
+    c = cairo.Context(out)
+    c.set_operator(cairo.OPERATOR_SOURCE)
+    c.set_source_surface(base)
+    c.paint()
+    c.set_operator(cairo.OPERATOR_OVER)
+    story = _mean_rgb(inner) if rv > 0.002 else (0.9, 0.8, 0.6)
+    # the light of the story in the cloud falls round it (on his cap and face too)
+    gl = rv * vis
+    if gl > 0.01:
+        c.save()
+        c.set_operator(cairo.OPERATOR_ADD)
+        R = max(rx * gx, ry * gy) * 1.35
+        lc = [min(1.0, 0.35 + 0.8 * v) for v in story]
+        rg = cairo.RadialGradient(ccx, ccy, R * 0.1, ccx, ccy, R)
+        rg.add_color_stop_rgba(0, lc[0], lc[1], lc[2], 0.16 * gl)
+        rg.add_color_stop_rgba(0.55, lc[0], lc[1], lc[2], 0.07 * gl)
+        rg.add_color_stop_rgba(1, lc[0], lc[1], lc[2], 0.0)
+        c.set_source(rg)
+        c.paint()
+        c.restore()
+    # the story in the cloud: its frame scaled to the cloud, its focus in the cloud's heart
+    if rv > 0.002:
+        sb = clamp(2.0 * rx * gx * 0.92 / W, 0.25, 2.5)
+        fxp, fyp = spec.get("focus") or (W * 0.5, H * (0.55 if W > H else 0.56))
+        p = cairo.SurfacePattern(inner)
+        p.set_matrix(cairo.Matrix(xx=1.0 / sb, yy=1.0 / sb, x0=fxp - ccx / sb, y0=fyp - ccy / sb))
+        p.set_filter(cairo.FILTER_GOOD)
+        p.set_extend(cairo.EXTEND_PAD)
+        c.set_source(p)
+        c.mask(_up(_surf_a8(M)))
+    # the smoke: lit grey with the room's colour in it, warm round the story's light, lighter up high
+    room = _mean_rgb(base)
+    tint = np.array(room) / max(1e-3, max(room))
+    col0 = np.array([0.80, 0.78, 0.76]) * (0.78 + 0.22 * tint)
+    lit = np.roll(n, 3, axis=0) - np.roll(n, -3, axis=0)            # billows lit from above (the lamp)
+    shade = (0.64 + 0.40 * n + 0.9 * lit)[..., None]
+    rgb = col0[None, None, :] * shade + (0.05 * (1.0 - Y / H))[..., None]
+    if rv > 0.002:
+        ring = np.clip(1.0 - np.abs(d - 0.8 * rv) / 0.35, 0.0, 1.0) * rv
+        rgb = rgb + ring[..., None] * (np.array(story) * 0.35 + 0.08)[None, None, :]
+    alpha = np.clip(D * 1.1, 0.0, 1.0) * (1.0 - 0.9 * M)
+    if St is not None:
+        rgb = rgb + (np.clip(St, 0.0, 1.0) * 0.12)[..., None]          # the fresh jet is whiter
+        alpha = np.maximum(alpha, np.clip(St * 0.95, 0.0, 0.92))
+    c.set_source(_up(_surf_argb(np.clip(rgb, 0, 1), alpha)))
+    c.paint()

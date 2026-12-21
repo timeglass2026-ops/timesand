@@ -34,9 +34,15 @@ Film spec (JSON):
   ]
 }
 Transitions: cut, fade, flash, whip, iris, zoom, bubble (story grows out of a thought cloud over Grandpa's head),
-unbubble (the story shrinks back into the cloud), smoke (the story comes out of Grandpa's cigar smoke), unsmoke (the
-story goes back into the smoke and the cigar). A bubble / unbubble next to a den shot where Grandpa holds a cigar is
-played as smoke / unsmoke (owner 2026-12-15); "style": "cloud" in the trans keeps the cloud.
+unbubble (the story shrinks back into the cloud), smoke (the way into the story out of Grandpa's cigar smoke),
+unsmoke (the way back). A bubble / unbubble next to a shot where Grandpa holds a cigar is played as smoke / unsmoke
+(owner 2026-12-15); "style": "cloud" in the trans keeps the cloud.
+smoke / unsmoke (owner 2026-12-21: "ahogy kifújja a füstöt fel néz és ott jelenik meg a füstfelhőben a történet és
+onnan van vágás a történetre"): Grandpa pulls on the cigar, tips his head back, looks up and blows the smoke up; it
+billows into a cloud over his head, the story appears in the cloud, the camera rises into it, then a hard cut to the
+story (2.15 s; the story's line starts at 1.05 s, over the cloud). The way back: a cut to Grandpa still looking up at
+the fading cloud, his eyes come down to the kid (1.35 s; his line at 0.9 s). "style": "fill" = the first version
+(the smoke fills the whole frame, the story forms in it). anim/smoke.py, acts blow_up / look_back.
 Grandpa coughs now and then (owner 2026-12-15): a shot's "cough": "before" | "after" puts a smoker's cough before or
 after its line (the voice waits for it); with none written, about every second film gets one by itself.
 """
@@ -53,10 +59,12 @@ import cairo
 import numpy as np
 
 from .core import W, H, WIDE, TS, ASPECT, map_xy, clamp, lerp, ease, smoothstep, rand, noise, Track
+from . import lux
 from . import thread, fx, sets, text, audio, smoke
 from . import rig
 from .acts import Actor
 from .camera import Camera
+from . import cine, vfx
 from .frame import Frame, new_surfaces, clear
 from . import boss
 
@@ -147,8 +155,11 @@ class Shot:
         if WIDE and getattr(self, "wide_zoom", None) is not None:
             cs.setdefault("wide_zoom", self.wide_zoom)
         self.cam = Camera(cs, dur + 2.0, self.fps, self.actors)
+        mv = cine.parse(self.spec["move"]) if "move" in self.spec else getattr(self, "auto_move", [])
+        if mv and not self.cam.follow and self.spec.get("cine", getattr(self, "film_cine", True)) is not False:
+            self.cam.cine = cine.Moves(mv, dur)      # Higgsfield-style director's moves (anim/cine.py)
         # time remap (slow motion / speed ramps for edits): shot time = integral of speed
-        n = int((dur + 2.5) * self.fps) + 2
+        n = int((dur + 3.5) * self.fps) + 2
         tm, acc = [], 0.0
         for i in range(n):
             tm.append(acc)
@@ -170,6 +181,10 @@ class Shot:
         clear(gsurf, (0, 0, 0, 0))
         self.set._t = t
         F = Frame(surf, gsurf, self.cam, t, self, gt)
+        F.lux = lux.settings(self)                  # owner 2026-12-21: shadows, rim light, soft backgrounds, smoky air
+        F.dof_r = float(self.spec.get("dof", lux.dof_radius(F, F.lux))) if F.lux else 0.0
+        if F.lux and self.spec.get("rack"):
+            F.dof_r = cine.rack(self.spec, t, F.dof_r)
         self.set.back(F)
         order = sorted(self.actors.values(), key=lambda a: float(a.spec.get("z", 0)))
         drawn = []
@@ -179,11 +194,13 @@ class Shot:
                     continue
                 if a.spec.get("behind_front", True):
                     ap = float(Track.of(a.spec.get("alpha", 1.0))(t))
+                    if self.spec.get("vfx"):
+                        ap *= vfx.actor_alpha(self, a, t)
                     ex = self._extra(a, t)
                     # a sitter fading away (a memory, a ghost): the chair stays solid, its arm is drawn after her
                     front = ex.pop("before_near_arm", None) if ap < 0.999 else None
                     if ap > 0.01:
-                        J, p, ex = a.draw(c, t, glow=g, alpha=ap, extra=ex)
+                        J, p, ex = self._draw_lit(F, c, g, a, t, ap, ex)
                         drawn.append((a, J, p, ex))
                     if front is not None:
                         front(c)
@@ -191,14 +208,17 @@ class Shot:
         with F.layer(1.0) as (c, g):
             for a in order:
                 if not a.spec.get("behind_front", True) and not getattr(a, "hidden", False):
-                    J, p, ex = a.draw(c, t, glow=g, extra=self._extra(a, t))
+                    J, p, ex = self._draw_lit(F, c, g, a, t, 1.0, self._extra(a, t))
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
                 self._smoke(c, g, a, t, ex)
+            if self.spec.get("vfx"):
+                vfx.world(F, c, g, self, t, drawn)        # an actor's ash or halo (anim/vfx.py)
         if self.spec.get("threads"):                 # ROPE: the gold thread between hands (anim/thread.py)
             with F.layer(1.0) as (c, g):
                 thread.paint(c, g, self, t, drawn)
         self.set.light(F)
+        lux.air(F, F.lux)
         with F.layer(1.0) as (c, g):
             for item in self.fx.get("sparks", []):
                 fx.sparks(c, g, t, *item)
@@ -208,21 +228,44 @@ class Shot:
                     it = item if isinstance(item, dict) else {"t": item}
                     fx.coins(c, g, t, float(it.get("t", 0)), n=int(int(it.get("n", 40)) * max(1.0, W / 1350.0)),
                              dur=float(it.get("dur", 2.4)), seed=float(it.get("seed", 1.0)), size=float(it.get("size", 42)) * TS)
+        vfx.screen(F, self, t)                       # motes, embers, snow, petals, money rain
         if post:
             fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", getattr(self.set, "bloom", 1.0))), flash=F.flash,
                      exposure=float(Track.of(self.spec.get("exposure", 1.0))(t)))
+            if self.spec.get("cine", getattr(self, "film_cine", True)) is not False:
+                cine.lens(surf, gsurf, flare=float(self.spec.get("flare", 1.0)),
+                          rays=float(self.spec.get("rays", cine.RAYS.get(self.set.name, 0.6))))
+                if self.cam.cine is not None:
+                    cine.zoom_blur(surf, self.cam.cine.snap(t))
             if self.grade:
                 self.grade.apply(surf)
+            vfx.post(surf, self, t)                  # light leak, film burn, flashes, glitch, frost
             c = cairo.Context(surf)
             fx.vignette(c, float(self.spec.get("vignette", 0.62)))
             if self.spec.get("letterbox"):
                 fx.letterbox(c, float(Track.of(self.spec["letterbox"])(t)))
             fx.grain(surf, t + self.idx * 3.1, float(self.spec.get("grain", 0.03)))
         if overlay:
-            self.overlay(surf, t_out)
+            self.overlay(surf, t_out, subs=overlay != "texts")
         return F
 
     GRANDPA_LOOKS = ("grandpa", "grandpa_cane", "grandpa_free", "grandpa_bare")
+
+    def _draw_lit(self, F, c, g, a, t, ap, ex):
+        """an actor with the light pass (anim/lux.py): cast shadow, contact shadow, rim light"""
+        if F.lux is None or a.spec.get("lux") is False:
+            return a.draw(c, t, glow=g, alpha=ap, extra=ex)
+        contact = None
+        try:
+            J = rig.fk(a.body, a.pose_at(t))
+            low = max(("l_toe", "r_toe", "l_ankle", "r_ankle"), key=lambda k: J[k][1])
+            x = (J["l_toe"][0] + J["r_toe"][0]) * 0.5
+            gy = self.set.ground(x, t)
+            if gy is not None and abs(J[low][1] - gy) < a.body.h * 0.12:
+                contact = (x, gy, a.body.h * 0.30)
+        except Exception:
+            contact = None
+        return lux.lit(F, c, g, lambda cc: a.draw(cc, t, glow=g, alpha=ap, extra=ex), F.lux, contact=contact)
 
     def speaker(self):
         """who moves his lips to the narration in this shot: an actor with "talks": true, else old Grandpa when
@@ -288,6 +331,7 @@ class Shot:
         self.cam.cutins = [(tb - 0.04, 0.16, (hx, hy + a.body.head_r * 0.6))]
 
     film_punch_in = None
+    film_lux = None
 
     talk_env = None
 
@@ -316,10 +360,11 @@ class Shot:
                 ex["before_near_arm"] = sp["front"]
         return ex
 
-    def overlay(self, surf, t_out):
+    def overlay(self, surf, t_out, texts=True, subs=True):
         c = cairo.Context(surf)
-        text.draw_items(c, self.texts, t_out)
-        if self.spec.get("narration") and self.spec.get("subtitles", True):
+        if texts:
+            text.draw_items(c, self.texts, t_out)
+        if subs and self.spec.get("narration") and self.spec.get("subtitles", True):
             words = self.spec["narration"].split()
             va = self.v_at
             vd = self.voice_len if self.voice_len else max(1.2, len(words) * 0.33)
@@ -392,7 +437,10 @@ def cloud_path(ctx, cx, cy, r):
 def composite(out, A, B, kind, u, spec, t_in):
     """mix outgoing frame A and incoming frame B into out. u = 0..1 progress."""
     if kind in ("smoke", "unsmoke"):                # owner 2026-12-15: the story comes out of the cigar smoke
-        smoke.composite(out, A, B, kind, u, spec)
+        if spec.get("style") == "exhale" and spec.get("cloud"):     # 2026-12-21: blown up, the cloud, the cut
+            smoke.exhale_composite(out, A, B, kind, u, spec)
+        else:
+            smoke.composite(out, A, B, kind, u, spec)
         return
     c = cairo.Context(out)
     c.set_operator(cairo.OPERATOR_SOURCE)
@@ -627,6 +675,107 @@ def _place_cough(s):
     return s
 
 
+def _place_blow(s, d):
+    """the way into the story: Grandpa's pull + look up + blow ("blow_up") starts at the end of his shot (the cut,
+    shot length d); the way back: "look_back" at the start of his shot. What he was going to do in that time waits."""
+    tail, head = s.get("_blow_tail"), s.get("_blow_head")
+    if not tail and not head:
+        return s
+    s = {k: v for k, v in s.items() if k not in ("_blow_tail", "_blow_head")}
+    gi = _grandpa_index(s)
+    if gi is None:
+        return s
+    from . import smoke as _sm
+    actors = [dict(a) for a in s.get("actors", [])]
+    a = actors[gi]
+    do = [dict(it) for it in (a.get("do") or [])]
+    items = []
+    if head:
+        k = float(head.get("k", 1.0))
+        items.append(({"t": 0.0, "do": "look_back", "k": k}, _sm.BACK_DUR * 0.75 * k))
+    if tail:
+        k = float(tail.get("k", 1.0))
+        items.append(({"t": float(d), "do": "blow_up", "k": k, "draw": bool(tail.get("draw", True))},
+                      (_sm.BLOW_DUR + 0.45) * k))
+    for item, ln in items:
+        t = float(item["t"])
+        pos = len(do)
+        for j, it in enumerate(do):
+            if isinstance(it.get("t"), (int, float)) and float(it["t"]) > t:
+                pos = j
+                break
+        for it in do[pos:]:
+            if isinstance(it.get("t"), (int, float)) and float(it["t"]) < t + ln:
+                it["t"] = t + ln
+        do = do[:pos] + [item] + do[pos:]
+    a["do"] = do
+    actors[gi] = a
+    s["actors"] = actors
+    return s
+
+
+def _grandpa_actor(sh):
+    for a in sh.actors.values():
+        if is_grandpa_look(a.spec.get("look")):
+            return a
+    return None
+
+
+def _grandpa_head(sh, t):
+    """old Grandpa's head in shot sh at local time t: (x, y, radius) in world units, or None"""
+    if getattr(sh.set, "hosts", False):
+        hx, hy = sh.set.head_world(t)
+        return hx, hy, float(getattr(sh.set, "head_r", 118.0))
+    a = _grandpa_actor(sh)
+    if a is None:
+        return None
+    J = rig.fk(a.body, a.pose_at(t))
+    hx, hy = J["head"]
+    return hx, hy, a.body.head_r
+
+
+def _grandpa_mouth(sh, t):
+    if getattr(sh.set, "hosts", False):
+        return sh.set.mouth_world(t)
+    a = _grandpa_actor(sh)
+    if a is None:
+        return None
+    p = a.pose_at(t)
+    J = rig.fk(a.body, p)
+    return rig.mouth(a.body, J, p.get("f", 1))
+
+
+def _blow_geom(sh, t):
+    """the way into / back from the story in Grandpa's shot sh (world units, his head at local time t): the cloud
+    over his head (cx, cy, rx, ry), the framing that holds him and the cloud and the push into the cloud (x, y,
+    zoom in portrait units). In the office the cloud hangs over his head a little to his right (screen left);
+    side-on (the den rig) it hangs over his head, toward where he looks."""
+    hd = _grandpa_head(sh, t)
+    if hd is None:
+        return None
+    hx, hy, r0 = hd
+    if getattr(sh.set, "hosts", False):
+        lean = -1.0
+        draw = True
+        r = r0
+    else:                       # side-on the head is small for the body: a bigger cloud, a wider frame
+        a = _grandpa_actor(sh)
+        lean = float(a.pose_at(t).get("f", 1)) if a else 1.0
+        draw = any(v in ("cigar", "cigar_mouth") for v in (a.props_at(t).values() if a else ()))
+        r = r0 * 1.32
+    cx = hx + lean * (0.34 if getattr(sh.set, "hosts", False) else 0.9) * r
+    cy = hy - 3.55 * r
+    rx, ry = (4.1 * r, 1.95 * r) if WIDE else (2.55 * r, 1.82 * r)
+    # the framing: the cloud in the top ~40% of the picture, his face under it at ~55% (so the subtitles at ~72%
+    # sit on his suit, not on his beard); the push zooms about the cloud's heart (it grows, he sinks a little)
+    zf = 1.42 * 118.0 / max(10.0, r)
+    zp = 1.62 * 118.0 / max(10.0, r)
+    fx_, fy_ = (cx + hx) * 0.5, cy + 2.95 * r
+    frame = (fx_, fy_, zf)
+    push = (cx + (fx_ - cx) * zf / zp, cy + (fy_ - cy) * zf / zp, zp)
+    return {"cloud": (cx, cy, rx, ry), "head": (hx, hy, r0), "frame": frame, "push": push, "draw": draw}
+
+
 class Film:
     """Shot lengths follow the voice (owner 2026-12-14: "a hang ... darabos"): the lines sit on ONE track,
     one after the other with natural pauses (anim.voice.pause_after), and a cut comes just before each new line
@@ -676,14 +825,22 @@ class Film:
         for i, (s, (d, va, vl)) in enumerate(zip(raw, plan)):
             s2 = resolve_times(s, {"v0": va, "v1": va + vl, "d": d})
             s2 = _place_cough(s2)
+            s2 = _place_blow(s2, d)
             sh = Shot(s2, i, self.seed, self.fps)
             sh.v_at, sh.voice_len = va, vl
             self.shots.append(sh)
         self.durs = [d for d, _, _ in plan]
         self.palette = self._palette()
+        prev = None
         for sh, d in zip(self.shots, self.durs):
             sh.wide_zoom = spec.get("wide_zoom")
             sh.film_punch_in = spec.get("punch_in")
+            sh.film_lux = spec.get("lux")
+            sh.film_cine = spec.get("cine", True)
+            if "move" not in sh.spec:
+                sh.auto_move = cine.auto(sh.spec, sh.idx, len(self.shots), self.seed, prev)
+            prev = (sh.spec.get("move") if isinstance(sh.spec.get("move"), str) else
+                    (getattr(sh, "auto_move", None) or [{}])[0].get("name"))
             sh.finalize(d)
             if self.palette and "palette" not in sh.spec:
                 sh.grade = sh.grade.then(fx.PALETTES[self.palette]) if sh.grade else fx.PALETTES[self.palette]
@@ -696,6 +853,7 @@ class Film:
             sh.setup_beats(self.seed)
         self.starts = list(np.cumsum([0.0] + self.durs[:-1]))
         self.total = float(sum(self.durs))
+        self._exhale_setup()
         tv = spec.get("turn")
         if isinstance(tv, int) and 0 <= tv < len(self.shots):
             self.turn_time = self.starts[tv] + float(self.shots[tv].spec.get("turn_at", 0.0))
@@ -706,9 +864,15 @@ class Film:
                                    if s.spec.get("turn")), None)
 
     def _smoke_trans(self, raw):
-        """owner 2026-12-15 ("a cigi füstből menjen az a kép a storyba"): a thought-cloud transition next to a den
-        shot where Grandpa holds a cigar becomes the smoke one (bubble -> smoke, unbubble -> unsmoke), a little
-        longer so the smoke can breathe. "style": "cloud" keeps the cloud; "smoke": false on the film = never."""
+        """owner 2026-12-15 ("a cigi füstből menjen az a kép a storyba"): a thought-cloud transition next to a
+        shot where Grandpa holds a cigar becomes the smoke one (bubble -> smoke, unbubble -> unsmoke). "style":
+        "cloud" keeps the cloud; "smoke": false on the film = never.
+        owner 2026-12-21 ("ahogy kifújja a füstöt fel néz és ott jelenik meg a füstfelhőben a történet és onnan van
+        vágás a történetre"): smoke / unsmoke are played the "exhale" way when Grandpa is in the shot on his side
+        of the cut: he pulls on the cigar, looks up and blows the smoke up, the story appears in the cloud over his
+        head, then the cut (anim/smoke.py). The story's line waits until his lips are closed (_voice_min), and his
+        moves are put into his timeline once the shot lengths are known (_place_blow). "style": "fill" = the first
+        version (the smoke fills the frame)."""
         if self.spec.get("smoke") is False:
             return raw
         out = list(raw)
@@ -718,13 +882,29 @@ class Film:
                 continue
             tr = {"type": tr} if isinstance(tr, str) else dict(tr)
             kind = tr.get("type")
-            if kind not in ("bubble", "unbubble") or tr.get("style") == "cloud":
+            if kind in ("bubble", "unbubble") and tr.get("style") != "cloud":
+                if _cigar_grandpa(out[i - 1] if kind == "bubble" else out[i]):
+                    tr["type"] = kind = "smoke" if kind == "bubble" else "unsmoke"
+                    tr["dur"] = max(float(tr.get("dur", 0.9)), 1.25 if kind == "smoke" else 1.05)
+            if kind not in ("smoke", "unsmoke"):
                 continue
-            if not _cigar_grandpa(out[i - 1] if kind == "bubble" else out[i]):
-                continue
-            tr["type"] = "smoke" if kind == "bubble" else "unsmoke"
-            tr["dur"] = max(float(tr.get("dur", 0.9)), 1.25 if kind == "bubble" else 1.05)
-            out[i] = dict(out[i], trans=tr)
+            gshot = out[i - 1] if kind == "smoke" else out[i]
+            if tr.get("style", "exhale") == "exhale" and _grandpa_index(gshot) is not None:
+                base = smoke.BLOW_DUR if kind == "smoke" else smoke.BACK_DUR
+                d = float(tr.get("dur", base))
+                d = d if d >= base else base
+                d = min(d, base * 1.4)
+                k = d / base
+                tr.update(style="exhale", dur=round(d, 4), k=k)
+                if kind == "smoke":
+                    out[i - 1] = dict(out[i - 1], _blow_tail={"k": k, "draw": _cigar_grandpa(gshot)})
+                    out[i] = dict(out[i], trans=tr, _voice_min=smoke.VOICE_IN * k)
+                else:
+                    out[i] = dict(out[i], trans=tr, _voice_min=smoke.VOICE_BACK * k, _blow_head={"k": k})
+            else:
+                if tr.get("style") == "exhale":
+                    tr["style"] = "fill"
+                out[i] = dict(out[i], trans=tr)
         return out
 
     def _coughs(self, raw):
@@ -866,10 +1046,12 @@ class Film:
                 mind = min(mind, 1.0)
             if txt:
                 va = float(s.get("voice_at", 0.3 if i == 0 else 0.06))
+                vmin = float(s.get("_voice_min", 0.0))      # the way into / back from the story (smoke "exhale")
+                va = max(va, vmin)
                 pre = float(s.get("_pre", 0.0))
                 if pre > 0:                           # Grandpa coughs first: the fit starts when the voice is free
                     start = max(cut + va, prev_end, cut + float(s.get("_after_trans", 0.0))) + pre
-                elif "voice_at" in s or i == 0:
+                elif "voice_at" in s or i == 0 or vmin > 0:
                     start = max(cut + va, prev_end)   # never on top of the previous line
                 else:                                 # J-cut: after a long action beat the line may start up to
                     start = max(cut + va - 0.25, prev_end)    # 0.25 s before its cut, so the air never goes dead
@@ -908,7 +1090,19 @@ class Film:
         tr = sh.trans
         td = float(tr.get("dur", 0.0)) if tr.get("type", "cut") != "cut" else 0.0
         sub = max(1, sh.mblur)
-        if k > 0 and td > 0 and t < td:
+        if k > 0 and td > 0 and t < td and tr.get("style") == "exhale" and tr.get("_geo"):
+            # the way into the story (smoke: A = Grandpa blowing the smoke up, B = the story in the cloud) or back
+            # (unsmoke: A = the story fading in the cloud, B = Grandpa looking up). The picture in the cloud has its
+            # texts but no subtitles; the incoming shot's subtitles go on top, full size.
+            prev = self.shots[k - 1]
+            ta = self.durs[k - 1] + t
+            way_in = tr.get("type") == "smoke"
+            self._paint_mb(prev, bufs["a"], bufs["ga"], ta, gt, sub, bufs, overlay=True if way_in else "texts")
+            self._paint_mb(sh, bufs["b"], bufs["gb"], t, gt, sub, bufs, overlay="texts" if way_in else False)
+            spec = self._exhale_spec(prev if way_in else sh, ta if way_in else t, tr, t)
+            composite(out, bufs["a"], bufs["b"], tr.get("type"), t / td, spec, t)
+            sh.overlay(out, t, texts=not way_in, subs=True)
+        elif k > 0 and td > 0 and t < td:
             prev = self.shots[k - 1]
             ta = self.durs[k - 1] + t
             self._paint_mb(prev, bufs["a"], bufs["ga"], ta, gt, sub, bufs)
@@ -983,9 +1177,53 @@ class Film:
         tr["seed"] = (self.seed * 7 + sh.idx * 13) % 97
         return tr
 
-    def _paint_mb(self, sh, surf, gsurf, t, gt, sub, bufs):
+    def _exhale_setup(self):
+        """the way into / back from the story ("style": "exhale"): where the cloud hangs over Grandpa (world units,
+        from his head in the shot), and the camera moves that hold him and the cloud: the Grandpa shot's camera
+        rises with the smoke as he looks up and drifts into the cloud before the cut (way in); the way back starts
+        on that framing and eases into the shot's own camera"""
+        for k, sh in enumerate(self.shots):
+            tr = sh.trans
+            if k == 0 or tr.get("style") != "exhale" or tr.get("type") not in ("smoke", "unsmoke"):
+                continue
+            way_in = tr["type"] == "smoke"
+            g = self.shots[k - 1] if way_in else sh
+            kk = float(tr.get("k", 1.0))
+            td = float(tr.get("dur", smoke.BLOW_DUR if way_in else smoke.BACK_DUR))
+            d0 = self.durs[k - 1] if way_in else 0.0
+            geo = _blow_geom(g, g.local(d0 + (1.0 * kk if way_in else 0.0)))
+            if geo is None:
+                tr["style"] = "fill"
+                continue
+            tr["_geo"] = geo
+            fxw, fyw, fz = geo["frame"]
+            if way_in:
+                g.cam.add_override(d0, d0 + 0.95 * kk, fxw, fyw, fz, "in", "sine_inout")
+                px, py, pz = geo["push"]
+                g.cam.add_override(d0 + 1.3 * kk, d0 + td, px, py, pz, "in", "sine_in")
+            else:
+                g.cam.add_override(0.0, 0.92 * kk, fxw, fyw, fz, "out", "sine_inout")
+
+    def _exhale_spec(self, g, t_out, tr, t):
+        """screen geometry of one frame of the way in / back: the cloud, his lips, his head (shot g at t_out)"""
+        lt = g.local(t_out)
+        geo = tr["_geo"]
+        cam = g.cam
+        z = cam.at(lt)[2]
+        cx, cy, rx, ry = geo["cloud"]
+        sx, sy = cam.to_screen(lt, cx, cy)
+        hx, hy, r = _grandpa_head(g, lt) or (geo["head"][0], geo["head"][1], geo["head"][2])
+        hs = cam.to_screen(lt, hx, hy)
+        mw = _grandpa_mouth(g, lt)
+        ms = cam.to_screen(lt, *mw) if mw else (hs[0], hs[1] + 0.7 * r * z)
+        spec = dict(tr)
+        spec.update(cloud=[sx, sy, rx * z, ry * z], mouth=[ms[0], ms[1]], head=[hs[0], hs[1], r * z], t=t,
+                    seed=(self.seed * 7 + g.idx * 13) % 97)
+        return spec
+
+    def _paint_mb(self, sh, surf, gsurf, t, gt, sub, bufs, overlay=True):
         if sub <= 1:
-            sh.paint(surf, gsurf, t, gt)
+            sh.paint(surf, gsurf, t, gt, overlay=overlay)
             return
         acc = None
         shutter = 0.5 / self.fps
@@ -997,7 +1235,8 @@ class Film:
         m = fx.surf_rgb(surf)
         m[:, :, :3] = (acc // sub).astype(np.uint8)
         surf.mark_dirty()
-        sh.overlay(surf, t)
+        if overlay:
+            sh.overlay(surf, t, subs=overlay != "texts")
 
     # ------------------------------------------------------------------ sound
     def soundtrack(self, wav_mix, wav_dry):
@@ -1057,6 +1296,15 @@ class Film:
             tr = sh.trans.get("type", "cut")
             if sh.idx > 0 and tr in ("whip", "bubble", "unbubble", "zoom", "iris"):
                 audio.play(foley, st - 0.1, "whoosh", 0.35, seed=st)
+            elif sh.idx > 0 and tr in ("smoke", "unsmoke") and sh.trans.get("style") == "exhale":
+                kk = float(sh.trans.get("k", 1.0))
+                if tr == "smoke":                         # a pull on the cigar, the smoke blown up, the cloud
+                    if sh.trans.get("_geo", {}).get("draw", True):
+                        audio.play(foley, st + 0.1 * kk, "draw", 0.85, seed=st)
+                    audio.play(foley, st + 0.5 * kk, "blow", 0.62, seed=st)
+                    audio.play(foley, st + 0.72 * kk, "smoke", 0.45, seed=st + 1)
+                else:                                     # the cloud thinning away over him
+                    audio.play(foley, st - 0.1, "smoke", 0.35, seed=st)
             elif sh.idx > 0 and tr == "smoke":            # the cigar smoke swells into the story
                 audio.play(foley, st - 0.12, "smoke", 0.95, seed=st)
             elif sh.idx > 0 and tr == "unsmoke":          # the story drawn back into the cigar
@@ -1258,6 +1506,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
 
 
 TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble", "smoke", "unsmoke")
+TRANS_STYLES = {"smoke": ("exhale", "fill"), "unsmoke": ("exhale", "fill"), "bubble": ("cloud",), "unbubble": ("cloud",)}
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
 SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh")
 PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", "cup", None)
@@ -1320,10 +1569,14 @@ def validate(spec):
             out.append("%s: unknown set %r (have %s)" % (where, st, ", ".join(sets.SETS)))
         elif isinstance(sh.get("set"), dict):
             out += _set_problems(where, st, sh["set"])
+        out += ["%s: %s" % (where, e) for e in cine.problems(sh) + vfx.problems(sh)]
         tr = sh.get("trans") or "cut"
+        sty = tr.get("style") if isinstance(tr, dict) else None
         tr = tr.get("type") if isinstance(tr, dict) else tr
         if tr not in TRANSITIONS:
             out.append("%s: unknown transition %r" % (where, tr))
+        elif sty is not None and sty not in TRANS_STYLES.get(tr, ()):
+            out.append("%s: transition %s has no style %r (styles: %s)" % (where, tr, sty, ", ".join(TRANS_STYLES.get(tr, ())) or "none"))
         if sh.get("cough") not in (None, False, True, "before", "after"):
             out.append("%s: \"cough\" must be \"before\" or \"after\" (Grandpa coughs before / after the line)" % where)
         elif sh.get("cough") and _grandpa_index(sh) is None:

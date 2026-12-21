@@ -15,10 +15,18 @@ class Frame:
         self.flash = 0.0
         self.exposure = 1.0
         self.events = []
+        self.lux = None              # anim.lux light settings of the shot (None = off)
+        self.dof_r = 0.0             # depth of field: blur radius for the far layers
+        self._dof_done = False
 
     @contextmanager
     def layer(self, depth=1.0):
         c, g = self.ctx, self.glow
+        if depth >= 0.95 and not self._dof_done:     # the subject plane opens: the far layers go soft
+            self._dof_done = True
+            if self.dof_r > 0:
+                from . import lux
+                lux.dof(self, self.dof_r)
         c.save(); g.save()
         c.identity_matrix(); g.identity_matrix()
         self.cam.apply(c, self.t, depth)

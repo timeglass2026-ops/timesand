@@ -3,6 +3,13 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+> CAMERA (owner 2026-12-21 "work like Higgsfield"): every shot gets a director's move automatically (engine/anim/cine.py).
+> You MAY set "move" yourself for a strong moment: "crash_in" on the reveal, "vertigo" on the loss, "crane_up" on a
+> new place, "arc_left/right" on Grandpa's lesson, "handheld" in panic. Kid sits on the rug FACING Grandpa (side view).
+> EFFECTS (engine/anim/vfx.py): give every film 2-3 "vfx" moments that fit the story: "disintegrate" (+actor) when
+> someone is gone, "frost" on loneliness, "glitch" on phones/rat race, "light_leak" on happy memories, "flash" or
+> "money_rain" on big money, "snow"/"petals"/"embers" for atmosphere, "film_burn" on a hard memory cut.
+
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
 - UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
   old-money `den` (oldmoney.py). Write den shots as before; the front-on office below is OFF by default
@@ -76,6 +83,13 @@ the views). Re-read elemzes/jelentes.md before each writing run and move toward 
 - Den -> story: write `"trans": {"type": "smoke"}` on the first story shot and `{"type": "unsmoke"}` on the den shot
   that comes back (the engine also turns a bubble / unbubble next to Grandpa with a cigar into smoke by itself).
   Grandpa holds his cigar (`"props": {"r": "cigar"}`) in those den shots, otherwise there is no smoke to come from.
+- HOW IT LOOKS NOW (owner 2026-12-21 09:24 Budapest: "Úgy legyen az átmenet ahogy kifújja a füstöt fel néz és ott
+  jelenik meg a füstfelhőben a történet és onnan van vágás a történetre"): he takes a pull, looks up and blows the
+  smoke up, the story appears in the cloud over his head, then a hard cut to the story (2.15 s; the way back 1.35 s:
+  he is still looking up at the fading cloud, then his eyes come down). All automatic, write nothing extra. So:
+  the story shot's first line starts over the cloud, keep it short and visual (a year, a place: "1974. The same
+  park."); do not put an action the viewer must see in the story shot's first 2 s (it plays small in the cloud);
+  the den line before the smoke ends the thought ("...and I never asked why."), the smoke is the answer.
 - Give him one `puff` per film where it fits (end of a line, a pause): it is heard now (draws, ember, exhale).
 - Cough: about every second film the engine puts an old smoker's cough before the first line back from the story by
   itself. Write it yourself when a moment asks for it: `"cough": "before"` or `"after"` on a den shot (the voice

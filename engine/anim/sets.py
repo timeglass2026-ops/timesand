@@ -18,6 +18,7 @@ import cairo
 
 from .core import W, H, map_xy, clamp, lerp, mixc, rand, noise, fbm, smoothstep, ease, Track
 from . import fx
+from . import oldmoney as om
 from .rig import rr, gold_block, GOLD
 
 
@@ -120,29 +121,8 @@ def curtain(ctx, x, y, w, h, t, col=(0.30, 0.06, 0.07), side=1, seed=0.0):
 
 
 def bookshelf(ctx, x, y, w, h, seed=2.0, light=0.0):
-    _rect(ctx, x, y, w, h, (0.10, 0.065, 0.045))
-    shelves = 6
-    sh = h / shelves
-    for s in range(shelves):
-        sy = y + s * sh
-        _rect(ctx, x, sy + sh - 10, w, 10, (0.16, 0.10, 0.065))
-        bx = x + 10
-        i = 0
-        while bx < x + w - 14:
-            bw = 10 + 16 * rand(i + s * 40, seed)
-            bh = sh * (0.55 + 0.32 * rand(i + s * 40, seed + 1))
-            if rand(i + s * 40, seed + 5) > 0.93:
-                bx += bw * 1.5; i += 1; continue
-            cc = rand(i + s * 40, seed + 2)
-            col = [(0.32, 0.08, 0.07), (0.10, 0.16, 0.12), (0.30, 0.22, 0.10), (0.12, 0.12, 0.20), (0.24, 0.17, 0.12)][int(cc * 5)]
-            k = 0.7 + 0.3 * rand(i, seed + 3) + light
-            ctx.rectangle(bx, sy + sh - 10 - bh, bw - 2, bh)
-            ctx.set_source_rgb(col[0] * k, col[1] * k, col[2] * k); ctx.fill()
-            if rand(i + s * 40, seed + 4) > 0.5:
-                _rect(ctx, bx + 2, sy + sh - 10 - bh * 0.8, bw - 6, 3, (0.75, 0.6, 0.3), 0.55)
-            bx += bw
-            i += 1
-    _rect(ctx, x - 8, y - 14, w + 16, 16, (0.18, 0.11, 0.07))
+    """a library wall of leather-bound gilt volumes (owner 2026-12-21: old money everywhere)"""
+    om.library(ctx, None, x, y, w, h, 0.0, seed=seed, rows=6, light=light)
 
 
 def wingback(ctx, x, floor, s=1.0, f=1, part="back", col=(0.30, 0.10, 0.07)):
@@ -159,13 +139,14 @@ def wingback(ctx, x, floor, s=1.0, f=1, part="back", col=(0.30, 0.10, 0.07)):
         ctx.line_to(-62, -150); ctx.line_to(60, -150); ctx.line_to(70, -40); ctx.close_path()
         lg = cairo.LinearGradient(-180, 0, -40, 0)
         lg.add_color_stop_rgb(0, *dark); lg.add_color_stop_rgb(0.6, *col); lg.add_color_stop_rgb(1, *dark)
+        back = ctx.copy_path()
         ctx.set_source(lg); ctx.fill_preserve()
         ctx.set_source_rgb(0.05, 0.02, 0.015); ctx.set_line_width(3); ctx.stroke()
-        # tufting buttons
-        for r in range(5):
-            for c in range(2):
-                bx, by = -150 + c * 28 + r * 5, -470 + r * 70 + c * 35
-                ctx.arc(bx, by, 4, 0, 2 * math.pi); ctx.set_source_rgba(0.06, 0.02, 0.01, 0.8); ctx.fill()
+        # chesterfield: deep diamond buttons + brass nailheads round the wing (owner 2026-12-21, old money)
+        om.chesterfield(ctx, back, -185, -560, 70, -150, col=col, step=36.0)
+        # brass nailheads along the outer edge of the back
+        nail = [(-153 - 21 * (k / 13.0), -58 - 428 * (k / 13.0)) for k in range(14)]
+        om.nailheads(ctx, nail, r=3.0)
         # highlight along the top
         ctx.move_to(-172, -500); ctx.curve_to(-176, -550, -118, -562, -100, -520)
         ctx.set_source_rgba(*hi, 0.55); ctx.set_line_width(5); ctx.stroke()
@@ -193,9 +174,12 @@ def wingback(ctx, x, floor, s=1.0, f=1, part="back", col=(0.30, 0.10, 0.07)):
         ctx.arc(80, -258, 30, 0, 2 * math.pi); ctx.set_source_rgb(*col); ctx.fill_preserve()
         ctx.set_source_rgb(0.05, 0.02, 0.015); ctx.stroke()
         ctx.arc(80, -258, 15, 0, 2 * math.pi); ctx.set_source_rgba(*dark, 1); ctx.fill()
-        for i in range(9):
-            bx = -140 + i * 24
-            ctx.arc(bx, -238, 3.2, 0, 2 * math.pi); ctx.set_source_rgb(0.85, 0.65, 0.30); ctx.fill()
+        # a row of buttons on the arm panel + a double line of brass nailheads (chesterfield, old money)
+        ctx.move_to(-148, -228); ctx.line_to(76, -228); ctx.line_to(76, -114); ctx.line_to(-148, -114); ctx.close_path()
+        om.chesterfield(ctx, ctx.copy_path(), -150, -228, 78, -112, col=col, step=40.0, button=3.6)
+        ctx.new_path()
+        om.nailheads(ctx, [(-140 + i * 22, -240) for i in range(10)], r=3.4)
+        om.nailheads(ctx, [(-140 + i * 22, -116) for i in range(10)], r=3.0)
     ctx.restore()
 
 
@@ -209,21 +193,17 @@ def side_table(ctx, glow, x, floor, t, s=1.0, whiskey=True, ashtray=True):
     ctx.set_source_rgb(0.15, 0.08, 0.05); ctx.fill()
     ctx.save(); ctx.translate(0, -20); ctx.scale(1, 0.3); ctx.arc(0, 0, 55, 0, 2 * math.pi); ctx.restore()
     ctx.set_source_rgb(0.15, 0.08, 0.05); ctx.fill()
-    if whiskey:
-        gx, gy = -28, top - 3
-        ctx.move_to(gx - 20, gy - 52); ctx.line_to(gx - 16, gy); ctx.line_to(gx + 16, gy); ctx.line_to(gx + 20, gy - 52); ctx.close_path()
-        ctx.set_source_rgba(0.85, 0.88, 0.95, 0.18); ctx.fill_preserve()
-        ctx.set_source_rgba(0.9, 0.92, 0.98, 0.7); ctx.set_line_width(2.2); ctx.stroke()
-        ctx.rectangle(gx - 17, gy - 26, 34, 24); ctx.set_source_rgba(0.95, 0.52, 0.12, 0.85); ctx.fill()
-        ctx.rectangle(gx - 10, gy - 36, 14, 12); ctx.set_source_rgba(0.85, 0.92, 1.0, 0.5); ctx.fill()     # ice
-        _line(ctx, [(gx + 12, gy - 48), (gx + 14, gy - 8)], (1, 1, 1), 2.5, 0.35)
-        fx.glow_dot(glow, gx, gy - 14, 26, (1.0, 0.55, 0.15), 0.25)
-    if ashtray:
-        ax = 34
-        ctx.save(); ctx.translate(ax, top - 6); ctx.scale(1, 0.35); ctx.arc(0, 0, 26, 0, 2 * math.pi); ctx.restore()
-        ctx.set_source_rgb(0.55, 0.55, 0.6); ctx.fill()
-        _rect(ctx, ax - 26, top - 10, 52, 8, (0.42, 0.42, 0.46))
     ctx.restore()
+    # old money (owner 2026-12-21): cut-crystal decanter + tumbler, heavy glass ashtray with a resting cigar
+    tt = floor + top * s
+    if whiskey:
+        if ashtray:
+            om.decanter(ctx, glow, x - 42 * s, tt, 0.62 * s, fill=0.6)
+            om.tumbler(ctx, glow, x + 6 * s, tt, 0.78 * s, fill=0.5)
+        else:
+            om.tumbler(ctx, glow, x - 28 * s, tt, 0.85 * s, fill=0.5)
+    if ashtray:
+        om.ashtray(ctx, glow, x + 44 * s, tt, t, 0.48 * s)
 
 
 def floor_lamp(ctx, glow, x, floor, t, top=760, on=True, flick=1.0):
@@ -728,10 +708,16 @@ class Den(Set):
             bookshelf(c, 1060, 380, 470, 1020)
             if self.fire_on:
                 fireplace(c, g, -260, 1400, t)
-            # framed painting
-            rr(c, 120, 420, 230, 280, 4); c.set_source_rgb(0.55, 0.42, 0.20); c.fill()
-            rr(c, 136, 436, 198, 248, 2); _fill_grad(c, 0, 436, 0, 684, [(0, 0.25, 0.16, 0.12), (1, 0.10, 0.08, 0.10)]); c.fill()
-            c.arc(235, 545, 50, 0, 2 * math.pi); c.set_source_rgba(0.95, 0.7, 0.35, 0.35); c.fill()
+            # old money (owner 2026-12-21, from the profile picture): a mahogany library behind his chair with
+            # gilt leather volumes, a gold lion and a brass globe on the shelves; a floor globe by the window
+            if self.opt("library", True):
+                om.library(c, g, -40, 330, 470, 1070, t, seed=7.0, rows=6,
+                           ornaments={0: [("clock", 0.55)], 1: [("globe", 0.62)], 2: [("lion", 0.80)]})
+            else:
+                rr(c, 120, 420, 230, 280, 4); c.set_source_rgb(0.55, 0.42, 0.20); c.fill()
+                rr(c, 136, 436, 198, 248, 2); _fill_grad(c, 0, 436, 0, 684, [(0, 0.25, 0.16, 0.12), (1, 0.10, 0.08, 0.10)]); c.fill()
+            if self.opt("globe", True):
+                om.brass_globe(c, g, 1000, 1400, 44, t, stand="floor")
         with F.layer(1.0) as (c, g):
             # floor: dark polished wood + reflection of the window
             _fill_grad(c, 0, 1400, 0, 2000, [(0, 0.12, 0.075, 0.05), (1, 0.03, 0.02, 0.015)])
@@ -775,6 +761,15 @@ class Den(Set):
                 fx.light_pool(c, dx + 70, 1102, 150, 18, a=0.5)
 
     def front(self, F):
+        if self.opt("desk_fg", True):
+            # the profile picture's foreground: his polished desk with the decanter, a tumbler and the ashtray,
+            # mirroring the lamp; it sits low, under the captions, in front of the rug
+            with F.layer(1.22) as (c, g):
+                wide = W > H                 # 16:9: the glasses go to the corners, clear of the subtitles
+                items = ((self.chair_x - 640, self.chair_x - 480, self.chair_x + 1120) if wide else
+                         (self.chair_x - 150, self.chair_x + 40, self.chair_x + 520))
+                om.polished_desk(c, g, -1400, 2900, 1700, F.t, depth=600, lamp_x=self.chair_x - 210, items=items)
+            return
         with F.layer(1.3) as (c, g):
             # out-of-focus foreground: the leather back of a sofa past the frame edge, soft like a lens blur (a
             # hard box read as a glitch in 16:9, where the wider frame shows all of it), the fire catching its rim
@@ -1558,9 +1553,15 @@ class Bar(Set):
                 _line(c, [(i * 90, 1400), (i * 90 - 300, 2000)], (0, 0, 0), 2, 0.15)
             # the booth: tall leather back
             col = (0.38, 0.08, 0.06) if rich else (0.20, 0.14, 0.10)
-            rr(c, 1600, 940, 120, 460, 30); c.set_source_rgb(*col); c.fill()
-            for k in range(4):
-                _line(c, [(1615, 990 + k * 90), (1705, 990 + k * 90)], (0, 0, 0), 3, 0.3)
+            rr(c, 1600, 940, 120, 460, 30)
+            if rich:                     # old money (owner 2026-12-21): oxblood chesterfield + brass nailheads
+                bp = c.copy_path(); c.set_source_rgb(*col); c.fill()
+                om.chesterfield(c, bp, 1600, 950, 1720, 1270, col=col, step=34.0)
+                om.nailheads(c, [(1606, 970 + k * 26) for k in range(12)], r=3.0)
+            else:
+                c.set_source_rgb(*col); c.fill()
+                for k in range(4):
+                    _line(c, [(1615, 990 + k * 90), (1705, 990 + k * 90)], (0, 0, 0), 3, 0.3)
             rr(c, 1640, 1268, 260, 50, 16); c.set_source_rgb(*col); c.fill()
             _rect(c, 1650, 1318, 240, 82, tuple(x * 0.6 for x in col))
             # the counter, front face to us (customers sit in front of it in profile)
@@ -1585,7 +1586,10 @@ class Bar(Set):
             _rect(c, 1940, 1202, 20, 198, (0.20, 0.12, 0.07))
             rr(c, 1880, 1150, 30, 36, 4); c.set_source_rgba(0.9, 0.85, 0.8, 0.5); c.fill()
             _rect(c, 1883, 1166, 24, 18, (0.85, 0.50, 0.15), 0.85)
-            c.save(); c.translate(1990, 1182); c.scale(1, 0.4); c.arc(0, 0, 30, 0, 2 * math.pi); c.set_source_rgb(0.35, 0.35, 0.38); c.fill(); c.restore()
+            if rich:                     # a cut-crystal tumbler of whisky (old money)
+                om.tumbler(c, g, 1965, 1186, 0.62, fill=0.5)
+            else:
+                c.save(); c.translate(1990, 1182); c.scale(1, 0.4); c.arc(0, 0, 30, 0, 2 * math.pi); c.set_source_rgb(0.35, 0.35, 0.38); c.fill(); c.restore()
             fl = 0.8 + 0.2 * noise(F.t * 6, 3.0)
             _line(c, [(2030, 1186), (2030, 1150)], (0.95, 0.90, 0.80), 10)
             fx.glow_dot(g, 2030, 1138, 44, (1.0, 0.7, 0.35), 0.5 * fl)

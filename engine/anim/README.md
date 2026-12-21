@@ -13,7 +13,7 @@ where characters really act, the camera moves like a film camera and the edit is
 | `biz.py` | business places for BIZ: set `lot` (car dealership, car wash, coffee shop) |
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
-| `smoke.py` | the smoke transition: the story comes out of Grandpa's cigar smoke and goes back into it |
+| `smoke.py` | the smoke transition: Grandpa blows the smoke up, looks up, the story appears in the cloud over his head, cut (and the way back) |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
 | `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, cigar draw + exhale, cough, smoke swell, whoosh, coins ...) |
 | `film.py` | the editor: shots, transitions, voice, foley, parallel render, `validate()` |
@@ -40,6 +40,16 @@ subtitle words, numbers, long words, phrase starts; at most one per 0.85 s), the
 earlier, and his head drifts a little while the line runs. Off during puffs and walks; the hand stays out of
 explicit gestures. `"beats": false` on a shot turns it off.
 
+## Old money look (owner 2026-12-21, from our profile picture)
+"Ilyen kellene hogy legyen a stílus, minden kiegészítő, minden ilyen old money maffia elegáns." `oldmoney.py` holds
+the props: gilt leather `library` (ornaments globe / lion / clock per shelf), `brass_globe`, `gold_lion`,
+`mantel_clock`, cut-crystal `decanter` + `tumbler`, crystal `ashtray` with a smoking cigar, brass `table_lamp`,
+`chesterfield` diamond tufting + `nailheads`, and the mirror `polished_desk`. Grandpa wears a near-black chalk-stripe
+three-piece with a warm bronze edge (`SUIT_EDGE`, reads like lamp rim light), black silk tie, gold cufflinks, black
+tweed cap. Den options: `library` (default true), `globe` (floor globe by the window), `desk_fg` (foreground desk
+with decanter, glass, ashtray; false = the old blurred sofa). The bar's booth is chesterfield too, with a crystal
+tumbler.
+
 ### The cigar is heard, Grandpa coughs, the story comes out of the smoke (owner 2026-12-15: "A szivarnak is legyen hangja és köhögjön is néha a papa, hogy még életű legyen, és a cigi füstből menjen az a kép a storyba, az vagány lenne")
 - Cigar sound: every `puff` plays two short draws (the lips on the cigar, air pulled through the leaf, the ember
   crackling) and a long relaxed exhale, about 8 dB under the voice (it used to be 18 dB under and nobody heard it).
@@ -51,9 +61,29 @@ explicit gestures. `"beats": false` on a shot turns it off.
   line waits for it) or `"cough": "after"` (after the line; the next line waits). With no cough written anywhere,
   about every second film gets one by itself: in the first den shot that comes back from the story (not the
   opener, the hook, the turn or the last shot). `"cough": false` on the film = never. At most one per Short.
-- Smoke transition: `trans` `smoke` (into the story) / `unsmoke` (back to the den). A `bubble` / `unbubble` next
-  to a den shot where Grandpa holds a cigar is played as smoke automatically; `{"type": "bubble", "style": "cloud"}`
-  keeps the thought cloud, `"smoke": false` on the film turns it off. Smoke: 1.25 s, unsmoke 1.05 s (at least).
+- Smoke transition: `trans` `smoke` (into the story) / `unsmoke` (back to Grandpa). A `bubble` / `unbubble` next
+  to a shot where Grandpa holds a cigar is played as smoke automatically; `{"type": "bubble", "style": "cloud"}`
+  keeps the thought cloud, `"smoke": false` on the film turns it off.
+
+### The way into the story: he blows the smoke up, looks up, the story is in the cloud, cut (owner 2026-12-21: "Úgy legyen az átmenet ahogy kifújja a füstöt, fel néz és ott jelenik meg a füstfelhőben a történet és onnan van vágás a történetre")
+`smoke` / `unsmoke` are played this way ("style": "exhale", the default) whenever Grandpa is in the shot on his side
+of the cut (office front-on or den side-on):
+- Way in (2.15 s): a quick pull on the cigar (the ember flares, one draw is heard), he tips his head back, looks up
+  (the face moves up the head, nostrils, brows up, the cap's brim tips) and blows the smoke UP through round lips: a
+  thin dense jet rises past his face and billows into a cloud over his head. The story appears inside the cloud
+  (from its heart outwards, smoke round its ragged edge; its light catches his sunglasses), the camera rises with
+  the smoke and drifts into the cloud, then a hard CUT to the story. The story's line starts at 1.05 s, over the
+  cloud (his lips are closed again by then); its subtitles stay full size on top.
+- Way back (1.35 s): a cut to Grandpa still looking up at the cloud with the story's last picture fading in it; the
+  cloud thins away upwards, his eyes come down to the kid and the camera eases into the shot's framing; his line at
+  0.9 s (an automatic cough comes after the look down).
+- How: the film puts `blow_up` at the end of Grandpa's shot (way in) or `look_back` at its start (way back) into his
+  timeline (`anim/acts.py`; pose keys `_look_up` `_blow` `_draw` `_flare` `_glow`, also read by the office's
+  front-on Grandpa in `anim/boss.py`), lays two camera moves over his shot (`Camera.add_override`) and draws the jet,
+  the cloud and the story in it in `smoke.exhale_composite` on the same clock (`smoke.blow_phases` /
+  `back_phases`). A longer `"dur"` (up to 1.4x) stretches it all; shorter is not allowed. Sounds: `draw`, `blow`, a
+  soft `smoke` swell.
+- `{"type": "smoke", "style": "fill"}` = the first version (the smoke fills the frame and the story forms in it).
 
 ## Faces (owner 2026-12-14: "more lifelike mimics")
 Every figure blinks and has eyebrows, lids, cheeks and a mouth. `"face"` on an actor: a name, or a track
@@ -222,3 +252,17 @@ fire (16:9 fireplace), smoke, kid. Grade `office` (deeper blacks), bloom 0.62.
 DAD card), `car` (night, city + street lamps sliding past, `speed`, `rain`, seats driver/back, `phone` + `ring`),
 `cemetery` (dusk autumn default, fog, oak, fence, fresh grave with `flowers`), `rooftop` (skyline, water tower,
 string lights, deck chairs chair1/chair2).
+
+## Director's camera + lens (owner 2026-12-21: "work like Higgsfield") - `cine.py`
+Named camera moves laid over a shot's own camera keys: `"move": "dolly_in" | "dolly_out" | "crash_in" |
+"crash_out" | "crane_up" | "crane_down" | "arc_left" | "arc_right" | "vertigo" | "handheld" | "static"`, a list of
+them, or dicts (`{"name": "crash_in", "t": 2.1, "amt": 0.3}`). Without "move" the film picks one per shot from the
+shot's role (turn = crash zoom with zoom blur, "keep" = vertigo/dolly out, last shot = dolly in, Grandpa = dolly/arc,
+story = crane/arc/vertigo...), never twice in a row, never on a follow camera. Lens pass after the bloom: anamorphic
+streaks on hot lights, light rays from the biggest light ("flare", "rays" 0..1.5), "rack": [[t, dof_px]...] rack focus.
+`"cine": false` on a film or a shot turns it all off.
+
+## Effects kit (owner 2026-12-21: "every Higgsfield graphic effect, in our own tool") - `vfx.py`
+Shot `"vfx": [{"name": ..., "t": s, "dur": s, "amt": 1}]`: light_leak, film_burn, flash (paparazzi), glitch, frost,
+disintegrate (+ "actor": the figure turns to golden ash), glow_up (+ "actor": holy back light), motes (on by default
+indoors, `"motes": false` off), embers, snow, petals, money_rain. The turn shot gets a light leak automatically.

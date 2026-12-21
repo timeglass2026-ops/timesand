@@ -691,19 +691,24 @@ class Sit(Keyed):
             p["r_sh"], p["r_el"] = 40 + 10 * k, 100 - 20 * k
             p["l_sh"], p["l_el"] = 20 + 30 * k, 60 + 40 * k
         elif st in ("floor", "floor_phone"):
-            p["rot"], p["lean"], p["neck"] = 0, 8 + 1.0 * br, 6 if st == "floor" else 28
+            # owner 2026-12-21 ("rendesen üljön"): a child sitting properly on the rug - back upright, knees up,
+            # feet flat near the hips; listening he looks up at Grandpa, with the phone his head goes down to it
+            p["rot"] = 0
+            p["lean"] = (-3 if st == "floor" else 10) + 1.2 * br
+            p["neck"] = (-10 + 3 * fbm(t * 0.3, sd + 4)) if st == "floor" else 30
         if st in ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh"):
             self._legs(p, st, t, sd)
-        if st == "floor":
+        if st == "floor":                       # arms round the knees, hands clasped on the shins
             J = fk(b, p)
-            for s in ("l", "r"):
-                kx, ky = J[s + "_knee"]
-                solve_arm(b, p, s, (kx + self.f * b.limb_w * 0.3, ky + b.limb_w * (0.2 if s == "l" else 0.6)))
-        elif st == "floor_phone":
+            for s_ in ("l", "r"):
+                kx, ky = J[s_ + "_knee"]
+                solve_arm(b, p, s_, (kx + self.f * b.limb_w * 0.15, ky + b.h * (0.07 if s_ == "l" else 0.09)))
+        elif st == "floor_phone":               # forearms on the knees, the phone held up in both hands
             J = fk(b, p)
             kx, ky = J["r_knee"]
-            solve_arm(b, p, "r", (kx - self.f * b.h * 0.02, ky - b.h * 0.10 + b.h * 0.004 * math.sin(t * 1.3)))
-            solve_arm(b, p, "l", (kx - self.f * b.h * 0.05, ky - b.h * 0.06))
+            bob = b.h * 0.004 * math.sin(t * 1.3)
+            solve_arm(b, p, "r", (kx + self.f * b.h * 0.035, ky - b.h * 0.015 + bob))
+            solve_arm(b, p, "l", (kx + self.f * b.h * 0.005, ky + b.h * 0.005 + bob))
         return p
 
     def _legs(self, p, st, t, sd):
@@ -711,9 +716,10 @@ class Sit(Keyed):
         b = self.body
         g = self.gy(self.seat[0])
         f = self.f
-        if st in ("floor", "floor_phone"):
-            solve_leg(b, p, "l", (self.seat[0] + f * b.h * 0.27, g - b.ankle_h), 90.0)
-            solve_leg(b, p, "r", (self.seat[0] + f * b.h * 0.31, g - b.ankle_h), 90.0)
+        if st in ("floor", "floor_phone"):     # knees up, feet flat on the rug close to him
+            up = (f * 0.55, -0.85)
+            solve_leg(b, p, "l", (self.seat[0] + f * b.h * 0.17, g - b.ankle_h), 90.0, pole=up)
+            solve_leg(b, p, "r", (self.seat[0] + f * b.h * 0.20, g - b.ankle_h), 90.0, pole=up)
             return
         reach = float(self.spec.get("feet", 0.24 if st != "boss" else 0.27))
         solve_leg(b, p, "l", (self.seat[0] + f * b.h * reach, g - b.ankle_h), 90.0)
@@ -1097,6 +1103,97 @@ def _cough(actor, st, spec):
     return StandCough(actor, st, spec)
 
 
+# the way into the story (owner 2026-12-21 09:24 Budapest: "ahogy kifújja a füstöt fel néz és ott jelenik meg a
+# füstfelhőben a történet és onnan van vágás a történetre") --------------------------------------------------------
+class _BlowMix:
+    """a quick pull on the cigar, the head tips back, the eyes go up and he blows the smoke UP (blow_up), or the
+    way back: still looking up at the cloud, the eyes come down to the kid (look_back). The film puts the act at
+    the cut (anim.film) and anim.smoke draws the stream, the cloud and the story in it on the same clock
+    (smoke.blow_phases / back_phases; "k" stretches it to the transition's length). The pose keys _look_up,
+    _blow, _draw, _flare, _glow also drive the front-on Grandpa of the office (anim.boss)."""
+    BACK = False
+
+    def _blow_init(self, spec):
+        from . import smoke
+        self.k = max(0.3, float(spec.get("k", 1.0)))
+        self.draw = bool(spec.get("draw", True))
+        base = smoke.BACK_DUR * 0.75 if self.BACK else smoke.BLOW_DUR + 0.45
+        self.dur = float(spec.get("dur", base * self.k))
+
+    def _blow_pose(self, p, tl, k_neck=22.0, k_lean=4.0):
+        from . import smoke
+        x = tl / self.k
+        ph = smoke.back_phases(x) if self.BACK else smoke.blow_phases(x)
+        b = self.body
+        w = ph["draw"] if self.draw else 0.0
+        if w > 0.0:
+            J = fk(b, p)
+            mx, my = rig.mouth(b, J, self.f)
+            q = dict(p)
+            solve_arm(b, q, "r", (mx - self.f * b.h * 0.045, my + b.h * 0.02), pole=20.0)
+            e = ease("sine_inout", w)
+            p["r_sh"] = lerp(p["r_sh"], q["r_sh"], e)
+            p["r_el"] = lerp(p["r_el"], q["r_el"], e)
+            p["_cig_angle"] = lerp(p.get("_cig_angle", -25.0), -8.0, w)
+        lk = ph["look"]
+        p["neck"] = p.get("neck", 0.0) - k_neck * lk - 4.0 * w
+        p["lean"] = p.get("lean", 0.0) - k_lean * lk
+        p["_look_up"] = lk
+        p["_blow"] = ph["blow"]
+        p["_draw"] = w
+        p["_flare"] = ph["flare"] if self.draw else 0.0
+        p["_glow"] = ph["reveal"] * (1.0 if self.BACK else smoothstep(0.0, 0.3, ph["cloud"]))
+        p["_ember"] = 0.55 + 0.45 * p["_flare"]
+        return p
+
+
+class BlowUp(_BlowMix, Sit):
+    """seated (Grandpa in his chair): the way into the story"""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        spec = dict(spec, style=spec.get("style") or st.extra.get("sit_style", "boss"))
+        super().__init__(actor, st, spec)
+        self._blow_init(spec)
+
+    def pose(self, tl):
+        return self._blow_pose(Sit.pose(self, tl), tl)
+
+
+class LookBack(BlowUp):
+    """seated: the way back from the story"""
+    BACK = True
+
+
+class StandBlowUp(_BlowMix, Idle):
+    """standing (street, bar): the way into the story"""
+    loops = False
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self._blow_init(spec)
+
+    def pose(self, tl):
+        p = self._blow_pose(Idle.pose(self, tl), tl, k_neck=18.0, k_lean=2.0)
+        return ground_pose(self.body, p, self.gy(self.x0))
+
+
+class StandLookBack(StandBlowUp):
+    BACK = True
+
+
+def _blow_up(actor, st, spec):
+    if st.posture == "sit":
+        return BlowUp(actor, st, spec)
+    return StandBlowUp(actor, st, spec)
+
+
+def _look_back(actor, st, spec):
+    if st.posture == "sit":
+        return LookBack(actor, st, spec)
+    return StandLookBack(actor, st, spec)
+
+
 def _puff(actor, st, spec):
     if st.posture == "sit":
         return Puff(actor, st, spec)
@@ -1115,7 +1212,7 @@ ACTIONS = {
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
     "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
-    "drop": Drop, "cough": _cough,
+    "drop": Drop, "cough": _cough, "blow_up": _blow_up, "look_back": _look_back,
 }
 
 
@@ -1393,6 +1490,13 @@ class Actor:
             face = ex["face"]
             ex["face"] = {k: lerp(face[k], COUGH_FACE[k], w) for k in rig.FACE_KEYS}
             ex["talk"] = max(float(ex.get("talk", 0.0)) * (1.0 - w), p.get("_cough", 0.0))
+        lu, bl = p.get("_look_up", 0.0), p.get("_blow", 0.0)
+        if lu > 0.0 or bl > 0.0:                     # looking up at the cloud: brows up; blowing: lips round
+            w = max(lu, bl)
+            face = ex["face"]
+            tgt = dict(face, brow=max(face["brow"], 0.55), smile=-0.2 if bl > 0.0 else face["smile"], teeth=0.0)
+            ex["face"] = {k: lerp(face[k], tgt[k], w) for k in rig.FACE_KEYS}
+            ex["talk"] = max(float(ex.get("talk", 0.0)) * (1.0 - w), 0.32 * bl)
         if "_ember" in p:
             ex["ember"] = p["_ember"]
         if "_cig_angle" in p:
