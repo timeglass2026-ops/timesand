@@ -823,24 +823,24 @@
    }
   ],
   "opener": {
-   "pre": "You bet I'm",
-   "word": "p*ssed.",
-   "post": "I wasted ten years. You won't.",
-   "kind": "any"
+   "pre": "Oh, for",
+   "word": "f*ck's",
+   "post": "sake. Put the phone down, kid.",
+   "kind": "time"
   }
  },
- "duration": 36.5,
+ "duration": 36.1,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.1,
-   "words": 10,
+   "dur": 3.77,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.1
+   "end": 3.77
   },
   {
    "type": "film",
@@ -850,8 +850,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.1,
-   "end": 6.92
+   "start": 3.77,
+   "end": 6.59
   },
   {
    "type": "film",
@@ -861,8 +861,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.92,
-   "end": 9.44
+   "start": 6.59,
+   "end": 9.11
   },
   {
    "type": "film",
@@ -872,8 +872,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.44,
-   "end": 13.61
+   "start": 9.11,
+   "end": 13.28
   },
   {
    "type": "film",
@@ -883,8 +883,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.61,
-   "end": 17.04
+   "start": 13.28,
+   "end": 16.71
   },
   {
    "type": "film",
@@ -894,8 +894,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.04,
-   "end": 19.7
+   "start": 16.71,
+   "end": 19.37
   },
   {
    "type": "film",
@@ -905,8 +905,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 19.7,
-   "end": 22.36
+   "start": 19.37,
+   "end": 22.03
   },
   {
    "type": "film",
@@ -916,8 +916,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 22.36,
-   "end": 25.36
+   "start": 22.03,
+   "end": 25.03
   },
   {
    "type": "film",
@@ -927,8 +927,8 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 25.36,
-   "end": 32.66
+   "start": 25.03,
+   "end": 32.33
   },
   {
    "type": "film",
@@ -938,31 +938,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 32.66,
-   "end": 36.45
+   "start": 32.33,
+   "end": 36.12
   }
  ],
- "turn_time": 25.36,
- "drop_at": 25.36,
+ "turn_time": 25.03,
+ "drop_at": 25.03,
  "key": "2026-12-21-4",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-21T03:44:51",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v3.mp4",
- "video_sha": "487adcdc10ab0b7f73d0f93b6e2033f26f0b83d7",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v4.mp4",
+ "video_sha": "ea79bfe69db9fcea56983d60dc6182c4e9755ab8",
  "platform_text": {
   "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
   "tiktok": "Why was one seat empty at her school play? What would you do with that hour?\n\n#dad #daughter #familytime #grandpaknows #fyp",
   "facebook": "Why was one seat empty at her school play?\n\n1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\nWhat would you do with that hour?\n\n#dad #daughter #familytime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T14:32:10",
- "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
- "save_sha": "ec445620aadaa16d85e82a5980b1d4d90256de72",
- "when": "2026-12-22T19:29:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-22T19:29:00"
- },
- "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon."
+ "updated": "2026-12-21T16:38:00",
+ "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+ "save_sha": "194838587533caab239565bfffa0f6b572242b2e",
+ "when": "2026-12-23T12:38:00"
 }

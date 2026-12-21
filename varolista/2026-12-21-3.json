@@ -868,24 +868,24 @@
    }
   ],
   "opener": {
-   "pre": "Who the",
-   "word": "h*ll",
-   "post": "pays six bucks for a coffee?",
+   "pre": "Christmas",
+   "word": "cr*p",
+   "post": "on credit again? Oh, kid.",
    "kind": "money"
   }
  },
- "duration": 31.8,
+ "duration": 31.9,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 3.57,
-   "words": 9,
+   "dur": 3.63,
+   "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.57
+   "end": 3.63
   },
   {
    "type": "film",
@@ -895,8 +895,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.57,
-   "end": 7.13
+   "start": 3.63,
+   "end": 7.19
   },
   {
    "type": "film",
@@ -906,8 +906,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.13,
-   "end": 10.13
+   "start": 7.19,
+   "end": 10.19
   },
   {
    "type": "film",
@@ -917,8 +917,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.13,
-   "end": 14.73
+   "start": 10.19,
+   "end": 14.79
   },
   {
    "type": "film",
@@ -928,8 +928,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 14.73,
-   "end": 17.17
+   "start": 14.79,
+   "end": 17.23
   },
   {
    "type": "film",
@@ -939,8 +939,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.17,
-   "end": 20.08
+   "start": 17.23,
+   "end": 20.14
   },
   {
    "type": "film",
@@ -950,8 +950,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.08,
-   "end": 23.55
+   "start": 20.14,
+   "end": 23.61
   },
   {
    "type": "film",
@@ -961,8 +961,8 @@
    "hook": false,
    "turn": true,
    "i": 7,
-   "start": 23.55,
-   "end": 27.33
+   "start": 23.61,
+   "end": 27.39
   },
   {
    "type": "film",
@@ -972,26 +972,26 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 27.33,
-   "end": 31.82
+   "start": 27.39,
+   "end": 31.88
   }
  ],
- "turn_time": 23.75,
- "drop_at": 23.75,
+ "turn_time": 23.81,
+ "drop_at": 23.81,
  "key": "2026-12-21-3",
  "version": 4,
  "status": "approved",
  "created": "2026-12-21T03:39:41",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v4.mp4",
- "video_sha": "c1e00ea3b1f7eaea15a4d996155ba69aa15fe2de",
+ "video_sha": "2d65321b7f04cdc79084ca2f912bc51d8433fb0c",
  "platform_text": {
   "youtube": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\n#worklifebalance #grandpaknows #daughter #fridaynight #dad",
   "tiktok": "Same job. Two Fridays. Who had visitors? Who would you call tonight?\n\n#fridaynight #dad #worklifebalance #grandpaknows #fyp",
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T15:34:45",
+ "updated": "2026-12-21T16:26:08",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "650b13ed4779cab4fa2ffee59a4f608f1bf0224e",
- "when": "2026-12-22T16:01:00"
+ "save_sha": "ddc01ee85cfa83b50e459e37509636fc912055ca",
+ "when": "2026-12-22T19:29:00"
 }

@@ -1050,24 +1050,24 @@
    }
   ],
   "opener": {
-   "pre": "Well, I'll be",
-   "word": "d*mned.",
-   "post": "You actually looked up. Stay. This is good.",
-   "kind": "any"
+   "pre": "",
+   "word": "D*mn",
+   "post": "kids. Forty dollars on snacks?",
+   "kind": "money"
   }
  },
- "duration": 34.6,
+ "duration": 32.9,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.39,
-   "words": 12,
+   "dur": 2.7,
+   "words": 6,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.39
+   "end": 2.7
   },
   {
    "type": "film",
@@ -1077,8 +1077,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.39,
-   "end": 7.84
+   "start": 2.7,
+   "end": 6.15
   },
   {
    "type": "film",
@@ -1088,8 +1088,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.84,
-   "end": 10.08
+   "start": 6.15,
+   "end": 8.39
   },
   {
    "type": "film",
@@ -1099,8 +1099,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.08,
-   "end": 13.87
+   "start": 8.39,
+   "end": 12.18
   },
   {
    "type": "film",
@@ -1110,8 +1110,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.87,
-   "end": 16.77
+   "start": 12.18,
+   "end": 15.08
   },
   {
    "type": "film",
@@ -1121,8 +1121,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.77,
-   "end": 19.01
+   "start": 15.08,
+   "end": 17.32
   },
   {
    "type": "film",
@@ -1132,8 +1132,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 19.01,
-   "end": 23.77
+   "start": 17.32,
+   "end": 22.08
   },
   {
    "type": "film",
@@ -1143,8 +1143,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 23.77,
-   "end": 26.89
+   "start": 22.08,
+   "end": 25.2
   },
   {
    "type": "film",
@@ -1154,8 +1154,8 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 26.89,
-   "end": 30.95
+   "start": 25.2,
+   "end": 29.26
   },
   {
    "type": "film",
@@ -1165,26 +1165,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 30.95,
-   "end": 34.58
+   "start": 29.26,
+   "end": 32.89
   }
  ],
- "turn_time": 16.77,
- "drop_at": 16.77,
+ "turn_time": 15.08,
+ "drop_at": 15.08,
  "key": "2026-12-21-10",
  "version": 3,
  "status": "approved",
  "created": "2026-12-21T05:14:13",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v3.mp4",
- "video_sha": "afd277ebf1e439554582f43d17857ae015f56a92",
+ "video_sha": "e433f968c339ea3fd9374ad84a8358503997f1a6",
  "platform_text": {
   "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
   "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
   "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T14:48:25",
+ "updated": "2026-12-21T15:51:05",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "d338b384d59d0fc1c5f0b9aa24b280fda1ecc4eb",
- "when": "2026-12-21T15:48:00"
+ "save_sha": "807d385cdcaf883cb0c333e33c9a1c5f17c536f1",
+ "when": "2026-12-21T19:35:00"
 }

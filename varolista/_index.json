@@ -1,6 +1,6 @@
 {
- "stock": 31,
- "checked": "2026-12-21T15:34:45",
+ "stock": 28,
+ "checked": "2026-12-21T16:48:57",
  "platforms": [
   "youtube",
   "facebook",
@@ -3286,14 +3286,14 @@
    "errors": {
     "facebook": {
      "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AqZdVlfxrPaywx0CrspoNdO\"}}"
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A_-s8s9lewPlxdgWD64tXsS\"}}"
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Kitalált történet. Új helyszínek: park (arany ősz, majd éjjel hóban az üresen lengő hinta), vasútállomás (indul az éjszakai vonat). 300 kérés: kb. 5 év, heti egy-két alkalom.",
    "format": "film",
    "created": "2026-12-21T03:29:25",
-   "updated": "2026-12-21T14:32:10",
+   "updated": "2026-12-21T15:39:07",
    "duration": 38.1,
    "platform_text": {
     "youtube": "In 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\n#dad #familytime #parenting #grandpaknows #later",
@@ -3317,22 +3317,22 @@
    ],
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v3.mp4",
-   "video_sha": "afd277ebf1e439554582f43d17857ae015f56a92",
-   "save_sha": "d338b384d59d0fc1c5f0b9aa24b280fda1ecc4eb",
-   "when": "2026-12-21T15:48:00",
+   "video_sha": "e433f968c339ea3fd9374ad84a8358503997f1a6",
+   "save_sha": "807d385cdcaf883cb0c333e33c9a1c5f17c536f1",
+   "when": "2026-12-21T19:35:00",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Példa: egy kávé ~$1 alapanyag, $5 ár; napi 300 csésze x $4 árrés = $1,200/nap bruttó, bérleti díj és bér előtt (példa, nem ígéret).",
    "format": "film",
    "created": "2026-12-21T05:14:13",
-   "updated": "2026-12-21T14:48:25",
-   "duration": 34.6,
+   "updated": "2026-12-21T15:51:05",
+   "duration": 32.9,
    "platform_text": {
     "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
     "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
     "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.8-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.1-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 16.77
+   "drop_at": 15.08
   },
   {
    "key": "2026-12-21-11",
@@ -3348,22 +3348,22 @@
    ],
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v3.mp4",
-   "video_sha": "f6174ccc10f5e2c9ec5719754c87c966bb3a856a",
-   "save_sha": "99e2a03998c725071ed73c736bcc38c81936d090",
-   "when": "2026-12-21T19:35:00",
+   "video_sha": "95c7a7f64d9467474a7d7eb223e395908a02560f",
+   "save_sha": "f07d523e486d94e0047338cd409f3a484b6fa34e",
+   "when": "2026-12-22T12:33:00",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált saját történet. $8,000 kölcsön 1979-ben; a bár mai értéke a történetben $2,000,000 (nem ígéret, nem tanács).",
    "format": "rope",
    "created": "2026-12-21T05:26:04",
-   "updated": "2026-12-21T15:04:09",
-   "duration": 37.8,
+   "updated": "2026-12-21T16:02:40",
+   "duration": 37.6,
    "platform_text": {
     "youtube": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\n#nevergiveup #success #familyfirst #grandpaknows #smallbusiness",
     "tiktok": "They said my bar would close in a year. Who is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup #success #fyp",
     "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:30.0-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.8-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 30.0
+   "drop_at": 29.83
   },
   {
    "key": "2026-12-21-12",
@@ -3466,22 +3466,22 @@
    ],
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v4.mp4",
-   "video_sha": "d44b4fc460411b2fd0b51edfc8b37736519f51a9",
-   "save_sha": "9dbc27970d639e9eebb0b1c859af446aeb550338",
-   "when": "2026-12-22T12:33:00",
+   "video_sha": "47a7bd5bc346c4ba3fe1d1532120b5946bb0e72a",
+   "save_sha": "ea6a4ccd2dd642cd72aba419b30e6ed8f07b51d1",
+   "when": "2026-12-22T16:01:00",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 3,650 éjszaka = 10 év. Helyszínek: vasútállomás (havas éjszaka), étterem (eső), lépcső (a mászás), tengerpart (naplemente, saját hajó).",
    "format": "rope",
    "created": "2026-12-21T03:34:53",
-   "updated": "2026-12-21T15:19:56",
-   "duration": 36.8,
+   "updated": "2026-12-21T16:14:55",
+   "duration": 38.6,
    "platform_text": {
     "youtube": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat. What's one hour you'd take back?\n\n#grandpaknows #nevergiveup #grandma #lovestory #selfmade",
     "tiktok": "I came with eleven dollars. Nobody waited. What would you do with that hour?\n\n#grandma #lovestory #selfmade #grandpaknows #fyp",
     "facebook": "I came with eleven dollars. Nobody waited.\n\n1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.\n\nWhat would you do with that hour?\n\n#grandma #lovestory #selfmade",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:32.5-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.4-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 32.53
+   "drop_at": 34.37
   },
   {
    "key": "2026-12-21-3",
@@ -3497,22 +3497,22 @@
    ],
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v4.mp4",
-   "video_sha": "c1e00ea3b1f7eaea15a4d996155ba69aa15fe2de",
-   "save_sha": "650b13ed4779cab4fa2ffee59a4f608f1bf0224e",
-   "when": "2026-12-22T16:01:00",
+   "video_sha": "2d65321b7f04cdc79084ca2f912bc51d8433fb0c",
+   "save_sha": "ddc01ee85cfa83b50e459e37509636fc912055ca",
+   "when": "2026-12-22T19:29:00",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 2,080 péntek = 40 év x 52. Helyszínek: iroda, étterem (eső az ablakon), kórház (éjjel, üres látogatószék).",
    "format": "film",
    "created": "2026-12-21T03:39:41",
-   "updated": "2026-12-21T15:34:45",
-   "duration": 31.8,
+   "updated": "2026-12-21T16:26:08",
+   "duration": 31.9,
    "platform_text": {
     "youtube": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\n#worklifebalance #grandpaknows #daughter #fridaynight #dad",
     "tiktok": "Same job. Two Fridays. Who had visitors? Who would you call tonight?\n\n#fridaynight #dad #worklifebalance #grandpaknows #fyp",
     "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 23.75
+   "drop_at": 23.81
   },
   {
    "key": "2026-12-21-4",
@@ -3526,25 +3526,24 @@
     "grandpaknows",
     "regret"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v3.mp4",
-   "video_sha": "487adcdc10ab0b7f73d0f93b6e2033f26f0b83d7",
-   "save_sha": "ec445620aadaa16d85e82a5980b1d4d90256de72",
-   "when": "2026-12-22T19:29:00",
-   "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
-   "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v4.mp4",
+   "video_sha": "ea79bfe69db9fcea56983d60dc6182c4e9755ab8",
+   "save_sha": "194838587533caab239565bfffa0f6b572242b2e",
+   "when": "2026-12-23T12:38:00",
+   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. Új helyszínek: iskolai színpad (üres RESERVED DAD szék), éjszakai autó esőben, 1976-os iroda.",
    "format": "film",
    "created": "2026-12-21T03:44:51",
-   "updated": "2026-12-21T14:32:10",
-   "duration": 36.5,
+   "updated": "2026-12-21T16:38:00",
+   "duration": 36.1,
    "platform_text": {
     "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
     "tiktok": "Why was one seat empty at her school play? What would you do with that hour?\n\n#dad #daughter #familytime #grandpaknows #fyp",
     "facebook": "Why was one seat empty at her school play?\n\n1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\nWhat would you do with that hour?\n\n#dad #daughter #familytime",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 25.36
+   "drop_at": 25.03
   },
   {
    "key": "2026-12-21-5",
@@ -3558,17 +3557,16 @@
     "grandpaknows",
     "whowins"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v3.mp4",
-   "video_sha": "af25a03bcecc70db8f00d3967d66c98ac732174b",
-   "save_sha": "10b5cbe8cfc041aef7a5b5185b1f488bf0be7ebb",
-   "when": "2026-12-23T12:38:00",
-   "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
-   "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v4.mp4",
+   "video_sha": "1124b1d44f36ad0a1906771b585d145bca02c120",
+   "save_sha": "798dc16738d2015716181ece3917fd98bc3c0ee2",
+   "when": "2026-12-23T19:18:00",
+   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 10 perc x 365 x 10 év = 36 500 perc (~3650 este). Helyszínek: otthon (este), vasútállomás, tengerpart naplementében.",
    "format": "film",
    "created": "2026-12-21T03:49:19",
-   "updated": "2026-12-21T14:32:10",
+   "updated": "2026-12-21T16:48:56",
    "duration": 31.7,
    "platform_text": {
     "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
@@ -3600,7 +3598,7 @@
    "note": "Kitalált történet. Két élet, ugyanaz a kezdet. Helyszínek: 1976-os iroda, autó szürkületben, otthon karácsonykor, tetőterasz éjjel.",
    "format": "film",
    "created": "2026-12-21T03:54:41",
-   "updated": "2026-12-21T14:32:10",
+   "updated": "2026-12-21T15:39:07",
    "duration": 38.6,
    "platform_text": {
     "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
@@ -3632,7 +3630,7 @@
    "note": "Kitalált történet. 52 vasárnap/év, ~10 év = 520 hívás. Helyszínek: éjszakai autó (csörgő telefon), otthon, kórház, temető ködben.",
    "format": "film",
    "created": "2026-12-21T03:59:08",
-   "updated": "2026-12-21T14:32:10",
+   "updated": "2026-12-21T15:39:07",
    "duration": 31.7,
    "platform_text": {
     "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
@@ -3664,7 +3662,7 @@
    "note": "Kitalált történet. $200/hó, 40 év, évi ~10% (S&P 500 hosszú távú átlaga osztalékkal, példa, nem tanács): kb. $1.26M. Helyszínek: utca (fényes autó), diner, lépcső-metafora érmékkel, tetőterasz.",
    "format": "film",
    "created": "2026-12-21T04:03:23",
-   "updated": "2026-12-21T14:32:10",
+   "updated": "2026-12-21T15:39:07",
    "duration": 31.2,
    "platform_text": {
     "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
@@ -3690,12 +3688,12 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v2.mp4",
    "video_sha": "02cc41988efb429b2adde9fd847f1ad6ef3ed49a",
    "save_sha": "7673e5e5a11b144b8900cd09c59a00fe60c2cd79",
-   "when": "2026-12-24T19:24:00",
+   "when": "2026-12-26T12:24:00",
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
    "format": "film",
    "created": "2026-12-21T05:02:34",
-   "updated": "2026-12-21T14:27:37",
+   "updated": "2026-12-21T15:37:04",
    "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",
