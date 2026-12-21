@@ -225,7 +225,7 @@
     "set": {
      "name": "school",
      "empty": 2,
-     "spot": 1.0
+     "spot": 1
     },
     "trans": {
      "type": "smoke"
@@ -256,7 +256,7 @@
         "t": 1.2,
         "do": "gesture",
         "kind": "open",
-        "dur": 1.0
+        "dur": 1
        }
       ],
       "x": 1500
@@ -301,7 +301,7 @@
     "text": [
      {
       "t": 0.2,
-      "dur": 2.0,
+      "dur": 2,
       "big": "1981",
       "sub": "SHE WAS SEVEN",
       "y": 520,
@@ -397,7 +397,7 @@
     "set": {
      "name": "school",
      "empty": 2,
-     "spot": 1.0
+     "spot": 1
     },
     "narration": "She looked at that seat the whole play.",
     "mood": "sad",
@@ -597,7 +597,7 @@
      "dur": 0.5
     },
     "keep": true,
-    "dur": 3.0,
+    "dur": 3,
     "narration": "The lights were already off.",
     "mood": "sad",
     "sub_gold": [
@@ -645,7 +645,7 @@
     "vfx": [
      {
       "name": "film_burn",
-      "t": 0.0,
+      "t": 0,
       "dur": 0.6,
       "amt": 0.5
      }
@@ -839,7 +839,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.4
   },
   {
@@ -895,7 +895,7 @@
    "turn": false,
    "i": 5,
    "start": 17.34,
-   "end": 20.0
+   "end": 20
   },
   {
    "type": "film",
@@ -905,13 +905,13 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.0,
+   "start": 20,
    "end": 22.66
   },
   {
    "type": "film",
    "set": "school",
-   "dur": 3.0,
+   "dur": 3,
    "words": 5,
    "hook": false,
    "turn": false,
@@ -946,7 +946,7 @@
  "drop_at": 25.66,
  "key": "2026-12-21-4",
  "version": 2,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T03:44:51",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v2.mp4",
  "video_sha": "e0f7385b83e7b7cae1aea255578a7c1a1adef1a4",
@@ -956,6 +956,6 @@
   "facebook": "Why was one seat empty at her school play?\n\n1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\nWhat would you do with that hour?\n\n#dad #daughter #familytime",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T06:33:19",
+ "updated": "2026-12-21T08:14:20",
  "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }
