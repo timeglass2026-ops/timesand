@@ -7,7 +7,7 @@
   "16:00",
   "19:30"
  ],
- "auto_approve": false,
+ "auto_approve": true,
  "voice": true,
  "timezone": "America/New_York",
  "claude_runs": "reggel 4 és délután 4 körül",
