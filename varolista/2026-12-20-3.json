@@ -1369,6 +1369,140 @@
    }
   ],
   "format": "rope",
-  "title": "11 of us held on. Then 2."
- }
+  "title": "11 of us held on. Then 2.",
+  "opener": {
+   "pre": "Get your",
+   "word": "a*s",
+   "post": "off that couch. I've got a story.",
+   "kind": "any"
+  }
+ },
+ "duration": 36.8,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.97,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.97
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.4,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.97,
+   "end": 7.37
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.0,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.37,
+   "end": 9.37
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 5.14,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.37,
+   "end": 14.51
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.9,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.51,
+   "end": 18.41
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.9,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 18.41,
+   "end": 22.31
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.95,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 22.31,
+   "end": 26.26
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 26.26,
+   "end": 30.86
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.7,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 30.86,
+   "end": 33.56
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.2,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 33.56,
+   "end": 36.76
+  }
+ ],
+ "turn_time": 26.36,
+ "drop_at": 26.36,
+ "key": "2026-12-20-3",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-21T00:13:42",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-20-3-v1.mp4",
+ "video_sha": "b13b37fcda6611ddc4d3cd20da6ed028e17882c8",
+ "platform_text": {
+  "youtube": "Eleven boys on one corner with one dream. Grandpa counts who was still holding the rope in year twelve.\n\n— Grandpa\n\n#dreams #friends #bestfriend #grandpaknows #discipline",
+  "tiktok": "11 of us held on. Then 2. What will you say yes to this week?\n\n#friends #bestfriend #grandpaknows #discipline #fyp",
+  "facebook": "11 of us held on. Then 2.\n\nEleven boys on one corner with one dream. Grandpa counts who was still holding the rope in year twelve.\n\nWhat will you say yes to this week?\n\n#friends #bestfriend #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T00:14:14"
 }

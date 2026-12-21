@@ -1161,6 +1161,140 @@
    }
   ],
   "format": "rope",
-  "title": "Quit at 41 - the whole factory laughed"
- }
+  "title": "Quit at 41 - the whole factory laughed",
+  "opener": {
+   "pre": "Well, I'll be",
+   "word": "d*mned.",
+   "post": "You actually looked up. Stay. This is good.",
+   "kind": "any"
+  }
+ },
+ "duration": 37.1,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.68,
+   "words": 12,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.68
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.01,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.68,
+   "end": 7.69
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.99,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.69,
+   "end": 10.68
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 4.3,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.68,
+   "end": 14.98
+  },
+  {
+   "type": "film",
+   "set": "street",
+   "dur": 3.04,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.98,
+   "end": 18.02
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.48,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 18.02,
+   "end": 22.5
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.85,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 22.5,
+   "end": 26.35
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.98,
+   "words": 9,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 26.35,
+   "end": 31.33
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.64,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 31.33,
+   "end": 33.97
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.18,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 33.97,
+   "end": 37.15
+  }
+ ],
+ "turn_time": 26.45,
+ "drop_at": 26.45,
+ "key": "2026-12-20-2",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-21T00:08:03",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-20-2-v1.mp4",
+ "video_sha": "2390cb61a68e4f500fcc06f9a547775a02aafb15",
+ "platform_text": {
+  "youtube": "Grandpa quit a safe factory job at 41 with three kids at home. The guys on the line gave it six months.\n\n#neverquit #dreambig #midlife #career #quitmyjob #grandpaknows",
+  "tiktok": "Quit at 41 - the whole factory laughed Who is waiting for you to look up?\n\n#career #quitmyjob #grandpaknows #neverquit #fyp",
+  "facebook": "Quit at 41 - the whole factory laughed\n\nGrandpa quit a safe factory job at 41 with three kids at home. The guys on the line gave it six months.\n\nWho is waiting for you to look up?\n\n#career #quitmyjob #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T00:08:35"
 }
