@@ -96,6 +96,16 @@ class Walk(Action):
         base_speed = {"walk": 0.62, "brisk": 0.85, "trudge": 0.34, "sneak": 0.4, "run": 1.9, "old": 0.30}[self.gait] * h
         speed = float(spec.get("speed", base_speed))
         self.dur = float(spec.get("dur", self.dist / max(1.0, speed)))
+        # owner 2026-12-21 ("nagyon darabos ... rendesen legyen leanimálva a séta, a futás"): a slow walk is SHORT
+        # steps at a lively cadence, not giant strides in slow motion. Real people shorten the stride as they slow
+        # down (stride ~ speed^0.7) and lengthen it when they hurry; the swing height and arm swing follow.
+        if "stride" not in spec and self.dist > 1:
+            r = (self.dist / max(1e-3, self.dur)) / max(1.0, base_speed)
+            k = clamp(r ** 0.7, 0.38, 1.3)
+            self.S *= k
+            self.lift *= k ** 0.5
+            self.bob *= k ** 0.6
+            self.arm *= clamp(k ** 0.6, 0.55, 1.2)
         self.acc = float(spec.get("acc", 0.30 if self.gait != "run" else 0.22))
         self.d = _profile(self.dist, self.dur, self.acc)
         self.seed = actor.seed
@@ -421,12 +431,26 @@ class Pose(Idle):
         return p
 
 
+def _turn_squash(u):
+    """horizontal scale of a body turning round (u 0..1): full width, thin at the middle (seen front-on), full"""
+    return max(0.22, abs(math.cos(math.pi * clamp(u))))
+
+
 class Turn(Keyed):
     DUR = 0.35
 
     def __init__(self, actor, st, spec):
         super().__init__(actor, st, spec)
+        self.f0 = st.f
         self.f = -st.f if "f" not in spec else int(spec["f"])
+
+    def pose(self, tl):
+        p = Keyed.pose(self, tl)
+        if self.f0 != self.f:
+            u = ease("sine_inout", clamp(tl / max(1e-6, self.dur)))
+            p["f"] = self.f0 if u < 0.5 else self.f
+            p["_sx"] = _turn_squash(u)
+        return p
 
     def build(self, spec):
         return _K((0, STAND, 0, 0), (0.5, P(lean=-2, neck=0, l_sh=-12, r_sh=-12), 0, 0.01), (1, STAND, 0, 0))
@@ -610,6 +634,28 @@ class StandUp(Keyed):
         return p
 
 
+def car_motion(t, speed=1.0):
+    """the ride inside a moving car (owner 2026-12-21: "amikor vezetnek, rendesen"): the body bounce on the road
+    (px, + = down), the occasional bump, and the steering wheel angle (degrees, the driver corrects all the time).
+    The car set and the people sitting in it read the same numbers, so the car, the wheel and the hands agree."""
+    sp = max(0.2, float(speed))
+    bump = 2.2 * math.sin(t * 8.3 * sp) + 1.6 * math.sin(t * 13.1 * sp + 1.3) + 1.2 * fbm(t * 3.0 * sp, 11.0)
+    pot = max(0.0, math.sin(t * 0.83 * sp + 0.6)) ** 40                 # now and then a bump in the road
+    bump += 9.0 * pot * math.sin(t * 22.0)
+    steer = 14.0 * fbm(t * 0.32, 5.0) + 4.0 * math.sin(t * 1.1) + 2.0 * fbm(t * 1.7, 9.0)
+    return bump, steer
+
+
+WHEEL = (960.0, 1110.0, 130.0)                  # the car set's steering wheel: centre x, y, radius
+
+
+def wheel_point(a_deg, steer):
+    """a point on the steering-wheel rim seen from the side: a = 0 top, the wheel turned by `steer`"""
+    cx, cy, R = WHEEL
+    a = (a_deg + steer) * math.pi / 180
+    return cx + 0.35 * R * math.sin(a), cy - R * math.cos(a)
+
+
 class Sit(Keyed):
     """sitting, alive (breathing, small moves). "seat": [x, y]. Variants by "style": idle | write | type | slump |
     phone | boss (Grandpa: deep in the armchair, legs crossed, cigar hand up)"""
@@ -653,6 +699,11 @@ class Sit(Keyed):
         p["lean"] += 1.0 * br
         p["neck"] += 2.5 * fbm(t * 0.22, sd)
         p.update(x=self.seat[0], y=self.seat[1], f=self.f)
+        car = bool(self.spec.get("car"))
+        if car:                                   # riding: the body moves with the car, a touch late
+            bump0, _ = car_motion(t - 0.04)
+            p["y"] += bump0 * 0.9
+            p["neck"] += 0.25 * bump0
         if st in ("write", "type", "slump") and self.desk:
             dx, dy = float(self.desk[0]), float(self.desk[1])
             if st == "slump":
@@ -668,6 +719,16 @@ class Sit(Keyed):
                 wob = b.h * 0.03 * fbm(t * (0.8 if st == "write" else 0.3), sd + 2)
                 solve_arm(b, p, "l", (dx - self.f * b.h * 0.06, dy - b.limb_w * 0.6 + j1))
                 solve_arm(b, p, "r", (dx + self.f * (b.h * 0.02 + wob), dy - b.limb_w * 0.6 + j2))
+        elif st == "drive":
+            # both hands on the wheel at ten and two, following it as he steers; eyes on the road
+            bump, steer = car_motion(t)
+            if not car:
+                bump = 0.0
+            p["lean"] = 6 + 1.5 * fbm(t * 0.4, sd) - 0.08 * steer
+            p["neck"] = -4 + 2.5 * fbm(t * 0.5, sd + 1)
+            for s_, a0 in (("r", 68.0), ("l", -68.0)):
+                hx, hy = wheel_point(a0, steer)
+                solve_arm(b, p, s_, (hx - self.f * b.limb_w * 0.3, hy + bump + b.limb_w * 0.2), pole=-40.0)
         elif st == "phone":
             p["neck"] = 30
             p["lean"] = 10
@@ -696,8 +757,9 @@ class Sit(Keyed):
             p["rot"] = 0
             p["lean"] = (-3 if st == "floor" else 10) + 1.2 * br
             p["neck"] = (-10 + 3 * fbm(t * 0.3, sd + 4)) if st == "floor" else 30
-        if st in ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh"):
+        if st in ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh", "drive"):
             self._legs(p, st, t, sd)
+
         if st == "floor":                       # arms round the knees, hands clasped on the shins
             J = fk(b, p)
             for s_ in ("l", "r"):
@@ -1207,7 +1269,260 @@ def _gesture(actor, st, spec):
     return StandGesture(actor, st, spec)
 
 
+# ------------------------------------------------------------------ ball play (owner 2026-12-21: "a labdázás,
+# minden rendesen legyen leanimálva"). The ball is a real object: it falls with gravity, squashes when it hits the
+# floor, bounces lower each time, rolls to a stop and spins with its speed. The actor draws it (anim.acts.draw_ball).
+def _ball_r(b):
+    return 17.0 * b.h / 320.0
+
+
+def draw_ball(ctx, glow, b, p):
+    bl = p.get("_ball")
+    if not bl:
+        return
+    x, y, r, spin, sq = bl
+    g = p.get("_ball_g")
+    if g is not None:                              # contact shadow, smaller and fainter as the ball rises
+        hgt = max(0.0, g - (y + r))
+        k = 1.0 / (1.0 + hgt / (4 * r))
+        ctx.save(); ctx.translate(x, g); ctx.scale(1.0, 0.28)
+        ctx.arc(0, 0, r * (0.6 + 0.6 * k), 0, 2 * math.pi); ctx.restore()
+        ctx.set_source_rgba(0, 0, 0, 0.35 * k); ctx.fill()
+    ctx.save(); ctx.translate(x, y + r * (1 - sq)); ctx.scale(1.0 / max(0.6, sq) ** 0.5, sq)
+    ctx.arc(0, 0, r + 2, 0, 2 * math.pi); ctx.set_source_rgb(0.10, 0.06, 0.05); ctx.fill()
+    ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.set_source_rgb(0.86, 0.18, 0.14); ctx.fill()
+    ctx.save(); ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.clip(); ctx.rotate(spin)
+    ctx.rectangle(-r * 1.2, -r * 0.24, 2.4 * r, r * 0.48); ctx.set_source_rgb(0.97, 0.94, 0.88); ctx.fill()
+    ctx.restore()
+    ctx.arc(-r * 0.35, -r * 0.4, r * 0.22, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.55); ctx.fill()
+    ctx.restore()
+
+
+def _bounces(x0, x1, g, r, h0, t):
+    """a ball leaving (x0, ground) with a first hop of height h0 towards x1: hops getting lower (0.45 of the height
+    each time), then rolling the rest of the way. Returns (x, y_top, squash, spin, contacts so far)."""
+    G = 2600.0                                         # px/s^2 (a kid-sized world)
+    hops, tt, hh = [], 0.0, h0
+    while hh > r * 0.4 and len(hops) < 6:
+        T = 2 * math.sqrt(2 * hh / G)
+        hops.append((tt, T, hh)); tt += T; hh *= 0.45
+    roll = 0.45
+    total = tt + roll
+    dist = x1 - x0
+    # horizontal: steady during the hops, slowing to a stop while rolling
+    xs_h = dist * 0.85
+    if t >= total:
+        return x1, g - 2 * r, 1.0, dist / r, len(hops)
+    if t < tt:
+        x = x0 + xs_h * t / max(1e-6, tt)
+        y = g
+        n = 0
+        for (a, T, hh) in hops:
+            if a <= t < a + T:
+                u = (t - a) / T
+                y = g - 4 * hh * u * (1 - u)
+                break
+            n += 1
+        dy = g - y
+        sq = 1.0 - 0.22 * max(0.0, 1 - dy / (0.35 * r)) if dy < 0.35 * r else 1.0
+        return x, y - 2 * r, sq, (x - x0) / r, n
+    u = (t - tt) / roll
+    x = x0 + xs_h + (dist - xs_h) * (1 - (1 - u) ** 2)
+    return x, g - 2 * r, 1.0, (x - x0) / r, len(hops)
+
+
+class Ball(Idle):
+    """ball play: "style" dribble (bounce it on the floor, open ended) | toss (throw it up and catch, open ended) |
+    kick (a run-up step and a kick: the ball flies to "to" x, bounces, rolls, stays there) | throw (overhand to
+    "to": x or [x, y]; with "caught": true it vanishes there, else it bounces and rolls) | catch (arms out, the ball
+    arrives in the hands at the start of the action, pulled in to the chest, held)."""
+    loops = True
+    DUR = 1e6
+
+    def __init__(self, actor, st, spec):
+        spec = dict(spec)
+        self.style = spec.get("style") or {"kick": "kick", "throw": "throw", "catch": "catch",
+                                            "dribble": "dribble", "toss": "toss"}.get(spec.get("do"), "dribble")
+        super().__init__(actor, st, spec)
+        b = self.body
+        self.r = _ball_r(b)
+        self.move = float(spec.get("move", {"kick": 0.9, "throw": 0.85, "catch": 0.5}.get(self.style, 0.0)))
+        to = spec.get("to")
+        if isinstance(to, (list, tuple)):
+            self.tx, self.ty = float(to[0]), float(to[1])
+        else:
+            self.tx = float(to) if to is not None else self.x0 + self.f * b.h * (2.2 if self.style == "kick" else 1.6)
+            self.ty = None
+        if self.style in ("kick", "throw") and "f" not in spec:
+            self.f = 1 if self.tx >= self.x0 else -1
+        self.period = float(spec.get("period", 0.56 if self.style == "dribble" else 1.15))
+        if self.style == "dribble":
+            k = 0
+            while k * self.period < 60:
+                self.events.append((k * self.period + self.period * 0.5, "bounce", {}))
+                k += 1
+        elif self.style == "kick":
+            self.events.append((self.move * 0.5, "impact", {}))
+        elif self.style == "throw":
+            self.events.append((self.move * 0.52, "whoosh_s", {}))
+
+    def end_state(self):
+        return self.st.copy(f=self.f)
+
+    def _hand_ball(self, p, side="r"):
+        J = fk(self.body, p)
+        hx, hy = J[side + "_hand"]
+        return hx + self.f * self.r * 0.5, hy - self.r * 0.9
+
+    def pose(self, tl):
+        b = self.body
+        st = self.style
+        p = Idle.pose(self, tl)
+        g = self.gy(self.x0)
+        r = self.r
+        f = self.f
+        t = self.actor.t_global
+        if st == "dribble":
+            ph = (tl / self.period) % 1.0
+            bx = self.x0 + f * b.h * 0.2
+            top = g - b.leg * 0.95                         # where the hand meets the ball (hip height)
+            if ph < 0.5:                                   # pushed down: speeding up
+                w = ph / 0.5
+                yb = top + (g - 2 * r - top) * (w ** 1.6)
+            else:                                          # back up: slowing down into the palm
+                w = (ph - 0.5) / 0.5
+                yb = (g - 2 * r) - ((g - 2 * r) - top) * (1 - (1 - w) ** 1.6)
+            sq = 1.0 - 0.25 * max(0.0, 1 - abs(ph - 0.5) / 0.05)
+            # the body works with it: knees soft, a dip on the push, the hand follows the ball near the top
+            dip = math.sin(2 * math.pi * ph) * 0.5 + 0.5
+            p["lean"] += 12
+            p["neck"] += 8
+            p["y"] += b.h * 0.025 * (1 - dip) + b.h * 0.02
+            p = ground_pose(b, p, g)
+            near = 1.0 - smoothstep(0.12, 0.3, min(ph, 1 - ph))
+            hy = lerp(top - r * 0.2 + b.h * 0.05 * math.sin(math.pi * ph), yb - r * 0.1, near)
+            solve_arm(b, p, "r", (bx - f * r * 0.3, hy))
+            p["l_sh"], p["l_el"] = 24 + 4 * math.sin(t * 2), 40
+            p["_ball"] = (bx, yb, r, f * ph * 6.0, sq)
+            p["_ball_g"] = g
+            return p
+        if st == "toss":
+            ph = (tl / self.period) % 1.0
+            J = fk(b, p)
+            cx, cy = J["shoulder"][0] + f * b.h * 0.12, J["shoulder"][1] + b.h * 0.12
+            H = b.h * 0.55
+            if ph < 0.18:                                  # a little dip and the push up
+                w = ph / 0.18
+                hy = cy + b.h * 0.05 * math.sin(math.pi * w)
+                yb = hy - r
+            elif ph < 0.9:
+                w = (ph - 0.18) / 0.72
+                yb = cy - r - 4 * H * w * (1 - w)
+                hy = cy + (b.h * 0.04 if w > 0.75 else -b.h * 0.03 * math.sin(math.pi * w))
+                if w > 0.8:
+                    hy = yb + r
+            else:
+                w = (ph - 0.9) / 0.1
+                hy = cy + b.h * 0.05 * math.sin(math.pi * (1 - w))
+                yb = hy - r
+            p["neck"] += -30 * smoothstep(0.2, 0.5, ph) * (1 - smoothstep(0.75, 0.95, ph))
+            solve_arm(b, p, "r", (cx, hy))
+            solve_arm(b, p, "l", (cx - f * r * 1.4, hy + 4))
+            p["_ball"] = (cx, yb, r, ph * 4, 1.0)
+            p["_ball_g"] = g
+            return p
+        M = self.move
+        u = clamp(tl / M)
+        if st == "kick":
+            # wind-up (kicking leg swings back), the plant, the strike, the follow-through, back to standing
+            w1 = smoothstep(0.0, 0.42, u) * (1 - smoothstep(0.42, 0.52, u))
+            w2 = smoothstep(0.42, 0.55, u) * (1 - smoothstep(0.7, 1.0, u))
+            p["r_hip"] = -32 * w1 + 78 * w2
+            p["r_knee"] = 80 * w1 + 8 * w2 + 20 * (1 - w1 - w2) * 0
+            p["l_knee"] = 14 * (w1 + w2)
+            p["lean"] += 8 * w1 - 14 * w2
+            p["l_sh"] = 40 * w2 - 30 * w1 + 10
+            p["r_sh"] = -35 * w2 + 30 * w1 + 10
+            p["l_el"], p["r_el"] = 30, 30
+            p["x"] += f * b.h * 0.12 * smoothstep(0.0, 0.45, u)
+            p = ground_pose(b, p, g, feet=("l",))
+            bx0 = self.x0 + f * b.h * 0.32
+            ts = M * 0.5
+            if tl < ts:
+                bx, yb, sq, spin = bx0, g - 2 * r, 1.0, 0.0
+            else:
+                bx, yb, sq, spin, _ = _bounces(bx0, self.tx, g, r, b.h * 0.45, tl - ts)
+            p["_ball"] = (bx, yb, r, spin, sq)
+            p["_ball_g"] = self.gy(bx)
+            if tl >= ts:
+                p["neck"] -= 10 * (1 - smoothstep(0.0, 1.5, tl - ts))
+            return p
+        if st == "throw":
+            # ball at the chest, the arm cocks back over the shoulder, the whip forward, release, follow-through
+            k1 = smoothstep(0.0, 0.4, u)
+            k2 = smoothstep(0.4, 0.55, u)
+            k3 = smoothstep(0.55, 1.0, u)
+            p["r_sh"] = lerp(lerp(lerp(40, 205, k1), 120, k2), 25, k3)
+            p["r_el"] = lerp(lerp(lerp(90, 100, k1), 15, k2), 20, k3)
+            p["l_sh"] = lerp(lerp(lerp(20, 95, k1), 60, k2), 15, k3)
+            p["lean"] += -8 * k1 * (1 - k2) + 14 * k2 * (1 - k3 * 0.7)
+            p["r_hip"] = lerp(0, -16, k1) * (1 - k2) + 10 * k2 * (1 - k3)
+            p["x"] += f * b.h * 0.06 * k2
+            p = ground_pose(b, p, g)
+            rel = M * 0.52
+            if tl < rel:
+                bx, yb = self._hand_ball(p)
+                p["_ball"] = (bx, yb, r, 0.0, 1.0)
+                p["_ball_g"] = self.gy(bx)
+                return p
+            q = dict(p)
+            q["r_sh"], q["r_el"] = 150, 30
+            x0b, y0b = self._hand_ball(q)
+            ty = self.ty if self.ty is not None else g - b.h * 0.55
+            dist = abs(self.tx - x0b)
+            T = float(self.spec.get("flight", clamp(dist / 1100.0, 0.45, 1.1)))
+            tf = tl - rel
+            if tf <= T:
+                w = tf / T
+                arc = max(80.0, dist * 0.22)
+                bx = lerp(x0b, self.tx, w)
+                yb = lerp(y0b, ty - r, w) - 4 * arc * w * (1 - w)
+                p["_ball"] = (bx, yb, r, f * tf * 9, 1.0)
+                p["_ball_g"] = self.gy(bx)
+            elif not self.spec.get("caught"):
+                gx = self.gy(self.tx)
+                h0 = max(r, (gx - ty) * 0.35)
+                bx, yb, sq, spin, _ = _bounces(self.tx, self.tx + f * b.h * 0.8, gx, r, h0, tf - T)
+                # the drop from the target height to the floor first
+                drop = math.sqrt(2 * max(1.0, gx - ty) / 2600.0)
+                if tf - T < drop:
+                    w = (tf - T) / drop
+                    bx, yb, sq = self.tx + f * 40 * w, (ty - r) + (gx - ty) * w * w - r * w, 1.0
+                else:
+                    bx, yb, sq, spin, _ = _bounces(self.tx, self.tx + f * b.h * 0.8, gx, r, h0, tf - T - drop)
+                p["_ball"] = (bx, yb, r, spin, sq)
+                p["_ball_g"] = gx
+            return p
+        if st == "catch":
+            # the ball arrives at u = 0 in the outstretched hands, the arms give with it and pull it to the chest
+            k = smoothstep(0.0, 1.0, u)
+            p["lean"] += -6 * math.sin(math.pi * min(1.0, u * 1.5))
+            p["y"] += b.h * 0.02 * math.sin(math.pi * min(1.0, u * 1.5))
+            p = ground_pose(b, p, g)
+            J = fk(b, p)
+            sx, sy = J["shoulder"]
+            hx = sx + f * lerp(b.h * 0.33, b.h * 0.16, k)
+            hy = sy + lerp(b.h * 0.02, b.h * 0.14, k)
+            solve_arm(b, p, "r", (hx + f * r * 0.6, hy + r * 0.2))
+            solve_arm(b, p, "l", (hx - f * r * 0.6, hy + r * 0.3))
+            p["_ball"] = (hx, hy - r * 0.6, r, 0.0, 1.0)
+            p["_ball_g"] = g
+            return p
+        return p
+
+
 ACTIONS = {
+    "ball": Ball, "dribble": Ball, "kick": Ball, "throw": Ball, "catch": Ball, "toss": Ball,
     "walk": Walk, "brisk": Walk, "trudge": Walk, "sneak": Walk, "run": Walk, "old": Walk, "stairs": Stairs,
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
@@ -1421,6 +1736,7 @@ class Actor:
             p = mix(q, p, u)
             if q.get("f") != p.get("f"):
                 p["f"] = q["f"] if u < 0.5 else p["f"]
+                p["_sx"] = _turn_squash(u)        # turning round: the body narrows through side-on, no flip pop
         return p
 
     def props_at(self, t):
@@ -1501,5 +1817,15 @@ class Actor:
             ex["ember"] = p["_ember"]
         if "_cig_angle" in p:
             ex["cigar_angle"] = p["_cig_angle"]
+        sx = p.get("_sx", 1.0)
+        if sx < 0.999:
+            for c_ in (ctx, glow):
+                if c_ is not None:
+                    c_.save(); c_.translate(p["x"], 0); c_.scale(sx, 1); c_.translate(-p["x"], 0)
         J = rig.draw(ctx, self.body, p, self.look, glow=glow, alpha=alpha, props=self.props_at(t), extra=ex)
+        if sx < 0.999:
+            for c_ in (ctx, glow):
+                if c_ is not None:
+                    c_.restore()
+        draw_ball(ctx, glow, self.body, p)
         return J, p, ex
