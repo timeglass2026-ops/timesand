@@ -256,9 +256,10 @@
    {
     "name": "1998",
     "set": {
-     "name": "apartment",
-     "rain": 0.5,
-     "book_glow": 0
+     "name": "diner",
+     "time": "night",
+     "neon": "red",
+     "rain": 0.5
     },
     "narration": "Nineteen ninety-eight. New phone. Four hours a night on it.",
     "actors": [
@@ -275,10 +276,7 @@
         "t": 0,
         "do": "sit",
         "style": "phone",
-        "seat": [
-         1500,
-         1270
-        ]
+        "seat": "booth"
        }
       ],
       "props": {

@@ -1,6 +1,6 @@
 {
  "title": "Swept floors at 19. Owned the bar at 38.",
- "caption": "Grandpa swept this bar for three bucks a night. He put half of it in a jar.",
+ "caption": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.",
  "hashtags": [
   "selfmade",
   "savingmoney",
@@ -231,9 +231,9 @@
    {
     "name": "sweep",
     "set": {
-     "name": "bar",
-     "era": "old",
-     "sign": "BEER",
+     "name": "diner",
+     "time": "night",
+     "sign": "DINER",
      "neon": "red"
     },
     "narration": "Nineteen seventy. Three bucks a night in tips.",
@@ -322,9 +322,9 @@
    {
     "name": "jar",
     "set": {
-     "name": "bar",
-     "era": "old",
-     "sign": "BEER",
+     "name": "diner",
+     "time": "night",
+     "sign": "DINER",
      "neon": "red"
     },
     "narration": "The guys drank theirs. I jarred half.",
