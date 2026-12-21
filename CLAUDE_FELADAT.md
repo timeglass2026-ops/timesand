@@ -4,7 +4,10 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
-- Grandpa tells EVERY story from his OFFICE: `"set": {"name": "office_boss"}` (engine/anim/boss.py), drawn after the
+- UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
+  old-money `den` (oldmoney.py). Write den shots as before; the front-on office below is OFF by default
+  (only a film with `"office": true` uses it).
+- (was) Grandpa tells EVERY story from his OFFICE: `"set": {"name": "office_boss"}` (engine/anim/boss.py), drawn after the
   profile picture: old-money study at night, red chesterfield, mahogany desk with decanter + cut-glass tumbler +
   ashtray, brass lamp, globe, bronze lion, oil painting, rainy windows. Grandpa sits FRONT-ON (flat cap, black
   sunglasses, white beard, pinstripe three-piece, black tie, pocket square, gold chain + watch, cigar). Write his
