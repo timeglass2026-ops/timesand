@@ -1,6 +1,6 @@
 {
  "stock": 31,
- "checked": "2026-12-21T14:06:34",
+ "checked": "2026-12-21T14:27:38",
  "platforms": [
   "youtube",
   "facebook",
@@ -3280,20 +3280,20 @@
    "save_sha": "e466ea3bda03e6f396b2cf821460e52d819deb4e",
    "when": "2026-12-21T12:38:00",
    "published": {
-    "youtube": "https://youtube.com/shorts/nKjBNbF-y00",
-    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721817854668097558]"
+    "youtube": "https://youtube.com/shorts/PZ-UNqfLaXc",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721837960261404694]"
    },
    "errors": {
     "facebook": {
      "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AMBQvz3bdA8_dx9aNFsaGVE\"}}"
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5hhQadFVFJi53WCiSOfI2Q\"}}"
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Kitalált történet. Új helyszínek: park (arany ősz, majd éjjel hóban az üresen lengő hinta), vasútállomás (indul az éjszakai vonat). 300 kérés: kb. 5 év, heti egy-két alkalom.",
    "format": "film",
    "created": "2026-12-21T03:29:25",
-   "updated": "2026-12-21T12:58:27",
+   "updated": "2026-12-21T14:15:29",
    "duration": 38.1,
    "platform_text": {
     "youtube": "In 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\n#dad #familytime #parenting #grandpaknows #later",
@@ -3584,7 +3584,7 @@
   },
   {
    "key": "2026-12-21-9",
-   "status": "rerender",
+   "status": "approved",
    "title": "What if you opened a car dealership?",
    "caption": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)",
    "hashtags": [
@@ -3594,23 +3594,24 @@
     "grandpaknows",
     "entrepreneur"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v1.mp4",
-   "video_sha": "6452dda0ef563a0e551c78aabf3564a1036229b3",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v2.mp4",
+   "video_sha": "02cc41988efb429b2adde9fd847f1ad6ef3ed49a",
+   "save_sha": "7673e5e5a11b144b8900cd09c59a00fe60c2cd79",
    "when": "2026-12-24T19:24:00",
-   "feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+   "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
    "format": "film",
    "created": "2026-12-21T05:02:34",
-   "updated": "2026-12-21T09:32:38",
-   "duration": 33.6,
+   "updated": "2026-12-21T14:27:37",
+   "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",
     "tiktok": "What if you opened a car dealership? Who taught you this?\n\n#business #sidehustle #cars #grandpaknows #fyp",
     "facebook": "What if you opened a car dealership?\n\nGrandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\nWho taught you this?\n\n#business #sidehustle #cars",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.2-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 18.18
+   "drop_at": 17.96
   }
  ]
 }

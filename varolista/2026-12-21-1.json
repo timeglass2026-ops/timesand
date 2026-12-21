@@ -1102,18 +1102,18 @@
   "facebook": "What if your kid stops asking?\n\nIn 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\nWhat would you do with that hour?\n\n#dad #familytime #parenting",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T12:58:27",
+ "updated": "2026-12-21T14:15:29",
  "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
  "save_sha": "e466ea3bda03e6f396b2cf821460e52d819deb4e",
  "when": "2026-12-21T12:38:00",
  "published": {
-  "youtube": "https://youtube.com/shorts/nKjBNbF-y00",
-  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721817854668097558]"
+  "youtube": "https://youtube.com/shorts/PZ-UNqfLaXc",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721837960261404694]"
  },
  "errors": {
   "facebook": {
    "tries": 1,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AMBQvz3bdA8_dx9aNFsaGVE\"}}"
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5hhQadFVFJi53WCiSOfI2Q\"}}"
   }
  }
 }
