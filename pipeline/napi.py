@@ -710,7 +710,9 @@ def sync_latest():
     import subprocess
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
     try:
-        if run("status", "--porcelain").stdout.strip():
+        # untracked files (e.g. the kokoro/ voice model cache the workflow downloads) are not a local change:
+        # reset --hard leaves them alone, and counting them made every production run skip this sync
+        if run("status", "--porcelain", "--untracked-files=no").stdout.strip():
             print("friss állapot kihagyva: van helyi változás")
             return
         f = run("fetch", "--depth=1", "origin", "main")
