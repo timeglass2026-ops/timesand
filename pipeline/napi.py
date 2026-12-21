@@ -570,7 +570,7 @@ def mix_order(paths, n):
         want = max(KINDS, key=lambda k: (TARGET[k] - hist0.count(k) / max(1, len(hist0)), k != last))
         if learned:                      # the analyzer found what people watch: lean towards it (elemzes/szabalyok.json)
             hist = [kind_of(x) for x in seen[-10:]]
-            want = max(KINDS, key=lambda k: learned.get(k, 0) - (hist.count(k) / max(1, len(hist))))
+            want = max(KINDS, key=lambda k: learned.get(k, TARGET.get(k, 0)) - (hist.count(k) / max(1, len(hist))))
         pool = [x for x in left if kind_of(x[1]) == want] or left
         time_pool = [x for x in pool if not is_money(x[1])]
         pool = (time_pool or pool) if money_recent >= 1 or len(time_pool) else pool
