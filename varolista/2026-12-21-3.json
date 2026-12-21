@@ -874,11 +874,11 @@
    "kind": "any"
   }
  },
- "duration": 31.4,
+ "duration": 32.4,
  "timeline": [
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 4.1,
    "words": 10,
    "hook": true,
@@ -889,7 +889,7 @@
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.56,
    "words": 6,
    "hook": false,
@@ -900,7 +900,7 @@
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.0,
    "words": 8,
    "hook": false,
@@ -912,13 +912,13 @@
   {
    "type": "film",
    "set": "office",
-   "dur": 3.61,
+   "dur": 4.6,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 3,
    "start": 10.66,
-   "end": 14.27
+   "end": 15.26
   },
   {
    "type": "film",
@@ -928,8 +928,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 14.27,
-   "end": 16.71
+   "start": 15.26,
+   "end": 17.7
   },
   {
    "type": "film",
@@ -939,8 +939,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.71,
-   "end": 19.62
+   "start": 17.7,
+   "end": 20.61
   },
   {
    "type": "film",
@@ -950,8 +950,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 19.62,
-   "end": 23.09
+   "start": 20.61,
+   "end": 24.08
   },
   {
    "type": "film",
@@ -961,34 +961,35 @@
    "hook": false,
    "turn": true,
    "i": 7,
-   "start": 23.09,
-   "end": 26.87
+   "start": 24.08,
+   "end": 27.86
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 4.49,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 26.87,
-   "end": 31.36
+   "start": 27.86,
+   "end": 32.35
   }
  ],
- "turn_time": 23.29,
- "drop_at": 23.29,
+ "turn_time": 24.28,
+ "drop_at": 24.28,
  "key": "2026-12-21-3",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-12-21T03:39:41",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v1.mp4",
- "video_sha": "219ebb625c2c9efedfda075af006778c982fdbbf",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v2.mp4",
+ "video_sha": "56095e5640edc88bc3eaff67cf9d174a61e18040",
  "platform_text": {
   "youtube": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\n#worklifebalance #grandpaknows #daughter #fridaynight #dad",
   "tiktok": "Same job. Two Fridays. Who had visitors? Who would you call tonight?\n\n#fridaynight #dad #worklifebalance #grandpaknows #fyp",
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.3-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T03:40:04"
+ "updated": "2026-12-21T06:19:23",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }

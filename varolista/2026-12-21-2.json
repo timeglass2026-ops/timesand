@@ -1167,11 +1167,11 @@
    "kind": "any"
   }
  },
- "duration": 36.4,
+ "duration": 38.5,
  "timeline": [
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 4.67,
    "words": 13,
    "hook": true,
@@ -1182,7 +1182,7 @@
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 2.89,
    "words": 8,
    "hook": false,
@@ -1193,7 +1193,7 @@
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.0,
    "words": 9,
    "hook": false,
@@ -1205,13 +1205,13 @@
   {
    "type": "film",
    "set": "station",
-   "dur": 5.12,
+   "dur": 6.11,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 3,
    "start": 10.56,
-   "end": 15.68
+   "end": 16.67
   },
   {
    "type": "film",
@@ -1221,8 +1221,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.68,
-   "end": 19.71
+   "start": 16.67,
+   "end": 20.7
   },
   {
    "type": "film",
@@ -1232,8 +1232,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 19.71,
-   "end": 22.84
+   "start": 20.7,
+   "end": 23.83
   },
   {
    "type": "film",
@@ -1243,8 +1243,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 22.84,
-   "end": 26.44
+   "start": 23.83,
+   "end": 27.43
   },
   {
    "type": "film",
@@ -1254,8 +1254,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 26.44,
-   "end": 29.02
+   "start": 27.43,
+   "end": 30.01
   },
   {
    "type": "film",
@@ -1265,34 +1265,35 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 29.02,
-   "end": 33.22
+   "start": 30.01,
+   "end": 34.21
   },
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 3.16,
+   "set": "den",
+   "dur": 4.25,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 33.22,
-   "end": 36.38
+   "start": 34.21,
+   "end": 38.46
   }
  ],
- "turn_time": 33.22,
- "drop_at": 33.22,
+ "turn_time": 34.21,
+ "drop_at": 34.21,
  "key": "2026-12-21-2",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-12-21T03:34:53",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v1.mp4",
- "video_sha": "20e42827792345f7d7cdee7da349c6f56b3c754b",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-2-v2.mp4",
+ "video_sha": "176456edd15b8320b0c91df0e1716c7e10aaded5",
  "platform_text": {
   "youtube": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat. What's one hour you'd take back?\n\n#grandpaknows #nevergiveup #grandma #lovestory #selfmade",
   "tiktok": "I came with eleven dollars. Nobody waited. What would you do with that hour?\n\n#grandma #lovestory #selfmade #grandpaknows #fyp",
   "facebook": "I came with eleven dollars. Nobody waited.\n\n1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.\n\nWhat would you do with that hour?\n\n#grandma #lovestory #selfmade",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:33.2-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T03:35:20"
+ "updated": "2026-12-21T06:06:13",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }

@@ -811,57 +811,57 @@
    }
   ],
   "opener": {
-   "pre": "Oh",
-   "word": "h*ll",
-   "post": "no. Not 'five more minutes' again.",
+   "pre": "Oh, for",
+   "word": "f*ck's",
+   "post": "sake. Put the phone down, kid.",
    "kind": "time"
   }
  },
- "duration": 29.7,
+ "duration": 31.5,
  "timeline": [
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 3.79,
-   "words": 8,
+   "set": "den",
+   "dur": 3.77,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.79
+   "end": 3.77
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 2.57,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.79,
-   "end": 6.36
+   "start": 3.77,
+   "end": 6.34
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.64,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.36,
-   "end": 10.0
+   "start": 6.34,
+   "end": 9.98
   },
   {
    "type": "film",
    "set": "home",
-   "dur": 2.75,
+   "dur": 3.73,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.0,
-   "end": 12.75
+   "start": 9.98,
+   "end": 13.71
   },
   {
    "type": "film",
@@ -871,8 +871,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 12.75,
-   "end": 16.56
+   "start": 13.71,
+   "end": 17.52
   },
   {
    "type": "film",
@@ -882,8 +882,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.56,
-   "end": 20.27
+   "start": 17.52,
+   "end": 21.23
   },
   {
    "type": "film",
@@ -893,45 +893,46 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.27,
-   "end": 22.82
+   "start": 21.23,
+   "end": 23.78
   },
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 3.28,
+   "set": "den",
+   "dur": 4.12,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 22.82,
-   "end": 26.1
+   "start": 23.78,
+   "end": 27.9
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.61,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 26.1,
-   "end": 29.71
+   "start": 27.9,
+   "end": 31.51
   }
  ],
- "turn_time": 22.81,
- "drop_at": 22.81,
+ "turn_time": 23.78,
+ "drop_at": 23.78,
  "key": "2026-12-21-5",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-12-21T03:49:19",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v1.mp4",
- "video_sha": "012230c0c7a10288bb0d3e4c27fe98502f6f4382",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v2.mp4",
+ "video_sha": "d0bcae84e76d0e33ee5ba6953607f270bcd0f9a6",
  "platform_text": {
   "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
   "tiktok": "Ten minutes a night. Two dads. Whose son came back? When did you last do this?\n\n#dad #bedtimestory #parenting #grandpaknows #fyp",
   "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T03:49:42"
+ "updated": "2026-12-21T06:46:05",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }

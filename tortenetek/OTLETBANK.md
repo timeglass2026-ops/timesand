@@ -1,62 +1,51 @@
 # ÖTLETBANK - a profi történetíró nyersanyaga
 
-Frissítve: 2026-12-20 14:33 UTC · 108 ötlet · felhasználatlan: 108
+Frissítve: 2026-12-21 10:36 UTC · 128 ötlet · felhasználatlan: 117
 
 Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-filmmé alakítja (soha nem a valódi embert, a szavait vagy a nevét), és a mag `id`-ját beírja a forgatókönyv `"otlet"` mezőjébe.
 
 ## IDŐ - nagyon szomorú
 
-- `8e86927d0e` **38.0** (szomorú 16.5, látványos 0.0, hír): "I Just Assume All Men Regret Having Kids At This Point": 27 Older People Who Never Had Kids Are Revealing Whether Or Not They Regret It, And It's So Eye-Opening - BuzzFeed. "I Just Assume All Men Regret Having Kids At T
+- `a9041c9e0b` **19.4** (szomorú 7.0, látványos 0.0, hír): Nick Cannon shares his biggest regret about his son Zen's death - HELLO!. Nick Cannon shares his biggest regret about his son Zen's death HELLO!
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `79adf128a3` **25.6** (szomorú 11.0, látványos 0.0, hír): Prince William Thinks Prince Harry’s Regret Is ‘Too Little, Too Late’ — Source - AOL.ca. Prince William Thinks Prince Harry’s Regret Is ‘Too Little, Too Late’ — Source AOL.ca
+- `426b9a0324` **19.1** (szomorú 7.0, látványos 0.0, hír): Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death - Page Six. Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death Page Six
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `f2401d75e4` **27.2** (szomorú 11.0, látványos 0.0, hír): 11 career decisions high-performers regret making too late - Fast Company. 11 career decisions high-performers regret making too late Fast Company
+- `cbb34bce01` **18.0** (szomorú 7.0, látványos 0.0, hír): Padmini Kolhapure regrets not learning music from father, says she missed out on playback singing as career option | Bollywood - Hindustan Times. Padmini Kolhapure regrets not learning music from father, says she missed 
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `3717a0e1d2` **19.1** (szomorú 7.0, látványos 0.0, hír): Quote Of The Day By Valerie Bertinelli: 'I Regret Not Asking More Questions And Opening Up With My Mom. I Was...' - TVLine. Quote Of The Day By Valerie Bertinelli: 'I Regret Not Asking More Questions And Opening Up With 
+- `8a6718c6f6` **17.1** (szomorú 7.0, látványos 0.0, hír): Father says he regrets surviving e-bike fire that killed his family - Daily Mail. Father says he regrets surviving e-bike fire that killed his family Daily Mail
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `3fc86e691d` **18.7** (szomorú 7.0, látványos 0.0, hír): Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle E! News
+- `3fc86e691d` **18.8** (szomorú 7.0, látványos 0.0, hír): Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle - E! News. Tallulah Willis Shares Regret Over "Intimate" Photo of Dad Bruce Willis Amid Dementia Battle E! News
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `c69008e657` **17.2** (szomorú 6.6, látványos 0.0, hír): Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry - The Online Citizen. Ripon Chowdhury says he does not regret minimum wage call as work permit nears expiry The Online Citizen
-  - szög: a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)
+- `f92f4ee77b` **15.4** (szomorú 5.0, látványos 0.0, hír): The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse - CNBC. The No. 1 deathbed regret—and what people often don't understand about success until the 
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `4dcdce07f0` **17.0** (szomorú 6.0, látványos 0.0, hír): Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts - People.com. Dad of N.Y.C. Marathon Runner Who Died at 24 Recalls Her Heartbreaking Final Texts People.com
+- `3484c6af59` **15.2** (szomorú 5.0, látványos 0.0, hír): Hospice Nurse Julie McFadden Reveals Life Lessons From Deathbed Regrets - cwibc.co.id. Hospice Nurse Julie McFadden Reveals Life Lessons From Deathbed Regrets cwibc.co.id
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `7249467bd7` **16.5** (szomorú 6.0, látványos 0.0, hír): Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘resentment and anger’ - myTalk 107.1. Colin Farrell reveals he told his dad a ‘little fib’ before he died to relieve years of ‘rese
+- `8c82c064ca` **15.2** (szomorú 5.0, látványos 0.0, hír): Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up. - PsyPost. Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up. PsyPost
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `062ecec567` **16.3** (szomorú 6.6, látványos 0.0, hír): It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 - Daily Mail. It's emotionally gruelling work but I'll never regret becoming a dementia carer at 57 Daily Mail
-  - szög: a telefon/munka nyer, a szeretett ember vár - visszaszámláló (... LEFT)
+- `6ec744c94c` **14.8** (szomorú 5.0, látványos 0.0, hír): Nagarjuna regrets missing Naga Chaitanya's childhood after divorce from Lakshmi, says he succeeded in career but failed in personal life | Hindustan Times - Hindustan Times. Nagarjuna regrets missing Naga Chaitanya's chi
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `9cd4fef811` **14.2** (szomorú 5.0, látványos 0.0, hír): Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t - The Times of India. Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave
+- `ae78069541` **14.5** (szomorú 5.0, látványos 0.0, hír): Nagarjuna reveals regret about missing Naga Chaitanya's childhood: 'I felt I failed in personal life' - WION. Nagarjuna reveals regret about missing Naga Chaitanya's childhood: 'I felt I failed in personal life' WION
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `f8464f717d` **13.2** (szomorú 4.0, látványos 0.0, hír): Britney Spears Apologizes to Her Family on Instagram: ‘I Just Miss Them Like Crazy’ - Billboard. Britney Spears Apologizes to Her Family on Instagram: ‘I Just Miss Them Like Crazy’ Billboard
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `369c4b8611` **15.0** (szomorú 5.0, látványos 3.0, hír): 80% of Homeowners Have Regrets About Buying a Home - MoneyLion. 80% of Homeowners Have Regrets About Buying a Home MoneyLion
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `a1c5dbe153` **14.2** (szomorú 5.0, látványos 0.0, hír): Techie with Rs 50 LPA remote job regrets staying in India for family: 'Want to leave but market is so... - Moneycontrol.com. Techie with Rs 50 LPA remote job regrets staying in India for family: 'Want to leave but market
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 
 ## PÉNZ - nagyon látványos
 
-- `0dfbd3b8f2` **48.2** (szomorú 3.0, látványos 22.0, hír): Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion. 
-  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `8b18faca7b` **38.8** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - WQAD. One Chicago gas station, 3 million lottery tickets, $3 million lost WQAD
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `58b2b199e7` **39.1** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - NPR Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost NPR Illinois
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `6e543c2fad` **39.1** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - Capitol News Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost Capitol News Illinois
+- `6e543c2fad` **39.0** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - Capitol News Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost Capitol News Illinois
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `5d35a352ce` **34.7** (szomorú 0.0, látványos 15.0, hír): Peter Thiel Turned a Roth IRA Worth Less Than $2,000 Into $5 Billion, According to ProPublica. A Retiree Who Converts Beaten-Down Shares Is Using the Same Rule on a Smaller Scale - 24/7 Wall St.. Peter Thiel Turned a Rot
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `cddf155fef` **33.2** (szomorú 3.0, látványos 14.5, hír): In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. - 24/7 Wall St.. In 1963, A 3
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `fb38f4090d` **31.2** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $4 Million? - SmartAsset.com. What Percentage of Retirees Have $4 Million? SmartAsset.com
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `65edcbd589` **32.1** (szomorú 3.0, látványos 14.5, hír): In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. - 24/7 Wall St.. In 1963, A 3
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `abd9e343f5` **31.2** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $3 Million? - SmartAsset.com. What Percentage of Retirees Have $3 Million? SmartAsset.com
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `77a6645054` **33.1** (szomorú 0.0, látványos 15.0, hír): Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
@@ -67,7 +56,15 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
 - `e9bda492d2` **31.6** (szomorú 0.0, látványos 14.0, hír): Illinois Lottery player wins $1 million on ticket in Freeport - Freeport Journal-Standard. Illinois Lottery player wins $1 million on ticket in Freeport Freeport Journal-Standard
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `71c43dd9ea` **31.2** (szomorú 0.0, látványos 13.0, hír): What Percentage of Retirees Have $4 Million? - SmartAsset. What Percentage of Retirees Have $4 Million? SmartAsset
+- `e8999813fe` **22.3** (szomorú 0.0, látványos 10.0, hír): Single ticket wins the $781 million Mega Millions jackpot. Here’s what they could take home - KSWO 7News. Single ticket wins the $781 million Mega Millions jackpot. Here’s what they could take home KSWO 7News
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `5582cebb0f` **20.6** (szomorú 3.0, látványos 8.5, hír): Dad Will Take a Reverse Mortgage to Pay Mom's Nursing Home Bill. The Lender Will Pay Off Their $180,000 Mortgage at 2.9% First, and What They Owe Will Start Growing at 6.59% Plus Mortgage Insurance - 24/7 Wall St.. Dad W
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `6c9c09e975` **20.8** (szomorú 0.0, látványos 8.0, hír): Nvidia Is Back Near $150. Here’s What $1,000 Could Be Worth in 5 Years, and the Price I’d Pay to Buy More. - The Motley Fool. Nvidia Is Back Near $150. Here’s What $1,000 Could Be Worth in 5 Years, and the Price I’d Pay 
+  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `7ed387d095` **21.6** (szomorú 0.0, látványos 9.0, hír): Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today - 24/7 Wall St.. Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What 
+  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 
 ## IDŐ + PÉNZ
@@ -77,18 +74,13 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
 
 ## Hibák (nem baj, a többi forrás ment)
 
-- youtube comments s3YXlZF6bAk: 403
-- youtube comments 1EpwkEYt7GU: 403
-- youtube comments jQkJA50XhW0: 403
-- youtube comments BPz2N896JUw: 403
-- youtube comments Z6EPPB4Su20: 403
-- youtube comments TKshIev46CI: 403
-- youtube comments oli7g4wr1JY: 403
-- youtube comments g9DOqvStAnQ: 403
-- youtube comments BQqc4GKHoEI: 403
-- youtube comments 3dybUYh3FFQ: 403
-- youtube comments K8jXPkslcrE: 403
-- youtube comments QkakBNFfirA: 403
-- youtube comments 8EDwgRmnJr8: 403
-- youtube comments sPm9pynCS0k: 403
-- youtube comments pnyseOyTFKg: 403
+- reddit r/AskOldPeople: 403
+- reddit r/Parenting: 403
+- reddit r/daddit: 403
+- reddit r/simpleliving: 403
+- reddit r/financialindependence: 403
+- reddit r/Fire: 403
+- reddit r/personalfinance: 403
+- reddit r/povertyfinance: 403
+- news last conversation with father: 429
+- news invested small amount decades later worth: 429

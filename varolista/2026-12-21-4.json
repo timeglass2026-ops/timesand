@@ -824,56 +824,56 @@
   ],
   "opener": {
    "pre": "Ah,",
-   "word": "sh*t,",
-   "post": "you again? Good. Sit. This one matters.",
-   "kind": "any"
+   "word": "d*mn it,",
+   "post": "the Wi-Fi is down. Good. Now we talk.",
+   "kind": "time"
   }
  },
- "duration": 34.1,
+ "duration": 36.5,
  "timeline": [
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 4.13,
-   "words": 9,
+   "set": "den",
+   "dur": 4.4,
+   "words": 11,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.13
+   "end": 4.4
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 2.82,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.13,
-   "end": 6.95
+   "start": 4.4,
+   "end": 7.22
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 2.52,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.95,
-   "end": 9.47
+   "start": 7.22,
+   "end": 9.74
   },
   {
    "type": "film",
    "set": "school",
-   "dur": 3.18,
+   "dur": 4.17,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.47,
-   "end": 12.65
+   "start": 9.74,
+   "end": 13.91
   },
   {
    "type": "film",
@@ -883,8 +883,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 12.65,
-   "end": 16.08
+   "start": 13.91,
+   "end": 17.34
   },
   {
    "type": "film",
@@ -894,8 +894,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 16.08,
-   "end": 18.74
+   "start": 17.34,
+   "end": 20.0
   },
   {
    "type": "film",
@@ -905,8 +905,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 18.74,
-   "end": 21.4
+   "start": 20.0,
+   "end": 22.66
   },
   {
    "type": "film",
@@ -916,45 +916,46 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 21.4,
-   "end": 24.4
+   "start": 22.66,
+   "end": 25.66
   },
   {
    "type": "film",
-   "set": "office_boss",
-   "dur": 5.89,
+   "set": "den",
+   "dur": 7.03,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 24.4,
-   "end": 30.29
+   "start": 25.66,
+   "end": 32.69
   },
   {
    "type": "film",
-   "set": "office_boss",
+   "set": "den",
    "dur": 3.79,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 30.29,
-   "end": 34.08
+   "start": 32.69,
+   "end": 36.48
   }
  ],
- "turn_time": 24.4,
- "drop_at": 24.4,
+ "turn_time": 25.66,
+ "drop_at": 25.66,
  "key": "2026-12-21-4",
- "version": 1,
+ "version": 2,
  "status": "pending",
  "created": "2026-12-21T03:44:51",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v1.mp4",
- "video_sha": "3a5e78490b145b6d5cadcd3067893f907456de93",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v2.mp4",
+ "video_sha": "e0f7385b83e7b7cae1aea255578a7c1a1adef1a4",
  "platform_text": {
   "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
   "tiktok": "Why was one seat empty at her school play? What would you do with that hour?\n\n#dad #daughter #familytime #grandpaknows #fyp",
   "facebook": "Why was one seat empty at her school play?\n\n1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\nWhat would you do with that hour?\n\n#dad #daughter #familytime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T03:45:14"
+ "updated": "2026-12-21T06:33:19",
+ "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
 }
