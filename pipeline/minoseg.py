@@ -772,6 +772,8 @@ if __name__ == "__main__":
         except Exception:
             allv.append(None)
     extra = ismetles.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v])
+    for k, x in tortenetiro.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v]).items():
+        extra.setdefault(k, []).extend(x)          # owner 2026-12-21: engines / excuses / objects vary (0q)
     for p, v in zip(sys.argv[1:], allv):
         try:
             others = [o for o in allv if o and o is not v]

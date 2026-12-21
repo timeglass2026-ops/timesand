@@ -170,6 +170,54 @@ No preaching (`you should`, `remember to`, `the lesson is` are rejected): show i
 **5. Before you keep it: the read-aloud test.** Read the narration aloud in the boss voice. Every line that does not
 make you see a picture or feel a pull gets cut. If the hook would not stop YOUR thumb, rewrite it first.
 
+## !! 0q. DEEPER: SADDER, MUCH MORE INTERESTING, A DEEP MESSAGE IN EVERY ONE, INVESTING = SPECTACULAR (owner 2026-12-21 23:05 Budapest: "a történetíró szálon dolgozz többet, mert még kell a szomorúbb és sokkal érdekesebb videók, fejleszd, legyen nagyon mély mondanivalója mindegyiknek, a befektetéses meg legyen látványos") !!
+Checked by `pipeline/tortenetiro.py` for every film/rope named 20261222 or later; the stock-wide limits run over the
+whole stock and flag the OLDEST offenders: rewrite those in place (step 2), that is how the stock gets refreshed.
+**Why the old stock is not enough:** 12 of 28 stories ran on the same engine ("I said next week -> they died -> go
+call yours"). Viewers learn the pattern by the third video and swipe. A deep story makes the viewer realise something
+about THEIR OWN life that they did not know 30 seconds ago; an order at the end ("Call her.") is not a message.
+**1. Write the message first, then the story.** `"mondanivalo"`: ONE sentence, 8-25 words, the truth only this story
+can tell. Not a cliche (time is money, life is short, cherish every moment = rejected). It usually flips who we
+thought the story was about. Examples of the depth we want:
+- "She didn't keep my plate warm for me. She kept it warm so she wouldn't have to eat alone."
+- "I thought I was buying my son a future. He only wanted the hours I sold to buy it."
+- "The rich man in this story is the one who never checked the price of his Saturdays."
+- "My father wasn't asking me to go fishing. He was asking if I still needed him."
+- "Compound interest works on regrets too. Every year you wait, the bill doubles."
+- "Money doesn't grow while you sleep. It grows while you don't spend it - that's the hard part."
+- "Kids don't remember what you bought them. They remember whether you looked up."
+**2. Pick a story engine (`"motor"`) - never the same as the file before, one engine max 25% of the stock:**
+`reveal_object` (a thing found late tells the truth: the box of drawings was all pictures of Dad at a desk),
+`role_reversal` (the kid now does to Grandpa what Grandpa did to his father - "Later, Grandpa."),
+`wrong_winner` (the one who won turns out to have lost, or the reverse), `secret_sacrifice` (someone paid quietly for
+years; Grandpa learns it at the end), `other_side` (the same night told again from the one who waited),
+`the_math` (a tiny habit multiplied becomes a truck of a number), `found_letter` (a letter, a note, a diary page),
+`last_chance` (a second chance appears - this time someone takes it), `inheritance` (what you leave: money, a habit,
+or a hurt), `mirror` (Grandpa sees his young self in the kid's father and stops it in time).
+The "next week / later / soon / I let it ring" excuse may carry max 30% of the stock - find other ways people lose
+each other: pride, a fight nobody ended, a move, a secret, a promotion, embarrassment, a misunderstanding, money.
+**3. The reveal (`"csavar"` + `"csavar_shot"`).** Every story hides one fact until the second half (never the last
+shot): who really paid, what the object really was, what the other one was doing, what the number really means.
+Plant it early (the object is on screen in shot 3; the line that sounded normal turns out to mean the opposite).
+After the reveal the viewer re-watches the start in their head - that is what makes them comment and replay.
+Write the reveal in words in `"csavar"` and put the shot index in `"csavar_shot"`.
+**4. Sadder (tema ido / mindketto).** One WORDLESS beat after the hard line (a shot with no narration, `"keep":
+true`, 1.8-3 s: the empty chair, the phone ringing out in the dark car, the cemetery in fog, the school seat with
+RESERVED DAD, `vfx` frost / disintegrate / glass_break, the lamp dying). The turn comes LATE (60%+ of the shots).
+Make the loss specific and irreversible, and let the guilt be Grandpa's own, said plainly, never pitied. Use the new
+places for it: `cemetery`, `school` (`empty`), `car` (`phone` + `ring`), `rooftop`, and props `empty_chair`, `coat`,
+`lamp_out`, `phone` + `ring`. Faces and `feel` (sad, tired) on the ones who wait; tears on the saddest beat.
+**5. Investing = jaw-dropping (tema penz / mindketto).** Money storm (`fx coins`) or `vfx` `money_rain` in 3+ shots,
+a racing year ticker (`{"year": [1975, 2025], "size": 86}` gets the art deco plate), one counter that ENDS at 100,000+
+or 10x+ its start, and the OTHER side as a second counter (spent / lost / what the boat is worth now: $0). Make the
+growth visible as an event, not a statement: the doubling beats (every ~10 years at 7% it doubles - tick 4 doublings
+on screen: $26k -> $52k -> $104k -> $208k), `glow_up` on the winner at the summit, `disintegrate` on the boat / car /
+pile of receipts, `split` two lives on one screen, `crash_in` on the final number. Still: a person and a family cost
+in every money story (data), "EXAMPLE ... NOT ADVICE." on the money moment, honest maths in `"note"`.
+**6. Interesting = the viewer must not guess the end.** If the panel (2b) can predict the last line from the first
+two, rewrite. Open with the strangest true sentence of the story ("I paid my son to visit me. Fifty bucks an hour."),
+not with the theme. Also set `"targy"`: the one object of the story (an object may carry max 2 stories in the stock).
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
@@ -477,7 +525,7 @@ First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing st
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
 If there are fewer than 12 film/rope scripts, write new films until there are 12 (2026-12-14: films are richer, 12 is the floor).
 - One file per video, named `YYYYMMDD-HHMM-NN-short-slug.json` (time of writing, so they sort oldest first).
-- Content: `{"title": ..., "caption": ..., "hashtags": [...], "tema": "ido|penz|mindketto", "otlet": "<seed id from tortenetek/OTLETBANK.md or sajat>", "script": {...}}` (0o)
+- Content: `{"title": ..., "caption": ..., "hashtags": [...], "tema": "ido|penz|mindketto", "otlet": "<seed id from tortenetek/OTLETBANK.md or sajat>", "mondanivalo": "<the deep truth, 1 sentence>", "motor": "<engine 0q>", "csavar": "<the reveal>", "csavar_shot": <index>, "targy": "<the object>", "script": {...}}` (0o)
   - `title`: max 60 chars. `caption`: 1-2 warm sentences, no hashtags. `hashtags`: 4-6 words without `#`.
   - `script`: the grandpa_engine format in `engine/SCRIPT_FORMAT.md` (cine scenes, see Style below).
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in
