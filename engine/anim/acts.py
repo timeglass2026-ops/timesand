@@ -1582,6 +1582,7 @@ class Actor:
                 self.events.append((t0 + te, name, dict(data, actor=self.id)))
         self.prop_keys = sorted([(float(item.get("t", t0)), item["props"]) for item, t0, a in self.segs
                                  if item and item.get("props") is not None], key=lambda k: k[0])
+        self.feel_keys = self._feel_keys()
 
     def _hold(self, st):
         if st.posture == "sit":
@@ -1626,6 +1627,8 @@ class Actor:
 
     def pose_at(self, t):
         p = self._pose_at(t)
+        if self.feel_keys:
+            p = self._feel_pose(p, t)
         for ch, tr in self.add_tracks.items():
             p[ch] = p.get(ch, 0.0) + float(tr(t))
         if self.beats or self.speak:
@@ -1739,6 +1742,221 @@ class Actor:
                 p["_sx"] = _turn_squash(u)        # turning round: the body narrows through side-on, no flip pop
         return p
 
+    # ------------------------------------------------------------------ body language (owner 2026-12-21: "legyen
+    # minden izzadás, elfáradás, szomorú, vidám, izgatott, mindent másolj le egy emberi viselkedésről"). An actor's
+    # "feel" (a name or [[t, name], ...]) bends whatever he is doing: sad = slumped, head down, slow sighs; tired =
+    # bent over panting, hands to the knees, wiping the brow, sweat; happy = chin up, a spring in the step; excited
+    # = bouncing on the toes, fist pumps; nervous = fidgeting, glancing round, shifting weight; angry = leaning in,
+    # fists, hard breathing; proud = chest out, chin up. Without "feel" it follows the face (sad/cry, tired, laugh/
+    # grin, angry/shout, worried/scared, proud) and a run of a second or more leaves him out of breath for a while.
+    FEEL_OF_FACE = {"sad": "sad", "cry": "sad", "tired": "tired", "laugh": "happy", "grin": "happy",
+                    "angry": "angry", "shout": "angry", "worried": "nervous", "scared": "nervous",
+                    "proud": "proud", "surprised": "excited", "hopeful": "happy"}
+    FEELS = ("sad", "tired", "happy", "excited", "nervous", "angry", "proud", "sweat", "none")
+
+    def _feel_keys(self):
+        f = self.spec.get("feel")
+        keys = []
+        if isinstance(f, str):
+            keys = [(-1e9, f, 1e9)]
+        elif isinstance(f, list):
+            ks = sorted((float(k[0]), str(k[1])) for k in f)
+            for n_, (tk, nm) in enumerate(ks):
+                keys.append((tk, nm, ks[n_ + 1][0] if n_ + 1 < len(ks) else 1e9))
+        elif self.spec.get("auto_feel", True) and not str(self.spec.get("look", "")).startswith("grandpa"):
+            fc = self.spec.get("face")
+            fl = [(-1e9, fc)] if isinstance(fc, str) else ([(float(k[0]), k[1]) for k in fc] if isinstance(fc, list) else [])
+            fl = [(tk, self.FEEL_OF_FACE.get(nm) if isinstance(nm, str) else None) for tk, nm in fl]
+            for n_, (tk, nm) in enumerate(fl):
+                if nm:
+                    keys.append((tk, nm, fl[n_ + 1][0] if n_ + 1 < len(fl) else 1e9))
+        if self.spec.get("auto_feel", True):
+            for item, t0, a in self.segs:             # out of breath after a run
+                if isinstance(a, Walk) and a.gait == "run" and a.dur >= 1.0:
+                    te = t0 + a.dur
+                    keys.append((te, "tired_run", te + 3.2))
+        return sorted(keys)
+
+    def feel_at(self, t):
+        """[(name, weight)] at t: each fades in over 0.45 s and out over 0.6 s"""
+        out = []
+        for tk, nm, te in self.feel_keys:
+            if t < tk - 0.01 or t > te + 0.6:
+                continue
+            w = smoothstep(0.0, 1.0, (t - tk) / 0.45) if tk > -1e8 else 1.0
+            if nm == "tired_run":                     # strongest right after the run, easing off
+                w *= 1.0 - 0.55 * smoothstep(0.0, 1.0, (t - tk) / max(0.1, te - tk))
+            w *= 1.0 - smoothstep(0.0, 1.0, (t - te) / 0.6)
+            if w > 0.001:
+                out.append((nm, w, t - tk))
+        return out
+
+    def _feel_pose(self, p, t):
+        fs = self.feel_at(t)
+        if not fs:
+            return p
+        if any(n == "tired_run" and w > 0.3 for n, w, _ in fs):      # out of breath wins over a tired face
+            fs = [x for x in fs if x[0] != "tired"]
+        b = self.body
+        sd = self.seed
+        a = self.segs[self.active(t)][2]
+        moving = isinstance(a, (Walk, Climb, Ball)) and not (isinstance(a, Ball) and a.style == "catch")
+        sitting = isinstance(a, Sit)
+        still = not moving and not sitting and isinstance(a, Idle)
+        p = dict(p)
+        for nm, w, dt in fs:
+            if nm == "sad":
+                sigh = max(0.0, math.sin(2 * math.pi * (t / 5.3) + sd)) ** 6
+                p["lean"] += w * (8 + 2.0 * math.sin(2 * math.pi * 0.22 * t) - 4 * sigh)
+                p["neck"] += w * (22 - 8 * sigh)
+                p["l_sh"] -= w * 6; p["r_sh"] -= w * 6
+                p["l_el"] = p.get("l_el", 0) * (1 - 0.5 * w) + 6 * w
+                p["r_el"] = p.get("r_el", 0) * (1 - 0.5 * w) + 6 * w
+            elif nm in ("tired", "tired_run", "sweat"):
+                if nm == "sweat":
+                    continue
+                pant = math.sin(2 * math.pi * (1.7 if nm == "tired_run" else 0.9) * t)
+                p["lean"] += w * (16 + 4 * pant)
+                p["neck"] += w * (6 - 5 * pant)
+                if still:
+                    for s_ in ("l", "r"):
+                        p[s_ + "_knee"] = p.get(s_ + "_knee", 0) + w * 14
+                        p[s_ + "_hip"] = p.get(s_ + "_hip", 0) + w * 10
+                    p = ground_pose(b, p, self.ground(p["x"]))
+                    J = fk(b, p)
+                    if nm == "tired_run" and dt < 2.4:        # bent over, hands on the knees
+                        q = dict(p, lean=p["lean"] + 22 * w)
+                        Jq = fk(b, q)
+                        for s_ in ("l", "r"):
+                            kx, ky = Jq[s_ + "_knee"]
+                            q2 = dict(q)
+                            solve_arm(b, q2, s_, (kx + self.f_of(p) * b.h * 0.02, ky - b.h * 0.03))
+                            q[s_ + "_sh"], q[s_ + "_el"] = q2[s_ + "_sh"], q2[s_ + "_el"]
+                        k = w * (1 - smoothstep(1.8, 2.4, dt))
+                        p = mix(p, q, k)
+                    else:                                    # wipes the sweat off his brow now and then
+                        ph = ((t + sd) % 3.6) / 3.6
+                        k = smoothstep(0.0, 0.12, ph) * (1 - smoothstep(0.28, 0.4, ph)) * w
+                        if k > 0.01:
+                            hx, hy = J["head"]
+                            f_ = self.f_of(p)
+                            q = dict(p)
+                            sweep = math.sin(math.pi * smoothstep(0.08, 0.3, ph))
+                            solve_arm(b, q, "r", (hx + f_ * b.head_r * (0.9 - 0.9 * sweep), hy - b.head_r * 0.45), pole=10.0)
+                            p["r_sh"] = lerp(p["r_sh"], q["r_sh"], k)
+                            p["r_el"] = lerp(p["r_el"], q["r_el"], k)
+                            p["neck"] -= 8 * k
+                else:
+                    p["l_sh"] -= w * 4; p["r_sh"] -= w * 4
+            elif nm == "happy":
+                p["neck"] -= w * 7
+                p["lean"] -= w * 3
+                if still:
+                    p["y"] -= w * b.h * 0.012 * abs(math.sin(2 * math.pi * 0.9 * t + sd))
+                    p["l_sh"] += w * 6 * math.sin(2 * math.pi * 0.9 * t); p["r_sh"] -= w * 6 * math.sin(2 * math.pi * 0.9 * t)
+                elif moving:
+                    p["y"] -= w * b.h * 0.008
+            elif nm == "excited":
+                p["neck"] -= w * 10
+                if still:
+                    hop = abs(math.sin(2 * math.pi * 1.6 * t + sd))
+                    p["y"] -= w * b.h * 0.06 * hop
+                    pump = max(0.0, math.sin(2 * math.pi * 0.8 * t + sd)) ** 2
+                    # the "YES!" fist pull: fists up in front, yanked down to the chest on each beat
+                    p["r_sh"] = lerp(p["r_sh"], lerp(55, 15, pump), w)
+                    p["r_el"] = lerp(p["r_el"], lerp(115, 135, pump), w)
+                    p["l_sh"] = lerp(p["l_sh"], lerp(45, 10, pump), w * 0.8)
+                    p["l_el"] = lerp(p["l_el"], lerp(120, 135, pump), w * 0.8)
+            elif nm == "nervous":
+                p["neck"] += w * (14 * fbm(t * 0.9, sd + 21) + 4)
+                p["lean"] += w * (4 + 2 * fbm(t * 1.3, sd + 22))
+                if still:
+                    p["x"] += w * b.h * 0.02 * fbm(t * 0.6, sd + 23)
+                    p["l_el"] += w * (40 + 25 * fbm(t * 3.0, sd + 24))
+                    p["r_el"] += w * (40 + 25 * fbm(t * 3.1, sd + 25))
+                    p["l_sh"] += w * 12; p["r_sh"] += w * 12
+            elif nm == "angry":
+                br = math.sin(2 * math.pi * 1.2 * t)
+                p["lean"] += w * (9 + 2 * br)
+                p["neck"] -= w * 6
+                if not moving:
+                    p["l_sh"] = lerp(p["l_sh"], 18, w); p["r_sh"] = lerp(p["r_sh"], 18, w)
+                    p["l_el"] = lerp(p["l_el"], 75, w); p["r_el"] = lerp(p["r_el"], 75, w)
+            elif nm == "proud":
+                p["lean"] -= w * 6
+                p["neck"] -= w * 12
+                if still:
+                    p["l_sh"] -= w * 8; p["r_sh"] -= w * 8
+        return p
+
+    def f_of(self, p):
+        return p.get("f", 1)
+
+    def feel_fx(self, ctx, glow, J, p, t):
+        """the little things: sweat beads running and flying off a tired head, a shine on the brow; tears on a sad
+        (crying) face; a breath of air in front of a panting mouth"""
+        fs = {nm: (w, dt) for nm, w, dt in self.feel_at(t)}
+        if not fs or "head" not in J:
+            return
+        b = self.body
+        hx, hy = J["head"]
+        r = b.head_r
+        f = p.get("f", 1)
+        sw = max([fs[k][0] for k in ("tired", "tired_run", "sweat") if k in fs] + [0.0])
+        if sw > 0.02:
+            for i in range(5):                         # beads running down the temple
+                per = 0.9 + 0.5 * rand(i, 3.3)
+                ph = ((t + i * 0.37 + self.seed) % per) / per
+                ang = (-0.2 - 0.9 * rand(i, 4.4)) * math.pi
+                bx = hx - f * r * (0.15 + 0.45 * rand(i, 5.5)) + 0 * ang
+                by = hy - r * (0.55 - 1.1 * ph)
+                rr_ = r * (0.07 + 0.03 * rand(i, 6.6))
+                al = sw * math.sin(math.pi * ph)
+                ctx.save(); ctx.translate(bx, by); ctx.scale(0.75, 1.0)
+                ctx.move_to(0, -rr_ * 1.9); ctx.curve_to(rr_ * 1.1, -rr_ * 0.2, rr_, rr_, 0, rr_)
+                ctx.curve_to(-rr_, rr_, -rr_ * 1.1, -rr_ * 0.2, 0, -rr_ * 1.9)
+                ctx.set_source_rgba(0.55, 0.85, 1.0, 0.9 * al); ctx.fill_preserve()
+                ctx.set_source_rgba(0.1, 0.25, 0.4, 0.6 * al); ctx.set_line_width(1.2); ctx.stroke()
+                ctx.restore()
+            for i in range(4):                         # drops flicked off as he pants / wipes
+                per = 1.3 + 0.4 * rand(i, 7.1)
+                u = ((t + i * 0.53 + self.seed * 1.7) % per) / per
+                if u > 0.55:
+                    continue
+                k = u / 0.55
+                dx = (-f * 0.4 - 0.6 * rand(i, 8.1) + 0.3) * r * 2.2 * k
+                dy = -r * 0.9 * k + r * 3.0 * k * k
+                ctx.arc(hx + dx, hy - r * 0.6 + dy, r * 0.06, 0, 2 * math.pi)
+                ctx.set_source_rgba(0.6, 0.88, 1.0, 0.85 * sw * (1 - k)); ctx.fill()
+            if glow is not None:
+                glow.arc(hx + f * r * 0.15, hy - r * 0.45, r * 0.35, 0, 2 * math.pi)
+                glow.set_source_rgba(1, 1, 1, 0.25 * sw); glow.fill()
+            if "tired_run" in fs:                      # the breath out of the panting mouth
+                pant = max(0.0, math.sin(2 * math.pi * 1.7 * t))
+                mx, my = hx + f * r * 1.05, hy + r * 0.35
+                for j in range(3):
+                    ctx.arc(mx + f * r * (0.25 + 0.3 * j) * pant, my - r * 0.05 * j, r * (0.12 + 0.06 * j), 0, 2 * math.pi)
+                    ctx.set_source_rgba(1, 1, 1, 0.14 * pant * sw * (1 - j / 3)); ctx.fill()
+        if "sad" in fs:
+            w = fs["sad"][0]
+            face = self.face_at(t)
+            if face.get("eye", 1.0) < 0.6 or face.get("open", 0) > 0.1 or self.spec.get("tears"):
+                ha = J.get("head_a", 0.0) * math.pi / 180
+                ctx.save(); ctx.translate(hx, hy); ctx.rotate(ha * f); ctx.scale(f, 1)
+                for i in range(2):                     # in the head's own frame, from under the eye down the cheek
+                    per = 2.2 + 0.7 * i
+                    u = ((t + i * 1.1 + self.seed) % per) / per
+                    ex_, ey_ = r * (0.52 - 0.06 * i), r * 0.06
+                    ty = ey_ + r * 0.75 * ease("quad_in", u)
+                    tx = ex_ - r * 0.06 * u
+                    al = w * min(1.0, u * 6) * (1 - smoothstep(0.8, 1.0, u))
+                    ctx.move_to(ex_, ey_); ctx.line_to(tx, ty)
+                    ctx.set_source_rgba(0.25, 0.55, 0.85, 0.7 * al); ctx.set_line_width(r * 0.06); ctx.stroke()
+                    ctx.arc(tx, ty, r * 0.085, 0, 2 * math.pi)
+                    ctx.set_source_rgba(0.45, 0.75, 1.0, 0.95 * al); ctx.fill_preserve()
+                    ctx.set_source_rgba(0.1, 0.25, 0.45, 0.8 * al); ctx.set_line_width(1.2); ctx.stroke()
+                ctx.restore()
+
     def props_at(self, t):
         pr = dict(self.props)
         for tt, d in self.prop_keys:
@@ -1828,4 +2046,6 @@ class Actor:
                 if c_ is not None:
                     c_.restore()
         draw_ball(ctx, glow, self.body, p)
+        if self.feel_keys:
+            self.feel_fx(ctx, glow, J, p, t)
         return J, p, ex

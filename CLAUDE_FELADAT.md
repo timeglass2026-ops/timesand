@@ -29,6 +29,11 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 > "dribble" / "toss" / "kick" ("to": x) / "throw" ("to": [x, y], "caught": true) + "catch" (ball play with a real
 > bouncing ball), driving = `car` set + seat "driver" (hands on the turning wheel, the car rides the road),
 > walk/run with "speed" (steps scale by themselves), "turn", "sit_down", "fall", "cheer", "reach", "point".
+> HUMAN BEHAVIOUR (owner 2026-12-21 "izzadás, elfáradás, szomorú, vidám, izgatott ... mint egy ember"): give
+> actors a "feel" ("sad" | "tired" | "sweat" | "happy" | "excited" | "nervous" | "angry" | "proud", or keyed
+> [[t, name], ...]); it bends whatever they do (slump + sighs + tears, panting + hands on knees + sweat + wiping
+> the brow, a spring in the step, bouncing + fist pulls, fidgeting, fists, chest out). Without it the body follows
+> the "face" (sad/cry, tired, laugh/grin, angry/shout, worried/scared, proud), and a run leaves them out of breath.
 
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
 - UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
