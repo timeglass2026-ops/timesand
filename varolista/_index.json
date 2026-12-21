@@ -1,6 +1,6 @@
 {
  "stock": 28,
- "checked": "2026-12-21T16:48:57",
+ "checked": "2026-12-21T17:40:59",
  "platforms": [
   "youtube",
   "facebook",
@@ -3264,7 +3264,7 @@
   },
   {
    "key": "2026-12-21-1",
-   "status": "approved",
+   "status": "posted",
    "title": "What if your kid stops asking?",
    "caption": "In 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.",
    "hashtags": [
@@ -3285,15 +3285,16 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A_-s8s9lewPlxdgWD64tXsS\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AUv5asIPkz5N1_3kFDZvapP\"}}"
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Kitalált történet. Új helyszínek: park (arany ősz, majd éjjel hóban az üresen lengő hinta), vasútállomás (indul az éjszakai vonat). 300 kérés: kb. 5 év, heti egy-két alkalom.",
    "format": "film",
    "created": "2026-12-21T03:29:25",
-   "updated": "2026-12-21T15:39:07",
+   "updated": "2026-12-21T16:52:49",
+   "posted_at": "2026-12-21T16:51:22",
    "duration": 38.1,
    "platform_text": {
     "youtube": "In 1974 his boy asked for one push on the swing. Every evening. Grandpa always said later. Then one day the boy stopped asking.\n\n#dad #familytime #parenting #grandpaknows #later",
@@ -3317,15 +3318,25 @@
    ],
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v3.mp4",
-   "video_sha": "e433f968c339ea3fd9374ad84a8358503997f1a6",
-   "save_sha": "807d385cdcaf883cb0c333e33c9a1c5f17c536f1",
-   "when": "2026-12-21T19:35:00",
+   "video_sha": "afd277ebf1e439554582f43d17857ae015f56a92",
+   "save_sha": "d338b384d59d0fc1c5f0b9aa24b280fda1ecc4eb",
+   "when": "2026-12-21T15:48:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/WcgFeDTz7_g",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721879393811105815]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AW1iw1ZJOyWHvci7oXY1aFa\"}}"
+    }
+   },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Példa: egy kávé ~$1 alapanyag, $5 ár; napi 300 csésze x $4 árrés = $1,200/nap bruttó, bérleti díj és bér előtt (példa, nem ígéret).",
    "format": "film",
    "created": "2026-12-21T05:14:13",
-   "updated": "2026-12-21T15:51:05",
-   "duration": 32.9,
+   "updated": "2026-12-21T16:56:57",
+   "duration": 34.6,
    "platform_text": {
     "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
     "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
@@ -3516,7 +3527,7 @@
   },
   {
    "key": "2026-12-21-4",
-   "status": "rerender",
+   "status": "approved",
    "title": "Why was one seat empty at her school play?",
    "caption": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.",
    "hashtags": [
@@ -3528,14 +3539,14 @@
    ],
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v4.mp4",
-   "video_sha": "ea79bfe69db9fcea56983d60dc6182c4e9755ab8",
-   "save_sha": "194838587533caab239565bfffa0f6b572242b2e",
+   "video_sha": "5fdceff16ea6e7eed5bba00e31717d36e242d0bb",
+   "save_sha": "38d33c42e68e21da02edb16f9abd7ddec9b9f2de",
    "when": "2026-12-23T12:38:00",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. Új helyszínek: iskolai színpad (üres RESERVED DAD szék), éjszakai autó esőben, 1976-os iroda.",
    "format": "film",
    "created": "2026-12-21T03:44:51",
-   "updated": "2026-12-21T16:38:00",
+   "updated": "2026-12-21T17:06:48",
    "duration": 36.1,
    "platform_text": {
     "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
@@ -3547,7 +3558,7 @@
   },
   {
    "key": "2026-12-21-5",
-   "status": "rerender",
+   "status": "approved",
    "title": "Ten minutes a night. Two dads. Whose son came back?",
    "caption": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.",
    "hashtags": [
@@ -3559,14 +3570,14 @@
    ],
    "version": 4,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v4.mp4",
-   "video_sha": "1124b1d44f36ad0a1906771b585d145bca02c120",
-   "save_sha": "798dc16738d2015716181ece3917fd98bc3c0ee2",
+   "video_sha": "c7e79dbc862ec78f9957cc8848459c85c0279446",
+   "save_sha": "81014c459e78a33f356c7115afd1947847790b90",
    "when": "2026-12-23T19:18:00",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 10 perc x 365 x 10 év = 36 500 perc (~3650 este). Helyszínek: otthon (este), vasútállomás, tengerpart naplementében.",
    "format": "film",
    "created": "2026-12-21T03:49:19",
-   "updated": "2026-12-21T16:48:56",
+   "updated": "2026-12-21T17:15:20",
    "duration": 31.7,
    "platform_text": {
     "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
@@ -3578,7 +3589,7 @@
   },
   {
    "key": "2026-12-21-6",
-   "status": "rerender",
+   "status": "approved",
    "title": "Same pay. One went home at six. Who won?",
    "caption": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.",
    "hashtags": [
@@ -3588,17 +3599,16 @@
     "grandpaknows",
     "whowins"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v3.mp4",
-   "video_sha": "e26d8017ba698100fb72eaec57b67503938f28bf",
-   "save_sha": "c06bbd7cf38d97a34aa282d18818bdbea794b3b6",
-   "when": "2026-12-23T19:18:00",
-   "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
-   "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v4.mp4",
+   "video_sha": "87c1d3b4fcaabadea5e0133ce4027b330b2cceaa",
+   "save_sha": "18ac2aa92475574e85da4cb2036342722a0635a5",
+   "when": "2026-12-24T12:36:00",
+   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. Két élet, ugyanaz a kezdet. Helyszínek: 1976-os iroda, autó szürkületben, otthon karácsonykor, tetőterasz éjjel.",
    "format": "film",
    "created": "2026-12-21T03:54:41",
-   "updated": "2026-12-21T15:39:07",
+   "updated": "2026-12-21T17:24:57",
    "duration": 38.6,
    "platform_text": {
     "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
@@ -3610,7 +3620,7 @@
   },
   {
    "key": "2026-12-21-7",
-   "status": "rerender",
+   "status": "approved",
    "title": "How many Sunday calls does your mom have left?",
    "caption": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.",
    "hashtags": [
@@ -3620,29 +3630,28 @@
     "grandpaknows",
     "familytime"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v3.mp4",
-   "video_sha": "c44a3b088fbe247c46debba0752d1dbc59053b5a",
-   "save_sha": "598844f5bbca6a12bc3bd0ce2fa31ac05ded11b1",
-   "when": "2026-12-24T12:36:00",
-   "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
-   "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v4.mp4",
+   "video_sha": "40e664b8b4d6211e81f35f910834a951f939ddb8",
+   "save_sha": "0f57a78c9f3fa5c35221b586c99e1d8c29b4e0f3",
+   "when": "2026-12-24T16:10:00",
+   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 52 vasárnap/év, ~10 év = 520 hívás. Helyszínek: éjszakai autó (csörgő telefon), otthon, kórház, temető ködben.",
    "format": "film",
    "created": "2026-12-21T03:59:08",
-   "updated": "2026-12-21T15:39:07",
-   "duration": 31.7,
+   "updated": "2026-12-21T17:33:01",
+   "duration": 31.9,
    "platform_text": {
     "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
     "tiktok": "How many Sunday calls does your mom have left? Who is waiting for you to look up?\n\n#mom #callyourmom #regret #grandpaknows #fyp",
     "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 22.75
+   "drop_at": 22.96
   },
   {
    "key": "2026-12-21-8",
-   "status": "rerender",
+   "status": "approved",
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "caption": "Frankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.",
    "hashtags": [
@@ -3652,25 +3661,24 @@
     "grandpaknows",
     "compoundinterest"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v3.mp4",
-   "video_sha": "516b057e097747ae23ac50266567054b7355af20",
-   "save_sha": "f28fc2cdb18042d44927cda3cfc7fd1bbdc85d38",
-   "when": "2026-12-24T16:10:00",
-   "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
-   "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v4.mp4",
+   "video_sha": "33124761ec1e6dac00e2b5465854e89e79b272a2",
+   "save_sha": "81da78b7c53094ad6957fdf98e09eebb66d9eb9e",
+   "when": "2026-12-26T12:24:00",
+   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. $200/hó, 40 év, évi ~10% (S&P 500 hosszú távú átlaga osztalékkal, példa, nem tanács): kb. $1.26M. Helyszínek: utca (fényes autó), diner, lépcső-metafora érmékkel, tetőterasz.",
    "format": "film",
    "created": "2026-12-21T04:03:23",
-   "updated": "2026-12-21T15:39:07",
-   "duration": 31.2,
+   "updated": "2026-12-21T17:40:58",
+   "duration": 31.4,
    "platform_text": {
     "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
     "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
     "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.6-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 23.65
+   "drop_at": 23.81
   },
   {
    "key": "2026-12-21-9",
@@ -3688,12 +3696,12 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v2.mp4",
    "video_sha": "02cc41988efb429b2adde9fd847f1ad6ef3ed49a",
    "save_sha": "7673e5e5a11b144b8900cd09c59a00fe60c2cd79",
-   "when": "2026-12-26T12:24:00",
+   "when": "2026-12-22T19:29:00",
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
    "format": "film",
    "created": "2026-12-21T05:02:34",
-   "updated": "2026-12-21T15:37:04",
+   "updated": "2026-12-21T16:51:22",
    "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",

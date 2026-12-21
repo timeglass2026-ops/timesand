@@ -1183,8 +1183,18 @@
   "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T15:51:05",
+ "updated": "2026-12-21T16:56:57",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "807d385cdcaf883cb0c333e33c9a1c5f17c536f1",
- "when": "2026-12-21T19:35:00"
+ "save_sha": "d338b384d59d0fc1c5f0b9aa24b280fda1ecc4eb",
+ "when": "2026-12-21T15:48:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/WcgFeDTz7_g",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721879393811105815]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 1,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AW1iw1ZJOyWHvci7oXY1aFa\"}}"
+  }
+ }
 }

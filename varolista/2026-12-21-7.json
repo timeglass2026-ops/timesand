@@ -638,24 +638,24 @@
    }
   ],
   "opener": {
-   "pre": "Stop that",
-   "word": "cr*p",
-   "post": "and look at me. I'm eighty. Listen.",
-   "kind": "any"
+   "pre": "Your boss doesn't give a",
+   "word": "d*mn",
+   "post": "about you. Your kids do.",
+   "kind": "time"
   }
  },
- "duration": 31.7,
+ "duration": 31.9,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 3.95,
-   "words": 10,
+   "dur": 4.16,
+   "words": 11,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.95
+   "end": 4.16
   },
   {
    "type": "film",
@@ -665,8 +665,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.95,
-   "end": 7.48
+   "start": 4.16,
+   "end": 7.69
   },
   {
    "type": "film",
@@ -676,8 +676,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.48,
-   "end": 9.65
+   "start": 7.69,
+   "end": 9.86
   },
   {
    "type": "film",
@@ -687,8 +687,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.65,
-   "end": 14.45
+   "start": 9.86,
+   "end": 14.66
   },
   {
    "type": "film",
@@ -698,8 +698,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 14.45,
-   "end": 19.35
+   "start": 14.66,
+   "end": 19.56
   },
   {
    "type": "film",
@@ -709,8 +709,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 19.35,
-   "end": 22.75
+   "start": 19.56,
+   "end": 22.96
   },
   {
    "type": "film",
@@ -720,8 +720,8 @@
    "hook": false,
    "turn": true,
    "i": 6,
-   "start": 22.75,
-   "end": 26.27
+   "start": 22.96,
+   "end": 26.48
   },
   {
    "type": "film",
@@ -731,31 +731,26 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 26.27,
-   "end": 31.71
+   "start": 26.48,
+   "end": 31.92
   }
  ],
- "turn_time": 22.75,
- "drop_at": 22.75,
+ "turn_time": 22.96,
+ "drop_at": 22.96,
  "key": "2026-12-21-7",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-21T03:59:08",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v3.mp4",
- "video_sha": "c44a3b088fbe247c46debba0752d1dbc59053b5a",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v4.mp4",
+ "video_sha": "40e664b8b4d6211e81f35f910834a951f939ddb8",
  "platform_text": {
   "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
   "tiktok": "How many Sunday calls does your mom have left? Who is waiting for you to look up?\n\n#mom #callyourmom #regret #grandpaknows #fyp",
   "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T15:39:07",
- "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
- "save_sha": "598844f5bbca6a12bc3bd0ce2fa31ac05ded11b1",
- "when": "2026-12-24T12:36:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-24T12:36:00"
- },
- "feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon."
+ "updated": "2026-12-21T17:33:01",
+ "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+ "save_sha": "0f57a78c9f3fa5c35221b586c99e1d8c29b4e0f3",
+ "when": "2026-12-24T16:10:00"
 }
