@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-21 02:31 UTC
+Frissítve: 2026-12-21 09:05 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 42 videó, 28087 megtekintés)
+### YouTube Shorts (adat, 42 videó, 28257 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -109,11 +109,11 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **One hour of overtime. Every day.** (compare, 25 s): 1316 megtekintés (YouTube Shorts 1316), átlag 56% végignézve, ottmaradt az elején: 112%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
   - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
-- **Same pay. One new phone every year.** (compare, 41 s): 2113 megtekintés (YouTube Shorts 2113), átlag 57% végignézve, ottmaradt az elején: 109%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-8 s)
-  - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Same $50 a week. Two brothers. 40 years.** (film, 36 s): 375 megtekintés (YouTube Shorts 375), átlag 49% végignézve, ottmaradt az elején: 119%; itt mennek el a legtöbben: 2. jelenet (film, 4-6 s)
+- **Same $50 a week. Two brothers. 40 years.** (film, 36 s): 375 megtekintés (YouTube Shorts 375), átlag 49% végignézve, ottmaradt az elején: 120%; itt mennek el a legtöbben: 2. jelenet (film, 4-6 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
+- **Same pay. One new phone every year.** (compare, 41 s): 2113 megtekintés (YouTube Shorts 2113), átlag 57% végignézve, ottmaradt az elején: 109%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-8 s)
+  - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **He said next weekend. Every weekend.** (compare, 38 s): 368 megtekintés (YouTube Shorts 368), átlag 49% végignézve, ottmaradt az elején: 115%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
   - jobb jelenet kell: 3. (kártyák): a kártyás jelenet sokat vár: gyorsabban ugorjanak be a kártyák
@@ -165,8 +165,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Fired at 30. Watch what he built.** (rope, 36 s): 966 megtekintés (YouTube Shorts 966), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 814 megtekintés (YouTube Shorts 814), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Fired at 30. Watch what he built.** (rope, 36 s): 990 megtekintés (YouTube Shorts 990), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 960 megtekintés (YouTube Shorts 960), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 70% végignézve, ottmaradt az elején: 116%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 130%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)

@@ -713,6 +713,129 @@
     ],
     "tail": 1.2
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Oh",
+   "word": "h*ll",
+   "post": "no. Not 'five more minutes' again.",
+   "kind": "time"
+  }
+ },
+ "duration": 29.7,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 3.79,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.79
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 2.57,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.79,
+   "end": 6.36
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 3.64,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.36,
+   "end": 10.0
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 2.75,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.0,
+   "end": 12.75
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 3.81,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 12.75,
+   "end": 16.56
+  },
+  {
+   "type": "film",
+   "set": "station",
+   "dur": 3.71,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 16.56,
+   "end": 20.27
+  },
+  {
+   "type": "film",
+   "set": "beach",
+   "dur": 2.55,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.27,
+   "end": 22.82
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 3.28,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 22.82,
+   "end": 26.1
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 3.61,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 26.1,
+   "end": 29.71
+  }
+ ],
+ "turn_time": 22.81,
+ "drop_at": 22.81,
+ "key": "2026-12-21-5",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-21T03:49:19",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v1.mp4",
+ "video_sha": "012230c0c7a10288bb0d3e4c27fe98502f6f4382",
+ "platform_text": {
+  "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
+  "tiktok": "Ten minutes a night. Two dads. Whose son came back? When did you last do this?\n\n#dad #bedtimestory #parenting #grandpaknows #fyp",
+  "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.8-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T03:49:42"
 }

@@ -1622,3 +1622,5 @@ def make(spec, seed=0):
 # more story places (park, home, diner, hospital, beach, station) register themselves in SETS
 from . import places  # noqa: E402,F401
 from . import places2  # noqa: E402,F401  (school, car, cemetery, rooftop - 2026-12-21)
+# business places for the BIZ format (car dealership, car wash, coffee shop) register themselves in SETS
+from . import biz  # noqa: E402,F401

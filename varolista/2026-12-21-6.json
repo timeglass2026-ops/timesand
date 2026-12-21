@@ -750,6 +750,140 @@
     ],
     "tail": 1.2
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "",
+   "word": "D*mn",
+   "post": "kids. Forty dollars on snacks?",
+   "kind": "money"
+  }
+ },
+ "duration": 35.6,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 2.99,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.99
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 3.63,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.99,
+   "end": 6.62
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 2.69,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.62,
+   "end": 9.31
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 2.99,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.31,
+   "end": 12.3
+  },
+  {
+   "type": "film",
+   "set": "car",
+   "dur": 2.59,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 12.3,
+   "end": 14.89
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.95,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 14.89,
+   "end": 18.84
+  },
+  {
+   "type": "film",
+   "set": "rooftop",
+   "dur": 3.46,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 18.84,
+   "end": 22.3
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 2.77,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 22.3,
+   "end": 25.07
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 6.03,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 25.07,
+   "end": 31.1
+  },
+  {
+   "type": "film",
+   "set": "office_boss",
+   "dur": 4.47,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 31.1,
+   "end": 35.57
+  }
+ ],
+ "turn_time": 25.07,
+ "drop_at": 25.07,
+ "key": "2026-12-21-6",
+ "version": 1,
+ "status": "pending",
+ "created": "2026-12-21T03:54:41",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v1.mp4",
+ "video_sha": "9aa5a94415431742a22cf94925d8d89da48d7f14",
+ "platform_text": {
+  "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
+  "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
+  "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.1-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T03:55:04"
 }

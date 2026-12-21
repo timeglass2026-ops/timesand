@@ -10,6 +10,7 @@ where characters really act, the camera moves like a film camera and the edit is
 | `rig.py` | 2D skeleton (FK + 2-bone IK), body kinds (adult/old/kid/woman), looks (hero, extra, grandpa ...), props |
 | `acts.py` | acting: walk/run/stairs with planted feet, climb, fall, drop, get up, sit (boss/write/laugh ...), puff, gestures |
 | `camera.py` | keyed moves, smooth follow, parallax depth, handheld drift, shake, zoom punch, cut-in |
+| `biz.py` | business places for BIZ: set `lot` (car dealership, car wash, coffee shop) |
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
 | `smoke.py` | the smoke transition: Grandpa blows the smoke up, looks up, the story appears in the cloud over his head, cut (and the way back) |
@@ -120,6 +121,19 @@ follow camera or a shot that already zooms a lot). `"punch_in": false|true` on t
 - `bar` floor 1400: backlit bottles, mirror, counter x 120-1300 with stools `stool1`-`stool3` (330 / 640 / 950),
   Grandpa's leather booth `"seat": "booth"` ([1750, 1262], table to his right) under the pink "GRANDPA'S" neon.
   Options: `era` now (rich) | old, `sign` (wall neon, default WHISKEY / BAR), `neon`, `booth_sign`, `booth_neon`.
+
+### Business places: set `lot` (engine/anim/biz.py, BIZ format, owner 2026-12-21)
+Floor 1400; people h 400-440 next to the cars (cars are 1000 px long). `kind`:
+- `cars` car dealership: glass showroom x 0-1250 (show car on a lit turntable, "0% DOWN" poster, sales desk with seats
+  `desk` (salesman, `sit` style write) and `client`), lot cars at x 1950 / 3050 / 4150 with yellow price stickers,
+  bunting on poles, a waving air dancer (`dancer` x | false). `cars`: [{"x", "col", "price", "f"}] or a count.
+  `sold`: [[t, car index]] = a red SOLD banner slams onto that car (boom + sparkle by itself).
+- `wash` car wash: tunnel x 300-1900 with water jets, foam and two spinning brushes, a car rolling through (`car_x`
+  track, default 800 -> 1400 over 8 s, `wash_col`), queue cars at x 2700 / 3750, price board (`price`).
+- `coffee` coffee shop: brick front x 100-1800, warm window, espresso steam, chalkboard (`price`), counter with
+  steaming cups, stools `stool1`-`stool3` (x 520 / 780 / 1040), striped `awning` (colour name), string lights.
+All kinds: `sign` (the name in neon; on a dark plate in daylight), `neon`, `time` golden | day | night (dealership
+at night: searchlights), `rich` (gold trim + red carpet). Camera zoom ~0.85-1.1 shows a car and a person.
 
 ### Story props: the sad beats (2026-12-15, for the storyteller: time stories very sad)
 Set options on `den` and `apartment` (times are shot time, `"v1-0.3"` style works):

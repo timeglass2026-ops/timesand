@@ -33,7 +33,10 @@ def _fmt(v):
 
 def _set_name(sh):
     s = sh.get("set", "den")
-    return str(s.get("name", "den")) if isinstance(s, dict) else str(s)
+    if isinstance(s, dict):
+        n = str(s.get("name", "den"))
+        return n + ":" + str(s.get("kind", "cars")) if n == "lot" else n     # BIZ: each business is its own place
+    return str(s)
 
 
 def is_narration(sh):

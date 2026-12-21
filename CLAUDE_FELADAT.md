@@ -4,7 +4,10 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
-- Grandpa tells EVERY story from his OFFICE: `"set": {"name": "office_boss"}` (engine/anim/boss.py), drawn after the
+- UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
+  old-money `den` (oldmoney.py). Write den shots as before; the front-on office below is OFF by default
+  (only a film with `"office": true` uses it).
+- (was) Grandpa tells EVERY story from his OFFICE: `"set": {"name": "office_boss"}` (engine/anim/boss.py), drawn after the
   profile picture: old-money study at night, red chesterfield, mahogany desk with decanter + cut-glass tumbler +
   ashtray, brass lamp, globe, bronze lion, oil painting, rainy windows. Grandpa sits FRONT-ON (flat cap, black
   sunglasses, white beard, pinstripe three-piece, black tie, pocket square, gold chain + watch, cigar). Write his
@@ -377,6 +380,22 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - At least 3 shots with `threads`; every film different years/setbacks/twist, and its real-life places by the PLACES
   rule at the top (the stairs stay the climb metaphor; where he worked, met Grandma, lost and won change every film:
   diner, station, hospital, beach, park, home, office, street ...). Money stories: how he became financially independent, "EXAMPLE ... NOT PROMISED. NOT ADVICE.".
+
+### 0p. BIZ = GRANDPA PITCHES A BUSINESS TO THE KID (owner 2026-12-21: "let's try videos where Grandpa presents different businesses, what if you... e.g. a car dealership or any company, give the kid an idea"; "let's make these videos too")
+- A `"format": "film"` script with `"biz": "<business>"` on the item (next to "tema": "penz"). Model:
+  `forgatokonyvek/20261221-0800-biz-car-dealership.json`; ideas + used list: `tortenetek/biz-otletek.md` (tick what you use).
+- Shape (8-10 shots, 25-35 s): punch line in the den ("You want a Ferrari, kid? Don't buy one.") -> the question
+  "What if you opened a <business>?" -> bubble into the business: the SMALL first step with a real-feeling number
+  (counter), the money moment (SOLD banner / coins / cheer) -> THE TURN = "the secret nobody tells you" (how the
+  business really makes its money: repeat customers, memberships, service, location) -> a scaled EXAMPLE counter
+  with an "EXAMPLE: ..." box -> unbubble to the den, Grandpa points, the kid looks up from the phone -> last line =
+  one small action ("Start with one.").
+- Places: set `"lot"` (engine/anim/biz.py, README "Business places"): `kind` cars (showroom + lot, SOLD slam via
+  `"sold": [[t, car]]`, price tags, air dancer), wash (tunnel, brushes, `car_x` track), coffee (shop window,
+  stools); `time` golden | day | night; `sign` = the business name (use the kid's name: MILO MOTORS, MILO'S COFFEE).
+  Other businesses use the other sets. Every BIZ film a different business and a different time of day.
+- Numbers: round, realistic examples, never a promise ("EXAMPLE", caption "Example numbers, not a promise."), no real
+  brands, no "get rich quick". Share: about 1 in 6 films until the analyzer has data, then follow the views.
 
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
