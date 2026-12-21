@@ -1,0 +1,729 @@
+{
+ "title": "Why was one seat empty at her school play?",
+ "caption": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.",
+ "hashtags": [
+  "dad",
+  "daughter",
+  "familytime",
+  "grandpaknows",
+  "regret"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "fejlesztes": "first film in Grandpa's new OFFICE (owner 2026-12-21 profile picture: chesterfield, desk, decanter, front-on Grandpa) + the new school auditorium with the RESERVED DAD seat + the night car; the empty seat is the object that carries the loss",
+ "note": "Kitalált történet. Új helyszínek: iskolai színpad (üres RESERVED DAD szék), éjszakai autó esőben, 1976-os iroda.",
+ "script": {
+  "format": "film",
+  "title": "Why was one seat empty at her school play?",
+  "seed": 41,
+  "palette": "rose",
+  "turn": 7,
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "One seat stayed empty. It was mine.",
+    "sub_gold": [
+     "empty."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "ONE EMPTY SEAT.",
+      "gold": [
+       "EMPTY"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "wide",
+    "narration": "Want to know what I was doing instead?",
+    "sub_gold": [
+     "instead?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "puff"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "surprised",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "WHAT WAS I DOING?",
+      "gold": [
+       "DOING?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the play",
+    "set": {
+     "name": "school",
+     "empty": 2,
+     "spot": 1.0
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Nineteen eighty-one. Her first school play.",
+    "mood": "tender",
+    "sub_gold": [
+     "first"
+    ],
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       },
+       {
+        "t": 1.2,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.0
+       }
+      ],
+      "x": 1500
+     },
+     {
+      "id": "mom",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "seat": "seat1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1450,
+        1000
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1200,
+        1060
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 2.0,
+      "big": "1981",
+      "sub": "SHE WAS SEVEN",
+      "y": 520,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "the deal",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0.7
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.35,
+     "dir": 1
+    },
+    "narration": "I was closing a deal. Twenty minutes, I said.",
+    "mood": "cold",
+    "sub_gold": [
+     "Twenty",
+     "minutes,"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1100
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        370,
+        1080
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d-0.2",
+      "counter": [
+       20,
+       0
+      ],
+      "suffix": " MINUTES",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "she looks",
+    "set": {
+     "name": "school",
+     "empty": 2,
+     "spot": 1.0
+    },
+    "narration": "She looked at that seat the whole play.",
+    "mood": "sad",
+    "sub_gold": [
+     "the",
+     "whole"
+    ],
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.2,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "do": "idle"
+       }
+      ],
+      "x": 1500
+     },
+     {
+      "id": "mom",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "face": "worried",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "seat": "seat1"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1450,
+        1010
+       ],
+       1.9
+      ],
+      [
+       1.3,
+       [
+        1450,
+        1010
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        470,
+        1190
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "SHE KEPT LOOKING.",
+      "gold": [
+       "LOOKING."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the drive",
+    "set": {
+     "name": "car",
+     "rain": 0.9,
+     "speed": 1.7
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "narration": "I drove like a madman. Too late.",
+    "mood": "hot",
+    "sub_gold": [
+     "Too",
+     "late."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "driver"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1050
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        820,
+        1040
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ],
+     "shake": [
+      [
+       0.4,
+       2.5,
+       6
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.2,
+      "whoosh",
+      0.3
+     ]
+    ],
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": "d-0.1",
+      "box": "TOO LATE.",
+      "gold": [
+       "LATE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "lights off",
+    "set": {
+     "name": "school",
+     "empty": 2,
+     "spot": [
+      [
+       0,
+       1
+      ],
+      [
+       0.8,
+       0
+      ]
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "keep": true,
+    "dur": 3.0,
+    "narration": "The lights were already off.",
+    "mood": "sad",
+    "sub_gold": [
+     "off."
+    ],
+    "actors": [],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1180
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        500,
+        1200
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sfx": [
+     [
+      0.6,
+      "heart",
+      0.3
+     ]
+    ],
+    "text": [
+     {
+      "t": "v1-0.4",
+      "dur": "d-0.1",
+      "box": "THE SEAT STAYED EMPTY.",
+      "gold": [
+       "EMPTY."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "she remembers",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "xclose",
+    "narration": "She's fifty-two now. She still remembers that seat.",
+    "sub_gold": [
+     "remembers"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     }
+    ],
+    "mood": "sad",
+    "trans": {
+     "type": "unsmoke"
+    },
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "SHE STILL REMEMBERS.",
+      "gold": [
+       "REMEMBERS."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "office_boss",
+     "rain": 0.6
+    },
+    "frame": "close",
+    "narration": "The deal? I forgot it. Be in the seat.",
+    "sub_gold": [
+     "Be",
+     "seat."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.1",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ],
+      "props": {
+       "r": "cigar"
+      }
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "hopeful",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.25",
+      "dur": "d-0.2",
+      "box": "BE IN THE SEAT.",
+      "gold": [
+       "SEAT."
+      ]
+     }
+    ],
+    "tail": 1.2
+   }
+  ]
+ }
+}
