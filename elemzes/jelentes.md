@@ -1,6 +1,6 @@
 # Elemzés
 
-Frissítve: 2026-12-21 22:44 UTC
+Frissítve: 2026-12-21 23:14 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 

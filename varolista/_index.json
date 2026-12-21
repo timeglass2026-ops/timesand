@@ -1,6 +1,6 @@
 {
- "stock": 28,
- "checked": "2026-12-21T18:10:20",
+ "stock": 30,
+ "checked": "2026-12-21T18:13:49",
  "platforms": [
   "youtube",
   "facebook",
@@ -3318,7 +3318,7 @@
    ],
    "version": 3,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v3.mp4",
-   "video_sha": "afd277ebf1e439554582f43d17857ae015f56a92",
+   "video_sha": "e433f968c339ea3fd9374ad84a8358503997f1a6",
    "save_sha": "d338b384d59d0fc1c5f0b9aa24b280fda1ecc4eb",
    "when": "2026-12-21T15:48:00",
    "published": {
@@ -3327,16 +3327,16 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AW1iw1ZJOyWHvci7oXY1aFa\"}}"
+     "tries": 2,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A2EbZlfu_eMh0JNWOnc07Ag\"}}"
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Példa: egy kávé ~$1 alapanyag, $5 ár; napi 300 csésze x $4 árrés = $1,200/nap bruttó, bérleti díj és bér előtt (példa, nem ígéret).",
    "format": "film",
    "created": "2026-12-21T05:14:13",
-   "updated": "2026-12-21T16:56:57",
-   "duration": 34.6,
+   "updated": "2026-12-21T18:13:49",
+   "duration": 32.9,
    "platform_text": {
     "youtube": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\n#sidehustle #grandpaknows #entrepreneur #business #coffee",
     "tiktok": "What if you opened a coffee shop? What would you do with that hour?\n\n#business #coffee #sidehustle #grandpaknows #fyp",
@@ -3696,12 +3696,12 @@
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v2.mp4",
    "video_sha": "02cc41988efb429b2adde9fd847f1ad6ef3ed49a",
    "save_sha": "7673e5e5a11b144b8900cd09c59a00fe60c2cd79",
-   "when": "2026-12-22T19:29:00",
+   "when": "2026-12-21T19:35:00",
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
    "format": "film",
    "created": "2026-12-21T05:02:34",
-   "updated": "2026-12-21T16:51:22",
+   "updated": "2026-12-21T18:12:12",
    "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",
