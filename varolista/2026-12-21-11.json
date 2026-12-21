@@ -1220,13 +1220,13 @@
   {
    "type": "film",
    "set": "stairs",
-   "dur": 5.71,
+   "dur": 5.72,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 5,
    "start": 17.45,
-   "end": 23.16
+   "end": 23.17
   },
   {
    "type": "film",
@@ -1236,8 +1236,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 23.16,
-   "end": 26.96
+   "start": 23.17,
+   "end": 26.97
   },
   {
    "type": "film",
@@ -1247,8 +1247,8 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 26.96,
-   "end": 30.42
+   "start": 26.97,
+   "end": 30.43
   },
   {
    "type": "film",
@@ -1258,8 +1258,8 @@
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 30.42,
-   "end": 34.82
+   "start": 30.43,
+   "end": 34.83
   },
   {
    "type": "film",
@@ -1269,26 +1269,26 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 34.82,
-   "end": 38.83
+   "start": 34.83,
+   "end": 38.84
   }
  ],
- "turn_time": 31.01,
- "drop_at": 31.01,
+ "turn_time": 31.02,
+ "drop_at": 31.02,
  "key": "2026-12-21-11",
  "version": 2,
  "status": "approved",
  "created": "2026-12-21T05:26:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v2.mp4",
- "video_sha": "f5d23831229b3aef22030cc1915d00827d93c60d",
+ "video_sha": "872bca0e267a8c8070a0e650762bb774edf473e6",
  "platform_text": {
   "youtube": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\n#nevergiveup #success #familyfirst #grandpaknows #smallbusiness",
   "tiktok": "They said my bar would close in a year. Who is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup #success #fyp",
   "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T10:21:47",
+ "updated": "2026-12-21T11:26:51",
  "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
- "save_sha": "0c022a89985b448445a515c07e9fbbcf3d00536a",
+ "save_sha": "dda1eb09333cb9043116ba25622106fea59fced5",
  "when": "2026-12-21T19:35:00"
 }
