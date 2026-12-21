@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-20 20:21 UTC
+Frissítve: 2026-12-21 02:31 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 42 videó, 28071 megtekintés)
+### YouTube Shorts (adat, 42 videó, 28087 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -84,7 +84,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 
 ## Videók (legjobbtól)
 
-- **He asked to play. I said later.** (film, 28 s): 1253 megtekintés (YouTube Shorts 1253), átlag 69% végignézve, ottmaradt az elején: 128%; itt mennek el a legtöbben: 3. jelenet (film, 6-10 s)
+- **He asked to play. I said later.** (film, 28 s): 1254 megtekintés (YouTube Shorts 1254), átlag 69% végignézve, ottmaradt az elején: 128%; itt mennek el a legtöbben: 3. jelenet (film, 6-10 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -133,7 +133,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Same 2 hours. Two lives.** (compare, 25 s): 1500 megtekintés (YouTube Shorts 1234, TikTok 0, Facebook Reels 266), átlag 52% végignézve, ottmaradt az elején: 107%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
   - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
   - jobb jelenet kell: 3. (számláló): egyetlen szám, gyors pörgés; két szám már sok
-- **How many calls does your dad have left?** (film, 29 s): 1161 megtekintés (YouTube Shorts 1161), átlag 45% végignézve, ottmaradt az elején: 114%; itt mennek el a legtöbben: 3. jelenet (film, 6-10 s)
+- **How many calls does your dad have left?** (film, 29 s): 1162 megtekintés (YouTube Shorts 1162), átlag 45% végignézve, ottmaradt az elején: 114%; itt mennek el a legtöbben: 3. jelenet (film, 6-10 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **2,920 bedtime stories. Then never again.** (short, 18 s): 446 megtekintés (YouTube Shorts 446), átlag 50% végignézve, ottmaradt az elején: 108%; itt mennek el a legtöbben: 4. jelenet (jelenet, 5-6 s)
@@ -165,7 +165,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 104%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Fired at 30. Watch what he built.** (rope, 36 s): 952 megtekintés (YouTube Shorts 952), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Fired at 30. Watch what he built.** (rope, 36 s): 966 megtekintés (YouTube Shorts 966), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 814 megtekintés (YouTube Shorts 814), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 70% végignézve, ottmaradt az elején: 116%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
