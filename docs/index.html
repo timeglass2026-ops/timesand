@@ -806,10 +806,12 @@ async function act(a, key, btn){
   if (a==="save"){
     btn.disabled = true;
     try {
-      const b = await videoBlob(x.video_sha); const f = new File([b], `${x.key}.mp4`, { type:"video/mp4" });
+      // owner 2026-12-21: the saved file is the full-quality 1080p copy (save_sha), not the small player copy
+      const ss = x.save_sha || x.video_sha;
+      const b = await videoBlob(ss); const f = new File([b], `${x.key}.mp4`, { type:"video/mp4" });
       const mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
       if (mobile && navigator.canShare && navigator.canShare({ files:[f] })) { try { await navigator.share({ files:[f] }) } catch(e){ if (e.name === "NotAllowedError") toast("Betöltve. Koppints még egyszer a mentéshez.") } }  // iPhone: "Videó mentése" a Fotókba
-      else { const a2 = document.createElement("a"); a2.href = BLOBS[x.video_sha]; a2.download = `${x.key}.mp4`; document.body.appendChild(a2); a2.click(); a2.remove() }
+      else { const a2 = document.createElement("a"); a2.href = BLOBS[ss]; a2.download = `${x.key}.mp4`; document.body.appendChild(a2); a2.click(); a2.remove() }
     } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false }
     return }
   if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }

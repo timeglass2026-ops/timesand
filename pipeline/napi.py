@@ -80,7 +80,7 @@ def notify(text):
         github.notify(text)
 
 
-INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "when", "published", "errors",
+INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "save_sha", "when", "published", "errors",
                 "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at", "long", "thumb_url")
 
 
@@ -261,8 +261,34 @@ def player_file(mp4):
     return out
 
 
+def save_file(mp4):
+    """owner 2026-12-21: "if I download the video to my phone, TikTok shows it in bad quality - the download must be very
+    good quality too". The "Videó mentése" button used the 720p player copy. This is the phone-save copy instead:
+    full 1080x1920, 30 fps (what TikTok plays), x264 slow + tune animation, the highest bitrate that still fits the
+    GitHub blob limit (25 MB), TikTok's sound track (no music: the owner adds a trending sound in the app)."""
+    import subprocess
+    import posztolo
+    src = posztolo.platform_copy(mp4, "tiktok")
+    out = str(pathlib.Path(mp4).with_suffix("")) + "-mentes.mp4"
+    try:
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                                   capture_output=True, text=True, timeout=60).stdout.strip() or 0)
+    except Exception:
+        dur = 0.0
+    if dur <= 0 or dur > 120:
+        return None                    # long 16:9 videos: the full file is on the release page
+    kbps = int(min(12000, (PLAYER_MAX * 0.93 * 8 / 1000) / dur - 192))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
+                    "-vf", "scale=1080:1920:flags=lanczos,fps=30", "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
+                    "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.25)}k", "-bufsize", f"{kbps * 2}k",
+                    "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
+                    "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out],
+                   check=True, timeout=1800)
+    return out if os.path.getsize(out) <= PLAYER_MAX else None
+
+
 def add_player_copy(it, mp4):
-    """Playable copy for the dashboard (iPhone); posting does not depend on it."""
+    """Playable copy for the dashboard (iPhone) + the full-quality phone-save copy; posting does not depend on them."""
     import github
     name = f"{it['key']}-v{it['version']}.mp4"
     try:
@@ -270,12 +296,21 @@ def add_player_copy(it, mp4):
     except Exception as e:
         print("lejátszható másolat kihagyva:", e)
         it.pop("video_sha", None)
+    hq = f"{it['key']}-v{it['version']}-hq.mp4"
+    try:
+        f = save_file(mp4)
+        if f:
+            it["save_sha"] = github.store_for_player(f, hq, keep=player_keep() | {name, hq})
+    except Exception as e:
+        print("mentési (HQ) másolat kihagyva:", e)
+        it.pop("save_sha", None)
 
 
 def missing_player():
     """Videos on the dashboard (not rejected/posted) that phones can't play yet: no player copy."""
     return [i for i in items() if i.get("status") in ("pending", "ok_req", "approved", "revise")
-            and not i.get("video_sha") and str(i.get("video_url", "")).startswith("https://")]
+            and not (i.get("video_sha") and (i.get("save_sha") or i.get("long")))
+            and str(i.get("video_url", "")).startswith("https://")]
 
 
 def latest_item(key):
@@ -307,6 +342,8 @@ def lejatszo():
             fresh = latest_item(it["key"]) or it  # a dashboard click may have landed during the encode: keep it
             if fresh.get("video_url") == it["video_url"]:
                 fresh["video_sha"] = it["video_sha"]
+                if it.get("save_sha"):
+                    fresh["save_sha"] = it["save_sha"]
                 save_item(fresh)
                 print("lejátszható másolat kész:", it["key"])
     write_status()
@@ -315,8 +352,11 @@ def lejatszo():
 def player_keep():
     """Video files the dashboard still shows: everything not rejected from the last 21 days."""
     limit = (now() - dt.timedelta(days=21)).date().isoformat()
-    return {f"{i['key']}-v{i.get('version', 1)}.mp4" for i in items()
-            if i.get("status") != "rejected" and i.get("key", "") >= limit}
+    out = set()
+    for i in items():
+        if i.get("status") != "rejected" and i.get("key", "") >= limit:
+            out |= {f"{i['key']}-v{i.get('version', 1)}.mp4", f"{i['key']}-v{i.get('version', 1)}-hq.mp4"}
+    return out
 
 
 # ---------------------------------------------------------------- scheduling and publishing
