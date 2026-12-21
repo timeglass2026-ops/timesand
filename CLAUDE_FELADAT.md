@@ -6,6 +6,9 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 > CAMERA (owner 2026-12-21 "work like Higgsfield"): every shot gets a director's move automatically (engine/anim/cine.py).
 > You MAY set "move" yourself for a strong moment: "crash_in" on the reveal, "vertigo" on the loss, "crane_up" on a
 > new place, "arc_left/right" on Grandpa's lesson, "handheld" in panic. Kid sits on the rug FACING Grandpa (side view).
+> EFFECTS (engine/anim/vfx.py): give every film 2-3 "vfx" moments that fit the story: "disintegrate" (+actor) when
+> someone is gone, "frost" on loneliness, "glitch" on phones/rat race, "light_leak" on happy memories, "flash" or
+> "money_rain" on big money, "snow"/"petals"/"embers" for atmosphere, "film_burn" on a hard memory cut.
 
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
 - UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled

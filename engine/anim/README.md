@@ -261,3 +261,8 @@ shot's role (turn = crash zoom with zoom blur, "keep" = vertigo/dolly out, last 
 story = crane/arc/vertigo...), never twice in a row, never on a follow camera. Lens pass after the bloom: anamorphic
 streaks on hot lights, light rays from the biggest light ("flare", "rays" 0..1.5), "rack": [[t, dof_px]...] rack focus.
 `"cine": false` on a film or a shot turns it all off.
+
+## Effects kit (owner 2026-12-21: "every Higgsfield graphic effect, in our own tool") - `vfx.py`
+Shot `"vfx": [{"name": ..., "t": s, "dur": s, "amt": 1}]`: light_leak, film_burn, flash (paparazzi), glitch, frost,
+disintegrate (+ "actor": the figure turns to golden ash), glow_up (+ "actor": holy back light), motes (on by default
+indoors, `"motes": false` off), embers, snow, petals, money_rain. The turn shot gets a light leak automatically.

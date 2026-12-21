@@ -64,7 +64,7 @@ from . import thread, fx, sets, text, audio, smoke
 from . import rig
 from .acts import Actor
 from .camera import Camera
-from . import cine
+from . import cine, vfx
 from .frame import Frame, new_surfaces, clear
 from . import boss
 
@@ -194,6 +194,8 @@ class Shot:
                     continue
                 if a.spec.get("behind_front", True):
                     ap = float(Track.of(a.spec.get("alpha", 1.0))(t))
+                    if self.spec.get("vfx"):
+                        ap *= vfx.actor_alpha(self, a, t)
                     ex = self._extra(a, t)
                     # a sitter fading away (a memory, a ghost): the chair stays solid, its arm is drawn after her
                     front = ex.pop("before_near_arm", None) if ap < 0.999 else None
@@ -210,6 +212,8 @@ class Shot:
                     drawn.append((a, J, p, ex))
             for a, J, p, ex in drawn:
                 self._smoke(c, g, a, t, ex)
+            if self.spec.get("vfx"):
+                vfx.world(F, c, g, self, t, drawn)        # an actor's ash or halo (anim/vfx.py)
         if self.spec.get("threads"):                 # ROPE: the gold thread between hands (anim/thread.py)
             with F.layer(1.0) as (c, g):
                 thread.paint(c, g, self, t, drawn)
@@ -224,6 +228,7 @@ class Shot:
                     it = item if isinstance(item, dict) else {"t": item}
                     fx.coins(c, g, t, float(it.get("t", 0)), n=int(int(it.get("n", 40)) * max(1.0, W / 1350.0)),
                              dur=float(it.get("dur", 2.4)), seed=float(it.get("seed", 1.0)), size=float(it.get("size", 42)) * TS)
+        vfx.screen(F, self, t)                       # motes, embers, snow, petals, money rain
         if post:
             fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", getattr(self.set, "bloom", 1.0))), flash=F.flash,
                      exposure=float(Track.of(self.spec.get("exposure", 1.0))(t)))
@@ -234,6 +239,7 @@ class Shot:
                     cine.zoom_blur(surf, self.cam.cine.snap(t))
             if self.grade:
                 self.grade.apply(surf)
+            vfx.post(surf, self, t)                  # light leak, film burn, flashes, glitch, frost
             c = cairo.Context(surf)
             fx.vignette(c, float(self.spec.get("vignette", 0.62)))
             if self.spec.get("letterbox"):
@@ -1563,7 +1569,7 @@ def validate(spec):
             out.append("%s: unknown set %r (have %s)" % (where, st, ", ".join(sets.SETS)))
         elif isinstance(sh.get("set"), dict):
             out += _set_problems(where, st, sh["set"])
-        out += ["%s: %s" % (where, e) for e in cine.problems(sh)]
+        out += ["%s: %s" % (where, e) for e in cine.problems(sh) + vfx.problems(sh)]
         tr = sh.get("trans") or "cut"
         sty = tr.get("style") if isinstance(tr, dict) else None
         tr = tr.get("type") if isinstance(tr, dict) else tr

@@ -67,6 +67,8 @@ def auto(shot_spec, idx, n, seed, prev=None):
     r = rand(idx * 7 + 3, seed * 0.37 + 1.1)
     grandpa = any(str(a.get("look", "")).startswith("grandpa") for a in s.get("actors", []))
     if s.get("turn"):
+        if not s.get("vfx"):                 # the turn of the story glows: a warm light leak over the snap zoom
+            s["vfx"] = [{"name": "light_leak", "t": float(s.get("turn_at", 0.2)), "dur": 1.3, "auto": True}]
         return [{"name": "crash_in", "t": float(s.get("turn_at", 0.2)) + 0.05, "amt": 0.22}]
     if s.get("keep"):
         return [{"name": "vertigo" if r < 0.55 else "dolly_out"}]

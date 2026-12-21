@@ -567,6 +567,12 @@
        "PENTHOUSE."
       ]
      }
+    ],
+    "vfx": [
+     {
+      "name": "motes",
+      "amt": 0.8
+     }
     ]
    },
    {
