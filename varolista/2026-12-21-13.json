@@ -806,6 +806,109 @@
     "fire",
     0.12
    ]
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Hey!",
+   "word": "Sh*t!",
+   "post": "Did you just say you're BORED? At your age?",
+   "kind": "time"
+  }
+ },
+ "duration": 23.6,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.8,
+   "end": 6.4
+  },
+  {
+   "type": "film",
+   "set": "park",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.4,
+   "end": 9.8
+  },
+  {
+   "type": "film",
+   "set": "park",
+   "dur": 3.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.8,
+   "end": 13.0
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.0,
+   "end": 16.6
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 16.6,
+   "end": 20.6
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.6,
+   "end": 23.6
+  }
+ ],
+ "turn_time": 16.8,
+ "drop_at": 16.8,
+ "key": "2026-12-21-13",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-21T14:16:38",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-13-v1.mp4",
+ "video_sha": "65c162bccac5126d608c1580389a164d6731e6ed",
+ "save_sha": "77dd97ad68057e42f68286d3f6e04a776b391fc1",
+ "platform_text": {
+  "youtube": "Every day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\n#dad #parenting #later #familytime #grandpaknows",
+  "tiktok": "He heard \"later\" every day. Then he had a son. Who is waiting for you to look up?\n\n#dad #parenting #later #familytime #fyp",
+  "facebook": "He heard \"later\" every day. Then he had a son.\n\nEvery day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\nWho is waiting for you to look up?\n\n#dad #parenting #later",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.8-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T14:17:59",
+ "when": "2026-12-25T12:28:00"
 }

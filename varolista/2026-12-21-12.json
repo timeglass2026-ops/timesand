@@ -1183,6 +1183,109 @@
     "fire",
     0.15
    ]
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Well, I'll be",
+   "word": "d*mned.",
+   "post": "You actually looked up. Stay. This is good.",
+   "kind": "any"
+  }
+ },
+ "duration": 24.0,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.8,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.8,
+   "end": 6.6
+  },
+  {
+   "type": "film",
+   "set": "park",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.6,
+   "end": 10.0
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 3.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.0,
+   "end": 13.4
+  },
+  {
+   "type": "film",
+   "set": "station",
+   "dur": 3.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.4,
+   "end": 17.0
+  },
+  {
+   "type": "film",
+   "set": "home",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 17.0,
+   "end": 20.8
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.8,
+   "end": 24.0
+  }
+ ],
+ "turn_time": 17.3,
+ "drop_at": 17.3,
+ "key": "2026-12-21-12",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-21T14:09:12",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-12-v1.mp4",
+ "video_sha": "e8ced188a01f4c283a74d65c661bf075f3425b2a",
+ "save_sha": "87bbe181257e30206c7b3f5ee5a1dfa808e39768",
+ "platform_text": {
+  "youtube": "Two dads. Same evenings. Different visitors.\n\nTwo dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.\n\n#phone #familytime #grandpaknows #dad #parenting",
+  "tiktok": "Two dads. Same evenings. Different visitors. Who taught you this?\n\n#dad #parenting #phone #familytime #fyp",
+  "facebook": "Two dads. Same evenings. Different visitors.\n\nTwo dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.\n\nWho taught you this?\n\n#dad #parenting #phone",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.3-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-21T14:10:27",
+ "when": "2026-12-24T19:24:00"
 }
