@@ -233,7 +233,7 @@ class Shot:
             fx.bloom(surf, gsurf, strength=float(self.spec.get("bloom", getattr(self.set, "bloom", 1.0))), flash=F.flash,
                      exposure=float(Track.of(self.spec.get("exposure", 1.0))(t)))
             if self.spec.get("cine", getattr(self, "film_cine", True)) is not False:
-                cine.lens(surf, gsurf, flare=float(self.spec.get("flare", 1.0)),
+                cine.lens(surf, gsurf, flare=float(self.spec.get("flare", 1.3)),
                           rays=float(self.spec.get("rays", cine.RAYS.get(self.set.name, 0.6))))
                 if self.cam.cine is not None:
                     cine.zoom_blur(surf, self.cam.cine.snap(t))
@@ -837,6 +837,8 @@ class Film:
             sh.film_punch_in = spec.get("punch_in")
             sh.film_lux = spec.get("lux")
             sh.film_cine = spec.get("cine", True)
+            if spec.get("cine", True) is not False:
+                vfx.auto(sh.spec, sh.idx, len(self.shots))     # effects that fit the shot (anim/vfx.py)
             if "move" not in sh.spec:
                 sh.auto_move = cine.auto(sh.spec, sh.idx, len(self.shots), self.seed, prev)
             prev = (sh.spec.get("move") if isinstance(sh.spec.get("move"), str) else
