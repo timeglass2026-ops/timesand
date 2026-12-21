@@ -374,7 +374,7 @@
        {
         "t": "v1-0.5",
         "do": "cheer",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -527,7 +527,7 @@
         1150,
         1080
        ],
-       1.0
+       1
       ],
       [
        "d",
@@ -542,7 +542,7 @@
     },
     "sfx": [
      [
-      0.0,
+      0,
       "whoosh",
       0.3
      ]
@@ -667,7 +667,7 @@
         1000,
         990
        ],
-       1.0,
+       1,
        "sine_inout"
       ]
      ]
@@ -1066,7 +1066,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 4.18
   },
   {
@@ -1173,7 +1173,7 @@
  "drop_at": 16.56,
  "key": "2026-12-21-10",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T05:14:13",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-10-v1.mp4",
  "video_sha": "ec0bae233fb26f2e3cc766db53decb113f7c29c5",
@@ -1183,5 +1183,5 @@
   "facebook": "What if you opened a coffee shop?\n\nA $5 coffee costs about $1 to make. Grandpa says the cup isn't the business. (Example numbers, not a promise.)\n\nWhat would you do with that hour?\n\n#business #coffee #sidehustle",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T05:14:45"
+ "updated": "2026-12-21T08:14:33"
 }
