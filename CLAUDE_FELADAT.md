@@ -35,6 +35,32 @@ two-person comparison with a family or time angle (a phone, a car, a Friday even
 is new, no data yet: keep it at the napi mix until numbers come in. Keep films 25-35 s (videos under 30 s got ~8x
 the views). Re-read elemzes/jelentes.md before each writing run and move toward whatever is on top now.
 
+## !! PLACES: GRANDPA'S DEN STAYS, THE STORY PLACES NEVER REPEAT (owner 2026-12-15 13:28 Budapest: "ahol mesél a nagypapa az maradhat mindig ugyan az a helyszín de a történetekben meg az összehasonlító videókban mindig más legyen a helyszín mindig változatos legyen") !!
+- Grandpa (boss look) tells it from his `den`: every film the same room, that is the brand (the bar only now and then).
+- The STORY and every COMPARISON happen somewhere else, and somewhere other than in the last videos. Nine films in a
+  row (studio 2026-12-15-4..14) told their stories in the same apartment / office / street / stairs: the owner noticed.
+- 11 story places: NEW `park`, `home`, `diner`, `hospital`, `beach`, `station` (engine/anim/places.py, README "Story
+  places": seats, options, sounds) + `apartment`, `office`, `street`, `bar`, `stairs`. Give each place a time of day
+  (`"time"`: day | golden | dusk | night) and outdoors a season (`"season"`: summer | autumn | winter, `"rain"`) that
+  fits the mood, so the same place never looks the same twice: a sad time story = night, rain, winter, the empty swing
+  still moving, the flatline, the train that leaves; a happy memory = golden summer, the beach, the diner booth.
+- Checked by `pipeline/helyszin.py` inside `minoseg.py` for every film/rope written after 2026-12-15 13:00: (1) 3+ story
+  shots = at least 2 places; (2) the main story place (most story shots; rope: its stairs do not count) is not the main
+  place of the last 3 studio videos nor of any other script in the stock; (3) at least one story place that neither
+  of the last 2 studio videos used. See what the last videos used before writing: `python3 -c "import sys;
+  sys.path.insert(0,'pipeline'); import helyszin as h; [print(x['title'], h.story_places(x)) for x in h.recent_videos(4)]"`.
+- Comparisons: each life in its own places (one man's diner booth vs the other's hospital bed; the beach he never saw
+  vs the platform he left from), not two halves of the same room.
+
+## !! GRANDPA'S CIGAR IS HEARD, HE COUGHS NOW AND THEN, THE STORY COMES OUT OF THE SMOKE (owner 2026-12-15 16:40 Budapest: "A szivarnak is legyen hangja és köhögjön is néha a papa hogy még életű legyen és a cigi fustből menjen az a kép a storyba az vagány lenne") !!
+- Den -> story: write `"trans": {"type": "smoke"}` on the first story shot and `{"type": "unsmoke"}` on the den shot
+  that comes back (the engine also turns a bubble / unbubble next to Grandpa with a cigar into smoke by itself).
+  Grandpa holds his cigar (`"props": {"r": "cigar"}`) in those den shots, otherwise there is no smoke to come from.
+- Give him one `puff` per film where it fits (end of a line, a pause): it is heard now (draws, ember, exhale).
+- Cough: about every second film the engine puts an old smoker's cough before the first line back from the story by
+  itself. Write it yourself when a moment asks for it: `"cough": "before"` or `"after"` on a den shot (the voice
+  waits for it). Never in the opener or the hook (first 3 s), never on the turn or the kicker, at most one per Short.
+
 ## !! 0o. PRO STORYTELLER: TIME = HEARTBREAKING, MONEY = JAW-DROPPING, EVERY STORY PUNCHY (owner 2026-12-15: "build a thread that writes very sad, very atmospheric stories like a pro, collects ideas from the sites it can read; time very sad, money spectacular, every story punchy") !!
 Checked by `pipeline/tortenetiro.py` (inside `minoseg.py`) for every film/rope named 20261215 or later.
 **1. Start from a REAL seed, never from a blank page.** `pipeline/otletgyujto.py` collects every day (feldolgozo)
@@ -307,7 +333,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   [[0, 1], [1.2, 0]]}` (his coat leaves the stand), `"lamp_out": t` / `"bulb_out": t` (the light flickers and dies),
   `"phone": true, "ring": [t0, t1]` (it rings, nobody answers; `"mobile"` = a phone lighting up), bed `"clock"`.
   Use them for the TIME stories (very sad), one or two per film, never all at once. Details: engine/anim/README.md.
-- **Every film looks different:** rotate sets (den, bar, office, street, apartment, stairs), the film `"palette"`
+- **Every film looks different:** story places by the PLACES rule at the top (den = Grandpa's narration), the film `"palette"`
   (golden, teal_orange, cold, rose, emerald, amber, silver), neon words/colours (`sign`, `neon`), props (cup, ball,
   briefcase, glass, phone, book), the street car (`car`, `car_col`), years and the type of story (his own past, a
   rival, Grandma, his son, a test for the kid). Titles: prefer questions (What if ... / Would you rather ...?) inside
@@ -324,8 +350,9 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   `drop`), the get-up, the payoff at the summit = the TURN (`"turn"`, TikTok drop), back to the boss chair, the thread
   goes into the grandchild's hand.
 - About 1 in 3 rope films is Grandpa + Grandma (kind "woman"): they boost and pull each other up, thread hand to hand.
-- At least 3 shots with `threads`; every film different sets/years/setbacks/twist (rotate den, apartment, office,
-  street, bar, stairs). Money stories: how he became financially independent, "EXAMPLE ... NOT PROMISED. NOT ADVICE.".
+- At least 3 shots with `threads`; every film different years/setbacks/twist, and its real-life places by the PLACES
+  rule at the top (the stairs stay the climb metaphor; where he worked, met Grandma, lost and won change every film:
+  diner, station, hospital, beach, park, home, office, street ...). Money stories: how he became financially independent, "EXAMPLE ... NOT PROMISED. NOT ADVICE.".
 
 ## 1. Change requests first
 For every file `varolista/20*.json` whose `"status"` is `"revise"`:
