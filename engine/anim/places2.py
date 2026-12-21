@@ -114,8 +114,12 @@ class School(Set):
                     rr(c, -46, -28, 92, 56, 4); c.set_source_rgb(0.96, 0.94, 0.88); c.fill()
                     c.set_source_rgb(0.75, 0.1, 0.1)
                     c.select_font_face("Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(15)
-                    c.move_to(-40, -4); c.show_text("RESERVED")
-                    c.set_font_size(19); c.move_to(-16, 20); c.show_text("DAD")
+                    top, low = (list(self.opt("card", ["RESERVED", "DAD"])) + ["", ""])[:2]   # "card": Hungarian films
+                    for txt, fs, yy in ((str(top), 15, -4), (str(low), 19, 20)):
+                        c.set_font_size(fs)
+                        while fs > 9 and c.text_extents(txt).x_advance > 84:
+                            fs -= 1; c.set_font_size(fs)
+                        c.move_to(-c.text_extents(txt).x_advance / 2, yy); c.show_text(txt)
                     c.restore()
 
     def light(self, F):
