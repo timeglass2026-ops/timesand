@@ -46,6 +46,9 @@ def is_narration(sh):
 
 def story_places(v):
     """the story places of a video, one per story shot, in film order"""
+    if isinstance(v, dict) and v.get("script", {}).get("silent"):
+        import tortenetiro                      # silent films: each half of a split shot is a story place
+        v = tortenetiro.flatten(v)
     s = v.get("script", v) if isinstance(v, dict) else {}
     return [_set_name(sh) for sh in s.get("shots", []) if isinstance(sh, dict) and not is_narration(sh)]
 

@@ -28,8 +28,10 @@ import numpy as np
 from .core import W, H, clamp, ease, noise, rand, smoothstep
 
 NAMES = ("light_leak", "film_burn", "flash", "glitch", "frost", "disintegrate", "glow_up", "motes", "embers",
-         "snow", "petals", "money_rain")
-ACTOR = ("disintegrate", "glow_up")
+         "snow", "petals", "money_rain", "words")
+ACTOR = ("disintegrate", "glow_up", "words")
+# "words": {"actor": id, "words": ["LATER", "NOT NOW"], "t": 0.5, "every": 0.5, "from": -1|1, "col": "red"|"gold"}
+#   hurtful (red) or kind (gold) words fly at a figure and stick in its chest, then fade (silent films)
 INDOOR = {"den", "office_boss", "bar", "diner", "home", "apartment", "office", "school", "hospital"}
 
 
@@ -41,7 +43,7 @@ def problems(spec):
             out.append("unknown vfx %r (have %s)" % (nm, ", ".join(NAMES)))
         elif nm in ACTOR and not (isinstance(v, dict) and v.get("actor")):
             out.append("vfx %s needs \"actor\"" % nm)
-        elif nm in ACTOR and v.get("actor") not in [a.get("id") for a in spec.get("actors", [])]:
+        elif nm in ACTOR and spec.get("actors") is not None and v.get("actor") not in [a.get("id") for a in spec.get("actors", [])]:
             out.append("vfx %s: no actor %r in the shot" % (nm, v.get("actor")))
     return out
 
@@ -121,7 +123,9 @@ def world(F, c, g, shot, t, drawn):
         box = _actor_box(a, t)
         if box is None:
             continue
-        if nm == "disintegrate":
+        if nm == "words":
+            _words(c, g, d, t, box)
+        elif nm == "disintegrate":
             _ash(c, g, d, t, box)
         elif nm == "glow_up":
             _halo(c, g, d, t, box)
@@ -181,6 +185,44 @@ def _ash(c, g, d, t, box):
             g.set_source_rgba(1.0, 0.65, 0.25, al * 0.8)
             g.arc(px + dx, py + dy, r * 2.4, 0, 2 * math.pi)
             g.fill()
+
+
+def _words(c, g, d, t, box):
+    from .text import V_BOX
+    ws = d.get("words") or ["LATER"]
+    t0, ev = float(d.get("t", 0.3)), float(d.get("every", 0.55))
+    side = -1.0 if float(d.get("from", 1)) < 0 else 1.0
+    col = (0.93, 0.16, 0.12) if d.get("col", "red") == "red" else (1.0, 0.80, 0.38)
+    x0, y0, x1, y1 = box
+    cx, cy = (x0 + x1) / 2, y0 + (y1 - y0) * 0.38
+    hold = float(d.get("hold", 2.4))
+    for i, w_ in enumerate(ws):
+        ti = t0 + i * ev
+        u = t - ti
+        if u < 0 or u > 0.35 + hold:
+            continue
+        k = ease("expo_out", clamp(u / 0.35))
+        sx = cx + side * (620 + 80 * rand(i, 3.0))
+        sy = cy - 260 + 200 * rand(i, 4.0)
+        tx = cx + side * (20 + 50 * (i % 2))          # they pile up on him, one above the other
+        ty = cy - 150 + i * 72
+        x, y = sx + (tx - sx) * k, sy + (ty - sy) * k
+        a = 1.0 - smoothstep(0.35 + hold - 0.5, 0.35 + hold, u)
+        size = 40 + 8 * rand(i, 7.0)
+        c.save()
+        c.translate(x, y)
+        c.rotate(side * (0.18 - 0.36 * rand(i, 8.0)))
+        c.select_font_face(V_BOX, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        c.set_font_size(size)
+        ext = c.text_extents(w_)
+        ox = -ext[4] if side > 0 else 0.0
+        c.move_to(ox + 3, 4); c.text_path(w_); c.set_source_rgba(0, 0, 0, 0.55 * a); c.fill()
+        c.move_to(ox, 0); c.text_path(w_); c.set_source_rgba(*col, a); c.fill_preserve()
+        c.set_source_rgba(0.15, 0.02, 0.02, a); c.set_line_width(2.0); c.stroke()
+        c.restore()
+        g.set_source_rgba(*col, 0.35 * a)
+        g.arc(x, y - size * 0.3, size * 1.2, 0, 2 * math.pi)
+        g.fill()
 
 
 def _halo(c, g, d, t, box):
