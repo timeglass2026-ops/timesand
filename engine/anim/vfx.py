@@ -16,6 +16,10 @@ Our own 2D versions of the effect presets of AI video apps, made for Grandpa's f
   snow          soft snowfall in front of the scene
   petals        falling rose petals (love, Grandma)
   money_rain    bills fluttering down (spectacular money)
+  shatter       an actor cracks and breaks into pieces like porcelain; the shards fly, fall and settle on the
+                floor (a life breaking, "too late"); needs "actor"; "from": -1|1 = the side the blow comes from
+  glass_break   the whole picture cracks like a pane of glass from a point and falls apart into shards (the
+                moment everything changes); "at": [x, y] screen point of the hit (default the centre)
 
 Every entry takes "t" (start, s), "dur" (s) and "amt" (strength, default 1). film.validate rejects unknown names.
 """
@@ -28,8 +32,8 @@ import numpy as np
 from .core import W, H, clamp, ease, noise, rand, smoothstep
 
 NAMES = ("light_leak", "film_burn", "flash", "glitch", "frost", "disintegrate", "glow_up", "motes", "embers",
-         "snow", "petals", "money_rain", "words")
-ACTOR = ("disintegrate", "glow_up", "words")
+         "snow", "petals", "money_rain", "words", "shatter", "glass_break")
+ACTOR = ("disintegrate", "glow_up", "words", "shatter")
 # "words": {"actor": id, "words": ["LATER", "NOT NOW"], "t": 0.5, "every": 0.5, "from": -1|1, "col": "red"|"gold"}
 #   hurtful (red) or kind (gold) words fly at a figure and stick in its chest, then fade (silent films)
 INDOOR = {"den", "office_boss", "bar", "diner", "home", "apartment", "office", "school", "hospital"}
@@ -54,6 +58,9 @@ def entries(shot):
     for v in shot.spec.get("vfx") or []:
         d = dict(v) if isinstance(v, dict) else {"name": v}
         if d.get("name") in NAMES:
+            if float(d.get("t", 0.0)) < 0:            # "t": -1.0 = one second before the shot ends
+                d["_end"] = getattr(shot, "dur", 3.0)
+                d["t"] = max(0.0, d["_end"] + float(d["t"]))
             out.append(d)
     if shot.spec.get("motes", True) and shot.set.name in INDOOR and not any(d["name"] == "motes" for d in out):
         out.append({"name": "motes", "amt": 0.75, "auto": True})
@@ -99,6 +106,11 @@ def auto(spec, idx, n):
         out.append({"name": "flash", "t": 0.25, "dur": 1.1, "amt": 0.55})
     if idx == n - 1 and not spec.get("turn"):
         out.append({"name": "embers", "amt": 0.6})
+    # owner 2026-12-21 ("törhet szét valami darabokra"): the loss line breaks the picture like glass into the cut
+    nar = str(spec.get("narration", "")).lower()
+    if (not spec.get("turn") and 0 < idx < n - 1
+            and re.search(r"\b(gone|too late|never came|lost (him|her|it|them|everything)|broke|died|left us)\b", nar)):
+        out.append({"name": "glass_break", "t": -1.05, "dur": 1.0, "at": [540, 820]})
     out = [d for d in out if d["name"] not in have]
     if out:
         spec["vfx"] = list(spec.get("vfx") or []) + out
@@ -106,6 +118,8 @@ def auto(spec, idx, n):
 
 def _u(d, t, dur_default):
     t0 = float(d.get("t", 0.0))
+    if t0 < 0 and d.get("_end") is not None:
+        t0 = float(d["_end"]) + t0
     dur = float(d.get("dur", dur_default))
     return (t - t0) / max(0.05, dur), t0, dur
 
@@ -129,6 +143,8 @@ def world(F, c, g, shot, t, drawn):
             _ash(c, g, d, t, box)
         elif nm == "glow_up":
             _halo(c, g, d, t, box)
+        elif nm == "shatter":
+            _shatter(c, g, shot, a, d, t)
 
 
 def actor_alpha(shot, a, t):
@@ -138,6 +154,8 @@ def actor_alpha(shot, a, t):
         if d["name"] == "disintegrate" and d.get("actor") == a.id:
             u, _, _ = _u(d, t, 2.0)
             k = min(k, 1.0 - smoothstep(0.05, 0.75, u))
+        elif d["name"] == "shatter" and d.get("actor") == a.id and t >= float(d.get("t", 0.0)) + SH_CRACK:
+            k = 0.0
     return k
 
 
@@ -348,7 +366,7 @@ def _rgb(surf):
 def post(surf, shot, t):
     for d in entries(shot):
         nm = d["name"]
-        u, t0, dur = _u(d, t, {"light_leak": 1.4, "film_burn": 0.9, "flash": 1.2, "glitch": 0.6, "frost": 2.0}.get(nm, 1.0))
+        u, t0, dur = _u(d, t, {"light_leak": 1.4, "film_burn": 0.9, "flash": 1.2, "glitch": 0.6, "frost": 2.0, "glass_break": 1.6}.get(nm, 1.0))
         if u < 0 or u > 1:
             if nm == "frost" and u > 1 and d.get("hold", True):
                 u = 1.0
@@ -365,6 +383,8 @@ def post(surf, shot, t):
             _glitch(surf, t, u, amt)
         elif nm == "frost":
             _frost(surf, u, amt)
+        elif nm == "glass_break":
+            _glass(surf, d, t)
 
 
 def _leak(surf, u, amt, seed=1.0):
@@ -462,3 +482,166 @@ def _frost(surf, u, amt):
             c.move_to(x, y)
             c.line_to(x + math.cos(ang) * r, y + math.sin(ang) * r)
         c.stroke()
+
+
+# ------------------------------------------------------------------ shatter (owner 2026-12-21: "nyugodtan törhet szét
+# valami darabokra"): the figure as it was at the blow, cut into shards; first the cracks run over it, then the
+# pieces fly apart, spin, fall with gravity, bounce once and lie on the floor, fading at the end.
+SH_CRACK = 0.28
+
+
+def _shards(box, n_x, n_y, seed):
+    """a jittered grid of quads over the box, each cut in two triangles = irregular shards"""
+    x0, y0, x1, y1 = box
+    w, h = (x1 - x0) / n_x, (y1 - y0) / n_y
+    P = {}
+    for i in range(n_x + 1):
+        for j in range(n_y + 1):
+            jx = 0 if i in (0, n_x) else (rand(i * 31 + j, seed) - 0.5) * 0.7 * w
+            jy = 0 if j in (0, n_y) else (rand(i * 17 + j, seed + 3) - 0.5) * 0.7 * h
+            P[i, j] = (x0 + i * w + jx, y0 + j * h + jy)
+    out = []
+    for i in range(n_x):
+        for j in range(n_y):
+            a, b, c, d = P[i, j], P[i + 1, j], P[i + 1, j + 1], P[i, j + 1]
+            if rand(i * 7 + j, seed + 5) < 0.5:
+                out += [(a, b, c), (a, c, d)]
+            else:
+                out += [(a, b, d), (b, c, d)]
+    return out
+
+
+def _shatter(c, g, shot, a, d, t):
+    t0 = float(d.get("t", 0.0))
+    dt = t - t0
+    if dt < 0 or dt > float(d.get("dur", 3.2)):
+        return
+    box = _actor_box(a, t0)
+    if box is None:
+        return
+    x0, y0, x1, y1 = box
+    side = -1.0 if float(d.get("from", -a.spec.get("f", 1))) < 0 else 1.0
+    hit = (x0 + (x1 - x0) * (0.5 - 0.3 * side), y0 + (y1 - y0) * 0.35)
+    ex = shot._extra(a, t0) if hasattr(shot, "_extra") else {}
+
+    def body(cc):
+        a.draw(cc, t0, glow=None, alpha=1.0, extra=dict(ex))
+
+    if dt < SH_CRACK:                                   # the cracks run out from the blow
+        k = dt / SH_CRACK
+        body(c)
+        c.set_line_width(2.4)
+        for i in range(9):
+            ang = 2 * math.pi * i / 9 + rand(i, 2.2)
+            L = (x1 - x0 + y1 - y0) * 0.45 * ease("quad_out", k) * (0.6 + 0.6 * rand(i, 4.4))
+            px, py = hit
+            c.move_to(px, py)
+            for s_ in range(4):
+                ang += (rand(i * 5 + s_, 7.7) - 0.5) * 0.9
+                px += math.cos(ang) * L / 4
+                py += math.sin(ang) * L / 4
+                c.line_to(px, py)
+            c.set_source_rgba(0.12, 0.08, 0.06, 0.85); c.stroke()
+        g.arc(hit[0], hit[1], 60 + 80 * k, 0, 2 * math.pi); g.set_source_rgba(1, 0.9, 0.7, 0.5 * (1 - k)); g.fill()
+        return
+    T = dt - SH_CRACK
+    floor = y1
+    fade = 1.0 - smoothstep(float(d.get("dur", 3.2)) - SH_CRACK - 0.8, float(d.get("dur", 3.2)) - SH_CRACK, T)
+    amt = float(d.get("amt", 1.0))
+    for i, tri in enumerate(_shards(box, 4, 7, 3.3)):
+        cx = sum(p[0] for p in tri) / 3
+        cy = sum(p[1] for p in tri) / 3
+        dx, dy = cx - hit[0], cy - hit[1]
+        dist = math.hypot(dx, dy) + 1.0
+        sp = (380 + 520 * rand(i, 1.1)) * amt * (0.6 + 0.4 * (1 - min(1.0, dist / 300)))
+        vx = dx / dist * sp - side * 140 * rand(i, 2.7)
+        vy = dy / dist * sp * 0.7 - (260 + 280 * rand(i, 3.9)) * amt
+        G = 2300.0
+        x = vx * T
+        y = vy * T + 0.5 * G * T * T
+        rot = (rand(i, 5.5) - 0.5) * 9 * T
+        # the floor: a piece lands, bounces once low, slides to a stop
+        low = floor - cy - 6 - 6 * rand(i, 8.8)
+        if y > low:
+            # time of landing
+            disc = vy * vy + 2 * G * low
+            tl = (-vy + math.sqrt(max(0.0, disc))) / G
+            vland = vy + G * tl
+            tb = T - tl
+            vb = -0.28 * vland
+            yb = vb * tb + 0.5 * G * tb * tb
+            if yb > 0 or tb > 2 * abs(vb) / G:
+                yb = 0.0
+            slide = vx * tl + vx * 0.35 * (1 - math.exp(-tb * 3)) / 3
+            x = slide
+            y = low + yb
+            rot = (rand(i, 5.5) - 0.5) * 9 * tl + (rand(i, 6.6) - 0.5) * 2 * (1 - math.exp(-tb * 3))
+        c.save()
+        c.translate(cx + x, cy + y); c.rotate(rot); c.translate(-cx, -cy)
+        c.move_to(*tri[0]); c.line_to(*tri[1]); c.line_to(*tri[2]); c.close_path()
+        c.clip_preserve()
+        c.push_group()
+        body(c)
+        c.pop_group_to_source(); c.paint_with_alpha(fade)
+        c.set_source_rgba(1.0, 0.95, 0.85, 0.5 * fade); c.set_line_width(1.6); c.stroke()     # a lit edge
+        c.restore()
+
+
+def _glass(surf, d, t):
+    """the picture breaks like a pane of glass: cracks from the hit, then the shards drop and spin away"""
+    u_t = t - float(d.get("t", 0.0))
+    dur = float(d.get("dur", 1.6))
+    if u_t < 0 or u_t > dur:
+        return
+    at = d.get("at") or [W / 2, H * 0.45]
+    hx, hy = float(at[0]), float(at[1])
+    src = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    cs = cairo.Context(src); cs.set_source_surface(surf, 0, 0); cs.paint()
+    c = cairo.Context(surf)
+    crack = 0.22
+    # shards: rings around the hit, cut by radial cracks
+    rings = [0, 90, 220, 400, 650, 1000, 1500, 2300]
+    nang = 11
+    angs = [2 * math.pi * k / nang + 0.35 * (rand(k, 9.1) - 0.5) for k in range(nang)]
+    if u_t < crack:
+        k = u_t / crack
+        c.set_line_width(3.0)
+        for a_ in angs:
+            c.move_to(hx, hy)
+            L = 2300 * ease("quad_out", k)
+            c.line_to(hx + math.cos(a_) * L, hy + math.sin(a_) * L)
+        for r_ in rings[1:4]:
+            if r_ < 2300 * k:
+                c.new_sub_path()
+                c.arc(hx, hy, r_, 0, 2 * math.pi)
+        c.set_source_rgba(1, 1, 1, 0.75); c.stroke()
+        rg = cairo.RadialGradient(hx, hy, 0, hx, hy, 260)
+        rg.add_color_stop_rgba(0, 1, 1, 1, 0.8 * (1 - k)); rg.add_color_stop_rgba(1, 1, 1, 1, 0)
+        c.set_source(rg); c.paint()
+        return
+    T = u_t - crack
+    c.set_source_rgb(0, 0, 0); c.paint()
+    idx = 0
+    for ri in range(len(rings) - 1):
+        for k in range(nang):
+            a0, a1 = angs[k], angs[(k + 1) % nang] + (2 * math.pi if k == nang - 1 else 0)
+            r0, r1 = rings[ri], rings[ri + 1]
+            idx += 1
+            mid_a, mid_r = (a0 + a1) / 2, (r0 + r1) / 2
+            cx, cy = hx + math.cos(mid_a) * mid_r, hy + math.sin(mid_a) * mid_r
+            delay = 0.05 * ri + 0.1 * rand(idx, 3.3)
+            tt = max(0.0, T - delay)
+            vx = math.cos(mid_a) * (120 + 220 * rand(idx, 1.4))
+            vy = -80 * rand(idx, 2.4)
+            dx, dy = vx * tt, vy * tt + 0.5 * 3200 * tt * tt
+            rot = (rand(idx, 5.1) - 0.5) * 3.0 * tt
+            c.save()
+            c.translate(cx + dx, cy + dy); c.rotate(rot); c.translate(-cx, -cy)
+            c.move_to(hx + math.cos(a0) * r0, hy + math.sin(a0) * r0)
+            c.arc(hx, hy, r1, a0, a1)
+            c.arc_negative(hx, hy, max(0.5, r0), a1, a0)
+            c.close_path()
+            c.clip_preserve()
+            c.set_source_surface(src, 0, 0); c.paint()
+            c.set_source_rgba(1, 1, 1, 0.35); c.set_line_width(2.5); c.stroke()
+            c.restore()

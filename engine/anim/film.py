@@ -139,6 +139,10 @@ class Shot:
                     item.setdefault("rest", list(sp["rest"]))
                 if sp.get("desk"):
                     item.setdefault("desk", list(sp["desk"]))
+                if sp.get("style") and item.get("style") in (None, "idle"):
+                    item["style"] = sp["style"]        # the car's driver seat: hands on the wheel ("drive")
+                if sp.get("car"):
+                    item["car"] = True
                 if sp.get("front"):
                     a["in_chair"] = nm
                 if sp.get("f"):
@@ -1387,6 +1391,10 @@ class Film:
                         audio.play(foley, T, "cough", 0.9, seed=int(data.get("variant", 0)))
                     elif name == "place":
                         audio.play(foley, T, "place", 0.30, seed=te)
+                    elif name == "bounce":                  # a ball hitting the floor
+                        audio.play(foley, T, "thud", 0.22, seed=te)
+                    elif name == "whoosh_s":                # a throw
+                        audio.play(foley, T, "whoosh", 0.18, seed=te)
                     elif name == "grab":
                         audio.play(foley, T, "step_soft", 0.2, seed=te)
             # transitions

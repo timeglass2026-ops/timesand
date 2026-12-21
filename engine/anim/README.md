@@ -272,3 +272,18 @@ No opener, no narration; every shot has "dur". `SplitShot` (film.py): shot `"spl
 shots and lays their middle bands one above the other with a gold rule; `"labels"`. Text items `{"say": ..., "at":
 actor}` = speech bubble over the head (text.bubble). vfx `"words"` = words fly at a figure and pile up. `year` with
 size >= 60 gets a dark art deco plate.
+
+
+## Motion + breaking (owner 2026-12-21: "rendesen legyen leanimálva minden ... csinálják is ... törhet szét")
+- Walk / run: the stride scales with the asked "speed" (slow = short quick steps, not slow-motion giant strides).
+- "turn" and any facing change: the body narrows through side-on instead of flipping.
+- Ball play (acts.Ball): "dribble", "toss" (open ended), "kick" ("to": x; the ball flies, bounces, rolls, stays),
+  "throw" ("to": x or [x, y], "caught": true), "catch" (the ball arrives at the start, pulled to the chest).
+  The ball has gravity, squash on the floor, spin, a contact shadow; bounces are heard.
+- Car: seat "driver" = hands on the wheel, the wheel turns (acts.car_motion), the whole car and both seats
+  ride the road (bounce + bumps).
+- vfx "shatter" (+actor): the figure cracks and breaks into shards that fall and settle; "glass_break": the whole
+  picture breaks like glass ("t" negative = from the shot's end). Auto: a loss line ("gone", "too late",
+  "broke", "died"...) breaks the picture into the cut.
+- Sounds (owner picked 2026-12-21): cough = K3 (real CC0 recording, sfx/cough-cc0.ogg, 0.84x deeper),
+  cigar = S3 (one long calm pull + slow exhale).
