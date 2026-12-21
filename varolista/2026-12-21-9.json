@@ -305,7 +305,7 @@
        {
         "t": "v1-0.9",
         "do": "reach",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      }
@@ -326,7 +326,7 @@
         1700,
         1200
        ],
-       1.0,
+       1,
        "sine_inout"
       ]
      ]
@@ -427,7 +427,7 @@
         1800,
         1180
        ],
-       1.0
+       1
       ],
       [
        "d",
@@ -608,7 +608,7 @@
     },
     "sfx": [
      [
-      0.0,
+      0,
       "whoosh",
       0.3
      ]
@@ -1063,7 +1063,7 @@
    "hook": true,
    "turn": false,
    "i": 0,
-   "start": 0.0,
+   "start": 0,
    "end": 3.68
   },
   {
@@ -1181,7 +1181,7 @@
  "drop_at": 18.18,
  "key": "2026-12-21-9",
  "version": 1,
- "status": "pending",
+ "status": "ok_req",
  "created": "2026-12-21T05:02:34",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v1.mp4",
  "video_sha": "6452dda0ef563a0e551c78aabf3564a1036229b3",
@@ -1191,5 +1191,5 @@
   "facebook": "What if you opened a car dealership?\n\nGrandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\nWho taught you this?\n\n#business #sidehustle #cars",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T05:03:17"
+ "updated": "2026-12-21T08:14:38"
 }
