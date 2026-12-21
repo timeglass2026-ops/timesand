@@ -13,6 +13,7 @@
  "biz": "cars",
  "tema": "penz",
  "otlet": "sajat",
+ "elsobbseg": true,
  "fejlesztes": "owner 2026-12-21: new BIZ format - Grandpa pitches businesses to the kid (car dealership first); new set lot/cars",
  "note": "P\u00e9lda: 1 haszn\u00e1lt aut\u00f3 $6,000 aukci\u00f3n, fel\u00faj\u00edtva $8,500-\u00e9rt eladva = ~$2,000 brutt\u00f3; havi 40 aut\u00f3 x $2,000 = $80,000 brutt\u00f3 (p\u00e9lda, nem \u00edg\u00e9ret). A keresked\u00e9sek f\u0151 nyeres\u00e9ge a szerviz (Fortune 2026-08).",
  "script": {
@@ -271,7 +272,7 @@
      "type": "bubble",
      "dur": 0.9
     },
-    "narration": "Start small. One used car. Six grand at auction.",
+    "narration": "Start small. One used car. Six grand.",
     "sub_gold": [
      "One",
      "Six"
@@ -314,18 +315,18 @@
       [
        0,
        [
-        1450,
-        1120
+        1250,
+        1180
        ],
-       0.92
+       1.05
       ],
       [
        "d",
        [
-        1750,
-        1130
+        1700,
+        1200
        ],
-       0.88,
+       1.0,
        "sine_inout"
       ]
      ]
@@ -364,7 +365,7 @@
       ]
      ]
     },
-    "narration": "Clean it. Fix it. Sell it for eight and a half.",
+    "narration": "Fix it up. Sell it for eight and a half.",
     "sub_gold": [
      "eight"
     ],
@@ -423,18 +424,18 @@
       [
        0,
        [
-        1900,
-        1120
+        1800,
+        1180
        ],
-       0.9
+       1.0
       ],
       [
        "d",
        [
-        2050,
-        1130
+        1950,
+        1180
        ],
-       0.98
+       1.15
       ]
      ],
      "shake": [
@@ -506,18 +507,18 @@
       [
        0,
        [
-        1650,
-        1080
+        1600,
+        1100
        ],
-       1.1
+       1.35
       ],
       [
        "d",
        [
-        1700,
-        1100
+        1600,
+        1120
        ],
-       1.0
+       1.2
       ]
      ]
     },
@@ -630,7 +631,7 @@
      "neon": "gold",
      "time": "night"
     },
-    "narration": "The car leaves once. The service brings them back for years.",
+    "narration": "The car leaves once. Service brings them back for years.",
     "sub_gold": [
      "once.",
      "years."
@@ -742,7 +743,7 @@
       ]
      ]
     },
-    "narration": "Forty cars a month, two grand each. Eighty thousand.",
+    "narration": "Forty cars a month. Eighty grand.",
     "sub_gold": [
      "Forty",
      "Eighty"
@@ -834,9 +835,9 @@
      "type": "unbubble",
      "dur": 0.85
     },
-    "narration": "Everybody needs a car, kid. Be the one selling it.",
+    "narration": "Everybody needs a car, kid. Sell them.",
     "sub_gold": [
-     "selling"
+     "Sell"
     ],
     "actors": [
      {
@@ -1043,6 +1044,5 @@
     ]
    }
   ]
- },
- "elsobbseg": true
+ }
 }
