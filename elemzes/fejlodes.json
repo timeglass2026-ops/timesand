@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-22 12:30 UTC",
+ "updated": "2026-12-22 19:15 UTC",
  "compare_at_hours": 48,
  "videos": [
   {
    "key": "2026-11-29-7",
    "title": "She shouted: did you see?",
    "posted_at": "2026-11-30T07:50:15",
-   "age_h": 533,
+   "age_h": 539,
    "format": "long",
    "kind": "long",
    "seconds": 48,
    "title_shape": "question",
    "topic": "kids",
    "views": 1299,
-   "v48": 117,
+   "v48": 116,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 46,
@@ -28,7 +28,7 @@
    "key": "2026-11-29-8",
    "title": "A coffee a day. Or $89,000.",
    "posted_at": "2026-11-30T12:34:31",
-   "age_h": 528,
+   "age_h": 535,
    "format": "long",
    "kind": "long",
    "seconds": 47,
@@ -49,7 +49,7 @@
      "retention"
     ],
     "reasons": [
-     "0 nézés 48 óra alatt (becslés), az előző 1 medián 117: 0.0x",
+     "0 nézés 48 óra alatt (becslés), az előző 1 medián 116: 0.0x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 0% (előtte 46%, -46)",
      "ami más volt: új címforma (two_beat)"
@@ -61,27 +61,27 @@
    "key": "2026-11-30-13",
    "title": "Same raise. Two futures.",
    "posted_at": "2026-11-30T19:33:08",
-   "age_h": 521,
+   "age_h": 528,
    "format": "mono",
    "kind": "compare",
    "seconds": 25,
    "title_shape": "two_beat",
    "topic": "money",
    "views": 594,
-   "v48": 55,
+   "v48": 54,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 52,
    "youtube_id": "XWTrrM6ZsvY",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 0.94,
+    "ratio": 0.93,
     "good": [
      "retention"
     ],
     "bad": [],
     "reasons": [
-     "55 nézés 48 óra alatt (becslés), az előző 2 medián 58: 0.94x",
+     "54 nézés 48 óra alatt (becslés), az előző 2 medián 58: 0.93x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 52% (előtte 23%, +29)",
      "ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 48 mp)"
@@ -93,28 +93,28 @@
    "key": "2026-11-30-9",
    "title": "Same 2 hours. Two lives.",
    "posted_at": "2026-12-01T12:35:54",
-   "age_h": 504,
+   "age_h": 511,
    "format": "mono",
    "kind": "compare",
    "seconds": 25,
    "title_shape": "two_beat",
    "topic": "phone",
    "views": 1500,
-   "v48": 143,
+   "v48": 141,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 52,
    "youtube_id": "dOF-_UTuHAs",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 2.6,
+    "ratio": 2.61,
     "good": [
      "reach",
      "retention"
     ],
     "bad": [],
     "reasons": [
-     "143 nézés 48 óra alatt (becslés), az előző 3 medián 55: 2.6x",
+     "141 nézés 48 óra alatt (becslés), az előző 3 medián 54: 2.61x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 52% (előtte 46%, +6)",
      "ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 47 mp)"
@@ -126,28 +126,28 @@
    "key": "2026-11-29-11",
    "title": "Four people, four screens",
    "posted_at": "2026-12-01T20:04:45",
-   "age_h": 496,
+   "age_h": 503,
    "format": "long",
    "kind": "long",
    "seconds": 48,
    "title_shape": "number",
    "topic": "parents_grandparents",
    "views": 193,
-   "v48": 19,
+   "v48": 18,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 37,
    "youtube_id": "fTw-cgI_lyY",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.22,
+    "ratio": 0.21,
     "good": [],
     "bad": [
      "reach",
      "retention"
     ],
     "reasons": [
-     "19 nézés 48 óra alatt (becslés), az előző 4 medián 86: 0.22x",
+     "18 nézés 48 óra alatt (becslés), az előző 4 medián 85: 0.21x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 37% (előtte 49%, -12)",
      "ami más volt: hosszabb (48 mp vs 36 mp), új címforma (number)"
@@ -159,14 +159,14 @@
    "key": "2026-11-30-10",
    "title": "He said next weekend. Every weekend.",
    "posted_at": "2026-12-02T13:14:11",
-   "age_h": 479,
+   "age_h": 486,
    "format": "mono",
    "kind": "compare",
    "seconds": 38,
    "title_shape": "two_beat",
    "topic": "kids",
    "views": 368,
-   "v48": 37,
+   "v48": 36,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 49,
@@ -179,7 +179,7 @@
      "reach"
     ],
     "reasons": [
-     "37 nézés 48 óra alatt (becslés), az előző 5 medián 55: 0.67x",
+     "36 nézés 48 óra alatt (becslés), az előző 5 medián 54: 0.67x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 49% (előtte 46%, +3)",
      "ami más volt: más formátum (MONO verseny), rövidebb (38 mp vs 47 mp)"
@@ -191,28 +191,28 @@
    "key": "2026-11-30-11",
    "title": "10 minutes at bedtime. Who wins?",
    "posted_at": "2026-12-02T19:34:23",
-   "age_h": 473,
+   "age_h": 480,
    "format": "mono",
    "kind": "compare",
    "seconds": 25,
    "title_shape": "question",
    "topic": "kids",
    "views": 1130,
-   "v48": 115,
+   "v48": 113,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 54,
    "youtube_id": "vEeWDNWe_T0",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 3.11,
+    "ratio": 3.14,
     "good": [
      "reach",
      "retention"
     ],
     "bad": [],
     "reasons": [
-     "115 nézés 48 óra alatt (becslés), az előző 5 medián 37: 3.11x",
+     "113 nézés 48 óra alatt (becslés), az előző 5 medián 36: 3.14x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 54% (előtte 49%, +5)",
      "ami más volt: rövidebb (25 mp vs 38 mp), új címforma (question)"
@@ -224,7 +224,7 @@
    "key": "2026-12-01-6",
    "title": "A janitor left $8 million. Nobody knew.",
    "posted_at": "2026-12-03T13:09:15",
-   "age_h": 455,
+   "age_h": 462,
    "format": "legend",
    "kind": "legend",
    "seconds": 60,
@@ -244,7 +244,7 @@
      "reach"
     ],
     "reasons": [
-     "6 nézés 48 óra alatt (becslés), az előző 5 medián 55: 0.11x",
+     "6 nézés 48 óra alatt (becslés), az előző 5 medián 54: 0.11x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 56% (előtte 52%, +4)",
      "ami más volt: más formátum (LEGENDA), hosszabb (60 mp vs 25 mp)"
@@ -256,28 +256,28 @@
    "key": "2026-12-02-11",
    "title": "Same pay. One new phone every year.",
    "posted_at": "2026-12-03T20:18:44",
-   "age_h": 448,
+   "age_h": 455,
    "format": "house",
    "kind": "compare",
    "seconds": 41,
    "title_shape": "two_beat",
    "topic": "money",
    "views": 2113,
-   "v48": 226,
+   "v48": 223,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 57,
    "youtube_id": "_fSq52ks1YA",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 6.11,
+    "ratio": 6.19,
     "good": [
      "reach",
      "retention"
     ],
     "bad": [],
     "reasons": [
-     "226 nézés 48 óra alatt (becslés), az előző 5 medián 37: 6.11x",
+     "223 nézés 48 óra alatt (becslés), az előző 5 medián 36: 6.19x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 57% (előtte 52%, +5)",
      "ami más volt: más formátum (HÁZ)"
@@ -289,21 +289,21 @@
    "key": "2026-12-02-12",
    "title": "Same evenings. 3 hours. Two different dads.",
    "posted_at": "2026-12-04T12:51:48",
-   "age_h": 432,
+   "age_h": 438,
    "format": "house",
    "kind": "compare",
    "seconds": 41,
    "title_shape": "two_beat",
    "topic": "parents_grandparents",
    "views": 1298,
-   "v48": 144,
+   "v48": 142,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 46,
    "youtube_id": "Q7xTlc5ak3M",
    "lesson": {
     "verdict": "vegyes",
-    "ratio": 3.89,
+    "ratio": 3.94,
     "good": [
      "reach"
     ],
@@ -311,7 +311,7 @@
      "retention"
     ],
     "reasons": [
-     "144 nézés 48 óra alatt (becslés), az előző 5 medián 37: 3.89x",
+     "142 nézés 48 óra alatt (becslés), az előző 5 medián 36: 3.94x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 46% (előtte 54%, -8)",
      "ami más volt: más formátum (HÁZ)"
@@ -323,27 +323,27 @@
    "key": "2026-12-01-5",
    "title": "What if your kid says \"later\" back?",
    "posted_at": "2026-12-04T19:34:34",
-   "age_h": 425,
+   "age_h": 432,
    "format": "drama",
    "kind": "drama",
    "seconds": 44,
    "title_shape": "what_if",
    "topic": "kids",
    "views": 1339,
-   "v48": 151,
+   "v48": 149,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 58,
    "youtube_id": "13EZqpeVDQk",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 1.31,
+    "ratio": 1.32,
     "good": [
      "reach"
     ],
     "bad": [],
     "reasons": [
-     "151 nézés 48 óra alatt (becslés), az előző 5 medián 115: 1.31x",
+     "149 nézés 48 óra alatt (becslés), az előző 5 medián 113: 1.32x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 58% (előtte 54%, +4)",
      "ami más volt: más formátum (DRÁMA), új címforma (what_if)"
@@ -355,25 +355,25 @@
    "key": "2026-11-30-12",
    "title": "One hour of overtime. Every day.",
    "posted_at": "2026-12-05T12:39:08",
-   "age_h": 408,
+   "age_h": 415,
    "format": "mono",
    "kind": "compare",
    "seconds": 25,
    "title_shape": "number",
    "topic": "work_life",
    "views": 1316,
-   "v48": 155,
+   "v48": 152,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 56,
    "youtube_id": "8sVQd4au1R4",
    "lesson": {
     "verdict": "hasonló",
-    "ratio": 1.08,
+    "ratio": 1.07,
     "good": [],
     "bad": [],
     "reasons": [
-     "155 nézés 48 óra alatt (becslés), az előző 5 medián 144: 1.08x",
+     "152 nézés 48 óra alatt (becslés), az előző 5 medián 142: 1.07x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 56% (előtte 56%, +0)",
      "ami más volt: más formátum (MONO verseny), rövidebb (25 mp vs 41 mp), új címforma (number)"
@@ -385,14 +385,14 @@
    "key": "2026-12-02-4",
    "title": "Your phone will take 8 years",
    "posted_at": "2026-12-05T20:16:17",
-   "age_h": 400,
+   "age_h": 407,
    "format": "pulse",
    "kind": "short",
    "seconds": 19,
    "title_shape": "statement",
    "topic": "phone",
    "views": 973,
-   "v48": 117,
+   "v48": 115,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 65,
@@ -407,7 +407,7 @@
      "reach"
     ],
     "reasons": [
-     "117 nézés 48 óra alatt (becslés), az előző 5 medián 151: 0.77x",
+     "115 nézés 48 óra alatt (becslés), az előző 5 medián 149: 0.77x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 65% (előtte 56%, +9)",
      "ami más volt: más formátum (PULSE), rövidebb (19 mp vs 41 mp), új címforma (statement)"
@@ -419,21 +419,21 @@
    "key": "2026-12-04-3",
    "title": "40 visits left. Count again.",
    "posted_at": "2026-12-06T13:11:52",
-   "age_h": 383,
+   "age_h": 390,
    "format": "pulse",
    "kind": "short",
    "seconds": 18,
    "title_shape": "number",
    "topic": "parents_grandparents",
    "views": 900,
-   "v48": 113,
+   "v48": 111,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 66,
    "youtube_id": "tooJHIu_OZM",
    "lesson": {
     "verdict": "vegyes",
-    "ratio": 0.75,
+    "ratio": 0.74,
     "good": [
      "retention"
     ],
@@ -441,7 +441,7 @@
      "reach"
     ],
     "reasons": [
-     "113 nézés 48 óra alatt (becslés), az előző 5 medián 151: 0.75x",
+     "111 nézés 48 óra alatt (becslés), az előző 5 medián 149: 0.74x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 66% (előtte 57%, +9)",
      "ami más volt: más formátum (PULSE), rövidebb (18 mp vs 41 mp)"
@@ -453,27 +453,27 @@
    "key": "2026-12-04-4",
    "title": "A CEO quit his job. Because of a list.",
    "posted_at": "2026-12-06T20:00:34",
-   "age_h": 377,
+   "age_h": 383,
    "format": "drama",
    "kind": "drama",
    "seconds": 42,
    "title_shape": "two_beat",
    "topic": "kids",
    "views": 1153,
-   "v48": 147,
+   "v48": 144,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 42,
    "youtube_id": "zQ_YeWYb5Uc",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 1.02,
+    "ratio": 1.01,
     "good": [],
     "bad": [
      "retention"
     ],
     "reasons": [
-     "147 nézés 48 óra alatt (becslés), az előző 5 medián 144: 1.02x",
+     "144 nézés 48 óra alatt (becslés), az előző 5 medián 142: 1.01x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 42% (előtte 58%, -16)",
      "ami más volt: más formátum (DRÁMA), hosszabb (42 mp vs 25 mp)"
@@ -485,28 +485,28 @@
    "key": "2026-12-06-1",
    "title": "2,920 bedtime stories. Then never again.",
    "posted_at": "2026-12-07T12:55:27",
-   "age_h": 360,
+   "age_h": 366,
    "format": "pulse",
    "kind": "short",
    "seconds": 18,
    "title_shape": "number",
    "topic": "kids",
    "views": 446,
-   "v48": 60,
+   "v48": 58,
    "estimate": true,
    "stayed": 100,
    "avg_pct": 50,
    "youtube_id": "xCU-Hk3ZHkw",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.41,
+    "ratio": 0.4,
     "good": [],
     "bad": [
      "reach",
      "retention"
     ],
     "reasons": [
-     "60 nézés 48 óra alatt (becslés), az előző 5 medián 147: 0.41x",
+     "58 nézés 48 óra alatt (becslés), az előző 5 medián 144: 0.4x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 50% (előtte 58%, -8)",
      "ami más volt: más formátum (PULSE), rövidebb (18 mp vs 25 mp)"
@@ -518,7 +518,7 @@
    "key": "2026-12-06-2",
    "title": "Started at 65 - the Colonel's second life",
    "posted_at": "2026-12-07T20:52:53",
-   "age_h": 352,
+   "age_h": 358,
    "format": "legend",
    "kind": "legend",
    "seconds": 43,
@@ -539,7 +539,7 @@
      "retention"
     ],
     "reasons": [
-     "7 nézés 48 óra alatt (becslés), az előző 5 medián 117: 0.06x",
+     "7 nézés 48 óra alatt (becslés), az előző 5 medián 115: 0.06x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 33% (előtte 56%, -23)",
      "ami más volt: más formátum (LEGENDA), hosszabb (43 mp vs 19 mp), új címforma (dash)"
@@ -551,7 +551,7 @@
    "key": "2026-12-03-25",
    "title": "He threw his first novel in the trash.",
    "posted_at": "2026-12-08T13:14:14",
-   "age_h": 335,
+   "age_h": 342,
    "format": "legend",
    "kind": "legend",
    "seconds": 41,
@@ -565,14 +565,14 @@
    "youtube_id": "NIT-K6lh6tU",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.39,
+    "ratio": 0.4,
     "good": [],
     "bad": [
      "reach",
      "retention"
     ],
     "reasons": [
-     "44 nézés 48 óra alatt, az előző 5 medián 113: 0.39x",
+     "44 nézés 48 óra alatt, az előző 5 medián 111: 0.4x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 25% (előtte 50%, -25)",
      "ami más volt: más formátum (LEGENDA), hosszabb (41 mp vs 19 mp)"
@@ -584,7 +584,7 @@
    "key": "2026-12-03-26",
    "title": "Two grandsons. Same grandpa. Who wins?",
    "posted_at": "2026-12-09T08:55:26",
-   "age_h": 316,
+   "age_h": 322,
    "format": "mono",
    "kind": "compare",
    "seconds": 22,
@@ -598,14 +598,14 @@
    "youtube_id": "CRKjTbSTSRY",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 16.7,
+    "ratio": 17.28,
     "good": [
      "reach",
      "retention"
     ],
     "bad": [],
     "reasons": [
-     "1,002 nézés 48 óra alatt, az előző 5 medián 60: 16.7x",
+     "1,002 nézés 48 óra alatt, az előző 5 medián 58: 17.28x",
      "átlag végignézés: 59% (előtte 42%, +17)",
      "ami más volt: más formátum (MONO verseny), rövidebb (22 mp vs 41 mp), új címforma (question)"
     ],
@@ -616,7 +616,7 @@
    "key": "2026-12-03-27",
    "title": "Nearly broke. He said no to a fortune.",
    "posted_at": "2026-12-09T12:59:59",
-   "age_h": 312,
+   "age_h": 318,
    "format": "legend",
    "kind": "legend",
    "seconds": 39,
@@ -630,7 +630,7 @@
    "youtube_id": "30dzAP6tK6A",
    "lesson": {
     "verdict": "vegyes",
-    "ratio": 1.85,
+    "ratio": 1.91,
     "good": [
      "reach"
     ],
@@ -638,7 +638,7 @@
      "retention"
     ],
     "reasons": [
-     "111 nézés 48 óra alatt, az előző 5 medián 60: 1.85x",
+     "111 nézés 48 óra alatt, az előző 5 medián 58: 1.91x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 35% (előtte 42%, -7)"
     ],
@@ -649,7 +649,7 @@
    "key": "2026-12-03-29",
    "title": "Henry Ford's first two car companies failed",
    "posted_at": "2026-12-10T14:48:01",
-   "age_h": 286,
+   "age_h": 292,
    "format": "legend",
    "kind": "legend",
    "seconds": 51,
@@ -663,14 +663,14 @@
    "youtube_id": "LvN95M3IXHU",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 1.45,
+    "ratio": 1.5,
     "good": [
      "reach",
      "retention"
     ],
     "bad": [],
     "reasons": [
-     "87 nézés 48 óra alatt, az előző 5 medián 60: 1.45x",
+     "87 nézés 48 óra alatt, az előző 5 medián 58: 1.5x",
      "ottmaradt az elején: 100% (előtte medián 100%, +0)",
      "átlag végignézés: 45% (előtte 35%, +10)",
      "ami más volt: hosszabb (51 mp vs 39 mp)"
@@ -682,7 +682,7 @@
    "key": "2026-12-03-24",
    "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
    "posted_at": "2026-12-10T23:12:24",
-   "age_h": 277,
+   "age_h": 284,
    "format": "house",
    "kind": "compare",
    "seconds": 30,
@@ -715,7 +715,7 @@
    "key": "2026-12-03-28",
    "title": "$12,000 beat $38,400. Watch how.",
    "posted_at": "2026-12-11T15:02:17",
-   "age_h": 261,
+   "age_h": 268,
    "format": "mono",
    "kind": "compare",
    "seconds": 27,
@@ -748,7 +748,7 @@
    "key": "2026-12-09-7",
    "title": "You have about 4,000 weeks. Watch where they go.",
    "posted_at": "2026-12-11T22:55:35",
-   "age_h": 254,
+   "age_h": 260,
    "format": "escape",
    "kind": "short",
    "seconds": 33,
@@ -782,7 +782,7 @@
    "key": "2026-12-03-30",
    "title": "12 publishers said no. Number 13 said yes.",
    "posted_at": "2026-12-12T15:02:21",
-   "age_h": 237,
+   "age_h": 244,
    "format": "legend",
    "kind": "legend",
    "seconds": 47,
@@ -815,7 +815,7 @@
    "key": "2026-12-04-1",
    "title": "Why didn't the big rocks fit in the jar?",
    "posted_at": "2026-12-12T23:10:43",
-   "age_h": 229,
+   "age_h": 236,
    "format": "drama",
    "kind": "drama",
    "seconds": 42,
@@ -847,7 +847,7 @@
    "key": "2026-12-04-2",
    "title": "\"And then?\" The fisherman's question",
    "posted_at": "2026-12-13T15:15:12",
-   "age_h": 213,
+   "age_h": 220,
    "format": "drama",
    "kind": "drama",
    "seconds": 42,
@@ -879,7 +879,7 @@
    "key": "2026-12-07-1",
    "title": "One big reunion or 52 short calls?",
    "posted_at": "2026-12-14T00:56:41",
-   "age_h": 204,
+   "age_h": 210,
    "format": "mono",
    "kind": "compare",
    "seconds": 20,
@@ -911,7 +911,7 @@
    "key": "2026-12-07-2",
    "title": "Oprah at 22: pulled off the evening news",
    "posted_at": "2026-12-14T15:26:08",
-   "age_h": 189,
+   "age_h": 196,
    "format": "legend",
    "kind": "legend",
    "seconds": 50,
@@ -944,7 +944,7 @@
    "key": "2026-12-08-1",
    "title": "What if you asked your 80-year-old self?",
    "posted_at": "2026-12-14T23:57:09",
-   "age_h": 181,
+   "age_h": 187,
    "format": "legend",
    "kind": "legend",
    "seconds": 43,
@@ -976,7 +976,7 @@
    "key": "2026-12-15-10",
    "title": "Same paycheck in 1978. Who's the boss now?",
    "posted_at": "2026-12-15T14:45:34",
-   "age_h": 166,
+   "age_h": 173,
    "format": "film",
    "kind": "film",
    "seconds": 26,
@@ -1010,7 +1010,7 @@
    "key": "2026-12-15-6",
    "title": "What if one hour a night made you rich?",
    "posted_at": "2026-12-15T18:11:33",
-   "age_h": 162,
+   "age_h": 169,
    "format": "film",
    "kind": "film",
    "seconds": 32,
@@ -1042,7 +1042,7 @@
    "key": "2026-12-15-8",
    "title": "What If You Woke Up at 80 With All Your Memories?",
    "posted_at": "2026-12-15T20:39:22",
-   "age_h": 160,
+   "age_h": 167,
    "format": "film",
    "kind": "film",
    "seconds": 263,
@@ -1074,7 +1074,7 @@
    "key": "2026-12-15-4",
    "title": "41 years of Fridays. Best deal I ever made.",
    "posted_at": "2026-12-15T21:23:58",
-   "age_h": 159,
+   "age_h": 166,
    "format": "film",
    "kind": "film",
    "seconds": 28,
@@ -1107,7 +1107,7 @@
    "key": "2026-12-15-5",
    "title": "He asked to play. I said later.",
    "posted_at": "2026-12-16T14:11:33",
-   "age_h": 142,
+   "age_h": 149,
    "format": "film",
    "kind": "film",
    "seconds": 28,
@@ -1140,7 +1140,7 @@
    "key": "2026-12-15-12",
    "title": "How many calls does your dad have left?",
    "posted_at": "2026-12-16T21:21:26",
-   "age_h": 135,
+   "age_h": 142,
    "format": "film",
    "kind": "film",
    "seconds": 29,
@@ -1173,7 +1173,7 @@
    "key": "2026-12-15-9",
    "title": "What if your price is 8 hours a day?",
    "posted_at": "2026-12-17T14:16:46",
-   "age_h": 118,
+   "age_h": 125,
    "format": "film",
    "kind": "film",
    "seconds": 32,
@@ -1202,7 +1202,7 @@
    "key": "2026-12-15-14",
    "title": "Same $50 a week. Two brothers. 40 years.",
    "posted_at": "2026-12-17T22:03:23",
-   "age_h": 110,
+   "age_h": 117,
    "format": "film",
    "kind": "film",
    "seconds": 36,
@@ -1234,7 +1234,7 @@
    "key": "2026-12-15-11",
    "title": "Nobody bet on us. So we bet on each other.",
    "posted_at": "2026-12-18T13:54:10",
-   "age_h": 95,
+   "age_h": 101,
    "format": "rope",
    "kind": "rope",
    "seconds": 31,
@@ -1266,7 +1266,7 @@
    "key": "2026-12-15-15",
    "title": "POV: your dad says you'll never make it",
    "posted_at": "2026-12-18T21:17:33",
-   "age_h": 87,
+   "age_h": 94,
    "format": "rope",
    "kind": "rope",
    "seconds": 35,
@@ -1298,7 +1298,7 @@
    "key": "2026-12-15-16",
    "title": "Phone, Later, Excuses - watch who falls first",
    "posted_at": "2026-12-19T14:06:28",
-   "age_h": 70,
+   "age_h": 77,
    "format": "rope",
    "kind": "rope",
    "seconds": 30,
@@ -1328,7 +1328,7 @@
    "key": "2026-12-15-17",
    "title": "Fired at 30. Watch what he built.",
    "posted_at": "2026-12-19T21:06:24",
-   "age_h": 63,
+   "age_h": 70,
    "format": "rope",
    "kind": "rope",
    "seconds": 36,
@@ -1352,57 +1352,106 @@
     ],
     "writer": "Average: rope 36 s, title shape two_beat, topic work_life."
    }
+  },
+  {
+   "key": "2026-12-21-1",
+   "title": "What if your kid stops asking?",
+   "posted_at": "2026-12-21T17:42:50",
+   "age_h": 26,
+   "format": "film",
+   "kind": "film",
+   "seconds": 38,
+   "title_shape": "what_if",
+   "topic": "kids",
+   "views": 0,
+   "v48": null,
+   "estimate": false,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "PZ-UNqfLaXc",
+   "lesson": {
+    "verdict": "első",
+    "reasons": [],
+    "writer": ""
+   }
+  },
+  {
+   "key": "2026-12-21-10",
+   "title": "What if you opened a coffee shop?",
+   "posted_at": "2026-12-21T18:18:48",
+   "age_h": 25,
+   "format": "film",
+   "kind": "film",
+   "seconds": 33,
+   "title_shape": "what_if",
+   "topic": "money",
+   "views": 874,
+   "v48": 1681,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "WcgFeDTz7_g",
+   "lesson": {
+    "verdict": "jobb",
+    "ratio": 1.65,
+    "good": [
+     "reach"
+    ],
+    "bad": [],
+    "reasons": [
+     "1,681 nézés 48 óra alatt (becslés), az előző 4 medián 1,020: 1.65x",
+     "ami más volt: más formátum (film), új címforma (what_if)"
+    ],
+    "writer": "BETTER than the 4 before (reach): film 33 s, title shape what_if, topic money - keep what made it work."
+   }
   }
  ],
  "next_hu": [
-  "Legjobb formátum mostanában: rope (medián 1,020 nézés/48 óra, 4 videó); leggyengébb: film (706).",
-  "Legjobb címforma mostanában: two_beat (medián 1,032 nézés/48 óra, 4 videó); leggyengébb: what_if (418).",
-  "Legjobb téma mostanában: parents_grandparents (medián 1,088 nézés/48 óra, 4 videó); leggyengébb: money (396).",
-  "Legerősebb nyitókép: 'Same paycheck in 1978. Who's the boss now?' (100% maradt): ennek a nyitásmódját vigyük tovább."
+  "Legjobb címforma mostanában: two_beat (medián 1,032 nézés/48 óra, 4 videó); leggyengébb: what_if (706).",
+  "Legjobb téma mostanában: parents_grandparents (medián 1,088 nézés/48 óra, 4 videó); leggyengébb: money (706).",
+  "Legerősebb nyitókép: 'What if one hour a night made you rich?' (100% maradt): ennek a nyitásmódját vigyük tovább."
  ],
  "next_rules": [
-  "Best format lately: rope (median 1020 views at 48 h, n=4); weakest: film (706). Write more rope, and when you write film, change its hook and length.",
-  "Best title shape lately: two_beat (median 1032 views at 48 h, n=4); weakest: what_if (418). Write more two_beat, and when you write what_if, change its hook and length.",
-  "Best topic lately: parents_grandparents (median 1088 views at 48 h, n=4); weakest: money (396). Write more parents_grandparents, and when you write money, change its hook and length.",
-  "Strongest hook so far: 'Same paycheck in 1978. Who's the boss now?' (100% stayed) - reuse its hook SHAPE (not its words)."
+  "Best title shape lately: two_beat (median 1032 views at 48 h, n=4); weakest: what_if (706). Write more two_beat, and when you write what_if, change its hook and length.",
+  "Best topic lately: parents_grandparents (median 1088 views at 48 h, n=4); weakest: money (706). Write more parents_grandparents, and when you write money, change its hook and length.",
+  "Strongest hook so far: 'What if one hour a night made you rich?' (100% stayed) - reuse its hook SHAPE (not its words)."
  ],
  "best": {
-  "title": "He asked to play. I said later.",
-  "v48": 1252,
+  "title": "What if you opened a coffee shop?",
+  "v48": 1681,
   "format": "film"
  },
  "last": {
-  "key": "2026-12-15-17",
-  "title": "Fired at 30. Watch what he built.",
-  "posted_at": "2026-12-19T21:06:24",
-  "age_h": 63,
-  "format": "rope",
-  "kind": "rope",
-  "seconds": 36,
-  "title_shape": "two_beat",
-  "topic": "work_life",
-  "views": 956,
-  "v48": 1021,
-  "estimate": false,
-  "stayed": 100,
-  "avg_pct": 46,
-  "youtube_id": "ROqfsL2N0hI",
+  "key": "2026-12-21-10",
+  "title": "What if you opened a coffee shop?",
+  "posted_at": "2026-12-21T18:18:48",
+  "age_h": 25,
+  "format": "film",
+  "kind": "film",
+  "seconds": 33,
+  "title_shape": "what_if",
+  "topic": "money",
+  "views": 874,
+  "v48": 1681,
+  "estimate": true,
+  "stayed": null,
+  "avg_pct": null,
+  "youtube_id": "WcgFeDTz7_g",
   "lesson": {
-   "verdict": "hasonló",
-   "ratio": 1.03,
-   "good": [],
+   "verdict": "jobb",
+   "ratio": 1.65,
+   "good": [
+    "reach"
+   ],
    "bad": [],
    "reasons": [
-    "1,021 nézés 48 óra alatt, az előző 5 medián 993: 1.03x",
-    "ottmaradt az elején: 100% (előtte medián 100%, +0)",
-    "átlag végignézés: 46% (előtte 50%, -4)"
+    "1,681 nézés 48 óra alatt (becslés), az előző 4 medián 1,020: 1.65x",
+    "ami más volt: más formátum (film), új címforma (what_if)"
    ],
-   "writer": "Average: rope 36 s, title shape two_beat, topic work_life."
+   "writer": "BETTER than the 4 before (reach): film 33 s, title shape what_if, topic money - keep what made it work."
   }
  },
  "trend": [
-  "rosszabb",
-  "jobb",
   "jobb",
   "vegyes",
   "hasonló",
@@ -1410,6 +1459,8 @@
   "rosszabb",
   "jobb",
   "hasonló",
-  "hasonló"
+  "hasonló",
+  "első",
+  "jobb"
  ]
 }

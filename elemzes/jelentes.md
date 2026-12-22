@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-22 12:30 UTC
+Frissítve: 2026-12-22 19:15 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 44 videó, 30196 megtekintés)
+### YouTube Shorts (adat, 44 videó, 30214 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -172,8 +172,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **What if you opened a coffee shop?** (film, 33 s): 873 megtekintés (YouTube Shorts 873), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if you opened a car dealership?** (film, 33 s): 862 megtekintés (YouTube Shorts 862), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you opened a car dealership?** (film, 33 s): 879 megtekintés (YouTube Shorts 879), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you opened a coffee shop?** (film, 33 s): 874 megtekintés (YouTube Shorts 874), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
