@@ -738,37 +738,11 @@ def write_wav(path, x):
         w.writeframes((x * 32767).astype(np.int16).tobytes())
 
 
-def _loudness(path):
-    """(integrated loudness in LUFS, true peak in dBTP) of a sound file, measured by ffmpeg (EBU R128)"""
-    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "ebur128=peak=true:framelog=quiet",
-                          "-f", "null", "-"], capture_output=True, check=True, timeout=300).stderr.decode("utf-8", "replace")
-    tail = err[err.rindex("Summary:"):]
-    val = lambda key: float(tail.split(key, 1)[1].split()[0])
-    return val("I:"), val("Peak:")
-
-
 def loudnorm(path, target=-14.0):
-    """to "target" LUFS with ONE gain for the whole film: measured first, then a linear gain and a true-peak limiter
-    at -1.5 dBTP. (ffmpeg's one-pass loudnorm rides the level all the time and lifts every pause and whisper.)
-    The limiter eats a little loudness, so the gain is corrected on the measured result."""
     tmp = path + ".n.wav"
     try:
-        have, _ = _loudness(path)
-        if not have > -69.0:                                  # (nearly) silent file: nothing to normalise
-            return
-        gain = min(40.0, target - have)
-        for k in range(4):
-            # 4x oversampled, so the limiter sees the peaks between the samples; 0.2 dB spare for the way back
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af",
-                            "volume=%.3fdB:precision=double,aresample=192000,alimiter=limit=%.5f:attack=4:release=60:"
-                            "level=0:latency=1,aresample=48000" % (gain, 10 ** (-1.7 / 20)),
-                            "-ar", "48000", "-c:a", "pcm_s16le", tmp], check=True, timeout=300)
-            got, _ = _loudness(tmp)
-            if abs(got - target) <= 0.3 or k == 3:
-                break
-            gain = min(40.0, gain + min(3.0, target - got))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af", f"loudnorm=I={target}:TP=-1.5:LRA=9",
+                        "-ar", "48000", tmp], check=True, timeout=300)
         os.replace(tmp, path)
     except Exception as e:
         print("loudnorm kihagyva:", e)
-        if os.path.exists(tmp):
-            os.remove(tmp)
