@@ -127,7 +127,8 @@ follow camera or a shot that already zooms a lot). `"punch_in": false|true` on t
 - `street` floor 1400, rainy night: facades, streetlamps, wet sidewalk x -1500..4500, the bar's neon sign over its
   door at `bar_x` (1520). Options: `sign` (default BAR), `neon` (colour name: pink, gold, teal, red, blue, green,
   purple, white), `car` (x of a parked car in front), `car_col` (red, pink, gold, white, blue, black = a shiny
-  show-off car), `steam_x`, `rain`.
+  show-off car), `steam_x`, `rain`. `"season": "winter"` = snow on the roofs and the sidewalk, snowfall (`snow` 0..1),
+  no rain, warm shop windows; `"lights": true` = a string of coloured bulbs over the shops (winter only).
 - `bar` floor 1400: backlit bottles, mirror, counter x 120-1300 with stools `stool1`-`stool3` (330 / 640 / 950),
   Grandpa's leather booth `"seat": "booth"` ([1750, 1262], table to his right) under the pink "GRANDPA'S" neon.
   Options: `era` now (rich) | old, `sign` (wall neon, default WHISKEY / BAR), `neon`, `booth_sign`, `booth_neon`.
@@ -175,6 +176,9 @@ Floor y 1400 everywhere; seats by name like the den's chair (`"seat": "bench"`):
 - `park` (default golden autumn): trees in the season's colours (bare + snow in winter), skyline, lamp posts that
   light up at dusk, a bench at x 380 (`bench` [320, 1278], `bench2` [450, 1278]), a swing set at x 1060 (`swing`
   [1088, 1262]) and a slide at 1760. `"swing": 0..1 | track` swings the EMPTY swing (somebody used to sit there).
+  `"hospital": {"x": 2560, "window": 1, "kid": 0, "arms": 0, "sign": 0, "door": 0}` (each a number or a track) = a dark hospital
+  block across the park with ONE lit window on the top floor, centre at world (x, 840): a child fades in behind it
+  (`kid`), her hands go up to catch (`arms`), the red cross on the roof lights up (`sign`), the entrance at (x, ground) lights up (`door`).
 - `home` (default dusk): today's family living room, cool grey-blue walls (never like the warm den): big window on
   the street (the season outside), terracotta sofa facing the TV (`sofa` [400, 1262], `sofa2` [600, 1262]), family
   photos, floor lamp, rug with toys (a kid on the floor at about x 980). `"christmas": true` (tree with twinkling
@@ -187,7 +191,10 @@ Floor y 1400 everywhere; seats by name like the den's chair (`"seat": "bench"`):
 - `hospital` (default night): bed at x 960, head to the left: `{"do": "lie", "style": "none", "at": "bed"}` lies
   somebody in it under the blanket; visitor chair (`chair` [470, 1262]); heart monitor over the bed beeps by itself
   (`"monitor": false` = off) and `"flatline": t` = the line goes flat, the long tone sounds; IV stand, blinds,
-  flowers (`"flowers": false`), privacy curtain, the door with light under it.
+  flowers (`"flowers": false`), privacy curtain, the door with light under it. The room by her window (all default
+  off, numbers or tracks): `"blinds": 1..0` (0 = pulled up, the snowy park at night outside), `"sill": 1240` (a low
+  window, so a kid standing at x 330 is in front of the view; default 1080), `"lamp": 0..1` (warm wall lamp, no blue
+  grade), `"dad": 0..1` (a tiny man with a red ball under the lamp post) + `"dad_throw": t | [t ...]` (he throws it up).
 - `beach` (default golden): the sun on the sea, its glitter path, waves, palm, pier, two loungers (`lounger`
   [660, 1300], `lounger2` [930, 1300]) under a red umbrella (`"umbrella": false`), seagulls (their cries play by
   day), `"yacht": true`, `"castle": true` (a kid's sandcastle, bucket and spade at x 1220, `"castle_x"`),
@@ -202,7 +209,7 @@ Floor y 1400 everywhere; seats by name like the den's chair (`"seat": "bench"`):
 "alpha": track, "neck_add"/"lean_add": acting tracks, "do": [...]}`
 
 Looks: `grandpa`, `grandpa_cane`, `grandpa_free`, `grandpa_bare`, `young_grandpa`, `hero`, `extra` (grey people),
-`dim`, `kid`, `woman`, `line`, `silhouette`. Props: cigar, cigar_mouth, phone, glass, bottle, book, block,
+`dim`, `kid`, `girl` (red knitted hat, pigtails: the same child in every shot), `woman`, `line`, `silhouette`. Props: cigar, cigar_mouth, phone, glass, bottle, book, block,
 briefcase, ball, cup (take-away coffee).
 
 Actions (`"do"`): `walk|brisk|trudge|sneak|run|old` (`to`, `speed` px/s; follows stairs), `stairs`, `climb`,

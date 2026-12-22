@@ -1,0 +1,2321 @@
+{
+ "title": "31 nights. He threw her ball into the dark.",
+ "caption": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.",
+ "hashtags": [
+  "dadanddaughter",
+  "fatherhood",
+  "winter",
+  "grandpaknows",
+  "familystory"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "other_side",
+ "targy": "red ball",
+ "mondanivalo": "Everybody watched the man throwing the ball. Not one of them turned around to see who was catching it.",
+ "csavar": "The daughter everyone believes is dead was in the hospital across the park, catching every throw from her window; she came home, and she is the grandchild's mother.",
+ "csavar_shot": 6,
+ "fejlesztes": "No 'I was too late' ending: the viewer's own certainty that the child is dead is the trap, the ball is in the grandchild's hands from frame 0, dread turns to joy in one catch at night 32; number in the title and on frame 0.",
+ "note": "Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
+ "script": {
+  "format": "film",
+  "title": "31 nights. He threw her ball into the dark.",
+  "seed": 1232,
+  "opener": {
+   "pre": "",
+   "word": "D*mn",
+   "post": "cold night, kid.",
+   "kind": "time",
+   "kid": "ball"
+  },
+  "cough": false,
+  "palette": "cold",
+  "turn": 8,
+  "notes": "December 1984: daughter (5) in hospital, no visitors; young Grandpa throws her ball in the park under her window 31 nights, she mimes the catch. Night 32 she is out and really catches it. The grandchild on the rug holds that ball from shot 1; the girl is his mother. No line may say or deny that she died. In empty_bed the camera must not show the window side: she is standing there.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Thirty-one nights, same ball, into the dark.",
+    "mood": "gruff",
+    "sub_gold": [
+     "dark."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1330
+        ],
+        "dur": 1.8
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1",
+        10
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        0.9,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.5",
+        "do": "idle",
+        "style": "clutch",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "lean": 0,
+         "neck": -6,
+         "l_sh": 30,
+         "r_sh": 24,
+         "l_el": 88,
+         "r_el": 98
+        },
+        "blend": 0.35
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1262
+       ],
+       3.2
+      ],
+      [
+       0.45,
+       [
+        690,
+        1262
+       ],
+       3.15
+      ],
+      [
+       1.5,
+       [
+        465,
+        1095
+       ],
+       1.74,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        463,
+        1092
+       ],
+       1.8
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d-0.2",
+      "box": "31 NIGHTS. ALONE?",
+      "gold": [
+       "ALONE?"
+      ]
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.53
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "shadow_off": 55,
+     "air": 0.05,
+     "dof": 11
+    },
+    "exposure": 0.9,
+    "bloom": 0.45,
+    "flare": 0.35,
+    "rays": 0.25,
+    "vignette": 0.8,
+    "vfx": [],
+    "auto_vfx": false,
+    "pause": 0.2,
+    "sub_y": 1470
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "My neighbors called a priest. Wouldn't you?",
+    "mood": "gruff",
+    "sub_gold": [
+     "priest."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.5,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.5",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "clutch",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "lean": 0,
+         "neck": -6,
+         "l_sh": 30,
+         "r_sh": 24,
+         "l_el": 88,
+         "r_el": 98
+        },
+        "blend": 0.35
+       },
+       {
+        "t": "v1-0.4",
+        "do": "idle",
+        "style": "clutch",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "lean": -10,
+         "neck": -8,
+         "l_sh": 30,
+         "r_sh": 24,
+         "l_el": 88,
+         "r_el": 98
+        },
+        "blend": 0.35
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        395,
+        1165
+       ],
+       2.35
+      ],
+      [
+       "d",
+       [
+        375,
+        1150
+       ],
+       2.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.53
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.62,
+     "shadow_off": 55,
+     "air": 0.03,
+     "dof": 11
+    },
+    "exposure": 0.72,
+    "bloom": 0.38,
+    "flare": 0.25,
+    "rays": 0.15,
+    "vignette": 0.95,
+    "vfx": [],
+    "auto_vfx": false,
+    "pause": 0.15,
+    "sub_y": 1470
+   },
+   {
+    "name": "empty_bed",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "monitor": false,
+     "flowers": false
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "My daughter was five.",
+    "mood": "sad",
+    "sub_gold": [
+     "five."
+    ],
+    "actors": [],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1060,
+        1150
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        1060,
+        1160
+       ],
+       1.75
+      ]
+     ],
+     "drift": 0.4
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": 1.1,
+      "big": "1984",
+      "sub": "DECEMBER",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.7,
+      -0.7
+     ],
+     "shadow_a": 0.5,
+     "air": 0.0,
+     "dof": 5
+    },
+    "exposure": 0.6,
+    "grade": "storm",
+    "bloom": 0.4,
+    "flare": 0.3,
+    "rays": 0.0,
+    "vignette": 0.95,
+    "vfx": [],
+    "auto_vfx": false,
+    "beds": [
+     [
+      "clock",
+      0.16
+     ]
+    ],
+    "pause": 0.25,
+    "sub_y": 1470,
+    "keep": true,
+    "dur": 3.6
+   },
+   {
+    "name": "throw",
+    "set": {
+     "name": "park",
+     "time": "night",
+     "season": "winter",
+     "swing": 0.0,
+     "hospital": {
+      "window": [
+       [
+        0,
+        0.7
+       ]
+      ],
+      "kid": 0,
+      "arms": 0,
+      "sign": 0,
+      "door": 0
+     }
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "keep": true,
+    "dur": 2.9,
+    "narration": "Every night, I threw her ball.",
+    "mood": "tender",
+    "sub_gold": [
+     "ball."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 2100,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.35,
+        "hopeful"
+       ],
+       [
+        1.75,
+        "tired"
+       ],
+       [
+        2.3,
+        "sad"
+       ]
+      ],
+      "feel": "none",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 6,
+         "neck": 30,
+         "r_sh": 30,
+         "r_el": 80,
+         "l_sh": 24,
+         "l_el": 84
+        }
+       },
+       {
+        "t": 0.4,
+        "do": "throw",
+        "to": [
+         2500,
+         900
+        ],
+        "flight": 0.8,
+        "move": 0.95,
+        "props": {
+         "r": null
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.35,
+        -20
+       ],
+       [
+        0.7,
+        -30
+       ],
+       [
+        1.7,
+        -30
+       ],
+       [
+        2.31,
+        -4
+       ],
+       [
+        2.7,
+        20
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2335,
+        1135
+       ],
+       1.52
+      ],
+      [
+       "d",
+       [
+        2345,
+        1130
+       ],
+       1.62,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d-0.05",
+      "counter": [
+       1,
+       31
+      ],
+      "prefix": "NIGHT ",
+      "y": 265
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.8,
+      -0.6
+     ],
+     "rim": [
+      0.7,
+      0.8,
+      1.0
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.02,
+     "dof": 7
+    },
+    "exposure": 0.72,
+    "bloom": 0.6,
+    "flare": 0.3,
+    "rays": 0.2,
+    "vignette": 0.85,
+    "vfx": [],
+    "auto_vfx": false,
+    "sfx": [
+     [
+      2.31,
+      "thud_snow",
+      0.65
+     ]
+    ],
+    "sub_y": 1470
+   },
+   {
+    "name": "neighbors",
+    "set": {
+     "name": "street",
+     "season": "winter",
+     "rain": 0,
+     "lights": true,
+     "snow": 0.6
+    },
+    "vfx": [
+     {
+      "name": "snow",
+      "t": 0,
+      "amt": 0.9
+     }
+    ],
+    "narration": "People stared. Nobody asked.",
+    "mood": "cold",
+    "sub_gold": [
+     "Nobody"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 2620,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": "tired",
+      "feel": "sad",
+      "do": [
+       {
+        "t": -0.5,
+        "do": "trudge",
+        "to": 2860,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 465,
+      "look": "extra",
+      "x": 3060,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.7,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 10,
+         "neck": -2
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "idle",
+        "pose": {
+         "lean": -7,
+         "neck": 2,
+         "l_sh": 14,
+         "l_el": 50
+        },
+        "blend": 0.3
+       },
+       {
+        "t": 1.35,
+        "do": "turn"
+       },
+       {
+        "t": 1.7,
+        "do": "brisk",
+        "to": 3650,
+        "speed": 260
+       }
+      ]
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 440,
+      "look": "extra",
+      "x": 3170,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.5,
+        "scared"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 8,
+         "neck": 0
+        }
+       },
+       {
+        "t": 0.45,
+        "do": "idle",
+        "pose": {
+         "lean": -6,
+         "neck": 6,
+         "r_sh": 52,
+         "r_el": 122
+        },
+        "blend": 0.3
+       },
+       {
+        "t": 1.05,
+        "do": "turn"
+       },
+       {
+        "t": 1.4,
+        "do": "brisk",
+        "to": 3750,
+        "speed": 260
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2880,
+        1150
+       ],
+       1.7
+      ],
+      [
+       1.1,
+       [
+        2880,
+        1150
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        2850,
+        1130
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.6,
+      -0.8
+     ],
+     "rim": [
+      0.6,
+      0.72,
+      1.0
+     ],
+     "rim_a": 0.7,
+     "shadow_a": 0.5,
+     "shadow_off": 70,
+     "air": 0.03,
+     "air_col": [
+      0.6,
+      0.7,
+      0.95
+     ],
+     "dof": 8
+    },
+    "exposure": 0.62,
+    "bloom": 0.45,
+    "flare": 0.3,
+    "rays": 0.15,
+    "vignette": 0.95,
+    "auto_vfx": false,
+    "beds": [
+     [
+      "wind",
+      0.12
+     ]
+    ],
+    "pause": 0.25,
+    "sub_y": 1470
+   },
+   {
+    "name": "one_light",
+    "set": {
+     "name": "park",
+     "time": "night",
+     "season": "winter",
+     "swing": 0.0,
+     "hospital": {
+      "window": [
+       [
+        0,
+        0.7
+       ],
+       [
+        1.0,
+        1.0
+       ]
+      ],
+      "kid": [
+       [
+        0,
+        0
+       ],
+       [
+        1.4,
+        0
+       ],
+       [
+        1.8,
+        1
+       ]
+      ],
+      "arms": [
+       [
+        0,
+        0
+       ],
+       [
+        2.1,
+        0
+       ],
+       [
+        2.4,
+        1
+       ]
+      ],
+      "sign": [
+       [
+        0,
+        0
+       ],
+       [
+        1.7,
+        0
+       ],
+       [
+        2.2,
+        1
+       ]
+      ],
+      "door": 0
+     }
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "keep": true,
+    "dur": 3.0,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 2100,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.7,
+        "hopeful"
+       ]
+      ],
+      "feel": "none",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 6,
+         "neck": 26,
+         "r_sh": 30,
+         "r_el": 80,
+         "l_sh": 24,
+         "l_el": 84
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "idle",
+        "pose": {
+         "lean": -6,
+         "neck": -26,
+         "r_sh": 34,
+         "r_el": 70,
+         "l_sh": 28,
+         "l_el": 76
+        },
+        "blend": 0.6
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2335,
+        1135
+       ],
+       1.52
+      ],
+      [
+       0.7,
+       [
+        2335,
+        1135
+       ],
+       1.52
+      ],
+      [
+       1.95,
+       [
+        2560,
+        884
+       ],
+       5.9,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        2560,
+        884
+       ],
+       6.2
+      ]
+     ]
+    },
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.8,
+      -0.6
+     ],
+     "rim": [
+      0.7,
+      0.8,
+      1.0
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.02,
+     "dof": 7
+    },
+    "exposure": [
+     [
+      0,
+      0.72
+     ],
+     [
+      0.8,
+      0.72
+     ],
+     [
+      2.0,
+      0.95
+     ]
+    ],
+    "bloom": 0.7,
+    "flare": 0.3,
+    "rays": 0.5,
+    "vignette": 0.85,
+    "vfx": [],
+    "auto_vfx": false,
+    "sub_y": 1470
+   },
+   {
+    "name": "window",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "monitor": false,
+     "flowers": false,
+     "blinds": 0,
+     "sill": 1240,
+     "lamp": [
+      [
+       0,
+       0.25
+      ],
+      [
+       0.4,
+       0.25
+      ],
+      [
+       1.3,
+       1
+      ]
+     ],
+     "dad": 1,
+     "dad_throw": 1.5
+    },
+    "narration": "No visitors. She caught them from her window.",
+    "mood": "tender",
+    "sub_gold": [
+     "caught"
+    ],
+    "keep": true,
+    "dur": 2.9,
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 280,
+      "look": "girl",
+      "x": 330,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.72,
+        "laugh"
+       ],
+       [
+        2.3,
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 6,
+         "neck": -14,
+         "l_sh": 30,
+         "r_sh": 34,
+         "l_el": 60,
+         "r_el": 56
+        }
+       },
+       {
+        "t": 1.3,
+        "do": "catch",
+        "mime": true
+       }
+      ],
+      "feel": [
+       [
+        0,
+        "none"
+       ],
+       [
+        2.2,
+        "proud"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1060,
+        1160
+       ],
+       1.75
+      ],
+      [
+       0.25,
+       [
+        1060,
+        1160
+       ],
+       1.75
+      ],
+      [
+       1.3,
+       [
+        335,
+        1110
+       ],
+       1.75,
+       "expo_inout"
+      ],
+      [
+       "d",
+       [
+        335,
+        1130
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.7,
+      -0.7
+     ],
+     "rim": [
+      1.0,
+      0.8,
+      0.52
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.45,
+     "shadow_off": 50,
+     "air": 0.07,
+     "air_col": [
+      1.0,
+      0.85,
+      0.62
+     ],
+     "dof": 9
+    },
+    "exposure": [
+     [
+      0,
+      0.6
+     ],
+     [
+      0.3,
+      0.6
+     ],
+     [
+      1.3,
+      1.0
+     ]
+    ],
+    "grade": "warm",
+    "bloom": 0.32,
+    "flare": 0.12,
+    "rays": 0.12,
+    "vignette": 0.65,
+    "vfx": [],
+    "auto_vfx": false,
+    "sub_y": 1470
+   },
+   {
+    "name": "never_dropped",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "monitor": false,
+     "flowers": false,
+     "blinds": 0,
+     "sill": 1240,
+     "lamp": 1,
+     "dad": 1,
+     "dad_throw": 0.7
+    },
+    "narration": "She never dropped one.",
+    "mood": "wry",
+    "sub_gold": [
+     "dropped"
+    ],
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 280,
+      "look": "girl",
+      "x": 340,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.1,
+        "laugh"
+       ],
+       [
+        0.85,
+        "focused"
+       ],
+       [
+        1.3,
+        "laugh"
+       ],
+       [
+        "v1-0.1",
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.35,
+        "do": "catch",
+        "mime": true
+       },
+       {
+        "t": 0.85,
+        "do": "catch",
+        "mime": true
+       }
+      ],
+      "feel": [
+       [
+        0,
+        "none"
+       ],
+       [
+        1.7,
+        "proud"
+       ]
+      ]
+     },
+     {
+      "id": "nurse",
+      "kind": "woman",
+      "h": 450,
+      "look": "woman",
+      "x": 640,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        1.4,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.5,
+        "do": "idle",
+        "pose": {
+         "lean": 8,
+         "neck": 16,
+         "l_sh": 26,
+         "r_sh": 24,
+         "l_el": 112,
+         "r_el": 118
+        },
+        "blend": 0.4
+       }
+      ],
+      "feel": "none"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        345,
+        1200
+       ],
+       2.7
+      ],
+      [
+       0.5,
+       [
+        345,
+        1200
+       ],
+       2.65
+      ],
+      [
+       "d",
+       [
+        470,
+        1135
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.35,
+      "dur": "d-0.45",
+      "box": "LAST ONE CAUGHT: 31.",
+      "gold": [
+       "31."
+      ]
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.7,
+      -0.7
+     ],
+     "rim": [
+      1.0,
+      0.8,
+      0.52
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.45,
+     "shadow_off": 50,
+     "air": 0.07,
+     "air_col": [
+      1.0,
+      0.85,
+      0.62
+     ],
+     "dof": 9
+    },
+    "exposure": 1.0,
+    "grade": "warm",
+    "bloom": 0.32,
+    "flare": 0.12,
+    "rays": 0.12,
+    "vignette": 0.6,
+    "vfx": [],
+    "auto_vfx": false,
+    "pause": 0.35,
+    "keep": true,
+    "dur": 1.8,
+    "sub_y": 1470
+   },
+   {
+    "name": "night_32",
+    "turn": true,
+    "turn_at": 2.04,
+    "set": {
+     "name": "park",
+     "time": "night",
+     "season": "winter",
+     "swing": 0.0,
+     "hospital": {
+      "window": [
+       [
+        0,
+        0
+       ]
+      ],
+      "kid": 0,
+      "arms": 0,
+      "sign": 1,
+      "door": [
+       [
+        0,
+        0
+       ],
+       [
+        1.0,
+        0
+       ],
+       [
+        1.5,
+        1
+       ]
+      ]
+     }
+    },
+    "keep": true,
+    "dur": 5.2,
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Night thirty-two, the ball never landed.",
+    "mood": "tender",
+    "sub_gold": [
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 2100,
+      "f": 1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.95,
+        "tired"
+       ],
+       [
+        2.05,
+        "surprised"
+       ],
+       [
+        2.7,
+        "laugh"
+       ],
+       [
+        3.95,
+        "cry"
+       ],
+       [
+        4.3,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 6,
+         "neck": 26,
+         "r_sh": 30,
+         "r_el": 80,
+         "l_sh": 24,
+         "l_el": 84
+        }
+       },
+       {
+        "t": 0.5,
+        "do": "throw",
+        "to": [
+         2828,
+         1200
+        ],
+        "caught": true,
+        "flight": 1.1,
+        "props": {
+         "r": null
+        }
+       },
+       {
+        "t": 2.25,
+        "do": "run",
+        "to": 2600,
+        "speed": 640
+       },
+       {
+        "t": 2.95,
+        "do": "idle",
+        "pose": {
+         "lean": 2,
+         "neck": 0,
+         "l_hip": -4,
+         "l_knee": 92,
+         "r_hip": 86,
+         "r_knee": 88,
+         "l_sh": 55,
+         "r_sh": 70,
+         "l_el": 8,
+         "r_el": 6
+        },
+        "blend": 0.28
+       },
+       {
+        "t": 3.5,
+        "do": "idle",
+        "pose": {
+         "lean": 8,
+         "neck": 12,
+         "l_hip": -4,
+         "l_knee": 92,
+         "r_hip": 86,
+         "r_knee": 88,
+         "l_sh": 48,
+         "r_sh": 62,
+         "l_el": 62,
+         "r_el": 50
+        },
+        "blend": 0.3
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.15,
+        0
+       ],
+       [
+        1.45,
+        24
+       ],
+       [
+        1.95,
+        24
+       ],
+       [
+        2.12,
+        -6
+       ],
+       [
+        2.5,
+        0
+       ]
+      ],
+      "feel": "none",
+      "auto_feel": false
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 280,
+      "look": "girl",
+      "x": 2920,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        2.05,
+        "surprised"
+       ],
+       [
+        2.35,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle",
+        "pose": {
+         "lean": 4,
+         "neck": -10,
+         "l_sh": 40,
+         "r_sh": 44,
+         "l_el": 50,
+         "r_el": 46
+        }
+       },
+       {
+        "t": 2.04,
+        "do": "catch"
+       },
+       {
+        "t": 2.95,
+        "blend": 0.05,
+        "do": "run",
+        "to": 2712,
+        "speed": 330,
+        "props": {
+         "r": "ball"
+        }
+       },
+       {
+        "t": 3.66,
+        "do": "idle",
+        "pose": {
+         "lean": 16,
+         "neck": -6,
+         "l_sh": 100,
+         "r_sh": 112,
+         "l_el": 22,
+         "r_el": 20
+        },
+        "blend": 0.22
+       }
+      ],
+      "feel": [
+       [
+        0,
+        "none"
+       ],
+       [
+        2.05,
+        "happy"
+       ]
+      ],
+      "z": 2,
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2190,
+        1130
+       ],
+       1.65
+      ],
+      [
+       0.9,
+       [
+        2210,
+        1110
+       ],
+       1.65
+      ],
+      [
+       1.2,
+       [
+        2330,
+        1000
+       ],
+       1.6,
+       "sine_in"
+      ],
+      [
+       1.92,
+       [
+        2540,
+        1120
+       ],
+       1.75,
+       "linear"
+      ],
+      [
+       2.22,
+       [
+        2850,
+        1190
+       ],
+       2.1,
+       "sine_out"
+      ],
+      [
+       2.75,
+       [
+        2850,
+        1190
+       ],
+       2.15
+      ],
+      [
+       3.5,
+       [
+        2670,
+        1205
+       ],
+       2.0,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        2660,
+        1225
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.7,
+      "counter": [
+       31,
+       32
+      ],
+      "prefix": "NIGHT ",
+      "y": 265
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      1.0,
+      0.76,
+      0.42
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.45,
+     "shadow_off": 60,
+     "air": 0.1,
+     "air_col": [
+      1.0,
+      0.8,
+      0.5
+     ],
+     "dof": 10
+    },
+    "exposure": [
+     [
+      0,
+      0.68
+     ],
+     [
+      1.75,
+      0.68
+     ],
+     [
+      2.15,
+      1.12
+     ],
+     [
+      "d",
+      0.95
+     ]
+    ],
+    "bloom": 1.5,
+    "flare": 0.5,
+    "rays": 1.3,
+    "vignette": 0.6,
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 2.0,
+      "dur": 5.0,
+      "amt": 0.7
+     },
+     {
+      "name": "snow",
+      "amt": 0.7
+     }
+    ],
+    "auto_vfx": false,
+    "sfx": [
+     [
+      2.04,
+      "catch",
+      0.6
+     ]
+    ],
+    "voice_at": 2.5,
+    "sub_y": 1470
+   },
+   {
+    "name": "her_ball",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "That ball was hers, kid.",
+    "mood": "tender",
+    "sub_gold": [
+     "hers,"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.1",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1330
+        ],
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.7",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "clutch",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "lean": 0,
+         "neck": 34,
+         "l_sh": 30,
+         "r_sh": 24,
+         "l_el": 88,
+         "r_el": 98
+        },
+        "blend": 0.35
+       },
+       {
+        "t": "v1-0.7",
+        "do": "idle",
+        "style": "clutch",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "lean": -4,
+         "neck": -14,
+         "l_sh": 30,
+         "r_sh": 24,
+         "l_el": 88,
+         "r_el": 98
+        },
+        "blend": 0.35
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1290
+       ],
+       3.0
+      ],
+      [
+       0.45,
+       [
+        680,
+        1280
+       ],
+       2.9
+      ],
+      [
+       "d",
+       [
+        480,
+        1160
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.6",
+      "dur": "d-0.2",
+      "box": "SINCE 1984.",
+      "gold": [
+       "1984."
+      ]
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.53
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.42,
+     "shadow_off": 55,
+     "air": 0.09,
+     "dof": 11
+    },
+    "exposure": 1.0,
+    "grade": "gold",
+    "bloom": 0.6,
+    "flare": 0.35,
+    "rays": 0.35,
+    "vignette": 0.6,
+    "vfx": [],
+    "auto_vfx": false,
+    "voice_at": 0.06,
+    "sub_y": 1470
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.3,
+    "narration": "Go throw it to your mother. She won't drop it.",
+    "mood": "wry",
+    "sub_gold": [
+     "mother."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.3
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.9,
+        "smile"
+       ],
+       [
+        "v1-0.4",
+        "grin"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.6,
+        0
+       ],
+       [
+        2.3,
+        -8
+       ],
+       [
+        "d",
+        -4
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "clutch",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "lean": 0,
+         "neck": -6,
+         "l_sh": 30,
+         "r_sh": 24,
+         "l_el": 88,
+         "r_el": 98
+        },
+        "blend": 0.35
+       },
+       {
+        "t": 0.9,
+        "do": "stand_up"
+       },
+       {
+        "t": 1.8,
+        "do": "run",
+        "to": 1700,
+        "speed": 420
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        465,
+        1100
+       ],
+       1.74
+      ],
+      [
+       1.7,
+       [
+        465,
+        1100
+       ],
+       1.74
+      ],
+      [
+       2.3,
+       [
+        720,
+        1130
+       ],
+       1.38,
+       "sine_inout"
+      ],
+      [
+       2.9,
+       [
+        720,
+        1130
+       ],
+       1.38
+      ],
+      [
+       "d-0.3",
+       [
+        352,
+        1120
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.7",
+      "dur": "d-0.2",
+      "box": "32 FOR 32.",
+      "gold": [
+       "32."
+      ]
+     }
+    ],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.53
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.42,
+     "shadow_off": 55,
+     "air": 0.09,
+     "dof": 11
+    },
+    "exposure": 1.0,
+    "grade": "gold",
+    "bloom": 0.6,
+    "flare": 0.35,
+    "rays": 0.35,
+    "vignette": 0.6,
+    "vfx": [
+     {
+      "name": "embers",
+      "amt": 0.5
+     }
+    ],
+    "auto_vfx": false,
+    "sfx": [
+     [
+      "v1+0.3",
+      "catch",
+      0.35
+     ]
+    ],
+    "sub_y": 1470
+   }
+  ],
+  "auto_vfx": false,
+  "turn_sfx": false
+ },
+ "stab": {
+  "otletes": {
+   "note": "Három ötletből ezt választottuk: egy férfi 31 éjszakán át a sötétbe dobja a labdát, és mindenki azt hiszi, hogy a gyereke meghalt.",
+   "shots": [
+    "throw",
+    "window",
+    "night_32"
+   ]
+  },
+  "iro": {
+   "note": "Egyetlen mondat sem hazudik: a labda az első képtől ott van a gyerek kezében, a néző magától gondolja a legrosszabbat.",
+   "shots": [
+    "punch",
+    "empty_bed",
+    "one_light",
+    "window",
+    "kicker"
+   ]
+  },
+  "latvany": {
+   "note": "A kórházban egyetlen ablak világít, kintről és bentről ugyanaz a meleg fény; ami fontos, az piros: a labda és a kislány sapkája.",
+   "shots": [
+    "empty_bed",
+    "one_light",
+    "window",
+    "night_32"
+   ]
+  },
+  "operator": {
+   "note": "A film sötét és hideg a világító ablakig, az első arany fény akkor jön, amikor a kislány elkapja a labdát.",
+   "shots": [
+    "question",
+    "empty_bed",
+    "one_light",
+    "night_32"
+   ]
+  },
+  "animacio": {
+   "note": "A kislány üres kézzel kapja el a dobásokat az ablakban, a 32. éjszakán pedig igazi elkapás, futás és ölelés jön.",
+   "shots": [
+    "throw",
+    "window",
+    "night_32"
+   ]
+  },
+  "hang": {
+   "note": "Minden dobás puffan a hóban, a 32. nem: fél másodperc csend, aztán csak két kis kéz hangja.",
+   "shots": [
+    "throw",
+    "one_light",
+    "night_32",
+    "kicker"
+   ]
+  },
+  "vago": {
+   "note": "A számláló 31-nél elhallgat és a végén 32-re fordul; a leghosszabb kép az egyetlen, amelyikben senki sem beszél.",
+   "shots": [
+    "throw",
+    "one_light",
+    "night_32",
+    "her_ball"
+   ]
+  },
+  "kritikus": {
+   "shots": [
+    "night_32"
+   ],
+   "note": "Az első változatot 6,2 ponttal visszaküldte: eltűnt a labda az elkapásnál, gyenge volt a nyitás, kihűlt a fény az ölelésnél; mindet kijavítottuk."
+  }
+ },
+ "elsobbseg": true
+}

@@ -1346,7 +1346,7 @@ class Ball(Idle):
         super().__init__(actor, st, spec)
         b = self.body
         self.r = _ball_r(b)
-        self.move = float(spec.get("move", {"kick": 0.9, "throw": 0.85, "catch": 0.5}.get(self.style, 0.0)))
+        self.move = float(spec.get("move", {"kick": 0.9, "throw": 0.85, "catch": 0.9 if spec.get("mime") else 0.5}.get(self.style, 0.0)))
         to = spec.get("to")
         if isinstance(to, (list, tuple)):
             self.tx, self.ty = float(to[0]), float(to[1])
@@ -1502,6 +1502,29 @@ class Ball(Idle):
                     bx, yb, sq, spin, _ = _bounces(self.tx, self.tx + f * b.h * 0.8, gx, r, h0, tf - T - drop)
                 p["_ball"] = (bx, yb, r, spin, sq)
                 p["_ball_g"] = gx
+            return p
+        if st == "catch" and self.spec.get("mime"):
+            # an empty-handed catch: both hands go up to meet a ball that is not there, close on it at 45% of "move",
+            # give with it and hug it to the chest; no ball is drawn
+            k1 = smoothstep(0.0, 0.40, u)
+            k2 = smoothstep(0.45, 0.80, u)
+            hit = smoothstep(0.42, 0.52, u) * (1 - smoothstep(0.55, 0.95, u))
+            p["neck"] += -20 * k1 * (1 - k2)
+            p["lean"] += -7 * k1 * (1 - k2) - 5 * hit
+            for s_ in ("l", "r"):
+                p[s_ + "_hip"] += 14 * hit
+                p[s_ + "_knee"] += 26 * hit
+            p = ground_pose(b, p, g)
+            sx, sy = fk(b, p)["shoulder"]
+            hx = sx + f * b.h * lerp(lerp(0.12, 0.34, k1), 0.17, k2)
+            hy = sy + b.h * lerp(lerp(0.20, -0.09, k1), 0.15, k2)
+            gap = r * lerp(1.5, 0.75, smoothstep(0.38, 0.46, u))      # the hands close round the thing
+            q = dict(p)
+            solve_arm(b, q, "r", (hx, hy + gap))
+            solve_arm(b, q, "l", (hx + f * r * 0.3, hy - gap))
+            w = smoothstep(0.0, 0.2, u)
+            for ch in ("r_sh", "r_el", "l_sh", "l_el"):
+                p[ch] = lerp(p[ch], q[ch], w)
             return p
         if st == "catch":
             # the ball arrives at u = 0 in the outstretched hands, the arms give with it and pull it to the chest
@@ -1736,7 +1759,13 @@ class Actor:
             q = ap.pose(min(t - tp0, ap.dur) if not ap.loops else t - tp0)
             self.t_global = t
             u = ease("sine_inout", tl / max(1e-6, a.blend))
+            own = {k: p.get(k) for k in ("_ball", "_ball_g")}
             p = mix(q, p, u)
+            for k, v in own.items():      # the ball belongs to the new action at once: it never blinks out of the hands
+                if v is None:
+                    p.pop(k, None)
+                else:
+                    p[k] = v
             if q.get("f") != p.get("f"):
                 p["f"] = q["f"] if u < 0.5 else p["f"]
                 p["_sx"] = _turn_squash(u)        # turning round: the body narrows through side-on, no flip pop
