@@ -1,0 +1,934 @@
+{
+ "title": "Another man walked my daughter down the aisle",
+ "caption": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.",
+ "hashtags": [
+  "dadanddaughter",
+  "wedding",
+  "workaholic",
+  "grandpaknows",
+  "showup",
+  "parenting"
+ ],
+ "topic": "work_life",
+ "motor": "wrong_winner",
+ "targy": "wedding",
+ "mondanivalo": "I paid for every stage she stood on, and a man with a mop gave her the only thing she was looking for.",
+ "csavar": "The man she chose was the school janitor, who had sat down in her father's empty seat at all twelve shows.",
+ "csavar_shot": 6,
+ "fejlesztes": "0q refresh: the old 'next year, Mom' Christmas story replaced by the wrong_winner engine; opens on the strangest true sentence; SHOWS LEFT countdown, school stage as main place, sunset wedding beat",
+ "format": "film",
+ "otlet": "sajat",
+ "tema": "ido",
+ "script": {
+  "format": "film",
+  "title": "Another man walked my daughter down the aisle",
+  "seed": 313,
+  "palette": "rose",
+  "turn": 6,
+  "notes": "Grandpa paid for everything and missed 12 school shows. The janitor saw the girl looking at the empty RESERVED seat and sat down in it, every time. At the wedding she asked the janitor.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Another man walked my daughter down the aisle.",
+    "mood": "gruff",
+    "sub_gold": [
+     "Another"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.6",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NOT ME. ANOTHER MAN.",
+      "gold": [
+       "ANOTHER"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "I paid for that wedding. So why not me?",
+    "mood": "cold",
+    "sub_gold": [
+     "me?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.8,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        390,
+        1130
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        430,
+        1140
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHY NOT ME?",
+      "gold": [
+       "ME?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "play",
+    "set": {
+     "name": "school",
+     "spot": true,
+     "empty": 2
+    },
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "x": 1300,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1150,
+        1130
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1200,
+        1130
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1986",
+      "sub": "SEAT 2: DAD",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Nineteen eighty-six. Her first play. She searched the seats.",
+    "mood": "tender",
+    "sub_gold": [
+     "searched"
+    ]
+   },
+   {
+    "name": "deals",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      0
+     ],
+     "rain": 0.9
+    },
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1160,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1160,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1180,
+        1130
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       12,
+       0
+      ],
+      "suffix": " SHOWS LEFT",
+      "y": 520
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3
+    },
+    "narration": "I was closing deals. I sent bigger flowers.",
+    "mood": "gruff",
+    "sub_gold": [
+     "bigger"
+    ]
+   },
+   {
+    "name": "twelve",
+    "set": {
+     "name": "school",
+     "spot": [
+      [
+       0,
+       1
+      ],
+      [
+       2.0,
+       0.35
+      ]
+     ],
+     "empty": 2
+    },
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "x": 1300,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1250,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1000,
+        1160
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "RESERVED: DAD.",
+      "gold": [
+       "DAD."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Twelve shows. One empty seat with my name on it.",
+    "mood": "sad",
+    "sub_gold": [
+     "empty"
+    ]
+   },
+   {
+    "name": "aisle",
+    "set": {
+     "name": "beach",
+     "time": "golden",
+     "umbrella": false,
+     "footprints": true
+    },
+    "actors": [
+     {
+      "id": "bride",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 960,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1200,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "man",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 850,
+      "f": 1,
+      "face": "proud",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1090,
+        "speed": 110
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        820,
+        1130
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        840,
+        1130
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 2.2,
+      "box": "HER LAST WALK AS A GIRL.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "dur": 2.8,
+    "trans": {
+     "type": "iris",
+     "dur": 0.7,
+     "at": [
+      540,
+      1000
+     ]
+    },
+    "keep": true
+   },
+   {
+    "name": "janitor",
+    "set": {
+     "name": "school",
+     "spot": true
+    },
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "seat2"
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "x": 880,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.0,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.4,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1130
+       ],
+       1.05
+      ],
+      [
+       "d",
+       [
+        630,
+        1140
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THE JANITOR CAME.",
+      "gold": [
+       "JANITOR"
+      ]
+     }
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "narration": "The school janitor. Twelve shows, he sat in my chair.",
+    "mood": "tender",
+    "sub_gold": [
+     "janitor.",
+     "my"
+    ]
+   },
+   {
+    "name": "paid",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "I paid for everything. He showed up.",
+    "mood": "tender",
+    "sub_gold": [
+     "showed",
+     "up."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.6",
+        "cry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1118
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I PAID. HE CAME.",
+      "gold": [
+       "CAME."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "unsmoke"
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Take the chair, kid. Flowers don't clap.",
+    "mood": "cold",
+    "sub_gold": [
+     "clap."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        450,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        430,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FLOWERS DON'T CLAP.",
+      "gold": [
+       "CLAP."
+      ]
+     }
+    ],
+    "tail": 1.0
+   }
+  ]
+ }
+}
