@@ -1,6 +1,6 @@
 {
- "stock": 30,
- "checked": "2026-12-21T22:26:30",
+ "stock": 27,
+ "checked": "2026-12-22T00:27:33",
  "platforms": [
   "youtube",
   "facebook",
@@ -3463,6 +3463,95 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 25.36
+  },
+  {
+   "key": "2026-12-21-15",
+   "status": "approved",
+   "title": "Night school. 1,460 mornings at 5 a.m. Then?",
+   "caption": "Grandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one.",
+   "hashtags": [
+    "discipline",
+    "nightschool",
+    "selfmade",
+    "grandpaknows",
+    "5am"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v1.mp4",
+   "video_sha": "b4445d08753a444f69441d5bfd22b8f7f65996de",
+   "save_sha": "a640edd1fb1bbc5068f49a032ddd06cde1b71048",
+   "when": "2026-12-26T12:24:00",
+   "note": "Kitalált saját történet. 4 év x 365 = 1,460 reggel. A fizetés $9,000-ról $90,000-re a történetben (nem ígéret, nem tanács).",
+   "format": "rope",
+   "created": "2026-12-21T23:58:24",
+   "updated": "2026-12-22T00:00:01",
+   "duration": 36.5,
+   "platform_text": {
+    "youtube": "Grandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one. What will you say yes to this week?\n\n#grandpaknows #5am #discipline #nightschool #selfmade",
+    "tiktok": "Night school. 1,460 mornings at 5 a.m. Then? What will you say yes to this week?\n\n#discipline #nightschool #selfmade #grandpaknows #fyp",
+    "facebook": "Night school. 1,460 mornings at 5 a.m. Then?\n\nGrandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one.\n\nWhat will you say yes to this week?\n\n#discipline #nightschool #selfmade",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.6-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 27.61
+  },
+  {
+   "key": "2026-12-21-16",
+   "status": "approved",
+   "title": "Two brothers. One grave. Six hours apart.",
+   "caption": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.",
+   "hashtags": [
+    "brothers",
+    "familyfeud",
+    "forgiveness",
+    "grandpaknows",
+    "siblings"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v1.mp4",
+   "video_sha": "3897a5f350d1b56c640c2912a376a5ff65df1ee2",
+   "save_sha": "1ac4bf413da6e42df37de1e5b6b4a065d8a83109",
+   "when": "2026-12-26T19:18:00",
+   "format": "film",
+   "created": "2026-12-22T00:12:39",
+   "updated": "2026-12-22T00:14:22",
+   "duration": 42.2,
+   "platform_text": {
+    "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",
+    "tiktok": "Two brothers. One grave. Six hours apart. What will you say yes to this week?\n\n#brothers #familyfeud #forgiveness #grandpaknows #fyp",
+    "facebook": "Two brothers. One grave. Six hours apart.\n\nEvery June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\nWhat will you say yes to this week?\n\n#brothers #familyfeud #forgiveness",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 26.35
+  },
+  {
+   "key": "2026-12-21-17",
+   "status": "approved",
+   "title": "What if Grandma had let go in 1974?",
+   "caption": "In 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.",
+   "hashtags": [
+    "grandma",
+    "lovestory",
+    "teamwork",
+    "grandpaknows",
+    "marriage"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-17-v1.mp4",
+   "video_sha": "886f9bfed513a6739f756d63664c344b15e2f428",
+   "save_sha": "f2f9ac89b2c6700d968351afedbf41ca1408e873",
+   "when": "2026-12-27T12:36:00",
+   "note": "Kitalált saját történet. Heti $40 megtakarítás 1974-től 40 évig évi 7%-on (példa): 2080 x 199.6 = kb. $415,000.",
+   "format": "rope",
+   "created": "2026-12-22T00:25:59",
+   "updated": "2026-12-22T00:27:31",
+   "duration": 35.7,
+   "platform_text": {
+    "youtube": "In 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\n— Grandpa\n\n#marriage #grandma #lovestory #teamwork #grandpaknows",
+    "tiktok": "What if Grandma had let go in 1974? Who would you call tonight?\n\n#grandma #lovestory #teamwork #grandpaknows #fyp",
+    "facebook": "What if Grandma had let go in 1974?\n\nIn 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\nWho would you call tonight?\n\n#grandma #lovestory #teamwork",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 24.98
   },
   {
    "key": "2026-12-21-2",

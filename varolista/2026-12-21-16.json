@@ -876,6 +876,142 @@
     ],
     "tail": 1.0
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "That's",
+   "word": "b*llsh*t",
+   "post": "and you know it. Nobody's 'too busy'.",
+   "kind": "time"
+  }
+ },
+ "duration": 42.2,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.13,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.13
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.52,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.13,
+   "end": 7.65
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.12,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.65,
+   "end": 10.77
+  },
+  {
+   "type": "film",
+   "set": "diner",
+   "dur": 4.82,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.77,
+   "end": 15.59
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 4.69,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 15.59,
+   "end": 20.28
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 3.27,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 20.28,
+   "end": 23.55
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 23.55,
+   "end": 26.15
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 3.75,
+   "words": 11,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 26.15,
+   "end": 29.9
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 8.15,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 29.9,
+   "end": 38.05
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.16,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 38.05,
+   "end": 42.21
+  }
+ ],
+ "turn_time": 26.35,
+ "drop_at": 26.35,
+ "key": "2026-12-21-16",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-22T00:12:39",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v1.mp4",
+ "video_sha": "3897a5f350d1b56c640c2912a376a5ff65df1ee2",
+ "save_sha": "1ac4bf413da6e42df37de1e5b6b4a065d8a83109",
+ "platform_text": {
+  "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",
+  "tiktok": "Two brothers. One grave. Six hours apart. What will you say yes to this week?\n\n#brothers #familyfeud #forgiveness #grandpaknows #fyp",
+  "facebook": "Two brothers. One grave. Six hours apart.\n\nEvery June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\nWhat will you say yes to this week?\n\n#brothers #familyfeud #forgiveness",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-22T00:14:22",
+ "when": "2026-12-26T19:18:00"
 }

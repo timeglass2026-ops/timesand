@@ -1218,6 +1218,142 @@
     "mood": "tender",
     "tail": 1
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "What the",
+   "word": "f*ck",
+   "post": "is a 'subscription'? You pay every month for WHAT?",
+   "kind": "money"
+  }
+ },
+ "duration": 35.7,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.83,
+   "words": 12,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.83
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.14,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.83,
+   "end": 7.97
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 1.72,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.97,
+   "end": 9.69
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 5.86,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.69,
+   "end": 15.55
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 3.59,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 15.55,
+   "end": 19.14
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.4,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 19.14,
+   "end": 21.54
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 2.84,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 21.54,
+   "end": 24.38
+  },
+  {
+   "type": "film",
+   "set": "stairs",
+   "dur": 4.4,
+   "words": 7,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 24.38,
+   "end": 28.78
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.18,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 28.78,
+   "end": 32.96
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 2.73,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 32.96,
+   "end": 35.69
+  }
+ ],
+ "turn_time": 24.98,
+ "drop_at": 24.98,
+ "key": "2026-12-21-17",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-22T00:25:59",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-17-v1.mp4",
+ "video_sha": "886f9bfed513a6739f756d63664c344b15e2f428",
+ "save_sha": "f2f9ac89b2c6700d968351afedbf41ca1408e873",
+ "platform_text": {
+  "youtube": "In 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\n— Grandpa\n\n#marriage #grandma #lovestory #teamwork #grandpaknows",
+  "tiktok": "What if Grandma had let go in 1974? Who would you call tonight?\n\n#grandma #lovestory #teamwork #grandpaknows #fyp",
+  "facebook": "What if Grandma had let go in 1974?\n\nIn 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\nWho would you call tonight?\n\n#grandma #lovestory #teamwork",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-22T00:27:31",
+ "when": "2026-12-27T12:36:00"
 }
