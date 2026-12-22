@@ -242,27 +242,32 @@
    {
     "name": "frank",
     "set": {
-     "name": "office",
-     "lamps": [
-      0,
-      1,
-      0
-     ],
-     "rain": 0.4
+     "name": "lot",
+     "kind": "wash",
+     "time": "day",
+     "sign": "CAR WASH",
+     "neon": "blue",
+     "price": "WASH $3",
+     "cars": [
+      {
+       "x": 2700,
+       "col": "silver"
+      }
+     ]
     },
     "trans": {
      "type": "bubble",
      "dur": 0.9
     },
-    "narration": "Nineteen seventy-six. Frank took every overtime shift.",
+    "narration": "Nineteen seventy-six. Frank washed cars every Saturday.",
     "actors": [
      {
       "id": "frank",
       "kind": "adult",
-      "h": 480,
+      "h": 430,
       "look": "extra",
-      "x": 1160,
-      "f": 1,
+      "x": 2900,
+      "f": -1,
       "face": [
        [
         0,
@@ -273,12 +278,17 @@
         "tired"
        ]
       ],
+      "feel": "sweat",
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "type",
-        "seat": "desk2"
+        "t": 0.1,
+        "do": "walk",
+        "to": 2620,
+        "speed": 110
+       },
+       {
+        "t": 2.0,
+        "do": "reach"
        }
       ]
      }
@@ -288,18 +298,18 @@
       [
        0,
        [
-        1180,
-        1140
+        2720,
+        1100
        ],
-       1.6
+       1.15
       ],
       [
        "d",
        [
-        1150,
-        1130
+        2650,
+        1120
        ],
-       1.9,
+       1.4,
        "sine_inout"
       ]
      ]
@@ -315,34 +325,40 @@
      }
     ],
     "sub_gold": [
-     "overtime"
+     "every"
     ]
    },
    {
     "name": "spent",
     "set": {
-     "name": "street",
-     "sign": "TV & HI-FI",
+     "name": "lot",
+     "kind": "wash",
+     "time": "golden",
+     "sign": "CAR WASH",
      "neon": "purple",
-     "car": 1300,
-     "car_col": "gold",
-     "rain": 0.2
+     "price": "WASH $3",
+     "cars": [
+      {
+       "x": 2700,
+       "col": "gold"
+      }
+     ]
     },
-    "narration": "He spent it all. New car. New TV.",
+    "narration": "Then he bought one. Brand new. Spent it all.",
     "actors": [
      {
       "id": "frank",
       "kind": "adult",
-      "h": 480,
+      "h": 430,
       "look": "extra",
-      "x": 1000,
+      "x": 2420,
       "f": 1,
       "face": "grin",
       "do": [
        {
         "t": 0,
         "do": "brisk",
-        "to": 1250,
+        "to": 2600,
         "speed": 160
        },
        {
@@ -360,18 +376,18 @@
       [
        0,
        [
-        1100,
-        1120
+        2600,
+        1110
        ],
-       1.4
+       1.1
       ],
       [
        "d",
        [
-        1250,
+        2660,
         1130
        ],
-       1.6,
+       1.35,
        "sine_inout"
       ]
      ]
