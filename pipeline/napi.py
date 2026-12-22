@@ -772,6 +772,9 @@ def gyart(test=False):
         write_status()
 
 
+TOKEN_FILE = "tiktok/token.enc"
+
+
 def sync_latest():
     """GitHub Actions queues runs (concurrency group) but each one checks out the commit it was STARTED on.
     A run that waited behind another one therefore saw old state: on 2026-12-02 22:25 two runs booked two videos
@@ -784,11 +787,23 @@ def sync_latest():
     try:
         # untracked files (e.g. the kokoro/ voice model cache the workflow downloads) are not a local change:
         # reset --hard leaves them alone, and counting them made every production run skip this sync
-        if run("status", "--porcelain", "--untracked-files=no").stdout.strip():
-            print("friss állapot kihagyva: van helyi változás")
+        dirty = [l[3:].strip('"') for l in run("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
+        # the key test before this step rotates the TikTok token, so tiktok/token.enc is ALWAYS changed here. That made
+        # every feldolgozo run skip the sync (2026-12-21: 3 films rendered twice, one video announced twice). The new
+        # token is the only valid one, so it is carried over the reset; any other change still stops the sync.
+        if any(p != TOKEN_FILE for p in dirty):
+            print("friss állapot kihagyva: van helyi változás:", ", ".join(dirty)[:200])
             return
+        token = (ROOT / TOKEN_FILE).read_bytes() if dirty and (ROOT / TOKEN_FILE).exists() else None
         f = run("fetch", "--depth=1", "origin", "main")
-        if f.returncode == 0 and run("reset", "--hard", "FETCH_HEAD").returncode == 0:
+        if f.returncode == 0:
+            try:
+                ok = run("reset", "--hard", "FETCH_HEAD").returncode == 0
+            finally:
+                if token:
+                    (ROOT / TOKEN_FILE).parent.mkdir(exist_ok=True)
+                    (ROOT / TOKEN_FILE).write_bytes(token)
+        if f.returncode == 0 and ok:
             print("friss állapot:", run("log", "-1", "--format=%h %s").stdout.strip())
         else:
             print("friss állapot kihagyva:", (f.stderr or "")[:200])
