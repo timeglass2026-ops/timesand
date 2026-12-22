@@ -12,7 +12,7 @@
  "format": "film",
  "tema": "penz",
  "otlet": "0dfbd3b8f2",
- "fejlesztes": "data: money only works as TWO PEOPLE + family angle -> Sal's boat vs Grandpa's untouched $2,000; coins in 3 shots, $62,800 counter, Sal never mocked; 58 words",
+ "fejlesztes": "data: money only works as TWO PEOPLE + family angle -> Sal's boat vs Grandpa's untouched $2,000; coins in 3 shots, $62,800 counter, Sal never mocked; 58 words; places refresh 2026-12-22: the boat lives on a real beach, bright day then an empty dusk",
  "note": "Példa: $2,000 egyszeri befektetés, 40 év, évi 9% (példa, nem ígéret): 2000 x 1.09^40 = 2000 x 31.41 = kb. $62,800. A csónak értéke ma kb. $0.",
  "script": {
   "format": "film",
@@ -359,21 +359,19 @@
    {
     "name": "boat",
     "set": {
-     "name": "street",
-     "sign": "MARINA",
-     "neon": "teal",
-     "car": 1300,
-     "car_col": "white",
-     "rain": 0.1
+     "name": "beach",
+     "time": "day",
+     "yacht": true,
+     "umbrella": false
     },
-    "narration": "Sal bought a shiny boat. Weekends on the lake.",
+    "narration": "Sal bought a shiny boat. Weekends on the water.",
     "actors": [
      {
       "id": "sal",
       "kind": "adult",
       "h": 480,
       "look": "extra",
-      "x": 1100,
+      "x": 880,
       "f": 1,
       "face": [
        [
@@ -398,18 +396,18 @@
       [
        0,
        [
-        1150,
-        1120
+        1130,
+        1110
        ],
-       1.4
+       1.05
       ],
       [
        "d",
        [
-        1200,
-        1130
+        1090,
+        1100
        ],
-       1.6,
+       1.15,
        "sine_inout"
       ]
      ]
@@ -567,27 +565,26 @@
    {
     "name": "rust",
     "set": {
-     "name": "street",
-     "sign": "SCRAP",
-     "neon": "red",
-     "rain": 0.8
+     "name": "beach",
+     "time": "dusk",
+     "umbrella": false
     },
-    "narration": "The boat rotted in his yard.",
+    "narration": "The boat rotted at the pier.",
     "actors": [
      {
       "id": "sal",
       "kind": "old",
       "h": 470,
       "look": "extra",
-      "x": 1000,
+      "x": 560,
       "f": 1,
       "face": "sad",
       "do": [
        {
         "t": 0,
         "do": "trudge",
-        "to": 1200,
-        "speed": 80
+        "to": 720,
+        "speed": 70
        }
       ]
      }
@@ -597,18 +594,18 @@
       [
        0,
        [
-        1100,
-        1130
+        700,
+        1120
        ],
-       1.5
+       1.35
       ],
       [
        "d",
        [
-        1180,
-        1150
+        760,
+        1140
        ],
-       1.75,
+       1.65,
        "sine_inout"
       ]
      ]

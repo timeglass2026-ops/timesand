@@ -12,7 +12,7 @@
  "format": "film",
  "tema": "penz",
  "otlet": "8b18faca7b",
- "fejlesztes": "money only as a two-person comparison with a family cost (data: money with no people flops); question title 'Who wins?' + $20 on frame 0; coin storm in 3 shots, $207,000 counter; 61 words",
+ "fejlesztes": "money only as a two-person comparison with a family cost (data: money with no people flops); question title 'Who wins?' + $20 on frame 0; coin storm in 3 shots, $207,000 counter; 61 words; places refresh 2026-12-22: Sal scratches his tickets in an old bar instead of the street",
  "script": {
   "seed": 83,
   "palette": "emerald",
@@ -239,12 +239,10 @@
    {
     "name": "tickets",
     "set": {
-     "name": "street",
-     "rain": 0.5,
+     "name": "bar",
+     "era": "old",
      "sign": "LOTTO",
-     "neon": "gold",
-     "car": 600,
-     "car_col": "white"
+     "neon": "gold"
     },
     "narration": "Sal bought tickets every Friday. Forty years.",
     "actors": [
@@ -253,17 +251,20 @@
       "kind": "adult",
       "h": 480,
       "look": "hero",
-      "x": 1100,
+      "x": 330,
       "f": 1,
       "face": "hopeful",
       "do": [
        {
         "t": 0,
-        "do": "brisk",
-        "to": 1480,
-        "speed": 150
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool1"
        }
-      ]
+      ],
+      "props": {
+       "r": "book"
+      }
      }
     ],
     "camera": {
@@ -271,18 +272,18 @@
       [
        0,
        [
-        1300,
-        1120
+        420,
+        1110
        ],
        1.3
       ],
       [
        "d",
        [
-        1480,
-        1130
+        380,
+        1120
        ],
-       1.5,
+       1.6,
        "sine_inout"
       ]
      ]
@@ -399,10 +400,10 @@
    {
     "name": "sal lost",
     "set": {
-     "name": "street",
-     "rain": 1.0,
+     "name": "bar",
+     "era": "old",
      "sign": "LOTTO",
-     "neon": "gold"
+     "neon": "red"
     },
     "narration": "Sal won fifty bucks. Twice. Then nothing.",
     "actors": [
@@ -411,7 +412,7 @@
       "kind": "adult",
       "h": 480,
       "look": "hero",
-      "x": 1400,
+      "x": 950,
       "f": 1,
       "face": [
        [
@@ -426,13 +427,13 @@
       "do": [
        {
         "t": 0,
-        "do": "trudge",
-        "to": 1200,
-        "speed": 70
+        "do": "sit",
+        "style": "slump",
+        "seat": "stool3"
        }
       ],
       "props": {
-       "r": "phone"
+       "r": "glass"
       }
      }
     ],
@@ -441,18 +442,19 @@
       [
        0,
        [
-        1350,
-        1140
+        900,
+        1110
        ],
-       1.5
+       1.35
       ],
       [
        "d",
        [
-        1250,
-        1160
+        950,
+        1130
        ],
-       1.8
+       1.75,
+       "sine_inout"
       ]
      ]
     },

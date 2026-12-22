@@ -1181,7 +1181,7 @@
  "drop_at": 17.96,
  "key": "2026-12-21-9",
  "version": 2,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T05:02:34",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-9-v2.mp4",
  "video_sha": "02cc41988efb429b2adde9fd847f1ad6ef3ed49a",
@@ -1191,8 +1191,19 @@
   "facebook": "What if you opened a car dealership?\n\nGrandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\nWho taught you this?\n\n#business #sidehustle #cars",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T15:37:04",
+ "updated": "2026-12-21T22:26:30",
  "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
  "save_sha": "7673e5e5a11b144b8900cd09c59a00fe60c2cd79",
- "when": "2026-12-26T12:24:00"
+ "when": "2026-12-21T19:35:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/XE0NnFT88yM",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7721939872688277526]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AJ2cknfFaJvdUZkrkNi8a-F\"}}"
+  }
+ },
+ "posted_at": "2026-12-21T22:24:53"
 }

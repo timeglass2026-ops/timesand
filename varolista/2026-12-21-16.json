@@ -1,0 +1,1017 @@
+{
+ "title": "Two brothers. One grave. Six hours apart.",
+ "caption": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.",
+ "hashtags": [
+  "brothers",
+  "familyfeud",
+  "forgiveness",
+  "grandpaknows",
+  "siblings"
+ ],
+ "topic": "parents_grandparents",
+ "motor": "other_side",
+ "targy": "flowers",
+ "mondanivalo": "We both loved the same man, and we wasted twenty years making sure we never cried next to each other.",
+ "csavar": "The flowers came from the brother he had stopped talking to, who came at six in the morning so they would never meet.",
+ "csavar_shot": 6,
+ "fejlesztes": "0q refresh: the old 'I let it ring' phone story replaced by the other_side engine (pride, a family fight); two-beat title (best shape), parents topic (best: 1088 median); first story set in the cemetery, sunrise vs noon",
+ "format": "film",
+ "otlet": "sajat",
+ "tema": "ido",
+ "script": {
+  "format": "film",
+  "title": "Two brothers. One grave. Six hours apart.",
+  "seed": 311,
+  "palette": "silver",
+  "turn": 6,
+  "notes": "Two brothers fight over the house in 1980 and never speak again. Twenty Junes of fresh flowers on Dad's grave. One year none: the brother had died. He always came at 6 a.m., Grandpa at noon.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Someone beat me to my father's grave. Every year.",
+    "mood": "gruff",
+    "sub_gold": [
+     "grave."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.6",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SOMEONE WAS THERE FIRST.",
+      "gold": [
+       "FIRST."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Fresh flowers. No name. Who would you guess?",
+    "mood": "cold",
+    "sub_gold": [
+     "Who"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FLOWERS. NO NAME.",
+      "gold": [
+       "NAME."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "fight",
+    "set": {
+     "name": "diner",
+     "time": "night",
+     "rain": 0.8,
+     "neon": "red"
+    },
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 170,
+      "f": 1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth"
+       }
+      ],
+      "feel": "angry"
+     },
+     {
+      "id": "bro",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 560,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.7",
+        "shout"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2"
+       }
+      ],
+      "feel": "angry"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        365,
+        1130
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        365,
+        1140
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1980",
+      "sub": "ONE HOUSE. TWO SONS.",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Nineteen eighty. My brother and I fought over Dad's house.",
+    "mood": "gruff",
+    "sub_gold": [
+     "fought"
+    ]
+   },
+   {
+    "name": "junes",
+    "set": {
+     "name": "cemetery",
+     "time": "day",
+     "season": "summer",
+     "flowers": true
+    },
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 330,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.8",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 560,
+        "speed": 110
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1130
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        760,
+        1160
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       20,
+       1
+      ],
+      "suffix": " JUNES LEFT",
+      "y": 520
+     }
+    ],
+    "narration": "Not one word since. Every June, flowers. Already there.",
+    "mood": "tender",
+    "sub_gold": [
+     "Already"
+    ]
+   },
+   {
+    "name": "bare",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0.8,
+     "flowers": false
+    },
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 560,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        740,
+        1140
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        800,
+        1170
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NO FLOWERS.",
+      "gold": [
+       "NO"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Then one year, the grave was bare.",
+    "mood": "sad",
+    "sub_gold": [
+     "bare."
+    ]
+   },
+   {
+    "name": "silence",
+    "set": {
+     "name": "cemetery",
+     "time": "night",
+     "season": "autumn",
+     "rain": 1.0,
+     "flowers": false
+    },
+    "actors": [
+     {
+      "id": "old",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 560,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1160
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        760,
+        1100
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 2.0,
+      "box": "THE LAST ONES WERE GONE.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "dur": 2.6,
+    "vfx": [
+     {
+      "name": "frost",
+      "t": 0.6,
+      "dur": 1.8
+     }
+    ],
+    "keep": true
+   },
+   {
+    "name": "caretaker",
+    "set": {
+     "name": "cemetery",
+     "time": "golden",
+     "season": "summer",
+     "flowers": true
+    },
+    "actors": [
+     {
+      "id": "bro",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 560,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.6",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.0,
+        "do": "reach",
+        "at": [
+         800,
+         1240
+        ]
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1150
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        720,
+        1150
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "6 A.M. MY BROTHER.",
+      "gold": [
+       "BROTHER."
+      ]
+     }
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "narration": "Your brother, said the caretaker. Came at six. To miss you.",
+    "mood": "tender",
+    "sub_gold": [
+     "brother,",
+     "miss"
+    ]
+   },
+   {
+    "name": "apart",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "He died that spring. Same grave. Six hours apart.",
+    "mood": "tender",
+    "sub_gold": [
+     "Six",
+     "hours"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.6,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.6",
+        "cry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1118
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SIX HOURS APART.",
+      "gold": [
+       "SIX"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "unsmoke"
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Somebody's not talking to you, kid. Call first.",
+    "mood": "cold",
+    "sub_gold": [
+     "Call",
+     "first."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.5,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        440,
+        1150
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "CALL FIRST.",
+      "gold": [
+       "FIRST."
+      ]
+     }
+    ],
+    "tail": 1.0
+   }
+  ],
+  "opener": {
+   "pre": "That's",
+   "word": "b*llsh*t",
+   "post": "and you know it. Nobody's 'too busy'.",
+   "kind": "time"
+  }
+ },
+ "duration": 42.2,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.13,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.13
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.52,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.13,
+   "end": 7.65
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.12,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.65,
+   "end": 10.77
+  },
+  {
+   "type": "film",
+   "set": "diner",
+   "dur": 4.82,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.77,
+   "end": 15.59
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 4.69,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 15.59,
+   "end": 20.28
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 3.27,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 20.28,
+   "end": 23.55
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 23.55,
+   "end": 26.15
+  },
+  {
+   "type": "film",
+   "set": "cemetery",
+   "dur": 3.75,
+   "words": 11,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 26.15,
+   "end": 29.9
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 8.15,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 29.9,
+   "end": 38.05
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.16,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 38.05,
+   "end": 42.21
+  }
+ ],
+ "turn_time": 26.35,
+ "drop_at": 26.35,
+ "key": "2026-12-21-16",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-22T00:12:39",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v1.mp4",
+ "video_sha": "3897a5f350d1b56c640c2912a376a5ff65df1ee2",
+ "save_sha": "1ac4bf413da6e42df37de1e5b6b4a065d8a83109",
+ "platform_text": {
+  "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",
+  "tiktok": "Two brothers. One grave. Six hours apart. What will you say yes to this week?\n\n#brothers #familyfeud #forgiveness #grandpaknows #fyp",
+  "facebook": "Two brothers. One grave. Six hours apart.\n\nEvery June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\nWhat will you say yes to this week?\n\n#brothers #familyfeud #forgiveness",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-22T00:14:22",
+ "when": "2026-12-26T19:18:00"
+}

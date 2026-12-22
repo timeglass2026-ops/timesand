@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21 16:44 UTC",
- "based_on": 27,
+ "updated": "2026-12-22 05:54 UTC",
+ "based_on": 29,
  "min_views": 300,
  "kind_weights": {
   "long": 0.091,
-  "short": 0.121,
-  "compare": 0.303,
+  "short": 0.114,
+  "compare": 0.286,
   "ages": 0.023,
   "legend": 0.091,
-  "drama": 0.122,
-  "film": 0.157,
-  "rope": 0.092
+  "drama": 0.116,
+  "film": 0.153,
+  "rope": 0.126
  },
  "max_seconds": {
   "long": 47,
@@ -19,7 +19,7 @@
   "legend": 30,
   "drama": 30,
   "film": 21,
-  "rope": 21
+  "rope": 20
  },
  "cut_scene_types": [],
  "hook_rule": "",
@@ -35,8 +35,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 42,
-   "views": 28288,
+   "videos": 44,
+   "views": 30132,
    "times_et": [
     "12:30",
     "16:00",
@@ -192,11 +192,19 @@
     },
     {
      "kind": "adat",
-     "text": "'Same $50 a week. Two brothers. 40 years.': átlag 49% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'Same $50 a week. Two brothers. 40 years.': átlag 50% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'POV: your dad says you'll never make it': átlag 64% végignézve, vagyis kb. 22 mp után mennek el."
+     "text": "'POV: your dad says you'll never make it': átlag 59% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Phone, Later, Excuses - watch who falls first': átlag 50% végignézve, vagyis kb. 15 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Fired at 30. Watch what he built.': átlag 46% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",

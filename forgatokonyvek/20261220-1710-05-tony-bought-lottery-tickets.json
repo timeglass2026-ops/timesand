@@ -12,7 +12,7 @@
  "format": "film",
  "tema": "penz",
  "otlet": "8b18faca7b",
- "fejlesztes": "data: 'Same pay. One new phone every year.' shape with a weekly habit -> two men, $20 a week, 45 years; coins in 3 shots, $297,000 counter; two-beat title; 61 words",
+ "fejlesztes": "data: 'Same pay. One new phone every year.' shape with a weekly habit -> two men, $20 a week, 45 years; coins in 3 shots, $297,000 counter; two-beat title; 61 words; places refresh 2026-12-22: we finally see the corner store he ends up buying",
  "note": "Példa: heti $20 = évi $1,040, 45 év, évi 7% (példa, nem ígéret): 1040 x ((1.07^45 - 1)/0.07) = 1040 x 285.7 = kb. $297,000. Tony 45 év alatt 1040 x 45 = $46,800-t költött szelvényre.",
  "script": {
   "format": "film",
@@ -242,11 +242,13 @@
    {
     "name": "store",
     "set": {
-     "name": "street",
-     "sign": "LOTTO",
+     "name": "lot",
+     "kind": "coffee",
+     "time": "day",
+     "sign": "CORNER STORE",
      "neon": "green",
-     "rain": 0.4,
-     "steam_x": 1700
+     "awning": "green",
+     "price": "LOTTO $20"
     },
     "trans": {
      "type": "bubble",
@@ -257,9 +259,9 @@
      {
       "id": "tony",
       "kind": "adult",
-      "h": 480,
+      "h": 430,
       "look": "extra",
-      "x": 1300,
+      "x": 1250,
       "f": 1,
       "face": [
        [
@@ -295,18 +297,18 @@
       [
        0,
        [
-        1350,
-        1130
+        1100,
+        1100
        ],
-       1.45
+       1.1
       ],
       [
        "d",
        [
-        1400,
-        1120
+        1180,
+        1110
        ],
-       1.6,
+       1.35,
        "sine_inout"
       ]
      ]
@@ -549,19 +551,22 @@
    {
     "name": "tony",
     "set": {
-     "name": "street",
-     "sign": "LOTTO",
+     "name": "lot",
+     "kind": "coffee",
+     "time": "night",
+     "sign": "CORNER STORE",
      "neon": "red",
-     "rain": 0.9
+     "awning": "red",
+     "price": "LOTTO $20"
     },
     "narration": "Tony won three hundred bucks. Once.",
     "actors": [
      {
       "id": "tony",
       "kind": "old",
-      "h": 470,
+      "h": 430,
       "look": "extra",
-      "x": 1100,
+      "x": 1200,
       "f": 1,
       "face": [
        [
@@ -577,8 +582,8 @@
        {
         "t": 0,
         "do": "trudge",
-        "to": 1300,
-        "speed": 80
+        "to": 1360,
+        "speed": 70
        }
       ]
      }
@@ -589,17 +594,17 @@
        0,
        [
         1150,
-        1130
+        1110
        ],
-       1.5
+       1.15
       ],
       [
        "d",
        [
-        1250,
-        1150
+        1300,
+        1140
        ],
-       1.75,
+       1.55,
        "sine_inout"
       ]
      ]
