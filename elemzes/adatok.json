@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 23:14 UTC",
+ "updated": "2026-12-22 05:54 UTC",
  "error": "",
  "videos": [
   {
@@ -23179,7 +23179,7 @@
    "topic": "kids",
    "title_shape": "what_if",
    "duration": 38.1,
-   "posted_at": "2026-12-21T16:51:22",
+   "posted_at": "2026-12-21T17:42:50",
    "youtube_id": "PZ-UNqfLaXc",
    "views": 0,
    "avg_pct": null,
@@ -23190,6 +23190,56 @@
    "subs": null,
    "manual": {},
    "platforms": {},
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-21-10",
+   "title": "What if you opened a coffee shop?",
+   "kind": "film",
+   "topic": "money",
+   "title_shape": "what_if",
+   "duration": 32.9,
+   "posted_at": "2026-12-21T18:18:48",
+   "youtube_id": "WcgFeDTz7_g",
+   "views": 855,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 16,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 855,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-21-9",
+   "title": "What if you opened a car dealership?",
+   "kind": "film",
+   "topic": "money",
+   "title_shape": "what_if",
+   "duration": 33.4,
+   "posted_at": "2026-12-21T22:24:53",
+   "youtube_id": "XE0NnFT88yM",
+   "views": 816,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 4,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 816,
+     "source": "api"
+    }
+   },
    "stayer_s": null
   }
  ],
@@ -23220,9 +23270,9 @@
    "score": 0.528
   },
   "film": {
-   "n": 9,
-   "views": 5405,
-   "score": 0.437
+   "n": 11,
+   "views": 7076,
+   "score": 0.358
   },
   "rope": {
    "n": 4,
@@ -23242,9 +23292,9 @@
    "score": 0.429
   },
   "money": {
-   "n": 9,
-   "views": 5367,
-   "score": 0.506
+   "n": 11,
+   "views": 7038,
+   "score": 0.414
   },
   "work_life": {
    "n": 9,
@@ -23274,9 +23324,9 @@
    "score": 0.368
   },
   "30-45 s": {
-   "n": 20,
-   "views": 14912,
-   "score": 0.462
+   "n": 22,
+   "views": 16583,
+   "score": 0.42
   },
   "15-30 s": {
    "n": 15,
@@ -23301,9 +23351,9 @@
    "score": 0.483
   },
   "what_if": {
-   "n": 6,
-   "views": 3214,
-   "score": 0.353
+   "n": 8,
+   "views": 4885,
+   "score": 0.265
   },
   "statement": {
    "n": 4,
@@ -23322,18 +23372,18 @@
   }
  },
  "rules": {
-  "updated": "2026-12-21 23:14 UTC",
+  "updated": "2026-12-22 05:54 UTC",
   "based_on": 29,
   "min_views": 300,
   "kind_weights": {
    "long": 0.091,
-   "short": 0.115,
-   "compare": 0.287,
+   "short": 0.114,
+   "compare": 0.286,
    "ages": 0.023,
    "legend": 0.091,
    "drama": 0.116,
-   "film": 0.151,
-   "rope": 0.127
+   "film": 0.153,
+   "rope": 0.126
   },
   "max_seconds": {
    "long": 47,
@@ -23358,8 +23408,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 42,
-    "views": 28461,
+    "videos": 44,
+    "views": 30132,
     "times_et": [
      "12:30",
      "16:00",

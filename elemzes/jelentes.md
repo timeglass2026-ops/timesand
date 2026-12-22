@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-21 23:14 UTC
+Frissítve: 2026-12-22 05:54 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 42 videó, 28461 megtekintés)
+### YouTube Shorts (adat, 44 videó, 30132 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -172,6 +172,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
+- **What if you opened a coffee shop?** (film, 33 s): 855 megtekintés (YouTube Shorts 855), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you opened a car dealership?** (film, 33 s): 816 megtekintés (YouTube Shorts 816), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -214,6 +216,6 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 9%, short 12%, compare 29%, ages 2%, legend 9%, drama 12%, film 15%, rope 13%
+- Formátum-arányok a következő videóknál: long 9%, short 11%, compare 29%, ages 2%, legend 9%, drama 12%, film 15%, rope 13%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 21 s, rope 20 s
 - Ezek a témák mennek a legjobban, ezekből több lesz: parents_grandparents, money
