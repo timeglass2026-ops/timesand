@@ -1,6 +1,6 @@
 {
  "stock": 30,
- "checked": "2026-12-21T21:34:55",
+ "checked": "2026-12-21T22:26:30",
  "platforms": [
   "youtube",
   "facebook",
@@ -3683,7 +3683,7 @@
   },
   {
    "key": "2026-12-21-9",
-   "status": "approved",
+   "status": "posted",
    "title": "What if you opened a car dealership?",
    "caption": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)",
    "hashtags": [
@@ -3704,15 +3704,16 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A3WZgqID-rxTWe-rl42kGoV\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AJ2cknfFaJvdUZkrkNi8a-F\"}}"
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: K3 köhögés + S3 szivarhang, simább és eljátszott mozgás, szétesés effekt.",
    "note": "Példa: 1 használt autó $6,000 aukción, felújítva $8,500-ért eladva = ~$2,000 bruttó; havi 40 autó x $2,000 = $80,000 bruttó (példa, nem ígéret). A kereskedések fő nyeresége a szerviz (Fortune 2026-08).",
    "format": "film",
    "created": "2026-12-21T05:02:34",
-   "updated": "2026-12-21T21:34:55",
+   "updated": "2026-12-21T22:26:30",
+   "posted_at": "2026-12-21T22:24:53",
    "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa's advice: don't buy the Ferrari, sell them. Start with one used car. (Example numbers, not a promise.)\n\n— Grandpa\n\n#entrepreneur #business #sidehustle #cars #grandpaknows",
