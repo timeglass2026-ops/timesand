@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 05:54 UTC",
+ "updated": "2026-12-22 12:30 UTC",
  "error": "",
  "videos": [
   {
@@ -19104,35 +19104,35 @@
     ],
     [
      0.15,
-     1.1358
+     1.1373
     ],
     [
      0.16,
-     1.0772
+     1.0787
     ],
     [
      0.17,
-     1.0324
+     1.034
     ],
     [
      0.18,
-     0.9784
+     0.9799
     ],
     [
      0.19,
-     0.946
+     0.9475
     ],
     [
      0.2,
-     0.9043
+     0.9059
     ],
     [
      0.21,
-     0.8735
+     0.875
     ],
     [
      0.22,
-     0.8364
+     0.838
     ],
     [
      0.23,
@@ -19148,111 +19148,111 @@
     ],
     [
      0.26,
-     0.7099
+     0.7114
     ],
     [
      0.27,
-     0.679
+     0.6806
     ],
     [
      0.28,
-     0.6543
+     0.6559
     ],
     [
      0.29,
-     0.6481
+     0.6497
     ],
     [
      0.3,
-     0.6312
+     0.6327
     ],
     [
      0.31,
-     0.6049
+     0.6065
     ],
     [
      0.32,
-     0.5818
+     0.5833
     ],
     [
      0.33,
-     0.5478
+     0.5494
     ],
     [
      0.34,
-     0.5324
+     0.534
     ],
     [
      0.35,
-     0.5123
+     0.5139
     ],
     [
      0.36,
-     0.4985
+     0.5
     ],
     [
      0.37,
-     0.4907
+     0.4923
     ],
     [
      0.38,
-     0.4799
+     0.4815
     ],
     [
      0.39,
-     0.4738
+     0.4753
     ],
     [
      0.4,
-     0.4691
+     0.4707
     ],
     [
      0.41,
-     0.466
+     0.4676
     ],
     [
      0.42,
-     0.4614
+     0.463
     ],
     [
      0.43,
-     0.4583
+     0.4599
     ],
     [
      0.44,
-     0.4522
+     0.4537
     ],
     [
      0.45,
-     0.4429
+     0.4444
     ],
     [
      0.46,
-     0.4367
+     0.4383
     ],
     [
      0.47,
-     0.4321
+     0.4336
     ],
     [
      0.48,
-     0.4321
+     0.4336
     ],
     [
      0.49,
-     0.4306
+     0.4321
     ],
     [
      0.5,
-     0.429
+     0.4306
     ],
     [
      0.51,
-     0.429
+     0.4306
     ],
     [
      0.52,
-     0.4244
+     0.4259
     ],
     [
      0.53,
@@ -19468,8 +19468,8 @@
      "start": 4.13,
      "end": 6.3,
      "keep_start": 1.264,
-     "keep_end": 0.975,
-     "loss": 0.289,
+     "keep_end": 0.977,
+     "loss": 0.288,
      "loss_per_s": 0.133
     },
     {
@@ -19479,10 +19479,10 @@
      "set": "den",
      "start": 6.3,
      "end": 8.98,
-     "keep_start": 0.975,
-     "keep_end": 0.717,
+     "keep_start": 0.977,
+     "keep_end": 0.718,
      "loss": 0.259,
-     "loss_per_s": 0.096
+     "loss_per_s": 0.097
     },
     {
      "i": 3,
@@ -19491,9 +19491,9 @@
      "set": "apartment",
      "start": 8.98,
      "end": 12.74,
-     "keep_start": 0.717,
-     "keep_end": 0.494,
-     "loss": 0.223,
+     "keep_start": 0.718,
+     "keep_end": 0.495,
+     "loss": 0.222,
      "loss_per_s": 0.059
     },
     {
@@ -19503,8 +19503,8 @@
      "set": "stairs",
      "start": 12.74,
      "end": 16.64,
-     "keep_start": 0.494,
-     "keep_end": 0.432,
+     "keep_start": 0.495,
+     "keep_end": 0.434,
      "loss": 0.062,
      "loss_per_s": 0.016
     },
@@ -19515,9 +19515,9 @@
      "set": "stairs",
      "start": 16.64,
      "end": 20.24,
-     "keep_start": 0.432,
+     "keep_start": 0.434,
      "keep_end": 0.421,
-     "loss": 0.011,
+     "loss": 0.013,
      "loss_per_s": 0.003
     },
     {
@@ -19577,8 +19577,8 @@
     "start": 4.13,
     "end": 6.3,
     "keep_start": 1.264,
-    "keep_end": 0.975,
-    "loss": 0.289,
+    "keep_end": 0.977,
+    "loss": 0.288,
     "loss_per_s": 0.133
    },
    "fix_scenes": [
@@ -19590,8 +19590,8 @@
      "start": 4.13,
      "end": 6.3,
      "keep_start": 1.264,
-     "keep_end": 0.975,
-     "loss": 0.289,
+     "keep_end": 0.977,
+     "loss": 0.288,
      "loss_per_s": 0.133,
      "advice": "This scene loses people: shorten it and add one new visual event in its first second."
     },
@@ -19602,10 +19602,10 @@
      "set": "den",
      "start": 6.3,
      "end": 8.98,
-     "keep_start": 0.975,
-     "keep_end": 0.717,
+     "keep_start": 0.977,
+     "keep_end": 0.718,
      "loss": 0.259,
-     "loss_per_s": 0.096,
+     "loss_per_s": 0.097,
      "advice": "This scene loses people: shorten it and add one new visual event in its first second."
     },
     {
@@ -19615,9 +19615,9 @@
      "set": "apartment",
      "start": 8.98,
      "end": 12.74,
-     "keep_start": 0.717,
-     "keep_end": 0.494,
-     "loss": 0.223,
+     "keep_start": 0.718,
+     "keep_end": 0.495,
+     "loss": 0.222,
      "loss_per_s": 0.059,
      "advice": "This scene loses people: shorten it and add one new visual event in its first second."
     }
@@ -23201,7 +23201,7 @@
    "duration": 32.9,
    "posted_at": "2026-12-21T18:18:48",
    "youtube_id": "WcgFeDTz7_g",
-   "views": 855,
+   "views": 873,
    "avg_pct": null,
    "avg_s": null,
    "likes": 16,
@@ -23211,7 +23211,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 855,
+     "views": 873,
      "source": "api"
     }
    },
@@ -23226,17 +23226,17 @@
    "duration": 33.4,
    "posted_at": "2026-12-21T22:24:53",
    "youtube_id": "XE0NnFT88yM",
-   "views": 816,
+   "views": 862,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 816,
+     "views": 862,
      "source": "api"
     }
    },
@@ -23271,7 +23271,7 @@
   },
   "film": {
    "n": 11,
-   "views": 7076,
+   "views": 7140,
    "score": 0.358
   },
   "rope": {
@@ -23293,7 +23293,7 @@
   },
   "money": {
    "n": 11,
-   "views": 7038,
+   "views": 7102,
    "score": 0.414
   },
   "work_life": {
@@ -23325,7 +23325,7 @@
   },
   "30-45 s": {
    "n": 22,
-   "views": 16583,
+   "views": 16647,
    "score": 0.42
   },
   "15-30 s": {
@@ -23352,7 +23352,7 @@
   },
   "what_if": {
    "n": 8,
-   "views": 4885,
+   "views": 4949,
    "score": 0.265
   },
   "statement": {
@@ -23372,17 +23372,17 @@
   }
  },
  "rules": {
-  "updated": "2026-12-22 05:54 UTC",
+  "updated": "2026-12-22 12:30 UTC",
   "based_on": 29,
   "min_views": 300,
   "kind_weights": {
    "long": 0.091,
-   "short": 0.114,
-   "compare": 0.286,
+   "short": 0.115,
+   "compare": 0.287,
    "ages": 0.023,
    "legend": 0.091,
    "drama": 0.116,
-   "film": 0.153,
+   "film": 0.151,
    "rope": 0.126
   },
   "max_seconds": {
@@ -23409,7 +23409,7 @@
     "name": "YouTube Shorts",
     "status": "adat",
     "videos": 44,
-    "views": 30132,
+    "views": 30196,
     "times_et": [
      "12:30",
      "16:00",
