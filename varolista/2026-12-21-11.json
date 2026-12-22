@@ -1277,7 +1277,7 @@
  "drop_at": 29.83,
  "key": "2026-12-21-11",
  "version": 3,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T05:26:04",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-11-v3.mp4",
  "video_sha": "95c7a7f64d9467474a7d7eb223e395908a02560f",
@@ -1287,7 +1287,7 @@
   "facebook": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\nWho is waiting for you to look up?\n\n#grandpaknows #smallbusiness #nevergiveup",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-22T14:14:50",
+ "updated": "2026-12-22T15:02:11",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
  "save_sha": "f07d523e486d94e0047338cd409f3a484b6fa34e",
  "when": "2026-12-22T12:33:00",
@@ -1297,8 +1297,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AOvSPPknc_bCSLi-LWcG_C-\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AGvJxboEJPw2TU33D6hvZeP\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-22T14:59:46"
 }

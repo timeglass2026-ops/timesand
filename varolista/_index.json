@@ -1,6 +1,6 @@
 {
  "stock": 27,
- "checked": "2026-12-22T14:14:50",
+ "checked": "2026-12-22T15:02:11",
  "platforms": [
   "youtube",
   "facebook",
@@ -3348,7 +3348,7 @@
   },
   {
    "key": "2026-12-21-11",
-   "status": "approved",
+   "status": "posted",
    "title": "They said my bar would close in a year.",
    "caption": "In 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.",
    "hashtags": [
@@ -3369,15 +3369,16 @@
    },
    "errors": {
     "facebook": {
-     "tries": 2,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AOvSPPknc_bCSLi-LWcG_C-\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AGvJxboEJPw2TU33D6hvZeP\"}}"
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált saját történet. $8,000 kölcsön 1979-ben; a bár mai értéke a történetben $2,000,000 (nem ígéret, nem tanács).",
    "format": "rope",
    "created": "2026-12-21T05:26:04",
-   "updated": "2026-12-22T14:14:50",
+   "updated": "2026-12-22T15:02:11",
+   "posted_at": "2026-12-22T14:59:46",
    "duration": 37.6,
    "platform_text": {
     "youtube": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\n#nevergiveup #success #familyfirst #grandpaknows #smallbusiness",
