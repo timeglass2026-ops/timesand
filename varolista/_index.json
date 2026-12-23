@@ -1,6 +1,6 @@
 {
- "stock": 24,
- "checked": "2026-12-23T13:25:31",
+ "stock": 26,
+ "checked": "2026-12-23T14:18:43",
  "platforms": [
   "youtube",
   "facebook",
@@ -3650,7 +3650,7 @@
   },
   {
    "key": "2026-12-21-4",
-   "status": "approved",
+   "status": "posted",
    "title": "Why was one seat empty at her school play?",
    "caption": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.",
    "hashtags": [
@@ -3671,15 +3671,17 @@
    },
    "errors": {
     "facebook": {
-     "tries": 1,
-     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AFHzo1N0bR6U_APfrORA_6h\"}}"
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A89FNK8vy1AXsxCMDN8CYrY\"}}",
+     "final": true
     }
    },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. Új helyszínek: iskolai színpad (üres RESERVED DAD szék), éjszakai autó esőben, 1976-os iroda.",
    "format": "film",
    "created": "2026-12-21T03:44:51",
-   "updated": "2026-12-23T13:25:31",
+   "updated": "2026-12-23T14:18:43",
+   "posted_at": "2026-12-23T14:16:58",
    "duration": 36.1,
    "platform_text": {
     "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
