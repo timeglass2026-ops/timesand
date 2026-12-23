@@ -480,7 +480,11 @@ def publish_due():
                 errors.pop(p, None)
             except Exception as e:
                 er = errors.setdefault(p, {"tries": 0}); er["tries"] += 1; er["last"] = str(e)[:300]
-                if er["tries"] >= 3:
+                if type(e).__name__ == "PermanentError":
+                    # wrong key: waiting for 2 more runs only delayed the "Kint van" note (and the TikTok caption) by ~100 min
+                    er["tries"], er["final"] = 3, True
+                    notify(f"⚠️ **{it['title']}**: {p} feltöltés nem sikerült, mert a kulcs jogosultsága nem jó (új kulcs kell).\n\n`{er['last']}`")
+                elif er["tries"] >= 3:
                     notify(f"⚠️ **{it['title']}**: {p} feltöltés 3 próbálkozás után sem sikerült.\n\n`{er['last']}`")
             save_item(it)
         if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in plats):
