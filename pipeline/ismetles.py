@@ -278,5 +278,8 @@ def rotate_opener(script, recent_scripts, seed):
         return op
     pool = [l for l in nyito.LINES if nyito.line_text(l) not in used
             and nyito.mask(l["word"]).lower().strip(".,!?'") not in last_words]
+    held = op.get("kid") if isinstance(op, dict) else None       # what the child holds belongs to the story, keep it
     script["opener"] = nyito.pick(script, used + [nyito.line_text(l) for l in nyito.LINES if l not in pool], str(seed))
+    if held:
+        script["opener"] = dict(script["opener"], kid=held)
     return script["opener"]

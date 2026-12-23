@@ -377,6 +377,8 @@ def outfit_for(actor_id, kind, look_name, spec=None, seed=0):
         return WARDROBE[spec]
     if look_name.startswith("grandpa"):
         return WARDROBE["boss"]
+    if look_name == "girl":                                   # rig.LOOKS["girl"]: pigtails under a red knitted hat
+        return WARDROBE["red_dress"].but(hair="pony")
     if look_name == "young_grandpa":
         return WARDROBE["young_boss"]
     nm = str(actor_id).lower()

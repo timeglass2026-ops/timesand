@@ -85,7 +85,7 @@ def auto(spec, idx, n):
     if spec.get("turn"):
         ta = float(spec.get("turn_at", 0.2))
         out.append({"name": "light_leak", "t": ta, "dur": 1.1, "amt": 0.42})
-        hero = next((a for a in actors if not str(a.get("look", "")).startswith("grandpa")), actors[0] if actors else None)
+        hero = next((a for a in actors if not str(a.get("look", "")).startswith("grandpa")), None)
         if hero:
             out.append({"name": "glow_up", "actor": hero["id"], "t": ta + 0.1, "amt": 0.45})
     elif spec.get("keep"):

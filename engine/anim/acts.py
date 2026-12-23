@@ -859,6 +859,36 @@ class Cheer(Keyed):
                   (0.45, CHEER, 0, -0.10, "back_out"), (0.75, CHEER, 0, 0), (1.0, dict(CHEER, l_sh=150, r_sh=140), 0, 0))
 
 
+class Dance(Idle):
+    """a happy little dance on the spot: knees and hips on the beat, arms swinging up in turn, a twirl every 4 beats.
+    "beat" s (0.42), "twirl": false = no turning round"""
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self.beat = max(0.2, float(spec.get("beat", 0.42)))
+
+    def pose(self, tl):
+        b, k = self.body, tl / self.beat
+        s = math.sin(math.pi * k)
+        hop = abs(s)
+        up, w = 0.5 + 0.5 * s, smoothstep(0.0, 0.3, tl)
+        p = mix(STAND, P(lean=5 * s, neck=-10 - 6 * s, l_hip=-10 + 24 * up, r_hip=14 - 24 * up, l_knee=8 + 44 * up,
+                         r_knee=8 + 44 * (1 - up), l_sh=lerp(60, 165, up), r_sh=lerp(165, 60, up), l_el=34, r_el=34), w)
+        f = self.f
+        if self.spec.get("twirl", True):
+            q = k % 4.0
+            if q > 3.0:                               # the 4th beat: once round, arms up
+                u = q - 3.0
+                a = u * 2.0
+                p["_sx"] = _turn_squash(a % 1.0)
+                f = -self.f if 0.5 <= a < 1.5 else self.f
+                p = dict(mix(p, dict(p, l_sh=165.0, r_sh=165.0), math.sin(math.pi * u)), _sx=p["_sx"])
+        p.update(x=self.x0, y=b.stand_y(self.gy(self.x0)), f=f)
+        p = ground_pose(b, p, self.gy(self.x0))
+        p["y"] -= b.h * 0.045 * hop * w
+        return p
+
+
 class Point(Keyed):
     """point at spec['at'] (world point) with the near arm, a small jab, then hold"""
     DUR = 1.2
@@ -1346,7 +1376,7 @@ class Ball(Idle):
         super().__init__(actor, st, spec)
         b = self.body
         self.r = _ball_r(b)
-        self.move = float(spec.get("move", {"kick": 0.9, "throw": 0.85, "catch": 0.5}.get(self.style, 0.0)))
+        self.move = float(spec.get("move", {"kick": 0.9, "throw": 0.85, "catch": 0.9 if spec.get("mime") else 0.5}.get(self.style, 0.0)))
         to = spec.get("to")
         if isinstance(to, (list, tuple)):
             self.tx, self.ty = float(to[0]), float(to[1])
@@ -1503,6 +1533,29 @@ class Ball(Idle):
                 p["_ball"] = (bx, yb, r, spin, sq)
                 p["_ball_g"] = gx
             return p
+        if st == "catch" and self.spec.get("mime"):
+            # an empty-handed catch: both hands go up to meet a ball that is not there, close on it at 45% of "move",
+            # give with it and hug it to the chest; no ball is drawn
+            k1 = smoothstep(0.0, 0.40, u)
+            k2 = smoothstep(0.45, 0.80, u)
+            hit = smoothstep(0.42, 0.52, u) * (1 - smoothstep(0.55, 0.95, u))
+            p["neck"] += -20 * k1 * (1 - k2)
+            p["lean"] += -7 * k1 * (1 - k2) - 5 * hit
+            for s_ in ("l", "r"):
+                p[s_ + "_hip"] += 14 * hit
+                p[s_ + "_knee"] += 26 * hit
+            p = ground_pose(b, p, g)
+            sx, sy = fk(b, p)["shoulder"]
+            hx = sx + f * b.h * lerp(lerp(0.12, 0.34, k1), 0.17, k2)
+            hy = sy + b.h * lerp(lerp(0.20, -0.09, k1), 0.15, k2)
+            gap = r * lerp(1.5, 0.75, smoothstep(0.38, 0.46, u))      # the hands close round the thing
+            q = dict(p)
+            solve_arm(b, q, "r", (hx, hy + gap))
+            solve_arm(b, q, "l", (hx + f * r * 0.3, hy - gap))
+            w = smoothstep(0.0, 0.2, u)
+            for ch in ("r_sh", "r_el", "l_sh", "l_el"):
+                p[ch] = lerp(p[ch], q[ch], w)
+            return p
         if st == "catch":
             # the ball arrives at u = 0 in the outstretched hands, the arms give with it and pull it to the chest
             k = smoothstep(0.0, 1.0, u)
@@ -1526,7 +1579,7 @@ ACTIONS = {
     "walk": Walk, "brisk": Walk, "trudge": Walk, "sneak": Walk, "run": Walk, "old": Walk, "stairs": Stairs,
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
-    "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
+    "cheer": Cheer, "dance": Dance, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
     "drop": Drop, "cough": _cough, "blow_up": _blow_up, "look_back": _look_back,
 }
 
@@ -1557,7 +1610,7 @@ class Actor:
             if spec.get("wear"):                     # "wear": {"hair_col": [..], "hair": "old"} = changes on the outfit (ageing)
                 self.look.outfit = self.look.outfit.but(**spec["wear"])
         # acting layers on top of any action: head nods / looks ("neck"), leaning ("lean") as keyed tracks
-        self.add_tracks = {ch: Track.of(spec[ch + "_add"]) for ch in ("neck", "lean", "rot") if spec.get(ch + "_add")}
+        self.add_tracks = {ch: Track.of(spec[ch + "_add"]) for ch in ("neck", "lean", "rot", "r_sh", "r_el", "l_sh", "l_el") if spec.get(ch + "_add")}
         self.props = dict(spec.get("props") or {})
         self.t_global = 0.0
         st = State(float(spec.get("x", 540)), int(spec.get("f", 1)), spec.get("posture", "stand"),
@@ -1742,7 +1795,13 @@ class Actor:
             q = ap.pose(min(t - tp0, ap.dur) if not ap.loops else t - tp0)
             self.t_global = t
             u = ease("sine_inout", tl / max(1e-6, a.blend))
+            own = {k: p.get(k) for k in ("_ball", "_ball_g")}
             p = mix(q, p, u)
+            for k, v in own.items():      # the ball belongs to the new action at once: it never blinks out of the hands
+                if v is None:
+                    p.pop(k, None)
+                else:
+                    p[k] = v
             if q.get("f") != p.get("f"):
                 p["f"] = q["f"] if u < 0.5 else p["f"]
                 p["_sx"] = _turn_squash(u)        # turning round: the body narrows through side-on, no flip pop

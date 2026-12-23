@@ -281,6 +281,8 @@ LOOKS = {
     "grandpa_bare": Look("pure", fill=(0.95, 0.94, 0.92), cap=True, beard=True, suit=SUIT, edge=SUIT_EDGE, tie=TIE, cane=True),
     "kid": Look("pure", fill=(0.96, 0.96, 0.95)),
     "woman": Look("pure", hair="bun"),
+    # a little girl you know again in every shot: brown pigtails under a red knitted hat with a white pompom
+    "girl": Look("pure", fill=(0.96, 0.96, 0.95), hair="pigtails", hat="bobble"),
 }
 
 
@@ -621,6 +623,13 @@ def _hair(ctx, body, J, f, look):
     col = (0.20, 0.17, 0.16)
     if look.hair == "bun":
         ctx.arc(-r * 0.75, -r * 0.62, r * 0.42, 0, 2 * math.pi); ctx.set_source_rgb(*col); ctx.fill()
+    if look.hair == "pigtails":
+        ctx.set_source_rgb(0.36, 0.22, 0.15)
+        ctx.move_to(-r * 0.62, r * 0.10); ctx.curve_to(-r * 1.5, r * 0.15, -r * 1.75, r * 0.9, -r * 1.35, r * 1.45)
+        ctx.curve_to(-r * 1.15, r * 1.0, -r * 0.95, r * 0.75, -r * 0.55, r * 0.65); ctx.close_path(); ctx.fill()
+        ctx.arc(-r * 0.92, r * 0.34, r * 0.15, 0, 2 * math.pi); ctx.set_source_rgb(0.86, 0.14, 0.13); ctx.fill()
+        ctx.restore()
+        return
     ctx.arc(0, 0, r * 1.02, math.pi * 0.95, math.pi * 1.95)
     ctx.curve_to(r * 0.6, -r * 0.4, -r * 0.3, -r * 0.5, -r * 1.0, r * 0.3)
     ctx.close_path(); ctx.set_source_rgb(*col); ctx.fill()
@@ -641,6 +650,19 @@ def _hat(ctx, body, J, f, kind, lw):
         ctx.arc(0, -r * 0.25, r * 1.02, math.pi, 2 * math.pi); ctx.close_path()
         ctx.set_source_rgb(0.95, 0.70, 0.18); ctx.fill()
         ctx.rectangle(-r * 1.15, -r * 0.3, r * 2.5, r * 0.18); ctx.fill()
+    elif kind == "bobble":
+        line = (0.10, 0.10, 0.12)
+        ctx.arc(-r * 0.12, -r * 1.42, r * 0.30, 0, 2 * math.pi)
+        ctx.set_source_rgb(0.97, 0.96, 0.94); ctx.fill_preserve(); ctx.set_source_rgb(*line); ctx.set_line_width(lw); ctx.stroke()
+        ctx.move_to(-r * 1.06, -r * 0.22); ctx.curve_to(-r * 1.0, -r * 1.05, -r * 0.45, -r * 1.28, -r * 0.05, -r * 1.24)
+        ctx.curve_to(r * 0.55, -r * 1.2, r * 1.0, -r * 0.8, r * 1.03, -r * 0.34); ctx.close_path()
+        ctx.set_source_rgb(0.86, 0.14, 0.13); ctx.fill_preserve(); ctx.set_source_rgb(*line); ctx.set_line_width(lw); ctx.stroke()
+        for k in range(4):                                       # the knit
+            kx = -r * 0.62 + k * r * 0.42
+            ctx.move_to(kx, -r * 0.48); ctx.curve_to(kx + r * 0.02, -r * 0.8, kx * 0.6, -r * 1.0, kx * 0.45, -r * 1.12)
+            ctx.set_source_rgba(0.45, 0.03, 0.04, 0.5); ctx.set_line_width(r * 0.05); ctx.stroke()
+        rr(ctx, -r * 1.16, -r * 0.52, r * 2.28, r * 0.34, r * 0.16)
+        ctx.set_source_rgb(0.97, 0.96, 0.94); ctx.fill_preserve(); ctx.set_source_rgb(*line); ctx.set_line_width(lw); ctx.stroke()
     ctx.restore()
 
 
@@ -979,6 +1001,21 @@ def _prop(ctx, glow, body, J, f, kind, side, behind, extra):
         ctx.rectangle(-r, -r * 0.24, 2 * r, r * 0.48); ctx.set_source_rgb(0.97, 0.94, 0.88); ctx.fill()
         ctx.restore()
         ctx.arc(-r * 0.35, -r * 0.4, r * 0.22, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.55); ctx.fill()
+        ctx.restore()
+    elif kind == "suitcase":
+        # an old leather suitcase: brass corners, two straps, a sticker
+        ctx.save(); ctx.translate(hx, hy + 6 * s); lw_ = 1.8 * s
+        ctx.set_source_rgb(0.12, 0.07, 0.04); ctx.set_line_width(4 * s); ctx.arc(0, 2 * s, 8 * s, math.pi, 2 * math.pi); ctx.stroke()
+        _rr(ctx, -40 * s, 2 * s, 80 * s, 54 * s, 6 * s)
+        gr = cairo.LinearGradient(0, 2 * s, 0, 56 * s)
+        gr.add_color_stop_rgb(0, 0.66, 0.41, 0.21); gr.add_color_stop_rgb(1, 0.38, 0.21, 0.10)
+        ctx.set_source(gr); ctx.fill_preserve(); ctx.set_source_rgb(0.12, 0.07, 0.04); ctx.set_line_width(lw_); ctx.stroke()
+        for sx_ in (-1, 1):
+            ctx.rectangle(sx_ * 23 * s - 4 * s, 2 * s, 8 * s, 54 * s); ctx.set_source_rgb(0.24, 0.12, 0.06); ctx.fill()
+            ctx.rectangle(sx_ * 23 * s - 5 * s, 14 * s, 10 * s, 8 * s); ctx.set_source_rgb(0.90, 0.70, 0.30); ctx.fill()
+            for y_ in (2, 47):
+                _rr(ctx, (sx_ * 35.5 - 4.5) * s, y_ * s, 9 * s, 9 * s, 2.5 * s); ctx.set_source_rgb(0.86, 0.66, 0.28); ctx.fill()
+        ctx.arc(2 * s, 32 * s, 8.5 * s, 0, 2 * math.pi); ctx.set_source_rgb(0.80, 0.24, 0.18); ctx.fill()
         ctx.restore()
     elif kind == "briefcase":
         ctx.save(); ctx.translate(hx, hy + 18 * s)

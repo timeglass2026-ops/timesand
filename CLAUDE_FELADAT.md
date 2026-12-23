@@ -3,6 +3,17 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+> THE CREW (owner 2026-12-21 23:31 Budapest: "build a whole agency that works on my videos all the time, on the lights,
+> the stories, the ideas, the sounds, the cuts ... a professional team, everyone has a job, and make the videos like
+> that"): every new film is made by the crew in csapat/CSAPAT.md: idea scout, writer, production designer,
+> cinematographer + gaffer, animation director, sound designer, editor, viewer critic. READ csapat/CSAPAT.md FIRST AND
+> WORK BY IT; the role files are .claude/agents/stab-*.md. The owner asked for the crew, so starting one agent per
+> department for the run's batch is approved here. Steps: `python3 pipeline/csapat.py javitando` (repair what the
+> dailies found) -> idea -> script -> the five departments in parallel (each writes a patch with its own keys) ->
+> `csapat.py osszerak` -> stills -> critic -> one correction round -> `"stab"` crew sheet (Hungarian sentences, shown in
+> the studio) -> validate. Hard check in minoseg for film/rope files named 20261222-0200 or later.
+> Stock already full? The crew then dresses the next 3 old scripts (CSAPAT.md "No free day"). csapat/TANULSAGOK.md may be committed too.
+
 > SILENT FILMS (owner 2026-12-21 14:48: "make the comparison videos, the ones WITHOUT speech, they go big" + 3 wordless
 > TikTok refs: money balls in red pipes from wallet to house/cart/TV; hurtful words flying into a kid across AGE 10..30;
 > a husband digging a tunnel to a diamond while his wife hauls rocks): about 1 in 3 new films is SILENT:
@@ -498,7 +509,8 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - Every run, at least one script uses a look or motion the last videos have not had (the newest INSPIRACIO day, an
   unused film/rope variant, a new prop, a new transition). Say it in `fejlesztes`.
 - Nightly maintainer run (2:17, reads this file): the owner allows (2026-12-11) that its "one small improvement" is
-  ONE visual improvement of the video engine (engine/*.py) taken from the newest INSPIRACIO.md ideas or the best video
+  ONE visual improvement of the video engine (engine/*.py) taken from the crew's wish list (csapat/TANULSAGOK.md,
+  "Kérések a motorhoz", best first; delete it there when done), the newest INSPIRACIO.md ideas or the best video
   in FEJLODESI-NAPLO.md: render a before/after sample, keep it only if it clearly looks better and every script still
   renders, and note it under today's date in INSPIRACIO.md ("Beépítve éjjel: ...").
 - Still hard limits: the owner's fixed rules above (Grandpa in every video, safe zone, no copyrighted music, masked

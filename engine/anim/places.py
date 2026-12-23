@@ -21,7 +21,7 @@ import cairo
 from .core import clamp, lerp, mixc, rand, noise, Track
 from . import fx
 from .rig import rr
-from .sets import Set, SETS, _fill_grad, _rect, _line, soft_shadow, wall_clock
+from .sets import Set, SETS, Street, _fill_grad, _rect, _line, soft_shadow, wall_clock
 
 TIMES = ("day", "golden", "dusk", "night")
 SEASONS = ("summer", "autumn", "winter")
@@ -96,6 +96,81 @@ def skyline(c, g, t, mode, x0, x1, base, seed=0.0, hmax=420, col=None):
                         c.set_source_rgba(1.0, 0.84, 0.52, 0.55 * lights); c.fill()
         bx += bw + 6
         i += 1
+
+
+def hospital_block(c, g, t, mode, x, base, window=1.0, kid=0.0, arms=0.0, sign=0.0, door=0.0, winter=False):
+    """a hospital across the park (crew film "31 nights", 2026-12-21): a plain dark block, every window black but ONE on
+    the top floor. window / kid / arms / sign: 0..1 = the light in that window, a small child standing in it, her arms
+    going up, the red cross on the roof; door 0..1 = the lit entrance (x, on the ground): somebody came out. The window's centre is (x, base - 560): point the camera there."""
+    wall, edge = lit((0.42, 0.44, 0.52), mode), lit((0.56, 0.59, 0.68), mode)
+    top, hw = base - 660, 300
+    _rect(c, x - hw, top, 2 * hw, 660, wall)
+    _rect(c, x + hw - 46, top, 46, 660, tuple(v * 0.72 for v in wall))
+    _rect(c, x - hw - 10, top - 14, 2 * hw + 20, 18, (0.86, 0.89, 0.97) if winter else edge)
+    for fl in range(5):
+        fy = base - 560 + fl * 124
+        _rect(c, x - hw, fy + 68, 2 * hw, 5, edge)
+        for k in range(-2, 3):
+            if fl == 0 and k == 0:
+                continue
+            _rect(c, x + k * 112 - 34, fy - 48, 68, 96, tuple(v * 0.42 for v in wall))
+            _rect(c, x + k * 112 - 34, fy - 48, 68, 3, edge)
+            c.move_to(x + k * 112 - 34, fy + 20); c.line_to(x + k * 112 + 8, fy - 48); c.line_to(x + k * 112 + 24, fy - 48)
+            c.line_to(x + k * 112 - 34, fy + 46); c.close_path(); c.set_source_rgba(0.6, 0.7, 0.95, 0.08); c.fill()
+    wx, wy = x, base - 560
+    fl_ = 1.0 - 0.04 * abs(math.sin(t * 2.3))
+    a = clamp(window) * fl_
+    off = tuple(v * 0.42 for v in wall)
+    warm = (1.0, 0.80, 0.46)
+    _rect(c, wx - 46, wy - 58, 92, 116, edge)
+    c.save(); c.rectangle(wx - 39, wy - 51, 78, 102); c.clip()
+    _fill_grad(c, 0, wy - 51, 0, wy + 51, [(0, *mixc(off, (0.96, 0.74, 0.40), a), 1.0), (1, *mixc(off, (0.88, 0.50, 0.20), a), 1.0)])
+    c.rectangle(wx - 39, wy - 51, 78, 102); c.fill()
+    k = clamp(kid)
+    if k > 0:
+        up, bob = clamp(arms), 1.6 * math.sin(t * 5.0) * clamp(arms)
+        ky = wy + 4 - 3 * up + bob
+        ink = mixc(warm, (0.10, 0.06, 0.07), 0.96)
+        c.push_group()
+        c.set_source_rgb(*ink); c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.arc(wx, ky - 4, 13.5, 0, 2 * math.pi); c.fill()                       # head, two pigtails, the gown
+        for sd in (-1, 1):                                                       # two short pigtails
+            c.set_line_width(4.6); c.move_to(wx + sd * 12, ky); c.line_to(wx + sd * 18.5, ky + 9); c.stroke()
+        c.move_to(wx - 7, ky + 10); c.line_to(wx + 7, ky + 10); c.line_to(wx + 16, wy + 60); c.line_to(wx - 16, wy + 60)
+        c.close_path(); c.fill()
+        c.set_line_width(6.0)
+        for sd in (-1, 1):                                                       # both hands up: the catch
+            sx, sy = wx + sd * 6, ky + 15
+            ex, ey = lerp(sx + sd * 12, sx + sd * 21, up), lerp(sy + 14, sy - 4, up)
+            hx, hy = lerp(ex - sd * 2, ex - sd * 6, up), lerp(ey + 14, ey - 27, up)
+            c.move_to(sx, sy); c.line_to(ex, ey); c.line_to(hx, hy); c.stroke()
+        # her red knitted hat, the one colour in the window: the viewer knows her again in the next shots
+        c.arc(wx, ky - 7, 14.8, math.pi, 2 * math.pi); c.close_path(); c.set_source_rgb(0.62, 0.07, 0.07); c.fill()
+        rr(c, wx - 16.5, ky - 10.5, 33, 6.5, 3); c.set_source_rgb(0.93, 0.86, 0.76); c.fill()
+        c.arc(wx, ky - 24, 5.0, 0, 2 * math.pi); c.fill()
+        c.pop_group_to_source(); c.paint_with_alpha(k)
+    c.restore()
+    _rect(c, wx - 54, wy + 51, 108, 9, (0.90, 0.93, 1.0) if winter else edge)
+    if a > 0:
+        for tgt, rad, al in ((c, 230, 0.22), (g, 105, 0.16)):
+            pat = cairo.RadialGradient(wx, wy, 10, wx, wy, rad)
+            pat.add_color_stop_rgba(0, *warm, al * a); pat.add_color_stop_rgba(1, *warm, 0)
+            tgt.set_source(pat); tgt.arc(wx, wy, rad, 0, 2 * math.pi); tgt.fill()
+    d = clamp(door)
+    if d > 0:                                                                    # the lit entrance, its light on the snow
+        _rect(c, x - 76, base - 196, 152, 196, edge, d)
+        _rect(c, x - 64, base - 184, 128, 184, mixc(off, (0.98, 0.76, 0.42), d), d)
+        _rect(c, x - 3, base - 184, 6, 184, edge, d)
+        _rect(c, x - 96, base - 210, 192, 16, (0.90, 0.93, 1.0) if winter else edge, d)
+        pat = cairo.RadialGradient(x, base - 90, 20, x, base - 90, 300)
+        pat.add_color_stop_rgba(0, *warm, 0.30 * d); pat.add_color_stop_rgba(1, *warm, 0)
+        c.set_source(pat); c.arc(x, base - 90, 300, 0, 2 * math.pi); c.fill()
+    s = clamp(sign)
+    cy = top - 62
+    for w_, h_ in ((84, 28), (28, 84)):
+        _rect(c, x - w_ / 2, cy - h_ / 2, w_, h_, mixc(tuple(v * 0.8 for v in wall), (1.0, 0.20, 0.18), s))
+        if s > 0:
+            g.set_source_rgba(1.0, 0.16, 0.14, 0.55 * s); g.rectangle(x - w_ / 2, cy - h_ / 2, w_, h_); g.fill()
 
 
 def tree(c, x, ground, h, season, mode, seed=0.0, t=0.0):
@@ -242,6 +317,8 @@ class Park(Outdoor):
     def __init__(self, spec=None, seed=0):
         super().__init__(spec, seed)
         self.swing = Track.of(self.opt("swing", 0.0))
+        ho = self.opt("hospital")
+        self.hosp = None if not ho else {k: Track.of(v) for k, v in dict(HOSPITAL, **(ho if isinstance(ho, dict) else {})).items()}
 
     def seats(self):
         return {"bench": {"seat": [self.BENCH_X - 60, 1278], "f": 1}, "bench2": {"seat": [self.BENCH_X + 70, 1278], "f": 1},
@@ -267,6 +344,9 @@ class Park(Outdoor):
             for i, tx in enumerate((-700, -150, 560, 1650, 2250, 2900)):
                 tree(c, tx, 1300, 520 + 120 * rand(i, 3), s, m, seed=i + 10, t=t)
         with F.layer(1.0) as (c, g):
+            if self.hosp:
+                h = {k: float(v(t)) for k, v in self.hosp.items()}
+                hospital_block(c, g, t, m, h.pop("x"), 1400, winter=s == "winter", **h)
             ground_fill(c, m, s, 1400)
             # the path
             c.move_to(-3000, 1460); c.line_to(6000, 1460); c.line_to(6000, 1560); c.line_to(-3000, 1560); c.close_path()
@@ -686,7 +766,10 @@ class Diner(Set):
 class Hospital(Set):
     """a hospital room: bed with a blanket over whoever lies in it (lie at [900, 1196], head to the left, "f": -1),
     heart monitor that beeps ("monitor": true; "flatline": t = the line goes flat and the long tone sounds), IV
-    stand, visitor chair (seat "chair"), window with blinds, flowers. Options: "time" (default night), "flowers"."""
+    stand, visitor chair (seat "chair"), window with blinds, flowers. Options: "time" (default night), "flowers", and (crew film "31 nights", 2026-12-21)
+    "blinds" 1..0 | track (0 = pulled up: the snowy park at night, a lamp post), "sill" y (1080; 1240 = a low window a
+    child sees out of), "lamp" 0..1 | track (a warm lamp on the wall by the window; the room loses its blue grade), "dad" 0..1 | track (a tiny man with a red ball
+    under the lamp post), "dad_throw" t | [t ...] (he throws the ball up towards the window)."""
     name = "hospital"
     grade = "night"
     floor = 1400.0
@@ -699,6 +782,14 @@ class Hospital(Set):
         fl = self.opt("flatline")
         self.flat = None if fl is None else float(fl)
         self.monitor = bool(self.opt("monitor", True))
+        self.blinds, self.lamp = Track.of(self.opt("blinds", 1.0)), Track.of(self.opt("lamp", 0.0))
+        self.dad = Track.of(self.opt("dad", 0.0))
+        dt = self.opt("dad_throw")
+        self.throws = [] if dt is None else [float(v) for v in (dt if isinstance(dt, (list, tuple)) else [dt])]
+        if self.opt("lamp") is not None:
+            self.grade = "none"
+        self.sill = float(self.opt("sill", 1080))
+        self.park = self.opt("blinds") is not None or self.opt("dad") is not None      # the snowy park is outside
 
     def seats(self):
         return {"chair": {"seat": [470, 1262], "f": 1}, "bed": {"seat": [self.BED_X - 60, 1196], "f": -1}}
@@ -742,36 +833,115 @@ class Hospital(Set):
         rg.add_color_stop_rgba(0, *col, 0.4); rg.add_color_stop_rgba(1, *col, 0)
         g.set_source(rg); g.arc(0, 0, (x1 - x0) * 0.8, 0, 2 * math.pi); g.fill(); g.restore()
 
+    def _park_view(self, c, g, t, m):
+        """what she sees from the top floor: the snowy park, one lamp post, a tiny man with a red ball (the 0.6 layer)"""
+        gy = self.sill - 190                                                   # where he stands
+        sky(c, g, t, m, -500, 1100, 300, gy, seed=self.seed + 3, sun_x=470)
+        skyline(c, g, t, m, -500, 1100, gy - 60, seed=12.0, hmax=230)
+        snow = lit((0.86, 0.90, 0.98), m, 0.75)
+        c.move_to(-500, gy - 56)
+        for i in range(17):
+            c.line_to(-500 + i * 100, gy - 62 - 14 * math.sin(i * 0.9))
+        c.line_to(1100, gy + 500); c.line_to(-500, gy + 500); c.close_path(); c.set_source_rgb(*snow); c.fill()
+        for i, tx in enumerate((60, 185, 470, 600)):
+            tree(c, tx, gy - 40, 150 + 40 * rand(i, 3), "winter", m, seed=i + 10, t=t)
+        lx = 215.0
+        rg = cairo.RadialGradient(0, 0, 0, 0, 0, 150)
+        rg.add_color_stop_rgba(0, 1.0, 0.82, 0.50, 0.75); rg.add_color_stop_rgba(1, 1.0, 0.82, 0.50, 0)
+        c.save(); c.translate(lx + 20, gy + 4); c.scale(1, 0.28); c.set_source(rg); c.arc(0, 0, 150, 0, 2 * math.pi); c.fill(); c.restore()
+        _rect(c, lx - 3, gy - 190, 6, 190, (0.05, 0.05, 0.07))
+        rr(c, lx - 10, gy - 212, 20, 26, 4); c.set_source_rgb(1.0, 0.88, 0.58); c.fill()
+        _rect(c, lx - 13, gy - 216, 26, 6, (0.90, 0.93, 1.0))
+        fx.glow_dot(g, lx, gy - 199, 60, (1.0, 0.80, 0.48), 0.8)
+        k = clamp(float(self.dad(t)))
+        if k > 0:
+            x, ink = lx + 42.0, (0.04, 0.04, 0.07)
+            u = min((t - v for v in self.throws if t >= v - 0.25), default=9.0)      # seconds since his last throw
+            up = clamp((u + 0.25) / 0.25) * clamp(1.6 - u)
+            c.push_group(); c.set_line_cap(cairo.LINE_CAP_ROUND)
+            c.translate(x, gy); c.scale(1.35, 1.35); c.translate(-x, -gy)
+            _line(c, [(x, gy - 52), (x - 8, gy)], ink, 9); _line(c, [(x, gy - 52), (x + 10, gy)], ink, 9)
+            _line(c, [(x, gy - 84), (x, gy - 50)], ink, 17)
+            hx, hy = lerp(x + 24, x + 27, up), lerp(gy - 60, gy - 122, up)
+            _line(c, [(x, gy - 88), (hx, hy)], ink, 7); _line(c, [(x, gy - 88), (x - 14, gy - 58)], ink, 7)
+            c.arc(x + 1, gy - 108, 14, 0, 2 * math.pi); c.set_source_rgb(0.95, 0.95, 0.98); c.fill()
+            c.arc(x + 1, gy - 111, 14.5, math.pi, 2 * math.pi); c.set_source_rgb(*ink); c.fill()       # his cap
+            _line(c, [(x + 2, gy - 111), (x + 22, gy - 111)], ink, 4)
+            q = clamp(u / 1.1)
+            bx, by, br = hx, hy - 6, 9.0
+            if 0 <= u < 1.1:                                                   # up towards her, and back into the snow
+                bx, by, br = hx + 80 * q, hy - 6 - 240 * 4 * q * (1 - q) * 0.62 + 118 * q * q, 9.0 + 7 * math.sin(math.pi * q)
+            elif u < 9.0:
+                bx, by = hx + 80, gy - 4
+            c.arc(bx, by, br, 0, 2 * math.pi); c.set_source_rgb(0.95, 0.12, 0.10); c.fill()
+            _line(c, [(bx - br * 0.8, by), (bx + br * 0.8, by)], (1, 1, 1), 3)
+            c.pop_group_to_source(); c.paint_with_alpha(k)
+        for i in range(46):                                                    # snow outside
+            sy = 420 + (rand(i, 7.0) * 900 + t * (45 + 40 * rand(i, 8.0))) % 900
+            c.arc(-60 + 760 * rand(i, 6.0) + 14 * math.sin(t + i), sy, 1.6 + 2.2 * rand(i, 9.0), 0, 2 * math.pi)
+            c.set_source_rgba(1, 1, 1, 0.75); c.fill()
+
+    def _wall_lamp(self, c, g, k):
+        """a small lamp on the wall beside the window, k = how much it is on"""
+        x, y = 600.0, 800.0
+        _rect(c, x - 9, y - 4, 18, 74, (0.42, 0.30, 0.18))
+        _rect(c, x - 3, y - 30, 6, 40, (0.50, 0.36, 0.20))
+        c.move_to(x - 40, y); c.line_to(x - 23, y - 58); c.line_to(x + 23, y - 58); c.line_to(x + 40, y)
+        c.close_path(); c.set_source_rgb(*mixc((0.34, 0.32, 0.30), (1.0, 0.84, 0.52), k)); c.fill()
+        fx.glow_dot(g, x, y - 26, 80, (1.0, 0.74, 0.40), 0.4 * k)
+
     def back(self, F):
         t, m = F.t, self.mode
         day = m in ("day", "golden")
+        sill, wh = self.sill, self.sill - 520
+        lamp, shut = clamp(float(self.lamp(t))), clamp(float(self.blinds(t)))
         with F.layer(0.6) as (c, g):
-            c.save(); rr(c, 120, 520, 420, 560, 6); c.clip()
-            g.save(); rr(g, 120, 520, 420, 560, 6); g.clip()          # the sun's glow stays in the window
-            sky(c, g, t, m, 0, 700, 300, 1080, seed=self.seed + 3, sun_x=420)
-            skyline(c, g, t, m, 0, 700, 1080, seed=12.0, hmax=300)
-            c.restore(); g.restore()
+            if self.park:
+                c.save(); g.save()
+                for q in (c, g):                                               # wide: the wall's own hole frames it
+                    q.rectangle(-300, 300, 1300, sill + 200 - 300); q.clip()
+                self._park_view(c, g, t, m)
+                c.restore(); g.restore()
+            else:
+                c.save(); rr(c, 120, 520, 420, wh, 6); c.clip()
+                g.save(); rr(g, 120, 520, 420, wh, 6); g.clip()          # the sun's glow stays in the window
+                sky(c, g, t, m, 0, 700, 300, sill, seed=self.seed + 3, sun_x=420)
+                skyline(c, g, t, m, 0, 700, sill, seed=12.0, hmax=300)
+                c.restore(); g.restore()
         with F.layer(0.9) as (c, g):
             wall = (0.70, 0.80, 0.78) if day else (0.20, 0.27, 0.28)
-            c.rectangle(-1800, -700, 5600, 2120); rr(c, 120, 520, 420, 560, 6)
+            if lamp > 0:
+                wall = mixc(wall, (0.52, 0.38, 0.26), 0.7 * lamp)
+            c.rectangle(-1800, -700, 5600, 2120); rr(c, 120, 520, 420, wh, 6)
             c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
             _fill_grad(c, 0, -300, 0, 1400, [(0, *[v * 0.85 for v in wall]), (1, *wall)])
             c.fill(); c.set_fill_rule(cairo.FILL_RULE_WINDING)
-            _rect(c, -1800, 1100, 5600, 300, mixc(wall, (0.5, 0.6, 0.6), 0.3))
-            _rect(c, -1800, 1096, 5600, 8, (0.85, 0.88, 0.88) if day else (0.35, 0.40, 0.40))
+            wx0, wx1 = (-1800, 3800) if sill <= 1080 else (120, 540)            # a low window cuts the wainscot
+            for px, pw in ((-1800, wx1 + 1800),) if sill <= 1080 else ((-1800, wx0 + 1800), (wx1, 3800 - wx1)):
+                _rect(c, px, 1100, pw, 300, mixc(wall, (0.5, 0.6, 0.6), 0.3))
+                _rect(c, px, 1096, pw, 8, (0.85, 0.88, 0.88) if day else (0.35, 0.40, 0.40))
+            if sill > 1080:
+                _rect(c, wx0, sill, wx1 - wx0, 1400 - sill, mixc(wall, (0.5, 0.6, 0.6), 0.3))
+                for px in (wx0 - 8, 326, wx1 - 6):                             # frame and the middle bar
+                    _rect(c, px, 520, 12, wh, (0.70, 0.72, 0.74))
             # blinds
-            for k in range(17):
-                _rect(c, 120, 524 + k * 33, 420, 14, (0.88, 0.90, 0.90) if day else (0.45, 0.50, 0.52), 0.9)
+            n = int(wh / 33.0) + 1
+            for k in range(n):                                                 # pulled up = the slats pack at the top
+                _rect(c, 120, 524 + k * lerp(4.5, 33, shut), 420, lerp(5, 14, shut), (0.88, 0.90, 0.90) if day else (0.45, 0.50, 0.52), 0.9)
             _rect(c, 106, 506, 448, 16, (0.85, 0.87, 0.88))
-            _rect(c, 100, 1080, 460, 20, (0.85, 0.87, 0.88))
+            _rect(c, 100, sill, 460, 20, (0.85, 0.87, 0.88))
+            if self.opt("lamp") is not None:
+                self._wall_lamp(c, g, lamp)
             # flowers on the sill
             if self.opt("flowers", True):
+                c.save(); c.translate(0, sill - 1080)
                 rr(c, 430, 1010, 50, 70, 10); c.set_source_rgba(0.80, 0.90, 1.0, 0.5); c.fill()
                 for k in range(5):
                     fx_, fy = 440 + k * 8 - 10, 960 - 30 * rand(k, 3)
                     _line(c, [(455, 1015), (fx_, fy)], (0.25, 0.5, 0.25), 3)
                     c.arc(fx_, fy, 11, 0, 2 * math.pi)
                     c.set_source_rgb(*((0.95, 0.85, 0.30), (0.95, 0.45, 0.55), (0.98, 0.98, 0.95))[k % 3]); c.fill()
+                c.restore()
             # wall panel behind the bed: gas outlets, light
             _rect(c, 680, 820, 620, 90, (0.80, 0.84, 0.84) if day else (0.30, 0.34, 0.35))
             for k in range(4):
@@ -878,6 +1048,10 @@ class Hospital(Set):
                 fx.room_light(c, 330, 800, 1100, (1.0, 0.95, 0.85), 0.08)
             else:
                 fx.room_light(c, 330, 800, 900, (0.45, 0.55, 0.9), 0.06)
+                lamp = clamp(float(self.lamp(t)))
+                if lamp > 0:
+                    fx.room_light(c, 580, 860, 1000, (1.0, 0.68, 0.36), 0.30 * lamp)
+                    fx.light_pool(c, 420, 1412, 420, 34, col=(1.0, 0.74, 0.42), a=0.30 * lamp)
                 mx, my = self.MON
                 fx.room_light(c, mx, my + 80, 600, (0.3, 1.0, 0.5) if not (self.flat is not None and t >= self.flat) else (1.0, 0.3, 0.3), 0.06)
 
@@ -1167,16 +1341,86 @@ class Station(Outdoor):
         self.weather(F)
 
 
-for _cls in (Park, Home, Diner, Hospital, Beach, Station):
+# ------------------------------------------------------------------ street in winter
+class SeasonStreet(Street):
+    """sets.Street with a season: "season": "winter" = snow on the roofs, the ledges and the sidewalk, dry air, warm
+    shop windows, "lights": true = a string of coloured bulbs over the shops. Any other season = the plain street."""
+
+    def __init__(self, spec=None, seed=0):
+        spec = dict(spec) if isinstance(spec, dict) else {"name": "street"}
+        self.winter = str(spec.get("season", "")).lower() in ("winter", "snow")
+        if self.winter:
+            spec.setdefault("rain", 0)
+        super().__init__(spec, seed)
+
+    def back(self, F):
+        super().back(F)
+        if not self.winter:
+            return
+        t, white = F.t, (0.66, 0.72, 0.90)
+        with F.layer(1.0) as (c, g):
+            for i in range(9):
+                sx = -1500 + i * 700
+                for y, h, w in ((700, 20, 690), (960, 15, 690)):               # roof edge, awning ledge
+                    c.move_to(sx - 4, y + 8)
+                    for k in range(24):
+                        c.line_to(sx - 4 + k * (w + 8) / 23.0, y - h * (0.6 + 0.4 * rand(i * 40 + k, y)))
+                    c.line_to(sx + w + 4, y + 8); c.close_path(); c.set_source_rgb(*white); c.fill()
+                wx = sx + 60                                                   # warm shop window
+                lg = cairo.LinearGradient(0, 1010, 0, 1310)
+                k = 0.45 + 0.30 * rand(i, 44.0)
+                lg.add_color_stop_rgba(0, 1.0, 0.76, 0.44, k); lg.add_color_stop_rgba(1, 0.86, 0.46, 0.20, k)
+                c.set_source(lg); c.rectangle(wx, 1010, 420, 300); c.fill()
+                for q in (0, 1, 2, 3):
+                    _rect(c, wx + q * 138, 1010, 6, 300, (0.05, 0.04, 0.04))
+                _rect(c, wx - 6, 1302, 432, 12, white)
+            if self.opt("lights"):
+                cols = ((1.0, 0.30, 0.22), (1.0, 0.80, 0.35), (0.35, 0.80, 0.45), (0.40, 0.62, 1.0))
+                for i in range(-6, 19):
+                    x0, pts = i * 250, []
+                    for k in range(9):
+                        pts.append((x0 + k * 31.25, 880 + 46 * math.sin(k / 8.0 * math.pi)))
+                    _line(c, pts, (0.03, 0.03, 0.04), 3)
+                    for k, (px, py) in enumerate(pts[:-1]):
+                        on = 0.65 + 0.35 * math.sin(t * 2.2 + i * 3 + k * 2.1)
+                        c.arc(px, py + 7, 6, 0, 2 * math.pi); c.set_source_rgba(*cols[k % 4], 0.45 + 0.55 * on); c.fill()
+                        fx.glow_dot(g, px, py + 7, 26, cols[k % 4], 0.5 * on)
+            _fill_grad(c, 0, 1400, 0, 1900, [(0, 0.52, 0.57, 0.74), (0.3, 0.36, 0.41, 0.58), (1, 0.14, 0.17, 0.28)])
+            c.rectangle(-3000, 1396, 9000, 1000); c.fill()                     # snowed-in sidewalk, kerb, the road
+            _rect(c, -3000, 1500, 9000, 12, (0.26, 0.30, 0.44))
+            c.save(); c.set_operator(cairo.OPERATOR_ADD)
+            for i in range(9):                                                 # the windows' light on the snow
+                sx = -1440 + i * 700
+                lg = cairo.LinearGradient(0, 1398, 0, 1500)
+                lg.add_color_stop_rgba(0, 1.0, 0.62, 0.28, 0.26); lg.add_color_stop_rgba(1, 1.0, 0.62, 0.28, 0)
+                c.move_to(sx, 1398); c.line_to(sx + 420, 1398); c.line_to(sx + 470, 1500); c.line_to(sx - 50, 1500)
+                c.close_path(); c.set_source(lg); c.fill()
+            c.restore()
+            for i in range(6):                                                 # caps on the streetlamps
+                rr(c, -1100 + i * 1100 + 86, 777, 60, 11, 5); c.set_source_rgb(*white); c.fill()
+
+    def light(self, F):
+        super().light(F)
+        if self.winter:
+            with F.screen() as (c, g):
+                snowfall(c, F.t, float(self.opt("snow", 1.0)), seed=self.seed + 3, cam_x=F.cam.at(F.t)[0])
+
+    def ambience(self, dur):
+        return [("wind", 0.10)] if self.winter else super().ambience(dur)
+
+
+for _cls in (Park, Home, Diner, Hospital, Beach, Station, SeasonStreet):
     SETS[_cls.name] = _cls
 
 # every option each place understands (film.validate checks the names and the values)
 _OUT = ("time", "season", "rain", "snow")
+HOSPITAL = {"x": 2560.0, "window": 1.0, "kid": 0.0, "arms": 0.0, "sign": 0.0, "door": 0.0}      # park option "hospital"
 OPTIONS = {
-    "park": _OUT + ("swing",),
+    "park": _OUT + ("swing", "hospital"),
     "home": ("time", "season", "christmas", "tv", "toys", "lamp", "sofa_col", "bare", "table_fg"),
     "diner": ("time", "sign", "neon", "rain", "empty"),
-    "hospital": ("time", "flatline", "monitor", "flowers"),
+    "hospital": ("time", "flatline", "monitor", "flowers", "blinds", "sill", "lamp", "dad", "dad_throw"),
+    "street": ("sign", "neon", "bar_x", "rain", "car", "car_col", "steam_x", "season", "snow", "lights"),
     "beach": _OUT + ("yacht", "umbrella", "castle", "castle_x", "footprints"),
     "station": _OUT + ("train", "train_t"),
 }
@@ -1202,6 +1446,9 @@ def problems(name, opts):
     tt = opts.get("train_t")
     if tt is not None and not (isinstance(tt, (list, tuple)) and len(tt) == 2 and all(isinstance(v, (int, float)) for v in tt)):
         out.append("set station: train_t wants [t0, t1] in seconds (shot time)")
+    ho = opts.get("hospital")
+    if name == "park" and isinstance(ho, dict):
+        out += ["set park: hospital has no %r (%s)" % (k, ", ".join(HOSPITAL)) for k in ho if k not in HOSPITAL]
     if name == "hospital" and opts.get("flatline") is not None and not isinstance(opts["flatline"], (int, float)):
         out.append("set hospital: flatline must be a time in seconds (shot time)")
     return out
