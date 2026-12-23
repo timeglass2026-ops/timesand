@@ -15,18 +15,16 @@ def main():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     from . import evenings as E
     from . import kit as K
-    T = json.load(open(a.timing)) if a.timing else {}
-    dur = T.get(a.shot, {}).get("dur", E.DUR[a.shot]); mo = T.get(a.shot, {}).get("mouth")
-    say = (lambda t: tuple(mo[min(len(mo) - 1, max(0, int(t * a.fps)))])) if mo else (lambda t: (0.0, 0.0))
+    J = json.load(open(a.timing)) if a.timing else {}; T = J.get("shots", J)
+    dur = T.get(E.ALIAS.get(a.shot, a.shot), {}).get("dur", E.DUR[a.shot]); say = E.mouth_at(T.get(a.shot, {}).get("mouth"), J.get("fps", 24))
     s = K.setup(1080, 1920, a.spp, a.fps); s.render.resolution_percentage = a.pct; s.view_settings.look = "AgX - High Contrast"; s.cycles.seed = 1; s.view_settings.exposure = 0.45
     f = dict(E.SHOTS)[a.shot](dur, say)
     if a.t is not None:
         fr = [(a.t * dur, a.out)]
     else:
-        os.makedirs(a.out, exist_ok=True); i, j = map(int, a.frames.split(":")); fr = [(n / a.fps, os.path.join(a.out, "%s_%04d.jpg" % (a.shot, n))) for n in range(i, j, a.step)]
-        s.render.image_settings.file_format = "JPEG"; s.render.image_settings.quality = 96
+        os.makedirs(a.out, exist_ok=True); i, j = map(int, a.frames.split(":")); fr = [(n / a.fps, os.path.join(a.out, "%s_%04d.png" % (a.shot, n))) for n in range(i, j, a.step)]
     for t, p in fr:
-        c = time.time(); f(t); s.cycles.seed = int(t * 1000) % 9999; s.render.filepath = p; bpy.ops.render.render(write_still=True); print("FRAME", p, round(time.time() - c, 1), flush=True)
+        c = time.time(); f(t); s.render.image_settings.color_mode = "RGBA" if s.render.film_transparent else "RGB"; s.cycles.seed = int(t * 1000) % 9999; s.render.filepath = p; bpy.ops.render.render(write_still=True); print("FRAME", p, round(time.time() - c, 1), flush=True)
 
 
 if __name__ == "__main__":

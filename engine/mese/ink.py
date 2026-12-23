@@ -13,7 +13,7 @@ from . import human as H
 from . import mat as M
 from .kit import R, ball, box, empty, lathe, link, obj, tube
 
-CREAM = "#e6cfa9"
+CREAM = "#dcb08a"
 LINE = 0.0042
 
 
@@ -41,6 +41,93 @@ def ink(o, w=LINE):
     s.material_offset = len(o.data.materials) - 1
     s.use_quality_normals = True
     return o
+
+
+# ------------------------------------------------------------------ drawn light: flat tones with hard edges
+def _cel_group():
+    """the brush: a shadow tone, a light tone and an amber edge, all with a hard border. The light lives in two shared
+    directions (key, rim) that cel_light() sets for the shot, so the drawing never gets grainy or soft"""
+    if "cel" in bpy.data.node_groups:
+        return bpy.data.node_groups["cel"]
+    g = bpy.data.node_groups.new("cel", "ShaderNodeTree"); I = g.interface
+    I.new_socket("Color", in_out="INPUT", socket_type="NodeSocketColor")
+    for n, v in (("Shadow", 0.42), ("Rim", 1.0)):
+        I.new_socket(n, in_out="INPUT", socket_type="NodeSocketFloat").default_value = v
+    I.new_socket("Shader", in_out="OUTPUT", socket_type="NodeSocketShader")
+    N, L = g.nodes, g.links
+    gi, go, ge, lw = N.new("NodeGroupInput"), N.new("NodeGroupOutput"), N.new("ShaderNodeNewGeometry"), N.new("ShaderNodeLayerWeight"); lw.inputs[0].default_value = 0.5
+
+    def mth(op, a, b=None, c=None):
+        m = N.new("ShaderNodeMath"); m.operation = op
+        for i, x in enumerate((a, b, c)):
+            if x is not None:
+                if isinstance(x, (int, float)):
+                    m.inputs[i].default_value = x
+                else:
+                    L.new(x, m.inputs[i])
+        return m.outputs[0]
+
+    def dot(name, d):
+        v = N.new("ShaderNodeCombineXYZ"); v.name = name
+        for i in range(3):
+            v.inputs[i].default_value = d[i]
+        m = N.new("ShaderNodeVectorMath"); m.operation = "DOT_PRODUCT"; L.new(ge.outputs["Normal"], m.inputs[0]); L.new(v.outputs[0], m.inputs[1]); return m.outputs["Value"]
+    def hard(x, e, w=0.025):
+        m = mth("MULTIPLY_ADD", x, 1 / w, -e / w + 0.5); N[m.node.name].use_clamp = True; return m
+    k, r1, r2 = dot("key", (-0.45, -0.75, 0.48)), dot("rimL", (0.95, 0.25, 0.2)), dot("rimR", (-0.95, 0.25, 0.2))
+    lit, half = hard(k, 0.10), hard(k, -0.42)
+    lev = N.new("ShaderNodeValue"); lev.name = "level"; lev.outputs[0].default_value = 1.0
+    rc = N.new("ShaderNodeRGB"); rc.name = "rimcol"; rc.outputs[0].default_value = (1.0, 0.36, 0.075, 1); kc = N.new("ShaderNodeRGB"); kc.name = "keycol"; kc.outputs[0].default_value = (1.0, 0.90, 0.78, 1)
+    # shadow -> half -> full
+    sh = gi.outputs["Shadow"]; tone = mth("ADD", mth("MULTIPLY", sh, mth("MULTIPLY_ADD", half, 0.45, 0.55)), mth("MULTIPLY", lit, mth("SUBTRACT", 1.0, sh)))
+    tone = mth("MULTIPLY", tone, lev.outputs[0])
+    mk = N.new("ShaderNodeVectorMath"); mk.operation = "MULTIPLY"; L.new(gi.outputs["Color"], mk.inputs[0]); L.new(kc.outputs[0], mk.inputs[1])
+    sc = N.new("ShaderNodeVectorMath"); sc.operation = "SCALE"; L.new(mk.outputs[0], sc.inputs[0]); L.new(tone, sc.inputs["Scale"])
+    edge = hard(lw.outputs["Facing"], 0.66, 0.05)
+    rim = mth("MULTIPLY", edge, mth("MAXIMUM", hard(r1, 0.35, 0.08), hard(r2, 0.35, 0.08)))
+    amt = N.new("ShaderNodeValue"); amt.name = "rim"; amt.outputs[0].default_value = 1.0
+    rim = mth("MULTIPLY", mth("MULTIPLY", rim, gi.outputs["Rim"]), amt.outputs[0])
+    lum = N.new("ShaderNodeRGBToBW"); L.new(gi.outputs["Color"], lum.inputs[0])
+    rs = N.new("ShaderNodeVectorMath"); rs.operation = "SCALE"; L.new(rc.outputs[0], rs.inputs[0]); L.new(mth("MULTIPLY", rim, mth("MULTIPLY_ADD", lum.outputs[0], 1.5, 0.75)), rs.inputs["Scale"])
+    ad = N.new("ShaderNodeVectorMath"); ad.operation = "ADD"; L.new(sc.outputs[0], ad.inputs[0]); L.new(rs.outputs[0], ad.inputs[1])
+    em = N.new("ShaderNodeEmission"); L.new(ad.outputs[0], em.inputs[0]); L.new(em.outputs[0], go.inputs[0])
+    return g
+
+
+def cel_light(key=(-0.45, -0.75, 0.48), level=1.0, rim=1.0, keycol="#ffeed8", rimcol="#ffa244"):
+    g = _cel_group().nodes; d = Vector(key).normalized()
+    for i in range(3):
+        g["key"].inputs[i].default_value = d[i]
+    g["level"].outputs[0].default_value = level; g["rim"].outputs[0].default_value = rim
+    g["keycol"].outputs[0].default_value = (*M.srgb(keycol), 1); g["rimcol"].outputs[0].default_value = (*M.srgb(rimcol), 1)
+
+
+def draw_flat(m, shadow=0.42, rim=1.0):
+    """turn a painted material into a drawn one"""
+    if m is None or m.get("cel") or not m.use_nodes:
+        return
+    N, L = m.node_tree.nodes, m.node_tree.links
+    b = next((n for n in N if n.type == "BSDF_PRINCIPLED"), None); out = next((n for n in N if n.type == "OUTPUT_MATERIAL"), None)
+    if b is None or b.inputs["Metallic"].default_value > 0.4 or b.inputs["Coat Weight"].default_value > 0.4 or b.inputs["Emission Strength"].default_value > 0:
+        return
+    g = N.new("ShaderNodeGroup"); g.node_tree = _cel_group(); s = b.inputs["Base Color"]
+    if s.is_linked:
+        L.new(s.links[0].from_socket, g.inputs["Color"])
+    else:
+        g.inputs["Color"].default_value = s.default_value
+    g.inputs["Shadow"].default_value = shadow; g.inputs["Rim"].default_value = rim
+    L.new(g.outputs[0], out.inputs[0]); m["cel"] = 1; m.cycles.emission_sampling = "NONE"
+
+
+def draw_figure(h):
+    for o in [h.rig] + list(h.rig.children_recursive):
+        if o.type in ("MESH", "CURVE"):
+            for m in o.data.materials:
+                if m and m.name != "ink":
+                    if m.name.startswith("eyeink"):
+                        m.node_tree.nodes["Principled BSDF"].inputs["Coat Weight"].default_value = 0.0; draw_flat(m, 1.0, 0.0)
+                    else:
+                        draw_flat(m, 0.52 if m.name.startswith("skin") else 0.40)
 
 
 # ------------------------------------------------------------------ cloth
@@ -108,8 +195,8 @@ def strands(name, stops, k=60.0):
     uv, sx, mp, no, ad, r = (N.new("ShaderNode" + x) for x in ("UVMap", "SeparateXYZ", "Mapping", "TexNoise", "Math", "ValToRGB"))
     mp.inputs["Scale"].default_value = (k, 1.6, 1); no.inputs["Scale"].default_value = 1.0; no.inputs["Detail"].default_value = 2
     L.new(uv.outputs[0], sx.inputs[0]); L.new(uv.outputs[0], mp.inputs[0]); L.new(mp.outputs[0], no.inputs["Vector"])
-    ad.operation = "MULTIPLY_ADD"; ad.inputs[1].default_value = 0.42; L.new(no.outputs[0], ad.inputs[0])
-    s2 = N.new("ShaderNodeMath"); s2.operation = "SUBTRACT"; s2.inputs[1].default_value = 0.21; L.new(sx.outputs[1], s2.inputs[0]); L.new(s2.outputs[0], ad.inputs[2])
+    ad.operation = "MULTIPLY_ADD"; ad.inputs[1].default_value = 0.8; L.new(no.outputs[0], ad.inputs[0])
+    s2 = N.new("ShaderNodeMath"); s2.operation = "SUBTRACT"; s2.inputs[1].default_value = 0.40; L.new(sx.outputs[1], s2.inputs[0]); L.new(s2.outputs[0], ad.inputs[2])
     e = r.color_ramp.elements
     for i, (p, c) in enumerate(stops):
         x = e[i] if i < 2 else e.new(p)
@@ -488,13 +575,13 @@ def young(name="young", col=("#0a0605", "#1c100a", "#2c1a10", "#3c2415")):
     h.nose(0.165, -7); h.mouth(-30, 12); h.eyes(18, 3, 1.0)
     h.beard(((0.0, "#0b0706"), (0.4, "#1a0f0a"), (0.8, "#3a2416")), chin=0.35)
     h.hair(lambda a: (30 + 6 * math.sin(R(a * 2 + 40))) if abs(a) < 52 else (30 - (abs(a) - 52) * 1.4 if abs(a) < 80 else (-24 if abs(a) < 100 else -24 - (abs(a) - 100) * 0.14)), col, th=0.13)
-    h.emo()
+    h.emo(); draw_figure(h)
     return h
 
 
 def merchant(name="merchant"):
     """the buyer of evenings: very tall, thin, top hat, a gold monocle, a white imperial moustache"""
-    h = Egg(name, age="old", weight="minweight", r=0.140, height=1.98, skin="#d9c7ae", outfit="toigo_suit_with_dinner_jacket", suit=False)
+    h = Egg(name, age="old", weight="minweight", r=0.140, height=1.98, skin="#d8b496", outfit="toigo_suit_with_dinner_jacket", suit=False)
     h.outfit = "toigo_suit_with_dinner_jacket"; dye(h, "#1b0406")
     r = h.r
     h.nose(0.20, -6); h.mouth(-33, 11); h.eyes(17, 4, 0.92, "#e9e2d6")
@@ -512,34 +599,34 @@ def merchant(name="merchant"):
     p = [h.P(17 + 9.5 * math.cos(a), 4 + 10.5 * math.sin(a), 0.07 * r) for a in [k * math.pi / 20 for k in range(40)]]
     h.head_attach(tube(h.name + "_mono", p, 0.02 * r, gold, cyclic=True))
     h.head_attach(tube(h.name + "_ch", [p[0] + (Vector((0.02, 0.0, -1.1 * r)) * t + Vector((0.25 * r, 0.05 * r, -0.15 * r)) * math.sin(t * math.pi)) for t in [k / 12 for k in range(13)]], 0.008 * r, gold))
-    h.emo()
+    h.emo(); draw_figure(h)
     return h
 
 
 def wife(name="wife"):
-    h = Egg(name, sex="female", age="young", weight=None, r=0.148, height=1.66, outfit="toigo_dress_with_tiered_skirt", suit=False, shoes="shoes02", skin="#ecd5b0")
+    h = Egg(name, sex="female", age="young", weight=None, r=0.148, height=1.66, outfit="toigo_dress_with_tiered_skirt", suit=False, shoes="shoes02", skin="#e3b48f")
     h.outfit = "toigo_dress_with_tiered_skirt"; dye(h, "#a82a22")
     h.nose(0.12, -7); h.mouth(-30, 9); h.eyes(18, 2, 1.0, "#2a130a", lash=True)
     h.hair(lambda a: 38 - 14 * math.sin(R(a + 20)) if abs(a) < 50 else (38 - (abs(a) - 50) * 2.8 if abs(a) < 74 else -29 - 14 * min(1, (abs(a) - 74) / 30)), ("#1a0a05", "#43200f", "#6b3517", "#8c4a20"), th=0.20, taper=0.35, wave=0.05)
-    h.emo()
+    h.emo(); draw_figure(h)
     return h
 
 
 def girl(name="girl", dress="#d9a441"):
-    h = Egg(name, sex="female", age="child", weight=None, r=0.142, height=1.06, outfit="female_casualsuit02", suit=False, shoes="shoes04", skin="#f0d9b4")
+    h = Egg(name, sex="female", age="child", weight=None, r=0.142, height=1.06, outfit="female_casualsuit02", suit=False, shoes="shoes04", skin="#e8b993")
     h.outfit = "female_casualsuit02"; dye(h, dress, flat=121)
     h.nose(0.11, -9); h.mouth(-31, 10); h.eyes(18, -1, 1.12, "#3a1c0d", lash=True)
     h.hair(lambda a: 30 - 5 * math.cos(R(a * 6)) if abs(a) < 55 else (30 - (abs(a) - 55) * 1.7 if abs(a) < 85 else -21 - (abs(a) - 85) * 0.1), ("#1d0c05", "#4a230f", "#7a3d18", "#a5571f"), th=0.11)
-    h.tail(82, 20); h.tail(-82, 20); h.emo()
+    h.tail(82, 20); h.tail(-82, 20); h.emo(); draw_figure(h)
     return h
 
 
 def boy(name="kid"):
-    h = Egg(name, sex="male", age="child", weight=None, r=0.145, height=1.10, outfit="male_casualsuit04", suit=False, shoes="shoes04", skin="#efd8b3")
+    h = Egg(name, sex="male", age="child", weight=None, r=0.145, height=1.10, outfit="male_casualsuit04", suit=False, shoes="shoes04", skin="#e4b48c")
     h.outfit = "male_casualsuit04"; dye(h, "#5e1c12", flat=121)
     h.nose(0.12, -9); h.mouth(-31, 10); h.eyes(18, -1, 1.15, "#1c0f08")
     h.hair(lambda a: 34 + 7 * math.sin(R(a * 7)) if abs(a) < 55 else (34 - (abs(a) - 55) * 1.5 if abs(a) < 85 else -11 - (abs(a) - 85) * 0.22 + 3 * math.sin(R(a * 9))), ("#0c0605", "#26140b", "#432414", "#5e3520"), th=0.17, wave=0.10)
-    h.emo()
+    h.emo(); draw_figure(h)
     return h
 
 
@@ -549,5 +636,5 @@ def don(name="grandpa", **kw):
     h.rig.scale = (1.14, 1.10, 1.0)
     h.nose(0.165, -7); h.shades(); h.beard(); h.cap(); h.mouth(-29, 11)
     h.hair(lambda a: 24 if abs(a) < 72 else (-6 if abs(a) < 96 else -6 - (abs(a) - 96) * 0.35), ("#0d0a09", "#2a2420", "#6d645a", "#b8ada0"), th=0.05)
-    h.emo()
+    h.emo(); draw_figure(h)
     return h

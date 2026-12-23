@@ -46,9 +46,10 @@ def idle(h, t, seed=0, **e):
 
 # ------------------------------------------------------------------ 1: the shop, from high up, down the aisle
 def s01(dur, say):
+    I.cel_light((-0.35, -0.75, 0.5), 0.62)
     S.shop()
     y = I.young(); y.place(0.0, -0.55, 0, 180); m = I.merchant(); m.place(0, 1.25, 0, 0)
-    lamps((0, 1.0, 1.7), 95, 80); light("AREA", (0, -3.5, 2.8), 40, "#ffcf9a", 0.5, to=(0, -0.5, 1.2))
+    lamps((0, 1.0, 1.7), 120, 95); light("AREA", (0, -3.5, 2.8), 110, "#ffcf9a", 0.5, to=(0, -0.5, 1.2))
     j = P.jar((0.0, 0.55, 1.005), 1.25, k=3.2, seed=3); light("POINT", (0, 0.45, 1.25), 7, "#ffae4a", 0.06)
     mo = P.motes(60, (-1.8, -3.0, 0.5), (1.8, 1.5, 3.2), 0.006, 5)
     cam = K.camera((0, 0, 0), (0, 1, 0), 24, f=5)
@@ -56,8 +57,8 @@ def s01(dur, say):
         m.ik(s); m.fist(s, 0.25)
 
     def f(t):
-        u = ss(-0.3, dur + 0.5, t)
-        K.cam(cam, mix((0.55, -5.4, 3.5), (0.32, -2.5, 1.75), u), mix((0, 0.9, 1.7), (0.05, 1.0, 1.45), u), focus=(0, 0.9, 1.5))
+        u = ss(-0.45, dur * 0.72, t); q = ss(dur * 0.5, dur + 0.5, t)
+        K.cam(cam, mix(mix((0.75, -4.3, 3.3), (0.62, -1.55, 1.75), u), (0.46, -1.05, 1.66), q), mix((0, 0.9, 1.55), (0.0, 1.1, 1.62), u), roll=mix(-5, 0, u), focus=(0, 0.95, 1.6))
         g = ss(0.3, 1.1, t)
         m.hand["L"].location = mix((0.45, 0.72, 1.08), (0.78, 0.78, 1.52), g); m.hand["R"].location = mix((-0.45, 0.72, 1.08), (-0.78, 0.78, 1.52), g)
         m.spine(x=4 + 5 * g); m.head(x=8, z=6 * math.sin(t * 1.3)); idle(m, t, 1, smile=0.8, brow=0.6, look=(0, -0.4))
@@ -68,6 +69,7 @@ def s01(dur, say):
 
 # ------------------------------------------------------------------ 2: a thousand dollars each: notes and coins rain on the counter
 def s02(dur, say):
+    I.cel_light((-0.5, -0.75, 0.3), 0.75)
     S.shop()
     m = I.merchant(); m.place(0, 1.22, 0, 0)
     lamps((0, 0.9, 1.75), 55, 80)
@@ -110,31 +112,33 @@ def s03(dur, say):
     S.shop()
     y = I.young(); y.place(-0.50, -0.05, 0, 100); m = I.merchant(); m.place(0.62, 0.02, 0, -100)
     lamps((0, 0.0, 1.55), 34, 80, k=(0.1, -1.9, 0.6))
-    j = P.jar((0, 0, 0), 1.35, k=3.2, seed=2); I.ink(bpy.data.objects[[c.name for c in j.children if c.name.startswith("jar_g")][0]], 0.002)
+    j = P.jar((0, 0, 0), 1.75, k=3.2, seed=2); I.ink(bpy.data.objects[[c.name for c in j.children if c.name.startswith("jar_g")][0]], 0.002)
     lj = light("POINT", (0, 0, 0), 9, "#ffae4a", 0.05); mo = P.motes(50, (-1, -0.8, 0.8), (1, 1.5, 2.4), 0.004, 5)
     for h in (y, m):
         for s in "LR":
             h.ik(s); h.fist(s, 0.45)
+    I.cel_light((0.0, -0.75, 0.1), 0.75)
     y.elbow["L"].location = (0.6, 0.6, 0.6); y.elbow["R"].location = (-0.6, 0.6, 0.6)
     cam = K.camera((0, 0, 0), (0, 1, 0), 40, f=3)
 
     def f(t):
         u = ss(0.15, dur * 0.72, t); w = ss(-0.3, dur + 0.4, t)
-        p = Vector(mix((-0.14, -0.10, 1.20), (0.20, -0.10, 1.26), u))
-        j.location = p - Vector((0, 0, 0.1)); j.rotation_euler.z = 1.5 * u; lj.location = p + Vector((0, -0.14, 0.02))
+        p = Vector(mix((-0.12, -0.14, 1.30), (0.18, -0.14, 1.36), u))
+        j.location = p - Vector((0, 0, 0.13)); j.rotation_euler.z = 1.5 * u; lj.location = p + Vector((0, -0.14, 0.02))
         back = ss(dur * 0.75, dur, t)
-        y.hand["L"].location = p + Vector((-0.085 - 0.10 * back, 0.05, -0.02)); y.hand["R"].location = p + Vector((-0.085 - 0.16 * back, -0.06, -0.05))
+        y.hand["L"].location = p + Vector((-0.13 - 0.10 * back, 0.05, -0.04)); y.hand["R"].location = p + Vector((-0.14 - 0.16 * back, -0.03, -0.10))
         g = 1 - ss(0.0, 0.5, t)
-        m.hand["L"].location = p + Vector((0.095 + 0.20 * g, -0.06, 0.01)); m.hand["R"].location = p + Vector((0.095 + 0.24 * g, 0.06, -0.03))
+        m.hand["L"].location = p + Vector((0.14 + 0.20 * g, -0.03, -0.09)); m.hand["R"].location = p + Vector((0.13 + 0.24 * g, 0.06, -0.02))
         y.spine(x=5); y.head(x=8 - 10 * back, y=0); idle(y, t, 2, sad=0.7 * back, smile=0.25 - 0.6 * back, look=(0.2, -0.5))
         m.spine(x=8); m.head(x=12); idle(m, t, 5, smile=0.9, brow=-0.4, look=(0, -0.5))
-        K.cam(cam, mix((-0.45, -2.45, 1.30), (0.45, -2.15, 1.45), w), mix((0, 0, 1.40), (0.06, 0, 1.48), w), focus=p)
+        K.cam(cam, mix((-0.55, -3.0, 1.35), (0.50, -2.6, 1.50), w), mix((0.04, 0, 1.36), (0.08, 0, 1.42), w), focus=p)
         mo(t)
     return f
 
 
 # ------------------------------------------------------------------ 4: then a birthday: the candles' light is drawn into the jar
 def s04(dur, say):
+    I.cel_light((0.0, -0.75, -0.2), 0.8)
     S.party()
     c, fl = P.cake((0, 0.05, 0.765)); g = I.girl(); g.place(0.0, 0.92, 0.18, 0); S.chair((0.92, 0.35, 0), -105); S.chair((0, 1.02, 0.0), 0)
     hat = K.lathe("phat", [(0.52 * g.r, 0), (0, 1.25 * g.r)], M.plain("fl1", "#d99a33", 0.6), g.c + Vector((0, 0.03 * g.r, 1.10 * g.r)), n=32); g.on(hat, "hat")
@@ -166,6 +170,7 @@ def s04(dur, say):
 
 # ------------------------------------------------------------------ 5: then a whole summer: the sun itself goes into the jar
 def s05(dur, say):
+    I.cel_light((-0.5, -0.8, 0.4), 0.55)
     s = S.beach(); sun, l = s["sun"], s["light"]
     g = I.girl(); g.place(-0.62, 0.42, 0.0, 60); w_ = I.wife(); w_.place(0.92, 0.75, 0, -35)
     j = P.jar((0.30, -1.05, 0.30), 1.55, k=2, seed=8, col="#ffb03a"); gm = M.glow("suck", "#ffb347", 1); bpy.data.objects[j["core"]].data.materials[0] = gm
@@ -204,6 +209,7 @@ def s06(dur, say):
 
 # ------------------------------------------------------------------ 7: nobody was in it: straight down on one small man
 def s07(dur, say):
+    I.cel_light((0.1, 0.1, 1.0), 0.7)
     S.hall(); y = I.young(); y.place(0, -2.95, 0, 180)
     light("SPOT", (0, -3.0, 7.0), 900, "#ffc88a", 0.15, to=(0, -2.9, 0), spot=26, blend=0.5); light("AREA", (0, 2, 5), 60, "#ff9a3c", 2.0, to=(0, 2, 0))
     cam = K.camera((0, 0, 0), (0, 1, 0), 30, f=10)
@@ -217,6 +223,7 @@ def s07(dur, say):
 
 # ------------------------------------------------------------------ 8: so I ran back: tracking beside him through the snow
 def s08(dur, say):
+    I.cel_light((0.5, 0.75, 0.35), 0.62)
     S.street(); y = I.young(); sn = P.snow(170, (-2.4, -3, 0), (2.4, 22, 5), r=0.016, v=1.2)
     v = 4.6; k = light("AREA", (0, 0, 0), 120, "#ffd0a0", 0.5); k.visible_glossy = False; rm = light("AREA", (0, 0, 0), 150, "#ff8f2e", 0.6); cam = K.camera((0, 0, 0), (0, 1, 0), 28, f=4)
 
@@ -231,6 +238,7 @@ def s08(dur, say):
 
 # ------------------------------------------------------------------ 9: he bursts in: I'll pay anything... for one evening!
 def s09(dur, say):
+    I.cel_light((0.45, 0.80, 0.35), 0.75)
     S.shop(); y = I.young(); lamps((0, -0.1, 1.55), 0, 60, back=0.9)
     k = light("AREA", (0.7, 1.7, 2.0), 58, "#ffdcb4", 0.22, to=(0, -0.2, 1.5)); k.visible_glossy = False; light("AREA", (0, -5.5, 2.0), 130, "#6d8fe0", 1.6, to=(0, 0, 1.2))
     sn = P.snow(60, (-1.2, -3.4, 0.2), (1.2, -0.8, 2.8), r=0.010, v=0.7); cam = K.camera((0, 0, 0), (0, 1, 0), 34, f=2.8); mo = P.motes(40, (-1.5, -2, 0.8), (1.5, 0.4, 2.4), 0.004, 5)
@@ -254,84 +262,70 @@ def s09(dur, say):
 
 # ------------------------------------------------------------------ 10: Sir... I only buy.
 def s10(dur, say):
+    I.cel_light((-0.45, -0.8, 0.4), 0.75)
     S.shop(); m = I.merchant(); m.place(0, 1.18, 0, 0); lamps((0, 1.0, 1.75), 48, 85); cam = K.camera((0, 0, 0), (0, 1, 0), 46, f=2.4)
     j = P.jar((0, 0, 0), 1.25, k=3.2, seed=5); lj = light("POINT", (0, 0, 0), 5, "#ffae4a", 0.05); m.ik("L"); m.ik("R"); m.fist("L", 0.5); m.fist("R", 0.5); mo = P.motes(40, (-1.2, -0.2, 1.0), (1.2, 1.6, 2.6), 0.0035, 5)
 
     def f(t):
         w = ss(-0.3, dur + 0.4, t); c = ss(dur * 0.35, dur * 0.7, t)
-        p = Vector(mix((0.30, 0.72, 1.36), (0.12, 0.90, 1.42), c)); j.location = p - Vector((0, 0, 0.08)); lj.location = p + Vector((0.02, -0.13, 0.03)); m.hand["L"].location = p + Vector((0.095, 0.05, 0.0)); m.hand["R"].location = (-0.13, 0.90, 1.33)
+        p = Vector(mix((0.20, 0.70, 1.40), (0.13, 0.86, 1.43), c)); j.location = p - Vector((0, 0, 0.08)); lj.location = p + Vector((0.02, -0.13, 0.03)); m.hand["L"].location = p + Vector((0.095, 0.05, 0.0)); m.hand["R"].location = (-0.46, 0.72, 1.08)
         o, oo = say(t); m.spine(x=8); m.head(x=9 - 4 * c + 3 * o, z=-9 + 14 * w, y=-6 + 10 * c); m.emo(open=0.7 * o, oo=oo, smile=0.5 + 0.5 * c, brow=mix(0.7, -0.9, c), blink=max(m.blinks(t, 0.2), ss(dur * 0.30, dur * 0.36, t) - ss(dur * 0.40, dur * 0.46, t)), look=(0, -0.2))
         a = R(mix(-28, 14, w)); K.cam(cam, (1.35 * math.sin(a), 1.0 - 1.45 * math.cos(a), mix(1.34, 1.52, w)), (0, 1.0, mix(1.60, 1.68, w)), focus=(0, 0.9, 1.72)); mo(t)
     return f
 
 
-# ------------------------------------------------------------------ the den: Grandpa in the chair, the kid beside him
-def _den(gz=-0.36, kid=True):
-    S.den(table=False); g = I.don(); g.place(0, 0.50, gz); g.sit(9, 86, 84); g.watch("L")
-    k = None
-    if kid:
-        S.ink(K.lathe("pouf", [(0, 0), (0.22, 0.0), (0.25, 0.08), (0.25, 0.20), (0.21, 0.27), (0, 0.28)], S.leather(), (0.72, -0.16, 0), n=36), 0.005)
-        k = I.boy(); k.place(0.80, -0.16, -0.20, -84); k.sit(9, 88, 84)
-    for s in "LR":
-        g.ik(s)
-    g.elbow["L"].location = (0.8, -0.1, 0.5); g.elbow["R"].location = (-0.8, -0.1, 0.5)
-    S.ink(K.lathe("tabl", [(0, 0), (0.12, 0), (0.03, 0.04), (0.025, 0.40), (0.10, 0.46), (0.17, 0.47), (0.17, 0.495), (0, 0.495)], S.mahogany(), (-0.62, -0.28, 0)), 0.004)
-    S.tumbler((-0.68, -0.32, 0.496), 0.95)
-    return g, k
-
-
-def s11(dur, say):
-    g, k = _den(kid=False); hg = P.hourglass((0, 0, 0), 1.05, k=3.2)
-    lamps((0, 0.35, 1.2), 70, 75, back=0.95, k=(-0.8, -1.9, 0.55)); lh = light("POINT", (0, 0, 0), 5, "#ffae4a", 0.05)
-    box = I.ink(K.box("chest", (0.30, 0.24, 0.10), (0, -0.02, 0.60), S.mahogany(), bevel=0.012), 0.004); lid = K.empty("lid", (0, 0.10, 0.655)); I.ink(K.box("lidb", (0.30, 0.24, 0.035), (0, -0.12, 0.018), S.mahogany(), parent=lid, bevel=0.012), 0.004)
-    for x in (-0.13, 0.13):
-        K.box("br", (0.03, 0.245, 0.104), (x, -0.02, 0.60), P.brass(), bevel=0.003)
-    K.box("in", (0.26, 0.20, 0.004), (0, -0.02, 0.652), M.plain("velv", "#5a0c0e", 0.9))
-    sm = I.Smoke(0.8, 3, 0.2); cam = K.camera((0, 0, 0), (0, 1, 0), 44, f=2.2); mo = P.motes(40, (-0.8, -0.8, 0.6), (0.8, 0.8, 1.8), 0.0025, 5)
-    ld = P.Dust(70, lambda u, a, b: Vector((0.13 * math.cos(a * 6.3 + 2 * u) * (0.3 + u), -0.02 + 0.10 * math.sin(a * 6.3 + 2 * u), 0.67 + 0.42 * u * (0.5 + b))), 0.0028, k=7, life=1.3, spread=dur)
+# ------------------------------------------------------------------ the den: Grandpa himself is the owner's drawing (living.py);
+# these are the pieces that are laid over it, on a transparent ground
+def o11(dur, say):
+    """the hidden evening rises into the light: a turning hourglass"""
+    K.world("#3a2010", 0.5); bpy.context.scene.render.film_transparent = True
+    hg = P.hourglass((0, 0, 0), 1.0, k=3.4); light("AREA", (-0.5, -0.7, 0.6), 7, "#ffcf9a", 0.2, to=(0, 0, 0.1)); light("AREA", (0.5, 0.4, 0.5), 14, "#ff8f2e", 0.2, to=(0, 0, 0.1)); light("POINT", (0, -0.12, 0.10), 0.7, "#ffae4a", 0.03)
+    cam = K.camera((0, -1.15, 0.17), (0, 0, 0.10), 60, f=60)
 
     def f(t):
-        o_ = ss(0.05, 0.6, t); u = ss(0.45, dur * 0.8, t); w = ss(-0.3, dur + 0.5, t)
-        lid.rotation_euler.x = R(-118 * o_); p = Vector((0, -0.05, mix(0.66 - 0.20, 0.80, u))); hg.location = p; hg.rotation_euler.z = 0.9 * t; lh.location = p + Vector((0, -0.12, 0.13)); lh.data.energy = 6 * o_
-        g.hand["R"].location = mix(Vector((-0.16, -0.10, 0.70)), p + Vector((-0.085, 0.02, 0.05)), u); g.hand["L"].location = mix(Vector((0.17, -0.06, 0.68)), p + Vector((0.085, 0.02, 0.03)), u); g.fist("R", 0.45); g.fist("L", 0.45)
-        g.spine(x=10); g.head(x=16 - 4 * u, z=-4 + 6 * w); idle(g, t, 1, smile=0.3 + 0.5 * u); ld(t - 0.1); mo(t)
-        sm(t + 3, (0.62, 0.35, 0.78))
-        K.cam(cam, mix((0.34, -1.55, 0.92), (-0.14, -1.32, 1.00), w), mix((0, 0.1, 0.92), (0, 0.15, 1.02), w), focus=mix((0, -0.05, 0.85), (0, 0.25, 1.2), ss(dur * 0.6, dur * 0.95, t)))
+        hg.rotation_euler.z = 1.1 * t
     return f
 
 
 def s12(dur, say):
-    g, k = _den(); hg = P.hourglass((0, 0, 0), 1.05, k=3.2); lh = light("POINT", (0, 0, 0), 8, "#ffae4a", 0.05); lamps((0.3, 0.1, 1.05), 60, 65, back=1.2, k=(-0.3, -2.2, 0.8)); cam = K.camera((0, 0, 0), (0, 1, 0), 38, f=3)
-    k.ik("L"); k.ik("R"); mo = P.motes(40, (-0.8, -0.8, 0.5), (1.2, 0.8, 1.8), 0.003, 5)
+    """the kid sees it: eyes wide, gold on the face"""
+    S.den(table=False); k = I.boy(); k.place(0.0, -0.45, 0.10, -8)
+    for o in bpy.data.objects:
+        if o.name.startswith("chair") and o.parent is None:
+            o.location.x = 9
+    hg = P.hourglass((0, 0, 0), 0.95, k=3.4); lh = light("POINT", (0, -0.8, 1.0), 6, "#ffae4a", 0.05); k.ik("L"); k.ik("R")
+    light("AREA", (-1.6, 0.8, 1.7), 60, "#ff8f2e", 0.4, to=(0, -0.4, 1.0)); mo = P.motes(50, (-0.8, -0.9, 0.5), (0.8, 0.8, 1.8), 0.0028, 4); cam = K.camera((0, 0, 0), (0, 1, 0), 45, f=4)
 
     def f(t):
-        w = ss(-0.3, dur + 0.4, t); u = ss(0.1, dur * 0.8, t); p = Vector(mix((0.12, -0.12, 0.82), (0.32, -0.20, 0.80), u)); hg.location = p; hg.rotation_euler.z = 0.9 * t + 2; lh.location = p + Vector((0.0, -0.13, 0.12))
-        g.hand["R"].location = p + Vector((-0.10, 0.0, 0.04)); g.hand["L"].location = p + Vector((0.0, 0.10, -0.03)); g.fist("R", 0.45); g.fist("L", 0.35); g.spine(x=9, z=16); g.head(x=12, z=22); idle(g, t, 1, smile=0.7)
-        k.spine(x=6); k.head(x=-4 + 6 * u, z=0); k.hand["L"].location = p + Vector((0.12, -0.10, -0.02 - 0.12 * (1 - u))); k.hand["R"].location = p + Vector((0.13, 0.06, -0.02 - 0.12 * (1 - u))); k.fist("L", 0.3); k.fist("R", 0.3); idle(k, t, 6, wide=1, brow=0.8, open=0.35 * u, smile=0.4 + 0.4 * u, look=(0.0, -0.2))
-        K.cam(cam, mix((-0.45, -2.0, 1.05), (0.05, -1.85, 0.98), w), mix((0.32, 0.1, 0.93), (0.42, 0.0, 0.92), w), focus=mix((0.05, 0.25, 1.1), (0.60, -0.2, 0.9), u)); mo(t)
+        w = ss(-0.3, dur + 0.4, t); u = ss(0.0, dur * 0.6, t); p = Vector((0.0, -0.80, mix(0.70, 0.76, u))); hg.location = p; hg.rotation_euler.z = 1.1 * t; lh.location = p + Vector((0, -0.05, 0.16)); lh.data.energy = 2 + 5 * u
+        k.hand["L"].location = p + Vector((0.095, 0.05, 0.02)); k.hand["R"].location = p + Vector((-0.095, 0.05, 0.02)); k.fist("L", 0.4); k.fist("R", 0.4); k.spine(x=5); k.head(x=10 - 8 * w, z=5 - 8 * w, y=4 * w)
+        I.cel_light((-0.1, -0.8, -0.25), 0.72 + 0.5 * u, 1.0, "#ffdca8")
+        idle(k, t, 6, wide=1, brow=0.9, open=0.45 * u, smile=0.5 + 0.4 * u, look=(0.0, -0.45 + 0.6 * ss(dur * 0.5, dur * 0.85, t)))
+        K.cam(cam, mix((0.34, -1.95, 0.90), (-0.10, -1.50, 0.98), w), mix((0, -0.5, 1.03), (0, -0.5, 1.05), w), focus=(0, -0.6, 1.0)); mo(t)
     return f
 
 
-def s13(dur, say):
-    g, k = _den(); hg = P.hourglass((0, 0, 0), 1.05, k=3.2); lh = light("POINT", (0, 0, 0), 8, "#ffae4a", 0.05); lamps((0.3, 0.1, 1.05), 75, 65, back=1.2, k=(-0.2, -2.6, 0.9)); cam = K.camera((0, 0, 0), (0, 1, 0), 34, f=4)
-    gl = light("AREA", (0.2, -0.6, 2.6), 0.1, "#ffb65a", 1.8, to=(0.2, 0.2, 0.6)); gl.visible_glossy = False; T0 = dur * 0.22
-    k.ik("L"); k.ik("R"); p = Vector((0.30, -0.22, 0.80))
-
-    def path(u, a, b):
-        an = a * 6.283 + u * 3.6; r = 0.05 + 1.7 * u ** 0.8 * (0.35 + 0.65 * b)
-        return p + Vector((r * math.cos(an), 0.10 + 1.0 * u ** 0.6 + 0.45 * r * math.sin(an), 0.12 + 1.75 * u ** 0.8 * (0.25 + 0.75 * ((a * 7) % 1)) - 0.25 * u * u))
-    d = P.Dust(620, path, 0.0072, k=7, life=2.6, spread=max(0.8, dur - T0 - 0.9))
+def o13(dur, say):
+    """over the kid's shoulder: a dark head with a golden edge, then it leans in"""
+    K.world("#1a0d07", 0.3); bpy.context.scene.render.film_transparent = True; k = I.boy(); k.place(0, 0, 0, 188); cam = K.camera((0, -1.6, 1.0), (0, 0, 0.88), 50, f=60)
 
     def f(t):
-        w = ss(-0.2, dur + 0.3, t); tr = ss(T0 - 0.35, T0 + 0.25, t); e = ss(T0, dur * 0.8, t); hug = ss(dur * 0.42, dur * 0.72, t)
-        q = p + Vector((0, 0, 0.09 * math.sin(math.pi * tr))) + Vector((-0.42, 0.05, -0.20)) * hug * 0; hg.location = q + Vector((0, 0, 0.21 * tr)); hg.rotation_euler = (0, math.pi * tr, 0); lh.location = q + Vector((0, -0.14, 0.12)); lh.data.energy = 8 + 22 * e; gl.data.energy = 0.1 + 45 * e
-        d(t - T0); m = q + Vector((0, 0, 0.10))
-        g.hand["R"].location = m + Vector((-0.095, 0.0, -0.02)); g.hand["L"].location = mix(m + Vector((0.02, 0.11, -0.06)), Vector((0.66, 0.02, 0.88)), hug); g.fist("R", 0.45); g.fist("L", 0.3); g.spine(x=9, z=16 + 6 * hug); g.head(x=12 - 4 * hug, z=20, y=8 * hug); o, oo = say(t); g.emo(open=0.6 * o, oo=oo, smile=0.8)
-        lean = hug * 0.10; k.place(0.80 - lean, -0.16 + 0.4 * lean, -0.20, -84); k.spine(x=6 + 8 * hug); k.head(x=-14 * e + 8 * hug, z=-14 * e, y=-10 * hug)
-        k.hand["L"].location = mix(m + Vector((0.12, -0.10, -0.06)), Vector((0.24, -0.02, 0.82)), hug); k.hand["R"].location = mix(m + Vector((0.13, 0.06, -0.06)), Vector((0.36, 0.16, 0.90)), hug); k.fist("L", 0.3); k.fist("R", 0.3); idle(k, t, 6, wide=1 - hug, brow=0.9, open=0.6 * e * (1 - hug), smile=1.0, look=(0, 0.5 * e), blink=0.95 * ss(dur * 0.66, dur * 0.76, t))
-        K.cam(cam, mix((0.10, -1.55, 0.95), (-0.35, -2.75, 1.42), w), mix((0.32, 0.0, 0.92), (0.16, 0.2, 1.02), w), focus=(0.3, 0.05, 1.0))
+        u = ss(0.2, dur * 0.8, t); k.arm("L", 46); k.arm("R", 46); k.head(x=-10 - 8 * u, y=9 * u + 2 * math.sin(t * 1.4), z=-6 * u); k.breathe(t); k.spine(y=3 * u); I.cel_light((0.1, 0.9, 0.4), 0.16, 1.0 + 0.5 * u)
     return f
 
 
-SHOTS = [("01", s01), ("02", s02), ("03", s03), ("04", s04), ("05", s05), ("06", s06), ("07", s07), ("08", s08), ("09", s09), ("10", s10), ("11", s11), ("12", s12), ("13", s13)]
-DUR = dict(zip([n for n, _ in SHOTS], (2.0, 1.7, 1.6, 1.8, 2.2, 1.9, 1.8, 1.6, 3.0, 2.6, 2.2, 1.9, 3.6)))
+SHOTS = [("01", s01), ("02", s02), ("03", s03), ("04", s04), ("05", s05), ("06", s06), ("07", s07), ("08", s08), ("09", s09), ("10", s10), ("12", s12), ("o11", o11), ("o13", o13)]
+DUR = dict(zip([n for n, _ in SHOTS], (2.8, 1.9, 2.0, 2.2, 1.9, 2.2, 1.6, 1.6, 2.8, 3.0, 1.8, 2.2, 4.8)))
+ALIAS = {"o11": "11", "o13": "13"}
+LIVING = ("11", "13")                                          # Grandpa's own shots: puppet.py
+
+
+def mouth_at(m, fps):
+    """the mouth curve at any second, eased between its samples"""
+    if not m:
+        return lambda t: (0.0, 0.0)
+
+    def f(t):
+        x = min(len(m) - 1.001, max(0.0, t * fps)); i = int(x); u = x - i
+        return tuple(m[i][k] * (1 - u) + m[i + 1][k] * u for k in (0, 1))
+    return f

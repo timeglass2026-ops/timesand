@@ -1,0 +1,66 @@
+name: Mesefilm renderelése
+
+# Renders the 3D shots of one film (engine/mese) on many machines at once. Starts only when the render order
+# engine/mese/RENDER.json changes on this branch, or by hand. No secrets, nothing is published.
+on:
+  push:
+    branches: ["claude/project-thread-jyps2d"]
+    paths: ["engine/mese/RENDER.json"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mese-render
+  cancel-in-progress: true
+
+jobs:
+  resz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    env:
+      MESE_DATA: ${{ github.workspace }}/data/package/assets
+      MESE_SR: ${{ github.workspace }}/sr/model.onnx
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine/mese
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Eszközök
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6
+          pip install -q bpy==5.3.1 numpy opencv-python-headless onnxruntime
+          mkdir -p data sr && npm pack ara3d-data@1.4.0 --silent && tar xzf ara3d-data-1.4.0.tgz -C data
+          for f in model.onnx model.data; do curl -sSfL --retry 5 -o sr/$f https://huggingface.co/TheGuy444/Real-ESRGAN-ONNX/resolve/main/onnx/$f; done
+      - name: Renderelés
+        working-directory: engine
+        run: python -m mese.batch mese/evenings.json ${{ matrix.part }} 14 ../out $(python -c "import json;d=json.load(open('mese/RENDER.json'));print('--fps',d['fps'],'--pct',d['pct'],'--spp',d['spp'])")
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resz-${{ matrix.part }}
+          path: out/
+          retention-days: 3
+
+  gyujtes:
+    needs: resz
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine/mese
+      - uses: actions/download-artifact@v4
+        with:
+          path: engine/mese/out
+          merge-multiple: true
+      - name: Részletek mentése erre az ágra
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f engine/mese/out && git commit -qm "Rendered shots (temporary)" && git pull -q --rebase && git push -q
