@@ -1,6 +1,6 @@
 {
  "title": "How long since you looked up, kid?",
- "caption": "Grandpa missed eleven years of his daughter looking at a screen. One look up, and she was leaving. When did you last look up?",
+ "caption": "For eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.",
  "hashtags": [
   "phoneaddiction",
   "screentime",
@@ -13,7 +13,7 @@
  "tema": "ido",
  "otlet": "trend",
  "elsobbseg": true,
- "fejlesztes": "Trend 2026-12-23: the week's top Short ('When did you last look up?', 4M) is a phone-addiction animation; our own take as a question title, 2006->2017 year counter, 4,018 days scrolled counter, the daughter leaves with a suitcase; ~55 words, under 30 s.",
+ "fejlesztes": "Trend 2026-12-23 (phone-addiction Short, 4M): our own twist is the MIRROR, the daughter copies his head-down habit; the 2026-12-23 sample in the other thread does time-passing, so ours avoids years-in-the-room; question title, 4,018-days counter, wordless diner beat.",
  "note": "Kitalált történet. 11 év telefonozás, a lánya 6-tól 19 éves koráig.",
  "script": {
   "format": "film",
@@ -479,22 +479,17 @@
    {
     "name": "looked up",
     "set": {
-     "name": "station",
-     "time": "dusk",
-     "train": "leave",
-     "train_t": [
-      2.2,
-      5.5
-     ]
+     "name": "diner",
+     "time": "night",
+     "neon": "blue"
     },
-    "narration": "Then I looked up. She was nineteen. Suitcase in hand.",
+    "narration": "Then I looked up. She was nineteen. Head down. Phone.",
     "actors": [
      {
       "id": "young",
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 420,
       "f": 1,
       "face": [
        [
@@ -506,81 +501,66 @@
         "surprised"
        ]
       ],
+      "props": {},
       "do": [
        {
         "t": -1,
         "do": "sit",
         "style": "phone",
-        "seat": "bench"
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "idle",
+        "style": "sit",
+        "seat": "booth"
        }
-      ],
-      "props": {
-       "r": "phone"
-      }
+      ]
      },
      {
-      "id": "woman",
+      "id": "daughter",
       "kind": "woman",
       "h": 440,
       "look": "woman",
-      "x": 1300,
       "f": -1,
       "props": {
-       "r": "briefcase"
+       "r": "phone"
       },
-      "face": "sad",
+      "face": "bored",
       "do": [
        {
-        "t": 0,
-        "do": "walk",
-        "to": 1750,
-        "speed": 120
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": "booth2"
        }
       ]
      }
     ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1200,
-        1130
-       ],
-       1.2
-      ],
-      [
-       "d",
-       [
-        1100,
-        1140
-       ],
-       1.35
-      ]
-     ]
-    },
     "text": [
      {
       "t": "v1",
       "dur": "d-0.2",
-      "box": "SHE WAS 19.",
+      "box": "HEAD DOWN. LIKE ME.",
       "gold": [
-       "19."
+       "LIKE",
+       "ME."
       ]
      }
     ],
     "sub_gold": [
-     "nineteen."
+     "Head",
+     "down."
     ],
     "mood": "cold",
     "sfx": [
      [
       "v1-0.1",
-      "whistle",
-      0.5
+      "phone_buzz",
+      0.4
      ]
     ],
-    "move": "dolly_in",
+    "move": "crash_in",
     "lux": {
      "dir": [
       -0.85,
@@ -594,15 +574,11 @@
     "bloom": 0.5
    },
    {
-    "name": "empty_platform",
+    "name": "across_the_table",
     "set": {
-     "name": "station",
-     "time": "dusk",
-     "train": "pass",
-     "train_t": [
-      0,
-      2.4
-     ]
+     "name": "diner",
+     "time": "night",
+     "neon": "blue"
     },
     "narration": null,
     "keep": true,
@@ -613,22 +589,38 @@
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 420,
       "f": 1,
       "face": "sad",
-      "props": {
-       "r": "phone"
-      },
+      "props": {},
       "do": [
        {
         "t": -1,
         "do": "sit",
         "style": "phone",
-        "seat": "bench"
+        "seat": "booth"
        },
        {
-        "t": 0.8,
-        "do": "idle"
+        "t": 0.4,
+        "do": "reach"
+       }
+      ]
+     },
+     {
+      "id": "daughter",
+      "kind": "woman",
+      "h": 440,
+      "look": "woman",
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "bored",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": "booth2"
        }
       ]
      }
@@ -649,9 +641,14 @@
     "vignette": 0.85,
     "sfx": [
      [
-      0.2,
-      "train",
-      0.5
+      0.3,
+      "cafe",
+      0.4
+     ],
+     [
+      1.4,
+      "phone_buzz",
+      0.3
      ]
     ],
     "mood": "cold"
@@ -663,7 +660,7 @@
      "fire": true,
      "rain": 0.5
     },
-    "narration": "Four thousand days. Gone with my thumb.",
+    "narration": "She learned it from me, kid. Every minute of it.",
     "actors": [
      {
       "id": "gp",
@@ -722,14 +719,14 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "4,018 DAYS. SCROLLED.",
+      "box": "SHE LEARNED IT FROM ME.",
       "gold": [
-       "SCROLLED."
+       "ME."
       ]
      }
     ],
     "sub_gold": [
-     "thumb."
+     "learned"
     ],
     "trans": {
      "type": "unbubble",
@@ -885,7 +882,7 @@
      "fire": true,
      "rain": 0.5
     },
-    "narration": "Now go look at your mother. Really look.",
+    "narration": "Look up. Somebody's learning from you.",
     "actors": [
      {
       "id": "gp",
@@ -970,24 +967,24 @@
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "LOOK UP. NOW.",
+      "box": "THEY LEARN FROM YOU.",
       "gold": [
-       "NOW."
+       "YOU."
       ]
      }
     ],
     "sub_gold": [
-     "look."
+     "learning"
     ],
     "tail": 1,
     "mood": "cold"
    }
   ]
  },
- "motor": "the_math",
+ "motor": "mirror",
  "targy": "phone",
- "mondanivalo": "I never missed a single message. I missed eleven years of the person sending them.",
- "csavar": "The daughter he kept telling 'later' grew up while he scrolled; the first time he looked up she was nineteen, boarding a train with her suitcase.",
+ "mondanivalo": "I spent eleven years teaching my daughter one thing without a word: the phone matters more than you.",
+ "csavar": "When he finally looks up, his nineteen-year-old daughter is sitting across from him with her own head down in a phone, exactly like he taught her.",
  "csavar_shot": 4,
  "stab": {
   "otletes": {
@@ -998,7 +995,7 @@
    ]
   },
   "iro": {
-   "note": "Kérdéssel nyit, a 'later' háromszor ismétlődik, a csavar egyetlen mondat: tizenkilenc volt, bőrönddel.",
+   "note": "Kérdéssel nyit, a 'later' kétszer szól, a csavar tükör: amikor felnéz, a lánya ugyanúgy lehajtott fejjel ül.",
    "shots": [
     "punch",
     "later",
@@ -1006,42 +1003,42 @@
    ]
   },
   "latvany": {
-   "note": "Lakás a 'majd később' éveinek, alkonyati pályaudvar a búcsúnak: a vonat viszi el, amit elmulasztott.",
+   "note": "Lakás a 'majd később' éveinek, kék neonos diner a tükörképnek: két lehajtott fej egy asztalnál.",
    "shots": [
     "2006",
     "looked up",
-    "empty_platform"
+    "across_the_table"
    ]
   },
   "operator": {
-   "note": "Hideg paletta végig, egyetlen meleg ellenfény a pályaudvaron, amikor felnéz; a néma képen a kamera felemelkedik és magára hagyja.",
+   "note": "Hideg paletta, a dinerben csak a két telefon világítja az arcokat; a néma képen a kamera lassan felemelkedik.",
    "shots": [
     "looked up",
-    "empty_platform",
+    "across_the_table",
     "hours back"
    ]
   },
   "animacio": {
-   "note": "A kislány odamegy, nyújtja a rajzot, aztán elkullog; a felnőtt lány elsétál a bőrönddel, ő csak a padról néz.",
+   "note": "A kislány odamegy, nyújtja a rajzot, majd elkullog; a dinerben ő nyúl át az asztalon, a lánya fel sem néz.",
    "shots": [
     "2006",
     "later",
-    "looked up"
+    "across_the_table"
    ]
   },
   "hang": {
-   "note": "A telefon rezeg, a falióra ketyeg, a vonat sípja ott szól, ahol rájön, a néma képen csak a vonat.",
+   "note": "A telefon rezeg, a falióra ketyeg, a dinerben a zsivajon át csak a lánya telefonja zümmög.",
    "shots": [
     "later",
     "looked up",
-    "empty_platform"
+    "across_the_table"
    ]
   },
   "vago": {
    "note": "A napszámláló 4018-tól nulláig fogy, a csavar után 2,4 másodperc csend jön, mielőtt Grandpa megszólal.",
    "shots": [
     "later",
-    "empty_platform",
+    "across_the_table",
     "hours back"
    ]
   },
