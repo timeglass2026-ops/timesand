@@ -6,6 +6,47 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-23
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- Az új BIZ "What if you opened a…?" FILM-ek jól indultak: car dealership 1291/48 óra (1,27x), coffee shop 1127 (1,1x).
+  A "What if" cím üzlet-témával működik (az idő-témájú What if-ek voltak gyengék).
+- Legerősebb nyitás: "41 years of Fridays. Best deal I ever made." (évszám/szám + rövid csavar).
+
+### YouTube Shorts – a hét nyertesei (telefon/idő téma robban!)
+- "When did you last look up?" (4,1M, 47 s, telefonfüggőség-animáció): napi 2,2M – a hét legnagyobbja, PONTOSAN a mi témánk.
+- "You're Not Scrolling. You're Aging." (1,4M, 27 s): kétütemű cím, idő = élet, homokóra.
+- "Did your mom…?" és "Which mom did you have?" tovább nő (0,9-2,6M).
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. TELEFON-IDŐ FILM sürgősen: Grandpa felnéz a telefonból, és látja, mi telt el (gyerek felnőtt, feleség megöregedett) –
+   kérdés-cím ("When did YOU last look up?"-szerű, de saját: "How long since you looked up, kiddo?"), 30 mp, szomorú.
+2. Kétütemű "X. You're Y." címek: "You're not busy. You're missing it." / "You're not resting. You're scrolling." – 25-30 mp.
+3. BIZ What if-ből több (1,1-1,3x): "What if you opened a…?" + egy szám (költség, első év bevétele).
+4. Homokóra-motívum a telefonon: a képernyő maga homokóra, a görgetéssel pereg a homok.
+
+## 2026-12-22
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- ROPE stabilan ~1000/48 óra (4 videó), de nem nő tovább: platón vagyunk, új csavar kell.
+- Új legerősebb nyitás: "Same paycheck in 1978. Who's the boss now?" (évszám + kérdés).
+
+### YouTube Shorts – a hét nyertesei
+- "Did your mom call you your sister's name?" (571K egy nap alatt, 31 s): a "Did your mom…?" formula legnagyobb napja.
+- "Your mom should see this one today" (494K, 26 s): megosztásra hívó cím (a nézőnek kell továbbküldenie).
+- "Which Mom Did You Have?" (1,4M, 44 s, pénz-ikonnal): két anya-típus, a néző választ.
+- "Drawing stickman body easy to hard" (459K): fokozatos "easy -> hard" szerkezet.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. Megosztó cím: "Your dad should see this today." / "Send this to your grandpa." – a szomorú idő-filmeken (megosztás = elérés).
+2. "Which Grandpa did you have?" FILM: két nagypapa-típus (a mindig dolgozó vs a mindig ott lévő), néző választ.
+3. ROPE plató ellen: "easy -> hard" fokozatok (LEVEL 1… LEVEL 5) a mászásban, minden szint egy nehezebb mondat/kísértés.
+4. Évszám + kérdés nyitás ("1978. Same paycheck. Who's ahead now?") – a ma legjobb nyitóképünk mintájára.
+
 ## 2026-12-21
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)

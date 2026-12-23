@@ -929,6 +929,142 @@
     ],
     "tail": 1.0
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Bloody",
+   "word": "h*ll,",
+   "post": "kid. Your phone's been on longer than me today.",
+   "kind": "time"
+  }
+ },
+ "duration": 40.8,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.56,
+   "words": 11,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.56
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.06,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.56,
+   "end": 7.62
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.21,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.62,
+   "end": 10.83
+  },
+  {
+   "type": "film",
+   "set": "school",
+   "dur": 5.26,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.83,
+   "end": 16.09
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.33,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 16.09,
+   "end": 19.42
+  },
+  {
+   "type": "film",
+   "set": "school",
+   "dur": 4.62,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 19.42,
+   "end": 24.04
+  },
+  {
+   "type": "film",
+   "set": "beach",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 24.04,
+   "end": 26.84
+  },
+  {
+   "type": "film",
+   "set": "school",
+   "dur": 3.94,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 26.84,
+   "end": 30.78
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 5.95,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 30.78,
+   "end": 36.73
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.07,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 36.73,
+   "end": 40.8
+  }
+ ],
+ "turn_time": 27.04,
+ "drop_at": 27.04,
+ "key": "2026-12-22-3",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-23T00:38:58",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v1.mp4",
+ "video_sha": "8c7ff02d2c2ac17313ff0fe752b20816bed20bd9",
+ "save_sha": "f2c3b1a1c0b677230bfff1588554face9a6438fe",
+ "platform_text": {
+  "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
+  "tiktok": "Another man walked my daughter down the aisle What would you do with that hour?\n\n#dadanddaughter #wedding #workaholic #grandpaknows #fyp",
+  "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-23T00:40:58",
+ "when": "2026-12-28T12:41:00"
 }

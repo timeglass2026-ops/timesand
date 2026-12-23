@@ -1,6 +1,6 @@
 {
- "stock": 27,
- "checked": "2026-12-22T00:27:33",
+ "stock": 24,
+ "checked": "2026-12-23T13:25:31",
  "platforms": [
   "youtube",
   "facebook",
@@ -3348,7 +3348,7 @@
   },
   {
    "key": "2026-12-21-11",
-   "status": "approved",
+   "status": "posted",
    "title": "They said my bar would close in a year.",
    "caption": "In 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.",
    "hashtags": [
@@ -3363,11 +3363,22 @@
    "video_sha": "95c7a7f64d9467474a7d7eb223e395908a02560f",
    "save_sha": "f07d523e486d94e0047338cd409f3a484b6fa34e",
    "when": "2026-12-22T12:33:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/_zM2lpMw588",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722195430511364099]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AGvJxboEJPw2TU33D6hvZeP\"}}"
+    }
+   },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált saját történet. $8,000 kölcsön 1979-ben; a bár mai értéke a történetben $2,000,000 (nem ígéret, nem tanács).",
    "format": "rope",
    "created": "2026-12-21T05:26:04",
-   "updated": "2026-12-21T16:02:40",
+   "updated": "2026-12-22T15:02:11",
+   "posted_at": "2026-12-22T14:59:46",
    "duration": 37.6,
    "platform_text": {
     "youtube": "They said my bar would close in a year.\n\nIn 1979 Grandpa opened a tiny bar with a borrowed eight thousand dollars and everybody gave it a year. One gold thread kept him climbing.\n\n#nevergiveup #success #familyfirst #grandpaknows #smallbusiness",
@@ -3555,7 +3566,7 @@
   },
   {
    "key": "2026-12-21-2",
-   "status": "approved",
+   "status": "posted",
    "title": "I came with eleven dollars. Nobody waited.",
    "caption": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat.",
    "hashtags": [
@@ -3570,11 +3581,22 @@
    "video_sha": "47a7bd5bc346c4ba3fe1d1532120b5946bb0e72a",
    "save_sha": "ea6a4ccd2dd642cd72aba419b30e6ed8f07b51d1",
    "when": "2026-12-22T16:01:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/LzbURZ_iwx8",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722241804963301398]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AGbdRx_PagahWzhcNO9kFUY\"}}"
+    }
+   },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 3,650 éjszaka = 10 év. Helyszínek: vasútállomás (havas éjszaka), étterem (eső), lépcső (a mászás), tengerpart (naplemente, saját hajó).",
    "format": "rope",
    "created": "2026-12-21T03:34:53",
-   "updated": "2026-12-21T16:14:55",
+   "updated": "2026-12-22T17:30:49",
+   "posted_at": "2026-12-22T17:28:29",
    "duration": 38.6,
    "platform_text": {
     "youtube": "1962. Grandpa stepped off the night train with eleven dollars and one suitcase. A waitress poured him free coffee every night. Thirteen years later they saw the sea from their own boat. What's one hour you'd take back?\n\n#grandpaknows #nevergiveup #grandma #lovestory #selfmade",
@@ -3586,7 +3608,7 @@
   },
   {
    "key": "2026-12-21-3",
-   "status": "approved",
+   "status": "posted",
    "title": "Same job. Two Fridays. Who had visitors?",
    "caption": "1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.",
    "hashtags": [
@@ -3601,11 +3623,22 @@
    "video_sha": "2d65321b7f04cdc79084ca2f912bc51d8433fb0c",
    "save_sha": "ddc01ee85cfa83b50e459e37509636fc912055ca",
    "when": "2026-12-22T19:29:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/SMRz_ekxhMk",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722305769336899586]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5kq3cLz6A2FkH3uNY82Lzt\"}}"
+    }
+   },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 2,080 péntek = 40 év x 52. Helyszínek: iroda, étterem (eső az ablakon), kórház (éjjel, üres látogatószék).",
    "format": "film",
    "created": "2026-12-21T03:39:41",
-   "updated": "2026-12-21T16:26:08",
+   "updated": "2026-12-22T22:07:19",
+   "posted_at": "2026-12-22T22:05:21",
    "duration": 31.9,
    "platform_text": {
     "youtube": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\n#worklifebalance #grandpaknows #daughter #fridaynight #dad",
@@ -3632,11 +3665,21 @@
    "video_sha": "5fdceff16ea6e7eed5bba00e31717d36e242d0bb",
    "save_sha": "38d33c42e68e21da02edb16f9abd7ddec9b9f2de",
    "when": "2026-12-23T12:38:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/ojwArGoh4bo",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722567077391140887]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 1,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AFHzo1N0bR6U_APfrORA_6h\"}}"
+    }
+   },
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. Új helyszínek: iskolai színpad (üres RESERVED DAD szék), éjszakai autó esőben, 1976-os iroda.",
    "format": "film",
    "created": "2026-12-21T03:44:51",
-   "updated": "2026-12-21T17:06:48",
+   "updated": "2026-12-23T13:25:31",
    "duration": 36.1,
    "platform_text": {
     "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
@@ -3811,6 +3854,95 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 17.96
+  },
+  {
+   "key": "2026-12-22-1",
+   "status": "approved",
+   "title": "Same pay. Two dads. Whose son still visits?",
+   "caption": "Grandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.",
+   "hashtags": [
+    "dads",
+    "fatherhood",
+    "grandpaknows",
+    "twolives",
+    "saturdays",
+    "family"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v1.mp4",
+   "video_sha": "ba4d5a6d09f7f6764394916467beb0488fc3e670",
+   "save_sha": "700c05670feec902291391b535d5f33fb60b2f9a",
+   "when": "2026-12-27T16:09:00",
+   "format": "film",
+   "created": "2026-12-23T00:04:10",
+   "updated": "2026-12-23T01:27:26",
+   "duration": 38.9,
+   "platform_text": {
+    "youtube": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\n#fatherhood #grandpaknows #twolives #saturdays #family #dads",
+    "tiktok": "Same pay. Two dads. Whose son still visits? Who would you call tonight?\n\n#dads #fatherhood #grandpaknows #twolives #fyp",
+    "facebook": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\nWho would you call tonight?\n\n#dads #fatherhood #grandpaknows",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:33.1-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 33.11
+  },
+  {
+   "key": "2026-12-22-2",
+   "status": "approved",
+   "title": "Dad got lost every night. The same ten-minute road.",
+   "caption": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.",
+   "hashtags": [
+    "dadstories",
+    "fatherandson",
+    "longwayhome",
+    "grandpaknows",
+    "memories"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v1.mp4",
+   "video_sha": "eeef28e1c346f86179164ee97a1e867a7d208dcd",
+   "save_sha": "4f2fb83b87c7ac5c321ad68ca41f5be2f8010449",
+   "when": "2026-12-27T19:34:00",
+   "format": "film",
+   "created": "2026-12-23T00:21:30",
+   "updated": "2026-12-23T00:23:30",
+   "duration": 40.6,
+   "platform_text": {
+    "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
+    "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
+    "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.7-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 26.72
+  },
+  {
+   "key": "2026-12-22-3",
+   "status": "approved",
+   "title": "Another man walked my daughter down the aisle",
+   "caption": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.",
+   "hashtags": [
+    "dadanddaughter",
+    "wedding",
+    "workaholic",
+    "grandpaknows",
+    "showup",
+    "parenting"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v1.mp4",
+   "video_sha": "8c7ff02d2c2ac17313ff0fe752b20816bed20bd9",
+   "save_sha": "f2c3b1a1c0b677230bfff1588554face9a6438fe",
+   "when": "2026-12-28T12:41:00",
+   "format": "film",
+   "created": "2026-12-23T00:38:58",
+   "updated": "2026-12-23T00:40:58",
+   "duration": 40.8,
+   "platform_text": {
+    "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
+    "tiktok": "Another man walked my daughter down the aisle What would you do with that hour?\n\n#dadanddaughter #wedding #workaholic #grandpaknows #fyp",
+    "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.0-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 27.04
   }
  ]
 }

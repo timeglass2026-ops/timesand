@@ -487,7 +487,11 @@ def publish_due():
                 errors.pop(p, None)
             except Exception as e:
                 er = errors.setdefault(p, {"tries": 0}); er["tries"] += 1; er["last"] = str(e)[:300]
-                if er["tries"] >= 3:
+                if type(e).__name__ == "PermanentError":
+                    # wrong key: waiting for 2 more runs only delayed the "Kint van" note (and the TikTok caption) by ~100 min
+                    er["tries"], er["final"] = 3, True
+                    notify(f"⚠️ **{it['title']}**: {p} feltöltés nem sikerült, mert a kulcs jogosultsága nem jó (új kulcs kell).\n\n`{er['last']}`")
+                elif er["tries"] >= 3:
                     notify(f"⚠️ **{it['title']}**: {p} feltöltés 3 próbálkozás után sem sikerült.\n\n`{er['last']}`")
             save_item(it)
         if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in plats):
@@ -779,6 +783,9 @@ def gyart(test=False):
         write_status()
 
 
+TOKEN_FILE = "tiktok/token.enc"
+
+
 def sync_latest():
     """GitHub Actions queues runs (concurrency group) but each one checks out the commit it was STARTED on.
     A run that waited behind another one therefore saw old state: on 2026-12-02 22:25 two runs booked two videos
@@ -791,11 +798,23 @@ def sync_latest():
     try:
         # untracked files (e.g. the kokoro/ voice model cache the workflow downloads) are not a local change:
         # reset --hard leaves them alone, and counting them made every production run skip this sync
-        if run("status", "--porcelain", "--untracked-files=no").stdout.strip():
-            print("friss állapot kihagyva: van helyi változás")
+        dirty = [l[3:].strip('"') for l in run("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
+        # the key test before this step rotates the TikTok token, so tiktok/token.enc is ALWAYS changed here. That made
+        # every feldolgozo run skip the sync (2026-12-21: 3 films rendered twice, one video announced twice). The new
+        # token is the only valid one, so it is carried over the reset; any other change still stops the sync.
+        if any(p != TOKEN_FILE for p in dirty):
+            print("friss állapot kihagyva: van helyi változás:", ", ".join(dirty)[:200])
             return
+        token = (ROOT / TOKEN_FILE).read_bytes() if dirty and (ROOT / TOKEN_FILE).exists() else None
         f = run("fetch", "--depth=1", "origin", "main")
-        if f.returncode == 0 and run("reset", "--hard", "FETCH_HEAD").returncode == 0:
+        if f.returncode == 0:
+            try:
+                ok = run("reset", "--hard", "FETCH_HEAD").returncode == 0
+            finally:
+                if token:
+                    (ROOT / TOKEN_FILE).parent.mkdir(exist_ok=True)
+                    (ROOT / TOKEN_FILE).write_bytes(token)
+        if f.returncode == 0 and ok:
             print("friss állapot:", run("log", "-1", "--format=%h %s").stdout.strip())
         else:
             print("friss állapot kihagyva:", (f.stderr or "")[:200])

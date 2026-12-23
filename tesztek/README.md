@@ -7,3 +7,7 @@
 - `node tesztek/dash100.js docs 100` — 100 felhasználó kattintgat a pulton telefonon, tableten és gépen, lassú,
   ütköző és hibás GitHub-kapcsolattal. Ellenőrzi: nincs JS-hiba, nincs vízszintes görgetés, nincs XSS, csak
   szabályos állapotváltások mennek ki, frissítés után nem ugrik vissza a kártya. (Kell hozzá: Playwright.)
+- `python3 tesztek/meta_teszt.py` — rossz Facebook-kulcsnál a videó az első körben lezárul (nem vár még két futást),
+  átmeneti hibánál viszont marad a 3 próbálkozás.
+- `python3 tesztek/szinkron_teszt.py` — a feldolgozó a legfrissebb állapotból indul-e akkor is, ha a kulcsteszt
+  közben kicserélte a TikTok-tokent (az új token megmarad, más helyi változás leállítja a szinkront).

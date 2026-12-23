@@ -903,6 +903,142 @@
    }
   ],
   "format": "film",
-  "title": "Same pay. Two dads. Whose son still visits?"
- }
+  "title": "Same pay. Two dads. Whose son still visits?",
+  "opener": {
+   "pre": "Ah,",
+   "word": "sh*t,",
+   "post": "you again? Good. Sit. This one matters.",
+   "kind": "any"
+  }
+ },
+ "duration": 38.9,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.13,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.13
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.14,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.13,
+   "end": 7.27
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.54,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.27,
+   "end": 9.81
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 4.51,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 9.81,
+   "end": 14.32
+  },
+  {
+   "type": "film",
+   "set": "office",
+   "dur": 3.16,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 14.32,
+   "end": 17.48
+  },
+  {
+   "type": "film",
+   "set": "apartment",
+   "dur": 2.83,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.48,
+   "end": 20.31
+  },
+  {
+   "type": "film",
+   "set": "lot",
+   "dur": 5.48,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 20.31,
+   "end": 25.79
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 7.12,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 25.79,
+   "end": 32.91
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 32.91,
+   "end": 35.91
+  },
+  {
+   "type": "film",
+   "set": "bar",
+   "dur": 2.99,
+   "words": 3,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 35.91,
+   "end": 38.9
+  }
+ ],
+ "turn_time": 33.11,
+ "drop_at": 33.11,
+ "key": "2026-12-22-1",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-23T00:04:10",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v1.mp4",
+ "save_sha": "700c05670feec902291391b535d5f33fb60b2f9a",
+ "platform_text": {
+  "youtube": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\n#fatherhood #grandpaknows #twolives #saturdays #family #dads",
+  "tiktok": "Same pay. Two dads. Whose son still visits? Who would you call tonight?\n\n#dads #fatherhood #grandpaknows #twolives #fyp",
+  "facebook": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\nWho would you call tonight?\n\n#dads #fatherhood #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:33.1-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-23T01:27:26",
+ "when": "2026-12-27T16:09:00",
+ "video_sha": "ba4d5a6d09f7f6764394916467beb0488fc3e670"
 }

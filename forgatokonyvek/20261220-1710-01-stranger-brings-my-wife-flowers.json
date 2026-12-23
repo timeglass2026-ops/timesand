@@ -1,0 +1,1007 @@
+{
+ "title": "A stranger brings my wife flowers. Every Sunday.",
+ "caption": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and learned where she had been every Tuesday.",
+ "hashtags": [
+  "marriage",
+  "kindness",
+  "secrets",
+  "grandpaknows",
+  "lovestory"
+ ],
+ "topic": "partner",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "secret_sacrifice",
+ "targy": "flowers",
+ "mondanivalo": "I spent nine years guarding my pride, and it cost me knowing the best thing my wife ever did.",
+ "csavar": "The stranger was the hungry boy she secretly fed every Tuesday while Grandpa thought she had a lover.",
+ "csavar_shot": 6,
+ "fejlesztes": "0q: a stock legrégebbi 'majd holnap' története helyett új motor (titkos áldozat); a szégyen és a féltékenység az ok, nem a halogatás; új fő helyszín: temető; néma jelenet a fordulat után",
+ "note": "Kitalált történet. 9 év x 52 kedd = 468 kedd.",
+ "script": {
+  "format": "film",
+  "title": "A stranger brings my wife flowers. Every Sunday.",
+  "seed": 223,
+  "palette": "silver",
+  "turn": 6,
+  "notes": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and learned where she had been every Tuesday.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "A stranger brings my wife flowers. Every Sunday.",
+    "mood": "gruff",
+    "sub_gold": [
+     "stranger"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "angry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "FLOWERS. FOR MY WIFE.",
+      "gold": [
+       "WIFE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "She's been dead six years, Theo. Who is he?",
+    "mood": "cold",
+    "sub_gold": [
+     "dead",
+     "he?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.8,
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO IS HE?",
+      "gold": [
+       "HE?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "stakeout",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "flowers": true
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "So one Sunday, I waited. And there he was.",
+    "mood": "cold",
+    "sub_gold": [
+     "waited."
+    ],
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 300,
+      "f": 1,
+      "face": "sad",
+      "do": [
+       {
+        "t": 1.2,
+        "do": "walk",
+        "to": 690,
+        "speed": 130
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1120
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        790,
+        1130
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THERE HE WAS.",
+      "gold": [
+       "HE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tuesdays",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "winter",
+     "tv": false,
+     "lamp": true
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Eighty-four. Every Tuesday, she came home late. I never asked.",
+    "mood": "sad",
+    "sub_gold": [
+     "late.",
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.8",
+        "angry"
+       ]
+      ],
+      "feel": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "sofa"
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 1180,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.8",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.1,
+        "do": "walk",
+        "to": 860,
+        "speed": 120
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1130
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        640,
+        1130
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1984",
+      "sub": "TUESDAY, 10 P.M.",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "jealous",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "winter",
+     "tv": false,
+     "lamp": false
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "I ate alone. I thought she had somebody.",
+    "mood": "cold",
+    "sub_gold": [
+     "somebody."
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "feel": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "sofa"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.95
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       468,
+       0
+      ],
+      "suffix": " TUESDAYS LEFT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "face_off",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "flowers": true,
+     "rain": 0.5
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "I said: how did you know my wife?",
+    "mood": "gruff",
+    "sub_gold": [
+     "my",
+     "wife?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 480,
+      "look": "grandpa_cane",
+      "x": 1330,
+      "f": -1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "old",
+        "to": 1130,
+        "speed": 90
+       },
+       {
+        "t": "v1-1.0",
+        "do": "point"
+       }
+      ]
+     },
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 690,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.8,
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        960,
+        1120
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        920,
+        1120
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HOW DID YOU KNOW HER?",
+      "gold": [
+       "HER?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "fed",
+    "turn": true,
+    "turn_at": 0.3,
+    "set": {
+     "name": "diner",
+     "time": "night",
+     "rain": 0.8,
+     "empty": true
+    },
+    "trans": {
+     "type": "flash"
+    },
+    "narration": "Tuesdays, he said. She fed me. I was eight.",
+    "mood": "tender",
+    "sub_gold": [
+     "fed",
+     "eight."
+    ],
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 170,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth"
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 560,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-1.0",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1140
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        400,
+        1150
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE FED ME.",
+      "gold": [
+       "FED"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "silence",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "flowers": true,
+     "rain": 0.5
+    },
+    "dur": 2.6,
+    "keep": true,
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 690,
+      "f": 1,
+      "face": "cry",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        850,
+        1120
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 2.0,
+      "box": "HER LAST SECRET.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "guilt",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unsmoke"
+    },
+    "narration": "Nine years I sulked. She was feeding a hungry kid.",
+    "mood": "tender",
+    "sub_gold": [
+     "Nine",
+     "hungry"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        330,
+        1115
+       ],
+       2.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I NEVER ASKED HER.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.0,
+    "narration": "She's late tonight? Ask her why. Gently.",
+    "mood": "tender",
+    "sub_gold": [
+     "Gently."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ASK HER WHY.",
+      "gold": [
+       "WHY."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1049 @@
+{
+ "title": "Two dads. One book. Who was she reading to?",
+ "caption": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.",
+ "hashtags": [
+  "fatherhood",
+  "daughters",
+  "bedtimestories",
+  "grandpaknows",
+  "parenting"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "8e86927d0e",
+ "motor": "other_side",
+ "targy": "book",
+ "mondanivalo": "You can sleep ten feet from your child every night and still be the empty seat beside her.",
+ "csavar": "She was reading to the seat she kept for her father, he was in the same room, and that father was Grandpa himself.",
+ "csavar_shot": 8,
+ "fejlesztes": "data: TWO LIVES SAME START is our top shape -> kept two dads, but the 'later' excuse is gone: other_side engine, double reveal (she reads to Daddy's empty seat; Eddie is Grandpa), wordless last-page beat; new places home + park",
+ "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
+ "script": {
+  "format": "film",
+  "title": "Two dads. One book. Who was she reading to?",
+  "seed": 101,
+  "palette": "cold",
+  "turn": 8,
+  "notes": "A girl reads to an empty sofa seat every night while her father works in the same room; Grandpa admits the father was him.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "A little girl once read to nobody.",
+    "mood": "gruff",
+    "sub_gold": [
+     "nobody."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE READ TO NOBODY.",
+      "gold": [
+       "NOBODY."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Two dads, Ruby. Same book. So who was listening?",
+    "sub_gold": [
+     "listening?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHO WAS SHE READING TO?",
+      "gold": [
+       "WHO"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eddie",
+    "set": {
+     "name": "home",
+     "time": "dusk",
+     "tv": false,
+     "lamp": true,
+     "season": "winter"
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Eighty-eight. She learned to read. Eddie brought the office home.",
+    "mood": "tender",
+    "sub_gold": [
+     "read.",
+     "office"
+    ],
+    "actors": [
+     {
+      "id": "eddie",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "props": {
+       "r": "briefcase"
+      },
+      "x": 1050,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.5,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.3,
+        "do": "walk",
+        "to": 1290,
+        "speed": 120
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "props": {
+       "r": "book"
+      },
+      "x": 640,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.2,
+        "do": "walk",
+        "to": 930,
+        "speed": 110
+       },
+       {
+        "t": "v1-1.2",
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        950,
+        1120
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1080,
+        1130
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.8,
+      "big": "1988",
+      "sub": "SAME BOOK",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "frank",
+    "set": {
+     "name": "park",
+     "time": "golden",
+     "season": "autumn"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Frank, next door, was broke. He never missed a page.",
+    "sub_gold": [
+     "never",
+     "page."
+    ],
+    "actors": [
+     {
+      "id": "frank",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "x": 320,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "feel": "happy",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "bench"
+       }
+      ]
+     },
+     {
+      "id": "girl2",
+      "kind": "kid",
+      "h": 320,
+      "look": "extra",
+      "props": {
+       "r": "book"
+      },
+      "x": 560,
+      "f": -1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        430,
+        1130
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        440,
+        1140
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 0.3
+     }
+    ],
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "NEVER MISSED A PAGE.",
+      "gold": [
+       "PAGE."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "sofa",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": false,
+     "lamp": true,
+     "season": "winter"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "Every night, Eddie's girl read out loud. To an empty seat.",
+    "mood": "sad",
+    "sub_gold": [
+     "empty",
+     "seat."
+    ],
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "props": {
+       "r": "book"
+      },
+      "x": 600,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1120
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        510,
+        1150
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       200,
+       1
+      ],
+      "suffix": " PAGES LEFT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "silence",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": false,
+     "lamp": true,
+     "season": "winter"
+    },
+    "dur": 2.6,
+    "keep": true,
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "props": {
+       "r": "book"
+      },
+      "x": 600,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa2"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        480,
+        1165
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "vfx": [
+     {
+      "name": "frost",
+      "t": 0.4
+     }
+    ],
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.1,
+      "box": "LAST PAGE.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "goodnight",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": false,
+     "lamp": true,
+     "season": "winter"
+    },
+    "narration": "Then she patted the cushion, and whispered.",
+    "mood": "tender",
+    "sub_gold": [
+     "whispered."
+    ],
+    "dur": 4.2,
+    "keep": true,
+    "actors": [
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "props": {
+       "r": "book"
+      },
+      "x": 600,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        480,
+        1150
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1+0.1",
+      "dur": 1.6,
+      "say": "Goodnight, Daddy.",
+      "at": "girl"
+     }
+    ]
+   },
+   {
+    "name": "ten feet",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": false,
+     "lamp": true,
+     "season": "winter"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Eddie was home, kid. Ten feet away. Working.",
+    "mood": "cold",
+    "sub_gold": [
+     "Ten",
+     "feet"
+    ],
+    "actors": [
+     {
+      "id": "eddie",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "props": {
+       "r": "briefcase"
+      },
+      "x": 1080,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.8",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.7",
+        "do": "turn"
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": "kid",
+      "props": {
+       "r": "book"
+      },
+      "x": 600,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa2"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        960,
+        1110
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        830,
+        1110
+       ],
+       1.2,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TEN FEET AWAY.",
+      "gold": [
+       "TEN"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "confession",
+    "turn": true,
+    "turn_at": 0.3,
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "There was no Eddie, Ruby. That was me.",
+    "mood": "sad",
+    "sub_gold": [
+     "me."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ],
+     "punch": [
+      [
+       0.3,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THAT WAS ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.0,
+    "narration": "Being home isn't enough. Sit down next to her.",
+    "mood": "cold",
+    "sub_gold": [
+     "Sit",
+     "down"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SIT DOWN NEXT TO HER.",
+      "gold": [
+       "SIT",
+       "DOWN"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
