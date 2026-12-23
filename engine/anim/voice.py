@@ -3,6 +3,11 @@
 Owner of this module: the voice thread "Grandpa hangjának tökéletesítése" (from 2026-12-14). film.py uses
 lines() (or line()), pause_after() and chain(); see the bottom of this docstring.
 
+FROM 2026-12-23 THE CHANNEL VOICE IS LIFELIKE: preset "oldmoney" (owner pick "2es", no. 2 "Old money úr" of the
+lifelike menu) speaks through anim/voice_qwen.py (a Qwen3-TTS clone of the exact menu clip), with the same API and a
+clean chain. Everything below describes the Kokoro engine, still used by the other presets and as the fallback when
+the lifelike model can't run (no torch / qwen-tts / model files): then the log says "ÉLETHŰ HANG NEM MENT".
+
 Owner 2026-12-14: "Még mindig akadozik a hang, legyen egybecsengő folyamatos beszéd, ne ilyen robotszerű" and "a
 hangszín se olyan gangszteres maffiás" -> one continuous, flowing speech in a deep, calm mob-boss voice.
 Owner 2026-12-11: "miért recseg" -> never crackle, creak, grit or clipping. Smoky = soft breath, nothing else.
@@ -44,7 +49,7 @@ import numpy as np
 
 KSR = 24000          # Kokoro sample rate
 OUT_SR = 44100
-VERSION = 6          # bump when the sound changes (cache keys)
+VERSION = 7          # bump when the sound changes (cache keys)
 MAX_TOK = 500        # Kokoro context is 510 phonemes; leave room for the pads
 
 # prosody / timbre = Kokoro style blends, speed = tempo, pitch = F0 scale inside the vocoder, spread = how far the
@@ -73,13 +78,22 @@ PRESETS = {
     # the old clean British grandpa voice (owner pick 2026-12-10), kept for comparison
     "lewis": {"prosody": [("bm_lewis", 1.0)], "timbre": [("bm_lewis", 1.0)], "lang": "en-gb",
               "speed": 0.86, "pitch": 0.96, "spread": 1.0, "husk": 0.0, "accent": 0, "pause": {}},
-    # THE CHANNEL VOICE (owner pick 2026-12-15, "5 os mehet az kell nekem", no. 5 "Meleg nagyapa" of the voice menu):
-    # warm, deep American grandpa. Friendly michael melody, michael + onyx body, clean (no husk), flowing.
+    # the channel voice 2026-12-15 .. 12-23 (owner pick "5 os mehet az kell nekem", no. 5 "Meleg nagyapa" of the voice
+    # menu): warm, deep American grandpa. Now the FALLBACK of "oldmoney" (Kokoro runs everywhere, no torch needed).
     "nagyapa": {"prosody": [("am_michael", 1.0)], "timbre": [("am_michael", 0.5), ("am_onyx", 0.5)],
                 "lang": "en-us", "speed": 0.88, "pitch": 0.84, "spread": 1.2, "husk": 0.0, "accent": 0,
                 "pause": _PAUSE},
+    # THE CHANNEL VOICE (owner pick 2026-12-23 "2es": no. 2 "Old money úr" of the LIFELIKE menu, after "A hang nem
+    # jó ... élethű mintákat ami nem ilyen ai szerű"): a rich, elegant old Italian-American gentleman, a retired boss,
+    # very deep, smooth, calm. Qwen3-TTS clone of the exact menu clip; see anim/voice_qwen.py.
+    "oldmoney": {"engine": "qwen", "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base", "ref": "hangok/old-money-ur.wav",
+                 "ref_text": ("Put the phone down, kid. Forty years ago, I had nothing. Not a dime. One hour a night "
+                              "changed everything. You only have one life. Don't miss it."),
+                 "clone": "xvec", "fallback": "nagyapa", "chain": "clean",
+                 # the menu clip pauses ~0.45-0.65 s between sentences; a calm boss never rushes
+                 "pause": {".": 0.14, "?": 0.14, "!": 0.08, "…": 0.20, ":": 0.08, ";": 0.08}},
 }
-DEFAULT = "nagyapa"           # the owner's pick (2026-12-15); config.json "grandpa_voice" can still override it
+DEFAULT = "oldmoney"          # the owner's pick (2026-12-23); config.json "grandpa_voice" can still override it
 
 
 def default_preset():
@@ -467,8 +481,8 @@ def lines(texts, preset=None, moods=None, cache=None, seed=0, speed=None):
     moods += [None] * (len(texts) - len(moods))
     key = None
     if cache:
-        key = hashlib.sha1(json.dumps([texts, p, moods, speed, VERSION], sort_keys=True, default=str)
-                           .encode()).hexdigest()[:16]
+        key = hashlib.sha1(json.dumps([texts, p, moods, speed, VERSION, seed if p.get("engine") else 0],
+                                      sort_keys=True, default=str).encode()).hexdigest()[:16]
         path = os.path.join(cache, "n-%s.pkl" % key)
         if os.path.exists(path):
             try:
@@ -477,6 +491,16 @@ def lines(texts, preset=None, moods=None, cache=None, seed=0, speed=None):
                 return _finish(texts, clips, gaps, words)
             except Exception:
                 pass
+    if p.get("engine") == "qwen":                           # the lifelike voice (anim/voice_qwen.py)
+        try:
+            from . import voice_qwen
+            clips, gaps, words = voice_qwen.lines(texts, p, moods, seed=seed)
+        except Exception as ex:
+            fb = p.get("fallback") or "nagyapa"
+            print("ÉLETHŰ HANG NEM MENT (%r) -> tartalék hang: %s" % (ex, fb), flush=True)
+            return lines(texts, preset=fb, moods=moods, cache=cache, seed=seed, speed=speed)
+        _save_cache(cache, key, clips, gaps, words)
+        return _finish(texts, clips, gaps, words)
     e = _engine()
     spd = float(np.clip(speed or p.get("speed", 0.9), 0.5, 1.6))
     spoken = [i for i, t in enumerate(texts) if _SPOKEN.search(t)]
@@ -542,6 +566,11 @@ def lines(texts, preset=None, moods=None, cache=None, seed=0, speed=None):
                     if seq[tk] not in e.punct or wl is None:
                         wl = tk
             words[i] = _word_times(texts[i], None, spans)
+    _save_cache(cache, key, clips, gaps, words)
+    return _finish(texts, clips, gaps, words)
+
+
+def _save_cache(cache, key, clips, gaps, words):
     if cache and key:
         try:
             os.makedirs(cache, exist_ok=True)
@@ -549,7 +578,6 @@ def lines(texts, preset=None, moods=None, cache=None, seed=0, speed=None):
                 pickle.dump((clips, gaps, words), f)
         except Exception:
             pass
-    return _finish(texts, clips, gaps, words)
 
 
 def _finish(texts, clips, gaps, words):
@@ -641,15 +669,25 @@ def chain(track_24k, preset_name=None, sr=KSR, target_db=-19.0, room=0.13):
     if abs(pitch - 1) > 1e-3:                                   # only without the patched model
         pre = ("rubberband=pitch=%.4f:formant=preserved:transients=smooth:window=long," % pitch if _has_rubberband()
                else "asetrate=%d,aresample=%d,atempo=%.4f," % (int(sr * pitch), sr, 1 / pitch))
-    af = (pre +
-          "highpass=f=55:p=2,"
-          "equalizer=f=115:t=q:w=0.9:g=3.5,"        # chest
-          "equalizer=f=330:t=q:w=1.2:g=-2.5,"       # less boxy mud
-          "equalizer=f=2600:t=q:w=1.2:g=1.5,"       # words stay clear on a phone
-          "deesser=i=0.35:m=0.5:f=0.5:s=o,"
-          "highshelf=f=7500:g=-3,"                  # dark, smoky top
-          "acompressor=threshold=0.08:ratio=3:attack=8:release=160:knee=4:makeup=1.6,"
-          "aresample=%d" % OUT_SR)
+    if p.get("chain") == "clean":
+        # the lifelike voice already sounds like a real close mic: keep it as the owner heard it in the menu.
+        # No colouring EQ, no room; only rumble out, a light de-ess and gentle glue so every word carries on a phone.
+        room = min(room, float(p.get("room", 0.0)))
+        af = (pre +
+              "highpass=f=45:p=2,"
+              "deesser=i=0.2:m=0.5:f=0.5:s=o,"
+              "acompressor=threshold=0.1:ratio=2:attack=12:release=220:knee=6:makeup=1.3,"
+              "aresample=%d" % OUT_SR)
+    else:
+        af = (pre +
+              "highpass=f=55:p=2,"
+              "equalizer=f=115:t=q:w=0.9:g=3.5,"        # chest
+              "equalizer=f=330:t=q:w=1.2:g=-2.5,"       # less boxy mud
+              "equalizer=f=2600:t=q:w=1.2:g=1.5,"       # words stay clear on a phone
+              "deesser=i=0.35:m=0.5:f=0.5:s=o,"
+              "highshelf=f=7500:g=-3,"                  # dark, smoky top
+              "acompressor=threshold=0.08:ratio=3:attack=8:release=160:knee=4:makeup=1.6,"
+              "aresample=%d" % OUT_SR)
     fd, tin = tempfile.mkstemp(suffix=".wav"); os.close(fd)
     fd, tout = tempfile.mkstemp(suffix=".wav"); os.close(fd)
     try:

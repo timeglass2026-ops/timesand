@@ -1540,6 +1540,11 @@ def _render_other_aspect(spec, out_mp4, aspect, **kw):
     with open(sp, "w") as f:
         json.dump(spec, f)
     env = dict(os.environ, ANIM_ASPECT=aspect)
+    try:                        # the lifelike voice model (~9 GB) must not sit in this process while the child loads it
+        from . import voice_qwen
+        voice_qwen.release()
+    except Exception:
+        pass
     eng = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     env["PYTHONPATH"] = eng + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
     code = ("import json, sys\nfrom anim import film\n"

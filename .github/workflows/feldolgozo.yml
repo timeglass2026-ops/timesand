@@ -24,6 +24,7 @@ jobs:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
       KOKORO_DIR: ${{ github.workspace }}/kokoro
+      QWEN_TTS_DIR: ${{ github.workspace }}/qwen     # the lifelike Grandpa voice model (anim/voice_qwen.py)
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -84,6 +85,23 @@ jobs:
           base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
           [ -f kokoro/kokoro-v1.0.onnx ] || curl -fL -o kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
           [ -f kokoro/voices-v1.0.bin ] || curl -fL -o kokoro/voices-v1.0.bin $base/voices-v1.0.bin
+      # Élethű Grandpa-hang (a tulaj választása 2026-12-23: 2-es "Old money úr"): Qwen3-TTS hangklón (Apache-2.0),
+      # CPU-s torch; a modell (~4,5 GB) egyszer töltődik le, utána gyorsítótárból. Ha ez a lépés nem sikerül, a
+      # filmek a régi (Kokoro "nagyapa") hangon készülnek, és a napló kiírja: "ÉLETHŰ HANG NEM MENT".
+      - name: Élethű hang gyorsítótár
+        if: steps.feldolgoz.outputs.need_render == 'true' && steps.voice.outputs.on == 'true' && env.HAS_ELEVENLABS != 'true'
+        uses: actions/cache@v4
+        with:
+          path: qwen
+          key: qwen3-tts-12hz-1.7b-base-v1
+      - name: Élethű hang telepítése
+        if: steps.feldolgoz.outputs.need_render == 'true' && steps.voice.outputs.on == 'true' && env.HAS_ELEVENLABS != 'true'
+        continue-on-error: true
+        run: |
+          pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install qwen-tts==0.1.1 pocketsphinx==5.1.1
+          [ -f qwen/Qwen3-TTS-12Hz-1.7B-Base/model.safetensors ] || HF_HUB_DISABLE_XET=1 python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base', local_dir='qwen/Qwen3-TTS-12Hz-1.7B-Base')"
+          python -c "import sys; sys.path.insert(0, 'engine'); from anim import voice_qwen as q; print('élethű hang kész:', q.available(), q.model_path({}))"
       - name: Módosított változat elkészítése
         if: steps.feldolgoz.outputs.need_render == 'true'
         run: python pipeline/napi.py modosit
