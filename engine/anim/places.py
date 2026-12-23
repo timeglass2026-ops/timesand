@@ -1174,7 +1174,7 @@ for _cls in (Park, Home, Diner, Hospital, Beach, Station):
 _OUT = ("time", "season", "rain", "snow")
 OPTIONS = {
     "park": _OUT + ("swing",),
-    "home": ("time", "season", "christmas", "tv", "toys", "lamp", "sofa_col"),
+    "home": ("time", "season", "christmas", "tv", "toys", "lamp", "sofa_col", "bare", "table_fg"),
     "diner": ("time", "sign", "neon", "rain", "empty"),
     "hospital": ("time", "flatline", "monitor", "flowers"),
     "beach": _OUT + ("yacht", "umbrella", "castle", "castle_x", "footprints"),

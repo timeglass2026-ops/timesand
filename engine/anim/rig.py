@@ -14,6 +14,7 @@ A pose is a plain dict of those channels plus "x", "y" (pelvis, world) and "f" (
 channel, so any two actions crossfade without pops.
 """
 import math
+import sys
 
 import cairo
 
@@ -235,6 +236,7 @@ class Look:
     def __init__(self, style="pure", fill=(0.95, 0.95, 0.93), line=(0.10, 0.10, 0.12), far=0.80, glow=0.0,
                  glow_col=(1.0, 0.82, 0.45), cap=False, beard=False, cane=False, suit=None, hair=None,
                  skirt=False, hat=None, shades=False, rim=None, face=None, scale_line=1.0, tie=None, edge=None):
+        self.outfit = None        # an atelier.Outfit = painted with a body, clothes and light (anim/atelier.py)
         self.style, self.fill, self.line, self.far = style, fill, line, far
         self.glow, self.glow_col = glow, glow_col
         self.cap, self.beard, self.cane, self.suit = cap, beard, cane, suit
@@ -316,6 +318,12 @@ def draw(ctx, body, p, look=None, glow=None, alpha=1.0, props=None, extra=None):
     extra = extra or {}
     J = fk(body, p)
     f = p.get("f", 1)
+    if look.outfit is not None and look.style == "pure":
+        from . import atelier
+        atelier.draw(ctx, body, p, J, look, glow, props, extra, sys.modules[__name__])
+        if glow is not None and look.glow > 0:
+            _halo(glow, body, J, look)
+        return J
     if alpha < 1.0:
         ctx.push_group()
     lw = max(1.2, body.limb_w * 0.17 * look.scale_line)
@@ -745,8 +753,9 @@ def _face2(ctx, body, J, f, look, extra, lw):
     # eye (not under sunglasses)
     if not look.shades:
         ex, ey = r * 0.56, -r * 0.03
-        h = r * 0.115 * max(0.0, e["eye"]) * (1 - clamp(blink))
-        w = r * 0.10 * (1 + 0.15 * max(0.0, e["eye"] - 1))
+        ek = float(extra.get("eye_k", 1.0))
+        h = r * 0.115 * ek * max(0.0, e["eye"]) * (1 - clamp(blink))
+        w = r * (0.10 if ek == 1.0 else 0.092) * min(1.2, ek) * (1 + 0.15 * max(0.0, e["eye"] - 1))
         if h > r * 0.012:
             ctx.save(); ctx.translate(ex, ey); ctx.scale(1.0, h / w)
             ctx.arc(0, 0, w, 0, 2 * math.pi); ctx.restore()
@@ -913,11 +922,11 @@ def _prop(ctx, glow, body, J, f, kind, side, behind, extra):
     s = body.h / 320.0
     if kind == "phone":
         ctx.save(); ctx.translate(hx + ux * 4 * s, hy + uy * 4 * s); ctx.rotate(math.atan2(uy, ux) - math.pi / 2)
-        _rr(ctx, -9 * s, -15 * s, 18 * s, 30 * s, 3 * s); ctx.set_source_rgb(0.05, 0.05, 0.06); ctx.fill()
-        _rr(ctx, -7 * s, -13 * s, 14 * s, 26 * s, 2 * s); ctx.set_source_rgb(0.55, 0.75, 1.0); ctx.fill()
+        _rr(ctx, -10 * s, -19 * s, 20 * s, 38 * s, 3.5 * s); ctx.set_source_rgb(0.05, 0.05, 0.06); ctx.fill()
+        _rr(ctx, -8 * s, -16.5 * s, 16 * s, 33 * s, 2 * s); ctx.set_source_rgb(0.55, 0.75, 1.0); ctx.fill()
         ctx.restore()
         if glow is not None:
-            glow.arc(hx, hy, 34 * s, 0, 2 * math.pi); glow.set_source_rgba(0.45, 0.65, 1.0, 0.55); glow.fill()
+            glow.arc(hx, hy, 30 * s, 0, 2 * math.pi); glow.set_source_rgba(0.40, 0.62, 1.0, 0.26); glow.fill()
     elif kind == "cigar":
         # held between two fingers, pointing forward-up; ember at the far end
         ang = extra.get("cigar_angle", -25.0) * D2R
@@ -992,8 +1001,8 @@ def _cigar(ctx, glow, x0, y0, x1, y1, s, ember):
     e = clamp(ember)
     ctx.arc(x1, y1, 2.6 * s, 0, 2 * math.pi); ctx.set_source_rgb(1.0, 0.35 + 0.35 * e, 0.10 + 0.2 * e); ctx.fill()
     if glow is not None:
-        glow.arc(x1, y1, (10 + 16 * e) * s, 0, 2 * math.pi)
-        glow.set_source_rgba(1.0, 0.45, 0.12, 0.55 + 0.4 * e); glow.fill()
+        glow.arc(x1, y1, (7 + 9 * e) * s, 0, 2 * math.pi)
+        glow.set_source_rgba(1.0, 0.36, 0.08, 0.30 + 0.35 * e); glow.fill()
 
 
 def gold_block(ctx, glow, x, y, size, a=1.0, crack=0.0):

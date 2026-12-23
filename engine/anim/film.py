@@ -248,7 +248,7 @@ class Shot:
             fx.vignette(c, float(self.spec.get("vignette", 0.62)))
             if self.spec.get("letterbox"):
                 fx.letterbox(c, float(Track.of(self.spec["letterbox"])(t)))
-            fx.grain(surf, t + self.idx * 3.1, float(self.spec.get("grain", 0.03)))
+            fx.grain(surf, t + self.idx * 3.1, float(self.spec.get("grain", 0.018)))
         if overlay:
             self.overlay(surf, t_out, subs=overlay != "texts")
         return F
@@ -381,7 +381,7 @@ class Shot:
                 text.subtitle(c, words, t_out - va, vd, y=y, size=48, max_w=1500, lead=0.0,
                               gold=self.spec.get("sub_gold", ()), times=wt)
             else:
-                text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1385)), lead=0.0,
+                text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1462)), lead=0.0,
                               gold=self.spec.get("sub_gold", ()), times=wt)
 
     def _say(self, c, it, t_out):

@@ -370,8 +370,14 @@ def _big_vintage(ctx, text, sub, y, size, col, a, s):
         _face(ctx, V_BOX, sz)
         tr = sz * 0.12
         sw = _tracked_width(ctx, sub, tr)
-        yy = y + size * 0.58
-        ctx.set_source_rgba(CREAM[0], CREAM[1], CREAM[2], a * 0.92)
+        yy = y + size * 0.62
+        # a dark ribbon behind it: the line stays readable over a bright wall or window
+        half = sw / 2 + sz * 2.9
+        rb = cairo.LinearGradient(W / 2 - half, 0, W / 2 + half, 0)
+        for u, k_ in ((0, 0.0), (0.16, 0.72), (0.84, 0.72), (1, 0.0)):
+            rb.add_color_stop_rgba(u, 0.05, 0.03, 0.02, k_ * a)
+        ctx.rectangle(W / 2 - half, yy - sz * 1.12, half * 2, sz * 1.52); ctx.set_source(rb); ctx.fill()
+        ctx.set_source_rgba(CREAM[0], CREAM[1], CREAM[2], a)
         _show_tracked(ctx, sub, W / 2 - sw / 2, yy, tr)
         mid = yy - sz * 0.36
         for sgn in (-1, 1):

@@ -16,7 +16,7 @@ import math
 import random
 
 from .core import clamp, lerp, ease, smoothstep, noise, fbm, rand, Track
-from . import rig
+from . import atelier, rig
 from .rig import P, Body, fk, solve_leg, solve_arm, ground_pose, mix, add, dir_down, LOOKS
 
 GAITS = {
@@ -1550,6 +1550,12 @@ class Actor:
         self._ground_fn = ground
         self.ground = self._ground_now
         self.seed = (seed * 0.37 + sum(map(ord, self.id)) * 0.071) % 7.0
+        # a body, clothes, hair and light for everybody (anim/atelier.py); "outfit": false = the old stick figure
+        if self.look.style == "pure" and spec.get("outfit") is not False:
+            self.look.outfit = atelier.outfit_for(spec.get("id", ""), spec.get("kind", "adult"),
+                                                  lk if isinstance(lk, str) else "custom", spec.get("outfit"))
+            if spec.get("wear"):                     # "wear": {"hair_col": [..], "hair": "old"} = changes on the outfit (ageing)
+                self.look.outfit = self.look.outfit.but(**spec["wear"])
         # acting layers on top of any action: head nods / looks ("neck"), leaning ("lean") as keyed tracks
         self.add_tracks = {ch: Track.of(spec[ch + "_add"]) for ch in ("neck", "lean", "rot") if spec.get(ch + "_add")}
         self.props = dict(spec.get("props") or {})
