@@ -915,7 +915,7 @@
  "drop_at": 20.25,
  "key": "2026-12-21-5",
  "version": 5,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T03:49:19",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v5.mp4",
  "video_sha": "a2b69c9f8d8e41527436e8e1daf10a05ef3119c2",
@@ -925,7 +925,7 @@
   "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T15:53:16",
+ "updated": "2026-12-23T17:13:36",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
  "save_sha": "27255832b16dfa0b466de11427bfa2fc83091f8d",
  "muszter": {
@@ -989,5 +989,10 @@
    "hossz": 28.0
   }
  },
- "when": "2026-12-26T12:24:00"
+ "when": "2026-12-26T12:24:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-26T12:24:00"
+ },
+ "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
 }

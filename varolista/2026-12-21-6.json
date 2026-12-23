@@ -963,7 +963,7 @@
  "drop_at": 23.31,
  "key": "2026-12-21-6",
  "version": 5,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T03:54:41",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v5.mp4",
  "video_sha": "523001642d8574f1095b92de5f6e7c9774a5d9b8",
@@ -973,7 +973,7 @@
   "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T16:02:32",
+ "updated": "2026-12-23T17:13:36",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
  "save_sha": "5737ef27c088e3052b6f9b4e8b87c3281b88c7d5",
  "muszter": {
@@ -1049,5 +1049,10 @@
    "hossz": 35.23
   }
  },
- "when": "2026-12-26T15:58:00"
+ "when": "2026-12-26T15:58:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-26T15:58:00"
+ },
+ "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
 }

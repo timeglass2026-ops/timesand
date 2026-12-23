@@ -1017,7 +1017,7 @@
  "drop_at": 23.03,
  "key": "2026-12-22-2",
  "version": 2,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T00:21:30",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v2.mp4",
  "video_sha": "581d7a3b713744c5324a6d965fd76e54335afd1e",
@@ -1028,7 +1028,7 @@
   "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T16:47:41",
+ "updated": "2026-12-23T17:13:36",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
  "muszter": {
   "ok": false,
@@ -1101,5 +1101,10 @@
    "hossz": 36.97
   }
  },
- "when": "2026-12-27T19:34:00"
+ "when": "2026-12-27T19:34:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-27T19:34:00"
+ },
+ "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
 }

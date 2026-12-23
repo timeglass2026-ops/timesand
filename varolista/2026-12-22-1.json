@@ -1021,7 +1021,7 @@
  "drop_at": 29.22,
  "key": "2026-12-22-1",
  "version": 2,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T00:04:10",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v2.mp4",
  "save_sha": "1dfca08baa67241c238d77e459d4e2269c4cdccd",
@@ -1031,7 +1031,7 @@
   "facebook": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\nWho would you call tonight?\n\n#dads #fatherhood #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T16:35:40",
+ "updated": "2026-12-23T17:13:36",
  "video_sha": "4966d22880f4f8bba32321983f69f0b2d2858599",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
  "muszter": {
@@ -1109,5 +1109,10 @@
    "hossz": 35.03
   }
  },
- "when": "2026-12-27T16:09:00"
+ "when": "2026-12-27T16:09:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-27T16:09:00"
+ },
+ "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
 }

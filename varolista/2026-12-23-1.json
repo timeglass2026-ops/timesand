@@ -2527,7 +2527,7 @@
  },
  "key": "2026-12-23-1",
  "version": 2,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T14:24:53",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v2.mp4",
  "video_sha": "31410f908bcec76337c210b9b8858bb1b1a3151a",
@@ -2538,7 +2538,12 @@
   "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:10:34",
+ "updated": "2026-12-23T17:13:36",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "when": "2026-12-28T15:55:00"
+ "when": "2026-12-28T15:55:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-28T15:55:00"
+ },
+ "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
 }

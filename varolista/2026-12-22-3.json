@@ -1047,7 +1047,7 @@
  "drop_at": 22.72,
  "key": "2026-12-22-3",
  "version": 2,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T00:38:58",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v2.mp4",
  "video_sha": "72449ceaa51d73fbf4c0ed587e781f9e51dbd45a",
@@ -1058,7 +1058,7 @@
   "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T16:59:41",
+ "updated": "2026-12-23T17:13:36",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
  "muszter": {
   "ok": true,
@@ -1126,5 +1126,10 @@
    "hossz": 36.5
   }
  },
- "when": "2026-12-28T12:41:00"
+ "when": "2026-12-28T12:41:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-28T12:41:00"
+ },
+ "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
 }

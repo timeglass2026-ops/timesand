@@ -1276,20 +1276,20 @@
  "turn_time": 17.3,
  "drop_at": 17.3,
  "key": "2026-12-21-12",
- "version": 2,
+ "version": 3,
  "status": "approved",
  "created": "2026-12-21T14:09:12",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-12-v2.mp4",
- "video_sha": "e8ced188a01f4c283a74d65c661bf075f3425b2a",
- "save_sha": "81299f952c338d1c5732326057583d6f29b30fec",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-12-v3.mp4",
+ "video_sha": "01a61484e28c53ef4c32e9340d26f37c9b2bbcf1",
+ "save_sha": "1691346e7e2ddbe97460e3c86fec348b563dcd30",
  "platform_text": {
   "youtube": "Two dads. Same evenings. Different visitors.\n\nTwo dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.\n\n#phone #familytime #grandpaknows #dad #parenting",
   "tiktok": "Two dads. Same evenings. Different visitors. Who taught you this?\n\n#dad #parenting #phone #familytime #fyp",
   "facebook": "Two dads. Same evenings. Different visitors.\n\nTwo dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.\n\nWho taught you this?\n\n#dad #parenting #phone",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T15:03:01",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "updated": "2026-12-23T17:30:31",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -1298,7 +1298,7 @@
     {
      "shot": "grandpa",
      "atlag": 57.4,
-     "kontraszt": 208.0
+     "kontraszt": 208.5
     },
     {
      "shot": "play with me",
@@ -1318,12 +1318,12 @@
     {
      "shot": "he leaves",
      "atlag": 102.5,
-     "kontraszt": 208.5
+     "kontraszt": 208.0
     },
     {
      "shot": "christmas",
      "atlag": 141.7,
-     "kontraszt": 198.0
+     "kontraszt": 198.5
     },
     {
      "shot": "kicker",

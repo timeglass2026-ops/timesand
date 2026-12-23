@@ -1213,67 +1213,67 @@
   ],
   "opener": false
  },
- "duration": 32.8,
+ "duration": 35.6,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "bar",
-   "dur": 2.7,
+   "dur": 2.94,
    "words": 6,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 2.7
+   "end": 2.94
   },
   {
    "type": "film",
    "name": "question",
    "set": "bar",
-   "dur": 2.14,
+   "dur": 2.8,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 2.7,
-   "end": 4.84
+   "start": 2.94,
+   "end": 5.74
   },
   {
    "type": "film",
    "name": "sweep",
    "set": "office",
-   "dur": 5.6,
+   "dur": 6.98,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 4.84,
-   "end": 10.44
+   "start": 5.74,
+   "end": 12.72
   },
   {
    "type": "film",
    "name": "friends",
    "set": "stairs",
-   "dur": 2.83,
+   "dur": 3.75,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.44,
-   "end": 13.27
+   "start": 12.72,
+   "end": 16.47
   },
   {
    "type": "film",
    "name": "mornings",
    "set": "stairs",
-   "dur": 4.59,
+   "dur": 3.86,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.27,
-   "end": 17.86
+   "start": 16.47,
+   "end": 20.33
   },
   {
    "type": "film",
@@ -1284,20 +1284,20 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.86,
-   "end": 21.46
+   "start": 20.33,
+   "end": 23.93
   },
   {
    "type": "film",
    "name": "again",
    "set": "stairs",
-   "dur": 1.84,
+   "dur": 2.55,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 21.46,
-   "end": 23.3
+   "start": 23.93,
+   "end": 26.48
   },
   {
    "type": "film",
@@ -1308,108 +1308,112 @@
    "hook": false,
    "turn": true,
    "i": 7,
-   "start": 23.3,
-   "end": 27.7
+   "start": 26.48,
+   "end": 30.88
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "bar",
-   "dur": 5.12,
+   "dur": 4.69,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 27.7,
-   "end": 32.82
+   "start": 30.88,
+   "end": 35.57
   }
  ],
- "turn_time": 23.9,
- "drop_at": 23.9,
+ "turn_time": 27.08,
+ "drop_at": 27.08,
  "key": "2026-12-21-15",
- "version": 2,
+ "version": 3,
  "status": "approved",
  "created": "2026-12-21T23:58:24",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v2.mp4",
- "video_sha": "70edd6ff1d54513c7dc410af85a4a4e4e8d382d4",
- "save_sha": "77864dff370afae4568c840ff189076ea7e7bde7",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v3.mp4",
+ "video_sha": "7df22dc1131136ade20cc3c7da01e252a7276ba4",
+ "save_sha": "782f51303617922b1317087d8f2be87bf68169c8",
  "platform_text": {
   "youtube": "Grandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one. What will you say yes to this week?\n\n#grandpaknows #5am #discipline #nightschool #selfmade",
   "tiktok": "Night school. 1,460 mornings at 5 a.m. Then? What will you say yes to this week?\n\n#discipline #nightschool #selfmade #grandpaknows #fyp",
   "facebook": "Night school. 1,460 mornings at 5 a.m. Then?\n\nGrandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one.\n\nWhat will you say yes to this week?\n\n#discipline #nightschool #selfmade",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T15:26:50",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "updated": "2026-12-23T18:17:58",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "muszter": {
-  "ok": true,
-  "jelentes": {},
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "sweep: 7.0 s long, cut into it"
+   ]
+  },
   "meres": {
    "feny": [
     {
      "shot": "punch",
      "atlag": 43.4,
-     "kontraszt": 182.0
+     "kontraszt": 177.0
     },
     {
      "shot": "question",
-     "atlag": 45.8,
-     "kontraszt": 194.0
+     "atlag": 44.6,
+     "kontraszt": 175.0
     },
     {
      "shot": "sweep",
-     "atlag": 64.3,
-     "kontraszt": 165.0
+     "atlag": 60.5,
+     "kontraszt": 161.5
     },
     {
      "shot": "friends",
-     "atlag": 41.3,
-     "kontraszt": 217.0
+     "atlag": 39.7,
+     "kontraszt": 216.5
     },
     {
      "shot": "mornings",
-     "atlag": 44.7,
-     "kontraszt": 200.0
+     "atlag": 43.3,
+     "kontraszt": 197.0
     },
     {
      "shot": "failed",
-     "atlag": 56.3,
-     "kontraszt": 205.0
+     "atlag": 63.3,
+     "kontraszt": 206.5
     },
     {
      "shot": "again",
-     "atlag": 40.8,
-     "kontraszt": 145.0
+     "atlag": 40.9,
+     "kontraszt": 147.0
     },
     {
      "shot": "summit",
-     "atlag": 127.7,
-     "kontraszt": 222.0
+     "atlag": 128.1,
+     "kontraszt": 221.0
     },
     {
      "shot": "kicker",
-     "atlag": 45.7,
+     "atlag": 46.1,
      "kontraszt": 190.5
     }
    ],
    "mozgas": {
-    "mean_diff": 5.387,
+    "mean_diff": 5.046,
     "moving_frames": 0.999,
     "longest_still_s": 0.0,
-    "hard_cuts": 57
+    "hard_cuts": 56
    },
    "hang": {
-    "lufs": -14.2,
-    "lra": 4.1,
-    "peak": -1.4,
+    "lufs": -14.1,
+    "lra": 3.8,
+    "peak": -1.2,
     "silences": [
      [
-      31.8,
+      34.6,
       1.0
      ]
     ]
    },
-   "hossz": 32.83
+   "hossz": 35.57
   }
  },
  "when": "2026-12-24T19:24:00"
