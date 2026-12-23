@@ -14,6 +14,8 @@ where characters really act, the camera moves like a film camera and the edit is
 | `sets.py` | full-frame lit places: `den`, `apartment` (1976), `stairs` (metaphor world), `office` (night, rain), `street` (rain, neon), `bar` (Grandpa's own bar) |
 | `fx.py` | bloom, colour grades, grain, rain, lightning, smoke, cigar puffs, sparks, debris, sun, clouds, money storm |
 | `smoke.py` | the smoke transition: Grandpa blows the smoke up, looks up, the story appears in the cloud over his head, cut (and the way back) |
+| `atelier.py` | the painted figures: bodies, clothes, hair, hands, lit from a normal map; `WARDROBE` of outfits |
+| `rooms.py` | painted materials (wood, leather, velvet, rugs) and the repainted `den` and `home` |
 | `text.py` | boxed caps captions, word-by-word subtitles, counters, year tickers, big numbers |
 | `audio.py` | synthesized foley + ambience (steps, thud, thunder, rain, fire, cigar draw + exhale, cough, smoke swell, whoosh, coins ...) |
 | `film.py` | the editor: shots, transitions, voice, foley, parallel render, `validate()` |
@@ -297,3 +299,19 @@ size >= 60 gets a dark art deco plate.
 - Body language (acts.Actor feel): actor "feel" = sad | tired | sweat | happy | excited | nervous | angry | proud
   (or [[t, name], ...]); defaults from the face; out of breath after a run of 1 s+ (hands on knees, panting breath,
   sweat). "auto_feel": false = off. Sweat beads + flying drops, tears on a crying face (Actor.feel_fx).
+
+## Painted figures and rooms (owner 2026-12-23: "fullos grafika, mindenen javíts") - `atelier.py`, `rooms.py`
+Every "pure" figure is painted: a jacket with lapels and folds, a skirt, shoes, hair, hands with fingers. Each part
+writes colour and a normal map, and `atelier.shade()` lights it from the set's light (`lux.LIGHTS`). The skeleton,
+the acting and the faces stay the same, so old scripts work unchanged.
+- Clothes: picked from the actor's id and kind, the same id always wears the same thing. `"outfit": "office"` picks
+  one of `atelier.WARDROBE`; `"wear": {"hair_col": [r, g, b], "hair": "bun"}` changes parts of it (ageing: go lighter
+  shot by shot); `"outfit": false` = the old white stick figure.
+- Set `home` options: `"bare": true` (no pictures or cushions, somebody moved out), `"table_fg"` (the blurred table).
+- `{"do": "dance"}` (`"beat"` s, `"twirl": false`), prop `suitcase`, and `"neck_add"`, `"lean_add"`, `"r_sh_add"`,
+  `"r_el_add"`, `"l_sh_add"`, `"l_el_add"` tracks that bend whatever the actor is doing.
+- Static plates (walls, floors, chairs) are painted once per process: the first frame of a set takes 4-9 s, the next
+  ones about 1 s at 1080x1920.
+- `rooms.GROUND` lays a see-through relief (planks, tiles, pavers, carpet, grass, sand, asphalt) under the other places;
+  a new place gets one by adding its name there.
+- Example: `examples/watch-the-room.json` (one framing, the room ages 18 years around him).

@@ -1,0 +1,1088 @@
+{
+ "title": "He checked his phone. Watch the room behind him.",
+ "format": "film",
+ "script": {
+  "format": "film",
+  "title": "He checked his phone. Watch the room behind him.",
+  "seed": 88,
+  "palette": "golden",
+  "turn": 6,
+  "shots": [
+   {
+    "name": "hook",
+    "set": {
+     "name": "den"
+    },
+    "narration": "A man checked his phone. Now watch the room.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.6",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         900,
+         1100
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "outfit": "tee",
+      "props": {
+       "r": "phone"
+      },
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.8",
+        "focused"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.0
+      ],
+      [
+       1.1,
+       [
+        430,
+        1145
+       ],
+       1.6,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        425,
+        1140
+       ],
+       1.8
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.7",
+      "dur": 2.2,
+      "box": "WATCH THE ROOM.",
+      "gold": [
+       "ROOM."
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "sub_gold": [
+     "phone.",
+     "room"
+    ]
+   },
+   {
+    "name": "play",
+    "set": {
+     "name": "home",
+     "time": "day",
+     "season": "summer",
+     "tv": false
+    },
+    "narration": "His little girl wants to play. One second.",
+    "sub_gold": [
+     "play.",
+     "second."
+    ],
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "outfit": "office",
+      "wear": {
+       "hair_col": [
+        0.24,
+        0.14,
+        0.08
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "outfit": "red_dress",
+      "x": 1060,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        "v1-0.7",
+        "hopeful"
+       ],
+       [
+        "d-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.0,
+        "do": "run",
+        "to": 745,
+        "speed": 330
+       },
+       {
+        "t": 1.25,
+        "do": "toss",
+        "props": {
+         "r": null
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        610,
+        1105
+       ],
+       1.14
+      ],
+      [
+       "d",
+       [
+        610,
+        1105
+       ],
+       1.18,
+       "linear"
+      ]
+     ],
+     "drift": 0.35
+    },
+    "move": "static",
+    "vfx": [
+     {
+      "name": "motes",
+      "amt": 0.7
+     }
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "text": [
+     {
+      "t": 0.12,
+      "dur": "d-0.25",
+      "big": "2008",
+      "sub": "\"DADDY, PLAY WITH ME?\"",
+      "y": 430,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "dance",
+    "set": {
+     "name": "home",
+     "time": "golden",
+     "season": "autumn",
+     "tv": false
+    },
+    "narration": "She learned to dance. One second.",
+    "sub_gold": [
+     "dance.",
+     "second."
+    ],
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "outfit": "office",
+      "wear": {
+       "hair_col": [
+        0.33,
+        0.24,
+        0.19
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 345,
+      "look": "kid",
+      "outfit": "red_dress",
+      "x": 800,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        "v1-0.6",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.4,
+        "do": "dance",
+        "dur": 2.9
+       },
+       {
+        "t": 2.5,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        610,
+        1105
+       ],
+       1.18
+      ],
+      [
+       "d",
+       [
+        610,
+        1105
+       ],
+       1.22,
+       "linear"
+      ]
+     ],
+     "drift": 0.35
+    },
+    "move": "static",
+    "vfx": [
+     {
+      "name": "motes",
+      "amt": 0.7
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "text": [
+     {
+      "t": 0.12,
+      "dur": "d-0.25",
+      "big": "2012",
+      "sub": "\"DAD, LOOK AT ME!\"",
+      "y": 430,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "xmas",
+    "set": {
+     "name": "home",
+     "time": "dusk",
+     "season": "winter",
+     "tv": false,
+     "christmas": true,
+     "toys": false
+    },
+    "narration": "His wife stopped asking.",
+    "sub_gold": [
+     "stopped"
+    ],
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "outfit": "office",
+      "wear": {
+       "hair_col": [
+        0.52,
+        0.48,
+        0.45
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ]
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 455,
+      "look": "woman",
+      "outfit": "blouse",
+      "x": 735,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.1,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "reach",
+        "at": [
+         560,
+         1080
+        ],
+        "dur": 1.1
+       },
+       {
+        "t": 1.2,
+        "do": "turn"
+       },
+       {
+        "t": 1.5,
+        "do": "trudge",
+        "to": 1300,
+        "speed": 190
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        610,
+        1105
+       ],
+       1.22
+      ],
+      [
+       "d",
+       [
+        610,
+        1105
+       ],
+       1.26,
+       "linear"
+      ]
+     ],
+     "drift": 0.35
+    },
+    "move": "static",
+    "vfx": [
+     {
+      "name": "motes",
+      "amt": 0.7
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "text": [
+     {
+      "t": 0.12,
+      "dur": "d-0.25",
+      "big": "2016",
+      "sub": "\"MERRY CHRISTMAS, HONEY.\"",
+      "y": 430,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "leave",
+    "set": {
+     "name": "home",
+     "time": "day",
+     "season": "summer",
+     "tv": false,
+     "toys": false
+    },
+    "narration": "Then one morning, his girl packed her bags.",
+    "sub_gold": [
+     "packed"
+    ],
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "outfit": "office",
+      "wear": {
+       "hair_col": [
+        0.7,
+        0.68,
+        0.66
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ]
+     },
+     {
+      "id": "daughter",
+      "kind": "woman",
+      "h": 440,
+      "look": "woman",
+      "outfit": "dress",
+      "wear": {
+       "hair_col": [
+        0.4,
+        0.21,
+        0.1
+       ]
+      },
+      "x": 690,
+      "f": -1,
+      "props": {
+       "r": "suitcase"
+      },
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.2,
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.35,
+        "do": "turn"
+       },
+       {
+        "t": 1.7,
+        "do": "walk",
+        "to": 1350,
+        "speed": 250
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        610,
+        1105
+       ],
+       1.26
+      ],
+      [
+       "d",
+       [
+        610,
+        1105
+       ],
+       1.3,
+       "linear"
+      ]
+     ],
+     "drift": 0.35
+    },
+    "move": "static",
+    "vfx": [
+     {
+      "name": "motes",
+      "amt": 0.7
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "text": [
+     {
+      "t": 0.12,
+      "dur": "d-0.25",
+      "big": "2021",
+      "sub": "\"BYE, DAD.\"",
+      "y": 430,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "lookup",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "winter",
+     "tv": false,
+     "bare": true,
+     "toys": false
+    },
+    "narration": "And then... he looked up.",
+    "sub_gold": [
+     "looked",
+     "up."
+    ],
+    "mood": "sad",
+    "dur": 6.0,
+    "keep": true,
+    "voice_at": 0.5,
+    "actors": [
+     {
+      "id": "man",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "outfit": "cardigan",
+      "wear": {
+       "hair_col": [
+        0.9,
+        0.89,
+        0.88
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ],
+       [
+        "v1+0.7",
+        "hopeful"
+       ],
+       [
+        "v1+2.2",
+        "sad"
+       ],
+       [
+        "v1+2.9",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -3,
+        "do": "sit",
+        "style": "phone",
+        "seat": "sofa"
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.6",
+        0
+       ],
+       [
+        "v1+0.1",
+        -46,
+        "cubic_out"
+       ],
+       [
+        "v1+2.2",
+        -44
+       ],
+       [
+        "v1+3.4",
+        -10
+       ]
+      ],
+      "r_el_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.2",
+        0
+       ],
+       [
+        "v1+0.5",
+        -62
+       ]
+      ],
+      "l_el_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.2",
+        0
+       ],
+       [
+        "v1+0.5",
+        -55
+       ]
+      ]
+     },
+     {
+      "id": "ghost",
+      "kind": "kid",
+      "h": 270,
+      "look": "kid",
+      "outfit": "red_dress",
+      "x": 745,
+      "f": -1,
+      "face": "laugh",
+      "auto_feel": false,
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1+0.1",
+        0
+       ],
+       [
+        "v1+0.7",
+        0.85
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1+0.2",
+        "do": "cheer",
+        "dur": 1.2
+       },
+       {
+        "t": "v1+1.4",
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        610,
+        1105
+       ],
+       1.3
+      ],
+      [
+       "v1-0.6",
+       [
+        600,
+        1105
+       ],
+       1.34
+      ],
+      [
+       "v1+0.6",
+       [
+        585,
+        1090
+       ],
+       1.95,
+       "cubic_inout"
+      ],
+      [
+       "v1+2.0",
+       [
+        585,
+        1090
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        610,
+        1100
+       ],
+       1.32,
+       "inout"
+      ]
+     ],
+     "drift": 0.35
+    },
+    "move": "static",
+    "vfx": [
+     {
+      "name": "motes",
+      "amt": 0.5
+     },
+     {
+      "name": "disintegrate",
+      "actor": "ghost",
+      "t": "v1+1.5"
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
+    "text": [
+     {
+      "t": 0.12,
+      "dur": "v1-0.3",
+      "big": "2026",
+      "y": 430,
+      "size": 150
+     },
+     {
+      "t": "v1+2.5",
+      "dur": 1.7,
+      "box": "NOBODY WAS THERE.",
+      "gold": [
+       "NOBODY"
+      ]
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ]
+   },
+   {
+    "name": "confess",
+    "set": {
+     "name": "den"
+    },
+    "narration": "Eighteen years, kid. That man was me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1100
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        310,
+        1085
+       ],
+       2.15
+      ]
+     ],
+     "punch": [
+      [
+       0.3,
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "THAT MAN WAS ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "turn": true,
+    "turn_at": 0.3,
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "sad",
+    "sub_gold": [
+     "me."
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den"
+    },
+    "narration": "So look up. Who's in your room right now?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         540,
+         1000
+        ]
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "outfit": "tee",
+      "props": {
+       "r": null
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.8",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1110
+       ],
+       1.9
+      ],
+      [
+       1.0,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.44
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "LOOK UP.",
+      "gold": [
+       "UP."
+      ]
+     }
+    ],
+    "tail": 1.0,
+    "mood": "tender",
+    "sub_gold": [
+     "look",
+     "up."
+    ]
+   }
+  ]
+ }
+}

@@ -1047,3 +1047,84 @@ class Home(places.Home):
 
 sets.SETS["den"] = Den
 sets.SETS["home"] = Home
+
+
+# ------------------------------------------------------------------ ground materials for every other place
+GROUND = {"apartment": "plank", "bar": "plank", "school": "plank", "office": "carpet", "hospital": "tile", "station": "paver",
+          "street": "paver", "rooftop": "paver", "park": "grass", "cemetery": "grass", "beach": "sand", "lot": "asphalt"}
+
+
+def ground_tex(kind, x0=-1500.0, x1=3600.0, y0=1400.0, y1=2150.0, k=0.6, cx=560.0):
+    """a see-through relief in perspective (planks, tiles, pavers, carpet, grass, sand, asphalt): black where the ground
+    dips or a seam runs, white where it catches light, so the place keeps its own colours and its time of day"""
+    pl = at._PLATES.get(("ground", kind))
+    if pl is not None:
+        return pl
+    w, h = int((x1 - x0) * k), int((y1 - y0) * k)
+    ys, xs = np.linspace(y0, y1, h, dtype=np.float32), np.linspace(x0, x1, w, dtype=np.float32)
+    d = 520.0 / (ys - y0 + 520.0)
+    X, Z = (xs[None, :] - cx) * d[:, None], ((1.0 - d) * 1500.0)[:, None] * np.ones((1, w), np.float32)
+    wt, mt = wood_tex(), mottle_tex()
+    n = wt.shape[0]
+
+    def tex(t, u, v):
+        return t[np.mod(v, n).astype(np.int32), np.mod(u, n).astype(np.int32)] - 0.5
+
+    def cells(cw, cl, shift=0.5):
+        r = np.floor(Z / cl)
+        u = X + np.mod(r, 2) * cw * shift
+        i = np.floor(u / cw)
+        e = np.minimum(np.minimum(np.mod(u, cw), cw - np.mod(u, cw)), np.minimum(np.mod(Z, cl), cl - np.mod(Z, cl)))
+        return e, np.mod(np.sin((i * 31 + r * 17) * 12.9898) * 43758.547, 1.0).astype(np.float32)
+    blot = tex(mt, X * 0.9, Z * 1.3)
+    if kind == "plank":
+        pw, pl_ = 58.0, 330.0
+        i = np.floor(X / pw)
+        z = Z + np.mod(i * 97.0, pl_)
+        pid = i * 31 + np.floor(z / pl_) * 7
+        pr = np.mod(np.sin(pid * 12.9898) * 43758.547, 1.0).astype(np.float32)
+        e = np.minimum(np.minimum(np.mod(X, pw), pw - np.mod(X, pw)), np.mod(z, pl_))
+        v = (pr - 0.5) * 0.34 + tex(wt, X * 3 + pid * 53, Z * 1.6 + pid * 131) * 0.55 - 0.60 * np.clip(1 - e / 2.4, 0, 1)
+    elif kind in ("tile", "paver"):
+        e, pr = cells(150.0, 150.0, 0.0) if kind == "tile" else cells(190.0, 120.0)
+        v = (pr - 0.5) * (0.10 if kind == "tile" else 0.22) + blot * 0.28 - 0.42 * np.clip(1 - e / 2.6, 0, 1)
+        v += 0.16 * np.clip(1 - np.abs(e - 4.5) / 2.0, 0, 1)                     # the lit bevel by the joint
+        if kind == "paver":
+            v += tex(mt, X * 7, Z * 9) * 0.30
+    elif kind == "grass":
+        v = blot * 0.60 + tex(mt, X * 14, Z * 5) * 0.42
+    elif kind == "sand":
+        rip = np.sin(Z * 0.16 + blot * 9 + tex(mt, X * 0.35, Z * 0.5) * 14)
+        v = blot * 0.34 + rip * 0.10 + tex(mt, X * 8, Z * 9) * 0.26
+    else:                                                                        # carpet, asphalt
+        v = blot * 0.40 + tex(mt, X * 9, Z * 11) * (0.42 if kind == "asphalt" else 0.28)
+    # further away the fine relief melts together; at the wall and under our feet it sinks into the shade
+    v = v * np.clip((ys - y0) / 90.0, 0.25, 1.0)[:, None]
+    v = v - 0.34 * np.clip(1 - (ys - y0) / 40.0, 0, 1)[:, None] * (kind not in ("grass", "sand")) - 0.30 * np.clip((ys - y0 - 230) / 500.0, 0, 1)[:, None]
+    a = np.clip(np.abs(v) * np.where(v < 0, 0.95, 0.42), 0, 0.8)
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
+    b = np.ndarray((h, w, 4), np.uint8, s.get_data(), strides=(s.get_stride(), 4, 1))
+    A = (a * 255).astype(np.uint8)
+    b[:, :, 3] = A
+    b[:, :, 2] = np.where(v > 0, A, 0)                                           # premultiplied warm white / black
+    b[:, :, 1] = np.where(v > 0, A * 0.94, 0).astype(np.uint8)
+    b[:, :, 0] = np.where(v > 0, A * 0.82, 0).astype(np.uint8)
+    s.mark_dirty()
+    pl = at._PLATES[("ground", kind)] = at.Plate(s, x0, y0, k)
+    return pl
+
+
+def _grounded(cls, kind):
+    """the same place with a real ground under it"""
+    class Grounded(cls):
+        def back(self, F):
+            super().back(F)
+            with F.layer(1.0) as (c, g):
+                ground_tex(kind).paint(c)
+    Grounded.__name__, Grounded.__qualname__, Grounded.__doc__ = cls.__name__, cls.__qualname__, cls.__doc__
+    return Grounded
+
+
+for _n, _k in GROUND.items():
+    if _n in sets.SETS:
+        sets.SETS[_n] = _grounded(sets.SETS[_n], _k)
