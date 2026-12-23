@@ -980,7 +980,7 @@
  "drop_at": 23.81,
  "key": "2026-12-21-3",
  "version": 4,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T03:39:41",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v4.mp4",
  "video_sha": "2d65321b7f04cdc79084ca2f912bc51d8433fb0c",
@@ -990,7 +990,7 @@
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-22T21:18:16",
+ "updated": "2026-12-22T22:07:19",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
  "save_sha": "ddc01ee85cfa83b50e459e37509636fc912055ca",
  "when": "2026-12-22T19:29:00",
@@ -1000,8 +1000,9 @@
  },
  "errors": {
   "facebook": {
-   "tries": 2,
-   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ASwfR5_KKF1vG7nvRyq73Z4\"}}"
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5kq3cLz6A2FkH3uNY82Lzt\"}}"
   }
- }
+ },
+ "posted_at": "2026-12-22T22:05:21"
 }
