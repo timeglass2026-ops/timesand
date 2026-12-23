@@ -150,7 +150,7 @@ def main():
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "png", "-i", "-", "-c:v", "libx264", "-crf", "13", "-preset", "medium", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
         for b in e.map(frame, jobs, chunksize=4):
             ff.stdin.write(b)
-        ff.stdin.close(); ff.wait()
+    ff.stdin.close(); ff.wait()                                 # only when the workers, which hold copies of the pipe, are gone
 
 
 if __name__ == "__main__":

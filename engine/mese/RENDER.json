@@ -3,62 +3,28 @@
   480,
   864
  ],
- "stills": [
-  {
-   "name": "s05",
-   "refs": [
-    "G2.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Golden evening on a sandy beach: the little girl from the reference image, no hat, kneels and builds a big sand castle with towers and a little flag, laughing; beside her kneels her young mother with a large smooth cream-coloured head, long auburn hair and a white summer dress, smiling at her. Huge orange sun low over the glittering sea, orange sky, long shadows. An open empty glass jar stands in the sand in front.",
-   "seeds": [
-    3
-   ]
-  },
-  {
-   "name": "s07",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. High angle wide shot: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits all alone, small, sad, at the head of an enormously long empty dining table in a vast dark mansion hall, rows of empty chairs on both sides, one candle before him, tall windows with blue moonlight, checkered marble floor, long shadows.",
-   "seeds": [
-    3
-   ]
-  },
-  {
-   "name": "s05",
-   "refs": [
-    "G2.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Golden evening on a sandy beach: the little girl from the reference image, no hat, kneels and builds a big sand castle with towers and a little flag, laughing; beside her kneels her young mother with a large smooth cream-coloured head, long auburn hair and a white summer dress, smiling at her. Huge orange sun low over the glittering sea, orange sky, long shadows. An open empty glass jar stands in the sand in front.",
-   "seeds": [
-    4
-   ]
-  },
-  {
-   "name": "s07",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. High angle wide shot: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits all alone, small, sad, at the head of an enormously long empty dining table in a vast dark mansion hall, rows of empty chairs on both sides, one candle before him, tall windows with blue moonlight, checkered marble floor, long shadows.",
-   "seeds": [
-    4
-   ]
-  }
- ],
+ "stills": [],
  "clips": [
   {
+   "name": "s01",
+   "image": "out/s01_3.png",
+   "frames": 77,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The merchant in the top hat behind the counter grins, raises both arms in a wide theatrical welcome, bows his head slightly and leans forward onto the counter towards the young man. The young man in the foreground, seen from behind, shifts his shoulders and turns his head a little. Light pulses inside hundreds of jars, golden dust floats through the air. The camera glides forward past the young man's shoulder towards the merchant.",
+   "seed": 1
+  },
+  {
+   "name": "s03",
+   "image": "out/s03_3.png",
+   "frames": 57,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The young man hesitates, looks down at the glowing jar and slowly lets it go, his hands sink and his head drops; the merchant pulls the jar greedily towards his chest and grins at it, his moustache twitches. The light swirls inside the jar like golden smoke and moves over their faces. The camera circles slowly around them.",
+   "seed": 1
+  },
+  {
    "name": "s02",
    "image": "out/s02_2.png",
    "frames": 53,
    "seed": 1,
    "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The merchant in the top hat laughs, his shoulders shake, he throws his hands up again and again, banknotes and gold coins rain down, tumble and spin through the air and bounce on the counter. The jars flicker behind him. The camera pushes in with a slight handheld shake."
-  },
-  {
-   "name": "s08b",
-   "image": "out/s08b_2.png",
-   "frames": 41,
-   "seed": 1,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. Close shot of the young man running at full speed, head bobbing, coat flying, sweat drops and snow fly past, glowing windows streak by, he pants with open mouth. Strong handheld camera shake."
   },
   {
    "name": "s02",
@@ -68,11 +34,18 @@
    "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The merchant in the top hat laughs, his shoulders shake, he throws his hands up again and again, banknotes and gold coins rain down, tumble and spin through the air and bounce on the counter. The jars flicker behind him. The camera pushes in with a slight handheld shake."
   },
   {
-   "name": "s08b",
-   "image": "out/s08b_2.png",
-   "frames": 41,
-   "seed": 2,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. Close shot of the young man running at full speed, head bobbing, coat flying, sweat drops and snow fly past, glowing windows streak by, he pants with open mouth. Strong handheld camera shake."
+   "name": "s03",
+   "image": "out/s03_3.png",
+   "frames": 57,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The young man hesitates, looks down at the glowing jar and slowly lets it go, his hands sink and his head drops; the merchant pulls the jar greedily towards his chest and grins at it, his moustache twitches. The light swirls inside the jar like golden smoke and moves over their faces. The camera circles slowly around them.",
+   "seed": 2
+  },
+  {
+   "name": "s02",
+   "image": "out/s02_2.png",
+   "frames": 53,
+   "seed": 3,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The merchant in the top hat laughs, his shoulders shake, he throws his hands up again and again, banknotes and gold coins rain down, tumble and spin through the air and bounce on the counter. The jars flicker behind him. The camera pushes in with a slight handheld shake."
   }
  ]
 }
