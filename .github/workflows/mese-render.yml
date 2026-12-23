@@ -11,14 +11,10 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: mese-render
-  cancel-in-progress: true
-
 jobs:
   resz:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
@@ -32,30 +28,11 @@ jobs:
       - name: Munka
         run: |
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate safetensors ftfy sentencepiece pillow huggingface_hub
+          pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate safetensors ftfy sentencepiece pillow huggingface_hub onnxruntime opencv-python-headless
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-          python engine/mese/gen/munka.py ${{ matrix.part }} out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: resz-${{ matrix.part }}
-          path: out/
-          if-no-files-found: ignore
-          overwrite: true
-          retention-days: 3
-
-  gyujtes:
-    needs: resz
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout: engine/mese
-      - uses: actions/download-artifact@v4
-        with:
-          path: engine/mese/gen/out
-          merge-multiple: true
-      - name: Részletek mentése erre az ágra
+          python engine/mese/gen/munka.py ${{ matrix.part }} engine/mese/gen/out
+      - name: Részlet mentése erre az ágra
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f engine/mese/gen/out && git commit -qm "Shots of the sample film (working files)" && git pull -q --rebase && git push -q
+          git add -f engine/mese/gen/out && (git diff --cached --quiet || git commit -qm "Shots of the sample film (working files)")
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 9 + 2)); done

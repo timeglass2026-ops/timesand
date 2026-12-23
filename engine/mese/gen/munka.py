@@ -16,4 +16,7 @@ if i < len(jobs):
     else:
         os.environ["WAN"] = snapshot_download("FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers", ignore_patterns=["*.mp4", "*.png"]); t = "/tmp/clip"; os.makedirs(t, exist_ok=True); q["image"] = os.path.join(H, q["image"]); json.dump([q], open(t + "/j.json", "w"))
         run([H + "/mozgato.py", t + "/j.json", t] + [str(v) for v in J.get("size", [480, 864])])
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "24", "-i", f"{t}/{q['name']}/%04d.png", "-c:v", "libx264", "-crf", "10", "-preset", "slow", "-pix_fmt", "yuv444p", f"{out}/{q['name']}_{q.get('seed', 1)}.mp4"], check=True)
+        from huggingface_hub import hf_hub_download as d
+        os.environ["MESE_SR"] = d("TheGuy444/Real-ESRGAN-ONNX", "onnx/model.onnx"); d("TheGuy444/Real-ESRGAN-ONNX", "onnx/model.data"); os.environ["MESE_RIFE"] = d("t9749/rife-4.25-lite-onnx", "rife_v425lite.onnx"); n = f"{q['name']}_{q.get('seed', 1)}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "24", "-i", f"{t}/{q['name']}/%04d.png", "-c:v", "libx264", "-crf", "12", "-preset", "slow", "-pix_fmt", "yuv420p", f"{out}/kicsi_{n}"], check=True)
+        run([H + "/utomunka.py", f"{t}/{q['name']}", q["image"], f"{out}/{n}"])

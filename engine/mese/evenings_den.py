@@ -119,13 +119,16 @@ def frame(a):
             u = ss(.15, 1.45, t); hx = W / 2 + (372 - cx + px * .5) * k; hy = H / 2 + (1010 - 195 * u + 5 * math.sin(t * 2.2) - cy + py * .5) * k; h = 250 * k
             q = cv2.imread(f"{over}/hg_{i:04d}.png", -1); im = glow(im, hx, hy, 380 * k, 1.0 * u)
             im = paste(im, q, hx, hy, h); _G["g"].draw(im, t, hx, hy, 150 * k, 190 * k, u); return im
-        u = ss(0, s.D, t); f = min(144.0, i / 2); n = int(f); r = f - n; q = cv2.imread(f"{over}/o13/o13_{n:04d}.png", -1).astype(np.float32)
-        if r:
-            q = q * .5 + cv2.imread(f"{over}/o13/o13_{min(144, n + 1):04d}.png", -1).astype(np.float32) * .5
-        x, y = 250 + 34 * u, H + 60 - 26 * u; im = glow(im, x + 330, H - 330, 520, .55 * (1 + .1 * math.sin(t * 5))); _G["g"].draw(im, t + 4, x + 330, H - 420, 260, 420, .8)
-        return paste(im, q[185:760], x, y, 1290, 3.2)
-    im = s_im = _G["p"].frame(t, s.pose(i), cx, cy, w, px, py, smoke=cv2.imread(f"{tmp}/{name}_{i:04d}.png", 0), ember=s.ember(t), lamp=lamp, over=lay)
-    return cv2.imencode(".png", (im * 255 + .5).astype(np.uint8), [1, 1])[1].tobytes()
+        u = ss(0, s.D, t); x, y = 300 + 40 * u, H - 250 - 24 * u; im = glow(im, x + 330, H - 330, 520, .55 * (1 + .1 * math.sin(t * 5))); _G["g"].draw(im, t + 4, x + 330, H - 420, 260, 420, .8)
+        if "kid" not in _G:                                     # the drawn kid from behind, its colours taken down into the dark of the room
+            q = cv2.imread(f"{over}/kid.png", -1).astype(np.float32); hot = np.clip((q[..., 2:3] - q[..., 0:1] - 70) / 70, 0, 1) * np.clip((q[..., 2:3] - 150) / 60, 0, 1)
+            q[..., :3] = q[..., :3] * (np.array([.20, .25, .36], np.float32) * (1 - hot) + np.array([.45, .75, 1.0], np.float32) * hot); _G["kid"] = q.astype(np.uint8)
+        q = _G["kid"]; h, w0 = q.shape[:2]; k0 = 1150 / h; k1 = word("10", 6, "13"); nod = 3.2 * ss(k1 + .15, k1 + .55, t) - 2.0 * ss(k1 + .6, k1 + 1.1, t) + .7 * math.sin(t * 1.4); tilt = -5 * ss(.6, 2.4, t) + .8 * math.sin(t * .9)
+        X = (xx - x) / k0 + w0 / 2; Y = (yy - y) / k0 + h / 2 - 7 * math.sin(t * 1.8); hw = 1 - np.clip((Y - h * .52) / (h * .16), 0, 1); hw = hw * hw * (3 - 2 * hw); an = np.radians(tilt) * hw; dx, dy = X - w0 / 2, Y - h * .62
+        X, Y = w0 / 2 + dx * np.cos(an) + dy * np.sin(an), h * .62 - dx * np.sin(an) + dy * np.cos(an) - nod * 6 * hw; o = cv2.remap(q, X.astype(np.float32), Y.astype(np.float32), cv2.INTER_AREA, borderMode=cv2.BORDER_CONSTANT).astype(np.float32) / 255
+        o[..., :3] *= o[..., 3:]; o = cv2.GaussianBlur(o, (0, 0), 1.6); return im * (1 - o[..., 3:]) + o[..., :3]
+    im = _G["p"].frame(t, s.pose(i), cx, cy, w, px, py, smoke=cv2.imread(f"{tmp}/{name}_{i:04d}.png", 0), ember=s.ember(t), lamp=lamp, over=lay)
+    return cv2.imencode(".png", (im * 255 + .5).astype(np.uint8), [16, 1])[1].tobytes()
 
 
 def smoke(name, voices, tmp):

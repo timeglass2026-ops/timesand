@@ -1,4 +1,8 @@
 {
+ "size": [
+  480,
+  864
+ ],
  "stills": [
   {
    "name": "s01",
@@ -6,21 +10,9 @@
     "Y.jpg",
     "M.jpg"
    ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Over-the-shoulder shot: large in the dark foreground the back of the head and shoulders of the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit), seen from behind. Facing him, an old merchant exactly like in the second reference image (tall black top hat, white moustache and goatee, round dark spectacles, burgundy velvet coat) stands behind a dark wooden counter, both arms spread wide in welcome, sly grin. Behind him towering shelves full of glass jars glowing with golden light.",
+   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Over-the-shoulder shot: in the dark foreground the back of the head and shoulders of the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit), seen from behind, his face not visible. Facing him, the old merchant from the second reference image (tall black top hat, white moustache and goatee, round dark spectacles, burgundy velvet coat) stands behind a dark wooden counter with both arms spread wide in welcome, sly grin. Behind him towering shelves full of glass jars glowing with golden light.",
    "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s02",
-   "refs": [
-    "M.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Low angle: an old merchant exactly like in the  reference image (tall black top hat, white moustache and goatee, round dark spectacles, burgundy velvet coat) laughs with open mouth and throws banknotes into the air with both hands, green dollar bills and gold coins fly and rain down all around him, shelves of glowing jars behind.",
-   "seeds": [
-    1,
-    2
+    3
    ]
   },
   {
@@ -29,44 +21,19 @@
     "Y.jpg",
     "M.jpg"
    ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Side view close-up: on the left the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) in profile, sad face; on the right an old merchant exactly like in the second reference image (tall black top hat, white moustache and goatee, round dark spectacles, burgundy velvet coat) in profile, greedy smile. Between them both hold one glass jar glowing with golden light in their hands, golden light on both faces, dark shelves of jars behind.",
+   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Side view: on the left the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) in profile, sad face; on the right the old merchant from the second reference image (tall black top hat, white moustache and goatee, round dark spectacles, burgundy velvet coat) in profile, greedy smile. Between them both hold one glass jar glowing with golden light in their hands, golden light on both faces, dark shelves of jars behind.",
    "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s04",
-   "refs": [
-    "G.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. the little girl from the  reference image (brown hair with fringe and two pigtails, mustard yellow dress, big glossy black eyes with white highlights) with a party hat sits behind a birthday cake with burning candles, sweet open happy smile, hands clasped, candle light on her face. In the foreground an open empty glass jar without cork. Dark cosy room with bunting and blurred warm lights behind.",
-   "seeds": [
-    1,
-    2
+    3
    ]
   },
   {
    "name": "s05",
    "refs": [
-    "G.jpg",
-    "Y.jpg"
+    "G2.jpg"
    ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Golden evening on a beach: the little girl from the first reference image (brown hair with fringe and two pigtails, mustard yellow dress, big glossy black eyes with white highlights) kneels and pats a sand castle, laughing; beside her kneels her young mother (large smooth cream-coloured head, long auburn hair, white summer dress) smiling. Huge orange sun low over the glittering sea, orange sky, long shadows. An open empty glass jar stands in the sand in front.",
+   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Golden evening on a sandy beach: the little girl from the reference image, no hat, kneels and builds a big sand castle with towers and a little flag, laughing; beside her kneels her young mother with a large smooth cream-coloured head, long auburn hair and a white summer dress, smiling at her. Huge orange sun low over the glittering sea, orange sky, long shadows. An open empty glass jar stands in the sand in front.",
    "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s06",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Wide shot from high above, no people close: an enormous lonely old mansion at night in falling snow, many windows glowing amber, iron gate, long driveway with a single line of footprints leading to one tiny dark figure at the door, black fir trees, moon behind clouds.",
-   "seeds": [
-    1,
-    2
+    3
    ]
   },
   {
@@ -74,89 +41,68 @@
    "refs": [
     "Y.jpg"
    ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. High angle wide shot: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits all alone, small, sad, at the head of an enormously long empty dining table in a vast dark mansion hall, rows of empty chairs, one candle before him, tall windows with blue moonlight, checkered marble floor, long shadows.",
+   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. High angle wide shot: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits all alone, small, sad, at the head of an enormously long empty dining table in a vast dark mansion hall, rows of empty chairs on both sides, one candle before him, tall windows with blue moonlight, checkered marble floor, long shadows.",
    "seeds": [
-    1,
-    2
+    3
    ]
+  }
+ ],
+ "clips": [
+  {
+   "name": "s02",
+   "image": "out/s02_2.png",
+   "frames": 53,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The merchant in the top hat laughs, his shoulders shake, he throws his hands up again and again, banknotes and gold coins rain down, tumble and spin through the air and bounce on the counter. The jars flicker behind him. The camera pushes in with a slight handheld shake."
+  },
+  {
+   "name": "s04",
+   "image": "out/s04_1.png",
+   "frames": 61,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The little girl leans forward, closes her eyes, takes a breath and blows out the candles; the flames bend and go out one after another, thin smoke curls up, golden sparks fly from the candles in a swirling stream into the glass jar, which starts to glow. Her pigtails swing. The room gets darker. The camera slowly glides down towards the jar."
+  },
+  {
+   "name": "s06",
+   "image": "out/s06_1.png",
+   "frames": 61,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The camera flies fast over the snowy driveway towards the mansion. Thick snowflakes stream past the lens, the fir trees sway in the wind, clouds drift across the moon, the tiny man walks towards the door leaving footprints, windows flicker."
   },
   {
    "name": "s08",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Tracking shot from the side: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) runs desperately from left to right through a snowy old town street at night, seen in three-quarter side view, coat tails flying, breath steaming, snowflakes, glowing shop windows behind him.",
-   "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s09",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Medium close-up from the front: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit), snow on his shoulders, wet hair falling onto his forehead, leans over a dark wooden counter with both hands on it, pleading, eyebrows raised in despair, mouth slightly open, gold coins scattered on the counter, behind him an open door to a blue snowy night.",
-   "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s10",
-   "refs": [
-    "M.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Close-up from the front, head and shoulders: an old merchant exactly like in the  reference image (tall black top hat, white moustache and goatee, round dark spectacles, burgundy velvet coat) calmly smiles, closed mouth, head slightly tilted, holding a small glowing glass jar beside his cheek with one gloved hand, golden light on his face, dark shelves of glowing jars out of focus behind.",
-   "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s12",
-   "refs": [
-    "G.jpg",
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Close-up from the front: a small boy (large round cream-coloured head, thick messy brown hair, big glossy black eyes with white highlights, white shirt, dark suspenders) holds a glowing golden hourglass in both hands before his chest, face lit from below by golden light, eyes wide with wonder, small amazed open smile. Dark library with books and an amber lamp behind him.",
-   "seeds": [
-    1,
-    2
-   ]
-  },
-  {
-   "name": "s11",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Close-up of an ornate golden hourglass standing on a dark mahogany table, glowing from inside with golden sand like tiny stars, a whisky glass and a smoking cigar in an ashtray beside it, dark library with a red leather chesterfield armchair out of focus behind, amber light. No people.",
-   "seeds": [
-    1,
-    2
-   ]
+   "image": "Y.jpg",
+   "frames": 41,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The young man sprints towards the camera with full force, arms and legs pumping, coat tails flapping wildly, feet kicking up snow, breath steaming, snowflakes stream past, the street with its glowing windows rushes by. The camera runs backwards in front of him with handheld shake."
   },
   {
    "name": "s08b",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Extreme close-up of the face of the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) running, sweat and snowflakes, desperate eyes, mouth open, speed blur of glowing windows behind.",
-   "seeds": [
-    1,
-    2
-   ]
+   "image": "out/s08b_2.png",
+   "frames": 41,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. Close shot of the young man running at full speed, head bobbing, coat flying, sweat drops and snow fly past, glowing windows streak by, he pants with open mouth. Strong handheld camera shake."
   },
   {
-   "name": "s07b",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference images: dark graphic novel cartoon, bold black ink outlines, large smooth cream-coloured heads, small simple faces, hard-edged shading, near-black shadows, warm amber rim light, rich background detail. Vertical cinematic film frame. Close-up: the young man from the first reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits alone in the dark, face lit by one candle, sad, looking down, a single tear, empty dining chairs disappearing in darkness behind him.",
-   "seeds": [
-    1,
-    2
-   ]
+   "name": "s09",
+   "image": "out/s09_1.png",
+   "frames": 73,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The desperate young man leans forward over the counter and speaks pleadingly, his mouth opens and closes with the words, eyebrows rise, he shakes his head, lifts one hand from the counter and holds it out begging, snow falls from his shoulders, coins jump. Snow blows in through the open door behind him. The camera pushes in slowly."
+  },
+  {
+   "name": "s10",
+   "image": "out/s10_2.png",
+   "frames": 81,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The merchant in the top hat slowly tilts his head, lifts the glowing jar a little, light swirls inside it like golden smoke, then he speaks calmly with small mouth movements under his moustache and finishes with a cold sly smile. Reflections glide over his dark spectacles. The camera pushes in very slowly."
+  },
+  {
+   "name": "s12",
+   "image": "out/s12_1.png",
+   "frames": 53,
+   "seed": 1,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The small boy looks down at the glowing hourglass, the golden sand runs and sparkles, then he looks up into the camera with wide eyes, blinks and breaks into a big amazed smile. Golden sparks rise past his face, the light plays on his cheeks, his hair moves softly. The camera pushes in slowly."
   }
  ]
 }
