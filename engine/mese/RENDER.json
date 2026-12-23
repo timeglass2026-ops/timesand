@@ -6,25 +6,32 @@
  "stills": [],
  "clips": [
   {
-   "name": "s07",
-   "image": "out/s07b_7.png",
-   "frames": 49,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man slowly breathes out, his shoulders sink, he lifts his sad eyes from the candle, looks around and lowers them again, a tear runs down his cheek. The candle flame bends and flickers with his breath, its warm light trembles on his face, thin smoke rises, moonlight and dust drift through the tall windows, long shadows sway over the empty chairs. The camera slowly pulls back.",
-   "seed": 1
+   "name": "s04",
+   "frames": 61,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
+   "image": "out/s04_12.png",
+   "seed": 12
   },
   {
-   "name": "s07",
-   "image": "out/s07b_7.png",
-   "frames": 49,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man slowly breathes out, his shoulders sink, he lifts his sad eyes from the candle, looks around and lowers them again, a tear runs down his cheek. The candle flame bends and flickers with his breath, its warm light trembles on his face, thin smoke rises, moonlight and dust drift through the tall windows, long shadows sway over the empty chairs. The camera slowly pulls back.",
-   "seed": 2
+   "name": "s04",
+   "frames": 61,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
+   "image": "out/s04_12.png",
+   "seed": 13
   },
   {
-   "name": "s07",
-   "image": "out/s07b_7.png",
-   "frames": 49,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man slowly breathes out, his shoulders sink, he lifts his sad eyes from the candle, looks around and lowers them again, a tear runs down his cheek. The candle flame bends and flickers with his breath, its warm light trembles on his face, thin smoke rises, moonlight and dust drift through the tall windows, long shadows sway over the empty chairs. The camera slowly pulls back.",
-   "seed": 3
+   "name": "s04",
+   "frames": 61,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
+   "image": "out/s04_11.png",
+   "seed": 14
+  },
+  {
+   "name": "s04",
+   "frames": 61,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
+   "image": "out/s04_11.png",
+   "seed": 15
   }
  ]
 }
