@@ -18,7 +18,7 @@ def brass():
 
 
 def wood(k="dark"):
-    return surface({"dark": "floor.walnut", "oak": "wall.oak", "wal": "wall.walnut"}[k], 1.2)
+    return M.plain("shelfwood", "#3a1d0f", 0.45, 0.4, 7, 0.15, coat=0.2)
 
 
 _JAR = [(0.0, 0.0), (0.055, 0.0), (0.066, 0.012), (0.068, 0.05), (0.068, 0.115), (0.058, 0.142), (0.040, 0.152), (0.040, 0.166)]
@@ -32,7 +32,7 @@ def jar(loc, s=1.0, k=9.0, col=GOLD, parent=None, seed=0, lid=True, core=True):
         lathe("jar_l", [(0.0, 0.196), (0.012, 0.194), (0.014, 0.184), (0.026, 0.176), (0.040, 0.174), (0.041, 0.158), (0.0, 0.158)], M.plain("cork", "#9a6b3f", 0.9, 0.2, 40), n=20, parent=e)
         lathe("jar_r", [(0.0415, 0.150), (0.0445, 0.153), (0.0415, 0.156)], brass(), n=20, parent=e)
     if core:
-        c = ball("jar_c", 0.034, (0, 0, 0.072), M.glow("glow%s%s" % (col, k), col, k), (1, 1, 1.25), parent=e, seg=16)
+        c = ball("jar_c", 0.028, (0, 0, 0.066), M.glow("glow%s%s" % (col, k), col, k), (1, 1, 1.25), parent=e, seg=16)
         e["core"] = c.name
         rnd = random.Random(seed)
         for _ in range(6):
@@ -47,7 +47,7 @@ def jar_wall(x0, x1, y, z0, z1, dz=0.30, dx=0.21, rot=0.0, parent=None, seed=1, 
     protos = []
     for i, c in enumerate(cols):
         co = bpy.data.collections.new("jar%d_%d" % (seed, i))
-        j = jar((0, 0, 0), 1.0, 5.0 + 2 * (i % 3), c, seed=i)
+        j = jar((0, 0, 0), 1.0, 1.0 + 0.5 * (i % 3), c, seed=i)
         for o in [j] + list(j.children):
             for q in o.users_collection:
                 q.objects.unlink(o)
@@ -142,9 +142,9 @@ def motes(n, lo, hi, r=0.0035, k=5.0, seed=8, col="#ffd9a0"):
 
 
 def snow(n, lo, hi, seed=4, r=0.012, v=0.9):
-    rnd = random.Random(seed); m = M.glow("snowf", "#dfe9ff", 1.4); g = []; me = None
+    rnd = random.Random(seed); m = M.glow("snowf", "#dfe9ff", 0.8); g = []; me = None
     for i in range(n):
-        o = ball("snow", 1.0, (0, 0, 0), m, seg=6) if me is None else link(bpy.data.objects.new("snow", me))
+        o = ball("snow", 1.0, (0, 0, 0), m, seg=10) if me is None else link(bpy.data.objects.new("snow", me))
         me = o.data; o.scale = (r * rnd.uniform(0.5, 1.3),) * 3
         g.append((o, [rnd.uniform(a, b) for a, b in zip(lo, hi)], rnd.uniform(0, 6.3), rnd.uniform(0.7, 1.2)))
     h = hi[2] - lo[2]
@@ -153,6 +153,8 @@ def snow(n, lo, hi, seed=4, r=0.012, v=0.9):
         from .kit import move
         for o, p, q, s in g:
             move(o, (p[0] + 0.15 * math.sin(t * 1.1 + q), p[1] + 0.12 * math.sin(t * 0.9 + q * 2), lo[2] + (p[2] - lo[2] - t * v * s) % h))
+            c = bpy.context.scene.camera
+            o.hide_render = bool(c) and (c.location - o.location).length < 1.6      # a flake on the lens is only a blot
     return f
 
 

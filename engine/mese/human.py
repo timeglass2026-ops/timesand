@@ -389,7 +389,7 @@ class Human:
             hip = amp * w + (6 + 16 * run) * k
             kn = (10 + 12 * run) * k + (48 + 45 * run) * k * lift ** 1.3 + 6 * k * max(0, -w)
             self.leg(s, hip, kn, foot=(-10 * w + 14 * lift) * k)
-            self.arm(s, 50 - 10 * run, fwd=-(22 + 26 * run) * w * k, elbow=20 + 65 * run)
+            self.arm(s, 50 - 10 * run, fwd=-(22 + 16 * run) * w * k - 8 * run, elbow=20 + 58 * run)
         self.spine(x=(3 + 13 * run) * k, z=7 * k * math.sin(a), y=2 * k * math.cos(a))
         return (0.012 + 0.02 * run) * k * (1 + math.cos(2 * a)) * self.rig.scale[2]
 

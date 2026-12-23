@@ -59,6 +59,7 @@ def glow(name, col, k=6.0):
         return bpy.data.materials[name]
     m, N, L, b = _new(name)
     b.inputs["Base Color"].default_value = (*srgb(col), 1); b.inputs["Emission Color"].default_value = (*srgb(col), 1); setp(b, emit=k)
+    m.cycles.emission_sampling = "NONE"                         # real lamps do the lighting; this only shines
     return m
 
 
@@ -75,16 +76,18 @@ def glass(name="glass", col="#fff6e8", rough=0.02):
     return m
 
 
-def _painted(path, tint=None, soft=1.0, sat=1.1, k=1.0):
+def _painted(path, tint=None, soft=1.0, sat=1.1, k=1.0, flat=0):
     """a photo texture turned into brush work: edges kept, pores and noise melted into flat strokes"""
     import cv2
     import numpy as np
-    key = "%s_%s_%s_%s_%s.png" % (os.path.basename(path).split(".")[0], "".join("%02x" % int(255 * v) for v in (tint or ())), soft, sat, k)
+    key = "%s_%s_%s_%s_%s_%s.png" % (os.path.basename(path).split(".")[0], "".join("%02x" % int(255 * v) for v in (tint or ())), soft, sat, k, flat)
     out = os.path.join(TMP, key)
     if not os.path.exists(out):
         im = cv2.imread(path, cv2.IMREAD_UNCHANGED)
         al = im[:, :, 3] if im.ndim == 3 and im.shape[2] == 4 else None
         c = im[:, :, :3] if im.ndim == 3 else cv2.cvtColor(im, cv2.COLOR_GRAY2BGR)
+        if flat:                                               # wipe prints and logos, keep the big shapes
+            c = cv2.medianBlur(c, flat)
         if soft:
             for _ in range(int(2 * soft) or 1):
                 c = cv2.bilateralFilter(c, 9, 34 * soft, 9)
@@ -98,12 +101,12 @@ def _painted(path, tint=None, soft=1.0, sat=1.1, k=1.0):
     return out
 
 
-def tex(name, file, normal=None, tint=None, soft=1.0, sat=1.1, k=1.0, rough=0.7, alpha=False, **kw):
+def tex(name, file, normal=None, tint=None, soft=1.0, sat=1.1, k=1.0, rough=0.7, alpha=False, flat=0, **kw):
     if name in bpy.data.materials:
         return bpy.data.materials[name]
     m, N, L, b = _new(name)
     d = os.path.join(H.DATA, "textures")
-    t = N.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(_painted(os.path.join(d, file), tint, soft, sat, k), check_existing=True)
+    t = N.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(_painted(os.path.join(d, file), tint, soft, sat, k, flat), check_existing=True)
     L.new(t.outputs["Color"], b.inputs["Base Color"]); setp(b, rough=rough, **kw)
     if alpha:
         L.new(t.outputs["Alpha"], b.inputs["Alpha"])

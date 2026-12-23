@@ -108,8 +108,8 @@ def strands(name, stops, k=60.0):
     uv, sx, mp, no, ad, r = (N.new("ShaderNode" + x) for x in ("UVMap", "SeparateXYZ", "Mapping", "TexNoise", "Math", "ValToRGB"))
     mp.inputs["Scale"].default_value = (k, 1.6, 1); no.inputs["Scale"].default_value = 1.0; no.inputs["Detail"].default_value = 2
     L.new(uv.outputs[0], sx.inputs[0]); L.new(uv.outputs[0], mp.inputs[0]); L.new(mp.outputs[0], no.inputs["Vector"])
-    ad.operation = "MULTIPLY_ADD"; ad.inputs[1].default_value = 0.9; L.new(no.outputs[0], ad.inputs[0])
-    s2 = N.new("ShaderNodeMath"); s2.operation = "SUBTRACT"; s2.inputs[1].default_value = 0.45; L.new(sx.outputs[1], s2.inputs[0]); L.new(s2.outputs[0], ad.inputs[2])
+    ad.operation = "MULTIPLY_ADD"; ad.inputs[1].default_value = 0.42; L.new(no.outputs[0], ad.inputs[0])
+    s2 = N.new("ShaderNodeMath"); s2.operation = "SUBTRACT"; s2.inputs[1].default_value = 0.21; L.new(sx.outputs[1], s2.inputs[0]); L.new(s2.outputs[0], ad.inputs[2])
     e = r.color_ramp.elements
     for i, (p, c) in enumerate(stops):
         x = e[i] if i < 2 else e.new(p)
@@ -129,6 +129,7 @@ class Egg(H.Human):
         a = dict(sex="male", age="old", height=1.70, head=1.0, outfit="male_elegantsuit01", shoes="shoes02", weight="maxweight")
         a.update(kw)
         super().__init__(name, **a)
+        self.outfit = a["outfit"]
         for k in ("eyes", "eyebrows", "eyelashes", "hair"):
             if k in self.parts:
                 bpy.data.objects.remove(self.parts.pop(k))
@@ -264,15 +265,15 @@ class Egg(H.Human):
             self.patch("glint", q, gl, 4, 4, line=0)
         return g
 
-    def beard(self, stops=((0.0, "#0b0908"), (0.05, "#1a1512"), (0.13, "#a59c90"), (0.28, "#fff6e8")), width=80, chin=1.0):
+    def beard(self, stops=((0.0, "#0b0908"), (0.05, "#1a1512"), (0.13, "#a59c90"), (0.28, "#fff6e8")), width=66, chin=1.0):
         """a trimmed beard: black at its edge, white where it is long; and the moustache"""
         r = self.r
         m = strands("beard_" + self.name, stops, 70)
 
         def edge(u):
             x = abs(u)
-            top = -40 + 14 * min(1, x / 0.42) ** 2.0 if x < 0.42 else -26 + 34 * ((x - 0.42) / 0.58) ** 1.7
-            bot = -86 + 62 * max(0, (x - 0.25) / 0.75) ** 1.6
+            top = -40 + 14 * min(1, x / 0.42) ** 2.0 if x < 0.42 else -26 + 33 * ((x - 0.42) / 0.58) ** 1.3
+            bot = -86 + 66 * max(0, (x - 0.35) / 0.65) ** 1.7
             return top, min(bot, top - 1.5)
 
         def f(u, v):
@@ -293,12 +294,93 @@ class Egg(H.Human):
                 return self.P(a, e + w * (0.5 - v), r * (0.03 + 0.085 * math.sin(math.pi * v) * (1 - 0.6 * t)))
             self.patch("stache", g, mm, 26, 8, key="stache%d" % s)
 
+    # ---- the drawn face: a mouth, eyes, brows that emo() redraws
+    def _redraw(self, key, f):
+        o = self.face_ob[key]; me = o.data; nu, nv = o["nu"], o["nv"]
+        me.vertices.foreach_set("co", [c for j in range(nv + 1) for i in range(nu + 1) for c in f(2 * i / nu - 1, j / nv)]); me.update()
+
+    def _part(self, key, mat, nu, nv, line=0):
+        o = self.patch(key, lambda u, v: self.P(20 * u, -20 * v, 0.03 * self.r), mat, nu, nv, line=line, key=key)
+        o["nu"], o["nv"] = nu, nv
+        return o
+
     def mouth(self, el=-30, w=13):
-        """a drawn mouth: say(open, smile) moves it"""
-        r = self.r; self.mouth_el, self.mouth_w = el, w
-        o = ball(self.name + "_mouth", 1.0, self.P(0, el, 0.012 * r), M.plain("mouthin", "#1c0705", 0.5), (w / 57 * r, 0.05 * r, 0.012 * r), seg=24)
-        o.rotation_euler.x = R(-el * 0.9)
-        self.on(o, "mouth", 0)
+        self.mouth_el, self.mouth_w = el, w
+        self._part("mouth", M.plain("mouthin", "#1c0705", 0.5), 20, 6)
+        self._part("tongue", M.plain("tongue", "#8a2a22", 0.5), 12, 4)
+
+    def eyes(self, az=17, el=3, size=1.0, brow="#120c09", lash=False):
+        """ink eyes with a lamp glint; brows as brush strokes"""
+        self.eye = (az, el, size); self.lash = lash
+        k, w = M.plain("eyeink", "#060405", 0.12, coat=1.0), M.glow("eyeglint", "#ffe9c8", 3.0)
+        for s in "LR":
+            self._part("eye" + s, k, 16, 12); self._part("gl" + s, w, 6, 4); self._part("brow" + s, M.plain("brow" + brow, brow, 0.8), 14, 4)
+            if lash:
+                self._part("lash" + s, k, 12, 3)
+
+    def emo(self, open=0.0, smile=0.0, blink=0.0, brow=0.0, sad=0.0, look=(0, 0), wide=0.0, oo=0.0):
+        """open/oo 0..1, smile -1..1, blink 0..1, brow -1 (angry) .. 1 (raised), sad 0..1 (inner brows up), look (left, up) -1..1"""
+        r = self.r
+        if "mouth" in self.face_ob:
+            w = self.mouth_w * (1 + 0.25 * max(0, smile) - 0.45 * oo); h = 1.1 + 15 * open + 8 * oo; e0 = self.mouth_el - 3.5 * open
+            cen = lambda x: e0 + smile * 6.0 * (x * x - 0.4)
+
+            def m(u, v):
+                q = math.sqrt(max(0, 1 - abs(u) ** 2.6))
+                up, dn = cen(u) + h * 0.32 * q, cen(u) - h * 0.68 * q
+                return self.P(w * u, up + (dn - up) * v, r * 0.028)
+            self._redraw("mouth", m)
+
+            def tg(u, v):
+                q = math.sqrt(max(0, 1 - u * u)); b = cen(u * 0.6) - h * 0.60 * math.sqrt(max(0, 1 - abs(u * 0.6) ** 2.6))
+                return self.P(w * 0.6 * u, b + 0.36 * h * q * (1 - v) * min(1, open * 2), r * 0.034)
+            self._redraw("tongue", tg)
+        if "beard" in self.face_ob:
+            self.face_ob["beard"].location = (0, 0, -0.045 * r * open * 2)
+        if "eyeL" in self.face_ob:
+            az, el, z = self.eye
+            for s, k in (("L", 1), ("R", -1)):
+                cx, cy = k * az + 5 * look[0], el + 5 * look[1]
+                hw, hh = 4.6 * z, 8.6 * z * (1 + 0.18 * wide) * max(0.07, 1 - blink)
+                bend = 3.2 * blink * z
+
+                def ey(u, v):
+                    a = math.pi * 2 * (u + 1) / 2
+                    return self.P(cx + hw * v * math.cos(a) * (1 + 0.45 * blink), cy + hh * v * math.sin(a) - bend * (1 - (v * math.cos(a)) ** 2), r * 0.03)
+                self._redraw("eye" + s, ey)
+                self._redraw("gl" + s, lambda u, v: self.P(cx - 1.3 * z + 1.5 * z * v * math.cos(math.pi * u), cy + 3.6 * z * (1 - blink) + 1.9 * z * (1 - blink) * v * math.sin(math.pi * u), r * 0.036))
+                by = el + (13.5 + 4 * brow + 2 * wide) * z
+
+                def br(u, v):
+                    inn = -u * k                                   # 1 at the nose side
+                    e = by + inn * (6.0 * sad + 5.0 * min(0, brow)) - 2.4 * u * u
+                    t = 2.2 * z * (1 - 0.75 * max(0, -inn) ** 2) * math.sqrt(max(0, 1 - u ** 4))
+                    return self.P(k * az + 7.8 * z * u, e + t * (0.5 - v), r * (0.03 + 0.03 * math.sin(math.pi * v)))
+                self._redraw("brow" + s, br)
+                if self.lash:
+                    self._redraw("lash" + s, lambda u, v: self.P(cx + hw * 1.25 * u + k * 1.6 * v * abs(u + k) / 2, cy + hh * math.sqrt(max(0, 1 - 0.8 * u * u)) - bend * (1 - u * u) + 2.6 * v * (0.35 + 0.65 * max(0, u * k)), r * 0.036))
+
+    def hair(self, line, col=("#0c0706", "#24140c", "#3a2214", "#5a371f"), th=0.10, k=60, wave=0.03, taper=0.6):
+        """a shell of brushed hair: line(az) is the elevation of its edge (az -180..180)"""
+        r = self.r; m = strands("hair_" + self.name, tuple(zip((0.0, 0.3, 0.6, 0.95), col)), k)
+
+        def f(u, v):
+            a = 180 * u; e0 = line(a); e = 89.5 + (e0 - 89.5) * v
+            t = th * (min(1, (1 - v) * 7)) ** taper * (0.8 + 0.2 * math.cos(3 * v)) + wave * noise.noise((a / 22, v * 2.2, 4.0)) * min(1, v * 3)
+            return self.P(a, e, r * max(0.012, t))
+        return self.patch("hair", f, m, 120, 22, key="hair")
+
+    def tail(self, az, el, L=0.9, r0=0.20, col=None, out=(0.5, 0.25, -1.0)):
+        """a bunch of hair hanging from the head (pigtail, bun when short)"""
+        r = self.r; c = self.P(az, el, 0.05 * r); s = 1 if az > 0 else -1; d = Vector((s * out[0], out[1], out[2])).normalized()
+        m = bpy.data.materials["hair_" + self.name]
+
+        def f(u, v):
+            a = math.pi * u; q = r0 * r * (math.sin(math.pi * min(1, v * 0.93 + 0.05)) ** 0.7) * (1 - 0.35 * v)
+            p = c + d * (v * L * r) + Vector((s * 0.18 * r * math.sin(v * math.pi), 0, 0.12 * r * math.sin(v * math.pi)))
+            x = d.cross(Vector((0, 1, 0))).normalized(); y = d.cross(x)
+            return p + (x * math.cos(a) + y * math.sin(a)) * q
+        return self.patch("tail", f, m, 22, 12, key="tail%d" % az)
 
     def watch(self, side="L"):
         """gold watch, white cuff and its dark link on a wrist"""
@@ -391,9 +473,81 @@ class Smoke:
             o.data.vertices.foreach_set("co", co); o.data.update()
 
 
+def dye(h, col, rough=0.75, flat=0):
+    """plain cloth in one colour family (the photo keeps only its folds)"""
+    o = h.parts["outfit"]; ink_ = o.data.materials[-1]; f = H.load("proxies/outfit_" + h.outfit)[0]["material"]["diffuse"]
+    m = M.tex("cloth_%s" % h.name, f, tint=M.srgb_id(col), rough=rough, soft=1.0, spec=0.2, flat=flat)
+    o.data.materials[0] = m
+    return m
+
+
+def young(name="young", col=("#0a0605", "#1c100a", "#2c1a10", "#3c2415")):
+    """Grandpa at thirty: slicked dark hair, a short black beard, the same moustache"""
+    h = Egg(name, age="young", weight=None, r=0.156, height=1.78)
+    h.rig.scale = (1.06, 1.05, 1.0)
+    h.nose(0.165, -7); h.mouth(-30, 12); h.eyes(18, 3, 1.0)
+    h.beard(((0.0, "#0b0706"), (0.4, "#1a0f0a"), (0.8, "#3a2416")), chin=0.35)
+    h.hair(lambda a: (30 + 6 * math.sin(R(a * 2 + 40))) if abs(a) < 52 else (30 - (abs(a) - 52) * 1.4 if abs(a) < 80 else (-24 if abs(a) < 100 else -24 - (abs(a) - 100) * 0.14)), col, th=0.13)
+    h.emo()
+    return h
+
+
+def merchant(name="merchant"):
+    """the buyer of evenings: very tall, thin, top hat, a gold monocle, a white imperial moustache"""
+    h = Egg(name, age="old", weight="minweight", r=0.140, height=1.98, skin="#d9c7ae", outfit="toigo_suit_with_dinner_jacket", suit=False)
+    h.outfit = "toigo_suit_with_dinner_jacket"; dye(h, "#1b0406")
+    r = h.r
+    h.nose(0.20, -6); h.mouth(-33, 11); h.eyes(17, 4, 0.92, "#e9e2d6")
+    w = strands("stache_m", ((0.0, "#5d554c"), (0.4, "#d8cfc2"), (0.9, "#fff8ec")), 40)
+    for s in (-1, 1):
+        def g(u, v, s=s):
+            t = (u + 1) / 2; e = -19 - 6 * math.sin(t * math.pi) + 20 * t ** 3
+            return h.P(s * (1 + 50 * t), e + (8 * (1 - t) ** 0.7 + 0.6) * (0.5 - v), r * (0.03 + 0.10 * math.sin(math.pi * v) * (1 - 0.6 * t) + 0.08 * t ** 2))
+        h.patch("stache", g, w, 26, 8)
+    h.hair(lambda a: 28 if abs(a) < 60 else (28 - (abs(a) - 60) * 1.7 if abs(a) < 84 else -12 - (abs(a) - 84) * 0.15), ("#5d554c", "#b9b0a2", "#e9e2d6", "#ffffff"), th=0.08)
+    hat = M.plain("silk", "#0b090b", 0.35, 0.3, 30, sheen=0.3); c = h.c + Vector((0, 0.03 * r, 0.66 * r))
+    q = lathe(h.name + "_hat", [(0.0, 0.02 * r), (1.42 * r, 0.0), (1.50 * r, 0.05 * r), (1.40 * r, 0.05 * r), (0.93 * r, 0.05 * r), (0.90 * r, 0.6 * r), (1.02 * r, 1.45 * r), (0.98 * r, 1.50 * r), (0, 1.50 * r)], hat, c, n=48, sub=1); q.rotation_euler = (R(-5), 0, 0); h.on(q, "hat", LINE)
+    q = lathe(h.name + "_band", [(0.955 * r, 0.10 * r), (0.945 * r, 0.32 * r)], M.plain("band_r", "#8a1a1c", 0.5), c, n=48); q.rotation_euler = (R(-5), 0, 0); h.head_attach(q)
+    gold = M.plain("gold", "#e0a040", 0.22, 0.1, 30, metal=1.0)
+    p = [h.P(17 + 9.5 * math.cos(a), 4 + 10.5 * math.sin(a), 0.07 * r) for a in [k * math.pi / 20 for k in range(40)]]
+    h.head_attach(tube(h.name + "_mono", p, 0.02 * r, gold, cyclic=True))
+    h.head_attach(tube(h.name + "_ch", [p[0] + (Vector((0.02, 0.0, -1.1 * r)) * t + Vector((0.25 * r, 0.05 * r, -0.15 * r)) * math.sin(t * math.pi)) for t in [k / 12 for k in range(13)]], 0.008 * r, gold))
+    h.emo()
+    return h
+
+
+def wife(name="wife"):
+    h = Egg(name, sex="female", age="young", weight=None, r=0.148, height=1.66, outfit="toigo_dress_with_tiered_skirt", suit=False, shoes="shoes02", skin="#ecd5b0")
+    h.outfit = "toigo_dress_with_tiered_skirt"; dye(h, "#a82a22")
+    h.nose(0.12, -7); h.mouth(-30, 9); h.eyes(18, 2, 1.0, "#2a130a", lash=True)
+    h.hair(lambda a: 38 - 14 * math.sin(R(a + 20)) if abs(a) < 50 else (38 - (abs(a) - 50) * 2.8 if abs(a) < 74 else -29 - 14 * min(1, (abs(a) - 74) / 30)), ("#1a0a05", "#43200f", "#6b3517", "#8c4a20"), th=0.20, taper=0.35, wave=0.05)
+    h.emo()
+    return h
+
+
+def girl(name="girl", dress="#d9a441"):
+    h = Egg(name, sex="female", age="child", weight=None, r=0.142, height=1.06, outfit="female_casualsuit02", suit=False, shoes="shoes04", skin="#f0d9b4")
+    h.outfit = "female_casualsuit02"; dye(h, dress, flat=121)
+    h.nose(0.11, -9); h.mouth(-31, 10); h.eyes(18, -1, 1.12, "#3a1c0d", lash=True)
+    h.hair(lambda a: 30 - 5 * math.cos(R(a * 6)) if abs(a) < 55 else (30 - (abs(a) - 55) * 1.7 if abs(a) < 85 else -21 - (abs(a) - 85) * 0.1), ("#1d0c05", "#4a230f", "#7a3d18", "#a5571f"), th=0.11)
+    h.tail(82, 20); h.tail(-82, 20); h.emo()
+    return h
+
+
+def boy(name="kid"):
+    h = Egg(name, sex="male", age="child", weight=None, r=0.145, height=1.10, outfit="male_casualsuit04", suit=False, shoes="shoes04", skin="#efd8b3")
+    h.outfit = "male_casualsuit04"; dye(h, "#5e1c12", flat=121)
+    h.nose(0.12, -9); h.mouth(-31, 10); h.eyes(18, -1, 1.15, "#1c0f08")
+    h.hair(lambda a: 34 + 7 * math.sin(R(a * 7)) if abs(a) < 55 else (34 - (abs(a) - 55) * 1.5 if abs(a) < 85 else -11 - (abs(a) - 85) * 0.22 + 3 * math.sin(R(a * 9))), ("#0c0605", "#26140b", "#432414", "#5e3520"), th=0.17, wave=0.10)
+    h.emo()
+    return h
+
+
 def don(name="grandpa", **kw):
     """Grandpa, after the owner's picture"""
     h = Egg(name, **kw)
     h.rig.scale = (1.14, 1.10, 1.0)
     h.nose(0.165, -7); h.shades(); h.beard(); h.cap(); h.mouth(-29, 11)
+    h.hair(lambda a: 24 if abs(a) < 72 else (-6 if abs(a) < 96 else -6 - (abs(a) - 96) * 0.35), ("#0d0a09", "#2a2420", "#6d645a", "#b8ada0"), th=0.05)
+    h.emo()
     return h

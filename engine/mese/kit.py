@@ -147,6 +147,7 @@ def light(kind, loc, energy, col="#ffd9a0", size=0.5, to=None, spot=60, blend=0.
     o = bpy.data.objects.new(kind, l); o.location = loc
     if to is not None:
         o.rotation_euler = (Vector(to) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    o.visible_camera = False
     return link(o, parent)
 
 
