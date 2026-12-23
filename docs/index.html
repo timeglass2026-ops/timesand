@@ -518,6 +518,12 @@ function errHint(p, msg){
     return "Átmeneti hálózati vagy szerverhiba: a következő körben újrapróbálja.";
   return "";
 }
+const STAB_HU = {otletes:"Ötletfelelős", iro:"Forgatókönyvíró", latvany:"Látványtervező", operator:"Operatőr és világosító", animacio:"Animációs rendező", hang:"Hangmérnök", vago:"Vágó", kritikus:"Nézői kritikus"};
+function stabBlock(x){           /* stáblista: ki mit döntött ebben a filmben */
+  const rows = Object.entries(STAB_HU).filter(([k])=>x.stab&&x.stab[k]&&x.stab[k].note);
+  if (!rows.length) return "";
+  return `<details class="stab"><summary>Stáblista (${rows.length} szakember)</summary>${rows.map(([k,n])=>`<p class="cap"><b>${n}:</b> ${esc(x.stab[k].note)}</p>`).join("")}</details>`;
+}
 function infoBlock(x){
   const tags = (x.hashtags||[]).map(h=>"#"+String(h).replace(/^#/,"")).join(" ");
   const errs = Object.entries(x.errors||{}).map(([p,e])=>{
@@ -526,7 +532,7 @@ function infoBlock(x){
   }).join("");
   return `${x.caption ? `<p class="cap">${esc(x.caption)}</p>` : ""}${tags ? `<div class="tags">${esc(tags)}</div>` : ""}
     ${x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : ""}
-    ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}`;
+    ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}${stabBlock(x)}`;
 }
 function shareRow(x){
   if (!["posted","approved"].includes(x.status)) return "";

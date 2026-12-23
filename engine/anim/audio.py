@@ -354,7 +354,7 @@ NAMES = ("step", "step_soft", "thud", "place", "crumble", "thunder", "rain", "fi
          "whoosh", "boom", "riser", "heart", "tick", "pop", "clink", "wind", "sparkle", "write", "door",
          "phone_ring", "phone_buzz", "click", "fizz", "clock", "bleep",
          "beep", "flatline", "whistle", "train", "birds", "crickets", "waves", "gulls", "cafe", "hum",
-         "smoke", "smoke_in", "cough", "exhale_big", "draw", "blow")
+         "smoke", "smoke_in", "cough", "exhale_big", "draw", "blow", "thud_snow", "catch")
 BEDS = ("rain", "fire", "tv", "wind", "write", "clock", "train", "birds", "crickets", "waves", "cafe", "hum")
 
 
@@ -657,6 +657,23 @@ def make(name, seed=0.0):
         tt = _t(6)
         out = (np.sin(2 * math.pi * 100 * tt) * 0.04 + np.sin(2 * math.pi * 200 * tt) * 0.02
                + _lp_np(_noise(n, seed), 500) * 0.35 + _hp_np(_noise(n, seed + 1), 4000) * 0.012)
+    elif name == "thud_snow":                  # a ball landing in snow: a dull knock (with mids: a phone has no bass)
+        n = int(0.42 * SR)                     # and the snow packing under it
+        tt = _t(0.42)
+        out = np.sin(2 * math.pi * (95 * tt + 2.2 * (1 - np.exp(-tt * 28)))) * _env(n, 0.002, 0.055) * 0.5
+        out += _unit(_shape(_noise(n, seed), [(420, 260, 1.0), (800, 420, 0.6)], hi=1600, lo=250)) * _env(n, 0.002, 0.05) * 1.2
+        out += _unit(_hp_np(_lp_np(_noise(n, seed + 1), 2600, 2), 900)) * _env(n, 0.012, 0.05) * 0.16
+        out = _unit(out) * 0.85
+    elif name == "catch":                      # a ball caught in two small (mittened) hands: two soft pats, no bass
+        n = int(0.30 * SR)
+        out = np.zeros(n)
+        for j, (d0, a) in enumerate(((0.0, 1.0), (0.028, 0.6))):
+            m = n - int(d0 * SR)
+            pat = _unit(_shape(_noise(m, seed + j), [(620, 420, 1.0), (1500, 900, 0.5)], hi=3200, lo=220))
+            _add(out, int(d0 * SR), pat * _env(m, 0.0025, 0.026) * a)
+        rub = _unit(_hp_np(_lp_np(_noise(n, seed + 5), 3500, 2), 1200))      # the wool closing on it
+        out += rub * np.clip(_t(0.30) / 0.05, 0, 1) * np.exp(-_t(0.30) / 0.06) * 0.10
+        out = _unit(out) * 0.85
     else:
         out = np.zeros(int(0.1 * SR))
     out = np.asarray(out, dtype=np.float64)

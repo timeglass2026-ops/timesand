@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles, nezoi, vegignezes, fejlodes, tortenetiro, helyszin
+import ismetles, nezoi, vegignezes, fejlodes, tortenetiro, helyszin, csapat
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -786,6 +786,7 @@ if __name__ == "__main__":
             pr += place_spread_problems(p, v)               # owner 2026-12-10: every video other places
             pr += tortenetiro.problems(p, v)                # owner 2026-12-15: pro storyteller (sad time, spectacular money, punch)
             pr += helyszin.problems(p, v, others)           # owner 2026-12-15: story places always different (den = narration)
+            pr += csapat.problems(p, v)                     # owner 2026-12-21: the crew - every department did its job
             advice = list(advice) + tortenetiro.advice(p, v)
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []

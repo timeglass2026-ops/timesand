@@ -1605,7 +1605,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
     return dict(path=out_mp4, duration=film.total, scene_durations=film.durs, zone_hits=[], look={"anim": True},
                 aspect=ASPECT, size=[W, H],
                 turn_time=None if film.turn_time is None else round(float(film.turn_time), 2),
-                timeline=[dict(type="film", set=sh.set.name, dur=round(d, 2),
+                timeline=[dict(type="film", name=str(sh.spec.get("name") or i + 1), set=sh.set.name, dur=round(d, 2),
                                words=len(str(sh.spec.get("narration") or "").split()), hook=i == 0,
                                turn=bool(sh.spec.get("turn"))) for i, (sh, d) in enumerate(zip(film.shots, film.durs))])
 

@@ -134,6 +134,13 @@ def make_video(v: dict, name: str, test=False) -> str:
         if info.get("turn_time") is not None:      # the story's turn: TikTok drop sync (owner 2026-12-14)
             v["turn_time"] = info["turn_time"]
             v["drop_at"] = info["turn_time"]       # same field as ROPE: studio toast + TikTok sound hint
+        if not v.get("long"):                      # dailies (owner 2026-12-21: the crew): light, motion, cuts, sound measured
+            try:
+                import csapat
+                v["muszter"] = csapat.muszter(mp4, tl)
+                print("muszter:", v["muszter"]["jelentes"] or "rendben")
+            except Exception as e:                 # a failed measurement never stops a video
+                v.pop("muszter", None); print("muszter kihagyva:", e)
         return mp4
     if fmt_of(v) == "whatif":     # owner 2026-12-11: WHAT IF format (engine/whatif.py); the studio gets the 9:16 Short
         import whatif
