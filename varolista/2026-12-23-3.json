@@ -843,6 +843,206 @@
    }
   ],
   "format": "film",
-  "title": "Why did my son knock on my phone?"
- }
+  "title": "Why did my son knock on my phone?",
+  "opener": {
+   "pre": "Get your",
+   "word": "a*s",
+   "post": "off that couch. I've got a story.",
+   "kind": "any"
+  }
+ },
+ "duration": 32.4,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "opener",
+   "set": "den",
+   "dur": 3.97,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.97
+  },
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 2.62,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.97,
+   "end": 6.59
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 1.62,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.59,
+   "end": 8.21
+  },
+  {
+   "type": "film",
+   "name": "1998",
+   "set": "diner",
+   "dur": 5.42,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.21,
+   "end": 13.63
+  },
+  {
+   "type": "film",
+   "name": "knock",
+   "set": "apartment",
+   "dur": 4.14,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.63,
+   "end": 17.77
+  },
+  {
+   "type": "film",
+   "name": "stopped",
+   "set": "apartment",
+   "dur": 3.28,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.77,
+   "end": 21.05
+  },
+  {
+   "type": "film",
+   "name": "hours back",
+   "set": "den",
+   "dur": 4.43,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 21.05,
+   "end": 25.48
+  },
+  {
+   "type": "film",
+   "name": "turn",
+   "set": "den",
+   "dur": 4.23,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 25.48,
+   "end": 29.71
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 2.72,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 29.71,
+   "end": 32.43
+  }
+ ],
+ "turn_time": 25.68,
+ "drop_at": 25.68,
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "opener",
+     "atlag": 31.6,
+     "kontraszt": 121.0
+    },
+    {
+     "shot": "punch",
+     "atlag": 44.3,
+     "kontraszt": 172.5
+    },
+    {
+     "shot": "question",
+     "atlag": 47.2,
+     "kontraszt": 194.0
+    },
+    {
+     "shot": "1998",
+     "atlag": 109.2,
+     "kontraszt": 207.0
+    },
+    {
+     "shot": "knock",
+     "atlag": 50.7,
+     "kontraszt": 179.0
+    },
+    {
+     "shot": "stopped",
+     "atlag": 29.8,
+     "kontraszt": 110.0
+    },
+    {
+     "shot": "hours back",
+     "atlag": 55.4,
+     "kontraszt": 226.5
+    },
+    {
+     "shot": "turn",
+     "atlag": 59.7,
+     "kontraszt": 162.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 44.1,
+     "kontraszt": 170.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.548,
+    "moving_frames": 0.975,
+    "longest_still_s": 0.03,
+    "hard_cuts": 68
+   },
+   "hang": {
+    "lufs": -14.9,
+    "lra": 4.2,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 32.43
+  }
+ },
+ "key": "2026-12-23-3",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-23T14:46:56",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-3-v1.mp4",
+ "video_sha": "54974207e436e365f12eebec9a1027dc59a0187d",
+ "save_sha": "9ba65adb1871fab71c449e9b9225e40d1347b3a9",
+ "platform_text": {
+  "youtube": "Grandpa had a new phone in 1998 and four hours a night for it. His seven-year-old found a way to get in.\n\n#phoneaddiction #dad #grandpaknows #screentime #parenting",
+  "tiktok": "Why did my son knock on my phone? What will you say yes to this week?\n\n#phoneaddiction #dad #grandpaknows #screentime #fyp",
+  "facebook": "Why did my son knock on my phone?\n\nGrandpa had a new phone in 1998 and four hours a night for it. His seven-year-old found a way to get in.\n\nWhat will you say yes to this week?\n\n#phoneaddiction #dad #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-23T14:48:36",
+ "when": "2026-12-29T12:24:00"
 }

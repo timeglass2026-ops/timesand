@@ -979,7 +979,13 @@
     "tail": 1,
     "mood": "cold"
    }
-  ]
+  ],
+  "opener": {
+   "pre": "Pay attention, you little",
+   "word": "sh*t.",
+   "post": "This'll save you ten years.",
+   "kind": "any"
+  }
  },
  "motor": "mirror",
  "targy": "phone",
@@ -1048,5 +1054,216 @@
     "punch"
    ]
   }
- }
+ },
+ "duration": 37.2,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "opener",
+   "set": "den",
+   "dur": 4.17,
+   "words": 10,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.17
+  },
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 2.22,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.17,
+   "end": 6.39
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 2.12,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.39,
+   "end": 8.51
+  },
+  {
+   "type": "film",
+   "name": "2006",
+   "set": "apartment",
+   "dur": 4.86,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.51,
+   "end": 13.37
+  },
+  {
+   "type": "film",
+   "name": "later",
+   "set": "apartment",
+   "dur": 4.92,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.37,
+   "end": 18.29
+  },
+  {
+   "type": "film",
+   "name": "looked up",
+   "set": "station",
+   "dur": 4.38,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 18.29,
+   "end": 22.67
+  },
+  {
+   "type": "film",
+   "name": "empty_platform",
+   "set": "station",
+   "dur": 2.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 22.67,
+   "end": 25.07
+  },
+  {
+   "type": "film",
+   "name": "hours back",
+   "set": "den",
+   "dur": 5.88,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 25.07,
+   "end": 30.95
+  },
+  {
+   "type": "film",
+   "name": "turn",
+   "set": "den",
+   "dur": 3.0,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 30.95,
+   "end": 33.95
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 3.3,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 33.95,
+   "end": 37.25
+  }
+ ],
+ "turn_time": 31.15,
+ "drop_at": 31.15,
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "opener",
+     "atlag": 31.1,
+     "kontraszt": 123.0
+    },
+    {
+     "shot": "punch",
+     "atlag": 44.5,
+     "kontraszt": 176.0
+    },
+    {
+     "shot": "question",
+     "atlag": 47.0,
+     "kontraszt": 191.0
+    },
+    {
+     "shot": "2006",
+     "atlag": 70.0,
+     "kontraszt": 176.0
+    },
+    {
+     "shot": "later",
+     "atlag": 51.9,
+     "kontraszt": 165.0
+    },
+    {
+     "shot": "looked up",
+     "atlag": 85.6,
+     "kontraszt": 179.0
+    },
+    {
+     "shot": "empty_platform",
+     "atlag": 73.3,
+     "kontraszt": 121.0
+    },
+    {
+     "shot": "hours back",
+     "atlag": 49.6,
+     "kontraszt": 186.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 65.8,
+     "kontraszt": 162.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 44.1,
+     "kontraszt": 170.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.77,
+    "moving_frames": 0.985,
+    "longest_still_s": 0.0,
+    "hard_cuts": 59
+   },
+   "hang": {
+    "lufs": -15.1,
+    "lra": 3.4,
+    "peak": -1.5,
+    "silences": []
+   },
+   "hossz": 37.27
+  }
+ },
+ "key": "2026-12-23-2",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-23T14:36:26",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v1.mp4",
+ "video_sha": "3d4fe09bfc318befe17fc6b86f352cc15f2242c2",
+ "save_sha": "c2e4a424a538d11c58a9b736550e3ac7c2ac0df2",
+ "platform_text": {
+  "youtube": "Grandpa missed eleven years of his daughter looking at a screen. One look up, and she was leaving. When did you last look up? What would you plan for this weekend?\n\n#grandpaknows #dadanddaughter #phoneaddiction #screentime #fyp",
+  "tiktok": "How long since you looked up, kid? When did you last do this?\n\n#phoneaddiction #screentime #grandpaknows #dadanddaughter #fyp",
+  "facebook": "How long since you looked up, kid?\n\nGrandpa missed eleven years of his daughter looking at a screen. One look up, and she was leaving. When did you last look up?\n\nWhen did you last do this?\n\n#phoneaddiction #screentime #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.1-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-23T14:37:58",
+ "when": "2026-12-28T19:23:00"
 }

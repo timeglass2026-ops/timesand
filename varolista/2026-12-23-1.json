@@ -2317,5 +2317,250 @@
    "note": "Az első változatot 6,2 ponttal visszaküldte: eltűnt a labda az elkapásnál, gyenge volt a nyitás, kihűlt a fény az ölelésnél; mindet kijavítottuk."
   }
  },
- "elsobbseg": true
+ "elsobbseg": true,
+ "duration": 36.7,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "opener",
+   "set": "den",
+   "dur": 2.1,
+   "words": 4,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 2.87,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.1,
+   "end": 4.97
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 2.79,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 4.97,
+   "end": 7.76
+  },
+  {
+   "type": "film",
+   "name": "empty_bed",
+   "set": "hospital",
+   "dur": 3.6,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 7.76,
+   "end": 11.36
+  },
+  {
+   "type": "film",
+   "name": "throw",
+   "set": "park",
+   "dur": 2.9,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.36,
+   "end": 14.26
+  },
+  {
+   "type": "film",
+   "name": "neighbors",
+   "set": "street",
+   "dur": 2.84,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 14.26,
+   "end": 17.1
+  },
+  {
+   "type": "film",
+   "name": "one_light",
+   "set": "park",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 17.1,
+   "end": 20.1
+  },
+  {
+   "type": "film",
+   "name": "window",
+   "set": "hospital",
+   "dur": 2.93,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 20.1,
+   "end": 23.03
+  },
+  {
+   "type": "film",
+   "name": "never_dropped",
+   "set": "hospital",
+   "dur": 1.8,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 23.03,
+   "end": 24.83
+  },
+  {
+   "type": "film",
+   "name": "night_32",
+   "set": "park",
+   "dur": 5.59,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 9,
+   "start": 24.83,
+   "end": 30.42
+  },
+  {
+   "type": "film",
+   "name": "her_ball",
+   "set": "den",
+   "dur": 2.22,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 10,
+   "start": 30.42,
+   "end": 32.64
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 4.09,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 11,
+   "start": 32.64,
+   "end": 36.73
+  }
+ ],
+ "turn_time": 26.87,
+ "drop_at": 26.87,
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "opener",
+     "atlag": 32.2,
+     "kontraszt": 119.0
+    },
+    {
+     "shot": "punch",
+     "atlag": 30.4,
+     "kontraszt": 116.0
+    },
+    {
+     "shot": "question",
+     "atlag": 24.1,
+     "kontraszt": 103.0
+    },
+    {
+     "shot": "empty_bed",
+     "atlag": 62.2,
+     "kontraszt": 141.0
+    },
+    {
+     "shot": "throw",
+     "atlag": 27.4,
+     "kontraszt": 94.0
+    },
+    {
+     "shot": "neighbors",
+     "atlag": 39.3,
+     "kontraszt": 103.0
+    },
+    {
+     "shot": "one_light",
+     "atlag": 47.5,
+     "kontraszt": 159.5
+    },
+    {
+     "shot": "window",
+     "atlag": 99.5,
+     "kontraszt": 132.0
+    },
+    {
+     "shot": "never_dropped",
+     "atlag": 113.8,
+     "kontraszt": 154.5
+    },
+    {
+     "shot": "night_32",
+     "atlag": 72.5,
+     "kontraszt": 175.5
+    },
+    {
+     "shot": "her_ball",
+     "atlag": 45.7,
+     "kontraszt": 136.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 42.8,
+     "kontraszt": 124.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 4.313,
+    "moving_frames": 0.987,
+    "longest_still_s": 0.03,
+    "hard_cuts": 67
+   },
+   "hang": {
+    "lufs": -15.0,
+    "lra": 4.5,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 36.73
+  }
+ },
+ "key": "2026-12-23-1",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-23T14:24:53",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v1.mp4",
+ "video_sha": "667ebb4ac36e600b0008faab22b6820a8c0cc51a",
+ "save_sha": "eb73dcbef5db0b24930f5f04c67d5b7a1fd59eed",
+ "platform_text": {
+  "youtube": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhen did you last do this?\n\n#fatherhood #winter #grandpaknows #familystory #dadanddaughter",
+  "tiktok": "31 nights. He threw her ball into the dark. What would you do with that hour?\n\n#dadanddaughter #fatherhood #winter #grandpaknows #fyp",
+  "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.9-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-23T14:26:29",
+ "when": "2026-12-28T15:55:00"
 }
