@@ -6,45 +6,24 @@
  "stills": [],
  "clips": [
   {
-   "name": "s03",
-   "image": "out/s03_3.png",
-   "frames": 57,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The young man hesitates, looks down at the glowing jar and slowly lets it go, his hands sink and his head drops; the merchant pulls the jar greedily towards his chest and grins at it, his moustache twitches. The light swirls inside the jar like golden smoke and moves over their faces. The camera circles slowly around them.",
+   "name": "s07",
+   "image": "out/s07_3.png",
+   "frames": 49,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man at the table slowly lifts his head, looks around at the empty chairs, then lowers his head sadly. The candle flame flickers and its light trembles on the walls, long shadows sway, moonlight and dust drift through the tall windows. The camera pulls back slowly and rises, the hall becomes bigger and emptier.",
    "seed": 1
   },
   {
-   "name": "s05",
-   "image": "out/s05_3.png",
-   "frames": 57,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the faces and clothes stay exactly the same. The little girl laughs and pats the sand castle, the flag flutters, her mother laughs, her long hair and white dress blow in the sea wind, waves roll in and glitter. The huge sun sinks and its light pours down like a stream of golden sparks into the empty glass jar in front, the jar fills up and glows brighter and brighter while the sky gets darker. The camera glides slowly down towards the jar.",
-   "seed": 1
-  },
-  {
-   "name": "s03",
-   "image": "out/s03_3.png",
-   "frames": 57,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The young man hesitates, looks down at the glowing jar and slowly lets it go, his hands sink and his head drops; the merchant pulls the jar greedily towards his chest and grins at it, his moustache twitches. The light swirls inside the jar like golden smoke and moves over their faces. The camera circles slowly around them.",
+   "name": "s07",
+   "image": "out/s07_3.png",
+   "frames": 49,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man at the table slowly lifts his head, looks around at the empty chairs, then lowers his head sadly. The candle flame flickers and its light trembles on the walls, long shadows sway, moonlight and dust drift through the tall windows. The camera pulls back slowly and rises, the hall becomes bigger and emptier.",
    "seed": 2
   },
   {
-   "name": "s05",
-   "image": "out/s05_3.png",
-   "frames": 57,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the faces and clothes stay exactly the same. The little girl laughs and pats the sand castle, the flag flutters, her mother laughs, her long hair and white dress blow in the sea wind, waves roll in and glitter. The huge sun sinks and its light pours down like a stream of golden sparks into the empty glass jar in front, the jar fills up and glows brighter and brighter while the sky gets darker. The camera glides slowly down towards the jar.",
-   "seed": 2
-  },
-  {
-   "name": "s03",
-   "image": "out/s03_3.png",
-   "frames": 57,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The young man hesitates, looks down at the glowing jar and slowly lets it go, his hands sink and his head drops; the merchant pulls the jar greedily towards his chest and grins at it, his moustache twitches. The light swirls inside the jar like golden smoke and moves over their faces. The camera circles slowly around them.",
-   "seed": 3
-  },
-  {
-   "name": "s05",
-   "image": "out/s05_3.png",
-   "frames": 57,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the faces and clothes stay exactly the same. The little girl laughs and pats the sand castle, the flag flutters, her mother laughs, her long hair and white dress blow in the sea wind, waves roll in and glitter. The huge sun sinks and its light pours down like a stream of golden sparks into the empty glass jar in front, the jar fills up and glows brighter and brighter while the sky gets darker. The camera glides slowly down towards the jar.",
+   "name": "s07",
+   "image": "out/s07_3.png",
+   "frames": 49,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man at the table slowly lifts his head, looks around at the empty chairs, then lowers his head sadly. The candle flame flickers and its light trembles on the walls, long shadows sway, moonlight and dust drift through the tall windows. The camera pulls back slowly and rises, the hall becomes bigger and emptier.",
    "seed": 3
   }
  ]
