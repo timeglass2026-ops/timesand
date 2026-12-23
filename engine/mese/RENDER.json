@@ -3,49 +3,28 @@
   480,
   864
  ],
- "stills": [
+ "stills": [],
+ "clips": [
   {
    "name": "s07",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Eye-level view along a very long dark dining table: at the far end, behind the table, the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits on a tall chair facing the viewer, his chest and head above the table edge, sad, looking down, hands on the table beside an empty plate. Between him and the viewer the long empty table with one burning candle, rows of empty tall chairs on the left and on the right side. Dark mansion hall, tall windows with blue moonlight behind him.",
-   "seeds": [
-    5,
-    6
-   ]
-  },
-  {
-   "name": "s07b",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Medium shot: the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits at a dark dining table, elbow on the table, head resting on his fist, sad eyes looking down at one burning candle in front of him. Behind him a long row of empty tall chairs disappears into the darkness of a huge mansion hall, blue moonlight through tall windows.",
-   "seeds": [
-    5,
-    6
-   ]
+   "image": "out/s07b_7.png",
+   "frames": 49,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man slowly breathes out, his shoulders sink, he lifts his sad eyes from the candle, looks around and lowers them again, a tear runs down his cheek. The candle flame bends and flickers with his breath, its warm light trembles on his face, thin smoke rises, moonlight and dust drift through the tall windows, long shadows sway over the empty chairs. The camera slowly pulls back.",
+   "seed": 1
   },
   {
    "name": "s07",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Eye-level view along a very long dark dining table: at the far end, behind the table, the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits on a tall chair facing the viewer, his chest and head above the table edge, sad, looking down, hands on the table beside an empty plate. Between him and the viewer the long empty table with one burning candle, rows of empty tall chairs on the left and on the right side. Dark mansion hall, tall windows with blue moonlight behind him.",
-   "seeds": [
-    7
-   ]
+   "image": "out/s07b_7.png",
+   "frames": 49,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man slowly breathes out, his shoulders sink, he lifts his sad eyes from the candle, looks around and lowers them again, a tear runs down his cheek. The candle flame bends and flickers with his breath, its warm light trembles on his face, thin smoke rises, moonlight and dust drift through the tall windows, long shadows sway over the empty chairs. The camera slowly pulls back.",
+   "seed": 2
   },
   {
-   "name": "s07b",
-   "refs": [
-    "Y.jpg"
-   ],
-   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Medium shot: the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits at a dark dining table, elbow on the table, head resting on his fist, sad eyes looking down at one burning candle in front of him. Behind him a long row of empty tall chairs disappears into the darkness of a huge mansion hall, blue moonlight through tall windows.",
-   "seeds": [
-    7
-   ]
+   "name": "s07",
+   "image": "out/s07b_7.png",
+   "frames": 49,
+   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man slowly breathes out, his shoulders sink, he lifts his sad eyes from the candle, looks around and lowers them again, a tear runs down his cheek. The candle flame bends and flickers with his breath, its warm light trembles on his face, thin smoke rises, moonlight and dust drift through the tall windows, long shadows sway over the empty chairs. The camera slowly pulls back.",
+   "seed": 3
   }
- ],
- "clips": []
+ ]
 }
