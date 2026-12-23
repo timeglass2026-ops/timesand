@@ -326,13 +326,11 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
   stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
   Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
-- **BLEEPED OPENER in EVERY video** (owner 2026-12-11, replaces "never in the first seconds"): the video starts with
-  Grandpa snapping a funny line with ONE swear word, BLEEPED in the audio and masked on screen. Top level
-  `"opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}`
-  (max 13 words besides `word`, about 3 s, leads into the story's topic; `word` masked; NO swear word in `pre`/`post`
-  because those are voiced). Leave it out and `ismetles.rotate_opener` picks one of the 30 lines in `engine/nyito.py`
-  that was not used in the last 8 videos. Never any swear word (masked or not) in the title, caption, hashtags or
-  thumbnail. Other swearing stays masked in `say` bubbles only, at most 2 per video.
+- **NO SWEARING AT THE START ANY MORE** (owner 2026-12-23: "nem kell a csúnya beszéd az elejére"; replaces the
+  2026-12-11 bleeped opener). Do NOT write `"opener"`; the engine no longer adds a bleeped line (`engine/nyito.py`
+  ENABLED = False) and minoseg rejects an `"opener"` object. The first shot is the story's own punch line, clean,
+  attention-grabbing: a number, a shocking fact or a question (0k). No swear word (masked or not) in the first shots,
+  the title, caption, hashtags or thumbnail. Elsewhere at most one masked swear in a `say` bubble, only if it truly fits.
 
 ### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
 Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
@@ -420,10 +418,9 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
 
 ### 0k. HOOK ORDER: PUNCH FIRST, THEN THE QUESTION, "WHAT IF" FIRST (owner 2026-12-11: "start with something punchy like the swearing, then ask this attention-grabbing question, but What if should be first")
-- **Every video opens in this order:** (1) the punch: Grandpa's short bleeped opener line (the rotating bleeped
-  openers from the new Grandpa voice work, PR #39, once merged; until then a blunt line without swearing) ->
+- **Every video opens in this order:** (1) the punch: Grandpa's short, CLEAN, blunt line, no swearing (owner
+  2026-12-23: no bleeped opener any more) ->
   (2) right after it, within the first 3 s, ONE curiosity question in the second person -> (3) the story.
-  This owner rule overrides "never in the hook scene" in 0f for the bleeped opener only; titles and captions stay clean.
 - **Question openers, in priority order.** "What if" is the first choice and the most used, about every second video.
   The others rotate, and none repeats in 3 videos in a row:
   1. **What if ...?** - "What if every minute on your phone cost you $1?"

@@ -24,6 +24,9 @@ import legend as LEGEND
 
 W, H, FLOOR = M.W, M.H, M.FLOOR
 TYPES = ("opener",)
+# owner 2026-12-23: "nem kell a csúnya beszéd az elejére" - NO swear opener any more. Off = no opener is added by
+# any engine and every script's "opener" is ignored. The 30 lines stay here only for the record.
+ENABLED = False
 FORMATS = ("film", "rope", "mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "ages")   # the new-graphics formats
 RED = (0.93, 0.18, 0.2)
 
@@ -227,7 +230,7 @@ def sfx_events(scene, dur, first=False, voiced=True):
 def film_opener(spec):
     """{"op", "text", "beep_est", "shot"} for a 9:16 film, or None ("opener": false)."""
     op = spec.get("opener")
-    if op is False:
+    if op is False or not ENABLED:
         return None
     if not isinstance(op, dict) or not op.get("word"):
         op = pick(spec, name=str(spec.get("title", "")))

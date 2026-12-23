@@ -568,7 +568,16 @@ def opener_problems(v):
     import re as _re
     out = []
     op = v.get("script", {}).get("opener")
-    if isinstance(op, dict):
+    try:
+        import sys as _s, os as _o
+        _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "..", "engine"))
+        import nyito as _ny
+        _on = _ny.ENABLED
+    except ImportError:
+        _on = False
+    if isinstance(op, dict) and not _on:
+        out.append('opener: owner 2026-12-23 "no swearing at the start" - leave "opener" out (no bleeped line any more)')
+    elif isinstance(op, dict):
         if not op.get("word") or "*" not in op["word"]:
             out.append('opener: "word" must be the masked swear word (sh*t, f*ck, d*mn, h*ll)')
         if _re.search(r"\b(shit\w*|damn\w*|fuck\w*|bitch\w*|hell|crap|ass|piss\w*|bullshit)\b", op.get("pre", "") + " " + op.get("post", ""), _re.I):
