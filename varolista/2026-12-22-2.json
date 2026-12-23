@@ -900,146 +900,206 @@
     "tail": 1.0
    }
   ],
-  "opener": {
-   "pre": "Holy",
-   "word": "cr*p.",
-   "post": "Eight hours of screen time? Eight?!",
-   "kind": "time"
-  }
+  "opener": false
  },
- "duration": 40.6,
+ "duration": 37.0,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 3.93,
-   "words": 8,
+   "dur": 3.82,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.93
+   "end": 3.82
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 3.58,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 3.93,
-   "end": 7.51
-  },
-  {
-   "type": "film",
+   "name": "question",
    "set": "den",
    "dur": 3.28,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 7.51,
-   "end": 10.79
+   "i": 1,
+   "start": 3.82,
+   "end": 7.1
   },
   {
    "type": "film",
+   "name": "ride",
    "set": "car",
    "dur": 5.8,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 10.79,
-   "end": 16.59
+   "i": 2,
+   "start": 7.1,
+   "end": 12.9
   },
   {
    "type": "film",
+   "name": "window",
    "set": "car",
    "dur": 3.43,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 16.59,
-   "end": 20.02
+   "i": 3,
+   "start": 12.9,
+   "end": 16.33
   },
   {
    "type": "film",
+   "name": "platform",
    "set": "station",
    "dur": 3.7,
    "words": 10,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 20.02,
-   "end": 23.72
+   "i": 4,
+   "start": 16.33,
+   "end": 20.03
   },
   {
    "type": "film",
+   "name": "empty seat",
    "set": "car",
    "dur": 2.8,
    "words": 0,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 23.72,
-   "end": 26.52
+   "i": 5,
+   "start": 20.03,
+   "end": 22.83
   },
   {
    "type": "film",
+   "name": "glove box",
    "set": "car",
    "dur": 4.16,
    "words": 10,
    "hook": false,
    "turn": true,
-   "i": 7,
-   "start": 26.52,
-   "end": 30.68
+   "i": 6,
+   "start": 22.83,
+   "end": 26.99
   },
   {
    "type": "film",
+   "name": "minutes",
    "set": "den",
    "dur": 5.86,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 30.68,
-   "end": 36.54
+   "i": 7,
+   "start": 26.99,
+   "end": 32.85
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 4.11,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 36.54,
-   "end": 40.65
+   "i": 8,
+   "start": 32.85,
+   "end": 36.96
   }
  ],
- "turn_time": 26.72,
- "drop_at": 26.72,
+ "turn_time": 23.03,
+ "drop_at": 23.03,
  "key": "2026-12-22-2",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "approved",
  "created": "2026-12-23T00:21:30",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v1.mp4",
- "video_sha": "eeef28e1c346f86179164ee97a1e867a7d208dcd",
- "save_sha": "4f2fb83b87c7ac5c321ad68ca41f5be2f8010449",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v2.mp4",
+ "video_sha": "581d7a3b713744c5324a6d965fd76e54335afd1e",
+ "save_sha": "e3fee47cb69e6e162203229d21a1595c2ccfd6cc",
  "platform_text": {
   "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
   "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
   "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.7-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T14:54:02",
- "when": "2026-12-27T19:34:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-27T19:34:00"
+ "updated": "2026-12-23T16:47:41",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "operator": [
+    "window: too dark on a phone (brightest areas 58/255)",
+    "empty seat: too dark on a phone (brightest areas 56/255)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 41.5,
+     "kontraszt": 171.0
+    },
+    {
+     "shot": "question",
+     "atlag": 46.6,
+     "kontraszt": 193.0
+    },
+    {
+     "shot": "ride",
+     "atlag": 69.5,
+     "kontraszt": 109.0
+    },
+    {
+     "shot": "window",
+     "atlag": 29.1,
+     "kontraszt": 50.0
+    },
+    {
+     "shot": "platform",
+     "atlag": 113.7,
+     "kontraszt": 189.0
+    },
+    {
+     "shot": "empty seat",
+     "atlag": 32.3,
+     "kontraszt": 50.5
+    },
+    {
+     "shot": "glove box",
+     "atlag": 105.9,
+     "kontraszt": 161.0
+    },
+    {
+     "shot": "minutes",
+     "atlag": 54.8,
+     "kontraszt": 224.5
+    },
+    {
+     "shot": "kicker",
+     "atlag": 42.9,
+     "kontraszt": 173.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.851,
+    "moving_frames": 0.997,
+    "longest_still_s": 0.0,
+    "hard_cuts": 52
+   },
+   "hang": {
+    "lufs": -14.8,
+    "lra": 3.8,
+    "peak": -1.5,
+    "silences": []
+   },
+   "hossz": 36.97
+  }
  },
- "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
+ "when": "2026-12-27T19:34:00"
 }

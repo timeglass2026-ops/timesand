@@ -703,125 +703,167 @@
     ]
    }
   ],
-  "opener": {
-   "pre": "What the",
-   "word": "h*ll",
-   "post": "are you saving for? 'Later'? Later's a liar.",
-   "kind": "money"
-  }
+  "opener": false
  },
- "duration": 31.5,
+ "duration": 26.9,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 4.76,
-   "words": 11,
+   "dur": 3.1,
+   "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.76
+   "end": 3.1
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 2.86,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 4.76,
-   "end": 7.62
-  },
-  {
-   "type": "film",
+   "name": "same start",
    "set": "den",
    "dur": 3.1,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 7.62,
-   "end": 10.72
+   "i": 1,
+   "start": 3.1,
+   "end": 6.2
   },
   {
    "type": "film",
+   "name": "frankie's cars",
    "set": "street",
    "dur": 5.22,
    "words": 11,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 10.72,
-   "end": 15.94
+   "i": 2,
+   "start": 6.2,
+   "end": 11.42
   },
   {
    "type": "film",
+   "name": "my diner",
    "set": "diner",
    "dur": 4.56,
    "words": 11,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 15.94,
-   "end": 20.5
+   "i": 3,
+   "start": 11.42,
+   "end": 15.98
   },
   {
    "type": "film",
+   "name": "the climb",
    "set": "stairs",
    "dur": 3.4,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 20.5,
-   "end": 23.9
+   "i": 4,
+   "start": 15.98,
+   "end": 19.38
   },
   {
    "type": "film",
+   "name": "the turn",
    "set": "rooftop",
    "dur": 2.44,
    "words": 7,
    "hook": false,
    "turn": true,
-   "i": 6,
-   "start": 23.9,
-   "end": 26.34
+   "i": 5,
+   "start": 19.38,
+   "end": 21.82
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 5.12,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 26.34,
-   "end": 31.46
+   "i": 6,
+   "start": 21.82,
+   "end": 26.94
   }
  ],
- "turn_time": 23.9,
- "drop_at": 23.9,
+ "turn_time": 19.38,
+ "drop_at": 19.38,
  "key": "2026-12-21-8",
- "version": 4,
- "status": "rerender",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-21T04:03:23",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v4.mp4",
- "video_sha": "919f186066e87f141daa4b2fb7910b6161634661",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v5.mp4",
+ "video_sha": "72d79b0861d902ceb04735d93c047104a6e7a048",
  "platform_text": {
   "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
   "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T14:54:02",
- "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "f5f68f140eb87fcab99d14390494e652687dac84",
- "when": "2026-12-26T15:58:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-26T15:58:00"
+ "updated": "2026-12-23T16:24:30",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "save_sha": "69e6bfad88ec58c094a22859f4b68116671e4f43",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 50.7,
+     "kontraszt": 173.0
+    },
+    {
+     "shot": "same start",
+     "atlag": 58.4,
+     "kontraszt": 195.0
+    },
+    {
+     "shot": "frankie's cars",
+     "atlag": 71.0,
+     "kontraszt": 195.0
+    },
+    {
+     "shot": "my diner",
+     "atlag": 86.6,
+     "kontraszt": 207.0
+    },
+    {
+     "shot": "the climb",
+     "atlag": 54.7,
+     "kontraszt": 127.0
+    },
+    {
+     "shot": "the turn",
+     "atlag": 178.1,
+     "kontraszt": 168.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 61.7,
+     "kontraszt": 173.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 5.505,
+    "moving_frames": 0.993,
+    "longest_still_s": 0.0,
+    "hard_cuts": 95
+   },
+   "hang": {
+    "lufs": -14.4,
+    "lra": 3.4,
+    "peak": -1.1,
+    "silences": []
+   },
+   "hossz": 26.93
+  }
  },
- "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
+ "when": "2026-12-27T12:36:00"
 }

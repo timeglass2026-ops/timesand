@@ -904,146 +904,210 @@
   ],
   "format": "film",
   "title": "Same pay. Two dads. Whose son still visits?",
-  "opener": {
-   "pre": "Ah,",
-   "word": "sh*t,",
-   "post": "you again? Good. Sit. This one matters.",
-   "kind": "any"
-  }
+  "opener": false
  },
- "duration": 38.9,
+ "duration": 35.0,
  "timeline": [
   {
    "type": "film",
-   "set": "den",
-   "dur": 4.13,
-   "words": 9,
+   "name": "punch",
+   "set": "bar",
+   "dur": 3.38,
+   "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.13
+   "end": 3.38
   },
   {
    "type": "film",
-   "set": "bar",
-   "dur": 3.14,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 4.13,
-   "end": 7.27
-  },
-  {
-   "type": "film",
+   "name": "question",
    "set": "bar",
    "dur": 2.54,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 7.27,
-   "end": 9.81
+   "i": 1,
+   "start": 3.38,
+   "end": 5.92
   },
   {
    "type": "film",
+   "name": "cadillac",
    "set": "lot",
    "dur": 4.51,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 9.81,
-   "end": 14.32
+   "i": 2,
+   "start": 5.92,
+   "end": 10.43
   },
   {
    "type": "film",
+   "name": "tony saturdays",
    "set": "office",
    "dur": 3.16,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 14.32,
-   "end": 17.48
+   "i": 3,
+   "start": 10.43,
+   "end": 13.59
   },
   {
    "type": "film",
+   "name": "my saturdays",
    "set": "apartment",
    "dur": 2.83,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 17.48,
-   "end": 20.31
+   "i": 4,
+   "start": 13.59,
+   "end": 16.42
   },
   {
    "type": "film",
+   "name": "alone",
    "set": "lot",
    "dur": 5.48,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 20.31,
-   "end": 25.79
+   "i": 5,
+   "start": 16.42,
+   "end": 21.9
   },
   {
    "type": "film",
+   "name": "my son",
    "set": "bar",
    "dur": 7.12,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 25.79,
-   "end": 32.91
+   "i": 6,
+   "start": 21.9,
+   "end": 29.02
   },
   {
    "type": "film",
+   "name": "turn",
    "set": "bar",
    "dur": 3.0,
    "words": 6,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 32.91,
-   "end": 35.91
+   "i": 7,
+   "start": 29.02,
+   "end": 32.02
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "bar",
    "dur": 2.99,
    "words": 3,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 35.91,
-   "end": 38.9
+   "i": 8,
+   "start": 32.02,
+   "end": 35.01
   }
  ],
- "turn_time": 33.11,
- "drop_at": 33.11,
+ "turn_time": 29.22,
+ "drop_at": 29.22,
  "key": "2026-12-22-1",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "approved",
  "created": "2026-12-23T00:04:10",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v1.mp4",
- "save_sha": "700c05670feec902291391b535d5f33fb60b2f9a",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v2.mp4",
+ "save_sha": "1dfca08baa67241c238d77e459d4e2269c4cdccd",
  "platform_text": {
   "youtube": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\n#fatherhood #grandpaknows #twolives #saturdays #family #dads",
   "tiktok": "Same pay. Two dads. Whose son still visits? Who would you call tonight?\n\n#dads #fatherhood #grandpaknows #twolives #fyp",
   "facebook": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\nWho would you call tonight?\n\n#dads #fatherhood #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:33.1-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T14:54:02",
- "when": "2026-12-27T16:09:00",
- "video_sha": "ba4d5a6d09f7f6764394916467beb0488fc3e670",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-27T16:09:00"
+ "updated": "2026-12-23T16:35:40",
+ "video_sha": "4966d22880f4f8bba32321983f69f0b2d2858599",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "my son: 7.1 s long, cut into it"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 44.2,
+     "kontraszt": 182.0
+    },
+    {
+     "shot": "question",
+     "atlag": 34.6,
+     "kontraszt": 161.0
+    },
+    {
+     "shot": "cadillac",
+     "atlag": 88.3,
+     "kontraszt": 144.0
+    },
+    {
+     "shot": "tony saturdays",
+     "atlag": 47.8,
+     "kontraszt": 146.0
+    },
+    {
+     "shot": "my saturdays",
+     "atlag": 54.3,
+     "kontraszt": 205.0
+    },
+    {
+     "shot": "alone",
+     "atlag": 48.2,
+     "kontraszt": 178.0
+    },
+    {
+     "shot": "my son",
+     "atlag": 34.2,
+     "kontraszt": 149.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 64.5,
+     "kontraszt": 157.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 40.4,
+     "kontraszt": 166.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 4.011,
+    "moving_frames": 0.997,
+    "longest_still_s": 0.0,
+    "hard_cuts": 51
+   },
+   "hang": {
+    "lufs": -14.7,
+    "lra": 3.4,
+    "peak": -1.4,
+    "silences": [
+     [
+      33.9,
+      1.1
+     ]
+    ]
+   },
+   "hossz": 35.03
+  }
  },
- "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
+ "when": "2026-12-27T16:09:00"
 }

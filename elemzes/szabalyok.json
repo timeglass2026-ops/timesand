@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23 14:27 UTC",
- "based_on": 29,
+ "updated": "2026-12-23 21:05 UTC",
+ "based_on": 31,
  "min_views": 300,
  "kind_weights": {
   "long": 0.088,
-  "short": 0.11,
-  "compare": 0.276,
-  "ages": 0.023,
+  "short": 0.104,
+  "compare": 0.26,
+  "ages": 0.022,
   "legend": 0.088,
-  "drama": 0.111,
-  "film": 0.18,
-  "rope": 0.124
+  "drama": 0.105,
+  "film": 0.217,
+  "rope": 0.117
  },
  "max_seconds": {
   "long": 47,
@@ -18,7 +18,7 @@
   "compare": 24,
   "legend": 30,
   "drama": 30,
-  "film": 21,
+  "film": 22,
   "rope": 20
  },
  "cut_scene_types": [],
@@ -35,8 +35,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 47,
-   "views": 33270,
+   "videos": 48,
+   "views": 33706,
    "times_et": [
     "12:30",
     "16:00",
@@ -88,7 +88,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Four people, four screens': átlag 37% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'Four people, four screens': átlag 36% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -221,6 +221,14 @@
     {
      "kind": "adat",
      "text": "'What if your price is 8 hours a day?': átlag 54% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you opened a coffee shop?': átlag 57% végignézve, vagyis kb. 19 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you opened a car dealership?': átlag 57% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",

@@ -637,125 +637,167 @@
     }
    }
   ],
-  "opener": {
-   "pre": "Your boss doesn't give a",
-   "word": "d*mn",
-   "post": "about you. Your kids do.",
-   "kind": "time"
-  }
+  "opener": false
  },
- "duration": 31.9,
+ "duration": 28.0,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 4.16,
-   "words": 11,
+   "dur": 3.77,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.16
+   "end": 3.77
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 3.53,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 4.16,
-   "end": 7.69
-  },
-  {
-   "type": "film",
+   "name": "question",
    "set": "den",
    "dur": 2.17,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 7.69,
-   "end": 9.86
+   "i": 1,
+   "start": 3.77,
+   "end": 5.94
   },
   {
    "type": "film",
+   "name": "busy",
    "set": "car",
    "dur": 4.8,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 9.86,
-   "end": 14.66
+   "i": 2,
+   "start": 5.94,
+   "end": 10.74
   },
   {
    "type": "film",
+   "name": "she waits",
    "set": "home",
    "dur": 4.9,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 14.66,
-   "end": 19.56
+   "i": 3,
+   "start": 10.74,
+   "end": 15.64
   },
   {
    "type": "film",
+   "name": "flatline",
    "set": "hospital",
    "dur": 3.4,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 19.56,
-   "end": 22.96
+   "i": 4,
+   "start": 15.64,
+   "end": 19.04
   },
   {
    "type": "film",
+   "name": "the grave",
    "set": "cemetery",
    "dur": 3.52,
    "words": 9,
    "hook": false,
    "turn": true,
-   "i": 6,
-   "start": 22.96,
-   "end": 26.48
+   "i": 5,
+   "start": 19.04,
+   "end": 22.56
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 5.44,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 26.48,
-   "end": 31.92
+   "i": 6,
+   "start": 22.56,
+   "end": 28.0
   }
  ],
- "turn_time": 22.96,
- "drop_at": 22.96,
+ "turn_time": 19.04,
+ "drop_at": 19.04,
  "key": "2026-12-21-7",
- "version": 4,
- "status": "rerender",
+ "version": 5,
+ "status": "approved",
  "created": "2026-12-21T03:59:08",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v4.mp4",
- "video_sha": "6498e2d69d9d1d6b56096998dc37737d71181149",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v5.mp4",
+ "video_sha": "db1e5acc6b51c6523b9587aced5e3074ed815162",
  "platform_text": {
   "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
   "tiktok": "How many Sunday calls does your mom have left? Who is waiting for you to look up?\n\n#mom #callyourmom #regret #grandpaknows #fyp",
   "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T14:54:02",
- "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "ab227ef6825606b04b3ee8087af1b8612296e5fc",
- "when": "2026-12-24T16:10:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-24T16:10:00"
+ "updated": "2026-12-23T16:15:42",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "save_sha": "17c8f4af1ff5a8295064220a25bd55590119213f",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 41.9,
+     "kontraszt": 181.5
+    },
+    {
+     "shot": "question",
+     "atlag": 38.9,
+     "kontraszt": 154.0
+    },
+    {
+     "shot": "busy",
+     "atlag": 61.9,
+     "kontraszt": 156.0
+    },
+    {
+     "shot": "she waits",
+     "atlag": 62.3,
+     "kontraszt": 141.0
+    },
+    {
+     "shot": "flatline",
+     "atlag": 100.4,
+     "kontraszt": 136.0
+    },
+    {
+     "shot": "the grave",
+     "atlag": 148.7,
+     "kontraszt": 189.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 48.3,
+     "kontraszt": 181.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.298,
+    "moving_frames": 0.985,
+    "longest_still_s": 0.0,
+    "hard_cuts": 46
+   },
+   "hang": {
+    "lufs": -14.8,
+    "lra": 2.9,
+    "peak": -1.5,
+    "silences": []
+   },
+   "hossz": 28.0
+  }
  },
- "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
+ "when": "2026-12-26T19:18:00"
 }
