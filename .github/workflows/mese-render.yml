@@ -1,7 +1,7 @@
 name: Mesefilm renderelése
 
-# Measures how fast GitHub's machines run the picture mover (engine/mese). Starts only when engine/mese/RENDER.json
-# changes on this branch, or by hand. No secrets, nothing is published.
+# Draws the stills and moves the shots of one film (engine/mese/gen) on many machines at once with free open models.
+# Starts only when the order engine/mese/RENDER.json changes on this branch, or by hand. No secrets, nothing is published.
 on:
   push:
     branches: ["claude/project-thread-jyps2d"]
@@ -9,28 +9,53 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: mese-render
   cancel-in-progress: true
 
 jobs:
-  meres:
+  resz:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
     steps:
-      - run: |
-          lscpu | grep "Model name"; nproc; free -g | sed -n 2p; df -h / | tail -1; grep -o "amx_bf16\|avx512_bf16\|avx512f" /proc/cpuinfo | sort -u | tr '\n' ' '
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          python - <<'P'
-          import torch,time
-          for d in (torch.bfloat16, torch.float32):
-              l=torch.nn.Linear(3072,14336,dtype=d); x=torch.randn(4000,3072,dtype=d)
-              with torch.no_grad():
-                  l(x); t=time.time(); [l(x) for _ in range(3)]; print("SPEED",d,round(3*2*4000*3072*14336/(time.time()-t)/1e12,2),"TFLOPS",flush=True)
-          P
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine/mese
+      - name: Gép ellenőrzése
+        run: grep -q avx512_bf16 /proc/cpuinfo || { echo "Lassú gép, újraindítás kell"; exit 1; }
+      - name: Munka
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate safetensors ftfy sentencepiece pillow huggingface_hub
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python engine/mese/gen/munka.py ${{ matrix.part }} out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resz-${{ matrix.part }}
+          path: out/
+          if-no-files-found: ignore
+          overwrite: true
+          retention-days: 3
+
+  gyujtes:
+    needs: resz
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine/mese
+      - uses: actions/download-artifact@v4
+        with:
+          path: engine/mese/gen/out
+          merge-multiple: true
+      - name: Részletek mentése erre az ágra
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f engine/mese/gen/out && git commit -qm "Shots of the sample film (working files)" && git pull -q --rebase && git push -q

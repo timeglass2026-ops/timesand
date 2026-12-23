@@ -1,0 +1,19 @@
+"""One machine's job of engine/mese/RENDER.json: python munka.py INDEX OUT_DIR
+{"stills": [{name, refs, prompt, seeds}], "clips": [{name, image, prompt, frames, seed}], "size": [w, h]}"""
+import json
+import os
+import subprocess
+import sys
+
+H = os.path.dirname(os.path.abspath(__file__)); J = json.load(open(os.path.join(H, "..", "RENDER.json"))); i, out = int(sys.argv[1]), os.path.abspath(sys.argv[2]); os.makedirs(out, exist_ok=True)
+jobs = [("s", q) for q in J.get("stills", [])] + [("c", q) for q in J.get("clips", [])]
+if i < len(jobs):
+    from huggingface_hub import snapshot_download
+    kind, q = jobs[i]; run = lambda a, **k: subprocess.run([sys.executable] + a, check=True, **k)
+    if kind == "s":
+        os.environ["KLEIN"] = snapshot_download("black-forest-labs/FLUX.2-klein-4B", ignore_patterns=["flux-2-klein-4b.safetensors", "*.jpg", "*.png"])
+        run([H + "/rajzolo.py", out + "/", "576", "1024"] + [str(s) for s in q["seeds"]], input=(q["name"] + "|" + ",".join(os.path.join(H, r) for r in q["refs"]) + "|" + q["prompt"] + "\n").encode())
+    else:
+        os.environ["WAN"] = snapshot_download("FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers", ignore_patterns=["*.mp4", "*.png"]); t = "/tmp/clip"; os.makedirs(t, exist_ok=True); q["image"] = os.path.join(H, q["image"]); json.dump([q], open(t + "/j.json", "w"))
+        run([H + "/mozgato.py", t + "/j.json", t] + [str(v) for v in J.get("size", [480, 864])])
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "24", "-i", f"{t}/{q['name']}/%04d.png", "-c:v", "libx264", "-crf", "10", "-preset", "slow", "-pix_fmt", "yuv444p", f"{out}/{q['name']}_{q.get('seed', 1)}.mp4"], check=True)
