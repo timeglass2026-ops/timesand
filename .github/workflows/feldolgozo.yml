@@ -16,7 +16,7 @@ concurrency:
 jobs:
   feldolgozo:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120   # the lifelike voice adds ~10 min per narrated film on the runner (2026-12-23)
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       HAS_ELEVENLABS: ${{ secrets.ELEVENLABS_API_KEY != '' }}
