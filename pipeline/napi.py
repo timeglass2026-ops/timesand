@@ -401,10 +401,21 @@ def day_slots(day):
     return sorted(set(out))
 
 
+def held_slot(it):
+    """The slot a video being re-made keeps (mark_refresh keep_slot): it is still booked while it renders."""
+    if it.get("status") == "rerender":
+        return (it.get("keep_slot") or {}).get("when")
+    return None
+
+
+def booked_whens():
+    out = [i["when"] for i in items() if i.get("status") in ("approved", "posted") and i.get("when")]
+    return out + [w for w in (held_slot(i) for i in items()) if w]
+
+
 def next_slot():
     n = now()
-    used = [dt.datetime.strptime(i["when"], "%Y-%m-%dT%H:%M:%S") for i in items()
-            if i.get("status") in ("approved", "posted") and i.get("when")]
+    used = [dt.datetime.strptime(w, "%Y-%m-%dT%H:%M:%S") for w in booked_whens()]
     for day in range(0, 30):
         d = n + dt.timedelta(days=day)
         for sl in day_slots(d.strftime("%Y-%m-%d")):
@@ -825,7 +836,7 @@ def sync_latest():
 def fix_double_bookings():
     """Two approved videos on the same slot would go out together and leave another slot empty.
     The one approved first keeps the slot, the others get the next free one."""
-    seen = set()
+    seen = {w for w in (held_slot(i) for i in items()) if w}   # 2026-12-23: a re-made video keeps its slot
     for it in sorted((i for i in items() if i.get("status") == "approved" and i.get("when")),
                      key=lambda i: (i["when"], i.get("updated", ""), i["key"])):
         if it["when"] not in seen:
