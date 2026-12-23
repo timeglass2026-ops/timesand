@@ -899,6 +899,142 @@
     ],
     "tail": 1.0
    }
-  ]
- }
+  ],
+  "opener": {
+   "pre": "Holy",
+   "word": "cr*p.",
+   "post": "Eight hours of screen time? Eight?!",
+   "kind": "time"
+  }
+ },
+ "duration": 40.6,
+ "timeline": [
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.93,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.93
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.58,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.93,
+   "end": 7.51
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 3.28,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.51,
+   "end": 10.79
+  },
+  {
+   "type": "film",
+   "set": "car",
+   "dur": 5.8,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.79,
+   "end": 16.59
+  },
+  {
+   "type": "film",
+   "set": "car",
+   "dur": 3.43,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 16.59,
+   "end": 20.02
+  },
+  {
+   "type": "film",
+   "set": "station",
+   "dur": 3.7,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 20.02,
+   "end": 23.72
+  },
+  {
+   "type": "film",
+   "set": "car",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 23.72,
+   "end": 26.52
+  },
+  {
+   "type": "film",
+   "set": "car",
+   "dur": 4.16,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 26.52,
+   "end": 30.68
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 5.86,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 30.68,
+   "end": 36.54
+  },
+  {
+   "type": "film",
+   "set": "den",
+   "dur": 4.11,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 36.54,
+   "end": 40.65
+  }
+ ],
+ "turn_time": 26.72,
+ "drop_at": 26.72,
+ "key": "2026-12-22-2",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-23T00:21:30",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v1.mp4",
+ "video_sha": "eeef28e1c346f86179164ee97a1e867a7d208dcd",
+ "save_sha": "4f2fb83b87c7ac5c321ad68ca41f5be2f8010449",
+ "platform_text": {
+  "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
+  "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
+  "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.7-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-23T00:23:30",
+ "when": "2026-12-27T19:34:00"
 }
