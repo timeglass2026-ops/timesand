@@ -1157,141 +1157,213 @@
   ],
   "format": "rope",
   "title": "The bank said no. Grandma said hold on.",
-  "opener": {
-   "pre": "You bet I'm",
-   "word": "p*ssed.",
-   "post": "I wasted ten years. You won't.",
-   "kind": "any"
-  }
+  "opener": false
  },
- "duration": 38.9,
+ "duration": 35.0,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 4.1,
-   "words": 10,
+   "dur": 2.22,
+   "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.1
+   "end": 2.22
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 1.98,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 4.1,
-   "end": 6.08
-  },
-  {
-   "type": "film",
+   "name": "question",
    "set": "den",
    "dur": 1.83,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 6.08,
-   "end": 7.91
+   "i": 1,
+   "start": 2.22,
+   "end": 4.05
   },
   {
    "type": "film",
+   "name": "1971",
    "set": "street",
    "dur": 6.7,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 7.91,
-   "end": 14.61
+   "i": 2,
+   "start": 4.05,
+   "end": 10.75
   },
   {
    "type": "film",
+   "name": "second job",
    "set": "apartment",
    "dur": 3.15,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 14.61,
-   "end": 17.76
+   "i": 3,
+   "start": 10.75,
+   "end": 13.9
   },
   {
    "type": "film",
+   "name": "climb",
    "set": "stairs",
    "dur": 3.9,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 17.76,
-   "end": 21.66
+   "i": 4,
+   "start": 13.9,
+   "end": 17.8
   },
   {
    "type": "film",
+   "name": "storm",
    "set": "stairs",
    "dur": 3.6,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 21.66,
-   "end": 25.26
+   "i": 5,
+   "start": 17.8,
+   "end": 21.4
   },
   {
    "type": "film",
+   "name": "summit",
    "set": "stairs",
    "dur": 4.6,
    "words": 9,
    "hook": false,
    "turn": true,
-   "i": 7,
-   "start": 25.26,
-   "end": 29.86
+   "i": 6,
+   "start": 21.4,
+   "end": 26.0
   },
   {
    "type": "film",
+   "name": "never let go",
    "set": "den",
    "dur": 6.17,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 29.86,
-   "end": 36.03
+   "i": 7,
+   "start": 26.0,
+   "end": 32.17
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 2.84,
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 36.03,
-   "end": 38.87
+   "i": 8,
+   "start": 32.17,
+   "end": 35.01
   }
  ],
- "turn_time": 25.36,
- "drop_at": 25.36,
+ "turn_time": 21.5,
+ "drop_at": 21.5,
  "key": "2026-12-21-14",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-21T14:29:44",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-14-v1.mp4",
- "video_sha": "7574c334e3b9e8943161e2cd6b4c8ee4872a5f9e",
- "save_sha": "8f81b50f2b38675886883046dfd021c4410a6f65",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-14-v2.mp4",
+ "video_sha": "dbf70991b458ae8e456b18d86b183a097447bf15",
+ "save_sha": "269e9ff25547310359f6a5bef8900c9112a4b329",
  "platform_text": {
   "youtube": "The bank said no. Grandma said hold on.\n\nNo loan, no shop, just rain. Grandma took a second job and never let go of the other end.\n\n#grandpaknows #teamwork #neverquit #grandma #marriagegoals",
   "tiktok": "The bank said no. Grandma said hold on. When did you last do this?\n\n#grandma #marriagegoals #grandpaknows #teamwork #fyp",
   "facebook": "The bank said no. Grandma said hold on.\n\nNo loan, no shop, just rain. Grandma took a second job and never let go of the other end.\n\nWhen did you last do this?\n\n#grandma #marriagegoals #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.5-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T14:31:22",
- "when": "2026-12-25T19:37:00"
+ "updated": "2026-12-23T15:18:22",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "1971: 6.7 s long, cut into it"
+   ],
+   "hang": [
+    "dead air at 10.1 s (0.7 s): no room tone"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 51.8,
+     "kontraszt": 180.0
+    },
+    {
+     "shot": "question",
+     "atlag": 38.2,
+     "kontraszt": 122.0
+    },
+    {
+     "shot": "1971",
+     "atlag": 69.4,
+     "kontraszt": 196.0
+    },
+    {
+     "shot": "second job",
+     "atlag": 57.2,
+     "kontraszt": 194.0
+    },
+    {
+     "shot": "climb",
+     "atlag": 49.3,
+     "kontraszt": 226.0
+    },
+    {
+     "shot": "storm",
+     "atlag": 53.8,
+     "kontraszt": 187.5
+    },
+    {
+     "shot": "summit",
+     "atlag": 129.7,
+     "kontraszt": 212.5
+    },
+    {
+     "shot": "never let go",
+     "atlag": 44.7,
+     "kontraszt": 153.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 55.8,
+     "kontraszt": 188.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 5.488,
+    "moving_frames": 0.998,
+    "longest_still_s": 0.0,
+    "hard_cuts": 105
+   },
+   "hang": {
+    "lufs": -14.1,
+    "lra": 3.2,
+    "peak": -1.4,
+    "silences": [
+     [
+      10.1,
+      0.7
+     ]
+    ]
+   },
+   "hossz": 35.03
+  }
+ },
+ "when": "2026-12-24T16:10:00"
 }

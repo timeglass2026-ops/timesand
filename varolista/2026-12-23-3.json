@@ -1032,7 +1032,7 @@
  },
  "key": "2026-12-23-3",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T14:46:56",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-3-v1.mp4",
  "video_sha": "54974207e436e365f12eebec9a1027dc59a0187d",
@@ -1043,6 +1043,11 @@
   "facebook": "Why did my son knock on my phone?\n\nGrandpa had a new phone in 1998 and four hours a night for it. His seven-year-old found a way to get in.\n\nWhat will you say yes to this week?\n\n#phoneaddiction #dad #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T14:48:36",
- "when": "2026-12-29T12:24:00"
+ "updated": "2026-12-23T14:54:02",
+ "when": "2026-12-29T12:24:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-29T12:24:00"
+ },
+ "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
 }

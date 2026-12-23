@@ -1211,141 +1211,206 @@
     "tail": 1
    }
   ],
-  "opener": {
-   "pre": "Stop that",
-   "word": "cr*p",
-   "post": "and look at me. I'm eighty. Listen.",
-   "kind": "any"
-  }
+  "opener": false
  },
- "duration": 36.5,
+ "duration": 32.8,
  "timeline": [
   {
    "type": "film",
-   "set": "den",
-   "dur": 3.95,
-   "words": 10,
+   "name": "punch",
+   "set": "bar",
+   "dur": 2.7,
+   "words": 6,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.95
+   "end": 2.7
   },
   {
    "type": "film",
-   "set": "bar",
-   "dur": 2.46,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 3.95,
-   "end": 6.41
-  },
-  {
-   "type": "film",
+   "name": "question",
    "set": "bar",
    "dur": 2.14,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 6.41,
-   "end": 8.55
+   "i": 1,
+   "start": 2.7,
+   "end": 4.84
   },
   {
    "type": "film",
+   "name": "sweep",
    "set": "office",
    "dur": 5.6,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 8.55,
-   "end": 14.15
+   "i": 2,
+   "start": 4.84,
+   "end": 10.44
   },
   {
    "type": "film",
+   "name": "friends",
    "set": "stairs",
    "dur": 2.83,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 14.15,
-   "end": 16.98
+   "i": 3,
+   "start": 10.44,
+   "end": 13.27
   },
   {
    "type": "film",
+   "name": "mornings",
    "set": "stairs",
    "dur": 4.59,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 16.98,
-   "end": 21.57
+   "i": 4,
+   "start": 13.27,
+   "end": 17.86
   },
   {
    "type": "film",
+   "name": "failed",
    "set": "stairs",
    "dur": 3.6,
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 21.57,
-   "end": 25.17
+   "i": 5,
+   "start": 17.86,
+   "end": 21.46
   },
   {
    "type": "film",
+   "name": "again",
    "set": "stairs",
    "dur": 1.84,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 25.17,
-   "end": 27.01
+   "i": 6,
+   "start": 21.46,
+   "end": 23.3
   },
   {
    "type": "film",
+   "name": "summit",
    "set": "stairs",
    "dur": 4.4,
    "words": 8,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 27.01,
-   "end": 31.41
+   "i": 7,
+   "start": 23.3,
+   "end": 27.7
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "bar",
    "dur": 5.12,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 31.41,
-   "end": 36.53
+   "i": 8,
+   "start": 27.7,
+   "end": 32.82
   }
  ],
- "turn_time": 27.61,
- "drop_at": 27.61,
+ "turn_time": 23.9,
+ "drop_at": 23.9,
  "key": "2026-12-21-15",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-21T23:58:24",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v1.mp4",
- "video_sha": "b4445d08753a444f69441d5bfd22b8f7f65996de",
- "save_sha": "a640edd1fb1bbc5068f49a032ddd06cde1b71048",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v2.mp4",
+ "video_sha": "70edd6ff1d54513c7dc410af85a4a4e4e8d382d4",
+ "save_sha": "77864dff370afae4568c840ff189076ea7e7bde7",
  "platform_text": {
   "youtube": "Grandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one. What will you say yes to this week?\n\n#grandpaknows #5am #discipline #nightschool #selfmade",
   "tiktok": "Night school. 1,460 mornings at 5 a.m. Then? What will you say yes to this week?\n\n#discipline #nightschool #selfmade #grandpaknows #fyp",
   "facebook": "Night school. 1,460 mornings at 5 a.m. Then?\n\nGrandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one.\n\nWhat will you say yes to this week?\n\n#discipline #nightschool #selfmade",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-22T00:00:01",
- "when": "2026-12-26T12:24:00"
+ "updated": "2026-12-23T15:26:50",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 43.4,
+     "kontraszt": 182.0
+    },
+    {
+     "shot": "question",
+     "atlag": 45.8,
+     "kontraszt": 194.0
+    },
+    {
+     "shot": "sweep",
+     "atlag": 64.3,
+     "kontraszt": 165.0
+    },
+    {
+     "shot": "friends",
+     "atlag": 41.3,
+     "kontraszt": 217.0
+    },
+    {
+     "shot": "mornings",
+     "atlag": 44.7,
+     "kontraszt": 200.0
+    },
+    {
+     "shot": "failed",
+     "atlag": 56.3,
+     "kontraszt": 205.0
+    },
+    {
+     "shot": "again",
+     "atlag": 40.8,
+     "kontraszt": 145.0
+    },
+    {
+     "shot": "summit",
+     "atlag": 127.7,
+     "kontraszt": 222.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 45.7,
+     "kontraszt": 190.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 5.387,
+    "moving_frames": 0.999,
+    "longest_still_s": 0.0,
+    "hard_cuts": 57
+   },
+   "hang": {
+    "lufs": -14.2,
+    "lra": 4.1,
+    "peak": -1.4,
+    "silences": [
+     [
+      31.8,
+      1.0
+     ]
+    ]
+   },
+   "hossz": 32.83
+  }
+ },
+ "when": "2026-12-24T19:24:00"
 }

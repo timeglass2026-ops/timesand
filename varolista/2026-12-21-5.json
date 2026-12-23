@@ -810,131 +810,184 @@
     }
    }
   ],
-  "opener": {
-   "pre": "Holy",
-   "word": "cr*p.",
-   "post": "Eight hours of screen time? Eight?!",
-   "kind": "time"
-  }
+  "opener": false
  },
- "duration": 31.7,
+ "duration": 28.0,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 3.93,
+   "dur": 2.81,
    "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.93
+   "end": 2.81
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 2.57,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 3.93,
-   "end": 6.5
-  },
-  {
-   "type": "film",
+   "name": "two dads",
    "set": "den",
    "dur": 3.64,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 6.5,
-   "end": 10.14
+   "i": 1,
+   "start": 2.81,
+   "end": 6.45
   },
   {
    "type": "film",
+   "name": "eddie reads",
    "set": "home",
    "dur": 3.73,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 10.14,
-   "end": 13.87
+   "i": 2,
+   "start": 6.45,
+   "end": 10.18
   },
   {
    "type": "film",
+   "name": "me tomorrow",
    "set": "home",
    "dur": 3.81,
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 13.87,
-   "end": 17.68
+   "i": 3,
+   "start": 10.18,
+   "end": 13.99
   },
   {
    "type": "film",
+   "name": "they leave",
    "set": "station",
    "dur": 3.71,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 17.68,
-   "end": 21.39
+   "i": 4,
+   "start": 13.99,
+   "end": 17.7
   },
   {
    "type": "film",
+   "name": "eddie's summer",
    "set": "beach",
    "dur": 2.55,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 21.39,
-   "end": 23.94
+   "i": 5,
+   "start": 17.7,
+   "end": 20.25
   },
   {
    "type": "film",
+   "name": "turn",
    "set": "den",
    "dur": 4.12,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 23.94,
-   "end": 28.06
+   "i": 6,
+   "start": 20.25,
+   "end": 24.37
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 3.61,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 28.06,
-   "end": 31.67
+   "i": 7,
+   "start": 24.37,
+   "end": 27.98
   }
  ],
- "turn_time": 23.94,
- "drop_at": 23.94,
+ "turn_time": 20.25,
+ "drop_at": 20.25,
  "key": "2026-12-21-5",
- "version": 4,
+ "version": 5,
  "status": "approved",
  "created": "2026-12-21T03:49:19",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v4.mp4",
- "video_sha": "c7e79dbc862ec78f9957cc8848459c85c0279446",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v5.mp4",
+ "video_sha": "a2b69c9f8d8e41527436e8e1daf10a05ef3119c2",
  "platform_text": {
   "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
   "tiktok": "Ten minutes a night. Two dads. Whose son came back? When did you last do this?\n\n#dad #bedtimestory #parenting #grandpaknows #fyp",
   "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T17:15:20",
- "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
- "save_sha": "81014c459e78a33f356c7115afd1947847790b90",
- "when": "2026-12-23T19:18:00"
+ "updated": "2026-12-23T15:53:16",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "save_sha": "27255832b16dfa0b466de11427bfa2fc83091f8d",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 47.7,
+     "kontraszt": 175.0
+    },
+    {
+     "shot": "two dads",
+     "atlag": 43.5,
+     "kontraszt": 154.0
+    },
+    {
+     "shot": "eddie reads",
+     "atlag": 84.0,
+     "kontraszt": 178.0
+    },
+    {
+     "shot": "me tomorrow",
+     "atlag": 63.5,
+     "kontraszt": 155.5
+    },
+    {
+     "shot": "they leave",
+     "atlag": 84.0,
+     "kontraszt": 175.0
+    },
+    {
+     "shot": "eddie's summer",
+     "atlag": 169.0,
+     "kontraszt": 113.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 60.9,
+     "kontraszt": 217.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 49.8,
+     "kontraszt": 170.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.711,
+    "moving_frames": 0.994,
+    "longest_still_s": 0.03,
+    "hard_cuts": 50
+   },
+   "hang": {
+    "lufs": -14.4,
+    "lra": 2.0,
+    "peak": -1.5,
+    "silences": []
+   },
+   "hossz": 28.0
+  }
+ },
+ "when": "2026-12-26T12:24:00"
 }

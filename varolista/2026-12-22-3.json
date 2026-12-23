@@ -1054,7 +1054,7 @@
  "drop_at": 27.04,
  "key": "2026-12-22-3",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T00:38:58",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v1.mp4",
  "video_sha": "8c7ff02d2c2ac17313ff0fe752b20816bed20bd9",
@@ -1065,6 +1065,11 @@
   "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T00:40:58",
- "when": "2026-12-28T12:41:00"
+ "updated": "2026-12-23T14:54:02",
+ "when": "2026-12-28T12:41:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-28T12:41:00"
+ },
+ "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
 }

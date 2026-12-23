@@ -805,7 +805,7 @@
  "drop_at": 23.9,
  "key": "2026-12-21-8",
  "version": 4,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-21T04:03:23",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v4.mp4",
  "video_sha": "919f186066e87f141daa4b2fb7910b6161634661",
@@ -815,8 +815,13 @@
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T18:10:19",
+ "updated": "2026-12-23T14:54:02",
  "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
  "save_sha": "f5f68f140eb87fcab99d14390494e652687dac84",
- "when": "2026-12-26T15:58:00"
+ "when": "2026-12-26T15:58:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-26T15:58:00"
+ },
+ "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül."
 }

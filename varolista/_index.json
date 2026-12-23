@@ -1,6 +1,6 @@
 {
  "stock": 23,
- "checked": "2026-12-23T14:48:39",
+ "checked": "2026-12-23T16:02:32",
  "platforms": [
   "youtube",
   "facebook",
@@ -3400,14 +3400,15 @@
     "familytime",
     "grandpaknows"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-12-v1.mp4",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-12-v2.mp4",
    "video_sha": "e8ced188a01f4c283a74d65c661bf075f3425b2a",
-   "save_sha": "87bbe181257e30206c7b3f5ee5a1dfa808e39768",
-   "when": "2026-12-24T19:24:00",
+   "save_sha": "81299f952c338d1c5732326057583d6f29b30fec",
+   "when": "2026-12-23T19:18:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-21T14:09:12",
-   "updated": "2026-12-21T14:10:27",
+   "updated": "2026-12-23T15:03:01",
    "duration": 24.0,
    "platform_text": {
     "youtube": "Two dads. Same evenings. Different visitors.\n\nTwo dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.\n\n#phone #familytime #grandpaknows #dad #parenting",
@@ -3429,14 +3430,15 @@
     "familytime",
     "grandpaknows"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-13-v1.mp4",
-   "video_sha": "65c162bccac5126d608c1580389a164d6731e6ed",
-   "save_sha": "77dd97ad68057e42f68286d3f6e04a776b391fc1",
-   "when": "2026-12-25T12:28:00",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-13-v2.mp4",
+   "video_sha": "60e479f37ec6121b61827bcb48d9a971c7735140",
+   "save_sha": "f3cddac003e060c4bafbe1f89525fb738f926415",
+   "when": "2026-12-24T12:36:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-21T14:16:38",
-   "updated": "2026-12-21T14:17:59",
+   "updated": "2026-12-23T15:08:54",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Every day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\n#dad #parenting #later #familytime #grandpaknows",
@@ -3458,22 +3460,23 @@
     "teamwork",
     "neverquit"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-14-v1.mp4",
-   "video_sha": "7574c334e3b9e8943161e2cd6b4c8ee4872a5f9e",
-   "save_sha": "8f81b50f2b38675886883046dfd021c4410a6f65",
-   "when": "2026-12-25T19:37:00",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-14-v2.mp4",
+   "video_sha": "dbf70991b458ae8e456b18d86b183a097447bf15",
+   "save_sha": "269e9ff25547310359f6a5bef8900c9112a4b329",
+   "when": "2026-12-24T16:10:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "rope",
    "created": "2026-12-21T14:29:44",
-   "updated": "2026-12-21T14:31:22",
-   "duration": 38.9,
+   "updated": "2026-12-23T15:18:22",
+   "duration": 35.0,
    "platform_text": {
     "youtube": "The bank said no. Grandma said hold on.\n\nNo loan, no shop, just rain. Grandma took a second job and never let go of the other end.\n\n#grandpaknows #teamwork #neverquit #grandma #marriagegoals",
     "tiktok": "The bank said no. Grandma said hold on. When did you last do this?\n\n#grandma #marriagegoals #grandpaknows #teamwork #fyp",
     "facebook": "The bank said no. Grandma said hold on.\n\nNo loan, no shop, just rain. Grandma took a second job and never let go of the other end.\n\nWhen did you last do this?\n\n#grandma #marriagegoals #grandpaknows",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.4-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.5-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 25.36
+   "drop_at": 21.5
   },
   {
    "key": "2026-12-21-15",
@@ -3487,23 +3490,24 @@
     "grandpaknows",
     "5am"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v1.mp4",
-   "video_sha": "b4445d08753a444f69441d5bfd22b8f7f65996de",
-   "save_sha": "a640edd1fb1bbc5068f49a032ddd06cde1b71048",
-   "when": "2026-12-26T12:24:00",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v2.mp4",
+   "video_sha": "70edd6ff1d54513c7dc410af85a4a4e4e8d382d4",
+   "save_sha": "77864dff370afae4568c840ff189076ea7e7bde7",
+   "when": "2026-12-24T19:24:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "note": "Kitalált saját történet. 4 év x 365 = 1,460 reggel. A fizetés $9,000-ról $90,000-re a történetben (nem ígéret, nem tanács).",
    "format": "rope",
    "created": "2026-12-21T23:58:24",
-   "updated": "2026-12-22T00:00:01",
-   "duration": 36.5,
+   "updated": "2026-12-23T15:26:50",
+   "duration": 32.8,
    "platform_text": {
     "youtube": "Grandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one. What will you say yes to this week?\n\n#grandpaknows #5am #discipline #nightschool #selfmade",
     "tiktok": "Night school. 1,460 mornings at 5 a.m. Then? What will you say yes to this week?\n\n#discipline #nightschool #selfmade #grandpaknows #fyp",
     "facebook": "Night school. 1,460 mornings at 5 a.m. Then?\n\nGrandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one.\n\nWhat will you say yes to this week?\n\n#discipline #nightschool #selfmade",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.6-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 27.61
+   "drop_at": 23.9
   },
   {
    "key": "2026-12-21-16",
@@ -3517,22 +3521,23 @@
     "grandpaknows",
     "siblings"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v1.mp4",
-   "video_sha": "3897a5f350d1b56c640c2912a376a5ff65df1ee2",
-   "save_sha": "1ac4bf413da6e42df37de1e5b6b4a065d8a83109",
-   "when": "2026-12-26T19:18:00",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v2.mp4",
+   "video_sha": "2da558828f33a0c28c2247895e38288f9530ea1b",
+   "save_sha": "58f9cb8c0d5fb487b6c7a0c1ae0408709dae07fa",
+   "when": "2026-12-25T12:28:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-22T00:12:39",
-   "updated": "2026-12-22T00:14:22",
-   "duration": 42.2,
+   "updated": "2026-12-23T15:36:50",
+   "duration": 38.3,
    "platform_text": {
     "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",
     "tiktok": "Two brothers. One grave. Six hours apart. What will you say yes to this week?\n\n#brothers #familyfeud #forgiveness #grandpaknows #fyp",
     "facebook": "Two brothers. One grave. Six hours apart.\n\nEvery June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\nWhat will you say yes to this week?\n\n#brothers #familyfeud #forgiveness",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.5-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 26.35
+   "drop_at": 22.46
   },
   {
    "key": "2026-12-21-17",
@@ -3546,23 +3551,24 @@
     "grandpaknows",
     "marriage"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-17-v1.mp4",
-   "video_sha": "886f9bfed513a6739f756d63664c344b15e2f428",
-   "save_sha": "f2f9ac89b2c6700d968351afedbf41ca1408e873",
-   "when": "2026-12-27T12:36:00",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-17-v2.mp4",
+   "video_sha": "3b93ae7cfca1e82d82dc05e322dac5b9adffd239",
+   "save_sha": "63486a22e99f9638efef655e5ccba7fd624a5324",
+   "when": "2026-12-25T19:37:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "note": "Kitalált saját történet. Heti $40 megtakarítás 1974-től 40 évig évi 7%-on (példa): 2080 x 199.6 = kb. $415,000.",
    "format": "rope",
    "created": "2026-12-22T00:25:59",
-   "updated": "2026-12-22T00:27:31",
-   "duration": 35.7,
+   "updated": "2026-12-23T15:45:27",
+   "duration": 31.1,
    "platform_text": {
     "youtube": "In 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\n— Grandpa\n\n#marriage #grandma #lovestory #teamwork #grandpaknows",
     "tiktok": "What if Grandma had let go in 1974? Who would you call tonight?\n\n#grandma #lovestory #teamwork #grandpaknows #fyp",
     "facebook": "What if Grandma had let go in 1974?\n\nIn 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\nWho would you call tonight?\n\n#grandma #lovestory #teamwork",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.4-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 24.98
+   "drop_at": 20.39
   },
   {
    "key": "2026-12-21-2",
@@ -3703,24 +3709,24 @@
     "grandpaknows",
     "whowins"
    ],
-   "version": 4,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v4.mp4",
-   "video_sha": "c7e79dbc862ec78f9957cc8848459c85c0279446",
-   "save_sha": "81014c459e78a33f356c7115afd1947847790b90",
-   "when": "2026-12-23T19:18:00",
-   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+   "version": 5,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v5.mp4",
+   "video_sha": "a2b69c9f8d8e41527436e8e1daf10a05ef3119c2",
+   "save_sha": "27255832b16dfa0b466de11427bfa2fc83091f8d",
+   "when": "2026-12-26T12:24:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "note": "Kitalált történet. 10 perc x 365 x 10 év = 36 500 perc (~3650 este). Helyszínek: otthon (este), vasútállomás, tengerpart naplementében.",
    "format": "film",
    "created": "2026-12-21T03:49:19",
-   "updated": "2026-12-21T17:15:20",
-   "duration": 31.7,
+   "updated": "2026-12-23T15:53:16",
+   "duration": 28.0,
    "platform_text": {
     "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
     "tiktok": "Ten minutes a night. Two dads. Whose son came back? When did you last do this?\n\n#dad #bedtimestory #parenting #grandpaknows #fyp",
     "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.9-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.2-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 23.94
+   "drop_at": 20.25
   },
   {
    "key": "2026-12-21-6",
@@ -3734,28 +3740,28 @@
     "grandpaknows",
     "whowins"
    ],
-   "version": 4,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v4.mp4",
-   "video_sha": "ff497929789fa4082fa4d36440d6bf6472ee17de",
-   "save_sha": "843a9cbbacf59e3ce71f4de189080f430d7781d5",
-   "when": "2026-12-24T12:36:00",
-   "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+   "version": 5,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v5.mp4",
+   "video_sha": "523001642d8574f1095b92de5f6e7c9774a5d9b8",
+   "save_sha": "5737ef27c088e3052b6f9b4e8b87c3281b88c7d5",
+   "when": "2026-12-26T15:58:00",
+   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "note": "Kitalált történet. Két élet, ugyanaz a kezdet. Helyszínek: 1976-os iroda, autó szürkületben, otthon karácsonykor, tetőterasz éjjel.",
    "format": "film",
    "created": "2026-12-21T03:54:41",
-   "updated": "2026-12-21T17:54:35",
-   "duration": 38.6,
+   "updated": "2026-12-23T16:02:32",
+   "duration": 35.2,
    "platform_text": {
     "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
     "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
     "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.7-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.3-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 26.7
+   "drop_at": 23.31
   },
   {
    "key": "2026-12-21-7",
-   "status": "approved",
+   "status": "rerender",
    "title": "How many Sunday calls does your mom have left?",
    "caption": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.",
    "hashtags": [
@@ -3770,11 +3776,12 @@
    "video_sha": "6498e2d69d9d1d6b56096998dc37737d71181149",
    "save_sha": "ab227ef6825606b04b3ee8087af1b8612296e5fc",
    "when": "2026-12-24T16:10:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. 52 vasárnap/év, ~10 év = 520 hívás. Helyszínek: éjszakai autó (csörgő telefon), otthon, kórház, temető ködben.",
    "format": "film",
    "created": "2026-12-21T03:59:08",
-   "updated": "2026-12-21T18:02:34",
+   "updated": "2026-12-23T14:54:02",
    "duration": 31.9,
    "platform_text": {
     "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
@@ -3786,7 +3793,7 @@
   },
   {
    "key": "2026-12-21-8",
-   "status": "approved",
+   "status": "rerender",
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "caption": "Frankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.",
    "hashtags": [
@@ -3801,11 +3808,12 @@
    "video_sha": "919f186066e87f141daa4b2fb7910b6161634661",
    "save_sha": "f5f68f140eb87fcab99d14390494e652687dac84",
    "when": "2026-12-26T15:58:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
    "note": "Kitalált történet. $200/hó, 40 év, évi ~10% (S&P 500 hosszú távú átlaga osztalékkal, példa, nem tanács): kb. $1.26M. Helyszínek: utca (fényes autó), diner, lépcső-metafora érmékkel, tetőterasz.",
    "format": "film",
    "created": "2026-12-21T04:03:23",
-   "updated": "2026-12-21T18:10:19",
+   "updated": "2026-12-23T14:54:02",
    "duration": 31.5,
    "platform_text": {
     "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
@@ -3859,7 +3867,7 @@
   },
   {
    "key": "2026-12-22-1",
-   "status": "approved",
+   "status": "rerender",
    "title": "Same pay. Two dads. Whose son still visits?",
    "caption": "Grandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.",
    "hashtags": [
@@ -3875,9 +3883,10 @@
    "video_sha": "ba4d5a6d09f7f6764394916467beb0488fc3e670",
    "save_sha": "700c05670feec902291391b535d5f33fb60b2f9a",
    "when": "2026-12-27T16:09:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-23T00:04:10",
-   "updated": "2026-12-23T01:27:26",
+   "updated": "2026-12-23T14:54:02",
    "duration": 38.9,
    "platform_text": {
     "youtube": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\n#fatherhood #grandpaknows #twolives #saturdays #family #dads",
@@ -3889,7 +3898,7 @@
   },
   {
    "key": "2026-12-22-2",
-   "status": "approved",
+   "status": "rerender",
    "title": "Dad got lost every night. The same ten-minute road.",
    "caption": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.",
    "hashtags": [
@@ -3904,9 +3913,10 @@
    "video_sha": "eeef28e1c346f86179164ee97a1e867a7d208dcd",
    "save_sha": "4f2fb83b87c7ac5c321ad68ca41f5be2f8010449",
    "when": "2026-12-27T19:34:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-23T00:21:30",
-   "updated": "2026-12-23T00:23:30",
+   "updated": "2026-12-23T14:54:02",
    "duration": 40.6,
    "platform_text": {
     "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
@@ -3918,7 +3928,7 @@
   },
   {
    "key": "2026-12-22-3",
-   "status": "approved",
+   "status": "rerender",
    "title": "Another man walked my daughter down the aisle",
    "caption": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.",
    "hashtags": [
@@ -3934,9 +3944,10 @@
    "video_sha": "8c7ff02d2c2ac17313ff0fe752b20816bed20bd9",
    "save_sha": "f2c3b1a1c0b677230bfff1588554face9a6438fe",
    "when": "2026-12-28T12:41:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-23T00:38:58",
-   "updated": "2026-12-23T00:40:58",
+   "updated": "2026-12-23T14:54:02",
    "duration": 40.8,
    "platform_text": {
     "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
@@ -3948,7 +3959,7 @@
   },
   {
    "key": "2026-12-23-1",
-   "status": "approved",
+   "status": "rerender",
    "title": "31 nights. He threw her ball into the dark.",
    "caption": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.",
    "hashtags": [
@@ -3963,10 +3974,11 @@
    "video_sha": "667ebb4ac36e600b0008faab22b6820a8c0cc51a",
    "save_sha": "eb73dcbef5db0b24930f5f04c67d5b7a1fd59eed",
    "when": "2026-12-28T15:55:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "note": "Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
    "format": "film",
    "created": "2026-12-23T14:24:53",
-   "updated": "2026-12-23T14:26:29",
+   "updated": "2026-12-23T14:54:02",
    "duration": 36.7,
    "platform_text": {
     "youtube": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhen did you last do this?\n\n#fatherhood #winter #grandpaknows #familystory #dadanddaughter",
@@ -3978,9 +3990,9 @@
   },
   {
    "key": "2026-12-23-2",
-   "status": "approved",
+   "status": "rerender",
    "title": "How long since you looked up, kid?",
-   "caption": "Grandpa missed eleven years of his daughter looking at a screen. One look up, and she was leaving. When did you last look up?",
+   "caption": "For eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.",
    "hashtags": [
     "phoneaddiction",
     "screentime",
@@ -3993,10 +4005,11 @@
    "video_sha": "3d4fe09bfc318befe17fc6b86f352cc15f2242c2",
    "save_sha": "c2e4a424a538d11c58a9b736550e3ac7c2ac0df2",
    "when": "2026-12-28T19:23:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "note": "Kitalált történet. 11 év telefonozás, a lánya 6-tól 19 éves koráig.",
    "format": "film",
    "created": "2026-12-23T14:36:26",
-   "updated": "2026-12-23T14:37:58",
+   "updated": "2026-12-23T14:54:02",
    "duration": 37.2,
    "platform_text": {
     "youtube": "Grandpa missed eleven years of his daughter looking at a screen. One look up, and she was leaving. When did you last look up? What would you plan for this weekend?\n\n#grandpaknows #dadanddaughter #phoneaddiction #screentime #fyp",
@@ -4008,7 +4021,7 @@
   },
   {
    "key": "2026-12-23-3",
-   "status": "approved",
+   "status": "rerender",
    "title": "Why did my son knock on my phone?",
    "caption": "Grandpa had a new phone in 1998 and four hours a night for it. His seven-year-old found a way to get in.",
    "hashtags": [
@@ -4023,9 +4036,10 @@
    "video_sha": "54974207e436e365f12eebec9a1027dc59a0187d",
    "save_sha": "9ba65adb1871fab71c449e9b9225e40d1347b3a9",
    "when": "2026-12-29T12:24:00",
+   "feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
    "format": "film",
    "created": "2026-12-23T14:46:56",
-   "updated": "2026-12-23T14:48:36",
+   "updated": "2026-12-23T14:54:02",
    "duration": 32.4,
    "platform_text": {
     "youtube": "Grandpa had a new phone in 1998 and four hours a night for it. His seven-year-old found a way to get in.\n\n#phoneaddiction #dad #grandpaknows #screentime #parenting",

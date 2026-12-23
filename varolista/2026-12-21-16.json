@@ -877,141 +877,205 @@
     "tail": 1.0
    }
   ],
-  "opener": {
-   "pre": "That's",
-   "word": "b*llsh*t",
-   "post": "and you know it. Nobody's 'too busy'.",
-   "kind": "time"
-  }
+  "opener": false
  },
- "duration": 42.2,
+ "duration": 38.3,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 4.13,
+   "dur": 3.76,
    "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.13
+   "end": 3.76
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 3.52,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 4.13,
-   "end": 7.65
-  },
-  {
-   "type": "film",
+   "name": "question",
    "set": "den",
    "dur": 3.12,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 2,
-   "start": 7.65,
-   "end": 10.77
+   "i": 1,
+   "start": 3.76,
+   "end": 6.88
   },
   {
    "type": "film",
+   "name": "fight",
    "set": "diner",
    "dur": 4.82,
    "words": 10,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 10.77,
-   "end": 15.59
+   "i": 2,
+   "start": 6.88,
+   "end": 11.7
   },
   {
    "type": "film",
+   "name": "junes",
    "set": "cemetery",
    "dur": 4.69,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 15.59,
-   "end": 20.28
+   "i": 3,
+   "start": 11.7,
+   "end": 16.39
   },
   {
    "type": "film",
+   "name": "bare",
    "set": "cemetery",
    "dur": 3.27,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 20.28,
-   "end": 23.55
+   "i": 4,
+   "start": 16.39,
+   "end": 19.66
   },
   {
    "type": "film",
+   "name": "silence",
    "set": "cemetery",
    "dur": 2.6,
    "words": 0,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 23.55,
-   "end": 26.15
+   "i": 5,
+   "start": 19.66,
+   "end": 22.26
   },
   {
    "type": "film",
+   "name": "caretaker",
    "set": "cemetery",
    "dur": 3.75,
    "words": 11,
    "hook": false,
    "turn": true,
-   "i": 7,
-   "start": 26.15,
-   "end": 29.9
+   "i": 6,
+   "start": 22.26,
+   "end": 26.01
   },
   {
    "type": "film",
+   "name": "apart",
    "set": "den",
    "dur": 8.15,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 29.9,
-   "end": 38.05
+   "i": 7,
+   "start": 26.01,
+   "end": 34.16
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 4.16,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 38.05,
-   "end": 42.21
+   "i": 8,
+   "start": 34.16,
+   "end": 38.32
   }
  ],
- "turn_time": 26.35,
- "drop_at": 26.35,
+ "turn_time": 22.46,
+ "drop_at": 22.46,
  "key": "2026-12-21-16",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-22T00:12:39",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v1.mp4",
- "video_sha": "3897a5f350d1b56c640c2912a376a5ff65df1ee2",
- "save_sha": "1ac4bf413da6e42df37de1e5b6b4a065d8a83109",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v2.mp4",
+ "video_sha": "2da558828f33a0c28c2247895e38288f9530ea1b",
+ "save_sha": "58f9cb8c0d5fb487b6c7a0c1ae0408709dae07fa",
  "platform_text": {
   "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",
   "tiktok": "Two brothers. One grave. Six hours apart. What will you say yes to this week?\n\n#brothers #familyfeud #forgiveness #grandpaknows #fyp",
   "facebook": "Two brothers. One grave. Six hours apart.\n\nEvery June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\nWhat will you say yes to this week?\n\n#brothers #familyfeud #forgiveness",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.5-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-22T00:14:22",
- "when": "2026-12-26T19:18:00"
+ "updated": "2026-12-23T15:36:50",
+ "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "apart: 8.1 s long, cut into it"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 41.6,
+     "kontraszt": 174.0
+    },
+    {
+     "shot": "question",
+     "atlag": 46.3,
+     "kontraszt": 199.0
+    },
+    {
+     "shot": "fight",
+     "atlag": 90.2,
+     "kontraszt": 233.0
+    },
+    {
+     "shot": "junes",
+     "atlag": 144.3,
+     "kontraszt": 181.5
+    },
+    {
+     "shot": "bare",
+     "atlag": 82.0,
+     "kontraszt": 127.0
+    },
+    {
+     "shot": "silence",
+     "atlag": 51.7,
+     "kontraszt": 72.0
+    },
+    {
+     "shot": "caretaker",
+     "atlag": 187.6,
+     "kontraszt": 162.0
+    },
+    {
+     "shot": "apart",
+     "atlag": 53.3,
+     "kontraszt": 229.5
+    },
+    {
+     "shot": "kicker",
+     "atlag": 42.8,
+     "kontraszt": 182.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.581,
+    "moving_frames": 0.997,
+    "longest_still_s": 0.03,
+    "hard_cuts": 58
+   },
+   "hang": {
+    "lufs": -14.5,
+    "lra": 3.6,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 38.33
+  }
+ },
+ "when": "2026-12-25T12:28:00"
 }
