@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-23 01:31 UTC
+Frissítve: 2026-12-23 07:40 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 46 videó, 31814 megtekintés)
+### YouTube Shorts (adat, 47 videó, 32967 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -173,10 +173,11 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **What if you opened a car dealership?** (film, 33 s): 891 megtekintés (YouTube Shorts 891), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if you opened a coffee shop?** (film, 33 s): 876 megtekintés (YouTube Shorts 876), átlag 0% végignézve, ottmaradt az elején: 0%
-- **They said my bar would close in a year.** (film, 38 s): 697 megtekintés (YouTube Shorts 697), átlag 0% végignézve, ottmaradt az elején: 0%
-- **I came with eleven dollars. Nobody waited.** (film, 39 s): 666 megtekintés (YouTube Shorts 666), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you opened a car dealership?** (film, 33 s): 895 megtekintés (YouTube Shorts 895), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if you opened a coffee shop?** (film, 33 s): 877 megtekintés (YouTube Shorts 877), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same job. Two Fridays. Who had visitors?** (film, 32 s): 867 megtekintés (YouTube Shorts 867), átlag 0% végignézve, ottmaradt az elején: 0%
+- **I came with eleven dollars. Nobody waited.** (film, 39 s): 863 megtekintés (YouTube Shorts 863), átlag 0% végignézve, ottmaradt az elején: 0%
+- **They said my bar would close in a year.** (film, 38 s): 781 megtekintés (YouTube Shorts 781), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 92 megtekintés (YouTube Shorts 92), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
