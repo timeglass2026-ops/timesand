@@ -3,28 +3,49 @@
   480,
   864
  ],
- "stills": [],
- "clips": [
+ "stills": [
   {
    "name": "s07",
-   "image": "out/s07_3.png",
-   "frames": 49,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man at the table slowly lifts his head, looks around at the empty chairs, then lowers his head sadly. The candle flame flickers and its light trembles on the walls, long shadows sway, moonlight and dust drift through the tall windows. The camera pulls back slowly and rises, the hall becomes bigger and emptier.",
-   "seed": 1
+   "refs": [
+    "Y.jpg"
+   ],
+   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Eye-level view along a very long dark dining table: at the far end, behind the table, the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits on a tall chair facing the viewer, his chest and head above the table edge, sad, looking down, hands on the table beside an empty plate. Between him and the viewer the long empty table with one burning candle, rows of empty tall chairs on the left and on the right side. Dark mansion hall, tall windows with blue moonlight behind him.",
+   "seeds": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "s07b",
+   "refs": [
+    "Y.jpg"
+   ],
+   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Medium shot: the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits at a dark dining table, elbow on the table, head resting on his fist, sad eyes looking down at one burning candle in front of him. Behind him a long row of empty tall chairs disappears into the darkness of a huge mansion hall, blue moonlight through tall windows.",
+   "seeds": [
+    5,
+    6
+   ]
   },
   {
    "name": "s07",
-   "image": "out/s07_3.png",
-   "frames": 49,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man at the table slowly lifts his head, looks around at the empty chairs, then lowers his head sadly. The candle flame flickers and its light trembles on the walls, long shadows sway, moonlight and dust drift through the tall windows. The camera pulls back slowly and rises, the hall becomes bigger and emptier.",
-   "seed": 2
+   "refs": [
+    "Y.jpg"
+   ],
+   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Eye-level view along a very long dark dining table: at the far end, behind the table, the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits on a tall chair facing the viewer, his chest and head above the table edge, sad, looking down, hands on the table beside an empty plate. Between him and the viewer the long empty table with one burning candle, rows of empty tall chairs on the left and on the right side. Dark mansion hall, tall windows with blue moonlight behind him.",
+   "seeds": [
+    7
+   ]
   },
   {
-   "name": "s07",
-   "image": "out/s07_3.png",
-   "frames": 49,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The lonely man at the table slowly lifts his head, looks around at the empty chairs, then lowers his head sadly. The candle flame flickers and its light trembles on the walls, long shadows sway, moonlight and dust drift through the tall windows. The camera pulls back slowly and rises, the hall becomes bigger and emptier.",
-   "seed": 3
+   "name": "s07b",
+   "refs": [
+    "Y.jpg"
+   ],
+   "prompt": "Same drawing style as the reference image: dark graphic novel cartoon, bold black ink outlines, hard-edged shading, near-black shadows, warm amber candle light, rich background detail. Vertical cinematic film frame. Medium shot: the young man from the reference image (slicked-back black hair, short black goatee, solid black oval eyes, black pinstripe three-piece suit) sits at a dark dining table, elbow on the table, head resting on his fist, sad eyes looking down at one burning candle in front of him. Behind him a long row of empty tall chairs disappears into the darkness of a huge mansion hall, blue moonlight through tall windows.",
+   "seeds": [
+    7
+   ]
   }
- ]
+ ],
+ "clips": []
 }
