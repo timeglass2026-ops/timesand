@@ -98,6 +98,8 @@ jobs:
         if: steps.feldolgoz.outputs.need_render == 'true' && steps.voice.outputs.on == 'true' && env.HAS_ELEVENLABS != 'true'
         continue-on-error: true
         run: |
+          # room on the runner disk for the model + its cache archive (~9 GB): drop toolchains we never use
+          sudo rm -rf /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL || true
           pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install qwen-tts==0.1.1 pocketsphinx==5.1.1
           [ -f qwen/Qwen3-TTS-12Hz-1.7B-Base/model.safetensors ] || HF_HUB_DISABLE_XET=1 python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base', local_dir='qwen/Qwen3-TTS-12Hz-1.7B-Base')"
