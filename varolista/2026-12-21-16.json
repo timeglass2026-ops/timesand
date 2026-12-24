@@ -879,67 +879,67 @@
   ],
   "opener": false
  },
- "duration": 38.3,
+ "duration": 45.8,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 3.76,
+   "dur": 4.54,
    "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.76
+   "end": 4.54
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 3.12,
+   "dur": 5.46,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.76,
-   "end": 6.88
+   "start": 4.54,
+   "end": 10.0
   },
   {
    "type": "film",
    "name": "fight",
    "set": "diner",
-   "dur": 4.82,
+   "dur": 5.28,
    "words": 10,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.88,
-   "end": 11.7
+   "start": 10.0,
+   "end": 15.28
   },
   {
    "type": "film",
    "name": "junes",
    "set": "cemetery",
-   "dur": 4.69,
+   "dur": 6.12,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 11.7,
-   "end": 16.39
+   "start": 15.28,
+   "end": 21.4
   },
   {
    "type": "film",
    "name": "bare",
    "set": "cemetery",
-   "dur": 3.27,
+   "dur": 3.74,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 16.39,
-   "end": 19.66
+   "start": 21.4,
+   "end": 25.14
   },
   {
    "type": "film",
@@ -950,137 +950,133 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 19.66,
-   "end": 22.26
+   "start": 25.14,
+   "end": 27.74
   },
   {
    "type": "film",
    "name": "caretaker",
    "set": "cemetery",
-   "dur": 3.75,
+   "dur": 5.54,
    "words": 11,
    "hook": false,
    "turn": true,
    "i": 6,
-   "start": 22.26,
-   "end": 26.01
+   "start": 27.74,
+   "end": 33.28
   },
   {
    "type": "film",
    "name": "apart",
    "set": "den",
-   "dur": 8.15,
+   "dur": 7.83,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 26.01,
-   "end": 34.16
+   "start": 33.28,
+   "end": 41.11
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.16,
+   "dur": 4.66,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 34.16,
-   "end": 38.32
+   "start": 41.11,
+   "end": 45.77
   }
  ],
- "turn_time": 22.46,
- "drop_at": 22.46,
+ "turn_time": 27.94,
+ "drop_at": 27.94,
  "key": "2026-12-21-16",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-22T00:12:39",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v2.mp4",
- "video_sha": "2da558828f33a0c28c2247895e38288f9530ea1b",
- "save_sha": "58f9cb8c0d5fb487b6c7a0c1ae0408709dae07fa",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-16-v3.mp4",
+ "video_sha": "b2628c430ab53e11232d2449b0ba2db29456a3ce",
+ "save_sha": "9ae2a1f549e694d7f3a01513dff5f0b0936c15f8",
  "platform_text": {
   "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",
   "tiktok": "Two brothers. One grave. Six hours apart. What will you say yes to this week?\n\n#brothers #familyfeud #forgiveness #grandpaknows #fyp",
   "facebook": "Two brothers. One grave. Six hours apart.\n\nEvery June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\nWhat will you say yes to this week?\n\n#brothers #familyfeud #forgiveness",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.5-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:13:36",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+ "updated": "2026-12-23T18:37:11",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "muszter": {
   "ok": false,
   "jelentes": {
    "vago": [
-    "apart: 8.1 s long, cut into it"
+    "apart: 7.8 s long, cut into it",
+    "46 s long (target 25-35 s)"
    ]
   },
   "meres": {
    "feny": [
     {
      "shot": "punch",
-     "atlag": 41.6,
-     "kontraszt": 174.0
+     "atlag": 41.4,
+     "kontraszt": 173.0
     },
     {
      "shot": "question",
-     "atlag": 46.3,
+     "atlag": 46.1,
      "kontraszt": 199.0
     },
     {
      "shot": "fight",
-     "atlag": 90.2,
-     "kontraszt": 233.0
+     "atlag": 89.9,
+     "kontraszt": 234.0
     },
     {
      "shot": "junes",
      "atlag": 144.3,
-     "kontraszt": 181.5
+     "kontraszt": 182.0
     },
     {
      "shot": "bare",
-     "atlag": 82.0,
+     "atlag": 81.9,
      "kontraszt": 127.0
     },
     {
      "shot": "silence",
-     "atlag": 51.7,
-     "kontraszt": 72.0
+     "atlag": 52.3,
+     "kontraszt": 73.5
     },
     {
      "shot": "caretaker",
-     "atlag": 187.6,
+     "atlag": 186.3,
      "kontraszt": 162.0
     },
     {
      "shot": "apart",
-     "atlag": 53.3,
-     "kontraszt": 229.5
+     "atlag": 53.8,
+     "kontraszt": 230.0
     },
     {
      "shot": "kicker",
      "atlag": 42.8,
-     "kontraszt": 182.0
+     "kontraszt": 183.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.581,
-    "moving_frames": 0.997,
+    "mean_diff": 3.126,
+    "moving_frames": 0.982,
     "longest_still_s": 0.03,
     "hard_cuts": 58
    },
    "hang": {
-    "lufs": -14.5,
-    "lra": 3.6,
-    "peak": -1.4,
+    "lufs": -15.1,
+    "lra": 4.5,
+    "peak": -1.5,
     "silences": []
    },
-   "hossz": 38.33
+   "hossz": 45.77
   }
  },
- "when": "2026-12-25T12:28:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-25T12:28:00"
- },
- "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
+ "when": "2026-12-25T12:28:00"
 }

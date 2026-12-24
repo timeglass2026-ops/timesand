@@ -812,122 +812,122 @@
   ],
   "opener": false
  },
- "duration": 28.0,
+ "duration": 32.9,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 2.81,
+   "dur": 3.81,
    "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 2.81
+   "end": 3.81
   },
   {
    "type": "film",
    "name": "two dads",
    "set": "den",
-   "dur": 3.64,
+   "dur": 4.55,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 2.81,
-   "end": 6.45
+   "start": 3.81,
+   "end": 8.36
   },
   {
    "type": "film",
    "name": "eddie reads",
    "set": "home",
-   "dur": 3.73,
+   "dur": 4.9,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.45,
-   "end": 10.18
+   "start": 8.36,
+   "end": 13.26
   },
   {
    "type": "film",
    "name": "me tomorrow",
    "set": "home",
-   "dur": 3.81,
+   "dur": 3.83,
    "words": 5,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.18,
-   "end": 13.99
+   "start": 13.26,
+   "end": 17.09
   },
   {
    "type": "film",
    "name": "they leave",
    "set": "station",
-   "dur": 3.71,
+   "dur": 4.06,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.99,
-   "end": 17.7
+   "start": 17.09,
+   "end": 21.15
   },
   {
    "type": "film",
    "name": "eddie's summer",
    "set": "beach",
-   "dur": 2.55,
+   "dur": 3.15,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.7,
-   "end": 20.25
+   "start": 21.15,
+   "end": 24.3
   },
   {
    "type": "film",
    "name": "turn",
    "set": "den",
-   "dur": 4.12,
+   "dur": 4.91,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.25,
-   "end": 24.37
+   "start": 24.3,
+   "end": 29.21
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 3.61,
+   "dur": 3.64,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 24.37,
-   "end": 27.98
+   "start": 29.21,
+   "end": 32.85
   }
  ],
- "turn_time": 20.25,
- "drop_at": 20.25,
+ "turn_time": 24.3,
+ "drop_at": 24.3,
  "key": "2026-12-21-5",
- "version": 5,
- "status": "rerender",
+ "version": 6,
+ "status": "approved",
  "created": "2026-12-21T03:49:19",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v5.mp4",
- "video_sha": "a2b69c9f8d8e41527436e8e1daf10a05ef3119c2",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v6.mp4",
+ "video_sha": "5eb24de3b52addf2e0be49ee456b3c0f5481389a",
  "platform_text": {
   "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
   "tiktok": "Ten minutes a night. Two dads. Whose son came back? When did you last do this?\n\n#dad #bedtimestory #parenting #grandpaknows #fyp",
   "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.2-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:13:36",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "save_sha": "27255832b16dfa0b466de11427bfa2fc83091f8d",
+ "updated": "2026-12-23T19:00:41",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "save_sha": "9b7809fde9c032d228f2707f24a66d40c141a40e",
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -935,8 +935,8 @@
    "feny": [
     {
      "shot": "punch",
-     "atlag": 47.7,
-     "kontraszt": 175.0
+     "atlag": 47.3,
+     "kontraszt": 173.5
     },
     {
      "shot": "two dads",
@@ -945,54 +945,49 @@
     },
     {
      "shot": "eddie reads",
-     "atlag": 84.0,
-     "kontraszt": 178.0
+     "atlag": 80.3,
+     "kontraszt": 170.0
     },
     {
      "shot": "me tomorrow",
-     "atlag": 63.5,
-     "kontraszt": 155.5
+     "atlag": 63.4,
+     "kontraszt": 155.0
     },
     {
      "shot": "they leave",
-     "atlag": 84.0,
-     "kontraszt": 175.0
+     "atlag": 83.7,
+     "kontraszt": 174.5
     },
     {
      "shot": "eddie's summer",
-     "atlag": 169.0,
-     "kontraszt": 113.0
+     "atlag": 169.3,
+     "kontraszt": 112.0
     },
     {
      "shot": "turn",
-     "atlag": 60.9,
+     "atlag": 60.6,
      "kontraszt": 217.0
     },
     {
      "shot": "kicker",
      "atlag": 49.8,
-     "kontraszt": 170.0
+     "kontraszt": 169.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.711,
-    "moving_frames": 0.994,
+    "mean_diff": 3.272,
+    "moving_frames": 0.991,
     "longest_still_s": 0.03,
-    "hard_cuts": 50
+    "hard_cuts": 49
    },
    "hang": {
     "lufs": -14.4,
-    "lra": 2.0,
-    "peak": -1.5,
+    "lra": 3.1,
+    "peak": -1.4,
     "silences": []
    },
-   "hossz": 28.0
+   "hossz": 32.87
   }
  },
- "when": "2026-12-26T12:24:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-26T12:24:00"
- },
- "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
+ "when": "2026-12-26T12:24:00"
 }

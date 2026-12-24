@@ -639,170 +639,169 @@
   ],
   "opener": false
  },
- "duration": 28.0,
+ "duration": 31.9,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 3.77,
+   "dur": 4.54,
    "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.77
+   "end": 4.54
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 2.17,
+   "dur": 3.2,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.77,
-   "end": 5.94
+   "start": 4.54,
+   "end": 7.74
   },
   {
    "type": "film",
    "name": "busy",
    "set": "car",
-   "dur": 4.8,
+   "dur": 4.84,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 5.94,
-   "end": 10.74
+   "start": 7.74,
+   "end": 12.58
   },
   {
    "type": "film",
    "name": "she waits",
    "set": "home",
-   "dur": 4.9,
+   "dur": 4.7,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.74,
-   "end": 15.64
+   "start": 12.58,
+   "end": 17.28
   },
   {
    "type": "film",
    "name": "flatline",
    "set": "hospital",
-   "dur": 3.4,
+   "dur": 3.54,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.64,
-   "end": 19.04
+   "start": 17.28,
+   "end": 20.82
   },
   {
    "type": "film",
    "name": "the grave",
    "set": "cemetery",
-   "dur": 3.52,
+   "dur": 3.76,
    "words": 9,
    "hook": false,
    "turn": true,
    "i": 5,
-   "start": 19.04,
-   "end": 22.56
+   "start": 20.82,
+   "end": 24.58
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 5.44,
+   "dur": 7.32,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 22.56,
-   "end": 28.0
+   "start": 24.58,
+   "end": 31.9
   }
  ],
- "turn_time": 19.04,
- "drop_at": 19.04,
+ "turn_time": 20.82,
+ "drop_at": 20.82,
  "key": "2026-12-21-7",
- "version": 5,
- "status": "rerender",
+ "version": 6,
+ "status": "approved",
  "created": "2026-12-21T03:59:08",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v5.mp4",
- "video_sha": "db1e5acc6b51c6523b9587aced5e3074ed815162",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v6.mp4",
+ "video_sha": "e785b11d278b4737925314581ee267800ff26b61",
  "platform_text": {
   "youtube": "She called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\n#mom #callyourmom #regret #grandpaknows #familytime",
   "tiktok": "How many Sunday calls does your mom have left? Who is waiting for you to look up?\n\n#mom #callyourmom #regret #grandpaknows #fyp",
   "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.0-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:13:36",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "save_sha": "17c8f4af1ff5a8295064220a25bd55590119213f",
+ "updated": "2026-12-23T19:24:21",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "save_sha": "93f5f54950eff0fad8404dde34db5e87234087ee",
  "muszter": {
-  "ok": true,
-  "jelentes": {},
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "kicker: 7.3 s long, cut into it"
+   ]
+  },
   "meres": {
    "feny": [
     {
      "shot": "punch",
-     "atlag": 41.9,
-     "kontraszt": 181.5
+     "atlag": 41.6,
+     "kontraszt": 180.0
     },
     {
      "shot": "question",
-     "atlag": 38.9,
-     "kontraszt": 154.0
+     "atlag": 39.3,
+     "kontraszt": 158.0
     },
     {
      "shot": "busy",
-     "atlag": 61.9,
-     "kontraszt": 156.0
+     "atlag": 61.8,
+     "kontraszt": 155.0
     },
     {
      "shot": "she waits",
-     "atlag": 62.3,
-     "kontraszt": 141.0
+     "atlag": 62.2,
+     "kontraszt": 140.5
     },
     {
      "shot": "flatline",
-     "atlag": 100.4,
+     "atlag": 100.7,
      "kontraszt": 136.0
     },
     {
      "shot": "the grave",
-     "atlag": 148.7,
-     "kontraszt": 189.0
+     "atlag": 147.2,
+     "kontraszt": 190.0
     },
     {
      "shot": "kicker",
-     "atlag": 48.3,
+     "atlag": 47.9,
      "kontraszt": 181.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.298,
-    "moving_frames": 0.985,
-    "longest_still_s": 0.0,
-    "hard_cuts": 46
+    "mean_diff": 2.962,
+    "moving_frames": 0.98,
+    "longest_still_s": 0.03,
+    "hard_cuts": 44
    },
    "hang": {
     "lufs": -14.8,
-    "lra": 2.9,
+    "lra": 4.2,
     "peak": -1.5,
     "silences": []
    },
-   "hossz": 28.0
+   "hossz": 31.9
   }
  },
- "when": "2026-12-26T19:18:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-26T19:18:00"
- },
- "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
+ "when": "2026-12-26T19:18:00"
 }

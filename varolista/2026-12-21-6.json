@@ -848,211 +848,210 @@
   ],
   "opener": false
  },
- "duration": 35.2,
+ "duration": 42.8,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 3.87,
+   "dur": 4.73,
    "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.87
+   "end": 4.73
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 2.69,
+   "dur": 3.37,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.87,
-   "end": 6.56
+   "start": 4.73,
+   "end": 8.1
   },
   {
    "type": "film",
    "name": "six o'clock",
    "set": "office",
-   "dur": 3.98,
+   "dur": 4.61,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.56,
-   "end": 10.54
+   "start": 8.1,
+   "end": 12.71
   },
   {
    "type": "film",
    "name": "tony drives home",
    "set": "car",
-   "dur": 2.59,
+   "dur": 4.08,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.54,
-   "end": 13.13
+   "start": 12.71,
+   "end": 16.79
   },
   {
    "type": "film",
    "name": "me at night",
    "set": "office",
-   "dur": 3.95,
+   "dur": 5.1,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.13,
-   "end": 17.08
+   "start": 16.79,
+   "end": 21.89
   },
   {
    "type": "film",
    "name": "rooftop alone",
    "set": "rooftop",
-   "dur": 3.46,
+   "dur": 3.65,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.08,
-   "end": 20.54
+   "start": 21.89,
+   "end": 25.54
   },
   {
    "type": "film",
    "name": "tony's table",
    "set": "home",
-   "dur": 2.77,
+   "dur": 3.67,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.54,
-   "end": 23.31
+   "start": 25.54,
+   "end": 29.21
   },
   {
    "type": "film",
    "name": "turn",
    "set": "den",
-   "dur": 7.44,
+   "dur": 8.17,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 23.31,
-   "end": 30.75
+   "start": 29.21,
+   "end": 37.38
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.47,
+   "dur": 5.4,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 30.75,
-   "end": 35.22
+   "start": 37.38,
+   "end": 42.78
   }
  ],
- "turn_time": 23.31,
- "drop_at": 23.31,
+ "turn_time": 29.21,
+ "drop_at": 29.21,
  "key": "2026-12-21-6",
- "version": 5,
- "status": "rerender",
+ "version": 6,
+ "status": "approved",
  "created": "2026-12-21T03:54:41",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v5.mp4",
- "video_sha": "523001642d8574f1095b92de5f6e7c9774a5d9b8",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v6.mp4",
+ "video_sha": "a22c367c9f3cb382993ddc88d0e3c64b385043c9",
  "platform_text": {
   "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
   "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
   "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.3-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:13:36",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "save_sha": "5737ef27c088e3052b6f9b4e8b87c3281b88c7d5",
+ "updated": "2026-12-23T19:14:10",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "save_sha": "61b6805163099dd3a71dc2141df9b566529fd0af",
  "muszter": {
   "ok": false,
   "jelentes": {
    "operator": [
-    "rooftop alone: too dark on a phone (brightest areas 69/255)"
+    "rooftop alone: too dark on a phone (brightest areas 68/255)"
    ],
    "vago": [
-    "turn: 7.4 s long, cut into it"
+    "turn: 8.2 s long, cut into it",
+    "43 s long (target 25-35 s)"
+   ],
+   "hang": [
+    "clipping: true peak 0.3 dBTP"
    ]
   },
   "meres": {
    "feny": [
     {
      "shot": "punch",
-     "atlag": 46.3,
-     "kontraszt": 181.0
+     "atlag": 46.1,
+     "kontraszt": 179.5
     },
     {
      "shot": "question",
-     "atlag": 44.0,
+     "atlag": 43.9,
      "kontraszt": 157.5
     },
     {
      "shot": "six o'clock",
-     "atlag": 73.9,
+     "atlag": 70.8,
      "kontraszt": 191.5
     },
     {
      "shot": "tony drives home",
-     "atlag": 54.5,
-     "kontraszt": 148.0
+     "atlag": 53.5,
+     "kontraszt": 147.0
     },
     {
      "shot": "me at night",
-     "atlag": 52.0,
-     "kontraszt": 143.0
+     "atlag": 52.1,
+     "kontraszt": 144.0
     },
     {
      "shot": "rooftop alone",
-     "atlag": 26.8,
-     "kontraszt": 64.0
+     "atlag": 26.5,
+     "kontraszt": 62.5
     },
     {
      "shot": "tony's table",
-     "atlag": 68.0,
-     "kontraszt": 151.0
+     "atlag": 67.9,
+     "kontraszt": 150.5
     },
     {
      "shot": "turn",
-     "atlag": 60.2,
+     "atlag": 59.8,
      "kontraszt": 224.0
     },
     {
      "shot": "kicker",
      "atlag": 50.1,
-     "kontraszt": 176.0
+     "kontraszt": 174.5
     }
    ],
    "mozgas": {
-    "mean_diff": 3.381,
-    "moving_frames": 0.984,
+    "mean_diff": 3.167,
+    "moving_frames": 0.982,
     "longest_still_s": 0.03,
     "hard_cuts": 52
    },
    "hang": {
-    "lufs": -14.6,
-    "lra": 2.0,
-    "peak": -1.4,
+    "lufs": -14.0,
+    "lra": 3.9,
+    "peak": 0.3,
     "silences": []
    },
-   "hossz": 35.23
+   "hossz": 42.8
   }
  },
- "when": "2026-12-26T15:58:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-26T15:58:00"
- },
- "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
+ "when": "2026-12-26T15:58:00"
 }
