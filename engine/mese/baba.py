@@ -40,12 +40,17 @@ def fill(big, hole, r=5):
     a = cv2.resize(cv2.GaussianBlur(cv2.dilate(m, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), 0.8), (big.shape[1], big.shape[0]))[..., None]; return (big * (1 - a) + cv2.resize(q, (big.shape[1], big.shape[0]), interpolation=cv2.INTER_CUBIC) * a).astype(np.uint8)
 
 
+def one(mask, level=0.5):
+    """only the largest piece of a mask (stray specks go)"""
+    n, l, st, _ = cv2.connectedComponentsWithStats((mask > level).astype(np.uint8)); return mask if n < 2 else mask * cv2.dilate((l == 1 + st[1:, 4].argmax()).astype(np.uint8), np.ones((5, 5)))
+
+
 class Part:
     def __init__(self, big, mask, cell=7, blur=0):
         """big: BGR picture (any size, 9:16), mask: still-size 0..1 (None = everything)"""
         k = self.k = big.shape[1] / SW; mask = np.ones((SH, SW), np.float32) if mask is None else mask; ys, xs = np.nonzero(mask > 0.004); x0, y0, x1, y1 = max(0, xs.min() - 2), max(0, ys.min() - 2), min(SW, xs.max() + 3), min(SH, ys.max() + 3)
         c = big[int(y0 * k):int(y1 * k), int(x0 * k):int(x1 * k)]; m = cv2.resize(mask, (big.shape[1], big.shape[0]), interpolation=cv2.INTER_CUBIC)[int(y0 * k):int(y1 * k), int(x0 * k):int(x1 * k)].clip(0, 1); rgba = np.dstack([c[..., ::-1] * m[..., None], m * 255]).round().clip(0, 255).astype(np.uint8)
-        self.img = skia.Image.fromarray(rgba.copy(), colorType=skia.kRGBA_8888_ColorType).withDefaultMipmaps() if False else skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType)
+        self.img = skia.Image.fromarray(rgba.copy(), colorType=skia.kRGBA_8888_ColorType).withDefaultMipmaps() if False else skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType, alphaType=skia.kPremul_AlphaType)
         nx, ny = max(2, int((x1 - x0) / cell) + 1), max(2, int((y1 - y0) / cell) + 1); X, Y = np.meshgrid(np.linspace(x0, x1, nx), np.linspace(y0, y1, ny)); self.V = np.stack([X.ravel(), Y.ravel()], 1).astype(np.float64); self.uv = (self.V - [x0, y0]) * k
         q = []
         for j in range(ny - 1):
@@ -80,16 +85,12 @@ def limb(V, A, B, soft=26, wide=0.0):
     A, B = np.asarray(A, float), np.asarray(B, float); n = len(A) - 1; out = np.zeros_like(V); tot = np.zeros(len(V)); d = []
     for i in range(n):
         a, b = A[i], A[i + 1]; u = b - a; L = np.hypot(*u); u = u / L; q = V - a; s = q @ u; d.append((s, L))
-    for i in range(n):
-        s, L = d[i]; w = np.ones(len(V))
-        if i > 0:
-            w = w * ss(-soft, soft, s)
-        if i < n - 1:
-            w = w * (1 - ss(-soft, soft, s - L))
+    for i in range(n):                                        # every point follows the bones it lies near, softly shared at the joints
+        s, L = d[i]; e = V - A[i] - np.clip(s, 0, L)[:, None] * ((A[i + 1] - A[i]) / L); w = 1 / ((e ** 2).sum(1) + (soft * .55) ** 2) ** 2.5
         a, b = A[i], A[i + 1]; u = (b - a) / L; p = np.array([-u[1], u[0]]); a2, b2 = B[i], B[i + 1]; L2 = np.hypot(*(b2 - a2)); u2 = (b2 - a2) / max(L2, 1e-6); p2 = np.array([-u2[1], u2[0]]); k = L2 / L; q = V - a; al, ac = q @ u, q @ p
         # beyond its two ends a bone keeps the drawing's own length, only the bone itself is shortened
         al = np.where(al < 0, al, np.where(al > L, L2 + (al - L), al * k)); out += w[:, None] * (a2 + al[:, None] * u2 + ac[:, None] * p2 * (1 + wide)); tot += w
-    return out / np.maximum(tot, 1e-6)[:, None]
+    return out / tot[:, None]
 
 
 def reach(S, W0, a, b, side):
@@ -109,8 +110,7 @@ class Head:
         """p: jaw (1 = as drawn, 0 = shut, 2 = wide), width (1 = as drawn), blink 0..1, gx, gy (look, px), brow (px up), worry (px, inner ends up), smile (px)"""
         g = p.get; V = V.copy(); D = np.zeros_like(V)
         for i, e in enumerate(self.eyes):
-            b = np.clip(bell(V, e, self.eye[0] * 1.25, self.eye[1] * 1.45) * 1.8, 0, 1); lid = e[1] + self.eye[1] * 0.55; D[:, 1] += b * (lid - V[:, 1]) * 0.90 * g("blink", 0)
-            k = bell(V, e, self.eye[0] * 0.95, self.eye[1] * 0.95) ** 0.8 * (1 - g("blink", 0)); D[:, 0] += k * g("gx", 0); D[:, 1] += k * g("gy", 0)
+            k = bell(V, e, self.eye[0] * 0.95, self.eye[1] * 0.95) ** 0.8; D[:, 0] += k * g("gx", 0); D[:, 1] += k * g("gy", 0)
         for i, e in enumerate(self.brows):
             s = 1 if e[0] < self.c[0] else -1; b = bell(V, e, self.eye[0] * 1.7, self.eye[1] * 0.95); u = np.clip((V[:, 0] - e[0]) / (self.eye[0] * 1.3) * s, -1, 1); D[:, 1] -= b * (g("brow", 0) + g("worry", 0) * u); D[:, 0] -= b * s * g("frown", 0)
         if self.m is not None:
@@ -119,6 +119,16 @@ class Head:
             jawl = np.where(y <= b, inside * drop * arch, drop * (arch + (1 - arch) * np.clip((y - b) / max(8.0, self.chin - b), 0, 1) * 0.8)); D[:, 1] += jawl * side * (y > a) * 1.0
             k = bell(V, (x, (a + b) / 2), w * 2.0, h * 1.7); D[:, 0] += k * (V[:, 0] - x) * (g("width", 1.0) - 1); D[:, 1] -= k * np.clip(np.abs(u), 0, 1) ** 2 * g("smile", 0)
         return V + D
+
+    def lids(self, cv, blink, to, skin, ink=(18, 14, 16), line=3.0):
+        """the upper lids come down over the eyes; to: still points -> screen, skin: the lid's colour (r, g, b)"""
+        if blink < 0.02:
+            return
+        rx, ry = self.eye[0] * 1.06, self.eye[1] * 1.10; a = np.linspace(0, math.pi, 25)
+        for e in self.eyes:
+            y = 1 - 1.72 * blink; up = np.stack([e[0] - rx * np.cos(a), e[1] - ry * np.sin(a)], 1); lo = np.stack([e[0] + rx * np.cos(a), e[1] - ry * y * np.sin(a) * 1.0 + 0 * a], 1); lo = lo if y > 0 else np.stack([lo[:, 0], e[1] - ry * y * np.sin(a) ** .8], 1)
+            U, L = to(up), to(lo); p = skia.Path(); p.addPoly([skia.Point(*map(float, q)) for q in np.vstack([U, L])], True); cv.drawPath(p, skia.Paint(AntiAlias=True, Color=skia.Color(*skin)))
+            q = skia.Path(); q.addPoly([skia.Point(*map(float, z)) for z in L], False); w = line * np.hypot(*(U[0] - U[-1])) / (2 * rx); cv.drawPath(q, skia.Paint(AntiAlias=True, Color=skia.Color(*ink), Style=skia.Paint.kStroke_Style, StrokeWidth=float(w), StrokeCap=skia.Paint.kRound_Cap))
 
     def depth(self, V):
         q = 1 - ((V[:, 0] - self.c[0]) / self.r[0]) ** 2 - ((V[:, 1] - self.c[1]) / self.r[1]) ** 2; z = np.sqrt(np.clip(q, 0, 1)); n = np.exp(-(((V[:, 0] - self.nose[0]) / (self.r[0] * .16)) ** 2 + ((V[:, 1] - self.nose[1]) / (self.r[1] * .14)) ** 2)); return z * self.r[0] * 0.92 + n * self.r[0] * 0.20
