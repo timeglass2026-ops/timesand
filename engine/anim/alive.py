@@ -53,7 +53,7 @@ def _spring(target, hz, zeta):
 class Act:
     """a whole performance worked out in advance: act(name, t) reads any channel at any time"""
 
-    def __init__(self, keys, dur, waves=(), seed=0.0, t0=-1.5):
+    def __init__(self, keys, dur, waves=(), seed=0.0, t0=-1.5, channels=None):
         self.t0, self.seed = t0, seed
         n = int((dur + 1.0 - t0) * RATE)
         ks = []
@@ -64,7 +64,7 @@ class Act:
                 pose = dict({c: face[k] for k, c in FACE_CH.items()}, **pose)
             ks.append((float(k[0]), pose, float(k[2]) if len(k) > 2 else 0.22))
         self.ch = {}
-        for c, (rest, hz, zeta, lag) in CHANNELS.items():
+        for c, (rest, hz, zeta, lag) in (channels or CHANNELS).items():
             segs, cur = [], rest
             for tk, pose, ramp in ks:
                 if c in pose and pose[c] != cur:
@@ -144,15 +144,34 @@ def _elbow(root, hand, a, b, side):
     return (root[0] + ux * k - uy * h * side, root[1] + uy * k + ux * h * side), (root[0] + ux * d, root[1] + uy * d)
 
 
+def limb(c, pts, w, fill=FILL, line=LINE, shade=0.80, edge=0.17):
+    """two bones as one soft tube: dark outline, shadow side, lit side"""
+    (x0, y0), (x1, y1), (x2, y2) = pts
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    lw = max(1.2, w * edge)
+
+    def path():
+        k = 0.42                                   # a soft joint, not a hinge
+        c.move_to(x0, y0)
+        c.line_to(lerp(x1, x0, k), lerp(y1, y0, k))
+        c.curve_to(lerp(x1, x0, k * .35), lerp(y1, y0, k * .35), lerp(x1, x2, k * .35), lerp(y1, y2, k * .35), lerp(x1, x2, k), lerp(y1, y2, k))
+        c.line_to(x2, y2)
+    path(); c.set_source_rgb(*line); c.set_line_width(w + 2 * lw); c.stroke()
+    path(); c.set_source_rgb(*[v * shade for v in fill]); c.set_line_width(w); c.stroke()
+    c.save(); c.translate(-w * 0.09, -w * 0.07)
+    path(); c.set_source_rgb(*fill); c.set_line_width(w * 0.78); c.stroke()
+    c.restore()
+
+
 class Person:
     """one figure seen from the front. body: head radius, torso, leg, arm lengths and widths in heights"""
 
     KID = dict(r=0.140, torso=0.225, leg=0.355, arm=(0.145, 0.140), w=0.070, aw=0.060, tw=0.115, sh=0.075, hip=0.036)
 
-    def __init__(self, act, h=430.0, x=540.0, floor=1130.0, dur=5.0, hair="pigtails", costume=None, body=None, blinks=()):
+    def __init__(self, act, h=430.0, x=540.0, floor=1130.0, dur=5.0, hair="pigtails", costume=None, body=None, blinks=(), sit=None, shoes=(0.62, 0.10, 0.12)):
         self.act, self.h, self.x, self.floor = act, float(h), float(x), float(floor)
         self.b = dict(self.KID, **(body or {}))
-        self.hair, self.costume, self.blinks = hair, costume, blinks
+        self.hair, self.costume, self.blinks, self.sit, self.shoes = hair, costume, blinks, sit, shoes     # sit: seat height
         self.tails = [Drag(lambda t, s=s: self._tail_rest(t, s), dur, 1.9, 0.26) for s in (-1, 1)] if hair == "pigtails" else []
         self.swing = Drag(lambda t: (self.joints(t)["chest"][0], self.joints(t)["chest"][1]), dur, 1.7, 0.30)
 
@@ -163,6 +182,8 @@ class Person:
         ank = b["w"] * 0.45
         x0 = self.x + p["x"] * h
         px, py = x0 + p["px"] * h, self.floor - (ank + b["leg"] - p["dip"] + p["up"]) * h
+        if self.sit is not None:
+            py = self.floor - self.sit + p["dip"] * h
         a = p["lean"] * D
         tl = b["torso"] * (1 - 0.13 * p["slump"] + 0.012 * p["breath"]) * h
         cx, cy = px + math.sin(a) * tl, py - math.cos(a) * tl
@@ -185,6 +206,11 @@ class Person:
             J[n + "sh"], J[n + "el"], J[n + "ha"] = (sx, sy), (ex, ey), H_
             qx = px + s * b["hip"] * h
             fx_, fy = x0 + s * (b["hip"] + 0.022) * h, self.floor - ank * h - max(0.0, p["up"]) * h
+            if self.sit is not None:                   # knees towards us, the feet dangle and swing a little
+                sw = 0.030 * math.sin(2 * math.pi * 0.55 * t + (0 if s < 0 else 2.2)) * h
+                kx, ky = px + s * 0.075 * h + p["body"] / 90 * 0.12 * h, py + 0.055 * h
+                J[n + "hip"], J[n + "kn"], J[n + "an"] = (qx, py), (kx, ky), (kx + sw * .6 + p["body"] / 90 * .03 * h, ky + 0.185 * h - abs(sw) * .4)
+                continue
             K, A = _elbow((qx, py), (fx_, fy), b["leg"] * 0.5 * h, b["leg"] * 0.505 * h, -s)
             J[n + "hip"], J[n + "kn"], J[n + "an"] = (qx, py), K, A
         return J
@@ -205,21 +231,7 @@ class Person:
 
     # -------------------------------------------------------------- drawing
     def _limb(self, c, pts, w, fill=FILL):
-        (x0, y0), (x1, y1), (x2, y2) = pts
-        c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
-        lw = max(1.2, w * 0.17)
-
-        def path():
-            k = 0.42                                   # a soft joint, not a hinge
-            c.move_to(x0, y0)
-            c.line_to(lerp(x1, x0, k), lerp(y1, y0, k))
-            c.curve_to(lerp(x1, x0, k * .35), lerp(y1, y0, k * .35), lerp(x1, x2, k * .35), lerp(y1, y2, k * .35), lerp(x1, x2, k), lerp(y1, y2, k))
-            c.line_to(x2, y2)
-        path(); c.set_source_rgb(*LINE); c.set_line_width(w + 2 * lw); c.stroke()
-        path(); c.set_source_rgb(*[v * 0.80 for v in fill]); c.set_line_width(w); c.stroke()
-        c.save(); c.translate(-w * 0.09, -w * 0.07)
-        path(); c.set_source_rgb(*fill); c.set_line_width(w * 0.78); c.stroke()
-        c.restore()
+        limb(c, pts, w, fill)
 
     def _hand(self, c, J, n, s):
         w = self.b["aw"] * self.h * 1.06
@@ -350,6 +362,15 @@ class Person:
             g.add_color_stop_rgb(0, .50, .32, .21); g.add_color_stop_rgb(1, *HAIR)
             c.set_source(g); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(r * .05); c.stroke()
         c.restore()
+        if self.hair == "boy":                         # a cowlick that never lies flat
+            ux, uy, f = self._on_head(J, 8, -80)
+            c.save(); c.translate(ux, uy + r * .06); c.rotate(ha)
+            for a, L in ((-.55, .30), (.05, .40), (.62, .28)):
+                q = a + .10 * math.sin(J["p"]["breath"] * 1.5 + a) - J["p"]["yaw"] / 400
+                c.move_to(-r * .13, 0); c.curve_to(-r * .10 + math.sin(q) * r * L * .5, -r * L * .7, math.sin(q) * r * L * 1.2, -r * L * .9, math.sin(q) * r * L * 1.7, -r * L)
+                c.curve_to(math.sin(q) * r * L * 1.1 + r * .06, -r * L * .5, r * .13, -r * .1, r * .13, 0); c.close_path()
+                c.set_source_rgb(.50, .32, .21); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(r * .05); c.stroke()
+            c.restore()
 
     def draw(self, c, t):
         J = self.joints(t)
@@ -361,7 +382,7 @@ class Person:
             self._limb(c, [J[n + "hip"], J[n + "kn"], J[n + "an"]], w)
             ax, ay = J[n + "an"]
             c.save(); c.translate(ax + s * w * .22, ay + w * .08)
-            for grow, col in ((w * .17, LINE), (0, (0.62, 0.10, 0.12))):         # little red shoes
+            for grow, col in ((w * .17, LINE), (0, self.shoes)):
                 c.save(); c.scale(w * .66 + grow, w * .40 + grow); c.arc(0, 0, 1, 0, 7); c.restore(); c.set_source_rgb(*col); c.fill()
             c.restore()
         (px, py), (cx, cy) = J["pelvis"], J["chest"]
@@ -370,10 +391,14 @@ class Person:
             for n, s in (("l", -1), ("r", 1)):
                 self._limb(c, [J[n + "sh"], J[n + "el"], J[n + "ha"]], b["aw"] * h)
                 self._hand(c, J, n, s)
-        arms()                                         # out of the costume's arm holes
+        front = getattr(self.costume, "arms_front", False)
+        if not front:
+            arms()                                     # out of the costume's arm holes
         if self.costume:
             sx, sy = self.swing(t)
             self.costume(c, self, J, t, (sx - cx, sy - cy))
+        if front:
+            arms()
         self._head(c, J, t)
         # a hand that comes up to the face passes in front of it
         c.save(); c.arc(J["head"][0], J["head"][1], b["r"] * h * 1.085, 0, 7); c.clip(); arms(); c.restore()
