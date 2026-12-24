@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-24 03:24 UTC
+Frissítve: 2026-12-24 09:29 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 49 videó, 34579 megtekintés)
+### YouTube Shorts (adat, 49 videó, 34896 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -182,11 +182,11 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Same job. Two Fridays. Who had visitors?** (film, 32 s): 877 megtekintés (YouTube Shorts 877), átlag 0% végignézve, ottmaradt az elején: 0%
-- **I came with eleven dollars. Nobody waited.** (film, 39 s): 863 megtekintés (YouTube Shorts 863), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Why was one seat empty at her school play?** (film, 36 s): 845 megtekintés (YouTube Shorts 845), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same job. Two Fridays. Who had visitors?** (film, 32 s): 1041 megtekintés (YouTube Shorts 1041), átlag 0% végignézve, ottmaradt az elején: 0%
+- **I came with eleven dollars. Nobody waited.** (film, 39 s): 930 megtekintés (YouTube Shorts 930), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Why was one seat empty at her school play?** (film, 36 s): 849 megtekintés (YouTube Shorts 849), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Two dads. Same evenings. Different visitors.** (film, 24 s): 837 megtekintés (YouTube Shorts 837), átlag 0% végignézve, ottmaradt az elején: 0%
 - **They said my bar would close in a year.** (film, 38 s): 810 megtekintés (YouTube Shorts 810), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Two dads. Same evenings. Different visitors.** (film, 24 s): 755 megtekintés (YouTube Shorts 755), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -228,6 +228,6 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 9%, short 10%, compare 26%, ages 2%, legend 9%, drama 10%, film 22%, rope 12%
+- Formátum-arányok a következő videóknál: long 9%, short 10%, compare 26%, ages 2%, legend 9%, drama 10%, film 21%, rope 12%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 22 s, rope 20 s
 - Ezek a témák mennek a legjobban, ezekből több lesz: parents_grandparents, money
