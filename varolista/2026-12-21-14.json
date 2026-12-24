@@ -1274,7 +1274,7 @@
  "drop_at": 24.51,
  "key": "2026-12-21-14",
  "version": 3,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T14:29:44",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-14-v3.mp4",
  "video_sha": "aecdcbeea40a9a35dea629f46dad8529e74c00f3",
@@ -1285,7 +1285,7 @@
   "facebook": "The bank said no. Grandma said hold on.\n\nNo loan, no shop, just rain. Grandma took a second job and never let go of the other end.\n\nWhen did you last do this?\n\n#grandma #marriagegoals #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.5-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T18:00:09",
+ "updated": "2026-12-24T16:49:22",
  "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "muszter": {
   "ok": false,
@@ -1358,5 +1358,17 @@
    "hossz": 39.37
   }
  },
- "when": "2026-12-24T16:10:00"
+ "when": "2026-12-24T16:10:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/_bG_KEaki4s",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722990397089368086]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ARolrNpsH4cJXeaYrzt1pSS\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-24T16:40:26"
 }
