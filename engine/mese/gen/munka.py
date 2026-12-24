@@ -8,6 +8,9 @@ import sys
 
 H = os.path.dirname(os.path.abspath(__file__)); J = json.load(open(os.path.join(H, "..", "RENDER.json"))); i, out = int(sys.argv[1]), os.path.abspath(sys.argv[2]); os.makedirs(out, exist_ok=True)
 jobs = [("s", q) for q in J.get("stills", [])] + [("c", q) for q in J.get("clips", [])]
+gone = [p for q in J.get("clips", []) for p in [q["image"]] if not os.path.exists(os.path.join(H, p))] + [r for q in J.get("stills", []) for r in q["refs"] if not os.path.exists(os.path.join(H, r))]
+if gone:
+    sys.exit("RENDER.json names pictures that are not in the repository: " + ", ".join(sorted(set(gone))))
 if i < len(jobs):
     from huggingface_hub import snapshot_download
     kind, q = jobs[i]; run = lambda a, **k: subprocess.run([sys.executable] + a, check=True, **k)

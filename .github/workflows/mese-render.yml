@@ -24,14 +24,18 @@ jobs:
         with:
           sparse-checkout: engine/mese
       - name: Gép ellenőrzése
-        run: grep -q avx512_bf16 /proc/cpuinfo || { echo "Lassú gép, újraindítás kell"; exit 1; }
+        id: gep
+        run: |      # a slow machine would need hours: it leaves its part undone and says so (order every shot 2-3 times)
+          if grep -q avx512_bf16 /proc/cpuinfo; then echo "gyors=igen" >> "$GITHUB_OUTPUT"; else echo "::warning::Lassú gép, a ${{ matrix.part }}. rész nem készült el"; fi
       - name: Munka
+        if: steps.gep.outputs.gyors == 'igen'
         run: |
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate safetensors ftfy sentencepiece pillow huggingface_hub onnxruntime opencv-python-headless
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           python engine/mese/gen/munka.py ${{ matrix.part }} engine/mese/gen/out
       - name: Részlet mentése erre az ágra
+        if: steps.gep.outputs.gyors == 'igen'
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f engine/mese/gen/out && (git diff --cached --quiet || git commit -qm "Shots of the sample film (working files)")
