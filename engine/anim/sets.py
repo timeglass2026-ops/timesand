@@ -1626,6 +1626,7 @@ def make(spec, seed=0):
 # more story places (park, home, diner, hospital, beach, station) register themselves in SETS
 from . import places  # noqa: E402,F401
 from . import places2  # noqa: E402,F401  (school, car, cemetery, rooftop - 2026-12-21)
+from . import stage  # noqa: E402,F401  (the school play from the audience - 2026-12-24)
 # business places for the BIZ format (car dealership, car wash, coffee shop) register themselves in SETS
 from . import biz  # noqa: E402,F401
 # the painted den + living room take over their names (2026-12-23)
