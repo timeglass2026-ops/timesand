@@ -15,6 +15,7 @@ from anim import audio as A
 
 from .captions import Captions
 from .evenings_den import START, T
+from .penz import Rain
 
 FPS, W, H = 60, 1080, 1920
 ALL = float(T["total"])
@@ -26,7 +27,7 @@ def ss(a, b, x):
 
 class Film:
     def __init__(self, clips):
-        self.seg, self.cap = [], {}
+        self.seg, self.cap, self.rain = [], {}, Rain()
         for s in T["order"]:
             t = START[s]; end = t + T["shots"][s]["dur"]; q = clips[s]
             for i, (f, a, d, v, z0, z1) in enumerate(q):
@@ -57,10 +58,12 @@ class Film:
         im = im.astype(np.float32) / 255
         if life:
             im = im * self.vig; b = cv2.resize(np.clip(im - .62, 0, 1), (W // 4, H // 4), interpolation=cv2.INTER_AREA); im = im + .30 * cv2.resize(cv2.GaussianBlur(b, (0, 0), 14), (W, H))
-        flash = {"02": .35, "05": .5, "12": .45}.get(s, 0) * math.exp(-(t - t0) * 13)
+        if s == "02":
+            im = self.rain.draw(np.ascontiguousarray(im), t - t0)
+        flash = {"02": .18, "05": .5, "12": .45}.get(s, 0) * math.exp(-(t - t0) * 13)
         if flash > .01:
             im = im + flash * np.array([.25, .60, 1.0], np.float32)
-        k = ss(0, .25, t) * (1 - ss(ALL - .22, ALL, t)); im = np.clip(im * (.35 + .65 * k if t < 1 else k), 0, 1); im = np.ascontiguousarray(im.astype(np.float32)); self.C.draw(im, t)
+        im = np.clip(im * (1 - .85 * ss(ALL - .25, ALL, t)), 0, 1); im = np.ascontiguousarray(im.astype(np.float32)); self.C.draw(im, t)
         return (np.clip(im, 0, 1) * 255 + .5).astype(np.uint8)
 
 
