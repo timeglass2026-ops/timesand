@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:05 UTC",
+ "updated": "2026-12-24 03:24 UTC",
  "error": "",
  "videos": [
   {
@@ -19671,7 +19671,7 @@
    "duration": 29.9,
    "posted_at": "2026-12-19T14:06:28",
    "youtube_id": "VFehWCeUdNM",
-   "views": 965,
+   "views": 963,
    "avg_pct": 48.02,
    "avg_s": 14,
    "likes": 7,
@@ -19681,7 +19681,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 965,
+     "views": 963,
      "source": "api",
      "avg_pct": 48.02,
      "avg_s": 14.0
@@ -20252,7 +20252,7 @@
    "duration": 36.3,
    "posted_at": "2026-12-19T21:06:24",
    "youtube_id": "ROqfsL2N0hI",
-   "views": 1027,
+   "views": 1021,
    "avg_pct": 46.06,
    "avg_s": 17,
    "likes": 13,
@@ -20262,7 +20262,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 1027,
+     "views": 1021,
      "source": "api",
      "avg_pct": 46.06,
      "avg_s": 17.0
@@ -23876,6 +23876,31 @@
    "stayer_s": null
   },
   {
+   "key": "2026-12-21-12",
+   "title": "Two dads. Same evenings. Different visitors.",
+   "kind": "film",
+   "topic": "kids",
+   "title_shape": "number",
+   "duration": 24.0,
+   "posted_at": "2026-12-23T19:27:14",
+   "youtube_id": "1GlQRsg_HkU",
+   "views": 755,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 9,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 755,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
    "key": "2026-12-21-2",
    "title": "I came with eleven dollars. Nobody waited.",
    "kind": "film",
@@ -23909,17 +23934,17 @@
    "duration": 31.9,
    "posted_at": "2026-12-22T22:05:21",
    "youtube_id": "SMRz_ekxhMk",
-   "views": 874,
+   "views": 877,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 9,
+   "likes": 11,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 874,
+     "views": 877,
      "source": "api"
     }
    },
@@ -23934,17 +23959,17 @@
    "duration": 36.1,
    "posted_at": "2026-12-23T14:16:58",
    "youtube_id": "ojwArGoh4bo",
-   "views": 722,
+   "views": 845,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 15,
+   "likes": 11,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 722,
+     "views": 845,
      "source": "api"
     }
    },
@@ -24583,13 +24608,13 @@
    "score": 0.528
   },
   "film": {
-   "n": 15,
-   "views": 10416,
-   "score": 0.338
+   "n": 16,
+   "views": 11297,
+   "score": 0.317
   },
   "rope": {
    "n": 4,
-   "views": 4058,
+   "views": 4050,
    "score": 0.511
   }
  },
@@ -24600,9 +24625,9 @@
    "score": 0.434
   },
   "kids": {
-   "n": 9,
-   "views": 6551,
-   "score": 0.382
+   "n": 10,
+   "views": 7429,
+   "score": 0.344
   },
   "money": {
    "n": 11,
@@ -24611,12 +24636,12 @@
   },
   "work_life": {
    "n": 11,
-   "views": 7129,
+   "views": 7126,
    "score": 0.382
   },
   "phone": {
    "n": 4,
-   "views": 4181,
+   "views": 4179,
    "score": 0.525
   },
   "partner": {
@@ -24638,29 +24663,29 @@
   },
   "30-45 s": {
    "n": 26,
-   "views": 19991,
+   "views": 20111,
    "score": 0.4
   },
   "15-30 s": {
-   "n": 15,
-   "views": 12272,
-   "score": 0.534
+   "n": 16,
+   "views": 13025,
+   "score": 0.501
   }
  },
  "by_title": {
   "number": {
-   "n": 7,
-   "views": 4768,
-   "score": 0.516
+   "n": 8,
+   "views": 5523,
+   "score": 0.451
   },
   "question": {
    "n": 10,
-   "views": 7153,
+   "views": 7279,
    "score": 0.397
   },
   "two_beat": {
    "n": 15,
-   "views": 12764,
+   "views": 12758,
    "score": 0.45
   },
   "what_if": {
@@ -24675,7 +24700,7 @@
   },
   "dash": {
    "n": 2,
-   "views": 1015,
+   "views": 1013,
    "score": 0.444
   },
   "colon": {
@@ -24685,7 +24710,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-23 21:05 UTC",
+  "updated": "2026-12-24 03:24 UTC",
   "based_on": 31,
   "min_views": 300,
   "kind_weights": {
@@ -24695,7 +24720,7 @@
    "ages": 0.022,
    "legend": 0.088,
    "drama": 0.105,
-   "film": 0.217,
+   "film": 0.216,
    "rope": 0.117
   },
   "max_seconds": {
@@ -24721,8 +24746,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 48,
-    "views": 33706,
+    "videos": 49,
+    "views": 34579,
     "times_et": [
      "12:30",
      "16:00",

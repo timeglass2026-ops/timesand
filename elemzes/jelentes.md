@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-23 21:05 UTC
+Frissítve: 2026-12-24 03:24 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 48 videó, 33706 megtekintés)
+### YouTube Shorts (adat, 49 videó, 34579 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -138,7 +138,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 4. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **10 minutes at bedtime. Who wins?** (compare, 25 s): 1130 megtekintés (YouTube Shorts 1130), átlag 54% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
   - jobb jelenet kell: 2. (számláló): egyetlen szám, gyors pörgés; két szám már sok
-- **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 965 megtekintés (YouTube Shorts 965), átlag 48% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (film, 4-6 s)
+- **Phone, Later, Excuses - watch who falls first** (rope, 30 s): 963 megtekintés (YouTube Shorts 963), átlag 48% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (film, 4-6 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Same 2 hours. Two lives.** (compare, 25 s): 1500 megtekintés (YouTube Shorts 1234, TikTok 0, Facebook Reels 266), átlag 52% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (számláló, 3-7 s)
@@ -147,7 +147,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **"And then?" The fisherman's question** (drama, 42 s): 414 megtekintés (YouTube Shorts 414), átlag 46% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-6 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Fired at 30. Watch what he built.** (rope, 36 s): 1027 megtekintés (YouTube Shorts 1027), átlag 46% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (film, 4-8 s)
+- **Fired at 30. Watch what he built.** (rope, 36 s): 1021 megtekintés (YouTube Shorts 1021), átlag 46% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (film, 4-8 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Why didn't the big rocks fit in the jar?** (drama, 42 s): 743 megtekintés (YouTube Shorts 743), átlag 50% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-6 s)
@@ -182,10 +182,11 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Same job. Two Fridays. Who had visitors?** (film, 32 s): 874 megtekintés (YouTube Shorts 874), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same job. Two Fridays. Who had visitors?** (film, 32 s): 877 megtekintés (YouTube Shorts 877), átlag 0% végignézve, ottmaradt az elején: 0%
 - **I came with eleven dollars. Nobody waited.** (film, 39 s): 863 megtekintés (YouTube Shorts 863), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Why was one seat empty at her school play?** (film, 36 s): 845 megtekintés (YouTube Shorts 845), átlag 0% végignézve, ottmaradt az elején: 0%
 - **They said my bar would close in a year.** (film, 38 s): 810 megtekintés (YouTube Shorts 810), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Why was one seat empty at her school play?** (film, 36 s): 722 megtekintés (YouTube Shorts 722), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Two dads. Same evenings. Different visitors.** (film, 24 s): 755 megtekintés (YouTube Shorts 755), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
