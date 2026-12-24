@@ -171,15 +171,15 @@ class S01(Shot):
         t = fill(big, np.maximum(mh, 0) * area((230, 300), (420, 300), (420, 450), (230, 450))); t = fill(t, cv2.dilate(np.maximum(back, bh), np.ones((7, 7))) * area((200, 420), (262, 420), (262, 664), (200, 664))); self.coat = Part(t, coat, 8); self.mh = Part(big, mh, 6); self.hand = Part(big, hand, 6)
         self.bh = Part(big, bh, 8); b2 = fill(big, bh * area((0, 340), (260, 340), (260, 668), (0, 668))); self.back = Part(b2, np.maximum(back * (1 - area((0, 330), (260, 330), (260, 668), (50, 668), (0, 740))), area((60, 640), (200, 640), (200, 720), (50, 720)) * back), 9)
         self.F = Fig((330, 900), 440, 150, 325); self.B = Fig((190, 1250), 760, 260, 180); self.head = Head((317, 330), (82, 130), (322, 440), (316, 362), mouth=(320, 389, 398, 32), chin=440); self.bhead = Head((130, 480), (115, 140), (140, 680), (130, 480))
-        self.m = take("19_08", 5.2, self.n); self.b = take("18_08", 3.0, self.n); t = self.t; self.bend = spring(ss(.55, 1.0, t), f=1.6, z=.7); self.tap = np.maximum(0, np.sin((t - .3) * 2 * np.pi * 3.2)) ** 2 * (t < 1.0) * (t > .1)
+        self.m = take("19_08", 5.2, self.n); self.b = take("18_08", 3.0, self.n); t = self.t; self.bend = spring(1.25 * ss(.25, .75, t) - .5 * ss(1.15, 1.5, t) + .75 * ss(1.75, 2.2, t), f=1.7, z=.6); self.tap = np.maximum(0, np.sin((t - .3) * 2 * np.pi * 3.2)) ** 2 * (t < 1.0) * (t > .1)
 
     def draw(self, cv, t):
-        i = self.i(t); u = ss(0, 1, t / self.dur); v = View(300 + 14 * u, 505 - 30 * u, 1.04 + .10 * u, .15 * math.sin(t)); m, b = self.m, self.b; self.plate.draw(cv, v(self.plate.V, .3)); d = self.bend[i]; br = math.sin(t * 2.1)
+        i = self.i(t); u = ss(0, 1, t / self.dur); v = View(296 + 22 * u, 520 - 70 * u, 1.02 + .26 * u, .4 * math.sin(t * .9)); m, b = self.m, self.b; self.plate.draw(cv, v(self.plate.V, .3)); d = self.bend[i]; br = math.sin(t * 2.1)
         for k, (x, y) in enumerate(((60, 300), (150, 180), (310, 60), (470, 60), (510, 180), (500, 290), (440, 420))):
             glow(cv, v(np.array([[x, y + 10.]]), .3)[0], 150, (1, .55, .15), .05 + .05 * math.sin(t * (2 + .4 * k) + k))
         q = dict(lean=-1.3 * d + .5 * m["lean"][i], up=26 * d + .8 * br, dx=-26 * d + .7 * m["twist"][i], size=1 + .05 * d, twist=.4 * m["twist"][i], sh=.5 * m["shoulders"][i], breath=br); H0 = self.F.trunk(self.head.neck[None], **q)[0] - self.head.neck
         pin = bell(self.coat.V, (490, 650), 60, 70) ** .6; self.coat.draw(cv, v(self.F.trunk(self.coat.V, pin=pin, **q), .75)); self.counter.draw(cv, v(self.counter.V, .75)); Q = self.hand.V.copy(); Q[:, 1] -= self.tap[i] * 5 * ss(490, 430, Q[:, 0]); self.hand.draw(cv, v(Q, .75))
-        p = headpose(m, i, 1.0, .7, .8); p.update(yaw=p["yaw"] - 7 * d, pitch=p["pitch"] + 7 * d, roll=p["roll"] - 4 * d, hx=H0[0], hy=H0[1], size=1 + .05 * d); self.mh.draw(cv, v(self.head.turn(self.head.face(self.mh.V, dict(jaw=1 + .5 * d, smile=3 * d)), p), .80))
+        p = headpose(m, i, 1.5, 1.0, 1.2, 18); p.update(yaw=p["yaw"] - 7 * d, pitch=p["pitch"] + 7 * d, roll=p["roll"] - 4 * d, hx=H0[0], hy=H0[1], size=1 + .05 * d); self.mh.draw(cv, v(self.head.turn(self.head.face(self.mh.V, dict(jaw=1 + .5 * d, smile=3 * d)), p), .80))
         q = dict(lean=.35 * b["lean"][i] + .6 * math.sin(t * 1.1), up=.8 * math.sin(t * 1.7), breath=math.sin(t * 1.7), twist=.5 * b["twist"][i]); H1 = self.B.trunk(self.bhead.neck[None], **q)[0] - self.bhead.neck; self.back.draw(cv, v(self.B.trunk(self.back.V, **q), 1.5))
         p = headpose(b, i, .8, .5, .7, 10); p.update(hx=H1[0], hy=H1[1], pitch=p["pitch"] - 3 * d, yaw=p["yaw"] + 3 * d); self.bh.draw(cv, v(self.bhead.turn(self.bh.V, p), 1.5))
 
@@ -199,7 +199,7 @@ class S07(Shot):
     def draw(self, cv, t):
         i = self.i(t); u = t / self.dur; v = View(290, 560 - 30 * u, 1.24 - .15 * u); m = self.m; s = self.sigh[i]; fl = 1 + .10 * math.sin(t * 11) + .07 * math.sin(t * 23.7); self.plate.draw(cv, v(self.plate.V, .25))
         q = dict(up=-5 * s, breath=1.5 * s, lean=.3 * m["lean"][i], sh=1.2 * s); self.body.draw(cv, v(self.F.trunk(self.body.V, **q))); self.table.draw(cv, v(self.table.V, 1.0)); self.arm.draw(cv, v(self.arm.V + [0, -.6 * s])); H0 = self.F.trunk(self.head.neck[None], **q)[0] - self.head.neck
-        p = headpose(m, i, .35, .3, .4, 7); p.update(pitch=p["pitch"] - 5 * s + 1.5, roll=p["roll"] - 1.8 + 1.2 * s, hx=H0[0], hy=H0[1]); up = ss(.50, .62, t) * (1 - ss(1.12, 1.24, t)); p['pitch'] -= 4 * ss(.4, .8, t) * (1 - ss(1.0, 1.4, t)); f = lambda V: v(self.head.turn(V, p), 1.05); self.head_p.draw(cv, f(self.head_p.V)); self.eyes_p.draw(cv, f(self.eyes_p.V), up); self.fist.draw(cv, v(self.F.trunk(self.fist.V, **q) + [0, 1.2 - 1.5 * s], 1.05))
+        p = headpose(m, i, .35, .3, .4, 7); p.update(pitch=p["pitch"] - 5 * s + 1.5, roll=p["roll"] - 1.8 + 1.2 * s, hx=H0[0], hy=H0[1]); up = ss(.55, .57, t) * (1 - ss(1.18, 1.20, t)); p['pitch'] -= 4 * ss(.4, .8, t) * (1 - ss(1.0, 1.4, t)); f = lambda V: v(self.head.turn(V, p), 1.05); self.head_p.draw(cv, f(self.head_p.V)); self.eyes_p.draw(cv, f(self.eyes_p.V), up); self.fist.draw(cv, v(self.F.trunk(self.fist.V, **q) + [0, 1.2 - 1.5 * s], 1.05))
         self.candle.draw(cv, v(flame(self.candle.V, (287, 797), 80, t, 0, .8), 1.15)); c = v(np.array([[287., 765]]), 1.15)[0]; glow(cv, c, 420, (1, .50, .14), .20 * fl); glow(cv, c, 130, (1, .75, .35), .18 * fl)
 
 
@@ -278,10 +278,27 @@ class S12(Shot):
         for part, J in ((self.aL, np.array([(125, 670), (75, 835), (165, 830), (215, 790)], float)), (self.aR, np.array([(455, 670), (505, 835), (415, 830), (365, 790)], float))):
             H1 = rot(J[2:], C, a) + d; S = T_(J[:1])[0]; part.draw(cv, v(limb(part.V, J, [S, J[1] + d * [0, .55] + [(-1 if J[1][0] < 290 else 1) * 9 * L, 0], *H1], 26), 1.1))
         G = lambda V: v(rot(V, C, a) + d, 1.12); self.glass.draw(cv, G(self.glass.V))
-        H0 = T_(self.head.neck[None])[0] - self.head.neck; p = headpose(m, i, .8, .5, .8, 11); p.update(pitch=p["pitch"] + 6 - 11 * joy, roll=p["roll"] + 3.0 * joy, hx=H0[0], hy=H0[1]); on = ss(.53, .60, t); face = dict(jaw=.55 + .9 * joy, width=1 + .3 * joy, brow=7 * joy * (1 - on), gy=5 * (1 - joy)); lf = dict(jaw=.25 + self.gl[i], brow=4 * self.gl[i]); f = lambda V: v(self.head.turn(self.head.face(V, face) * (1 - on) + self.laugh.face(V, lf) * on, p), 1.06); self.head_p.draw(cv, f(self.head_p.V)); self.head.lids(cv, self.blink[i] * (on < 1), f, (252, 228, 200), line=4); self.joy_p.draw(cv, f(self.joy_p.V), on)
+        H0 = T_(self.head.neck[None])[0] - self.head.neck; p = headpose(m, i, .8, .5, .8, 11); p.update(pitch=p["pitch"] + 6 - 11 * joy, roll=p["roll"] + 3.0 * joy, hx=H0[0], hy=H0[1]); on = ss(.555, .575, t); face = dict(jaw=.55 + .9 * joy, width=1 + .3 * joy, brow=7 * joy * (1 - on), gy=5 * (1 - joy)); lf = dict(jaw=.25 + self.gl[i], brow=4 * self.gl[i]); f = lambda V: v(self.head.turn(self.head.face(V, face) * (1 - on) + self.laugh.face(V, lf) * on, p), 1.06); self.head_p.draw(cv, f(self.head_p.V)); self.head.lids(cv, self.blink[i] * (on < 1), f, (252, 228, 200), line=4); self.joy_p.draw(cv, f(self.joy_p.V), on)
         g = (.6 + .6 * joy) * (1 + .08 * math.sin(t * 7)); K = G(np.array([[290., 715.]]))[0]; glow(cv, K, 560, (1, .60, .18), .20 * g); glow(cv, K, 170, (1, .85, .45), .30 * g); r = np.random.default_rng(6)
         for k in range(34):                                     # sparks of the evening rise from the glass
             a1, b, c, e = r.random(4); w = (t * (.35 + .5 * a1) + b) % 1.0; P = K + np.array([(c - .5) * 260 * (.4 + w) + 26 * math.sin(6 * w + 9 * e), 60 - 760 * w * (.5 + .5 * a1)]); glow(cv, P, 6 + 9 * e, (1, .82, .4), .9 * joy * math.sin(math.pi * w))
+
+
+class S02(Shot):
+    """he laughs in the rain of money"""
+
+    def setup(self):
+        big = pic("s02_csukott_1"); M = np.load(f"{MASK}/ms02_csukott_1.npz"); g = {k: one(clean(M[k], 1.5)) for k in M}; arms = np.maximum(g["armL"], g["armR"]); man = np.maximum.reduce([g["man"], g["head"], arms]); self.plate_of("s02_csukott_1", man)
+        t = fill(big, np.maximum(g["head"] * area((190, 440), (420, 440), (420, 560), (190, 560)), cv2.dilate(arms, np.ones((7, 7))))); self.body = Part(t, np.maximum(man * (1 - g["head"]) * (1 - arms), area((225, 480), (365, 480), (372, 560), (385, 650), (400, 800), (420, 940), (450, 1024), (170, 1024), (200, 900), (240, 700), (225, 560))), 8); self.hp = Part(big, g["head"], 6); self.aL, self.aR = Part(big, g["armL"], 6), Part(big, g["armR"], 6)
+        self.face_p = Part(pic("s02_2"), g["head"] * area((212, 395), (392, 395), (385, 470), (350, 530), (250, 530), (222, 470), soft=6), 5); self.F_ = Fig((300, 1150), 560, 190, 300); self.head = Head((303, 370), (100, 140), (303, 540), (302, 405), brows=[(255, 345), (350, 345)], mouth=(303, 436, 474, 32), chin=535, eye=(28, 26)); self.m = take("13_14", 1.2, self.n, .9, 3)
+        t = self.t; self.ha = np.sin(t * 2 * np.pi * 4.4) * np.exp(-((t % .95) - .05).clip(0) * 1.2); self.up = spring(ss(-.1, .2, t) - .55 * ss(.55, .8, t) + .65 * ss(.95, 1.2, t), f=2.4, z=.55)
+
+    def draw(self, cv, t):
+        i = self.i(t); u = ss(0, 1, t / self.dur); v = View(300, 505 - 15 * u, 1.02 + .10 * u, .5 * math.sin(t * 1.7)); m, h, up = self.m, self.ha[i], self.up[i]; self.plate.draw(cv, v(self.plate.V, .3))
+        q = dict(lean=.6 * m["lean"][i] + .8 * math.sin(t * 2.3), up=-5 * h - 6 * up, breath=.8 * h, sh=.6 * m["shoulders"][i], twist=.5 * m["twist"][i]); T_ = lambda V: self.F_.trunk(V, **q); self.body.draw(cv, v(T_(self.body.V)))
+        for part, E, W0, s, ph in ((self.aL, np.array([95., 712]), np.array([112., 600]), 1, 0), (self.aR, np.array([500., 712]), np.array([485., 600]), -1, .8)):
+            V = part.V; D = T_(E[None])[0] - E; a = s * (-9 * up + 3 + 4 * math.sin(t * 4.2 + ph)); Q = rot(V, E, a, ss(735, 640, V[:, 1])); Wr = rot(W0[None], E, a)[0]; Q = rot(Q, Wr, s * (-10 * up + 5 + 7 * math.sin(t * 4.2 + ph - .9)), ss(610, 565, V[:, 1])); part.draw(cv, v(Q + D + [0, -10 * up * 0], 1.12))
+        H0 = T_(self.head.neck[None])[0] - self.head.neck; p = headpose(m, i, .8, .5, .8, 11); p.update(pitch=p["pitch"] - 5 * up - 2 * h, roll=p["roll"] + 3 * math.sin(t * 2.9), hx=H0[0], hy=H0[1]); face = dict(jaw=.92 + .22 * h, brow=2 + 2 * h, smile=0); f = lambda V: v(self.head.turn(self.head.face(V, face), p), 1.06); self.hp.draw(cv, f(self.hp.V)); self.face_p.draw(cv, f(self.face_p.V))
 
 
 class S03(Shot):
@@ -300,7 +317,7 @@ class S03(Shot):
             Q = F.trunk(V, breath=br, sh=.3 * m["shoulders"][i], **q); w = ss(0, 1, ((V[:, 0] - 90) / 120 if side < 0 else (500 - V[:, 0]) / 130)) * np.exp(-((V[:, 1] - 670) / 95) ** 4); return Q * (1 - w[:, None]) + (V + [d, bob]) * w[:, None]
         qm = dict(lean=.35 * a["lean"][i] + 1.6 * self.pull[i], up=4 * self.pull[i]); qr = dict(lean=.35 * b["lean"][i] + 1.0 * self.pull[i], up=-3 * gl)
         self.mb.draw(cv, v(body(self.mb.V, self.FM, a, -1, **qm))); self.rb.draw(cv, v(body(self.rb.V, self.FR, b, 1, **qr))); self.jar.draw(cv, v(self.jar.V + [d, bob], 1.05))
-        H = self.FM.trunk(self.HM.neck[None], **qm)[0] - self.HM.neck; p = headpose(a, i, .25, .2, .4, 7); p.update(roll=p["roll"] + 3.0 * self.pull[i] + 5 * ss(1.1, 1.8, t), hx=H[0], hy=H[1]); f = lambda V: v(self.HM.turn(V, p), 1.05); self.mh.draw(cv, f(self.mh.V)); self.sad.draw(cv, f(self.sad.V), ss(1.10, 1.24, t))
+        H = self.FM.trunk(self.HM.neck[None], **qm)[0] - self.HM.neck; p = headpose(a, i, .25, .2, .4, 7); p.update(roll=p["roll"] + 3.0 * self.pull[i] + 5 * ss(1.1, 1.8, t), hx=H[0], hy=H[1]); f = lambda V: v(self.HM.turn(V, p), 1.05); self.mh.draw(cv, f(self.mh.V)); self.sad.draw(cv, f(self.sad.V), ss(1.15, 1.17, t))
         H = self.FR.trunk(self.HR.neck[None], **qr)[0] - self.HR.neck; p = headpose(b, i, .25, .2, .5, 7); p.update(roll=p["roll"] - 3 * self.pull[i] + 2.2 * gl * math.sin(t * 2 * math.pi * 3.4) * math.exp(-max(0, t - 1.2)), hx=H[0], hy=H[1]); self.rh.draw(cv, v(self.HR.turn(self.rh.V, p), 1.05))
         L = v(np.array([[292. + d, 612 + bob]]), 1.05)[0]; k = 1 + .12 * math.sin(t * 5.3) + .08 * math.sin(t * 9.1); glow(cv, L, 430, (1, .60, .16), .20 * k); glow(cv, L, 120, (1, .85, .45), .28 * k); r = np.random.default_rng(4)
         for k in range(14):
@@ -323,7 +340,7 @@ class S04(Shot):
     def draw(self, cv, t):
         i = self.i(t); u = ss(0, 1, t / self.dur); v = View(290 + 20 * u, 500 + 60 * u, 1.04 + .14 * u); m = self.m; aw = self.awe[i]; c = self.clap[i]; hop = -8 * c; out = ss(.85, 1.25, t); self.plate.draw(cv, v(self.plate.V, .3)); wash(cv, (.0, .0, .02), .45 * out)
         lamp = 1 - .25 * out; q = dict(lean=.35 * m["lean"][i], up=hop - 3 * aw, breath=math.sin(t * 3)); self.shirt.draw(cv, v(self.G.trunk(self.shirt.V, **q))); H = self.G.trunk(self.head.neck[None], **q)[0] - self.head.neck
-        p = headpose(m, i, .6, .4, .8, 9); p.update(roll=p["roll"] + 3 * math.sin(t * 2 * math.pi * 1.55) * (1 - aw), pitch=p["pitch"] - 3 * c * (1 - aw) + 8 * aw, hx=H[0], hy=H[1] + 5 * aw); on = ss(.97, 1.05, t); fa = dict(jaw=.80 + .30 * math.sin(t * 2 * math.pi * 3.1) ** 2 - .5 * ss(.85, 1.0, t)); fo = dict(gy=4 * ss(1.1, 1.3, t), brow=6 * aw, jaw=1 + .6 * aw)
+        p = headpose(m, i, .6, .4, .8, 9); p.update(roll=p["roll"] + 3 * math.sin(t * 2 * math.pi * 1.55) * (1 - aw), pitch=p["pitch"] - 3 * c * (1 - aw) + 8 * aw, hx=H[0], hy=H[1] + 5 * aw); on = ss(1.0, 1.02, t); fa = dict(jaw=.80 + .30 * math.sin(t * 2 * math.pi * 3.1) ** 2 - .5 * ss(.85, 1.0, t)); fo = dict(gy=4 * ss(1.1, 1.3, t), brow=6 * aw, jaw=1 + .6 * aw)
         f = lambda V: v(self.head.turn(self.head.face(V, fa) * (1 - on) + self.om.face(V, fo) * on, p), 1.03); self.hp.draw(cv, f(self.hp.V)); self.op.draw(cv, f(self.op.V), on)
         for part, E, W0, s in ((self.aL, np.array([165., 606]), np.array([150., 545]), 1), (self.aR, np.array([415., 606]), np.array([430., 545]), -1)):
             Q = rot(part.V, E, s * (20 * c - 5 + 10 * aw), ss(608, 560, part.V[:, 1])); W1 = rot(W0[None], E, s * (20 * c - 5 + 10 * aw))[0]; Q = rot(Q, W1, s * (9 * c - 6 * aw + 2.5 * math.sin(t * 5)), ss(555, 520, part.V[:, 1])); part.draw(cv, v(Q + [0, hop * .6], 1.08))
@@ -346,7 +363,7 @@ class S05(Shot):
         fl = np.maximum.reduce([area((x - 6, y + 1), (x - 5, y - 12), (x, y - 38), (x + 5, y - 12), (x + 6, y + 1), soft=1.0) for x, y in self.F[:4]]); clear = fill(big, cv2.dilate(fl, np.ones((7, 7)))); t = fill(clear, np.maximum(g["girlhead"] * area((60, 610), (300, 610), (300, 720), (60, 720)), g["womanhead"] * area((330, 440), (420, 440), (420, 520), (330, 520))))
         self.gb = Part(t, np.maximum(g["girl"] * (1 - g["girlhead"]), area((135, 640), (225, 640), (235, 680), (125, 680))), 8); self.wb = Part(t, np.maximum(g["woman"] * (1 - g["womanhead"] * area((280, 240), (440, 240), (440, 500), (280, 500))), area((385, 470), (440, 470), (445, 510), (380, 510))), 8); self.gh, self.wh = Part(big, g["girlhead"], 6), Part(big, g["womanhead"], 6)
         front = np.maximum.reduce([g["cake"], g["jar"], area((70, 860), (120, 800), (120, 770), (350, 770), (355, 800), (400, 850), (380, 890), (240, 920), (110, 900))]) * (1 - .0); hands = g["girl"] * area((140, 720), (225, 720), (225, 785), (140, 785)); self.front = Part(clear, front * (1 - hands), 14); self.hold = Part(clear, np.maximum(hands, area((290, 700), (375, 690), (375, 775), (290, 775)) * np.maximum(g["woman"], g["cake"])), 10); self.fl = [Part(big, area((x - 6, y + 1), (x - 5, y - 12), (x, y - 38), (x + 5, y - 12), (x + 6, y + 1), soft=1.0), 3) for x, y in self.F[:4]]
-        z = pic("s05_szem_1"); self.gl = Part(z, g["girlhead"] * area((115, 540), (255, 540), (260, 640), (190, 670), (115, 640), soft=8), 5); self.wl = Part(z, g["womanhead"] * area((325, 330), (445, 330), (445, 420), (400, 455), (335, 430), soft=8), 5)
+        z = pic("s05_szem_1"); self.gl = Part(z, g["girlhead"] * area((108, 535), (278, 535), (276, 640), (190, 672), (112, 640), soft=5), 5); self.wl = Part(z, g["womanhead"] * area((300, 325), (450, 325), (450, 420), (400, 462), (312, 430), soft=5), 5)
         self.G, self.W = Fig((150, 850), 660, 110, 180), Fig((430, 800), 510, 110, 430); self.HG, self.HW = Head((185, 570), (90, 105), (185, 675), (215, 600), mouth=(200, 622, 650, 26), chin=672), Head((390, 390), (75, 110), (420, 490), (365, 405)); self.a, self.b = take("13_14", 3.4, self.n, .8, 4), take("18_08", 6.0, self.n, .8, 4)
         t = self.t; self.sold = ss(1.15, 1.75, t); self.sway = spring(np.sin(t * 2.1) + .5 * np.sin(t * 3.7), f=1.2, z=.5)
 
@@ -357,9 +374,9 @@ class S05(Shot):
         for k, (x0, y0, z) in enumerate(((90, 250, 1.0), (150, 215, .7), (455, 170, .8))):
             c = v(np.array([[x0 + 48 * t * z, y0 - 14 * t]]), .3)[0]; w = 46 * z; fl = math.sin(t * 9 + k * 2); q = skia.Path(); q.moveTo(float(c[0] - w), float(c[1] - .55 * w * fl)); q.quadTo(float(c[0] - .45 * w), float(c[1] - .5 * w), float(c[0]), float(c[1])); q.quadTo(float(c[0] + .45 * w), float(c[1] - .5 * w), float(c[0] + w), float(c[1] - .55 * w * fl)); cv.drawPath(q, skia.Paint(AntiAlias=True, Color=skia.Color(24, 14, 12), Style=skia.Paint.kStroke_Style, StrokeWidth=9 * z, StrokeCap=skia.Paint.kRound_Cap))
         br = math.sin(t * 2.3); qw = dict(lean=.35 * b["lean"][i] - .8 * math.sin(t * 1.6), breath=br); hw = bell(self.wb.V, (330, 745), 70, 70) ** .7; Q = self.W.trunk(self.wb.V, pin=hw, **qw); hair = ss(460, 700, self.wb.V[:, 1]) * ss(445, 500, self.wb.V[:, 0]) * (self.wb.V[:, 1] < 700); Q[:, 0] += 7 * self.sway[i] * hair; self.wb.draw(cv, v(Q, .95)); H = self.W.trunk(self.HW.neck[None], **qw)[0] - self.HW.neck
-        p = headpose(b, i, .55, .4, .7, 9); p.update(roll=p["roll"] + 2.5 * math.sin(t * 2.6), hx=H[0], hy=H[1]); hr = ss(420, 640, self.wh.V[:, 1]); lw = ss(.30, .40, t) * (1 - ss(1.25, 1.35, t)); f = lambda V: v(self.HW.turn(V, p), .97); P = f(self.wh.V); K = v(self.wh.V + [0, 0], .97); w = hr[:, None]; P = P * (1 - w) + (K + [22 * self.sway[i], 0]) * w; self.wh.draw(cv, P); self.wl.draw(cv, f(self.wl.V), lw)
+        p = headpose(b, i, .55, .4, .7, 9); p.update(roll=p["roll"] + 2.5 * math.sin(t * 2.6), hx=H[0], hy=H[1]); hr = ss(420, 640, self.wh.V[:, 1]); lw = ss(.34, .36, t) * (1 - ss(1.29, 1.31, t)); f = lambda V: v(self.HW.turn(V, p), .97); P = f(self.wh.V); K = v(self.wh.V + [0, 0], .97); w = hr[:, None]; P = P * (1 - w) + (K + [22 * self.sway[i], 0]) * w; self.wh.draw(cv, P); self.wl.draw(cv, f(self.wl.V), lw)
         hop = -7 * abs(math.sin(t * 2 * math.pi * 1.5)); qg = dict(lean=.4 * a["lean"][i], up=hop, breath=br); hg = np.maximum(bell(self.gb.V, (180, 765), 60, 50), bell(self.gb.V, (285, 735), 50, 50)) ** .6; self.gb.draw(cv, v(self.G.trunk(self.gb.V, pin=hg, **qg), 1.05)); H = self.G.trunk(self.HG.neck[None], **qg)[0] - self.HG.neck
-        p = headpose(a, i, .7, .5, .8, 11); p.update(roll=p["roll"] + 5 * math.sin(t * 2 * math.pi * .75 * 2), hx=H[0], hy=H[1]); lg = ss(.12, .22, t) * (1 - ss(1.05, 1.15, t)); f = lambda V: v(self.HG.turn(self.HG.face(V, dict(jaw=1 + .25 * math.sin(t * 13) * (1 - lg))), p), 1.07); V = self.gh.V; Q = V.copy(); pig = bell(V, (78, 640), 40, 60) + bell(V, (290, 630), 40, 60); Q[:, 0] -= pig * 9 * math.cos(t * 2 * math.pi * 1.5); Q[:, 1] -= pig * hop * .8; self.gh.draw(cv, f(Q)); self.gl.draw(cv, f(self.gl.V), lg)
+        p = headpose(a, i, .7, .5, .8, 11); p.update(roll=p["roll"] + 5 * math.sin(t * 2 * math.pi * .75 * 2), hx=H[0], hy=H[1]); lg = ss(.16, .18, t) * (1 - ss(1.09, 1.11, t)); f = lambda V: v(self.HG.turn(self.HG.face(V, dict(jaw=1 + .25 * math.sin(t * 13) * (1 - lg))), p), 1.07); V = self.gh.V; Q = V.copy(); pig = bell(V, (78, 640), 40, 60) + bell(V, (290, 630), 40, 60); Q[:, 0] -= pig * 9 * math.cos(t * 2 * math.pi * 1.5); Q[:, 1] -= pig * hop * .8; self.gh.draw(cv, f(Q)); self.gl.draw(cv, f(self.gl.V), lg)
         self.front.draw(cv, v(self.front.V, 1.1)); self.hold.draw(cv, v(self.hold.V, 1.1))
         for k, (part, c) in enumerate(zip(self.fl, self.F)):
             part.draw(cv, v(flame(part.V, c, 36, t, 1.3 * k, 1.4), 1.1)); glow(cv, v(np.array([[c[0], c[1] - 14.]]), 1.1)[0], 70, (1, .8, .45), .22)
@@ -387,6 +404,7 @@ class S06(Shot):
         i = self.i(t); u = t / self.dur; v = View(288, 470 + 40 * (1 - u), 1.22 - .19 * ss(0, 1, u) if False else 1.02 + .20 * ss(0, 1, u)); V = self.plate.V.copy(); c = 1 - ss(110, 165, V[:, 1]); V[:, 0] += 9 * t * c * np.sign(288 - V[:, 0]) * np.clip(np.abs(V[:, 0] - 288) / 90 - .4, 0, 1) * -1; tr = np.maximum(ss(110, 40, V[:, 0]), ss(470, 540, V[:, 0])) * ss(980, 420, V[:, 1]) * ss(330, 420, V[:, 1]); V[:, 0] += tr * 3 * np.sin(t * 1.9 + V[:, 1] * .006); self.plate.draw(cv, v(V, .6))
         for part, at, ce in self.win:
             part.draw(cv, v(part.V, .6), ss(0, .05, t - at) - .45 * ss(0, .03, t - at - .07) * (1 - ss(.03, .06, t - at - .07)))
+        glow(cv, v(np.array([[288., 528.]]), .6)[0], 95, (1, .80, .40), .55)
         for m in range(2):
             glow(cv, v(np.array([[288., 75.]]), .6)[0], (260, 620)[m], (.62, .74, 1), (.16, .10)[m])
         y0 = 770 - 95 * u; hgt = 112 * (y0 - 330) / 370; k = self.k0 + i; g = self.w; ref = hgt / 1.72; foot = max(g["lfoot"][k][1], g["rfoot"][k][1], g["ltoes_end"][k][1], g["rtoes_end"][k][1]); J = {n: np.array([288 + g[n][k][0] * ref, y0 + (g[n][k][1] - foot) * ref]) for n in g}; S = lambda *p: v(np.array(p, float), .8)
@@ -402,7 +420,7 @@ class S06(Shot):
             s.draw(cv, t, View(288, 512, 1 + .25 * u), d, z) if z < 1 else s.draw(cv, t, v, d)
 
 
-SHOTS = {"01": S01, "03": S03, "04": S04, "05": S05, "06": S06, "07": S07, "08": S08, "09": S09, "10": S10, "12": S12}
+SHOTS = {"01": S01, "02": S02, "03": S03, "04": S04, "05": S05, "06": S06, "07": S07, "08": S08, "09": S09, "10": S10, "12": S12}
 
 
 

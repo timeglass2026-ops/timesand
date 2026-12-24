@@ -29,7 +29,7 @@ def ss(a, b, x):
 
 class Film:
     def __init__(self, clips):
-        self.seg, self.cap, self.rain = [], {}, Rain()
+        self.seg, self.cap, self.rain = [], {}, Rain(); self.still = clips.get("_puppets", False)       # puppet shots bring their own camera
         q = clips.get("_camera", {}); M = load(q["study"])["shots"] if q else []; self.cam = {s: fit(M[i], T["shots"][s]["dur"]) for s, i in q.items() if s != "study"}
         for s in T["order"]:
             t = START[s]; end = t + T["shots"][s]["dur"]; q = clips[s]
@@ -53,15 +53,16 @@ class Film:
 
     def picture(self, t):
         g = next((q for q in self.seg if q[0] <= t < q[1]), self.seg[-1]); t0, e, f, a, v, z0, z1, s = g
-        im = self.read(f, int(round((a + (t - t0) * v) * FPS))); u = (t - t0) / (e - t0); z = z0 + (z1 - z0) * u; life = 0.0 if s in ("11", "13") else 1.0
+        im = self.read(f, int((a + (t - t0) * v) * FPS + .01)); u = (t - t0) / (e - t0); z = z0 + (z1 - z0) * u; life = 0.0 if s in ("11", "13") else 1.0; own = life and self.still
         hit = math.exp(-(t - t0) * 9) if s in ("02", "08", "09") else 0.0                # the picture is knocked when a hard shot lands
+        life, vig = (0.0, True) if own else (life, life)
         x = life * (2.2 * math.sin(t * 2.3) + 1.6 * math.sin(t * 5.1 + 1)) + hit * 16 * math.sin(t * 61); y = life * (2.4 * math.sin(t * 1.9 + 2) + 1.3 * math.sin(t * 4.3)) + hit * 13 * math.sin(t * 53 + 1); z = z + 0.008 * life + 0.05 * hit
-        if abs(z - 1) > 1e-3 or life:
+        if abs(z - 1) > 1e-3 or life or hit > .01:
             M = cv2.getRotationMatrix2D((W / 2, H * .45), life * .12 * math.sin(t * 1.7) + hit * .8 * math.sin(t * 47), z); M[0, 2] += x; M[1, 2] += y; im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         if s in self.cam:
             c, base, k = self.cam[s]; im = move(im, *c(t - START[s]), base=base)
         im = im.astype(np.float32) / 255
-        if life:
+        if vig:
             im = im * self.vig; b = cv2.resize(np.clip(im - .62, 0, 1), (W // 4, H // 4), interpolation=cv2.INTER_AREA); im = im + .30 * cv2.resize(cv2.GaussianBlur(b, (0, 0), 14), (W, H))
         if s == "02":
             im = self.rain.draw(np.ascontiguousarray(im), t - t0)
