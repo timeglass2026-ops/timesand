@@ -1,6 +1,7 @@
 """Puts "The man who sold his evenings" together: shots, camera life, captions, voice and foley.
 python3 -m mese.evenings_film CLIPS.json VOICE_DIR OUT.mp4 [test t t ...]
-CLIPS.json: {"01": [[file, from second, seconds, speed, zoom from, zoom to], ...], ...}   (60 fps, 1080x1920 files)"""
+CLIPS.json: {"01": [[file, from second, seconds, speed, zoom from, zoom to], ...], ...}   (60 fps, 1080x1920 files)
+            "_camera": {"study": mozgas.json, "02": 14, ...}    shot 02 moves like shot 14 of the studied video"""
 import json
 import math
 import os
@@ -15,6 +16,7 @@ from anim import audio as A
 
 from .captions import Captions
 from .evenings_den import START, T
+from .mozgas import fit, load, move
 from .penz import Rain
 
 FPS, W, H = 60, 1080, 1920
@@ -28,6 +30,7 @@ def ss(a, b, x):
 class Film:
     def __init__(self, clips):
         self.seg, self.cap, self.rain = [], {}, Rain()
+        q = clips.get("_camera", {}); M = load(q["study"])["shots"] if q else []; self.cam = {s: fit(M[i], T["shots"][s]["dur"]) for s, i in q.items() if s != "study"}
         for s in T["order"]:
             t = START[s]; end = t + T["shots"][s]["dur"]; q = clips[s]
             for i, (f, a, d, v, z0, z1) in enumerate(q):
@@ -55,6 +58,8 @@ class Film:
         x = life * (2.2 * math.sin(t * 2.3) + 1.6 * math.sin(t * 5.1 + 1)) + hit * 16 * math.sin(t * 61); y = life * (2.4 * math.sin(t * 1.9 + 2) + 1.3 * math.sin(t * 4.3)) + hit * 13 * math.sin(t * 53 + 1); z = z + 0.008 * life + 0.05 * hit
         if abs(z - 1) > 1e-3 or life:
             M = cv2.getRotationMatrix2D((W / 2, H * .45), life * .12 * math.sin(t * 1.7) + hit * .8 * math.sin(t * 47), z); M[0, 2] += x; M[1, 2] += y; im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        if s in self.cam:
+            c, base, k = self.cam[s]; im = move(im, *c(t - START[s]), base=base)
         im = im.astype(np.float32) / 255
         if life:
             im = im * self.vig; b = cv2.resize(np.clip(im - .62, 0, 1), (W // 4, H // 4), interpolation=cv2.INTER_AREA); im = im + .30 * cv2.resize(cv2.GaussianBlur(b, (0, 0), 14), (W, H))

@@ -5,6 +5,7 @@ python3 -m mese.mozgas VIDEO OUT_DIR
     OUT_DIR/lap.jpg:     three frames of every shot
 Use in a film:
     M = load("mozgas.json"); c = camera(M["shots"][3], dur); x, y, zoom, roll = c(t)      camera path at second t of our shot
+    c, base, k = fit(M["shots"][3], dur)                                               the same, safe for a finished picture
     move(im, x, y, zoom, roll)                                                         the same move on a finished picture
     words(M["shots"][3])                                                               the move in words, for the picture mover
     drive(figure, M["shots"][3], dur)(t)                                               the body pose on an ink.Egg figure"""
@@ -140,6 +141,23 @@ def camera(s, dur, k=1.0):
 def move(im, x, y, zoom, roll, base=1.12):
     h, w = im.shape[:2]; M = cv2.getRotationMatrix2D((w / 2, h / 2), -roll, base * zoom); M[0, 2] += x * h; M[1, 2] += y * h
     return cv2.warpAffine(im, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+
+
+def fit(s, dur, margin=0.10):
+    """camera() made safe for a finished picture: enlarged only as much as the path needs (at most by margin on each side),
+    a wilder path is scaled down; a path the study was not sure of stays still. t -> (x, y, zoom, roll), enlargement, strength"""
+    if s["cam_conf"] < 0.5:
+        return (lambda t: (0.0, 0.0, 1.0, 0.0)), 1.0, 0.0
+
+    def need(k):
+        c = camera(s, dur, k); m = 1.0
+        for t in np.linspace(0, dur, 60):                       # the enlargement that keeps every corner covered (9:16)
+            x, y, z, r = c(t); a = math.radians(abs(r)); C, S = math.cos(a), math.sin(a); m = max(m, (C + S * 16 / 9 + 2 * abs(x) * 16 / 9) / z, (C + S * 9 / 16 + 2 * abs(y)) / z)
+        return m
+    k = 1.0
+    while need(k) > 1 + 2 * margin and k > 0.03:
+        k *= 0.93
+    return camera(s, dur, k), need(k), k
 
 
 def words(s):

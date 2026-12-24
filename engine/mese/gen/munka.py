@@ -1,5 +1,6 @@
 """One machine's job of engine/mese/RENDER.json: python munka.py INDEX OUT_DIR
-{"stills": [{name, refs, prompt, seeds}], "clips": [{name, image, prompt, frames, seed}], "size": [w, h]}"""
+{"stills": [{name, refs, prompt, seeds}], "clips": [{name, image, prompt, frames, seed, like?}], "size": [w, h]}
+like: [mozgas.json, shot number] of a studied video (mozgas.py): its movement is added to the prompt in words"""
 import json
 import os
 import subprocess
@@ -14,7 +15,10 @@ if i < len(jobs):
         os.environ["KLEIN"] = snapshot_download("black-forest-labs/FLUX.2-klein-4B", ignore_patterns=["flux-2-klein-4b.safetensors", "*.jpg", "*.png"])
         run([H + "/rajzolo.py", out + "/", "576", "1024"] + [str(s) for s in q["seeds"]], input=(q["name"] + "|" + ",".join(os.path.join(H, r) for r in q["refs"]) + "|" + q["prompt"] + "\n").encode())
     else:
-        os.environ["WAN"] = snapshot_download("FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers", ignore_patterns=["*.mp4", "*.png"]); t = "/tmp/clip"; os.makedirs(t, exist_ok=True); q["image"] = os.path.join(H, q["image"]); json.dump([q], open(t + "/j.json", "w"))
+        os.environ["WAN"] = snapshot_download("FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers", ignore_patterns=["*.mp4", "*.png"]); t = "/tmp/clip"; os.makedirs(t, exist_ok=True); q["image"] = os.path.join(H, q["image"])
+        if q.get("like"):
+            q["prompt"] += " Movement: " + json.load(open(os.path.join(H, q["like"][0])))["shots"][q["like"][1]]["words"] + "."
+        json.dump([q], open(t + "/j.json", "w"))
         run([H + "/mozgato.py", t + "/j.json", t] + [str(v) for v in J.get("size", [480, 864])])
         from huggingface_hub import hf_hub_download as d
         os.environ["MESE_SR"] = d("TheGuy444/Real-ESRGAN-ONNX", "onnx/model.onnx"); d("TheGuy444/Real-ESRGAN-ONNX", "onnx/model.data"); os.environ["MESE_RIFE"] = d("t9749/rife-4.25-lite-onnx", "rife_v425lite.onnx"); n = f"{q['name']}_{q.get('seed', 1)}.mp4"
