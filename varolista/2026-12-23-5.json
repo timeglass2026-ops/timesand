@@ -1097,5 +1097,210 @@
   ],
   "format": "rope",
   "title": "Mom scrubbed floors. I bought her a house."
- }
+ },
+ "duration": 43.6,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "bar",
+   "dur": 4.13,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.13
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "bar",
+   "dur": 2.78,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.13,
+   "end": 6.91
+  },
+  {
+   "type": "film",
+   "name": "1955",
+   "set": "office",
+   "dur": 7.14,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.91,
+   "end": 14.05
+  },
+  {
+   "type": "film",
+   "name": "climb",
+   "set": "stairs",
+   "dur": 5.44,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 14.05,
+   "end": 19.49
+  },
+  {
+   "type": "film",
+   "name": "storm",
+   "set": "stairs",
+   "dur": 3.6,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 19.49,
+   "end": 23.09
+  },
+  {
+   "type": "film",
+   "name": "summit",
+   "set": "stairs",
+   "dur": 4.6,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 23.09,
+   "end": 27.69
+  },
+  {
+   "type": "film",
+   "name": "four visits",
+   "set": "apartment",
+   "dur": 6.15,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 27.69,
+   "end": 33.84
+  },
+  {
+   "type": "film",
+   "name": "wanted me",
+   "set": "bar",
+   "dur": 6.52,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 33.84,
+   "end": 40.36
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "bar",
+   "dur": 3.22,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 40.36,
+   "end": 43.58
+  }
+ ],
+ "turn_time": 23.19,
+ "drop_at": 23.19,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "1955: 7.1 s long, cut into it",
+    "wanted me: 6.5 s long, cut into it",
+    "44 s long (target 25-35 s)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 44.5,
+     "kontraszt": 178.5
+    },
+    {
+     "shot": "question",
+     "atlag": 40.3,
+     "kontraszt": 155.0
+    },
+    {
+     "shot": "1955",
+     "atlag": 57.0,
+     "kontraszt": 134.0
+    },
+    {
+     "shot": "climb",
+     "atlag": 46.5,
+     "kontraszt": 220.0
+    },
+    {
+     "shot": "storm",
+     "atlag": 47.3,
+     "kontraszt": 192.5
+    },
+    {
+     "shot": "summit",
+     "atlag": 125.9,
+     "kontraszt": 212.5
+    },
+    {
+     "shot": "four visits",
+     "atlag": 39.0,
+     "kontraszt": 106.0
+    },
+    {
+     "shot": "wanted me",
+     "atlag": 35.9,
+     "kontraszt": 152.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 48.5,
+     "kontraszt": 205.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 5.008,
+    "moving_frames": 0.996,
+    "longest_still_s": 0.03,
+    "hard_cuts": 113
+   },
+   "hang": {
+    "lufs": -14.4,
+    "lra": 3.6,
+    "peak": -1.3,
+    "silences": [
+     [
+      42.6,
+      1.0
+     ]
+    ]
+   },
+   "hossz": 43.6
+  }
+ },
+ "key": "2026-12-23-5",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-24T00:27:32",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v1.mp4",
+ "video_sha": "8753e2267db36c92b6e21da7d6dd710ac9a7d2fc",
+ "save_sha": "da1b93f363936b8ccf97203560d5045586e4d61d",
+ "platform_text": {
+  "youtube": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it. What would you plan for this weekend?\n\n#visitmom #success #mom #mothersacrifice #grandpaknows",
+  "tiktok": "Mom scrubbed floors. I bought her a house. What would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows #visitmom #fyp",
+  "facebook": "Mom scrubbed floors. I bought her a house.\n\nGrandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.\n\nWhat would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-24T00:29:15",
+ "when": "2026-12-29T19:41:00"
 }

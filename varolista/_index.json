@@ -1,6 +1,6 @@
 {
- "stock": 23,
- "checked": "2026-12-23T22:20:29",
+ "stock": 20,
+ "checked": "2026-12-24T00:49:10",
  "platforms": [
   "youtube",
   "facebook",
@@ -4058,6 +4058,94 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 23.78
+  },
+  {
+   "key": "2026-12-23-4",
+   "status": "approved",
+   "title": "Night school at 35. Who needed the light?",
+   "caption": "Grandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.",
+   "hashtags": [
+    "nightschool",
+    "neverstoplearning",
+    "grandpaknows",
+    "grandma",
+    "parents"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v1.mp4",
+   "video_sha": "d184e8711c8b50ad0a7d6ccf6e39f9cd0e42e136",
+   "save_sha": "384f80f38eb8ef390494a1c0bd64ac83b40ccff3",
+   "when": "2026-12-29T16:09:00",
+   "format": "rope",
+   "created": "2026-12-24T00:09:14",
+   "updated": "2026-12-24T00:11:03",
+   "duration": 42.9,
+   "platform_text": {
+    "youtube": "Grandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\n— Grandpa\n\n#parents #nightschool #neverstoplearning #grandpaknows #grandma",
+    "tiktok": "Night school at 35. Who needed the light? What will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows #grandma #fyp",
+    "facebook": "Night school at 35. Who needed the light?\n\nGrandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\nWhat will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.3-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 36.27
+  },
+  {
+   "key": "2026-12-23-5",
+   "status": "approved",
+   "title": "Mom scrubbed floors. I bought her a house.",
+   "caption": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.",
+   "hashtags": [
+    "mom",
+    "mothersacrifice",
+    "grandpaknows",
+    "visitmom",
+    "success"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v1.mp4",
+   "video_sha": "8753e2267db36c92b6e21da7d6dd710ac9a7d2fc",
+   "save_sha": "da1b93f363936b8ccf97203560d5045586e4d61d",
+   "when": "2026-12-29T19:41:00",
+   "format": "rope",
+   "created": "2026-12-24T00:27:32",
+   "updated": "2026-12-24T00:29:15",
+   "duration": 43.6,
+   "platform_text": {
+    "youtube": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it. What would you plan for this weekend?\n\n#visitmom #success #mom #mothersacrifice #grandpaknows",
+    "tiktok": "Mom scrubbed floors. I bought her a house. What would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows #visitmom #fyp",
+    "facebook": "Mom scrubbed floors. I bought her a house.\n\nGrandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.\n\nWhat would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.2-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 23.19
+  },
+  {
+   "key": "2026-12-23-6",
+   "status": "approved",
+   "title": "Two dads. One book. Who was she reading to?",
+   "caption": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.",
+   "hashtags": [
+    "fatherhood",
+    "daughters",
+    "bedtimestories",
+    "grandpaknows",
+    "parenting"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v1.mp4",
+   "video_sha": "102da4d5c084316e68f2a037b9b3a7e2344bf6c5",
+   "save_sha": "c72e761fe26e17a4c823780e09b24ec62dcb57c6",
+   "when": "2026-12-30T12:38:00",
+   "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
+   "format": "film",
+   "created": "2026-12-24T00:47:08",
+   "updated": "2026-12-24T00:49:07",
+   "duration": 46.5,
+   "platform_text": {
+    "youtube": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhat will you say yes to this week?\n\n#daughters #bedtimestories #grandpaknows #parenting #fatherhood",
+    "tiktok": "Two dads. One book. Who was she reading to? When did you last do this?\n\n#fatherhood #daughters #bedtimestories #grandpaknows #fyp",
+    "facebook": "Two dads. One book. Who was she reading to?\n\nEvery night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhen did you last do this?\n\n#fatherhood #daughters #bedtimestories",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.8-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 36.84
   }
  ]
 }

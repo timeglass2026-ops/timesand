@@ -1045,5 +1045,244 @@
     ]
    }
   ]
- }
+ },
+ "duration": 46.5,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 3.5,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 5.23,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.5,
+   "end": 8.73
+  },
+  {
+   "type": "film",
+   "name": "eddie",
+   "set": "home",
+   "dur": 6.77,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 8.73,
+   "end": 15.5
+  },
+  {
+   "type": "film",
+   "name": "frank",
+   "set": "park",
+   "dur": 4.3,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 15.5,
+   "end": 19.8
+  },
+  {
+   "type": "film",
+   "name": "sofa",
+   "set": "home",
+   "dur": 5.25,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 19.8,
+   "end": 25.05
+  },
+  {
+   "type": "film",
+   "name": "silence",
+   "set": "home",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 25.05,
+   "end": 27.65
+  },
+  {
+   "type": "film",
+   "name": "goodnight",
+   "set": "home",
+   "dur": 4.2,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 27.65,
+   "end": 31.85
+  },
+  {
+   "type": "film",
+   "name": "ten feet",
+   "set": "home",
+   "dur": 4.69,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 31.85,
+   "end": 36.54
+  },
+  {
+   "type": "film",
+   "name": "confession",
+   "set": "den",
+   "dur": 5.25,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 36.54,
+   "end": 41.79
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 4.66,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 41.79,
+   "end": 46.45
+  }
+ ],
+ "turn_time": 36.84,
+ "drop_at": 36.84,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "eddie: 6.8 s long, cut into it",
+    "46 s long (target 25-35 s)"
+   ],
+   "hang": [
+    "dead air at 12.3 s (0.8 s): no room tone",
+    "dead air at 24.1 s (1.3 s): no room tone",
+    "dead air at 25.5 s (2.0 s): no room tone",
+    "dead air at 30.2 s (1.5 s): no room tone"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 42.2,
+     "kontraszt": 176.0
+    },
+    {
+     "shot": "question",
+     "atlag": 46.3,
+     "kontraszt": 186.0
+    },
+    {
+     "shot": "eddie",
+     "atlag": 87.7,
+     "kontraszt": 134.0
+    },
+    {
+     "shot": "frank",
+     "atlag": 128.1,
+     "kontraszt": 141.0
+    },
+    {
+     "shot": "sofa",
+     "atlag": 62.8,
+     "kontraszt": 140.0
+    },
+    {
+     "shot": "silence",
+     "atlag": 93.0,
+     "kontraszt": 126.0
+    },
+    {
+     "shot": "goodnight",
+     "atlag": 80.4,
+     "kontraszt": 126.0
+    },
+    {
+     "shot": "ten feet",
+     "atlag": 49.3,
+     "kontraszt": 106.0
+    },
+    {
+     "shot": "confession",
+     "atlag": 139.5,
+     "kontraszt": 186.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 42.5,
+     "kontraszt": 167.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 2.981,
+    "moving_frames": 0.96,
+    "longest_still_s": 0.03,
+    "hard_cuts": 71
+   },
+   "hang": {
+    "lufs": -14.3,
+    "lra": 5.5,
+    "peak": -1.1,
+    "silences": [
+     [
+      12.3,
+      0.8
+     ],
+     [
+      24.1,
+      1.3
+     ],
+     [
+      25.5,
+      2.0
+     ],
+     [
+      30.2,
+      1.5
+     ]
+    ]
+   },
+   "hossz": 46.47
+  }
+ },
+ "key": "2026-12-23-6",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-24T00:47:08",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v1.mp4",
+ "video_sha": "102da4d5c084316e68f2a037b9b3a7e2344bf6c5",
+ "save_sha": "c72e761fe26e17a4c823780e09b24ec62dcb57c6",
+ "platform_text": {
+  "youtube": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhat will you say yes to this week?\n\n#daughters #bedtimestories #grandpaknows #parenting #fatherhood",
+  "tiktok": "Two dads. One book. Who was she reading to? When did you last do this?\n\n#fatherhood #daughters #bedtimestories #grandpaknows #fyp",
+  "facebook": "Two dads. One book. Who was she reading to?\n\nEvery night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhen did you last do this?\n\n#fatherhood #daughters #bedtimestories",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.8-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-24T00:49:07",
+ "when": "2026-12-30T12:38:00"
 }
