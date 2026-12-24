@@ -66,7 +66,7 @@ class S09:
 
     def __init__(self):
         big = pic("s09_1"); M = np.load(f"{MASK}/m09.npz"); self.n = n = int(round(DUR["09"] * FPS)) + 1; counter = np.zeros((SH, SW), np.float32); counter[821:] = 1
-        head = np.maximum(clean(M["head"], 2.0), area((160, 170), (225, 112), (290, 101), (350, 110), (405, 150), (425, 230), (425, 300), (405, 330), (170, 330), (155, 240)) * clean(M["head"], 9.0)); al, ar = clean(M["armL"], 2.0), clean(M["armR"], 2.0)
+        head = np.maximum(clean(M["head"], 2.0), area((160, 170), (225, 112), (290, 101), (350, 110), (405, 150), (425, 230), (425, 300), (405, 330), (170, 330), (155, 240)) * clean(M["head"], 3.0)); al, ar = clean(M["armL"], 2.0), clean(M["armR"], 2.0)
         al = np.maximum(al, area((112, 470), (150, 470), (165, 560), (158, 640), (160, 690), (160, 800), (90, 800), (85, 650), (103, 560))); ar = np.maximum(ar, area((425, 480), (462, 460), (478, 545), (490, 650), (498, 800), (418, 800), (415, 660), (418, 560)))
         man = np.maximum.reduce([clean(M["man"], 2.0), head, al, ar]); man = np.maximum(man, area((170, 740), (415, 740), (415, 835), (170, 835))); body = np.clip(man * (1 - counter), 0, 1); hands = np.maximum(al, ar)
         plate = pic("s09_ures") if os.path.exists(f"{PIC}/s09_ures.png") else fill(big, cv2.dilate(man, np.ones((9, 9))))

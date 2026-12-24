@@ -2,7 +2,12 @@
 
 Units are the pixels of the 576x1024 still. A Part keeps its drawing untouched; only its net moves, so the ink stays sharp and
 the movement is as smooth as the frame rate. Movement comes from real people (felvetel.py) and from the voice."""
+import ctypes as ct
+import hashlib
 import math
+import os
+import subprocess
+import tempfile
 
 import cv2
 import numpy as np
@@ -40,6 +45,19 @@ def fill(big, hole, r=5):
     a = cv2.resize(cv2.GaussianBlur(cv2.dilate(m, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), 0.8), (big.shape[1], big.shape[0]))[..., None]; return (big * (1 - a) + cv2.resize(q, (big.shape[1], big.shape[0]), interpolation=cv2.INTER_CUBIC) * a).astype(np.uint8)
 
 
+CANVAS = []; LIB = []
+
+
+def net():
+    """the net painter (halo.c), compiled on first use"""
+    if not LIB:
+        src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "halo.c"); so = os.path.join(tempfile.gettempdir(), f"halo-{hashlib.md5(open(src, 'rb').read()).hexdigest()[:10]}.so")
+        if not os.path.exists(so):
+            subprocess.run(["cc", "-O3", "-march=native", "-fno-math-errno", "-fopenmp", "-shared", "-fPIC", src, "-o", so + ".part", "-lm"], check=True); os.replace(so + ".part", so)
+        LIB.append(ct.CDLL(so))
+    return LIB[0]
+
+
 def one(mask, level=0.5):
     """only the largest piece of a mask (stray specks go)"""
     n, l, st, _ = cv2.connectedComponentsWithStats((mask > level).astype(np.uint8)); return mask if n < 2 else mask * cv2.dilate((l == 1 + st[1:, 4].argmax()).astype(np.uint8), np.ones((5, 5)))
@@ -50,7 +68,9 @@ class Part:
         """big: BGR picture (any size, 9:16), mask: still-size 0..1 (None = everything)"""
         k = self.k = big.shape[1] / SW; mask = np.ones((SH, SW), np.float32) if mask is None else mask; ys, xs = np.nonzero(mask > 0.004); x0, y0, x1, y1 = max(0, xs.min() - 2), max(0, ys.min() - 2), min(SW, xs.max() + 3), min(SH, ys.max() + 3)
         c = big[int(y0 * k):int(y1 * k), int(x0 * k):int(x1 * k)]; m = cv2.resize(mask, (big.shape[1], big.shape[0]), interpolation=cv2.INTER_CUBIC)[int(y0 * k):int(y1 * k), int(x0 * k):int(x1 * k)].clip(0, 1); rgba = np.dstack([c[..., ::-1] * m[..., None], m * 255]).round().clip(0, 255).astype(np.uint8)
-        self.img = skia.Image.fromarray(rgba.copy(), colorType=skia.kRGBA_8888_ColorType).withDefaultMipmaps() if False else skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType, alphaType=skia.kPremul_AlphaType)
+        self.size = (x1 - x0) * k, (y1 - y0) * k; self.levels = [np.ascontiguousarray(rgba)]
+        while min(self.levels[-1].shape[:2]) > 8 and len(self.levels) < 4:
+            q = self.levels[-1]; self.levels.append(cv2.resize(q, (q.shape[1] // 2, q.shape[0] // 2), interpolation=cv2.INTER_AREA))
         nx, ny = max(2, int((x1 - x0) / cell) + 1), max(2, int((y1 - y0) / cell) + 1); X, Y = np.meshgrid(np.linspace(x0, x1, nx), np.linspace(y0, y1, ny)); self.V = np.stack([X.ravel(), Y.ravel()], 1).astype(np.float64); self.uv = (self.V - [x0, y0]) * k
         q = []
         for j in range(ny - 1):
@@ -58,18 +78,13 @@ class Part:
                 a, b, c0, d = j * nx + i, j * nx + i + 1, (j + 1) * nx + i, (j + 1) * nx + i + 1; u0, v0 = self.V[a], self.V[d]
                 if mask[int(u0[1]):int(v0[1]) + 2, int(u0[0]):int(v0[0]) + 2].max(initial=0) > 0.004:
                     q += [a, b, c0, b, d, c0]
-        self.idx = q; self.tex = [skia.Point(float(a), float(b)) for a, b in self.uv]
-
-    def paint(self, alpha=1.0, add=False):
-        p = skia.Paint(AntiAlias=True); p.setShader(self.img.makeShader(skia.TileMode.kClamp, skia.TileMode.kClamp, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))); p.setAlphaf(float(np.clip(alpha, 0, 1)))
-        if add:
-            p.setBlendMode(skia.BlendMode.kPlus)
-        return p
+        self.idx = np.array(q, np.int32); self.tex = self.uv.astype(np.float32); L = self.levels; self.c = ((ct.c_void_p * len(L))(*[l.ctypes.data for l in L]), (ct.c_int * len(L))(*[l.shape[1] for l in L]), (ct.c_int * len(L))(*[l.shape[0] for l in L]), (ct.c_float * len(L))(*[l.shape[1] / L[0].shape[1] for l in L]))
 
     def draw(self, cv, V, alpha=1.0, add=False):
         """V: the net's points on the screen"""
         if alpha > 0.003:
-            cv.drawVertices(skia.Vertices(skia.Vertices.kTriangles_VertexMode, [skia.Point(float(a), float(b)) for a, b in V], self.tex, None, self.idx), self.paint(alpha, add), skia.BlendMode.kSrcOver)
+            V = np.ascontiguousarray(V, np.float64); t = self.idx.reshape(-1, 3); area = lambda P: np.abs((P[t[:, 1], 0] - P[t[:, 0], 0]) * (P[t[:, 2], 1] - P[t[:, 0], 1]) - (P[t[:, 1], 1] - P[t[:, 0], 1]) * (P[t[:, 2], 0] - P[t[:, 0], 0])).sum()
+            lod = 0.5 * math.log2(max(area(self.uv), 1e-6) / max(area(V), 1e-6)) - 0.15; a = CANVAS[-1]; net().net(a.ctypes.data_as(ct.c_void_p), a.shape[1], a.shape[0], V.ctypes.data_as(ct.c_void_p), self.tex.ctypes.data_as(ct.c_void_p), self.idx.ctypes.data_as(ct.c_void_p), len(t), *self.c, len(self.levels), ct.c_float(lod), ct.c_float(min(1.0, alpha)), int(add))
 
 
 # ------------------------------------------------------------------ bending
@@ -185,4 +200,4 @@ class View:
 
 
 def canvas():
-    a = np.zeros((H, W, 4), np.uint8); s = skia.Surface.MakeRasterDirect(skia.ImageInfo.Make(W, H, skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType), a, W * 4); return a, s
+    a = np.zeros((H, W, 4), np.uint8); CANVAS[:] = [a]; s = skia.Surface.MakeRasterDirect(skia.ImageInfo.Make(W, H, skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType), a, W * 4); return a, s
