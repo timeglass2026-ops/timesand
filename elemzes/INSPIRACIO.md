@@ -6,6 +6,29 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-24
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- "Same job. Two Fridays. Who had visitors?" 1411/48 óra (1,38x): a kérdés-cím + két élet összehasonlítás most a legjobb.
+- Legerősebb nyitókép: "How many calls does your dad have left?" (100% maradt): fogyó szám a szülőről.
+- Állító címek (bar, eleven dollars) 0,9-1,1x: maradjunk a kérdéseknél.
+
+### YouTube Shorts – a hét nyertesei (a "felnézés" téma robban)
+- "What If You Were the Only One Who Looked Up?" (Simply Wordless): 22,4M, napi 10M, 61 s, SZÖVEG/BESZÉD NÉLKÜL.
+  Egy második csatorna ugyanerre a címre 1,3M-et csinált: a téma maga visz, nem a csatorna.
+- "You're Not Scrolling. You're Aging." 4,3M (napi 1,8M), "When did you last look up?" 4,7M.
+- "Two Kinds of Parents" és "Stick With It" anya-témák stabilan 1-2,7M.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. NÉMA "felnézés" film ("silent": true, 40-60 s): egy utcán/vonaton mindenki lehajtott fejjel, egy ember felnéz, és
+   csak ő látja, ami körülötte történik (a lánya integet a buszról, az első hó, egy nagypapa, aki rámosolyog).
+   Saját cím: "Everyone looked down. One man saw it." – 1 a 3 új filmből úgyis néma, ez legyen az első.
+2. A "Two Fridays" siker folytatása: "Same phone. Two dads. Whose kid still calls?" – kérdés + kettéosztott kép.
+3. Fogyó szám a szülőről a nyitóképen (a legjobb nyitás): "How many hugs does your mom have left?" 25-30 s.
+4. Kétütemű cím-sor tesztre: "You're not tired. You're scrolling." (rövid, 25 s, Grandpa egy mondattal zár).
+
 ## 2026-12-23
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
