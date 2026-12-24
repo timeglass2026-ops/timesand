@@ -1634,3 +1634,4 @@ from . import hearth  # noqa: E402,F401  (his room as a storybook page)
 from . import biz  # noqa: E402,F401
 # the painted den + living room take over their names (2026-12-23)
 from . import rooms  # noqa: E402,F401
+from . import plate  # noqa: E402,F401  (ready-made frames: Grandpa in the owner's own drawing)
