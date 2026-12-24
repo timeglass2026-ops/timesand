@@ -2312,31 +2312,31 @@
   }
  },
  "elsobbseg": true,
- "duration": 34.9,
+ "duration": 39.5,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 3.11,
+   "dur": 4.27,
    "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.11
+   "end": 4.27
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 2.79,
+   "dur": 3.32,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.11,
-   "end": 5.9
+   "start": 4.27,
+   "end": 7.59
   },
   {
    "type": "film",
@@ -2347,8 +2347,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 5.9,
-   "end": 9.5
+   "start": 7.59,
+   "end": 11.19
   },
   {
    "type": "film",
@@ -2359,20 +2359,20 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.5,
-   "end": 12.4
+   "start": 11.19,
+   "end": 14.09
   },
   {
    "type": "film",
    "name": "neighbors",
    "set": "street",
-   "dur": 2.84,
+   "dur": 3.21,
    "words": 4,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 12.4,
-   "end": 15.24
+   "start": 14.09,
+   "end": 17.3
   },
   {
    "type": "film",
@@ -2383,20 +2383,20 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 15.24,
-   "end": 18.24
+   "start": 17.3,
+   "end": 20.3
   },
   {
    "type": "film",
    "name": "window",
    "set": "hospital",
-   "dur": 2.93,
+   "dur": 3.26,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 18.24,
-   "end": 21.17
+   "start": 20.3,
+   "end": 23.56
   },
   {
    "type": "film",
@@ -2407,48 +2407,48 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 21.17,
-   "end": 22.97
+   "start": 23.56,
+   "end": 25.36
   },
   {
    "type": "film",
    "name": "night_32",
    "set": "park",
-   "dur": 5.59,
+   "dur": 6.13,
    "words": 6,
    "hook": false,
    "turn": true,
    "i": 8,
-   "start": 22.97,
-   "end": 28.56
+   "start": 25.36,
+   "end": 31.49
   },
   {
    "type": "film",
    "name": "her_ball",
    "set": "den",
-   "dur": 2.22,
+   "dur": 2.52,
    "words": 5,
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 28.56,
-   "end": 30.78
+   "start": 31.49,
+   "end": 34.01
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.09,
+   "dur": 5.44,
    "words": 10,
    "hook": false,
    "turn": false,
    "i": 10,
-   "start": 30.78,
-   "end": 34.87
+   "start": 34.01,
+   "end": 39.45
   }
  ],
- "turn_time": 25.01,
- "drop_at": 25.01,
+ "turn_time": 27.4,
+ "drop_at": 27.4,
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -2456,94 +2456,89 @@
    "feny": [
     {
      "shot": "punch",
-     "atlag": 30.5,
-     "kontraszt": 116.0
+     "atlag": 30.6,
+     "kontraszt": 115.0
     },
     {
      "shot": "question",
      "atlag": 24.0,
-     "kontraszt": 104.0
+     "kontraszt": 105.0
     },
     {
      "shot": "empty_bed",
-     "atlag": 67.7,
-     "kontraszt": 139.0
+     "atlag": 67.6,
+     "kontraszt": 140.0
     },
     {
      "shot": "throw",
      "atlag": 27.5,
-     "kontraszt": 94.0
+     "kontraszt": 96.0
     },
     {
      "shot": "neighbors",
      "atlag": 39.2,
-     "kontraszt": 103.0
+     "kontraszt": 100.0
     },
     {
      "shot": "one_light",
-     "atlag": 47.8,
-     "kontraszt": 162.0
+     "atlag": 46.9,
+     "kontraszt": 157.5
     },
     {
      "shot": "window",
-     "atlag": 100.0,
-     "kontraszt": 131.5
+     "atlag": 100.6,
+     "kontraszt": 131.0
     },
     {
      "shot": "never_dropped",
-     "atlag": 113.9,
-     "kontraszt": 153.5
+     "atlag": 114.0,
+     "kontraszt": 155.0
     },
     {
      "shot": "night_32",
-     "atlag": 72.4,
-     "kontraszt": 169.0
+     "atlag": 74.2,
+     "kontraszt": 186.5
     },
     {
      "shot": "her_ball",
      "atlag": 45.7,
-     "kontraszt": 136.0
+     "kontraszt": 136.5
     },
     {
      "shot": "kicker",
-     "atlag": 42.9,
-     "kontraszt": 125.0
+     "atlag": 42.3,
+     "kontraszt": 119.5
     }
    ],
    "mozgas": {
-    "mean_diff": 4.422,
-    "moving_frames": 0.985,
+    "mean_diff": 4.054,
+    "moving_frames": 0.983,
     "longest_still_s": 0.03,
-    "hard_cuts": 67
+    "hard_cuts": 58
    },
    "hang": {
-    "lufs": -14.9,
-    "lra": 5.0,
-    "peak": -1.2,
+    "lufs": -14.7,
+    "lra": 4.3,
+    "peak": -1.5,
     "silences": []
    },
-   "hossz": 34.87
+   "hossz": 39.47
   }
  },
  "key": "2026-12-23-1",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-23T14:24:53",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v2.mp4",
- "video_sha": "31410f908bcec76337c210b9b8858bb1b1a3151a",
- "save_sha": "39a0ab300e23531eb91f8f9c374af55011669e56",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v3.mp4",
+ "video_sha": "ce8f412899ff02141820e2a732b847343acc47aa",
+ "save_sha": "29d25953f950613e3285e706298917dda78ce391",
  "platform_text": {
   "youtube": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhen did you last do this?\n\n#fatherhood #winter #grandpaknows #familystory #dadanddaughter",
   "tiktok": "31 nights. He threw her ball into the dark. What would you do with that hour?\n\n#dadanddaughter #fatherhood #winter #grandpaknows #fyp",
   "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:13:36",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "when": "2026-12-28T15:55:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-28T15:55:00"
- },
- "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
+ "updated": "2026-12-23T21:40:19",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "when": "2026-12-28T15:55:00"
 }
