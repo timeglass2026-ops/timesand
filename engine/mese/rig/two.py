@@ -3,7 +3,7 @@ from office import *
 class Two:
     def __init__(s):
         k=s.k=3; im=load('/tmp/s1/gp/two_1_big.png'); sm0=load('two_1.png'); z=np.load('mk_t.npz'); m={n:sm(z[n]) for n in z.files}; d=lambda q,n=5:cv2.dilate(q,el(n)); Y,X=np.indices(m['hd'].shape)
-        bh=sm(d(m['bh'],5),1.0)&(1-pg([(505,690),(520,705),(545,722),(560,712),(600,680),(660,700),(660,760),(490,760)])); neck=pg([(512,680),(585,670),(575,705),(548,726),(522,716)]); bb=sm(d(m['bb'],5),1.0); bb&=1-pg([(638,690),(700,720),(700,770),(664,762),(652,735),(640,712)]); hn=sm(d(m['hn'],5),1.0); sl=pg([(628,690),(660,700),(690,730),(692,752),(650,760),(640,720)])&(1-hn)
+        bh=sm(d(m['bh'],5),1.0)&(1-pg([(505,690),(520,705),(545,722),(560,712),(600,680),(660,700),(660,760),(490,760)])); neck=pg([(512,680),(572,674),(566,700),(546,722),(524,714)]); bb=sm(d(m['bb'],5),1.0); bb&=1-pg([(638,690),(700,720),(700,770),(664,762),(652,735),(640,712)]); hn=sm(d(m['hn'],5),1.0); sl=pg([(628,690),(660,700),(690,730),(692,752),(650,760),(640,720)])&(1-hn)
         n='gen/a_twoempty_1_big.png'; e=load(n) if os.path.exists(n) else fill(im,sm0,d(bh|bb|hn|sl,9),7); es=cv2.resize(e,(768,1344),interpolation=cv2.INTER_AREA)
         e2=fill(e,es,d(sm(hn|sl),11),7) if os.path.exists(n) else e; es=cv2.resize(e2,(768,1344),interpolation=cv2.INTER_AREA)
         hd=m['hd']&(1-pg([(130,440),(143,470),(150,494),(182,500),(200,540),(130,540)])); hd=sm(d(hd,5),1.6)
@@ -12,7 +12,7 @@ class Two:
         bgx=fill(e2,es,d(hd,7),7); s.bg=Piece(np.dstack([bgx,np.full(bgx.shape[:2],255,np.uint8)]),k,step=60,crop=False)
         s.tor=Piece(rgba(b,(coat&(1-(d(hd,3)&(Y<560)))).astype(np.uint8),.8),k,step=12,skin=lambda p:np.stack([np.clip((p[:,1]-720)/110,0,1),1-np.clip((p[:,1]-720)/110,0,1)],1).astype(np.float32))
         s.hd=Piece(rgba(im,hd,.6),k,step=9); jaw=hd&(Y>519-.20*(X-322))&(X>232)&(X<372); s.jaw=Piece(rgba(im,sm(jaw,.7),.6),k,step=6,skin=lambda p:np.stack([1-np.clip((p[:,0]-236)/60,0,1),np.clip((p[:,0]-236)/60,0,1)],1).astype(np.float32))
-        bi=fill(im,sm0,neck&0,3); skin=np.median(sm0[640:652,500:530].reshape(-1,3),0); nb=np.where(cv2.resize(neck,(2304,4032),interpolation=0)[...,None]>0,(skin*.78).astype(np.uint8),im).astype(np.uint8)
+        bi=fill(im,sm0,neck&0,3); skin=np.median(sm0[640:652,500:530].reshape(-1,3),0); nb=np.where(cv2.resize(neck,(2304,4032),interpolation=0)[...,None]>0,(skin*.90).astype(np.uint8),im).astype(np.uint8)
         s.bb=Piece(rgba(nb,(bb|neck).astype(np.uint8),.6),k,step=10,skin=lambda p:np.stack([np.clip((p[:,1]-800)/130,0,1),1-np.clip((p[:,1]-800)/130,0,1)],1).astype(np.float32)); s.bh=Piece(rgba(im,bh,.6),k,step=9)
         # eyes shut, happy arcs
         c=im.copy(); 

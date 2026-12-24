@@ -14,9 +14,9 @@ class Side:
         armz=G([(492,440),(520,500),(560,545),(640,520),(700,570),(712,640),(600,760),(520,790),(505,700),(500,600)])&(man|m['arm']); arm=sm(armz,1.4)
         hd=d(m['hd'],5); hole=d(hd,5)|d(hand,5)|d(arm,5); body=man&(1-hole)&(1-smoke)|0
         # his body under the arm and behind the beard
-        tor=man|G([(230,350),(420,400),(500,440),(520,560),(520,760),(640,760),(700,700),(768,660),(768,760),(240,700)]); tor&=1-(((X>500)&(Y<240+690)).astype(np.uint8)); tor&=1-(d(hd,3)&(Y<240+372)); tor=sm(tor,1.6)
+        tor=man|G([(230,350),(420,400),(500,440),(526,560),(560,700),(560,790),(640,790),(700,700),(768,660),(768,760),(240,700)]); tor&=1-(((X>528)&(Y<240+600)).astype(np.uint8)); tor&=1-(d(hd,3)&(Y<240+372)); tor=sm(tor,1.6)
         s_=fill(im0,sm0,(tor&(1-(body>0))).astype(np.uint8)&(1-G([(225,350),(300,350),(360,420),(330,460)])),5); s.tor=Piece(rgba(s_,tor,.6),k,step=14,skin=lambda p:np.stack([np.clip((p[:,1]-820)/160,0,1),1-np.clip((p[:,1]-820)/160,0,1)],1).astype(np.float32))
-        s.leg=Piece(rgba(im0,sm(m['man']&(Y>240+620)&(Y<240+960)*1&(X>238)&(1-(d(arm,3)&(Y<240+740)))),.6),k,step=20)
+        s.leg=Piece(rgba(im0,sm(m['man'],1.0)&G([(318,800),(345,745),(378,702),(415,685),(445,684),(505,706),(600,756),(700,808),(768,842),(768,960),(318,960)]),.6),k,step=20)
         cap=sm(hd&((Y<240+197)|((X>430)&(Y<240+207)))&(Y<240+215),.8); s.cap=Piece(rgba(im0,cap,.6),k,step=12); s.hd=Piece(rgba(im0,sm(hd,1.2),.6),k,step=10)
         jaw=hd&(Y>240+(322-.10*(X-430)))&(X>300); s.jaw=Piece(rgba(im0,sm(jaw,.7),.6),k,step=6,skin=lambda p:np.stack([1-np.clip((p[:,0]-300)/90,0,1),np.clip((p[:,0]-300)/90,0,1)],1).astype(np.float32))
         s.S,s.E,s.H=(500,700),(606,960),(676,812); s.arm=Piece(rgba(im0,arm,.6),k,step=9,skin=s.sk); s.hand=Piece(rgba(im0,hand,.6),k,step=12)
@@ -27,16 +27,16 @@ class Side:
     def dens(s,t):
         q=f'/tmp/s1/gp/sm/side2/{max(0,int(round((t+1)*FPS))):04d}.png'; return cv2.imread(q,0)
     def frame(s,t):
-        a=lambda n:val(s.q[n],t); br=math.sin(t*1.95); u=ss(-.5,1.9,t); cam=camera(396+30*u,612-14*u,740-88*u); A,sf,c=canvas(); s.bg.put(c,[I23],cam); D=s.dens(t)
+        a=lambda n:val(s.q[n],t); br=math.sin(t*1.95); u=ss(-.5,1.9,t); cam=camera(396+18*u,660-58*u,738-88*u); A,sf,c=canvas(); s.bg.put(c,[I23],cam); D=s.dens(t)
         if D is not None:
             im=A[...,:3].astype(np.float32)/255; iv=np.linalg.inv(np.vstack([cam,[0,0,1]])); X,Y=np.meshgrid(np.arange(W,dtype=np.float32)*iv[0,0]+iv[0,2],np.arange(H,dtype=np.float32)*iv[1,1]+iv[1,2]); im=s.w.lay(im,D,X,Y,t,0.0,.9); A[...,:3]=(np.clip(im,0,1)*255).astype(np.uint8)
-        B=mul(rot(a('lean'),(330,1000)),T_(0,-1.7*br)); s.tor.put(c,[I23,B],cam); s.leg.put(c,[I23],cam)
+        B=mul(rot(a('lean'),(330,1000)),T_(0,-1.7*br)); s.tor.put(c,[I23,B],cam)
         N=(285,640); H_=mul(B,mul(T_(a('hx'),.12*a('hx')),rot(a('tilt'),N))); j=min(1,1.15*talk(0,t)) if t<1.75 else 0
         s.hd.put(c,[H_],cam)
         if j>.03:
             J=mul(H_,rot(5.2*j,(292,505))); q=[cam@np.array([*at(M,p),1]) for M,p in((H_,(446,559)),(H_,(420,563)),(H_,(384,563)),(J,(384,565)),(J,(420,566)),(J,(441,563)))]; p=skia.Path(); p.addPoly([skia.Point(float(x),float(y)) for x,y in q],True); c.drawPath(p,skia.Paint(AntiAlias=True,Color=skia.Color(38,14,12))); s.jaw.put(c,[H_,J],cam)
         s.cap.put(c,[mul(H_,rot(-.10*(a('tilt')-val(s.q['tilt'],t-.09)),(300,440)))],cam)
-        up=a('up'); S2=at(B,s.S); T=(s.H[0]-34*up+.8*math.sin(t*2.1),s.H[1]+118*up-1.2*br+3*a('lean')); U,L=reach(s.S,s.E,s.H,S2,T); W_=at(L,s.H); s.arm.put(c,[U,L],cam)
+        up=a('up'); S2=at(B,s.S); T=(s.H[0]-34*up+.8*math.sin(t*2.1),s.H[1]+118*up-1.2*br+3*a('lean')); U,L=reach(s.S,s.E,s.H,S2,T); W_=at(L,s.H); s.arm.put(c,[U,L],cam); s.leg.put(c,[I23],cam)
         s.hand.put(c,[rot(a('fr')+10*up+.5*math.sin(t*2.6),s.H,W_)],cam)
         im=A[...,:3].astype(np.float32)/255; return finish(motes(vig(tone(im,1.0)),t,3,34),t)
 def smoke():

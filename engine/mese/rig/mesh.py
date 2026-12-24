@@ -20,7 +20,7 @@ class Piece:
             for i in range(nx-1):
                 if a[gy[j]:gy[j+1]+1,gx[i]:gx[i+1]+1].max()>2: q=j*nx+i; I+=[q,q+1,q+nx,q+1,q+nx+1,q+nx]
         s.I=I; s.uvp=[skia.Point(float(u),float(v)) for u,v in s.uv]
-        s.shader=skia.Image.fromarray(s.tex,colorType=skia.kBGRA_8888_ColorType,copy=True).withDefaultMipmaps().makeShader(skia.TileMode.kClamp,skia.TileMode.kClamp,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)) if hasattr(skia.Image,'withDefaultMipmaps') else skia.Image.fromarray(s.tex,colorType=skia.kBGRA_8888_ColorType,copy=True).makeShader(skia.TileMode.kClamp,skia.TileMode.kClamp,skia.SamplingOptions(skia.FilterMode.kLinear))
+        s.shader=skia.Image.fromarray(s.tex,colorType=skia.kBGRA_8888_ColorType,alphaType=skia.kPremul_AlphaType,copy=True).withDefaultMipmaps().makeShader(skia.TileMode.kClamp,skia.TileMode.kClamp,skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear)) if hasattr(skia.Image,'withDefaultMipmaps') else skia.Image.fromarray(s.tex,colorType=skia.kBGRA_8888_ColorType,alphaType=skia.kPremul_AlphaType,copy=True).makeShader(skia.TileMode.kClamp,skia.TileMode.kClamp,skia.SamplingOptions(skia.FilterMode.kLinear))
         s.col=[0xFFFFFFFF]*len(s.p)
         s.w=skin(s.p) if skin else np.ones((len(s.p),1),np.float32)
     def put(s,cv,Ms,cam,alpha=1.0,tint=None):

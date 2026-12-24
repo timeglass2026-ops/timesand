@@ -29,7 +29,7 @@ class Stage:
         sway=lambda y0,y1:(lambda p:np.stack([np.clip((p[:,1]-y0)/(y1-y0),0,1),1-np.clip((p[:,1]-y0)/(y1-y0),0,1)],1).astype(np.float32))
         bn=C([(110,320),(215,320),(215,372),(110,372)]); bb=im.copy(); bb[(bn>0)&(d(m['bh'],3)>0)]=np.median(im[250:270,130:160].reshape(-1,3),0)*.7
         s.boy=P(bb,(d(m['boy'],7)&(1-(d(m['bh'],3)&(Y<352))))|bn&d(m['boy'],1),14,sway(480+430/3,480+640/3)); s.bh=P(im,d(m['bh'],7)&(1-((Y>352)|((X>105)&(X<120)&(Y>340)))),12)
-        lb=im.copy(); s.lamb=P(lb,d(m['lamb'],7)&(1-(d(m['lh'],3)&(Y<436)))&(1-d(m['la'],3))|C([(990,420),(1095,420),(1095,470),(990,470)])&d(m['lamb'],1),14,sway(480+540/3,480+690/3)); lear=d(m['lamb'],7)&(Y<438)&(X>925); s.lh=P(im,sm((d(m['lh'],7)|lear)&(1-((Y>444))),2),12); s.la=P(im,d(m['la'],7),7)
+        lb=im.copy(); s.lamb=P(lb,d(m['lamb'],7)&(1-(d(m['lh'],3)&(Y<436)))&(1-d(m['la'],3))&(1-(d(m['la'],15)&(X<968)))|C([(990,420),(1095,420),(1095,470),(990,470)])&d(m['lamb'],1),14,sway(480+540/3,480+690/3)); lear=d(m['lamb'],7)&(Y<438)&(X>925); s.lh=P(im,sm((d(m['lh'],7)|lear)&(1-((Y>444))),2),12); s.la=P(im,d(m['la'],7),7)
         y=np.arange(1344,dtype=np.float32); s.eL=np.interp(y,[150,260,360,450,520,575,600,680,775],[205,196,180,152,112,64,62,78,94]).astype(np.float32); s.eR=np.interp(y,[150,260,360,450,520,575,600,680,775],[563,578,598,632,668,722,722,706,690]).astype(np.float32)
         s.val=1-poly([[(0,0),(768,0),(768,172),(570,172),(510,150),(470,166),(390,172),(300,168),(262,150),(200,172),(0,172)]],1); s.cl=poly([[(0,120),(768,120),(768,776),(0,776)]],.8)*s.val; s.open=S_(.62,.95,(-1.5,.0),(.12,0),(.2,.05),(.35,.03),(1.45,1.0),(6,1.0))
         s.q=dict(cr=S_(2.3,.6,(-1.5,0),(1.38,0),(1.54,1),(1.60,-.35),(1.86,-.2),(1.94,.75),(2.1,0),(6,0)),hop=S_(6,1,(-1.5,0),(6,0)),
@@ -61,10 +61,11 @@ class Stage:
         for q,hx in((s.ll,535),(s.lr,625)):
             top=C(hx,620)[1]; bot=C(hx,850)[1]; ky=1-dy/(bot-top); q.put(c,[mul(hop,np.array([[1+.10*cr*.5,0,C(hx,0)[0]*(-.10*cr*.5)],[0,ky,bot*(1-ky)]],np.float32))],cam)
         B=mul(hop,mul(T_(0,dy-.55*br),rot(a('body'),C(576,640)))); sq=1-.05*cr; B=mul(B,np.array([[1+.03*cr,0,-C(576,0)[0]*.03*cr],[0,sq,C(0,640)[1]*(1-sq)]],np.float32))
+        H_=mul(B,mul(T_(0,a('nod')*.6),rot(a('tilt'),C(576,282)))); i=min(len(s.hair)-2,int((t+1.5)*FPS)); hr=s.hair[i]
+        s.pl.put(c,[mul(H_,rot(hr*1.4-.8*a('tilt')+1.5*math.sin(t*2.3),C(446,150)))],cam); s.pr.put(c,[mul(H_,rot(-hr*1.4-.8*a('tilt')+1.5*math.sin(t*2.3+.4),C(694,124)))],cam);
         w=a('wv'); wv=26*w*math.sin((t-2.08)*2*math.pi*2.1); U=mul(B,rot(a('ar')*.75+.15*wv,C(690,340))); s.ar.put(c,[U,mul(U,rot(-a('ar')*.22+wv,C(752,345)))],cam)
         U=mul(B,rot(a('al')*.6,C(495,350))); s.al.put(c,[U,mul(U,rot(a('al')*.5+4*w*math.sin(t*9),C(400,345)))],cam)
-        s.tor.put(c,[B],cam); H_=mul(B,mul(T_(0,a('nod')*.6),rot(a('tilt'),C(576,282)))); i=min(len(s.hair)-2,int((t+1.5)*FPS)); hr=s.hair[i]
-        s.pl.put(c,[mul(H_,rot(hr*1.4-.8*a('tilt')+1.5*math.sin(t*2.3),C(446,150)))],cam); s.pr.put(c,[mul(H_,rot(-hr*1.4-.8*a('tilt')+1.5*math.sin(t*2.3+.4),C(694,124)))],cam); s.hd.put(c,[H_],cam)
+        s.tor.put(c,[B],cam); s.hd.put(c,[H_],cam)
         cl=max([float(ss(-.05,0,t-q)*(1-ss(w_,w_+.09,t-q))) for q,w_ in((1.22,.16),(2.62,.04))])
         if cl>.02: s.shut.put(c,[H_],cam,cl)
         s.heads[0].put(c,[rot(1.6*math.sin(t*.9)+3*ss(1.6,1.9,t),(90,950))],cam); s.heads[1].put(c,[rot(1.7*math.sin(t*.8+2)-3*ss(2.2,2.6,t),(705,950))],cam)

@@ -23,9 +23,14 @@ class Front(den.Scene):
     def smoke(s):
         d=f'{G}sm/f_{s.name}'; os.makedirs(d,exist_ok=True); q=s.p; Z=Smoke(FPS,seed=5 if s.name in('mine','now') else 2); n=int((s.t1-s.t0)*FPS)+2
         for i in range(-240,n):
-            t=s.t0+max(0,i)/FPS; p=s.pose(t); o=s.out(t); Z.step(i/FPS+10,q.tip(p),(.75+.5*s.pull(t))*o,q.mouth(p),s.blow(t) if i>=0 else 0.0,(.72,-.52))
+            t=s.t0+max(0,i)/FPS; p=s.pose(t); o=s.out(t); s.jet(Z,q.mouth(p),s.blow(t) if i>=0 else 0.0); Z.step(i/FPS+10,q.tip(p),(.75+.5*s.pull(t))*o,q.mouth(p),s.blow(t) if i>=0 else 0.0,(.72,-.52))
             if i>=0: cv2.imwrite(f'{d}/{i:04d}.png',Z.image())
     out=lambda s,t:1.0
+    def jet(s,Z,m,b):
+        """the long breath of smoke: fast, narrow at the lips, rolling out where the star will stand"""
+        if b<.02: return
+        r=Z.r; n=int(3200*b); d=np.array([.69,-.724]); q=np.array([-d[1],d[0]]); u=r.normal(0,1,n); sp=(420+560*r.random(n)**.6)*(.55+.45*b); v=(d[None]*sp[:,None]+q[None]*(u*sp*.085)[:,None]).astype(np.float32); f=np.float32
+        P=(np.array(m)[None]+q[None]*(u*4)[:,None]+v*(r.random(n)/60)[:,None]).astype(f); Z.P=np.vstack([Z.P,P]).astype(f); Z.V=np.vstack([Z.V,v]).astype(f); Z.age=np.concatenate([Z.age,np.zeros(n,f)]).astype(f); Z.kind=np.concatenate([Z.kind,np.ones(n,f)]).astype(f); Z.O=np.vstack([Z.O,r.normal(0,30,(n,2))+np.stack([60*u,30*u],1)]).astype(f)
     # -------------------------------------------- "mine": the cigar low, he looks away, says it, and brings the cigar up
     def k_mine(s):
         s.t0,s.t1=2.6,4.35; s.q=dict(wx=S_(1.5,.78,(-1.5,58),(3.45,58),(3.95,0),(6,0)),wy=S_(1.5,.72,(-1.5,150),(2.8,150),(3.0,128),(3.3,146),(3.45,146),(3.95,0),(6,0)),ha=S_(1.8,.6,(-1.5,14),(2.8,14),(3.0,3),(3.3,14),(3.5,20),(3.95,0),(6,0)),

@@ -1,6 +1,6 @@
 """The empty seat: her eyes search the hall, find the seat; the hand slides from her brow, the lids close, one tear"""
 from office import *
-CUT=1.22
+CUT=1.22; FACE=1.80
 class Wait:
     def __init__(s):
         k=s.k=3; w=load('/tmp/s1/gp/s3_wait_1_big.png'); ws=load('s3_wait_1.png'); sad=load('/tmp/s1/gp/s7_sad_1_big.png'); z=np.load('mk_w.npz'); m={n:sm(z[n]) for n in z.files}; d=lambda q,n=5:cv2.dilate(q,el(n)); Y,X=np.indices(m['girl'].shape)
@@ -41,11 +41,11 @@ class Wait:
     def tail(s,p): u=np.clip((p[:,1]-470)/90,0,1); return np.stack([1-u,u],1).astype(np.float32)
     def frame(s,t):
         a=lambda n:val(s.q[n],t); br=math.sin(t*2.6)+.5*max(0,math.sin(t*8))*ss(1.6,2.0,t); u=ss(-.4,1.4,t); close=t>=CUT; v=ss(CUT-.2,3.4,t)
-        cam=camera(384+3*u,672-10*u,738-74*u) if not close else camera(384,556+6*v,432-46*v)
+        cam=camera(384+3*u,672-10*u,738-74*u) if not close else camera(384,556+6*v,432-46*v) if t<FACE else camera(392,505-5*ss(FACE,3.0,t),262-16*ss(FACE,3.0,t)); near=t>=FACE
         A,sf,c=canvas(); s.bg.put(c,[I23],cam); s.leg.put(c,[I23],cam)
         B=mul(T_(0,a('sh')-1.0*br),rot(a('body'),(385,790))); up=a('arm'); s.arm3.put(c,[mul(B,rot(1.2*math.sin(t*2)+a('body')*.8,(470,650)))],cam) if s.has else None; fall=up>70 and s.has; arm2=ss(62,88,up) if s.has else 0
-        if s.has and t>1.62: s.arm2.put(c,[mul(B,rot(a('sw')*-1,(292,612)))],cam,1.0) if up>75 else None
-        (s.tor if (s.has and up>45) else s.torw if s.has else s.tor).put(c,[B],cam)
+        if s.has and t>1.62 and not near: s.arm2.put(c,[mul(B,rot(a('sw')*-1,(292,612)))],cam,1.0) if up>75 else None
+        (s.tor if (s.has and (up>45 or near)) else s.torw if s.has else s.tor).put(c,[B],cam)
         turn,nod=a('turn'),a('nod'); H_=mul(B,mul(T_(turn*.35,nod*.55),rot(a('tilt'),(385,590)))); F=mul(H_,T_(turn*.75,nod*.45)); i=min(len(s.hr)-1,int((t+1.5)*FPS)); h=s.hr[i]+1.2*math.sin(t*2.2)+(5*ss(1.6,2.2,t))*0
         for P,pv,sg in((s.pl,(304,460),1),(s.pr,(468,466),1)): g=(-1 if P is s.pr else 1)*3*ss(1.65,2.2,t); P.put(c,[mul(H_,rot(.5*h+g*.5,pv)),mul(H_,rot(1.25*h+g*1.5,pv))],cam)
         s.hd.put(c,[H_,F],cam)
@@ -66,7 +66,9 @@ class Wait:
             g=min(1,(t-1.88)/.12); x=425-5.5*w*w+1.2*math.sin(w*5); y=533+37*w; P1=[cam@np.array([*at(F,(423.5+(x-423.5)*j/8,531+(y-531)*j/8)),1]) for j in range(9)]; q=skia.Path(); q.addPoly([skia.Point(float(a_),float(b_)) for a_,b_ in P1],False); K=cam[0,0]
             c.drawPath(q,skia.Paint(AntiAlias=True,Style=skia.Paint.kStroke_Style,StrokeCap=skia.Paint.kRound_Cap,StrokeWidth=3.2*K,Color=skia.Color(200,222,240,110))); X_,Y_=P1[-1]; r=3.7*K*g; q=skia.Path(); q.moveTo(X_,Y_-2.3*r); q.cubicTo(X_+.35*r,Y_-1.1*r,X_+r,Y_-.5*r,X_+r,Y_+.1*r); q.cubicTo(X_+r,Y_+1.25*r,X_-r,Y_+1.25*r,X_-r,Y_+.1*r); q.cubicTo(X_-r,Y_-.5*r,X_-.35*r,Y_-1.1*r,X_,Y_-2.3*r)
             c.drawPath(q,skia.Paint(AntiAlias=True,Color=skia.Color(222,238,250))); c.drawPath(q,skia.Paint(AntiAlias=True,Style=skia.Paint.kStroke_Style,StrokeWidth=.9*K,Color=skia.Color(28,30,44))); c.drawCircle(X_-.35*r,Y_-.15*r,.28*r,skia.Paint(AntiAlias=True,Color=skia.Color(255,255,255)))
-        if not(s.has and up>75):
+        if near:
+            pass                                                                # the hand has gone down, only her face
+        elif not(s.has and up>75):
             f=up/118; M=mul(mul(H_,T_(turn*.5,nod*.2)),rot(up,(283,590))) if f<.25 else mul(B,mul(T_(4*f,26*f),rot(up,(283,590)))); s.arm.put(c,[M],cam)
         s.front.put(c,[I23],cam)
         im=A[...,:3].astype(np.float32)/255; iv=np.linalg.inv(np.vstack([cam,[0,0,1]])); X,Y=np.meshgrid(np.arange(0,W,2,dtype=np.float32)*iv[0,0]+iv[0,2],np.arange(0,H,2,dtype=np.float32)*iv[1,1]+iv[1,2])
