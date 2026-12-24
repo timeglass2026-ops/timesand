@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-24T10:25:13",
+ "checked": "2026-12-24T12:42:18",
  "platforms": [
   "youtube",
   "facebook",
@@ -3432,7 +3432,7 @@
   },
   {
    "key": "2026-12-21-13",
-   "status": "approved",
+   "status": "posted",
    "title": "He heard \"later\" every day. Then he had a son.",
    "caption": "Every day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.",
    "hashtags": [
@@ -3447,10 +3447,22 @@
    "video_sha": "c94053a5330c955ae89727af2585e70e560e0ede",
    "save_sha": "9ef87b9317d9b34a9d3477547eb3340b4bd7bde5",
    "when": "2026-12-24T12:36:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/KIDmwWiGMbY",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722926948980705302]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Apla_eXZC-kdXj4-9Yi5FVe\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "format": "film",
    "created": "2026-12-21T14:16:38",
-   "updated": "2026-12-23T17:39:51",
+   "updated": "2026-12-24T12:42:18",
+   "posted_at": "2026-12-24T12:39:10",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Every day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\n#dad #parenting #later #familytime #grandpaknows",

@@ -900,7 +900,7 @@
  "drop_at": 16.8,
  "key": "2026-12-21-13",
  "version": 3,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T14:16:38",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-13-v3.mp4",
  "video_sha": "c94053a5330c955ae89727af2585e70e560e0ede",
@@ -911,7 +911,7 @@
   "facebook": "He heard \"later\" every day. Then he had a son.\n\nEvery day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\nWho is waiting for you to look up?\n\n#dad #parenting #later",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:39:51",
+ "updated": "2026-12-24T12:42:18",
  "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "muszter": {
   "ok": true,
@@ -969,5 +969,17 @@
    "hossz": 23.6
   }
  },
- "when": "2026-12-24T12:36:00"
+ "when": "2026-12-24T12:36:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/KIDmwWiGMbY",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722926948980705302]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Apla_eXZC-kdXj4-9Yi5FVe\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-24T12:39:10"
 }
