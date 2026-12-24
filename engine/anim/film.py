@@ -154,6 +154,8 @@ class Shot:
 
     def finalize(self, dur):
         self.dur = dur
+        if hasattr(self.set, "talk"):                # sets that paint Grandpa themselves (hearth): his lips follow the voice
+            self.set.talk = self.talk_at
         boss.fix_auto_camera(self, self.idx, 0)
         cs = dict(self.spec.get("camera") or {})
         if WIDE and getattr(self, "wide_zoom", None) is not None:
@@ -1259,6 +1261,9 @@ class Film:
             lt = sh.local(t)
             p = sh.set.cigar_world(lt) or sh.set.head_world(lt)
             src = sh.cam.to_screen(lt, p[0], p[1])
+        elif hasattr(sh.set, "tip_world"):
+            lt = sh.local(t)
+            src = sh.cam.to_screen(lt, *sh.set.tip_world(lt))
         for a in ([] if src is not None else sh.actors.values()):
             if a.spec.get("look") in Shot.GRANDPA_LOOKS:
                 try:

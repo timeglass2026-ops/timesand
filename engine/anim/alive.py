@@ -166,6 +166,8 @@ def limb(c, pts, w, fill=FILL, line=LINE, shade=0.80, edge=0.17):
 class Person:
     """one figure seen from the front. body: head radius, torso, leg, arm lengths and widths in heights"""
 
+    skin, dangle = FILL, 1.0       # colour of the hands; how much the feet of a seated figure swing
+    hat = lip = None               # painters: hat(c, who, J, t), lip(c, who, J, r) = a moustache
     KID = dict(r=0.140, torso=0.225, leg=0.355, arm=(0.145, 0.140), w=0.070, aw=0.060, tw=0.115, sh=0.075, hip=0.036)
 
     def __init__(self, act, h=430.0, x=540.0, floor=1130.0, dur=5.0, hair="pigtails", costume=None, body=None, blinks=(), sit=None, shoes=(0.62, 0.10, 0.12)):
@@ -207,7 +209,7 @@ class Person:
             qx = px + s * b["hip"] * h
             fx_, fy = x0 + s * (b["hip"] + 0.022) * h, self.floor - ank * h - max(0.0, p["up"]) * h
             if self.sit is not None:                   # knees towards us, the feet dangle and swing a little
-                sw = 0.030 * math.sin(2 * math.pi * 0.55 * t + (0 if s < 0 else 2.2)) * h
+                sw = 0.030 * self.dangle * math.sin(2 * math.pi * 0.55 * t + (0 if s < 0 else 2.2)) * h
                 kx, ky = px + s * 0.075 * h + p["body"] / 90 * 0.12 * h, py + 0.055 * h
                 J[n + "hip"], J[n + "kn"], J[n + "an"] = (qx, py), (kx, ky), (kx + sw * .6 + p["body"] / 90 * .03 * h, ky + 0.185 * h - abs(sw) * .4)
                 continue
@@ -222,6 +224,11 @@ class Person:
         x, y = r * math.sin(lo) * math.cos(la), r * math.sin(la)
         c, s = math.cos(J["ha"]), math.sin(J["ha"])
         return J["head"][0] + x * c - y * s, J["head"][1] + x * s + y * c, math.cos(lo) * math.cos(la)
+
+    def _on_head_at(self, J, lon, lat, R=1.0):
+        """the same point R times off the head's centre"""
+        x, y, f = self._on_head(J, lon, lat)
+        return lerp(J["head"][0], x, R), lerp(J["head"][1], y, R), f
 
     def _tail_rest(self, t, s):
         J = self.joints(t)
@@ -239,11 +246,11 @@ class Person:
         a = math.atan2(hy - ey, hx - ex) + J["p"].get(n + "wr", 0.0) * D
         c.save(); c.translate(hx, hy); c.rotate(a)
         lw = w * 0.17
-        for grow, col in ((lw, LINE), (0, FILL)):
+        for grow, col in ((lw, LINE), (0, self.skin)):
             c.save(); c.translate(w * 0.05, -s * w * 0.42); c.rotate(-s * 0.7)      # thumb
             c.scale(w * 0.34 + grow, w * 0.19 + grow); c.arc(0, 0, 1, 0, 7); c.restore()
             c.set_source_rgb(*col); c.fill()
-        for grow, col in ((lw, LINE), (0, FILL)):
+        for grow, col in ((lw, LINE), (0, self.skin)):
             c.save(); c.translate(w * 0.22, 0); c.scale(w * 0.62 + grow, w * 0.53 + grow); c.arc(0, 0, 1, 0, 7); c.restore()
             c.set_source_rgb(*col); c.fill()
         c.restore()
@@ -301,7 +308,7 @@ class Person:
                     c.save(); c.scale(ew, eh); c.arc(0, 0, 1, 0, 7); c.restore(); c.set_source_rgb(0.09, 0.07, 0.09); c.fill()
                     c.arc(ew * (.32 + p["gx"] * .02), -eh * .38, r * .036, 0, 7); c.set_source_rgba(1, 1, 1, .95); c.fill()
                     if p["eye"] < 0.72:
-                        c.move_to(-ew * 1.25, -eh * .92); c.line_to(ew * 1.25, -eh * .92)
+                        c.move_to(-s * ew * 1.25, -eh * .92 + p["slant"] * r * .045); c.line_to(s * ew * 1.25, -eh * .92 - p["slant"] * r * .045)     # the lid follows the brow
                         c.set_source_rgb(*LINE); c.set_line_width(r * .045); c.stroke()
                 else:
                     up = 1 if p["smile"] > 0.3 else -1
@@ -333,6 +340,10 @@ class Person:
                 c.line_to(*q[:2])
             c.close_path(); c.set_source_rgb(.33, .07, .09); c.fill_preserve()
         c.set_source_rgb(*LINE); c.set_line_width(r * .055); c.stroke()
+        if self.lip:
+            self.lip(c, self, J, r)
+        if self.hat:
+            self.hat(c, self, J, t)
         if self.hair:
             self._fringe(c, J, r)
 
@@ -379,17 +390,21 @@ class Person:
         if self.hair == "pigtails":
             self._tails(c, J, t)
         for n, s in (("l", -1), ("r", 1)):
-            self._limb(c, [J[n + "hip"], J[n + "kn"], J[n + "an"]], w)
+            self._limb(c, [J[n + "hip"], J[n + "kn"], J[n + "an"]], w, getattr(self.costume, "trousers", FILL))
             ax, ay = J[n + "an"]
             c.save(); c.translate(ax + s * w * .22, ay + w * .08)
             for grow, col in ((w * .17, LINE), (0, self.shoes)):
                 c.save(); c.scale(w * .66 + grow, w * .40 + grow); c.arc(0, 0, 1, 0, 7); c.restore(); c.set_source_rgb(*col); c.fill()
             c.restore()
         (px, py), (cx, cy) = J["pelvis"], J["chest"]
-        self._limb(c, [(px, py), ((px + cx) / 2, (py + cy) / 2), (cx, cy + b["tw"] * h * .3)], b["tw"] * h)
-        def arms():
+        self._limb(c, [(px, py), ((px + cx) / 2, (py + cy) / 2), (cx, cy + b["tw"] * h * .3)], b["tw"] * h, getattr(self.costume, "trousers", FILL))
+        def arms(near=None):
             for n, s in (("l", -1), ("r", 1)):
-                self._limb(c, [J[n + "sh"], J[n + "el"], J[n + "ha"]], b["aw"] * h)
+                if near and math.hypot(J[n + "ha"][0] - J["head"][0], J[n + "ha"][1] - J["head"][1]) > near:
+                    continue
+                self._limb(c, [J[n + "sh"], J[n + "el"], J[n + "ha"]], b["aw"] * h, getattr(self.costume, "sleeve", FILL))
+                if hasattr(self.costume, "cuff"):
+                    self.costume.cuff(c, self, J, n)
                 self._hand(c, J, n, s)
         front = getattr(self.costume, "arms_front", False)
         if not front:
@@ -401,6 +416,6 @@ class Person:
             arms()
         self._head(c, J, t)
         # a hand that comes up to the face passes in front of it
-        c.save(); c.arc(J["head"][0], J["head"][1], b["r"] * h * 1.085, 0, 7); c.clip(); arms(); c.restore()
+        c.save(); c.arc(J["head"][0], J["head"][1], b["r"] * h * 1.085, 0, 7); c.clip(); arms(b["r"] * h * 1.55); c.restore()
         return J
 

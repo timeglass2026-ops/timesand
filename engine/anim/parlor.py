@@ -188,8 +188,12 @@ class Parlor(Set):
             fx.room_light(c, 900, 1330, 800, (1, .45, .15), .05 * fl); fx.room_light(c, 92, 680, 900, (1, .72, .40), .12)
             fx.dust(c, t, 0, 500, 620, 1400, n=34, a=.35, seed=5)
 
+    def tip_world(self, t):
+        """the glowing end of his cigar: the smoke that turns into the story rises from here"""
+        return self.gp.joints(t)["tip"][:2]
+
     def ambience(self, dur):
-        return []
+        return [("fire", 0.10), ("rain", 0.08)]
 
 
 SETS["parlor"] = Parlor

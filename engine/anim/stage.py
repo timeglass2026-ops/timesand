@@ -246,7 +246,8 @@ class SchoolPlay(Set):
         with F.layer(1.0) as (c, g):
             self._boards(c, g, t, sp)
             g.save(); g.rectangle(540 - half, -300, half * 2, 1506); g.clip()
-            for who in (self.tree, self.moon):
+            after = self.opt("after")                  # the play is over: nobody, only her star on the boards
+            for who in () if after else (self.tree, self.moon):
                 J = who.joints(t)
                 lux.lit(F, c, g, lambda cc, who=who: who.draw(cc, t), dict(F.lux, rim_a=.45), contact=(J["pelvis"][0], who.floor, 90)) if F.lux else who.draw(c, t)
             # the stage light goes down round the star, the beam finds her
@@ -257,7 +258,9 @@ class SchoolPlay(Set):
             c.set_source(rg); c.rectangle(-600, -300, 2280, 1512); c.fill(); c.restore()
             J = self.girl.joints(t)
             draw = lambda cc: self.girl.draw(cc, t)
-            if F.lux:
+            if after:
+                self._left_star(c)
+            elif F.lux:
                 lux.lit(F, c, g, draw, F.lux, contact=(J["pelvis"][0], 1130, 120))
             else:
                 draw(c)
@@ -340,6 +343,40 @@ class SchoolPlay(Set):
                 a = math.pi * (1.05 + .15 * i); c.arc(.82 * r * math.cos(a), .82 * r * math.sin(a), r * .30, 0, 7); c.set_source_rgb(*[v * (.85 + .04 * i) for v in hair]); c.fill()
         c.restore()
 
+    def _left_star(self, c):
+        """her costume, left on the boards"""
+        c.save(); c.translate(560, 1128); c.transform(cairo.Matrix(1, 0, -.30, .42, 0, 0))
+        _star(c, 10, 16, 112, .35); c.set_source_rgba(0, 0, 0, .5); c.fill()
+        _star(c, 0, 0, 112, .35); c.set_source_rgb(.86, .62, .20); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(7); c.stroke()
+        _star(c, 0, 0, 90, .35); c.set_source_rgba(1, .97, .75, .5); c.set_line_width(4); c.set_dash([12, 8]); c.stroke(); c.set_dash([]); c.restore()
+
+    def _late(self, c, t, y):
+        """he comes in wet, with flowers, and stops beside the empty seat; seen from behind"""
+        from .nights import flowers
+        p = Track.of(self.opt("late", [[0, 0], [1.2, 1, "out"]]))(t)            # 0 = still outside, 1 = at the seat
+        bow = Track.of(self.opt("bow", 0.0), default_ease="sine_inout")(t)
+        step = math.sin(p * math.pi * 3) * (1 - p) * 14
+        x = lerp(1230, 850, p); r = 82; yy = y - 210 + abs(step) + bow * 20
+        c.move_to(x - 178, y + 560); c.curve_to(x - 196, y + 140, x - 176, yy + 150 + bow * 16, x - 66, yy + 104); c.line_to(x + 66, yy + 104)
+        c.curve_to(x + 176, yy + 150 + bow * 16, x + 196, y + 140, x + 178, y + 560); c.close_path()
+        lg = cairo.LinearGradient(x - 190, 0, x + 190, 0); lg.add_color_stop_rgb(0, .30, .28, .38); lg.add_color_stop_rgb(.35, .16, .15, .22); lg.add_color_stop_rgb(1, .09, .08, .13); c.set_source(lg); c.fill_preserve(); c.set_source_rgba(.62, .70, 1, .75); c.set_line_width(5); c.stroke()
+        c.move_to(x, yy + 130); c.line_to(x + 4, y + 560); c.set_source_rgba(0, 0, 0, .4); c.set_line_width(5); c.stroke()
+        c.move_to(x - 74, yy + 112); c.curve_to(x - 40, yy + 150, x + 40, yy + 150, x + 74, yy + 112); c.line_to(x + 58, yy + 78); c.line_to(x - 58, yy + 78); c.close_path(); c.set_source_rgb(.20, .19, .27); c.fill_preserve(); c.set_source_rgba(.05, .04, .08, .9); c.set_line_width(4); c.stroke()
+        c.save(); c.translate(x - 8 * bow, yy + bow * 34); c.rotate(-.05 - .10 * bow)
+        for s in (-1, 1):
+            c.save(); c.translate(s * r * .97, 12); c.scale(13, 20); c.arc(0, 0, 1, 0, 7); c.restore(); c.set_source_rgb(.72, .66, .68); c.fill()
+        c.arc(0, 0, r, 0, 7); c.set_source_rgb(.82, .77, .78); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
+        c.move_to(-r * .96, 30); c.curve_to(-r * .72, 92, r * .72, 92, r * .96, 30); c.line_to(r, -20); c.line_to(-r, -20); c.close_path(); c.set_source_rgb(.20, .14, .13); c.fill()
+        c.move_to(-r * 1.12, -4); c.curve_to(-r * 1.32, -r * 1.05, -r * .6, -r * 1.25, 0, -r * 1.24); c.curve_to(r * .6, -r * 1.25, r * 1.32, -r * 1.05, r * 1.12, -4); c.curve_to(r * .5, 16, -r * .5, 16, -r * 1.12, -4); c.close_path()
+        lg = cairo.LinearGradient(-r, -r, r, 0); lg.add_color_stop_rgb(0, .40, .36, .42); lg.add_color_stop_rgb(1, .15, .12, .16); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
+        c.move_to(-r * 1.05, -30); c.curve_to(-r * 1.15, -r * .95, -r * .55, -r * 1.15, 0, -r * 1.14); c.set_source_rgba(.70, .78, 1, .75); c.set_line_width(5); c.stroke()
+        c.restore()
+        for i in range(8):                                                     # rain still running off him
+            per = .9 + rand(i, 2); u = ((t + rand(i, 3) * per) % per) / per
+            c.arc(x - 150 + 300 * rand(i, 5), yy + 150 + 260 * u * u, 4, 0, 7); c.set_source_rgba(.75, .84, 1, .7 * (1 - u)); c.fill()
+        flowers(c, x - 176, y + 60 + 70 * bow, 1.0, 2.75 + .2 * bow, t)
+        c.arc(x - 158, y + 22 + 70 * bow, 27, 0, 7); c.set_source_rgb(.82, .77, .78); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
+
     def _photo(self, c, g, t, x, y):
         """a proud father two seats on lifts his camera"""
         for t0 in self.opt("flash") or ():
@@ -366,12 +403,14 @@ class SchoolPlay(Set):
         c = cairo.Context(sheet); F.cam.apply(c, t, 1.22)
         g = F.glow; g.save(); g.identity_matrix(); F.cam.apply(g, t, 1.22, scale=.5)
         y = 1318
-        for x, kind, sd in ((205, "mom", 1.0), (875, "man", 2.4), (1210, "gran", 6.1), (-130, "dad", 3.3)):
+        for x, kind, sd in () if self.opt("after") else ((205, "mom", 1.0), (875, "man", 2.4), (1210, "gran", 6.1), (-130, "dad", 3.3)):
             self._viewer(c, x, y - 66, 74 if kind != "man" else 80, t, kind, sd, float(self.mom(t)) if kind == "mom" else 0.0)
             if kind == "man":
                 self._photo(c, g, t, x, y - 120)
         for x in (-130, 205, 540, 875, 1210):
             self._seat(c, x, y, 306, 420, card=x == 540, t=t, lit=1.12 if x == 540 else .82)
+        if self.opt("after"):
+            self._late(c, t, y)
         g.restore(); sheet.flush()
         b = lerp(7.0, 0.0, fo)
         if fo > .05:
