@@ -115,6 +115,8 @@ class Still:
         X0, Y0 = self.screen(cam)
         px, py = (cam[3], cam[4]) if len(cam) > 4 else (0, 0)
         sm = lambda m, a, b: cv2.remap(m, a.astype(np.float32), b.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        full = X0, Y0
+        X0, Y0 = X0[::2, ::2], Y0[::2, ::2]                                    # the bend is smooth: half size is enough
         X, Y = X0, Y0
         hd = self.head
         for _ in range(4):
@@ -135,6 +137,11 @@ class Still:
                 dx = dx + w * (p.get("hx", 0) + p.get("turn", 0) * (.18 + .82 * vo) + (math.cos(a) - 1) * u - math.sin(a) * v)
                 dy = dy + w * (p.get("hy", 0) + p.get("nod", 0) * (.25 + .75 * vo) + math.sin(a) * u + (math.cos(a) - 1) * v)
             X, Y = X0 - dx, Y0 - dy
+        if not hasattr(self, "up"):
+            self.up = np.meshgrid(np.arange(W, dtype=np.float32) / 2, np.arange(H, dtype=np.float32) / 2)
+        big = lambda d: cv2.remap(np.broadcast_to(d, (H // 2, W // 2)).astype(np.float32), *self.up, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        X0, Y0 = full
+        X, Y = X0 - big(dx), Y0 - big(dy)
         self.at = X, Y
         jaw, inside = max(0.0, p.get("jaw", 0)), None
         m = self.mouth
