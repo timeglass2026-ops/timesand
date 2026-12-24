@@ -1,6 +1,6 @@
 {
- "title": "Why did Dad's coat hang by the door for 10 years?",
- "caption": "They stopped talking over one sentence in a diner. Ten years later Grandpa put his hand in his father's coat pocket.",
+ "title": "What was in Dad's coat for 10 years?",
+ "caption": "They stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.",
  "hashtags": [
   "fathersandsons",
   "family",
@@ -12,11 +12,11 @@
  "format": "film",
  "tema": "ido",
  "otlet": "3717a0e1d2",
- "fejlesztes": "2026-12-24: rewritten without the 'next month' excuse; pride instead; coat pocket reveal; car, diner and street instead of apartment and office",
+ "fejlesztes": "2026-12-24: rewritten without the 'next month' excuse; pride instead; coat pocket reveal; car, diner and street instead of apartment and office; 2026-12-24 (író): az első mondat a tíz év hallgatás, tiszta, hogy a kabát az apa ajtajánál lógott és a jegyek a temetés után kerülnek elő; új cím és nyitás, mert a 1715-01 is 'apám kabátja lógott' mondattal indul",
  "note": "Kitalált történet. 10 év x 52 vasárnap = 520; a számláló ezt mutatja.",
  "script": {
   "format": "film",
-  "title": "Why did Dad's coat hang by the door for 10 years?",
+  "title": "What was in Dad's coat for 10 years?",
   "seed": 115,
   "turn": 5,
   "palette": "silver",
@@ -27,9 +27,16 @@
     "set": {
      "name": "den",
      "fire": true,
-     "coat": true
+     "coat": {
+      "scarf": true,
+      "col": [
+       0.5,
+       0.37,
+       0.24
+      ]
+     }
     },
-    "narration": "My father's coat hung by the door ten years.",
+    "narration": "That's my father's coat. Ten years, we didn't speak.",
     "actors": [
      {
       "id": "gp",
@@ -47,17 +54,30 @@
         "seat": "chair"
        },
        {
-        "t": 0.4,
+        "t": 0.35,
         "do": "gesture",
         "kind": "point",
-        "dur": 1.6,
+        "dur": 1.9,
         "at": [
-         700,
-         1300
+         1130,
+         1000
         ]
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-1.1",
+        "sad"
+       ],
+       [
+        "v1",
+        "focused"
+       ]
+      ]
      },
      {
       "id": "kid",
@@ -72,13 +92,14 @@
         "bored"
        ],
        [
+        0.9,
+        "surprised"
+       ],
+       [
         "v1-0.4",
         "focused"
        ]
       ],
-      "props": {
-       "r": "phone"
-      },
       "do": [
        {
         "t": 0,
@@ -88,8 +109,23 @@
          700,
          1382
         ]
+       },
+       {
+        "t": 0.95,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "f": 1,
+        "blend": 0.4
        }
-      ]
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -97,58 +133,91 @@
       [
        0,
        [
-        300,
-        1110
+        975,
+        960
        ],
-       2.1
+       1.95
       ],
       [
-       1.1,
+       1.2,
        [
-        440,
-        1150
+        965,
+        970
        ],
-       1.5,
-       "expo_out"
+       2.0,
+       "sine_inout"
+      ],
+      [
+       2.0,
+       [
+        375,
+        1110
+       ],
+       1.8,
+       "cubic_inout"
       ],
       [
        "d",
        [
-        455,
-        1150
+        365,
+        1105
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       2.0
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HIS COAT BY THE DOOR.",
+      "t": 0.0,
+      "dur": "d-0.25",
+      "box": "OVER ONE SENTENCE.",
       "gold": [
-       "DOOR."
+       "SENTENCE"
       ]
      }
     ],
     "sub_gold": [
-     "ten"
-    ]
+     "speak"
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": "static",
+    "exposure": [
+     [
+      0,
+      1.4
+     ],
+     [
+      1.35,
+      1.35
+     ],
+     [
+      2.0,
+      1.0
+     ]
+    ],
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.55
+    },
+    "mood": "gruff",
+    "pause": 0.3
    },
    {
     "name": "question",
     "set": {
      "name": "den",
      "fire": true,
-     "coat": true
+     "coat": {
+      "scarf": true,
+      "col": [
+       0.5,
+       0.37,
+       0.24
+      ]
+     }
     },
-    "narration": "Every day but Sunday. Know why, Nora?",
+    "narration": "It hung by his door. Except Sundays. Know why, Nora?",
     "actors": [
      {
       "id": "gp",
@@ -166,13 +235,26 @@
         "seat": "chair"
        },
        {
-        "t": 0.1,
+        "t": "v1-1.5",
         "do": "gesture",
         "kind": "lean_in",
         "dur": 1.6
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v0+1.0",
+        "tired"
+       ],
+       [
+        "v1-0.9",
+        "smirk"
+       ]
+      ]
      },
      {
       "id": "kid",
@@ -187,23 +269,51 @@
         "focused"
        ],
        [
-        0.6,
+        "v0+0.9",
+        "worried"
+       ],
+       [
+        "v1-0.6",
         "surprised"
        ]
       ],
-      "props": {
-       "r": "phone"
-      },
       "do": [
        {
         "t": 0,
         "do": "sit",
-        "style": "floor_phone",
+        "style": "floor",
         "seat": [
          700,
          1382
-        ]
+        ],
+        "f": 1
+       },
+       {
+        "t": 0.35,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "f": -1,
+        "blend": 0.35
        }
+      ],
+      "auto_feel": false,
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.7",
+        0
+       ],
+       [
+        "v1-0.3",
+        6
+       ]
       ]
      }
     ],
@@ -212,40 +322,26 @@
       [
        0,
        [
-        300,
-        1110
+        500,
+        1140
        ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
-        1150
-       ],
-       1.5,
-       "expo_out"
+       1.5
       ],
       [
        "d",
        [
-        455,
-        1150
+        505,
+        1140
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       1.38,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
+      "dur": "d-0.36",
       "box": "WHERE WAS IT ON SUNDAYS?",
       "gold": [
        "SUNDAYS"
@@ -253,7 +349,20 @@
      }
     ],
     "sub_gold": [
-     "Sunday"
+     "Sundays"
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": "static",
+    "lux": {
+     "shadow_a": 0.5
+    },
+    "mood": "cold",
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
     ]
    },
    {
@@ -262,12 +371,13 @@
      "name": "diner",
      "time": "dusk",
      "sign": "DINER",
-     "neon": "red"
+     "neon": "red",
+     "empty": true
     },
     "trans": {
      "type": "smoke"
     },
-    "narration": "Seventy-nine. We fought. I told him I didn't need him.",
+    "narration": "Supper, seventy-nine. I told him: I don't need you.",
     "sub_gold": [
      "need"
     ],
@@ -337,7 +447,15 @@
         "worried"
        ],
        [
-        "v1-0.4",
+        1.4,
+        "hopeful"
+       ],
+       [
+        2.6,
+        "surprised"
+       ],
+       [
+        3.1,
         "sad"
        ]
       ],
@@ -346,12 +464,73 @@
         "t": -1,
         "do": "sit",
         "style": "idle",
-        "seat": "booth2"
+        "seat": "booth2",
+        "pose": {
+         "lean": 4,
+         "neck": 4,
+         "l_sh": 24,
+         "l_el": 70,
+         "r_sh": 28,
+         "r_el": 66
+        }
+       },
+       {
+        "t": 1.1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.55,
+        "pose": {
+         "lean": 14,
+         "neck": -2,
+         "l_sh": 24,
+         "l_el": 70,
+         "r_sh": 62,
+         "r_el": 30
+        }
+       },
+       {
+        "t": 2.7,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.3,
+        "pose": {
+         "lean": -7,
+         "neck": 4,
+         "l_sh": 14,
+         "l_el": 50,
+         "r_sh": 18,
+         "r_el": 62
+        }
        }
       ],
       "style": {
        "beard": true
-      }
+      },
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        2.5,
+        -4
+       ],
+       [
+        2.75,
+        -12
+       ],
+       [
+        3.3,
+        -8
+       ],
+       [
+        4.0,
+        24
+       ]
+      ]
      }
     ],
     "camera": {
@@ -360,26 +539,35 @@
        0,
        [
         365,
-        1140
+        1080
        ],
-       1.5
+       1.45
       ],
       [
        2.4,
        [
         365,
-        1140
+        1080
        ],
-       1.55,
+       1.5,
        "sine_inout"
+      ],
+      [
+       2.9,
+       [
+        410,
+        1070
+       ],
+       1.72,
+       "expo_out"
       ],
       [
        "d",
        [
-        400,
-        1130
+        420,
+        1070
        ],
-       1.9,
+       1.82,
        "sine_inout"
       ]
      ]
@@ -387,20 +575,49 @@
     "text": [
      {
       "t": 2.6,
-      "dur": 3,
+      "dur": "d-2.7",
       "box": "1979. ONE SENTENCE.",
       "gold": [
        "1979"
       ]
      }
+    ],
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.6,
+    "rays": 0.3,
+    "vignette": 0.7,
+    "lux": {
+     "rim": [
+      1.0,
+      0.45,
+      0.35
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.55,
+     "shadow_off": 60
+    },
+    "beds": [
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.08",
+      "clink",
+      0.35
+     ]
     ]
    },
    {
     "name": "pride",
     "set": {
      "name": "car",
-     "rain": 0.3,
-     "speed": 1.0,
+     "time": "dusk",
+     "rain": 0.2,
+     "speed": 0.7,
      "phone": true
     },
     "trans": {
@@ -419,22 +636,80 @@
       "h": 480,
       "look": "young_grandpa",
       "f": 1,
+      "auto_feel": false,
       "face": [
        [
         0,
         "focused"
        ],
        [
-        "v1-0.6",
+        0.8,
+        "hopeful"
+       ],
+       [
+        "v1-1.0",
+        "focused"
+       ],
+       [
+        "v1-0.3",
         "tired"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.6,
+        0
+       ],
+       [
+        0.95,
+        16
+       ],
+       [
+        "v1-1.1",
+        16
+       ],
+       [
+        "v1-0.7",
+        -3
+       ],
+       [
+        "v1",
+        8
        ]
       ],
       "do": [
        {
-        "t": -4,
         "do": "sit",
         "style": "idle",
-        "seat": "driver"
+        "seat": "driver",
+        "t": -4
+       },
+       {
+        "t": 0.8,
+        "do": "idle",
+        "style": "free",
+        "seat": "driver",
+        "car": true,
+        "blend": 0.5,
+        "pose": {
+         "lean": 22,
+         "neck": -2,
+         "l_sh": 84,
+         "l_el": 30,
+         "r_sh": 104,
+         "r_el": 6
+        }
+       },
+       {
+        "do": "sit",
+        "style": "idle",
+        "seat": "driver",
+        "t": "v1-1.15",
+        "blend": 0.6
        }
       ]
      }
@@ -444,29 +719,29 @@
       [
        0,
        [
-        980,
-        1060
+        880,
+        1050
        ],
-       1.9
+       2.0
       ],
       [
        "d",
        [
-        900,
-        1070
+        870,
+        1020
        ],
-       1.6,
+       1.5,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
+      "t": 0.3,
+      "dur": "d-0.35",
       "counter": [
        520,
-       0
+       40
       ],
       "suffix": " SUNDAYS LEFT",
       "y": 520
@@ -475,20 +750,39 @@
     "beds": [
      [
       "rain",
-      0.15
+      0.1
+     ],
+     [
+      "clock",
+      0.22
      ]
-    ]
+    ],
+    "move": "static",
+    "bloom": 0.6,
+    "exposure": 1.04,
+    "vignette": 0.6,
+    "lux": {
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.4
+    },
+    "pause": 0.3
    },
    {
     "name": "the call",
     "set": {
      "name": "car",
+     "time": "night",
      "rain": 1.0,
      "speed": 1.8,
      "phone": true,
      "ring": [
       0,
-      1.6
+      1.0
      ]
     },
     "narration": "Then the hospital called. I drove. Too late.",
@@ -503,26 +797,49 @@
       "h": 480,
       "look": "young_grandpa",
       "f": 1,
+      "auto_feel": false,
       "face": [
        [
         0,
         "surprised"
        ],
        [
-        "v1-0.8",
+        0.9,
         "scared"
        ],
        [
-        "v1",
+        "v1-0.35",
         "cry"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        14
+       ],
+       [
+        0.5,
+        14
+       ],
+       [
+        0.85,
+        -8
+       ],
+       [
+        "v1-0.7",
+        -8
+       ],
+       [
+        "v1-0.1",
+        26
        ]
       ],
       "do": [
        {
-        "t": -4,
         "do": "sit",
         "style": "idle",
-        "seat": "driver"
+        "seat": "driver",
+        "t": -4
        }
       ]
      }
@@ -532,18 +849,18 @@
       [
        0,
        [
-        800,
-        1050
+        860,
+        1030
        ],
-       1.45
+       1.5
       ],
       [
        "d",
        [
-        820,
-        1040
+        850,
+        1050
        ],
-       1.9,
+       2.3,
        "sine_inout"
       ]
      ],
@@ -557,55 +874,145 @@
     },
     "text": [
      {
-      "t": "v1-0.5",
-      "dur": "d-0.1",
-      "box": "TOO LATE.",
+      "t": "v1-0.9",
+      "dur": 1.1,
+      "box": "0 SUNDAYS LEFT",
       "gold": [
-       "LATE"
+       "0"
       ]
      }
-    ]
+    ],
+    "move": "handheld",
+    "grade": "storm",
+    "exposure": [
+     [
+      0,
+      1.05
+     ],
+     [
+      "v1-0.5",
+      1.05
+     ],
+     [
+      "v1",
+      0.88
+     ]
+    ],
+    "vignette": 0.75,
+    "lux": {
+     "dir": [
+      0.8,
+      0.5
+     ],
+     "rim": [
+      0.45,
+      0.75,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5
+    },
+    "beds": [
+     [
+      "rain",
+      0.12
+     ]
+    ],
+    "pause": 0.6,
+    "auto_vfx": false
    },
    {
     "name": "the pocket",
     "set": {
      "name": "den",
+     "fire": false,
      "coat": {
-      "scarf": true
+      "scarf": true,
+      "col": [
+       0.5,
+       0.37,
+       0.24
+      ]
      },
      "lamp": 0.9
     },
-    "narration": "In his coat pocket: bus tickets. Hundreds. All Sundays.",
+    "narration": "After the funeral, I got his coat. Pockets full of bus tickets.",
     "actors": [
      {
       "id": "gp",
       "kind": "old",
       "h": 540,
       "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       }
-      ],
+      "x": 985,
+      "f": 1,
+      "props": {},
       "face": [
        [
         0,
         "tired"
        ],
        [
-        "v1-0.8",
+        1.9,
+        "focused"
+       ],
+       [
+        "v1-0.7",
         "surprised"
        ],
        [
-        "v1",
+        "v1+0.1",
         "sad"
        ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.1,
+        0
+       ],
+       [
+        1.7,
+        14
+       ],
+       [
+        "v1-0.7",
+        14
+       ],
+       [
+        "v1-0.2",
+        22
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.15,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": 7,
+         "neck": 6,
+         "r_sh": 45,
+         "r_el": 14
+        }
+       },
+       {
+        "t": "v1-0.85",
+        "do": "pose",
+        "blend": 0.55,
+        "pose": {
+         "lean": 4,
+         "neck": 10,
+         "r_sh": 34,
+         "r_el": 82
+        }
+       }
       ]
      }
     ],
@@ -615,25 +1022,42 @@
        0,
        [
         900,
-        1100
+        1020
+       ],
+       1.45
+      ],
+      [
+       1.2,
+       [
+        920,
+        1020
        ],
        1.5
       ],
       [
+       "v1-0.6",
+       [
+        950,
+        1090
+       ],
+       2.2,
+       "sine_inout"
+      ],
+      [
        "d",
        [
-        1080,
-        1110
+        950,
+        1090
        ],
-       1.7
+       2.2
       ]
      ]
     },
     "text": [
      {
-      "t": "v1-0.6",
-      "dur": "d-0.3",
-      "box": "ALL TO MY STREET.",
+      "t": "v1-0.8",
+      "dur": 1.6,
+      "box": "BUS TICKETS. MY STREET.",
       "gold": [
        "MY",
        "STREET"
@@ -641,77 +1065,177 @@
      }
     ],
     "sub_gold": [
-     "Sundays"
+     "tickets"
     ],
     "turn": true,
     "turn_at": 0.4,
     "dur": 3.6,
     "keep": true,
     "trans": {
-     "type": "unsmoke"
+     "type": "fade",
+     "dur": 0.5
     },
     "mood": "tender",
     "beds": [
      [
       "clock",
-      0.5
+      0.25
+     ],
+     [
+      "hum",
+      0.07
      ]
     ],
-    "auto_vfx": false
+    "auto_vfx": false,
+    "move": "static",
+    "bloom": 0.8,
+    "flare": 0.3,
+    "rays": 0.3,
+    "exposure": [
+     [
+      0,
+      0.98
+     ],
+     [
+      "v1-0.8",
+      0.98
+     ],
+     [
+      "v1",
+      1.12
+     ]
+    ],
+    "vignette": 0.65,
+    "lux": {
+     "rim": [
+      1.0,
+      0.76,
+      0.45
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "air": 0.04
+    },
+    "voice_at": 0.3,
+    "pause": 0.6
    },
    {
     "name": "my window",
     "set": {
      "name": "street",
-     "rain": 0.9
+     "season": "winter",
+     "rain": 0,
+     "snow": 0.8,
+     "bar_x": 3400,
+     "steam_x": 1500
     },
     "trans": {
-     "type": "fade",
-     "dur": 0.5
+     "type": "cut"
     },
     "narration": "",
     "mood": "tender",
     "keep": true,
-    "dur": 3.0,
+    "dur": 4.0,
     "auto_vfx": false,
     "actors": [
      {
       "id": "dad",
       "kind": "old",
       "h": 470,
-      "look": "hero",
-      "x": 420,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.5,
+        0.37,
+        0.24
+       ],
+       "edge": [
+        0.3,
+        0.2,
+        0.12
+       ],
+       "tie": [
+        0.6,
+        0.1,
+        0.08
+       ]
+      },
+      "x": 230,
       "f": 1,
+      "auto_feel": false,
       "face": [
        [
         0,
         "hopeful"
        ],
        [
-        1.9,
+        1.75,
+        "worried"
+       ],
+       [
+        2.1,
         "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        1.2,
+        -8
+       ],
+       [
+        1.7,
+        -8
+       ],
+       [
+        2.2,
+        24
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -0.5,
         "do": "trudge",
-        "to": 560,
-        "speed": 110
+        "to": 372,
+        "speed": 120
        },
        {
-        "t": 1.4,
-        "do": "reach",
-        "dur": 0.9
+        "t": 0.95,
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 5,
+         "neck": 0,
+         "r_sh": 66,
+         "r_el": 72
+        }
        },
        {
-        "t": 2.35,
-        "do": "turn"
+        "t": 1.75,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": 7,
+         "neck": 6,
+         "r_sh": 6,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 2.45,
+        "do": "turn",
+        "f": -1
        }
-      ],
-      "style": {
-       "beard": true
-      }
+      ]
      }
     ],
     "camera": {
@@ -720,45 +1244,78 @@
        0,
        [
         560,
-        1120
+        1080
        ],
-       1.7
+       1.75
+      ],
+      [
+       1.9,
+       [
+        560,
+        1070
+       ],
+       1.65,
+       "sine_inout"
       ],
       [
        "d",
        [
-        560,
-        1080
+        600,
+        1010
        ],
-       1.25,
+       1.2,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.7,
-      "dur": 2.3,
-      "box": "HE CAME. HE NEVER KNOCKED.",
+      "t": 0.3,
+      "dur": 3.2,
+      "box": "EVERY SUNDAY. MY DOOR.",
       "gold": [
-       "NEVER"
+       "MY",
+       "DOOR"
       ]
      }
     ],
     "beds": [
      [
-      "rain",
-      0.2
+      "wind",
+      0.1
      ]
     ],
-    "exposure": 1.12
+    "exposure": 1.12,
+    "move": "static",
+    "flare": 0.5,
+    "lux": {
+     "dir": [
+      -0.7,
+      -0.7
+     ],
+     "rim": [
+      1.0,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60
+    }
    },
    {
     "name": "kicker",
     "set": {
      "name": "den",
      "fire": true,
-     "coat": true
+     "coat": {
+      "scarf": true,
+      "col": [
+       0.5,
+       0.37,
+       0.24
+      ]
+     }
     },
     "narration": "Too proud to call? So is he. Knock first.",
     "actors": [
@@ -778,13 +1335,13 @@
         "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 1.15,
         "do": "gesture",
         "kind": "point",
-        "dur": 1.6,
+        "dur": 1.7,
         "at": [
          700,
-         1300
+         1230
         ]
        }
       ],
@@ -794,8 +1351,12 @@
         "cool"
        ],
        [
-        "v1-0.4",
+        "v0+0.8",
         "tired"
+       ],
+       [
+        "v1-0.5",
+        "smile"
        ]
       ]
      },
@@ -812,8 +1373,16 @@
         "sad"
        ],
        [
-        "v1-0.4",
+        1.4,
+        "worried"
+       ],
+       [
+        "v1-0.1",
         "hopeful"
+       ],
+       [
+        "v1+0.4",
+        "smile"
        ]
       ],
       "do": [
@@ -825,8 +1394,22 @@
          700,
          1382
         ]
+       },
+       {
+        "t": "v1-0.1",
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.4,
+        "props": {
+         "r": "phone"
+        }
        }
-      ]
+      ],
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -834,58 +1417,168 @@
       [
        0,
        [
-        300,
-        1110
+        720,
+        1080
        ],
-       2.1
+       1.0
       ],
       [
-       1.1,
+       "v1-1.0",
        [
-        440,
-        1150
+        700,
+        1080
+       ],
+       1.04,
+       "sine_inout"
+      ],
+      [
+       "v1-0.3",
+       [
+        520,
+        1130
        ],
        1.5,
-       "expo_out"
+       "cubic_out"
       ],
       [
        "d",
        [
-        455,
-        1150
+        520,
+        1130
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       1.55
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "KNOCK FIRST.",
+      "t": "v0+0.1",
+      "dur": "v1-0.9",
+      "box": "HE NEVER KNOCKED.",
       "gold": [
-       "KNOCK"
+       "NEVER"
       ]
      }
     ],
     "sub_gold": [
-     "first"
+     "Knock"
     ],
     "mood": "tender",
-    "tail": 1
+    "tail": 0.9,
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": "static",
+    "exposure": 1.05,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "air": 0.09
+    },
+    "beds": [
+     [
+      "clock",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.20",
+      "thud_snow",
+      0.45
+     ],
+     [
+      "v1+0.43",
+      "thud_snow",
+      0.45
+     ],
+     [
+      "v1+0.66",
+      "thud_snow",
+      0.5
+     ]
+    ],
+    "voice_at": 0.3
    }
   ],
-  "turn_sfx": false
+  "turn_sfx": false,
+  "cough": false
  },
  "mondanivalo": "Pride is two people standing on both sides of the same door, each one sure the other should knock.",
  "motor": "reveal_object",
  "csavar": "The father was not staying away: every Sunday he took the bus to his son's street and never dared to knock.",
  "csavar_shot": 5,
- "targy": "the coat with the bus tickets"
+ "targy": "the coat with the bus tickets",
+ "stab": {
+  "otletes": {
+   "note": "Az ötlet a készlet korábbi, ötletbankból írt története: megmaradt a horog, hogy az apa kabátja vasárnaponként eltűnt az ajtó mellől.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  },
+  "iro": {
+   "note": "A film a tíz év hallgatással nyit, és a buszjegyek csak a temetés után kerülnek elő, így a kopogás hiánya szavak nélkül üt.",
+   "shots": [
+    "punch",
+    "question",
+    "the fight",
+    "the call",
+    "the pocket",
+    "my window"
+   ]
+  },
+  "latvany": {
+   "note": "Az apa világos kabátja a piros sállal végig ott áll a nagypapa szobájában; az utolsó vasárnapon hó esik, és a fia meleg fényű ablaka előtt áll meg, a büszkeség autója még alkonyi, a kórházi hívásé már sötét és zuhog.",
+   "shots": [
+    "the pocket",
+    "my window",
+    "the call"
+   ]
+  },
+  "operator": {
+   "note": "A kép az apa kabátján nyit és onnan rántja át a szemet a nagypapára, a zsebnél ugyanoda csúszik vissza és ott mozdulatlanul megáll, az esőben pedig hátrahúz és magára hagyja az apát.",
+   "shots": [
+    "punch",
+    "the pocket",
+    "my window",
+    "the call"
+   ]
+  },
+  "animacio": {
+   "note": "Kezek mesélik a büszkeséget: a telefon felé induló kéz visszahúzódik, a nagypapa a kabát zsebébe nyúl a jegyekért, az apa pedig ökölbe zárt kézzel megáll az ajtó előtt, leereszti és elfordul, a végén a kislány már hívásra emeli a telefont.",
+   "shots": [
+    "pride",
+    "the pocket",
+    "my window",
+    "kicker"
+   ]
+  },
+  "hang": {
+   "note": "A kopogás a motívum: az ablakom alatt a felemelt kéz után csak a téli szél szól, a hiányzó három koppanás pedig a film legvégén, a 'Knock first' után érkezik meg.",
+   "shots": [
+    "pride",
+    "the pocket",
+    "my window",
+    "kicker"
+   ]
+  },
+  "vago": {
+   "note": "A vasárnapok számlálója csak a kórházi hívásnál ér nullára, a buszjegyekről kemény vágás visz az esőbe, ott felirat és szó nélkül tartom ki az apát, és csak utána mondja ki a felirat, hogy sosem kopogott.",
+   "shots": [
+    "the call",
+    "the pocket",
+    "my window",
+    "kicker"
+   ]
+  },
+  "kritikus": {
+   "note": "Nem lehetett érteni, hogy az apa áll a fia ajtajánál: most a kabátot viseli és felirat mondja ki, a zsebes jelenet a kabáttal indul, a kocsiból pedig kikerült a balesetnek tűnő üvegtörés.",
+   "shots": [
+    "my window",
+    "the pocket",
+    "the call",
+    "punch"
+   ]
+  }
+ }
 }

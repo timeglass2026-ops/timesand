@@ -1,6 +1,6 @@
 {
  "title": "A stranger brings my wife flowers. Every Sunday.",
- "caption": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and learned where she had been every Tuesday.",
+ "caption": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and what she had been doing every Tuesday.",
  "hashtags": [
   "marriage",
   "kindness",
@@ -15,9 +15,9 @@
  "motor": "secret_sacrifice",
  "targy": "flowers",
  "mondanivalo": "I spent nine years guarding my pride, and it cost me knowing the best thing my wife ever did.",
- "csavar": "The stranger was the hungry boy she secretly fed every Tuesday while Grandpa thought she had a lover.",
+ "csavar": "The stranger was the hungry boy she fed every Tuesday for nine years, while Grandpa thought she had a lover; she never told him.",
  "csavar_shot": 6,
- "fejlesztes": "0q: a stock legrégebbi 'majd holnap' története helyett új motor (titkos áldozat); a szégyen és a féltékenység az ok, nem a halogatás; új fő helyszín: temető; néma jelenet a fordulat után",
+ "fejlesztes": "0q: a stock legrégebbi 'majd holnap' története helyett új motor (titkos áldozat); a szégyen és a féltékenység az ok, nem a halogatás; új fő helyszín: temető; néma jelenet a fordulat után; 2026-12-24 (író): a sült krumpli illata előre elrejti a megoldást, a nagypapa egy tölgy mögött leskelődik (nevetés a fájdalom előtt), a férfi kiléte egyértelmű (HE WAS EIGHT), a nagymama titka és a nagypapa hallgatása egy mondatpárban; a számláló 468 keddig nő",
  "note": "Kitalált történet. 9 év x 52 kedd = 468 kedd.",
  "script": {
   "format": "film",
@@ -25,13 +25,14 @@
   "seed": 223,
   "palette": "silver",
   "turn": 6,
-  "notes": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and learned where she had been every Tuesday.",
+  "notes": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and what she had been doing every Tuesday.",
   "shots": [
    {
     "name": "punch",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "empty_chair": true
     },
     "narration": "A stranger brings my wife flowers. Every Sunday.",
     "mood": "gruff",
@@ -55,10 +56,10 @@
         "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 0.15,
         "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
+        "kind": "wave_off",
+        "dur": 1.5
        }
       ],
       "face": [
@@ -67,8 +68,12 @@
         "cool"
        ],
        [
-        "v1-0.4",
+        "v0+0.35",
         "angry"
+       ],
+       [
+        "v1-0.2",
+        "focused"
        ]
       ]
      },
@@ -85,8 +90,12 @@
         "bored"
        ],
        [
-        "v1-0.4",
+        0.9,
         "surprised"
+       ],
+       [
+        "v1-0.2",
+        "worried"
        ]
       ],
       "do": [
@@ -98,11 +107,22 @@
          700,
          1382
         ]
+       },
+       {
+        "t": 0.85,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.45
        }
       ],
       "props": {
        "r": "phone"
-      }
+      },
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -110,58 +130,69 @@
       [
        0,
        [
-        300,
-        1110
+        365,
+        1100
        ],
        2.1
       ],
       [
-       1.1,
+       "v1-1.5",
        [
-        440,
-        1150
+        370,
+        1100
        ],
-       1.5,
+       2.0,
+       "sine_inout"
+      ],
+      [
+       "v1-0.6",
+       [
+        600,
+        1140
+       ],
+       1.2,
        "expo_out"
       ],
       [
        "d",
        [
-        455,
-        1150
+        605,
+        1140
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       1.17
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "FLOWERS. FOR MY WIFE.",
+      "t": 0.15,
+      "dur": "d-0.25",
+      "box": "NOT FROM ME.",
       "gold": [
-       "WIFE."
+       "ME"
       ]
      }
-    ]
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": "static",
+    "lux": {
+     "shadow_a": 0.6,
+     "air": 0.04
+    },
+    "pause": 0.25
    },
    {
     "name": "question",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "empty_chair": true
     },
     "narration": "She's been dead six years, Theo. Who is he?",
     "mood": "cold",
     "sub_gold": [
-     "dead",
-     "he?"
+     "dead"
     ],
     "actors": [
      {
@@ -180,13 +211,26 @@
         "seat": "chair"
        },
        {
-        "t": 0.1,
+        "t": 0.9,
         "do": "gesture",
         "kind": "lean_in",
-        "dur": 1.6
+        "dur": 1.7
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v0+0.4",
+        "sad"
+       ],
+       [
+        "v1-1.0",
+        "angry"
+       ]
+      ]
      },
      {
       "id": "kid",
@@ -198,10 +242,14 @@
       "face": [
        [
         0,
+        "worried"
+       ],
+       [
+        "v0+0.9",
         "surprised"
        ],
        [
-        0.8,
+        "v1",
         "worried"
        ]
       ],
@@ -209,16 +257,32 @@
        {
         "t": 0,
         "do": "sit",
-        "style": "floor_phone",
+        "style": "floor",
         "seat": [
          700,
          1382
         ]
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "auto_feel": false,
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.9,
+        0
+       ],
+       [
+        1.3,
+        -7
+       ],
+       [
+        "d",
+        -5
+       ]
+      ]
      }
     ],
     "camera": {
@@ -226,31 +290,42 @@
       [
        0,
        [
-        380,
-        1130
+        395,
+        1090
        ],
-       1.7
+       1.75
       ],
       [
        "d",
        [
-        420,
-        1140
+        360,
+        1085
        ],
-       1.85
+       2.15,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHO IS HE?",
+      "dur": "d-0.36",
+      "box": "AN OLD FLAME?",
       "gold": [
-       "HE?"
+       "FLAME"
       ]
      }
-    ]
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": "static",
+    "vignette": 0.7,
+    "exposure": 0.94,
+    "lux": {
+     "shadow_a": 0.65,
+     "air": 0.03
+    },
+    "pause": 0.35
    },
    {
     "name": "stakeout",
@@ -263,26 +338,91 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "So one Sunday, I waited. And there he was.",
-    "mood": "cold",
-    "sub_gold": [
-     "waited."
-    ],
+    "narration": "One Sunday I hid and waited. At my age.",
+    "mood": "wry",
     "actors": [
      {
       "id": "man",
       "kind": "adult",
       "h": 480,
       "look": "extra",
-      "x": 300,
+      "x": 330,
       "f": 1,
-      "face": "sad",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        2.3,
+        "sad"
+       ]
+      ],
       "do": [
        {
-        "t": 1.2,
+        "t": 0.6,
         "do": "walk",
-        "to": 690,
-        "speed": 130
+        "to": 735,
+        "speed": 215
+       },
+       {
+        "t": 2.75,
+        "do": "place",
+        "at": [
+         850,
+         1372
+        ],
+        "dur": 2.4
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "cap": true,
+       "beard": true,
+       "suit": [
+        0.078,
+        0.066,
+        0.068
+       ],
+       "edge": [
+        0.5,
+        0.36,
+        0.23
+       ],
+       "tie": [
+        0.04,
+        0.036,
+        0.04
+       ],
+       "cane": true
+      },
+      "x": 1330,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.2",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "crouch"
        }
       ]
      }
@@ -292,31 +432,64 @@
       [
        0,
        [
-        760,
-        1120
+        1000,
+        1030
        ],
        1.15
       ],
       [
        "d",
        [
-        790,
-        1130
+        1010,
+        1040
        ],
-       1.45,
-       "sine_inout"
+       1.3
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
+      "t": 2.6,
+      "dur": "d-2.7",
       "box": "THERE HE WAS.",
       "gold": [
        "HE"
       ]
      }
+    ],
+    "move": "handheld",
+    "grade": "storm",
+    "exposure": 0.94,
+    "vignette": 0.75,
+    "lux": {
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.04
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      "v1-0.95",
+      "click",
+      0.25
+     ]
+    ],
+    "pause": 0.25,
+    "sub_gold": [
+     "waited"
     ]
    },
    {
@@ -326,17 +499,16 @@
      "time": "night",
      "season": "winter",
      "tv": false,
-     "lamp": true
+     "toys": false
     },
     "trans": {
      "type": "fade",
      "dur": 0.4
     },
-    "narration": "Eighty-four. Every Tuesday, she came home late. I never asked.",
-    "mood": "sad",
+    "narration": "Tuesdays, she came home late. Smelling of french fries.",
+    "mood": "cold",
     "sub_gold": [
-     "late.",
-     "never"
+     "late"
     ],
     "actors": [
      {
@@ -346,23 +518,72 @@
       "look": "young_grandpa",
       "x": 400,
       "f": 1,
+      "auto_feel": false,
       "face": [
        [
         0,
         "tired"
        ],
        [
-        "v1-0.8",
+        0.9,
+        "focused"
+       ],
+       [
+        "v1-1.0",
         "angry"
        ]
       ],
-      "feel": "angry",
+      "neck_add": [
+       [
+        0,
+        18
+       ],
+       [
+        0.7,
+        18
+       ],
+       [
+        1.1,
+        -6
+       ],
+       [
+        "v1-1.0",
+        -10
+       ],
+       [
+        "v1-0.6",
+        16
+       ],
+       [
+        "d",
+        18
+       ]
+      ],
       "do": [
        {
         "t": 0,
         "do": "sit",
-        "style": "slump",
-        "seat": "sofa"
+        "style": "idle",
+        "seat": "sofa",
+        "pose": {
+         "lean": 4,
+         "neck": 10
+        }
+       },
+       {
+        "t": "v1-1.1",
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "pose": {
+         "lean": -4,
+         "neck": 2,
+         "l_sh": 10,
+         "l_el": 88,
+         "r_sh": -8,
+         "r_el": 104
+        },
+        "blend": 0.45
        }
       ]
      },
@@ -371,24 +592,72 @@
       "kind": "woman",
       "h": 460,
       "look": "woman",
-      "x": 1180,
+      "x": 1080,
       "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "auto_feel": false,
       "face": [
        [
         0,
+        "tired"
+       ],
+       [
+        0.8,
         "smile"
        ],
        [
-        "v1-0.8",
+        "v1-0.6",
         "worried"
+       ],
+       [
+        "v1",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1",
+        16
        ]
       ],
       "do": [
        {
-        "t": 0.1,
+        "t": -0.3,
         "do": "walk",
-        "to": 860,
-        "speed": 120
+        "to": 790,
+        "speed": 165
+       },
+       {
+        "t": 1.75,
+        "do": "pose",
+        "pose": {
+         "lean": 8,
+         "neck": 2,
+         "r_sh": 62,
+         "r_el": 26
+        },
+        "blend": 0.4
+       },
+       {
+        "t": "v1-0.45",
+        "do": "pose",
+        "pose": {
+         "lean": 3,
+         "neck": 6,
+         "r_sh": 10,
+         "r_el": 72
+        },
+        "blend": 0.55
        }
       ]
      }
@@ -398,18 +667,18 @@
       [
        0,
        [
-        700,
-        1130
+        720,
+        1070
        ],
        1.2
       ],
       [
        "d",
        [
-        640,
-        1130
+        660,
+        1080
        ],
-       1.4,
+       1.45,
        "sine_inout"
       ]
      ]
@@ -423,25 +692,54 @@
       "y": 600,
       "size": 150
      }
-    ]
+    ],
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.4,
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.4
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.6,
+     "shadow_off": 70
+    },
+    "beds": [
+     [
+      "clock",
+      0.18
+     ],
+     [
+      "wind",
+      0.05
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "door",
+      0.6
+     ]
+    ],
+    "pause": 0.25
    },
    {
     "name": "jealous",
     "set": {
      "name": "home",
-     "time": "night",
-     "season": "winter",
+     "time": "dusk",
+     "season": "autumn",
      "tv": false,
-     "lamp": false
+     "toys": false
     },
     "trans": {
-     "type": "fade",
-     "dur": 0.35
+     "type": "cut"
     },
-    "narration": "I ate alone. I thought she had somebody.",
+    "narration": "Nine years. I figured she had somebody.",
     "mood": "cold",
     "sub_gold": [
-     "somebody."
+     "somebody"
     ],
     "actors": [
      {
@@ -451,23 +749,82 @@
       "look": "young_grandpa",
       "x": 400,
       "f": 1,
+      "auto_feel": false,
       "face": [
        [
         0,
         "angry"
        ],
        [
-        "v1-0.5",
+        "v1-0.7",
+        "worried"
+       ],
+       [
+        "v1-0.25",
         "sad"
        ]
       ],
-      "feel": "sad",
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        -6
+       ],
+       [
+        "v1-0.8",
+        -6
+       ],
+       [
+        "v1-0.1",
+        22
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.8",
+        0
+       ],
+       [
+        "v1",
+        12
+       ]
+      ],
       "do": [
        {
         "t": 0,
         "do": "sit",
-        "style": "slump",
-        "seat": "sofa"
+        "style": "idle",
+        "seat": "sofa",
+        "pose": {
+         "lean": -4,
+         "neck": 2,
+         "l_sh": 10,
+         "l_el": 88,
+         "r_sh": -8,
+         "r_el": 104
+        }
+       },
+       {
+        "t": "v1-0.8",
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "pose": {
+         "lean": 6,
+         "neck": 8,
+         "l_sh": 26,
+         "l_el": 40,
+         "r_sh": 32,
+         "r_el": 38
+        },
+        "blend": 0.7
        }
       ]
      }
@@ -477,32 +834,74 @@
       [
        0,
        [
-        420,
-        1130
+        470,
+        1080
        ],
-       1.6
+       1.75
       ],
       [
        "d",
        [
-        420,
-        1140
+        450,
+        1075
        ],
-       1.95
+       2.25,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
+      "t": 0.1,
+      "dur": "d-0.15",
       "counter": [
-       468,
-       0
+       0,
+       468
       ],
-      "suffix": " TUESDAYS LEFT",
-      "y": 520
+      "suffix": " TUESDAYS",
+      "y": 330
      }
+    ],
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.55,
+    "flare": 0.25,
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      "d",
+      0.72
+     ]
+    ],
+    "vignette": 0.75,
+    "lux": {
+     "dir": [
+      0.95,
+      -0.3
+     ],
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.65,
+     "shadow_off": 70,
+     "air": 0.02
+    },
+    "auto_vfx": false,
+    "beds": [
+     [
+      "clock",
+      0.25
+     ],
+     [
+      "wind",
+      0.05
+     ]
     ]
    },
    {
@@ -515,15 +914,12 @@
      "rain": 0.5
     },
     "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
+     "type": "cut"
     },
-    "narration": "I said: how did you know my wife?",
-    "mood": "gruff",
+    "narration": "I said: how'd you know my wife?",
+    "mood": "hot",
     "sub_gold": [
-     "my",
-     "wife?"
+     "wife"
     ],
     "actors": [
      {
@@ -531,19 +927,33 @@
       "kind": "old",
       "h": 480,
       "look": "grandpa_cane",
-      "x": 1330,
+      "x": 1420,
       "f": -1,
-      "face": "angry",
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.2",
+        "focused"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -0.35,
         "do": "old",
-        "to": 1130,
-        "speed": 90
+        "to": 1150,
+        "speed": 190
        },
        {
         "t": "v1-1.0",
-        "do": "point"
+        "do": "point",
+        "at": [
+         760,
+         1090
+        ],
+        "dur": 1.0
        }
       ]
      },
@@ -554,14 +964,71 @@
       "look": "extra",
       "x": 690,
       "f": 1,
+      "auto_feel": false,
       "face": [
        [
         0,
         "sad"
        ],
        [
-        0.8,
+        0.7,
         "surprised"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ],
+       [
+        "v1+0.1",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        26
+       ],
+       [
+        0.6,
+        26
+       ],
+       [
+        0.95,
+        -8
+       ],
+       [
+        "v1-0.6",
+        -6
+       ],
+       [
+        "v1",
+        4
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        6
+       ],
+       [
+        0.6,
+        6
+       ],
+       [
+        0.95,
+        -2
+       ],
+       [
+        "v1-0.95",
+        -2
+       ],
+       [
+        "v1-0.7",
+        -9
+       ],
+       [
+        "d",
+        -6
        ]
       ],
       "do": [
@@ -577,51 +1044,70 @@
       [
        0,
        [
-        960,
-        1120
+        900,
+        1040
        ],
-       1.25
+       1.3
       ],
       [
        "d",
        [
-        920,
-        1120
+        910,
+        1040
        ],
-       1.5,
+       1.55,
        "sine_inout"
       ]
      ]
     },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HOW DID YOU KNOW HER?",
-      "gold": [
-       "HER?"
-      ]
-     }
+    "text": [],
+    "move": "static",
+    "grade": "storm",
+    "exposure": 0.96,
+    "vignette": 0.7,
+    "lux": {
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "air": 0.04
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "rain",
+      0.12
+     ],
+     [
+      "wind",
+      0.1
+     ]
     ]
    },
    {
     "name": "fed",
     "turn": true,
-    "turn_at": 0.3,
+    "turn_at": 0.2,
     "set": {
      "name": "diner",
      "time": "night",
      "rain": 0.8,
-     "empty": true
+     "empty": true,
+     "sign": "FRIES",
+     "neon": "gold"
     },
     "trans": {
-     "type": "flash"
+     "type": "fade",
+     "dur": 0.4
     },
-    "narration": "Tuesdays, he said. She fed me. I was eight.",
+    "narration": "I was eight, he said. Hungry. She fed me. Every Tuesday.",
     "mood": "tender",
     "sub_gold": [
-     "fed",
-     "eight."
+     "fed"
     ],
     "actors": [
      {
@@ -631,13 +1117,61 @@
       "look": "woman",
       "x": 170,
       "f": 1,
-      "face": "smile",
+      "props": {
+       "r": "cup"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.2,
+        "smile"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "idle",
-        "seat": "booth"
+        "seat": "booth",
+        "pose": {
+         "lean": 2,
+         "neck": 8,
+         "r_sh": 28,
+         "r_el": 74
+        }
+       },
+       {
+        "t": 0.9,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.6,
+        "pose": {
+         "lean": 16,
+         "neck": -6,
+         "r_sh": 78,
+         "r_el": 30
+        }
+       },
+       {
+        "t": 2.3,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.7,
+        "props": {},
+        "pose": {
+         "lean": 10,
+         "neck": 2,
+         "l_sh": 38,
+         "l_el": 92,
+         "r_sh": 44,
+         "r_el": 88
+        }
        }
       ]
      },
@@ -648,25 +1182,90 @@
       "look": "kid",
       "x": 560,
       "f": -1,
-      "props": {
-       "r": "cup"
-      },
+      "auto_feel": false,
       "face": [
        [
         0,
         "sad"
        ],
        [
-        "v1-1.0",
+        1.3,
+        "surprised"
+       ],
+       [
+        2.5,
         "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        22
+       ],
+       [
+        1.1,
+        22
+       ],
+       [
+        1.5,
+        -6
+       ],
+       [
+        "v1-0.6",
+        -4
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "idle",
-        "seat": "booth2"
+        "seat": "booth2",
+        "pose": {
+         "lean": 10,
+         "neck": 8,
+         "l_sh": 10,
+         "l_el": 30,
+         "r_sh": 16,
+         "r_el": 34
+        }
+       },
+       {
+        "t": 1.7,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.5,
+        "pose": {
+         "lean": 16,
+         "neck": 0,
+         "l_sh": 92,
+         "l_el": 24,
+         "r_sh": 104,
+         "r_el": 22
+        }
+       },
+       {
+        "t": 2.3,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.6,
+        "props": {
+         "r": "cup"
+        },
+        "pose": {
+         "lean": 2,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 106,
+         "r_sh": 32,
+         "r_el": 112
+        }
        }
       ]
      }
@@ -676,32 +1275,95 @@
       [
        0,
        [
-        380,
-        1140
+        375,
+        1090
        ],
-       1.3
+       1.35
       ],
       [
        "d",
        [
         400,
-        1150
+        1080
        ],
-       1.65,
+       1.7,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SHE FED ME.",
+      "t": "v1-1.5",
+      "dur": 1.9,
+      "box": "468 SUPPERS. ONE BOY.",
       "gold": [
-       "FED"
+       "BOY"
       ]
      }
-    ]
+    ],
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.04
+    },
+    "grade": "gold",
+    "bloom": 0.42,
+    "flare": 0.3,
+    "rays": 0.15,
+    "exposure": [
+     [
+      0,
+      0.86
+     ],
+     [
+      1.8,
+      1.0
+     ]
+    ],
+    "vignette": 0.55,
+    "lux": {
+     "rim": [
+      1.0,
+      0.82,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.3,
+     "air": 0.09,
+     "air_col": [
+      1.0,
+      0.82,
+      0.55
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 0.3,
+      "dur": 1.6,
+      "amt": 0.35
+     },
+     {
+      "name": "glow_up",
+      "actor": "gm",
+      "t": 0.5,
+      "amt": 0.35
+     }
+    ],
+    "beds": [
+     [
+      "hum",
+      0.05
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.05",
+      "clink",
+      0.25
+     ]
+    ],
+    "pause": 0.3
    },
    {
     "name": "silence",
@@ -710,9 +1372,9 @@
      "time": "dusk",
      "season": "autumn",
      "flowers": true,
-     "rain": 0.5
+     "rain": 0
     },
-    "dur": 2.6,
+    "dur": 3.6,
     "keep": true,
     "trans": {
      "type": "fade",
@@ -726,11 +1388,134 @@
       "look": "extra",
       "x": 690,
       "f": 1,
-      "face": "cry",
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.5,
+        "cry"
+       ]
+      ],
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        6
+       ],
+       [
+        0.8,
+        26
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.8,
+        7
+       ]
+      ],
       "do": [
        {
         "t": 0,
         "do": "idle"
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "cap": true,
+       "beard": true,
+       "suit": [
+        0.078,
+        0.066,
+        0.068
+       ],
+       "edge": [
+        0.5,
+        0.36,
+        0.23
+       ],
+       "tie": [
+        0.04,
+        0.036,
+        0.04
+       ],
+       "cane": true
+      },
+      "x": 1150,
+      "f": -1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.9,
+        "sad"
+       ],
+       [
+        1.7,
+        "cry"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        0.9,
+        -4
+       ],
+       [
+        1.9,
+        30
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.9,
+        0
+       ],
+       [
+        1.9,
+        10
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 3,
+         "neck": 0,
+         "r_sh": 48,
+         "r_el": 22
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "idle",
+        "blend": 1.0
        }
       ]
      }
@@ -740,30 +1525,51 @@
       [
        0,
        [
-        800,
-        1130
+        920,
+        1040
        ],
-       1.6
+       1.4
       ],
       [
        "d",
        [
-        850,
-        1120
+        920,
+        1040
        ],
-       1.25,
-       "sine_inout"
+       1.48
       ]
      ]
     },
     "text": [
      {
-      "t": 0.4,
+      "t": 1.3,
       "dur": 2.0,
       "box": "HER LAST SECRET.",
       "gold": [
        "LAST"
       ]
+     }
+    ],
+    "move": "static",
+    "grade": "night",
+    "exposure": 0.92,
+    "rays": 0.3,
+    "lux": {
+     "rim": [
+      1.0,
+      0.72,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 65,
+     "air": 0.03
+    },
+    "auto_vfx": false,
+    "vfx": [
+     {
+      "name": "petals",
+      "amt": 0.45
      }
     ]
    },
@@ -771,16 +1577,17 @@
     "name": "guilt",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "empty_chair": true,
+     "lamp": 0.6
     },
     "trans": {
      "type": "unsmoke"
     },
-    "narration": "Nine years I sulked. She was feeding a hungry kid.",
-    "mood": "tender",
+    "narration": "She never told me. I never asked.",
+    "mood": "sad",
     "sub_gold": [
-     "Nine",
-     "hungry"
+     "asked"
     ],
     "actors": [
      {
@@ -799,9 +1606,10 @@
         "seat": "chair"
        },
        {
-        "t": "v1-0.6",
-        "do": "puff",
-        "dur": 2.0
+        "t": "v0+0.1",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
        }
       ],
       "face": [
@@ -810,8 +1618,26 @@
         "sad"
        ],
        [
-        "v1-0.5",
+        "v1-0.7",
         "cry"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-1.0",
+        0
+       ],
+       [
+        "v1-0.2",
+        20
+       ],
+       [
+        "d",
+        22
        ]
       ]
      },
@@ -842,6 +1668,21 @@
          1382
         ]
        }
+      ],
+      "auto_feel": false,
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.3",
+        0
+       ],
+       [
+        "v1+0.3",
+        9
+       ]
       ]
      }
     ],
@@ -850,43 +1691,77 @@
       [
        0,
        [
-        420,
-        1140
+        370,
+        1100
        ],
-       1.6
+       1.95
+      ],
+      [
+       "v1-1.3",
+       [
+        365,
+        1095
+       ],
+       2.05,
+       "sine_inout"
+      ],
+      [
+       "v1-0.2",
+       [
+        600,
+        1130
+       ],
+       1.2,
+       "sine_inout"
       ],
       [
        "d",
        [
-        330,
-        1115
+        600,
+        1130
        ],
-       2.0
+       1.17
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "I NEVER ASKED HER.",
+      "t": "v1-2.1",
+      "dur": 2.3,
+      "box": "NINE YEARS I SULKED.",
       "gold": [
-       "NEVER"
+       "SULKED"
       ]
      }
+    ],
+    "move": "static",
+    "bloom": 0.8,
+    "flare": 0.3,
+    "exposure": 1.05,
+    "vignette": 0.6,
+    "lux": {
+     "shadow_a": 0.6,
+     "air": 0.03
+    },
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
     ]
    },
    {
     "name": "kicker",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "empty_chair": true
     },
-    "tail": 1.0,
+    "tail": 0.8,
     "narration": "She's late tonight? Ask her why. Gently.",
     "mood": "tender",
     "sub_gold": [
-     "Gently."
+     "Gently"
     ],
     "actors": [
      {
@@ -905,13 +1780,13 @@
         "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 1.15,
         "do": "gesture",
         "kind": "point",
-        "dur": 1.6,
+        "dur": 1.7,
         "at": [
          700,
-         1300
+         1230
         ]
        }
       ],
@@ -921,8 +1796,12 @@
         "tired"
        ],
        [
+        "v0+0.9",
+        "focused"
+       ],
+       [
         "v1-0.4",
-        "cool"
+        "smile"
        ]
       ]
      },
@@ -939,8 +1818,16 @@
         "worried"
        ],
        [
-        "v1-0.4",
+        1.7,
+        "surprised"
+       ],
+       [
+        "v1",
         "hopeful"
+       ],
+       [
+        "v1+0.4",
+        "smile"
        ]
       ],
       "do": [
@@ -953,6 +1840,33 @@
          1382
         ]
        }
+      ],
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1+0.1",
+        0
+       ],
+       [
+        "v1+0.3",
+        14
+       ],
+       [
+        "v1+0.5",
+        -2
+       ],
+       [
+        "v1+0.7",
+        12
+       ],
+       [
+        "v1+0.95",
+        0
+       ]
       ]
      }
     ],
@@ -961,47 +1875,141 @@
       [
        0,
        [
-        300,
-        1110
-       ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
+        530,
         1150
        ],
+       1.45
+      ],
+      [
+       "v1-1.0",
+       [
+        520,
+        1140
+       ],
        1.5,
-       "expo_out"
+       "sine_inout"
+      ],
+      [
+       "v1-0.2",
+       [
+        520,
+        1130
+       ],
+       1.5,
+       "cubic_out"
       ],
       [
        "d",
        [
-        455,
-        1150
+        520,
+        1130
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       1.55
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "ASK HER WHY.",
+      "dur": "d-0.36",
+      "box": "BEFORE IT'S FLOWERS.",
       "gold": [
-       "WHY."
+       "FLOWERS"
       ]
      }
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": "static",
+    "exposure": 1.05,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "air": 0.09
+    },
+    "beds": [
+     [
+      "clock",
+      0.16
+     ]
     ]
    }
-  ]
+  ],
+  "turn_sfx": false,
+  "cough": false
+ },
+ "stab": {
+  "otletes": {
+   "note": "Az ötlet nem új, a készlet korábbi története: megmaradt a horog, hogy egy idegen minden vasárnap virágot visz a nagymama sírjára.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  },
+  "iro": {
+   "note": "A krumpliillat előre elrejti a megoldást, a végén pedig egyetlen mondatpár mondja ki a bűntudatot: ő nem mesélte el, én nem kérdeztem meg.",
+   "shots": [
+    "stakeout",
+    "tuesdays",
+    "jealous",
+    "face_off",
+    "fed",
+    "guilt"
+   ]
+  },
+  "latvany": {
+   "note": "A nagymama üres széke minden mai képen ott áll a nagypapával szemben, a temető sírja előbb kopár, utána virágos, a szavak nélküli képen eláll az eső, a szégyent hozó étkezde pedig a film legmelegebb helye, arany FRIES felirattal.",
+   "shots": [
+    "fed",
+    "silence",
+    "guilt",
+    "jealous"
+   ]
+  },
+  "operator": {
+   "note": "A gyanú képei hidegek és kemény oldalfényűek, az étkezde az egyetlen arany kép, a sírnál a kamera meg sem mozdul, a bűntudatnál pedig hátrahúz, hogy meglátsszon a nagymama üres széke.",
+   "shots": [
+    "jealous",
+    "fed",
+    "silence",
+    "guilt"
+   ]
+  },
+  "animacio": {
+   "note": "A papírpohár viszi a történetet: a feleség kedd este ezt nyújtja az elforduló férjnek, a bisztróban ugyanezt adja az éhes fiúnak, a sírnál pedig a nagypapa vádló karja némán leereszkedik, így a gyanúból hang nélkül is szégyen lesz.",
+   "shots": [
+    "tuesdays",
+    "fed",
+    "silence",
+    "face_off"
+   ]
+  },
+  "hang": {
+   "note": "A falióra a motívum: a keddi várakozásban ketyeg, a fordulatnál elhallgat, és csak a bűntudatnál jön vissza halkan; a köhögést és a fordulat előtti feszültségkeltő hangot kivettem, hogy a szégyen után csend maradjon.",
+   "shots": [
+    "tuesdays",
+    "jealous",
+    "fed",
+    "guilt"
+   ]
+  },
+  "vago": {
+   "note": "A film gyors, kemény vágásokkal gyanakszik, a villanás után a 468 kedd számlálója 468 vacsoraként tér vissza, majd a temetői csend egyetlen késői felirattal, hosszan kitartva marad a nézőé.",
+   "shots": [
+    "jealous",
+    "fed",
+    "silence",
+    "kicker"
+   ]
+  },
+  "kritikus": {
+   "note": "A csend jelenetéből kilógott Nagypapa, a lesben állásnál pedig senki nem látta, ki bújik el: most mindkét férfi végig a képen van, a felirat és a fény is olvashatóbb lett.",
+   "shots": [
+    "stakeout",
+    "silence",
+    "jealous",
+    "kicker"
+   ]
+  }
  }
 }

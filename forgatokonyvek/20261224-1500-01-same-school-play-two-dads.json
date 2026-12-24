@@ -1,0 +1,3720 @@
+{
+ "title": "Same school play. Two dads. Who missed it?",
+ "caption": "One dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.",
+ "hashtags": [
+  "schoolplay",
+  "girldad",
+  "fatherdaughter",
+  "showup",
+  "grandpaknows"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "elsobbseg": true,
+ "motor": "wrong_winner",
+ "targy": "empty seat",
+ "mondanivalo": "The father in the front row can miss the whole play, and the empty seat can belong to the one who never left her side.",
+ "csavar": "The empty seat was Dad 2's because he was on the stage beside her all along; the dad in the front row is the one who missed every play.",
+ "csavar_shot": 7,
+ "fejlesztes": "Builds on the two-lives question title (\"Same job. Two Fridays\" ran 1.38x) and the wordless split film; new here: the split itself tricks the viewer, who blames the empty seat until the camera pulls right.",
+ "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja (így méri a tortenetiro.py): a valódi snitt a 4-es index, \"on the stage\". A lány minden alsó képen jobbra, az apja felé néz, ezért az eleje a csavar után is igaz.",
+ "stab": {
+  "otletes": {
+   "note": "A néző saját előítéletére építettünk: az üres szék láttán a hiányzó apát ítéli el, pedig ő végig a színpadon állt.",
+   "shots": [
+    "first play",
+    "she looks away",
+    "on the stage"
+   ]
+  },
+  "iro": {
+   "note": "A lány minden alsó képen jobbra néz, és ugyanaz a bohóckodás tér vissza a színpadon meg évekkel később a tetőn, így a csavar visszafelé is igaz.",
+   "shots": [
+    "she looks away",
+    "last play",
+    "on the stage",
+    "years later"
+   ]
+  },
+  "latvany": {
+   "note": "Az első apa előtt darabról darabra halványodik a reflektor, míg az üres nézőtéren végleg kialszik, a második apánál közben erősödik, és a fordulatnál a színpadon álló apára ég a legfényesebben; a végére a nagypapa ablakán eláll az eső.",
+   "shots": [
+    "last play",
+    "on the stage",
+    "years later",
+    "get on the stage"
+   ]
+  },
+  "operator": {
+   "note": "Az első apa világa képről képre hidegebb és sötétebb, a másodiké végig meleg; a csavar pontosan az alsó kép keretéből indul, és csak a jobbra húzó kamera mutatja meg, hogy az apa a színpadon áll.",
+   "shots": [
+    "on the stage",
+    "still on his phone",
+    "years later"
+   ]
+  },
+  "animacio": {
+   "note": "Egyetlen közös bohóckodás, egy rogyasztás és széttárt karú tádá fut végig a filmen, amely szabadon hagyja a nevető arcot; az első apa egyszer majdnem felnéz, de a telefon visszahúzza, a második apa viszont a színpadon válaszol a lánynak.",
+   "shots": [
+    "she looks away",
+    "on the stage",
+    "years later",
+    "get on the stage"
+   ]
+  },
+  "hang": {
+   "note": "Szó nélkül a telefon rezgése és a taps mesél: előadásonként eggyel többet rezeg, a húzás előtt elfogy a nézőtér moraja, a színpadon kitör a taps, aztán egyetlen rezgés marad a majdnem teljes csendben.",
+   "shots": [
+    "last play",
+    "on the stage",
+    "still on his phone",
+    "get on the stage"
+   ]
+  },
+  "vago": {
+   "note": "A három előadást feszesre vágtam, hogy a néző gyorsan ítéljen, aztán kemény vágással ugyanabból a képkivágásból a leghosszabb snitt cáfolja meg, és csak utána kérdezi a felirat a telefonozó apáról, hogy ki hiányzott.",
+   "shots": [
+    "last play",
+    "on the stage",
+    "still on his phone",
+    "years later"
+   ]
+  },
+  "kritikus": {
+   "note": "A második apa széke csak egy üres szék volt: most RESERVED DAD kártya van rajta, így a néző biztosan elítéli, a leleplezés képe közelebb jött, a nyitás pedig rövidebb lett.",
+   "shots": [
+    "two dads",
+    "first play",
+    "on the stage"
+   ]
+  }
+ },
+ "script": {
+  "format": "film",
+  "silent": true,
+  "title": "Same school play. Two dads. Who missed it?",
+  "seed": 83,
+  "palette": "classic",
+  "opener": false,
+  "shots": [
+   {
+    "name": "two dads",
+    "dur": 2.0,
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "lamp": 0.6
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "puff",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.7,
+        "focused"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        1.3,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "auto_feel": false,
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.2,
+        0
+       ],
+       [
+        1.6,
+        7
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1120
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        490,
+        1115
+       ],
+       1.62,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": 1.9,
+      "box": "TWO DADS. ONE EMPTY SEAT.",
+      "gold": [
+       "EMPTY"
+      ]
+     }
+    ],
+    "bloom": 0.75,
+    "flare": 0.3,
+    "move": "static",
+    "lux": {
+     "shadow_a": 0.6
+    },
+    "beds": [
+     [
+      "rain",
+      0.05
+     ]
+    ],
+    "sfx": [
+     [
+      1.35,
+      "catch",
+      0.02
+     ],
+     [
+      1.36,
+      "catch",
+      0.03
+     ],
+     [
+      1.5,
+      "catch",
+      0.07
+     ],
+     [
+      1.51,
+      "catch",
+      0.1
+     ],
+     [
+      1.59,
+      "catch",
+      0.09
+     ],
+     [
+      1.59,
+      "catch",
+      0.12
+     ],
+     [
+      1.6,
+      "catch",
+      0.14
+     ],
+     [
+      1.63,
+      "catch",
+      0.11
+     ],
+     [
+      1.72,
+      "catch",
+      0.14
+     ],
+     [
+      1.73,
+      "catch",
+      0.14
+     ],
+     [
+      1.81,
+      "catch",
+      0.2
+     ],
+     [
+      1.82,
+      "catch",
+      0.16
+     ],
+     [
+      1.83,
+      "catch",
+      0.19
+     ],
+     [
+      1.92,
+      "catch",
+      0.19
+     ],
+     [
+      1.93,
+      "catch",
+      0.12
+     ]
+    ]
+   },
+   {
+    "name": "first play",
+    "dur": 3.8,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": 1.2
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 480,
+        "look": "extra",
+        "face": "bored",
+        "props": {
+         "r": "phone"
+        },
+        "auto_feel": false,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          2.0,
+          3
+         ],
+         [
+          3.0,
+          0
+         ]
+        ],
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "seat4"
+         }
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "x": 1250,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          0.9,
+          "laugh"
+         ],
+         [
+          2.9,
+          "hopeful"
+         ],
+         [
+          3.3,
+          "worried"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.7,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 1.0,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 2.8,
+          "do": "idle",
+          "blend": 0.5
+         }
+        ],
+        "auto_feel": false
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "storm",
+      "exposure": 1.0,
+      "bloom": 0.7,
+      "flare": 0.3,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.55,
+       "air": 0.02
+      }
+     },
+     {
+      "set": {
+       "name": "school",
+       "spot": 0.6,
+       "empty": 4
+      },
+      "actors": [
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "x": 1250,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "neutral"
+         ],
+         [
+          1.5,
+          "hopeful"
+         ],
+         [
+          2.3,
+          "laugh"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.9,
+          "do": "turn",
+          "f": 1
+         },
+         {
+          "t": 1.25,
+          "do": "idle",
+          "blend": 0.35
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 96,
+           "r_el": 52
+          }
+         },
+         {
+          "t": 1.74,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 118,
+           "r_el": 28
+          }
+         },
+         {
+          "t": 1.98,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 96,
+           "r_el": 52
+          }
+         },
+         {
+          "t": 2.4,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 2.7,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         }
+        ],
+        "auto_feel": false
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "bloom": 0.8,
+      "flare": 0.6,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.07
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.6,
+      "year": [
+       6,
+       6
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 0.9,
+      "dur": 1.8,
+      "say": "Dad! Look!",
+      "at": "g1"
+     }
+    ],
+    "sfx": [
+     [
+      0.2,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      2.55,
+      "catch",
+      0.07
+     ],
+     [
+      2.55,
+      "catch",
+      0.09
+     ],
+     [
+      2.59,
+      "catch",
+      0.12
+     ],
+     [
+      2.6,
+      "catch",
+      0.1
+     ],
+     [
+      2.67,
+      "catch",
+      0.19
+     ],
+     [
+      2.73,
+      "catch",
+      0.19
+     ],
+     [
+      2.78,
+      "catch",
+      0.14
+     ],
+     [
+      2.8,
+      "catch",
+      0.2
+     ],
+     [
+      2.83,
+      "catch",
+      0.2
+     ],
+     [
+      2.86,
+      "catch",
+      0.18
+     ],
+     [
+      2.89,
+      "catch",
+      0.18
+     ],
+     [
+      2.93,
+      "catch",
+      0.17
+     ],
+     [
+      2.95,
+      "catch",
+      0.18
+     ],
+     [
+      3.05,
+      "catch",
+      0.21
+     ],
+     [
+      3.08,
+      "catch",
+      0.22
+     ],
+     [
+      3.11,
+      "catch",
+      0.15
+     ],
+     [
+      3.11,
+      "catch",
+      0.2
+     ],
+     [
+      3.16,
+      "catch",
+      0.16
+     ],
+     [
+      3.17,
+      "catch",
+      0.19
+     ],
+     [
+      3.17,
+      "catch",
+      0.21
+     ],
+     [
+      3.33,
+      "catch",
+      0.13
+     ],
+     [
+      3.34,
+      "catch",
+      0.12
+     ],
+     [
+      3.35,
+      "catch",
+      0.13
+     ],
+     [
+      3.39,
+      "catch",
+      0.1
+     ],
+     [
+      3.39,
+      "catch",
+      0.13
+     ],
+     [
+      3.42,
+      "catch",
+      0.08
+     ],
+     [
+      3.46,
+      "catch",
+      0.08
+     ],
+     [
+      3.57,
+      "catch",
+      0.05
+     ],
+     [
+      3.58,
+      "catch",
+      0.03
+     ],
+     [
+      3.61,
+      "catch",
+      0.04
+     ],
+     [
+      3.63,
+      "catch",
+      0.03
+     ]
+    ],
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ]
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3
+    }
+   },
+   {
+    "name": "she looks away",
+    "dur": 2.8,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": 0.8
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 480,
+        "look": "extra",
+        "face": [
+         [
+          0,
+          "bored"
+         ],
+         [
+          0.9,
+          "neutral"
+         ],
+         [
+          1.8,
+          "bored"
+         ]
+        ],
+        "props": {
+         "r": "phone"
+        },
+        "auto_feel": false,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          0.8,
+          0
+         ],
+         [
+          1.15,
+          -26
+         ],
+         [
+          1.6,
+          -26
+         ],
+         [
+          1.95,
+          2
+         ]
+        ],
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "seat4"
+         }
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 315,
+        "look": "girl",
+        "x": 1250,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          0.9,
+          "laugh"
+         ],
+         [
+          2.1,
+          "worried"
+         ],
+         [
+          2.9,
+          "sad"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.35,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 0.65,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 2.1,
+          "do": "idle",
+          "blend": 0.6
+         }
+        ],
+        "auto_feel": false,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          2.6,
+          0
+         ],
+         [
+          3.2,
+          16
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "storm",
+      "exposure": 0.93,
+      "bloom": 0.7,
+      "flare": 0.3,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.55,
+       "air": 0.02
+      }
+     },
+     {
+      "set": {
+       "name": "school",
+       "spot": 0.9,
+       "empty": 4
+      },
+      "actors": [
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 315,
+        "look": "girl",
+        "x": 1250,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "neutral"
+         ],
+         [
+          0.9,
+          "worried"
+         ],
+         [
+          2.1,
+          "hopeful"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.4,
+          "do": "turn",
+          "f": 1
+         },
+         {
+          "t": 0.75,
+          "do": "idle",
+          "blend": 0.35
+         },
+         {
+          "t": 2.3,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 96,
+           "r_el": 52
+          }
+         },
+         {
+          "t": 2.54,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 118,
+           "r_el": 28
+          }
+         },
+         {
+          "t": 2.78,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 96,
+           "r_el": 52
+          }
+         },
+         {
+          "t": 3.02,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 118,
+           "r_el": 28
+          }
+         },
+         {
+          "t": 3.26,
+          "do": "pose",
+          "blend": 0.22,
+          "pose": {
+           "lean": -2,
+           "neck": -4,
+           "r_sh": 96,
+           "r_el": 52
+          }
+         }
+        ],
+        "auto_feel": false,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          0.9,
+          0
+         ],
+         [
+          1.3,
+          8
+         ],
+         [
+          1.9,
+          8
+         ],
+         [
+          2.2,
+          -6
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "bloom": 0.8,
+      "flare": 0.6,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.07
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 2.6,
+      "year": [
+       7,
+       7
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     }
+    ],
+    "sfx": [
+     [
+      1.6,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      2.3,
+      "phone_buzz",
+      0.3
+     ]
+    ],
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "last play",
+    "dur": 3.5,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": [
+        [
+         0,
+         0.6
+        ],
+        [
+         3.8,
+         0.4
+        ]
+       ]
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 480,
+        "look": "extra",
+        "face": [
+         [
+          0,
+          "bored"
+         ],
+         [
+          2.45,
+          "grin"
+         ]
+        ],
+        "props": {
+         "r": "phone"
+        },
+        "auto_feel": false,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          2.4,
+          0
+         ],
+         [
+          2.7,
+          6
+         ]
+        ],
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "seat4"
+         }
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 340,
+        "look": "girl",
+        "x": 1250,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          0.6,
+          "laugh"
+         ],
+         [
+          2.2,
+          "worried"
+         ],
+         [
+          2.8,
+          "sad"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.3,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 0.6,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 1.3,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 1.6,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 2.3,
+          "do": "idle",
+          "blend": 0.8
+         }
+        ],
+        "auto_feel": false,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          2.5,
+          0
+         ],
+         [
+          3.2,
+          20
+         ]
+        ],
+        "lean_add": [
+         [
+          0,
+          0
+         ],
+         [
+          2.5,
+          0
+         ],
+         [
+          3.2,
+          6
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "storm",
+      "exposure": 0.86,
+      "bloom": 0.7,
+      "flare": 0.3,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.55,
+       "air": 0.02
+      }
+     },
+     {
+      "set": {
+       "name": "school",
+       "spot": 1.2,
+       "empty": 4
+      },
+      "actors": [
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 340,
+        "look": "girl",
+        "x": 1250,
+        "f": 1,
+        "face": "laugh",
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.5,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 0.8,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 1.7,
+          "do": "idle",
+          "blend": 0.3
+         },
+         {
+          "t": 2.1,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 2.4,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 3.3,
+          "do": "idle",
+          "blend": 0.35
+         }
+        ],
+        "auto_feel": false
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "bloom": 0.8,
+      "flare": 0.6,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.07
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.3,
+      "year": [
+       8,
+       8
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 0.3,
+      "dur": 2.2,
+      "box": "LAST PLAY.",
+      "gold": [
+       "LAST"
+      ],
+      "y": 870
+     }
+    ],
+    "sfx": [
+     [
+      0.97,
+      "catch",
+      0.1
+     ],
+     [
+      0.99,
+      "catch",
+      0.09
+     ],
+     [
+      1.04,
+      "catch",
+      0.14
+     ],
+     [
+      1.06,
+      "catch",
+      0.13
+     ],
+     [
+      1.12,
+      "catch",
+      0.17
+     ],
+     [
+      1.18,
+      "catch",
+      0.19
+     ],
+     [
+      1.18,
+      "catch",
+      0.19
+     ],
+     [
+      1.2,
+      "catch",
+      0.19
+     ],
+     [
+      1.25,
+      "catch",
+      0.15
+     ],
+     [
+      1.3,
+      "catch",
+      0.15
+     ],
+     [
+      1.34,
+      "catch",
+      0.15
+     ],
+     [
+      1.36,
+      "catch",
+      0.14
+     ],
+     [
+      1.41,
+      "catch",
+      0.09
+     ],
+     [
+      1.43,
+      "catch",
+      0.11
+     ],
+     [
+      1.46,
+      "catch",
+      0.1
+     ],
+     [
+      1.51,
+      "catch",
+      0.06
+     ],
+     [
+      1.51,
+      "catch",
+      0.08
+     ],
+     [
+      1.61,
+      "catch",
+      0.04
+     ],
+     [
+      1.64,
+      "catch",
+      0.03
+     ],
+     [
+      1.64,
+      "catch",
+      0.04
+     ],
+     [
+      1.65,
+      "catch",
+      0.03
+     ],
+     [
+      1.65,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      2.12,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      2.59,
+      "phone_buzz",
+      0.3
+     ]
+    ],
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ],
+     [
+      "tv",
+      0.06
+     ]
+    ]
+   },
+   {
+    "name": "on the stage",
+    "dur": 5.0,
+    "turn": true,
+    "turn_at": 1.0,
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 1.1,
+      "dur": 1.4,
+      "amt": 0.4
+     },
+     {
+      "name": "glow_up",
+      "actor": "d2",
+      "t": 1.3,
+      "amt": 0.25
+     }
+    ],
+    "set": {
+     "name": "school",
+     "spot": [
+      [
+       0,
+       1.2
+      ],
+      [
+       1.0,
+       1.2
+      ],
+      [
+       1.8,
+       1.8
+      ]
+     ],
+     "empty": 4
+    },
+    "actors": [
+     {
+      "id": "g2",
+      "kind": "kid",
+      "h": 340,
+      "look": "girl",
+      "x": 1250,
+      "f": 1,
+      "face": "laugh",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.25,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": -10,
+         "l_sh": 48,
+         "l_el": 52,
+         "r_sh": -38,
+         "r_el": 30,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        },
+        "blend": 0.22
+       },
+       {
+        "t": 0.55,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": -12,
+         "l_sh": -112,
+         "l_el": 4,
+         "r_sh": 112,
+         "r_el": 10,
+         "l_hip": -14,
+         "r_hip": 20,
+         "l_knee": 4,
+         "r_knee": 4
+        },
+        "blend": 0.2
+       },
+       {
+        "t": 1.1,
+        "do": "idle",
+        "blend": 0.25
+       },
+       {
+        "t": 1.5,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": -10,
+         "l_sh": 48,
+         "l_el": 52,
+         "r_sh": -38,
+         "r_el": 30,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        },
+        "blend": 0.22
+       },
+       {
+        "t": 1.8,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": -12,
+         "l_sh": -112,
+         "l_el": 4,
+         "r_sh": 112,
+         "r_el": 10,
+         "l_hip": -14,
+         "r_hip": 20,
+         "l_knee": 4,
+         "r_knee": 4
+        },
+        "blend": 0.2
+       },
+       {
+        "t": 2.5,
+        "do": "idle",
+        "blend": 0.25
+       },
+       {
+        "t": 2.9,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": -10,
+         "l_sh": 48,
+         "l_el": 52,
+         "r_sh": -38,
+         "r_el": 30,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        },
+        "blend": 0.22
+       },
+       {
+        "t": 3.2,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": -12,
+         "l_sh": -112,
+         "l_el": 4,
+         "r_sh": 112,
+         "r_el": 10,
+         "l_hip": -14,
+         "r_hip": 20,
+         "l_knee": 4,
+         "r_knee": 4
+        },
+        "blend": 0.2
+       }
+      ],
+      "auto_feel": false
+     },
+     {
+      "id": "d2",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1620,
+      "f": -1,
+      "face": "laugh",
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 14,
+         "neck": -8,
+         "l_sh": -30,
+         "l_el": 20,
+         "r_sh": -34,
+         "r_el": 26,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        }
+       },
+       {
+        "t": 1.05,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": -10,
+         "l_sh": 48,
+         "l_el": 52,
+         "r_sh": -38,
+         "r_el": 30,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        },
+        "blend": 0.22
+       },
+       {
+        "t": 1.35,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": -12,
+         "l_sh": -112,
+         "l_el": 4,
+         "r_sh": 112,
+         "r_el": 10,
+         "l_hip": -14,
+         "r_hip": 20,
+         "l_knee": 4,
+         "r_knee": 4
+        },
+        "blend": 0.2
+       },
+       {
+        "t": 2.3,
+        "do": "idle",
+        "blend": 0.25
+       },
+       {
+        "t": 2.9,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": -10,
+         "l_sh": 48,
+         "l_el": 52,
+         "r_sh": -38,
+         "r_el": 30,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        },
+        "blend": 0.22
+       },
+       {
+        "t": 3.2,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": -12,
+         "l_sh": -112,
+         "l_el": 4,
+         "r_sh": 112,
+         "r_el": 10,
+         "l_hip": -14,
+         "r_hip": 20,
+         "l_knee": 4,
+         "r_knee": 4
+        },
+        "blend": 0.2
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1080,
+        1130
+       ],
+       1.34
+      ],
+      [
+       0.8,
+       [
+        1080,
+        1130
+       ],
+       1.34
+      ],
+      [
+       1.8,
+       [
+        1440,
+        880
+       ],
+       1.38,
+       "inout"
+      ],
+      [
+       "d",
+       [
+        1440,
+        880
+       ],
+       1.42,
+       "linear"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 1.9,
+      "dur": 2.9,
+      "box": "DAD 2 WAS UP HERE.",
+      "gold": [
+       "UP",
+       "HERE"
+      ],
+      "size": 50,
+      "y": 330
+     },
+     {
+      "t": 2.9,
+      "dur": 1.9,
+      "say": "Again, Dad!",
+      "at": "g2"
+     }
+    ],
+    "bloom": 0.8,
+    "rays": 0.4,
+    "flare": 0.6,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      1.8,
+      1.06
+     ]
+    ],
+    "lux": {
+     "rim": [
+      1.0,
+      0.86,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "air": 0.07
+    },
+    "sfx": [
+     [
+      0.8,
+      "whoosh",
+      0.25
+     ],
+     [
+      1.63,
+      "catch",
+      0.04
+     ],
+     [
+      1.66,
+      "catch",
+      0.06
+     ],
+     [
+      1.69,
+      "catch",
+      0.08
+     ],
+     [
+      1.76,
+      "catch",
+      0.11
+     ],
+     [
+      1.76,
+      "catch",
+      0.13
+     ],
+     [
+      1.77,
+      "catch",
+      0.11
+     ],
+     [
+      1.84,
+      "catch",
+      0.12
+     ],
+     [
+      1.85,
+      "catch",
+      0.13
+     ],
+     [
+      1.85,
+      "catch",
+      0.14
+     ],
+     [
+      1.86,
+      "catch",
+      0.17
+     ],
+     [
+      1.86,
+      "catch",
+      0.2
+     ],
+     [
+      1.9,
+      "catch",
+      0.17
+     ],
+     [
+      1.9,
+      "catch",
+      0.21
+     ],
+     [
+      1.98,
+      "catch",
+      0.29
+     ],
+     [
+      1.99,
+      "catch",
+      0.22
+     ],
+     [
+      2.02,
+      "catch",
+      0.2
+     ],
+     [
+      2.07,
+      "catch",
+      0.33
+     ],
+     [
+      2.09,
+      "catch",
+      0.22
+     ],
+     [
+      2.09,
+      "catch",
+      0.26
+     ],
+     [
+      2.1,
+      "catch",
+      0.25
+     ],
+     [
+      2.11,
+      "catch",
+      0.21
+     ],
+     [
+      2.14,
+      "catch",
+      0.33
+     ],
+     [
+      2.15,
+      "catch",
+      0.25
+     ],
+     [
+      2.19,
+      "catch",
+      0.24
+     ],
+     [
+      2.2,
+      "catch",
+      0.27
+     ],
+     [
+      2.25,
+      "catch",
+      0.33
+     ],
+     [
+      2.31,
+      "catch",
+      0.31
+     ],
+     [
+      2.32,
+      "catch",
+      0.31
+     ],
+     [
+      2.32,
+      "catch",
+      0.32
+     ],
+     [
+      2.34,
+      "catch",
+      0.26
+     ],
+     [
+      2.34,
+      "catch",
+      0.31
+     ],
+     [
+      2.39,
+      "catch",
+      0.33
+     ],
+     [
+      2.41,
+      "catch",
+      0.21
+     ],
+     [
+      2.42,
+      "catch",
+      0.32
+     ],
+     [
+      2.43,
+      "catch",
+      0.22
+     ],
+     [
+      2.48,
+      "catch",
+      0.29
+     ],
+     [
+      2.52,
+      "catch",
+      0.31
+     ],
+     [
+      2.53,
+      "catch",
+      0.28
+     ],
+     [
+      2.57,
+      "catch",
+      0.28
+     ],
+     [
+      2.57,
+      "catch",
+      0.31
+     ],
+     [
+      2.62,
+      "catch",
+      0.21
+     ],
+     [
+      2.62,
+      "catch",
+      0.25
+     ],
+     [
+      2.63,
+      "catch",
+      0.24
+     ],
+     [
+      2.63,
+      "catch",
+      0.29
+     ],
+     [
+      2.71,
+      "catch",
+      0.24
+     ],
+     [
+      2.72,
+      "catch",
+      0.27
+     ],
+     [
+      2.75,
+      "catch",
+      0.23
+     ],
+     [
+      2.75,
+      "catch",
+      0.29
+     ],
+     [
+      2.8,
+      "catch",
+      0.29
+     ],
+     [
+      2.81,
+      "catch",
+      0.23
+     ],
+     [
+      2.85,
+      "catch",
+      0.21
+     ],
+     [
+      2.85,
+      "catch",
+      0.31
+     ],
+     [
+      2.86,
+      "catch",
+      0.27
+     ],
+     [
+      2.86,
+      "catch",
+      0.32
+     ],
+     [
+      2.94,
+      "catch",
+      0.21
+     ],
+     [
+      2.96,
+      "catch",
+      0.29
+     ],
+     [
+      2.97,
+      "catch",
+      0.23
+     ],
+     [
+      3.0,
+      "catch",
+      0.29
+     ],
+     [
+      3.03,
+      "catch",
+      0.24
+     ],
+     [
+      3.04,
+      "catch",
+      0.25
+     ],
+     [
+      3.08,
+      "catch",
+      0.21
+     ],
+     [
+      3.08,
+      "catch",
+      0.32
+     ],
+     [
+      3.1,
+      "catch",
+      0.24
+     ],
+     [
+      3.1,
+      "catch",
+      0.31
+     ],
+     [
+      3.17,
+      "catch",
+      0.33
+     ],
+     [
+      3.19,
+      "catch",
+      0.32
+     ],
+     [
+      3.21,
+      "catch",
+      0.32
+     ],
+     [
+      3.27,
+      "catch",
+      0.33
+     ],
+     [
+      3.28,
+      "catch",
+      0.31
+     ],
+     [
+      3.29,
+      "catch",
+      0.23
+     ],
+     [
+      3.29,
+      "catch",
+      0.24
+     ],
+     [
+      3.3,
+      "catch",
+      0.21
+     ],
+     [
+      3.34,
+      "catch",
+      0.23
+     ],
+     [
+      3.35,
+      "catch",
+      0.24
+     ],
+     [
+      3.38,
+      "catch",
+      0.33
+     ],
+     [
+      3.44,
+      "catch",
+      0.31
+     ],
+     [
+      3.45,
+      "catch",
+      0.31
+     ],
+     [
+      3.48,
+      "catch",
+      0.34
+     ],
+     [
+      3.5,
+      "catch",
+      0.24
+     ],
+     [
+      3.51,
+      "catch",
+      0.28
+     ],
+     [
+      3.53,
+      "catch",
+      0.23
+     ],
+     [
+      3.56,
+      "catch",
+      0.31
+     ],
+     [
+      3.58,
+      "catch",
+      0.21
+     ],
+     [
+      3.58,
+      "catch",
+      0.32
+     ],
+     [
+      3.6,
+      "catch",
+      0.34
+     ],
+     [
+      3.67,
+      "catch",
+      0.25
+     ],
+     [
+      3.7,
+      "catch",
+      0.23
+     ],
+     [
+      3.72,
+      "catch",
+      0.21
+     ],
+     [
+      3.73,
+      "catch",
+      0.22
+     ],
+     [
+      3.73,
+      "catch",
+      0.29
+     ],
+     [
+      3.74,
+      "catch",
+      0.32
+     ],
+     [
+      3.8,
+      "catch",
+      0.29
+     ],
+     [
+      3.83,
+      "catch",
+      0.21
+     ],
+     [
+      3.83,
+      "catch",
+      0.33
+     ],
+     [
+      3.85,
+      "catch",
+      0.23
+     ],
+     [
+      3.9,
+      "catch",
+      0.3
+     ],
+     [
+      3.94,
+      "catch",
+      0.27
+     ],
+     [
+      3.94,
+      "catch",
+      0.33
+     ],
+     [
+      3.94,
+      "catch",
+      0.33
+     ],
+     [
+      3.95,
+      "catch",
+      0.27
+     ],
+     [
+      3.96,
+      "catch",
+      0.31
+     ],
+     [
+      4.01,
+      "catch",
+      0.22
+     ],
+     [
+      4.09,
+      "catch",
+      0.3
+     ],
+     [
+      4.1,
+      "catch",
+      0.21
+     ],
+     [
+      4.12,
+      "catch",
+      0.24
+     ],
+     [
+      4.14,
+      "catch",
+      0.32
+     ],
+     [
+      4.15,
+      "catch",
+      0.34
+     ],
+     [
+      4.16,
+      "catch",
+      0.32
+     ],
+     [
+      4.16,
+      "catch",
+      0.34
+     ],
+     [
+      4.19,
+      "catch",
+      0.29
+     ],
+     [
+      4.19,
+      "catch",
+      0.33
+     ],
+     [
+      4.23,
+      "catch",
+      0.25
+     ],
+     [
+      4.34,
+      "catch",
+      0.3
+     ],
+     [
+      4.35,
+      "catch",
+      0.21
+     ],
+     [
+      4.36,
+      "catch",
+      0.29
+     ],
+     [
+      4.37,
+      "catch",
+      0.22
+     ],
+     [
+      4.38,
+      "catch",
+      0.21
+     ],
+     [
+      4.38,
+      "catch",
+      0.33
+     ],
+     [
+      4.4,
+      "catch",
+      0.25
+     ],
+     [
+      4.4,
+      "catch",
+      0.27
+     ],
+     [
+      4.44,
+      "catch",
+      0.34
+     ],
+     [
+      4.45,
+      "catch",
+      0.22
+     ],
+     [
+      4.59,
+      "catch",
+      0.21
+     ],
+     [
+      4.59,
+      "catch",
+      0.25
+     ],
+     [
+      4.59,
+      "catch",
+      0.27
+     ],
+     [
+      4.59,
+      "catch",
+      0.34
+     ],
+     [
+      4.6,
+      "catch",
+      0.29
+     ],
+     [
+      4.6,
+      "catch",
+      0.31
+     ],
+     [
+      4.64,
+      "catch",
+      0.22
+     ],
+     [
+      4.64,
+      "catch",
+      0.28
+     ],
+     [
+      4.66,
+      "catch",
+      0.29
+     ],
+     [
+      4.68,
+      "catch",
+      0.34
+     ],
+     [
+      4.8,
+      "catch",
+      0.33
+     ],
+     [
+      4.81,
+      "catch",
+      0.27
+     ],
+     [
+      4.83,
+      "catch",
+      0.27
+     ],
+     [
+      4.83,
+      "catch",
+      0.31
+     ],
+     [
+      4.84,
+      "catch",
+      0.26
+     ],
+     [
+      4.85,
+      "catch",
+      0.24
+     ],
+     [
+      4.85,
+      "catch",
+      0.32
+     ],
+     [
+      4.86,
+      "catch",
+      0.23
+     ],
+     [
+      4.91,
+      "catch",
+      0.31
+     ]
+    ],
+    "trans": {
+     "type": "cut"
+    }
+   },
+   {
+    "name": "still on his phone",
+    "dur": 2.2,
+    "keep": true,
+    "set": {
+     "name": "school",
+     "spot": [
+      [
+       0,
+       0.4
+      ],
+      [
+       2.2,
+       0.2
+      ]
+     ]
+    },
+    "actors": [
+     {
+      "id": "d1",
+      "kind": "adult",
+      "h": 480,
+      "look": "extra",
+      "face": "bored",
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        4
+       ],
+       [
+        2.2,
+        4
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "phone",
+        "seat": "seat4"
+       }
+      ]
+     },
+     {
+      "id": "g1",
+      "kind": "kid",
+      "h": 340,
+      "look": "girl",
+      "x": 1250,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.35,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.95,
+        "do": "turn",
+        "f": 1
+       },
+       {
+        "t": 1.3,
+        "do": "trudge",
+        "to": 1430,
+        "speed": 150
+       }
+      ],
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.3,
+        0
+       ],
+       [
+        0.8,
+        20
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1085,
+        1030
+       ],
+       1.85
+      ],
+      [
+       "d",
+       [
+        1085,
+        1025
+       ],
+       2.05,
+       "linear"
+      ]
+     ]
+    },
+    "move": "static",
+    "grade": "storm",
+    "exposure": [
+     [
+      0,
+      0.95
+     ],
+     [
+      "d",
+      0.78
+     ]
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "rays": 0.2,
+    "vignette": 0.75,
+    "lux": {
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "air": 0.02
+    },
+    "sfx": [
+     [
+      1.0,
+      "phone_buzz",
+      0.22
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 1.9,
+      "box": "SO WHO MISSED IT?",
+      "gold": [
+       "WHO"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "years later",
+    "dur": 4.4,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": [
+        [
+         0,
+         0.4
+        ],
+        [
+         1.7,
+         0.4
+        ],
+        [
+         2.1,
+         0.0
+        ]
+       ]
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "old",
+        "h": 470,
+        "look": "extra",
+        "style": {
+         "beard": true
+        },
+        "props": {
+         "r": "phone"
+        },
+        "auto_feel": false,
+        "face": [
+         [
+          0,
+          "bored"
+         ],
+         [
+          1.5,
+          "neutral"
+         ],
+         [
+          2.0,
+          "surprised"
+         ],
+         [
+          2.6,
+          "sad"
+         ]
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.3,
+          0
+         ],
+         [
+          1.8,
+          -10
+         ],
+         [
+          2.9,
+          -10
+         ],
+         [
+          3.6,
+          16
+         ]
+        ],
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "seat4"
+         },
+         {
+          "t": 1.9,
+          "do": "sit",
+          "style": "idle",
+          "seat": "seat4",
+          "blend": 0.9,
+          "pose": {
+           "lean": 3,
+           "neck": 4,
+           "l_sh": 16,
+           "l_el": 56,
+           "r_sh": 16,
+           "r_el": 44
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1080,
+          1130
+         ],
+         1.3
+        ],
+        [
+         "d",
+         [
+          1080,
+          1130
+         ],
+         1.34,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "storm",
+      "exposure": [
+       [
+        0,
+        0.86
+       ],
+       [
+        1.8,
+        0.86
+       ],
+       [
+        2.6,
+        0.7
+       ]
+      ],
+      "bloom": 0.7,
+      "flare": 0.3,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.55,
+       "air": 0.02
+      }
+     },
+     {
+      "set": {
+       "name": "rooftop",
+       "time": "golden",
+       "season": "summer"
+      },
+      "move": "static",
+      "actors": [
+       {
+        "id": "g3",
+        "kind": "woman",
+        "h": 450,
+        "look": "girl",
+        "x": 450,
+        "f": 1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.3,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 0.6,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 1.4,
+          "do": "idle",
+          "blend": 0.3
+         },
+         {
+          "t": 2.1,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 2.4,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         }
+        ]
+       },
+       {
+        "id": "d2",
+        "kind": "old",
+        "h": 470,
+        "look": "hero",
+        "style": {
+         "beard": true
+        },
+        "x": 800,
+        "f": -1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.55,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 0.85,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         },
+         {
+          "t": 1.6,
+          "do": "idle",
+          "blend": 0.3
+         },
+         {
+          "t": 2.2,
+          "do": "pose",
+          "pose": {
+           "lean": 16,
+           "neck": -10,
+           "l_sh": 48,
+           "l_el": 52,
+           "r_sh": -38,
+           "r_el": 30,
+           "l_hip": 26,
+           "r_hip": 38,
+           "l_knee": 54,
+           "r_knee": 56
+          },
+          "blend": 0.22
+         },
+         {
+          "t": 2.5,
+          "do": "pose",
+          "pose": {
+           "lean": -7,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 4,
+           "r_sh": 112,
+           "r_el": 10,
+           "l_hip": -14,
+           "r_hip": 20,
+           "l_knee": 4,
+           "r_knee": 4
+          },
+          "blend": 0.2
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          625,
+          1090
+         ],
+         1.25
+        ],
+        [
+         "d",
+         [
+          625,
+          1090
+         ],
+         1.32,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "gold",
+      "bloom": 1.0,
+      "flare": 0.6,
+      "rays": 0.6,
+      "exposure": 1.04,
+      "lux": {
+       "rim": [
+        1.0,
+        0.78,
+        0.45
+       ],
+       "rim_a": 1.0,
+       "shadow_a": 0.3,
+       "air": 0.09,
+       "air_col": [
+        1.0,
+        0.8,
+        0.5
+       ]
+      }
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 4.2,
+      "year": [
+       8,
+       30
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 0.7,
+      "dur": 1.9,
+      "box": "0 PLAYS LEFT",
+      "gold": [
+       "0"
+      ],
+      "y": 870
+     },
+     {
+      "t": 2.6,
+      "dur": 1.7,
+      "say": "Again, Dad!",
+      "at": "g3"
+     }
+    ],
+    "beds": [
+     [
+      "crickets",
+      0.25
+     ]
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    }
+   },
+   {
+    "name": "get on the stage",
+    "dur": 2.8,
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         600,
+         1230
+        ],
+        "dur": 1.7
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.6,
+        "grin"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 600,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.8,
+        "surprised"
+       ],
+       [
+        1.5,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         600,
+         1382
+        ]
+       },
+       {
+        "t": 0.85,
+        "do": "stand_up",
+        "dur": 0.55,
+        "dx": 0.0
+       },
+       {
+        "t": 1.45,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": -10,
+         "l_sh": 48,
+         "l_el": 52,
+         "r_sh": -38,
+         "r_el": 30,
+         "l_hip": 26,
+         "r_hip": 38,
+         "l_knee": 54,
+         "r_knee": 56
+        },
+        "blend": 0.22
+       },
+       {
+        "t": 1.75,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": -12,
+         "l_sh": -112,
+         "l_el": 4,
+         "r_sh": 112,
+         "r_el": 10,
+         "l_hip": -14,
+         "r_hip": 20,
+         "l_knee": 4,
+         "r_knee": 4
+        },
+        "blend": 0.2
+       }
+      ],
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        505,
+        1140
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        475,
+        1130
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 2.5,
+      "box": "GET ON THE STAGE.",
+      "gold": [
+       "STAGE"
+      ]
+     }
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.06
+    },
+    "exposure": 1.05,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "air": 0.09
+    },
+    "sfx": [
+     [
+      1.74,
+      "catch",
+      0.04
+     ],
+     [
+      1.76,
+      "catch",
+      0.04
+     ],
+     [
+      1.78,
+      "catch",
+      0.05
+     ],
+     [
+      1.86,
+      "catch",
+      0.05
+     ],
+     [
+      1.91,
+      "catch",
+      0.1
+     ],
+     [
+      1.93,
+      "catch",
+      0.08
+     ],
+     [
+      1.95,
+      "catch",
+      0.09
+     ],
+     [
+      1.96,
+      "catch",
+      0.1
+     ],
+     [
+      1.97,
+      "catch",
+      0.13
+     ],
+     [
+      1.98,
+      "catch",
+      0.08
+     ],
+     [
+      2.06,
+      "catch",
+      0.15
+     ],
+     [
+      2.15,
+      "catch",
+      0.14
+     ],
+     [
+      2.18,
+      "catch",
+      0.19
+     ],
+     [
+      2.19,
+      "catch",
+      0.13
+     ],
+     [
+      2.19,
+      "catch",
+      0.15
+     ],
+     [
+      2.21,
+      "catch",
+      0.13
+     ],
+     [
+      2.21,
+      "catch",
+      0.17
+     ],
+     [
+      2.24,
+      "catch",
+      0.23
+     ],
+     [
+      2.33,
+      "catch",
+      0.15
+     ],
+     [
+      2.41,
+      "catch",
+      0.18
+     ],
+     [
+      2.41,
+      "catch",
+      0.19
+     ],
+     [
+      2.42,
+      "catch",
+      0.2
+     ],
+     [
+      2.45,
+      "catch",
+      0.2
+     ],
+     [
+      2.47,
+      "catch",
+      0.17
+     ],
+     [
+      2.49,
+      "catch",
+      0.19
+     ],
+     [
+      2.51,
+      "catch",
+      0.17
+     ],
+     [
+      2.62,
+      "catch",
+      0.22
+     ],
+     [
+      2.65,
+      "catch",
+      0.23
+     ],
+     [
+      2.67,
+      "catch",
+      0.16
+     ],
+     [
+      2.68,
+      "catch",
+      0.16
+     ],
+     [
+      2.7,
+      "catch",
+      0.2
+     ],
+     [
+      2.73,
+      "catch",
+      0.23
+     ]
+    ]
+   }
+  ],
+  "turn_sfx": false,
+  "cough": false
+ }
+}
