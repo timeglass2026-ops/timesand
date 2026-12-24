@@ -69,7 +69,7 @@ SHOTS = [
           "waves": [["l", "v1-1.7", "v1-0.85", 2.4, .035]]},
          [[0, [500, 1085], 1.42], ["v1-1.2", [530, 1120], 1.20, "sine_inout"], ["d", [600, 1270], 1.42, "sine_inout"]],
          [{"t": "v1-0.35", "dur": 1.6, "counter": [20, 105], "suffix": " MINUTES", "y": 560, "size": 118}],
-         trans={"type": "whip", "dur": .35, "dir": 1}, hold=.7, sub_y=1345, sfx=[["v1-1.4", "tick", .3], ["v1-1.1", "tick", .3], ["v1-0.8", "tick", .35], ["v1-0.5", "tick", .35], ["v1-0.2", "tick", .4]]),
+         trans={"type": "whip", "dur": .35, "dir": 1}, hold=.7, sub_y=1410, sfx=[["v1-1.4", "tick", .3], ["v1-1.1", "tick", .3], ["v1-0.8", "tick", .35], ["v1-0.5", "tick", .35], ["v1-0.2", "tick", .4]]),
     shot("she looks", "She looked at that seat the whole play.", ["the", "whole"], "sad",
          {"name": "school_play", "curtain": 1, "spot": 1, "focus": [[0, 0], ["v0+1.2", 0], ["v1+0.05", 1, "inout"]], "crowd": {"mom": [[0, 0], [1.35, 0], [2.1, 1]]},
           "act": [[-1, {"face": "hopeful", "yaw": -20, "nod": 14, "gx": -1, "tilt": 2, "rx": .20, "ry": -.09, "lx": -.21, "ly": .17}],
