@@ -1,0 +1,164 @@
+"""Hand-drawn animation from one still (or a first and a last one), on the CPU: AnimeGen I2V A14B Lightning (Apache 2.0, int4), 4 steps.
+Every frame is redrawn, the whole body moves. The two experts are read block by block, so 16 GB of memory is enough.
+python rajzfilm.py JOBS.json OUT_DIR      JOBS.json: [{name, image, text, frames (4n+1, 16 a second), w, h, seed, last?}]; text: e_<text>.pt"""
+import gc
+import json
+import math
+import os
+import sys
+import time
+
+import numpy as np
+import torch
+import torch.nn.functional as F
+from PIL import Image
+from safetensors import safe_open
+
+torch.set_num_threads(4)
+torch.set_grad_enabled(False)
+D = os.environ.get("AG", "/tmp/ag")
+BF = torch.bfloat16
+SIG = [1.0, .9375, .8333, .625, 0.0]                      # Lightning: two steps with each expert
+DIM, HEADS = 5120, 40
+
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+class Expert:
+    """the file of one expert; weights are unpacked from 4 bits when a block needs them"""
+    def __init__(s, path):
+        s.f = safe_open(path, "pt")
+        s.keys = set(s.f.keys())
+
+    def t(s, k):
+        return s.f.get_tensor(k)
+
+    def w(s, k):
+        if k + ".scales" not in s.keys:
+            return s.t(k + ".weight").to(BF)
+        q, a, b = s.t(k + ".weight"), s.t(k + ".scales").float(), s.t(k + ".biases").float()
+        u = q.contiguous().view(torch.uint8)
+        n = torch.stack((u & 15, u >> 4), -1).view(q.shape[0], a.shape[1], 64)
+        return torch.addcmul(b[..., None], n.float(), a[..., None]).view(q.shape[0], -1).to(BF)
+
+    def lin(s, x, k):
+        return F.linear(x, s.w(k), s.t(k + ".bias").to(BF))
+
+
+def rms(x, w):
+    y = x.float()
+    return (y * torch.rsqrt(y.pow(2).mean(-1, keepdim=True) + 1e-6) * w.float()).to(BF)
+
+
+def rope(f, h, w):
+    d = DIM // HEADS
+    ax = []
+    for n, m in ((f, d - 4 * (d // 6)), (h, 2 * (d // 6)), (w, 2 * (d // 6))):
+        a = torch.outer(torch.arange(n, dtype=torch.float64), 1 / 10000 ** (torch.arange(0, m, 2, dtype=torch.float64) / m))
+        ax.append(torch.polar(torch.ones_like(a), a).to(torch.complex64))
+    return torch.cat([ax[0][:, None, None].expand(f, h, w, -1), ax[1][None, :, None].expand(f, h, w, -1),
+                      ax[2][None, None].expand(f, h, w, -1)], -1).reshape(f * h * w, -1)
+
+
+def turn(x, r):
+    c = torch.view_as_complex(x.float().reshape(*x.shape[:-1], -1, 2))
+    return torch.view_as_real(c * r).flatten(-2).to(BF)
+
+
+def split(x):
+    return x.view(x.shape[0], HEADS, -1).transpose(0, 1)
+
+
+def attend(q, k, v):
+    return F.scaled_dot_product_attention(q[None], k[None], v[None])[0].transpose(0, 1).reshape(q.shape[1], DIM)
+
+
+def model(e, x, sigma, text):
+    """x: 36 x F x H x W latents -> 16 x F x H x W velocity"""
+    c, f, h, w = x.shape
+    h2, w2 = h // 2, w // 2
+    y = x.view(c, f, h2, 2, w2, 2).permute(1, 2, 4, 0, 3, 5).reshape(f * h2 * w2, c * 4).to(BF)
+    y = e.lin(y, "patch_embedding_proj")
+    a = sigma * 1000 * torch.pow(10000, -torch.arange(128, dtype=torch.float64) / 128)
+    t = torch.cat([a.cos(), a.sin()]).to(BF)[None]
+    t = e.lin(F.silu(e.lin(t, "time_embedding_0")), "time_embedding_1")
+    t6 = e.lin(F.silu(t), "time_projection").view(6, DIM).float()
+    ctx = torch.zeros(512, 4096, dtype=BF)
+    ctx[:len(text)] = text
+    ctx = e.lin(F.gelu(e.lin(ctx, "text_embedding_0"), approximate="tanh"), "text_embedding_1")
+    r = rope(f, h2, w2)
+    ln = lambda z: F.layer_norm(z.float(), (DIM,), eps=1e-6)
+    for i in range(40):
+        b = f"blocks.{i}."
+        m = (e.t(b + "modulation").float()[0] + t6)
+        z = (ln(y) * (1 + m[1]) + m[0]).to(BF)
+        q = turn(split(rms(e.lin(z, b + "self_attn.q"), e.t(b + "self_attn.norm_q.weight"))), r)
+        k = turn(split(rms(e.lin(z, b + "self_attn.k"), e.t(b + "self_attn.norm_k.weight"))), r)
+        v = split(e.lin(z, b + "self_attn.v"))
+        y = y + (e.lin(attend(q, k, v), b + "self_attn.o").float() * m[2]).to(BF)
+        z = (F.layer_norm(y.float(), (DIM,), e.t(b + "norm3.weight").float(), e.t(b + "norm3.bias").float(), 1e-6)).to(BF)
+        q = split(rms(e.lin(z, b + "cross_attn.q"), e.t(b + "cross_attn.norm_q.weight")))
+        k = split(rms(e.lin(ctx, b + "cross_attn.k"), e.t(b + "cross_attn.norm_k.weight")))
+        v = split(e.lin(ctx, b + "cross_attn.v"))
+        y = y + e.lin(attend(q, k, v), b + "cross_attn.o")
+        z = (ln(y) * (1 + m[4]) + m[3]).to(BF)
+        z = F.gelu(e.lin(z, b + "ffn.fc1"), approximate="tanh")
+        y = y + (e.lin(z, b + "ffn.fc2").float() * m[5]).to(BF)
+        if i in (0, 9, 19, 29):
+            log("  block", i)
+    m = e.t("head.modulation").float()[0] + t.float()
+    y = e.lin((ln(y) * (1 + m[1]) + m[0]).to(BF), "head.head").float()
+    return y.view(f, h2, w2, 2, 2, 16).permute(5, 0, 1, 3, 2, 4).reshape(16, f, h, w)
+
+
+def main():
+    from diffusers import AutoencoderKLWan
+    jobs, out = json.load(open(sys.argv[1])), sys.argv[2]
+    os.makedirs(out, exist_ok=True)
+    todo = [j for j in jobs if not os.path.exists(f"{out}/{j['name']}.pt")]
+    vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF)
+    mean, std = (torch.tensor(v).view(16, 1, 1, 1) for v in (vae.config.latents_mean, vae.config.latents_std))
+    pic = lambda p, w, h: torch.from_numpy(np.array(Image.open(p).convert("RGB").resize((w, h), 3))).permute(2, 0, 1).float() / 127.5 - 1
+    for j in todo:
+        n, w, h = j["frames"], j["w"], j["h"]
+        v = torch.zeros(3, n, h, w)
+        v[:, 0] = pic(j["image"], w, h)
+        mk = torch.zeros(n + 3)
+        mk[:4] = 1
+        if j.get("last"):
+            v[:, -1] = pic(j["last"], w, h)
+            mk[-1] = 1
+        a = time.time()
+        z = (vae.encode(v[None].to(BF)).latent_dist.mode()[0].float() - mean) / std
+        fl = z.shape[1]
+        j["y"] = torch.cat([mk.view(fl, 4).T[:, :, None, None].expand(4, fl, h // 8, w // 8), z])
+        j["x"] = torch.randn(z.shape, generator=torch.Generator().manual_seed(j.get("seed", 1)))
+        log(j["name"], "encoded", tuple(z.shape), round(time.time() - a))
+    del vae
+    gc.collect()
+    for file, steps in (("high_noise_model", (0, 1)), ("low_noise_model", (2, 3))):
+        e = Expert(f"{D}/{file}.safetensors")
+        for j in todo:
+            tx = torch.load(f"{D}/e_{j['text']}.pt").to(BF)
+            for i in steps:
+                a = time.time()
+                v = model(e, torch.cat([j["x"], j["y"]]), SIG[i], tx)
+                j["x"] = j["x"] + (SIG[i + 1] - SIG[i]) * v
+                log(j["name"], "step", i, round(time.time() - a))
+        del e
+    for j in todo:
+        torch.save(j["x"], f"{out}/{j['name']}.pt")
+    vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF)
+    for j in todo:
+        a, d = time.time(), f"{out}/{j['name']}"
+        v = vae.decode((j["x"] * std + mean)[None].to(BF)).sample[0].float()
+        os.makedirs(d, exist_ok=True)
+        for i in range(v.shape[1]):
+            Image.fromarray(((v[:, i].permute(1, 2, 0).clamp(-1, 1) + 1) * 127.5).round().to(torch.uint8).numpy()).save(f"{d}/{i:04d}.png", compress_level=1)
+        log(j["name"], "decoded", round(time.time() - a))
+
+
+if __name__ == "__main__":
+    main()

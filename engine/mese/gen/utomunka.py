@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from mese.sharpen import sr
 
 W, H = 1080, 1920
+STEP = 60 / float(os.environ.get("FPS_IN", 24))                 # shown frames for one drawn frame (rajzfilm.py draws 16 a second)
 R = ort.InferenceSession(os.environ.get("MESE_RIFE", "/tmp/b/rife/rife_v425lite.onnx"), providers=["CPUExecutionProvider"])
 
 
@@ -33,9 +34,9 @@ def main():
         f = (cv2.cvtColor(l, cv2.COLOR_LAB2BGR).clip(0, 1) * 255 + 0.5).astype(np.uint8); big = sr(f); k = max(W / big.shape[1], H / big.shape[0]); big = cv2.resize(big, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
         y, x = (big.shape[0] - H) // 2, (big.shape[1] - W) // 2; out.append(big[y:y + H, x:x + W])
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "60", "-i", "-", "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-pix_fmt", "yuv420p", sys.argv[3]], stdin=subprocess.PIPE)
-    n = int((len(out) - 1) * 2.5) + 1
+    n = int((len(out) - 1) * STEP) + 1
     for i in range(n):
-        s = i / 2.5; k = int(s); t = s - k; ff.stdin.write((out[k] if t < 0.02 else between(out[k], out[k + 1], t)).tobytes())
+        s = i / STEP; k = int(s); t = s - k; ff.stdin.write((out[k] if t < 0.02 else between(out[k], out[k + 1], t)).tobytes())
     ff.stdin.close(); ff.wait()
 
 
