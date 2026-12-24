@@ -1,5 +1,5 @@
 """One machine's job of engine/mese/RENDER.json: python munka.py INDEX OUT_DIR
-{"stills": [{name, refs, prompt, seeds}], "clips": [{name, image, prompt, frames, seed, like?}], "size": [w, h]}
+{"stills": [{name, refs, prompt, seeds, ref_size?}], "clips": [{name, image, prompt, frames, seed, like?}], "size": [w, h]}
 like: [mozgas.json, shot number] of a studied video (mozgas.py): its movement is added to the prompt in words"""
 import json
 import os
@@ -15,6 +15,9 @@ if i < len(jobs):
     from huggingface_hub import snapshot_download
     kind, q = jobs[i]; run = lambda a, **k: subprocess.run([sys.executable] + a, check=True, **k)
     if kind == "s":
+        os.environ["REF_SIZE"] = str(q.get("ref_size", 512))
+        if all(os.path.exists(f"{H}/out/{q['name']}_{s}.png") for s in q["seeds"]):
+            sys.exit(0)                                         # another machine was faster
         os.environ["KLEIN"] = snapshot_download("black-forest-labs/FLUX.2-klein-4B", ignore_patterns=["flux-2-klein-4b.safetensors", "*.jpg", "*.png"])
         run([H + "/rajzolo.py", out + "/", "576", "1024"] + [str(s) for s in q["seeds"]], input=(q["name"] + "|" + ",".join(os.path.join(H, r) for r in q["refs"]) + "|" + q["prompt"] + "\n").encode())
     else:

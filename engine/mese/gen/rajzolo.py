@@ -1,11 +1,12 @@
 """Draws film stills in the style of reference pictures, on the CPU: FLUX.2 klein 4B (Apache 2.0), 4 steps, ~2.5 min each.
-python rajzolo.py OUT_PREFIX W H SEED... < lines of  name|reference,reference|prompt   (references: picture files)"""
+python rajzolo.py OUT_PREFIX W H SEED... < lines of  name|reference,reference|prompt   (references: picture files; REF_SIZE=1024 keeps them sharp
+and in place when a picture is only to be changed)"""
 import os,sys,time,gc,torch;from PIL import Image
 torch.set_num_threads(4)
 from diffusers import Flux2KleinPipeline as P
 from transformers import AutoTokenizer
 pre=sys.argv[1];W,H=int(sys.argv[2]),int(sys.argv[3]);seeds=[int(s) for s in sys.argv[4:]]
-def small(x,k=512):
+def small(x,k=int(os.environ.get('REF_SIZE',512))):
     w,h=Image.open(x).size;s=k/max(w,h);return round(w*s/16)*16,round(h*s/16)*16
 pr=[l.strip().split('|',2) for l in sys.stdin if '|' in l]
 t=time.time();D=os.environ.get('KLEIN','/tmp/g/klein')

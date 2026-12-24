@@ -3,35 +3,511 @@
   480,
   864
  ],
- "stills": [],
- "clips": [
+ "stills": [
   {
-   "name": "s04",
-   "frames": 61,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
-   "image": "out/s04_12.png",
-   "seed": 12
+   "name": "s01_ures",
+   "refs": [
+    "out/s01_3.png"
+   ],
+   "prompt": "Remove both men completely from the picture. Show only the empty old shop: wooden shelves full of glowing glass jars and the dark wooden counter. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
   },
   {
-   "name": "s04",
-   "frames": 61,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
-   "image": "out/s04_12.png",
-   "seed": 13
+   "name": "s02_ures",
+   "refs": [
+    "out/s02_2.png"
+   ],
+   "prompt": "Remove the man in the top hat and all the money completely from the picture. Show only the wooden shelves full of glowing glass jars and the empty dark wooden counter at the bottom. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
   },
   {
-   "name": "s04",
-   "frames": 61,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
-   "image": "out/s04_11.png",
-   "seed": 14
+   "name": "s02_csukott",
+   "refs": [
+    "out/s02_2.png"
+   ],
+   "prompt": "Remove all the flying banknotes and coins from the picture and close the man's mouth into a sly grin. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
   },
   {
-   "name": "s04",
-   "frames": 61,
-   "prompt": "Hand-drawn animated film, dark graphic novel cartoon with bold black ink outlines, the face and clothes stay exactly the same. The laughing little girl claps her hands and bounces with joy, her pigtails swing, the candle flames flicker. Then a stream of golden light sparks rises from the candle flames and flows down into the big glass jar in front, the jar fills with swirling golden light and glows brighter and brighter, the candles go out, the room gets dark and the girl's smile fades into surprise as she looks at the jar. The camera slowly pushes in towards the jar.",
-   "image": "out/s04_11.png",
-   "seed": 15
+   "name": "s03_ures",
+   "refs": [
+    "out/s03_3.png"
+   ],
+   "prompt": "Remove both men and the glowing jar in their hands completely from the picture. Show only the wooden shelves full of glowing glass jars and the wooden counter. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s03_nez",
+   "refs": [
+    "out/s03_3.png"
+   ],
+   "prompt": "The young man on the left closes his eyes sadly. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s04_ures",
+   "refs": [
+    "out/s04_12.png"
+   ],
+   "prompt": "Remove the girl and the cake completely from the picture. Show only the dark room with bunting and string lights, the table and the big empty glass jar in front. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s04_szem",
+   "refs": [
+    "out/s04_12.png"
+   ],
+   "prompt": "The girl's eyes are open: big round black shiny eyes looking at the jar, mouth closed in surprise. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s05_ures",
+   "refs": [
+    "out/s05_1.png"
+   ],
+   "prompt": "Remove the girl, the woman, the cake and the jar completely from the picture. Show only the empty beach with sand, the sea and the big sun. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s05_szem",
+   "refs": [
+    "out/s05_1.png"
+   ],
+   "prompt": "The girl and the woman close their eyes happily, laughing. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s07_ures",
+   "refs": [
+    "out/s07b_7.png"
+   ],
+   "prompt": "Remove the man completely from the picture. Show only the dark hall with tall windows, the empty chairs and the empty table with the candle. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s07_szem",
+   "refs": [
+    "out/s07b_7.png"
+   ],
+   "prompt": "The man's eyes are open, sad black eyes looking straight at the viewer, mouth closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s08_ures",
+   "refs": [
+    "out/s08b_1.png"
+   ],
+   "prompt": "Remove the running man completely from the picture. Show only the empty snowy street at night with warm glowing windows. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s08_szaj",
+   "refs": [
+    "out/s08b_1.png"
+   ],
+   "prompt": "The man's mouth is closed with clenched teeth, his eyes are closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s09_ures",
+   "refs": [
+    "out/s09_1.png"
+   ],
+   "prompt": "Remove the man completely from the picture. Show only the open door with the snowy night outside and the dark wooden counter with the gold coins. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s09_szem",
+   "refs": [
+    "out/s09_1.png"
+   ],
+   "prompt": "The man's eyes are closed and his mouth is closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s09_szaj",
+   "refs": [
+    "out/s09_1.png"
+   ],
+   "prompt": "The man's mouth is wide open, shouting. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s10_ures",
+   "refs": [
+    "out/s10_2.png"
+   ],
+   "prompt": "Remove the man and the jar in his hand completely from the picture. Show only the blurred wooden shelves full of glowing glass jars. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s10_szaj",
+   "refs": [
+    "out/s10_2.png"
+   ],
+   "prompt": "The man's mouth is open under the moustache, he is speaking. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s12_ures",
+   "refs": [
+    "out/s12_1.png"
+   ],
+   "prompt": "Remove the boy completely from the picture. Show only the dark library with bookshelves and the amber lamp. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s12_szem",
+   "refs": [
+    "out/s12_1.png"
+   ],
+   "prompt": "The boy's eyes are closed and his mouth is closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s12_szaj",
+   "refs": [
+    "out/s12_1.png"
+   ],
+   "prompt": "The boy laughs with a big happy open mouth. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s01_ures",
+   "refs": [
+    "out/s01_3.png"
+   ],
+   "prompt": "Remove both men completely from the picture. Show only the empty old shop: wooden shelves full of glowing glass jars and the dark wooden counter. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s02_ures",
+   "refs": [
+    "out/s02_2.png"
+   ],
+   "prompt": "Remove the man in the top hat and all the money completely from the picture. Show only the wooden shelves full of glowing glass jars and the empty dark wooden counter at the bottom. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s02_csukott",
+   "refs": [
+    "out/s02_2.png"
+   ],
+   "prompt": "Remove all the flying banknotes and coins from the picture and close the man's mouth into a sly grin. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s03_ures",
+   "refs": [
+    "out/s03_3.png"
+   ],
+   "prompt": "Remove both men and the glowing jar in their hands completely from the picture. Show only the wooden shelves full of glowing glass jars and the wooden counter. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s03_nez",
+   "refs": [
+    "out/s03_3.png"
+   ],
+   "prompt": "The young man on the left closes his eyes sadly. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s04_ures",
+   "refs": [
+    "out/s04_12.png"
+   ],
+   "prompt": "Remove the girl and the cake completely from the picture. Show only the dark room with bunting and string lights, the table and the big empty glass jar in front. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s04_szem",
+   "refs": [
+    "out/s04_12.png"
+   ],
+   "prompt": "The girl's eyes are open: big round black shiny eyes looking at the jar, mouth closed in surprise. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s05_ures",
+   "refs": [
+    "out/s05_1.png"
+   ],
+   "prompt": "Remove the girl, the woman, the cake and the jar completely from the picture. Show only the empty beach with sand, the sea and the big sun. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s05_szem",
+   "refs": [
+    "out/s05_1.png"
+   ],
+   "prompt": "The girl and the woman close their eyes happily, laughing. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s07_ures",
+   "refs": [
+    "out/s07b_7.png"
+   ],
+   "prompt": "Remove the man completely from the picture. Show only the dark hall with tall windows, the empty chairs and the empty table with the candle. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s07_szem",
+   "refs": [
+    "out/s07b_7.png"
+   ],
+   "prompt": "The man's eyes are open, sad black eyes looking straight at the viewer, mouth closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s08_ures",
+   "refs": [
+    "out/s08b_1.png"
+   ],
+   "prompt": "Remove the running man completely from the picture. Show only the empty snowy street at night with warm glowing windows. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s08_szaj",
+   "refs": [
+    "out/s08b_1.png"
+   ],
+   "prompt": "The man's mouth is closed with clenched teeth, his eyes are closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s09_ures",
+   "refs": [
+    "out/s09_1.png"
+   ],
+   "prompt": "Remove the man completely from the picture. Show only the open door with the snowy night outside and the dark wooden counter with the gold coins. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s09_szem",
+   "refs": [
+    "out/s09_1.png"
+   ],
+   "prompt": "The man's eyes are closed and his mouth is closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s09_szaj",
+   "refs": [
+    "out/s09_1.png"
+   ],
+   "prompt": "The man's mouth is wide open, shouting. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s10_ures",
+   "refs": [
+    "out/s10_2.png"
+   ],
+   "prompt": "Remove the man and the jar in his hand completely from the picture. Show only the blurred wooden shelves full of glowing glass jars. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s10_szaj",
+   "refs": [
+    "out/s10_2.png"
+   ],
+   "prompt": "The man's mouth is open under the moustache, he is speaking. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s12_ures",
+   "refs": [
+    "out/s12_1.png"
+   ],
+   "prompt": "Remove the boy completely from the picture. Show only the dark library with bookshelves and the amber lamp. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s12_szem",
+   "refs": [
+    "out/s12_1.png"
+   ],
+   "prompt": "The boy's eyes are closed and his mouth is closed. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
+  },
+  {
+   "name": "s12_szaj",
+   "refs": [
+    "out/s12_1.png"
+   ],
+   "prompt": "The boy laughs with a big happy open mouth. Keep everything else exactly the same: same camera, same place, same colours, same light, same bold black ink drawing.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref_size": 1024
   }
- ]
+ ],
+ "clips": []
 }
