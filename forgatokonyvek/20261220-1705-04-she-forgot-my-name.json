@@ -1,6 +1,6 @@
 {
  "title": "She forgot my name. Then she hummed.",
- "caption": "Grandma has good days and bad days now. Grandpa found the one thing she never forgot.",
+ "caption": "Grandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was.",
  "hashtags": [
   "grandma",
   "marriage",
@@ -12,12 +12,12 @@
  "format": "film",
  "tema": "ido",
  "otlet": "062ecec567",
- "fejlesztes": "two_beat title (best shape lately); 0o sad props: Grandma in her chair fading (alpha), good days counting DOWN 30 -> 4, lamp goes out; rose palette; 52 words; places refresh 2026-12-22: her good days run out in the hospital room, not in the den",
+ "fejlesztes": "crew dressing 2026-12-24: the hum is planted twice as household noise (door 1962, 'like the fridge') and flips into an invitation; he gets the second chance and takes it, nobody dies; good days counter 30 -> 4; wordless night with the empty visitor chair; 75 words",
  "script": {
   "seed": 84,
   "palette": "rose",
-  "turn": 6,
-  "notes": "Grandma's memory fades; 40 years of overtime cost the evenings; the one thing she kept is the song she hummed. Turn: he hums it, she hums back.",
+  "turn": 8,
+  "notes": "Grandma has memory loss, she is ALIVE at the end. Plants: in 1962 and in 'fridge' her hand is held out while she hums (he does not see it); same hand in 'asking' and 'the_dance'. He always left before the chorus, so he never recognised the song until he stayed. Her chair in the den is empty because she is in the hospital.",
   "shots": [
    {
     "name": "punch",
@@ -25,9 +25,16 @@
      "name": "den",
      "fire": true,
      "rain": 0.5,
-     "empty_chair": true
+     "lamp": 0.42,
+     "empty_chair": {
+      "x": 790
+     }
     },
-    "narration": "One morning, Grandma forgot my name.",
+    "narration": "Grandma forgot my name. On our anniversary.",
+    "mood": "gruff",
+    "sub_gold": [
+     "forgot"
+    ],
     "actors": [
      {
       "id": "gp",
@@ -45,12 +52,12 @@
         "seat": "chair"
        },
        {
-        "t": "v1-1.0",
+        "t": "v1-1.3",
         "do": "gesture",
         "kind": "point",
-        "dur": 1.3,
+        "dur": 1.6,
         "at": [
-         860,
+         790,
          1150
         ]
        }
@@ -64,31 +71,20 @@
         "v1-0.5",
         "sad"
        ]
-      ]
-     },
-     {
-      "id": "gm",
-      "kind": "woman",
-      "h": 440,
-      "look": "woman",
-      "f": -1,
-      "face": [
+      ],
+      "neck_add": [
        [
         0,
-        "worried"
+        0
        ],
        [
-        "v1-0.4",
-        "sad"
+        "v1+0.1",
+        0
+       ],
+       [
+        "v1+0.5",
+        12
        ]
-      ],
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "chair2"
-       }
       ]
      }
     ],
@@ -97,36 +93,63 @@
       [
        0,
        [
-        560,
-        1100
+        370,
+        1165
        ],
-       1.25
+       1.85
+      ],
+      [
+       "v1-1.2",
+       [
+        400,
+        1160
+       ],
+       1.75,
+       "sine_inout"
       ],
       [
        "d",
        [
-        600,
-        1120
+        555,
+        1155
        ],
-       1.45,
+       1.27,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.1",
+      "t": 0,
       "dur": "d-0.2",
-      "box": "SHE FORGOT MY NAME.",
+      "box": "\"WHO ARE YOU?\" SHE ASKED.",
       "gold": [
-       "FORGOT"
+       "\"WHO",
+       "ARE",
+       "YOU?\""
       ]
      }
     ],
-    "sub_gold": [
-     "forgot"
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": 1.08,
+    "vignette": 0.45,
+    "move": "static",
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.15
+     ],
+     [
+      "rain",
+      0.05
+     ]
     ],
-    "mood": "gruff"
+    "voice_at": 0.15,
+    "pause": 0.25
    },
    {
     "name": "question",
@@ -134,9 +157,14 @@
      "name": "den",
      "fire": true,
      "rain": 0.5,
+     "lamp": 0.42,
      "empty_chair": true
     },
-    "narration": "What's left, when the names are gone?",
+    "narration": "So what do you think she still remembered?",
+    "mood": "tender",
+    "sub_gold": [
+     "still"
+    ],
     "actors": [
      {
       "id": "gp",
@@ -160,7 +188,7 @@
         "dur": 1.5
        }
       ],
-      "face": "sad"
+      "face": "cool"
      },
      {
       "id": "kid",
@@ -184,7 +212,7 @@
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor_phone",
         "seat": [
@@ -192,6 +220,20 @@
          1382
         ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v0+0.5",
+        0
+       ],
+       [
+        "v0+0.9",
+        -34
+       ]
       ]
      }
     ],
@@ -200,54 +242,274 @@
       [
        0,
        [
-        380,
-        1130
+        335,
+        1185
        ],
-       1.7
+       2.35
       ],
       [
        "d",
        [
-        420,
-        1140
+        330,
+        1185
        ],
-       1.85
+       2.6,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHAT'S LEFT?",
+      "dur": "d-0.3",
+      "box": "WHAT WAS LEFT?",
       "gold": [
-       "LEFT?"
+       "LEFT"
       ]
      }
     ],
-    "sub_gold": [
-     "left,"
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": 1.08,
+    "vignette": 0.5,
+    "move": "static",
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.15
+     ],
+     [
+      "rain",
+      0.05
+     ]
     ],
-    "mood": "sad"
+    "pause": 0.25
    },
    {
-    "name": "1962",
+    "name": "door_1962",
     "set": {
      "name": "apartment",
-     "rain": 0.4,
-     "book_glow": 0.4,
+     "year": "1962",
+     "rain": 0.1,
+     "book": false,
+     "empty_chair": true,
      "door": [
       [
-       0,
+       "v1-1.7",
        0
       ],
       [
-       1.4,
+       "v1-0.9",
        1
       ]
      ]
     },
-    "narration": "Nineteen sixty-two. She hummed. I left for work. Always late.",
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Sixty-two. Every morning, she hummed. I left before the chorus.",
+    "sub_gold": [
+     "hummed",
+     "chorus"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 420,
+      "f": -1,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 3,
+         "neck": 16
+        }
+       },
+       {
+        "t": "v1-1.75",
+        "do": "brisk",
+        "to": 20,
+        "speed": 215
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false
+     },
+     {
+      "id": "gmy",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 690,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-2.6",
+        "hopeful"
+       ],
+       [
+        "v1-0.3",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 3,
+         "neck": 6,
+         "r_sh": 12,
+         "r_el": 20,
+         "l_sh": 4,
+         "l_el": 16
+        }
+       },
+       {
+        "t": "v1-2.6",
+        "do": "idle",
+        "blend": 0.55,
+        "pose": {
+         "lean": 5,
+         "neck": 0,
+         "r_sh": 80,
+         "r_el": 6,
+         "l_sh": 6,
+         "l_el": 18
+        }
+       },
+       {
+        "t": "v1-0.15",
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "lean": 3,
+         "neck": 20,
+         "r_sh": 30,
+         "r_el": 14,
+         "l_sh": 4,
+         "l_el": 16
+        }
+       }
+      ],
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1140
+       ],
+       1.45
+      ],
+      [
+       2.6,
+       [
+        480,
+        1140
+       ],
+       1.45,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        580,
+        1130
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.4,
+      "dur": 1.9,
+      "say": "Hmm hm hmmm...",
+      "at": "gmy"
+     }
+    ],
+    "move": "static",
+    "bloom": 0.5,
+    "flare": 0.3,
+    "rays": 0.5,
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.45
+     ],
+     "rim": [
+      1,
+      0.86,
+      0.62
+     ],
+     "rim_a": 0.85,
+     "shadow_a": 0.42,
+     "shadow_off": 55,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.9,
+      0.7
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "birds",
+      0.2
+     ],
+     [
+      "hum",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      "v1-1.7",
+      "door",
+      1.6
+     ]
+    ],
+    "mood": "tender",
+    "pause": 0.25
+   },
+   {
+    "name": "fridge",
+    "set": {
+     "name": "home",
+     "time": "dusk",
+     "season": "autumn",
+     "tv": true,
+     "lamp": true,
+     "toys": false
+    },
+    "narration": "Forty years. To me, she hummed like the fridge.",
+    "mood": "wry",
+    "sub_gold": [
+     "fridge"
+    ],
     "actors": [
      {
       "id": "young",
@@ -255,113 +517,100 @@
       "h": 480,
       "look": "young_grandpa",
       "x": 400,
-      "f": -1,
-      "face": "focused",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.2",
+        "bored"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
-        "do": "brisk",
-        "to": 120,
-        "speed": 130
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.3,
+        "pose": {
+         "lean": 10.0,
+         "neck": 20.0,
+         "l_sh": 15.6,
+         "r_sh": 23.9,
+         "l_el": 121.3,
+         "r_el": 115.0
+        }
+       },
+       {
+        "t": "v1-1.2",
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.45,
+        "pose": {
+         "lean": 2.0,
+         "neck": 10.0,
+         "l_sh": 45.2,
+         "r_sh": 51.4,
+         "l_el": 107.1,
+         "r_el": 97.5
+        }
        }
       ],
       "props": {
-       "r": "briefcase"
-      }
+       "r": "book"
+      },
+      "auto_feel": false
      },
      {
       "id": "gmy",
       "kind": "woman",
       "h": 460,
       "look": "woman",
-      "x": 700,
+      "x": 725,
       "f": -1,
       "face": [
        [
         0,
-        "smile"
+        "hopeful"
        ],
        [
-        1.6,
+        "v1-0.6",
         "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        450,
-        1140
-       ],
-       1.35
-      ],
-      [
-       "d",
-       [
-        380,
-        1150
-       ],
-       1.6
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.15,
-      "dur": 1.6,
-      "big": "1962",
-      "sub": "SHE WAS 22",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "hummed."
-    ],
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    }
-   },
-   {
-    "name": "overtime",
-    "set": {
-     "name": "office",
-     "lamps": [
-      0,
-      0,
-      1
-     ],
-     "rain": 0.8,
-     "screen": "green"
-    },
-    "narration": "Forty years of overtime. She waited up.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 1960,
-      "f": 1,
-      "face": "tired",
-      "do": [
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 5,
+         "neck": 0,
+         "r_sh": 80,
+         "r_el": 6,
+         "l_sh": 6,
+         "l_el": 18
+        }
+       },
        {
-        "t": 0,
-        "do": "sit",
-        "style": "write",
-        "seat": "desk3"
+        "t": "v1-0.6",
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "lean": 6,
+         "neck": 22,
+         "r_sh": 12,
+         "r_el": 20,
+         "l_sh": 4,
+         "l_el": 16
+        }
        }
-      ]
+      ],
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -369,57 +618,105 @@
       [
        0,
        [
-        1960,
+        600,
         1140
        ],
-       1.6
+       1.45
       ],
       [
        "d",
        [
-        1930,
+        610,
         1130
        ],
-       1.9
+       1.68,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.2,
-      "dur": "d-0.2",
+      "t": 0.1,
+      "dur": "d-0.1",
       "year": [
        1962,
        2002
       ],
-      "y": 520,
+      "y": 360,
       "size": 86
+     },
+     {
+      "t": 0.2,
+      "dur": 1.7,
+      "say": "Hmm hm hmmm...",
+      "at": "gmy"
      }
     ],
-    "sub_gold": [
-     "waited"
+    "move": {
+     "name": "arc_left",
+     "amt": 60
+    },
+    "lux": {
+     "dir": [
+      0.8,
+      -0.6
+     ],
+     "rim": [
+      1,
+      0.62,
+      0.5
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.42,
+     "shadow_off": 48,
+     "air": 0.04,
+     "air_col": [
+      1,
+      0.75,
+      0.7
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "hum",
+      0.25
+     ]
     ],
-    "mood": "cold"
+    "pause": 0.25
    },
    {
-    "name": "good days",
+    "name": "good_days",
     "set": {
      "name": "hospital",
      "time": "dusk"
     },
-    "narration": "Now her good days come fewer every month.",
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "First she lost the years. Then the kids. Then me.",
+    "mood": "sad",
+    "sub_gold": [
+     "Then",
+     "me"
+    ],
     "actors": [
      {
-      "id": "gmo",
+      "id": "gm",
       "kind": "woman",
       "h": 460,
       "look": "woman",
-      "x": 960,
+      "x": 900,
       "f": 1,
       "face": [
        [
         0,
         "smile"
+       ],
+       [
+        "v0+1.4",
+        "worried"
        ],
        [
         "v1-0.6",
@@ -428,11 +725,53 @@
       ],
       "do": [
        {
-        "do": "lie",
-        "style": "none",
-        "at": "bed"
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.5,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 26,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 20,
+         "r_el": 60
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.6,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 14,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 12,
+         "r_el": 36
+        }
        }
-      ]
+      ],
+      "posture": "sit",
+      "y": 1196,
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -440,18 +779,18 @@
       [
        0,
        [
-        800,
-        1150
+        820,
+        1160
        ],
-       1.3
+       1.4
       ],
       [
        "d",
        [
-        860,
-        1150
+        755,
+        1180
        ],
-       1.55,
+       2.05,
        "sine_inout"
       ]
      ]
@@ -464,42 +803,169 @@
        30,
        4
       ],
-      "suffix": " GOOD DAYS LEFT",
-      "y": 520
+      "suffix": " GOOD DAYS A MONTH",
+      "y": 520,
+      "size": 74
+     },
+     {
+      "t": 0.1,
+      "dur": 1.6,
+      "box": "MY WIFE. TODAY.",
+      "gold": [
+       "TODAY"
+      ]
      }
     ],
-    "sub_gold": [
-     "fewer"
+    "move": "static",
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      "d",
+      0.82
+     ]
     ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.5
+    "flare": 0.4,
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.7,
+      0.8
+     ],
+     "rim_a": 0.75,
+     "shadow_a": 0.4,
+     "shadow_off": 46,
+     "air": 0.03,
+     "air_col": [
+      0.8,
+      0.85,
+      1
+     ]
     },
-    "mood": "sad"
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.2
+     ]
+    ],
+    "pause": 0.15
    },
    {
-    "name": "empty",
+    "name": "empty_chair",
     "set": {
      "name": "hospital",
-     "time": "night"
+     "time": "night",
+     "monitor": false,
+     "flowers": false
     },
     "narration": "",
+    "dur": 2.5,
+    "keep": true,
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
     "actors": [
      {
-      "id": "gmo",
+      "id": "gm",
       "kind": "woman",
       "h": 460,
       "look": "woman",
-      "x": 960,
+      "x": 900,
       "f": 1,
-      "face": "tired",
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.5,
+        "hopeful"
+       ],
+       [
+        1.95,
+        "sad"
+       ]
+      ],
       "do": [
        {
-        "do": "lie",
-        "style": "none",
-        "at": "bed"
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.5,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 14,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 12,
+         "r_el": 36
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.6,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 20,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 104,
+         "r_el": 6
+        }
+       },
+       {
+        "t": 2.6,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.55,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 14,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 12,
+         "r_el": 36
+        }
        }
-      ]
+      ],
+      "posture": "sit",
+      "y": 1196,
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -507,67 +973,519 @@
       [
        0,
        [
-        860,
-        1140
+        725,
+        1180
        ],
-       1.6
+       2.2
+      ],
+      [
+       0.6,
+       [
+        725,
+        1180
+       ],
+       2.2,
+       "sine_inout"
       ],
       [
        "d",
        [
-        720,
-        1150
+        600,
+        1160
        ],
-       1.2,
+       1.4,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": 2.0,
-      "box": "SOME DAYS SHE'S GONE.",
-      "gold": [
-       "GONE."
-      ]
+      "t": 0.15,
+      "dur": 0.9,
+      "say": "Hmm hm hmmm...",
+      "at": "gm"
      }
     ],
-    "dur": 2.6,
-    "keep": true,
-    "sfx": [
+    "move": "static",
+    "exposure": 0.82,
+    "vignette": 0.75,
+    "flare": 0.2,
+    "bloom": 0.6,
+    "lux": {
+     "dir": [
+      -0.95,
+      -0.3
+     ],
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.5,
+     "shadow_off": 75,
+     "air": 0.02,
+     "air_col": [
+      0.7,
+      0.8,
+      1
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
      [
-      0.3,
-      "heart",
-      0.3
+      "clock",
+      0.25
      ]
     ]
    },
    {
-    "name": "turn",
+    "name": "i_stayed",
     "set": {
-     "name": "den",
-     "fire": true,
-     "rain": 0.5,
-     "empty_chair": true,
-     "lamp_on": 0.3
+     "name": "hospital",
+     "time": "night",
+     "monitor": false,
+     "lamp": [
+      [
+       0,
+       0.15
+      ],
+      [
+       "v1-1.2",
+       0.3
+      ],
+      [
+       "v1-0.2",
+       1
+      ]
+     ]
     },
-    "narration": "Yesterday I hummed her song. She hummed it back.",
+    "narration": "Last night, I finally stayed. Our wedding song.",
+    "mood": "tender",
+    "sub_gold": [
+     "wedding",
+     "song"
+    ],
+    "pause": 0.35,
     "actors": [
      {
       "id": "gp",
       "kind": "old",
-      "h": 540,
+      "h": 520,
       "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
-      },
+      "props": {},
       "do": [
        {
         "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         470,
+         1262
+        ],
+        "blend": 0.45,
+        "pose": {
+         "rot": 0.0,
+         "lean": 4.0,
+         "neck": 18.0,
+         "l_hip": 85.8,
+         "r_hip": 84.1,
+         "l_knee": 82.8,
+         "r_knee": 69.5,
+         "l_ankle": 3.0,
+         "r_ankle": 14.6,
+         "l_sh": -6.3,
+         "r_sh": -1.6,
+         "l_el": 105.2,
+         "r_el": 89.2
+        }
+       },
+       {
+        "t": "v1-1.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         470,
+         1262
+        ],
+        "blend": 0.4,
+        "pose": {
+         "rot": 0.0,
+         "lean": 8.0,
+         "neck": 2.0,
+         "l_hip": 85.8,
+         "r_hip": 84.1,
+         "l_knee": 82.8,
+         "r_knee": 69.5,
+         "l_ankle": 3.0,
+         "r_ankle": 14.6,
+         "l_sh": -8.3,
+         "r_sh": -1.0,
+         "l_el": 110.3,
+         "r_el": 95.6
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         470,
+         1262
+        ],
+        "blend": 0.6,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 6.0,
+         "l_hip": 85.8,
+         "r_hip": 84.1,
+         "l_knee": 82.8,
+         "r_knee": 69.5,
+         "l_ankle": 3.0,
+         "r_ankle": 14.6,
+         "l_sh": -9.4,
+         "r_sh": -21.9,
+         "l_el": 112.8,
+         "r_el": 170.6
+        }
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.1",
+        "surprised"
+       ],
+       [
+        "v1-0.2",
+        "cry"
+       ]
+      ],
+      "posture": "sit",
+      "y": 1262
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 900,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.5,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 14,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 12,
+         "r_el": 36
+        }
+       },
+       {
+        "t": "v1-1.75",
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.6,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 20,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 104,
+         "r_el": 6
+        }
+       }
+      ],
+      "posture": "sit",
+      "y": 1196,
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        570,
+        1140
+       ],
+       1.55
+      ],
+      [
+       "v1-1.0",
+       [
+        560,
+        1135
+       ],
+       1.7,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        590,
+        1125
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.5",
+      "dur": 2.0,
+      "box": "I KNEW THAT CHORUS.",
+      "gold": [
+       "CHORUS"
+      ],
+      "y": 330
+     }
+    ],
+    "move": "static",
+    "exposure": [
+     [
+      0,
+      0.7
+     ],
+     [
+      2,
+      0.95
+     ]
+    ],
+    "bloom": 0.6,
+    "flare": 0.3,
+    "rays": 0.3,
+    "lux": {
+     "dir": [
+      0.55,
+      -0.83
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.42,
+     "shadow_off": 46,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.82,
+      0.6
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "crickets",
+      0.25
+     ]
+    ],
+    "trans": {
+     "type": "cut"
+    }
+   },
+   {
+    "name": "asking",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "monitor": false,
+     "lamp": 1
+    },
+    "narration": "She wasn't humming. She was asking me to dance.",
+    "mood": "sad",
+    "sub_gold": [
+     "asking",
+     "dance"
+    ],
+    "pause": 0.7,
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 790,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         790,
+         1184
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0.0,
+         "lean": 8.0,
+         "neck": 0.0,
+         "l_hip": 75.1,
+         "r_hip": 79.1,
+         "l_knee": 83.2,
+         "r_knee": 80.2,
+         "l_ankle": -8.1,
+         "r_ankle": -1.1,
+         "l_sh": -14.3,
+         "r_sh": 61.2,
+         "l_el": 88.6,
+         "r_el": 42.8
+        }
+       },
+       {
+        "t": "v1+0.05",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         790,
+         1184
+        ],
+        "blend": 0.5,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 2.0,
+         "l_hip": 75.1,
+         "r_hip": 79.1,
+         "l_knee": 83.2,
+         "r_knee": 80.2,
+         "l_ankle": -8.1,
+         "r_ankle": -1.1,
+         "l_sh": -15.2,
+         "r_sh": 63.0,
+         "l_el": 90.6,
+         "r_el": 40.5
+        }
+       }
+      ],
+      "y": 1184,
+      "posture": "sit",
+      "auto_feel": false,
+      "z": 1
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_bare",
+      "props": {},
+      "do": [
+       {
+        "t": -4,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         470,
+         1262
+        ],
+        "blend": 0.45,
+        "pose": {
+         "rot": 0.0,
+         "lean": 0.0,
+         "neck": 12.0,
+         "l_hip": 85.8,
+         "r_hip": 84.1,
+         "l_knee": 82.8,
+         "r_knee": 69.5,
+         "l_ankle": 3.0,
+         "r_ankle": 14.6,
+         "l_sh": -4.5,
+         "r_sh": -0.0,
+         "l_el": 99.9,
+         "r_el": 86.5
+        }
+       },
+       {
+        "t": "v1-1.6",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         470,
+         1262
+        ],
+        "blend": 0.4,
+        "pose": {
+         "rot": 0.0,
+         "lean": 5.0,
+         "neck": 2.0,
+         "l_hip": 85.8,
+         "r_hip": 84.1,
+         "l_knee": 82.8,
+         "r_knee": 69.5,
+         "l_ankle": 3.0,
+         "r_ankle": 14.6,
+         "l_sh": -6.8,
+         "r_sh": -2.3,
+         "l_el": 106.5,
+         "r_el": 95.1
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         470,
+         1262
+        ],
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 6.0,
+         "neck": 0.0,
+         "l_hip": 85.8,
+         "r_hip": 84.1,
+         "l_knee": 82.8,
+         "r_knee": 69.5,
+         "l_ankle": 3.0,
+         "r_ankle": 14.6,
+         "l_sh": -7.3,
+         "r_sh": 66.5,
+         "l_el": 107.7,
+         "r_el": 75.8
+        }
        }
       ],
       "face": [
@@ -576,35 +1494,16 @@
         "sad"
        ],
        [
-        1.4,
-        "smile"
-       ]
-      ]
-     },
-     {
-      "id": "gm",
-      "kind": "woman",
-      "h": 440,
-      "look": "woman",
-      "f": -1,
-      "face": [
-       [
-        0,
-        "neutral"
+        "v1-1.6",
+        "surprised"
        ],
        [
-        1.2,
-        "smile"
+        "v1-0.3",
+        "cry"
        ]
       ],
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "chair2"
-       }
-      ]
+      "posture": "sit",
+      "y": 1262
      }
     ],
     "camera": {
@@ -612,65 +1511,567 @@
       [
        0,
        [
-        560,
-        1100
+        620,
+        1125
        ],
-       1.25
+       1.75
+      ],
+      [
+       "v1-1.4",
+       [
+        620,
+        1125
+       ],
+       1.75,
+       "sine_inout"
       ],
       [
        "d",
        [
-        600,
-        1120
+        632,
+        1115
        ],
-       1.45,
+       1.9,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       0.2,
-       0.08
       ]
      ]
     },
+    "move": "static",
+    "bloom": 0.6,
+    "flare": 0.3,
+    "rays": 0.35,
+    "exposure": 0.93,
+    "vignette": 0.7,
+    "lux": {
+     "dir": [
+      -0.4,
+      -0.9
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.38,
+     "shadow_off": 40,
+     "air": 0.06,
+     "air_col": [
+      1,
+      0.82,
+      0.6
+     ]
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "hum",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.12",
+      "heart",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "the_dance",
+    "turn": true,
+    "turn_at": 0.5,
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "monitor": false,
+     "lamp": 0.85
+    },
+    "narration": "She doesn't know my name. She knows the steps.",
+    "mood": "tender",
+    "sub_gold": [
+     "knows",
+     "steps"
+    ],
+    "keep": true,
+    "dur": 4.2,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 530,
+      "look": "grandpa_free",
+      "x": 586,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        0.9,
+        "smile"
+       ],
+       [
+        2.6,
+        {
+         "brow": 0.2,
+         "tilt": -0.2,
+         "smile": 0.75,
+         "open": 0,
+         "eye": 0.12
+        }
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "rot": 0.0,
+         "lean": 8.0,
+         "neck": 10.0,
+         "l_hip": -3.0,
+         "r_hip": 4.0,
+         "l_knee": 4.0,
+         "r_knee": 3.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 6.6,
+         "r_sh": -19.9,
+         "l_el": 0.4,
+         "r_el": 115.7
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "idle",
+        "blend": 0.6,
+        "pose": {
+         "rot": 0.0,
+         "lean": 7.0,
+         "neck": 8.0,
+         "l_hip": -10.0,
+         "r_hip": 14.0,
+         "l_knee": 6.0,
+         "r_knee": 8.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 15.7,
+         "r_sh": 56.4,
+         "l_el": 108.0,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 1.35,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 2.0,
+         "neck": 3.0,
+         "l_hip": 8.0,
+         "r_hip": -4.0,
+         "l_knee": 6.0,
+         "r_knee": 4.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 21.3,
+         "r_sh": 52.7,
+         "l_el": 103.9,
+         "r_el": 0.3
+        }
+       },
+       {
+        "t": 2.1,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 7.0,
+         "neck": 8.0,
+         "l_hip": -10.0,
+         "r_hip": 14.0,
+         "l_knee": 6.0,
+         "r_knee": 8.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 15.7,
+         "r_sh": 56.4,
+         "l_el": 108.0,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 2.85,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 2.0,
+         "neck": 3.0,
+         "l_hip": 8.0,
+         "r_hip": -4.0,
+         "l_knee": 6.0,
+         "r_knee": 4.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 21.3,
+         "r_sh": 52.7,
+         "l_el": 103.9,
+         "r_el": 0.3
+        }
+       },
+       {
+        "t": 3.6,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 7.0,
+         "neck": 8.0,
+         "l_hip": -10.0,
+         "r_hip": 14.0,
+         "l_knee": 6.0,
+         "r_knee": 8.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 15.7,
+         "r_sh": 56.4,
+         "l_el": 108.0,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 4.35,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 2.0,
+         "neck": 3.0,
+         "l_hip": 8.0,
+         "r_hip": -4.0,
+         "l_knee": 6.0,
+         "r_knee": 4.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 21.3,
+         "r_sh": 52.7,
+         "l_el": 103.9,
+         "r_el": 0.3
+        }
+       }
+      ],
+      "style": {
+       "shades": false
+      }
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "x": 782,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.9,
+        "smile"
+       ],
+       [
+        2.2,
+        {
+         "brow": 0.2,
+         "tilt": -0.2,
+         "smile": 0.75,
+         "open": 0,
+         "eye": 0.12
+        }
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "rot": 0.0,
+         "lean": 5.0,
+         "neck": 0.0,
+         "l_hip": -3.0,
+         "r_hip": 4.0,
+         "l_knee": 4.0,
+         "r_knee": 3.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": -6.0,
+         "r_sh": 56.8,
+         "l_el": 14.0,
+         "r_el": 49.2
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "idle",
+        "blend": 0.6,
+        "pose": {
+         "rot": 0.0,
+         "lean": 0.0,
+         "neck": -6.0,
+         "l_hip": -14.0,
+         "r_hip": 6.0,
+         "l_knee": 8.0,
+         "r_knee": 5.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 62.6,
+         "r_sh": 33.0,
+         "l_el": 56.7,
+         "r_el": 103.6
+        }
+       },
+       {
+        "t": 1.35,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 6.0,
+         "neck": 0.0,
+         "l_hip": 6.0,
+         "r_hip": -6.0,
+         "l_knee": 8.0,
+         "r_knee": 5.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 60.9,
+         "r_sh": 44.5,
+         "l_el": 73.6,
+         "r_el": 115.4
+        }
+       },
+       {
+        "t": 2.1,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 0.0,
+         "neck": -6.0,
+         "l_hip": -14.0,
+         "r_hip": 6.0,
+         "l_knee": 8.0,
+         "r_knee": 5.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 62.6,
+         "r_sh": 33.0,
+         "l_el": 56.7,
+         "r_el": 103.6
+        }
+       },
+       {
+        "t": 2.85,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 6.0,
+         "neck": 0.0,
+         "l_hip": 6.0,
+         "r_hip": -6.0,
+         "l_knee": 8.0,
+         "r_knee": 5.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 60.9,
+         "r_sh": 44.5,
+         "l_el": 73.6,
+         "r_el": 115.4
+        }
+       },
+       {
+        "t": 3.6,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 0.0,
+         "neck": -6.0,
+         "l_hip": -14.0,
+         "r_hip": 6.0,
+         "l_knee": 8.0,
+         "r_knee": 5.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 62.6,
+         "r_sh": 33.0,
+         "l_el": 56.7,
+         "r_el": 103.6
+        }
+       },
+       {
+        "t": 4.35,
+        "do": "idle",
+        "blend": 0.7,
+        "pose": {
+         "rot": 0.0,
+         "lean": 6.0,
+         "neck": 0.0,
+         "l_hip": 6.0,
+         "r_hip": -6.0,
+         "l_knee": 8.0,
+         "r_knee": 5.0,
+         "l_ankle": 0.0,
+         "r_ankle": 0.0,
+         "l_sh": 60.9,
+         "r_sh": 44.5,
+         "l_el": 73.6,
+         "r_el": 115.4
+        }
+       }
+      ],
+      "auto_feel": false,
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1030
+       ],
+       2.05
+      ],
+      [
+       0.8,
+       [
+        690,
+        1030
+       ],
+       2.05,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        680,
+        1070
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "vfx": [],
+    "auto_vfx": false,
+    "exposure": [
+     [
+      0,
+      0.88
+     ],
+     [
+      1.2,
+      0.98
+     ]
+    ],
+    "bloom": 0.6,
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SHE HUMMED IT BACK.",
+      "t": 2.0,
+      "dur": "d-2.0",
+      "box": "40 YEARS LATE.",
       "gold": [
-       "BACK."
+       "40"
       ]
      }
     ],
-    "sub_gold": [
-     "back."
-    ],
-    "turn": true,
-    "turn_at": 0.2,
-    "dur": 3,
-    "sfx": [
+    "move": {
+     "name": "arc_right",
+     "amt": 70
+    },
+    "flare": 0.3,
+    "rays": 0.35,
+    "vignette": 0.75,
+    "grade": "warm",
+    "lux": {
+     "dir": [
+      -0.45,
+      -0.9
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.34,
+     "shadow_off": 34,
+     "air": 0.08,
+     "air_col": [
+      1,
+      0.82,
+      0.6
+     ]
+    },
+    "beats": false,
+    "beds": [
      [
-      0.22,
-      "riser",
-      0.4
+      "birds",
+      0.14
      ]
     ],
-    "mood": "tender",
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    }
+    "sfx": [
+     [
+      "v1+0.1",
+      "step_soft",
+      1.4
+     ],
+     [
+      "v1+0.5",
+      "step_soft",
+      0.9
+     ],
+     [
+      "v1+0.9",
+      "step_soft",
+      0.9
+     ]
+    ]
    },
    {
     "name": "kicker",
     "set": {
      "name": "den",
      "fire": true,
-     "rain": 0.5
+     "rain": 0,
+     "lamp": 0.5,
+     "empty_chair": {
+      "x": 790,
+      "shawl": false,
+      "glasses": false
+     }
     },
-    "narration": "Learn her song. Today.",
+    "trans": {
+     "type": "fade",
+     "dur": 0.8
+    },
+    "narration": "Stay for the chorus, kid.",
+    "mood": "tender",
+    "sub_gold": [
+     "chorus"
+    ],
+    "tail": 0.8,
     "actors": [
      {
       "id": "gp",
@@ -688,10 +2089,10 @@
         "seat": "chair"
        },
        {
-        "t": "v1-1.2",
+        "t": "v0+0.05",
         "do": "gesture",
         "kind": "point",
-        "dur": 1.4,
+        "dur": 1.3,
         "at": [
          700,
          1200
@@ -704,8 +2105,22 @@
         "cool"
        ],
        [
-        "v1-0.5",
-        "smirk"
+        "v1-0.3",
+        "smile"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1+0.1",
+        0
+       ],
+       [
+        "v1+0.6",
+        10
        ]
       ]
      },
@@ -723,13 +2138,13 @@
         "worried"
        ],
        [
-        "v1-0.4",
+        "v1-0.3",
         "smile"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor",
         "seat": [
@@ -737,6 +2152,24 @@
          1382
         ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1+0.05",
+        0
+       ],
+       [
+        "v1+0.4",
+        10
+       ],
+       [
+        "v1+0.7",
+        0
+       ]
       ]
      }
     ],
@@ -745,39 +2178,137 @@
       [
        0,
        [
-        380,
-        1130
+        505,
+        1155
        ],
-       1.7
+       1.48
       ],
       [
        "d",
        [
-        420,
-        1140
+        465,
+        1165
        ],
-       1.85
+       1.64,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "LEARN HER SONG.",
+      "t": "v0+0.7",
+      "dur": 4.0,
+      "box": "SHE REMEMBERED THE SONG.",
       "gold": [
-       "SONG."
+       "REMEMBERED"
       ]
      }
     ],
-    "sub_gold": [
-     "Today."
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": 1.08,
+    "vignette": 0.45,
+    "move": {
+     "name": "arc_left",
+     "amt": 40
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.12
+     ],
+     [
+      "rain",
+      0.05
+     ]
     ],
-    "tail": 1,
-    "mood": "cold"
+    "voice_at": 0.45
    }
   ],
   "format": "film",
-  "title": "She forgot my name. Then she hummed."
+  "title": "She forgot my name. Then she hummed.",
+  "cough": false,
+  "turn_sfx": false,
+  "auto_vfx": false
+ },
+ "motor": "last_chance",
+ "targy": "her song",
+ "mondanivalo": "For forty years she asked me to dance, every single morning, and I left before the chorus.",
+ "csavar": "The humming he tuned out for forty years was the start of their wedding song: every morning at the door she was asking him to dance.",
+ "csavar_shot": 7,
+ "stab": {
+  "iro": {
+   "note": "A dúdolás kétszer hétköznapi zajként hangzik el, és csak a kórházban derül ki, hogy a feleség minden reggel táncolni hívta.",
+   "shots": [
+    "door_1962",
+    "fridge",
+    "i_stayed",
+    "asking",
+    "the_dance"
+   ]
+  },
+  "otletes": {
+   "note": "Három új címet is kipróbáltunk, de a kétütemű eredeti maradt; az első másodperc erősebb lett: épp az évfordulójukon felejti el a nevét.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  },
+  "latvany": {
+   "note": "A nagymama hiányát egy szék meséli el: otthon az ő bársonyfotele áll üresen a kendőjével, a kórházban a látogatószék, virág nélkül, kék éjszakában, és a fali lámpa csak akkor gyullad fel, amikor a papa végre ott marad és megismeri a dalt.",
+   "shots": [
+    "door_1962",
+    "empty_chair",
+    "i_stayed",
+    "kicker"
+   ]
+  },
+  "operator": {
+   "note": "Hideg kórházi kékben a párnától húzok ki az üres székig, ez a mélypont; amikor végre ott marad, felgyullad az éjjelilámpa, és a tánc már végig meleg fényben áll.",
+   "shots": [
+    "punch",
+    "empty_chair",
+    "asking",
+    "the_dance"
+   ]
+  },
+  "animacio": {
+   "note": "Nagymama ugyanazzal a kinyújtott, nyitott kézzel áll az ajtóban, a kanapénál és az üres széknél is, Nagypapa csak a kórházban néz rá először, a táncnál pedig végre megfogja.",
+   "shots": [
+    "door_1962",
+    "empty_chair",
+    "asking",
+    "the_dance"
+   ]
+  },
+  "hang": {
+   "note": "A hűtő búgása és a kórházi éjszaka zúgása ugyanaz a hang, így halljuk, mit hallott a papa negyven évig a dal helyett; a tánc alatt visszatérnek az 1962-es reggel madarai és három puha lépés.",
+   "shots": [
+    "door_1962",
+    "fridge",
+    "asking",
+    "the_dance"
+   ]
+  },
+  "vago": {
+   "note": "Az üres székről kemény vágással jutunk ahhoz az éjszakához, amikor már ül benne valaki; a kinyújtott kéz képén nincs felirat, a 'negyven év késés' csak a táncnál jelenik meg.",
+   "shots": [
+    "empty_chair",
+    "i_stayed",
+    "asking",
+    "the_dance"
+   ]
+  },
+  "kritikus": {
+   "note": "A „4 GOOD DAYS LEFT” felirat halált ígért, pedig a nagymama él: most havi jó napokat számol, és a dúdolás buboréka nem takarja a kinyújtott kezét.",
+   "shots": [
+    "good_days",
+    "empty_chair",
+    "i_stayed"
+   ]
+  }
  }
 }
