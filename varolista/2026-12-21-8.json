@@ -705,110 +705,110 @@
   ],
   "opener": false
  },
- "duration": 26.9,
+ "duration": 31.7,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 3.1,
+   "dur": 3.88,
    "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.1
+   "end": 3.88
   },
   {
    "type": "film",
    "name": "same start",
    "set": "den",
-   "dur": 3.1,
+   "dur": 3.65,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.1,
-   "end": 6.2
+   "start": 3.88,
+   "end": 7.53
   },
   {
    "type": "film",
    "name": "frankie's cars",
    "set": "street",
-   "dur": 5.22,
+   "dur": 5.94,
    "words": 11,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.2,
-   "end": 11.42
+   "start": 7.53,
+   "end": 13.47
   },
   {
    "type": "film",
    "name": "my diner",
    "set": "diner",
-   "dur": 4.56,
+   "dur": 5.57,
    "words": 11,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 11.42,
-   "end": 15.98
+   "start": 13.47,
+   "end": 19.04
   },
   {
    "type": "film",
    "name": "the climb",
    "set": "stairs",
-   "dur": 3.4,
+   "dur": 3.62,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.98,
-   "end": 19.38
+   "start": 19.04,
+   "end": 22.66
   },
   {
    "type": "film",
    "name": "the turn",
    "set": "rooftop",
-   "dur": 2.44,
+   "dur": 3.23,
    "words": 7,
    "hook": false,
    "turn": true,
    "i": 5,
-   "start": 19.38,
-   "end": 21.82
+   "start": 22.66,
+   "end": 25.89
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 5.12,
+   "dur": 5.78,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 21.82,
-   "end": 26.94
+   "start": 25.89,
+   "end": 31.67
   }
  ],
- "turn_time": 19.38,
- "drop_at": 19.38,
+ "turn_time": 22.66,
+ "drop_at": 22.66,
  "key": "2026-12-21-8",
- "version": 5,
- "status": "rerender",
+ "version": 6,
+ "status": "approved",
  "created": "2026-12-21T04:03:23",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v5.mp4",
- "video_sha": "72d79b0861d902ceb04735d93c047104a6e7a048",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v6.mp4",
+ "video_sha": "11e599573c3ea31b38d322bc257b9008c2d96981",
  "platform_text": {
   "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
   "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T17:13:36",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "save_sha": "69e6bfad88ec58c094a22859f4b68116671e4f43",
+ "updated": "2026-12-23T19:52:48",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "save_sha": "f0565348066dd63c98d8d37e4028b3a3ec6ddf8a",
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -816,59 +816,54 @@
    "feny": [
     {
      "shot": "punch",
-     "atlag": 50.7,
-     "kontraszt": 173.0
+     "atlag": 50.5,
+     "kontraszt": 172.0
     },
     {
      "shot": "same start",
-     "atlag": 58.4,
-     "kontraszt": 195.0
+     "atlag": 57.0,
+     "kontraszt": 194.0
     },
     {
      "shot": "frankie's cars",
-     "atlag": 71.0,
-     "kontraszt": 195.0
+     "atlag": 66.6,
+     "kontraszt": 98.0
     },
     {
      "shot": "my diner",
-     "atlag": 86.6,
-     "kontraszt": 207.0
+     "atlag": 87.7,
+     "kontraszt": 206.5
     },
     {
      "shot": "the climb",
-     "atlag": 54.7,
-     "kontraszt": 127.0
+     "atlag": 50.5,
+     "kontraszt": 116.0
     },
     {
      "shot": "the turn",
-     "atlag": 178.1,
-     "kontraszt": 168.0
+     "atlag": 168.6,
+     "kontraszt": 187.0
     },
     {
      "shot": "kicker",
-     "atlag": 61.7,
-     "kontraszt": 173.0
+     "atlag": 57.3,
+     "kontraszt": 169.0
     }
    ],
    "mozgas": {
-    "mean_diff": 5.505,
-    "moving_frames": 0.993,
-    "longest_still_s": 0.0,
-    "hard_cuts": 95
+    "mean_diff": 4.88,
+    "moving_frames": 0.987,
+    "longest_still_s": 0.03,
+    "hard_cuts": 97
    },
    "hang": {
-    "lufs": -14.4,
-    "lra": 3.4,
-    "peak": -1.1,
+    "lufs": -14.7,
+    "lra": 4.2,
+    "peak": -1.5,
     "silences": []
    },
-   "hossz": 26.93
+   "hossz": 31.67
   }
  },
- "when": "2026-12-27T12:36:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-27T12:36:00"
- },
- "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben."
+ "when": "2026-12-27T12:36:00"
 }

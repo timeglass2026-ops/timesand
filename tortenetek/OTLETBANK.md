@@ -1,6 +1,6 @@
 # ÖTLETBANK - a profi történetíró nyersanyaga
 
-Frissítve: 2026-12-23 03:52 UTC · 153 ötlet · felhasználatlan: 142
+Frissítve: 2026-12-24 00:32 UTC · 162 ötlet · felhasználatlan: 151
 
 Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-filmmé alakítja (soha nem a valódi embert, a szavait vagy a nevét), és a mag `id`-ját beírja a forgatókönyv `"otlet"` mezőjébe.
 
@@ -12,7 +12,7 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `426b9a0324` **19.1** (szomorú 7.0, látványos 0.0, hír): Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death - Page Six. Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death Page Six
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `cbb34bce01` **18.8** (szomorú 7.0, látványos 0.0, hír): Padmini Kolhapure regrets not learning music from father, says she missed out on playback singing as career option | Bollywood - Hindustan Times. Padmini Kolhapure regrets not learning music from father, says she missed 
+- `cbb34bce01` **19.0** (szomorú 7.0, látványos 0.0, hír): Padmini Kolhapure regrets not learning music from father, says she missed out on playback singing as career option | Bollywood - Hindustan Times. Padmini Kolhapure regrets not learning music from father, says she missed 
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `8a6718c6f6` **18.0** (szomorú 7.0, látványos 0.0, hír): Father says he regrets surviving e-bike fire that killed his family - Daily Mail. Father says he regrets surviving e-bike fire that killed his family Daily Mail
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
@@ -28,7 +28,7 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `8c82c064ca` **15.2** (szomorú 5.0, látványos 0.0, hír): Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up. - PsyPost. Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up. PsyPost
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `ae78069541` **14.5** (szomorú 5.0, látványos 0.0, hír): Nagarjuna reveals regret about missing Naga Chaitanya's childhood: 'I felt I failed in personal life' - WION. Nagarjuna reveals regret about missing Naga Chaitanya's childhood: 'I felt I failed in personal life' WION
+- `6c00b330ea` **13.6** (szomorú 5.0, látványos 0.0, hír): Coronation Street’s Sally Carman Reveals Abi’s Biggest Regret As She Addresses Future With Kevin And Carl - SoaplandTV. Coronation Street’s Sally Carman Reveals Abi’s Biggest Regret As She Addresses Future With Kevin And
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 
 ## PÉNZ - nagyon látványos
@@ -36,13 +36,18 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
 - `b5de499bef` **36.3** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - CWB Chicago. One Chicago gas station, 3 million lottery tickets, $3 million lost CWB Chicago
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `53745cbaf7` **35.0** (szomorú 0.0, látványos 15.0, hír): Ed Slott Calls a Traditional IRA an IOU to the IRS. On a $1 Million Account Taxed at 24%, the Balance Due Is $240,000 - 24/7 Wall St.. Ed Slott Calls a Traditional IRA an IOU to the IRS. On a $1 Million Account Taxed at 
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `58b2b199e7` **39.1** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - NPR Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost NPR Illinois
+  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `501e782f7b` **32.0** (szomorú 0.0, látványos 14.0, hír): A man in Boston won $1 million in the lottery. Then ICE arrested him - CNN. A man in Boston won $1 million in the lottery. Then ICE arrested him CNN
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `6e543c2fad` **39.0** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - Capitol News Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost Capitol News Illinois
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `5d35a352ce` **34.8** (szomorú 0.0, látványos 15.0, hír): Peter Thiel Turned a Roth IRA Worth Less Than $2,000 Into $5 Billion, According to ProPublica. A Retiree Who Converts Beaten-Down Shares Is Using the Same Rule on a Smaller Scale - 24/7 Wall St.. Peter Thiel Turned a Rot
+- `5d35a352ce` **35.1** (szomorú 0.0, látványos 15.0, hír): Peter Thiel Turned a Roth IRA Worth Less Than $2,000 Into $5 Billion, According to ProPublica. A Retiree Who Converts Beaten-Down Shares Is Using the Same Rule on a Smaller Scale - 24/7 Wall St.. Peter Thiel Turned a Rot
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `662f4fff14` **31.2** (szomorú 0.0, látványos 13.0, hír): Ronald Read worked as a janitor and held his coat together with safety pins, then left behind an $8 million fortune. - NewsBreak: Local News & Alerts. Ronald Read worked as a janitor and held his coat together with safet
   - szög: a csendes ember, akiről senki nem hitte - a végén kiderül a szám
@@ -60,12 +65,6 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `77a6645054` **33.1** (szomorú 0.0, látványos 15.0, hír): Missing millionaire has just hours to claim £12million lottery prize - The Independent. Missing millionaire has just hours to claim £12million lottery prize The Independent
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `2efd0d7c5b` **31.1** (szomorú 0.0, látványos 14.0, hír): ICE arrests Massachusetts lottery winner days after $1 million prize claim - KFOX. ICE arrests Massachusetts lottery winner days after $1 million prize claim KFOX
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `e9bda492d2` **31.6** (szomorú 0.0, látványos 14.0, hír): Illinois Lottery player wins $1 million on ticket in Freeport - Freeport Journal-Standard. Illinois Lottery player wins $1 million on ticket in Freeport Freeport Journal-Standard
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 

@@ -1,6 +1,6 @@
 {
  "stock": 23,
- "checked": "2026-12-23T19:24:22",
+ "checked": "2026-12-23T20:53:35",
  "platforms": [
   "youtube",
   "facebook",
@@ -3390,7 +3390,7 @@
   },
   {
    "key": "2026-12-21-12",
-   "status": "approved",
+   "status": "posted",
    "title": "Two dads. Same evenings. Different visitors.",
    "caption": "Two dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.",
    "hashtags": [
@@ -3405,10 +3405,22 @@
    "video_sha": "01a61484e28c53ef4c32e9340d26f37c9b2bbcf1",
    "save_sha": "1691346e7e2ddbe97460e3c86fec348b563dcd30",
    "when": "2026-12-23T19:18:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/1GlQRsg_HkU",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722661621780367382]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AlMVYmig2UWVKmwdxu8ey5p\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "format": "film",
    "created": "2026-12-21T14:09:12",
-   "updated": "2026-12-23T17:30:31",
+   "updated": "2026-12-23T19:32:21",
+   "posted_at": "2026-12-23T19:27:14",
    "duration": 24.0,
    "platform_text": {
     "youtube": "Two dads. Same evenings. Different visitors.\n\nTwo dads. Same evenings. One picked up the phone, one picked up his kid. 30 years later, guess who gets visitors.\n\n#phone #familytime #grandpaknows #dad #parenting",
@@ -3792,7 +3804,7 @@
   },
   {
    "key": "2026-12-21-8",
-   "status": "rerender",
+   "status": "approved",
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "caption": "Frankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.",
    "hashtags": [
@@ -3802,25 +3814,24 @@
     "grandpaknows",
     "compoundinterest"
    ],
-   "version": 5,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v5.mp4",
-   "video_sha": "72d79b0861d902ceb04735d93c047104a6e7a048",
-   "save_sha": "69e6bfad88ec58c094a22859f4b68116671e4f43",
+   "version": 6,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v6.mp4",
+   "video_sha": "11e599573c3ea31b38d322bc257b9008c2d96981",
+   "save_sha": "f0565348066dd63c98d8d37e4028b3a3ec6ddf8a",
    "when": "2026-12-27T12:36:00",
-   "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
-   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "note": "Kitalált történet. $200/hó, 40 év, évi ~10% (S&P 500 hosszú távú átlaga osztalékkal, példa, nem tanács): kb. $1.26M. Helyszínek: utca (fényes autó), diner, lépcső-metafora érmékkel, tetőterasz.",
    "format": "film",
    "created": "2026-12-21T04:03:23",
-   "updated": "2026-12-23T17:13:36",
-   "duration": 26.9,
+   "updated": "2026-12-23T19:52:48",
+   "duration": 31.7,
    "platform_text": {
     "youtube": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\n#brothers #grandpaknows #compoundinterest #investing #money",
     "tiktok": "Two brothers. Same $200 a month. Who owns the building? Who taught you this?\n\n#investing #money #brothers #grandpaknows #fyp",
     "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.4-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.7-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 19.38
+   "drop_at": 22.66
   },
   {
    "key": "2026-12-21-9",
@@ -3866,7 +3877,7 @@
   },
   {
    "key": "2026-12-22-1",
-   "status": "rerender",
+   "status": "approved",
    "title": "Same pay. Two dads. Whose son still visits?",
    "caption": "Grandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.",
    "hashtags": [
@@ -3877,28 +3888,27 @@
     "saturdays",
     "family"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v2.mp4",
-   "video_sha": "4966d22880f4f8bba32321983f69f0b2d2858599",
-   "save_sha": "1dfca08baa67241c238d77e459d4e2269c4cdccd",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v3.mp4",
+   "video_sha": "6ea80d462958d903ed68f3fc9c29afa02ba0b000",
+   "save_sha": "a0a9c18c996fd35f6c19714e834e631a968cd718",
    "when": "2026-12-27T16:09:00",
-   "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
-   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "format": "film",
    "created": "2026-12-23T00:04:10",
-   "updated": "2026-12-23T17:13:36",
-   "duration": 35.0,
+   "updated": "2026-12-23T20:11:34",
+   "duration": 38.4,
    "platform_text": {
     "youtube": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\n#fatherhood #grandpaknows #twolives #saturdays #family #dads",
     "tiktok": "Same pay. Two dads. Whose son still visits? Who would you call tonight?\n\n#dads #fatherhood #grandpaknows #twolives #fyp",
     "facebook": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\nWho would you call tonight?\n\n#dads #fatherhood #grandpaknows",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.2-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.8-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 29.22
+   "drop_at": 31.8
   },
   {
    "key": "2026-12-22-2",
-   "status": "rerender",
+   "status": "approved",
    "title": "Dad got lost every night. The same ten-minute road.",
    "caption": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.",
    "hashtags": [
@@ -3908,28 +3918,27 @@
     "grandpaknows",
     "memories"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v2.mp4",
-   "video_sha": "581d7a3b713744c5324a6d965fd76e54335afd1e",
-   "save_sha": "e3fee47cb69e6e162203229d21a1595c2ccfd6cc",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v3.mp4",
+   "video_sha": "16f4592b2decb9082401aa119884a8f42a14497b",
+   "save_sha": "53fd8fe027e0db067ac0a1ec74f48c8f32509170",
    "when": "2026-12-27T19:34:00",
-   "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
-   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "format": "film",
    "created": "2026-12-23T00:21:30",
-   "updated": "2026-12-23T17:13:36",
-   "duration": 37.0,
+   "updated": "2026-12-23T20:33:12",
+   "duration": 43.0,
    "platform_text": {
     "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
     "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
     "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.0-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.5-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 23.03
+   "drop_at": 27.5
   },
   {
    "key": "2026-12-22-3",
-   "status": "rerender",
+   "status": "approved",
    "title": "Another man walked my daughter down the aisle",
    "caption": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.",
    "hashtags": [
@@ -3940,24 +3949,23 @@
     "showup",
     "parenting"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v2.mp4",
-   "video_sha": "72449ceaa51d73fbf4c0ed587e781f9e51dbd45a",
-   "save_sha": "1a7cabb37a9e2265b5c861fffa11dd8d47d11137",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v3.mp4",
+   "video_sha": "bff0ead9bf97f04cacc0ee6d54ae15f8def8278f",
+   "save_sha": "10018444d071061f396ad448b787f550012a2163",
    "when": "2026-12-28T12:41:00",
-   "feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
-   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "format": "film",
    "created": "2026-12-23T00:38:58",
-   "updated": "2026-12-23T17:13:36",
-   "duration": 36.5,
+   "updated": "2026-12-23T20:53:35",
+   "duration": 39.1,
    "platform_text": {
     "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
     "tiktok": "Another man walked my daughter down the aisle What would you do with that hour?\n\n#dadanddaughter #wedding #workaholic #grandpaknows #fyp",
     "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.7-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.6-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 22.72
+   "drop_at": 24.6
   },
   {
    "key": "2026-12-23-1",
