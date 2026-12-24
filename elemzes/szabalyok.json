@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24 16:13 UTC",
- "based_on": 31,
+ "updated": "2026-12-24 22:22 UTC",
+ "based_on": 34,
  "min_views": 300,
  "kind_weights": {
   "long": 0.088,
-  "short": 0.104,
-  "compare": 0.262,
+  "short": 0.097,
+  "compare": 0.243,
   "ages": 0.023,
   "legend": 0.088,
-  "drama": 0.106,
-  "film": 0.21,
-  "rope": 0.118
+  "drama": 0.098,
+  "film": 0.253,
+  "rope": 0.11
  },
  "max_seconds": {
   "long": 47,
@@ -18,10 +18,12 @@
   "compare": 24,
   "legend": 30,
   "drama": 30,
-  "film": 22,
+  "film": 21,
   "rope": 20
  },
- "cut_scene_types": [],
+ "cut_scene_types": [
+  "counters"
+ ],
  "hook_rule": "",
  "favour_topics": [
   "parents_grandparents",
@@ -35,8 +37,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 49,
-   "views": 35188,
+   "videos": 51,
+   "views": 35746,
    "times_et": [
     "12:30",
     "16:00",
@@ -224,11 +226,23 @@
     },
     {
      "kind": "adat",
-     "text": "'What if you opened a coffee shop?': átlag 57% végignézve, vagyis kb. 19 mp után mennek el."
+     "text": "'What if you opened a coffee shop?': átlag 56% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'What if you opened a car dealership?': átlag 57% végignézve, vagyis kb. 19 mp után mennek el."
+     "text": "'They said my bar would close in a year.': átlag 36% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'I came with eleven dollars. Nobody waited.': átlag 45% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Same job. Two Fridays. Who had visitors?': átlag 55% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you opened a car dealership?': átlag 58% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -448,5 +462,7 @@
    ]
   }
  },
- "scene_advice": {}
+ "scene_advice": {
+  "counters": "Counter scene: one number only, counting fast; a second number makes people leave."
+ }
 }
