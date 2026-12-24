@@ -18,6 +18,7 @@ from .rig import rr
 from .sets import Set, SETS, _fill_grad, _rect, soft_shadow, curtain
 from .alive import Act, Person, LINE
 from .don import Don
+from .capo import Capo, Silk
 from .gentleman import Smoke
 from .parlor import pyjama
 from .stage import star_costume, _star
@@ -54,16 +55,60 @@ class Hearth(Set):
         super().__init__(spec, seed)
         dur = float(self.opt("len", 5.0))
         self.talk = lambda t: 0.0
-        self.gp = Don(Don.acting(self.opt("gp") or [], dur, self.opt("gp_waves") or (), 1.3), 980, self.GX, self.floor, dur, 236, lambda t: self.talk(t),
-                      self.opt("gp_blinks") or (1.1, 3.4), not self.opt("bare"), self.opt("off"))
-        self.kid = Person(Act(self.opt("kid") or [], dur, self.opt("kid_waves") or (), 3.1), 600, self.KX, 1530, dur, "boy", pyjama, sit=196,
-                          blinks=self.opt("kid_blinks") or (.9, 2.7), shoes=(.86, .34, .24))
+        def gp(o):
+            return Capo(Capo.acting(o.get("gp") or [], dur, o.get("gp_waves") or (), 1.3), 880, self.GX, self.floor, dur, 236, lambda t: self.talk(t),
+                        o.get("gp_blinks") or (1.1, 3.4), not self.opt("bare"), self.opt("off"), o.get("reflect"))
+
+        def kid(o):
+            return Person(Act(o.get("kid") or [], dur, o.get("kid_waves") or (), 3.1), 600, self.KX, 1530, dur, "boy", pyjama, sit=196,
+                          blinks=o.get("kid_blinks") or (.9, 2.7), shoes=(.86, .34, .24))
+        base = {k: self.opt(k) for k in ("gp", "gp_waves", "gp_blinks", "kid", "kid_waves", "kid_blinks", "ots")}
+        self.takes = []                                                        # camera angles inside one line: (from, gp, kid, over the shoulder)
+        for cut in [dict(base, t=-9)] + [dict(base, ots=None, **{}) | c for c in (self.opt("cuts") or [])]:
+            g_ = gp(cut)
+            self.takes.append((float(cut["t"]), g_, kid(cut), bool(cut.get("ots")), Silk(g_.tip, g_.mouth, self.opt("puffs") or (), seed=2.0)))
         ph = self.opt("photo")
         self.photo = None if ph is None else Track.of(ph, default_ease="sine_inout")
         self.star = self.opt("star")
         self.star_at = self.opt("star_at") or [668.0, 800.0]
-        self.smoke = Smoke(self.gp.tip, self.gp.mouth, self.opt("puffs") or (), seed=2.0)
         self.girl = Person(Act([[-1, {"face": "grin", "eye": 1, "lx": -.21, "ly": .17, "rx": .225, "ry": -.20, "tilt": -5}]], .1), 200, 0, 0, .1, "pigtails", star_costume)
+
+        self.take(0.0)
+
+    def take(self, t):
+        """the figures as this camera angle sees them"""
+        for q in self.takes:
+            if t >= q[0] - 1e-6:
+                _, self.gp, self.kid, self.ots, self.smoke = q
+
+    def _shoulder(self, c, t):
+        """over the child's shoulder: the back of the head, big, soft and dark in front of us"""
+        J = self.kid.joints(t); p = J["p"]
+        x, y, r = 778 + p["yaw"] * .5 + p["lean"] * 2.2, 1168 + p["nod"] * 1.6, 158
+        c.save(); c.translate(x, y); c.rotate((p["tilt"] + p["lean"] * .5) * math.pi / 180)
+        c.set_line_join(cairo.LINE_JOIN_ROUND)
+
+        def body():
+            c.move_to(-46, 110); c.curve_to(-60, 160, -190, 170, -232, 260); c.curve_to(-262, 340, -262, 460, -250, 700); c.line_to(330, 700); c.curve_to(320, 420, 300, 300, 232, 246); c.curve_to(150, 180, 64, 160, 46, 110); c.close_path()
+        body(); c.set_source_rgb(.20, .24, .46); c.fill_preserve(); c.save(); c.clip()
+        for i in range(7):
+            c.move_to(-280, 230 + i * 74); c.curve_to(-120, 190 + i * 74, 120, 190 + i * 74, 340, 230 + i * 74)
+        c.set_source_rgb(.62, .55, .60); c.set_line_width(24); c.stroke(); c.restore()
+        body(); c.set_source_rgb(*LINE); c.set_line_width(11); c.stroke()
+        for s in (-1, 1):
+            c.save(); c.translate(s * (r + 3), 22); c.scale(.7, 1); c.arc(0, 0, 32, 0, 7); c.restore(); c.set_source_rgb(.70, .60, .66); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
+        c.arc(0, 0, r, 0, 7); c.set_source_rgb(.74, .66, .72); c.fill()
+        c.save(); c.arc(0, 0, r, 0, 7); c.clip()                               # his hair from behind, combed down to the neck
+        c.move_to(-r - 10, 24); c.curve_to(-r + 24, 74, -80, 96, -54, 104); c.curve_to(-30, 92, -20, 116, 0, 108); c.curve_to(20, 118, 34, 92, 56, 104); c.curve_to(90, 94, r - 24, 70, r + 10, 20); c.line_to(r + 10, -r - 10); c.line_to(-r - 10, -r - 10); c.close_path(); c.set_source_rgb(.27, .135, .10); c.fill()
+        for i in range(-9, 10):
+            c.move_to(i * 5, -120); c.curve_to(i * 15, -80, i * 17, 0, i * 13, 92)
+        c.set_source_rgba(.55, .30, .18, .35); c.set_line_width(5); c.stroke(); c.restore()
+        c.arc(0, 0, r, 0, 7); c.set_source_rgb(*LINE); c.set_line_width(11); c.stroke()
+        for a, b in ((-24, -44), (4, -58), (28, -40)):
+            c.move_to(-12 + a * .3, -r + 6); c.curve_to(a * .8, -r - 14, a, -r + b * .6, a * 1.3, -r + b); c.curve_to(a + 12, -r - 12, 16 + a * .3, -r, 16 + a * .3, -r + 8)
+        c.set_source_rgb(.27, .135, .10); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(6); c.stroke(); c.restore()
+        shade(c, x - 40, 1250, x + 210, 1150, (.07, .03, .14), .58)
+        fl = .85 + .15 * noise(t * 5, 2); tint(c, [(x + 330, 1180, 330, (1, .56, .24), .85 * fl), (x - 60, y - 250, 190, (.62, .76, 1), .34)])
 
     # ------------------------------------------------------------ the night outside
     def _night(self, F, c, g, t):
@@ -187,37 +232,48 @@ class Hearth(Set):
 
     # ------------------------------------------------------------ the chair
     def _chair(self, c, t):
+        """a low, wide leather chesterfield, like in the owner's picture: dark oxblood with hard bright glints"""
         x, f = self.GX, self.floor
-        R1, R2, R3 = (.66, .15, .13), (.43, .075, .085), (.20, .03, .06)
+        R1, R2, R3 = (.44, .075, .070), (.265, .040, .050), (.105, .016, .034)
+        k_ = .5 + .5 * math.cos(math.radians(float(self.opt("side") or 0)))
+        c.save(); c.translate(x, 0); c.scale(.55 + .45 * k_, 1); c.translate(-x, 0)
         for s in (-1, 1):                                                      # turned feet
-            c.move_to(x + s * 196 - 20, 1452); c.line_to(x + s * 200 - 10, f + 6); c.line_to(x + s * 200 + 12, f + 6); c.line_to(x + s * 196 + 22, 1452); c.close_path(); c.set_source_rgb(.24, .12, .08); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(7); c.stroke()
+            c.move_to(x + s * 236 - 20, 1452); c.line_to(x + s * 240 - 10, f + 6); c.line_to(x + s * 240 + 12, f + 6); c.line_to(x + s * 236 + 22, 1452); c.close_path(); c.set_source_rgb(.20, .10, .07); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(7); c.stroke()
 
         def back():
-            c.move_to(x - 210, 1330); c.curve_to(x - 236, 1080, x - 262, 860, x - 232, 726); c.curve_to(x - 214, 652, x - 150, 640, x - 104, 622); c.curve_to(x - 60, 600, x + 60, 600, x + 104, 622)
-            c.curve_to(x + 150, 640, x + 214, 652, x + 232, 726); c.curve_to(x + 262, 860, x + 236, 1080, x + 210, 1330); c.close_path()
+            c.move_to(x - 262, 1330); c.curve_to(x - 300, 1130, x - 312, 1000, x - 296, 912); c.curve_to(x - 282, 846, x - 214, 836, x - 160, 838); c.curve_to(x - 80, 812, x + 80, 812, x + 160, 838)
+            c.curve_to(x + 214, 836, x + 282, 846, x + 296, 912); c.curve_to(x + 312, 1000, x + 300, 1130, x + 262, 1330); c.close_path()
         c.set_line_join(cairo.LINE_JOIN_ROUND)
-        back(); lg = cairo.LinearGradient(x - 250, 0, x + 250, 0); lg.add_color_stop_rgb(0, *R3); lg.add_color_stop_rgb(.45, *R2); lg.add_color_stop_rgb(.9, *R1); lg.add_color_stop_rgb(1, .52, .10, .10); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(10); c.stroke()
-        c.save(); back(); c.clip()                                             # deep buttoning: soft pillows, not a grid
-        for j in range(-1, 9):
-            for i in range(-4, 5):
-                a, b = x + (i + (.5 if j % 2 else 0)) * 78, 640 + j * 62
-                rg = cairo.RadialGradient(a + 12, b - 14, 2, a, b, 52); k = clamp((a - x + 260) / 520)
-                rg.add_color_stop_rgba(0, lerp(.55, 1, k), lerp(.16, .42, k), lerp(.22, .28, k), .42); rg.add_color_stop_rgba(1, .6, .1, .1, 0); c.set_source(rg); c.arc(a, b, 52, 0, 7); c.fill()
-                q = (a + 39, b)
+        back(); lg = cairo.LinearGradient(x - 300, 0, x + 300, 0); lg.add_color_stop_rgb(0, *R3); lg.add_color_stop_rgb(.45, *R2); lg.add_color_stop_rgb(.92, *R1); lg.add_color_stop_rgb(1, .36, .06, .06); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(11); c.stroke()
+        c.save(); back(); c.clip()                                             # deep buttoning: soft pillows
+        for j in range(-1, 7):
+            for i in range(-4, 6):
+                a, b = x + (i + (.5 if j % 2 else 0)) * 82, 872 + j * 64
+                rg = cairo.RadialGradient(a + 12, b - 16, 2, a, b, 54); k = clamp((a - x + 300) / 600)
+                rg.add_color_stop_rgba(0, lerp(.42, .95, k), lerp(.10, .30, k), lerp(.12, .20, k), .40); rg.add_color_stop_rgba(1, .4, .06, .06, 0); c.set_source(rg); c.arc(a, b, 54, 0, 7); c.fill()
+                q = (a + 41, b)
                 for sx in (-1, 1):
-                    c.move_to(*q); c.curve_to(q[0] + sx * 10, q[1] + 22, q[0] + sx * 28, q[1] + 40, q[0] + sx * 39, q[1] + 62)
-                c.set_source_rgba(.13, .01, .04, .55); c.set_line_width(5); c.stroke()
-                c.arc(*q, 7, 0, 7); c.set_source_rgb(.17, .02, .05); c.fill(); c.arc(q[0] - 2, q[1] - 2, 2.6, 0, 7); c.set_source_rgba(1, .7, .6, .7); c.fill()
+                    c.move_to(*q); c.curve_to(q[0] + sx * 10, q[1] + 22, q[0] + sx * 30, q[1] + 42, q[0] + sx * 41, q[1] + 64)
+                c.set_source_rgba(.06, .005, .02, .70); c.set_line_width(5); c.stroke()
+                c.arc(*q, 7, 0, 7); c.set_source_rgb(.10, .012, .03); c.fill(); c.arc(q[0] - 2, q[1] - 2, 2.6, 0, 7); c.set_source_rgba(1, .7, .6, .7); c.fill()
         c.restore()
-        c.save(); c.translate(x, 0); c.scale(.93, 1); c.translate(-x, 12); back(); c.restore(); c.set_source_rgba(.96, .72, .36, .55); c.set_line_width(4); c.set_dash([1, 15]); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_width(8); c.stroke(); c.set_dash([])
-        # seat
-        rr(c, x - 200, 1262, 400, 190, 40); lg = cairo.LinearGradient(0, 1262, 0, 1452); lg.add_color_stop_rgb(0, .62, .13, .12); lg.add_color_stop_rgb(.35, .42, .075, .085); lg.add_color_stop_rgb(1, .20, .03, .055); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
+        c.save(); back(); c.clip()                                             # the padded roll on top, with glints like wet leather
+        c.move_to(x - 292, 930); c.curve_to(x - 280, 866, x - 214, 860, x - 160, 862); c.curve_to(x - 80, 838, x + 80, 838, x + 160, 862); c.curve_to(x + 214, 860, x + 280, 866, x + 292, 930)
+        c.set_source_rgb(*R2); c.set_line_width(54); c.stroke_preserve(); c.set_source_rgba(1, .42, .30, .30); c.set_line_width(12); c.stroke()
+        c.move_to(x - 300, 990); c.curve_to(x - 270, 890, x - 214, 892, x - 160, 892); c.curve_to(x - 80, 868, x + 80, 868, x + 160, 892); c.curve_to(x + 214, 892, x + 270, 890, x + 300, 990); c.set_source_rgba(.05, .004, .02, .8); c.set_line_width(6); c.stroke()
+        for a, b, w in ((-232, 854, 44), (-60, 836, 60), (120, 842, 50), (226, 850, 40)):
+            c.move_to(x + a - w, b + 6); c.curve_to(x + a - w * .4, b, x + a + w * .4, b, x + a + w, b + 6); c.set_source_rgba(1, .80, .70, .60); c.set_line_width(5); c.stroke()
+        c.restore()
+        rr(c, x - 236, 1262, 472, 190, 40); lg = cairo.LinearGradient(0, 1262, 0, 1452); lg.add_color_stop_rgb(0, .42, .075, .07); lg.add_color_stop_rgb(.35, *R2); lg.add_color_stop_rgb(1, *R3); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
         for s in (-1, 1):                                                      # rolled arms
-            ax = x + s * 226
-            rr(c, ax - 48, 1170, 96, 292, 24); lg = cairo.LinearGradient(ax - 48, 0, ax + 48, 0); lg.add_color_stop_rgb(0, *(R3 if s < 0 else R2)); lg.add_color_stop_rgb(.6, *(R2 if s < 0 else R1)); lg.add_color_stop_rgb(1, *(R2 if s < 0 else (.78, .22, .15))); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
-            c.arc(ax, 1176, 62, 0, 7); rg = cairo.RadialGradient(ax + 18, 1158, 4, ax, 1176, 66); rg.add_color_stop_rgb(0, .86, .27, .19); rg.add_color_stop_rgb(.6, *(R1 if s > 0 else R2)); rg.add_color_stop_rgb(1, *R3); c.set_source(rg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
-            for i in range(14):
-                a = i * math.pi / 7; c.arc(ax + 45 * math.cos(a), 1176 + 45 * math.sin(a), 4.6, 0, 7); c.set_source_rgb(.97, .74, .36); c.fill()
+            ax = x + s * 268
+            rr(c, ax - 54, 1150, 108, 312, 24); lg = cairo.LinearGradient(ax - 54, 0, ax + 54, 0); lg.add_color_stop_rgb(0, *(R3 if s < 0 else R2)); lg.add_color_stop_rgb(.6, *(R2 if s < 0 else R1)); lg.add_color_stop_rgb(1, *(R2 if s < 0 else (.56, .13, .09))); c.set_source(lg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
+            c.arc(ax, 1160, 72, 0, 7); rg = cairo.RadialGradient(ax + 20, 1138, 4, ax, 1160, 76); rg.add_color_stop_rgb(0, .66, .17, .12); rg.add_color_stop_rgb(.55, *(R1 if s > 0 else R2)); rg.add_color_stop_rgb(1, *R3); c.set_source(rg); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke()
+            c.arc(ax, 1160, 34, 0, 7); c.set_source_rgba(.05, .004, .02, .55); c.set_line_width(5); c.stroke()
+            c.arc(ax, 1160, 62, -2.3, -1.2); c.set_source_rgba(1, .80, .68, .60); c.set_line_width(5); c.stroke()
+            for i in range(18):
+                a = i * math.pi / 9; c.arc(ax + 53 * math.cos(a), 1160 + 53 * math.sin(a), 4.4, 0, 7); c.set_source_rgb(.97, .74, .36); c.fill()
+        c.restore()
 
     # ------------------------------------------------------------ the photograph
     def _picture(self, c, k):
@@ -244,7 +300,7 @@ class Hearth(Set):
         def held(cc, J):
             x, y = J["rha"]
             k = math.sin((float(self.photo(t)) - .5) * math.pi)
-            cc.save(); cc.translate(x - 26, y - 66); cc.rotate(.06 + J["ha"] * .5 + .03 * math.sin(t * 1.4)); self._picture(cc, k); cc.restore()
+            cc.save(); cc.translate(x - 34, y - 126); cc.rotate(.06 + J["ha"] * .5 + .03 * math.sin(t * 1.4)); self._picture(cc, k); cc.restore()
 
         def he(cc):
             self.gp.draw_all(cc, g, t, held if self.photo else None)
@@ -333,6 +389,7 @@ class Hearth(Set):
     # ------------------------------------------------------------ order
     def back(self, F):
         t = F.t
+        self.take(t)
         with F.layer(.50) as (c, g):
             c.save(); c.rectangle(-900, -600, 3000, 2110); c.clip(); self._night(F, c, g, t); c.restore()
         with F.layer(.80) as (c, g):
@@ -350,14 +407,18 @@ class Hearth(Set):
                 lg = cairo.LinearGradient(0, 420, 0, 1560); lg.add_color_stop_rgba(0, .50, .64, 1, 0); lg.add_color_stop_rgba(.22, .50, .64, 1, .085); lg.add_color_stop_rgba(1, .45, .55, 1, 0); c.set_source(lg); c.fill()
             c.restore()
             self._gp(F, c, g, t)
-            self._boy(F, c, g, t)
+            if not self.ots:
+                self._boy(F, c, g, t)
 
     def front(self, F):
         t = F.t
         sheet = lux._buf("smoke2"); lux._clear(sheet)
         sc = cairo.Context(sheet); F.cam.apply(sc, t, 1.0)
         self.smoke.thread(sc, t, 980); self.smoke.cloud(sc, t, 980)
-        sheet.flush(); small, k = lux.blurred(sheet, 5, scale=2, name="smoke2b"); lux._paint_scaled(F.ctx, small, k)
+        sheet.flush(); small, k = lux.blurred(sheet, 3, scale=1, name="smoke2b"); lux._paint_scaled(F.ctx, small, k)
+        if self.ots:
+            fg = lux._buf("shoulder"); lux._clear(fg); fc = cairo.Context(fg); F.cam.apply(fc, t, 1.0); self._shoulder(fc, t)
+            fg.flush(); small, k = lux.blurred(fg, 7, scale=2, name="shoulder2"); lux._paint_scaled(F.ctx, small, k)
         with F.layer(1.0) as (c, g):
             if self.star:
                 self._star_smoke(c, g, t)

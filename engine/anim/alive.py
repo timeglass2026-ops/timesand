@@ -82,6 +82,22 @@ class Act:
                 tgt.append(v)
             self.ch[c] = _spring(tgt, hz, zeta) if segs else tgt
         self.waves = [tuple(w) for w in waves]        # (hand "l"|"r", t0, t1, hz, size)
+        # nothing alive moves in a straight line: hands swing along an arc, the head dips in the middle of a turn and the
+        # eyes go first
+        self.arcs, self.turns = [], []
+        cur = {c: v[0] for c, v in (channels or CHANNELS).items()}
+        for tk, pose, ramp in ks:
+            if tk > t0 + .6:
+                for h in "lr":
+                    dx, dy = pose.get(h + "x", cur[h + "x"]) - cur[h + "x"], pose.get(h + "y", cur[h + "y"]) - cur[h + "y"]
+                    d = math.hypot(dx, dy)
+                    if d > .05:
+                        s = 1 if (dy if h == "l" else -dy) >= 0 else -1       # always the outer side of the body
+                        self.arcs.append((h, tk + .04, ramp + .42, -dy * s * .15, dx * s * .15))
+                dy_ = pose.get("yaw", cur["yaw"]) - cur["yaw"]
+                if abs(dy_) > 11:
+                    self.turns.append((tk - .07, ramp + .40, clamp(dy_ / 40, -1, 1)))
+            cur.update({c: v for c, v in pose.items() if c in cur})
 
     def raw(self, c, t):
         a = self.ch[c]
@@ -99,6 +115,16 @@ class Act:
         p["lean"] += 0.7 * noise(t * 0.24, s + 2.0)
         p["yaw"] += 2.0 * noise(t * 0.30, s + 3.0)
         p["tilt"] += 1.0 * noise(t * 0.22, s + 4.0)
+        for h, a, ln, ox, oy in self.arcs:
+            if a < t < a + ln:
+                w = math.sin(math.pi * smoothstep(0, 1, (t - a) / ln)); p[h + "x"] += ox * w; p[h + "y"] += oy * w
+        for a, ln, k in self.turns:
+            if a < t < a + ln:
+                u = (t - a) / ln; p["nod"] += 6.5 * abs(k) * math.sin(math.pi * u) ** 2
+                p["gx"] += 9 * k * smoothstep(0, .18, u) * (1 - smoothstep(.40, .85, u)); p["tilt"] += 2.5 * k * math.sin(math.pi * u) ** 2
+        for h in "lr":                                                         # the wrist is dragged by the arm
+            v = (self.raw(h + "x", t) - self.raw(h + "x", t - .06)) / .06, (self.raw(h + "y", t) - self.raw(h + "y", t - .06)) / .06
+            p[h + "wr"] = p.get(h + "wr", 0.0) + clamp(-26 * v[0] + (14 if h == "r" else -14) * v[1], -24, 24)
         for h, a, b, hz, size in self.waves:
             w = smoothstep(a, a + 0.35, t) * (1 - smoothstep(b - 0.45, b, t))
             if w > 0:
