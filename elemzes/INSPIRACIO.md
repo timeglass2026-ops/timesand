@@ -6,6 +6,26 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-25
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- "Two dads. Same evenings. Different visitors." 24 mp-es film: 1266/48 óra (1,24x) – a legrövidebb, és jobb lett.
+- "Two Fridays" 48 órára 1,02x-re állt be: a két-élet forma stabil ~1000, a rövidség adja a pluszt.
+- Legerősebb nyitókép: "Same $50 a week. Two brothers. 40 years." – szám + két ember + évek, egy sorban.
+
+### YouTube Shorts – a hét nyertesei
+- "What If You Were the Only One Who Looked Up?" már 26,6M (Simply Wordless) + a másolata 6,8M: a téma ünnepekkor is nő.
+- "Which Mom did you have?" (Two Kinds of Parents) 5,9M, 42 s: választós kérdés, a néző magát keresi.
+- "It's your life, not theirs." (ToonVex) 1,8M, 42 s: rövid, kijelentő, de "you"-val.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. 24-26 mp-es két-élet filmek: a "Two dads" hossza legyen a cél (minden felesleges kép ki).
+2. "Which dad did you have?" választós film: 3 apa egy képen (telefonos, túlórás, aki ott van), a néző választ,
+   Grandpa a végén: "I was the first one." – saját forma, nem másolat.
+3. Karácsonyi idő-film (most aktuális): "How many Christmases with your parents are left?" fogyó számmal, 25 mp.
+
 ## 2026-12-24
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
