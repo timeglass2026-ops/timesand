@@ -1,35 +1,115 @@
 {
  "title": "Tony bought lottery tickets. I bought the store.",
- "caption": "Every Friday Tony spent twenty dollars chasing a jackpot. Grandpa put the same twenty away, and one day he bought the corner store.",
+ "caption": "For thirty-five years Tony bought his tickets from Grandpa and lost. Then his daughter put a shoebox on the counter.",
  "hashtags": [
   "lottery",
+  "fatherdaughter",
   "investing",
-  "smallhabits",
   "grandpaknows",
-  "wealth"
+  "generosity"
  ],
  "topic": "money",
  "format": "film",
  "tema": "penz",
  "otlet": "8b18faca7b",
- "fejlesztes": "data: 'Same pay. One new phone every year.' shape with a weekly habit -> two men, $20 a week, 45 years; coins in 3 shots, $297,000 counter; two-beat title; 61 words; places refresh 2026-12-22: we finally see the corner store he ends up buying",
- "note": "Példa: heti $20 = évi $1,040, 45 év, évi 7% (példa, nem ígéret): 1040 x ((1.07^45 - 1)/0.07) = 1040 x 285.7 = kb. $297,000. Tony 45 év alatt 1040 x 45 = $46,800-t költött szelvényre.",
+ "motor": "inheritance",
+ "targy": "the store ledger",
+ "mondanivalo": "Tony never missed a Friday for his daughter; all I did was put his love somewhere it could grow.",
+ "csavar": "Grandpa was not keeping Tony's losses in that book: for every ticket he sold him, he put the same twenty away in the name of Tony's daughter.",
+ "csavar_shot": 6,
+ "fejlesztes": "2026-12-25 rewrite: opens on an accusation (I sold him every loser, was that fair?) so the viewer judges Grandpa first; the ledger is planted as a list of losses and flips at the counter; red-hat Rosa is 7, then 42; four growth steps + $143,000; not the 1705-03 turn: nobody wins, nothing is written on a ticket, no secret payout",
+ "note": "PÉLDA, nem ígéret, nem tanács. Heti $20 = évi $1,040 (52 hét). 35 év (1985-2020): Tony 35 x 1,040 = $36,400-t költött, 35 x 52 = 1,820 szelvény, főnyereménye nem volt. Ugyanennyi évente befektetve, évi 7%: 7 év 1,040 x 8.654 = 9,000; 14 év x 22.550 = 23,452 (~$23,000); 21 év x 44.865 = 46,660 (~$47,000); 28 év x 80.698 = 83,926 (~$84,000); 35 év x 138.237 = 143,766 (lefelé kerekítve $143,000). A boltot a papa külön, 1985-ben vette, nem ebből a pénzből. Rosa 1985-ben 7, 2020-ban 42 éves.",
+ "stab": {
+  "iro": {
+   "note": "A könyvelőfüzet eleinte Tony veszteségeinek listája, a pultnál derül ki, hogy minden szelvényének volt egy ikerpárja: ugyanaz a húsz dollár Rosa nevén.",
+   "shots": [
+    "question",
+    "wrote_it_down",
+    "shoebox",
+    "the_twin",
+    "matched_him"
+   ]
+  },
+  "latvany": {
+   "note": "A sarki bolt 1985-ben aranyfényben, új smaragdzöld ponyvával áll, Tony halála után ugyanott éjszaka van és a ponyva kifakult; a lépcsőn eláll az eső, és Rosa mögött kel fel a nap.",
+   "shots": [
+    "for_rosa",
+    "box_on_the_counter",
+    "in_her_name",
+    "rosas_number"
+   ]
+  },
+  "operator": {
+   "note": "A bolt fénye ítélkezik: hideg és zöldes, amíg a papát hibáztatjuk, a füzet kinyitásakor aranyra vált, Rosa számánál pedig az arcáról nyit ki a kamera a felkelő napra.",
+   "shots": [
+    "wrote_it_down",
+    "box_on_the_counter",
+    "the_twin",
+    "rosas_number"
+   ]
+  },
+  "animacio": {
+   "note": "Tony keze a kis Rosa vállán kezdi a történetet, együtt futnak fel a lépcsőn, és a végösszegnél az apa fénylő alakja áll a felnőtt lánya mögött, így a szám szeretetnek látszik.",
+   "shots": [
+    "for_rosa",
+    "the_twin",
+    "in_her_name",
+    "rosas_number"
+   ]
+  },
+  "hang": {
+   "note": "A bolt pénztárgépe Tony minden szelvényénél egyet csendül, a dobozos pénteken néma marad, az ikertestvér szó után viszont kettőt szól, és a film is ezzel a páros csendüléssel zárul.",
+   "shots": [
+    "wrote_it_down",
+    "box_on_the_counter",
+    "the_twin",
+    "kicker"
+   ]
+  },
+  "vago": {
+   "note": "A papa füzeténél a felirat csak a mondat után jön elő, a választ a lépcső négy évszáma és Rosa összege nagyítja fel, utána füst helyett lassú áttűnés visz haza a csendbe.",
+   "shots": [
+    "shoebox",
+    "the_twin",
+    "in_her_name",
+    "matched_him"
+   ]
+  },
+  "kritikus": {
+   "note": "A kritikus szerint a füzet titka hang nélkül nem volt érthető, ezért kiírtuk, hogy Tony húsz dollárja mellé a papa is tett húszat Rosának, az érmék pedig már nem takarják Rosa arcát.",
+   "shots": [
+    "for_rosa",
+    "the_twin",
+    "rosas_number"
+   ]
+  },
+  "otletes": {
+   "note": "A lottós történet a két testvér filmjétől eltérő irányt kapott: a néző először a papát ítéli el, mert ő adta el a vesztes szelvényeket.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  }
+ },
  "script": {
   "format": "film",
   "title": "Tony bought lottery tickets. I bought the store.",
   "seed": 136,
-  "turn": 6,
   "palette": "emerald",
-  "notes": "Every Friday Tony spent twenty dollars chasing a jackpot. Grandpa put the same twenty away, and one day he bought the corner store.",
+  "turn": 6,
+  "cough": false,
+  "auto_vfx": false,
+  "notes": "Rosa wears the red knitted hat as a girl and as a woman, so the viewer knows her at once. Tony is loved, never mocked. EXAMPLE maths: $20 a week = $1,040 a year, 7% a year, 35 years = about $143,700 (not promised); tickets 35 x 1,040 = $36,400. Grandpa bought the store in 1985 with other money. Invented story.",
   "shots": [
    {
     "name": "punch",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "green"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5,
+     "library": true
     },
-    "narration": "Tony bought lottery tickets. Every Friday.",
+    "narration": "Tony bought lottery tickets. I bought the store.",
     "actors": [
      {
       "id": "gp",
@@ -44,13 +124,19 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.25,
+        "t": 0.15,
         "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
+        "kind": "wave_off",
+        "dur": 1.3
+       },
+       {
+        "t": "v1-1.1",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
        }
       ],
       "face": [
@@ -59,7 +145,7 @@
         "cool"
        ],
        [
-        "v1-0.4",
+        "v1-0.5",
         "smirk"
        ]
       ]
@@ -67,29 +153,56 @@
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "hair": "pigtails"
+      },
+      "x": 700,
       "f": -1,
+      "props": {
+       "r": "phone"
+      },
       "face": [
        [
         0,
         "bored"
        ],
        [
-        "v1-0.4",
+        "v1-0.5",
         "surprised"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.75",
+        0
+       ],
+       [
+        "v1-0.4",
+        -40
+       ]
+      ]
      }
     ],
     "camera": {
@@ -97,50 +210,72 @@
       [
        0,
        [
-        1830,
-        1070
+        435,
+        1140
        ],
-       2.25
+       1.8
       ],
       [
        "d",
        [
-        1880,
-        1085
+        435,
+        1130
        ],
-       1.95,
+       1.85,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "$20 TICKETS. EVERY FRIDAY.",
+      "t": -0.3,
+      "dur": "d+0.1",
+      "box": "1,820 TICKETS. ONE STORE.",
       "gold": [
-       "$20"
+       "ONE"
       ]
      }
     ],
     "sub_gold": [
-     "lottery"
-    ]
+     "store"
+    ],
+    "mood": "gruff",
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "sfx": [
+     [
+      0.02,
+      "click",
+      0.3
+     ],
+     [
+      0.07,
+      "clink",
+      0.42
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
+    ],
+    "voice_at": 0.15,
+    "pause": 0.12
    },
    {
     "name": "question",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "green"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5,
+     "library": true
     },
-    "narration": "Same twenty bucks. Who hit the jackpot, Ivy?",
+    "narration": "I sold him every loser. Fair, Ivy?",
     "actors": [
      {
       "id": "gp",
@@ -155,707 +290,13 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": 0.1,
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "surprised"
-       ],
-       [
-        0.6,
-        "focused"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1830,
-        1070
-       ],
-       2.25
-      ],
-      [
-       "d",
-       [
-        1880,
-        1085
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHO HIT THE JACKPOT?",
-      "gold": [
-       "JACKPOT?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "jackpot,"
-    ]
-   },
-   {
-    "name": "store",
-    "set": {
-     "name": "lot",
-     "kind": "coffee",
-     "time": "day",
-     "sign": "CORNER STORE",
-     "neon": "green",
-     "awning": "green",
-     "price": "LOTTO $20"
-    },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Nineteen seventy-nine. Tony scratched. Tony lost. Tony smiled.",
-    "actors": [
-     {
-      "id": "tony",
-      "kind": "adult",
-      "h": 430,
-      "look": "extra",
-      "x": 1250,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        1.4,
-        "angry"
-       ],
-       [
-        "v1-0.4",
-        "grin"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       },
-       {
-        "t": 1.2,
-        "do": "cheer"
-       }
-      ],
-      "props": {
-       "r": "book"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1100,
-        1100
-       ],
-       1.1
-      ],
-      [
-       "d",
-       [
-        1180,
-        1110
-       ],
-       1.35,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": 1.8,
-      "big": "1979",
-      "sub": "$20 A WEEK",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "lost."
-    ]
-   },
-   {
-    "name": "jar",
-    "set": {
-     "name": "apartment",
-     "rain": 0.3
-    },
-    "narration": "My twenty went in the market. Every Friday too.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 492,
-      "f": 1,
-      "face": "focused",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "write",
         "seat": "chair"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        560,
-        1140
-       ],
-       1.6
-      ],
-      [
-       "d",
-       [
-        600,
-        1130
-       ],
-       1.9,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "$20 A WEEK. INVESTED.",
-      "gold": [
-       "INVESTED."
-      ]
-     },
-     {
-      "t": 0.4,
-      "dur": "d-0.3",
-      "box": "EXAMPLE. NOT ADVICE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "market."
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": -1
-    },
-    "fx": {
-     "coins": [
-      {
-       "t": "v1-0.6",
-       "n": 18,
-       "dur": 1.2,
-       "seed": 5
-      }
-     ]
-    }
-   },
-   {
-    "name": "years",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.1
-      ],
-      [
-       4,
-       0.6
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       0
-      ],
-      [
-       0.6,
-       2
-      ],
-      [
-       1.8,
-       8
-      ],
-      [
-       3.2,
-       14
-      ]
-     ]
-    },
-    "narration": "Forty-five years of Fridays.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 30,
-      "f": 1,
-      "face": "focused",
-      "do": [
-       {
-        "t": 0.1,
-        "do": "place",
-        "at": [
-         120,
-         1468
-        ]
        },
        {
-        "t": 1.2,
-        "do": "place",
-        "at": [
-         480,
-         1276
-        ]
-       },
-       {
-        "t": 2.4,
-        "do": "place",
-        "at": [
-         840,
-         1084
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        160,
-        1380
-       ],
-       1.7
-      ],
-      [
-       2.4,
-       [
-        480,
-        1260
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        840,
-        1084
-       ],
-       1.1,
-       "cubic_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.3",
-      "year": [
-       1979,
-       2024
-      ],
-      "x": 540,
-      "y": 520,
-      "size": 86
-     },
-     {
-      "t": 0.8,
-      "dur": "d-0.4",
-      "counter": [
-       0,
-       2340
-      ],
-      "suffix": " FRIDAYS",
-      "y": 700
-     }
-    ],
-    "sub_gold": [
-     "Forty-five"
-    ],
-    "trans": {
-     "type": "iris",
-     "dur": 0.7,
-     "at": [
-      540,
-      1000
-     ]
-    },
-    "keep": true,
-    "dur": 4
-   },
-   {
-    "name": "tony",
-    "set": {
-     "name": "lot",
-     "kind": "coffee",
-     "time": "night",
-     "sign": "CORNER STORE",
-     "neon": "red",
-     "awning": "red",
-     "price": "LOTTO $20"
-    },
-    "narration": "Tony won three hundred bucks. Once.",
-    "actors": [
-     {
-      "id": "tony",
-      "kind": "old",
-      "h": 430,
-      "look": "extra",
-      "x": 1200,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.5",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 1360,
-        "speed": 70
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1150,
-        1110
-       ],
-       1.15
-      ],
-      [
-       "d",
-       [
-        1300,
-        1140
-       ],
-       1.55,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.2",
-      "counter": [
-       46800,
-       300
-      ],
-      "prefix": "$",
-      "suffix": " BACK",
-      "y": 520
-     }
-    ],
-    "sub_gold": [
-     "Once."
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.35
-    },
-    "mood": "sad"
-   },
-   {
-    "name": "summit",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.5
-      ],
-      [
-       2.4,
-       1
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       14
-      ],
-      [
-       1.6,
-       24
-      ]
-     ],
-     "summit": 24,
-     "sun_screen": [
-      700,
-      700
-     ]
-    },
-    "narration": "My Fridays grew to almost three hundred grand.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 1300,
-      "f": 1,
-      "face": "proud",
-      "do": [
-       {
-        "t": 0.05,
-        "do": "run",
-        "to": 3060,
-        "speed": 900
-       }
-      ],
-      "alpha": [
-       [
-        0,
-        1
-       ],
-       [
-        3,
-        1
-       ],
-       [
-        3.4,
-        0
-       ]
-      ]
-     },
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 330,
-      "look": "grandpa_cane",
-      "x": 3060,
-      "f": 1,
-      "props": {
-       "r": "cigar"
-      },
-      "alpha": [
-       [
-        0,
-        0
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        3.4,
-        1
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       },
-       {
-        "t": 3.5,
-        "do": "cheer"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "follow": "young",
-     "follow_offset": [
-      190,
-      -60
-     ],
-     "follow_lag": 5,
-     "keys": [
-      [
-       0,
-       [
-        1300,
-        800
-       ],
-       1.12
-      ],
-      [
-       3,
-       [
-        3150,
-        -120
-       ],
-       1.12
-      ],
-      [
-       4.4,
-       [
-        3150,
-        -120
-       ],
-       1.3
-      ]
-     ],
-     "punch": [
-      [
-       0.6,
-       0.1
-      ]
-     ],
-     "shake": [
-      [
-       0.6,
-       0.6,
-       20
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.7,
-      "dur": 3.5,
-      "counter": [
-       0,
-       297000
-      ],
-      "prefix": "$",
-      "y": 560
-     },
-     {
-      "t": 1,
-      "dur": 3.2,
-      "box": "7% A YEAR. NOT ADVICE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "three",
-     "hundred"
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    },
-    "turn": true,
-    "turn_at": 0.6,
-    "dur": 4.4,
-    "keep": true,
-    "fx": {
-     "coins": [
-      {
-       "t": 0.6,
-       "n": 48,
-       "dur": 2.2,
-       "seed": 9
-      }
-     ]
-    },
-    "sfx": [
-     [
-      0.6,
-      "boom",
-      0.5
-     ]
-    ]
-   },
-   {
-    "name": "back",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "green"
-    },
-    "narration": "So I bought the store. Tony still buys tickets. From me.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": "v1-0.6",
-        "do": "puff",
-        "dur": 2
+        "t": "v1-1.4",
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
        }
       ],
       "face": [
@@ -868,6 +309,55 @@
         "smirk"
        ]
       ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "hair": "pigtails"
+      },
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v0+0.8",
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.35",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "f": 1,
+        "blend": 0.4
+       }
+      ]
      }
     ],
     "camera": {
@@ -875,49 +365,1874 @@
       [
        0,
        [
-        1760,
-        1100
+        505,
+        1150
        ],
-       1.9
+       1.48
       ],
       [
        "d",
        [
-        1745,
-        1090
+        515,
+        1160
        ],
-       2.1
+       1.68,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "I OWN THE STORE.",
+      "dur": "d-0.35",
+      "box": "$20 A WEEK. TO ME.",
       "gold": [
-       "STORE."
+       "ME"
       ]
      }
     ],
     "sub_gold": [
-     "From",
-     "me."
+     "fair"
     ],
-    "mood": "gruff",
+    "fx": {
+     "coins": [
+      {
+       "t": "v0+0.3",
+       "n": 12,
+       "dur": 1.1,
+       "seed": 4
+      }
+     ]
+    },
+    "mood": "cold",
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.02,
+    "move": "static",
+    "beds": [
+     [
+      "clock",
+      0.12
+     ]
+    ],
+    "pause": 0.08
+   },
+   {
+    "name": "for_rosa",
+    "set": {
+     "name": "lot",
+     "kind": "coffee",
+     "sign": "CORNER STORE",
+     "neon": "green",
+     "awning": [
+      0.08,
+      0.42,
+      0.26
+     ],
+     "price": "TICKETS $20",
+     "time": "golden"
+    },
+    "narration": "Eighty-five. This one's for Rosa, he said.",
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 450,
+      "look": "hero",
+      "x": 760,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 5.0,
+         "neck": 0.0,
+         "r_sh": 56.8,
+         "r_el": 68.5,
+         "l_sh": -7.1,
+         "l_el": 21.1
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "idle",
+        "blend": 0.45,
+        "pose": {
+         "lean": 9.0,
+         "neck": 14.0,
+         "r_sh": 37.3,
+         "r_el": 43.5,
+         "l_sh": -8.5,
+         "l_el": 17.9
+        },
+        "f": 1
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     },
+     {
+      "id": "rosa",
+      "auto_feel": false,
+      "kind": "kid",
+      "h": 290,
+      "look": "girl",
+      "x": 910,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.45",
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": -4,
+         "neck": -18,
+         "r_sh": 20,
+         "r_el": 40,
+         "l_sh": 16,
+         "l_el": 40
+        }
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 450,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 5.0,
+         "neck": 2.0,
+         "r_sh": 55.6,
+         "r_el": 68.1,
+         "l_sh": -9.5,
+         "l_el": 18.0
+        }
+       },
+       {
+        "t": "v1-0.7",
+        "do": "idle",
+        "blend": 0.5,
+        "pose": {
+         "lean": 1.0,
+         "neck": 6.0,
+         "r_sh": 6.1,
+         "r_el": 8.0,
+         "l_sh": -10.9,
+         "l_el": 18.9
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1110
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        715,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "1985. HIS ROSA IS 7.",
+      "gold": [
+       "ROSA"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Rosa"
+    ],
     "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    }
+     "type": "smoke"
+    },
+    "mood": "tender",
+    "bloom": 0.6,
+    "flare": 0.25,
+    "rays": 0.3,
+    "move": "static",
+    "exposure": 0.94,
+    "vignette": 0.45,
+    "grade": "warm",
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      1,
+      0.85,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.35,
+     "air": 0.06
+    },
+    "sfx": [
+     [
+      "v1+0.08",
+      "click",
+      0.3
+     ],
+     [
+      "v1+0.13",
+      "clink",
+      0.42
+     ]
+    ],
+    "beds": [
+     [
+      "birds",
+      0.2
+     ],
+     [
+      "cafe",
+      0.1
+     ]
+    ],
+    "pause": 0.15,
+    "hold": 0.1,
+    "sub_y": 1450
+   },
+   {
+    "name": "wrote_it_down",
+    "set": {
+     "name": "lot",
+     "kind": "coffee",
+     "sign": "CORNER STORE",
+     "neon": "green",
+     "awning": [
+      0.08,
+      0.42,
+      0.26
+     ],
+     "price": "TICKETS $20",
+     "time": "night"
+    },
+    "narration": "He lost. I wrote it down.",
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 450,
+      "look": "hero",
+      "x": 1080,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.7,
+        "sad"
+       ],
+       [
+        1.4,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.7,
+        "do": "walk",
+        "to": 1600,
+        "speed": 180
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 450,
+      "look": "young_grandpa",
+      "x": 520,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.8,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 3.0,
+         "neck": 0.0,
+         "r_sh": 28.7,
+         "r_el": 81.0,
+         "l_sh": -14.1,
+         "l_el": 112.6
+        }
+       },
+       {
+        "t": 0.85,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 9.0,
+         "neck": 20.0,
+         "r_sh": 26.8,
+         "r_el": 93.3,
+         "l_sh": 27.8,
+         "l_el": 110.3
+        }
+       },
+       {
+        "t": 1.05,
+        "do": "idle",
+        "blend": 0.16,
+        "pose": {
+         "lean": 9.0,
+         "neck": 20.0,
+         "r_sh": 26.8,
+         "r_el": 93.3,
+         "l_sh": 43.0,
+         "l_el": 83.6
+        }
+       },
+       {
+        "t": 1.25,
+        "do": "idle",
+        "blend": 0.16,
+        "pose": {
+         "lean": 9.0,
+         "neck": 20.0,
+         "r_sh": 26.8,
+         "r_el": 93.3,
+         "l_sh": 28.5,
+         "l_el": 102.5
+        }
+       },
+       {
+        "t": 1.45,
+        "do": "idle",
+        "blend": 0.16,
+        "pose": {
+         "lean": 9.0,
+         "neck": 20.0,
+         "r_sh": 26.8,
+         "r_el": 93.3,
+         "l_sh": 42.2,
+         "l_el": 78.9
+        }
+       },
+       {
+        "t": 1.65,
+        "do": "idle",
+        "blend": 0.16,
+        "pose": {
+         "lean": 9.0,
+         "neck": 20.0,
+         "r_sh": 26.8,
+         "r_el": 93.3,
+         "l_sh": 30.3,
+         "l_el": 106.6
+        }
+       },
+       {
+        "t": 1.85,
+        "do": "idle",
+        "blend": 0.16,
+        "pose": {
+         "lean": 9.0,
+         "neck": 20.0,
+         "r_sh": 26.8,
+         "r_el": 93.3,
+         "l_sh": 39.3,
+         "l_el": 87.0
+        }
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1110
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        565,
+        1100
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": 0.8,
+      "box": "YEAR 1: $1,040",
+      "gold": [
+       "$1,040"
+      ]
+     },
+     {
+      "t": 0.85,
+      "dur": "d-0.75",
+      "box": "YEAR 35: $36,400",
+      "gold": [
+       "$36,400"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "wrote"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.3,
+       "n": 10,
+       "dur": 1.2,
+       "seed": 8
+      }
+     ]
+    },
+    "bloom": 0.6,
+    "flare": 0.25,
+    "rays": 0.3,
+    "move": "static",
+    "grade": "storm",
+    "exposure": [
+     [
+      0,
+      0.88
+     ],
+     [
+      "d",
+      0.8
+     ]
+    ],
+    "vignette": 0.75,
+    "lux": {
+     "dir": [
+      0.8,
+      -0.6
+     ],
+     "rim": [
+      0.7,
+      1,
+      0.8
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.02
+    },
+    "mood": "cold",
+    "sfx": [
+     [
+      "v1+0.08",
+      "catch",
+      0.4
+     ]
+    ],
+    "beds": [
+     [
+      "write",
+      0.6
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "pause": 0.15,
+    "sub_y": 1450
+   },
+   {
+    "name": "shoebox",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "winter",
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.3,
+      0.36,
+      0.5
+     ]
+    },
+    "narration": "Tony left her a shoebox of losers.",
+    "actors": [
+     {
+      "id": "rosa",
+      "auto_feel": false,
+      "kind": "woman",
+      "h": 430,
+      "look": "girl",
+      "x": 400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.0",
+        "worried"
+       ],
+       [
+        "v1-0.35",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         400,
+         1262
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 8.0,
+         "neck": 22.0,
+         "r_sh": 27.2,
+         "r_el": 99.7,
+         "l_sh": 9.2,
+         "l_el": 109.3
+        }
+       },
+       {
+        "t": "v1-1.0",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         400,
+         1262
+        ],
+        "blend": 0.45,
+        "pose": {
+         "lean": 2.0,
+         "neck": 20.0,
+         "r_sh": 17.4,
+         "r_el": 109.7,
+         "l_sh": -3.7,
+         "l_el": 112.8
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         400,
+         1262
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 8.0,
+         "neck": 30.0,
+         "r_sh": -0.6,
+         "r_el": 137.6,
+         "l_sh": -4.7,
+         "l_el": 114.8
+        }
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1100
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        430,
+        1130
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.9",
+      "dur": "d-0.95",
+      "box": "35 YEARS. NO JACKPOT.",
+      "gold": [
+       "NO"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "losers"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "mood": "sad",
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.45,
+    "flare": 0.1,
+    "rays": 0.3,
+    "exposure": 0.8,
+    "vignette": 0.65,
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.4
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.02,
+     "dof": 7
+    },
+    "sfx": [
+     [
+      "v1+0.12",
+      "catch",
+      0.2
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.2
+     ],
+     [
+      "wind",
+      0.1
+     ]
+    ],
+    "pause": 0.05,
+    "sub_y": 1450
+   },
+   {
+    "name": "box_on_the_counter",
+    "set": {
+     "name": "lot",
+     "kind": "coffee",
+     "sign": "CORNER STORE",
+     "neon": "green",
+     "awning": [
+      0.42,
+      0.58,
+      0.48
+     ],
+     "price": "TICKETS $20",
+     "time": "night"
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "rosa",
+      "auto_feel": false,
+      "kind": "woman",
+      "h": 430,
+      "look": "girl",
+      "x": 1400,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.3,
+        "hopeful"
+       ],
+       [
+        1.85,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.35,
+        "do": "trudge",
+        "to": 1225,
+        "speed": 165
+       },
+       {
+        "t": 0.72,
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": 9.0,
+         "neck": 10.0,
+         "r_sh": 16.0,
+         "r_el": 119.6,
+         "l_sh": -10.6,
+         "l_el": 115.4
+        }
+       },
+       {
+        "t": 1.05,
+        "do": "idle",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8.0,
+         "neck": 14.0,
+         "r_sh": 18.0,
+         "r_el": 85.7,
+         "l_sh": -6.2,
+         "l_el": 103.1
+        }
+       },
+       {
+        "t": 1.4,
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": 2.0,
+         "neck": -14.0,
+         "r_sh": 20.9,
+         "r_el": 73.6,
+         "l_sh": -3.3,
+         "l_el": 94.9
+        }
+       },
+       {
+        "t": 1.85,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 9.0,
+         "neck": 26.0,
+         "r_sh": 17.6,
+         "r_el": 87.6,
+         "l_sh": -6.7,
+         "l_el": 104.4
+        }
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1270,
+        1080
+       ],
+       1.1
+      ],
+      [
+       "d",
+       [
+        1200,
+        1090
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "box": "FRIDAY. NO TONY.",
+      "gold": [
+       "TONY"
+      ],
+      "y": 560
+     }
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "keep": true,
+    "dur": 2.2,
+    "auto_vfx": false,
+    "beds": [
+     [
+      "wind",
+      0.18
+     ],
+     [
+      "hum",
+      0.06
+     ]
+    ],
+    "bloom": 0.6,
+    "flare": 0.25,
+    "rays": 0.3,
+    "move": "static",
+    "grade": "storm",
+    "exposure": 0.7,
+    "vignette": 0.85,
+    "lux": {
+     "dir": [
+      -0.7,
+      -0.7
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.02,
+     "dof": 7,
+     "rim": [
+      0.75,
+      1,
+      0.85
+     ]
+    },
+    "sfx": [
+     [
+      "d-0.25",
+      "catch",
+      0.32
+     ]
+    ]
+   },
+   {
+    "name": "the_twin",
+    "set": {
+     "name": "lot",
+     "kind": "coffee",
+     "sign": "CORNER STORE",
+     "neon": "green",
+     "awning": [
+      0.42,
+      0.58,
+      0.48
+     ],
+     "price": "TICKETS $20",
+     "time": "night"
+    },
+    "narration": "I opened my book. Every ticket had a twin.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 480,
+      "look": "grandpa_free",
+      "x": 560,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 5.0,
+         "neck": 14.0,
+         "r_sh": 11.9,
+         "r_el": 113.9,
+         "l_sh": -12.6,
+         "l_el": 119.6
+        }
+       },
+       {
+        "t": "v0+0.45",
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 6.0,
+         "neck": 18.0,
+         "r_sh": 20.2,
+         "r_el": 109.6,
+         "l_sh": 34.7,
+         "l_el": 111.0
+        }
+       },
+       {
+        "t": "v0+1.05",
+        "do": "idle",
+        "blend": 0.5,
+        "pose": {
+         "lean": 9.0,
+         "neck": 0.0,
+         "r_sh": 53.1,
+         "r_el": 67.3,
+         "l_sh": -23.0,
+         "l_el": 50.9
+        }
+       }
+      ]
+     },
+     {
+      "id": "rosa",
+      "auto_feel": false,
+      "kind": "woman",
+      "h": 430,
+      "look": "girl",
+      "x": 825,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v0+1.35",
+        "focused"
+       ],
+       [
+        "v1-0.15",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 5.0,
+         "neck": 14.0,
+         "r_sh": -18.9,
+         "r_el": 50.0,
+         "l_sh": -23.1,
+         "l_el": 49.4
+        }
+       },
+       {
+        "t": "v0+1.35",
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 11.0,
+         "neck": 12.0,
+         "r_sh": 34.5,
+         "r_el": 121.6,
+         "l_sh": -22.3,
+         "l_el": 49.9
+        }
+       },
+       {
+        "t": "v1-0.15",
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": -2.0,
+         "neck": -6.0,
+         "r_sh": 24.3,
+         "r_el": 107.9,
+         "l_sh": 40.8,
+         "l_el": 159.8
+        }
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        720,
+        1100
+       ],
+       1.35
+      ],
+      [
+       "v1-1.2",
+       [
+        705,
+        1105
+       ],
+       1.55,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        690,
+        1080
+       ],
+       2.05,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_gold": [
+     "twin"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "turn": true,
+    "turn_at": "v1-0.35",
+    "mood": "tender",
+    "pause": 0.8,
+    "vfx": [],
+    "auto_vfx": false,
+    "exposure": [
+     [
+      0,
+      0.72
+     ],
+     [
+      "v1-1.2",
+      0.8
+     ],
+     [
+      "v1",
+      1.06
+     ]
+    ],
+    "bloom": 0.8,
+    "flare": 0.25,
+    "rays": 0.8,
+    "move": "static",
+    "grade": "warm",
+    "vignette": 0.45,
+    "lux": {
+     "rim": [
+      1,
+      0.84,
+      0.5
+     ],
+     "rim_a": 1.3,
+     "shadow_a": 0.4,
+     "air": 0.08,
+     "dof": 5
+    },
+    "sfx": [
+     [
+      "v1+0.06",
+      "click",
+      0.24
+     ],
+     [
+      "v1+0.11",
+      "clink",
+      0.34
+     ],
+     [
+      "v1+0.36",
+      "click",
+      0.3
+     ],
+     [
+      "v1+0.41",
+      "clink",
+      0.42
+     ]
+    ],
+    "beds": [
+     [
+      "hum",
+      0.14
+     ]
+    ],
+    "sub_y": 1450,
+    "text": [
+     {
+      "t": "v0+1.5",
+      "dur": "d-1.4",
+      "box": "HIS $20. MY $20. FOR ROSA.",
+      "gold": [
+       "ROSA"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "in_her_name",
+    "set": {
+     "name": "stairs",
+     "storm": [
+      [
+       0,
+       0.7
+      ],
+      [
+       2.8,
+       0
+      ]
+     ],
+     "sky": [
+      [
+       0,
+       0.0
+      ],
+      [
+       3.8,
+       0.45
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       20
+      ]
+     ]
+    },
+    "narration": "Thirty-five years. In her name.",
+    "actors": [
+     {
+      "id": "rosa",
+      "auto_feel": false,
+      "kind": "kid",
+      "h": 200,
+      "look": "girl",
+      "x": 235,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.3,
+        "smile"
+       ],
+       [
+        2.6,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 475,
+        "speed": 180
+       },
+       {
+        "t": 1.3,
+        "do": "brisk",
+        "to": 915,
+        "speed": 340
+       },
+       {
+        "t": 2.6,
+        "do": "run",
+        "to": 1475,
+        "speed": 520
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 320,
+      "look": "hero",
+      "x": 320,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        2.0,
+        "smile"
+       ],
+       [
+        3.2,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 560,
+        "speed": 180
+       },
+       {
+        "t": 1.3,
+        "do": "brisk",
+        "to": 1000,
+        "speed": 340
+       },
+       {
+        "t": 2.6,
+        "do": "run",
+        "to": 1560,
+        "speed": 520
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "follow": "tony",
+     "follow_offset": [
+      40,
+      -130
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1200
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1560,
+        640
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "year": [
+       1985,
+       2013
+      ],
+      "y": 600,
+      "size": 86
+     },
+     {
+      "t": 0.08,
+      "dur": 0.76,
+      "box": "$9,000",
+      "gold": [
+       "$9,000"
+      ],
+      "y": 380,
+      "size": 60
+     },
+     {
+      "t": 0.84,
+      "dur": 0.76,
+      "box": "$23,000",
+      "gold": [
+       "$23,000"
+      ],
+      "y": 380,
+      "size": 64
+     },
+     {
+      "t": 1.6,
+      "dur": 0.76,
+      "box": "$47,000",
+      "gold": [
+       "$47,000"
+      ],
+      "y": 380,
+      "size": 70
+     },
+     {
+      "t": 2.36,
+      "dur": 0.69,
+      "box": "$84,000",
+      "gold": [
+       "$84,000"
+      ],
+      "y": 380,
+      "size": 78
+     },
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 262
+     }
+    ],
+    "sub_gold": [
+     "her"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "keep": true,
+    "dur": 3.05,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.1,
+       "n": 9,
+       "dur": 0.8,
+       "seed": 5
+      },
+      {
+       "t": 1.05,
+       "n": 23,
+       "dur": 0.9,
+       "seed": 6
+      },
+      {
+       "t": 2.0,
+       "n": 47,
+       "dur": 1,
+       "seed": 7
+      },
+      {
+       "t": 2.95,
+       "n": 84,
+       "dur": 1.2,
+       "seed": 8
+      }
+     ]
+    },
+    "sub_y": 740,
+    "bloom": 1.0,
+    "flare": 0.8,
+    "rays": 0.8,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0,
+      0.9
+     ],
+     [
+      "d",
+      1.08
+     ]
+    ],
+    "lux": {
+     "rim": [
+      1,
+      0.8,
+      0.4
+     ],
+     "rim_a": 1.2,
+     "air": 0.05
+    },
+    "mood": "tender",
+    "sfx": [
+     [
+      "d-2.2",
+      "riser",
+      0.2
+     ]
+    ],
+    "beds": [
+     [
+      "wind",
+      0.1
+     ],
+     [
+      "birds",
+      0.12
+     ]
+    ],
+    "speed": 1.25,
+    "voice_at": 0.35
+   },
+   {
+    "name": "rosas_number",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       1.6,
+       1
+      ]
+     ],
+     "grow": 24,
+     "summit": 24,
+     "sun_screen": [
+      860,
+      860
+     ]
+    },
+    "narration": "A hundred forty-three thousand.",
+    "actors": [
+     {
+      "id": "tony",
+      "auto_feel": false,
+      "kind": "adult",
+      "h": 325,
+      "look": "hero",
+      "x": 2985,
+      "f": 1,
+      "z": -1,
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        1.5,
+        0
+       ],
+       [
+        2.2,
+        0.8
+       ]
+      ],
+      "face": "smile",
+      "props": {},
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 4,
+         "neck": 4,
+         "r_sh": 62,
+         "r_el": 6,
+         "l_sh": 2,
+         "l_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "rosa",
+      "auto_feel": false,
+      "kind": "woman",
+      "h": 310,
+      "look": "girl",
+      "x": 2900,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.95,
+        "surprised"
+       ],
+       [
+        2.0,
+        "cry"
+       ],
+       [
+        2.55,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 3080,
+        "speed": 190
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "pose": {
+         "lean": -6,
+         "neck": -24,
+         "r_sh": 14,
+         "r_el": 20,
+         "l_sh": -6,
+         "l_el": 16
+        },
+        "blend": 0.35
+       },
+       {
+        "t": 1.9,
+        "do": "pose",
+        "pose": {
+         "lean": -2,
+         "neck": -8,
+         "r_sh": 34,
+         "r_el": 118,
+         "l_sh": 30,
+         "l_el": 112
+        },
+        "blend": 0.4
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2990,
+        -300
+       ],
+       2.3
+      ],
+      [
+       1.3,
+       [
+        3080,
+        -300
+       ],
+       2.1,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        3115,
+        -295
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       84000,
+       143000
+      ],
+      "prefix": "$",
+      "y": 560,
+      "size": 100
+     },
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 262
+     }
+    ],
+    "sub_gold": [
+     "forty-three"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "keep": true,
+    "dur": 2.7,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.2,
+       "n": 10,
+       "dur": 1.0,
+       "seed": 31
+      },
+      {
+       "t": 1.5,
+       "n": 6,
+       "dur": 0.8,
+       "seed": 44
+      }
+     ]
+    },
+    "sub_y": 720,
+    "move": "static",
+    "bloom": 1.05,
+    "flare": 1.1,
+    "rays": 1.2,
+    "vignette": 0.25,
+    "exposure": [
+     [
+      0,
+      0.72
+     ],
+     [
+      1.2,
+      0.85
+     ],
+     [
+      2.2,
+      1.06
+     ]
+    ],
+    "lux": {
+     "rim": [
+      1,
+      0.84,
+      0.5
+     ],
+     "rim_a": 1.5,
+     "air": 0.09
+    },
+    "mood": "slow",
+    "sfx": [
+     [
+      -0.22,
+      "boom",
+      0.24
+     ],
+     [
+      "v1+0.12",
+      "sparkle",
+      0.35
+     ]
+    ],
+    "beds": [
+     [
+      "birds",
+      0.08
+     ]
+    ]
+   },
+   {
+    "name": "matched_him",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.4,
+     "library": true
+    },
+    "narration": "He never missed a Friday. I only matched him.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.1",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.8",
+        "sad"
+       ],
+       [
+        "v1-0.1",
+        "smile"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-1.7",
+        10
+       ],
+       [
+        "v1-1.1",
+        10
+       ],
+       [
+        "v1-0.7",
+        0
+       ],
+       [
+        "v1+0.35",
+        0
+       ],
+       [
+        "v1+0.65",
+        9
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        360,
+        1130
+       ],
+       2.2
+      ],
+      [
+       "d",
+       [
+        345,
+        1125
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.0",
+      "dur": 1.35,
+      "box": "MY $20 NEXT TO HIS.",
+      "gold": [
+       "HIS"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "matched"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "mood": "tender",
+    "pause": 0.35,
+    "auto_vfx": false,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": [
+     [
+      0,
+      0.9
+     ],
+     [
+      "v1-0.6",
+      0.94
+     ],
+     [
+      "v1+0.2",
+      1.12
+     ]
+    ],
+    "move": "static",
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
+    ],
+    "voice_at": 0.25
    },
    {
     "name": "kicker",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "green"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5,
+     "library": true
     },
-    "narration": "Be the store, kid. Not the ticket.",
+    "narration": "Love like Tony, kid. Save like me.",
     "actors": [
      {
       "id": "gp",
@@ -932,7 +2247,7 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
         "t": 0.3,
@@ -940,39 +2255,87 @@
         "kind": "point",
         "dur": 1.6,
         "at": [
-         2080,
-         1150
+         700,
+         1200
         ]
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.2",
+        "smirk"
+       ]
+      ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "hair": "pigtails"
+      },
+      "x": 700,
       "f": -1,
+      "props": {},
       "face": [
        [
         0,
         "focused"
        ],
        [
-        "v1-0.4",
-        "grin"
+        "v0+1.0",
+        "hopeful"
+       ],
+       [
+        "v1-0.2",
+        "smile"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.4,
+        "pose": {
+         "lean": -2.0,
+         "neck": -8.0,
+         "l_hip": 144.4,
+         "l_knee": 128.5,
+         "l_ankle": 15.9,
+         "r_hip": 141.0,
+         "r_knee": 118.7,
+         "r_ankle": 22.4,
+         "r_sh": -30.5,
+         "r_el": 151.4,
+         "l_sh": 13.7,
+         "l_el": 118.4
+        }
        }
-      ],
-      "props": {
-       "r": "phone"
-      }
+      ]
      }
     ],
     "camera": {
@@ -980,44 +2343,73 @@
       [
        0,
        [
-        1830,
-        1070
+        510,
+        1155
        ],
-       2.25
+       1.64
       ],
       [
        "d",
        [
-        1880,
-        1085
+        500,
+        1150
        ],
-       1.95,
+       1.5,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "BE THE STORE.",
+      "dur": "d-0.35",
+      "box": "SAME $20. SAME GIRL.",
       "gold": [
-       "STORE."
+       "GIRL"
       ]
      }
     ],
     "sub_gold": [
-     "store,"
+     "Tony"
     ],
-    "mood": "cold",
-    "tail": 1
+    "mood": "wry",
+    "tail": 0.6,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.1,
+    "move": "static",
+    "sfx": [
+     [
+      "v1+0.20",
+      "click",
+      0.24
+     ],
+     [
+      "v1+0.25",
+      "clink",
+      0.34
+     ],
+     [
+      "v1+0.55",
+      "click",
+      0.3
+     ],
+     [
+      "v1+0.60",
+      "clink",
+      0.42
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
+    ]
    }
-  ]
+  ],
+  "turn_sfx": false
  }
 }
