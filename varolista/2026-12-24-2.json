@@ -888,5 +888,199 @@
     "tail": 1
    }
   ]
- }
+ },
+ "duration": 33.7,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 3.68,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.68
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 2.86,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.68,
+   "end": 6.54
+  },
+  {
+   "type": "film",
+   "name": "six",
+   "set": "apartment",
+   "dur": 6.33,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.54,
+   "end": 12.87
+  },
+  {
+   "type": "film",
+   "name": "office",
+   "set": "office",
+   "dur": 2.88,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 12.87,
+   "end": 15.75
+  },
+  {
+   "type": "film",
+   "name": "waited",
+   "set": "apartment",
+   "dur": 3.29,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 15.75,
+   "end": 19.04
+  },
+  {
+   "type": "film",
+   "name": "cold",
+   "set": "apartment",
+   "dur": 4.44,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 19.04,
+   "end": 23.48
+  },
+  {
+   "type": "film",
+   "name": "gone",
+   "set": "den",
+   "dur": 4.24,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 23.48,
+   "end": 27.72
+  },
+  {
+   "type": "film",
+   "name": "turn",
+   "set": "den",
+   "dur": 3.4,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 27.72,
+   "end": 31.12
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 2.62,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 31.12,
+   "end": 33.74
+  }
+ ],
+ "turn_time": 28.02,
+ "drop_at": 28.02,
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 35.0,
+     "kontraszt": 119.5
+    },
+    {
+     "shot": "question",
+     "atlag": 56.6,
+     "kontraszt": 217.0
+    },
+    {
+     "shot": "six",
+     "atlag": 70.3,
+     "kontraszt": 171.0
+    },
+    {
+     "shot": "office",
+     "atlag": 48.8,
+     "kontraszt": 142.0
+    },
+    {
+     "shot": "waited",
+     "atlag": 44.9,
+     "kontraszt": 186.0
+    },
+    {
+     "shot": "cold",
+     "atlag": 50.5,
+     "kontraszt": 145.0
+    },
+    {
+     "shot": "gone",
+     "atlag": 35.3,
+     "kontraszt": 93.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 76.3,
+     "kontraszt": 209.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 56.3,
+     "kontraszt": 217.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.142,
+    "moving_frames": 0.967,
+    "longest_still_s": 0.03,
+    "hard_cuts": 57
+   },
+   "hang": {
+    "lufs": -14.3,
+    "lra": 3.4,
+    "peak": -1.5,
+    "silences": []
+   },
+   "hossz": 33.73
+  }
+ },
+ "key": "2026-12-24-2",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-25T00:12:22",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-2-v1.mp4",
+ "video_sha": "62930d5f842d9fd4f945a8c2faf93adcd6d7190a",
+ "save_sha": "3d93bff5390a203d9ab072bf14dc28b39c4e1324",
+ "platform_text": {
+  "youtube": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\n#worklifebalance #grandpaknows #love #grandma #marriage",
+  "tiktok": "Same table. One chair empty now. What would you do with that hour?\n\n#grandma #marriage #worklifebalance #grandpaknows #fyp",
+  "facebook": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\nWhat would you do with that hour?\n\n#grandma #marriage #worklifebalance",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-25T00:13:47",
+ "when": "2026-12-30T19:29:00"
 }

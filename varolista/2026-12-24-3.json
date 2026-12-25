@@ -1153,5 +1153,208 @@
     ]
    }
   ]
- }
+ },
+ "duration": 39.6,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "bar",
+   "dur": 5.31,
+   "words": 8,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 5.31
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "bar",
+   "dur": 2.82,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 5.31,
+   "end": 8.13
+  },
+  {
+   "type": "film",
+   "name": "sweep",
+   "set": "diner",
+   "dur": 4.95,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 8.13,
+   "end": 13.08
+  },
+  {
+   "type": "film",
+   "name": "jar",
+   "set": "diner",
+   "dur": 3.63,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 13.08,
+   "end": 16.71
+  },
+  {
+   "type": "film",
+   "name": "school",
+   "set": "street",
+   "dur": 4.47,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 16.71,
+   "end": 21.18
+  },
+  {
+   "type": "film",
+   "name": "bust",
+   "set": "stairs",
+   "dur": 5.69,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 21.18,
+   "end": 26.87
+  },
+  {
+   "type": "film",
+   "name": "bought",
+   "set": "stairs",
+   "dur": 4.4,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 26.87,
+   "end": 31.27
+  },
+  {
+   "type": "film",
+   "name": "on me",
+   "set": "bar",
+   "dur": 3.93,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 31.27,
+   "end": 35.2
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "bar",
+   "dur": 4.36,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 35.2,
+   "end": 39.56
+  }
+ ],
+ "turn_time": 27.47,
+ "drop_at": 27.47,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "hang": [
+    "dead air at 1.8 s (0.7 s): no room tone"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 44.1,
+     "kontraszt": 185.0
+    },
+    {
+     "shot": "question",
+     "atlag": 39.5,
+     "kontraszt": 154.0
+    },
+    {
+     "shot": "sweep",
+     "atlag": 86.3,
+     "kontraszt": 190.5
+    },
+    {
+     "shot": "jar",
+     "atlag": 93.3,
+     "kontraszt": 201.5
+    },
+    {
+     "shot": "school",
+     "atlag": 49.5,
+     "kontraszt": 210.0
+    },
+    {
+     "shot": "bust",
+     "atlag": 49.4,
+     "kontraszt": 166.0
+    },
+    {
+     "shot": "bought",
+     "atlag": 128.0,
+     "kontraszt": 218.5
+    },
+    {
+     "shot": "on me",
+     "atlag": 38.4,
+     "kontraszt": 146.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 50.4,
+     "kontraszt": 209.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 6.383,
+    "moving_frames": 0.999,
+    "longest_still_s": 0.0,
+    "hard_cuts": 114
+   },
+   "hang": {
+    "lufs": -13.6,
+    "lra": 5.5,
+    "peak": -1.1,
+    "silences": [
+     [
+      1.8,
+      0.7
+     ]
+    ]
+   },
+   "hossz": 39.57
+  }
+ },
+ "key": "2026-12-24-3",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-25T00:25:30",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-3-v1.mp4",
+ "video_sha": "f6ca07101e0ada2ad1055e96d9eb547e0e5bf906",
+ "save_sha": "bf5af60ca4e257b1933b3b800fc3868bd3135f9b",
+ "platform_text": {
+  "youtube": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\n— Grandpa\n\n#hustle #selfmade #savingmoney #smallbusiness #grandpaknows",
+  "tiktok": "Swept floors at 19. Owned the bar at 38. Who taught you this?\n\n#selfmade #savingmoney #smallbusiness #grandpaknows #fyp",
+  "facebook": "Swept floors at 19. Owned the bar at 38.\n\nGrandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\nWho taught you this?\n\n#selfmade #savingmoney #smallbusiness",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.5-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-25T00:26:58",
+ "when": "2026-12-31T12:42:00"
 }

@@ -1,6 +1,6 @@
 {
- "stock": 21,
- "checked": "2026-12-24T20:37:09",
+ "stock": 18,
+ "checked": "2026-12-25T00:27:07",
  "platforms": [
   "youtube",
   "facebook",
@@ -4182,6 +4182,95 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.8-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 36.84
+  },
+  {
+   "key": "2026-12-24-1",
+   "status": "approved",
+   "title": "Same school play. Two dads. Who missed it?",
+   "caption": "One dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.",
+   "hashtags": [
+    "schoolplay",
+    "girldad",
+    "fatherdaughter",
+    "showup",
+    "grandpaknows"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-1-v1.mp4",
+   "video_sha": "80838e37894a5dab5c088e013c39e57b025ea53c",
+   "save_sha": "b9142b195fe50cc57a7368d86bed0235fe447d7c",
+   "when": "2026-12-30T15:49:00",
+   "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja (így méri a tortenetiro.py): a valódi snitt a 4-es index, \"on the stage\". A lány minden alsó képen jobbra, az apja felé néz, ezért az eleje a csavar után is igaz.",
+   "format": "film",
+   "created": "2026-12-25T00:01:30",
+   "updated": "2026-12-25T00:02:51",
+   "duration": 26.5,
+   "platform_text": {
+    "youtube": "Same school play. Two dads. Who missed it?\n\nOne dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.\n\n#fatherdaughter #showup #grandpaknows #schoolplay #girldad",
+    "tiktok": "Same school play. Two dads. Who missed it? Who is waiting for you to look up?\n\n#schoolplay #girldad #fatherdaughter #showup #fyp",
+    "facebook": "Same school play. Two dads. Who missed it?\n\nOne dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.\n\nWho is waiting for you to look up?\n\n#schoolplay #girldad #fatherdaughter",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.1-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 13.1
+  },
+  {
+   "key": "2026-12-24-2",
+   "status": "approved",
+   "title": "Same table. One chair empty now.",
+   "caption": "Every night Grandma set his plate at six and waited. He came home at ten.",
+   "hashtags": [
+    "grandma",
+    "marriage",
+    "worklifebalance",
+    "grandpaknows",
+    "love"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-2-v1.mp4",
+   "video_sha": "62930d5f842d9fd4f945a8c2faf93adcd6d7190a",
+   "save_sha": "3d93bff5390a203d9ab072bf14dc28b39c4e1324",
+   "when": "2026-12-30T19:29:00",
+   "format": "film",
+   "created": "2026-12-25T00:12:22",
+   "updated": "2026-12-25T00:13:47",
+   "duration": 33.7,
+   "platform_text": {
+    "youtube": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\n#worklifebalance #grandpaknows #love #grandma #marriage",
+    "tiktok": "Same table. One chair empty now. What would you do with that hour?\n\n#grandma #marriage #worklifebalance #grandpaknows #fyp",
+    "facebook": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\nWhat would you do with that hour?\n\n#grandma #marriage #worklifebalance",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.0-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 28.02
+  },
+  {
+   "key": "2026-12-24-3",
+   "status": "approved",
+   "title": "Swept floors at 19. Owned the bar at 38.",
+   "caption": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.",
+   "hashtags": [
+    "selfmade",
+    "savingmoney",
+    "smallbusiness",
+    "grandpaknows",
+    "hustle"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-3-v1.mp4",
+   "video_sha": "f6ca07101e0ada2ad1055e96d9eb547e0e5bf906",
+   "save_sha": "bf5af60ca4e257b1933b3b800fc3868bd3135f9b",
+   "when": "2026-12-31T12:42:00",
+   "note": "Példa: a borravaló fele, kb. $1.50 x heti 6 este x 52 = évi kb. $468, 19 év (1970-1989), évi 7% (példa, nem ígéret): 468 x 37.4 = kb. $17,500 - csődárverésen ennyiért vette meg a bárt (kitalált történet).",
+   "format": "rope",
+   "created": "2026-12-25T00:25:30",
+   "updated": "2026-12-25T00:26:58",
+   "duration": 39.6,
+   "platform_text": {
+    "youtube": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\n— Grandpa\n\n#hustle #selfmade #savingmoney #smallbusiness #grandpaknows",
+    "tiktok": "Swept floors at 19. Owned the bar at 38. Who taught you this?\n\n#selfmade #savingmoney #smallbusiness #grandpaknows #fyp",
+    "facebook": "Swept floors at 19. Owned the bar at 38.\n\nGrandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\nWho taught you this?\n\n#selfmade #savingmoney #smallbusiness",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.5-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 27.47
   }
  ]
 }
