@@ -25,10 +25,10 @@ def between(a, b, t):
     return (o.transpose(1, 2, 0)[:, 4:4 + W, ::-1].clip(0, 1) * 255 + 0.5).astype(np.uint8)
 
 
-def drawings(files):
+def drawings(files, whole=False):
     """The anime model draws on twos and may stand still at first: the frames that are really new drawings, with their time (in frames)."""
     g = [cv2.imread(f, 0).astype(np.float32) for f in files]; d = np.array([np.abs(b - a).mean() for a, b in zip(g, g[1:])]); on = np.nonzero(d > max(2.5, .35 * d.max()))[0]
-    a = max(0, int(on[0]) - 2) if len(on) else 0; keep = [a]
+    a = max(0, int(on[0]) - 2) if len(on) and not whole else 0; keep = [a]
     for i in range(a, len(d)):
         near = max(d[max(a, i - 1):i + 2]);
         if d[i] >= .55 * near and i + 1 - keep[-1] >= 1: keep.append(i + 1)
@@ -37,8 +37,14 @@ def drawings(files):
     return keep
 
 
+def times(files, at):
+    """when each drawing is shown: where the figure only waits, the time runs faster"""
+    g = [cv2.imread(f, 0).astype(np.float32) for f in files]; v = np.array([np.abs(b - a).mean() / (j - i) for a, b, i, j in zip(g, g[1:], at, at[1:])]); lim = .4 * np.percentile(v, 80)
+    return [0.0] + list(np.cumsum([(j - i) * (1 if q >= lim else max(.25, q / lim)) for q, i, j in zip(v, at, at[1:])]))
+
+
 def main():
-    src = sorted(glob.glob(sys.argv[1] + "/*.png"))[int(sys.argv[4]) if len(sys.argv) > 4 else 3:]; at = drawings(src) if os.environ.get("TWOS") else list(range(len(src))); src = [src[i] for i in at]; at = [i - at[0] for i in at]; fr = [cv2.imread(f) for f in src]; h, w = fr[0].shape[:2]
+    src = sorted(glob.glob(sys.argv[1] + "/*.png"))[int(sys.argv[4]) if len(sys.argv) > 4 else 3:]; at = drawings(src, len(sys.argv) > 4 and int(sys.argv[4]) > 0) if os.environ.get("TWOS") else list(range(len(src))); src = [src[i] for i in at]; at = times(src, at) if os.environ.get("TWOS") else at; fr = [cv2.imread(f) for f in src]; h, w = fr[0].shape[:2]
     still = cv2.resize(cv2.imread(sys.argv[2]), (w, h), interpolation=cv2.INTER_AREA); L = lambda im: cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_BGR2LAB)
     A = np.concatenate([L(f)[::4, ::4].reshape(-1, 3) for f in fr[:8]]); B = L(still)[::4, ::4].reshape(-1, 3); q = np.linspace(0, 100, 33)     # one gentle colour curve for the whole shot
     lut = [(np.percentile(A[:, k], q), np.percentile(B[:, k], q)) for k in range(3)]; out = []
