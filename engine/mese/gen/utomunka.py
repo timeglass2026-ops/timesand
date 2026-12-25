@@ -24,8 +24,20 @@ def between(a, b, t):
     return (o.transpose(1, 2, 0)[:, 4:4 + W, ::-1].clip(0, 1) * 255 + 0.5).astype(np.uint8)
 
 
+def drawings(files):
+    """The anime model draws on twos and may stand still at first: the frames that are really new drawings, with their time (in frames)."""
+    g = [cv2.imread(f, 0).astype(np.float32) for f in files]; d = np.array([np.abs(b - a).mean() for a, b in zip(g, g[1:])]); on = np.nonzero(d > max(2.5, .35 * d.max()))[0]
+    a = max(0, int(on[0]) - 2) if len(on) else 0; keep = [a]
+    for i in range(a, len(d)):
+        near = max(d[max(a, i - 1):i + 2]);
+        if d[i] >= .55 * near and i + 1 - keep[-1] >= 1: keep.append(i + 1)
+        elif i + 1 - keep[-1] >= 3: keep.append(i + 1)
+    if keep[-1] != len(files) - 1 and len(files) - 1 - keep[-1] > 1: keep.append(len(files) - 1)
+    return keep
+
+
 def main():
-    src = sorted(glob.glob(sys.argv[1] + "/*.png"))[int(sys.argv[4]) if len(sys.argv) > 4 else 3:]; fr = [cv2.imread(f) for f in src]; h, w = fr[0].shape[:2]
+    src = sorted(glob.glob(sys.argv[1] + "/*.png"))[int(sys.argv[4]) if len(sys.argv) > 4 else 3:]; at = drawings(src) if os.environ.get("TWOS") else list(range(len(src))); src = [src[i] for i in at]; at = [i - at[0] for i in at]; fr = [cv2.imread(f) for f in src]; h, w = fr[0].shape[:2]
     still = cv2.resize(cv2.imread(sys.argv[2]), (w, h), interpolation=cv2.INTER_AREA); L = lambda im: cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_BGR2LAB)
     A = np.concatenate([L(f)[::4, ::4].reshape(-1, 3) for f in fr[:8]]); B = L(still)[::4, ::4].reshape(-1, 3); q = np.linspace(0, 100, 33)     # one gentle colour curve for the whole shot
     lut = [(np.percentile(A[:, k], q), np.percentile(B[:, k], q)) for k in range(3)]; out = []
@@ -34,9 +46,9 @@ def main():
         f = (cv2.cvtColor(l, cv2.COLOR_LAB2BGR).clip(0, 1) * 255 + 0.5).astype(np.uint8); big = sr(f); k = max(W / big.shape[1], H / big.shape[0]); big = cv2.resize(big, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
         y, x = (big.shape[0] - H) // 2, (big.shape[1] - W) // 2; out.append(big[y:y + H, x:x + W])
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "60", "-i", "-", "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-pix_fmt", "yuv420p", sys.argv[3]], stdin=subprocess.PIPE)
-    n = int((len(out) - 1) * STEP) + 1
+    n = int(at[-1] * STEP) + 1
     for i in range(n):
-        s = i / STEP; k = int(s); t = s - k; ff.stdin.write((out[k] if t < 0.02 else between(out[k], out[k + 1], t)).tobytes())
+        s = i / STEP; k = min(len(at) - 2, int(np.searchsorted(at, s, 'right')) - 1); t = (s - at[k]) / (at[k + 1] - at[k]); ff.stdin.write((out[k] if t < 0.02 else out[k + 1] if t > .98 else between(out[k], out[k + 1], t)).tobytes())
     ff.stdin.close(); ff.wait()
 
 

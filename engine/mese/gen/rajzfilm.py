@@ -1,10 +1,12 @@
 """Hand-drawn animation from one still (or a first and a last one), on the CPU: AnimeGen I2V A14B Lightning (Apache 2.0, int4), 4 steps.
 Every frame is redrawn, the whole body moves. The two experts are read block by block, so 16 GB of memory is enough.
 python rajzfilm.py JOBS.json OUT_DIR      JOBS.json: [{name, image, text, frames (4n+1, 16 a second), w, h, seed, last?}]; text: e_<text>.pt"""
+import ctypes
 import gc
 import json
 import math
 import os
+import subprocess
 import sys
 import time
 
@@ -18,12 +20,24 @@ torch.set_num_threads(4)
 torch.set_grad_enabled(False)
 D = os.environ.get("AG", "/tmp/ag")
 BF = torch.bfloat16
-SIG = [1.0, .9375, .8333, .625, 0.0]                      # Lightning: two steps with each expert
+SIG = [1.0, .9375, .8333, .625]                           # Lightning: two steps with each expert (the first one draws above .875)
 DIM, HEADS = 5120, 40
 
 
 def log(*a):
     print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+_U = []
+
+
+def unpacker():
+    if not _U:
+        so = D + "/kibont.so"
+        if not os.path.exists(so):
+            subprocess.run(["gcc", "-O3", "-march=native", "-fopenmp", "-shared", "-fPIC", os.path.join(os.path.dirname(os.path.abspath(__file__)), "kibont.c"), "-o", so], check=True)
+        _U.append(ctypes.CDLL(so))
+    return _U[0]
 
 
 class Expert:
@@ -38,10 +52,10 @@ class Expert:
     def w(s, k):
         if k + ".scales" not in s.keys:
             return s.t(k + ".weight").to(BF)
-        q, a, b = s.t(k + ".weight"), s.t(k + ".scales").float(), s.t(k + ".biases").float()
-        u = q.contiguous().view(torch.uint8)
-        n = torch.stack((u & 15, u >> 4), -1).view(q.shape[0], a.shape[1], 64)
-        return torch.addcmul(b[..., None], n.float(), a[..., None]).view(q.shape[0], -1).to(BF)
+        q, a, b = s.t(k + ".weight"), s.t(k + ".scales").contiguous(), s.t(k + ".biases").contiguous()
+        o = torch.empty(a.shape[0], a.shape[1] * 64, dtype=BF)
+        unpacker().kibont(*(ctypes.c_void_p(x.data_ptr()) for x in (q, a, b, o)), ctypes.c_long(a.shape[0]), ctypes.c_long(a.shape[1]))
+        return o
 
     def lin(s, x, k):
         return F.linear(x, s.w(k), s.t(k + ".bias").to(BF))
@@ -133,19 +147,30 @@ def main():
         a = time.time()
         z = (vae.encode(v[None].to(BF)).latent_dist.mode()[0].float() - mean) / std
         fl = z.shape[1]
+        end = z[:, -1].clone()
+        # the few-step model likes to stand still at the start: push the "empty" frames further from the first one
+        k = j.get("kick", 1.15)
+        gap = z[:, 1:] - z[:, :1]
+        mid = gap.mean((0, 2, 3), keepdim=True)
+        z = torch.cat([z[:, :1], (z[:, :1] + (gap - mid) * k + mid).clamp(-6, 6)], 1)
+        if j.get("last"):
+            z[:, -1] = end
         j["y"] = torch.cat([mk.view(fl, 4).T[:, :, None, None].expand(4, fl, h // 8, w // 8), z])
         j["x"] = torch.randn(z.shape, generator=torch.Generator().manual_seed(j.get("seed", 1)))
         log(j["name"], "encoded", tuple(z.shape), round(time.time() - a))
     del vae
     gc.collect()
-    for file, steps in (("high_noise_model", (0, 1)), ("low_noise_model", (2, 3))):
+    for file, high in (("high_noise_model", True), ("low_noise_model", False)):
         e = Expert(f"{D}/{file}.safetensors")
         for j in todo:
             tx = torch.load(f"{D}/e_{j['text']}.pt").to(BF)
-            for i in steps:
+            sig = j.get("sig", SIG) + [0.0]
+            for i in range(len(sig) - 1):
+                if (sig[i] >= .875) != high:
+                    continue
                 a = time.time()
-                v = model(e, torch.cat([j["x"], j["y"]]), SIG[i], tx)
-                j["x"] = j["x"] + (SIG[i + 1] - SIG[i]) * v
+                v = model(e, torch.cat([j["x"], j["y"]]), sig[i], tx)
+                j["x"] = j["x"] + (sig[i + 1] - sig[i]) * v
                 log(j["name"], "step", i, round(time.time() - a))
         del e
     for j in todo:
