@@ -212,6 +212,8 @@ def main():
                 v = model(e, torch.cat([j["x"], j["y" if i else "y0"]]), sig[i], tx, torch.arange(j["x"].shape[1], dtype=torch.float64) * (j.get("pace", 1.0) if high else 1.0))
                 j["x"] = j["x"] + (sig[i + 1] - sig[i]) * v
                 log(j["name"], "step", i, round(time.time() - a))
+            if not high:                                  # kept at once: a restart must not cost a finished clip
+                torch.save(j["x"], f"{out}/{j['name']}.pt")
         del e
         gc.collect()
         if DEV != "cpu":

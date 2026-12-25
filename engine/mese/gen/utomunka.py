@@ -44,7 +44,7 @@ def times(files, at):
 
 
 def main():
-    src = sorted(glob.glob(sys.argv[1] + "/*.png"))[int(sys.argv[4]) if len(sys.argv) > 4 else 3:]; at = drawings(src, len(sys.argv) > 4 and int(sys.argv[4]) > 0) if os.environ.get("TWOS") else list(range(len(src))); src = [src[i] for i in at]; at = times(src, at) if os.environ.get("TWOS") else at; fr = [cv2.imread(f) for f in src]; h, w = fr[0].shape[:2]
+    src = sorted(glob.glob(sys.argv[1] + "/*.png"))[int(sys.argv[4]) if len(sys.argv) > 4 else 3:]; at = drawings(src, len(sys.argv) > 5 or len(sys.argv) > 4 and int(sys.argv[4]) > 0) if os.environ.get("TWOS") else list(range(len(src))); src = [src[i] for i in at]; at = times(src, at) if os.environ.get("TWOS") else at; fr = [cv2.imread(f) for f in src]; h, w = fr[0].shape[:2]
     still = cv2.resize(cv2.imread(sys.argv[2]), (w, h), interpolation=cv2.INTER_AREA); L = lambda im: cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_BGR2LAB)
     A = np.concatenate([L(f)[::4, ::4].reshape(-1, 3) for f in fr[:8]]); B = L(still)[::4, ::4].reshape(-1, 3); q = np.linspace(0, 100, 33)     # one gentle colour curve for the whole shot
     lut = [(np.percentile(A[:, k], q), np.percentile(B[:, k], q)) for k in range(3)]; out = []
