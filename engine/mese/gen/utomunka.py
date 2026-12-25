@@ -1,5 +1,6 @@
 """Finishes a moving shot: the colours of its still, full HD line art, 60 frames a second.
 python utomunka.py FRAME_DIR STILL OUT.mp4 [first frame]
+LEN=seconds stretches or tightens the shot to that length; TWOS=1 for rajzfilm.py.
 MESE_SR: the line-art enlarger (TheGuy444/Real-ESRGAN-ONNX); MESE_RIFE: in-between frames (t9749/rife-4.25-lite-onnx, MIT)"""
 import glob
 import os
@@ -46,9 +47,9 @@ def main():
         f = (cv2.cvtColor(l, cv2.COLOR_LAB2BGR).clip(0, 1) * 255 + 0.5).astype(np.uint8); big = sr(f); k = max(W / big.shape[1], H / big.shape[0]); big = cv2.resize(big, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
         y, x = (big.shape[0] - H) // 2, (big.shape[1] - W) // 2; out.append(big[y:y + H, x:x + W])
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "60", "-i", "-", "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-pix_fmt", "yuv420p", sys.argv[3]], stdin=subprocess.PIPE)
-    n = int(at[-1] * STEP) + 1
+    n = int(float(os.environ["LEN"]) * 60) if os.environ.get("LEN") else int(at[-1] * STEP) + 1; step = (n - 1) / at[-1]      # LEN: seconds the shot has to last in the film
     for i in range(n):
-        s = i / STEP; k = min(len(at) - 2, int(np.searchsorted(at, s, 'right')) - 1); t = (s - at[k]) / (at[k + 1] - at[k]); ff.stdin.write((out[k] if t < 0.02 else out[k + 1] if t > .98 else between(out[k], out[k + 1], t)).tobytes())
+        s = min(at[-1], i / step); k = min(len(at) - 2, int(np.searchsorted(at, s, 'right')) - 1); t = (s - at[k]) / (at[k + 1] - at[k]); ff.stdin.write((out[k] if t < 0.02 else out[k + 1] if t > .98 else between(out[k], out[k + 1], t)).tobytes())
     ff.stdin.close(); ff.wait()
 
 
