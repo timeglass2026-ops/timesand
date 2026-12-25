@@ -1,6 +1,6 @@
 """Hand-drawn animation from one still (or a first and a last one), on the CPU: AnimeGen I2V A14B Lightning (Apache 2.0, int4), 4 steps.
 Every frame is redrawn, the whole body moves. The two experts are read block by block, so 16 GB of memory is enough.
-python rajzfilm.py JOBS.json OUT_DIR      JOBS.json: [{name, image, text, frames (4n+1, 16 a second), w, h, seed, last?}]; text: e_<text>.pt"""
+python rajzfilm.py JOBS.json OUT_DIR      JOBS.json: [{name, image, text, frames (4n+1, 16 a second), w, h, seed, last?, after? (folder of the clip it goes on from), till?, blur?, pace?}]; text: e_<text>.pt"""
 import ctypes
 import gc
 import json
@@ -66,11 +66,11 @@ def rms(x, w):
     return (y * torch.rsqrt(y.pow(2).mean(-1, keepdim=True) + 1e-6) * w.float()).to(BF)
 
 
-def rope(f, h, w):
+def rope(f, h, w, at=None):
     d = DIM // HEADS
     ax = []
     for n, m in ((f, d - 4 * (d // 6)), (h, 2 * (d // 6)), (w, 2 * (d // 6))):
-        a = torch.outer(torch.arange(n, dtype=torch.float64), 1 / 10000 ** (torch.arange(0, m, 2, dtype=torch.float64) / m))
+        a = torch.outer(torch.arange(n, dtype=torch.float64) if at is None or n != f or ax else at, 1 / 10000 ** (torch.arange(0, m, 2, dtype=torch.float64) / m))
         ax.append(torch.polar(torch.ones_like(a), a).to(torch.complex64))
     return torch.cat([ax[0][:, None, None].expand(f, h, w, -1), ax[1][None, :, None].expand(f, h, w, -1),
                       ax[2][None, None].expand(f, h, w, -1)], -1).reshape(f * h * w, -1)
@@ -89,7 +89,7 @@ def attend(q, k, v):
     return F.scaled_dot_product_attention(q[None], k[None], v[None])[0].transpose(0, 1).reshape(q.shape[1], DIM)
 
 
-def model(e, x, sigma, text):
+def model(e, x, sigma, text, at=None):
     """x: 36 x F x H x W latents -> 16 x F x H x W velocity"""
     c, f, h, w = x.shape
     h2, w2 = h // 2, w // 2
@@ -102,7 +102,7 @@ def model(e, x, sigma, text):
     ctx = torch.zeros(512, 4096, dtype=BF)
     ctx[:len(text)] = text
     ctx = e.lin(F.gelu(e.lin(ctx, "text_embedding_0"), approximate="tanh"), "text_embedding_1")
-    r = rope(f, h2, w2)
+    r = rope(f, h2, w2, at)
     ln = lambda z: F.layer_norm(z.float(), (DIM,), eps=1e-6)
     for i in range(40):
         b = f"blocks.{i}."
@@ -134,27 +134,41 @@ def main():
     todo = [j for j in jobs if not os.path.exists(f"{out}/{j['name']}.pt")]
     vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF)
     mean, std = (torch.tensor(v).view(16, 1, 1, 1) for v in (vae.config.latents_mean, vae.config.latents_std))
-    pic = lambda p, w, h: torch.from_numpy(np.array(Image.open(p).convert("RGB").resize((w, h), 3))).permute(2, 0, 1).float() / 127.5 - 1
+    pic = lambda p, w, h, b=1: torch.from_numpy(np.array(Image.open(p).convert("RGB").resize((w, h), 3).resize((int(w * b), int(h * b)), 4).resize((w, h), 3))).permute(2, 0, 1).float() / 127.5 - 1
     for j in todo:
         n, w, h = j["frames"], j["w"], j["h"]
         v = torch.zeros(3, n, h, w)
         v[:, 0] = pic(j["image"], w, h)
         mk = torch.zeros(n + 3)
         mk[:4] = 1
+        if j.get("after"):                               # goes on from the last frames of an earlier clip: the movement never stops
+            ks = sorted(os.listdir(j["after"]))[-5 if not j.get("till") else j["till"] - 5:][:5]
+            for i, q in enumerate(ks):
+                v[:, i] = pic(j["after"] + "/" + q, w, h)
+            mk[:8] = 1
         if j.get("last"):
             v[:, -1] = pic(j["last"], w, h)
             mk[-1] = 1
         a = time.time()
-        z = (vae.encode(v[None].to(BF)).latent_dist.mode()[0].float() - mean) / std
+        lat = lambda u: (vae.encode(u[None].to(BF)).latent_dist.mode()[0].float() - mean) / std
+        many = lambda u: lat(u) if n <= 25 or j.get("last") else (lambda q: torch.cat([q, q[:, -1:].expand(-1, (n - 25) // 4, -1, -1)], 1))(lat(u[:, :25]))      # empty frames all look the same after a while
+        z = many(v)
         fl = z.shape[1]
         end = z[:, -1].clone()
+        soft = v.clone()
+        if j.get("blur"):
+            soft[:, 0] = pic(j["image"], w, h, j.get("blur", 1))
+        soft = many(soft) if j.get("blur") else z
         # the few-step model likes to stand still at the start: push the "empty" frames further from the first one
-        k = j.get("kick", 1.15)
-        gap = z[:, 1:] - z[:, :1]
+        k = j.get("kick", 1.0)
+        o = 2 if j.get("after") else 1
+        gap = z[:, o:] - z[:, :1]
         mid = gap.mean((0, 2, 3), keepdim=True)
-        z = torch.cat([z[:, :1], (z[:, :1] + (gap - mid) * k + mid).clamp(-6, 6)], 1)
+        z = torch.cat([z[:, :o], (z[:, :1] + (gap - mid) * k + mid).clamp(-6, 6)], 1)
         if j.get("last"):
             z[:, -1] = end
+        # blur: seen blurred in the very first step the figure starts to move at once, but the lines get soft
+        j["y0"] = torch.cat([mk.view(fl, 4).T[:, :, None, None].expand(4, fl, h // 8, w // 8), soft])
         j["y"] = torch.cat([mk.view(fl, 4).T[:, :, None, None].expand(4, fl, h // 8, w // 8), z])
         j["x"] = torch.randn(z.shape, generator=torch.Generator().manual_seed(j.get("seed", 1)))
         log(j["name"], "encoded", tuple(z.shape), round(time.time() - a))
@@ -169,7 +183,7 @@ def main():
                 if (sig[i] >= .875) != high:
                     continue
                 a = time.time()
-                v = model(e, torch.cat([j["x"], j["y"]]), sig[i], tx)
+                v = model(e, torch.cat([j["x"], j["y" if i else "y0"]]), sig[i], tx, torch.arange(j["x"].shape[1], dtype=torch.float64) * (j.get("pace", 1.0) if high else 1.0))
                 j["x"] = j["x"] + (sig[i + 1] - sig[i]) * v
                 log(j["name"], "step", i, round(time.time() - a))
         del e
