@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 11:34 UTC",
- "error": "",
+ "updated": "2026-12-25 18:05 UTC",
+ "error": "500 backendError: Internal error encountered.",
  "videos": [
   {
    "key": "2026-11-29-11",
@@ -24503,7 +24503,7 @@
    "duration": 23.6,
    "posted_at": "2026-12-24T12:39:10",
    "youtube_id": "KIDmwWiGMbY",
-   "views": 703,
+   "views": 694,
    "avg_pct": null,
    "avg_s": null,
    "likes": 6,
@@ -24513,7 +24513,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 703,
+     "views": 694,
      "source": "api"
     }
    },
@@ -24528,7 +24528,7 @@
    "duration": 39.4,
    "posted_at": "2026-12-24T16:40:26",
    "youtube_id": "_bG_KEaki4s",
-   "views": 133,
+   "views": 145,
    "avg_pct": null,
    "avg_s": null,
    "likes": 1,
@@ -24538,7 +24538,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 133,
+     "views": 145,
      "source": "api"
     }
    },
@@ -24553,17 +24553,42 @@
    "duration": 35.6,
    "posted_at": "2026-12-24T20:29:44",
    "youtube_id": "nJCWz0m7Ac4",
-   "views": 160,
+   "views": 218,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 2,
+   "likes": 4,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 160,
+     "views": 218,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-21-16",
+   "title": "Two brothers. One grave. Six hours apart.",
+   "kind": "film",
+   "topic": "parents_grandparents",
+   "title_shape": "number",
+   "duration": 45.8,
+   "posted_at": "2026-12-25T12:58:17",
+   "youtube_id": "Ios4-8xjzQQ",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 0,
      "source": "api"
     }
    },
@@ -26414,25 +26439,25 @@
    "score": 0.528
   },
   "film": {
-   "n": 18,
-   "views": 12883,
-   "score": 0.362
+   "n": 19,
+   "views": 12932,
+   "score": 0.343
   },
   "rope": {
    "n": 5,
-   "views": 4183,
+   "views": 4195,
    "score": 0.409
   }
  },
  "by_topic": {
   "parents_grandparents": {
-   "n": 9,
+   "n": 10,
    "views": 5907,
-   "score": 0.434
+   "score": 0.391
   },
   "kids": {
    "n": 11,
-   "views": 8556,
+   "views": 8547,
    "score": 0.312
   },
   "money": {
@@ -26442,7 +26467,7 @@
   },
   "work_life": {
    "n": 12,
-   "views": 7283,
+   "views": 7341,
    "score": 0.432
   },
   "phone": {
@@ -26452,7 +26477,7 @@
   },
   "partner": {
    "n": 5,
-   "views": 3189,
+   "views": 3201,
    "score": 0.374
   },
   "friends": {
@@ -26463,35 +26488,35 @@
  },
  "by_len": {
   "45+ s": {
-   "n": 8,
+   "n": 9,
    "views": 1752,
-   "score": 0.371
+   "score": 0.329
   },
   "30-45 s": {
    "n": 28,
-   "views": 20824,
+   "views": 20894,
    "score": 0.423
   },
   "15-30 s": {
    "n": 17,
-   "views": 14031,
+   "views": 14022,
    "score": 0.471
   }
  },
  "by_title": {
   "number": {
-   "n": 8,
+   "n": 9,
    "views": 5826,
-   "score": 0.451
+   "score": 0.401
   },
   "question": {
    "n": 11,
-   "views": 7561,
+   "views": 7619,
    "score": 0.412
   },
   "two_beat": {
    "n": 17,
-   "views": 13597,
+   "views": 13600,
    "score": 0.426
   },
   "what_if": {
@@ -26516,7 +26541,7 @@
   }
  },
  "rules": {
-  "updated": "2026-12-25 11:34 UTC",
+  "updated": "2026-12-25 18:05 UTC",
   "based_on": 34,
   "min_views": 300,
   "kind_weights": {
@@ -26554,8 +26579,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 52,
-    "views": 36298,
+    "videos": 53,
+    "views": 36359,
     "times_et": [
      "12:30",
      "16:00",

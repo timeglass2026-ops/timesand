@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-25T10:44:06",
+ "checked": "2026-12-25T13:05:31",
  "platforms": [
   "youtube",
   "facebook",
@@ -3559,7 +3559,7 @@
   },
   {
    "key": "2026-12-21-16",
-   "status": "approved",
+   "status": "posted",
    "title": "Two brothers. One grave. Six hours apart.",
    "caption": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.",
    "hashtags": [
@@ -3574,10 +3574,22 @@
    "video_sha": "b2628c430ab53e11232d2449b0ba2db29456a3ce",
    "save_sha": "9ae2a1f549e694d7f3a01513dff5f0b0936c15f8",
    "when": "2026-12-25T12:28:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/Ios4-8xjzQQ",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723304323052029974]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AxpbRc0YFR9KVJeDz-mXtMn\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "format": "film",
    "created": "2026-12-22T00:12:39",
-   "updated": "2026-12-23T18:37:11",
+   "updated": "2026-12-25T13:05:31",
+   "posted_at": "2026-12-25T12:58:17",
    "duration": 45.8,
    "platform_text": {
     "youtube": "Every June the flowers were there before Grandpa. It took him twenty years to learn whose hands had carried them.\n\n— Grandpa\n\n#siblings #brothers #familyfeud #forgiveness #grandpaknows",

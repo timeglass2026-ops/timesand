@@ -1,12 +1,14 @@
 # Elemzés
 
-Frissítve: 2026-12-25 11:34 UTC
+Frissítve: 2026-12-25 18:05 UTC
+
+⚠️ Adatletöltés: 500 backendError: Internal error encountered.
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 52 videó, 36298 megtekintés)
+### YouTube Shorts (adat, 53 videó, 36359 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -198,7 +200,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Two dads. Same evenings. Different visitors.** (film, 24 s): 1058 megtekintés (YouTube Shorts 1058), átlag 0% végignézve, ottmaradt az elején: 0%
 - **Why was one seat empty at her school play?** (film, 36 s): 966 megtekintés (YouTube Shorts 966), átlag 0% végignézve, ottmaradt az elején: 0%
-- **He heard "later" every day. Then he had a son.** (film, 24 s): 703 megtekintés (YouTube Shorts 703), átlag 0% végignézve, ottmaradt az elején: 0%
+- **He heard "later" every day. Then he had a son.** (film, 24 s): 694 megtekintés (YouTube Shorts 694), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -236,10 +238,11 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 20 megtekintés (YouTube Shorts 20), átlag 59% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **Night school. 1,460 mornings at 5 a.m. Then?** (film, 36 s): 160 megtekintés (YouTube Shorts 160), átlag 0% végignézve, ottmaradt az elején: 0%
-- **The bank said no. Grandma said hold on.** (rope, 39 s): 133 megtekintés (YouTube Shorts 133), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Night school. 1,460 mornings at 5 a.m. Then?** (film, 36 s): 218 megtekintés (YouTube Shorts 218), átlag 0% végignézve, ottmaradt az elején: 0%
+- **The bank said no. Grandma said hold on.** (rope, 39 s): 145 megtekintés (YouTube Shorts 145), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 1 megtekintés (YouTube Shorts 1), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Two brothers. One grave. Six hours apart.** (film, 46 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
