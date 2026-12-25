@@ -1,5 +1,6 @@
 """Hand-drawn animation from one still (or a first and a last one), on the CPU: AnimeGen I2V A14B Lightning (Apache 2.0, int4), 4 steps.
 Every frame is redrawn, the whole body moves. The two experts are read block by block, so 16 GB of memory is enough.
+With an NVIDIA card: DEV=cuda (the 4-bit weights stay on the card, about 9 GB).
 python rajzfilm.py JOBS.json OUT_DIR      JOBS.json: [{name, image, text, frames (4n+1, 16 a second), w, h, seed, last?, after? (folder of the clip it goes on from), till?, blur?, pace?}]; text: e_<text>.pt"""
 import ctypes
 import gc
@@ -19,6 +20,7 @@ from safetensors import safe_open
 torch.set_num_threads(4)
 torch.set_grad_enabled(False)
 D = os.environ.get("AG", "/tmp/ag")
+DEV = os.environ.get("DEV", "cpu")
 BF = torch.bfloat16
 SIG = [1.0, .9375, .8333, .625]                           # Lightning: two steps with each expert (the first one draws above .875)
 DIM, HEADS = 5120, 40
@@ -45,13 +47,22 @@ class Expert:
     def __init__(s, path):
         s.f = safe_open(path, "pt")
         s.keys = set(s.f.keys())
+        s.card = {}
 
     def t(s, k):
-        return s.f.get_tensor(k)
+        if DEV == "cpu":
+            return s.f.get_tensor(k)
+        if k not in s.card:
+            s.card[k] = s.f.get_tensor(k).to(DEV)
+        return s.card[k]
 
     def w(s, k):
         if k + ".scales" not in s.keys:
             return s.t(k + ".weight").to(BF)
+        if DEV != "cpu":
+            q = s.t(k + ".weight").view(torch.uint8).view(*s.t(k + ".scales").shape, 32)
+            q = torch.stack([q & 15, q >> 4], -1).flatten(-2).float()
+            return (q * s.t(k + ".scales")[..., None].float() + s.t(k + ".biases")[..., None].float()).to(BF).flatten(1)
         q, a, b = s.t(k + ".weight"), s.t(k + ".scales").contiguous(), s.t(k + ".biases").contiguous()
         o = torch.empty(a.shape[0], a.shape[1] * 64, dtype=BF)
         unpacker().kibont(*(ctypes.c_void_p(x.data_ptr()) for x in (q, a, b, o)), ctypes.c_long(a.shape[0]), ctypes.c_long(a.shape[1]))
@@ -92,17 +103,18 @@ def attend(q, k, v):
 def model(e, x, sigma, text, at=None):
     """x: 36 x F x H x W latents -> 16 x F x H x W velocity"""
     c, f, h, w = x.shape
+    x, text = x.to(DEV), text.to(DEV)
     h2, w2 = h // 2, w // 2
     y = x.view(c, f, h2, 2, w2, 2).permute(1, 2, 4, 0, 3, 5).reshape(f * h2 * w2, c * 4).to(BF)
     y = e.lin(y, "patch_embedding_proj")
     a = sigma * 1000 * torch.pow(10000, -torch.arange(128, dtype=torch.float64) / 128)
-    t = torch.cat([a.cos(), a.sin()]).to(BF)[None]
+    t = torch.cat([a.cos(), a.sin()]).to(DEV, BF)[None]
     t = e.lin(F.silu(e.lin(t, "time_embedding_0")), "time_embedding_1")
     t6 = e.lin(F.silu(t), "time_projection").view(6, DIM).float()
-    ctx = torch.zeros(512, 4096, dtype=BF)
+    ctx = torch.zeros(512, 4096, dtype=BF, device=DEV)
     ctx[:len(text)] = text
     ctx = e.lin(F.gelu(e.lin(ctx, "text_embedding_0"), approximate="tanh"), "text_embedding_1")
-    r = rope(f, h2, w2, at)
+    r = rope(f, h2, w2, at).to(DEV)
     ln = lambda z: F.layer_norm(z.float(), (DIM,), eps=1e-6)
     for i in range(40):
         b = f"blocks.{i}."
@@ -124,7 +136,7 @@ def model(e, x, sigma, text, at=None):
             log("  block", i)
     m = e.t("head.modulation").float()[0] + t.float()
     y = e.lin((ln(y) * (1 + m[1]) + m[0]).to(BF), "head.head").float()
-    return y.view(f, h2, w2, 2, 2, 16).permute(5, 0, 1, 3, 2, 4).reshape(16, f, h, w)
+    return y.view(f, h2, w2, 2, 2, 16).permute(5, 0, 1, 3, 2, 4).reshape(16, f, h, w).cpu()
 
 
 def main():
@@ -132,7 +144,7 @@ def main():
     jobs, out = json.load(open(sys.argv[1])), sys.argv[2]
     os.makedirs(out, exist_ok=True)
     todo = [j for j in jobs if not os.path.exists(f"{out}/{j['name']}.pt")]
-    vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF)
+    vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF).to(DEV)
     mean, std = (torch.tensor(v).view(16, 1, 1, 1) for v in (vae.config.latents_mean, vae.config.latents_std))
     pic = lambda p, w, h, b=1: torch.from_numpy(np.array(Image.open(p).convert("RGB").resize((w, h), 3).resize((int(w * b), int(h * b)), 4).resize((w, h), 3))).permute(2, 0, 1).float() / 127.5 - 1
     for j in todo:
@@ -150,7 +162,7 @@ def main():
             v[:, -1] = pic(j["last"], w, h)
             mk[-1] = 1
         a = time.time()
-        lat = lambda u: (vae.encode(u[None].to(BF)).latent_dist.mode()[0].float() - mean) / std
+        lat = lambda u: (vae.encode(u[None].to(DEV, BF)).latent_dist.mode()[0].float().cpu() - mean) / std
         many = lambda u: lat(u) if n <= 25 or j.get("last") else (lambda q: torch.cat([q, q[:, -1:].expand(-1, (n - 25) // 4, -1, -1)], 1))(lat(u[:, :25]))      # empty frames all look the same after a while
         z = many(v)
         fl = z.shape[1]
@@ -187,12 +199,15 @@ def main():
                 j["x"] = j["x"] + (sig[i + 1] - sig[i]) * v
                 log(j["name"], "step", i, round(time.time() - a))
         del e
+        gc.collect()
+        if DEV != "cpu":
+            torch.cuda.empty_cache()
     for j in todo:
         torch.save(j["x"], f"{out}/{j['name']}.pt")
-    vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF)
+    vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF).to(DEV)
     for j in todo:
         a, d = time.time(), f"{out}/{j['name']}"
-        v = vae.decode((j["x"] * std + mean)[None].to(BF)).sample[0].float()
+        v = vae.decode((j["x"] * std + mean)[None].to(DEV, BF)).sample[0].float().cpu()
         os.makedirs(d, exist_ok=True)
         for i in range(v.shape[1]):
             Image.fromarray(((v[:, i].permute(1, 2, 0).clamp(-1, 1) + 1) * 127.5).round().to(torch.uint8).numpy()).save(f"{d}/{i:04d}.png", compress_level=1)
