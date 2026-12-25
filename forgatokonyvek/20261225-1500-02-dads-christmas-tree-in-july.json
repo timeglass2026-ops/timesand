@@ -1,0 +1,2573 @@
+{
+ "title": "Why was Dad's Christmas tree up in July?",
+ "caption": "One Christmas tree, four years, forty lights going out one by one. The street laughed. Grandpa did too, until he knocked.",
+ "hashtags": [
+  "christmastree",
+  "dadandson",
+  "comehome",
+  "grandpaknows",
+  "shortfilm"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "reveal_object",
+ "targy": "Christmas tree",
+ "mondanivalo": "My father forgot my face before he forgot to leave the door open for me.",
+ "csavar": "The tree was never forgotten: by the house rule nobody stays angry while it is up, so he kept it lit for his son, and explains it to that son as to a stranger.",
+ "csavar_shot": 8,
+ "fejlesztes": "2026-12-25: the falling-number Christmas idea (INSPIRACIO 2026-12-25, item 3) told with one object: 40 lights go down to 1, and the father waits on beside the son he no longer knows, with no funeral and no missed call",
+ "note": "Kitalált történet, nincs pénzszámítás. A fa műanyag, 40 izzóval 1981 karácsonyán; senki nem cseréli az égőket, a negyedik karácsonyra (1985) egy ég. A két év a hazatérés utáni idő, akkor már a fiú cseréli az izzókat.",
+ "script": {
+  "format": "film",
+  "title": "Why was Dad's Christmas tree up in July?",
+  "seed": 1225,
+  "turn": 8,
+  "palette": "silver",
+  "cough": false,
+  "notes": "The tree is the door he left open. He explains it to the one person it was for, and does not know him.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "home",
+     "christmas": true,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "day",
+     "season": "summer"
+    },
+    "mood": "gruff",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 1055,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "happy"
+       ],
+       [
+        "v1-0.4",
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 10,
+         "neck": -10,
+         "r_sh": 95,
+         "r_el": 12,
+         "l_sh": 14,
+         "l_el": 30
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "pose",
+        "blend": 0.45,
+        "pose": {
+         "lean": 0,
+         "neck": -4,
+         "r_sh": 20,
+         "r_el": 40,
+         "l_sh": 14,
+         "l_el": 30
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1245,
+        1110
+       ],
+       2.35
+      ],
+      [
+       "d",
+       [
+        1235,
+        1150
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "bloom": 0.8,
+    "flare": 0.4,
+    "rays": 0.3,
+    "exposure": 1.0,
+    "beds": [
+     [
+      "birds",
+      0.22
+     ],
+     [
+      "hum",
+      0.13
+     ]
+    ],
+    "narration": "Dad's Christmas tree was lit in July.",
+    "sub_gold": [
+     "July"
+    ],
+    "sfx": [
+     [
+      0.05,
+      "tick",
+      0.35
+     ],
+     [
+      0.2,
+      "tick",
+      0.35
+     ]
+    ],
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d-0.1",
+      "box": "JULY. STILL LIT.",
+      "gold": [
+       "JULY"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": false,
+     "lamp": 0.6
+    },
+    "narration": "Crazy old man, right?",
+    "sub_gold": [
+     "Crazy"
+    ],
+    "mood": "wry",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.1",
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "focused"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v0+0.6",
+        "grin"
+       ],
+       [
+        "v1",
+        "laugh"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        640,
+        1190
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        520,
+        1150
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.4",
+      "box": "WHO DOES THAT?",
+      "gold": [
+       "WHO"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.65,
+    "flare": 0.3,
+    "rays": 0.5,
+    "beds": [
+     [
+      "hum",
+      0.05
+     ]
+    ]
+   },
+   {
+    "name": "house_rule",
+    "set": {
+     "name": "home",
+     "christmas": true,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "dusk",
+     "season": "winter"
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "House rule: nobody stays angry while the tree's up.",
+    "sub_gold": [
+     "angry"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 800,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        2.0,
+        "grin"
+       ],
+       [
+        "v1-0.4",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 2.0,
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 2,
+         "neck": -10,
+         "r_sh": 30,
+         "r_el": 95
+        }
+       }
+      ]
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 1070,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.6,
+        "smile"
+       ],
+       [
+        "v1-0.4",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.4,
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 4,
+         "neck": -8,
+         "r_sh": 118,
+         "r_el": 16
+        }
+       },
+       {
+        "t": "v1-0.9",
+        "do": "turn",
+        "f": -1
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1120,
+        1090
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1085,
+        1080
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "1981. ALL 40 LIGHTS ON.",
+      "gold": [
+       "40"
+      ]
+     }
+    ],
+    "move": "static",
+    "grade": "gold",
+    "bloom": 1.05,
+    "exposure": 1.05,
+    "lux": {
+     "air": 0.08,
+     "rim": [
+      1.0,
+      0.8,
+      0.5
+     ],
+     "rim_a": 0.95
+    },
+    "beds": [
+     [
+      "hum",
+      0.26
+     ],
+     [
+      "clock",
+      0.05
+     ]
+    ],
+    "sfx": [
+     [
+      "v0-0.25",
+      "click",
+      0.5
+     ],
+     [
+      "v0-0.2",
+      "sparkle",
+      0.22
+     ],
+     [
+      1.5,
+      "tick",
+      0.25
+     ],
+     [
+      1.9,
+      "tick",
+      0.25
+     ],
+     [
+      2.2,
+      "tick",
+      0.25
+     ],
+     [
+      2.6,
+      "tick",
+      0.25
+     ],
+     [
+      2.9,
+      "tick",
+      0.25
+     ],
+     [
+      3.3,
+      "tick",
+      0.25
+     ],
+     [
+      3.6,
+      "tick",
+      0.25
+     ],
+     [
+      "v1+0.1",
+      "tick",
+      0.25
+     ]
+    ],
+    "sub_y": 1450,
+    "pause": 0.1
+   },
+   {
+    "name": "quit",
+    "set": {
+     "name": "home",
+     "christmas": true,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "night",
+     "season": "winter"
+    },
+    "narration": "Christmas Eve, I quit his garage.",
+    "sub_gold": [
+     "quit"
+    ],
+    "mood": "hot",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 790,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        0.2,
+        "shout"
+       ],
+       [
+        "v1-0.6",
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.2,
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": 10,
+         "neck": -4,
+         "r_sh": 80,
+         "r_el": 14
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "brisk",
+        "to": 120,
+        "speed": 330
+       }
+      ]
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 1080,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.5,
+        "surprised"
+       ],
+       [
+        1.1,
+        "worried"
+       ],
+       [
+        "v1+0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.45,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -4,
+         "neck": -4,
+         "l_sh": 30,
+         "l_el": 62,
+         "r_sh": 22,
+         "r_el": 66
+        }
+       },
+       {
+        "t": "v1-0.35",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 12,
+         "neck": 0,
+         "l_sh": 74,
+         "l_el": 10,
+         "r_sh": 48,
+         "r_el": 14
+        }
+       },
+       {
+        "t": "v1+0.7",
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": 6,
+         "neck": 12,
+         "l_sh": 6,
+         "l_el": 14,
+         "r_sh": 4,
+         "r_el": 12
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        930,
+        1080
+       ],
+       1.7
+      ],
+      [
+       "v1-0.4",
+       [
+        930,
+        1080
+       ],
+       1.8,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        840,
+        1080
+       ],
+       1.2,
+       "cubic_out"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.7",
+      "dur": 1.2,
+      "box": "I WALKED OUT.",
+      "gold": [
+       "OUT"
+      ]
+     }
+    ],
+    "pause": 0.15,
+    "move": "handheld",
+    "grade": "storm",
+    "bloom": 0.7,
+    "flare": 0.3,
+    "rays": 0.2,
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      "d",
+      0.88
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.95,
+      -0.3
+     ],
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.02
+    },
+    "auto_vfx": false,
+    "beds": [
+     [
+      "hum",
+      0.2
+     ]
+    ],
+    "sfx": [
+     [
+      0.5,
+      "tick",
+      0.22
+     ],
+     [
+      1.0,
+      "tick",
+      0.22
+     ],
+     [
+      1.5,
+      "tick",
+      0.22
+     ],
+     [
+      "v1+0.08",
+      "thud",
+      0.6
+     ],
+     [
+      "v1+0.12",
+      "clink",
+      0.25
+     ],
+     [
+      "v1+0.2",
+      "clink",
+      0.15
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "watering",
+    "set": {
+     "name": "home",
+     "christmas": true,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "day",
+     "season": "summer"
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "By July, he watered it. Plastic.",
+    "sub_gold": [
+     "Plastic"
+    ],
+    "mood": "wry",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 1055,
+      "f": 1,
+      "props": {
+       "r": "bottle"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.7",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.05,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 12,
+         "neck": 8,
+         "r_sh": 68,
+         "r_el": 8,
+         "l_sh": 20,
+         "l_el": 40
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 16,
+         "neck": 2,
+         "r_sh": 58,
+         "r_el": 6,
+         "l_sh": 20,
+         "l_el": 40
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1235,
+        1130
+       ],
+       2.05
+      ],
+      [
+       "d",
+       [
+        1225,
+        1160
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.25",
+      "box": "JULY 1982. 22 STILL ON.",
+      "gold": [
+       "22"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.8,
+    "flare": 0.4,
+    "rays": 0.3,
+    "exposure": 1.0,
+    "beds": [
+     [
+      "birds",
+      0.22
+     ],
+     [
+      "hum",
+      0.13
+     ]
+    ],
+    "sfx": [
+     [
+      0.7,
+      "tick",
+      0.22
+     ],
+     [
+      1.4,
+      "tick",
+      0.22
+     ],
+     [
+      "v1+0.06",
+      "fizz",
+      0.5
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "laughed_too",
+    "set": {
+     "name": "car",
+     "time": "dusk",
+     "rain": 0,
+     "speed": 0.6
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3
+    },
+    "narration": "I drove past. Laughed too.",
+    "sub_gold": [
+     "Laughed"
+    ],
+    "mood": "cold",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "smirk"
+       ],
+       [
+        "v1-0.8",
+        "laugh"
+       ],
+       [
+        "v1+0.15",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "driver"
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -6
+       ],
+       [
+        0.5,
+        -14
+       ],
+       [
+        "v1-0.3",
+        -12
+       ],
+       [
+        "v1+0.3",
+        10
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        850,
+        1050
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        805,
+        1055
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.25",
+      "box": "THE WHOLE STREET LAUGHED.",
+      "gold": [
+       "LAUGHED"
+      ]
+     }
+    ],
+    "pause": 0.15,
+    "move": "static",
+    "exposure": [
+     [
+      0,
+      1.12
+     ],
+     [
+      "v1-0.1",
+      1.1
+     ],
+     [
+      "d",
+      0.95
+     ]
+    ],
+    "lux": {
+     "dir": [
+      0.6,
+      -0.8
+     ],
+     "rim": [
+      1.0,
+      0.55,
+      0.6
+     ],
+     "rim_a": 0.95
+    },
+    "beds": [
+     [
+      "tv",
+      0.12
+     ],
+     [
+      "crickets",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.1",
+      "tick",
+      0.22
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "one_left",
+    "set": {
+     "name": "street",
+     "season": "winter",
+     "rain": 0,
+     "snow": 0.9,
+     "bar_x": 3400,
+     "steam_x": 1500,
+     "lights": false
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "One left. I knocked.",
+    "sub_gold": [
+     "knocked"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 120,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "scared"
+       ],
+       [
+        "v1+0.3",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.6,
+        "do": "walk",
+        "to": 380,
+        "speed": 190
+       },
+       {
+        "t": "v1-0.65",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "r_sh": 4,
+         "r_el": 12,
+         "l_sh": 28.2,
+         "l_el": 119.3
+        }
+       },
+       {
+        "t": "v1-0.18",
+        "do": "pose",
+        "blend": 0.08,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "r_sh": 4,
+         "r_el": 12,
+         "l_sh": 49.1,
+         "l_el": 82.0
+        }
+       },
+       {
+        "t": "v1-0.02",
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "r_sh": 4,
+         "r_el": 12,
+         "l_sh": 30.2,
+         "l_el": 116.0
+        }
+       },
+       {
+        "t": "v1+0.1",
+        "do": "pose",
+        "blend": 0.08,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "r_sh": 4,
+         "r_el": 12,
+         "l_sh": 49.1,
+         "l_el": 82.0
+        }
+       },
+       {
+        "t": "v1+0.24",
+        "do": "pose",
+        "blend": 0.14,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "r_sh": 4,
+         "r_el": 12,
+         "l_sh": 32.2,
+         "l_el": 112.6
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1050
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        500,
+        1080
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.7,
+      "dur": 2.4,
+      "counter": [
+       22,
+       1
+      ],
+      "prefix": "1985. LIGHTS LEFT: ",
+      "y": 400
+     }
+    ],
+    "sfx": [
+     [
+      "v1-0.1",
+      "thud_snow",
+      0.55
+     ],
+     [
+      "v1+0.18",
+      "thud_snow",
+      0.6
+     ]
+    ],
+    "pause": 0.3,
+    "move": "static",
+    "grade": "night",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.3,
+    "exposure": 0.95,
+    "lux": {
+     "dir": [
+      0.9,
+      -0.4
+     ],
+     "rim": [
+      1.0,
+      0.72,
+      0.45
+     ],
+     "shadow_a": 0.5,
+     "shadow_off": 60
+    },
+    "beds": [
+     [
+      "wind",
+      0.12
+     ]
+    ],
+    "sub_y": 1470
+   },
+   {
+    "name": "handshake",
+    "set": {
+     "name": "home",
+     "christmas": true,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "night",
+     "season": "winter"
+    },
+    "narration": "He shook my hand. Didn't know me.",
+    "sub_gold": [
+     "know"
+    ],
+    "mood": "cold",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 430,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.6,
+        "smile"
+       ],
+       [
+        "v1-0.7",
+        "surprised"
+       ],
+       [
+        "v1-0.1",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.08,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 41.0,
+         "r_el": 13.9
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 44.0,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "pose",
+        "blend": 0.14,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 30.8,
+         "r_el": 41.1
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "pose",
+        "blend": 0.14,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 44.4,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 1.15,
+        "do": "pose",
+        "blend": 0.16,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 41.0,
+         "r_el": 13.9
+        }
+       },
+       {
+        "t": "v1+0.05",
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": 5,
+         "neck": 8,
+         "r_sh": 26,
+         "r_el": 16
+        }
+       }
+      ]
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 660,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.75",
+        "hopeful"
+       ],
+       [
+        "v1-0.1",
+        "neutral"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.08,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 31.8,
+         "r_el": 42.2
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 47.7,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "pose",
+        "blend": 0.14,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 28.4,
+         "r_el": 57.1
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "pose",
+        "blend": 0.14,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 48.2,
+         "r_el": 0.4
+        }
+       },
+       {
+        "t": 1.15,
+        "do": "pose",
+        "blend": 0.16,
+        "pose": {
+         "lean": 7,
+         "neck": 0,
+         "r_sh": 31.8,
+         "r_el": 42.2
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 5,
+         "neck": 6,
+         "r_sh": 4,
+         "r_el": 16
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        540,
+        1070
+       ],
+       1.6
+      ],
+      [
+       "v1-0.9",
+       [
+        540,
+        1070
+       ],
+       1.65,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        500,
+        1060
+       ],
+       2.0,
+       "cubic_out"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 1.5,
+      "say": "Evening, mister.",
+      "at": "dad"
+     }
+    ],
+    "pause": 0.2,
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.3,
+    "rays": 0.3,
+    "exposure": 0.97,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1.0,
+      0.76,
+      0.45
+     ],
+     "rim_a": 0.95
+    },
+    "auto_vfx": false,
+    "beds": [
+     [
+      "hum",
+      0.07
+     ],
+     [
+      "clock",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      0.02,
+      "door",
+      0.6
+     ],
+     [
+      0.45,
+      "catch",
+      0.2
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "still_angry",
+    "set": {
+     "name": "home",
+     "christmas": false,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "night",
+     "season": "winter"
+    },
+    "narration": "Leave the tree up, he said. My boy's still angry.",
+    "sub_gold": [
+     "still",
+     "angry"
+    ],
+    "mood": "sad",
+    "turn": true,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 490,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.9",
+        "worried"
+       ],
+       [
+        "v1-0.1",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.4",
+        0
+       ],
+       [
+        "v1+0.3",
+        20
+       ]
+      ]
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 710,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-1.4",
+        "worried"
+       ],
+       [
+        "v1-0.2",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.1,
+        "do": "turn",
+        "f": 1
+       },
+       {
+        "t": 0.4,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 3,
+         "neck": -8,
+         "l_sh": 84,
+         "l_el": 8,
+         "r_sh": 6,
+         "r_el": 16
+        }
+       },
+       {
+        "t": "v1-1.6",
+        "do": "turn",
+        "f": -1
+       },
+       {
+        "t": "v1-1.25",
+        "do": "pose",
+        "blend": 0.45,
+        "pose": {
+         "lean": 7,
+         "neck": 6,
+         "r_sh": -33.5,
+         "r_el": 142.5
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        590,
+        1080
+       ],
+       1.75
+      ],
+      [
+       "v1-1.6",
+       [
+        600,
+        1080
+       ],
+       1.8,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        610,
+        1075
+       ],
+       2.15,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.6",
+      "dur": 2.5,
+      "box": "HE MEANT ME.",
+      "gold": [
+       "ME"
+      ]
+     }
+    ],
+    "dur": 3.7,
+    "pause": 0.25,
+    "move": "static",
+    "cine": false,
+    "bloom": 0.55,
+    "vignette": 0.78,
+    "exposure": [
+     [
+      0,
+      0.96
+     ],
+     [
+      "v1-1.6",
+      0.95
+     ],
+     [
+      "d",
+      0.88
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1.0,
+      0.76,
+      0.45
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.02,
+     "dof": 13
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "hum",
+      0.04
+     ],
+     [
+      "clock",
+      0.14
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.2",
+      "tick",
+      0.3
+     ]
+    ],
+    "sub_y": 1450,
+    "turn_at": "v1-0.6"
+   },
+   {
+    "name": "last_light",
+    "set": {
+     "name": "home",
+     "christmas": false,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "night",
+     "season": "winter"
+    },
+    "narration": "",
+    "keep": true,
+    "dur": 2.2,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 535,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cry"
+       ],
+       [
+        1.1,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 4,
+         "neck": 16
+        }
+       },
+       {
+        "t": 0.45,
+        "do": "pose",
+        "blend": 0.55,
+        "pose": {
+         "lean": 7,
+         "neck": 8,
+         "r_sh": 61.5,
+         "r_el": 50.7
+        }
+       }
+      ],
+      "z": 1
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 700,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.05,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       }
+      ],
+      "z": 0,
+      "neck_add": [
+       [
+        0,
+        -8
+       ],
+       [
+        0.9,
+        -8
+       ],
+       [
+        1.4,
+        2
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1070
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        590,
+        1060
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.4,
+      "dur": 1.3,
+      "box": "HE MEANT ME.",
+      "gold": [
+       "ME"
+      ]
+     }
+    ],
+    "move": "static",
+    "cine": false,
+    "bloom": 0.5,
+    "vignette": 0.88,
+    "exposure": [
+     [
+      0,
+      0.86
+     ],
+     [
+      "d",
+      0.74
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1.0,
+      0.76,
+      0.45
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.0
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.2
+     ],
+     [
+      "wind",
+      0.04
+     ]
+    ]
+   },
+   {
+    "name": "beside_me",
+    "set": {
+     "name": "home",
+     "christmas": true,
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.4,
+      0.34
+     ],
+     "time": "golden",
+     "season": "summer"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "narration": "He waited two more years. Beside me.",
+    "sub_gold": [
+     "Beside"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 428,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ],
+       [
+        "v1",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         428,
+         1262
+        ]
+       },
+       {
+        "t": "v1-0.95",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         428,
+         1262
+        ],
+        "blend": 0.6,
+        "pose": {
+         "lean": 7,
+         "neck": -2,
+         "r_sh": 72.3,
+         "r_el": 46.3
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.6",
+        0
+       ],
+       [
+        "v1",
+        6
+       ]
+      ],
+      "z": 1
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.3,
+        0.42,
+        0.3
+       ],
+       "edge": [
+        0.17,
+        0.25,
+        0.17
+       ],
+       "tie": [
+        0.62,
+        0.14,
+        0.1
+       ]
+      },
+      "x": 602,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.1",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         602,
+         1262
+        ]
+       }
+      ],
+      "z": 0
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        860,
+        1090
+       ],
+       1.1
+      ],
+      [
+       "v1-1.2",
+       [
+        820,
+        1090
+       ],
+       1.12,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        520,
+        1110
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.6",
+      "box": "I CHANGED EVERY BULB.",
+      "gold": [
+       "EVERY"
+      ]
+     }
+    ],
+    "pause": 0.25,
+    "move": "static",
+    "grade": "gold",
+    "bloom": 1.0,
+    "rays": 0.8,
+    "exposure": [
+     [
+      0,
+      0.98
+     ],
+     [
+      "d",
+      1.05
+     ]
+    ],
+    "lux": {
+     "dir": [
+      0.7,
+      -0.7
+     ],
+     "rim_a": 0.95,
+     "air": 0.08
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "hum",
+      0.24
+     ],
+     [
+      "birds",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      0.12,
+      "click",
+      0.4
+     ],
+     [
+      0.7,
+      "tick",
+      0.22
+     ],
+     [
+      1.1,
+      "tick",
+      0.22
+     ],
+     [
+      1.6,
+      "tick",
+      0.22
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": false,
+     "lamp": 0.7
+    },
+    "trans": {
+     "type": "unsmoke"
+    },
+    "narration": "Go home while the lights are on.",
+    "sub_gold": [
+     "home"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1230
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1",
+        "hopeful"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        385,
+        1100
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-1.1",
+      "box": "MY TREE NEVER COMES DOWN.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "tail": 0.5,
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.3,
+    "rays": 0.5,
+    "beds": [
+     [
+      "hum",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.35",
+      "tick",
+      0.35
+     ],
+     [
+      "v1+0.6",
+      "tick",
+      0.3
+     ]
+    ]
+   }
+  ],
+  "turn_sfx": false
+ },
+ "stab": {
+  "iro": {
+   "note": "A házirend kedves mellékmondatként hangzik el, a júliusi locsolás megnevetteti a nézőt, aztán az apa a saját fiának magyarázza el idegenként, hogy a fa őrá vár.",
+   "shots": [
+    "house_rule",
+    "watering",
+    "laughed_too",
+    "still_angry",
+    "beside_me"
+   ]
+  },
+  "otletes": {
+   "note": "A nyáron is égő karácsonyfa furcsa képe nyit, és a fogyó karácsonyok ötletét negyven izzó kialvása hordozza, telefon, temetés és jövő hét nélkül.",
+   "shots": [
+    "punch",
+    "watering",
+    "one_left"
+   ]
+  },
+  "latvany": {
+   "note": "A film júliusban, fényes ablak előtt égő fával nyit; a negyedik karácsonyon az utca sötét, és bent is kialszik a fa meleg fénye, így érződik, hogy apának egyetlen égője maradt.",
+   "shots": [
+    "punch",
+    "watering",
+    "one_left",
+    "last_light"
+   ]
+  },
+  "operator": {
+   "note": "A fény fogy, ahogy az égők: 1981 arany, a kopogás kék, és amikor az öreg kimondja, hogy a fia még haragszik, minden fénysugár eltűnik, csak egy meleg lámpa marad az arcán; az utolsó égőnél a legsötétebb a film.",
+   "shots": [
+    "house_rule",
+    "still_angry",
+    "last_light",
+    "beside_me"
+   ]
+  },
+  "animacio": {
+   "note": "A kézfogásban a két kéz tényleg összeér és megrázzák, aztán az apa udvariasan elengedi, a fiú keze meg ott marad a levegőben; az apa sehol nem dühös, csak elveszett és kedves, és a végén a fiú keze az apja vállára kerül.",
+   "shots": [
+    "quit",
+    "handshake",
+    "still_angry",
+    "last_light"
+   ]
+  },
+  "hang": {
+   "note": "A karácsonyfa halk búgása és pattogása a film motívuma: minden jelenetben kevesebb van belőle, az utolsó égőnél elnémul és csak az óra marad, majd a fiú égőcseréjével visszatér.",
+   "shots": [
+    "house_rule",
+    "one_left",
+    "last_light",
+    "beside_me"
+   ]
+  },
+  "vago": {
+   "note": "Minden képen csak egy felirat van, az égők száma 40-ről 22-re, majd a kopogásnál egyetlen gördüléssel 1-re fogy, a veszekedésből kemény vágás dob a nevetséges júliusba, az utolsó fénynél pedig elhallgat a szöveg is.",
+   "shots": [
+    "watering",
+    "one_left",
+    "still_angry",
+    "last_light"
+   ]
+  },
+  "kritikus": {
+   "note": "A fordulatnál a kamera félbevágta a fiú arcát, akiről a HE MEANT ME szól, az egy égő felirat alatt pedig egész füzér világított: most mindkét arc egész, és az utca sötét. A film a nappaliban, a júliusban is égő fával nyit.",
+   "shots": [
+    "punch",
+    "still_angry",
+    "one_left"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2826 @@
+{
+ "title": "Two dads. 18 steps. One filmed it all.",
+ "caption": "Dad 2 was there for every single step. Watch what his daughter does at the top, then tell me: who was really there?",
+ "hashtags": [
+  "dadsoftiktok",
+  "screentime",
+  "daddaughter",
+  "presentparent",
+  "shortfilm"
+ ],
+ "topic": "phone",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "role_reversal",
+ "targy": "phone camera",
+ "mondanivalo": "He was one step behind her for eighteen years, and all she learned from him was how to look at someone through a phone.",
+ "csavar": "The dad who filmed every step was there every time, but his girl never once saw his face, only the phone; when he is old she films him instead of taking his hand.",
+ "csavar_shot": 11,
+ "fejlesztes": "Builds on our best kept topic, the phone, and the silent two-lives split; lesson used: a wordless turn needs one plate that explains it without sound, so the reveal leaves the split for one full-frame shot.",
+ "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 6-os index, \"only the phone\". DAD 1 családja narancs, DAD 2 családja kék. DAD 2 arcát a telefon takarja, először öregen látjuk.",
+ "stab": {
+  "otletes": {
+   "note": "A telefonozó apa itt végig jelen van és mindent felvesz, ezért sokáig ő tűnik a jobbiknak, pedig a lánya csak a telefonját látta.",
+   "shots": [
+    "step one",
+    "the beach",
+    "only the phone"
+   ]
+  },
+  "iro": {
+   "note": "A kék apa két mondata, a \"Smile!\" és a \"Got it!\", a végén a lánya szájából jön vissza, és az apa arcát csak ekkor látjuk először.",
+   "shots": [
+    "step one",
+    "the fall",
+    "christmas",
+    "only the phone",
+    "years later"
+   ]
+  },
+  "latvany": {
+   "note": "A lépcső időjárása együtt öregszik velük: hajnali fényben indul, a 9 évesnél szürke esőben esik el, és a végén DAD 1 naplementében, DAD 2 hideg, napfény nélküli esőben áll; a tengerparton csak annál van homokvár és lábnyom, aki játszott.",
+   "shots": [
+    "step one",
+    "the beach",
+    "the fall",
+    "years later"
+   ]
+  },
+  "operator": {
+   "note": "A két apa fénye az első lépésnél még egyforma meleg, aztán a telefonos apa fele lépésről lépésre hűl ki, a fordulónál pedig a kamera közel megy a két archoz, hogy hang nélkül is lássuk: a lány csak a telefont látja.",
+   "shots": [
+    "the last step",
+    "only the phone",
+    "years later"
+   ]
+  },
+  "animacio": {
+   "note": "A narancs lány kézen fogja az öreg apját, felvezeti maga mellé és együtt nézik a napot, a kék apa keze közben üresen marad a levegőben; a kék apa telefonja előrébb került, és mögötte tényleg nincs arc az utolsó jelenetig.",
+   "shots": [
+    "the beach",
+    "christmas",
+    "only the phone",
+    "years later"
+   ]
+  },
+  "hang": {
+   "note": "Ugyanaz az exponálókattanás zárja a kék apa minden pillanatát, közben a madarak lépésről lépésre elfogynak, és az utolsó kattanás, amelyet már a lánya csinál, puszta szélcsendbe esik.",
+   "shots": [
+    "step one",
+    "christmas",
+    "only the phone",
+    "years later"
+   ]
+  },
+  "vago": {
+   "note": "A visszaszámláló lépések kemény vágásokkal gyorsan fogynak, a DAD feliratok karácsonytól eltűnnek a szóbuborékok elől, a leghosszabb kép az öreg kék apa marad 4,9 másodpercig, és a záró kérdés visszavisz az első kép 18 lépéséhez.",
+   "shots": [
+    "christmas",
+    "only the phone",
+    "years later",
+    "missed it"
+   ]
+  },
+  "kritikus": {
+   "note": "Az idős apa kinyújtott karja szemmagasságban ormánynak látszott a legfájóbb képen, DAD 1 feje pedig az első lépésnél a saját feliratába ért: a kar mellmagasságba került, a kamera hátrébb lépett.",
+   "shots": [
+    "years later",
+    "step one"
+   ]
+  }
+ },
+ "script": {
+  "format": "film",
+  "silent": true,
+  "title": "Two dads. 18 steps. One filmed it all.",
+  "seed": 118,
+  "palette": "classic",
+  "opener": false,
+  "shots": [
+   {
+    "name": "step one",
+    "dur": 2.2,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.7,
+       "sun_screen": [
+        900,
+        560
+       ]
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 330,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 30,
+        "f": 1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "pose": {
+           "lean": 8,
+           "neck": 14,
+           "r_sh": 34,
+           "r_el": 14
+          }
+         },
+         {
+          "t": 0.5,
+          "do": "walk",
+          "to": 150,
+          "speed": 150
+         }
+        ],
+        "z": 0
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 170,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 120,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          1.2,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.45,
+          "do": "walk",
+          "to": 240,
+          "speed": 150
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ],
+        "z": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          150,
+          1318
+         ],
+         1.62
+        ],
+        [
+         "d",
+         [
+          150,
+          1318
+         ],
+         1.66,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "lux": {
+       "rim": [
+        1.0,
+        0.82,
+        0.55
+       ],
+       "rim_a": 0.95
+      },
+      "auto_vfx": false
+     },
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.7,
+       "sun_screen": [
+        900,
+        560
+       ]
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 330,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "face": false
+        },
+        "x": -30,
+        "f": 1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "pose": {
+           "lean": 2,
+           "neck": 2,
+           "r_sh": 85.6,
+           "r_el": 117.5,
+           "l_sh": 64.5,
+           "l_el": 130.2
+          }
+         }
+        ],
+        "z": 0,
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 170,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 120,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          1.2,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.45,
+          "do": "walk",
+          "to": 240,
+          "speed": 150
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ],
+        "z": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          120,
+          1325
+         ],
+         1.75
+        ],
+        [
+         "d",
+         [
+          120,
+          1325
+         ],
+         1.8,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "lux": {
+       "rim": [
+        1.0,
+        0.82,
+        0.55
+       ],
+       "rim_a": 0.95
+      },
+      "auto_vfx": false
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 2.9000000000000004,
+      "year": [
+       1,
+       1
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 2.9000000000000004,
+      "box": "18 STEPS TO GO",
+      "gold": [
+       "18"
+      ],
+      "y": 890,
+      "size": 40
+     },
+     {
+      "t": 0.15,
+      "dur": 1.7,
+      "say": "Smile!",
+      "at": "d2"
+     }
+    ],
+    "beds": [
+     [
+      "birds",
+      0.65
+     ],
+     [
+      "wind",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      0.62,
+      "step_soft",
+      0.35
+     ],
+     [
+      0.96,
+      "step_soft",
+      0.4
+     ],
+     [
+      1.11,
+      "step_soft",
+      0.35
+     ],
+     [
+      1.6,
+      "click",
+      0.42
+     ],
+     [
+      1.67,
+      "tick",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "grandpa",
+    "dur": 1.8,
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "lamp": 0.6
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "puff",
+        "dur": 1.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "smile",
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "lean": 2,
+         "neck": -6,
+         "r_sh": 88,
+         "r_el": 84,
+         "l_sh": 72,
+         "l_el": 88
+        }
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        462,
+        1185
+       ],
+       1.68
+      ],
+      [
+       "d",
+       [
+        465,
+        1180
+       ],
+       1.78,
+       "linear"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": 1.7,
+      "box": "HE FILMED EVERY STEP.",
+      "gold": [
+       "EVERY"
+      ]
+     }
+    ],
+    "bloom": 0.75,
+    "flare": 0.3,
+    "move": "static",
+    "rays": 0.5,
+    "exposure": 1.0,
+    "beds": [
+     [
+      "rain",
+      0.2
+     ]
+    ]
+   },
+   {
+    "name": "the beach",
+    "dur": 2.6,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "beach",
+       "time": "day",
+       "season": "summer",
+       "umbrella": false,
+       "castle": true,
+       "castle_x": 1340,
+       "footprints": true
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 400,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 820,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          1.3,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "blend": 0.3,
+          "pose": {
+           "lean": 8,
+           "neck": 8,
+           "l_sh": 62,
+           "l_el": 26,
+           "r_sh": 54,
+           "r_el": 30
+          }
+         },
+         {
+          "t": 1.29,
+          "do": "catch"
+         }
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 250,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 1140,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          1.25,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.3,
+          "do": "throw",
+          "to": [
+           955,
+           1135
+          ],
+          "caught": true,
+          "flight": 0.55
+         },
+         {
+          "t": 1.55,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          980,
+          1205
+         ],
+         1.55
+        ],
+        [
+         "d",
+         [
+          980,
+          1205
+         ],
+         1.6,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "auto_vfx": false
+     },
+     {
+      "set": {
+       "name": "beach",
+       "time": "day",
+       "season": "summer",
+       "umbrella": false,
+       "castle": false
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 400,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "face": false
+        },
+        "x": 820,
+        "f": 1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "pose": {
+           "lean": 2,
+           "neck": 8,
+           "r_sh": 84.0,
+           "r_el": 115.2,
+           "l_sh": 63.2,
+           "l_el": 127.3
+          }
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 250,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 1140,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "laugh"
+         ],
+         [
+          1.7,
+          "hopeful"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "toss",
+          "period": 1.15
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          980,
+          1205
+         ],
+         1.55
+        ],
+        [
+         "d",
+         [
+          980,
+          1205
+         ],
+         1.6,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "none",
+      "bloom": 0.85,
+      "rays": 0.7,
+      "auto_vfx": false
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 3.3,
+      "year": [
+       5,
+       5
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 3.3,
+      "box": "13 STEPS LEFT",
+      "gold": [
+       "13"
+      ],
+      "y": 890,
+      "size": 40
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "beds": [
+     [
+      "birds",
+      0.45
+     ]
+    ],
+    "sfx": [
+     [
+      0.7,
+      "whoosh",
+      0.18
+     ],
+     [
+      1.29,
+      "catch",
+      0.35
+     ],
+     [
+      1.75,
+      "click",
+      0.42
+     ],
+     [
+      1.82,
+      "tick",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "the fall",
+    "dur": 3.0,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.36,
+       "storm": 0.45
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 330,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 975,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          0.5,
+          "worried"
+         ],
+         [
+          2.1,
+          "smile"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.75,
+          "do": "reach",
+          "at": [
+           1094,
+           874
+          ],
+          "pull": 0.2,
+          "pull_after": 0.1
+         }
+        ],
+        "z": 0
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 220,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 930,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "laugh"
+         ],
+         [
+          0.45,
+          "scared"
+         ],
+         [
+          2.0,
+          "hopeful"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.6,
+          "do": "walk",
+          "to": 1070,
+          "speed": 160
+         },
+         {
+          "t": 0.45,
+          "do": "pose",
+          "blend": 0.14,
+          "pose": {
+           "lean": 44,
+           "neck": -34,
+           "l_sh": 100,
+           "l_el": 24,
+           "r_sh": 80,
+           "r_el": 30,
+           "l_hip": -30,
+           "r_hip": 44,
+           "l_knee": 44,
+           "r_knee": 40
+          }
+         },
+         {
+          "t": 0.68,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 26,
+           "neck": 6,
+           "l_hip": -4,
+           "l_knee": 92,
+           "r_hip": 86,
+           "r_knee": 92,
+           "l_sh": 30,
+           "l_el": 40,
+           "r_sh": 36,
+           "r_el": 42
+          }
+         },
+         {
+          "t": 1.75,
+          "do": "pose",
+          "blend": 0.45,
+          "pose": {
+           "lean": -3,
+           "neck": -10
+          }
+         }
+        ],
+        "z": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1090,
+          836
+         ],
+         1.7
+        ],
+        [
+         "d",
+         [
+          1090,
+          836
+         ],
+         1.75,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "lux": {
+       "rim": [
+        1.0,
+        0.82,
+        0.55
+       ],
+       "rim_a": 0.95
+      },
+      "auto_vfx": false
+     },
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.36,
+       "storm": 0.45
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 330,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "face": false
+        },
+        "x": 940,
+        "f": 1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "pose": {
+           "lean": 2,
+           "neck": 2,
+           "r_sh": 85.6,
+           "r_el": 117.5,
+           "l_sh": 64.5,
+           "l_el": 130.2
+          }
+         },
+         {
+          "t": 0.9,
+          "do": "pose",
+          "blend": 0.4,
+          "pose": {
+           "lean": 20,
+           "neck": 14,
+           "l_hip": 50,
+           "r_hip": 30,
+           "l_knee": 62,
+           "r_knee": 50,
+           "r_sh": 93.6,
+           "r_el": 103.4,
+           "l_sh": 75.3,
+           "l_el": 111.7
+          }
+         }
+        ],
+        "z": 0,
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 220,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 930,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "laugh"
+         ],
+         [
+          0.45,
+          "scared"
+         ],
+         [
+          1.3,
+          "cry"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.6,
+          "do": "walk",
+          "to": 1070,
+          "speed": 160
+         },
+         {
+          "t": 0.45,
+          "do": "pose",
+          "blend": 0.14,
+          "pose": {
+           "lean": 44,
+           "neck": -34,
+           "l_sh": 100,
+           "l_el": 24,
+           "r_sh": 80,
+           "r_el": 30,
+           "l_hip": -30,
+           "r_hip": 44,
+           "l_knee": 44,
+           "r_knee": 40
+          }
+         },
+         {
+          "t": 0.68,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 26,
+           "neck": 6,
+           "l_hip": -4,
+           "l_knee": 92,
+           "r_hip": 86,
+           "r_knee": 92,
+           "l_sh": 30,
+           "l_el": 40,
+           "r_sh": 36,
+           "r_el": 42
+          }
+         }
+        ],
+        "z": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1090,
+          836
+         ],
+         1.7
+        ],
+        [
+         "d",
+         [
+          1090,
+          836
+         ],
+         1.75,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "night",
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.8,
+       "shadow_a": 0.4
+      },
+      "auto_vfx": false
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 3.7,
+      "year": [
+       9,
+       9
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 3.7,
+      "box": "9 STEPS LEFT",
+      "gold": [
+       "9"
+      ],
+      "y": 890,
+      "size": 40
+     },
+     {
+      "t": 1.5,
+      "dur": 1.4,
+      "say": "Got it!",
+      "at": "d2"
+     }
+    ],
+    "sfx": [
+     [
+      0.1,
+      "step_soft",
+      0.35
+     ],
+     [
+      0.35,
+      "step_soft",
+      0.35
+     ],
+     [
+      0.84,
+      "thud",
+      0.32
+     ],
+     [
+      0.86,
+      "step",
+      0.3
+     ],
+     [
+      1.12,
+      "catch",
+      0.3
+     ],
+     [
+      1.42,
+      "click",
+      0.42
+     ],
+     [
+      1.49,
+      "tick",
+      0.25
+     ]
+    ],
+    "beds": [
+     [
+      "birds",
+      0.3
+     ],
+     [
+      "wind",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "christmas",
+    "dur": 2.8,
+    "split": [
+     {
+      "set": {
+       "name": "home",
+       "time": "night",
+       "christmas": true,
+       "season": "winter",
+       "tv": false,
+       "toys": false
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 440,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 840,
+        "f": 1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.3,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         },
+         {
+          "t": 1.0,
+          "do": "idle"
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 330,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 1080,
+        "f": -1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.5,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         },
+         {
+          "t": 1.2,
+          "do": "idle"
+         },
+         {
+          "t": 1.7,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          985,
+          1175
+         ],
+         1.42
+        ],
+        [
+         "d",
+         [
+          985,
+          1175
+         ],
+         1.47,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "auto_vfx": false
+     },
+     {
+      "set": {
+       "name": "home",
+       "time": "night",
+       "christmas": true,
+       "season": "winter",
+       "tv": false,
+       "toys": false
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 440,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "face": false
+        },
+        "x": 840,
+        "f": 1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "pose": {
+           "lean": 2,
+           "neck": 6,
+           "r_sh": 84.5,
+           "r_el": 116.0,
+           "l_sh": 63.7,
+           "l_el": 128.3
+          }
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 330,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 1080,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "hopeful"
+         ],
+         [
+          1.0,
+          "worried"
+         ],
+         [
+          1.55,
+          "smile"
+         ],
+         [
+          2.15,
+          "sad"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.2,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 6,
+           "neck": -8,
+           "l_sh": 64,
+           "l_el": 14,
+           "r_sh": 54,
+           "r_el": 16
+          }
+         },
+         {
+          "t": 1.8,
+          "do": "idle",
+          "blend": 0.7
+         }
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.8,
+          0
+         ],
+         [
+          2.5,
+          18
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          985,
+          1130
+         ],
+         1.42
+        ],
+        [
+         "d",
+         [
+          985,
+          1126
+         ],
+         1.47,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "night",
+      "exposure": 0.95,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.8,
+       "shadow_a": 0.5
+      },
+      "auto_vfx": false
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 3.5,
+      "year": [
+       13,
+       13
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 3.5,
+      "box": "5 STEPS LEFT",
+      "gold": [
+       "5"
+      ],
+      "y": 890,
+      "size": 40
+     },
+     {
+      "t": 0.25,
+      "dur": 1.05,
+      "say": "Dad?",
+      "at": "g2"
+     },
+     {
+      "t": 1.35,
+      "dur": 1.4,
+      "say": "Smile!",
+      "at": "d2"
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.4
+     ],
+     [
+      "hum",
+      0.3
+     ]
+    ],
+    "sfx": [
+     [
+      0.35,
+      "sparkle",
+      0.18
+     ],
+     [
+      0.62,
+      "catch",
+      0.2
+     ],
+     [
+      1.8,
+      "click",
+      0.42
+     ],
+     [
+      1.87,
+      "tick",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "the last step",
+    "dur": 2.8,
+    "split": [
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.9,
+       "summit": 17,
+       "sun_screen": [
+        900,
+        700
+       ]
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 330,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 2030,
+        "f": 1,
+        "face": "proud",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.3,
+          "do": "walk",
+          "to": 2105,
+          "speed": 190
+         },
+         {
+          "t": 1.2,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "woman",
+        "h": 300,
+        "look": "woman",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": "grad",
+         "hair": "bun"
+        },
+        "x": 2255,
+        "f": 1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.8,
+          "do": "turn",
+          "f": -1
+         },
+         {
+          "t": 1.2,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -6,
+           "neck": -12,
+           "l_sh": -112,
+           "l_el": 6,
+           "r_sh": 112,
+           "r_el": 10
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          2155,
+          212
+         ],
+         1.62
+        ],
+        [
+         "d",
+         [
+          2155,
+          212
+         ],
+         1.68,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "exposure": 1.04,
+      "auto_vfx": false
+     },
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.9,
+       "summit": 17,
+       "sun_screen": [
+        900,
+        700
+       ]
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 330,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "face": false
+        },
+        "x": 2020,
+        "f": 1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "pose": {
+           "lean": 2,
+           "neck": -4,
+           "r_sh": 87.1,
+           "r_el": 119.9,
+           "l_sh": 65.7,
+           "l_el": 133.2
+          }
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "g2",
+        "kind": "woman",
+        "h": 300,
+        "look": "woman",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": "grad",
+         "hair": "bun"
+        },
+        "x": 2220,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "laugh"
+         ],
+         [
+          1.0,
+          "hopeful"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.9,
+          "do": "turn",
+          "f": -1
+         },
+         {
+          "t": 1.35,
+          "do": "pose",
+          "blend": 0.3,
+          "pose": {
+           "lean": 8,
+           "neck": -4,
+           "l_sh": 72,
+           "l_el": 12,
+           "r_sh": 60,
+           "r_el": 14
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          2150,
+          190
+         ],
+         1.62
+        ],
+        [
+         "d",
+         [
+          2150,
+          188
+         ],
+         1.68,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "storm",
+      "bloom": 0.8,
+      "exposure": 0.93,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.8,
+       "shadow_a": 0.45
+      },
+      "auto_vfx": false
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 3.5,
+      "year": [
+       18,
+       18
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 3.5,
+      "box": "THE LAST STEP",
+      "gold": [
+       "LAST"
+      ],
+      "y": 890,
+      "size": 40
+     },
+     {
+      "t": 1.45,
+      "dur": 1.3,
+      "say": "Dad!",
+      "at": "g2"
+     }
+    ],
+    "beds": [
+     [
+      "birds",
+      0.25
+     ],
+     [
+      "wind",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      0.45,
+      "step_soft",
+      0.35
+     ],
+     [
+      0.7,
+      "step_soft",
+      0.35
+     ],
+     [
+      1.35,
+      "catch",
+      0.3
+     ],
+     [
+      2.05,
+      "click",
+      0.42
+     ],
+     [
+      2.12,
+      "tick",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "only the phone",
+    "dur": 3.0,
+    "turn": true,
+    "turn_at": 0.6,
+    "turn_sfx": false,
+    "set": {
+     "name": "stairs",
+     "sky": 0.9,
+     "summit": 17,
+     "sun_screen": [
+      900,
+      700
+     ]
+    },
+    "actors": [
+     {
+      "id": "d2",
+      "kind": "adult",
+      "h": 330,
+      "look": "hero",
+      "style": {
+       "fill": [
+        0.34,
+        0.56,
+        0.93
+       ],
+       "face": false
+      },
+      "x": 2020,
+      "f": 1,
+      "face": "smile",
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 2,
+         "neck": -4,
+         "r_sh": 87.1,
+         "r_el": 119.9,
+         "l_sh": 65.7,
+         "l_el": 133.2
+        }
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "g2",
+      "kind": "woman",
+      "h": 300,
+      "look": "woman",
+      "style": {
+       "fill": [
+        0.34,
+        0.56,
+        0.93
+       ],
+       "hat": "grad",
+       "hair": "bun"
+      },
+      "x": 2220,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.8,
+        "worried"
+       ],
+       [
+        1.5,
+        "sad"
+       ],
+       [
+        2.2,
+        "cry"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 8,
+         "neck": -4,
+         "l_sh": 72,
+         "l_el": 12,
+         "r_sh": 60,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 1.1,
+        "do": "idle",
+        "blend": 1.0
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.2,
+        0
+       ],
+       [
+        2.2,
+        20
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2112,
+        212
+       ],
+       3.1
+      ],
+      [
+       0.5,
+       [
+        2112,
+        212
+       ],
+       3.1
+      ],
+      [
+       "d",
+       [
+        2121,
+        206
+       ],
+       3.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "vfx": [],
+    "auto_vfx": false,
+    "text": [
+     {
+      "t": 0.5,
+      "dur": 2.4,
+      "box": "SHE NEVER SAW HIS FACE.",
+      "gold": [
+       "NEVER"
+      ],
+      "y": 380
+     }
+    ],
+    "grade": "storm",
+    "bloom": 0.7,
+    "flare": 0.4,
+    "rays": 0.3,
+    "vignette": 0.75,
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      0.6,
+      1.0
+     ],
+     [
+      "d",
+      0.86
+     ]
+    ],
+    "lux": {
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.5
+    },
+    "sfx": [
+     [
+      1.0,
+      "click",
+      0.45
+     ],
+     [
+      1.07,
+      "tick",
+      0.27
+     ]
+    ],
+    "trans": {
+     "type": "cut"
+    }
+   },
+   {
+    "name": "years later",
+    "dur": 4.9,
+    "split": [
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.95,
+       "summit": 17
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "old",
+        "h": 300,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "beard": true
+        },
+        "x": 2038,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          1.3,
+          "smile"
+         ],
+         [
+          3.3,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "blend": 0.3,
+          "pose": {
+           "lean": 5,
+           "neck": -14,
+           "l_sh": 82.3,
+           "l_el": 40.0
+          }
+         },
+         {
+          "t": 0.95,
+          "do": "pose",
+          "blend": 0.3,
+          "pose": {
+           "lean": 5,
+           "neck": -14,
+           "l_sh": 82.3,
+           "l_el": 65.8
+          }
+         },
+         {
+          "t": 1.75,
+          "do": "old",
+          "to": 2160,
+          "speed": 92
+         },
+         {
+          "t": 3.3,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": -1,
+           "neck": -6,
+           "r_sh": 39.0,
+           "r_el": 0.5
+          }
+         }
+        ],
+        "z": 0
+       },
+       {
+        "id": "g1",
+        "kind": "woman",
+        "h": 320,
+        "look": "woman",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null,
+         "hair": "bun"
+        },
+        "x": 2190,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          3.4,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.45,
+          "do": "pose",
+          "blend": 0.5,
+          "pose": {
+           "lean": 16,
+           "neck": 10,
+           "r_sh": 11.3,
+           "r_el": 94.8
+          }
+         },
+         {
+          "t": 1.55,
+          "do": "walk",
+          "to": 2292,
+          "speed": 78
+         },
+         {
+          "t": 3.0,
+          "do": "pose",
+          "blend": 0.4,
+          "pose": {
+           "lean": -5,
+           "neck": -6,
+           "r_sh": -36.3,
+           "r_el": 0.5
+          }
+         }
+        ],
+        "z": 1
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          2145,
+          215
+         ],
+         1.7
+        ],
+        [
+         "d",
+         [
+          2145,
+          215
+         ],
+         1.76,
+         "linear"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "warm",
+      "bloom": 1.05,
+      "rays": 0.9,
+      "auto_vfx": false
+     },
+     {
+      "set": {
+       "name": "stairs",
+       "sky": 0.34,
+       "summit": 17,
+       "storm": 0.25
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "old",
+        "h": 300,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "beard": true
+        },
+        "x": 2038,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          0.7,
+          "hopeful"
+         ],
+         [
+          2.3,
+          "worried"
+         ],
+         [
+          3.0,
+          "sad"
+         ],
+         [
+          3.8,
+          "cry"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "pose",
+          "blend": 0.3,
+          "pose": {
+           "lean": 5,
+           "neck": -14,
+           "l_sh": 82.3,
+           "l_el": 40.0
+          }
+         },
+         {
+          "t": 2.4,
+          "do": "pose",
+          "blend": 0.7,
+          "pose": {
+           "lean": 2,
+           "neck": 0,
+           "l_sh": 32.5,
+           "l_el": 74.1
+          }
+         },
+         {
+          "t": 3.1,
+          "do": "idle",
+          "blend": 0.8
+         }
+        ],
+        "z": 1,
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          3.0,
+          0
+         ],
+         [
+          3.9,
+          24
+         ]
+        ]
+       },
+       {
+        "id": "g2",
+        "kind": "woman",
+        "h": 320,
+        "look": "woman",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null,
+         "hair": "bun"
+        },
+        "x": 2190,
+        "f": -1,
+        "face": "smile",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "idle"
+         },
+         {
+          "t": 0.55,
+          "do": "pose",
+          "blend": 0.4,
+          "pose": {
+           "lean": 2,
+           "neck": 6,
+           "r_sh": 89.0,
+           "r_el": 113.2,
+           "l_sh": 67.9,
+           "l_el": 127.4
+          }
+         }
+        ],
+        "z": 0,
+        "props": {
+         "r": "phone"
+        }
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          2140,
+          190
+         ],
+         1.68
+        ],
+        [
+         2.4,
+         [
+          2140,
+          188
+         ],
+         1.72,
+         "linear"
+        ],
+        [
+         "d",
+         [
+          2105,
+          152
+         ],
+         2.15,
+         "sine_inout"
+        ]
+       ]
+      },
+      "move": "static",
+      "grade": "storm",
+      "bloom": 0.7,
+      "rays": 0.15,
+      "flare": 0.3,
+      "vignette": 0.8,
+      "exposure": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.4,
+        0.97
+       ],
+       [
+        "d",
+        0.86
+       ]
+      ],
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.8,
+       "shadow_a": 0.55
+      },
+      "auto_vfx": false
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 5.6000000000000005,
+      "year": [
+       45,
+       45
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 2.2,
+      "box": "27 YEARS LATER",
+      "gold": [
+       "27"
+      ],
+      "y": 890,
+      "size": 40
+     },
+     {
+      "t": 1.0,
+      "dur": 1.5,
+      "say": "Smile, Dad.",
+      "at": "g2"
+     },
+     {
+      "t": 3.0,
+      "dur": 1.5,
+      "say": "Got it.",
+      "at": "g2"
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "sfx": [
+     [
+      0.85,
+      "catch",
+      0.2
+     ],
+     [
+      2.25,
+      "step_soft",
+      0.2
+     ],
+     [
+      2.95,
+      "click",
+      0.45
+     ],
+     [
+      3.02,
+      "tick",
+      0.27
+     ]
+    ]
+   },
+   {
+    "name": "missed it",
+    "dur": 3.2,
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "lamp": 0.6
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         610,
+         1200
+        ],
+        "dur": 1.8
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.8,
+        "neutral"
+       ],
+       [
+        1.7,
+        "hopeful"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "pose": {
+         "lean": 2,
+         "neck": -6,
+         "r_sh": 88,
+         "r_el": 84,
+         "l_sh": 72,
+         "l_el": 88
+        }
+       },
+       {
+        "t": 1.15,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.6,
+        "pose": {
+         "lean": -3,
+         "neck": -12,
+         "r_sh": 14,
+         "r_el": 26,
+         "l_sh": 40,
+         "l_el": 40
+        }
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        462,
+        1185
+       ],
+       1.68
+      ],
+      [
+       "d",
+       [
+        465,
+        1180
+       ],
+       1.78,
+       "linear"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.3,
+      "box": "HE MISSED EVERY STEP.",
+      "gold": [
+       "MISSED"
+      ]
+     },
+     {
+      "t": 1.45,
+      "dur": 2.2,
+      "box": "HOW MANY STEPS LEFT?",
+      "gold": [
+       "LEFT"
+      ]
+     }
+    ],
+    "bloom": 0.75,
+    "flare": 0.3,
+    "move": "static",
+    "trans": {
+     "type": "cut"
+    },
+    "rays": 0.5,
+    "exposure": [
+     [
+      0,
+      0.92
+     ],
+     [
+      1.3,
+      0.92
+     ],
+     [
+      2.2,
+      1.08
+     ]
+    ],
+    "beds": [
+     [
+      "rain",
+      0.2
+     ]
+    ],
+    "sfx": [
+     [
+      1.4,
+      "catch",
+      0.25
+     ]
+    ]
+   }
+  ],
+  "turn_sfx": false,
+  "cough": false
+ }
+}
