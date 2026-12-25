@@ -7,6 +7,7 @@ import gc
 import json
 import math
 import os
+import struct
 import subprocess
 import sys
 import time
@@ -15,15 +16,16 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from PIL import Image
-from safetensors import safe_open
 
 torch.set_num_threads(4)
 torch.set_grad_enabled(False)
 D = os.environ.get("AG", "/tmp/ag")
+HIGH, LOW = os.environ.get("HIGH", "high_noise_model"), os.environ.get("LOW", "low_noise_model")
 DEV = os.environ.get("DEV", "cpu")
 BF = torch.bfloat16
 SIG = [1.0, .9375, .8333, .625]                           # Lightning: two steps with each expert (the first one draws above .875)
 DIM, HEADS = 5120, 40
+KIND = {"U32": torch.uint32, "BF16": torch.bfloat16, "F16": torch.float16, "F32": torch.float32, "U8": torch.uint8}
 
 
 def log(*a):
@@ -45,15 +47,27 @@ def unpacker():
 class Expert:
     """the file of one expert; weights are unpacked from 4 bits when a block needs them"""
     def __init__(s, path):
-        s.f = safe_open(path, "pt")
-        s.keys = set(s.f.keys())
+        s.f = open(path, "rb", buffering=0)               # plain reads: a memory map reads this big file ten times slower
+        n = struct.unpack("<Q", s.f.read(8))[0]
+        s.h, s.o = json.loads(s.f.read(n)), 8 + n
+        s.keys = set(s.h) - {"__metadata__"}
         s.card = {}
+
+    def read(s, k):
+        v = s.h[k]
+        a, b = v["data_offsets"]
+        buf = torch.empty(b - a, dtype=torch.uint8)
+        m, i = memoryview(buf.numpy()), 0
+        s.f.seek(s.o + a)
+        while i < b - a:
+            i += s.f.readinto(m[i:])
+        return buf.view(KIND[v["dtype"]]).view(v["shape"])
 
     def t(s, k):
         if DEV == "cpu":
-            return s.f.get_tensor(k)
+            return s.read(k)
         if k not in s.card:
-            s.card[k] = s.f.get_tensor(k).to(DEV)
+            s.card[k] = s.read(k).to(DEV)
         return s.card[k]
 
     def w(s, k):
@@ -186,7 +200,7 @@ def main():
         log(j["name"], "encoded", tuple(z.shape), round(time.time() - a))
     del vae
     gc.collect()
-    for file, high in (("high_noise_model", True), ("low_noise_model", False)):
+    for file, high in ((HIGH, True), (LOW, False)):
         e = Expert(f"{D}/{file}.safetensors")
         for j in todo:
             tx = torch.load(f"{D}/e_{j['text']}.pt").to(BF)
