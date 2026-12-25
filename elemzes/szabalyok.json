@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-24 22:22 UTC",
+ "updated": "2026-12-25 04:59 UTC",
  "based_on": 34,
  "min_views": 300,
  "kind_weights": {
   "long": 0.088,
   "short": 0.097,
   "compare": 0.243,
-  "ages": 0.023,
+  "ages": 0.022,
   "legend": 0.088,
   "drama": 0.098,
-  "film": 0.253,
+  "film": 0.254,
   "rope": 0.11
  },
  "max_seconds": {
@@ -37,8 +37,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 51,
-   "views": 35746,
+   "videos": 52,
+   "views": 35926,
    "times_et": [
     "12:30",
     "16:00",

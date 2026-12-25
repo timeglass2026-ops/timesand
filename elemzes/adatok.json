@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 22:22 UTC",
+ "updated": "2026-12-25 04:59 UTC",
  "error": "",
  "videos": [
   {
@@ -24490,7 +24490,7 @@
    "duration": 23.6,
    "posted_at": "2026-12-24T12:39:10",
    "youtube_id": "KIDmwWiGMbY",
-   "views": 681,
+   "views": 701,
    "avg_pct": null,
    "avg_s": null,
    "likes": 6,
@@ -24500,7 +24500,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 681,
+     "views": 701,
      "source": "api"
     }
    },
@@ -24515,17 +24515,42 @@
    "duration": 39.4,
    "posted_at": "2026-12-24T16:40:26",
    "youtube_id": "_bG_KEaki4s",
-   "views": 105,
+   "views": 119,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 105,
+     "views": 119,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-21-15",
+   "title": "Night school. 1,460 mornings at 5 a.m. Then?",
+   "kind": "film",
+   "topic": "work_life",
+   "title_shape": "question",
+   "duration": 35.6,
+   "posted_at": "2026-12-24T20:29:44",
+   "youtube_id": "nJCWz0m7Ac4",
+   "views": 146,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 2,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 146,
      "source": "api"
     }
    },
@@ -26376,13 +26401,13 @@
    "score": 0.528
   },
   "film": {
-   "n": 17,
-   "views": 12359,
-   "score": 0.384
+   "n": 18,
+   "views": 12525,
+   "score": 0.362
   },
   "rope": {
    "n": 5,
-   "views": 4155,
+   "views": 4169,
    "score": 0.409
   }
  },
@@ -26394,7 +26419,7 @@
   },
   "kids": {
    "n": 11,
-   "views": 8192,
+   "views": 8212,
    "score": 0.312
   },
   "money": {
@@ -26403,9 +26428,9 @@
    "score": 0.516
   },
   "work_life": {
-   "n": 11,
-   "views": 7123,
-   "score": 0.471
+   "n": 12,
+   "views": 7269,
+   "score": 0.431
   },
   "phone": {
    "n": 4,
@@ -26414,7 +26439,7 @@
   },
   "partner": {
    "n": 5,
-   "views": 3161,
+   "views": 3175,
    "score": 0.374
   },
   "friends": {
@@ -26430,13 +26455,13 @@
    "score": 0.371
   },
   "30-45 s": {
-   "n": 27,
-   "views": 20517,
-   "score": 0.439
+   "n": 28,
+   "views": 20677,
+   "score": 0.423
   },
   "15-30 s": {
    "n": 17,
-   "views": 13786,
+   "views": 13806,
    "score": 0.471
   }
  },
@@ -26447,13 +26472,13 @@
    "score": 0.451
   },
   "question": {
-   "n": 10,
-   "views": 7282,
-   "score": 0.453
+   "n": 11,
+   "views": 7428,
+   "score": 0.412
   },
   "two_beat": {
    "n": 17,
-   "views": 13547,
+   "views": 13581,
    "score": 0.426
   },
   "what_if": {
@@ -26478,17 +26503,17 @@
   }
  },
  "rules": {
-  "updated": "2026-12-24 22:22 UTC",
+  "updated": "2026-12-25 04:59 UTC",
   "based_on": 34,
   "min_views": 300,
   "kind_weights": {
    "long": 0.088,
    "short": 0.097,
    "compare": 0.243,
-   "ages": 0.023,
+   "ages": 0.022,
    "legend": 0.088,
    "drama": 0.098,
-   "film": 0.253,
+   "film": 0.254,
    "rope": 0.11
   },
   "max_seconds": {
@@ -26516,8 +26541,8 @@
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 51,
-    "views": 35746,
+    "videos": 52,
+    "views": 35926,
     "times_et": [
      "12:30",
      "16:00",
