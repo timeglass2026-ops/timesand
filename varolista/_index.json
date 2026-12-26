@@ -1,6 +1,6 @@
 {
  "stock": 18,
- "checked": "2026-12-26T00:25:49",
+ "checked": "2026-12-26T01:06:10",
  "platforms": [
   "youtube",
   "facebook",
@@ -4310,12 +4310,13 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-1-v1.mp4",
-   "save_sha": "b828dce44156b73308e861c047d5873bffe82fc7",
+   "video_sha": "e91be744da8470e285327780e781c80c6c13fc67",
+   "save_sha": "dde9cfae0a9c4c55da116a9bf04cc48b654fddfc",
    "when": "2026-12-31T16:09:00",
    "note": "Kitalált történet. 10 év x 52 vasárnap = 520; a számláló ezt mutatja.",
    "format": "film",
    "created": "2026-12-25T23:56:36",
-   "updated": "2026-12-25T23:58:16",
+   "updated": "2026-12-26T01:06:10",
    "duration": 39.8,
    "platform_text": {
     "youtube": "They stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.\n\n#fathersandsons #family #forgiveness #grandpaknows #pride",
