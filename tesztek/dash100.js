@@ -33,8 +33,12 @@ function world() {
   const files = { 'config.json': cfg };
   vids.forEach(v => files[`varolista/${v.key}.json`] = JSON.parse(JSON.stringify(v)));
   files['varolista/_index.json'] = rnd() < 0.08 ? null : { stock: Math.floor(rnd() * 25), checked: '2026-11-28T22:40:00', platforms: pick([[], ['youtube'], ['youtube', 'instagram', 'facebook'], ['youtube', 'facebook', 'tiktok']]), videos: vids };
+  // the Elemzés tab with the real numbers (most users), or still without data
+  if (ANALYSIS && nv % 4) Object.assign(files, ANALYSIS);
   return files;
 }
+const ANALYSIS = (() => { try { const rd = f => JSON.parse(fs.readFileSync(path.join(DOCS, '..', 'elemzes', f), 'utf8'));
+  return { 'elemzes/adatok.json': rd('adatok.json'), 'elemzes/fejlodes.json': rd('fejlodes.json'), 'elemzes/trendek.json': rd('trendek.json') } } catch (e) { return null } })();
 
 async function persona(browser, i) {
   const dev = pick(DEV); const files = world(); const problems = []; const puts = []; let sha = 1;
@@ -128,6 +132,15 @@ async function persona(browser, i) {
   const xss = await p.evaluate(() => window.__xss); if (xss) problems.push('XSS ran: ' + xss);
   const jsLinks = await p.$$eval('a[href^="javascript:"]', a => a.length); if (jsLinks) problems.push('javascript: link rendered');
   const over = await p.evaluate(() => document.scrollingElement.scrollWidth - innerWidth); if (over > 1) problems.push(`horizontal scroll ${over}px`);
+  try { // Elemzés: short page at first, every row opens, nothing sticks out sideways
+    await clk('[data-tab=elemzes]'); await p.waitForTimeout(400 + net.slow * 3);
+    if (await p.locator('[data-open^="ana:"]').count()) {
+      const h = await p.evaluate(() => document.body.scrollHeight); if (h > 9000) problems.push(`Elemzés page is ${h}px long`);
+      if (await p.locator('#ana-all').count()) await clk('#ana-all');
+      await p.$$eval('[data-open^="ana:"][aria-expanded="false"]', b => b.forEach(x => x.click()));
+      const o = await p.evaluate(() => document.scrollingElement.scrollWidth - innerWidth); if (o > 1) problems.push(`Elemzés: horizontal scroll ${o}px`);
+    }
+  } catch (e) { problems.push('Elemzés: ' + e.message.split('\n')[0]) }
   for (const u of puts) {
     if (u.path === 'config.json') {
       const c = u.next; if (!Array.isArray(c.post_times) || !c.post_times.length || c.post_times.some(t => !/^\d\d:\d\d$/.test(t))) problems.push('bad post_times ' + JSON.stringify(c.post_times));
