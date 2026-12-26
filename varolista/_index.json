@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-25T13:05:31",
+ "checked": "2026-12-25T19:52:02",
  "platforms": [
   "youtube",
   "facebook",
@@ -3601,7 +3601,7 @@
   },
   {
    "key": "2026-12-21-17",
-   "status": "approved",
+   "status": "posted",
    "title": "What if Grandma had let go in 1974?",
    "caption": "In 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.",
    "hashtags": [
@@ -3616,11 +3616,23 @@
    "video_sha": "64a4acc14c0d394a15f72b0fe8c001261db9e91f",
    "save_sha": "b85f9972cde96d7b0e0871147e71961f627a6123",
    "when": "2026-12-25T19:37:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/bx07R0r2g1I",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723408722411882518]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AMdVm_N9XvfVpOJqom6poJz\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "note": "Kitalált saját történet. Heti $40 megtakarítás 1974-től 40 évig évi 7%-on (példa): 2080 x 199.6 = kb. $415,000.",
    "format": "rope",
    "created": "2026-12-22T00:25:59",
-   "updated": "2026-12-23T18:49:44",
+   "updated": "2026-12-25T19:52:02",
+   "posted_at": "2026-12-25T19:45:49",
    "duration": 37.1,
    "platform_text": {
     "youtube": "In 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\n— Grandpa\n\n#marriage #grandma #lovestory #teamwork #grandpaknows",

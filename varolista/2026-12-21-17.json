@@ -1336,7 +1336,7 @@
  "drop_at": 26.29,
  "key": "2026-12-21-17",
  "version": 3,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-22T00:25:59",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-17-v3.mp4",
  "video_sha": "64a4acc14c0d394a15f72b0fe8c001261db9e91f",
@@ -1347,7 +1347,7 @@
   "facebook": "What if Grandma had let go in 1974?\n\nIn 1974 Grandpa wanted to quit the night shifts and the savings. Grandma held the gold thread for both of them, all the way up.\n\nWho would you call tonight?\n\n#grandma #lovestory #teamwork",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T18:49:44",
+ "updated": "2026-12-25T19:52:02",
  "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "muszter": {
   "ok": false,
@@ -1419,5 +1419,17 @@
    "hossz": 37.13
   }
  },
- "when": "2026-12-25T19:37:00"
+ "when": "2026-12-25T19:37:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/bx07R0r2g1I",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723408722411882518]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AMdVm_N9XvfVpOJqom6poJz\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-25T19:45:49"
 }

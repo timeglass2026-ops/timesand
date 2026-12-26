@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-25 18:05 UTC",
- "based_on": 34,
+ "updated": "2026-12-26 00:52 UTC",
+ "based_on": 36,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.088,
-  "short": 0.097,
-  "compare": 0.243,
+  "long": 0.087,
+  "short": 0.092,
+  "compare": 0.231,
   "ages": 0.022,
-  "legend": 0.088,
-  "drama": 0.098,
-  "film": 0.254,
-  "rope": 0.11
+  "legend": 0.087,
+  "drama": 0.093,
+  "film": 0.284,
+  "rope": 0.103
  },
  "max_seconds": {
   "long": 47,
@@ -21,9 +21,7 @@
   "film": 21,
   "rope": 20
  },
- "cut_scene_types": [
-  "counters"
- ],
+ "cut_scene_types": [],
  "hook_rule": "",
  "favour_topics": [
   "parents_grandparents",
@@ -37,8 +35,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 53,
-   "views": 36359,
+   "videos": 54,
+   "views": 36441,
    "times_et": [
     "12:30",
     "16:00",
@@ -234,15 +232,23 @@
     },
     {
      "kind": "adat",
-     "text": "'I came with eleven dollars. Nobody waited.': átlag 45% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'Two dads. Same evenings. Different visitors.': átlag 73% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'Same job. Two Fridays. Who had visitors?': átlag 55% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'I came with eleven dollars. Nobody waited.': átlag 44% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'What if you opened a car dealership?': átlag 58% végignézve, vagyis kb. 19 mp után mennek el."
+     "text": "'Same job. Two Fridays. Who had visitors?': átlag 51% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Why was one seat empty at her school play?': átlag 41% végignézve, vagyis kb. 15 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you opened a car dealership?': átlag 57% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -462,7 +468,5 @@
    ]
   }
  },
- "scene_advice": {
-  "counters": "Counter scene: one number only, counting fast; a second number makes people leave."
- }
+ "scene_advice": {}
 }
