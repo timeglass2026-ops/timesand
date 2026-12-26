@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-26T10:09:28",
+ "checked": "2026-12-26T13:01:06",
  "platforms": [
   "youtube",
   "facebook",
@@ -3771,7 +3771,7 @@
   },
   {
    "key": "2026-12-21-5",
-   "status": "approved",
+   "status": "posted",
    "title": "Ten minutes a night. Two dads. Whose son came back?",
    "caption": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.",
    "hashtags": [
@@ -3786,11 +3786,23 @@
    "video_sha": "5eb24de3b52addf2e0be49ee456b3c0f5481389a",
    "save_sha": "9b7809fde9c032d228f2707f24a66d40c141a40e",
    "when": "2026-12-26T12:24:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/wn-LgnUgOZk",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723674296198989846]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ANzkaw0iQxryjDMkjtJwop7\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "note": "Kitalált történet. 10 perc x 365 x 10 év = 36 500 perc (~3650 este). Helyszínek: otthon (este), vasútállomás, tengerpart naplementében.",
    "format": "film",
    "created": "2026-12-21T03:49:19",
-   "updated": "2026-12-23T19:00:41",
+   "updated": "2026-12-26T13:01:06",
+   "posted_at": "2026-12-26T12:55:00",
    "duration": 32.9,
    "platform_text": {
     "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
