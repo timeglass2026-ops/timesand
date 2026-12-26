@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-26 00:52 UTC
+Frissítve: 2026-12-26 06:56 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 54 videó, 36441 megtekintés)
+### YouTube Shorts (adat, 54 videó, 36782 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -18,7 +18,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [feltételezés] A pénzes videók nálunk gyengébbek (32% és 1 megtekintés az időtémák 45-56%-ával szemben): a YouTube-közönségünk az érzelmi, családi időtörténetekre jön.
 - [feltételezés] Az ember (gyerek, apa) és a veszteség az első képen jobban megfog, mint egy cím fekete háttéren: a She shouted nyitóképe a legjobb mintánk.
 - [adat] Legtöbb megtekintés: 'Same pay. One new phone every year.' (compare, 41 mp), 2113.
-- [adat] 'Four people, four screens': átlag 36% végignézve, vagyis kb. 17 mp után mennek el.
+- [adat] 'Four people, four screens': átlag 37% végignézve, vagyis kb. 17 mp után mennek el.
 - [adat] 'She shouted: did you see?': átlag 46% végignézve, vagyis kb. 22 mp után mennek el.
 - [adat] 'She shouted: did you see?': csak 56% maradt az első másodpercek után, gyenge a nyitókép.
 - [adat] 'He said next weekend. Every weekend.': átlag 49% végignézve, vagyis kb. 18 mp után mennek el.
@@ -52,7 +52,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - [adat] 'He asked to play. I said later.': átlag 69% végignézve, vagyis kb. 19 mp után mennek el.
 - [adat] 'What if one hour a night made you rich?': átlag 53% végignézve, vagyis kb. 17 mp után mennek el.
 - [adat] 'What if your price is 8 hours a day?': átlag 54% végignézve, vagyis kb. 17 mp után mennek el.
-- [adat] 'What if you opened a coffee shop?': átlag 56% végignézve, vagyis kb. 18 mp után mennek el.
+- [adat] 'What if you opened a coffee shop?': átlag 55% végignézve, vagyis kb. 18 mp után mennek el.
 - [adat] 'They said my bar would close in a year.': átlag 36% végignézve, vagyis kb. 14 mp után mennek el.
 - [adat] 'Two dads. Same evenings. Different visitors.': átlag 73% végignézve, vagyis kb. 18 mp után mennek el.
 - [adat] 'I came with eleven dollars. Nobody waited.': átlag 44% végignézve, vagyis kb. 17 mp után mennek el.
@@ -116,7 +116,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **What if you opened a car dealership?** (film, 33 s): 1011 megtekintés (YouTube Shorts 1011), átlag 57% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (film, 3-7 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **What if you opened a coffee shop?** (film, 33 s): 1032 megtekintés (YouTube Shorts 1032), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 3. jelenet (film, 6-8 s)
+- **What if you opened a coffee shop?** (film, 33 s): 1032 megtekintés (YouTube Shorts 1032), átlag 55% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 3. jelenet (film, 6-8 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -205,7 +205,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **You have about 4,000 weeks. Watch where they go.** (short, 33 s): 990 megtekintés (YouTube Shorts 990), átlag 38% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 3-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **He heard "later" every day. Then he had a son.** (film, 24 s): 695 megtekintés (YouTube Shorts 695), átlag 0% végignézve, ottmaradt az elején: 0%
+- **He heard "later" every day. Then he had a son.** (film, 24 s): 710 megtekintés (YouTube Shorts 710), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -224,7 +224,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Nearly broke. He said no to a fortune.** (legend, 39 s): 122 megtekintés (YouTube Shorts 122), átlag 35% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
   - jobb jelenet kell: 2. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Four people, four screens** (long, 48 s): 193 megtekintés (YouTube Shorts 193), átlag 36% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 3. jelenet ('What if' kép, 7-11 s)
+- **Four people, four screens** (long, 48 s): 193 megtekintés (YouTube Shorts 193), átlag 37% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 3. jelenet ('What if' kép, 7-11 s)
   - jobb jelenet kell: 2. (Grandpa bevezető): Grandpa bevezetője túl lassú: max 2,5 mp, a gyerek telefonja már az első képkockán világít
   - jobb jelenet kell: 3. ('What if' kép): a 'What if' kép húzza az időt: rövidebb (1,5 mp) vagy beolvad az első jelenetbe
   - jobb jelenet kell: 4. (régen jelenet): a régi idős jelenetbe több mozgás kell: futás, nevetés, új helyszín
@@ -243,12 +243,12 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 20 megtekintés (YouTube Shorts 20), átlag 59% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 13 mp-ig nézte, a 4. jelenetnél (naptárrács, 10-14 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **Night school. 1,460 mornings at 5 a.m. Then?** (film, 36 s): 250 megtekintés (YouTube Shorts 250), átlag 0% végignézve, ottmaradt az elején: 0%
-- **The bank said no. Grandma said hold on.** (rope, 39 s): 149 megtekintés (YouTube Shorts 149), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Two brothers. One grave. Six hours apart.** (film, 46 s): 126 megtekintés (YouTube Shorts 126), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Night school. 1,460 mornings at 5 a.m. Then?** (film, 36 s): 280 megtekintés (YouTube Shorts 280), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if Grandma had let go in 1974?** (film, 37 s): 264 megtekintés (YouTube Shorts 264), átlag 0% végignézve, ottmaradt az elején: 0%
+- **The bank said no. Grandma said hold on.** (rope, 39 s): 154 megtekintés (YouTube Shorts 154), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Two brothers. One grave. Six hours apart.** (film, 46 s): 153 megtekintés (YouTube Shorts 153), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 1 megtekintés (YouTube Shorts 1), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if Grandma had let go in 1974?** (film, 37 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 0%
 
 ## Mit tanultunk
 
