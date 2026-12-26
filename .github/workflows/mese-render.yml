@@ -1,0 +1,42 @@
+name: Mesefilm renderelése
+
+# Draws the stills and moves the shots of one film (engine/mese/gen) on many machines at once with free open models.
+# Starts only when the order engine/mese/RENDER.json changes on this branch, or by hand. No secrets, nothing is published.
+on:
+  push:
+    branches: ["claude/project-thread-jyps2d"]
+    paths: ["engine/mese/RENDER.json"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  resz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine/mese
+      - name: Gép ellenőrzése
+        id: gep
+        run: |      # a slow machine would need hours: it leaves its part undone and says so (order every shot 2-3 times)
+          if grep -q avx512_bf16 /proc/cpuinfo; then echo "gyors=igen" >> "$GITHUB_OUTPUT"; else echo "::warning::Lassú gép, a ${{ matrix.part }}. rész nem készült el"; fi
+      - name: Munka
+        if: steps.gep.outputs.gyors == 'igen'
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.43.0 transformers==5.27.1 accelerate safetensors ftfy sentencepiece pillow huggingface_hub onnxruntime opencv-python-headless
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python engine/mese/gen/munka.py ${{ matrix.part }} engine/mese/gen/out
+      - name: Részlet mentése erre az ágra
+        if: steps.gep.outputs.gyors == 'igen'
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f engine/mese/gen/out && (git diff --cached --quiet || git commit -qm "Shots of the sample film (working files)")
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 9 + 2)); done

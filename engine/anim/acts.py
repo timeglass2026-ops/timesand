@@ -16,7 +16,7 @@ import math
 import random
 
 from .core import clamp, lerp, ease, smoothstep, noise, fbm, rand, Track
-from . import rig
+from . import atelier, rig
 from .rig import P, Body, fk, solve_leg, solve_arm, ground_pose, mix, add, dir_down, LOOKS
 
 GAITS = {
@@ -859,6 +859,36 @@ class Cheer(Keyed):
                   (0.45, CHEER, 0, -0.10, "back_out"), (0.75, CHEER, 0, 0), (1.0, dict(CHEER, l_sh=150, r_sh=140), 0, 0))
 
 
+class Dance(Idle):
+    """a happy little dance on the spot: knees and hips on the beat, arms swinging up in turn, a twirl every 4 beats.
+    "beat" s (0.42), "twirl": false = no turning round"""
+
+    def __init__(self, actor, st, spec):
+        super().__init__(actor, st, spec)
+        self.beat = max(0.2, float(spec.get("beat", 0.42)))
+
+    def pose(self, tl):
+        b, k = self.body, tl / self.beat
+        s = math.sin(math.pi * k)
+        hop = abs(s)
+        up, w = 0.5 + 0.5 * s, smoothstep(0.0, 0.3, tl)
+        p = mix(STAND, P(lean=5 * s, neck=-10 - 6 * s, l_hip=-10 + 24 * up, r_hip=14 - 24 * up, l_knee=8 + 44 * up,
+                         r_knee=8 + 44 * (1 - up), l_sh=lerp(60, 165, up), r_sh=lerp(165, 60, up), l_el=34, r_el=34), w)
+        f = self.f
+        if self.spec.get("twirl", True):
+            q = k % 4.0
+            if q > 3.0:                               # the 4th beat: once round, arms up
+                u = q - 3.0
+                a = u * 2.0
+                p["_sx"] = _turn_squash(a % 1.0)
+                f = -self.f if 0.5 <= a < 1.5 else self.f
+                p = dict(mix(p, dict(p, l_sh=165.0, r_sh=165.0), math.sin(math.pi * u)), _sx=p["_sx"])
+        p.update(x=self.x0, y=b.stand_y(self.gy(self.x0)), f=f)
+        p = ground_pose(b, p, self.gy(self.x0))
+        p["y"] -= b.h * 0.045 * hop * w
+        return p
+
+
 class Point(Keyed):
     """point at spec['at'] (world point) with the near arm, a small jab, then hold"""
     DUR = 1.2
@@ -1549,7 +1579,7 @@ ACTIONS = {
     "walk": Walk, "brisk": Walk, "trudge": Walk, "sneak": Walk, "run": Walk, "old": Walk, "stairs": Stairs,
     "climb": Climb, "idle": Idle, "pose": Pose, "turn": Turn, "fall": Fall, "slip": Slip, "getup": GetUp,
     "sit_down": SitDown, "sit": Sit, "stand_up": StandUp, "lie": Lie, "crouch": Crouch, "place": Crouch,
-    "cheer": Cheer, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
+    "cheer": Cheer, "dance": Dance, "point": Point, "reach": Reach, "climb_up": Climb_up, "puff": _puff, "gesture": _gesture,
     "drop": Drop, "cough": _cough, "blow_up": _blow_up, "look_back": _look_back,
 }
 
@@ -1573,8 +1603,14 @@ class Actor:
         self._ground_fn = ground
         self.ground = self._ground_now
         self.seed = (seed * 0.37 + sum(map(ord, self.id)) * 0.071) % 7.0
+        # a body, clothes, hair and light for everybody (anim/atelier.py); "outfit": false = the old stick figure
+        if self.look.style == "pure" and spec.get("outfit") is not False:
+            self.look.outfit = atelier.outfit_for(spec.get("id", ""), spec.get("kind", "adult"),
+                                                  lk if isinstance(lk, str) else "custom", spec.get("outfit"))
+            if spec.get("wear"):                     # "wear": {"hair_col": [..], "hair": "old"} = changes on the outfit (ageing)
+                self.look.outfit = self.look.outfit.but(**spec["wear"])
         # acting layers on top of any action: head nods / looks ("neck"), leaning ("lean") as keyed tracks
-        self.add_tracks = {ch: Track.of(spec[ch + "_add"]) for ch in ("neck", "lean", "rot") if spec.get(ch + "_add")}
+        self.add_tracks = {ch: Track.of(spec[ch + "_add"]) for ch in ("neck", "lean", "rot", "r_sh", "r_el", "l_sh", "l_el") if spec.get(ch + "_add")}
         self.props = dict(spec.get("props") or {})
         self.t_global = 0.0
         st = State(float(spec.get("x", 540)), int(spec.get("f", 1)), spec.get("posture", "stand"),

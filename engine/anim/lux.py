@@ -23,7 +23,7 @@ import cairo
 import numpy as np
 
 from .core import W, H, clamp, noise
-from . import fx
+from . import atelier, fx
 
 WARM = (1.0, 0.80, 0.52)
 COLD = (0.62, 0.74, 1.0)
@@ -144,8 +144,16 @@ def lit(F, c, g, draw, s=None, shadow=True, rim=True, contact=None, rim_scale=1.
     _clear(fig)
     fc = cairo.Context(fig)
     fc.set_matrix(c.get_matrix())
-    res = draw(fc)
+    # the figure is painted in colour and, by anim/atelier.py, as a normal map; then the key light falls on it
+    nrm = _buf("nrm")
+    _clear(nrm)
+    atelier.NCTX, atelier.LIGHT_DIR = cairo.Context(nrm), s["dir"]
+    try:
+        res = draw(fc)
+    finally:
+        atelier.NCTX = None
     fig.flush()
+    atelier.shade(fig, nrm, s)
     dx, dy = s["dir"]
     # contact shadow: a dark soft pool right under the figure
     if contact is not None and s.get("contact", 0) > 0:
@@ -173,7 +181,7 @@ def lit(F, c, g, draw, s=None, shadow=True, rim=True, contact=None, rim_scale=1.
         rc = cairo.Context(rimb)
         rc.set_source_surface(fig, 0, 0); rc.paint()
         rc.set_operator(cairo.OPERATOR_DEST_OUT)
-        rc.set_source_surface(fig, -dx * w, -dy * w); rc.paint()
+        rc.set_source_surface(fig, -dx * w, -dy * w); rc.get_source().set_extend(cairo.EXTEND_PAD); rc.paint()     # no false rim along the frame's edge
         rimb.flush()
         col = s["rim"]
         c.save(); c.identity_matrix()

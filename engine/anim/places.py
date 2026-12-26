@@ -1417,7 +1417,7 @@ _OUT = ("time", "season", "rain", "snow")
 HOSPITAL = {"x": 2560.0, "window": 1.0, "kid": 0.0, "arms": 0.0, "sign": 0.0, "door": 0.0}      # park option "hospital"
 OPTIONS = {
     "park": _OUT + ("swing", "hospital"),
-    "home": ("time", "season", "christmas", "tv", "toys", "lamp", "sofa_col"),
+    "home": ("time", "season", "christmas", "tv", "toys", "lamp", "sofa_col", "bare", "table_fg"),
     "diner": ("time", "sign", "neon", "rain", "empty"),
     "hospital": ("time", "flatline", "monitor", "flowers", "blinds", "sill", "lamp", "dad", "dad_throw"),
     "street": ("sign", "neon", "bar_x", "rain", "car", "car_col", "steam_x", "season", "snow", "lights"),

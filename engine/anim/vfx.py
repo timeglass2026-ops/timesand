@@ -84,10 +84,10 @@ def auto(spec, idx, n):
     out = []
     if spec.get("turn"):
         ta = float(spec.get("turn_at", 0.2))
-        out.append({"name": "light_leak", "t": ta, "dur": 1.3})
-        hero = next((a for a in actors if not str(a.get("look", "")).startswith("grandpa")), actors[0] if actors else None)
+        out.append({"name": "light_leak", "t": ta, "dur": 1.1, "amt": 0.42})
+        hero = next((a for a in actors if not str(a.get("look", "")).startswith("grandpa")), None)
         if hero:
-            out.append({"name": "glow_up", "actor": hero["id"], "t": ta + 0.1, "amt": 0.8})
+            out.append({"name": "glow_up", "actor": hero["id"], "t": ta + 0.1, "amt": 0.45})
     elif spec.get("keep"):
         out.append({"name": "frost", "t": 0.6, "dur": 2.2, "amt": 0.45} if time_ in ("night", "dusk") or season == "winter"
                    else {"name": "motes", "amt": 1.1})
@@ -101,7 +101,7 @@ def auto(spec, idx, n):
     tr = spec.get("trans")
     tr = tr.get("type") if isinstance(tr, dict) else tr
     if tr in ("bubble", "smoke") and not spec.get("turn"):      # into a memory: warm light leaks in
-        out.append({"name": "light_leak", "t": 0.0, "dur": 1.1, "amt": 0.7})
+        out.append({"name": "light_leak", "t": 0.0, "dur": 1.0, "amt": 0.45})
     if re.search(r"\$\s?\d", texts) or (spec.get("fx") or {}).get("coins"):
         out.append({"name": "flash", "t": 0.25, "dur": 1.1, "amt": 0.55})
     if idx == n - 1 and not spec.get("turn"):
