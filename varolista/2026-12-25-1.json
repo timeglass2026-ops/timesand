@@ -1580,5 +1580,185 @@
     "punch"
    ]
   }
- }
+ },
+ "duration": 39.8,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 4.71,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.71
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 4.99,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.71,
+   "end": 9.7
+  },
+  {
+   "type": "film",
+   "name": "the fight",
+   "set": "diner",
+   "dur": 5.7,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 9.7,
+   "end": 15.4
+  },
+  {
+   "type": "film",
+   "name": "pride",
+   "set": "car",
+   "dur": 4.72,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 15.4,
+   "end": 20.12
+  },
+  {
+   "type": "film",
+   "name": "the call",
+   "set": "car",
+   "dur": 3.98,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 20.12,
+   "end": 24.1
+  },
+  {
+   "type": "film",
+   "name": "the pocket",
+   "set": "den",
+   "dur": 6.35,
+   "words": 12,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 24.1,
+   "end": 30.45
+  },
+  {
+   "type": "film",
+   "name": "my window",
+   "set": "street",
+   "dur": 4.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 30.45,
+   "end": 34.45
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 5.36,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 34.45,
+   "end": 39.81
+  }
+ ],
+ "turn_time": 24.5,
+ "drop_at": 24.5,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "operator": [
+    "the pocket: too dark on a phone (brightest areas 68/255)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 52.0,
+     "kontraszt": 164.0
+    },
+    {
+     "shot": "question",
+     "atlag": 32.7,
+     "kontraszt": 132.0
+    },
+    {
+     "shot": "the fight",
+     "atlag": 91.8,
+     "kontraszt": 239.0
+    },
+    {
+     "shot": "pride",
+     "atlag": 57.8,
+     "kontraszt": 134.5
+    },
+    {
+     "shot": "the call",
+     "atlag": 29.7,
+     "kontraszt": 86.0
+    },
+    {
+     "shot": "the pocket",
+     "atlag": 22.9,
+     "kontraszt": 68.5
+    },
+    {
+     "shot": "my window",
+     "atlag": 77.9,
+     "kontraszt": 170.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 30.4,
+     "kontraszt": 89.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.519,
+    "moving_frames": 0.968,
+    "longest_still_s": 0.03,
+    "hard_cuts": 60
+   },
+   "hang": {
+    "lufs": -14.9,
+    "lra": 7.8,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 39.83
+  }
+ },
+ "key": "2026-12-25-1",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-25T23:56:36",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-1-v1.mp4",
+ "save_sha": "b828dce44156b73308e861c047d5873bffe82fc7",
+ "platform_text": {
+  "youtube": "They stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.\n\n#fathersandsons #family #forgiveness #grandpaknows #pride",
+  "tiktok": "What was in Dad's coat for 10 years? Who taught you this?\n\n#fathersandsons #family #forgiveness #grandpaknows #fyp",
+  "facebook": "What was in Dad's coat for 10 years?\n\nThey stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.\n\nWho taught you this?\n\n#fathersandsons #family #forgiveness",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.5-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-25T23:58:16",
+ "when": "2026-12-31T16:09:00"
 }

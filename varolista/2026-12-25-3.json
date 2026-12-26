@@ -2310,5 +2310,222 @@
     "i_stayed"
    ]
   }
- }
+ },
+ "duration": 41.1,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 4.06,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.06
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 3.0,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.06,
+   "end": 7.06
+  },
+  {
+   "type": "film",
+   "name": "door_1962",
+   "set": "apartment",
+   "dur": 6.76,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.06,
+   "end": 13.82
+  },
+  {
+   "type": "film",
+   "name": "fridge",
+   "set": "home",
+   "dur": 4.17,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 13.82,
+   "end": 17.99
+  },
+  {
+   "type": "film",
+   "name": "good_days",
+   "set": "hospital",
+   "dur": 4.86,
+   "words": 10,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 17.99,
+   "end": 22.85
+  },
+  {
+   "type": "film",
+   "name": "empty_chair",
+   "set": "hospital",
+   "dur": 2.5,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 22.85,
+   "end": 25.35
+  },
+  {
+   "type": "film",
+   "name": "i_stayed",
+   "set": "hospital",
+   "dur": 4.04,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 25.35,
+   "end": 29.39
+  },
+  {
+   "type": "film",
+   "name": "asking",
+   "set": "hospital",
+   "dur": 4.57,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 29.39,
+   "end": 33.96
+  },
+  {
+   "type": "film",
+   "name": "the_dance",
+   "set": "hospital",
+   "dur": 4.26,
+   "words": 9,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 33.96,
+   "end": 38.22
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 2.93,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 38.22,
+   "end": 41.15
+  }
+ ],
+ "turn_time": 34.46,
+ "drop_at": 34.46,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "weak first 2 seconds: almost nothing moves",
+    "door_1962: 6.8 s long, cut into it",
+    "41 s long (target 25-35 s)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 43.6,
+     "kontraszt": 121.5
+    },
+    {
+     "shot": "question",
+     "atlag": 45.4,
+     "kontraszt": 134.0
+    },
+    {
+     "shot": "door_1962",
+     "atlag": 71.5,
+     "kontraszt": 186.0
+    },
+    {
+     "shot": "fridge",
+     "atlag": 105.0,
+     "kontraszt": 150.0
+    },
+    {
+     "shot": "good_days",
+     "atlag": 93.0,
+     "kontraszt": 151.5
+    },
+    {
+     "shot": "empty_chair",
+     "atlag": 74.7,
+     "kontraszt": 124.0
+    },
+    {
+     "shot": "i_stayed",
+     "atlag": 86.6,
+     "kontraszt": 127.0
+    },
+    {
+     "shot": "asking",
+     "atlag": 120.4,
+     "kontraszt": 169.0
+    },
+    {
+     "shot": "the_dance",
+     "atlag": 131.3,
+     "kontraszt": 179.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 51.8,
+     "kontraszt": 118.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 2.482,
+    "moving_frames": 0.965,
+    "longest_still_s": 0.03,
+    "hard_cuts": 23
+   },
+   "hang": {
+    "lufs": -14.5,
+    "lra": 4.5,
+    "peak": -1.3,
+    "silences": []
+   },
+   "hossz": 41.17
+  }
+ },
+ "key": "2026-12-25-3",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-26T00:24:08",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-3-v1.mp4",
+ "video_sha": "ed04ce87a54796ab09888a455239f6b054324925",
+ "save_sha": "d5608445136447e1af003bee8bb8a6c3c38dcc29",
+ "platform_text": {
+  "youtube": "Grandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was. Who would you call tonight?\n\n#lovestory #memories #grandma #marriage #grandpaknows",
+  "tiktok": "She forgot my name. Then she hummed. Who is waiting for you to look up?\n\n#grandma #marriage #grandpaknows #lovestory #fyp",
+  "facebook": "She forgot my name. Then she hummed.\n\nGrandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was.\n\nWho is waiting for you to look up?\n\n#grandma #marriage #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.5-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-26T00:25:45",
+ "when": "2027-01-01T12:21:00"
 }
