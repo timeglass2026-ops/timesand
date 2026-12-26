@@ -1,6 +1,6 @@
 {
  "title": "What if the boring brother wins?",
- "caption": "Grandpa's brother Frank took every Saturday shift and spent it all. Grandpa stayed home with his kids and quietly saved fifty a week.",
+ "caption": "Frank worked every Saturday for forty years and bought cars with it. Grandpa flipped pancakes. Count the plates.",
  "hashtags": [
   "brothers",
   "saturdays",
@@ -12,84 +12,221 @@
  "format": "film",
  "tema": "mindketto",
  "otlet": "f2401d75e4",
- "fejlesztes": "data: 'One hour of overtime. Every day.' (1,313) -> two brothers, Saturday shifts vs Saturdays with the kids + $50/week; time loss + money storm; what-if title; 63 words",
- "note": "Példa: heti $50 = évi $2,600, 40 év, évi 7% (példa, nem ígéret): 2600 x 199.6 = kb. $519,000. Frank 40 év x 52 = 2,080 szombatot dolgozott; a gyerekeivel töltött szombatok 2,080 -> 0.",
+ "fejlesztes": "2026-12-26 rewrite: opens at the car wash, the money win comes first and turns out not to be the point; four plates planted in shot 3, answered in shot 8; Frank alone with his cleanest car is wordless; the last box is a debate question",
+ "note": "PÉLDA, nem ígéret, nem tanács. Mindkét testvér heti $50-t tesz félre: 52 x 50 = évi $2,600. Papa: 40 év, évi 7%: 2600 x 199.635 = $519,051, kb. $519,000 (1976-2016). Frank: ugyanez a heti $50 autókra: 40 x 2,600 = $104,000 elköltve. Szombatok: 40 x 52 = 2,080.",
  "script": {
   "format": "film",
   "title": "What if the boring brother wins?",
   "seed": 143,
-  "turn": 6,
   "palette": "teal_orange",
-  "notes": "Grandpa's brother Frank took every Saturday shift and spent it all. Grandpa stayed home with his kids and quietly saved fifty a week.",
+  "turn": 7,
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "Frank is never mocked: he worked hard for something shiny. EXAMPLE maths: $50 a week at 7% for 40 years = about $519,000 (not promised). Invented story.",
   "shots": [
    {
-    "name": "punch",
+    "name": "franks_saturday",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "blue"
+     "name": "lot",
+     "kind": "wash",
+     "sign": "CAR WASH",
+     "price": "WASH $3",
+     "neon": "blue",
+     "time": "day",
+     "cars": [
+      {
+       "x": 2700,
+       "col": "red",
+       "f": -1
+      }
+     ],
+     "wash_col": "white"
     },
-    "narration": "Frank worked every Saturday. Forty years.",
+    "narration": "My brother washed cars. Every Saturday. Forty years.",
     "actors": [
      {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
+      "id": "frank",
+      "kind": "adult",
+      "h": 430,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": 0.25,
-        "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
-       }
-      ],
+      "x": 2475,
+      "f": 1,
       "face": [
        [
         0,
-        "cool"
+        "focused"
        ],
        [
-        "v1-0.4",
+        "v1-0.6",
         "tired"
        ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "bored"
-       ],
-       [
-        "v1-0.4",
-        "surprised"
-       ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -0.4,
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": -0.05,
+        "do": "pose",
+        "pose": {
+         "lean": 30,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 66,
+         "r_el": 14,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": 0.3,
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": 0.65,
+        "do": "pose",
+        "pose": {
+         "lean": 30,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 66,
+         "r_el": 14,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": 1.35,
+        "do": "pose",
+        "pose": {
+         "lean": 30,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 66,
+         "r_el": 14,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": 1.7,
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.33
+       },
+       {
+        "t": "v1-0.75",
+        "do": "pose",
+        "pose": {
+         "lean": -4,
+         "neck": -10,
+         "l_sh": 118,
+         "l_el": 95,
+         "r_sh": 6,
+         "r_el": 10
+        },
+        "blend": 0.4
+       },
+       {
+        "t": "v1-0.05",
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.35
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "props": {},
+      "feel": "sweat"
      }
     ],
     "camera": {
@@ -97,50 +234,99 @@
       [
        0,
        [
-        1830,
-        1070
+        2440,
+        1130
        ],
-       2.25
+       2.0
       ],
       [
        "d",
        [
-        1880,
-        1085
+        2410,
+        1125
        ],
-       1.95,
+       1.45,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "EVERY SATURDAY. 40 YEARS.",
+      "t": 0.1,
+      "dur": "d-0.15",
+      "box": "FRANK. 2,080 SATURDAYS.",
       "gold": [
-       "40"
+       "2,080"
       ]
      }
     ],
     "sub_gold": [
-     "Saturday."
-    ]
+     "Forty"
+    ],
+    "voice_at": 0.15,
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1,
+      0.95,
+      0.8
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.55,
+     "shadow_off": 60,
+     "air": 0.02
+    },
+    "bloom": 0.6,
+    "flare": 0.4,
+    "rays": 0.3,
+    "mood": "gruff",
+    "beds": [
+     [
+      "rain",
+      0.16
+     ],
+     [
+      "birds",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      0.02,
+      "catch",
+      0.45
+     ],
+     [
+      0.75,
+      "catch",
+      0.3
+     ],
+     [
+      1.95,
+      "catch",
+      0.3
+     ],
+     [
+      "v1+0.1",
+      "pop",
+      0.4
+     ]
+    ],
+    "pause": 0.25,
+    "sub_y": 1480
    },
    {
     "name": "question",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "blue"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
     },
-    "narration": "I stayed home. Guess who's richer, Milo?",
+    "narration": "I made pancakes. Who got rich, Milo?",
     "actors": [
      {
       "id": "gp",
@@ -152,694 +338,25 @@
       },
       "do": [
        {
+        "do": "sit",
         "t": -4,
-        "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
-       {
-        "t": 0.1,
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "surprised"
-       ],
-       [
-        0.6,
-        "focused"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1830,
-        1070
-       ],
-       2.25
-      ],
-      [
-       "d",
-       [
-        1880,
-        1085
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHO'S RICHER?",
-      "gold": [
-       "RICHER?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "richer,"
-    ]
-   },
-   {
-    "name": "frank",
-    "set": {
-     "name": "lot",
-     "kind": "wash",
-     "time": "day",
-     "sign": "CAR WASH",
-     "neon": "blue",
-     "price": "WASH $3",
-     "cars": [
-      {
-       "x": 2700,
-       "col": "silver"
-      }
-     ]
-    },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Nineteen seventy-six. Frank washed cars every Saturday.",
-    "actors": [
-     {
-      "id": "frank",
-      "kind": "adult",
-      "h": 430,
-      "look": "extra",
-      "x": 2900,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        "v1-0.5",
-        "tired"
-       ]
-      ],
-      "feel": "sweat",
-      "do": [
-       {
-        "t": 0.1,
-        "do": "walk",
-        "to": 2620,
-        "speed": 110
-       },
-       {
-        "t": 2.0,
-        "do": "reach"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        2720,
-        1100
-       ],
-       1.15
-      ],
-      [
-       "d",
-       [
-        2650,
-        1120
-       ],
-       1.4,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": 1.8,
-      "big": "1976",
-      "sub": "SATURDAY SHIFT",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "every"
-    ]
-   },
-   {
-    "name": "spent",
-    "set": {
-     "name": "lot",
-     "kind": "wash",
-     "time": "golden",
-     "sign": "CAR WASH",
-     "neon": "purple",
-     "price": "WASH $3",
-     "cars": [
-      {
-       "x": 2700,
-       "col": "gold"
-      }
-     ]
-    },
-    "narration": "Then he bought one. Brand new. Spent it all.",
-    "actors": [
-     {
-      "id": "frank",
-      "kind": "adult",
-      "h": 430,
-      "look": "extra",
-      "x": 2420,
-      "f": 1,
-      "face": "grin",
-      "do": [
-       {
-        "t": 0,
-        "do": "brisk",
-        "to": 2600,
-        "speed": 160
-       },
-       {
-        "t": 1.8,
-        "do": "cheer"
-       }
-      ],
-      "props": {
-       "r": "briefcase"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        2600,
-        1110
-       ],
-       1.1
-      ],
-      [
-       "d",
-       [
-        2660,
-        1130
-       ],
-       1.35,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SPENT IT ALL.",
-      "gold": [
-       "ALL."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "all."
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    },
-    "fx": {
-     "coins": [
-      {
-       "t": 0.4,
-       "n": 14,
-       "dur": 1.0,
-       "seed": 2
-      }
-     ]
-    }
-   },
-   {
-    "name": "home",
-    "set": {
-     "name": "apartment",
-     "rain": 0.0
-    },
-    "narration": "My Saturdays? Pancakes with my boys. Fifty a week saved.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 1500,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "smile"
-       ],
-       [
-        "v1-0.6",
-        "laugh"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "laugh",
-        "seat": [
-         1500,
-         1270
-        ]
-       }
-      ]
-     },
-     {
-      "id": "boy",
-      "kind": "kid",
-      "h": 330,
-      "look": "extra",
-      "x": 1720,
-      "f": -1,
-      "face": "laugh",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "laugh",
-        "seat": [
-         1720,
-         1270
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1580,
-        1120
-       ],
-       1.35
-      ],
-      [
-       "d",
-       [
-        1610,
-        1130
-       ],
-       1.55,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "$50 A WEEK. SAVED.",
-      "gold": [
-       "$50"
-      ]
-     },
-     {
-      "t": 0.4,
-      "dur": "d-0.3",
-      "box": "EXAMPLE. NOT ADVICE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "Pancakes"
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.35
-    }
-   },
-   {
-    "name": "frank kids",
-    "set": {
-     "name": "apartment",
-     "rain": 0.9,
-     "phone": "wall",
-     "ring": [
-      0.3,
-      2.6
-     ],
-     "lamp_out": "v1-0.2"
-    },
-    "narration": "Frank's kids stopped asking. Then stopped calling.",
-    "actors": [
-     {
-      "id": "frank",
-      "kind": "old",
-      "h": 470,
-      "look": "extra",
-      "x": 1500,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "worried"
-       ],
-       [
-        "v1-0.5",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": [
-         1500,
-         1270
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1520,
-        1130
-       ],
-       1.5
-      ],
-      [
-       "d",
-       [
-        1500,
-        1150
-       ],
-       1.8,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.2",
-      "counter": [
-       2080,
-       0
-      ],
-      "suffix": " SATURDAYS LEFT",
-      "y": 520
-     }
-    ],
-    "sub_gold": [
-     "stopped"
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
-    },
-    "mood": "sad"
-   },
-   {
-    "name": "summit",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.5
-      ],
-      [
-       2.4,
-       1
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       12
-      ],
-      [
-       1.6,
-       24
-      ]
-     ],
-     "summit": 24,
-     "sun_screen": [
-      700,
-      700
-     ]
-    },
-    "narration": "My boring fifty grew to half a million.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 1300,
-      "f": 1,
-      "face": "proud",
-      "do": [
        {
         "t": 0.05,
-        "do": "run",
-        "to": 3060,
-        "speed": 900
-       }
-      ],
-      "alpha": [
-       [
-        0,
-        1
-       ],
-       [
-        3,
-        1
-       ],
-       [
-        3.4,
-        0
-       ]
-      ]
-     },
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 330,
-      "look": "grandpa_cane",
-      "x": 3060,
-      "f": 1,
-      "props": {
-       "r": "cigar"
-      },
-      "alpha": [
-       [
-        0,
-        0
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        3.4,
-        1
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.0
        },
        {
-        "t": 3.5,
-        "do": "cheer"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "follow": "young",
-     "follow_offset": [
-      190,
-      -60
-     ],
-     "follow_lag": 5,
-     "keys": [
-      [
-       0,
-       [
-        1300,
-        800
-       ],
-       1.12
-      ],
-      [
-       3,
-       [
-        3150,
-        -120
-       ],
-       1.12
-      ],
-      [
-       4.4,
-       [
-        3150,
-        -120
-       ],
-       1.3
-      ]
-     ],
-     "punch": [
-      [
-       0.6,
-       0.1
-      ]
-     ],
-     "shake": [
-      [
-       0.6,
-       0.6,
-       20
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.7,
-      "dur": 3.5,
-      "counter": [
-       0,
-       519000
-      ],
-      "prefix": "$",
-      "y": 560
-     },
-     {
-      "t": 1,
-      "dur": 3.2,
-      "box": "7% A YEAR. EXAMPLE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "half",
-     "million."
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    },
-    "turn": true,
-    "turn_at": 0.6,
-    "dur": 4.4,
-    "keep": true,
-    "fx": {
-     "coins": [
-      {
-       "t": 0.6,
-       "n": 46,
-       "dur": 2.2,
-       "seed": 9
-      }
-     ]
-    },
-    "sfx": [
-     [
-      0.6,
-      "boom",
-      0.5
-     ]
-    ]
-   },
-   {
-    "name": "kicker",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "blue"
-    },
-    "narration": "Boring pays, kid. Saturdays are family.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": 0.3,
+        "t": "v1-1.2",
         "do": "gesture",
         "kind": "point",
         "dur": 1.6,
         "at": [
-         2080,
-         1150
+         700,
+         1200
         ]
        }
       ],
@@ -857,24 +374,47 @@
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
+      "props": {
+       "r": "phone"
+      },
       "face": [
        [
         0,
-        "focused"
+        "bored"
        ],
        [
-        "v1-0.4",
-        "smile"
+        "v1-0.6",
+        "surprised"
+       ],
+       [
+        "v1",
+        "focused"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.35
+       },
+       {
+        "t": "v1-0.75",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.3
        }
       ]
      }
@@ -884,49 +424,2039 @@
       [
        0,
        [
-        1830,
-        1070
+        510,
+        1150
        ],
-       2.25
+       1.66
       ],
       [
        "d",
        [
-        1880,
-        1085
+        505,
+        1155
        ],
-       1.95,
+       1.48,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SATURDAYS ARE FAMILY.",
+      "dur": "d-0.35",
+      "box": "SAME $50 A WEEK.",
       "gold": [
-       "FAMILY."
+       "$50"
       ]
      }
     ],
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
     "sub_gold": [
-     "Boring",
-     "pays,"
+     "rich"
     ],
-    "mood": "tender",
+    "mood": "wry",
     "trans": {
-     "type": "unbubble",
-     "dur": 0.85
+     "type": "cut"
     },
-    "tail": 1
+    "pause": 0.22
+   },
+   {
+    "name": "four_plates",
+    "set": {
+     "name": "diner",
+     "time": "golden",
+     "sign": "PANCAKES",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Seventy-six. My two boys. Four plates.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1345,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        3.1,
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 2.35,
+        "do": "pose",
+        "pose": {
+         "lean": 16,
+         "neck": 8,
+         "l_sh": 20,
+         "l_el": 20,
+         "r_sh": 84,
+         "r_el": 8
+        },
+        "blend": 0.35
+       },
+       {
+        "t": 3.25,
+        "do": "pose",
+        "pose": {
+         "lean": 2,
+         "neck": -4,
+         "r_sh": 30,
+         "r_el": 70,
+         "l_sh": 70,
+         "l_el": 30
+        },
+        "blend": 0.35
+       }
+      ],
+      "props": {
+       "r": "cup"
+      }
+     },
+     {
+      "id": "boy1",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 980,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.8",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool1"
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "boy2",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 1210,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        2.6,
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool2",
+        "blend": 0.35,
+        "f": 1
+       },
+       {
+        "t": 2.5,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool2",
+        "blend": 0.35,
+        "pose": {
+         "lean": 10,
+         "neck": -6,
+         "r_sh": 60,
+         "r_el": 50
+        },
+        "f": 1
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1110,
+        1100
+       ],
+       1.12
+      ],
+      [
+       "d-1.5",
+       [
+        1215,
+        1100
+       ],
+       1.0,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        1235,
+        1100
+       ],
+       1.0
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "2 STOOLS STILL EMPTY.",
+      "gold": [
+       "EMPTY"
+      ],
+      "y": 170
+     }
+    ],
+    "sub_gold": [
+     "Four"
+    ],
+    "keep": true,
+    "dur": 4.4,
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.5,
+      -0.86
+     ],
+     "rim": [
+      1,
+      0.85,
+      0.6
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.45,
+     "dof": 3,
+     "air": 0.03
+    },
+    "bloom": 0.8,
+    "flare": 0.3,
+    "rays": 0.3,
+    "vignette": 0.5,
+    "mood": "tender",
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ],
+     [
+      "birds",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.05",
+      "clink",
+      0.45
+     ],
+     [
+      "v1+0.2",
+      "clink",
+      0.4
+     ],
+     [
+      "v1+0.38",
+      "clink",
+      0.2
+     ],
+     [
+      "v1+0.55",
+      "clink",
+      0.16
+     ]
+    ],
+    "voice_at": 0.45,
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.6,
+      1.1
+     ],
+     [
+      2.6,
+      1.0
+     ]
+    ]
+   },
+   {
+    "name": "shiny_ones",
+    "set": {
+     "name": "lot",
+     "kind": "wash",
+     "sign": "CAR WASH",
+     "price": "WASH $3",
+     "neon": "blue",
+     "time": "golden",
+     "cars": [
+      {
+       "x": 2650,
+       "col": "gold",
+       "f": -1
+      },
+      {
+       "x": 3700,
+       "col": "red",
+       "f": -1
+      }
+     ],
+     "wash_col": "white"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Frank's fifty bought cars. Shiny ones.",
+    "actors": [
+     {
+      "id": "frank",
+      "kind": "adult",
+      "h": 430,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 2470,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.6",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.2,
+        "do": "brisk",
+        "to": 2620,
+        "speed": 190
+       },
+       {
+        "t": 0.85,
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "l_sh": 95,
+         "l_el": 5,
+         "r_sh": 20,
+         "r_el": 60,
+         "neck": -8
+        },
+        "blend": 0.25
+       },
+       {
+        "t": "v1-0.75",
+        "do": "pose",
+        "pose": {
+         "lean": -6,
+         "l_sh": -112,
+         "r_sh": 112,
+         "l_el": -8,
+         "r_el": 8,
+         "neck": -10
+        },
+        "blend": 0.25
+       }
+      ],
+      "props": {},
+      "feel": [
+       [
+        "v1-0.6",
+        "proud"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2600,
+        1120
+       ],
+       1.0
+      ],
+      [
+       "d",
+       [
+        2560,
+        1130
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "counter": [
+       0,
+       104000
+      ],
+      "prefix": "$",
+      "suffix": " ON CARS",
+      "y": 520,
+      "size": 72
+     }
+    ],
+    "sub_gold": [
+     "Shiny"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.3,
+       "n": 26,
+       "dur": 1.6,
+       "seed": 2
+      }
+     ]
+    },
+    "move": "static",
+    "mood": "gruff",
+    "beds": [
+     [
+      "rain",
+      0.12
+     ],
+     [
+      "hum",
+      0.15
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.02",
+      "click",
+      0.35
+     ],
+     [
+      "v1+0.07",
+      "clink",
+      0.27999999999999997
+     ]
+    ],
+    "pause": 0.25
+   },
+   {
+    "name": "boring_fifty",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.25
+      ],
+      [
+       3,
+       0.7
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       20
+      ]
+     ]
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "Mine just sat there. Growing.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 320,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.1,
+        "hopeful"
+       ],
+       [
+        1.7,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "brisk",
+        "to": 700,
+        "speed": 330
+       },
+       {
+        "t": 1.15,
+        "do": "run",
+        "to": 1700,
+        "speed": 560
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1200
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        1500,
+        640
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ],
+     "follow": "young",
+     "follow_offset": [
+      40,
+      -140
+     ],
+     "follow_lag": 4
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "year": [
+       1976,
+       2016
+      ],
+      "x": 540,
+      "y": 560,
+      "size": 86
+     },
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "Growing"
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.2,
+       "n": 16,
+       "dur": 1.0,
+       "seed": 4
+      },
+      {
+       "t": 1.3,
+       "n": 34,
+       "dur": 1.2,
+       "seed": 5
+      }
+     ]
+    },
+    "sub_y": 740,
+    "exposure": [
+     [
+      0,
+      0.85
+     ],
+     [
+      "d",
+      1.0
+     ]
+    ],
+    "bloom": 0.85,
+    "flare": 0.5,
+    "rays": 0.3,
+    "mood": "wry",
+    "beds": [
+     [
+      "clock",
+      0.4
+     ],
+     [
+      "birds",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      "d-2.0",
+      "riser",
+      0.22
+     ]
+    ],
+    "pause": 0.25
+   },
+   {
+    "name": "half_million",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.7
+      ],
+      [
+       1.6,
+       1
+      ]
+     ],
+     "grow": 24,
+     "summit": 24,
+     "sun_screen": [
+      800,
+      860
+     ]
+    },
+    "narration": "Half a million dollars.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 2500,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.3,
+        "surprised"
+       ],
+       [
+        1.8,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "run",
+        "to": 3060,
+        "speed": 620
+       },
+       {
+        "t": 0.92,
+        "do": "pose",
+        "pose": {
+         "lean": 30,
+         "neck": -6,
+         "l_hip": 40,
+         "r_hip": 44,
+         "l_knee": 62,
+         "r_knee": 66,
+         "l_sh": -40,
+         "r_sh": -34,
+         "l_el": 10,
+         "r_el": 10
+        },
+        "blend": 0.18
+       },
+       {
+        "t": 1.12,
+        "do": "pose",
+        "pose": {
+         "lean": -8,
+         "l_sh": -112,
+         "r_sh": 112,
+         "l_el": -8,
+         "r_el": 8,
+         "neck": -16
+        },
+        "blend": 0.2
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "feel": [
+       [
+        1.5,
+        "happy"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2500,
+        160
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        3150,
+        -120
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ],
+     "follow": "young",
+     "follow_offset": [
+      60,
+      -110
+     ],
+     "follow_lag": 5
+    },
+    "text": [
+     {
+      "t": -0.3,
+      "dur": "d+0.3",
+      "counter": [
+       2600,
+       519000
+      ],
+      "prefix": "$",
+      "y": 540,
+      "size": 104
+     },
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "sub_gold": [
+     "million"
+    ],
+    "keep": true,
+    "dur": 2.4,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.2,
+       "n": 40,
+       "dur": 1.6,
+       "seed": 9
+      },
+      {
+       "t": 1.4,
+       "n": 30,
+       "dur": 1.6,
+       "seed": 10
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "name": "money_rain",
+      "t": 0.5,
+      "dur": 2.2,
+      "amt": 0.8
+     }
+    ],
+    "sub_y": 740,
+    "sfx": [
+     [
+      0,
+      "boom",
+      0.5
+     ],
+     [
+      "v1+0.08",
+      "boom",
+      0.4
+     ],
+     [
+      "v1+0.12",
+      "sparkle",
+      0.4
+     ],
+     [
+      "v1+0.25",
+      "clink",
+      0.35
+     ],
+     [
+      "v1+0.4",
+      "clink",
+      0.3
+     ],
+     [
+      "v1+0.6",
+      "clink",
+      0.25
+     ]
+    ],
+    "move": {
+     "name": "vertigo",
+     "amt": 0.35
+    },
+    "exposure": [
+     [
+      0,
+      0.85
+     ],
+     [
+      0.9,
+      1.06
+     ]
+    ],
+    "bloom": 1.1,
+    "flare": 0.9,
+    "rays": 1.2,
+    "lux": {
+     "dir": [
+      0.75,
+      -0.4
+     ],
+     "rim": [
+      1,
+      0.82,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.3
+    },
+    "vignette": 0.45,
+    "mood": "hot",
+    "beds": [
+     [
+      "wind",
+      0.1
+     ]
+    ]
+   },
+   {
+    "name": "never_asked",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "Frank never asked about the plates.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "do": "sit",
+        "t": -4,
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.45",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.2
+       },
+       {
+        "t": "v1-0.5",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.5
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.7",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.7",
+        0
+       ],
+       [
+        "v1-0.1",
+        15
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        375,
+        1120
+       ],
+       2.1
+      ],
+      [
+       "d",
+       [
+        362,
+        1085
+       ],
+       2.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "2 BOYS. 4 PLATES?",
+      "gold": [
+       "4"
+      ]
+     }
+    ],
+    "bloom": 0.55,
+    "flare": 0.2,
+    "rays": 0.3,
+    "vignette": 0.7,
+    "exposure": 0.94,
+    "move": "static",
+    "trans": {
+     "type": "unsmoke"
+    },
+    "sub_gold": [
+     "plates"
+    ],
+    "mood": "cold",
+    "lux": {
+     "rim_a": 0.95,
+     "shadow_a": 0.6,
+     "air": 0.05
+    },
+    "beds": [
+     [
+      "clock",
+      0.22
+     ]
+    ],
+    "pause": 0.3
+   },
+   {
+    "name": "franks_kids",
+    "set": {
+     "name": "diner",
+     "time": "golden",
+     "sign": "PANCAKES",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "Two were for his kids. They grew up there.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 620,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.9,
+        "do": "walk",
+        "to": 745,
+        "speed": 95
+       },
+       {
+        "t": "v1-0.4",
+        "do": "pose",
+        "pose": {
+         "lean": 0,
+         "neck": 4,
+         "r_sh": 26,
+         "r_el": 60,
+         "l_sh": 62,
+         "l_el": 30
+        },
+        "blend": 0.4
+       }
+      ],
+      "props": {
+       "r": "cup"
+      }
+     },
+     {
+      "id": "boy1",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 980,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.8",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool1",
+        "blend": 0.35,
+        "f": 1
+       },
+       {
+        "t": "v1-0.9",
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool1",
+        "blend": 0.4,
+        "f": 1
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "boy2",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 1210,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.8",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool2",
+        "blend": 0.35,
+        "f": 1
+       },
+       {
+        "t": "v1-1.3",
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool2",
+        "blend": 0.4,
+        "f": 1
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "fk1",
+      "kind": "kid",
+      "h": 330,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 1440,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.7,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool3",
+        "blend": 0.35,
+        "pose": {
+         "r_sh": 20
+        }
+       },
+       {
+        "t": 0.35,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool3",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": -12,
+         "r_sh": 76,
+         "r_el": 20,
+         "l_sh": 60,
+         "l_el": 30
+        }
+       },
+       {
+        "t": 1.2,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool3",
+        "blend": 0.4
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "fk2",
+      "kind": "kid",
+      "h": 330,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 1670,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.0,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool4",
+        "blend": 0.35,
+        "pose": {
+         "l_sh": 20
+        }
+       },
+       {
+        "t": 0.7,
+        "do": "sit",
+        "style": "idle",
+        "seat": "stool4",
+        "blend": 0.35,
+        "pose": {
+         "lean": -4,
+         "neck": -12,
+         "l_sh": 128,
+         "l_el": 20
+        }
+       },
+       {
+        "t": 1.7,
+        "do": "sit",
+        "style": "laugh",
+        "seat": "stool4",
+        "blend": 0.4
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1612,
+        1130
+       ],
+       1.7
+      ],
+      [
+       1.2,
+       [
+        1604,
+        1130
+       ],
+       1.65
+      ],
+      [
+       "v1",
+       [
+        1212,
+        1100
+       ],
+       0.94,
+       "cubic_inout"
+      ],
+      [
+       "d",
+       [
+        1212,
+        1100
+       ],
+       0.94
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.35,
+      "dur": "d-0.5",
+      "box": "PLATES 3 + 4: FRANK'S KIDS",
+      "gold": [
+       "FRANK'S",
+       "KIDS"
+      ],
+      "y": 170
+     }
+    ],
+    "sub_gold": [
+     "his",
+     "there"
+    ],
+    "turn": true,
+    "turn_at": 0.4,
+    "cine": false,
+    "vfx": [],
+    "flare": 0.3,
+    "rays": 0.3,
+    "mood": "tender",
+    "pause": 0.5,
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.3,
+      -0.95
+     ],
+     "rim": [
+      1,
+      0.88,
+      0.68
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.35,
+     "air": 0.08
+    },
+    "exposure": [
+     [
+      0,
+      0.9
+     ],
+     [
+      "v1",
+      1.04
+     ]
+    ],
+    "bloom": 0.85,
+    "vignette": 0.45,
+    "beds": [
+     [
+      "cafe",
+      0.2
+     ],
+     [
+      "birds",
+      0.16
+     ]
+    ],
+    "sfx": [
+     [
+      0.02,
+      "clink",
+      0.5
+     ],
+     [
+      0.24,
+      "clink",
+      0.45
+     ],
+     [
+      "v1+0.12",
+      "clink",
+      0.3
+     ],
+     [
+      "v1+0.4",
+      "sparkle",
+      0.12
+     ]
+    ]
+   },
+   {
+    "name": "spotless",
+    "set": {
+     "name": "lot",
+     "kind": "wash",
+     "sign": "CAR WASH",
+     "price": "WASH $3",
+     "neon": "blue",
+     "time": "night",
+     "cars": [
+      {
+       "x": 2700,
+       "col": "gold",
+       "f": -1
+      }
+     ],
+     "wash_col": "black"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "frank",
+      "kind": "adult",
+      "h": 430,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 2560,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.95,
+        "hopeful"
+       ],
+       [
+        1.65,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.6,
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.42
+       },
+       {
+        "t": -0.15,
+        "do": "pose",
+        "pose": {
+         "lean": 30,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 66,
+         "r_el": 14,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.42
+       },
+       {
+        "t": 0.3,
+        "do": "pose",
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "l_sh": 30,
+         "l_el": 30,
+         "r_sh": 112,
+         "r_el": 4,
+         "l_hip": 8,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 16
+        },
+        "blend": 0.42
+       },
+       {
+        "t": 0.62,
+        "do": "pose",
+        "pose": {
+         "lean": 2,
+         "neck": 0,
+         "l_sh": 4,
+         "r_sh": 10,
+         "l_el": 14,
+         "r_el": 14
+        },
+        "blend": 0.3
+       },
+       {
+        "t": 0.85,
+        "do": "turn",
+        "f": -1,
+        "dur": 0.35
+       },
+       {
+        "t": 1.2,
+        "do": "pose",
+        "pose": {
+         "lean": 5,
+         "neck": -9,
+         "l_sh": -6,
+         "r_sh": 6,
+         "l_el": 12,
+         "r_el": 12
+        },
+        "blend": 0.2
+       },
+       {
+        "t": 1.65,
+        "do": "turn",
+        "f": 1,
+        "dur": 0.4
+       },
+       {
+        "t": 2.05,
+        "do": "pose",
+        "pose": {
+         "lean": 6,
+         "neck": 12,
+         "l_sh": -2,
+         "r_sh": 2,
+         "l_el": 6,
+         "r_el": 6
+        },
+        "blend": 0.3
+       }
+      ],
+      "props": {},
+      "feel": [
+       [
+        1.9,
+        "sad"
+       ]
+      ],
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2560,
+        1110
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        2585,
+        1110
+       ],
+       1.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.8,
+      "dur": "d-0.9",
+      "box": "NO SATURDAYS LEFT.",
+      "gold": [
+       "LEFT"
+      ]
+     }
+    ],
+    "keep": true,
+    "dur": 3.0,
+    "auto_vfx": false,
+    "cine": false,
+    "mood": "sad",
+    "grade": "night",
+    "move": "static",
+    "beds": [
+     [
+      "wind",
+      0.34
+     ],
+     [
+      "clock",
+      0.3
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.95,
+      -0.3
+     ],
+     "rim": [
+      0.8,
+      0.9,
+      1
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.7,
+     "shadow_off": 90,
+     "air": 0.02,
+     "air_col": [
+      0.6,
+      0.7,
+      1
+     ]
+    },
+    "exposure": [
+     [
+      0,
+      1.04
+     ],
+     [
+      "d",
+      0.86
+     ]
+    ],
+    "bloom": 1.0,
+    "vignette": 0.75,
+    "sfx": [
+     [
+      0.08,
+      "catch",
+      0.4
+     ],
+     [
+      0.5,
+      "catch",
+      0.28
+     ],
+     [
+      1.15,
+      "pop",
+      0.4
+     ],
+     [
+      1.75,
+      "pop",
+      0.28
+     ],
+     [
+      2.2,
+      "pop",
+      0.18
+     ]
+    ]
+   },
+   {
+    "name": "passengers",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "He bought the cars. I got the passengers.",
+    "actors": [
+     {
+      "id": "g2",
+      "kind": "woman",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 1420,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.5,
+        "do": "walk",
+        "to": 1010,
+        "speed": 330
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "pose": {
+         "lean": 3,
+         "neck": -4,
+         "l_sh": 20,
+         "l_el": 18,
+         "r_sh": 8,
+         "r_el": 14
+        },
+        "blend": 0.35
+       }
+      ],
+      "auto_feel": false
+     },
+     {
+      "id": "g1",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.4,
+        0.56,
+        0.8
+       ],
+       "line": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 1290,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.35,
+        "do": "walk",
+        "to": 865,
+        "speed": 330
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "pose": {
+         "lean": 3,
+         "neck": -4,
+         "l_sh": 118,
+         "l_el": 18,
+         "r_sh": 8,
+         "r_el": 14
+        },
+        "blend": 0.35
+       }
+      ],
+      "auto_feel": false
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "do": "sit",
+        "t": -4,
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.25
+       },
+       {
+        "t": "v1-1.35",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 2.2,
+        "at": [
+         700,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.8",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.7",
+        "surprised"
+       ],
+       [
+        "v1-0.1",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.35
+       },
+       {
+        "t": "v1-0.3",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.3
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        14
+       ],
+       [
+        "v1-1.0",
+        14
+       ],
+       [
+        "v1-0.5",
+        -6
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        520,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "v0+0.9",
+       [
+        610,
+        1120
+       ],
+       1.1,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        620,
+        1120
+       ],
+       1.14
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.5",
+      "dur": "d-1.5",
+      "box": "FRANK'S KIDS STILL COME.",
+      "gold": [
+       "STILL",
+       "COME"
+      ]
+     }
+    ],
+    "bloom": 0.85,
+    "flare": 0.3,
+    "rays": 0.5,
+    "vignette": 0.4,
+    "exposure": 1.05,
+    "move": "static",
+    "sub_gold": [
+     "passengers"
+    ],
+    "tail": 0.5,
+    "lux": {
+     "rim": [
+      1,
+      0.82,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.35,
+     "air": 0.09
+    },
+    "mood": "cold",
+    "sfx": [
+     [
+      "v1+0.14",
+      "clink",
+      0.35
+     ],
+     [
+      "v1+0.32",
+      "clink",
+      0.28
+     ]
+    ],
+    "trans": {
+     "type": "cut"
+    }
    }
   ]
+ },
+ "motor": "wrong_winner",
+ "targy": "the four plates",
+ "mondanivalo": "Frank gave up his Saturdays to drive nicer cars, and his kids spent those same Saturdays growing up at my table.",
+ "csavar": "The third and fourth plates were never for Grandpa's family: they were for Frank's own kids, who ate there every Saturday while he worked.",
+ "csavar_shot": 7,
+ "stab": {
+  "iro": {
+   "note": "A fél millió dollár csak álcsattanó: az igazi az, hogy a négy tányérból kettő Frank gyerekeié volt, akik a papa asztalánál nőttek fel.",
+   "shots": [
+    "franks_saturday",
+    "four_plates",
+    "never_asked",
+    "franks_kids",
+    "spotless",
+    "passengers"
+   ]
+  },
+  "latvany": {
+   "note": "A nyitóban Frank még a más piros kocsiját mossa, az arany autó csak akkor jön, amikor a sajátjára költ, és éjjel ugyanott az az arany kocsi áll mellette, utas nélkül; a palacsintázó két jelenete viszont szándékosan azonos, hogy csak a 3-as és 4-es szék üressége változzon.",
+   "shots": [
+    "franks_saturday",
+    "shiny_ones",
+    "franks_kids",
+    "spotless"
+   ]
+  },
+  "operator": {
+   "note": "Frank fénye végig hideg és kemény, a palacsintázóé meleg: a film csúcsán a nap robban ki a papa mögött, a tiszta autónál viszont Frank arcáról lassan elfogy a fény.",
+   "shots": [
+    "half_million",
+    "franks_kids",
+    "spotless",
+    "never_asked"
+   ]
+  },
+  "animacio": {
+   "note": "Frank a szótlan jelenetben abbahagyja a súrolást, reménykedve hátranéz, hogy van-e ott valaki, aztán egyedül lehorgasztja a fejét; előtte a papa az üres székeknél szolgál fel.",
+   "shots": [
+    "four_plates",
+    "franks_kids",
+    "spotless"
+   ]
+  },
+  "hang": {
+   "note": "A tányércsörrenés a film motívuma: a négy tányérnál kettő hangosan, kettő halkan koppan, a fordulatnál ez a két halk szólal meg tisztán, Frank éjszakai mosójában viszont már csak a szél és a csöpögés marad, mert ott nincs kinek teríteni.",
+   "shots": [
+    "four_plates",
+    "half_million",
+    "franks_kids",
+    "spotless"
+   ]
+  },
+  "vago": {
+   "note": "A füst rövidebb úton, a képet betöltve hozza be a négy tányért, így a két üres szék bő két másodpercig tisztán látszik; Frank gyerekei villanással ütnek be, a magányos kocsimosónál pedig a számláló félúton eltűnik, és csak őt nézzük.",
+   "shots": [
+    "four_plates",
+    "franks_kids",
+    "spotless"
+   ]
+  },
+  "otletes": {
+   "note": "A saját számaink alapján a két-élet párharc a legnézettebb, ezért a két testvér maradt, de a csavar új: a négy tányérból kettő Frank gyerekeié volt.",
+   "shots": [
+    "franks_saturday",
+    "franks_kids"
+   ]
+  },
+  "kritikus": {
+   "note": "A győztes utasait semmi sem mutatta: a végén most besétálnak Frank felnőtt gyerekei; a feliratok lekerültek az étlapról, a rejtélyes számláló helyett tiszta tábla áll.",
+   "shots": [
+    "passengers",
+    "franks_kids",
+    "spotless"
+   ]
+  }
  }
 }

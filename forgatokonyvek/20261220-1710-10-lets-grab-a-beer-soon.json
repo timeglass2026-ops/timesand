@@ -1,6 +1,6 @@
 {
- "title": "Let's grab a beer soon - 30 years ago",
- "caption": "Grandpa and his best friend Sal kept saying they would grab a beer soon. Soon became thirty years, and Sal's stool is still empty.",
+ "title": "I bought the bar. Then I read Sal's tab.",
+ "caption": "Sal said the first beer was on him. Grandpa waited thirty years for it. Then he bought the tavern and opened the old tab book.",
  "hashtags": [
   "friendship",
   "bestfriend",
@@ -12,25 +12,230 @@
  "format": "film",
  "tema": "ido",
  "otlet": "7249467bd7",
- "fejlesztes": "data: friends topic under-used (2 of 20) + stool 3 mystery title did well -> Sal's empty stool at Grandpa's bar, BEERS LEFT countdown, rain street; dash title; 60 words",
- "note": "Időtörténet. Havi 1 sör 30 évig = 360 alkalom; a 360 -> 0 számláló az elmaradt találkozók.",
+ "fejlesztes": "2026-12-26 rewrite: a small funny debt (he owes me one beer) turns over: he paid it 1,560 times; the second mug stands on the table in the first picture; Grandpa ends on the empty bench Sal kept for him; dash title gone, 'soon' only once in a bubble",
+ "note": "Időtörténet. 1974-2004: 30 év x 52 péntek = 1,560 péntek; minden pénteken két sör, az egyik a papáé. Kitalált történet.",
  "script": {
   "format": "film",
-  "title": "Let's grab a beer soon - 30 years ago",
+  "title": "I bought the bar. Then I read Sal's tab.",
   "seed": 171,
-  "turn": 6,
-  "palette": "silver",
-  "notes": "Grandpa and his best friend Sal kept saying they would grab a beer soon. Soon became thirty years, and Sal's stool is still empty.",
+  "palette": "amber",
+  "turn": 7,
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "Sal is a good friend, never pitied. The second mug and the empty bench are in the first picture; nobody mentions them before the page. Grandpa then sits on that bench. Invented story.",
   "shots": [
    {
-    "name": "punch",
+    "name": "owed_me",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "white",
-     "sign": "TAP"
+     "name": "diner",
+     "sign": "TAVERN",
+     "neon": "gold",
+     "time": "night",
+     "rain": 0.5
     },
-    "narration": "Sal and I said: a beer soon.",
+    "narration": "Sal owed me one beer. For thirty years.",
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.62,
+        0.46,
+        0.34
+       ],
+       "line": [
+        0.1,
+        0.06,
+        0.04
+       ]
+      },
+      "x": 170,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.5,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": -2,
+         "r_sh": 52,
+         "r_el": 42,
+         "l_sh": 40,
+         "l_el": 52
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "feel": [
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        0.45,
+        -4
+       ],
+       [
+        0.8,
+        14
+       ],
+       [
+        1.3,
+        14
+       ],
+       [
+        1.65,
+        -12
+       ],
+       [
+        2.2,
+        -10
+       ],
+       [
+        "v1-0.4",
+        -6
+       ],
+       [
+        "v1+0.1",
+        -6
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.3,
+        0
+       ],
+       [
+        1.65,
+        -5
+       ],
+       [
+        "v1-0.4",
+        -3
+       ],
+       [
+        "v1+0.1",
+        -2
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1115
+       ],
+       1.85
+      ],
+      [
+       "d",
+       [
+        375,
+        1110
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.15",
+      "box": "SAL OWES ME A BEER.",
+      "gold": [
+       "SAL"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "one"
+    ],
+    "voice_at": 0.15,
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.78,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.06
+    },
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.3,
+    "vignette": 0.75,
+    "mood": "gruff",
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ]
+    ],
+    "sfx": [
+     [
+      0.02,
+      "clink",
+      0.55
+     ],
+     [
+      "v1+0.1",
+      "clink",
+      0.42
+     ]
+    ],
+    "pause": 0.25
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "Think he ever paid, Kai?",
     "actors": [
      {
       "id": "gp",
@@ -42,16 +247,26 @@
       },
       "do": [
        {
-        "t": -4,
         "do": "sit",
+        "t": -4,
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 0.05,
         "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
+        "kind": "open",
+        "dur": 1.3
+       },
+       {
+        "t": "v1-0.35",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         700,
+         1200
+        ]
        }
       ],
       "face": [
@@ -61,36 +276,56 @@
        ],
        [
         "v1-0.4",
-        "tired"
+        "smirk"
        ]
       ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
+      "props": {
+       "r": "phone"
+      },
       "face": [
        [
         0,
         "bored"
        ],
        [
-        "v1-0.4",
-        "focused"
+        0.8,
+        "surprised"
+       ],
+       [
+        "v1",
+        "smirk"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.35
+       },
+       {
+        "t": 0.8,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.3
        }
-      ],
-      "props": {
-       "r": "phone"
-      }
+      ]
      }
     ],
     "camera": {
@@ -98,583 +333,176 @@
       [
        0,
        [
-        1830,
-        1070
+        510,
+        1150
        ],
-       2.25
+       1.66
       ],
       [
        "d",
        [
-        1880,
-        1085
+        505,
+        1155
        ],
-       1.95,
+       1.48,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "A BEER SOON.",
+      "dur": "d-0.35",
+      "box": "THE TAB IS STILL OPEN.",
       "gold": [
-       "SOON."
+       "TAB"
       ]
      }
     ],
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
     "sub_gold": [
-     "soon."
-    ]
+     "paid"
+    ],
+    "mood": "wry",
+    "trans": {
+     "type": "cut"
+    },
+    "pause": 0.22
    },
    {
-    "name": "question",
+    "name": "beers_on_me",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "white",
-     "sign": "TAP"
+     "name": "station",
+     "time": "golden",
+     "train": "leave",
+     "train_t": [
+      3.6,
+      6.2
+     ]
     },
-    "narration": "How long is soon, Kai? Guess.",
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Seventy-four. I took a job upstate.",
     "actors": [
      {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.62,
+        0.46,
+        0.34
+       ],
+       "line": [
+        0.1,
+        0.06,
+        0.04
+       ]
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": 0.1,
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
+      "x": 745,
+      "f": 1,
       "face": [
        [
         0,
-        "focused"
+        "grin"
        ],
        [
-        0.6,
-        "surprised"
+        3.45,
+        "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "idle"
+       },
+       {
+        "t": 2.2,
+        "do": "pose",
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "l_sh": 94,
+         "l_el": 8,
+         "r_sh": 4,
+         "r_el": 14
+        },
+        "blend": 0.3
+       },
+       {
+        "t": 3.3,
+        "do": "pose",
+        "pose": {
+         "lean": -2,
+         "neck": -6,
+         "l_sh": 138,
+         "l_el": 24,
+         "r_sh": 4,
+         "r_el": 14
+        },
+        "blend": 0.3
        }
       ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1830,
-        1070
-       ],
-       2.25
-      ],
-      [
-       "d",
-       [
-        1880,
-        1085
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HOW LONG IS SOON?",
-      "gold": [
-       "SOON?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "soon,"
-    ]
-   },
-   {
-    "name": "young",
-    "set": {
-     "name": "street",
-     "sign": "TAVERN",
-     "neon": "gold",
-     "rain": 0.1
-    },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Nineteen seventy. Sal and me. Every Friday at the tavern.",
-    "actors": [
+      "props": {},
+      "auto_feel": false
+     },
      {
       "id": "young",
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 1300,
-      "f": 1,
+      "x": 940,
+      "f": -1,
       "face": [
        [
         0,
         "smile"
        ],
        [
-        "v1-0.5",
-        "laugh"
+        2.6,
+        "grin"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "brisk",
-        "to": 1500,
-        "speed": 120
-       }
-      ]
-     },
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 1150,
-      "f": 1,
-      "face": "laugh",
-      "do": [
-       {
-        "t": 0,
-        "do": "brisk",
-        "to": 1380,
-        "speed": 130
-       },
-       {
-        "t": 2.0,
-        "do": "cheer"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1350,
-        1120
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        1450,
-        1130
-       ],
-       1.45,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": 1.8,
-      "big": "1970",
-      "sub": "EVERY FRIDAY",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "Friday"
-    ]
-   },
-   {
-    "name": "busy",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      0,
-      0
-     ],
-     "rain": 0.7
-    },
-    "narration": "Then work. Kids. Busy. Soon, Sal. Soon.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
-      "face": "tired",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "type",
-        "seat": "desk1"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        400,
-        1140
-       ],
-       1.7
-      ],
-      [
-       "d",
-       [
-        380,
-        1130
-       ],
-       2.0,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SOON, SAL.",
-      "gold": [
-       "SOON,"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "Soon,"
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": -1
-    },
-    "sfx": [
-     [
-      0.5,
-      "phone_buzz",
-      0.35
-     ]
-    ]
-   },
-   {
-    "name": "sal waits",
-    "set": {
-     "name": "street",
-     "sign": "TAVERN",
-     "neon": "gold",
-     "rain": 1.0
-    },
-    "narration": "Sal kept asking. Then he stopped asking.",
-    "actors": [
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 1450,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.6",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
+        "t": -1,
         "do": "idle"
        },
        {
-        "t": 1.6,
-        "do": "trudge",
-        "to": 1100,
-        "speed": 80
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1420,
-        1120
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        1250,
-        1140
-       ],
-       1.7,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       360,
-       1
-      ],
-      "suffix": " BEERS LEFT",
-      "y": 560
-     }
-    ],
-    "sub_gold": [
-     "stopped"
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.35
-    },
-    "mood": "sad"
-   },
-   {
-    "name": "years",
-    "set": {
-     "name": "stairs",
-     "storm": 0.2,
-     "sky": 0.1,
-     "grow": [
-      [
-       0,
-       0
-      ],
-      [
-       3,
-       12
-      ]
-     ]
-    },
-    "narration": "Thirty years of soon.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 30,
-      "f": 1,
-      "face": "tired",
-      "do": [
-       {
-        "t": 0.1,
-        "do": "place",
-        "at": [
-         120,
-         1468
-        ]
+        "t": 3.0,
+        "do": "turn",
+        "f": 1,
+        "dur": 0.3
        },
        {
-        "t": 1.2,
-        "do": "place",
-        "at": [
-         480,
-         1276
-        ]
-       },
-       {
-        "t": 2.4,
-        "do": "place",
-        "at": [
-         840,
-         1084
-        ]
+        "t": 3.25,
+        "do": "walk",
+        "to": 1250,
+        "speed": 230
        }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        160,
-        1380
-       ],
-       1.7
       ],
-      [
-       2.4,
-       [
-        480,
-        1260
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        840,
-        1084
-       ],
-       1.1,
-       "cubic_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.3",
-      "year": [
-       1970,
-       2000
-      ],
-      "x": 540,
-      "y": 520,
-      "size": 86
-     }
-    ],
-    "sub_gold": [
-     "soon."
-    ],
-    "trans": {
-     "type": "iris",
-     "dur": 0.7,
-     "at": [
-      540,
-      1000
-     ]
-    },
-    "keep": true,
-    "dur": 3.4
-   },
-   {
-    "name": "stool",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "sign": "TAP",
-     "neon": "white"
-    },
-    "narration": "I bought the tavern. His stool stays empty.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa_bare",
       "props": {
-       "r": "cigar"
+       "r": "briefcase"
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": "v1-1.0",
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
-       }
-      ],
-      "face": "sad"
-     },
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 950,
-      "f": 1,
-      "face": "smile",
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "idle",
-        "seat": "stool3"
-       }
-      ],
-      "alpha": [
+      "neck_add": [
        [
-        0,
-        1
+        2.3,
+        0
        ],
        [
-        0.8,
-        1
+        2.55,
+        12
        ],
        [
-        2.2,
+        2.8,
         0
        ]
       ]
@@ -685,120 +513,172 @@
       [
        0,
        [
-        1000,
-        1100
+        820,
+        1080
        ],
-       1.2
+       1.35
       ],
       [
        "d",
        [
-        1300,
-        1100
+        810,
+        1090
        ],
-       1.35
-      ]
-     ],
-     "punch": [
-      [
-       0.4,
-       0.06
+       1.6,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.4,
-      "dur": "d-0.3",
-      "box": "0 BEERS LEFT.",
-      "gold": [
-       "0"
-      ]
+      "t": 2.6,
+      "dur": "d-2.6",
+      "say": "First beer's on me. Soon.",
+      "at": "sal"
      }
     ],
     "sub_gold": [
-     "empty."
+     "upstate"
     ],
-    "turn": true,
-    "turn_at": 0.4,
-    "dur": 4.2,
     "keep": true,
-    "mood": "tender",
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
+    "dur": 4.0,
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.6,
+      -0.8
+     ],
+     "rim": [
+      1,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.35,
+     "air": 0.07
     },
+    "bloom": 0.85,
+    "flare": 0.4,
+    "mood": "wry",
     "beds": [
      [
-      "clock",
-      0.45
+      "birds",
+      0.12
+     ],
+     [
+      "hum",
+      0.12
      ]
     ]
    },
    {
-    "name": "kicker",
+    "name": "quit_calling",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "white",
-     "sign": "TAP"
+     "name": "apartment",
+     "phone": "wall",
+     "ring": [
+      [
+       0.1,
+       "v1-0.9"
+      ]
+     ],
+     "rain": 0.8,
+     "empty_chair": true
     },
-    "narration": "Text your buddy. Pick a Friday.",
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "He called Fridays. I was busy. He stopped calling.",
     "actors": [
      {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": 0.3,
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
       "face": [
        [
         0,
-        "sad"
+        "focused"
        ],
        [
-        "v1-0.4",
-        "hopeful"
+        0.45,
+        "surprised"
+       ],
+       [
+        1.05,
+        "tired"
+       ],
+       [
+        "v1-0.55",
+        "worried"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair",
+        "blend": 0.35
+       },
+       {
+        "t": 0.4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair",
+        "blend": 0.25,
+        "pose": {
+         "lean": -6,
+         "neck": -26,
+         "l_sh": 48,
+         "l_el": 44,
+         "r_sh": 48,
+         "r_el": 48
+        }
+       },
+       {
+        "t": 1.05,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair",
+        "blend": 0.25,
+        "pose": {
+         "lean": 4,
+         "neck": -4,
+         "l_sh": 84,
+         "l_el": 6,
+         "r_sh": 46,
+         "r_el": 48
+        }
+       },
+       {
+        "t": 1.5,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair",
+        "blend": 0.3
+       },
+       {
+        "t": "v1-0.6",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair",
+        "blend": 0.35,
+        "pose": {
+         "lean": -4,
+         "neck": -24,
+         "l_sh": 46,
+         "l_el": 44,
+         "r_sh": 46,
+         "r_el": 46
+        }
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "props": {},
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -806,44 +686,1297 @@
       [
        0,
        [
-        1830,
-        1070
+        700,
+        1100
        ],
-       2.25
+       1.5
       ],
       [
        "d",
        [
-        1880,
-        1085
+        718,
+        1100
        ],
-       1.95,
+       1.72,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "PICK A FRIDAY.",
+      "dur": "d-0.35",
+      "box": "FRIDAY. SAL. AGAIN.",
       "gold": [
-       "FRIDAY."
+       "SAL"
+      ],
+      "y": 440
+     }
+    ],
+    "sub_gold": [
+     "stopped"
+    ],
+    "grade": "past",
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.25,
+      -0.97
+     ],
+     "rim": [
+      1,
+      0.86,
+      0.6
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.65,
+     "shadow_off": 55,
+     "air": 0.03
+    },
+    "bloom": 0.55,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.75,
+    "mood": "gruff",
+    "beds": [
+     [
+      "clock",
+      0.22
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.06",
+      "click",
+      0.35
+     ]
+    ],
+    "pause": 0.25
+   },
+   {
+    "name": "cheap",
+    "set": {
+     "name": "street",
+     "season": "winter",
+     "sign": "HOTEL",
+     "neon": "blue",
+     "car": false
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Thirty years. I figured Sal was cheap.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 620,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.7",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.3,
+        "do": "brisk",
+        "to": 860,
+        "speed": 170
+       },
+       {
+        "t": "v1-0.75",
+        "do": "pose",
+        "pose": {
+         "lean": -7,
+         "neck": 6,
+         "l_sh": 42,
+         "l_el": 74,
+         "r_sh": 14,
+         "r_el": 30
+        },
+        "blend": 0.25
+       },
+       {
+        "t": "v1",
+        "do": "pose",
+        "pose": {
+         "lean": -2,
+         "neck": -5,
+         "l_sh": 10,
+         "l_el": 20,
+         "r_sh": 4,
+         "r_el": 10
+        },
+        "blend": 0.3
+       }
+      ],
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1080
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        880,
+        1090
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": "d-0.1",
+      "year": [
+       1974,
+       1998
+      ],
+      "x": 540,
+      "y": 520,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "cheap"
+    ],
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.4,
+    "rays": 0.3,
+    "lux": {
+     "dir": [
+      0.3,
+      -0.95
+     ],
+     "rim": [
+      0.8,
+      0.88,
+      1
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.5
+    },
+    "mood": "wry",
+    "sfx": [
+     [
+      "v1+0.06",
+      "thud",
+      0.2
+     ]
+    ]
+   },
+   {
+    "name": "funeral",
+    "set": {
+     "name": "cemetery",
+     "season": "winter",
+     "time": "dusk"
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "I came home. For his funeral.",
+    "actors": [
+     {
+      "id": "me",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "cap": true,
+       "beard": true
+      },
+      "x": 620,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.6,
+        "do": "trudge",
+        "to": 730,
+        "speed": 90
+       },
+       {
+        "t": 1.15,
+        "do": "pose",
+        "pose": {
+         "lean": 4,
+         "neck": 4,
+         "l_sh": 74,
+         "l_el": 6,
+         "r_sh": 0,
+         "r_el": 6
+        },
+        "blend": 0.5
+       }
+      ],
+      "props": {},
+      "feel": "sad",
+      "neck_add": [
+       [
+        0,
+        -10
+       ],
+       [
+        0.9,
+        -10
+       ],
+       [
+        "v1-0.5",
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        780,
+        1120
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        735,
+        1090
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "0 FRIDAYS LEFT.",
+      "gold": [
+       "0"
       ]
      }
     ],
     "sub_gold": [
-     "Friday."
+     "funeral"
+    ],
+    "mood": "sad",
+    "grade": "storm",
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.1
+    },
+    "exposure": 0.9,
+    "lux": {
+     "dir": [
+      0.8,
+      -0.4
+     ],
+     "rim": [
+      1,
+      0.65,
+      0.45
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.03
+    },
+    "flare": 0.3,
+    "rays": 0.3,
+    "vignette": 0.75,
+    "beds": [
+     [
+      "wind",
+      0.14
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.08",
+      "thud",
+      0.35
+     ]
+    ],
+    "pause": 0.35
+   },
+   {
+    "name": "tab_book",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "Bought his bar. Found the tab book.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "book"
+      },
+      "do": [
+       {
+        "do": "sit",
+        "t": -4,
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.7,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.45,
+        "pose": {
+         "r_sh": 62,
+         "r_el": 62,
+         "l_sh": 48,
+         "l_el": 66,
+         "lean": 8
+        }
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        0.9,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        -6
+       ],
+       [
+        0.8,
+        -6
+       ],
+       [
+        1.3,
+        8
+       ],
+       [
+        "v1-0.4",
+        8
+       ],
+       [
+        "v1",
+        16
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        375,
+        1120
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        380,
+        1110
+       ],
+       2.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.0",
+      "dur": "d-1.3",
+      "box": "THE OLD TAB BOOK.",
+      "gold": [
+       "TAB"
+      ]
+     }
+    ],
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.3,
+    "vignette": 0.65,
+    "exposure": 0.97,
+    "move": "static",
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "sub_gold": [
+     "tab"
+    ],
+    "mood": "cold",
+    "beds": [
+     [
+      "clock",
+      0.2
+     ]
+    ],
+    "sfx": [
+     [
+      0.12,
+      "thud",
+      0.22
+     ],
+     [
+      "v1+0.08",
+      "catch",
+      0.32
+     ]
+    ],
+    "pause": 0.22
+   },
+   {
+    "name": "the_page",
+    "set": {
+     "name": "diner",
+     "sign": "SAL'S",
+     "neon": "gold",
+     "time": "night",
+     "rain": 0.6,
+     "empty": true
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "Two beers. Every Friday. One was mine.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa_bare",
+      "x": 560,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.35,
+        "surprised"
+       ],
+       [
+        "v1+0.1",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.35,
+        "pose": {
+         "r_sh": 62,
+         "r_el": 62,
+         "lean": 8
+        }
+       },
+       {
+        "t": 1.35,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.4,
+        "pose": {
+         "r_sh": 30,
+         "r_el": 50,
+         "lean": 0
+        },
+        "props": {
+         "r": null
+        }
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "neck_add": [
+       [
+        0,
+        14
+       ],
+       [
+        1.2,
+        14
+       ],
+       [
+        1.65,
+        -6
+       ]
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.62,
+        0.46,
+        0.34
+       ],
+       "line": [
+        0.1,
+        0.06,
+        0.04
+       ]
+      },
+      "x": 170,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.7",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "r_sh": 48,
+         "r_el": 50,
+         "l_sh": 40,
+         "l_el": 50
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": -6,
+         "r_sh": 92,
+         "r_el": 48,
+         "l_sh": 40,
+         "l_el": 50
+        }
+       }
+      ],
+      "props": {
+       "r": "glass"
+      },
+      "alpha": [
+       [
+        0,
+        0
+       ],
+       [
+        0.9,
+        0
+       ],
+       [
+        1.7,
+        1
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        430,
+        1140
+       ],
+       2.2
+      ],
+      [
+       1.0,
+       [
+        420,
+        1130
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        365,
+        1100
+       ],
+       1.45,
+       "cubic_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.4,
+      "box": "SAL'S TAB: 2 BEERS.",
+      "gold": [
+       "2"
+      ]
+     },
+     {
+      "t": 1.52,
+      "dur": "d-1.52",
+      "box": "1 FOR HIM. 1 FOR ME.",
+      "gold": [
+       "ME"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "mine"
+    ],
+    "turn": true,
+    "turn_at": "v1-0.6",
+    "cine": false,
+    "vfx": [],
+    "flare": 0.3,
+    "rays": 0.2,
+    "mood": "tender",
+    "pause": 0.5,
+    "move": "static",
+    "exposure": [
+     [
+      0,
+      0.8
+     ],
+     [
+      "v1-0.7",
+      0.82
+     ],
+     [
+      "v1",
+      1.05
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.5,
+      -0.86
+     ],
+     "rim": [
+      1,
+      0.84,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "air": 0.1,
+     "air_col": [
+      1,
+      0.75,
+      0.45
+     ]
+    },
+    "bloom": 0.85,
+    "vignette": 0.6,
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.12",
+      "clink",
+      0.42
+     ],
+     [
+      "v1+0.42",
+      "clink",
+      0.32
+     ]
+    ],
+    "dur": 3.2
+   },
+   {
+    "name": "his_mug",
+    "set": {
+     "name": "diner",
+     "sign": "SAL'S",
+     "neon": "gold",
+     "time": "night",
+     "rain": 0.6,
+     "empty": true
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa_bare",
+      "x": 560,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.9,
+        "worried"
+       ],
+       [
+        1.5,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.35,
+        "pose": {
+         "r_sh": 30,
+         "r_el": 50
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.5,
+        "pose": {
+         "lean": 24,
+         "r_sh": 92,
+         "r_el": 0
+        },
+        "props": {
+         "r": null
+        }
+       },
+       {
+        "t": 2.0,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.5,
+        "pose": {
+         "lean": 20,
+         "r_sh": 86,
+         "r_el": 4
+        }
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "neck_add": [
+       [
+        0,
+        -6
+       ],
+       [
+        1.3,
+        -6
+       ],
+       [
+        2.0,
+        18
+       ]
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.62,
+        0.46,
+        0.34
+       ],
+       "line": [
+        0.1,
+        0.06,
+        0.04
+       ]
+      },
+      "x": 170,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": -6,
+         "r_sh": 92,
+         "r_el": 48,
+         "l_sh": 40,
+         "l_el": 50
+        }
+       },
+       {
+        "t": 0.35,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.4,
+        "pose": {
+         "lean": 2,
+         "neck": 6,
+         "r_sh": 48,
+         "r_el": 50,
+         "l_sh": 40,
+         "l_el": 50
+        }
+       }
+      ],
+      "props": {
+       "r": "glass"
+      },
+      "alpha": [
+       [
+        0,
+        1
+       ],
+       [
+        0.6,
+        1
+       ],
+       [
+        1.7,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        365,
+        1100
+       ],
+       1.45
+      ],
+      [
+       0.8,
+       [
+        365,
+        1105
+       ],
+       1.5,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        380,
+        1135
+       ],
+       1.88,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.4,
+      "dur": 2.0,
+      "counter": [
+       0,
+       1560
+      ],
+      "suffix": " FRIDAYS",
+      "y": 520,
+      "size": 84
+     }
+    ],
+    "keep": true,
+    "dur": 2.9,
+    "auto_vfx": false,
+    "cine": false,
+    "mood": "sad",
+    "move": "static",
+    "beds": [
+     [
+      "clock",
+      0.6
+     ],
+     [
+      "hum",
+      0.16
+     ]
+    ],
+    "exposure": [
+     [
+      0,
+      1.05
+     ],
+     [
+      0.8,
+      1.0
+     ],
+     [
+      "d",
+      0.78
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.4
+     ],
+     "rim": [
+      1,
+      0.78,
+      0.5
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.03
+    },
+    "bloom": 0.85,
+    "vignette": 0.8,
+    "sfx": [
+     [
+      0.45,
+      "clink",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "i_order_two",
+    "set": {
+     "name": "diner",
+     "sign": "SAL'S",
+     "neon": "gold",
+     "time": "night"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "I owed him one Friday. Now I order two.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa",
+      "x": 560,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.35,
+        "pose": {
+         "r_sh": 34,
+         "r_el": 56
+        }
+       },
+       {
+        "t": "v1-1.0",
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "r_sh": 96,
+         "r_el": 40
+        }
+       },
+       {
+        "t": "v1+0.55",
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth2",
+        "blend": 0.45,
+        "pose": {
+         "lean": 0,
+         "r_sh": 44,
+         "r_el": 70
+        }
+       }
+      ],
+      "props": {
+       "r": "glass"
+      },
+      "neck_add": [
+       [
+        0,
+        12
+       ],
+       [
+        "v1-1.3",
+        12
+       ],
+       [
+        "v1-0.8",
+        -6
+       ],
+       [
+        "v1-0.1",
+        -6
+       ],
+       [
+        "v1+0.1",
+        6
+       ],
+       [
+        "v1+0.35",
+        -3
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        400,
+        1105
+       ],
+       1.65
+      ],
+      [
+       "d",
+       [
+        365,
+        1100
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "SAME BOOTH. EVERY FRIDAY.",
+      "gold": [
+       "FRIDAY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "two"
     ],
     "mood": "tender",
-    "tail": 1
+    "tail": 0.6,
+    "move": "static",
+    "exposure": 1.04,
+    "bloom": 0.75,
+    "flare": 0.25,
+    "rays": 0.3,
+    "vignette": 0.45,
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      1,
+      0.84,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.35,
+     "air": 0.08
+    },
+    "beds": [
+     [
+      "cafe",
+      0.12
+     ],
+     [
+      "fire",
+      0.18
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.12",
+      "clink",
+      0.5
+     ],
+     [
+      "v1+0.46",
+      "clink",
+      0.45
+     ]
+    ]
    }
   ]
+ },
+ "motor": "found_letter",
+ "targy": "the tab book",
+ "mondanivalo": "I spent thirty years thinking my friend owed me a beer, and he had been paying for it every single Friday.",
+ "csavar": "The tab book shows Sal paid for two beers every Friday for thirty years: one for himself, one for Grandpa, who never came.",
+ "csavar_shot": 7,
+ "stab": {
+  "iro": {
+   "note": "A papa harminc évig azt hiszi, hogy Sal tartozik neki egy sörrel, a kocsmakönyvből derül ki, hogy Sal minden pénteken kifizette.",
+   "shots": [
+    "owed_me",
+    "beers_on_me",
+    "cheap",
+    "tab_book",
+    "the_page",
+    "his_mug",
+    "i_order_two"
+   ]
+  },
+  "latvany": {
+   "note": "Az arany nyári állomás, ahol Sal elköszönt, harminc év múlva havas éjszaka; a konyhában Papával szemben ott a másik megterített hely, és a telefon elhallgat, mielőtt kimondja, hogy Sal nem hívta többé.",
+   "shots": [
+    "cheap",
+    "quit_calling",
+    "his_mug",
+    "funeral"
+   ]
+  },
+  "operator": {
+   "note": "A lapnál a sötét kocsma akkor telik meg meleg fénnyel, amikor Sal megjelenik, és amikor eltűnik, a kamera az ő bögréjéhez megy, miközben a fény kihuny.",
+   "shots": [
+    "the_page",
+    "his_mug",
+    "quit_calling",
+    "funeral"
+   ]
+  },
+  "animacio": {
+   "note": "Sal végig csak vár és az üres helyet nézi, a papa rápillant a csörgő telefonra, de nem veszi fel; a leleplezéskor a fiatal Sal emeli rá a poharát, mielőtt elhalványul.",
+   "shots": [
+    "owed_me",
+    "quit_calling",
+    "the_page",
+    "his_mug"
+   ]
+  },
+  "hang": {
+   "note": "Két korsó koccan le az első képben, és senki nem kérdezi, miért kettő: Sal lapjánál újra kettő szól, az eltűnésekor egyetlen koccanás marad válasz nélkül az óra ketyegése fölött, a végén pedig a papa megint kettőt tesz le.",
+   "shots": [
+    "owed_me",
+    "the_page",
+    "his_mug",
+    "i_order_two"
+   ]
+  },
+  "vago": {
+   "note": "A temetés kemény vágással jön rögtön a „fösvény” poén után, hogy a mosoly az arcunkra fagyjon; a füzet lapja villanás, a magyarázó tábla a kép végéig kint marad, a bögrénél pedig a számláló eltűnik, mielőtt Sal is.",
+   "shots": [
+    "funeral",
+    "the_page",
+    "his_mug"
+   ]
+  },
+  "otletes": {
+   "note": "A barátos téma ritka a készletben, ezért megtartottuk, de a halogatás helyett egy régi számlafüzet mondja ki, hogy Sal minden pénteken két sört fizetett.",
+   "shots": [
+    "owed_me",
+    "the_page"
+   ]
+  },
+  "kritikus": {
+   "note": "A nyitótábla félrevitt, mintha a barna férfi keresné Salt: most kimondja, ki tartozik kinek, és az utolsó képen végig látszik Sal üres padja a két korsóval.",
+   "shots": [
+    "owed_me",
+    "i_order_two"
+   ]
+  }
  }
 }
