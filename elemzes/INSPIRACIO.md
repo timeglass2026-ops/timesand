@@ -6,6 +6,28 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-26
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (karácsonyi visszaesés)
+- A karácsonyi videók gyengébbek: "Night school…" 390 (0,48x), "The bank said no…" ROPE 193 (0,2x), "He heard later…" 806.
+  Valószínűleg részben ünnepi hatás (kevesebb görgetés), de a minta egyértelmű: pénz/kitartás ROPE és állító cím most nem megy.
+- A győztes: "Two dads. Same evenings. Different visitors." 24 mp, 73% átlagos végignézés (előtte 44%): RÖVID + KÉT ÉLET.
+
+### YouTube Shorts – a hét nyertesei
+- "What If You Were the Only One Who Looked Up?" 28M; a téma másolatai is 0,8-8,8M ("He Looked Up… And Saved Everyone",
+  "The World Was Busy on Their Phones" 3D, 27 s). A "felnézés" ma a legnagyobb téma a Shortsban.
+- "Moms Who Always Pick The Little One" 5,4M, "Two Kinds of Moms at the Pool" 4M: a "kétféle szülő" sorozat ontja a milliókat.
+- Animációs mémek ("Commas Matter" 4,8M, 28 s; 11 s-os mém 2,6M): nagyon rövid, egy poén.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. Két-élet filmek 24 mp-re vágva, ez a fő irány az ünnepek alatt (73% végignézés).
+2. "Two kinds of dads" saját sorozat: "Dads who always say 'later' vs dads who say 'show me'" – osztott kép, néma, 25 s.
+3. Felnézés-film saját csavarral: "Everyone filmed it. One grandpa watched it." (tűzijáték/szilveszter, mindenki
+   telefonnal veszi, egy ember csak nézi; aktuális szilveszterre, néma, 30 s).
+4. ROPE most pihen 1-2 napot (0,2x), utána rövidebben (≤30 s) teszteljük újra.
+
 ## 2026-12-25
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
