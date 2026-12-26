@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 13:25 UTC",
+ "updated": "2026-12-26 19:48 UTC",
  "error": "",
  "videos": [
   {
@@ -25035,7 +25035,7 @@
    "duration": 23.6,
    "posted_at": "2026-12-24T12:39:10",
    "youtube_id": "KIDmwWiGMbY",
-   "views": 988,
+   "views": 986,
    "avg_pct": null,
    "avg_s": null,
    "likes": 7,
@@ -25045,7 +25045,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 988,
+     "views": 986,
      "source": "api"
     }
    },
@@ -25060,7 +25060,7 @@
    "duration": 39.4,
    "posted_at": "2026-12-24T16:40:26",
    "youtube_id": "_bG_KEaki4s",
-   "views": 156,
+   "views": 159,
    "avg_pct": null,
    "avg_s": null,
    "likes": 1,
@@ -25070,7 +25070,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 156,
+     "views": 159,
      "source": "api"
     }
    },
@@ -25085,7 +25085,7 @@
    "duration": 35.6,
    "posted_at": "2026-12-24T20:29:44",
    "youtube_id": "nJCWz0m7Ac4",
-   "views": 287,
+   "views": 316,
    "avg_pct": null,
    "avg_s": null,
    "likes": 4,
@@ -25095,7 +25095,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 287,
+     "views": 316,
      "source": "api"
     }
    },
@@ -25110,7 +25110,7 @@
    "duration": 45.8,
    "posted_at": "2026-12-25T12:58:17",
    "youtube_id": "Ios4-8xjzQQ",
-   "views": 164,
+   "views": 167,
    "avg_pct": null,
    "avg_s": null,
    "likes": 5,
@@ -25120,7 +25120,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 164,
+     "views": 167,
      "source": "api"
     }
    },
@@ -25135,17 +25135,17 @@
    "duration": 37.1,
    "posted_at": "2026-12-25T19:45:49",
    "youtube_id": "bx07R0r2g1I",
-   "views": 337,
+   "views": 414,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 337,
+     "views": 414,
      "source": "api"
     }
    },
@@ -26945,6 +26945,31 @@
    ]
   },
   {
+   "key": "2026-12-21-5",
+   "title": "Ten minutes a night. Two dads. Whose son came back?",
+   "kind": "film",
+   "topic": "kids",
+   "title_shape": "question",
+   "duration": 32.9,
+   "posted_at": "2026-12-26T12:55:00",
+   "youtube_id": "wn-LgnUgOZk",
+   "views": 207,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 7,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 207,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
    "key": "2026-12-21-9",
    "title": "What if you opened a car dealership?",
    "kind": "film",
@@ -27577,26 +27602,26 @@
    "score": 0.528
   },
   "film": {
-   "n": 20,
-   "views": 13721,
-   "score": 0.378
+   "n": 21,
+   "views": 14035,
+   "score": 0.36
   },
   "rope": {
    "n": 5,
-   "views": 4202,
+   "views": 4205,
    "score": 0.409
   }
  },
  "by_topic": {
   "parents_grandparents": {
    "n": 10,
-   "views": 6068,
+   "views": 6071,
    "score": 0.391
   },
   "kids": {
-   "n": 11,
-   "views": 8502,
-   "score": 0.41
+   "n": 12,
+   "views": 8707,
+   "score": 0.376
   },
   "money": {
    "n": 11,
@@ -27605,7 +27630,7 @@
   },
   "work_life": {
    "n": 12,
-   "views": 7586,
+   "views": 7615,
    "score": 0.429
   },
   "phone": {
@@ -27615,7 +27640,7 @@
   },
   "partner": {
    "n": 6,
-   "views": 3619,
+   "views": 3699,
    "score": 0.311
   },
   "friends": {
@@ -27627,39 +27652,39 @@
  "by_len": {
   "45+ s": {
    "n": 9,
-   "views": 1914,
+   "views": 1917,
    "score": 0.33
   },
   "30-45 s": {
-   "n": 29,
-   "views": 21456,
-   "score": 0.423
+   "n": 30,
+   "views": 21772,
+   "score": 0.409
   },
   "15-30 s": {
    "n": 17,
-   "views": 14092,
+   "views": 14090,
    "score": 0.508
   }
  },
  "by_title": {
   "number": {
    "n": 9,
-   "views": 5768,
+   "views": 5771,
    "score": 0.47
   },
   "question": {
-   "n": 11,
-   "views": 7742,
-   "score": 0.45
+   "n": 12,
+   "views": 7978,
+   "score": 0.413
   },
   "two_beat": {
    "n": 17,
-   "views": 13972,
+   "views": 13973,
    "score": 0.426
   },
   "what_if": {
    "n": 9,
-   "views": 5600,
+   "views": 5677,
    "score": 0.362
   },
   "statement": {
@@ -27679,18 +27704,18 @@
   }
  },
  "rules": {
-  "updated": "2026-12-26 13:25 UTC",
+  "updated": "2026-12-26 19:48 UTC",
   "based_on": 36,
   "min_views": 300,
   "kind_weights": {
-   "long": 0.087,
-   "short": 0.092,
-   "compare": 0.231,
-   "ages": 0.022,
-   "legend": 0.087,
-   "drama": 0.093,
-   "film": 0.284,
-   "rope": 0.103
+   "long": 0.089,
+   "short": 0.094,
+   "compare": 0.235,
+   "ages": 0.023,
+   "legend": 0.089,
+   "drama": 0.095,
+   "film": 0.287,
+   "rope": 0.089
   },
   "max_seconds": {
    "long": 47,
@@ -27710,13 +27735,15 @@
   "avoid_topics": [
    "work_life"
   ],
-  "notes": [],
+  "notes": [
+   "rope: elérés 594 nézés/48 óra (medián 994) -> arány x0.77"
+  ],
   "platforms": {
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 54,
-    "views": 37153,
+    "videos": 55,
+    "views": 37470,
     "times_et": [
      "12:30",
      "16:00",

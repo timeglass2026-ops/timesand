@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26 13:25 UTC",
+ "updated": "2026-12-26 19:48 UTC",
  "based_on": 36,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.087,
-  "short": 0.092,
-  "compare": 0.231,
-  "ages": 0.022,
-  "legend": 0.087,
-  "drama": 0.093,
-  "film": 0.284,
-  "rope": 0.103
+  "long": 0.089,
+  "short": 0.094,
+  "compare": 0.235,
+  "ages": 0.023,
+  "legend": 0.089,
+  "drama": 0.095,
+  "film": 0.287,
+  "rope": 0.089
  },
  "max_seconds": {
   "long": 47,
@@ -30,13 +30,15 @@
  "avoid_topics": [
   "work_life"
  ],
- "notes": [],
+ "notes": [
+  "rope: elérés 594 nézés/48 óra (medián 994) -> arány x0.77"
+ ],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 54,
-   "views": 37153,
+   "videos": 55,
+   "views": 37470,
    "times_et": [
     "12:30",
     "16:00",
