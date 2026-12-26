@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-26T13:01:06",
+ "checked": "2026-12-26T16:26:30",
  "platforms": [
   "youtube",
   "facebook",
@@ -3814,7 +3814,7 @@
   },
   {
    "key": "2026-12-21-6",
-   "status": "approved",
+   "status": "posted",
    "title": "Same pay. One went home at six. Who won?",
    "caption": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.",
    "hashtags": [
@@ -3829,11 +3829,23 @@
    "video_sha": "a22c367c9f3cb382993ddc88d0e3c64b385043c9",
    "save_sha": "61b6805163099dd3a71dc2141df9b566529fd0af",
    "when": "2026-12-26T15:58:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/dPpUAvmuDIc",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723726691315075094]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ArdrluzaQRk12JNcLpHdJ88\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
    "note": "Kitalált történet. Két élet, ugyanaz a kezdet. Helyszínek: 1976-os iroda, autó szürkületben, otthon karácsonykor, tetőterasz éjjel.",
    "format": "film",
    "created": "2026-12-21T03:54:41",
-   "updated": "2026-12-23T19:14:10",
+   "updated": "2026-12-26T16:26:30",
+   "posted_at": "2026-12-26T16:17:30",
    "duration": 42.8,
    "platform_text": {
     "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
