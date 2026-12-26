@@ -11,3 +11,5 @@
   átmeneti hibánál viszont marad a 3 próbálkozás.
 - `python3 tesztek/szinkron_teszt.py` — a feldolgozó a legfrissebb állapotból indul-e akkor is, ha a kulcsteszt
   közben kicserélte a TikTok-tokent (az új token megmarad, más helyi változás leállítja a szinkront).
+- `python3 tesztek/ujragyartas_teszt.py` — az újragyártás megáll, ha hamarosan közzététel jön (nem késnek a posztok),
+  és a legkorábban kikerülő videóval kezd.
