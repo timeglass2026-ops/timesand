@@ -22,6 +22,7 @@ def case(token=None, item=None):
         (src / tok).write_text("regi"); (src / it).write_text("approved")
         git(src, "add", "."); git(src, "commit", "-qm", "1")
         git(t, "clone", "-q", str(src), str(run))
+        git(src, "branch", "mellekag")               # another branch: the state-saving `git pull` must not download it
         (src / tok).write_text("main-uj"); (src / it).write_text("posted")
         git(src, "commit", "-qam", "2")
         if token: (run / tok).write_text(token)
@@ -29,6 +30,11 @@ def case(token=None, item=None):
         (run / "kokoro").mkdir(); (run / "kokoro/m.bin").write_text("x")     # untracked: must not matter
         napi.ROOT = run
         napi.sync_latest()
+        git(run, "fetch")
+        refs = subprocess.run(["git", "branch", "-r"], cwd=run, capture_output=True, text=True).stdout
+        assert "origin/main" in refs and "mellekag" not in refs, "the later git pull must fetch main only"
+        slow = subprocess.run(["git", "config", "http.lowSpeedTime"], cwd=run, capture_output=True, text=True).stdout
+        assert slow.strip() == "60", "a stalled download must time out"
         return (run / it).read_text(), (run / tok).read_text()
 
 
