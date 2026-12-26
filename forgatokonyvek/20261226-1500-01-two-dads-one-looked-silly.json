@@ -1,0 +1,5762 @@
+{
+ "title": "Two dads. Same stage. One looked silly.",
+ "caption": "Everybody stared at Dad 2 that night. Thirty years later, watch who stands up. Which dad was yours?",
+ "hashtags": [
+  "daddaughter",
+  "girldad",
+  "talentshow",
+  "grandpaknows",
+  "shortfilm"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "role_reversal",
+ "targy": "the silly dance",
+ "mondanivalo": "A child forgets most of the show, but never forgets who was willing to look like a fool so she would not stand there alone.",
+ "csavar": "The dance he did so badly in front of everyone was never for the crowd: thirty years later he is the one frozen on that stage, and she stands up and gives him back the same steps.",
+ "csavar_shot": 11,
+ "fejlesztes": "Lesson: the 24 s wordless two-lives film kept 73% of viewers, so this keeps that length and split, takes the two kinds of dads idea (inspiracio 2026-12-26 #2), and adds a laugh before the lump.",
+ "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 6-os index, \"she stands up\". DAD 1 családja kék, DAD 2 családja narancs, felnőve is. A buta tánc végig ugyanaz a két póz. Párok: \"SHE FORGOT EVERY STEP\" és \"SHE STILL KNEW EVERY STEP\". Az AGE a lány kora.",
+ "stab": {
+  "otletes": {
+   "note": "A néző azt hiszi, a hülyén táncoló apa égeti le a lányát, pedig ő az egyetlen, akit harminc év múlva is van miért visszahívni.",
+   "shots": [
+    "the practice",
+    "he stands up",
+    "she stands up"
+   ]
+  },
+  "iro": {
+   "note": "Ugyanaz a mondat fordul meg a két korszak között: először a lány felejt el minden lépést, harminc év múlva ő tudja még mindet az apja helyett.",
+   "shots": [
+    "she freezes",
+    "he stands up",
+    "his speech",
+    "she stands up"
+   ]
+  },
+  "latvany": {
+   "note": "Mindkét apának ugyanaz a havas estéje és ugyanaz a színpada van, de az 1. apa szobájában megy a tévé és az utcája sötét, a 2. apáé zöld kanapéval és színes égősorral a melegebb; a reflektor az 1. apánál lassan kialszik, a 2. apánál és a felállásnál felerősödik.",
+   "shots": [
+    "the practice",
+    "the walk home",
+    "she stands up"
+   ]
+  },
+  "operator": {
+   "note": "Az első apa világa hideg és fakó, a másodiké meleg; a két fél mindig ugyanabból a szögből látszik, és csak a végén, amikor a felnőtt lány feláll, közelít a kamera és marad egyetlen reflektorfény kettejükön.",
+   "shots": [
+    "she freezes",
+    "his speech",
+    "she stands up"
+   ]
+  },
+  "animacio": {
+   "note": "Ugyanaz a lefagyás (mellkashoz szorított kéz, összekoccanó térd) jön vissza harminc év múlva az apán, mint a kislányon, így a néző szöveg nélkül is érti, hogy most ő van egyedül a színpadon; DAD 1 ilyenkor lecsúszik a telefonjába, DAD 2 pedig előrehajol, mielőtt felállna.",
+   "shots": [
+    "she freezes",
+    "he stands up",
+    "his speech",
+    "she stands up"
+   ]
+  },
+  "hang": {
+   "note": "A zene helyett a buta tánc kopp-taps ritmusa a film dallama: először a nappaliban szól, a csendes iskolai teremben apa egyedül kopogja ki, harminc év múlva pedig a lánya indítja újra, és csak akkor tapsol a terem.",
+   "shots": [
+    "the practice",
+    "he stands up",
+    "she stands up"
+   ]
+  },
+  "vago": {
+   "note": "A 7-es életkor a szemünk előtt pörög fel 37-re, a lány felállásánál pedig kemény vágás dobja ki a másik apát a képből; a felirat eltűnik, mire ketten táncolnak, hogy csak nézni kelljen.",
+   "shots": [
+    "his speech",
+    "she stands up"
+   ]
+  },
+  "kritikus": {
+   "note": "A nézők a nézőtéri székben fordítva ültek, a háttámla átvágta az arcukat és a telefont, az öreg apa arca pedig kiégett a csúcsponton: a székek helye, a kamera és a reflektor ereje megváltozott.",
+   "shots": [
+    "she freezes",
+    "he stands up",
+    "his speech",
+    "she stands up"
+   ]
+  }
+ },
+ "script": {
+  "format": "film",
+  "silent": true,
+  "title": "Two dads. Same stage. One looked silly.",
+  "seed": 126,
+  "palette": "classic",
+  "opener": false,
+  "turn_sfx": false,
+  "cough": false,
+  "shots": [
+   {
+    "name": "the practice",
+    "dur": 2.4,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "home",
+       "time": "dusk",
+       "season": "winter",
+       "tv": true,
+       "toys": false,
+       "sofa_col": [
+        0.62,
+        0.34,
+        0.24
+       ]
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 440,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ]
+        },
+        "x": 400,
+        "f": 1,
+        "face": "bored",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": "sofa"
+         }
+        ],
+        "props": {
+         "r": "phone"
+        }
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 960,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "laugh"
+         ],
+         [
+          1.45,
+          "hopeful"
+         ],
+         [
+          1.95,
+          "sad"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.3,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.12,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.54,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.96,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.38,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.3,
+          "pose": {
+           "lean": 4,
+           "neck": -8,
+           "l_sh": 70,
+           "l_el": 20,
+           "r_sh": 8,
+           "r_el": 14
+          }
+         },
+         {
+          "t": 1.95,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 6,
+           "neck": 26,
+           "l_sh": 6,
+           "l_el": 8,
+           "r_sh": 0,
+           "r_el": 8
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          700,
+          1190
+         ],
+         1.38
+        ],
+        [
+         "d",
+         [
+          700,
+          1190
+         ],
+         1.42,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "storm",
+      "exposure": 1.0,
+      "bloom": 0.65,
+      "flare": 0.2,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.5,
+       "air": 0.02
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.5
+     },
+     {
+      "set": {
+       "name": "home",
+       "time": "dusk",
+       "season": "winter",
+       "tv": false,
+       "toys": false,
+       "sofa_col": [
+        0.13,
+        0.34,
+        0.36
+       ]
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 440,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 590,
+        "f": 1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.22,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.2,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.62,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.04,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.46,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.88,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.3,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 2.72,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         }
+        ]
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 960,
+        "f": -1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.3,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.12,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.54,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.96,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.38,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.8,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.22,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 2.64,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          700,
+          1150
+         ],
+         1.38
+        ],
+        [
+         "d",
+         [
+          700,
+          1150
+         ],
+         1.42,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "warm",
+      "bloom": 0.8,
+      "flare": 0.3,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.06
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.4
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 3.0999999999999996,
+      "year": [
+       7,
+       7
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": -0.3,
+      "dur": 3.0999999999999996,
+      "box": "1 NIGHT LEFT TO PRACTICE",
+      "gold": [
+       "1"
+      ],
+      "y": 850,
+      "size": 40
+     },
+     {
+      "t": 0.9,
+      "dur": 1.4,
+      "say": "Dad, look!",
+      "at": "g1"
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.5
+     ],
+     [
+      "hum",
+      0.45
+     ]
+    ],
+    "sfx": [
+     [
+      0.32,
+      "step",
+      0.42
+     ],
+     [
+      0.74,
+      "catch",
+      0.38
+     ],
+     [
+      1.16,
+      "step",
+      0.42
+     ],
+     [
+      1.58,
+      "catch",
+      0.38
+     ],
+     [
+      2.0,
+      "step",
+      0.42
+     ]
+    ]
+   },
+   {
+    "name": "grandpa",
+    "dur": 1.9,
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "lamp": 0.6
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "puff",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "smile",
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        482,
+        1112
+       ],
+       1.64
+      ],
+      [
+       "d",
+       [
+        480,
+        1108
+       ],
+       1.73,
+       "linear"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": 1.8,
+      "box": "ONE OF THEM LOOKED SILLY.",
+      "gold": [
+       "SILLY"
+      ]
+     }
+    ],
+    "bloom": 0.7,
+    "flare": 0.25,
+    "rays": 0.45,
+    "move": "static",
+    "beds": [
+     [
+      "rain",
+      0.3
+     ]
+    ],
+    "vignette": 0.5
+   },
+   {
+    "name": "she freezes",
+    "dur": 2.8,
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": 1.8
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ]
+        },
+        "x": 585,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "neutral"
+         ],
+         [
+          1.35,
+          "worried"
+         ],
+         [
+          1.9,
+          "bored"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": [
+           585,
+           1300
+          ]
+         }
+        ],
+        "lean_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.4,
+          0
+         ],
+         [
+          2.0,
+          -13
+         ],
+         [
+          3,
+          -13
+         ]
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.4,
+          0
+         ],
+         [
+          2.0,
+          34
+         ],
+         [
+          3,
+          34
+         ]
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 1090,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          0.5,
+          "surprised"
+         ],
+         [
+          0.95,
+          "scared"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.5,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": -0.05,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.4,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.85,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.2,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.35,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.65,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.8,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.95,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.1,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.25,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.4,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.55,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.7,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.85,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.0,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 3.15,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         }
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.0,
+          0
+         ],
+         [
+          1.2,
+          -22
+         ],
+         [
+          1.55,
+          -22
+         ],
+         [
+          1.8,
+          10
+         ],
+         [
+          3,
+          10
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          838,
+          1160
+         ],
+         1.395
+        ],
+        [
+         "d",
+         [
+          843,
+          1155
+         ],
+         1.488,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "storm",
+      "exposure": 0.96,
+      "bloom": 0.65,
+      "flare": 0.2,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.6,
+       "air": 0.02,
+       "dir": [
+        0.15,
+        -1.0
+       ]
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.8
+     },
+     {
+      "set": {
+       "name": "school",
+       "spot": 1.8
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 585,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          1.05,
+          "worried"
+         ],
+         [
+          2.2,
+          "focused"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": [
+           585,
+           1300
+          ]
+         }
+        ],
+        "lean_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.1,
+          0
+         ],
+         [
+          1.6,
+          20
+         ],
+         [
+          3,
+          24
+         ]
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.1,
+          0
+         ],
+         [
+          1.6,
+          -16
+         ],
+         [
+          3,
+          -16
+         ]
+        ]
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 1090,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          0.5,
+          "surprised"
+         ],
+         [
+          0.95,
+          "scared"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.5,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": -0.05,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.4,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.85,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.2,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.35,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.5,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.65,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.8,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.95,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.1,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.25,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.4,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.55,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.7,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.85,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.0,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 3.15,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         }
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.0,
+          0
+         ],
+         [
+          1.2,
+          -22
+         ],
+         [
+          1.55,
+          -22
+         ],
+         [
+          1.8,
+          10
+         ],
+         [
+          3,
+          10
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          838,
+          1120
+         ],
+         1.395
+        ],
+        [
+         "d",
+         [
+          843,
+          1115
+         ],
+         1.488,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "warm",
+      "bloom": 0.8,
+      "flare": 0.3,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.06,
+       "dir": [
+        0.15,
+        -1.0
+       ],
+       "shadow_a": 0.5
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.7
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 3.5,
+      "year": [
+       7,
+       7
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 0.5,
+      "dur": 2.6999999999999997,
+      "box": "SHE FORGOT EVERY STEP",
+      "gold": [
+       "FORGOT"
+      ],
+      "y": 850,
+      "size": 40
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "beds": [
+     [
+      "hum",
+      0.45
+     ]
+    ],
+    "sfx": [
+     [
+      0.9,
+      "heart",
+      0.28
+     ],
+     [
+      1.8,
+      "heart",
+      0.34
+     ]
+    ]
+   },
+   {
+    "name": "he stands up",
+    "dur": 3.8,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": [
+        [
+         0,
+         1.8
+        ],
+        [
+         "d",
+         0.3
+        ]
+       ]
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ]
+        },
+        "x": 585,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "worried"
+         ],
+         [
+          0.6,
+          "bored"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": [
+           585,
+           1300
+          ]
+         },
+         {
+          "t": 0.35,
+          "do": "sit",
+          "style": "phone",
+          "seat": [
+           585,
+           1300
+          ],
+          "blend": 0.5
+         }
+        ],
+        "props": {
+         "r": "phone"
+        },
+        "lean_add": [
+         [
+          0,
+          0
+         ],
+         [
+          0.4,
+          0
+         ],
+         [
+          1.1,
+          -9
+         ]
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 1090,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "scared"
+         ],
+         [
+          1.5,
+          "sad"
+         ],
+         [
+          2.5,
+          "cry"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.6,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": -0.25,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": -0.1,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.05,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 0.2,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.35,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 0.5,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.65,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 0.8,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.95,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.1,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.25,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.4,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.6,
+          "do": "pose",
+          "blend": 0.5,
+          "pose": {
+           "lean": 4,
+           "neck": 8,
+           "l_sh": 8,
+           "l_el": 10,
+           "r_sh": 2,
+           "r_el": 8
+          }
+         },
+         {
+          "t": 2.6,
+          "do": "pose",
+          "blend": 0.45,
+          "pose": {
+           "lean": 12,
+           "neck": 26,
+           "l_sh": 66,
+           "l_el": 124,
+           "r_sh": 14,
+           "r_el": 30
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          838,
+          1115
+         ],
+         1.283
+        ],
+        [
+         "d",
+         [
+          838,
+          1115
+         ],
+         1.321,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "storm",
+      "exposure": [
+       [
+        0,
+        0.98
+       ],
+       [
+        "d",
+        0.8
+       ]
+      ],
+      "bloom": 0.65,
+      "flare": 0.2,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.5,
+       "air": 0.02
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.8
+     },
+     {
+      "set": {
+       "name": "school",
+       "spot": [
+        [
+         0,
+         1.8
+        ],
+        [
+         "d",
+         2.4
+        ]
+       ]
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 480,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 585,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "worried"
+         ],
+         [
+          0.4,
+          "focused"
+         ],
+         [
+          1.1,
+          "grin"
+         ],
+         [
+          2.2,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": [
+           585,
+           1300
+          ]
+         },
+         {
+          "t": 0.3,
+          "do": "stand_up",
+          "dur": 0.6
+         },
+         {
+          "t": 1.0,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.42,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.84,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 2.26,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.68,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 3.1,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.52,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 3.94,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         }
+        ],
+        "lean_add": [
+         [
+          0,
+          20
+         ],
+         [
+          0.3,
+          20
+         ],
+         [
+          0.7,
+          0
+         ]
+        ]
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 290,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 1090,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "scared"
+         ],
+         [
+          1.15,
+          "surprised"
+         ],
+         [
+          1.9,
+          "laugh"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.6,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": -0.25,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": -0.1,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.05,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 0.2,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.35,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 0.5,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.65,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 0.8,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.95,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.2,
+          "do": "pose",
+          "blend": 0.25,
+          "pose": {
+           "lean": -4,
+           "neck": 2,
+           "l_sh": 34,
+           "l_el": 40,
+           "r_sh": -26,
+           "r_el": 36
+          }
+         },
+         {
+          "t": 2.26,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 2.68,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.1,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 3.52,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.94,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          838,
+          1115
+         ],
+         1.283
+        ],
+        [
+         "d",
+         [
+          838,
+          1115
+         ],
+         1.321,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "warm",
+      "bloom": 0.8,
+      "flare": 0.3,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.06
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.55,
+      "exposure": [
+       [
+        0,
+        0.96
+       ],
+       [
+        1.2,
+        1.05
+       ]
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 4.5,
+      "year": [
+       7,
+       7
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 1.25,
+      "dur": 1.1,
+      "say": "Dad?!",
+      "at": "g2"
+     }
+    ],
+    "beds": [
+     [
+      "hum",
+      0.35
+     ],
+     [
+      "cafe",
+      0.2
+     ]
+    ],
+    "sfx": [
+     [
+      0.2,
+      "phone_buzz",
+      0.25
+     ],
+     [
+      0.55,
+      "thud",
+      0.2
+     ],
+     [
+      1.15,
+      "step",
+      0.45
+     ],
+     [
+      1.57,
+      "catch",
+      0.36
+     ],
+     [
+      1.99,
+      "step",
+      0.45
+     ],
+     [
+      2.41,
+      "catch",
+      0.45
+     ],
+     [
+      2.83,
+      "step",
+      0.52
+     ],
+     [
+      3.25,
+      "catch",
+      0.45
+     ],
+     [
+      3.67,
+      "step",
+      0.52
+     ]
+    ]
+   },
+   {
+    "name": "the walk home",
+    "dur": 2.2,
+    "split": [
+     {
+      "set": {
+       "name": "street",
+       "season": "winter",
+       "snow": 1.0,
+       "bar_x": 3400
+      },
+      "actors": [
+       {
+        "id": "d1",
+        "kind": "adult",
+        "h": 440,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ]
+        },
+        "x": 560,
+        "f": 1,
+        "face": "bored",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "walk",
+          "to": 1000,
+          "speed": 120
+         }
+        ],
+        "props": {
+         "r": "phone"
+        },
+        "neck_add": [
+         [
+          0,
+          22
+         ],
+         [
+          3,
+          22
+         ]
+        ]
+       },
+       {
+        "id": "g1",
+        "kind": "kid",
+        "h": 270,
+        "look": "girl",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hat": null
+        },
+        "x": 400,
+        "f": 1,
+        "face": "sad",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -1,
+          "do": "trudge",
+          "to": 575,
+          "speed": 88
+         },
+         {
+          "t": 1.0,
+          "do": "pose",
+          "blend": 0.4,
+          "pose": {
+           "lean": 6,
+           "neck": 4,
+           "l_sh": 4,
+           "l_el": 8,
+           "r_sh": 0,
+           "r_el": 8
+          }
+         }
+        ],
+        "neck_add": [
+         [
+          0,
+          18
+         ],
+         [
+          0.6,
+          18
+         ],
+         [
+          1.1,
+          -14
+         ],
+         [
+          1.6,
+          -14
+         ],
+         [
+          2.0,
+          24
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          740,
+          1150
+         ],
+         1.35
+        ],
+        [
+         "d",
+         [
+          740,
+          1150
+         ],
+         1.38,
+         "linear"
+        ]
+       ],
+       "follow": "g1",
+       "follow_offset": [
+        185,
+        -212
+       ],
+       "follow_lag": 3
+      },
+      "grade": "storm",
+      "exposure": 1.0,
+      "bloom": 0.65,
+      "flare": 0.2,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.5,
+       "air": 0.02
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.5
+     },
+     {
+      "set": {
+       "name": "street",
+       "season": "winter",
+       "snow": 0.6,
+       "lights": true,
+       "bar_x": 3400
+      },
+      "actors": [
+       {
+        "id": "d2",
+        "kind": "adult",
+        "h": 440,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ]
+        },
+        "x": 470,
+        "f": 1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.38,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.04,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.46,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.88,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.3,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.72,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.14,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         }
+        ]
+       },
+       {
+        "id": "g2",
+        "kind": "kid",
+        "h": 270,
+        "look": "girl",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hat": null
+        },
+        "x": 840,
+        "f": -1,
+        "face": "laugh",
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.5,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": -0.08,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 0.34,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 0.76,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.18,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 1.6,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.02,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": -6,
+           "neck": -6,
+           "l_sh": 88,
+           "l_el": 92,
+           "r_sh": -86,
+           "r_el": 88,
+           "l_hip": 26,
+           "r_hip": -10,
+           "l_knee": 34,
+           "r_knee": 6
+          }
+         },
+         {
+          "t": 2.44,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 8,
+           "neck": -8,
+           "l_sh": 88,
+           "l_el": -88,
+           "r_sh": -86,
+           "r_el": -92,
+           "l_hip": 4,
+           "r_hip": 14,
+           "l_knee": 10,
+           "r_knee": 34
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          650,
+          1150
+         ],
+         1.35
+        ],
+        [
+         "d",
+         [
+          650,
+          1150
+         ],
+         1.38,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "warm",
+      "bloom": 0.8,
+      "flare": 0.3,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.06
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.4
+     }
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 2.9,
+      "year": [
+       7,
+       7
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     }
+    ],
+    "beds": [
+     [
+      "wind",
+      0.22
+     ]
+    ],
+    "sfx": [
+     [
+      0.19,
+      "thud_snow",
+      0.32
+     ],
+     [
+      0.61,
+      "catch",
+      0.36
+     ],
+     [
+      1.03,
+      "thud_snow",
+      0.32
+     ],
+     [
+      1.45,
+      "catch",
+      0.36
+     ],
+     [
+      1.87,
+      "thud_snow",
+      0.32
+     ]
+    ]
+   },
+   {
+    "name": "his speech",
+    "dur": 3.4,
+    "labels": [
+     "DAD 1",
+     "DAD 2"
+    ],
+    "split": [
+     {
+      "set": {
+       "name": "school",
+       "spot": [
+        [
+         0,
+         1.6
+        ],
+        [
+         "d",
+         0.4
+        ]
+       ]
+      },
+      "actors": [
+       {
+        "id": "g1",
+        "kind": "woman",
+        "h": 450,
+        "look": "woman",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "hair": "bun"
+        },
+        "x": 585,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "neutral"
+         ],
+         [
+          1.9,
+          "bored"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "phone",
+          "seat": [
+           585,
+           1300
+          ]
+         }
+        ],
+        "props": {
+         "r": "phone"
+        },
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.75,
+          0
+         ],
+         [
+          2.0,
+          -28
+         ],
+         [
+          2.35,
+          -28
+         ],
+         [
+          2.6,
+          0
+         ]
+        ]
+       },
+       {
+        "id": "d1",
+        "kind": "old",
+        "h": 430,
+        "look": "hero",
+        "style": {
+         "fill": [
+          0.34,
+          0.56,
+          0.93
+         ],
+         "beard": true
+        },
+        "x": 1090,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          0.9,
+          "worried"
+         ],
+         [
+          1.4,
+          "scared"
+         ],
+         [
+          2.7,
+          "sad"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.5,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 0,
+           "neck": -4,
+           "l_sh": 44,
+           "l_el": 40,
+           "r_sh": -20,
+           "r_el": 30
+          }
+         },
+         {
+          "t": 1.05,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.4,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.55,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.7,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.85,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.0,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.15,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.3,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.45,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.6,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.75,
+          "do": "pose",
+          "blend": 0.5,
+          "pose": {
+           "lean": 10,
+           "neck": 24,
+           "l_sh": 4,
+           "l_el": 8,
+           "r_sh": 0,
+           "r_el": 8
+          }
+         }
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.5,
+          0
+         ],
+         [
+          1.8,
+          -18
+         ],
+         [
+          2.2,
+          -18
+         ],
+         [
+          2.5,
+          8
+         ],
+         [
+          2.9,
+          8
+         ],
+         [
+          3.2,
+          0
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          838,
+          1110
+         ],
+         1.246
+        ],
+        [
+         "d",
+         [
+          838,
+          1110
+         ],
+         1.283,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "storm",
+      "exposure": [
+       [
+        0,
+        0.98
+       ],
+       [
+        "d",
+        0.82
+       ]
+      ],
+      "bloom": 0.65,
+      "flare": 0.2,
+      "rays": 0.2,
+      "lux": {
+       "rim": [
+        0.62,
+        0.74,
+        1.0
+       ],
+       "rim_a": 0.9,
+       "shadow_a": 0.5,
+       "air": 0.02
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.8
+     },
+     {
+      "set": {
+       "name": "school",
+       "spot": 1.6
+      },
+      "actors": [
+       {
+        "id": "g2",
+        "kind": "woman",
+        "h": 450,
+        "look": "woman",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "hair": "bun"
+        },
+        "x": 585,
+        "f": 1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          1.4,
+          "worried"
+         ],
+         [
+          2.8,
+          "hopeful"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -4,
+          "do": "sit",
+          "style": "idle",
+          "seat": [
+           585,
+           1300
+          ]
+         }
+        ],
+        "lean_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.4,
+          0
+         ],
+         [
+          1.9,
+          20
+         ],
+         [
+          4,
+          22
+         ]
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.4,
+          0
+         ],
+         [
+          1.9,
+          -16
+         ],
+         [
+          4,
+          -16
+         ]
+        ]
+       },
+       {
+        "id": "d2",
+        "kind": "old",
+        "h": 430,
+        "look": "hero",
+        "style": {
+         "fill": [
+          1.0,
+          0.7,
+          0.4
+         ],
+         "beard": true
+        },
+        "x": 1090,
+        "f": -1,
+        "face": [
+         [
+          0,
+          "smile"
+         ],
+         [
+          0.9,
+          "worried"
+         ],
+         [
+          1.4,
+          "scared"
+         ]
+        ],
+        "auto_feel": false,
+        "do": [
+         {
+          "t": -0.5,
+          "do": "pose",
+          "blend": 0.2,
+          "pose": {
+           "lean": 0,
+           "neck": -4,
+           "l_sh": 44,
+           "l_el": 40,
+           "r_sh": -20,
+           "r_el": 30
+          }
+         },
+         {
+          "t": 1.05,
+          "do": "pose",
+          "blend": 0.35,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.4,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.55,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 1.7,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 1.85,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.0,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.15,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.3,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.45,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.6,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 2.75,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 2.9,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 3.05,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.2,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 3.35,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.5,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 3.65,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 3.8,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         },
+         {
+          "t": 3.95,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 6,
+           "l_knee": 8,
+           "r_hip": 14,
+           "r_knee": 34
+          }
+         },
+         {
+          "t": 4.1,
+          "do": "pose",
+          "blend": 0.1,
+          "pose": {
+           "lean": 5,
+           "neck": 4,
+           "l_sh": 30,
+           "l_el": 122,
+           "r_sh": 26,
+           "r_el": 128,
+           "l_hip": 20,
+           "l_knee": 36,
+           "r_hip": -2,
+           "r_knee": 4
+          }
+         }
+        ],
+        "neck_add": [
+         [
+          0,
+          0
+         ],
+         [
+          1.5,
+          0
+         ],
+         [
+          1.8,
+          -18
+         ],
+         [
+          2.2,
+          -18
+         ],
+         [
+          2.5,
+          8
+         ],
+         [
+          4,
+          8
+         ]
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          838,
+          1070
+         ],
+         1.246
+        ],
+        [
+         "d",
+         [
+          838,
+          1070
+         ],
+         1.283,
+         "linear"
+        ]
+       ]
+      },
+      "grade": "warm",
+      "bloom": 0.8,
+      "flare": 0.3,
+      "rays": 0.4,
+      "lux": {
+       "rim": [
+        1.0,
+        0.86,
+        0.55
+       ],
+       "rim_a": 1.0,
+       "air": 0.06
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "vignette": 0.6
+     }
+    ],
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.6,
+      "year": [
+       7,
+       37
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 1.42,
+      "dur": 4.0,
+      "year": [
+       37,
+       37
+      ],
+      "label": "AGE",
+      "x": 170,
+      "y": 1000,
+      "size": 70
+     },
+     {
+      "t": 0.5,
+      "dur": 3.2,
+      "box": "HIS RETIREMENT SPEECH",
+      "gold": [
+       "RETIREMENT"
+      ],
+      "y": 850,
+      "size": 40
+     },
+     {
+      "t": 1.75,
+      "dur": 1.3,
+      "say": "I... uh...",
+      "at": "d2"
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "beds": [
+     [
+      "hum",
+      0.45
+     ]
+    ],
+    "sfx": [
+     [
+      0.9,
+      "heart",
+      0.28
+     ],
+     [
+      1.7,
+      "heart",
+      0.34
+     ],
+     [
+      2.6,
+      "phone_buzz",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "she stands up",
+    "dur": 4.8,
+    "turn": true,
+    "turn_at": 0.9,
+    "set": {
+     "name": "school",
+     "spot": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       2.2,
+       1.7
+      ]
+     ]
+    },
+    "actors": [
+     {
+      "id": "g2",
+      "kind": "woman",
+      "h": 450,
+      "look": "woman",
+      "style": {
+       "fill": [
+        1.0,
+        0.7,
+        0.4
+       ],
+       "hair": "bun"
+      },
+      "x": 585,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.4,
+        "smile"
+       ],
+       [
+        1.2,
+        "laugh"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         585,
+         1300
+        ]
+       },
+       {
+        "t": 0.35,
+        "do": "stand_up",
+        "dur": 0.6
+       },
+       {
+        "t": 1.05,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 1.47,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 1.89,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 2.31,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 2.73,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 3.15,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 3.57,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 3.99,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 4.41,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 4.83,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       }
+      ],
+      "lean_add": [
+       [
+        0,
+        22
+       ],
+       [
+        0.3,
+        22
+       ],
+       [
+        0.8,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "d2",
+      "kind": "old",
+      "h": 430,
+      "look": "hero",
+      "style": {
+       "fill": [
+        1.0,
+        0.7,
+        0.4
+       ],
+       "beard": true
+      },
+      "x": 1090,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "scared"
+       ],
+       [
+        1.3,
+        "surprised"
+       ],
+       [
+        2.1,
+        "smile"
+       ],
+       [
+        2.7,
+        "laugh"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -0.6,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 6,
+         "l_knee": 8,
+         "r_hip": 14,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": -0.25,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 20,
+         "l_knee": 36,
+         "r_hip": -2,
+         "r_knee": 4
+        }
+       },
+       {
+        "t": -0.1,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 6,
+         "l_knee": 8,
+         "r_hip": 14,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 0.05,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 20,
+         "l_knee": 36,
+         "r_hip": -2,
+         "r_knee": 4
+        }
+       },
+       {
+        "t": 0.2,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 6,
+         "l_knee": 8,
+         "r_hip": 14,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 0.35,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 20,
+         "l_knee": 36,
+         "r_hip": -2,
+         "r_knee": 4
+        }
+       },
+       {
+        "t": 0.5,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 6,
+         "l_knee": 8,
+         "r_hip": 14,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 0.65,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 20,
+         "l_knee": 36,
+         "r_hip": -2,
+         "r_knee": 4
+        }
+       },
+       {
+        "t": 0.8,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 6,
+         "l_knee": 8,
+         "r_hip": 14,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 20,
+         "l_knee": 36,
+         "r_hip": -2,
+         "r_knee": 4
+        }
+       },
+       {
+        "t": 1.1,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 6,
+         "l_knee": 8,
+         "r_hip": 14,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 1.25,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 30,
+         "l_el": 122,
+         "r_sh": 26,
+         "r_el": 128,
+         "l_hip": 20,
+         "l_knee": 36,
+         "r_hip": -2,
+         "r_knee": 4
+        }
+       },
+       {
+        "t": 1.45,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -4,
+         "neck": 4,
+         "l_sh": 26,
+         "l_el": 30,
+         "r_sh": -20,
+         "r_el": 30
+        }
+       },
+       {
+        "t": 2.73,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 3.15,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 3.57,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 3.99,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 4.41,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 4.83,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        8
+       ],
+       [
+        1.4,
+        8
+       ],
+       [
+        1.7,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        845,
+        1050
+       ],
+       1.311
+      ],
+      [
+       1.0,
+       [
+        845,
+        1050
+       ],
+       1.33,
+       "linear"
+      ],
+      [
+       "d",
+       [
+        838,
+        1035
+       ],
+       1.482,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 1.2,
+      "dur": 1.75,
+      "box": "SHE STILL KNEW EVERY STEP",
+      "gold": [
+       "EVERY"
+      ],
+      "y": 330
+     }
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "beds": [
+     [
+      "cafe",
+      0.15
+     ]
+    ],
+    "sfx": [
+     [
+      0.6,
+      "thud",
+      0.2
+     ],
+     [
+      1.2,
+      "step",
+      0.45
+     ],
+     [
+      1.62,
+      "catch",
+      0.36
+     ],
+     [
+      2.04,
+      "step",
+      0.45
+     ],
+     [
+      2.46,
+      "catch",
+      0.36
+     ],
+     [
+      2.88,
+      "step",
+      0.58
+     ],
+     [
+      2.99,
+      "catch",
+      0.05
+     ],
+     [
+      3.11,
+      "catch",
+      0.06
+     ],
+     [
+      3.18,
+      "catch",
+      0.08
+     ],
+     [
+      3.22,
+      "catch",
+      0.09
+     ],
+     [
+      3.29,
+      "catch",
+      0.1
+     ],
+     [
+      3.3,
+      "catch",
+      0.5
+     ],
+     [
+      3.35,
+      "catch",
+      0.09
+     ],
+     [
+      3.43,
+      "catch",
+      0.13
+     ],
+     [
+      3.47,
+      "catch",
+      0.11
+     ],
+     [
+      3.56,
+      "catch",
+      0.16
+     ],
+     [
+      3.61,
+      "catch",
+      0.14
+     ],
+     [
+      3.69,
+      "catch",
+      0.12
+     ],
+     [
+      3.72,
+      "step",
+      0.58
+     ],
+     [
+      3.73,
+      "catch",
+      0.15
+     ],
+     [
+      3.74,
+      "catch",
+      0.14
+     ],
+     [
+      3.8,
+      "catch",
+      0.21
+     ],
+     [
+      3.84,
+      "catch",
+      0.2
+     ],
+     [
+      3.92,
+      "catch",
+      0.19
+     ],
+     [
+      3.96,
+      "catch",
+      0.17
+     ],
+     [
+      3.98,
+      "catch",
+      0.19
+     ],
+     [
+      4.06,
+      "catch",
+      0.22
+     ],
+     [
+      4.09,
+      "catch",
+      0.24
+     ],
+     [
+      4.14,
+      "catch",
+      0.21
+     ],
+     [
+      4.14,
+      "catch",
+      0.5
+     ],
+     [
+      4.21,
+      "catch",
+      0.25
+     ],
+     [
+      4.22,
+      "catch",
+      0.24
+     ],
+     [
+      4.28,
+      "catch",
+      0.27
+     ],
+     [
+      4.34,
+      "catch",
+      0.21
+     ],
+     [
+      4.4,
+      "catch",
+      0.19
+     ],
+     [
+      4.41,
+      "catch",
+      0.26
+     ],
+     [
+      4.43,
+      "catch",
+      0.23
+     ],
+     [
+      4.47,
+      "catch",
+      0.25
+     ],
+     [
+      4.56,
+      "catch",
+      0.24
+     ],
+     [
+      4.56,
+      "step",
+      0.58
+     ],
+     [
+      4.61,
+      "catch",
+      0.21
+     ],
+     [
+      4.64,
+      "catch",
+      0.24
+     ],
+     [
+      4.67,
+      "catch",
+      0.23
+     ],
+     [
+      4.73,
+      "catch",
+      0.28
+     ],
+     [
+      4.75,
+      "catch",
+      0.25
+     ]
+    ],
+    "grade": "warm",
+    "bloom": 0.6,
+    "flare": 0.5,
+    "rays": 0.4,
+    "lux": {
+     "rim": [
+      1.0,
+      0.86,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "air": 0.03,
+     "dir": [
+      0.15,
+      -1.0
+     ],
+     "shadow_a": 0.55
+    },
+    "move": "static",
+    "auto_vfx": false,
+    "cine": false,
+    "vignette": 1.0,
+    "exposure": [
+     [
+      0,
+      0.84
+     ],
+     [
+      1.0,
+      0.86
+     ],
+     [
+      2.4,
+      1.06
+     ]
+    ],
+    "vfx": [
+     {
+      "name": "glow_up",
+      "actor": "d2",
+      "t": 1.2,
+      "dur": 3.4,
+      "amt": 0.2
+     }
+    ]
+   },
+   {
+    "name": "which dad",
+    "dur": 2.6,
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "lamp": 0.6
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1200
+        ],
+        "dur": 1.7
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.4,
+        "grin"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": "laugh",
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -0.5,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": -0.08,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 0.34,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 0.76,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 1.18,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 1.6,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 2.02,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       },
+       {
+        "t": 2.44,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "l_sh": 88,
+         "l_el": -88,
+         "r_sh": -86,
+         "r_el": -92,
+         "l_hip": 4,
+         "r_hip": 14,
+         "l_knee": 10,
+         "r_knee": 34
+        }
+       },
+       {
+        "t": 2.86,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 88,
+         "l_el": 92,
+         "r_sh": -86,
+         "r_el": 88,
+         "l_hip": 26,
+         "r_hip": -10,
+         "l_knee": 34,
+         "r_knee": 6
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        490,
+        1112
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        487,
+        1108
+       ],
+       1.66,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 2.6,
+      "box": "WHICH DAD WAS YOURS?",
+      "gold": [
+       "YOURS"
+      ]
+     }
+    ],
+    "bloom": 0.7,
+    "flare": 0.25,
+    "rays": 0.45,
+    "move": "static",
+    "beds": [
+     [
+      "rain",
+      0.3
+     ]
+    ],
+    "vignette": 0.5,
+    "sfx": [
+     [
+      0.07,
+      "step",
+      0.34
+     ],
+     [
+      0.49,
+      "catch",
+      0.32
+     ],
+     [
+      0.91,
+      "step",
+      0.31
+     ],
+     [
+      1.33,
+      "catch",
+      0.26
+     ],
+     [
+      1.75,
+      "step",
+      0.22
+     ],
+     [
+      2.17,
+      "catch",
+      0.16
+     ]
+    ]
+   }
+  ]
+ }
+}
