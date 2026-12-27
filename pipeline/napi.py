@@ -900,15 +900,32 @@ def mark_refresh():
 
 
 MODOSIT_BUDGET = 60 * 60     # seconds; the job has 90 min, the rest waits for the next run (status stays rerender)
+RENDER_MIN = 25              # minutes one narrated film takes on the runner (11-23 measured 2026-12-23)
+
+
+def slot_soon(before=15):
+    """A video's posting time that would pass while the next film renders (None = free to render).
+    Posting waits for the whole run (one concurrency group), so a long re-make made posts up to an hour late.
+    Slots older than `before` minutes don't count: a post stuck on an error must not stop the re-makes."""
+    n = now().replace(tzinfo=None)
+    lo, hi = ((n + dt.timedelta(minutes=m)).strftime("%Y-%m-%dT%H:%M:%S") for m in (-before, RENDER_MIN))
+    return min((i["when"] for i in items() if i.get("status") == "approved" and lo <= (i.get("when") or "") <= hi), default=None)
 
 
 def modosit():
     t_start = time.time()
-    for it in items():
+    # the owner's own change requests (no slot) first, then the video whose posting time comes first
+    for it in sorted(items(), key=lambda i: (held_slot(i) or "", i["key"])):
+        st = it.get("status")
+        if st != "rerender" and not (st == "revise" and API):
+            continue
         if time.time() - t_start > MODOSIT_BUDGET:
             print("időkeret elfogyott, a többi a következő futásban")
             break
-        st = it.get("status")
+        soon = slot_soon()
+        if soon:
+            print("közzététel jön:", soon, "- az újragyártás a következő futásban folytatódik")
+            break
         if st == "revise" and API:
             from forgatokonyv import revise_story
             base = {k: it[k] for k in ("title", "caption", "hashtags", "script")}
