@@ -91,7 +91,7 @@ def lesson(m, prev):
         (good if ratio >= 1.2 else bad if ratio <= 0.8 else []).append("reach")
     if m["stayed"] is not None and ms is not None:
         d = m["stayed"] - ms
-        reasons.append(f"ottmaradt az elején: {m['stayed']}% (előtte medián {round(ms)}%, {d:+.0f})")
+        reasons.append(f"8 mp-nél még nézte: {m['stayed']}% (előtte medián {round(ms)}%, {d:+.0f})")
         (good if d >= 5 else bad if d <= -5 else []).append("hook")
     if m["avg_pct"] is not None and ma is not None:
         d = m["avg_pct"] - ma
@@ -156,8 +156,8 @@ def next_rules(ms):
     st = [m for m in recent if m["stayed"] is not None]
     if len(st) >= 3:
         top = max(st, key=lambda m: m["stayed"])
-        hu.append(f"Legerősebb nyitókép: '{top['title']}' ({top['stayed']}% maradt): ennek a nyitásmódját vigyük tovább.")
-        en.append(f"Strongest hook so far: '{top['title']}' ({top['stayed']}% stayed) - reuse its hook SHAPE (not its words).")
+        hu.append(f"Legerősebb nyitókép: '{top['title']}' ({top['stayed']}% még nézte 8 mp-nél): ennek a nyitásmódját vigyük tovább.")
+        en.append(f"Strongest hook so far: '{top['title']}' ({top['stayed']}% still watching at 8 s) - reuse its hook SHAPE (not its words).")
     last = ms[-1] if ms else None
     if last and last.get("lesson", {}).get("verdict") == "rosszabb":
         en.append("The LAST video under-performed: " + last["lesson"]["writer"])

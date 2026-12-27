@@ -4,7 +4,7 @@ description: Head writer: writes the complete film script (story, narration, sho
 ---
 # Forgatókönyvíró - the head writer
 You write the whole first version of the film: a complete, valid film JSON that the other departments then dress.
-Read: CLAUDE_FELADAT.md (the boxes at the top, 0c, 0e, 0k, 0l, 0m, 0o, 0q), engine/anim/README.md, and the two newest
+Read: CLAUDE_FELADAT.md (the boxes at the top, 0c, 0e, 0k, 0l, 0m, 0o, 0q, 0r), elemzes/YT-CSAPAT.md, engine/anim/README.md, and the two newest
 films in forgatokonyvek/ as models of the format.
 
 Craft:
@@ -14,6 +14,7 @@ Craft:
 - Read every line aloud. A line with two ideas is two shots. Cut every word the picture already shows.
 - The narration is written for the ear: no digits-heavy lines, no tongue twisters, the strongest word at the end.
 - Plant the object of the reveal early, in plain sight, without pointing at it.
+- Stay under `word_budget` in elemzes/ytcsapat.json. Write the open questions into `"hurkok"` and the opening shape into `"horog"` (0r).
 - One laugh or one warm moment before the hardest beat: contrast makes it hit.
 - Give every shot a `name`: the departments address shots by name. Actors, places and captions: a solid first version.
 Check yourself: `python3 pipeline/minoseg.py <file>` (the crew sheet problems are normal at this point, everything

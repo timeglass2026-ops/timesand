@@ -258,8 +258,10 @@ def video_record(it, s):
         left = next((x for x in timeline(it) if x["start"] <= rec["stayer_s"] < x["end"]), None)
         if left: rec["avg_leave_scene"] = dict(i=left["i"], label=left.get("label", ""), start=left["start"], end=left["end"])
     if curve and dur:
-        # still watching after 2 s; YouTube's audienceWatchRatio counts replays (Shorts loop), so it can pass 1.0
-        rec["hook_keep"] = round(min(1.0, at(curve, min(1.0, 2.0 / dur))), 3)
+        # 2026-12-27: share of the people who started that is still there at 8 s. The old "2 s, capped at 100%" was 100%
+        # for every video (audienceWatchRatio counts replays, a Short loops), so it could not tell a good hook from a bad one.
+        import ytcsapat
+        rec["hook_keep"] = round(min(1.0, ytcsapat.held(curve, dur, ytcsapat.LATE)), 3)
         rec["end_keep"] = round(at(curve, 0.97), 3)
         rec["curve"] = [[c[0], c[1]] for c in curve]
         sl = scene_losses(it, curve)
@@ -346,8 +348,8 @@ def rules(recs):
         out["cut_scene_types"] = sorted([t for t, v in per.items() if len(v) >= 2 and sum(v) / len(v) > 1.5 * avg and t not in ("end", "lesson")])
         out["scene_advice"] = {t: platformok.ADVICE.get(t, platformok.ADVICE["scene"]) for t in out["cut_scene_types"]}
     hk = [r["hook_keep"] for r in ok if r.get("hook_keep") is not None]
-    if hk and sum(hk) / len(hk) < 0.65:
-        out["hook_rule"] = "Sokan lapoznak el az első 2 másodpercben: erősebb nyitókép kell (szám, ellentét, kérdés az első képkockán, mozgás)."
+    if hk and sum(hk) / len(hk) < 0.6:
+        out["hook_rule"] = "A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen."
     tp = aggregate(ok, "topic")
     if len(tp) >= 2:
         srt = sorted(tp.items(), key=lambda kv: -kv[1]["score"])
@@ -380,7 +382,7 @@ def report(recs, rl, err):
         w = r.get("worst_scene")
         per = ", ".join(f"{platformok.NAME_HU[p]} {v['views']}" for p, v in (r.get("platforms") or {}).items())
         L.append(f"- **{r['title']}** ({r['kind']}, {r['duration']:.0f} s): {r['views']} megtekintés ({per or 'nincs adat'}), átlag {r.get('avg_pct') or 0:.0f}% "
-                 f"végignézve, ottmaradt az elején: {round(100 * (r.get('hook_keep') or 0))}%"
+                 f"végignézve, 8 mp-nél még nézi: {round(100 * (r.get('hook_keep') or 0))}%"
                  + (f"; itt mennek el a legtöbben: {w['i'] + 1}. jelenet ({TYPE_HU.get(w.get('label'), w.get('label') or w['type'])}, {w['start']:.0f}-{w['end']:.0f} s)" if w else ""))
         lv = r.get("avg_leave_scene")
         if lv:
@@ -432,6 +434,11 @@ def main(offline=False):
         fejlodes.main(stats, recs)
     except Exception as e:
         print("fejlődési napló hiba:", e)
+    try:                      # owner 2026-12-27: the YouTube team's automatic roles (retention, length, titles, one fix)
+        import ytcsapat
+        ytcsapat.main(stats)
+    except Exception as e:
+        print("YouTube-csapat hiba:", e)
 
 
 if __name__ == "__main__":

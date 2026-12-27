@@ -54,7 +54,9 @@ def publish(it, mp4, platform):
     if platform == "youtube":
         import youtube
         if it.get("long"):            # 16:9 What if video (2026-12-11): normal video + our thumbnail, no #shorts
-            return youtube.upload(mp4, it["title"], text, [h.lstrip("#") for h in it["hashtags"]],
+            import ytcsapat
+            ch = ytcsapat.chapters(it)    # owner 2026-12-27: chapter list in the description (yt-chapters)
+            return youtube.upload(mp4, it["title"], text + ("\n\n" + ch if ch else ""), [h.lstrip("#") for h in it["hashtags"]],
                                   shorts=False, thumb_url=it.get("thumb_url"))
         return youtube.upload(mp4, it["title"], text + " #shorts", [h.lstrip("#") for h in it["hashtags"]])
     if platform == "instagram":
