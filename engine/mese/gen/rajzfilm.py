@@ -217,6 +217,10 @@ def main():
     for file, high in ((HIGH, True), (LOW, False)):
         e = Expert(f"{D}/{file}.safetensors")
         for j in todo:
+            half = f"{out}/{j['name']}.half.pt"           # the first half of the work is kept too
+            if high and os.path.exists(half):
+                j["x"] = torch.load(half)
+                continue
             tx = torch.load(f"{D}/e_{j['text']}.pt").to(BF)
             sig = j.get("sig", SIG) + [0.0]
             for i in range(len(sig) - 1):
@@ -226,8 +230,12 @@ def main():
                 v = model(e, torch.cat([j["x"], j["y" if i else "y0"]]), sig[i], tx, torch.arange(j["x"].shape[1], dtype=torch.float64) * (j.get("pace", 1.0) if high else 1.0))
                 j["x"] = j["x"] + (sig[i + 1] - sig[i]) * v
                 log(j["name"], "step", i, round(time.time() - a))
-            if not high:                                  # kept at once: a restart must not cost a finished clip
+            if high:
+                torch.save(j["x"], half)
+            else:                                         # kept at once: a restart must not cost a finished clip
                 torch.save(j["x"], f"{out}/{j['name']}.pt")
+                if os.path.exists(half):
+                    os.remove(half)
         del e
         gc.collect()
         if DEV != "cpu":
