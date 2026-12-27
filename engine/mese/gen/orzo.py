@@ -107,7 +107,7 @@ def main():
     except OSError as e:
         say("not started: the leash failed:", e)
         return 91
-    p = subprocess.Popen(a, **kw)                                    # below normal priority, no window
+    p = subprocess.Popen(a, stdout=sys.stdout, stderr=sys.stderr, **kw)                                    # below normal priority, no window
     say(f"start at {c[0]:.0f} C:", " ".join(a))
     blind = warm = low = 0
     paused, top, last, why = None, c[0], time.time(), None

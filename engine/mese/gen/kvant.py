@@ -2,6 +2,7 @@
 then packed in the layout of an existing 4-bit file.
 python kvant.py TEMPLATE.safetensors OUT.safetensors REPO:FILE [LORA_REPO:FILE] [STRENGTH]"""
 import json
+import os
 import struct
 import sys
 import time
@@ -26,14 +27,14 @@ class Net:
         s.h, s.o = json.loads(s.get(8, 8 + n)), 8 + n
 
     def get(s, a, b):
-        for k in range(6):
+        for k in range(60):                               # up to about an hour without a net
             try:
                 r = requests.get(s.u, headers={"Range": f"bytes={a}-{b - 1}"}, timeout=120)
                 if r.status_code == 206 and len(r.content) == b - a:
                     return r.content
             except requests.RequestException:
                 pass
-            time.sleep(1 + 2 * k)
+            time.sleep(min(60, 1 + 2 * k))
         raise OSError(s.u)
 
     def __call__(s, k):
@@ -65,7 +66,9 @@ def main():
     h = json.loads(raw)
     h.pop("__metadata__", None)
     o = 8 + n
-    m = np.memmap(out, np.uint8, "w+", shape=(o + max(v["data_offsets"][1] for v in h.values()),))
+    jr = out + ".done"                                    # what is ready already: a stopped run goes on from here
+    old = set(open(jr).read().split()) if os.path.exists(jr) and os.path.exists(out) else set()
+    m = np.memmap(out, np.uint8, "r+" if old else "w+", shape=(o + max(v["data_offsets"][1] for v in h.values()),))
     m[:o] = np.frombuffer(struct.pack("<Q", n) + raw, np.uint8)
 
     def name(k):
@@ -109,11 +112,17 @@ def main():
             m[o + a:o + b] = np.frombuffer(f.read(b - a), np.uint8)
             ks.remove(k)
             print("copied", k)
-    with ThreadPoolExecutor(6) as ex:
+    ks = [k for k in ks if k not in old]
+    with ThreadPoolExecutor(6) as ex, open(jr, "a") as j:
         for i, k in enumerate(ex.map(one, ks)):
+            j.write(k + "\n")
+            if i % 20 == 0:
+                m.flush()
+                j.flush()
             if i % 150 == 0:
                 print(i, len(ks), k, round(time.time() - t), flush=True)
     m.flush()
+    os.remove(jr)
     print("ready", round(time.time() - t))
 
 
