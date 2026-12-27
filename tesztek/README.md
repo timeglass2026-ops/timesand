@@ -13,3 +13,5 @@
   közben kicserélte a TikTok-tokent (az új token megmarad, más helyi változás leállítja a szinkront).
 - `python3 tesztek/ujragyartas_teszt.py` — az újragyártás megáll, ha hamarosan közzététel jön (nem késnek a posztok),
   és a legkorábban kikerülő videóval kezd.
+- `python3 tesztek/lejatszo_teszt.py` — a telefonos videómásolatnál csak a különbség megy fel a GitHubra, és az időtúllépést
+  újrapróbálja (különben a kész videóhoz néha nem lett lejátszható másolat).
