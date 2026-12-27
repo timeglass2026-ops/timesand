@@ -8,11 +8,18 @@ MODEL = os.environ.get("MESE_SR", "/tmp/b/sr/model.onnx")          # TheGuy444/R
 _S = None
 
 
+def providers():
+    """the fastest engine this computer has: NVIDIA (CUDA), any Windows card (DirectML), or the processor"""
+    import onnxruntime as ort
+    have = ort.get_available_providers()
+    return [p for p in ("CUDAExecutionProvider", "DmlExecutionProvider", "CPUExecutionProvider") if p in have]
+
+
 def sr(im, T=96, P=16):
     global _S
     if _S is None:
         import onnxruntime as ort
-        _S = ort.InferenceSession(MODEL, providers=["CPUExecutionProvider"])
+        _S = ort.InferenceSession(MODEL, providers=providers())
     n = _S.get_inputs()[0].name; im = im[:, :, ::-1].astype(np.float32) / 255; H, W = im.shape[:2]; out = np.zeros((H * 4, W * 4, 3), np.float32)
     p = np.pad(im, ((P, T + 2 * P), (P, T + 2 * P), (0, 0)), "reflect")
     for y in range(0, H, T):

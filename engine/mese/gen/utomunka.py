@@ -12,11 +12,11 @@ import numpy as np
 import onnxruntime as ort
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-from mese.sharpen import sr
+from mese.sharpen import providers, sr
 
 W, H = 1080, 1920
 STEP = 60 / float(os.environ.get("FPS_IN", 24))                 # shown frames for one drawn frame (rajzfilm.py draws 16 a second)
-R = ort.InferenceSession(os.environ.get("MESE_RIFE", "/tmp/b/rife/rife_v425lite.onnx"), providers=["CPUExecutionProvider"])
+R = ort.InferenceSession(os.environ.get("MESE_RIFE", "/tmp/b/rife/rife_v425lite.onnx"), providers=providers())
 
 
 def between(a, b, t):

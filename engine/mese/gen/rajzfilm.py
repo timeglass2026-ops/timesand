@@ -1,6 +1,7 @@
 """Hand-drawn animation from one still (or a first and a last one), on the CPU: AnimeGen I2V A14B Lightning (Apache 2.0, int4), 4 steps.
 Every frame is redrawn, the whole body moves. The two experts are read block by block, so 16 GB of memory is enough.
-With an NVIDIA card: DEV=cuda (the 4-bit weights stay on the card, about 9 GB).
+With an NVIDIA card: DEV=cuda. As many blocks stay on the card as fit (all of them need about 9 GB), the rest come from the disk
+in every step, so an 8 GB card is enough with an SSD. HOLD=n sets the number of blocks by hand; TILE=1 decodes in tiles.
 python rajzfilm.py JOBS.json OUT_DIR      JOBS.json: [{name, image, text, frames (4n+1, 16 a second), w, h, seed, last?, after? (folder of the clip it goes on from), till?, blur?, pace?}]; text: e_<text>.pt"""
 import ctypes
 import gc
@@ -22,9 +23,12 @@ torch.set_grad_enabled(False)
 D = os.environ.get("AG", "/tmp/ag")
 HIGH, LOW = os.environ.get("HIGH", "high_noise_model"), os.environ.get("LOW", "low_noise_model")
 DEV = os.environ.get("DEV", "cpu")
-BF = torch.bfloat16
+BF = torch.bfloat16                                       # cards before 2020 (GTX 10, RTX 20) only do the other half precision fast
+if DEV.startswith("cuda") and torch.cuda.get_device_capability()[0] < 8 or os.environ.get("FP16"):
+    BF = torch.float16
 SIG = [1.0, .9375, .8333, .625]                           # Lightning: two steps with each expert (the first one draws above .875)
 DIM, HEADS = 5120, 40
+ROOM = float(os.environ.get("ROOM", 2.8))                 # GB left free on the card for the picture itself
 KIND = {"U32": torch.uint32, "BF16": torch.bfloat16, "F16": torch.float16, "F32": torch.float32, "U8": torch.uint8}
 
 
@@ -52,6 +56,11 @@ class Expert:
         s.h, s.o = json.loads(s.f.read(n)), 8 + n
         s.keys = set(s.h) - {"__metadata__"}
         s.card = {}
+        s.hold = int(os.environ.get("HOLD", 40))
+        if DEV.startswith("cuda") and "HOLD" not in os.environ:
+            one = sum(b - a for k in s.keys if k.startswith("blocks.0.") for a, b in [s.h[k]["data_offsets"]])
+            s.hold = max(0, min(40, int((torch.cuda.mem_get_info()[0] - ROOM * 1e9) / one)))
+            log("blocks kept on the card:", s.hold)
 
     def read(s, k):
         v = s.h[k]
@@ -66,9 +75,12 @@ class Expert:
     def t(s, k):
         if DEV == "cpu":
             return s.read(k)
-        if k not in s.card:
-            s.card[k] = s.read(k).to(DEV)
-        return s.card[k]
+        if k in s.card:
+            return s.card[k]
+        x = s.read(k).to(DEV)
+        if not k.startswith("blocks.") or int(k.split(".")[1]) < s.hold:
+            s.card[k] = x
+        return x
 
     def w(s, k):
         if k + ".scales" not in s.keys:
@@ -159,6 +171,8 @@ def main():
     os.makedirs(out, exist_ok=True)
     todo = [j for j in jobs if not os.path.exists(f"{out}/{j['name']}.pt")]
     vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF).to(DEV)
+    if DEV.startswith("cuda") and os.environ.get("TILE", "1") == "1" and torch.cuda.mem_get_info()[0] < 12e9:
+        vae.enable_tiling()
     mean, std = (torch.tensor(v).view(16, 1, 1, 1) for v in (vae.config.latents_mean, vae.config.latents_std))
     pic = lambda p, w, h, b=1: torch.from_numpy(np.array(Image.open(p).convert("RGB").resize((w, h), 3).resize((int(w * b), int(h * b)), 4).resize((w, h), 3))).permute(2, 0, 1).float() / 127.5 - 1
     for j in todo:
@@ -221,6 +235,8 @@ def main():
     for j in todo:
         torch.save(j["x"], f"{out}/{j['name']}.pt")
     vae = AutoencoderKLWan.from_pretrained(D + "/vae", torch_dtype=BF).to(DEV)
+    if DEV.startswith("cuda") and os.environ.get("TILE", "1") == "1" and torch.cuda.mem_get_info()[0] < 12e9:
+        vae.enable_tiling()
     for j in todo:
         a, d = time.time(), f"{out}/{j['name']}"
         v = vae.decode((j["x"] * std + mean)[None].to(DEV, BF)).sample[0].float().cpu()

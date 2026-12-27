@@ -229,6 +229,21 @@ in every money story (data), "EXAMPLE ... NOT ADVICE." on the money moment, hone
 two, rewrite. Open with the strangest true sentence of the story ("I paid my son to visit me. Fifty bucks an hour."),
 not with the theme. Also set `"targy"`: the one object of the story (an object may carry max 2 stories in the stock).
 
+## !! 0r. EVERY LINE ANSWERS ONE QUESTION AND OPENS THE NEXT (owner 2026-12-27, two videos he sent: "use every word they say so that our videos get more views") !!
+
+Checked by `pipeline/kivancsisag.py` for films/ropes named 20261228 or later. How to write it:
+- **Open loops.** Say something that makes people go "wait, what?". They stay to find out. Then answer it, and let that answer make
+  them go "wait, what, again?". Do it to the end. "My brother went missing for two days." (What happened?) "We found his car at the
+  airport." (Why the airport?) "One-way ticket to Vegas." (Why Vegas?) "He flew there to marry a girl he met that week." (Who is she?)
+- In the item: `"hurkok": [{"nyit": 0, "kerdes": "Did she ever forgive him?", "zar": 7}, ...]`. `kerdes` is what the VIEWER asks, in his
+  words. The biggest question opens in shot 0 and is answered in the last third. Never answer a question while no other one is open.
+  About one question for every three lines or more.
+- **First line.** `"horog"`: one of the 21 opening shapes in `HOROG` (never the same twice in a row). Write 5 first lines, score them with
+  `kivancsisag.hookscore()`, keep the best (7+ of 10): max 9 words, a gap, a person, a number, no slow start, no vague words.
+- **Title.** Not cut off on a phone (55 characters), not the same sentence as the first line, no vague words (thing, secret, amazing).
+- **From somebody else's hit (2x+ its channel's own median) take only the title shape, the hook shape and the structure** (hook, test,
+  verdict), then write it new in Grandpa's voice. Never their words, pictures or story.
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
