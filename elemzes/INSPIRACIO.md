@@ -6,6 +6,25 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-27
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (a visszaesés tart)
+- 12-24 óta minden videó 160-610 nézés/48 óra (előtte ~1000). "Two brothers. One grave." 46 mp: 188; "Night school" 317,
+  átlagos végignézés 34% (előtte 51%). A végignézés esése nem csak ünnepi hatás: a nézők hamarabb mennek el.
+- Ezek mind az új hanggal újragyártott filmek (12-23 este óta): az ünnep és az új hang együtt jött, külön nem látszik,
+  melyik a ok. Figyelni: ha 12-28 után is 50% alatt marad a végignézés, a hangot/tempót kell vizsgálni.
+- Egyetlen felfelé: "What if Grandma had let go in 1974?" 612 (1,93x a mostani mediánhoz): a What if cím tart.
+
+### YouTube Shorts – a hét nyertesei
+- A "felnézés" téma még mindig nő: 29M + 10M + 7M + 2M. "Two Kinds of Parents" anya-témák 5-7M.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. Csak ≤30 mp: a 46 mp-es film 0,2x lett. A hosszú filmeket vágni kell.
+2. What if címek elsőbbséggel: "What if your dad had said yes that night?" típus, 25-30 mp.
+3. Szilveszteri felnézés-film (tegnapi ötlet) 12-31 előtt kint legyen.
+
 ## 2026-12-26
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
