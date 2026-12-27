@@ -9,6 +9,7 @@
 - 2026-12-25: apartment `coat` {"x": 865, "hat": false, "col": her colour} early, `"on": 0` later = "she left" without words. Station `train_t` [-0.4, 2.0] empties the track inside a 2.6 s shot. `home` with the tree: camera x ~1235, zoom 2.1+, else the window shows a black strip.
 - 2026-12-26: a prop that must be read in rain needs `park` "time": "dusk" + autumn, never night (the bench vanishes). The `diner` booth with two mugs works as a tavern (`sign`), camera left of x 850.
 - 2026-12-26: the `school` spot cone is fixed at x 1560: light a figure at x ~1090 with vfx `glow_up` amt 0.2-0.35 (0.8 burns the face yellow). `hospital`: any `blinds` value brings in the snowy park; `"time": "day"` + `lamp` 0 = the morning after. `home`: camera x ~620 = no black strip.
+- 2026-12-27: `beach` x 1450-1600 = no loungers, sun behind the head at dusk; `lot` kind `wash` at x 3250+ = a plain car park without bunting; `rooftop` dusk + `season: winter` = the same roof years later.
 
 ## Operatőr és világosító
 - 2026-12-21: the den's floor lamp burns out top left: keep it out of frame, or bloom <= 0.6, flare <= 0.35.
@@ -20,6 +21,7 @@
 - 2026-12-25: on a turn shot use `cine: false`, the automatic light leak and rays burn out the face. In a split half keep the speaker's head 245+ px below its top edge, else the bubble hits the label.
 - 2026-12-26: `exposure` above ~1.1 lays a grey haze on the picture (foggy rain): light a dark place with a dusk set instead.
 - 2026-12-26: hospital with grade `warm`: bloom ~0.45, exposure ~0.97. Den, Grandpa + kid at x 700 whole: camera x ~485 at zoom 1.6-1.7. Car: face + window = [955, 985] at zoom ~1.7. A walking figure: `follow` with an offset.
+- 2026-12-27: `beach` dusk sun washes out a cap in front of it: bloom 0.45, rays 0, flare 0.05, grade `storm`. A cap hides the eyes in a close-up: ask for neck +8 and check a still at 90% of the shot.
 
 ## Animációs rendező
 - 2026-12-21: `auto_vfx` puts frost / broken glass on loss words even when the story means the opposite: set it false.
@@ -31,6 +33,7 @@
 - 2026-12-26: a kid on a park bench slides off with `sit` (stiff legs): `"posture": "sit"` + `idle` style `free`, hips ~80, knees ~75 = dangling legs. A payoff line needs its people in the picture: let them walk into the den.
 - 2026-12-26: `school` seat3 puts the chair back in FRONT of the sitter: use `"seat": [585, 1300]` and x 585. A hug ends as a tangle: let the two take each other's hands.
 - 2026-12-26: Grandpa waves with the far arm via `sit` `boss` + `pose` and `"style": {"cane": false}`. A lit window (4 panes of 6 px strokes, `a` 0.34, `grow` 0) and a house outline (w 7, `a` 0.3) can be drawn with `threads`.
+- 2026-12-27: a huge actor (`h` 2300+, `lux` false, legs at 90, body off screen) is a coloured strip: hedge, jetty, pool edge, or with `alpha` 0.74 + `z` 20 water in front of bodies. `threads` tied to an actor with `alpha` 0.011 = a drawn prop that moves (the ace). Check where the hand ends in the LAST frame.
 
 ## Hangmérnök
 - 2026-12-21: `turn_sfx: false` when the reveal is a silence; the automatic riser and boom kill it.
@@ -41,6 +44,7 @@
 - 2026-12-25: `turn_sfx: false` works only on the film, not on a shot. In a silent film loudnorm lifts the silences: make the shots before them louder (beds 0.3-0.65, clicks ~0.4).
 - 2026-12-26: a reveal enters with `fade` 0.35, not `flash`: the flash boom kills the silence before it. One object sound (plate, two mugs, ticket till) planted early and answered at the reveal.
 - 2026-12-26: `step_soft` and `door` are almost inaudible at normal gains: use `step` / `catch` / `thud_snow` 0.3-0.5, `door` ~1.5; a repeated `step` + `catch` every 0.42 s makes a dance tune without music.
+- 2026-12-27: `waves` as an sfx peaks ~1 s after its start: build a splash from `whoosh` (-0.2 s) + `thud_snow` + `catch`; `crickets` need 0.5-0.7 beside the surf (the `beach` set always plays it).
 
 ## Vágó
 - 2026-12-21: a counter that stops, goes silent and comes back later as the payoff holds the viewer.
@@ -50,6 +54,7 @@
 - 2026-12-25: a counter shows its last number only for a moment: start it at t -0.7. "N LEFT" needs a reason (left until what?), else count up. Open on the story's strangest picture (the lit tree in July), Grandpa comes second.
 - 2026-12-26: `diner`: put the box at y 170 (the menu board sits at y 330). An opening box over a person reads as THEIR words: say who owes whom. At the climax one plate, then the bubble, never together.
 - 2026-12-26: a counter must show the number the voice says at that moment, else a static box. In a split `sub_y` ~1165 (under the lower label); never below 1530. To spin AGE and keep it: two `year` items, [7, 37] for 1.6 s, then [37, 37].
+- 2026-12-27: to hold a counter's last number lay a second one [N, N] at the same y, 0.5 s before the first ends; a plate on frame 0 needs "t": -0.3. The smoke way in hides the story for 2.95 s: give that shot `pause` ~1.0.
 
 ## Kérések a motorhoz (for the nightly engine improvement, best first)
 - a real two-person hug (lift, arms round the back)
@@ -60,3 +65,4 @@
 - 2026-12-25: `home` window layer (0.6) is too narrow, black strip at camera x > 800: clip about (480, 200, 1060, 1060) + sky to 1560 + a 4th house; `bulbs` (number | track) on the `home` christmas tree so lights can go out one by one; x for split labels and `box`; a cup that can stand on a desk
 - 2026-12-26: plates and a beer mug without steam (`diner`), a numbered seat for `park`, a local light `{"spot": [x, y, r]}`; the YEAR / SEAT label touches the top border of its plate (text.py `year()`: baseline a little lower); a 2 s version of the blown-smoke way in
 - 2026-12-26: a `street` / `car` house with a lit window that can blink (`window`: track), a stand microphone, theatre chairs facing the stage and a movable `spot` x on `school`, an old mobile phone without blue glow, a smoke way in where the story picture is clear by 1.2 s
+- 2026-12-27: a `pool` set (tiles, ladder, lane line, real splash + sound, no gulls), a driveway in front of a house, playing cards and a small card table on `rooftop`, a switch to mute a set's own air

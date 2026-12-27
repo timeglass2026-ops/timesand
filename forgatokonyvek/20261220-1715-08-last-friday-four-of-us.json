@@ -1,303 +1,368 @@
 {
- "title": "The last Friday the four of us played cards",
- "caption": "Four friends, cards on the roof every Friday. Grandpa kept saying next Friday.",
+ "title": "A $4 card game. 31 years of silence.",
+ "caption": "I caught my best friend dealing from the bottom of the deck, and I made sure the whole roof heard it. Nobody asked the one question that mattered until his funeral.",
  "hashtags": [
-  "friendship",
-  "oldfriends",
-  "regret",
+  "bestfriends",
+  "cardnight",
+  "stubborn",
   "grandpaknows",
-  "showup"
+  "makeup"
  ],
  "topic": "friends",
  "format": "film",
  "tema": "ido",
- "otlet": "8e86927d0e",
- "fejlesztes": "topic rotation (friends, not used lately); 'The last time...' opener (0k #3) after What if/POV; FRIDAYS LEFT counter down, lamp dies on the empty seat, surprise: Sal dealt his hand every week; 60 words; places refresh 2026-12-22: card nights move to the rooftop with string lights, later one man in the rain",
+ "otlet": "sajat",
+ "motor": "secret_sacrifice",
+ "targy": "the ace",
+ "mondanivalo": "I was so proud of catching my friend cheating that I never noticed which one of us he was making rich.",
+ "csavar": "Benny did deal from the bottom, but every ace went to Grandpa, who was behind on rent and too proud to borrow: the cheating was the help.",
+ "csavar_shot": 6,
+ "fejlesztes": "2026-12-27: a barátos történet nem halogatásról, hanem büszkeségről szól; a megfejtés a harmadik képben hangzik el egy viccben (Benny dealt ... I won), és csak a sírnál kap értelmet. Új cím-forma: két szám, két ütem.",
+ "note": "Kitalált történet. Számolás: 1979-től 2010-ig 31 év x 52 péntek = 1612 elveszett péntek. A tét 4 dollár volt; befektetés, tanács nincs benne.",
+ "stab": {
+  "otletes": {
+   "note": "Nem a halogatás, hanem a büszkeség viszi el a barátot: a csaló végig a papának osztotta az ászokat, mert tudta, hogy el van maradva a lakbérrel.",
+   "shots": [
+    "bottom_card",
+    "who_got_the_aces"
+   ]
+  },
+  "iro": {
+   "note": "A megfejtést egy viccbe rejtettem (Benny osztott, Lou ivott, Frank vesztett, én nyertem), a sírnál pedig Lou csak egy kérdést tesz fel, a választ a néző mondja ki.",
+   "shots": [
+    "the_roof",
+    "still_a_cheat",
+    "who_got_the_aces",
+    "deal_him_in"
+   ]
+  },
+  "latvany": {
+   "note": "Ugyanaz a tető háromszor mesél: narancs alkonyat, amíg barátok, arany fény, amikor kiderül az igazság, a végén ugyanaz az alkonyat hóesésben, Benny üres székével; a 31 év hallgatás havas utca, a síron pedig nincs virág, és az eső akkor áll el, amikor Lou kimondja az igazat.",
+   "shots": [
+    "same_street",
+    "who_got_the_aces",
+    "the_rent",
+    "empty_chair"
+   ]
+  },
+  "operator": {
+   "note": "A tető barátsága meleg narancs, a veszekedés és az utána jövő 31 év hideg és távoli: a sírnál előbb messziről nézzük őket, az ászoknál viszont közelről, hogy Nagyapa arcán lássuk, mikor érti meg.",
+   "shots": [
+    "cheat",
+    "who_got_the_aces",
+    "the_rent",
+    "empty_chair"
+   ]
+  },
+  "animacio": {
+   "note": "Az ász végigvándorol a filmen: Benny kihúzza alulról, a haragban a földre esik, a sírnál Lou adja Nagypapa elé, végül ott marad az üres széken. Az utcán Benny megáll és visszafordul, Nagypapa háttal marad: ez a harmincegy év egyetlen mozdulatban.",
+   "shots": [
+    "bottom_card",
+    "same_street",
+    "who_got_the_aces",
+    "the_rent"
+   ]
+  },
+  "hang": {
+   "note": "A lecsapott kártya a film motívuma: a tetőn négy lap koppan a négy barátnak, a csalásnál az asztalra vágják, a sírnál egyetlen lap szól a csend után, az üres széknél egy sem jön, a végén nagyapa két lapot oszt: a srácnak és a barátjának.",
+   "shots": [
+    "the_roof",
+    "who_got_the_aces",
+    "empty_chair",
+    "deal_him_in"
+   ]
+  },
+  "vago": {
+   "note": "A számláló 1612 elveszett pénteknél megáll, és az üres széknél jön vissza a négy dollárral együtt; a leghosszabb kép Lou mondata a sírnál, ott csak a szóbuborék marad, az utolsó tábla pedig a gyerek 11 napját méri Nagypapa 31 évéhez.",
+   "shots": [
+    "same_street",
+    "who_got_the_aces",
+    "empty_chair",
+    "deal_him_in"
+   ]
+  },
+  "kritikus": {
+   "note": "Ez a legerősebb a háromból, a fordulat hang nélkül is érthető, de a végén Nagypapa mintha az üvegért nyúlt volna: most tényleg a gyereknek osztja a lapot, és a felirat nem fut rá az ászra.",
+   "shots": [
+    "deal_him_in",
+    "cheat",
+    "bottom_card"
+   ]
+  }
+ },
  "script": {
   "format": "film",
-  "title": "The last Friday the four of us played cards",
+  "title": "A $4 card game. 31 years of silence.",
   "seed": 108,
-  "palette": "emerald",
-  "turn": 7,
-  "notes": "1979 Sal, Benny, Lou and Grandpa played cards every Friday; Grandpa skipped for overtime; Benny moved, Lou got sick; Sal dealt his hand anyway every week; now Grandpa deals four hands alone. Turn: the kid's friends are playing tonight.",
+  "palette": "golden",
+  "turn": 6,
+  "turn_sfx": false,
+  "auto_vfx": false,
+  "cough": false,
+  "notes": "The bottom cards were aces for Grandpa. Plant: 'I won' in the_roof. Benny always wears the mustard jacket, so he is known young, old and by his empty chair.",
   "shots": [
    {
-    "name": "punch",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Four friends. Every Friday. Cards till two.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "count",
-        "t": 0.25,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": [
-       [
-        0,
-        "bored"
-       ],
-       [
-        "v1-0.4",
-        "surprised"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        262,
-        1078
-       ],
-       2.5
-      ],
-      [
-       1.1,
-       [
-        430,
-        1150
-       ],
-       1.45,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        445,
-        1150
-       ],
-       1.4
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "4 FRIENDS. EVERY FRIDAY.",
-      "gold": [
-       "FRIDAY."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "Cards"
-    ],
-    "voice_at": 0.35
-   },
-   {
-    "name": "question",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Guess how many Fridays I skipped?",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "lean_in",
-        "t": 0.2,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "focused",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HOW MANY DID I SKIP?",
-      "gold": [
-       "SKIP?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "skipped?"
-    ]
-   },
-   {
-    "name": "couch",
+    "name": "bottom_card",
     "set": {
      "name": "rooftop",
      "time": "dusk"
     },
-    "narration": "Nineteen seventy-nine. Sal, Benny, Lou. And me.",
+    "narration": "My best friend cheated at cards.",
+    "sub_gold": [
+     "cheated"
+    ],
     "actors": [
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 500,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "laugh",
-        "seat": "chair1"
-       }
-      ],
-      "face": "laugh",
-      "props": {
-       "r": "glass"
-      }
-     },
      {
       "id": "ben",
       "kind": "adult",
       "h": 480,
-      "look": "extra",
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.8,
+        0.5,
+        0.14
+       ],
+       "edge": [
+        0.36,
+        0.2,
+        0.05
+       ]
+      },
       "x": 820,
       "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "smirk"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
-        "style": "laugh",
-        "seat": "chair2"
-       }
-      ],
-      "face": "grin"
-     },
-     {
-      "id": "lou",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 1010,
-      "f": -1,
-      "do": [
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.35,
+        "pose": {
+         "lean": 4,
+         "neck": 8,
+         "r_sh": 13.2,
+         "r_el": 57.9,
+         "l_sh": 20.6,
+         "l_el": 67.1
+        }
+       },
        {
-        "t": 0,
-        "do": "idle"
+        "t": "v0+0.35",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.5,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 4.2,
+         "r_el": 93.8,
+         "l_sh": 20.2,
+         "l_el": 60.6
+        }
        }
       ],
-      "face": "laugh",
-      "props": {
-       "r": "bottle"
-      }
+      "neck_add": [
+       [
+        "v0+0.3",
+        0
+       ],
+       [
+        "v0+0.8",
+        -6
+       ]
+      ]
      },
      {
       "id": "young",
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 300,
+      "x": 500,
       "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v0+0.9",
+        "surprised"
+       ]
+      ],
       "do": [
        {
-        "t": 0.6,
-        "do": "cheer"
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 0,
+         "neck": -4,
+         "r_sh": 6.0,
+         "r_el": 78.2
+        }
+       },
+       {
+        "t": "v0+1.0",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": 6,
+         "r_sh": 6.9,
+         "r_el": 79.1
+        }
        }
-      ],
-      "face": "grin"
+      ]
+     },
+     {
+      "id": "kf",
+      "kind": "adult",
+      "h": 119.60000000000001,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 712,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         710.5,
+         1250.9
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715627,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715627,
+         "r_hip": 85.26870416189482,
+         "r_knee": 83.56626838099044,
+         "l_hip": -2.8529139466340254,
+         "l_knee": 83.56626838099044,
+         "rot": 8
+        }
+       },
+       {
+        "t": "v0+0.35",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         725.9,
+         1190.9
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715627,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715627,
+         "r_hip": 85.26870416189482,
+         "r_knee": 83.56626838099044,
+         "l_hip": -2.8529139466340254,
+         "l_knee": 83.56626838099044,
+         "rot": -10
+        }
+       }
+      ]
+     },
+     {
+      "id": "ka",
+      "kind": "adult",
+      "h": 103.04,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 712,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         715.2,
+         1217.2
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 8
+        }
+       },
+       {
+        "t": "v0+0.35",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         720.0,
+         1157.3
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -10
+        }
+       }
+      ]
      }
     ],
     "camera": {
@@ -305,18 +370,2745 @@
       [
        0,
        [
-        660,
-        1120
+        770,
+        1150
        ],
-       1.1
+       2.9
+      ],
+      [
+       "v1-0.7",
+       [
+        685,
+        1135
+       ],
+       2.2,
+       "sine_inout"
       ],
       [
        "d",
        [
-        660,
-        1130
+        685,
+        1135
        ],
-       1.3,
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.3,
+      "dur": "d+0.7",
+      "box": "1979. OUR LAST GAME.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "threads": [
+     {
+      "from": "kf:l_hand",
+      "to": "kf:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_hand",
+      "to": "kf:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_ankle",
+      "to": "kf:l_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:l_ankle",
+      "to": "kf:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_ankle",
+      "to": "ka:pelvis",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:pelvis",
+      "to": "ka:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_knee",
+      "to": "ka:r_knee",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     }
+    ],
+    "voice_at": 0.15,
+    "mood": "gruff",
+    "move": "static",
+    "sfx": [
+     [
+      0.03,
+      "catch",
+      0.5
+     ],
+     [
+      0.05,
+      "tick",
+      0.5
+     ],
+     [
+      "v1+0.08",
+      "catch",
+      0.45
+     ],
+     [
+      "v1+0.10",
+      "tick",
+      0.5
+     ]
+    ],
+    "bloom": 0.7,
+    "flare": 0.25,
+    "rays": 0.5,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.45,
+     "air": 0.06
+    },
+    "beds": [
+     [
+      "hum",
+      0.15
+     ],
+     [
+      "cafe",
+      0.08
+     ]
+    ],
+    "pause": 0.2,
+    "sub_y": 1550
+   },
+   {
+    "name": "what_it_cost",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.45
+    },
+    "narration": "Guess what catching him cost me?",
+    "sub_gold": [
+     "cost"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.9",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v0+0.8",
+        "bored"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1112
+       ],
+       1.65
+      ],
+      [
+       "d",
+       [
+        478,
+        1112
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d",
+      "box": "THE POT: $4",
+      "gold": [
+       "$4"
+      ]
+     }
+    ],
+    "move": "static",
+    "mood": "wry",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "exposure": 1.11,
+    "beds": [
+     [
+      "clock",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.05",
+      "clink",
+      0.3
+     ],
+     [
+      "v1+0.17",
+      "clink",
+      0.22
+     ]
+    ],
+    "pause": 0.18,
+    "sub_y": 1480
+   },
+   {
+    "name": "the_roof",
+    "set": {
+     "name": "rooftop",
+     "time": "dusk"
+    },
+    "narration": "Benny dealt. Lou drank. Frank lost. I won.",
+    "sub_gold": [
+     "won"
+    ],
+    "actors": [
+     {
+      "id": "frank",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.7,
+        0.7,
+        0.72
+       ],
+       "suit": [
+        0.34,
+        0.38,
+        0.3
+       ],
+       "edge": [
+        0.14,
+        0.16,
+        0.12
+       ]
+      },
+      "x": 285,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-1.0",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 6,
+         "neck": 18,
+         "l_sh": -40,
+         "l_el": 130,
+         "r_sh": 10,
+         "r_el": 20
+        }
+       }
+      ]
+     },
+     {
+      "id": "lou",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.78,
+        0.78,
+        0.8
+       ],
+       "suit": [
+        0.24,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.1,
+        0.16,
+        0.22
+       ]
+      },
+      "x": 1010,
+      "f": -1,
+      "props": {
+       "r": "bottle"
+      },
+      "auto_feel": false,
+      "face": "laugh",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 2.55,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": -6,
+         "neck": -16,
+         "r_sh": 62,
+         "r_el": 104,
+         "l_sh": 6,
+         "l_el": 12
+        }
+       }
+      ]
+     },
+     {
+      "id": "ben",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.8,
+        0.5,
+        0.14
+       ],
+       "edge": [
+        0.36,
+        0.2,
+        0.05
+       ]
+      },
+      "x": 820,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": "grin",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": 4,
+         "r_sh": 28.5,
+         "r_el": 61.8
+        }
+       },
+       {
+        "t": 2.4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": 4,
+         "r_sh": 51.1,
+         "r_el": 37.0
+        }
+       },
+       {
+        "t": 2.75,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": -4,
+         "r_sh": 17.1,
+         "r_el": 64.8
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v1-0.5",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 2,
+         "neck": 0,
+         "r_sh": 15.9,
+         "r_el": 68.9
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.3,
+        "pose": {
+         "lean": -8,
+         "neck": -8,
+         "l_sh": -116,
+         "l_el": 8,
+         "r_sh": 60,
+         "r_el": 40
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        662,
+        1110
+       ],
+       1.12
+      ],
+      [
+       "d",
+       [
+        662,
+        1110
+       ],
+       1.18,
+       "sine_inout"
+      ]
+     ]
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.4",
+      "box": "FRIDAYS ON THE ROOF",
+      "gold": [
+       "FRIDAYS"
+      ]
+     }
+    ],
+    "mood": "wry",
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 2.3,
+      "dur": 1.2,
+      "amt": 0.4
+     }
+    ],
+    "move": "static",
+    "grade": "warm",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.6,
+    "beds": [
+     [
+      "cafe",
+      0.14
+     ],
+     [
+      "hum",
+      0.15
+     ]
+    ],
+    "sfx": [
+     [
+      2.17,
+      "catch",
+      0.3
+     ],
+     [
+      2.19,
+      "tick",
+      0.5
+     ],
+     [
+      2.36,
+      "catch",
+      0.22
+     ],
+     [
+      2.38,
+      "tick",
+      0.5
+     ],
+     [
+      "v1+0.05",
+      "catch",
+      0.45
+     ],
+     [
+      "v1+0.07",
+      "tick",
+      0.5
+     ],
+     [
+      "v1+0.22",
+      "catch",
+      0.4
+     ],
+     [
+      "v1+0.24",
+      "tick",
+      0.5
+     ],
+     [
+      "v1+0.30",
+      "clink",
+      0.3
+     ]
+    ],
+    "pause": 0.3,
+    "sub_y": 1480
+   },
+   {
+    "name": "cheat",
+    "set": {
+     "name": "rooftop",
+     "time": "night"
+    },
+    "narration": "Four dollars. I called him a cheat.",
+    "sub_gold": [
+     "cheat"
+    ],
+    "actors": [
+     {
+      "id": "frank",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.7,
+        0.7,
+        0.72
+       ],
+       "suit": [
+        0.34,
+        0.38,
+        0.3
+       ],
+       "edge": [
+        0.14,
+        0.16,
+        0.12
+       ]
+      },
+      "x": 285,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": "surprised",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.4,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -6,
+         "neck": -4,
+         "l_sh": 30,
+         "l_el": 60,
+         "r_sh": 26,
+         "r_el": 60
+        }
+       }
+      ]
+     },
+     {
+      "id": "lou",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.78,
+        0.78,
+        0.8
+       ],
+       "suit": [
+        0.24,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.1,
+        0.16,
+        0.22
+       ]
+      },
+      "x": 1010,
+      "f": -1,
+      "props": {
+       "r": "bottle"
+      },
+      "auto_feel": false,
+      "face": "worried",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.9",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": -4,
+         "neck": 10,
+         "r_sh": 10,
+         "r_el": 20,
+         "l_sh": 10,
+         "l_el": 12
+        }
+       }
+      ]
+     },
+     {
+      "id": "ben",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.8,
+        0.5,
+        0.14
+       ],
+       "edge": [
+        0.36,
+        0.2,
+        0.05
+       ]
+      },
+      "x": 800,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.7",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.25,
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": -5,
+         "neck": -4,
+         "l_sh": 40,
+         "l_el": 60,
+         "r_sh": 36,
+         "r_el": 70
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "blend": 0.45,
+        "pose": {
+         "lean": 5,
+         "neck": 18,
+         "l_sh": 6,
+         "l_el": 14,
+         "r_sh": 6,
+         "r_el": 16
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 540,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v0+0.8",
+        "shout"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": -2,
+         "neck": -2,
+         "l_sh": 100,
+         "l_el": 40,
+         "r_sh": 8,
+         "r_el": 20
+        }
+       },
+       {
+        "t": 0.1,
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": 9,
+         "neck": 0,
+         "l_sh": 88,
+         "l_el": 4,
+         "r_sh": 8,
+         "r_el": 20
+        }
+       },
+       {
+        "t": "v1-0.1",
+        "do": "turn",
+        "f": -1
+       },
+       {
+        "t": "v1+0.22",
+        "do": "walk",
+        "to": 200,
+        "speed": 260
+       }
+      ]
+     },
+     {
+      "id": "kf",
+      "kind": "adult",
+      "h": 104.0,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 655,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         653.3,
+         1219.5
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.8506186141751,
+         "r_el": -57.05858998715621,
+         "l_sh": -99.67955558399271,
+         "l_el": -57.05858998715621,
+         "r_hip": 85.26870416189485,
+         "r_knee": 83.56626838099046,
+         "l_hip": -2.852913946634004,
+         "l_knee": 83.56626838099046,
+         "rot": 10
+        }
+       },
+       {
+        "t": 0.05,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         680.5,
+         1379.3
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.8506186141751,
+         "r_el": -57.05858998715621,
+         "l_sh": -99.67955558399271,
+         "l_el": -57.05858998715621,
+         "r_hip": 85.26870416189485,
+         "r_knee": 83.56626838099046,
+         "l_hip": -2.852913946634004,
+         "l_knee": 83.56626838099046,
+         "rot": 82
+        }
+       }
+      ]
+     },
+     {
+      "id": "ka",
+      "kind": "adult",
+      "h": 89.60000000000001,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 655,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         658.5,
+         1190.3
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 10
+        }
+       },
+       {
+        "t": 0.05,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         709.8,
+         1375.2
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 82
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        650,
+        1090
+       ],
+       1.5
+      ],
+      [
+       "v0+0.9",
+       [
+        660,
+        1085
+       ],
+       1.55,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        685,
+        1080
+       ],
+       1.62,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.4,
+      "say": "CHEAT!",
+      "at": "young"
+     },
+     {
+      "t": 1.55,
+      "dur": "d",
+      "box": "HE DIDN'T DENY IT.",
+      "gold": [
+       "DIDN'T"
+      ]
+     }
+    ],
+    "mood": "hot",
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "threads": [
+     {
+      "from": "kf:l_hand",
+      "to": "kf:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_hand",
+      "to": "kf:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_ankle",
+      "to": "kf:l_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:l_ankle",
+      "to": "kf:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_ankle",
+      "to": "ka:pelvis",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:pelvis",
+      "to": "ka:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_knee",
+      "to": "ka:r_knee",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     }
+    ],
+    "move": {
+     "name": "handheld",
+     "amt": 0.8
+    },
+    "grade": "storm",
+    "exposure": 1.08,
+    "bloom": 0.7,
+    "lux": {
+     "rim": [
+      0.8,
+      0.9,
+      1
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.5,
+     "air": 0.04
+    },
+    "beds": [
+     [
+      "wind",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      0.02,
+      "thud_snow",
+      0.5
+     ],
+     [
+      0.02,
+      "catch",
+      0.55
+     ],
+     [
+      0.04,
+      "tick",
+      0.5
+     ],
+     [
+      "v1+0.08",
+      "clink",
+      0.3
+     ]
+    ],
+    "pause": 0.25,
+    "sub_y": 1550
+   },
+   {
+    "name": "same_street",
+    "set": {
+     "name": "street",
+     "season": "winter",
+     "rain": 0,
+     "bar_x": 860,
+     "sign": "DELI",
+     "neon": "teal"
+    },
+    "narration": "Thirty-one years. We never said hello.",
+    "sub_gold": [
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "ben",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.8,
+        0.5,
+        0.14
+       ],
+       "edge": [
+        0.36,
+        0.2,
+        0.05
+       ],
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true
+      },
+      "x": 1180,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.75",
+        "hopeful"
+       ],
+       [
+        "v1+0.1",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.5,
+        "do": "old",
+        "to": 790,
+        "speed": 230
+       },
+       {
+        "t": "v1-0.75",
+        "do": "turn",
+        "f": 1
+       },
+       {
+        "t": "v1-0.38",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "l_sh": 62,
+         "l_el": 24,
+         "r_sh": 6,
+         "r_el": 12
+        }
+       },
+       {
+        "t": "v1+0.12",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 6,
+         "neck": 20,
+         "l_sh": 6,
+         "l_el": 12,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "old",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "cap": true,
+       "beard": true,
+       "suit": [
+        0.2,
+        0.2,
+        0.24
+       ],
+       "edge": [
+        0.08,
+        0.08,
+        0.1
+       ]
+      },
+      "x": 560,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "worried"
+       ],
+       [
+        "v1+0.1",
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.5,
+        "do": "old",
+        "to": 1110,
+        "speed": 235
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 3,
+         "neck": 14,
+         "l_sh": 4,
+         "l_el": 10,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        870,
+        1090
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        880,
+        1085
+       ],
+       1.22,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.3,
+      "dur": 1.9,
+      "counter": [
+       0,
+       1612
+      ],
+      "suffix": " FRIDAYS LOST",
+      "y": 420,
+      "size": 76
+     },
+     {
+      "t": 1.1,
+      "dur": "d",
+      "counter": [
+       1612,
+       1612
+      ],
+      "suffix": " FRIDAYS LOST",
+      "y": 420,
+      "size": 76
+     }
+    ],
+    "mood": "cold",
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "grade": "night",
+    "move": "static",
+    "bloom": 0.55,
+    "flare": 0.15,
+    "rays": 0.3,
+    "exposure": 1.08,
+    "lux": {
+     "rim": [
+      0.7,
+      0.82,
+      1
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60
+    },
+    "beds": [
+     [
+      "rain",
+      0.28
+     ]
+    ],
+    "pause": 0.25,
+    "sub_y": 1480
+   },
+   {
+    "name": "still_a_cheat",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0.7,
+     "flowers": false
+    },
+    "narration": "At his grave, I still said it. Cheat.",
+    "sub_gold": [
+     "still"
+    ],
+    "actors": [
+     {
+      "id": "lou",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "suit": [
+        0.24,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.1,
+        0.16,
+        0.22
+       ],
+       "beard": true
+      },
+      "x": 1190,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.2",
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 2,
+         "neck": 18,
+         "l_sh": 6,
+         "l_el": 12,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa",
+      "x": 640,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.6",
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.75",
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.3
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        915,
+        1085
+       ],
+       1.08
+      ],
+      [
+       "d",
+       [
+        915,
+        1090
+       ],
+       1.22,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "BENNY. 2010.",
+      "gold": [
+       "BENNY"
+      ]
+     }
+    ],
+    "mood": "gruff",
+    "trans": {
+     "type": "cut"
+    },
+    "move": "static",
+    "grade": "storm",
+    "exposure": 0.95,
+    "bloom": 0.7,
+    "vignette": 0.6,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "shadow_off": 60,
+     "air": 0.09
+    },
+    "beds": [
+     [
+      "wind",
+      0.12
+     ]
+    ],
+    "pause": 0.3,
+    "sub_y": 1510
+   },
+   {
+    "name": "who_got_the_aces",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0,
+     "flowers": false
+    },
+    "narration": "Lou asked me who got the aces.",
+    "sub_gold": [
+     "aces"
+    ],
+    "actors": [
+     {
+      "id": "lou",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "suit": [
+        0.24,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.1,
+        0.16,
+        0.22
+       ],
+       "beard": true
+      },
+      "x": 1010,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.6",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 4,
+         "neck": 2,
+         "l_sh": 25.7,
+         "l_el": 50.3,
+         "r_sh": 8,
+         "r_el": 20
+        }
+       },
+       {
+        "t": "v1+0.35",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 6,
+         "neck": 4,
+         "l_sh": 34.9,
+         "l_el": 47.7,
+         "r_sh": 8,
+         "r_el": 20
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa_bare",
+      "x": 700,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1+0.1",
+        "surprised"
+       ],
+       [
+        "v1+0.95",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       }
+      ],
+      "neck_add": [
+       [
+        "v1+0.4",
+        0
+       ],
+       [
+        "v1+0.75",
+        16
+       ],
+       [
+        "v1+1.5",
+        24
+       ]
+      ],
+      "lean_add": [
+       [
+        "v1+0.8",
+        0
+       ],
+       [
+        "v1+1.5",
+        7
+       ]
+      ]
+     },
+     {
+      "id": "kf",
+      "kind": "adult",
+      "h": 110.5,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 890,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         891.1,
+         1130.1
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715627,
+         "l_sh": -99.67955558399267,
+         "l_el": -57.05858998715628,
+         "r_hip": 85.26870416189485,
+         "r_knee": 83.56626838099046,
+         "l_hip": -2.852913946634011,
+         "l_knee": 83.56626838099046,
+         "rot": -6
+        }
+       },
+       {
+        "t": "v1+0.35",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         869.8,
+         1118.0
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715627,
+         "l_sh": -99.67955558399267,
+         "l_el": -57.05858998715628,
+         "r_hip": 85.26870416189485,
+         "r_knee": 83.56626838099046,
+         "l_hip": -2.852913946634011,
+         "l_knee": 83.56626838099046,
+         "rot": -10
+        }
+       }
+      ]
+     },
+     {
+      "id": "ka",
+      "kind": "adult",
+      "h": 95.2,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 890,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         887.8,
+         1098.9
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -6
+        }
+       },
+       {
+        "t": "v1+0.35",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         864.3,
+         1087.1
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -10
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        855,
+        1050
+       ],
+       2.0
+      ],
+      [
+       "v1",
+       [
+        850,
+        1030
+       ],
+       2.2,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        840,
+        1028
+       ],
+       2.25,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1+0.05",
+      "dur": "d",
+      "say": "He dealt them to YOU.",
+      "at": "lou",
+      "size": 40
+     }
+    ],
+    "mood": "tender",
+    "pause": 1.7,
+    "cine": false,
+    "move": "static",
+    "exposure": 1.04,
+    "vignette": 0.6,
+    "bloom": 0.7,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "air": 0.08,
+     "dof": 12
+    },
+    "threads": [
+     {
+      "from": "kf:l_hand",
+      "to": "kf:r_hand",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_hand",
+      "to": "kf:r_ankle",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_ankle",
+      "to": "kf:l_ankle",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:l_ankle",
+      "to": "kf:l_hand",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_ankle",
+      "to": "ka:pelvis",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:pelvis",
+      "to": "ka:r_ankle",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_knee",
+      "to": "ka:r_knee",
+      "t": [
+       "v0+0.75",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     }
+    ],
+    "beds": [],
+    "sfx": [
+     [
+      "v1+0.55",
+      "catch",
+      0.5
+     ],
+     [
+      "v1+0.57",
+      "tick",
+      0.5
+     ]
+    ],
+    "sub_y": 1510
+   },
+   {
+    "name": "the_rent",
+    "set": {
+     "name": "rooftop",
+     "time": "golden"
+    },
+    "narration": "I was behind on rent. Benny knew.",
+    "sub_gold": [
+     "knew"
+    ],
+    "actors": [
+     {
+      "id": "ben",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.8,
+        0.5,
+        0.14
+       ],
+       "edge": [
+        0.36,
+        0.2,
+        0.05
+       ]
+      },
+      "x": 820,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.35,
+        "pose": {
+         "lean": 2,
+         "neck": 6,
+         "r_sh": 0.7,
+         "r_el": 100.9
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.5,
+        "pose": {
+         "lean": 12,
+         "neck": 2,
+         "r_sh": 46.8,
+         "r_el": 57.3
+        }
+       },
+       {
+        "t": "v1+0.2",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair2",
+        "blend": 0.4,
+        "pose": {
+         "lean": 0,
+         "neck": -2,
+         "r_sh": -1.0,
+         "r_el": 85.6
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 500,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.1",
+        "surprised"
+       ],
+       [
+        "v1+0.2",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 10,
+         "neck": 20,
+         "r_sh": -5.1,
+         "r_el": 81.9,
+         "l_sh": -11.5,
+         "l_el": 86.0
+        }
+       },
+       {
+        "t": "v1-0.15",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 4,
+         "neck": 0,
+         "r_sh": 18.9,
+         "r_el": 78.3,
+         "l_sh": 7.7,
+         "l_el": 81.0
+        }
+       }
+      ]
+     },
+     {
+      "id": "kf",
+      "kind": "adult",
+      "h": 114.4,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 730,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         731.5,
+         1188.5
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715625,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715627,
+         "r_hip": 85.26870416189483,
+         "r_knee": 83.56626838099045,
+         "l_hip": -2.852913946634004,
+         "l_knee": 83.56626838099046,
+         "rot": -8
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         660.0,
+         1186.6
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715625,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715627,
+         "r_hip": 85.26870416189483,
+         "r_knee": 83.56626838099045,
+         "l_hip": -2.852913946634004,
+         "l_knee": 83.56626838099046,
+         "rot": 0
+        }
+       },
+       {
+        "t": "v1+0.12",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         618.5,
+         1194.5
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715625,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715627,
+         "r_hip": 85.26870416189483,
+         "r_knee": 83.56626838099045,
+         "l_hip": -2.852913946634004,
+         "l_knee": 83.56626838099046,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "id": "ka",
+      "kind": "adult",
+      "h": 98.56,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 730,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         726.9,
+         1156.2
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -8
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         660.0,
+         1154.0
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 0
+        }
+       },
+       {
+        "t": "v1+0.12",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         623.1,
+         1162.2
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 8
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1140
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        655,
+        1140
+       ],
+       2.15,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.0",
+      "dur": "d",
+      "box": "HE CHEATED SO I'D WIN.",
+      "gold": [
+       "WIN"
+      ]
+     }
+    ],
+    "pause": 0.3,
+    "threads": [
+     {
+      "from": "kf:l_hand",
+      "to": "kf:r_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_hand",
+      "to": "kf:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_ankle",
+      "to": "kf:l_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:l_ankle",
+      "to": "kf:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_ankle",
+      "to": "ka:pelvis",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:pelvis",
+      "to": "ka:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_knee",
+      "to": "ka:r_knee",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     }
+    ],
+    "mood": "sad",
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "move": "static",
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 0.2,
+      "dur": 1.4,
+      "amt": 0.4
+     }
+    ],
+    "grade": "past",
+    "bloom": 0.6,
+    "flare": 0.1,
+    "rays": 0.3,
+    "exposure": 0.92,
+    "lux": {
+     "rim_a": 1.0,
+     "air": 0.08
+    },
+    "beds": [
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.12",
+      "catch",
+      0.4
+     ],
+     [
+      "v1+0.14",
+      "tick",
+      0.5
+     ]
+    ],
+    "sub_y": 1510
+   },
+   {
+    "name": "empty_chair",
+    "set": {
+     "name": "rooftop",
+     "time": "dusk",
+     "season": "winter"
+    },
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 500,
+      "look": "grandpa_bare",
+      "x": 500,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.2,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 14,
+         "neck": 10,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 24,
+         "r_el": 34
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.5,
+        "pose": {
+         "lean": 12,
+         "neck": 0,
+         "l_sh": 78,
+         "l_el": 6,
+         "r_sh": 24,
+         "r_el": 34
+        }
+       },
+       {
+        "t": 1.45,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.5,
+        "pose": {
+         "lean": 16,
+         "neck": 22,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 24,
+         "r_el": 34
+        }
+       }
+      ],
+      "style": {
+       "cane": false
+      }
+     },
+     {
+      "id": "kf",
+      "kind": "adult",
+      "h": 114.4,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 815,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         813.2,
+         1236.4
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.85061861417512,
+         "r_el": -57.05858998715625,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715627,
+         "r_hip": 85.26870416189483,
+         "r_knee": 83.56626838099045,
+         "l_hip": -2.852913946634004,
+         "l_knee": 83.56626838099046,
+         "rot": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "ka",
+      "kind": "adult",
+      "h": 98.56,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 815,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         818.8,
+         1204.3
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 10
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        880,
+        1190
+       ],
+       2.7
+      ],
+      [
+       0.6,
+       [
+        875,
+        1190
+       ],
+       2.65,
+       "sine_inout"
+      ],
+      [
+       1.55,
+       [
+        680,
+        1120
+       ],
+       1.45,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        680,
+        1118
+       ],
+       1.38,
        "sine_inout"
       ]
      ]
@@ -324,268 +3116,158 @@
     "text": [
      {
       "t": 0.15,
-      "dur": 1.9,
-      "big": "1979",
-      "sub": "FRIDAY NIGHT",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "me."
-    ],
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    }
-   },
-   {
-    "name": "overtime",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      0,
-      0
-     ],
-     "rain": 0.9
-    },
-    "narration": "I said next Friday. Overtime.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "type",
-        "seat": "desk1"
-       }
-      ],
-      "face": "tired"
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        400,
-        1140
-       ],
-       1.7
-      ],
-      [
-       "d",
-       [
-        440,
-        1130
-       ],
-       2.0,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "NEXT FRIDAY.",
+      "dur": "d",
+      "box": "1,612 FRIDAYS. OVER $4.",
       "gold": [
-       "NEXT"
+       "$4"
       ]
      }
     ],
-    "sub_gold": [
-     "next"
-    ],
+    "keep": true,
+    "dur": 2.1,
+    "grade": "storm",
     "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    }
-   },
-   {
-    "name": "fridays",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      0,
-      0
-     ],
-     "rain": 1.0
-    },
-    "narration": "Forty Fridays. Then Benny moved. Lou got sick.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": "desk1"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "tired"
-       ],
-       [
-        "v1-0.6",
-        "worried"
-       ]
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        500,
-        1100
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        540,
-        1090
-       ],
-       1.5,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       40,
-       0
-      ],
-      "y": 560,
-      "suffix": " FRIDAYS LEFT"
-     }
-    ],
-    "sub_gold": [
-     "sick."
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
+     "type": "cut"
     },
     "beds": [
      [
-      "clock",
-      0.3
+      "wind",
+      0.12
      ]
-    ]
-   },
-   {
-    "name": "sal",
-    "set": {
-     "name": "rooftop",
-     "time": "night",
-     "rain": 0.8
-    },
-    "narration": "Sal dealt my hand every week. I never came.",
-    "actors": [
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 500,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": "chair1"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.6",
-        "sad"
-       ]
-      ],
-      "props": {
-       "r": "glass"
-      }
-     }
     ],
-    "camera": {
-     "keys": [
-      [
+    "threads": [
+     {
+      "from": "kf:l_hand",
+      "to": "kf:r_hand",
+      "t": [
        0,
-       [
-        660,
-        1130
-       ],
-       1.3
+       99
       ],
-      [
-       "d",
-       [
-        620,
-        1140
-       ],
-       1.6,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "I NEVER CAME.",
-      "gold": [
-       "NEVER"
-      ]
+      "from": "kf:r_hand",
+      "to": "kf:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_ankle",
+      "to": "kf:l_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:l_ankle",
+      "to": "kf:l_hand",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_ankle",
+      "to": "ka:pelvis",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:pelvis",
+      "to": "ka:r_ankle",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_knee",
+      "to": "ka:r_knee",
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
      }
     ],
-    "sub_gold": [
-     "never"
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
+    "auto_vfx": false,
+    "move": "static",
+    "exposure": 1.05,
+    "vignette": 0.6,
+    "bloom": 0.4,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      0.7,
+      0.82,
+      1
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "shadow_off": 70,
+     "air": 0.03
     },
-    "grade": "night",
-    "mood": "sad",
-    "keep": true
+    "sfx": []
    },
    {
-    "name": "alone",
+    "name": "blocked",
     "set": {
      "name": "den",
      "fire": true,
-     "lamp_out": 2.4
+     "lamp": 0.45
     },
-    "narration": "Now I deal four hands. Alone.",
+    "narration": "What did your buddy do, kid?",
+    "sub_gold": [
+     "buddy"
+    ],
     "actors": [
      {
       "id": "gp",
@@ -595,6 +3277,16 @@
       "props": {
        "r": "cigar"
       },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "focused"
+       ]
+      ],
       "do": [
        {
         "t": -4,
@@ -603,13 +3295,12 @@
         "seat": "chair"
        },
        {
-        "kind": "count",
-        "t": 0.3,
-        "dur": 1.6,
-        "do": "gesture"
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
        }
-      ],
-      "face": "sad"
+      ]
      },
      {
       "id": "kid",
@@ -621,10 +3312,24 @@
       "props": {
        "r": "phone"
       },
-      "face": "sad",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.1",
+        "sad"
+       ],
+       [
+        "v1+0.8",
+        "worried"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor_phone",
         "seat": [
@@ -632,6 +3337,24 @@
          1382
         ]
        }
+      ],
+      "neck_add": [
+       [
+        "v1-0.35",
+        0
+       ],
+       [
+        "v1+0.05",
+        -30
+       ],
+       [
+        "v1+0.9",
+        -30
+       ],
+       [
+        "v1+1.2",
+        -8
+       ]
       ]
      }
     ],
@@ -640,75 +3363,88 @@
       [
        0,
        [
-        330,
-        1120
+        480,
+        1112
        ],
-       1.9
+       1.75
       ],
       [
-       "d",
+       "v1-0.4",
        [
-        300,
-        1105
+        500,
+        1120
        ],
-       2.2,
+       1.8,
+       "sine_inout"
+      ],
+      [
+       "v1+0.3",
+       [
+        640,
+        1170
+       ],
+       2.4,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "FOUR HANDS. ONE MAN.",
+      "t": 0.1,
+      "dur": "v1-0.1",
+      "box": "BLOCKED: 11 DAYS",
       "gold": [
-       "ONE"
+       "11"
       ]
+     },
+     {
+      "t": "v1+0.05",
+      "dur": "d",
+      "say": "He cheated. In a game.",
+      "at": "kid",
+      "size": 38
      }
     ],
-    "sub_gold": [
-     "Alone."
-    ],
     "trans": {
-     "type": "unbubble",
-     "dur": 0.85
+     "type": "fade",
+     "dur": 0.4
     },
-    "mood": "tender"
+    "move": "static",
+    "mood": "tender",
+    "pause": 1.25,
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "exposure": 1.11,
+    "beds": [
+     [
+      "clock",
+      0.14
+     ]
+    ],
+    "sub_y": 1480
    },
    {
-    "name": "turn",
+    "name": "deal_him_in",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "lamp": 0.5
     },
-    "narration": "Your buddies are playing tonight, right?",
+    "narration": "Unblock him. Deal him in.",
+    "sub_gold": [
+     "in"
+    ],
     "actors": [
      {
       "id": "gp",
       "kind": "old",
       "h": 540,
-      "look": "grandpa",
+      "look": "grandpa_bare",
       "props": {
        "r": "cigar"
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "point",
-        "at": [
-         700,
-         1250
-        ],
-        "t": 0.2,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
       "face": [
        [
         0,
@@ -718,6 +3454,24 @@
         "v1-0.4",
         "smirk"
        ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         640,
+         1250
+        ]
+       }
       ]
      },
      {
@@ -730,127 +3484,305 @@
       "props": {
        "r": "phone"
       },
+      "auto_feel": false,
       "face": [
        [
         0,
-        "sad"
+        "surprised"
        ],
        [
-        0.8,
-        "hopeful"
+        "v0+0.8",
+        "focused"
+       ],
+       [
+        "v1-0.1",
+        "smile"
+       ],
+       [
+        "v1+0.3",
+        "grin"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor_phone",
         "seat": [
          700,
          1382
         ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "TONIGHT?",
-      "gold": [
-       "TONIGHT?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "tonight,"
-    ],
-    "turn": true,
-    "turn_at": 0.3,
-    "dur": 3.4
-   },
-   {
-    "name": "kicker",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Show up, kid. In person.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
        },
        {
-        "kind": "wave_off",
-        "t": 0.3,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
-      "face": "smirk"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {},
-      "face": "smile",
-      "do": [
-       {
-        "t": 0,
+        "t": "v1-0.25",
         "do": "sit",
         "style": "floor",
         "seat": [
          700,
          1382
-        ]
+        ],
+        "blend": 0.4,
+        "props": {}
+       }
+      ]
+     },
+     {
+      "id": "kf",
+      "kind": "adult",
+      "h": 80.6,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 470,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         473.7,
+         1196.4
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.8506186141751,
+         "r_el": -57.05858998715621,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715624,
+         "r_hip": 85.26870416189482,
+         "r_knee": 83.56626838099041,
+         "l_hip": -2.8529139466340254,
+         "l_knee": 83.56626838099044,
+         "rot": -30
+        }
        },
        {
-        "t": 0.6,
-        "do": "stand_up"
+        "t": "v1-0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         584.0,
+         1347.4
+        ],
+        "blend": 0.28,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.8506186141751,
+         "r_el": -57.05858998715621,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715624,
+         "r_hip": 85.26870416189482,
+         "r_knee": 83.56626838099041,
+         "l_hip": -2.8529139466340254,
+         "l_knee": 83.56626838099044,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "id": "ka",
+      "kind": "adult",
+      "h": 69.44,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 470,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         462.2,
+         1176.6
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -30
+        }
        },
        {
-        "t": 1.6,
-        "do": "walk",
-        "to": 1150,
-        "speed": 160
+        "t": "v1-0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         587.2,
+         1324.7
+        ],
+        "blend": 0.28,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "id": "mf",
+      "kind": "adult",
+      "h": 80.6,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 470,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         473.7,
+         1196.4
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.8506186141751,
+         "r_el": -57.05858998715621,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715624,
+         "r_hip": 85.26870416189482,
+         "r_knee": 83.56626838099041,
+         "l_hip": -2.8529139466340254,
+         "l_knee": 83.56626838099044,
+         "rot": -30
+        }
+       },
+       {
+        "t": "v1+0.2",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         511.3,
+         1353.3
+        ],
+        "blend": 0.28,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 154.8506186141751,
+         "r_el": -57.05858998715621,
+         "l_sh": -99.67955558399268,
+         "l_el": -57.05858998715624,
+         "r_hip": 85.26870416189482,
+         "r_knee": 83.56626838099041,
+         "l_hip": -2.8529139466340254,
+         "l_knee": 83.56626838099044,
+         "rot": -10
+        }
+       }
+      ]
+     },
+     {
+      "id": "ma",
+      "kind": "adult",
+      "h": 69.44,
+      "look": {
+       "style": "line",
+       "face": false
+      },
+      "x": 470,
+      "f": 1,
+      "z": -20,
+      "alpha": 0.011,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         462.2,
+         1176.6
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -30
+        }
+       },
+       {
+        "t": "v1+0.2",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         507.3,
+         1330.7
+        ],
+        "blend": 0.28,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 0,
+         "r_el": 0,
+         "l_sh": 0,
+         "l_el": 0,
+         "r_hip": 19,
+         "r_knee": 0,
+         "l_hip": -19,
+         "l_knee": 0,
+         "rot": -10
+        }
        }
       ]
      }
@@ -860,18 +3792,27 @@
       [
        0,
        [
-        330,
-        1120
+        395,
+        1075
        ],
-       1.9
+       2.3
       ],
       [
-       "d",
+       "v1-0.7",
        [
-        300,
-        1105
+        395,
+        1075
        ],
-       2.2,
+       2.35,
+       "sine_inout"
+      ],
+      [
+       "v1",
+       [
+        470,
+        1112
+       ],
+       1.68,
        "sine_inout"
       ]
      ]
@@ -879,18 +3820,242 @@
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SHOW UP. IN PERSON.",
+      "dur": "d",
+      "box": "11 DAYS, NOT 31 YEARS.",
       "gold": [
-       "PERSON."
+       "11"
       ]
      }
     ],
-    "sub_gold": [
-     "person."
+    "move": "static",
+    "mood": "wry",
+    "tail": 0.65,
+    "bloom": 0.7,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "exposure": 1.11,
+    "threads": [
+     {
+      "from": "kf:l_hand",
+      "to": "kf:r_hand",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_hand",
+      "to": "kf:r_ankle",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:r_ankle",
+      "to": "kf:l_ankle",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "kf:l_ankle",
+      "to": "kf:l_hand",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_ankle",
+      "to": "ka:pelvis",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:pelvis",
+      "to": "ka:r_ankle",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ka:l_knee",
+      "to": "ka:r_knee",
+      "t": [
+       "v1-0.1",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "mf:l_hand",
+      "to": "mf:r_hand",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "mf:r_hand",
+      "to": "mf:r_ankle",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "mf:r_ankle",
+      "to": "mf:l_ankle",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "mf:l_ankle",
+      "to": "mf:l_hand",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 2.8,
+      "a": 1.0
+     },
+     {
+      "from": "ma:l_ankle",
+      "to": "ma:pelvis",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ma:pelvis",
+      "to": "ma:r_ankle",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     },
+     {
+      "from": "ma:l_knee",
+      "to": "ma:r_knee",
+      "t": [
+       "v1+0.2",
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3.4,
+      "a": 1.0
+     }
     ],
-    "mood": "cold",
-    "tail": 1
+    "sfx": [
+     [
+      "v1+0.12",
+      "catch",
+      0.5
+     ],
+     [
+      "v1+0.14",
+      "tick",
+      0.5
+     ],
+     [
+      "v1+0.42",
+      "catch",
+      0.55
+     ],
+     [
+      "v1+0.44",
+      "tick",
+      0.5
+     ]
+    ],
+    "sub_y": 1480
    }
   ]
  }

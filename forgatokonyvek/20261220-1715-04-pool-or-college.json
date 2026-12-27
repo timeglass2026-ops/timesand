@@ -1,34 +1,555 @@
 {
- "title": "Would you rather: a pool or your kid's college?",
- "caption": "Ray built a pool in 1982. Grandpa put $100 a month away for his son instead.",
+ "title": "A pool or your kid's college? Who won?",
+ "caption": "Two dads, same street, same pay, 1982. One dug a pool, one paid for college. Which would you pick?",
  "hashtags": [
-  "parenting",
+  "poolordegree",
+  "dadlife",
   "collegefund",
-  "investing",
   "grandpaknows",
-  "neighbors"
+  "swimlessons"
  ],
  "topic": "kids",
  "format": "film",
- "tema": "penz",
+ "tema": "mindketto",
  "otlet": "sajat",
- "fejlesztes": "would-you-rather debate question (inspiracio 2026-12-10 #3) on our best shape: two neighbours, same pay, one habit, money only with a family angle (the son); $40,800 counter + 3 money storms; 62 words",
- "note": "Példa: havi $100 = évi $1,200, 18 év, évi 7% (példa, nem ígéret): 1200 x 34.0 = kb. $40,800.",
+ "motor": "wrong_winner",
+ "targy": "the pool",
+ "mondanivalo": "I sold every summer Saturday to buy my boy a future, and the neighbor with the pool was there for his childhood.",
+ "csavar": "The boy whose college was paid in full thanks Ray at graduation, because Ray taught him to swim every summer Saturday while Grandpa worked overtime for the fund.",
+ "csavar_shot": 6,
+ "fejlesztes": "Two lives, same pay (our best shape) with a title question; opens on the strangest picture (Grandpa in a suit in a pool, cannot swim) and answers why only at shot 10; the obvious winner flips at the speech.",
+ "note": "PÉLDA, nem ígéret, nem tanács: havi $100 = évi $1,200, 18 év, évi 7%: 1200 x 34.0 = kb. $40,800 (1982-2000). Ray medencéje: $9,000, kitalált példaár. Papa 1946-os: 1982-ben 36, 2026-ban 80 éves. 18 nyár = a fiú gyerekkora. Kitalált történet. Állandó színek: Ray narancs, a fiú zöld gyerekként és felnőttként is. A ray_held_him és a boy_holds_me beállítása szándékosan ugyanaz.",
+ "stab": {
+  "otletes": {
+   "note": "A néző az elejétől azt hiszi, hogy a kifizetett egyetem nyert, pedig a szomszéd medencéje kapta meg a fiú szombatjait, ezért épít az öreg nyolcvanévesen medencét úgy, hogy úszni sem tud.",
+   "shots": [
+    "suit_in_pool",
+    "the_speech",
+    "boy_holds_me"
+   ]
+  },
+  "iro": {
+   "note": "Ugyanaz a kép tér vissza fordítva: először Ray tartja a vízen a kisfiút, a végén a felnőtt fiú tartja az apját; a papa bűntudata egyetlen száraz mondat, \"I never missed a payment\".",
+   "shots": [
+    "overtime",
+    "ray_held_him",
+    "never_missed",
+    "boy_holds_me"
+   ]
+  },
+  "latvany": {
+   "note": "Minden medencés kép ugyanaz a napsütötte türkiz víz, Ray idejében és Nagypapáéban is, a pénzgyűjtés viszont éjszakai iroda; a 0 nyárnál őszi park van és egy üresen lengő gyerekhinta, mert ott lett volna a fia.",
+   "shots": [
+    "rays_pool",
+    "ray_held_him",
+    "no_summers",
+    "boy_holds_me"
+   ]
+  },
+  "operator": {
+   "note": "A nyertes éjjel, képernyőfényben egyedül ül, a medence viszont mindig világos nappali fényben van, így látszik, hogy a pénz nála volt, a nyár pedig Raynél.",
+   "shots": [
+    "overtime",
+    "ray_held_him",
+    "never_missed",
+    "cannonball"
+   ]
+  },
+  "animacio": {
+   "note": "A medence itt végre medence: kerítés, szegély, arany létra és a testek elé húzott víz. Ray a végén elengedi a fiút, aki egyedül úszik tovább, az apa üres székre néz; a záró képben a gyerek odaadja a telefont, elrohan, és bombát ugrik.",
+   "shots": [
+    "suit_in_pool",
+    "ray_held_him",
+    "phone_stays",
+    "cannonball"
+   ]
+  },
+  "hang": {
+   "note": "A csobbanás a főszereplő: Ray kertjéből végig áthallatszik, még a túlóra alatt is, a beszédnél a taps elhal, amint a fiú Rayt említi, a néma nyaraknál csak ritkuló óraketyegés marad, a végén pedig a gyerek hatalmas csobbanása adja vissza.",
+   "shots": [
+    "overtime",
+    "the_speech",
+    "no_summers",
+    "cannonball"
+   ]
+  },
+  "vago": {
+   "note": "A pénz-számláló megáll 40 800 dolláron, majd ugyanott, ugyanolyan betűvel pörög le a fiával töltött nyarak száma 18-ról nullára; a leghosszabb kép az, amikor Nagypapa kimondja, hogy a fiút Ray kapta, ott nincs tábla, a végén pedig a NAGYPAPA MEDENCÉJE 2. NAP felel az 1. napra.",
+   "shots": [
+    "paid_in_full",
+    "never_missed",
+    "no_summers",
+    "cannonball"
+   ]
+  },
+  "kritikus": {
+   "note": "Ray jelenete fáj, de az utolsó csobbanás alig látszott, a kerítés mögött tenger volt, és létra ment át Nagypapa arcán: nagyobb a csobbanás, magasabb a kerítés, és eltűnt a létra az arca elől.",
+   "shots": [
+    "cannonball",
+    "suit_in_pool",
+    "rays_pool"
+   ]
+  }
+ },
  "script": {
   "format": "film",
-  "title": "Would you rather: a pool or your kid's college?",
+  "title": "A pool or your kid's college? Who won?",
   "seed": 104,
   "palette": "teal_orange",
-  "turn": 6,
-  "notes": "1982 same street same pay: Ray built a pool on a loan, Grandpa saved $100 a month for his son; pool cracked; son went to college paid in full; Ray's son paid loans till 40.",
+  "turn": 9,
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "opener": false,
+  "notes": "Invented story. 1982: Ray digs a pool, Grandpa saves $100 a month with Saturday overtime. The son thanks Ray. At eighty Grandpa builds a pool and his grown son teaches him to swim. Ray is always orange, the son always green.",
   "shots": [
    {
-    "name": "punch",
+    "name": "suit_in_pool",
+    "set": {
+     "name": "beach",
+     "time": "day",
+     "umbrella": false
+    },
+    "narration": "I'm eighty. Can't swim. Built a pool.",
+    "voice_at": 0.3,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_free",
+      "x": -520,
+      "f": 1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -520,
+         1205
+        ],
+        "pose": {
+         "lean": -4,
+         "l_sh": 78,
+         "l_el": 14,
+         "r_sh": 36,
+         "r_el": 70,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       },
+       {
+        "t": "v1-0.8",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -520,
+         1205
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 78,
+         "l_el": 14,
+         "r_sh": 52,
+         "r_el": 92,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     },
+     {
+      "id": "fence",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.2,
+        0.42,
+        0.33
+       ],
+       "line": [
+        0.1,
+        0.24,
+        0.19
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.12
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         877
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "edge",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.93,
+        0.91,
+        0.86
+       ],
+       "line": [
+        0.55,
+        0.53,
+        0.5
+       ],
+       "far": 1.0,
+       "face": false
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -8,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         965
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "water",
+      "kind": "adult",
+      "h": 4200,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.6,
+        0.74
+       ],
+       "line": [
+        0.85,
+        0.97,
+        1.0
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.11
+      },
+      "x": -1650,
+      "f": 1,
+      "z": 20,
+      "alpha": 0.74,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1650,
+         1315.4
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        -460,
+        868
+       ],
+       2.35
+      ],
+      [
+       "d",
+       [
+        -460,
+        898
+       ],
+       2.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_y": 700,
+    "sub_gold": [
+     "pool"
+    ],
+    "text": [
+     {
+      "t": -0.3,
+      "dur": "d+0.7",
+      "box": "GRANDPA'S POOL. DAY 1.",
+      "gold": [
+       "1"
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0.02,
+      "catch",
+      0.4
+     ],
+     [
+      0.13,
+      "catch",
+      0.2
+     ],
+     [
+      "v1+0.08",
+      "catch",
+      0.35
+     ],
+     [
+      "v1+0.24",
+      "catch",
+      0.18
+     ]
+    ],
+    "mood": "wry",
+    "move": "static",
+    "bloom": 0.4,
+    "flare": 0.05,
+    "rays": 0,
+    "exposure": 0.98,
+    "threads": [
+     {
+      "from": [
+       -350,
+       1165
+      ],
+      "to": [
+       -350,
+       880
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -294,
+       1165
+      ],
+      "to": [
+       -294,
+       880
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -350,
+       940
+      ],
+      "to": [
+       -294,
+       940
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -350,
+       1002
+      ],
+      "to": [
+       -294,
+       1002
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -350,
+       1064
+      ],
+      "to": [
+       -294,
+       1064
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -350,
+       1126
+      ],
+      "to": [
+       -294,
+       1126
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     }
+    ],
+    "beds": [
+     [
+      "birds",
+      0.6
+     ],
+     [
+      "hum",
+      0.35
+     ]
+    ],
+    "pause": 0.2
+   },
+   {
+    "name": "question",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "lamp": 0.4
     },
-    "narration": "Ray built a pool. I built a fund.",
+    "narration": "Pool or college, kid? Pick one.",
     "actors": [
      {
       "id": "gp",
@@ -38,6 +559,7 @@
       "props": {
        "r": "cigar"
       },
+      "face": "cool",
       "do": [
        {
         "t": -4,
@@ -46,13 +568,16 @@
         "seat": "chair"
        },
        {
-        "kind": "count",
-        "t": 0.25,
-        "dur": 1.6,
-        "do": "gesture"
+        "t": "v1-0.9",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "dur": 1.5
        }
-      ],
-      "face": "cool"
+      ]
      },
      {
       "id": "kid",
@@ -70,13 +595,13 @@
         "bored"
        ],
        [
-        "v1-0.4",
+        "v1-0.6",
         "surprised"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor_phone",
         "seat": [
@@ -92,306 +617,16 @@
       [
        0,
        [
-        262,
-        1078
+        480,
+        1112
        ],
-       2.5
-      ],
-      [
-       1.1,
-       [
-        430,
-        1150
-       ],
-       1.45,
-       "expo_out"
+       1.7
       ],
       [
        "d",
        [
-        445,
-        1150
-       ],
-       1.4
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "POOL OR FUND?",
-      "gold": [
-       "FUND?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "fund."
-    ],
-    "voice_at": 0.35
-   },
-   {
-    "name": "question",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Which one would you pick, kid?",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "point",
-        "at": [
-         700,
-         1250
-        ],
-        "t": 0.1,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "focused",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHICH WOULD YOU PICK?",
-      "gold": [
-       "PICK?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "pick,"
-    ],
-    "fx": {
-     "coins": [
-      {
-       "t": "v1-0.5",
-       "n": 12,
-       "dur": 1.0,
-       "seed": 4
-      }
-     ]
-    }
-   },
-   {
-    "name": "street",
-    "set": {
-     "name": "street",
-     "sign": "POOLS",
-     "neon": "teal",
-     "car": 900,
-     "car_col": "blue",
-     "rain": 0
-    },
-    "narration": "Nineteen eighty-two. Same street. Same pay.",
-    "actors": [
-     {
-      "id": "ray",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 1200,
-      "f": -1,
-      "do": [
-       {
-        "t": 0.4,
-        "do": "cheer"
-       }
-      ],
-      "face": "grin"
-     },
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 650,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "walk",
-        "to": 820,
-        "speed": 110
-       }
-      ],
-      "face": "smirk",
-      "props": {
-       "r": "briefcase"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        950,
-        1120
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        990,
-        1110
-       ],
-       1.5,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.15,
-      "dur": 1.9,
-      "big": "1982",
-      "sub": "SAME PAY",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "Same"
-    ],
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    }
-   },
-   {
-    "name": "splash",
-    "set": {
-     "name": "street",
-     "sign": "POOLS",
-     "neon": "teal",
-     "car": 1500,
-     "car_col": "red"
-    },
-    "narration": "Ray's kids splashed all summer. Mine asked why.",
-    "actors": [
-     {
-      "id": "son",
-      "kind": "kid",
-      "h": 280,
-      "look": "kid",
-      "x": 900,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.6",
-        "sad"
-       ]
-      ],
-      "props": {
-       "r": "ball"
-      }
-     },
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 700,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "face": "worried"
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        820,
-        1160
-       ],
-       1.55
-      ],
-      [
-       "d",
-       [
-        860,
-        1150
+        478,
+        1112
        ],
        1.8,
        "sine_inout"
@@ -400,25 +635,366 @@
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHY NOT US, DAD?",
+      "t": "v0+0.1",
+      "dur": "d",
+      "box": "I PICKED ONE. IN 1982.",
       "gold": [
-       "US,"
+       "1982"
       ]
      }
     ],
     "sub_gold": [
-     "why."
+     "college"
     ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    }
+    "mood": "wry",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "move": "static",
+    "exposure": 1.11,
+    "sfx": [
+     [
+      "v1+0.04",
+      "phone_buzz",
+      0.25
+     ]
+    ],
+    "pause": 0.18,
+    "sub_y": 1480
    },
    {
-    "name": "100",
+    "name": "rays_pool",
+    "set": {
+     "name": "beach",
+     "time": "day",
+     "umbrella": false
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Nineteen eighty-two. Same pay. Ray dug a pool.",
+    "actors": [
+     {
+      "id": "fence",
+      "kind": "adult",
+      "h": 6200,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.2,
+        0.42,
+        0.33
+       ],
+       "line": [
+        0.1,
+        0.24,
+        0.19
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.06
+      },
+      "x": -1000,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1000,
+         1090
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 930,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "props": {
+       "r": "briefcase"
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 2.95,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": 12,
+         "l_sh": 12,
+         "l_el": 14,
+         "r_sh": 2,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "rpool",
+      "kind": "adult",
+      "h": 2100,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.16,
+        0.72,
+        0.8
+       ],
+       "line": [
+        0.92,
+        0.9,
+        0.84
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.45
+      },
+      "x": 2250,
+      "f": -1,
+      "z": -6,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         2250,
+         1484
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "ray",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.58,
+        0.3
+       ],
+       "line": [
+        0.12,
+        0.06,
+        0.03
+       ]
+      },
+      "x": 1310,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v1-0.3",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -4,
+         "r_sh": 30,
+         "r_el": 70,
+         "l_sh": 20,
+         "l_el": 20
+        }
+       },
+       {
+        "t": 2.7,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -8,
+         "neck": -10,
+         "l_sh": -118,
+         "l_el": 10,
+         "r_sh": 60,
+         "r_el": 70
+        }
+       }
+      ],
+      "props": {
+       "r": "glass"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1150,
+        1100
+       ],
+       1.25
+      ],
+      [
+       "d",
+       [
+        1165,
+        1085
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.4",
+      "box": "RAY'S POOL: $9,000",
+      "gold": [
+       "$9,000"
+      ]
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 2.5,
+       "n": 10,
+       "dur": 1.0,
+       "seed": 3
+      }
+     ],
+     "sparks": [
+      [
+       1290,
+       1400,
+       1470,
+       12,
+       420,
+       0.55,
+       [
+        0.45,
+        0.8,
+        0.95
+       ],
+       4,
+       3,
+       "v1+0.12"
+      ]
+     ]
+    },
+    "sub_gold": [
+     "pool"
+    ],
+    "mood": "gruff",
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.4,
+    "exposure": 1.08,
+    "beds": [
+     [
+      "crickets",
+      0.5
+     ],
+     [
+      "hum",
+      0.15
+     ]
+    ],
+    "sfx": [
+     [
+      "v1-0.08",
+      "whoosh",
+      0.56
+     ],
+     [
+      "v1+0.12",
+      "thud_snow",
+      0.44
+     ],
+     [
+      "v1+0.15",
+      "catch",
+      0.4
+     ],
+     [
+      "v1+0.32",
+      "catch",
+      0.18
+     ],
+     [
+      "v1+0.43",
+      "catch",
+      0.11
+     ]
+    ],
+    "pause": 0.3,
+    "sub_y": 1540
+   },
+   {
+    "name": "overtime",
     "set": {
      "name": "office",
      "lamps": [
@@ -428,7 +1004,7 @@
      ],
      "screen": "green"
     },
-    "narration": "A hundred a month. For my son's college.",
+    "narration": "I worked Saturdays. A hundred a month.",
     "actors": [
      {
       "id": "young",
@@ -437,491 +1013,1545 @@
       "look": "young_grandpa",
       "x": 360,
       "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.5",
+        "tired"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "write",
         "seat": "desk1"
        }
       ],
-      "face": "focused"
+      "neck_add": [
+       [
+        "v1-0.7",
+        0
+       ],
+       [
+        "v1-0.3",
+        -16
+       ],
+       [
+        "v1+0.1",
+        -16
+       ],
+       [
+        "v1+0.5",
+        14
+       ]
+      ]
      }
     ],
     "camera": {
      "keys": [
       [
        0,
-       [
-        400,
-        1140
-       ],
-       1.7
-      ],
-      [
-       "d",
        [
         440,
-        1130
-       ],
-       2.0,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "$100 A MONTH",
-      "gold": [
-       "$100"
-      ]
-     },
-     {
-      "t": 0.4,
-      "dur": "d-0.3",
-      "box": "EXAMPLE. NOT ADVICE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "college."
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
-    },
-    "fx": {
-     "coins": [
-      {
-       "t": "v1-0.6",
-       "n": 18,
-       "dur": 1.2,
-       "seed": 5
-      }
-     ]
-    }
-   },
-   {
-    "name": "years",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.1
-      ],
-      [
-       4,
-       0.6
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       0
-      ],
-      [
-       0.6,
-       2
-      ],
-      [
-       1.8,
-       6
-      ],
-      [
-       3.2,
-       12
-      ]
-     ]
-    },
-    "narration": "Eighteen years. The pool cracked. Then drained.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 30,
-      "f": 1,
-      "do": [
-       {
-        "t": 0.1,
-        "do": "place",
-        "at": [
-         120,
-         1468
-        ]
-       },
-       {
-        "t": 1.2,
-        "do": "place",
-        "at": [
-         360,
-         1340
-        ]
-       },
-       {
-        "t": 2.4,
-        "do": "place",
-        "at": [
-         600,
-         1212
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        160,
-        1380
-       ],
-       1.7
-      ],
-      [
-       2.4,
-       [
-        420,
-        1280
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        620,
-        1120
-       ],
-       1.1,
-       "cubic_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.3",
-      "year": [
-       1982,
-       2000
-      ],
-      "x": 540,
-      "y": 520,
-      "size": 86
-     }
-    ],
-    "sub_gold": [
-     "cracked."
-    ],
-    "trans": {
-     "type": "iris",
-     "dur": 0.7,
-     "at": [
-      540,
-      1000
-     ]
-    },
-    "keep": true,
-    "dur": 4
-   },
-   {
-    "name": "college",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.5
-      ],
-      [
-       2.4,
-       1
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       12
-      ],
-      [
-       1.6,
-       24
-      ]
-     ],
-     "summit": 24,
-     "sun_screen": [
-      700,
-      700
-     ]
-    },
-    "narration": "My boy walked into college. Paid in full.",
-    "actors": [
-     {
-      "id": "son",
-      "kind": "adult",
-      "h": 310,
-      "look": "hero",
-      "x": 1500,
-      "f": 1,
-      "do": [
-       {
-        "t": 0.05,
-        "do": "run",
-        "to": 3000,
-        "speed": 900
-       },
-       {
-        "t": 3.4,
-        "do": "cheer"
-       }
-      ],
-      "face": "proud",
-      "props": {
-       "r": "book"
-      },
-      "z": 1
-     }
-    ],
-    "camera": {
-     "follow": "son",
-     "follow_offset": [
-      190,
-      -60
-     ],
-     "follow_lag": 5,
-     "keys": [
-      [
-       0,
-       [
-        1500,
-        700
-       ],
-       1.12
-      ],
-      [
-       3,
-       [
-        3100,
-        -120
-       ],
-       1.12
-      ],
-      [
-       4.4,
-       [
-        3100,
-        -120
-       ],
-       1.3
-      ]
-     ],
-     "punch": [
-      [
-       0.6,
-       0.1
-      ]
-     ],
-     "shake": [
-      [
-       0.6,
-       0.6,
-       20
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.7,
-      "dur": 3.5,
-      "counter": [
-       0,
-       40800
-      ],
-      "y": 560,
-      "prefix": "$"
-     },
-     {
-      "t": 1,
-      "dur": 3.2,
-      "box": "7% A YEAR. NOT ADVICE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "full."
-    ],
-    "trans": {
-     "type": "flash",
-     "dur": 0.3
-    },
-    "turn": true,
-    "turn_at": 0.6,
-    "dur": 4.4,
-    "keep": true,
-    "fx": {
-     "coins": [
-      {
-       "t": 0.6,
-       "n": 44,
-       "dur": 2.2,
-       "seed": 8
-      }
-     ]
-    },
-    "sfx": [
-     [
-      0.6,
-      "boom",
-      0.5
-     ]
-    ]
-   },
-   {
-    "name": "ray",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Ray's boy paid off loans till forty.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": "v1-0.5",
-        "dur": 2,
-        "do": "puff"
-       }
-      ],
-      "face": "sad"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "worried",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        330,
-        1120
+        1110
        ],
        1.9
       ],
       [
        "d",
        [
-        300,
-        1105
+        415,
+        1090
        ],
-       2.2,
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "grade": "night",
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d",
+      "box": "FOR MY BOY'S COLLEGE.",
+      "gold": [
+       "COLLEGE"
+      ]
+     },
+     {
+      "t": 0.0,
+      "dur": 2.0,
+      "year": [
+       1982,
+       2000
+      ],
+      "x": 540,
+      "y": 560,
+      "size": 86
+     },
+     {
+      "t": 1.5,
+      "dur": "d",
+      "year": [
+       2000,
+       2000
+      ],
+      "x": 540,
+      "y": 560,
+      "size": 86
+     }
+    ],
+    "sub_gold": [
+     "Saturdays"
+    ],
+    "beds": [
+     [
+      "clock",
+      0.35
+     ],
+     [
+      "hum",
+      0.2
+     ]
+    ],
+    "mood": "gruff",
+    "move": "static",
+    "bloom": 0.65,
+    "vignette": 0.6,
+    "lux": {
+     "dir": [
+      0.9,
+      -0.4
+     ],
+     "rim": [
+      0.6,
+      1,
+      0.7
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "shadow_off": 60,
+     "air": 0.05
+    },
+    "sfx": [
+     [
+      "v1-0.08",
+      "whoosh",
+      0.28
+     ],
+     [
+      "v1+0.12",
+      "thud_snow",
+      0.22
+     ],
+     [
+      "v1+0.15",
+      "catch",
+      0.2
+     ],
+     [
+      "v1+0.32",
+      "catch",
+      0.09
+     ],
+     [
+      "v1+0.43",
+      "catch",
+      0.06
+     ]
+    ],
+    "pause": 0.22,
+    "sub_y": 1480
+   },
+   {
+    "name": "paid_in_full",
+    "set": {
+     "name": "station",
+     "time": "golden",
+     "train": "stand"
+    },
+    "narration": "His college. Paid in full.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.45,
+        0.85,
+        0.7
+       ],
+       "line": [
+        0.03,
+        0.1,
+        0.08
+       ]
+      },
+      "x": 1210,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "grin"
+       ]
+      ],
+      "props": {
+       "r": "book"
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -5,
+         "neck": -8,
+         "l_sh": -116,
+         "l_el": 6,
+         "r_sh": 28,
+         "r_el": 60
+        }
+       }
+      ],
+      "auto_feel": false
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 820,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.9",
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": -6,
+         "neck": -12,
+         "l_sh": -112,
+         "r_sh": 112
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1010,
+        1120
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1010,
+        1110
+       ],
+       1.4,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "LOANS TILL 40.",
+      "t": -0.4,
+      "dur": 2.1,
+      "counter": [
+       1200,
+       40800
+      ],
+      "prefix": "$",
+      "y": 500,
+      "size": 112
+     },
+     {
+      "t": 1.2,
+      "dur": "d",
+      "counter": [
+       40800,
+       40800
+      ],
+      "prefix": "$",
+      "y": 500,
+      "size": 112
+     },
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 250
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.3,
+       "n": 36,
+       "dur": 1.4,
+       "seed": 6
+      },
+      {
+       "t": 1.7,
+       "n": 22,
+       "dur": 1.2,
+       "seed": 7
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "name": "money_rain",
+      "t": 0.4,
+      "dur": 2.6,
+      "amt": 0.8
+     }
+    ],
+    "sub_gold": [
+     "full"
+    ],
+    "keep": true,
+    "dur": 2.4,
+    "sfx": [
+     [
+      "v1+0.02",
+      "click",
+      0.5
+     ],
+     [
+      "v1+0.07",
+      "clink",
+      0.5
+     ],
+     [
+      "v1+0.07",
+      "boom",
+      0.4
+     ],
+     [
+      "v1+0.12",
+      "sparkle",
+      0.4
+     ]
+    ],
+    "mood": "hot",
+    "move": {
+     "name": "crash_in",
+     "t": 1.6,
+     "amt": 0.12
+    },
+    "grade": "past",
+    "bloom": 0.7,
+    "exposure": 0.86,
+    "sub_y": 1480
+   },
+   {
+    "name": "the_speech",
+    "set": {
+     "name": "school",
+     "spot": 1.6
+    },
+    "narration": "Graduation speech. He thanked Ray.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 585,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ],
+       [
+        "v1+0.3",
+        "sad"
+       ]
+      ],
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         585,
+         1300
+        ],
+        "pose": {
+         "lean": -6,
+         "neck": -6,
+         "l_sh": 58,
+         "l_el": 70,
+         "r_sh": 50,
+         "r_el": 78
+        }
+       },
+       {
+        "t": "v1+0.05",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         585,
+         1300
+        ],
+        "blend": 0.6,
+        "pose": {
+         "lean": 14,
+         "neck": 10,
+         "l_sh": 26,
+         "l_el": 30,
+         "r_sh": 20,
+         "r_el": 34
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        "v1",
+        0
+       ],
+       [
+        "v1+0.7",
+        14
+       ]
+      ]
+     },
+     {
+      "id": "ray",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.58,
+        0.3
+       ],
+       "line": [
+        0.12,
+        0.06,
+        0.03
+       ]
+      },
+      "x": 775,
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.1",
+        "surprised"
+       ],
+       [
+        "v1+0.3",
+        "grin"
+       ]
+      ],
+      "posture": "sit",
+      "do": [
+       {
+        "t": -4,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         800,
+         1300
+        ],
+        "pose": {
+         "lean": -6,
+         "neck": -4,
+         "l_sh": 24,
+         "l_el": 30,
+         "r_sh": 28,
+         "r_el": 34,
+         "l_hip": 84,
+         "r_hip": 80,
+         "l_knee": 84,
+         "r_knee": 78
+        }
+       },
+       {
+        "t": "v1+0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         800,
+         1300
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": -8,
+         "neck": -6,
+         "l_sh": 24,
+         "l_el": 30,
+         "r_sh": 34,
+         "r_el": 118,
+         "l_hip": 84,
+         "r_hip": 80,
+         "l_knee": 84,
+         "r_knee": 78
+        }
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 440,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.45,
+        0.85,
+        0.7
+       ],
+       "line": [
+        0.03,
+        0.1,
+        0.08
+       ]
+      },
+      "x": 1090,
+      "f": -1,
+      "face": "smile",
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.9",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 68,
+         "l_el": 6,
+         "r_sh": 8,
+         "r_el": 12
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        838,
+        1130
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        838,
+        1120
+       ],
+       1.42,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+1.0",
+      "dur": "d-0.8",
+      "say": "Thank you, Ray.",
+      "at": "son"
+     }
+    ],
+    "sub_gold": [
+     "Ray"
+    ],
+    "keep": true,
+    "dur": 2.5,
+    "mood": "cold",
+    "move": "static",
+    "exposure": 1.1,
+    "vignette": 0.45,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "air": 0.08
+    },
+    "beds": [
+     [
+      "hum",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      0,
+      "catch",
+      0.3
+     ],
+     [
+      0.07,
+      "catch",
+      0.22
+     ],
+     [
+      0.11,
+      "catch",
+      0.28
+     ],
+     [
+      0.19,
+      "catch",
+      0.2
+     ],
+     [
+      0.24,
+      "catch",
+      0.27
+     ],
+     [
+      0.33,
+      "catch",
+      0.18
+     ],
+     [
+      0.37,
+      "catch",
+      0.22
+     ],
+     [
+      0.46,
+      "catch",
+      0.15
+     ],
+     [
+      0.55,
+      "catch",
+      0.16
+     ],
+     [
+      0.63,
+      "catch",
+      0.1
+     ],
+     [
+      0.74,
+      "catch",
+      0.07
+     ]
+    ],
+    "sub_y": 1470
+   },
+   {
+    "name": "ray_held_him",
+    "set": {
+     "name": "beach",
+     "time": "day",
+     "umbrella": false
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Every summer Saturday, Ray taught him to swim.",
+    "actors": [
+     {
+      "id": "ray",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.58,
+        0.3
+       ],
+       "line": [
+        0.12,
+        0.06,
+        0.03
+       ]
+      },
+      "x": -410,
+      "f": -1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.75",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -410,
+         1210
+        ],
+        "pose": {
+         "lean": 10,
+         "neck": 6,
+         "l_sh": 66,
+         "l_el": 16,
+         "r_sh": 56,
+         "r_el": 20,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -395,
+         1210
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": -6,
+         "neck": -2,
+         "l_sh": -118,
+         "l_el": 8,
+         "r_sh": 112,
+         "r_el": 14,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.45,
+        0.85,
+        0.7
+       ],
+       "line": [
+        0.03,
+        0.1,
+        0.08
+       ]
+      },
+      "x": -640,
+      "f": 1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "scared"
+       ],
+       [
+        "v0+0.8",
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.5,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": -0.15,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 0.2,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 0.9,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 1.25,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 1.6,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 1.95,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 2.3,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 2.65,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 3.0,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 3.35,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 3.7,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 4.05,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       }
+      ]
+     },
+     {
+      "id": "fence",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.2,
+        0.42,
+        0.33
+       ],
+       "line": [
+        0.1,
+        0.24,
+        0.19
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.12
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         877
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "edge",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.93,
+        0.91,
+        0.86
+       ],
+       "line": [
+        0.55,
+        0.53,
+        0.5
+       ],
+       "far": 1.0,
+       "face": false
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -8,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         965
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "water",
+      "kind": "adult",
+      "h": 4200,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.6,
+        0.74
+       ],
+       "line": [
+        0.85,
+        0.97,
+        1.0
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.11
+      },
+      "x": -1650,
+      "f": 1,
+      "z": 20,
+      "alpha": 0.74,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1650,
+         1315.4
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        -510,
+        815
+       ],
+       2.08
+      ],
+      [
+       "d",
+       [
+        -505,
+        880
+       ],
+       2.42,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_y": 700,
+    "text": [
+     {
+      "t": "v0+0.4",
+      "dur": "d",
+      "box": "RAY'S POOL. SATURDAYS.",
       "gold": [
-       "40."
+       "SATURDAYS"
       ]
      }
     ],
     "sub_gold": [
-     "forty."
+     "Saturday"
     ],
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
+    "beds": [
+     [
+      "birds",
+      0.55
+     ],
+     [
+      "hum",
+      0.3
+     ]
+    ],
+    "grade": "warm",
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": 0.1,
+      "dur": 1.4,
+      "amt": 0.5
+     }
+    ],
+    "mood": "tender",
+    "move": "static",
+    "bloom": 0.65,
+    "flare": 0.1,
+    "rays": 0.15,
+    "exposure": 1.0,
+    "lux": {
+     "rim_a": 1.0,
+     "air": 0.06
     },
-    "mood": "tender"
+    "fx": {
+     "sparks": [
+      [
+       -760,
+       -680,
+       1165,
+       8,
+       240,
+       0.5,
+       [
+        0.45,
+        0.8,
+        0.95
+       ],
+       3.2,
+       3,
+       "v1+0.06"
+      ]
+     ]
+    },
+    "threads": [
+     {
+      "from": [
+       -300,
+       1165
+      ],
+      "to": [
+       -300,
+       890
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -244,
+       1165
+      ],
+      "to": [
+       -244,
+       890
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -300,
+       950
+      ],
+      "to": [
+       -244,
+       950
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -300,
+       1012
+      ],
+      "to": [
+       -244,
+       1012
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -300,
+       1074
+      ],
+      "to": [
+       -244,
+       1074
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -300,
+       1136
+      ],
+      "to": [
+       -244,
+       1136
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     }
+    ],
+    "sfx": [
+     [
+      0.02,
+      "catch",
+      0.35
+     ],
+     [
+      0.31,
+      "catch",
+      0.16
+     ],
+     [
+      0.78,
+      "catch",
+      0.2
+     ],
+     [
+      1.27,
+      "catch",
+      0.14
+     ],
+     [
+      1.62,
+      "catch",
+      0.18
+     ],
+     [
+      "v1+0.06",
+      "catch",
+      0.35
+     ],
+     [
+      "v1+0.21",
+      "catch",
+      0.2
+     ]
+    ],
+    "pause": 0.5
    },
    {
-    "name": "kicker",
+    "name": "never_missed",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "lamp": 0.25
     },
-    "narration": "Build the boring thing, kid.",
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "I never missed a payment. Ray got the boy.",
     "actors": [
      {
       "id": "gp",
       "kind": "old",
       "h": 540,
-      "look": "grandpa",
+      "look": "grandpa_bare",
       "props": {
        "r": "cigar"
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "point",
-        "at": [
-         700,
-         1250
-        ],
-        "t": 0.3,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
       "face": [
        [
         0,
         "cool"
        ],
        [
-        "v1-0.4",
-        "smirk"
+        "v1-1.0",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "neck_add": [
+       [
+        "v1-0.8",
+        0
+       ],
+       [
+        "v1-0.1",
+        12
        ]
       ]
      },
@@ -939,13 +2569,13 @@
         "focused"
        ],
        [
-        "v1-0.4",
-        "smile"
+        "v1-0.6",
+        "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor",
         "seat": [
@@ -961,47 +2591,1814 @@
       [
        0,
        [
-        330,
-        1120
+        370,
+        1070
        ],
-       1.9
+       2.1
       ],
       [
        "d",
        [
-        300,
-        1105
+        320,
+        1020
        ],
-       2.2,
+       3.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_gold": [
+     "boy"
+    ],
+    "mood": "sad",
+    "vignette": 0.65,
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "move": "static",
+    "exposure": 1.11,
+    "beds": [
+     [
+      "clock",
+      0.22
+     ]
+    ],
+    "pause": 0.75,
+    "sub_y": 1490
+   },
+   {
+    "name": "no_summers",
+    "set": {
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn",
+     "swing": [
+      [
+       0,
+       0.9
+      ],
+      [
+       2.1,
+       0.25
+      ]
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 450,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.9,
+        "worried"
+       ],
+       [
+        1.4,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -2,
+        "do": "sit",
+        "style": "idle",
+        "seat": "bench2"
+       },
+       {
+        "t": 0.9,
+        "do": "sit",
+        "style": "idle",
+        "seat": "bench2",
+        "blend": 0.45,
+        "pose": {
+         "lean": 14,
+         "neck": -2,
+         "l_sh": 76,
+         "l_el": 8
+        }
+       },
+       {
+        "t": 1.6,
+        "do": "sit",
+        "style": "idle",
+        "seat": "bench2",
+        "blend": 0.5,
+        "pose": {
+         "lean": 16,
+         "neck": 20,
+         "l_sh": 24,
+         "l_el": 30
+        }
+       }
+      ],
+      "auto_feel": false
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.45,
+        0.85,
+        0.7
+       ],
+       "line": [
+        0.03,
+        0.1,
+        0.08
+       ]
+      },
+      "x": 745,
+      "f": -1,
+      "auto_feel": false,
+      "face": "smile",
+      "alpha": [
+       [
+        0,
+        0.9
+       ],
+       [
+        0.7,
+        0.8
+       ],
+       [
+        1.5,
+        0
+       ]
+      ],
+      "props": {
+       "r": "ball"
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1120
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        690,
+        1110
+       ],
+       1.25,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "BUILD THE BORING THING.",
+      "t": -0.4,
+      "dur": 2.0,
+      "counter": [
+       18,
+       0
+      ],
+      "suffix": " SUMMERS WITH HIM",
+      "y": 500,
+      "size": 66
+     },
+     {
+      "t": 1.1,
+      "dur": "d",
+      "counter": [
+       0,
+       0
+      ],
+      "suffix": " SUMMERS WITH HIM",
+      "y": 500,
+      "size": 66
+     }
+    ],
+    "keep": true,
+    "dur": 1.9,
+    "auto_vfx": false,
+    "grade": "night",
+    "beds": [
+     [
+      "crickets",
+      0.5
+     ]
+    ],
+    "move": "static",
+    "exposure": 1.0,
+    "vignette": 0.6,
+    "lux": {
+     "dir": [
+      0.8,
+      -0.6
+     ],
+     "rim": [
+      0.7,
+      0.82,
+      1
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "shadow_off": 70,
+     "air": 0.03
+    },
+    "sfx": [
+     [
+      0.05,
+      "click",
+      0.35
+     ],
+     [
+      0.25,
+      "click",
+      0.35
+     ],
+     [
+      0.5,
+      "click",
+      0.34
+     ],
+     [
+      0.82,
+      "click",
+      0.33
+     ],
+     [
+      1.22,
+      "click",
+      0.32
+     ],
+     [
+      1.75,
+      "click",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "boy_holds_me",
+    "set": {
+     "name": "beach",
+     "time": "day",
+     "umbrella": false
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "So I built one. My boy's teaching me.",
+    "actors": [
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.45,
+        0.85,
+        0.7
+       ],
+       "line": [
+        0.03,
+        0.1,
+        0.08
+       ]
+      },
+      "x": -390,
+      "f": -1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.4",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -390,
+         1210
+        ],
+        "pose": {
+         "lean": 12,
+         "neck": 6,
+         "l_sh": 66,
+         "l_el": 16,
+         "r_sh": 56,
+         "r_el": 20,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        "v1-0.6",
+        0
+       ],
+       [
+        "v1-0.2",
+        8
+       ]
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 470,
+      "look": "grandpa_free",
+      "x": -710,
+      "f": 1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "scared"
+       ],
+       [
+        "v1-0.8",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.5,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": -0.15,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 0.2,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 0.55,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 0.9,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 1.25,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 1.6,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 1.95,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 2.3,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 2.65,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 3.0,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 3.35,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 3.7,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 125,
+         "r_sh": 95,
+         "l_hip": -60,
+         "r_hip": -80,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       },
+       {
+        "t": 4.05,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -710,
+         1130
+        ],
+        "blend": 0.25,
+        "pose": {
+         "lean": 80,
+         "neck": -50,
+         "l_sh": 95,
+         "r_sh": 60,
+         "l_hip": -80,
+         "r_hip": -60,
+         "l_knee": 10,
+         "r_knee": 20
+        }
+       }
+      ]
+     },
+     {
+      "id": "fence",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.2,
+        0.42,
+        0.33
+       ],
+       "line": [
+        0.1,
+        0.24,
+        0.19
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.12
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         877
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "edge",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.93,
+        0.91,
+        0.86
+       ],
+       "line": [
+        0.55,
+        0.53,
+        0.5
+       ],
+       "far": 1.0,
+       "face": false
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -8,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         965
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "water",
+      "kind": "adult",
+      "h": 4200,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.6,
+        0.74
+       ],
+       "line": [
+        0.85,
+        0.97,
+        1.0
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.11
+      },
+      "x": -1650,
+      "f": 1,
+      "z": 20,
+      "alpha": 0.74,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1650,
+         1315.4
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        -540,
+        795
+       ],
+       1.99
+      ],
+      [
+       "d",
+       [
+        -540,
+        845
+       ],
+       2.22,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_y": 700,
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d",
+      "box": "MY POOL. LESSON 1.",
       "gold": [
-       "BORING"
+       "1"
       ]
      }
     ],
     "sub_gold": [
-     "boring"
+     "boy's"
     ],
-    "mood": "cold",
+    "grade": "warm",
+    "keep": true,
+    "dur": 2.5,
+    "mood": "wry",
+    "beds": [
+     [
+      "birds",
+      0.6
+     ],
+     [
+      "hum",
+      0.3
+     ]
+    ],
+    "move": "static",
+    "bloom": 0.65,
+    "flare": 0.1,
+    "rays": 0.15,
+    "exposure": 1.0,
+    "lux": {
+     "rim_a": 1.0,
+     "air": 0.07
+    },
     "fx": {
-     "coins": [
-      {
-       "t": "v1-0.2",
-       "n": 16,
-       "dur": 1.1,
-       "seed": 2
-      }
+     "sparks": [
+      [
+       -800,
+       -690,
+       1165,
+       12,
+       320,
+       0.5,
+       [
+        0.45,
+        0.8,
+        0.95
+       ],
+       3.4,
+       3,
+       "v1+0.1"
+      ]
      ]
     },
-    "tail": 1
+    "threads": [
+     {
+      "from": [
+       -290,
+       1165
+      ],
+      "to": [
+       -290,
+       890
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -234,
+       1165
+      ],
+      "to": [
+       -234,
+       890
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -290,
+       950
+      ],
+      "to": [
+       -234,
+       950
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -290,
+       1012
+      ],
+      "to": [
+       -234,
+       1012
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -290,
+       1074
+      ],
+      "to": [
+       -234,
+       1074
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -290,
+       1136
+      ],
+      "to": [
+       -234,
+       1136
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     }
+    ],
+    "sfx": [
+     [
+      0.02,
+      "catch",
+      0.35
+     ],
+     [
+      0.44,
+      "catch",
+      0.18
+     ],
+     [
+      1.03,
+      "catch",
+      0.2
+     ],
+     [
+      1.5,
+      "catch",
+      0.15
+     ],
+     [
+      "v1-0.10",
+      "whoosh",
+      0.35
+     ],
+     [
+      "v1+0.10",
+      "thud_snow",
+      0.28
+     ],
+     [
+      "v1+0.13",
+      "catch",
+      0.25
+     ],
+     [
+      "v1+0.30",
+      "catch",
+      0.11
+     ],
+     [
+      "v1+0.41",
+      "catch",
+      0.07
+     ]
+    ],
+    "pause": 0.18
+   },
+   {
+    "name": "phone_stays",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.4
+    },
+    "narration": "Phone stays here.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {},
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.15,
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         540,
+         1190
+        ],
+        "dur": 1.5
+       },
+       {
+        "t": 0.62,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.55,
+        "props": {
+         "r": "phone"
+        }
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 600,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        0.55,
+        "surprised"
+       ],
+       [
+        0.95,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 2,
+         "neck": -14,
+         "r_sh": 92,
+         "r_el": 6,
+         "l_sh": 8,
+         "l_el": 12
+        }
+       },
+       {
+        "t": 0.6,
+        "do": "pose",
+        "blend": 0.25,
+        "props": {},
+        "pose": {
+         "lean": -4,
+         "neck": -14,
+         "r_sh": 40,
+         "r_el": 40,
+         "l_sh": 30,
+         "l_el": 40
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "run",
+        "to": 1150,
+        "speed": 420
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        480,
+        1112
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        520,
+        1130
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_gold": [
+     "Phone"
+    ],
+    "mood": "gruff",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "move": "static",
+    "exposure": 1.11,
+    "sfx": [
+     [
+      "v1+0.03",
+      "phone_buzz",
+      0.35
+     ]
+    ],
+    "pause": 0.12,
+    "sub_y": 1480
+   },
+   {
+    "name": "cannonball",
+    "set": {
+     "name": "beach",
+     "time": "day",
+     "umbrella": false
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "Water's warm.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_free",
+      "x": -410,
+      "f": -1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        "d-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -410,
+         1205
+        ],
+        "pose": {
+         "lean": -4,
+         "neck": -6,
+         "l_sh": 112,
+         "l_el": 8,
+         "r_sh": 96,
+         "r_el": 20,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       },
+       {
+        "t": "d-0.55",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -395,
+         1205
+        ],
+        "blend": 0.2,
+        "pose": {
+         "lean": -14,
+         "neck": -10,
+         "l_sh": -112,
+         "l_el": 14,
+         "r_sh": 100,
+         "r_el": 40,
+         "l_hip": 0,
+         "r_hip": 4,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": -710,
+      "f": 1,
+      "posture": "sit",
+      "auto_feel": false,
+      "face": "laugh",
+      "do": [
+       {
+        "t": -0.45,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -800,
+         620
+        ],
+        "pose": {
+         "lean": 6,
+         "neck": -14,
+         "l_sh": -120,
+         "r_sh": 120,
+         "l_hip": 50,
+         "r_hip": 10,
+         "l_knee": 70,
+         "r_knee": 60
+        }
+       },
+       {
+        "t": 0.2,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -735,
+         860
+        ],
+        "blend": 0.4,
+        "pose": {
+         "lean": 18,
+         "neck": -10,
+         "l_sh": 84,
+         "l_el": 40,
+         "r_sh": 74,
+         "r_el": 50,
+         "l_hip": 112,
+         "r_hip": 106,
+         "l_knee": 128,
+         "r_knee": 124
+        }
+       },
+       {
+        "t": "d-1.07",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -650,
+         1215
+        ],
+        "blend": 0.55,
+        "pose": {
+         "lean": 18,
+         "neck": -10,
+         "l_sh": 84,
+         "l_el": 40,
+         "r_sh": 74,
+         "r_el": 50,
+         "l_hip": 112,
+         "r_hip": 106,
+         "l_knee": 128,
+         "r_knee": 124
+        }
+       },
+       {
+        "t": "d-0.3",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1165
+        ],
+        "blend": 0.45,
+        "pose": {
+         "lean": -4,
+         "neck": -14,
+         "l_sh": -116,
+         "r_sh": 116,
+         "l_hip": 10,
+         "r_hip": 0,
+         "l_knee": 0,
+         "r_knee": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "fence",
+      "kind": "adult",
+      "h": 2700,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.2,
+        0.42,
+        0.33
+       ],
+       "line": [
+        0.1,
+        0.24,
+        0.19
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.12
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         835
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "edge",
+      "kind": "adult",
+      "h": 2300,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.93,
+        0.91,
+        0.86
+       ],
+       "line": [
+        0.55,
+        0.53,
+        0.5
+       ],
+       "far": 1.0,
+       "face": false
+      },
+      "x": -1050,
+      "f": 1,
+      "z": -8,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1050,
+         965
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "water",
+      "kind": "adult",
+      "h": 4200,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.6,
+        0.74
+       ],
+       "line": [
+        0.85,
+        0.97,
+        1.0
+       ],
+       "far": 1.0,
+       "face": false,
+       "scale_line": 0.11
+      },
+      "x": -1650,
+      "f": 1,
+      "z": 20,
+      "alpha": 0.74,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -1650,
+         1315.4
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        -560,
+        745
+       ],
+       1.78
+      ],
+      [
+       "d",
+       [
+        -515,
+        785
+       ],
+       1.92,
+       "sine_inout"
+      ]
+     ],
+     "shake": [
+      [
+       1.2,
+       0.5,
+       14
+      ]
+     ]
+    },
+    "sub_y": 510,
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "GRANDPA'S POOL. DAY 2.",
+      "gold": [
+       "2"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "warm"
+    ],
+    "tail": 0.8,
+    "sfx": [
+     [
+      "d-0.70",
+      "whoosh",
+      0.8
+     ],
+     [
+      "d-0.50",
+      "thud_snow",
+      0.63
+     ],
+     [
+      "d-0.47",
+      "catch",
+      0.57
+     ],
+     [
+      "d-0.30",
+      "catch",
+      0.25
+     ],
+     [
+      "d-0.19",
+      "catch",
+      0.16
+     ],
+     [
+      "d-0.45",
+      "thud",
+      0.5
+     ],
+     [
+      "d-0.10",
+      "catch",
+      0.25
+     ]
+    ],
+    "mood": "tender",
+    "move": "static",
+    "bloom": 0.6,
+    "flare": 0.1,
+    "rays": 0.1,
+    "threads": [
+     {
+      "from": [
+       -225,
+       1165
+      ],
+      "to": [
+       -225,
+       880
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -169,
+       1165
+      ],
+      "to": [
+       -169,
+       880
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 4,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -225,
+       940
+      ],
+      "to": [
+       -169,
+       940
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -225,
+       1002
+      ],
+      "to": [
+       -169,
+       1002
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -225,
+       1064
+      ],
+      "to": [
+       -169,
+       1064
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     },
+     {
+      "from": [
+       -225,
+       1126
+      ],
+      "to": [
+       -169,
+       1126
+      ],
+      "t": [
+       0,
+       99
+      ],
+      "sag": 0,
+      "tension": 1,
+      "grow": 0,
+      "pulses": false,
+      "w": 3,
+      "a": 0.5
+     }
+    ],
+    "fx": {
+     "sparks": [
+      [
+       -790,
+       -520,
+       1175,
+       60,
+       560,
+       0.62,
+       [
+        0.45,
+        0.75,
+        0.92
+       ],
+       3,
+       3,
+       "d-0.52"
+      ],
+      [
+       -720,
+       -590,
+       1175,
+       60,
+       900,
+       0.55,
+       [
+        0.5,
+        0.8,
+        0.95
+       ],
+       4,
+       5,
+       "d-0.52"
+      ]
+     ]
+    },
+    "beds": [
+     [
+      "birds",
+      0.6
+     ],
+     [
+      "hum",
+      0.3
+     ]
+    ]
    }
   ]
  }
