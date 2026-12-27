@@ -16,7 +16,7 @@
  "targy": "book",
  "mondanivalo": "You can sleep ten feet from your child every night and still be the empty seat beside her.",
  "csavar": "She was reading to the seat she kept for her father, he was in the same room, and that father was Grandpa himself.",
- "csavar_shot": 8,
+ "csavar_shot": 6,
  "fejlesztes": "data: TWO LIVES SAME START is our top shape -> kept two dads, but the 'later' excuse is gone: other_side engine, double reveal (she reads to Daddy's empty seat; Eddie is Grandpa), wordless last-page beat; new places home + park",
  "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
  "script": {
@@ -24,7 +24,7 @@
   "title": "Two dads. One book. Who was she reading to?",
   "seed": 101,
   "palette": "cold",
-  "turn": 8,
+  "turn": 6,
   "notes": "A girl reads to an empty sofa seat every night while her father works in the same room; Grandpa admits the father was him.",
   "shots": [
    {
@@ -157,7 +157,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "Two dads, Ruby. Same book. So who was listening?",
+    "narration": "Two dads. Same book. Who was listening?",
     "sub_gold": [
      "listening?"
     ],
@@ -263,10 +263,9 @@
      "type": "bubble",
      "dur": 0.9
     },
-    "narration": "Eighty-eight. She learned to read. Eddie brought the office home.",
+    "narration": "Eighty-eight. Eddie brought the office home.",
     "mood": "tender",
     "sub_gold": [
-     "read.",
      "office"
     ],
     "actors": [
@@ -377,7 +376,7 @@
      "dur": 0.3,
      "dir": 1
     },
-    "narration": "Frank, next door, was broke. He never missed a page.",
+    "narration": "Frank, next door, never missed a page.",
     "sub_gold": [
      "never",
      "page."
@@ -484,7 +483,7 @@
      "type": "fade",
      "dur": 0.35
     },
-    "narration": "Every night, Eddie's girl read out loud. To an empty seat.",
+    "narration": "Every night, Eddie's girl read. To an empty seat.",
     "mood": "sad",
     "sub_gold": [
      "empty",
@@ -556,164 +555,6 @@
     ]
    },
    {
-    "name": "silence",
-    "set": {
-     "name": "home",
-     "time": "night",
-     "tv": false,
-     "lamp": true,
-     "season": "winter"
-    },
-    "dur": 2.6,
-    "keep": true,
-    "actors": [
-     {
-      "id": "girl",
-      "kind": "kid",
-      "h": 320,
-      "look": "kid",
-      "props": {
-       "r": "book"
-      },
-      "x": 600,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "idle",
-        "seat": "sofa2"
-       }
-      ],
-      "feel": "sad"
-     }
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.5
-    },
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        520,
-        1150
-       ],
-       1.7
-      ],
-      [
-       "d",
-       [
-        480,
-        1165
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ]
-    },
-    "vfx": [
-     {
-      "name": "frost",
-      "t": 0.4
-     }
-    ],
-    "text": [
-     {
-      "t": 0.3,
-      "dur": 2.1,
-      "box": "LAST PAGE.",
-      "gold": [
-       "LAST"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "goodnight",
-    "set": {
-     "name": "home",
-     "time": "night",
-     "tv": false,
-     "lamp": true,
-     "season": "winter"
-    },
-    "narration": "Then she patted the cushion, and whispered.",
-    "mood": "tender",
-    "sub_gold": [
-     "whispered."
-    ],
-    "dur": 4.2,
-    "keep": true,
-    "actors": [
-     {
-      "id": "girl",
-      "kind": "kid",
-      "h": 320,
-      "look": "kid",
-      "props": {
-       "r": "book"
-      },
-      "x": 600,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "smile"
-       ],
-       [
-        "v1-0.4",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "idle",
-        "seat": "sofa2"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        500,
-        1150
-       ],
-       1.6
-      ],
-      [
-       "d",
-       [
-        480,
-        1150
-       ],
-       1.8,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v1+0.1",
-      "dur": 1.6,
-      "say": "Goodnight, Daddy.",
-      "at": "girl"
-     }
-    ]
-   },
-   {
     "name": "ten feet",
     "set": {
      "name": "home",
@@ -727,10 +568,10 @@
      "dur": 0.3,
      "dir": 1
     },
-    "narration": "Eddie was home, kid. Ten feet away. Working.",
+    "narration": "Eddie was ten feet away. Working.",
     "mood": "cold",
     "sub_gold": [
-     "Ten",
+     "ten",
      "feet"
     ],
     "actors": [
@@ -920,11 +761,11 @@
      "fire": true
     },
     "tail": 1.0,
-    "narration": "Being home isn't enough. Sit down next to her.",
+    "narration": "Being home isn't enough. Sit down.",
     "mood": "cold",
     "sub_gold": [
      "Sit",
-     "down"
+     "down."
     ],
     "actors": [
      {
@@ -1272,7 +1113,7 @@
  },
  "key": "2026-12-23-6",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-24T00:47:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v1.mp4",
  "video_sha": "102da4d5c084316e68f2a037b9b3a7e2344bf6c5",
@@ -1284,5 +1125,10 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.8-nél szóljon (itt jön a fordulat)."
  },
  "updated": "2026-12-24T00:49:07",
- "when": "2026-12-30T12:38:00"
+ "when": "2026-12-30T12:38:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-30T12:38:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }

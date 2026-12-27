@@ -13,7 +13,7 @@
  "targy": "notebook",
  "mondanivalo": "My father was never lost. He was buying twenty more minutes of me with gas money he didn't have.",
  "csavar": "The father took the long way on purpose and wrote down in a notebook every night his son had talked to him.",
- "csavar_shot": 6,
+ "csavar_shot": 4,
  "fejlesztes": "0q refresh: the old voicemail story replaced by the found_letter engine; two-beat title (best shape, 978 median), parent topic (best); night car is a new main place, RIDES LEFT countdown, empty back seat beat",
  "format": "film",
  "otlet": "sajat",
@@ -23,7 +23,7 @@
   "title": "Dad got lost every night. The same ten-minute road.",
   "seed": 312,
   "palette": "cold",
-  "turn": 6,
+  "turn": 4,
   "notes": "A ten-minute ride took thirty every night. The son was embarrassed. After the funeral he finds Dad's notebook: long way tonight, he talked. Dad drove the long way to have him for twenty minutes more.",
   "shots": [
    {
@@ -150,7 +150,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "One road. Ten minutes. How do you get lost?",
+    "narration": "One road. How do you get lost?",
     "mood": "cold",
     "sub_gold": [
      "lost?"
@@ -331,7 +331,7 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "Nineteen fifty-nine. He turned left. Always left. Thirty minutes.",
+    "narration": "Nineteen fifty-nine. Always left. Thirty minutes.",
     "mood": "tender",
     "sub_gold": [
      "left."
@@ -422,165 +422,11 @@
       "y": 520
      }
     ],
-    "narration": "Fifteen years old. I hated it. I said nothing.",
+    "narration": "I was fifteen. I said nothing.",
     "mood": "gruff",
     "sub_gold": [
      "nothing."
     ]
-   },
-   {
-    "name": "platform",
-    "set": {
-     "name": "station",
-     "time": "dusk",
-     "season": "winter",
-     "train": "leave",
-     "train_t": [
-      0.8,
-      3.2
-     ]
-    },
-    "actors": [
-     {
-      "id": "dad",
-      "kind": "adult",
-      "h": 480,
-      "look": "hero",
-      "x": 620,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.6",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "feel": "sad"
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        700,
-        1120
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        640,
-        1140
-       ],
-       1.65,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "ONE WAY.",
-      "gold": [
-       "ONE"
-      ]
-     }
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3
-    },
-    "narration": "At eighteen I took a train. I never looked back.",
-    "mood": "sad",
-    "sub_gold": [
-     "never"
-    ]
-   },
-   {
-    "name": "empty seat",
-    "set": {
-     "name": "car",
-     "speed": 0.4,
-     "rain": 1.0
-    },
-    "actors": [
-     {
-      "id": "dad",
-      "kind": "adult",
-      "h": 480,
-      "look": "hero",
-      "x": 760,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "tired"
-       ],
-       [
-        1.2,
-        "cry"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "drive",
-        "seat": "driver"
-       }
-      ],
-      "feel": "sad"
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        700,
-        1120
-       ],
-       1.7
-      ],
-      [
-       "d",
-       [
-        520,
-        1140
-       ],
-       1.35,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.4,
-      "dur": 2.1,
-      "box": "STILL THE LONG WAY.",
-      "gold": [
-       "STILL"
-      ]
-     }
-    ],
-    "dur": 2.8,
-    "trans": {
-     "type": "fade",
-     "dur": 0.5
-    },
-    "keep": true
    },
    {
     "name": "glove box",
@@ -671,7 +517,7 @@
      "type": "flash",
      "dur": 0.3
     },
-    "narration": "He's gone. His glove box: Long way tonight. He talked!",
+    "narration": "Then he died. In his glove box: Long way tonight. He talked!",
     "mood": "tender",
     "sub_gold": [
      "talked!"
@@ -793,7 +639,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "Your old man's driving? Take the long way.",
+    "narration": "Take the long way, kid.",
     "mood": "cold",
     "sub_gold": [
      "long",
@@ -1017,7 +863,7 @@
  "drop_at": 27.5,
  "key": "2026-12-22-2",
  "version": 3,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T00:21:30",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v3.mp4",
  "video_sha": "16f4592b2decb9082401aa119884a8f42a14497b",
@@ -1105,5 +951,10 @@
    "hossz": 43.03
   }
  },
- "when": "2026-12-27T19:34:00"
+ "when": "2026-12-27T19:34:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-27T19:34:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }

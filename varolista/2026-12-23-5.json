@@ -16,7 +16,7 @@
  "script": {
   "seed": 91,
   "palette": "amber",
-  "turn": 5,
+  "turn": 4,
   "notes": "1955 his mother cleans offices at night, he does homework under the desk (her thread holds him); he climbs; weekly calls shrink 52 -> 6 a year; 1980 he buys her a house; 3 years there, he visits 4 times (36 months, 4 visits). Not advice.",
   "shots": [
    {
@@ -248,7 +248,7 @@
      "rain": 0.6,
      "screen": "green"
     },
-    "narration": "Nineteen fifty-five. She cleaned. I did homework under her desk.",
+    "narration": "Nineteen fifty-five. I did homework under her desk.",
     "actors": [
      {
       "id": "mom",
@@ -358,7 +358,7 @@
       ]
      ]
     },
-    "narration": "She held the rope. I climbed. Night school. Sales.",
+    "narration": "She held the rope. I climbed.",
     "actors": [
      {
       "id": "young",
@@ -458,157 +458,6 @@
     }
    },
    {
-    "name": "storm",
-    "set": {
-     "name": "stairs",
-     "storm": 1.0,
-     "sky": 0.25,
-     "grow": 14,
-     "strikes": [
-      0.8
-     ],
-     "break": [
-      0.85,
-      11,
-      3
-     ]
-    },
-    "narration": "I got busy. The calls got shorter.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 1440,
-      "f": 1,
-      "z": 1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        0.9,
-        "scared"
-       ],
-       [
-        2.4,
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 1540,
-        "speed": 200
-       },
-       {
-        "t": 0.85,
-        "do": "drop",
-        "to": 1380,
-        "dx": -0.5,
-        "lie": 0.6
-       },
-       {
-        "t": 2.2,
-        "do": "getup",
-        "dur": 1.2
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1440,
-        700
-       ],
-       1.3
-      ],
-      [
-       0.85,
-       [
-        1460,
-        680
-       ],
-       1.38
-      ],
-      [
-       2.2,
-       [
-        1400,
-        720
-       ],
-       1.25,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        1400,
-        720
-       ],
-       1.3
-      ]
-     ],
-     "shake": [
-      [
-       0.82,
-       0.9,
-       36
-      ]
-     ],
-     "punch": [
-      [
-       0.82,
-       0.14
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 1.2,
-      "dur": "d-0.2",
-      "box": "52 CALLS. THEN 6.",
-      "gold": [
-       "6."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "shorter."
-    ],
-    "threads": [
-     {
-      "from": "young:r_hand",
-      "to": [
-       200,
-       1532
-      ],
-      "t": [
-       0,
-       99
-      ],
-      "sag": 15,
-      "tension": 1.0
-     }
-    ],
-    "dur": 3.6,
-    "keep": true,
-    "mood": "sad",
-    "sfx": [
-     [
-      0.8,
-      "thunder",
-      0.5
-     ]
-    ]
-   },
-   {
     "name": "summit",
     "set": {
      "name": "stairs",
@@ -648,7 +497,7 @@
       700
      ]
     },
-    "narration": "Nineteen eighty. I bought her a house with a garden.",
+    "narration": "Nineteen eighty. I bought her a house.",
     "actors": [
      {
       "id": "young",
@@ -772,7 +621,7 @@
      "bulb_out": "v1-0.3",
      "clock": true
     },
-    "narration": "Three years in that house. I visited four times. Then, gone.",
+    "narration": "Three years. I visited four times. Then, gone.",
     "actors": [
      {
       "id": "mom",
@@ -868,7 +717,7 @@
      "era": "now",
      "neon": "gold"
     },
-    "narration": "She didn't want the house. She wanted me.",
+    "narration": "She wanted me. Not a house.",
     "actors": [
      {
       "id": "gp",
@@ -974,7 +823,7 @@
      "era": "now",
      "neon": "gold"
     },
-    "narration": "Skip the gift. Visit your mother.",
+    "narration": "Visit your mother.",
     "actors": [
      {
       "id": "gp",
@@ -1079,7 +928,7 @@
     "sub_gold": [
      "Visit"
     ],
-    "tail": 1,
+    "tail": 0.6,
     "mood": "cold",
     "threads": [
      {
@@ -1290,7 +1139,7 @@
  },
  "key": "2026-12-23-5",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-24T00:27:32",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v1.mp4",
  "video_sha": "8753e2267db36c92b6e21da7d6dd710ac9a7d2fc",
@@ -1302,5 +1151,10 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.2-nél szóljon (itt jön a fordulat)."
  },
  "updated": "2026-12-24T00:29:15",
- "when": "2026-12-29T19:41:00"
+ "when": "2026-12-29T19:41:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-29T19:41:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }

@@ -227,7 +227,7 @@
      "empty_chair": true,
      "rain": 0.5
     },
-    "narration": "Nineteen seventy-seven. She set my plate. Six o'clock.",
+    "narration": "Seventy-seven. My plate. Six o'clock.",
     "actors": [
      {
       "id": "gm",
@@ -468,7 +468,7 @@
       ]
      ]
     },
-    "narration": "Two thousand cold dinners. I ate every one alone.",
+    "narration": "Two thousand cold dinners. I ate alone.",
     "actors": [
      {
       "id": "young",
@@ -1070,7 +1070,7 @@
  },
  "key": "2026-12-24-2",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-25T00:12:22",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-2-v1.mp4",
  "video_sha": "62930d5f842d9fd4f945a8c2faf93adcd6d7190a",
@@ -1082,5 +1082,10 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.0-nél szóljon (itt jön a fordulat)."
  },
  "updated": "2026-12-25T00:13:47",
- "when": "2026-12-30T19:29:00"
+ "when": "2026-12-30T19:29:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-30T19:29:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }
