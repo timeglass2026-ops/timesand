@@ -14,7 +14,7 @@
  "targy": "wedding",
  "mondanivalo": "I paid for every stage she stood on, and a man with a mop gave her the only thing she was looking for.",
  "csavar": "The man she chose was the school janitor, who had sat down in her father's empty seat at all twelve shows.",
- "csavar_shot": 5,
+ "csavar_shot": 6,
  "fejlesztes": "0q refresh: the old 'next year, Mom' Christmas story replaced by the wrong_winner engine; opens on the strangest true sentence; SHOWS LEFT countdown, school stage as main place, sunset wedding beat",
  "format": "film",
  "otlet": "sajat",
@@ -24,7 +24,7 @@
   "title": "Another man walked my daughter down the aisle",
   "seed": 313,
   "palette": "rose",
-  "turn": 5,
+  "turn": 6,
   "notes": "Grandpa paid for everything and missed 12 school shows. The janitor saw the girl looking at the empty RESERVED seat and sat down in it, every time. At the wedding she asked the janitor.",
   "shots": [
    {
@@ -151,7 +151,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "I paid for it. So why not me?",
+    "narration": "I paid for that wedding. So why not me?",
     "mood": "cold",
     "sub_gold": [
      "me?"
@@ -313,10 +313,92 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "Eighty-six. Her first play. She searched the seats.",
+    "narration": "Nineteen eighty-six. Her first play. She searched the seats.",
     "mood": "tender",
     "sub_gold": [
      "searched"
+    ]
+   },
+   {
+    "name": "deals",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      0
+     ],
+     "rain": 0.9
+    },
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1160,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1160,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1180,
+        1130
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       12,
+       0
+      ],
+      "suffix": " SHOWS LEFT",
+      "y": 520
+     }
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3
+    },
+    "narration": "I was closing deals. I sent bigger flowers.",
+    "mood": "gruff",
+    "sub_gold": [
+     "bigger"
     ]
    },
    {
@@ -397,7 +479,7 @@
      "type": "fade",
      "dur": 0.4
     },
-    "narration": "Twelve shows. My seat stayed empty.",
+    "narration": "Twelve shows. One empty seat with my name on it.",
     "mood": "sad",
     "sub_gold": [
      "empty"
@@ -632,7 +714,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "I paid. He showed up.",
+    "narration": "I paid for everything. He showed up.",
     "mood": "tender",
     "sub_gold": [
      "showed",
@@ -965,7 +1047,7 @@
  "drop_at": 24.6,
  "key": "2026-12-22-3",
  "version": 3,
- "status": "rerender",
+ "status": "approved",
  "created": "2026-12-23T00:38:58",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v3.mp4",
  "video_sha": "bff0ead9bf97f04cacc0ee6d54ae15f8def8278f",
@@ -1044,10 +1126,5 @@
    "hossz": 39.1
   }
  },
- "when": "2026-12-28T12:41:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-28T12:41:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "when": "2026-12-28T12:41:00"
 }
