@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-27T16:28:07",
+ "checked": "2026-12-27T18:11:43",
  "platforms": [
   "youtube",
   "facebook",
@@ -4038,23 +4038,23 @@
     "grandpaknows",
     "memories"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v3.mp4",
-   "video_sha": "16f4592b2decb9082401aa119884a8f42a14497b",
-   "save_sha": "53fd8fe027e0db067ac0a1ec74f48c8f32509170",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v4.mp4",
+   "video_sha": "b5144e15e7e166b5ac7cb4b831ec03c384c12214",
+   "save_sha": "43c2c5426febebeb98ef7937019a06db21bd35fb",
    "when": "2026-12-27T19:34:00",
-   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-23T00:21:30",
-   "updated": "2026-12-23T20:33:12",
-   "duration": 43.0,
+   "updated": "2026-12-27T18:11:42",
+   "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
     "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
     "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.5-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.6-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 27.5
+   "drop_at": 17.61
   },
   {
    "key": "2026-12-22-3",

@@ -748,7 +748,7 @@
   ],
   "opener": false
  },
- "duration": 43.0,
+ "duration": 33.4,
  "timeline": [
   {
    "type": "film",
@@ -766,126 +766,100 @@
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 4.32,
-   "words": 9,
+   "dur": 3.22,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
    "start": 4.85,
-   "end": 9.17
+   "end": 8.07
   },
   {
    "type": "film",
    "name": "ride",
    "set": "car",
-   "dur": 7.04,
-   "words": 9,
+   "dur": 6.29,
+   "words": 6,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 9.17,
-   "end": 16.21
+   "start": 8.07,
+   "end": 14.36
   },
   {
    "type": "film",
    "name": "window",
    "set": "car",
-   "dur": 3.72,
-   "words": 9,
+   "dur": 3.05,
+   "words": 6,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 16.21,
-   "end": 19.93
-  },
-  {
-   "type": "film",
-   "name": "platform",
-   "set": "station",
-   "dur": 4.57,
-   "words": 10,
-   "hook": false,
-   "turn": false,
-   "i": 4,
-   "start": 19.93,
-   "end": 24.5
-  },
-  {
-   "type": "film",
-   "name": "empty seat",
-   "set": "car",
-   "dur": 2.8,
-   "words": 0,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 24.5,
-   "end": 27.3
+   "start": 14.36,
+   "end": 17.41
   },
   {
    "type": "film",
    "name": "glove box",
    "set": "car",
-   "dur": 5.15,
-   "words": 10,
+   "dur": 6.73,
+   "words": 12,
    "hook": false,
    "turn": true,
-   "i": 6,
-   "start": 27.3,
-   "end": 32.45
+   "i": 4,
+   "start": 17.41,
+   "end": 24.14
   },
   {
    "type": "film",
    "name": "minutes",
    "set": "den",
-   "dur": 6.25,
+   "dur": 6.45,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 32.45,
-   "end": 38.7
+   "i": 5,
+   "start": 24.14,
+   "end": 30.59
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.34,
-   "words": 8,
+   "dur": 2.82,
+   "words": 5,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 38.7,
-   "end": 43.04
+   "i": 6,
+   "start": 30.59,
+   "end": 33.41
   }
  ],
- "turn_time": 27.5,
- "drop_at": 27.5,
+ "turn_time": 17.61,
+ "drop_at": 17.61,
  "key": "2026-12-22-2",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-23T00:21:30",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v3.mp4",
- "video_sha": "16f4592b2decb9082401aa119884a8f42a14497b",
- "save_sha": "53fd8fe027e0db067ac0a1ec74f48c8f32509170",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v4.mp4",
+ "video_sha": "b5144e15e7e166b5ac7cb4b831ec03c384c12214",
+ "save_sha": "43c2c5426febebeb98ef7937019a06db21bd35fb",
  "platform_text": {
   "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
   "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
   "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.5-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T20:33:12",
- "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "updated": "2026-12-27T18:11:42",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
  "muszter": {
   "ok": false,
   "jelentes": {
    "operator": [
-    "window: too dark on a phone (brightest areas 58/255)",
-    "empty seat: too dark on a phone (brightest areas 54/255)"
+    "window: too dark on a phone (brightest areas 59/255)"
    ],
    "vago": [
-    "ride: 7.0 s long, cut into it",
-    "43 s long (target 25-35 s)"
+    "glove box: 6.7 s long, cut into it"
    ]
   },
   "meres": {
@@ -897,64 +871,49 @@
     },
     {
      "shot": "question",
-     "atlag": 46.6,
-     "kontraszt": 192.5
+     "atlag": 46.7,
+     "kontraszt": 194.0
     },
     {
      "shot": "ride",
-     "atlag": 62.3,
-     "kontraszt": 80.0
+     "atlag": 66.3,
+     "kontraszt": 82.5
     },
     {
      "shot": "window",
-     "atlag": 29.2,
-     "kontraszt": 49.5
-    },
-    {
-     "shot": "platform",
-     "atlag": 112.8,
-     "kontraszt": 189.5
-    },
-    {
-     "shot": "empty seat",
-     "atlag": 31.3,
-     "kontraszt": 48.5
+     "atlag": 29.4,
+     "kontraszt": 51.0
     },
     {
      "shot": "glove box",
-     "atlag": 105.6,
-     "kontraszt": 162.0
+     "atlag": 106.8,
+     "kontraszt": 165.0
     },
     {
      "shot": "minutes",
-     "atlag": 54.5,
-     "kontraszt": 224.0
+     "atlag": 55.1,
+     "kontraszt": 221.0
     },
     {
      "shot": "kicker",
-     "atlag": 42.9,
-     "kontraszt": 174.0
+     "atlag": 42.7,
+     "kontraszt": 173.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.447,
-    "moving_frames": 0.991,
+    "mean_diff": 3.347,
+    "moving_frames": 0.989,
     "longest_still_s": 0.03,
-    "hard_cuts": 50
+    "hard_cuts": 46
    },
    "hang": {
-    "lufs": -14.6,
-    "lra": 4.3,
-    "peak": -1.4,
+    "lufs": -14.4,
+    "lra": 3.5,
+    "peak": -1.5,
     "silences": []
    },
-   "hossz": 43.03
+   "hossz": 33.43
   }
  },
- "when": "2026-12-27T19:34:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-27T19:34:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "when": "2026-12-27T19:34:00"
 }
