@@ -409,8 +409,9 @@ def held_slot(it):
 
 
 def booked_whens():
-    out = [i["when"] for i in items() if i.get("status") in ("approved", "posted") and i.get("when")]
-    return out + [w for w in (held_slot(i) for i in items()) if w]
+    its = items()
+    out = [i["when"] for i in its if i.get("status") in ("approved", "posted") and i.get("when")]
+    return out + [w for w in (held_slot(i) for i in its) if w]
 
 
 def next_slot():
@@ -856,9 +857,14 @@ def feldolgoz():
     """Applies the dashboard's clicks and publishes what is due. Light: needs only `requests`."""
     sync_latest()
     fix_double_bookings()
+    full = False   # calendar full for this run: the ones that already wait need no new search (and no re-save) each
     for it in items():
         if it.get("status") == "ok_req":
-            print("beütemezve:", it["key"], approve(it) or "nincs szabad időpont")
+            if full and it.get("note") == FULL_NOTE and not it.get("long"):
+                continue
+            when = approve(it)
+            full = full or (when is None and not it.get("long"))
+            print("beütemezve:", it["key"], when or "nincs szabad időpont")
     try:
         publish_due()
     except Exception as e:
