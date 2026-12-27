@@ -38,6 +38,13 @@ SCENES = {
                    haze=.16, clouds=.34, dust=0, rain=520, ao=.45, shadow=.2, skin=.4, floor=dict(line=.875, power=.50, rough=9, ripple=5, top=.70)),
     "door":   dict(lights=[[.50, .33, .22, (1, .76, .36), .95, "back"]], sky=[(.04, .04, .07), (.45, .28, .10), (.2, .1, .05)],
                    haze=.14, dust=110, ao=.5, shadow=.35, skin=.4, floor=dict(line=.93, power=.22, rough=8, top=.80)),
+    "stage":  dict(lights=[[.52, -.06, .055, (1, .90, .62), .95, "win", -.02, 1.0]], sky=[(.34, .30, .20), (.30, .17, .08), (.2, .1, .06)],
+                   haze=.08, dust=120, ao=.45, shadow=.25, skin=.4),
+    "glass":  dict(lights=[[.03, .26, .10, AMBER, .8], [.40, .27, .05, AMBER, .3, "back"]], sky=[(.08, .07, .07), (.35, .2, .09), (.4, .2, .1)],
+                   haze=.12, dust=60, ao=.4, shadow=.3, skin=.45, floor=dict(line=.86, power=.35, rough=3, ripple=.6, top=.84)),
+    "aisle":  dict(lights=[[.90, .20, .05, AMBER, .5, "back"], [.5, -.1, .10, (.7, .78, 1), .5, "win", 0, 1]],
+                   sky=[(.12, .14, .22), (.30, .18, .08), (.15, .08, .05)], haze=.12, dust=90, ao=.5, shadow=.25, skin=.4,
+                   floor=dict(line=.88, power=.2, rough=8, top=.80)),
     "attic":  dict(lights=[[1.05, -.12, .13, (.80, .88, 1.0), 1.0, "win", -.62, .9]], sky=[(.30, .36, .50), (.16, .12, .09), (.2, .15, .1)],
                    haze=.12, dust=130, ao=.6, shadow=.35, skin=.5),
 }
@@ -232,7 +239,7 @@ def motion(g, flow, power=.5, n=9):
     h, w = g.shape[:2]
     f = cv2.resize(cv2.GaussianBlur(flow, (0, 0), 2), (w, h))
     mag = np.hypot(f[..., 0], f[..., 1])
-    f *= np.minimum(1, 46 / (mag + 1e-3))[..., None]
+    f *= np.minimum(1, 26 / (mag + 1e-3))[..., None]
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     acc = np.zeros((h, w, 3), np.uint16)
     for i in range(n):
@@ -318,7 +325,7 @@ class Light:
     @torch.inference_mode()
     def __call__(s, g, t):
         sc = s.sc
-        g = motion(g, s.flow(g), sc.get("shutter", 1.0))
+        g = motion(g, s.flow(g), sc.get("shutter", .5))
         if s.n % 2 == 0 or s.d is None:
             d = s.depth(g, s.h, s.w)
             s.d = d if s.d is None else .35 * s.d + .65 * d
