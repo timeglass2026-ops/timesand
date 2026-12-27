@@ -164,12 +164,12 @@ def over(c, k, i, A):
     if k == 9:
         bubble(c, at("FLASH"), ["You should meet", "my landlord."], t, .30, 1.36, 60); bubble(c, at("FLASH"), ["Now THAT's", "a rich man!"], t, 1.42, 2.42, 60, 72); bubble(c, at("GRANDPA"), ["Must be nice."], t, 2.50, 3.42, -40, 72)
     if k == 12:
-        rows = ["REAL MONEY", "IS QUIET."]; f = font("deco", 122); n = 0; y0 = 470
+        rows = ["REAL MONEY", "IS QUIET."]; f = font("deco", 122); n = 0; y0 = 352
         for r_, s in enumerate(rows):
             w = f.measureText(s) + 4 * (len(s) - 1); x = W / 2 - w / 2
             for ch in s:
                 a = sm(.18 + n * .035, .40 + n * .035, t); y = y0 + r_ * 140 + 16 * (1 - a); c.drawString(ch, x, y + 5, f, P(0xFF000000, .75 * a, 14, blur=9)); c.drawString(ch, x, y, f, P(0xFFFFFFFF, a, shader=gold(y - 92, y))); x += f.measureText(ch) + 4; n += 1
-        u = sm(.75, 1.2, t); [c.drawRect(skia.Rect.MakeXYWH(W / 2 + s * 24 - (330 * u if s < 0 else 0), y0 + 206, 330 * u, 4), P(0xFFFFFFFF, u, shader=gold(y0 + 200, y0 + 212))) for s in (-1, 1)]; diamond(c, W / 2, y0 + 208, 15 * u, u); line(c, "GRANDPA KNOWS", W / 2, y0 + 276, font("sans", 38), CREAM, sm(.95, 1.3, t), 0, None, 10)
+        u = sm(.75, 1.2, t); [c.drawRect(skia.Rect.MakeXYWH(W / 2 + s * 24 - (330 * u if s < 0 else 0), y0 + 206, 330 * u, 4), P(0xFFFFFFFF, u, shader=gold(y0 + 200, y0 + 212))) for s in (-1, 1)]; diamond(c, W / 2, y0 + 208, 15 * u, u); line(c, "GRANDPA KNOWS", W / 2, y0 + 268, font("sans", 38), CREAM, sm(.95, 1.3, t), 7, None, 10)
 
 
 # ------------------------------------------------------------------ colour
@@ -235,4 +235,6 @@ if __name__ == "__main__":
         only = os.environ.get("ONLY"); todo = [j for j in jobs if not only or str(j[0]) in only.split(",")]
         with get_context("spawn").Pool(4) as pool:
             [print("done", k, flush=True) for k in pool.imap_unordered(one, todo)]
+        if not all(os.path.exists(j[-1]) for j in jobs):
+            sys.exit("pieces still missing: " + " ".join(str(j[0]) for j in jobs if not os.path.exists(j[-1])))
         open(os.path.join(tmp, "l.txt"), "w").write("".join("file 'p%02d.mp4'\n" % j for j in range(len(jobs)))); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-i", os.path.join(tmp, "l.txt"), "-i", sound, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
