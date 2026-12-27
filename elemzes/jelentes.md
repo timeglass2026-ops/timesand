@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-27 08:47 UTC
+Frissítve: 2026-12-27 15:11 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 57 videó, 38741 megtekintés)
+### YouTube Shorts (adat, 57 videó, 38806 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -211,9 +211,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Ten minutes a night. Two dads. Whose son came back?** (film, 33 s): 743 megtekintés (YouTube Shorts 743), átlag 0% végignézve, ottmaradt az elején: 0%
-- **How many Sunday calls does your mom have left?** (film, 32 s): 702 megtekintés (YouTube Shorts 702), átlag 0% végignézve, ottmaradt az elején: 0%
-- **What if Grandma had let go in 1974?** (film, 37 s): 472 megtekintés (YouTube Shorts 472), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Ten minutes a night. Two dads. Whose son came back?** (film, 33 s): 745 megtekintés (YouTube Shorts 745), átlag 0% végignézve, ottmaradt az elején: 0%
+- **How many Sunday calls does your mom have left?** (film, 32 s): 713 megtekintés (YouTube Shorts 713), átlag 0% végignézve, ottmaradt az elején: 0%
+- **What if Grandma had let go in 1974?** (film, 37 s): 518 megtekintés (YouTube Shorts 518), átlag 0% végignézve, ottmaradt az elején: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, ottmaradt az elején: 100%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -258,8 +258,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Two grandsons. Same grandpa. Who wins?** (compare, 22 s): 22 megtekintés (YouTube Shorts 22), átlag 68% végignézve, ottmaradt az elején: 0%
   - [adat + becslés] aki elkezdte, átlag 15 mp-ig nézte, a 5. jelenetnél (figurák, 14-18 s) lapoz tovább
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, ottmaradt az elején: 100%
-- **Two brothers. One grave. Six hours apart.** (film, 46 s): 172 megtekintés (YouTube Shorts 172), átlag 0% végignézve, ottmaradt az elején: 0%
-- **Same pay. One went home at six. Who won?** (film, 43 s): 49 megtekintés (YouTube Shorts 49), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Two brothers. One grave. Six hours apart.** (film, 46 s): 174 megtekintés (YouTube Shorts 174), átlag 0% végignézve, ottmaradt az elején: 0%
+- **Same pay. One went home at six. Who won?** (film, 43 s): 53 megtekintés (YouTube Shorts 53), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 1 megtekintés (YouTube Shorts 1), átlag 0% végignézve, ottmaradt az elején: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, ottmaradt az elején: 0%
 
