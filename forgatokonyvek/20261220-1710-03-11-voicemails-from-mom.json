@@ -1,35 +1,117 @@
 {
  "title": "11 voicemails from Mom. I kept every one.",
- "caption": "Mom called every Friday and Grandpa let it ring because he would call back later. Eleven messages are all he has of her voice now.",
+ "caption": "Every Friday his mother rang the house when nobody was in. Grandpa thought it was bad timing, until the last tape kept rolling.",
  "hashtags": [
   "mom",
-  "callyourmom",
   "voicemail",
+  "answeringmachine",
   "grandpaknows",
-  "family"
+  "familystories"
  ],
  "topic": "parents_grandparents",
  "format": "film",
  "tema": "ido",
  "otlet": "4dcdce07f0",
- "fejlesztes": "data: number titles + 'How many calls does your dad have left?' -> mother, ringing phone nobody answers (saddest beat, 0l), counter down; 57 words",
- "note": "Időtörténet, nincs számítás; a 11 -> 0 számláló a megmaradt hangüzenetek visszahallgatása.",
+ "motor": "other_side",
+ "targy": "the answering machine",
+ "mondanivalo": "In person I was always busy with her; the only version of me that had time for my mother was the machine.",
+ "csavar": "She did not miss him by accident: she rang when he was out, to hear his recorded greeting and hold the phone up to his dead father's photo.",
+ "csavar_shot": 7,
+ "fejlesztes": "2026-12-25 rewrite: no 'I let it ring' excuse any more; it opens on an odd fact (she only rang an empty house), the greeting is planted in shot 4 and flips in shot 8; wordless Friday when he finally waits by the phone; new places (car lot at night, Mom's living room); the order is a greeting to record, not 'call her'",
+ "note": "Kitalált történet, nincs pénzszámítás. 11 üzenet: a számláló a mai péntek esti visszahallgatást mutatja (1-től 11-ig). 1989, péntek este 7: a fiú 9-ig dolgozik, anyja tudja, hogy üres a ház.",
+ "stab": {
+  "iro": {
+   "note": "Az anya kérdése végig ott van az első mondatban: azért hívta az üres házat, hogy a fia hangját hallja a rögzítőn, és ezt a papa csak az utolsó szalagról tudja meg.",
+   "shots": [
+    "punch",
+    "seven_sharp",
+    "he_stayed_home",
+    "hear_that_joe",
+    "greeting"
+   ]
+  },
+  "latvany": {
+   "note": "Anya szobája két péntek között őszi alkonyból havas téli estére fordul, a fiú lakásában pedig a fogasra akasztott kabát mutatja meg szó nélkül, hogy azon a pénteken tényleg otthon maradt a néma telefon mellett.",
+   "shots": [
+    "seven_sharp",
+    "he_stayed_home",
+    "hear_that_joe"
+   ]
+  },
+  "operator": {
+   "note": "Hideg, ezüst félhomály tart végig, és egyetlen kép melegszik fel: amikor anya Joe fotója felé tartja a kagylót, a fény aranyra vált, a kamera pedig csak ott megy igazán közel hozzá.",
+   "shots": [
+    "seven_sharp",
+    "he_stayed_home",
+    "hear_that_joe",
+    "greeting"
+   ]
+  },
+  "animacio": {
+   "note": "A fiatal papa a hallgatóért nyúl és félúton megáll a keze, ezért amikor a mama az apa fényképéhez emeli a telefont, hang nélkül is látszik, kinek szólt a hívás.",
+   "shots": [
+    "no_message",
+    "he_stayed_home",
+    "hear_that_joe",
+    "i_play_hers"
+   ]
+  },
+  "hang": {
+   "note": "A film hangja az üzenetrögzítő sípszava: azzal nyit, minden pénteken a csengés után jön, a várakozás képén csak az óra ketyeg, mert a telefon néma, a végén pedig a sípszó a kisfiúra vár, hogy ő beszéljen.",
+   "shots": [
+    "seven_sharp",
+    "he_stayed_home",
+    "hear_that_joe",
+    "kicker"
+   ]
+  },
+  "vago": {
+   "note": "A fordulat lágy átmenet nélkül, kemény vágással jön, anya mondata után csend marad, és a papa arcán derül ki, hogy a hangjáért telefonált; a 11 üzenet az elején és a végén visszatér.",
+   "shots": [
+    "question",
+    "he_stayed_home",
+    "hear_that_joe",
+    "greeting"
+   ]
+  },
+  "kritikus": {
+   "note": "A kritikus nem értette, ki az a Joe: a fordulat most kiírja, hogy apa fényképéhez szól a hívás, a képen végig ott a fényképfal, és a végén az üzenetek 1-től 11-ig számolnak.",
+   "shots": [
+    "seven_sharp",
+    "no_message",
+    "hear_that_joe",
+    "i_play_hers"
+   ]
+  },
+  "otletes": {
+   "note": "A megtartott cím mellé új kérdés került az elejére: ki hívogat egy üres házat, amikor tudja, hogy senki sincs otthon?",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  }
+ },
  "script": {
   "format": "film",
   "title": "11 voicemails from Mom. I kept every one.",
   "seed": 122,
-  "turn": 6,
-  "palette": "cold",
-  "notes": "Mom called every Friday and Grandpa let it ring because he would call back later. Eleven messages are all he has of her voice now.",
+  "palette": "silver",
+  "turn": 7,
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "Joe = his late father, only a photo on Mom's wall. Plants: 'I wasn't home' (1), his working hours (3), the greeting heard while she smiles instead of being let down (4), 'try Sundays' refused (5). Tape logic: after the beep she thought she had hung up, the machine kept recording her in the room. The greeting said: I'd love to talk to you.",
   "shots": [
    {
     "name": "punch",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "teal"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5,
+     "rain": 0.6,
+     "phone": "rotary"
     },
-    "narration": "Mom called every Friday. I let it ring.",
+    "narration": "Mom only called when I wasn't home.",
     "actors": [
      {
       "id": "gp",
@@ -44,13 +126,17 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 0.35,
         "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
+        "kind": "point",
+        "dur": 1.7,
+        "at": [
+         580,
+         1080
+        ]
        }
       ],
       "face": [
@@ -67,29 +153,48 @@
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
+      "props": {
+       "r": "phone"
+      },
       "face": [
        [
         0,
         "bored"
        ],
        [
-        "v1-0.4",
+        "v1-0.5",
         "surprised"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.75",
+        0
+       ],
+       [
+        "v1-0.4",
+        -40
+       ]
+      ]
      }
     ],
     "camera": {
@@ -97,50 +202,77 @@
       [
        0,
        [
-        1830,
-        1070
+        435,
+        1130
        ],
-       2.25
+       1.8
       ],
       [
        "d",
        [
-        1880,
-        1085
+        435,
+        1130
        ],
-       1.95,
+       1.85,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "I LET IT RING.",
+      "t": -0.3,
+      "dur": "d+0.1",
+      "box": "11 MESSAGES. ALL MISSED.",
       "gold": [
-       "RING."
+       "11"
       ]
      }
     ],
     "sub_gold": [
-     "ring."
-    ]
+     "wasn't"
+    ],
+    "mood": "gruff",
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "sfx": [
+     [
+      0.0,
+      "click",
+      0.35
+     ],
+     [
+      0.1,
+      "beep",
+      0.34
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.12
+     ],
+     [
+      "rain",
+      0.05
+     ]
+    ],
+    "voice_at": 0.15,
+    "pause": 0.15
    },
    {
     "name": "question",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "teal"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5,
+     "rain": 0.6,
+     "phone": "rotary"
     },
-    "narration": "Ever let your mom ring out, Owen?",
+    "narration": "Every Friday. Bad timing, Owen?",
     "actors": [
      {
       "id": "gp",
@@ -155,367 +287,81 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.1,
+        "t": 0.55,
         "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
+        "kind": "lean_in",
+        "dur": 1.6
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.45",
+        "smirk"
+       ]
+      ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
+      "props": {
+       "r": "phone"
+      },
       "face": [
        [
         0,
         "surprised"
        ],
        [
-        0.6,
-        "worried"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1830,
-        1070
-       ],
-       2.25
-      ],
-      [
-       "d",
-       [
-        1880,
-        1085
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "EVER LET IT RING?",
-      "gold": [
-       "RING?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "ring"
-    ]
-   },
-   {
-    "name": "friday",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      1,
-      1
-     ],
-     "screen": "amber",
-     "rain": 0.5
-    },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Fridays I closed deals. Mom could wait.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 1160,
-      "f": 1,
-      "face": "focused",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "type",
-        "seat": "desk2"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1180,
-        1140
-       ],
-       1.6
-      ],
-      [
-       "d",
-       [
-        1150,
-        1130
-       ],
-       1.9,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": 1.8,
-      "big": "1984",
-      "sub": "FRIDAY, 6 PM",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "wait."
-    ],
-    "sfx": [
-     [
-      0.4,
-      "phone_buzz",
-      0.4
-     ]
-    ]
-   },
-   {
-    "name": "mom",
-    "set": {
-     "name": "apartment",
-     "rain": 0.9,
-     "phone": "wall",
-     "ring": [
-      0.2,
-      3.4
-     ]
-    },
-    "narration": "She'd hang up and dial again. Smiling.",
-    "actors": [
-     {
-      "id": "mom",
-      "kind": "old",
-      "h": 440,
-      "look": "woman",
-      "x": 260,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
         "v1-0.6",
-        "worried"
+        "focused"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
        },
        {
-        "t": 1.2,
-        "do": "reach"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        320,
-        1100
-       ],
-       1.6
-      ],
-      [
-       "d",
-       [
-        300,
-        1120
-       ],
-       1.9,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SHE DIALED AGAIN.",
-      "gold": [
-       "AGAIN."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "again."
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.35
-    }
-   },
-   {
-    "name": "beep",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      0,
-      0
-     ],
-     "rain": 0.8
-    },
-    "narration": "Beep. Hi honey, it's just me.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        "v1-0.4",
-        "tired"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
+        "t": 0.7,
         "do": "sit",
-        "style": "write",
-        "seat": "desk1"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        380,
-        1120
-       ],
-       2.0
-      ],
-      [
-       "d",
-       [
-        400,
-        1140
-       ],
-       2.3,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "IT'S JUST ME.",
-      "gold": [
-       "ME."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "honey,"
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    },
-    "voiceover": true
-   },
-   {
-    "name": "last one",
-    "set": {
-     "name": "apartment",
-     "rain": 1.0,
-     "phone": "wall",
-     "lamp_out": "v1-0.2"
-    },
-    "narration": "Her last message was eleven seconds long.",
-    "actors": [
-     {
-      "id": "mom",
-      "kind": "old",
-      "h": 440,
-      "look": "woman",
-      "x": 260,
-      "f": 1,
-      "face": "sad",
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 120,
-        "speed": 50
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.4,
+        "props": {
+         "r": null
+        }
        }
       ],
-      "alpha": [
+      "neck_add": [
        [
         0,
-        1
+        -30
        ],
        [
-        1.8,
-        1
+        0.7,
+        -30
        ],
        [
-        3.0,
+        1.1,
         0
        ]
       ]
@@ -526,53 +372,1332 @@
       [
        0,
        [
-        300,
-        1120
+        500,
+        1150
        ],
-       1.6
+       1.5
       ],
       [
        "d",
        [
-        260,
-        1140
+        505,
+        1160
        ],
-       1.9,
+       1.62,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HER LAST MESSAGE.",
+      "t": 0.1,
+      "dur": "d-0.15",
+      "box": "WHO RINGS AN EMPTY HOUSE?",
       "gold": [
-       "LAST"
+       "EMPTY"
       ]
      }
     ],
     "sub_gold": [
-     "last"
+     "timing"
+    ],
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "mood": "wry",
+    "beds": [
+     [
+      "clock",
+      0.12
+     ],
+     [
+      "rain",
+      0.05
+     ]
+    ],
+    "pause": 0.15
+   },
+   {
+    "name": "sold_cars",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "FRANK'S AUTOS",
+     "neon": "gold",
+     "dancer": false,
+     "rich": false,
+     "show_col": "silver",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "blue",
+       "price": "$8,900"
+      },
+      {
+       "x": 3050,
+       "col": "silver",
+       "price": "$6,500"
+      },
+      {
+       "x": 4150,
+       "col": "black",
+       "price": "$7,990"
+      }
+     ],
+     "time": "night"
+    },
+    "narration": "Fridays, I sold cars till nine.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 850,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.8",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk"
+       },
+       {
+        "t": "v1-0.95",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         850,
+         1262
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": 12.0,
+         "neck": -6.0,
+         "r_sh": 76.8,
+         "r_el": 55.3,
+         "l_sh": 3.3,
+         "l_el": 127.0
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         850,
+         1262
+        ],
+        "blend": 0.14,
+        "pose": {
+         "lean": 13.0,
+         "neck": 2.0,
+         "r_sh": 71.0,
+         "r_el": 57.9,
+         "l_sh": 2.9,
+         "l_el": 128.5
+        }
+       },
+       {
+        "t": "v1-0.25",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         850,
+         1262
+        ],
+        "blend": 0.14,
+        "pose": {
+         "lean": 12.0,
+         "neck": -4.0,
+         "r_sh": 76.8,
+         "r_el": 55.3,
+         "l_sh": 3.3,
+         "l_el": 127.0
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     },
+     {
+      "id": "client",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 1180,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.7",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "client"
+       },
+       {
+        "t": "v1-0.8",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1180,
+         1262
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": 10.0,
+         "neck": 0.0,
+         "r_sh": 81.9,
+         "r_el": 41.8,
+         "l_sh": 13.2,
+         "l_el": 116.5
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1180,
+         1262
+        ],
+        "blend": 0.14,
+        "pose": {
+         "lean": 10.0,
+         "neck": 8.0,
+         "r_sh": 76.5,
+         "r_el": 41.5,
+         "l_sh": 13.2,
+         "l_el": 116.5
+        }
+       },
+       {
+        "t": "v1-0.25",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         1180,
+         1262
+        ],
+        "blend": 0.14,
+        "pose": {
+         "lean": 10.0,
+         "neck": 2.0,
+         "r_sh": 81.9,
+         "r_el": 41.8,
+         "l_sh": 13.2,
+         "l_el": 116.5
+        }
+       }
+      ],
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1090
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        960,
+        1120
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "1989. FRIDAY. 7 PM.",
+      "gold": [
+       "1989"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "nine"
+    ],
+    "trans": {
+     "type": "smoke"
+    },
+    "move": "static",
+    "grade": "night",
+    "bloom": 0.8,
+    "flare": 0.5,
+    "rays": 0.3,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.45,
+     "shadow_off": 45,
+     "air": 0.03
+    },
+    "beds": [
+     [
+      "hum",
+      0.16
+     ],
+     [
+      "write",
+      0.35
+     ],
+     [
+      "wind",
+      0.06
+     ]
+    ],
+    "pause": 0.15,
+    "hold": 0.5
+   },
+   {
+    "name": "seven_sharp",
+    "set": {
+     "name": "home",
+     "tv": false,
+     "lamp": true,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.5,
+      0.42
+     ],
+     "time": "dusk",
+     "season": "autumn"
+    },
+    "narration": "Seven sharp, she'd ring my house.",
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "woman",
+      "h": 440,
+      "look": "woman",
+      "x": 400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.75,
+        "smile"
+       ],
+       [
+        2.8,
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         400,
+         1262
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 2.0,
+         "neck": 6.0,
+         "r_sh": 51.1,
+         "r_el": 150.6,
+         "l_sh": 9.1,
+         "l_el": 67.4
+        }
+       },
+       {
+        "t": 1.75,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         400,
+         1262
+        ],
+        "blend": 0.4,
+        "pose": {
+         "lean": 7.0,
+         "neck": 8.0,
+         "r_sh": 51.5,
+         "r_el": 133.4,
+         "l_sh": 6.5,
+         "l_el": 76.2
+        }
+       },
+       {
+        "t": 2.75,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         400,
+         1262
+        ],
+        "blend": 0.45,
+        "pose": {
+         "lean": 3.0,
+         "neck": 16.0,
+         "r_sh": -29.4,
+         "r_el": 159.5,
+         "l_sh": -31.2,
+         "l_el": 151.5
+        }
+       }
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        0.7,
+        -4
+       ],
+       [
+        1.2,
+        5
+       ],
+       [
+        1.8,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        470,
+        1090
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        425,
+        1120
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.6,
+      "box": "MY MACHINE: \"HI, IT'S ME!\"",
+      "gold": [
+       "MACHINE:"
+      ]
+     },
+     {
+      "t": "v1-0.4",
+      "dur": 1.5,
+      "say": "Nothing important. Just me.",
+      "at": "mom"
+     }
+    ],
+    "sub_gold": [
+     "house"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "mood": "tender",
+    "keep": true,
+    "dur": 3.2,
+    "vfx": [],
+    "auto_vfx": false,
+    "sfx": [
+     [
+      -0.3,
+      "phone_ring",
+      0.2
+     ],
+     [
+      "v0+0.95",
+      "click",
+      0.25
+     ],
+     [
+      "v1+0.06",
+      "beep",
+      0.3
+     ]
+    ],
+    "move": "static",
+    "grade": "warm",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "exposure": 0.92,
+    "vignette": 0.55,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1,
+      0.82,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "air": 0.07
+    },
+    "beds": [
+     [
+      "clock",
+      0.14
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "pause": 0.2,
+    "sub_y": 1450
+   },
+   {
+    "name": "try_sundays",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "sign": "FRANK'S AUTOS",
+     "neon": "gold",
+     "dancer": false,
+     "rich": false,
+     "show_col": "silver",
+     "cars": [
+      {
+       "x": 1950,
+       "col": "blue",
+       "price": "$8,900"
+      },
+      {
+       "x": 3050,
+       "col": "silver",
+       "price": "$6,500"
+      },
+      {
+       "x": 4150,
+       "col": "black",
+       "price": "$7,990"
+      }
+     ],
+     "time": "day"
+    },
+    "narration": "Try Sundays, I said. She kept ringing Fridays.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.35,
+        "bored"
+       ],
+       [
+        "v1-1.4",
+        "focused"
+       ],
+       [
+        "v1-0.3",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2.0,
+         "neck": 4.0,
+         "r_sh": 50.0,
+         "r_el": 151.8,
+         "l_sh": 11.1,
+         "l_el": 0.4
+        }
+       },
+       {
+        "t": 0.3,
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": 2.0,
+         "neck": 4.0,
+         "r_sh": 50.0,
+         "r_el": 151.8,
+         "l_sh": 80.5,
+         "l_el": 2.7
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": 2.0,
+         "neck": 4.0,
+         "r_sh": 50.0,
+         "r_el": 151.8,
+         "l_sh": 30.1,
+         "l_el": 0.3
+        }
+       },
+       {
+        "t": "v1-1.45",
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": 4.0,
+         "neck": 16.0,
+         "r_sh": 3.6,
+         "r_el": 43.4,
+         "l_sh": 11.6,
+         "l_el": 0.4
+        }
+       },
+       {
+        "t": "v1-1.05",
+        "do": "brisk",
+        "to": 1900,
+        "speed": 280,
+        "props": {
+         "r": null
+        }
+       }
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        1080
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        1750,
+        1080
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-1.3",
+      "dur": 1.35,
+      "box": "SHE KNEW MY HOURS.",
+      "gold": [
+       "KNEW"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Fridays"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "mood": "hot",
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.3,
+    "exposure": 0.9,
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.4
+     ],
+     "rim": [
+      1,
+      0.7,
+      0.45
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.02
+    },
+    "sfx": [
+     [
+      "v1-1.65",
+      "phone_ring",
+      0.1
+     ]
+    ],
+    "beds": [
+     [
+      "birds",
+      0.2
+     ],
+     [
+      "wind",
+      0.08
+     ]
+    ],
+    "pause": 0.15,
+    "sub_y": 1450
+   },
+   {
+    "name": "no_message",
+    "set": {
+     "name": "apartment",
+     "phone": "wall",
+     "year": "1990",
+     "book": false,
+     "rain": 0.9,
+     "coat": {
+      "on": 0
+     }
+    },
+    "narration": "Then one Friday, no message.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 715,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.7,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ],
+       [
+        "v1+0.1",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 820,
+        "speed": 130
+       },
+       {
+        "t": 0.85,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 6.0,
+         "neck": -12.0,
+         "r_sh": -0.5,
+         "r_el": 0.4,
+         "l_sh": 144.5,
+         "l_el": 11.5
+        }
+       },
+       {
+        "t": "v1-0.35",
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 4.0,
+         "neck": -4.0,
+         "r_sh": -1.8,
+         "r_el": 2.1,
+         "l_sh": 87.3,
+         "l_el": 99.9
+        }
+       },
+       {
+        "t": "v1+0.05",
+        "do": "idle",
+        "blend": 0.55,
+        "pose": {
+         "lean": 9.0,
+         "neck": 24.0,
+         "r_sh": 3.4,
+         "r_el": 16.4,
+         "l_sh": 0.3,
+         "l_el": 0.4
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        680,
+        1060
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        745,
+        1040
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.6",
+      "dur": 0.95,
+      "box": "LAST MESSAGE: NO. 11",
+      "gold": [
+       "LAST"
+      ],
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "no"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "mood": "sad",
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.55,
+    "flare": 0.15,
+    "rays": 0.3,
+    "vignette": 0.5,
+    "exposure": 1.08,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.02,
+     "dof": 7
+    },
+    "sfx": [
+     [
+      "v1+0.08",
+      "click",
+      0.35
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.2
+     ]
+    ],
+    "pause": 0.15,
+    "sub_y": 1450
+   },
+   {
+    "name": "he_stayed_home",
+    "set": {
+     "name": "apartment",
+     "phone": "wall",
+     "year": "1990",
+     "book": false,
+     "rain": 1.0,
+     "bulb": 0.7,
+     "coat": {
+      "on": 1,
+      "hat": false,
+      "col": [
+       0.34,
+       0.38,
+       0.46
+      ]
+     }
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 492,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.25,
+        "worried"
+       ],
+       [
+        1.85,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": 4.0,
+         "neck": -10.0,
+         "r_sh": 25.3,
+         "r_el": 92.9,
+         "l_sh": 15.7,
+         "l_el": 105.7
+        }
+       },
+       {
+        "t": 0.45,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ],
+        "blend": 0.4,
+        "pose": {
+         "lean": 20.0,
+         "neck": -32.0,
+         "r_sh": 55.3,
+         "r_el": 78.5,
+         "l_sh": 36.7,
+         "l_el": 106.9
+        }
+       },
+       {
+        "t": 1.35,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ],
+        "blend": 0.45,
+        "pose": {
+         "lean": 2.0,
+         "neck": 8.0,
+         "r_sh": 32.5,
+         "r_el": 78.9,
+         "l_sh": 19.5,
+         "l_el": 98.0
+        }
+       },
+       {
+        "t": 1.8,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         492,
+         1262
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 16.0,
+         "neck": 34.0,
+         "r_sh": 15.5,
+         "r_el": 121.3,
+         "l_sh": 4.2,
+         "l_el": 131.2
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1090
+       ],
+       2.0
+      ],
+      [
+       "d",
+       [
+        655,
+        1080
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 2.2,
+      "box": "NEXT FRIDAY. 7:00 PM.",
+      "gold": [
+       "7:00"
+      ],
+      "y": 480
+     }
     ],
     "trans": {
      "type": "fade",
-     "dur": 0.4
+     "dur": 0.35
     },
-    "mood": "sad"
+    "keep": true,
+    "dur": 2.4,
+    "beds": [
+     [
+      "clock",
+      0.6
+     ]
+    ],
+    "auto_vfx": false,
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.6,
+    "flare": 0.15,
+    "rays": 0.4,
+    "vignette": 0.55,
+    "exposure": 1.04,
+    "lux": {
+     "dir": [
+      0.9,
+      -0.3
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.02,
+     "dof": 7,
+     "rim": [
+      1,
+      0.86,
+      0.62
+     ]
+    }
    },
    {
-    "name": "eleven",
+    "name": "hear_that_joe",
+    "set": {
+     "name": "home",
+     "tv": false,
+     "lamp": true,
+     "toys": false,
+     "sofa_col": [
+      0.42,
+      0.5,
+      0.42
+     ],
+     "time": "night",
+     "season": "winter"
+    },
+    "narration": "The last tape kept rolling. Hear that, Joe? That's our boy.",
+    "actors": [
+     {
+      "id": "mom",
+      "kind": "woman",
+      "h": 440,
+      "look": "woman",
+      "x": 500,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v0+0.9",
+        "focused"
+       ],
+       [
+        "v0+1.5",
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2.0,
+         "neck": 4.0,
+         "r_sh": 52.1,
+         "r_el": 151.6,
+         "l_sh": -12.3,
+         "l_el": 39.3
+        }
+       },
+       {
+        "t": "v0+0.9",
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 2.0,
+         "neck": 14.0,
+         "r_sh": 29.7,
+         "r_el": 144.4,
+         "l_sh": -12.3,
+         "l_el": 39.3
+        }
+       },
+       {
+        "t": "v0+1.45",
+        "do": "idle",
+        "blend": 0.6,
+        "pose": {
+         "lean": 2.0,
+         "neck": -26.0,
+         "r_sh": 117.1,
+         "r_el": -0.4,
+         "l_sh": -12.3,
+         "l_el": 39.3
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "idle",
+        "blend": 0.5,
+        "pose": {
+         "lean": 1.0,
+         "neck": -26.0,
+         "r_sh": 117.2,
+         "r_el": -0.4,
+         "l_sh": 11.8,
+         "l_el": 167.9
+        }
+       },
+       {
+        "t": "v1+0.15",
+        "do": "idle",
+        "blend": 0.5,
+        "pose": {
+         "lean": 1.0,
+         "neck": -18.0,
+         "r_sh": 114.0,
+         "r_el": -0.4,
+         "l_sh": 11.8,
+         "l_el": 167.9
+        }
+       }
+      ],
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1030
+       ],
+       1.4
+      ],
+      [
+       "v0+1.6",
+       [
+        420,
+        960
+       ],
+       1.55,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        370,
+        950
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_gold": [
+     "boy"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "mood": "tender",
+    "turn": true,
+    "turn_at": "v0+1.7",
+    "pause": 0.9,
+    "vfx": [
+     {
+      "name": "light_leak",
+      "t": "v0+1.5",
+      "dur": 1.4,
+      "amt": 0.4
+     }
+    ],
+    "auto_vfx": false,
+    "move": "static",
+    "grade": "gold",
+    "bloom": 0.8,
+    "flare": 0.3,
+    "rays": 0.8,
+    "vignette": 0.4,
+    "exposure": [
+     [
+      0,
+      0.78
+     ],
+     [
+      "v0+1.2",
+      0.82
+     ],
+     [
+      "v1-0.4",
+      1.12
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1,
+      0.82,
+      0.5
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.35,
+     "air": 0.1,
+     "dof": 4
+    },
+    "sfx": [
+     [
+      "v1+0.42",
+      "click",
+      0.3
+     ]
+    ],
+    "beds": [
+     [
+      "hum",
+      0.14
+     ]
+    ],
+    "sub_y": 1450,
+    "text": [
+     {
+      "t": "v0+1.5",
+      "dur": "d-1.6",
+      "box": "DAD'S PHOTO. MY VOICE.",
+      "gold": [
+       "VOICE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "greeting",
     "set": {
      "name": "den",
-     "phone": "mobile",
-     "ring": [
-      0.3,
-      1.4
-     ],
-     "lamp": 0.25
+     "fire": true,
+     "lamp": 0.35,
+     "rain": 0.6,
+     "phone": "rotary"
     },
-    "narration": "I play all eleven. Every Friday.",
+    "narration": "In person, I was busy. My greeting never was.",
     "actors": [
      {
       "id": "gp",
@@ -588,9 +1713,52 @@
         "do": "sit",
         "style": "boss",
         "seat": "chair"
+       },
+       {
+        "t": "v1-2.35",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.5
        }
       ],
-      "face": "sad"
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.2",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.15",
+        0
+       ],
+       [
+        "v1+0.45",
+        13
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.15",
+        0
+       ],
+       [
+        "v1+0.45",
+        5
+       ]
+      ]
      }
     ],
     "camera": {
@@ -598,66 +1766,235 @@
       [
        0,
        [
-        520,
-        1100
+        380,
+        1140
        ],
-       1.6
+       1.9
       ],
       [
        "d",
        [
-        480,
-        1120
+        325,
+        1125
        ],
-       1.9
-      ]
-     ],
-     "punch": [
-      [
-       0.3,
-       0.06
+       2.7,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       11,
-       0
-      ],
-      "suffix": " MESSAGES LEFT",
-      "y": 560
+      "t": "v1-1.0",
+      "dur": 1.35,
+      "box": "SHE RANG TO HEAR ME.",
+      "gold": [
+       "HEAR"
+      ]
      }
     ],
     "sub_gold": [
-     "eleven."
+     "never"
     ],
-    "turn": true,
-    "turn_at": 0.3,
-    "dur": 4.0,
-    "keep": true,
     "trans": {
-     "type": "unbubble",
-     "dur": 0.85
+     "type": "unsmoke"
     },
-    "mood": "tender",
+    "mood": "sad",
+    "pause": 0.4,
+    "auto_vfx": false,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": [
+     [
+      0,
+      0.9
+     ],
+     [
+      "v1",
+      1.08
+     ]
+    ],
+    "move": "static",
+    "sfx": [
+     [
+      "v1+0.1",
+      "click",
+      0.3
+     ],
+     [
+      "v1+0.28",
+      "beep",
+      0.28
+     ]
+    ],
     "beds": [
      [
       "clock",
-      0.45
+      0.12
      ]
     ]
    },
    {
+    "name": "i_play_hers",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.4,
+     "rain": 0.3,
+     "phone": "rotary"
+    },
+    "narration": "Now I play hers.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {},
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": -0.15,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.35,
+        "at": [
+         560,
+         1075
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        1.0,
+        "hopeful"
+       ],
+       [
+        "v1",
+        "smile"
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        14
+       ],
+       [
+        0.75,
+        14
+       ],
+       [
+        1.2,
+        0
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.95,
+        0
+       ],
+       [
+        1.4,
+        -8
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        580,
+        1095
+       ],
+       2.3
+      ],
+      [
+       "v0+0.6",
+       [
+        425,
+        1130
+       ],
+       1.75,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        425,
+        1130
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "counter": [
+       1,
+       11
+      ],
+      "prefix": "MESSAGE ",
+      "suffix": " OF 11",
+      "y": 540
+     }
+    ],
+    "sub_gold": [
+     "hers"
+    ],
+    "mood": "tender",
+    "beds": [
+     [
+      "hum",
+      0.14
+     ],
+     [
+      "clock",
+      0.08
+     ]
+    ],
+    "auto_vfx": false,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "lux": {
+     "rim_a": 1.05,
+     "air": 0.1
+    },
+    "pause": 0.3,
+    "hold": 0.2
+   },
+   {
     "name": "kicker",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "teal"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5,
+     "rain": 0,
+     "phone": "rotary"
     },
-    "narration": "She calls? Pick up. First ring.",
+    "narration": "Record a nice greeting, kid.",
     "actors": [
      {
       "id": "gp",
@@ -672,47 +2009,86 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 0.2,
         "do": "gesture",
         "kind": "point",
-        "dur": 1.6,
+        "dur": 1.5,
         "at": [
-         2080,
-         1150
+         700,
+         1200
         ]
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1",
+        "smile"
+       ]
+      ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
+      "props": {},
       "face": [
        [
         0,
-        "worried"
+        "sad"
        ],
        [
-        "v1-0.4",
+        "v1-0.6",
+        "focused"
+       ],
+       [
+        "v1+0.1",
         "hopeful"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.15",
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.45,
+        "props": {
+         "r": "phone"
+        }
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "neck_add": [
+       [
+        "v1-0.15",
+        0
+       ],
+       [
+        "v1+0.35",
+        -14
+       ]
+      ]
      }
     ],
     "camera": {
@@ -720,44 +2096,56 @@
       [
        0,
        [
-        1830,
-        1070
+        510,
+        1150
        ],
-       2.25
+       1.45
       ],
       [
        "d",
        [
-        1880,
-        1085
+        495,
+        1165
        ],
-       1.95,
+       1.66,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "PICK UP. FIRST RING.",
+      "t": "v0+0.6",
+      "dur": "d-0.5",
+      "box": "SOMEBODY'S LISTENING.",
       "gold": [
-       "FIRST"
+       "LISTENING"
       ]
      }
     ],
     "sub_gold": [
-     "Pick",
-     "up."
+     "greeting"
     ],
-    "mood": "tender",
-    "tail": 1
+    "mood": "neutral",
+    "tail": 0.8,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.1,
+    "move": "static",
+    "sfx": [
+     [
+      "v1+0.4",
+      "beep",
+      0.34
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.12
+     ]
+    ]
    }
   ]
  }

@@ -3716,5 +3716,186 @@
   ],
   "turn_sfx": false,
   "cough": false
- }
+ },
+ "duration": 26.5,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "two dads",
+   "set": "den",
+   "dur": 2.0,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.0
+  },
+  {
+   "type": "film",
+   "name": "first play",
+   "set": "school",
+   "dur": 3.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.0,
+   "end": 5.8
+  },
+  {
+   "type": "film",
+   "name": "she looks away",
+   "set": "school",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 5.8,
+   "end": 8.6
+  },
+  {
+   "type": "film",
+   "name": "last play",
+   "set": "school",
+   "dur": 3.5,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.6,
+   "end": 12.1
+  },
+  {
+   "type": "film",
+   "name": "on the stage",
+   "set": "school",
+   "dur": 5.0,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "i": 4,
+   "start": 12.1,
+   "end": 17.1
+  },
+  {
+   "type": "film",
+   "name": "still on his phone",
+   "set": "school",
+   "dur": 2.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 17.1,
+   "end": 19.3
+  },
+  {
+   "type": "film",
+   "name": "years later",
+   "set": "school",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.3,
+   "end": 23.7
+  },
+  {
+   "type": "film",
+   "name": "get on the stage",
+   "set": "den",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 23.7,
+   "end": 26.5
+  }
+ ],
+ "turn_time": 13.1,
+ "drop_at": 13.1,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "hang": [
+    "clipping: true peak 2.0 dBTP"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "two dads",
+     "atlag": 33.0,
+     "kontraszt": 115.0
+    },
+    {
+     "shot": "first play",
+     "atlag": 59.5,
+     "kontraszt": 149.0
+    },
+    {
+     "shot": "she looks away",
+     "atlag": 57.5,
+     "kontraszt": 149.0
+    },
+    {
+     "shot": "last play",
+     "atlag": 56.7,
+     "kontraszt": 153.0
+    },
+    {
+     "shot": "on the stage",
+     "atlag": 85.5,
+     "kontraszt": 182.0
+    },
+    {
+     "shot": "still on his phone",
+     "atlag": 45.1,
+     "kontraszt": 121.0
+    },
+    {
+     "shot": "years later",
+     "atlag": 87.1,
+     "kontraszt": 204.0
+    },
+    {
+     "shot": "get on the stage",
+     "atlag": 46.7,
+     "kontraszt": 130.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 2.151,
+    "moving_frames": 0.961,
+    "longest_still_s": 0.03,
+    "hard_cuts": 19
+   },
+   "hang": {
+    "lufs": -15.0,
+    "lra": 13.5,
+    "peak": 2.0,
+    "silences": []
+   },
+   "hossz": 26.5
+  }
+ },
+ "key": "2026-12-24-1",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-25T00:01:30",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-1-v1.mp4",
+ "video_sha": "80838e37894a5dab5c088e013c39e57b025ea53c",
+ "save_sha": "b9142b195fe50cc57a7368d86bed0235fe447d7c",
+ "platform_text": {
+  "youtube": "Same school play. Two dads. Who missed it?\n\nOne dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.\n\n#fatherdaughter #showup #grandpaknows #schoolplay #girldad",
+  "tiktok": "Same school play. Two dads. Who missed it? Who is waiting for you to look up?\n\n#schoolplay #girldad #fatherdaughter #showup #fyp",
+  "facebook": "Same school play. Two dads. Who missed it?\n\nOne dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.\n\nWho is waiting for you to look up?\n\n#schoolplay #girldad #fatherdaughter",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.1-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-25T00:02:51",
+ "when": "2026-12-30T15:49:00"
 }

@@ -38,7 +38,7 @@ function world() {
   return files;
 }
 const ANALYSIS = (() => { try { const rd = f => JSON.parse(fs.readFileSync(path.join(DOCS, '..', 'elemzes', f), 'utf8'));
-  return { 'elemzes/adatok.json': rd('adatok.json'), 'elemzes/fejlodes.json': rd('fejlodes.json'), 'elemzes/trendek.json': rd('trendek.json') } } catch (e) { return null } })();
+  return { 'elemzes/adatok.json': rd('adatok.json'), 'elemzes/fejlodes.json': rd('fejlodes.json'), 'elemzes/trendek.json': rd('trendek.json'), 'elemzes/ytcsapat.json': rd('ytcsapat.json') } } catch (e) { return null } })();
 
 async function persona(browser, i) {
   const dev = pick(DEV); const files = world(); const problems = []; const puts = []; let sha = 1;

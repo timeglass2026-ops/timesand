@@ -1,0 +1,2520 @@
+{
+ "title": "12 nights. Dad sent me home early. Why?",
+ "caption": "Visiting ended at eight. At 7:20 my father waved me out, every night for twelve nights. It took a nurse to tell me what he did at 8:00.",
+ "hashtags": [
+  "dadandson",
+  "bedtime",
+  "fatherhood",
+  "grandpaknows",
+  "shortfilm"
+ ],
+ "topic": "parents_grandparents",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "inheritance",
+ "targy": "the bedtime lamp",
+ "mondanivalo": "My father never once put me to bed, so he spent his last evenings making sure I did it for my son.",
+ "csavar": "The dying father sent his son home early on purpose: at eight he watched the hour and smiled, because his grandson had a dad at bedtime, the one thing he had never given his own boy.",
+ "csavar_shot": 7,
+ "fejlesztes": "2026-12-26: the last number-titled parents film failed at 46 s, so this one stays under 32 s, opens on the strangest picture (a dying man waving his son out) and hides the reason until the end.",
+ "note": "Kitalált történet, pénz nincs benne. Számolás: a látogatás 20:00-ig tart, apa 19:20-kor küldi haza, ez 40 perc; 12 este x 40 perc = 480 perc = 8 óra. A felnőtt fiú a zárójelenetben ugyanaz a kisfiú, akit a lámpánál lefektettek, Josie az ő lánya.",
+ "script": {
+  "format": "film",
+  "title": "12 nights. Dad sent me home early. Why?",
+  "seed": 1226,
+  "turn": 7,
+  "palette": "cold",
+  "cough": false,
+  "turn_sfx": false,
+  "auto_vfx": false,
+  "notes": "The wave that looked like rejection was the bedtime he never gave his own son.",
+  "shots": [
+   {
+    "name": "go_home_kid",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flowers": false,
+     "lamp": 0.7
+    },
+    "narration": "My dying dad kept throwing me out.",
+    "sub_gold": [
+     "throwing"
+    ],
+    "mood": "gruff",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.6,
+        0.74,
+        0.8
+       ],
+       "edge": [
+        0.36,
+        0.48,
+        0.56
+       ]
+      },
+      "x": 900,
+      "y": 1196,
+      "f": 1,
+      "posture": "sit",
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-0.6",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.0,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.3,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 74,
+         "l_el": 74,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.32,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 96,
+         "l_el": 14,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.58,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 78,
+         "l_el": 70,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.84,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 96,
+         "l_el": 14,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 78,
+         "l_el": 70,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.36,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 96,
+         "l_el": 14,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.62,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 78,
+         "l_el": 70,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.88,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 96,
+         "l_el": 14,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 2.14,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.2,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 78,
+         "l_el": 70,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 500,
+      "look": "young_grandpa",
+      "x": 1360,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.9",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.75,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -2,
+         "neck": -4,
+         "l_sh": 34,
+         "l_el": 70,
+         "r_sh": 30,
+         "r_el": 74
+        }
+       },
+       {
+        "t": "v1-1.0",
+        "do": "walk",
+        "to": 1720,
+        "speed": 230
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1092,
+        1065
+       ],
+       1.44
+      ],
+      [
+       "45%",
+       [
+        1092,
+        1065
+       ],
+       1.46,
+       "linear"
+      ],
+      [
+       "d",
+       [
+        985,
+        1055
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0,
+      "dur": 1.4,
+      "say": "Go home, kid.",
+      "at": "dad"
+     },
+     {
+      "t": 1.45,
+      "dur": "d-1.4",
+      "box": "NIGHT 1 OF 12. 7:20 PM.",
+      "gold": [
+       "12"
+      ],
+      "y": 560
+     }
+    ],
+    "beds": [
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.05",
+      "door",
+      1.4
+     ]
+    ],
+    "bloom": 0.7,
+    "flare": 0.25,
+    "rays": 0.15,
+    "vignette": 0.5,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "shadow_off": 55,
+     "air": 0.02
+    },
+    "voice_at": 0.15,
+    "sub_y": 1530
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.55
+    },
+    "narration": "Twelve nights left. Who does that?",
+    "sub_gold": [
+     "Twelve"
+    ],
+    "mood": "wry",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "focused"
+       ]
+      ]
+     },
+     {
+      "id": "josie",
+      "kind": "kid",
+      "h": 300,
+      "look": "girl",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        485,
+        1112
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        480,
+        1108
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "bloom": 0.6,
+    "flare": 0.25,
+    "rays": 0.45,
+    "beds": [
+     [
+      "clock",
+      0.12
+     ]
+    ],
+    "vignette": 0.5,
+    "sub_y": 1500
+   },
+   {
+    "name": "relieved",
+    "set": {
+     "name": "car",
+     "time": "dusk",
+     "rain": 0.35,
+     "speed": 0.6
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "It stung. I was relieved, too.",
+    "sub_gold": [
+     "relieved"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.9",
+        "smile"
+       ],
+       [
+        "v1-0.2",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "driver"
+       }
+      ],
+      "lean_add": [
+       [
+        "v1-1.2",
+        0
+       ],
+       [
+        "v1-0.6",
+        -9
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        12
+       ],
+       [
+        "v1-1.2",
+        12
+       ],
+       [
+        "v1-0.6",
+        -4
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        835,
+        1070
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        815,
+        1075
+       ],
+       2.15,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "7:20. VISITS END AT 8.",
+      "gold": [
+       "7:20"
+      ]
+     }
+    ],
+    "sub_y": 1450,
+    "bloom": 0.8,
+    "flare": 0.3,
+    "rays": 0.3,
+    "vignette": 0.45,
+    "exposure": 1.06,
+    "beds": [
+     [
+      "rain",
+      0.15
+     ]
+    ],
+    "hold": 0.5
+   },
+   {
+    "name": "the_lamp",
+    "set": {
+     "name": "apartment",
+     "year": "1984",
+     "rain": 0.2,
+     "book": false,
+     "bulb": 0.35,
+     "lamp_off": "v1+0.1"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.3
+    },
+    "narration": "Dad never did bedtime. My boy taught me.",
+    "sub_gold": [
+     "never"
+    ],
+    "mood": "wry",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1430,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v0+1.4",
+        "surprised"
+       ],
+       [
+        "v1-0.6",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1480,
+         1262
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0,
+         "lean": 2,
+         "neck": 8,
+         "l_hip": 86,
+         "r_hip": 86,
+         "l_knee": 88,
+         "r_knee": 88,
+         "l_sh": 14,
+         "l_el": 40,
+         "r_sh": 16,
+         "r_el": 44
+        }
+       },
+       {
+        "t": "v1-0.65",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1480,
+         1262
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "lean": -12,
+         "neck": 6,
+         "l_hip": 86,
+         "r_hip": 86,
+         "l_knee": 88,
+         "r_knee": 88,
+         "l_sh": 14,
+         "l_el": 40,
+         "r_sh": -84,
+         "r_el": 6
+        }
+       }
+      ],
+      "posture": "sit",
+      "y": 1262
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "f": -1,
+      "x": 1700,
+      "y": 1246,
+      "posture": "sit",
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v1-0.7",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1640,
+         1238
+        ],
+        "blend": 0.4,
+        "pose": {
+         "rot": -8,
+         "lean": 2,
+         "neck": 4,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 10,
+         "r_knee": 14,
+         "l_sh": 14,
+         "l_el": 40,
+         "r_sh": 16,
+         "r_el": 44
+        }
+       },
+       {
+        "t": "v0+1.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1640,
+         1238
+        ],
+        "blend": 0.25,
+        "pose": {
+         "rot": -8,
+         "lean": 2,
+         "neck": 4,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 10,
+         "r_knee": 14,
+         "l_sh": 88,
+         "l_el": 6,
+         "r_sh": 16,
+         "r_el": 44
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1680,
+         1262
+        ],
+        "blend": 0.45,
+        "pose": {
+         "rot": -90,
+         "lean": 0,
+         "neck": 14,
+         "l_hip": 8,
+         "r_hip": 4,
+         "l_knee": 14,
+         "r_knee": 8,
+         "l_ankle": 0,
+         "r_ankle": 0,
+         "l_sh": -10,
+         "l_el": 30,
+         "r_sh": 20,
+         "r_el": 60
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1570,
+        1125
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        1560,
+        1125
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": "v0+1.2",
+      "dur": 1.5,
+      "say": "Now the lamp, Dad.",
+      "at": "boy"
+     }
+    ],
+    "pause": 0.2,
+    "beds": [
+     [
+      "clock",
+      0.2
+     ],
+     [
+      "hum",
+      0.15
+     ]
+    ],
+    "sub_y": 1510,
+    "bloom": 0.8,
+    "flare": 0.25,
+    "rays": 0.3,
+    "vignette": 0.45,
+    "exposure": 1.06
+   },
+   {
+    "name": "the_nurse",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flowers": false,
+     "lamp": 0.5
+    },
+    "narration": "Five left, I stayed. He called the nurse.",
+    "sub_gold": [
+     "nurse"
+    ],
+    "mood": "gruff",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.6,
+        0.74,
+        0.8
+       ],
+       "edge": [
+        0.36,
+        0.48,
+        0.56
+       ]
+      },
+      "x": 900,
+      "y": 1196,
+      "f": 1,
+      "posture": "sit",
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v0+1.5",
+        "shout"
+       ],
+       [
+        "v1-0.2",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": "v0+1.5",
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.25,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 100,
+         "l_el": 8,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": "v1+0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.3,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 40,
+         "l_el": 90,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 500,
+      "look": "young_grandpa",
+      "x": 1360,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "proud"
+       ],
+       [
+        "v0+1.6",
+        "surprised"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": -0.5,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -4,
+         "neck": -6,
+         "l_sh": 30,
+         "l_el": 108,
+         "r_sh": 32,
+         "r_el": 112
+        }
+       },
+       {
+        "t": "v1-0.25",
+        "do": "brisk",
+        "to": 1900,
+        "speed": 250
+       }
+      ]
+     },
+     {
+      "id": "nurse",
+      "kind": "woman",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "hair": "bun",
+       "suit": [
+        0.9,
+        0.93,
+        0.95
+       ],
+       "edge": [
+        0.5,
+        0.62,
+        0.68
+       ]
+      },
+      "x": 1800,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": "angry",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v0+1.45",
+        "do": "brisk",
+        "to": 1555,
+        "speed": 520
+       },
+       {
+        "t": "v1-0.6",
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 8,
+         "neck": 0,
+         "l_sh": 78,
+         "l_el": 10,
+         "r_sh": 10,
+         "r_el": 60
+        }
+       },
+       {
+        "t": "v1-0.2",
+        "do": "brisk",
+        "to": 2100,
+        "speed": 300
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1120,
+        1060
+       ],
+       1.45
+      ],
+      [
+       "50%",
+       [
+        1200,
+        1065
+       ],
+       1.2,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        1205,
+        1065
+       ],
+       1.22,
+       "linear"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.15,
+      "dur": "d-0.3",
+      "box": "5 NIGHTS LEFT.",
+      "gold": [
+       "5"
+      ],
+      "y": 440
+     }
+    ],
+    "pause": 0.15,
+    "beds": [
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "bloom": 0.7,
+    "flare": 0.25,
+    "rays": 0.15,
+    "vignette": 0.5,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "shadow_off": 55,
+     "air": 0.02
+    },
+    "sfx": [
+     [
+      "v1-0.05",
+      "step",
+      0.25
+     ],
+     [
+      "v1+0.12",
+      "step",
+      0.22
+     ]
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "sub_y": 1540
+   },
+   {
+    "name": "last_wave",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flowers": false,
+     "lamp": 0.3
+    },
+    "narration": "The last night, I didn't wave back.",
+    "sub_gold": [
+     "didn't"
+    ],
+    "mood": "cold",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.6,
+        0.74,
+        0.8
+       ],
+       "edge": [
+        0.36,
+        0.48,
+        0.56
+       ]
+      },
+      "x": 900,
+      "y": 1196,
+      "f": 1,
+      "posture": "sit",
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.5,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 70,
+         "l_el": 70,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.7,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 92,
+         "l_el": 24,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.2,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 78,
+         "l_el": 62,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.7,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 92,
+         "l_el": 24,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": "v1-0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.9,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 20,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 60,
+         "l_el": 30,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 500,
+      "look": "young_grandpa",
+      "x": 1280,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "angry"
+       ],
+       [
+        "v1-1.1",
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.4,
+        "do": "trudge",
+        "to": 1350,
+        "speed": 70
+       },
+       {
+        "t": 0.75,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": 10,
+         "l_sh": 4,
+         "l_el": 8,
+         "r_sh": 0,
+         "r_el": 8
+        }
+       },
+       {
+        "t": "v1-1.1",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 4,
+         "neck": 14,
+         "l_sh": 38,
+         "l_el": 80,
+         "r_sh": 0,
+         "r_el": 8
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 8,
+         "neck": 24,
+         "l_sh": 4,
+         "l_el": 8,
+         "r_sh": 0,
+         "r_el": 8
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1125,
+        1060
+       ],
+       1.46
+      ],
+      [
+       "v1-0.5",
+       [
+        1125,
+        1060
+       ],
+       1.48,
+       "linear"
+      ],
+      [
+       "d",
+       [
+        1000,
+        1052
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.2",
+      "y": 560,
+      "box": "1 NIGHT LEFT.",
+      "gold": [
+       "1"
+      ]
+     }
+    ],
+    "pause": 0.3,
+    "grade": "night",
+    "beds": [
+     [
+      "hum",
+      0.08
+     ]
+    ],
+    "auto_vfx": false,
+    "bloom": 0.7,
+    "flare": 0.25,
+    "rays": 0.15,
+    "vignette": 0.65,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "shadow_off": 55,
+     "air": 0.02
+    },
+    "sfx": [
+     [
+      "v1+0.1",
+      "door",
+      1.4
+     ]
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "sub_y": 1530
+   },
+   {
+    "name": "after_i_left",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flowers": false,
+     "lamp": 0.85
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "At eight, the nurse said, he'd smile.",
+    "sub_gold": [
+     "smile"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.6,
+        0.74,
+        0.8
+       ],
+       "edge": [
+        0.36,
+        0.48,
+        0.56
+       ]
+      },
+      "x": 900,
+      "y": 1196,
+      "f": 1,
+      "posture": "sit",
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        0.9,
+        "hopeful"
+       ],
+       [
+        "v1-0.9",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.35,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 12,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 0.6,
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.6,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": 2,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 26,
+         "l_el": 34,
+         "r_sh": 18,
+         "r_el": 40
+        }
+       },
+       {
+        "t": "v1-0.8",
+        "do": "idle",
+        "style": "free",
+        "seat": "bed",
+        "blend": 0.8,
+        "pose": {
+         "rot": -28,
+         "lean": 4,
+         "neck": -4,
+         "l_hip": 54,
+         "r_hip": 56,
+         "l_knee": 4,
+         "r_knee": 6,
+         "l_ankle": -6,
+         "r_ankle": -6,
+         "l_sh": 16,
+         "l_el": 60,
+         "r_sh": 22,
+         "r_el": 70
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        850,
+        1048
+       ],
+       1.95
+      ],
+      [
+       "d",
+       [
+        860,
+        1028
+       ],
+       2.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.2",
+      "y": 520,
+      "box": "8:00. AFTER I LEFT.",
+      "gold": [
+       "8:00"
+      ]
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.28
+     ]
+    ],
+    "auto_vfx": false,
+    "grade": "warm",
+    "bloom": 0.45,
+    "flare": 0.1,
+    "rays": 0.15,
+    "vignette": 0.7,
+    "exposure": 0.97,
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.4
+     ],
+     "rim": [
+      1.0,
+      0.8,
+      0.52
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "air": 0.06,
+     "air_col": [
+      1.0,
+      0.82,
+      0.62
+     ]
+    },
+    "sub_y": 1530
+   },
+   {
+    "name": "same_minute",
+    "set": {
+     "name": "hospital"
+    },
+    "turn": true,
+    "dur": 3.2,
+    "cine": false,
+    "auto_vfx": false,
+    "vfx": [],
+    "narration": "He's putting his boy to bed now.",
+    "sub_gold": [
+     "boy"
+    ],
+    "mood": "tender",
+    "split": [
+     {
+      "set": {
+       "name": "hospital",
+       "time": "night",
+       "flowers": false,
+       "lamp": [
+        [
+         0,
+         0.85
+        ],
+        [
+         "v1+0.24",
+         0.85
+        ],
+        [
+         "v1+0.3",
+         0
+        ]
+       ]
+      },
+      "actors": [
+       {
+        "id": "dad",
+        "kind": "old",
+        "h": 480,
+        "look": {
+         "style": "pure",
+         "fill": [
+          0.95,
+          0.94,
+          0.92
+         ],
+         "beard": true,
+         "suit": [
+          0.6,
+          0.74,
+          0.8
+         ],
+         "edge": [
+          0.36,
+          0.48,
+          0.56
+         ]
+        },
+        "x": 900,
+        "y": 1196,
+        "f": 1,
+        "posture": "sit",
+        "props": {},
+        "auto_feel": false,
+        "face": [
+         [
+          0,
+          "grin"
+         ],
+         [
+          "v1-0.3",
+          "smile"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle",
+          "style": "free",
+          "seat": "bed",
+          "blend": 0.35,
+          "pose": {
+           "rot": -28,
+           "lean": 4,
+           "neck": 12,
+           "l_hip": 54,
+           "r_hip": 56,
+           "l_knee": 4,
+           "r_knee": 6,
+           "l_ankle": -6,
+           "r_ankle": -6,
+           "l_sh": 26,
+           "l_el": 34,
+           "r_sh": 18,
+           "r_el": 40
+          }
+         },
+         {
+          "t": -0.9,
+          "do": "idle",
+          "style": "free",
+          "seat": "bed",
+          "blend": 0.1,
+          "pose": {
+           "rot": -28,
+           "lean": 4,
+           "neck": -4,
+           "l_hip": 54,
+           "r_hip": 56,
+           "l_knee": 4,
+           "r_knee": 6,
+           "l_ankle": -6,
+           "r_ankle": -6,
+           "l_sh": 16,
+           "l_el": 60,
+           "r_sh": 22,
+           "r_el": 70
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          845,
+          1030
+         ],
+         2.0
+        ],
+        [
+         "d",
+         [
+          855,
+          1025
+         ],
+         2.2,
+         "sine_inout"
+        ]
+       ]
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "grade": "warm",
+      "bloom": 0.45,
+      "vignette": 0.8,
+      "exposure": [
+       [
+        "v1+0.2",
+        0.97
+       ],
+       [
+        "v1+0.45",
+        0.78
+       ]
+      ],
+      "lux": {
+       "dir": [
+        -0.9,
+        -0.4
+       ],
+       "rim": [
+        1.0,
+        0.8,
+        0.52
+       ],
+       "rim_a": 1.0,
+       "shadow_a": 0.4,
+       "air": 0.06,
+       "air_col": [
+        1.0,
+        0.82,
+        0.62
+       ]
+      }
+     },
+     {
+      "set": {
+       "name": "apartment",
+       "year": "1984",
+       "rain": 0.2,
+       "book": false,
+       "bulb": 0.35,
+       "lamp_off": "v1+0.3"
+      },
+      "actors": [
+       {
+        "id": "young",
+        "kind": "adult",
+        "h": 480,
+        "look": "young_grandpa",
+        "x": 1430,
+        "f": 1,
+        "props": {},
+        "auto_feel": false,
+        "face": [
+         [
+          0,
+          "smile"
+         ]
+        ],
+        "do": [
+         {
+          "t": -1,
+          "do": "idle",
+          "style": "free",
+          "seat": [
+           1480,
+           1262
+          ],
+          "blend": 0.3,
+          "pose": {
+           "rot": 0,
+           "lean": 12,
+           "neck": 14,
+           "l_hip": 86,
+           "r_hip": 86,
+           "l_knee": 88,
+           "r_knee": 88,
+           "l_sh": 40,
+           "l_el": 20,
+           "r_sh": 44,
+           "r_el": 14
+          }
+         },
+         {
+          "t": "v1-0.2",
+          "do": "idle",
+          "style": "free",
+          "seat": [
+           1480,
+           1262
+          ],
+          "blend": 0.35,
+          "pose": {
+           "rot": 0,
+           "lean": -12,
+           "neck": 6,
+           "l_hip": 86,
+           "r_hip": 86,
+           "l_knee": 88,
+           "r_knee": 88,
+           "l_sh": 14,
+           "l_el": 40,
+           "r_sh": -84,
+           "r_el": 6
+          }
+         }
+        ],
+        "posture": "sit",
+        "y": 1262
+       },
+       {
+        "id": "boy",
+        "kind": "kid",
+        "h": 300,
+        "look": "kid",
+        "f": -1,
+        "x": 1700,
+        "y": 1246,
+        "posture": "sit",
+        "props": {},
+        "auto_feel": false,
+        "face": "smile",
+        "do": [
+         {
+          "t": -1,
+          "do": "idle",
+          "style": "free",
+          "seat": [
+           1680,
+           1262
+          ],
+          "blend": 0.4,
+          "pose": {
+           "rot": -90,
+           "lean": 0,
+           "neck": 14,
+           "l_hip": 8,
+           "r_hip": 4,
+           "l_knee": 14,
+           "r_knee": 8,
+           "l_ankle": 0,
+           "r_ankle": 0,
+           "l_sh": -10,
+           "l_el": 30,
+           "r_sh": 20,
+           "r_el": 60
+          }
+         }
+        ]
+       }
+      ],
+      "camera": {
+       "keys": [
+        [
+         0,
+         [
+          1575,
+          1120
+         ],
+         1.7
+        ],
+        [
+         "d",
+         [
+          1570,
+          1120
+         ],
+         1.85,
+         "sine_inout"
+        ]
+       ]
+      },
+      "move": "static",
+      "auto_vfx": false,
+      "grade": "warm",
+      "bloom": 0.8,
+      "vignette": 0.45
+     }
+    ],
+    "labels": [
+     "DAD, 8:00",
+     "ME, 8:00"
+    ],
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 1.9,
+      "say": "Night, Dad.",
+      "at": [
+       835,
+       1520
+      ]
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.25
+     ]
+    ],
+    "sub_y": 1165,
+    "sfx": [
+     [
+      "v1+0.3",
+      "click",
+      0.55
+     ]
+    ],
+    "turn_at": "v1+0.3"
+   },
+   {
+    "name": "empty_bed",
+    "set": {
+     "name": "hospital",
+     "time": "day",
+     "flowers": false,
+     "lamp": 0,
+     "monitor": false
+    },
+    "narration": "",
+    "keep": true,
+    "dur": 2.5,
+    "trans": {
+     "type": "fade",
+     "dur": 0.5
+    },
+    "actors": [],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        960,
+        1075
+       ],
+       1.65
+      ],
+      [
+       "d",
+       [
+        950,
+        1075
+       ],
+       1.76,
+       "linear"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.95,
+      "dur": 1.55,
+      "box": "HE GAVE MY BOY 12 BEDTIMES",
+      "gold": [
+       "12"
+      ],
+      "y": 500
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ],
+    "auto_vfx": false,
+    "cine": false,
+    "grade": "none",
+    "bloom": 0.5,
+    "flare": 0.0,
+    "rays": 0.0,
+    "vignette": 1.0,
+    "exposure": 0.82
+   },
+   {
+    "name": "seven_twenty",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.55
+    },
+    "trans": {
+     "type": "unsmoke"
+    },
+    "narration": "Seven-twenty, son. Go home.",
+    "sub_gold": [
+     "home"
+    ],
+    "mood": "gruff",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.15",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.3,
+        "pose": {
+         "l_sh": 86,
+         "l_el": 70
+        }
+       },
+       {
+        "t": "v0+0.45",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.2,
+        "pose": {
+         "l_sh": 114,
+         "l_el": 8
+        }
+       },
+       {
+        "t": "v0+0.71",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.2,
+        "pose": {
+         "l_sh": 92,
+         "l_el": 60
+        }
+       },
+       {
+        "t": "v0+0.97",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.2,
+        "pose": {
+         "l_sh": 114,
+         "l_el": 8
+        }
+       },
+       {
+        "t": "v0+1.23",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.2,
+        "pose": {
+         "l_sh": 92,
+         "l_el": 60
+        }
+       },
+       {
+        "t": "v0+1.49",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.2,
+        "pose": {
+         "l_sh": 114,
+         "l_el": 8
+        }
+       },
+       {
+        "t": "v0+1.75",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.2,
+        "pose": {
+         "l_sh": 92,
+         "l_el": 60
+        }
+       },
+       {
+        "t": "v0+2.1",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ],
+      "style": {
+       "cane": false
+      }
+     },
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 500,
+      "look": "hero",
+      "x": 850,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.3",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 8,
+         "neck": 14,
+         "l_sh": 44,
+         "l_el": 12,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "josie",
+      "kind": "kid",
+      "h": 300,
+      "look": "girl",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.3",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "f": 1,
+        "blend": 0.4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        543,
+        1105
+       ],
+       1.38
+      ],
+      [
+       "d",
+       [
+        540,
+        1100
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.5",
+      "dur": "d-1.0",
+      "box": "BEDTIME IS AT 8.",
+      "gold": [
+       "8"
+      ]
+     }
+    ],
+    "move": "static",
+    "tail": 0.7,
+    "bloom": 0.7,
+    "flare": 0.3,
+    "rays": 0.5,
+    "beds": [
+     [
+      "clock",
+      0.2
+     ]
+    ],
+    "vignette": 0.4,
+    "exposure": 1.08,
+    "sub_y": 1500
+   }
+  ]
+ },
+ "stab": {
+  "otletes": {
+   "note": "A haldokló apa minden este idő előtt kiküldi a fiát, ami elutasításnak látszik, pedig ez élete utolsó ajándéka az unokájának.",
+   "shots": [
+    "go_home_kid",
+    "question",
+    "after_i_left",
+    "same_minute"
+   ]
+  },
+  "iro": {
+   "note": "Az \"apa sosem altatott\" mondat viccként hangzik el a lámpánál, aztán este nyolckor ugyanaz a lámpakattanás árulja el, miért intette haza a fiát.",
+   "shots": [
+    "the_lamp",
+    "last_wave",
+    "same_minute",
+    "empty_bed",
+    "seven_twenty"
+   ]
+  },
+  "latvany": {
+   "note": "A kórházi fali lámpa estéről estére gyengébb, amíg ő ott van, nyolckor viszont a legmelegebb, és ugyanakkor alszik ki, mint a kisfiú lámpája; az üres ágyat már hideg reggeli fényben látjuk, havas park nélkül, hogy ne hasonlítson a labdás kórházi filmre.",
+   "shots": [
+    "after_i_left",
+    "same_minute",
+    "empty_bed"
+   ]
+  },
+  "operator": {
+   "note": "A kórház hideg, amíg a fiú kidobásnak hiszi az intést; nyolc órakor az apa arcán végre meleg a fény, aztán a két lámpa egyszerre alszik el, és az üres ágyra halvány, hideg reggel marad.",
+   "shots": [
+    "go_home_kid",
+    "after_i_left",
+    "same_minute",
+    "empty_bed"
+   ]
+  },
+  "animacio": {
+   "note": "A haldokló apa és Papa ugyanazzal a legyintéssel küld haza valakit; nyolckor az apa keze már nyugodtan a takarón pihen, amíg a fia a lámpához nyúl, az utolsó estén pedig a fiú keze elindul az integetéshez, de leejti.",
+   "shots": [
+    "the_nurse",
+    "last_wave",
+    "same_minute",
+    "seven_twenty"
+   ]
+  },
+  "hang": {
+   "note": "A szívmonitor csipogása végig ott van apa mellett, az üres ágynál elhallgat, és csak az óra jár tovább; a kisfiú lámpakattanása este nyolckor válaszol a nagypapának, a záró mondat pedig ugyanolyan mogorva, mint a legelső, mert már tudjuk, mit jelent.",
+   "shots": [
+    "the_lamp",
+    "same_minute",
+    "empty_bed",
+    "seven_twenty"
+   ]
+  },
+  "vago": {
+   "note": "Az első tábla (7:20 PM) az utolsó mondatban tér vissza; a nővérnél ostorvágás nevettet, az utolsó éjszakánál elúszás jelzi az elmúlt estéket, az üres ágynál előbb csend van, aztán egyetlen szám.",
+   "shots": [
+    "go_home_kid",
+    "the_nurse",
+    "empty_bed"
+   ]
+  },
+  "kritikus": {
+   "note": "A hang öt éjszakát mondott, a számláló közben tizet mutatott, a feliratok a telefon gombjai alá csúsztak, a kisfiú pedig a kanapé fölött lebegett: mindhárom helyére került, és a fiú végig látszik, amikor nem int vissza.",
+   "shots": [
+    "the_nurse",
+    "last_wave",
+    "after_i_left",
+    "same_minute"
+   ]
+  }
+ }
+}

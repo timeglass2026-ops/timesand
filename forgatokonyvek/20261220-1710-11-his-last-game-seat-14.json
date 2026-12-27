@@ -1,6 +1,6 @@
 {
- "title": "His last game: seat 14 stayed empty",
- "caption": "Grandpa's son looked up at seat fourteen before every game. Grandpa always meant to make the next one, until there was no next one.",
+ "title": "Seat 14 was always sold. Who bought it?",
+ "caption": "Every home game, seat fourteen was paid for and nobody sat in it. Grandpa found out who bought it from a shoebox.",
  "hashtags": [
   "parenting",
   "sportsdad",
@@ -12,461 +12,153 @@
  "format": "film",
  "tema": "ido",
  "otlet": "c69008e657",
- "fejlesztes": "data: 'She shouted: did you see?' (best hook, 56%) -> son looking for dad in the stands; GAMES LEFT countdown, phone in hand; colon title; 59 words",
- "note": "Időtörténet. Évi 12 meccs 8 évig = 96 meccs; a 96 -> 0 számláló az utolsóig.",
+ "fejlesztes": "2026-12-26 rewrite: opens on the strangest fact (a seat that is sold and always empty), a paper-route joke is the plant, the shoebox of 96 tickets and a boy who turns a stranger away is the reveal, Grandpa buys seat 14 for Hazel's game",
+ "note": "Időtörténet. Évi 12 hazai meccs x 8 év = 96 jegy, mind a 14-es székre; a számláló 96 -> 0. Kitalált történet.",
  "script": {
   "format": "film",
-  "title": "His last game: seat 14 stayed empty",
+  "title": "Seat 14 was always sold. Who bought it?",
   "seed": 178,
-  "turn": 6,
   "palette": "cold",
-  "notes": "Grandpa's son looked up at seat fourteen before every game. Grandpa always meant to make the next one, until there was no next one.",
+  "turn": 8,
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "Danny is Hazel's dad. A ball game in the park, never a school play. The bench end marked SEAT 14 is the same place in every park shot. Invented story.",
   "shots": [
    {
-    "name": "punch",
+    "name": "sold_empty",
     "set": {
-     "name": "den",
-     "fire": true
+     "name": "park",
+     "time": "golden",
+     "season": "summer"
     },
-    "narration": "My son looked at seat fourteen. Every game.",
+    "narration": "Seat fourteen was always sold. Always empty.",
     "actors": [
      {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": 0.3,
-        "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
-       }
-      ],
-      "face": [
-       [
-        0,
-        "cool"
-       ],
-       [
-        "v1-0.4",
-        "tired"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "bored"
-       ],
-       [
-        "v1-0.4",
-        "surprised"
-       ]
-      ],
-      "props": {
-       "r": "phone"
-      },
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        300,
-        1110
-       ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
-        1150
-       ],
-       1.5,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        455,
-        1150
-       ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HE LOOKED AT SEAT 14.",
-      "gold": [
-       "14."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "fourteen."
-    ]
-   },
-   {
-    "name": "question",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Want to know who sat there, Hazel?",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": 0.1,
-        "do": "gesture",
-        "kind": "lean_in",
-        "dur": 1.6
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "surprised"
-       ],
-       [
-        0.6,
-        "focused"
-       ]
-      ],
-      "props": {
-       "r": "phone"
-      },
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        300,
-        1110
-       ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
-        1150
-       ],
-       1.5,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        455,
-        1150
-       ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHO SAT THERE?",
-      "gold": [
-       "THERE?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "sat"
-    ]
-   },
-   {
-    "name": "game",
-    "set": {
-     "name": "street",
-     "sign": "STADIUM",
-     "neon": "green",
-     "rain": 0.3
-    },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Nineteen eighty-six. Danny ran out. Looked up. Searched.",
-    "actors": [
-     {
-      "id": "son",
-      "kind": "kid",
-      "h": 330,
+      "id": "fan",
+      "kind": "adult",
+      "h": 460,
       "look": "extra",
-      "x": 900,
+      "x": 250,
       "f": 1,
       "face": [
        [
         0,
-        "hopeful"
+        "smile"
        ],
        [
-        "v1-0.5",
+        0.4,
+        "surprised"
+       ],
+       [
+        "v1-0.7",
         "worried"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "run",
-        "to": 1300,
-        "speed": 260
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.35
        },
        {
-        "t": 1.8,
-        "do": "turn"
+        "t": 0.15,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": 18,
+         "neck": 14,
+         "l_sh": 66,
+         "l_el": 8,
+         "r_sh": 14,
+         "r_el": 40
+        }
+       },
+       {
+        "t": 1.15,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 20,
+         "l_el": 50
+        }
+       },
+       {
+        "t": "v1-0.65",
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 6,
+         "l_sh": 44,
+         "l_el": 78,
+         "r_sh": 30,
+         "r_el": 82
+        }
        }
       ],
-      "props": {
-       "r": "ball"
-      }
-     }
-    ],
-    "camera": {
-     "follow": "son",
-     "follow_offset": [
-      0,
-      -120
-     ],
-     "follow_lag": 4,
-     "keys": [
-      [
-       0,
-       [
-        900,
-        1100
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        1300,
-        1100
-       ],
-       1.6
-      ]
-     ]
-    },
-    "text": [
+      "props": {},
+      "auto_feel": false
+     },
      {
-      "t": 0.2,
-      "dur": 1.8,
-      "big": "1986",
-      "sub": "SEAT 14",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "Searched."
-    ]
-   },
-   {
-    "name": "office",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      1,
-      0
-     ],
-     "screen": "green",
-     "rain": 0.8
-    },
-    "narration": "I was on the phone. Next game, buddy.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
+      "id": "danny",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": false
+      },
+      "x": 705,
+      "f": -1,
       "face": "focused",
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "phone",
-        "seat": "desk1"
+        "t": -0.5,
+        "do": "dribble"
        }
       ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        400,
-        1140
-       ],
-       1.7
-      ],
-      [
-       "d",
-       [
-        380,
-        1130
-       ],
-       2.0,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "NEXT GAME, BUDDY.",
-      "gold": [
-       "NEXT"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "Next",
-     "game,"
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": -1
-    }
-   },
-   {
-    "name": "empty seat",
-    "set": {
-     "name": "street",
-     "sign": "STADIUM",
-     "neon": "green",
-     "rain": 1.0
-    },
-    "narration": "He scored. Looked up. Seat fourteen, empty.",
-    "actors": [
-     {
-      "id": "son",
-      "kind": "kid",
-      "h": 330,
-      "look": "extra",
-      "x": 1200,
-      "f": 1,
-      "face": [
+      "props": {},
+      "neck_add": [
        [
         0,
-        "laugh"
+        0
        ],
        [
-        1.0,
-        "hopeful"
+        1.2,
+        0
        ],
        [
-        "v1-0.5",
-        "cry"
+        1.5,
+        -18
        ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "cheer"
-       },
-       {
-        "t": 1.2,
-        "do": "turn"
-       }
-      ],
-      "props": {
-       "r": "ball"
-      }
+      ]
      }
     ],
     "camera": {
@@ -474,210 +166,104 @@
       [
        0,
        [
-        1200,
-        1100
+        430,
+        1180
        ],
-       1.6
+       1.75
       ],
       [
        "d",
        [
-        1220,
-        1130
+        430,
+        1180
        ],
-       1.9,
-       "sine_inout"
+       1.75
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       96,
-       1
+      "t": 0.0,
+      "dur": "d",
+      "year": [
+       14,
+       14
       ],
-      "suffix": " GAMES LEFT",
-      "y": 560
-     }
-    ],
-    "sub_gold": [
-     "empty."
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.35
-    },
-    "mood": "sad"
-   },
-   {
-    "name": "last",
-    "set": {
-     "name": "street",
-     "sign": "STADIUM",
-     "neon": "green",
-     "rain": 0.6
-    },
-    "narration": "His last game. He stopped looking up.",
-    "actors": [
+      "label": "SEAT",
+      "x": 700,
+      "y": 900,
+      "size": 60
+     },
      {
-      "id": "son",
-      "kind": "adult",
-      "h": 420,
-      "look": "extra",
-      "x": 1100,
-      "f": -1,
-      "face": "sad",
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 800,
-        "speed": 90
-       }
-      ],
-      "props": {
-       "r": "ball"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1050,
-        1120
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        900,
-        1140
-       ],
-       1.7,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HIS LAST GAME.",
+      "t": 0.1,
+      "dur": "d-0.15",
+      "box": "SOLD. EVERY GAME.",
       "gold": [
-       "LAST"
+       "SOLD"
       ]
      }
     ],
     "sub_gold": [
-     "last"
+     "empty"
     ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
-    },
-    "mood": "sad"
-   },
-   {
-    "name": "ticket",
-    "set": {
-     "name": "den",
-     "lamp": 0.3,
-     "rain": 0.6
-    },
-    "narration": "I still have the ticket. Seat fourteen. Never used.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": "v1-1.4",
-        "do": "gesture",
-        "kind": "open",
-        "dur": 1.6
-       }
-      ],
-      "face": "sad"
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        520,
-        1100
-       ],
-       1.6
-      ],
-      [
-       "d",
-       [
-        480,
-        1120
-       ],
-       1.9
-      ]
+    "voice_at": 0.15,
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.95,
+      -0.3
      ],
-     "punch": [
-      [
-       0.3,
-       0.06
-      ]
+     "rim": [
+      1,
+      0.85,
+      0.55
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.12,
+     "air_col": [
+      1,
+      0.85,
+      0.55
      ]
     },
-    "text": [
-     {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "box": "0 GAMES LEFT.",
-      "gold": [
-       "0"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "Never"
-    ],
-    "turn": true,
-    "turn_at": 0.3,
-    "dur": 4.0,
-    "keep": true,
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    },
-    "mood": "tender",
-    "beds": [
+    "grade": "warm",
+    "vignette": 0.95,
+    "bloom": 0.9,
+    "mood": "gruff",
+    "sfx": [
      [
-      "clock",
-      0.45
+      0.0,
+      "click",
+      0.42
+     ],
+     [
+      0.05,
+      "clink",
+      0.336
+     ],
+     [
+      "v1+0.08",
+      "click",
+      0.26
+     ],
+     [
+      "v1+0.13",
+      "clink",
+      0.20800000000000002
      ]
-    ]
+    ],
+    "pause": 0.25
    },
    {
-    "name": "kicker",
+    "name": "question",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "lamp": 0.5
     },
-    "narration": "Be in the seat. Every game.",
+    "narration": "Who buys an empty seat, Hazel? Guess.",
     "actors": [
      {
       "id": "gp",
@@ -695,24 +281,20 @@
         "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 0.2,
         "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         700,
-         1300
-        ]
+        "kind": "lean_in",
+        "dur": 1.6
        }
       ],
       "face": [
        [
         0,
-        "tired"
+        "cool"
        ],
        [
         "v1-0.4",
-        "cool"
+        "smirk"
        ]
       ]
      },
@@ -720,22 +302,27 @@
       "id": "kid",
       "kind": "kid",
       "h": 300,
-      "look": "kid",
+      "look": "girl",
       "x": 700,
       "f": -1,
+      "props": {},
       "face": [
        [
         0,
-        "sad"
+        "focused"
        ],
        [
-        "v1-0.4",
+        0.8,
+        "surprised"
+       ],
+       [
+        "v1-0.1",
         "hopeful"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "floor",
         "seat": [
@@ -743,6 +330,20 @@
          1382
         ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        8
+       ],
+       [
+        0.7,
+        8
+       ],
+       [
+        1.1,
+        -6
+       ]
       ]
      }
     ],
@@ -751,52 +352,1904 @@
       [
        0,
        [
-        300,
-        1110
-       ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
+        510,
         1150
        ],
-       1.5,
-       "expo_out"
+       1.66
       ],
       [
        "d",
        [
-        455,
-        1150
+        505,
+        1155
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       1.48,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "BE IN THE SEAT.",
+      "dur": "d-0.35",
+      "box": "96 GAMES. SAME SEAT.",
       "gold": [
-       "SEAT."
+       "96"
+      ]
+     }
+    ],
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "sub_gold": [
+     "Who"
+    ],
+    "mood": "wry",
+    "trans": {
+     "type": "cut"
+    },
+    "pause": 0.22
+   },
+   {
+    "name": "he_looked_up",
+    "set": {
+     "name": "park",
+     "time": "golden",
+     "season": "summer"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Eighty-one. Your dad kicked. Then looked up.",
+    "actors": [
+     {
+      "id": "danny",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": false
+      },
+      "x": 700,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.7,
+        "grin"
+       ],
+       [
+        "v1-0.9",
+        "hopeful"
+       ],
+       [
+        "v1-0.1",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.12,
+        "do": "kick",
+        "to": 1450
+       },
+       {
+        "t": "v1-1.1",
+        "do": "turn",
+        "f": -1,
+        "dur": 0.3
+       },
+       {
+        "t": "v1-0.8",
+        "do": "pose",
+        "pose": {
+         "lean": -5,
+         "neck": -20,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 4,
+         "r_el": 14
+        },
+        "blend": 0.25
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "feel": [
+       [
+        "v1-0.1",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "fan",
+      "kind": "adult",
+      "h": 460,
+      "look": "extra",
+      "x": 250,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.7,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.35
+       },
+       {
+        "t": 0.55,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.2,
+        "pose": {
+         "lean": -4,
+         "neck": -8,
+         "l_sh": 64,
+         "l_el": 62,
+         "r_sh": 58,
+         "r_el": 66
+        }
+       },
+       {
+        "t": 0.85,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.15,
+        "pose": {
+         "lean": -2,
+         "neck": -8,
+         "l_sh": 48,
+         "l_el": 72,
+         "r_sh": 72,
+         "r_el": 58
+        }
+       },
+       {
+        "t": 1.1,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.15,
+        "pose": {
+         "lean": -4,
+         "neck": -8,
+         "l_sh": 64,
+         "l_el": 62,
+         "r_sh": 58,
+         "r_el": 66
+        }
+       },
+       {
+        "t": 1.5,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         265,
+         1278
+        ],
+        "blend": 0.35
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        620,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d",
+      "year": [
+       14,
+       14
+      ],
+      "label": "SEAT",
+      "x": 400,
+      "y": 905,
+      "size": 60
+     },
+     {
+      "t": "v1-1.0",
+      "dur": "d-0.1",
+      "box": "NO DAD IN SEAT 14.",
+      "gold": [
+       "DAD"
       ]
      }
     ],
     "sub_gold": [
-     "seat."
+     "looked"
+    ],
+    "pause": 0.35,
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.7,
+      -0.7
+     ],
+     "rim": [
+      1,
+      0.85,
+      0.6
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.45,
+     "shadow_off": 55,
+     "air": 0.05
+    },
+    "vignette": 0.7,
+    "mood": "tender",
+    "beds": [
+     [
+      "wind",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      1.15,
+      "catch",
+      0.13
+     ],
+     [
+      1.24,
+      "catch",
+      0.16
+     ],
+     [
+      1.36,
+      "catch",
+      0.14
+     ],
+     [
+      1.45,
+      "catch",
+      0.16
+     ],
+     [
+      1.58,
+      "catch",
+      0.11
+     ],
+     [
+      1.72,
+      "catch",
+      0.08
+     ],
+     [
+      1.9,
+      "catch",
+      0.05
+     ]
+    ]
+   },
+   {
+    "name": "paper_route",
+    "set": {
+     "name": "lot",
+     "kind": "coffee",
+     "time": "golden",
+     "sign": "BAKERY",
+     "price": "BUNS 10c"
+    },
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": 1
+    },
+    "narration": "He had a paper route. For a bike, I figured.",
+    "actors": [
+     {
+      "id": "danny",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": false
+      },
+      "x": 1950,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.2",
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.2,
+        "do": "brisk",
+        "to": 1735,
+        "speed": 190
+       },
+       {
+        "t": 1.1,
+        "do": "pose",
+        "pose": {
+         "lean": 14,
+         "neck": 6,
+         "r_sh": 86,
+         "r_el": 4,
+         "l_sh": 10,
+         "l_el": 20
+        },
+        "blend": 0.3
+       },
+       {
+        "t": 1.75,
+        "do": "pose",
+        "pose": {
+         "lean": -2,
+         "neck": 0,
+         "r_sh": 20,
+         "r_el": 30,
+         "l_sh": 6,
+         "l_el": 20
+        },
+        "blend": 0.3
+       },
+       {
+        "t": "v1-1.2",
+        "do": "pose",
+        "pose": {
+         "lean": 2,
+         "neck": 18,
+         "l_sh": 58,
+         "l_el": 62,
+         "r_sh": 44,
+         "r_el": 80
+        },
+        "blend": 0.3
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "feel": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.2",
+        "happy"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1720,
+        1190
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1690,
+        1195
+       ],
+       1.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "PAPER ROUTE. 5 A.M.",
+      "gold": [
+       "5"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "bike"
+    ],
+    "move": {
+     "name": "arc_left",
+     "amt": 90
+    },
+    "bloom": 0.65,
+    "flare": 0.3,
+    "rays": 0.35,
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60
+    },
+    "mood": "wry",
+    "beds": [
+     [
+      "birds",
+      0.2
+     ],
+     [
+      "wind",
+      0.06
+     ]
+    ],
+    "sfx": [
+     [
+      0.03,
+      "catch",
+      0.4
+     ],
+     [
+      "v1+0.06",
+      "clink",
+      0.32
+     ],
+     [
+      "v1+0.18",
+      "clink",
+      0.24
+     ]
+    ],
+    "pause": 0.2,
+    "fx": {
+     "coins": [
+      {
+       "t": 1.8,
+       "n": 6,
+       "dur": 0.8
+      }
+     ]
+    }
+   },
+   {
+    "name": "cleats",
+    "set": {
+     "name": "car",
+     "rain": 0.35,
+     "time": "dusk"
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "I was working. Cleats cost money.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.2,
+        "surprised"
+       ],
+       [
+        1.7,
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "seat": "driver"
+       }
+      ],
+      "props": {},
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        0
+       ],
+       [
+        1.15,
+        26
+       ],
+       [
+        1.32,
+        -10
+       ],
+       [
+        1.6,
+        0
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        0
+       ],
+       [
+        1.15,
+        7
+       ],
+       [
+        1.32,
+        -4
+       ],
+       [
+        1.6,
+        0
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        890,
+        1060
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        900,
+        1060
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.7,
+      "dur": "d+0.7",
+      "counter": [
+       1,
+       95
+      ],
+      "suffix": " GAMES MISSED",
+      "y": 420,
+      "size": 64
+     }
+    ],
+    "sub_gold": [
+     "money"
+    ],
+    "mood": "gruff",
+    "move": {
+     "name": "handheld",
+     "amt": 1.2
+    },
+    "grade": "none",
+    "exposure": 1.04,
+    "bloom": 0.8,
+    "flare": 0.4,
+    "rays": 0.3,
+    "vignette": 0.35,
+    "lux": {
+     "dir": [
+      0.8,
+      -0.5
+     ],
+     "rim": [
+      0.6,
+      0.85,
+      1
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "air": 0.04
+    },
+    "sfx": [
+     [
+      0.1,
+      "step_soft",
+      0.4
+     ],
+     [
+      1.0,
+      "step_soft",
+      0.4
+     ],
+     [
+      1.9,
+      "step_soft",
+      0.4
+     ]
+    ],
+    "pause": 0.3
+   },
+   {
+    "name": "last_game",
+    "set": {
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0.9
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "Last game. He won. Looked up anyway.",
+    "actors": [
+     {
+      "id": "danny",
+      "kind": "kid",
+      "h": 330,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": false
+      },
+      "x": 700,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.35,
+        "laugh"
+       ],
+       [
+        1.7,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.2,
+        "do": "kick",
+        "to": 1450
+       },
+       {
+        "t": 0.7,
+        "do": "pose",
+        "pose": {
+         "lean": -5,
+         "l_sh": -112,
+         "r_sh": 112,
+         "l_el": -8,
+         "r_el": 8,
+         "neck": -10
+        },
+        "blend": 0.25
+       },
+       {
+        "t": 1.45,
+        "do": "turn",
+        "f": -1,
+        "dur": 0.35
+       },
+       {
+        "t": 1.8,
+        "do": "pose",
+        "pose": {
+         "lean": -5,
+         "neck": -20,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 4,
+         "r_el": 14
+        },
+        "blend": 0.25
+       },
+       {
+        "t": "v1-0.35",
+        "do": "pose",
+        "pose": {
+         "lean": 6,
+         "neck": 10,
+         "l_sh": 0,
+         "r_sh": 0,
+         "l_el": 6,
+         "r_el": 6
+        },
+        "blend": 0.5
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "feel": [
+       [
+        "v1-0.35",
+        "sad"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        620,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d",
+      "year": [
+       14,
+       14
+      ],
+      "label": "SEAT",
+      "x": 400,
+      "y": 905,
+      "size": 60
+     },
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "THE LAST ONE: GAME 96.",
+      "gold": [
+       "96"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "anyway"
+    ],
+    "mood": "sad",
+    "move": "static",
+    "exposure": 1.08,
+    "grade": "none",
+    "bloom": 1.2,
+    "vignette": 0.6,
+    "flare": 0.3,
+    "lux": {
+     "dir": [
+      -0.95,
+      -0.25
+     ],
+     "rim": [
+      1,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.07,
+     "air_col": [
+      1,
+      0.75,
+      0.4
+     ]
+    },
+    "sfx": [
+     [
+      0.45,
+      "catch",
+      0.15
+     ],
+     [
+      0.52,
+      "catch",
+      0.22
+     ],
+     [
+      0.6,
+      "catch",
+      0.18
+     ],
+     [
+      0.67,
+      "catch",
+      0.22
+     ],
+     [
+      0.76,
+      "catch",
+      0.2
+     ],
+     [
+      0.84,
+      "catch",
+      0.22
+     ],
+     [
+      0.93,
+      "catch",
+      0.18
+     ],
+     [
+      1.02,
+      "catch",
+      0.22
+     ],
+     [
+      1.12,
+      "catch",
+      0.2
+     ],
+     [
+      1.23,
+      "catch",
+      0.15
+     ],
+     [
+      1.36,
+      "catch",
+      0.18
+     ],
+     [
+      1.5,
+      "catch",
+      0.11
+     ],
+     [
+      1.66,
+      "catch",
+      0.09
+     ],
+     [
+      1.88,
+      "catch",
+      0.06
+     ]
+    ],
+    "pause": 0.4
+   },
+   {
+    "name": "sits_beside",
+    "set": {
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 1.0
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "danny",
+      "kind": "kid",
+      "h": 330,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": false
+      },
+      "x": 340,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.6,
+        "sad"
+       ],
+       [
+        1.6,
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         340,
+         1278
+        ],
+        "blend": 0.35,
+        "pose": {
+         "neck": -8,
+         "l_hip": 84,
+         "r_hip": 76,
+         "l_knee": 80,
+         "r_knee": 70
+        }
+       },
+       {
+        "t": 0.35,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         340,
+         1278
+        ],
+        "blend": 0.45,
+        "pose": {
+         "lean": 20,
+         "neck": 8,
+         "l_sh": 68,
+         "l_el": 0,
+         "r_sh": 8,
+         "r_el": 40,
+         "l_hip": 84,
+         "r_hip": 76,
+         "l_knee": 80,
+         "r_knee": 70
+        }
+       },
+       {
+        "t": 1.5,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         340,
+         1278
+        ],
+        "blend": 0.5,
+        "pose": {
+         "lean": 16,
+         "neck": 34,
+         "l_sh": 34,
+         "l_el": 34,
+         "r_sh": 34,
+         "r_el": 34,
+         "l_hip": 84,
+         "r_hip": 76,
+         "l_knee": 80,
+         "r_knee": 70
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "posture": "sit"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        430,
+        1180
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        430,
+        1180
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d",
+      "year": [
+       14,
+       14
+      ],
+      "label": "SEAT",
+      "x": 700,
+      "y": 900,
+      "size": 60
+     }
+    ],
+    "keep": true,
+    "dur": 3.0,
+    "auto_vfx": false,
+    "cine": false,
+    "mood": "sad",
+    "move": "static",
+    "exposure": [
+     [
+      0,
+      1.1
+     ],
+     [
+      "d",
+      1.02
+     ]
+    ],
+    "grade": "none",
+    "bloom": 1.1,
+    "vignette": 0.8,
+    "lux": {
+     "dir": [
+      -0.95,
+      -0.3
+     ],
+     "rim": [
+      1,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.07,
+     "air_col": [
+      1,
+      0.75,
+      0.4
+     ]
+    },
+    "beds": [
+     [
+      "wind",
+      0.12
+     ],
+     [
+      "rain",
+      0.1
+     ]
+    ],
+    "sfx": [
+     [
+      0.12,
+      "step_soft",
+      0.45
+     ],
+     [
+      1.0,
+      "pop",
+      0.3
+     ],
+     [
+      1.75,
+      "pop",
+      0.22
+     ]
+    ]
+   },
+   {
+    "name": "shoebox",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "I found his shoebox. Ninety-six tickets.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "book"
+      },
+      "do": [
+       {
+        "do": "sit",
+        "t": -4,
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.15,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.45,
+        "pose": {
+         "r_sh": 64,
+         "r_el": 60,
+         "l_sh": 48,
+         "l_el": 66,
+         "lean": 8
+        }
+       },
+       {
+        "t": "v1-0.35",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "blend": 0.45,
+        "pose": {
+         "r_sh": 38,
+         "r_el": 54,
+         "l_sh": 30,
+         "l_el": 60,
+         "lean": 2
+        }
+       }
+      ],
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.8",
+        "surprised"
+       ],
+       [
+        "v1-0.1",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        0.3,
+        10
+       ],
+       [
+        "v1-0.4",
+        10
+       ],
+       [
+        "v1",
+        20
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        375,
+        1115
+       ],
+       2.05
+      ],
+      [
+       "d",
+       [
+        367,
+        1090
+       ],
+       2.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "ALL 96: SEAT 14.",
+      "gold": [
+       "96",
+       "14"
+      ]
+     }
+    ],
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.3,
+    "vignette": 0.6,
+    "exposure": 1.02,
+    "move": "static",
+    "trans": {
+     "type": "cut"
+    },
+    "sub_gold": [
+     "shoebox"
     ],
     "mood": "tender",
-    "tail": 1
+    "beds": [
+     [
+      "clock",
+      0.2
+     ]
+    ],
+    "sfx": [
+     [
+      0.06,
+      "catch",
+      0.34
+     ],
+     [
+      "v1+0.06",
+      "catch",
+      0.26
+     ],
+     [
+      "v1+0.18",
+      "catch",
+      0.18
+     ]
+    ],
+    "pause": 0.35
+   },
+   {
+    "name": "my_dads_seat",
+    "set": {
+     "name": "park",
+     "time": "golden",
+     "season": "summer"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "narration": "He bought my seat. So nobody else could.",
+    "actors": [
+     {
+      "id": "danny",
+      "kind": "kid",
+      "h": 330,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": false
+      },
+      "x": 720,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        1.0,
+        "focused"
+       ],
+       [
+        "v1-0.1",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.45,
+        "do": "brisk",
+        "to": 630,
+        "speed": 190
+       },
+       {
+        "t": 1.05,
+        "do": "pose",
+        "pose": {
+         "lean": 5,
+         "neck": -10,
+         "l_sh": 86,
+         "l_el": 4,
+         "r_sh": 4,
+         "r_el": 14
+        },
+        "blend": 0.25
+       },
+       {
+        "t": "v1-0.2",
+        "do": "pose",
+        "pose": {
+         "lean": 10,
+         "neck": 14,
+         "l_sh": 62,
+         "l_el": 6,
+         "r_sh": 0,
+         "r_el": 10
+        },
+        "blend": 0.5
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     },
+     {
+      "id": "fan",
+      "kind": "adult",
+      "h": 460,
+      "look": "extra",
+      "x": 20,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.25,
+        "surprised"
+       ],
+       [
+        1.8,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.5,
+        "do": "walk",
+        "to": 235,
+        "speed": 190
+       },
+       {
+        "t": 0.8,
+        "do": "pose",
+        "pose": {
+         "lean": 14,
+         "neck": 8,
+         "l_sh": 58,
+         "l_el": 10,
+         "r_sh": 8,
+         "r_el": 20
+        },
+        "blend": 0.25
+       },
+       {
+        "t": 1.3,
+        "do": "pose",
+        "pose": {
+         "lean": -6,
+         "neck": 6,
+         "l_sh": 48,
+         "l_el": 86,
+         "r_sh": 44,
+         "r_el": 90
+        },
+        "blend": 0.25
+       },
+       {
+        "t": 2.0,
+        "do": "turn",
+        "f": -1,
+        "dur": 0.35
+       },
+       {
+        "t": 2.3,
+        "do": "walk",
+        "to": -350,
+        "speed": 200
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        430,
+        1160
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        430,
+        1160
+       ],
+       1.6
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d",
+      "year": [
+       14,
+       14
+      ],
+      "label": "SEAT",
+      "x": 680,
+      "y": 880,
+      "size": 60
+     },
+     {
+      "t": 0.1,
+      "dur": 1.5,
+      "box": "DANNY PAID FOR IT.",
+      "gold": [
+       "DANNY",
+       "PAID"
+      ]
+     },
+     {
+      "t": 1.7,
+      "dur": "d-1.7",
+      "say": "Sorry. My dad's seat.",
+      "at": "danny"
+     }
+    ],
+    "sub_gold": [
+     "nobody"
+    ],
+    "turn": true,
+    "turn_at": "v1-0.6",
+    "mood": "tender",
+    "pause": 0.6,
+    "cine": false,
+    "vfx": [],
+    "flare": 0.3,
+    "rays": 0.2,
+    "move": "static",
+    "grade": "gold",
+    "exposure": [
+     [
+      0,
+      0.92
+     ],
+     [
+      "v1-0.6",
+      0.95
+     ],
+     [
+      "v1",
+      1.04
+     ]
+    ],
+    "bloom": 1.0,
+    "vignette": 0.7,
+    "lux": {
+     "dir": [
+      0.7,
+      -0.6
+     ],
+     "rim": [
+      1,
+      0.85,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.4,
+     "shadow_off": 50,
+     "air": 0.15,
+     "air_col": [
+      1,
+      0.8,
+      0.45
+     ]
+    },
+    "beds": [
+     [
+      "wind",
+      0.08
+     ],
+     [
+      "birds",
+      0.15
+     ]
+    ],
+    "sfx": [
+     [
+      0.2,
+      "click",
+      0.34
+     ],
+     [
+      0.25,
+      "clink",
+      0.272
+     ]
+    ]
+   },
+   {
+    "name": "fourteen_again",
+    "set": {
+     "name": "park",
+     "time": "day",
+     "season": "summer"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Your game, Hazel? Fourteen's sold. To me.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_cane",
+      "x": 450,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "boss",
+        "seat": [
+         460,
+         1278
+        ],
+        "blend": 0.35
+       },
+       {
+        "t": "v1-0.65",
+        "do": "sit",
+        "style": "boss",
+        "seat": [
+         460,
+         1278
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "r_sh": 62,
+         "r_el": 30
+        }
+       },
+       {
+        "t": "v1+0.2",
+        "do": "sit",
+        "style": "boss",
+        "seat": [
+         460,
+         1278
+        ],
+        "blend": 0.4,
+        "pose": {
+         "lean": -2
+        }
+       }
+      ],
+      "props": {},
+      "neck_add": [
+       [
+        "v1-0.6",
+        0
+       ],
+       [
+        "v1-0.3",
+        10
+       ],
+       [
+        "v1",
+        0
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "girl",
+      "x": 780,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.6,
+        "surprised"
+       ],
+       [
+        "v1-0.4",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.5,
+        "do": "dribble"
+       },
+       {
+        "t": 0.95,
+        "do": "kick",
+        "to": 1450
+       },
+       {
+        "t": 1.85,
+        "do": "turn",
+        "f": -1,
+        "dur": 0.3
+       },
+       {
+        "t": "v1-0.35",
+        "do": "pose",
+        "pose": {
+         "lean": -5,
+         "l_sh": -112,
+         "r_sh": 112,
+         "l_el": -8,
+         "r_el": 8,
+         "neck": -10
+        },
+        "blend": 0.25
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "feel": [
+       [
+        "v1-0.3",
+        "happy"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1150
+       ],
+       1.45
+      ],
+      [
+       "d",
+       [
+        600,
+        1150
+       ],
+       1.45
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d",
+      "year": [
+       14,
+       14
+      ],
+      "label": "SEAT",
+      "x": 425,
+      "y": 715,
+      "size": 60
+     },
+     {
+      "t": "v1-1.2",
+      "dur": "d-0.6",
+      "box": "SOLD: GRANDPA.",
+      "gold": [
+       "GRANDPA"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "me"
+    ],
+    "mood": "tender",
+    "tail": 0.6,
+    "move": "static",
+    "grade": "warm",
+    "vignette": 0.4,
+    "bloom": 0.8,
+    "flare": 0.4,
+    "rays": 0.4,
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      1,
+      0.92,
+      0.7
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.3,
+     "air": 0.05
+    },
+    "sfx": [
+     [
+      "v1+0.14",
+      "click",
+      0.42
+     ],
+     [
+      "v1+0.19",
+      "clink",
+      0.336
+     ]
+    ]
    }
   ]
+ },
+ "motor": "secret_sacrifice",
+ "targy": "the ticket",
+ "mondanivalo": "My son never told me I was missed; he spent his paper money, every game, to keep my place from being taken.",
+ "csavar": "Danny bought the ticket for seat fourteen himself, with his paper-route money, so that nobody else could sit in his father's place.",
+ "csavar_shot": 8,
+ "stab": {
+  "iro": {
+   "note": "A néző azt hiszi, a papa vette meg az üres széket, a cipősdobozból derül ki, hogy a fia fizette az újságpénzéből, nehogy más üljön oda.",
+   "shots": [
+    "sold_empty",
+    "he_looked_up",
+    "paper_route",
+    "shoebox",
+    "my_dads_seat",
+    "fourteen_again"
+   ]
+  },
+  "latvany": {
+   "note": "Az utolsó meccs nyár helyett őszi alkony: a 14-es szék mögött megsárgult a fa és ég a lámpa, így a nedves pad végre látszik, a végén pedig ugyanaz a pad tiszta nyári nappalban telik meg.",
+   "shots": [
+    "last_game",
+    "sits_beside",
+    "cleats",
+    "fourteen_again"
+   ]
+  },
+  "operator": {
+   "note": "Az utolsó, esős meccs hideg alkonyban játszódik, és a pad csak a fiú titkánál kapja vissza az aranyfényt, hogy a melegség akkor térjen vissza, amikor kiderül, ki vette a jegyet.",
+   "shots": [
+    "sold_empty",
+    "last_game",
+    "sits_beside",
+    "my_dads_seat"
+   ]
+  },
+  "animacio": {
+   "note": "Danny minden meccsen előbb rúg, aztán a 14-es székre néz és ott esik össze az arca; a fordulatnál kitartott karral védi az apja helyét az idegentől.",
+   "shots": [
+    "he_looked_up",
+    "sits_beside",
+    "my_dads_seat"
+   ]
+  },
+  "hang": {
+   "note": "A jegypénztár kattanása-csengése árulja el, ki fizet: az elején gazdátlanul szól, az újságkihordásnál érmék lesznek belőle, Danny ülésénél a válasz, a végén a papáé; az utolsó meccs tapsa pedig pont akkor fogy el, amikor a fiú felnéz.",
+   "shots": [
+    "sold_empty",
+    "last_game",
+    "sits_beside",
+    "my_dads_seat",
+    "fourteen_again"
+   ]
+  },
+  "vago": {
+   "note": "A számláló most felfelé fut a kihagyott meccseken 95-ig, az utolsó meccs a 96., és ugyanennyi jegy van a cipősdobozban; az esős padon ülő fiú a leghosszabb szótlan kép, utána kemény vágás a nagyapára.",
+   "shots": [
+    "cleats",
+    "sits_beside",
+    "my_dads_seat"
+   ]
+  },
+  "otletes": {
+   "note": "Az üres szék kérdése fogja meg a nézőt: nem az a rejtély, ki hiányzik, hanem hogy ki vette meg minden meccsre a jegyet.",
+   "shots": [
+    "sold_empty",
+    "my_dads_seat"
+   ]
+  },
+  "kritikus": {
+   "note": "A tábla rossz padvégre került, így a papa a saját helye mellett ült; javítva, és a csúcsponton három szöveg helyett egy mondja ki: Danny fizette a széket.",
+   "shots": [
+    "fourteen_again",
+    "my_dads_seat",
+    "paper_route"
+   ]
+  }
  }
 }

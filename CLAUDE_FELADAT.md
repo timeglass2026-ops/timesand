@@ -229,13 +229,38 @@ in every money story (data), "EXAMPLE ... NOT ADVICE." on the money moment, hone
 two, rewrite. Open with the strangest true sentence of the story ("I paid my son to visit me. Fifty bucks an hour."),
 not with the theme. Also set `"targy"`: the one object of the story (an object may carry max 2 stories in the stock).
 
+## !! 0r. THE YOUTUBE TEAM: SHORT FILMS, AND EVERY ANSWER OPENS THE NEXT QUESTION (owner 2026-12-27: "Epitsd bele ezt nekünk" with the youtube-agent skill; the same day, two videos: "use every word they say so that our videos get more views") !!
+
+The skill is in `.claude/skills/youtube-agent` (11 roles). In a scheduled run you do not start it; its work is in the steps
+below. This file wins over the skill. Checked for films/ropes named 20261228 or later by `pipeline/ytcsapat.py` and
+`pipeline/kivancsisag.py` (both run inside minoseg.py).
+- **Read `elemzes/YT-CSAPAT.md` first** (rebuilt after every analyzer run): the ONE fix of the week, and for every video the 2
+  seconds where most people left and the line they heard. Apply the fix in every script of this run.
+- **Length = words.** Stay under `word_budget` in `elemzes/ytcsapat.json` (2026-12-27: 54 words = 32 s; the film engine needs 45). Why:
+  the voice got slower, so a 65-word film grew from 29 to 39 s, and people watch about 17 s of a film whatever its length:
+  under 31 s they see 55% of it, over 36 s 46%. This replaces "50-75 words" everywhere in this file. Cut lines, never speed up the voice.
+- **Seconds 4-6 lose the most people** (15-38% in 2 s), usually while Grandpa asks the question of 0k in his den. Keep the
+  question, but something new must happen in the picture under it: the object, the person, the place of the story.
+- **Open loops.** Every line answers one question and opens the next: "My brother went missing for two days." (What happened?)
+  "We found his car at the airport." (Why there?) "One-way ticket to Vegas." (Why Vegas?) In the item:
+  `"hurkok": [{"nyit": 0, "kerdes": "Did she ever forgive him?", "zar": 7}, ...]`: `nyit` / `zar` = the shot that opens / answers it,
+  `kerdes` = what the VIEWER asks. The biggest one opens in shot 0 and is answered in the last third; never answer one while no
+  other is open; about one question for every three lines.
+- **First line:** `"horog"` = one of the 21 opening shapes in `kivancsisag.HOROG`, never the same twice in a row. Write 5, pick by ear.
+  `hookscore()` only finds vague or slow lines: on our own videos the score did not follow views, so never choose by it.
+- **Title:** max 55 characters, not the same sentence as the first line, no vague words (thing, secret, amazing).
+- **From somebody else's hit** (2x+ its channel's own median, `elemzes/trendek.json`) take only the title shape and the structure.
+- **Long 16:9 videos** carry `"fejezetek": [{"shot": 0, "cim": "3-5 words"}, ...]` in the item (3 or more, the first at shot 0, each 10 s+):
+  the upload puts them into the description as chapters.
+- **Old stock:** scripts over the budget are printed as tips. When the crew dresses an old script, the writer first cuts it to the budget.
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
 - `kind_weights`: write more of the kinds with a high weight (long story / short summary / comparison / ages).
 - `max_seconds`: keep each kind under that length.
 - `cut_scene_types`: people swipe away in these scene types: make them shorter and livelier, or leave them out.
-- `hook_rule`: if set, the first 2 seconds lose too many people: stronger hook (number, contrast, motion, frame 0).
+- `hook_rule`: if set, too many people are gone by second 8: do what it says (see also 0r).
 - `favour_topics` / `avoid_topics`: more of the topics people watch, fewer of the weak ones (still keep the mix).
 Also look in `uploads/` or the latest owner message for TikTok Studio screenshots (watch-time graph): read where people
 leave and apply it the same way. Keep at least 10% of new scripts for experiments, so we keep learning.
@@ -335,7 +360,7 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
 ### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
 Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
 - `elemzes/fejlodes.json` (Hungarian twin `elemzes/FEJLODESI-NAPLO.md`, made by `pipeline/fejlodes.py` after every
-  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % stayed, % watched)
+  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % still watching at 8 s, % watched)
   -> `videos[].lesson` (better / worse and what was different) and `next_rules` (best/weakest format, title shape,
   topic, length, strongest hook). If `last.lesson.verdict` is "rosszabb", the next script must NOT repeat that
   format + title shape + length combination.
@@ -452,7 +477,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - **Shape:** shot 1 punch (2-9 words, 0k) -> shot 2 the question (0k) -> `bubble` into the memory (office 1978, the
   apartment, the rainy street, the stairs) -> one hard TURN (`"turn"`: coin storm, lightning, a door, a decision) ->
   payoff (years tick on the stairs, the summit) -> `unbubble` back to Grandpa -> the felt number (counter) -> a short
-  closing order to the kid. 8-10 shots, 50-75 words (about 25-30 s with the boss voice; data: under 30 s ~8x the
+  closing order to the kid. 8-10 shots, word budget: 0r (under 32 s; data: under 30 s ~8x the
   views), max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money moments get the money
   storm (`"fx": {"coins": [...]}`), money stories carry "EXAMPLE. NOT ADVICE." (small box, `"size": 28, "y": 250`).
 - **Sad beats have props now (2026-12-15):** in `den` / `apartment` sets: `"empty_chair": true` (Grandma's chair,

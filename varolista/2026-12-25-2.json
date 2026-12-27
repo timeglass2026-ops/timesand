@@ -921,5 +921,204 @@
     "tail": 1
    }
   ]
- }
+ },
+ "duration": 41.0,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 3.29,
+   "words": 6,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.29
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 4.23,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.29,
+   "end": 7.52
+  },
+  {
+   "type": "film",
+   "name": "look",
+   "set": "apartment",
+   "dur": 5.12,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.52,
+   "end": 12.64
+  },
+  {
+   "type": "film",
+   "name": "later",
+   "set": "apartment",
+   "dur": 3.4,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 12.64,
+   "end": 16.04
+  },
+  {
+   "type": "film",
+   "name": "fewer",
+   "set": "office",
+   "dur": 5.19,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 16.04,
+   "end": 21.23
+  },
+  {
+   "type": "film",
+   "name": "stopped",
+   "set": "apartment",
+   "dur": 4.27,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 21.23,
+   "end": 25.5
+  },
+  {
+   "type": "film",
+   "name": "box",
+   "set": "den",
+   "dur": 8.41,
+   "words": 11,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 25.5,
+   "end": 33.91
+  },
+  {
+   "type": "film",
+   "name": "turn",
+   "set": "den",
+   "dur": 3.6,
+   "words": 8,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 33.91,
+   "end": 37.51
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 3.52,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 37.51,
+   "end": 41.03
+  }
+ ],
+ "turn_time": 34.21,
+ "drop_at": 34.21,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "box: 8.4 s long, cut into it",
+    "41 s long (target 25-35 s)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 41.9,
+     "kontraszt": 189.0
+    },
+    {
+     "shot": "question",
+     "atlag": 52.8,
+     "kontraszt": 231.0
+    },
+    {
+     "shot": "look",
+     "atlag": 70.1,
+     "kontraszt": 203.5
+    },
+    {
+     "shot": "later",
+     "atlag": 53.7,
+     "kontraszt": 236.0
+    },
+    {
+     "shot": "fewer",
+     "atlag": 44.6,
+     "kontraszt": 137.0
+    },
+    {
+     "shot": "stopped",
+     "atlag": 41.1,
+     "kontraszt": 165.0
+    },
+    {
+     "shot": "box",
+     "atlag": 30.0,
+     "kontraszt": 79.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 70.7,
+     "kontraszt": 223.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 53.0,
+     "kontraszt": 230.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.097,
+    "moving_frames": 0.978,
+    "longest_still_s": 0.0,
+    "hard_cuts": 62
+   },
+   "hang": {
+    "lufs": -14.3,
+    "lra": 3.7,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 41.03
+  }
+ },
+ "key": "2026-12-25-2",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-26T00:10:40",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-2-v1.mp4",
+ "video_sha": "de72443b68514806b66f67e4b22206c81bfa9b05",
+ "save_sha": "7cbbeaab12c94ccf0b795f4903b147808bab7596",
+ "platform_text": {
+  "youtube": "Every night she brought him a drawing. He always said later. Years later he found the box.\n\nWhat would you plan for this weekend?\n\n#daughter #parenting #grandpaknows #busydad #dad",
+  "tiktok": "POV: your daughter stops showing you her drawings When did you last do this?\n\n#dad #daughter #parenting #grandpaknows #fyp",
+  "facebook": "POV: your daughter stops showing you her drawings\n\nEvery night she brought him a drawing. He always said later. Years later he found the box.\n\nWhen did you last do this?\n\n#dad #daughter #parenting",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.2-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-26T00:12:04",
+ "when": "2026-12-31T19:32:00"
 }
