@@ -730,7 +730,7 @@
  "drop_at": 20.82,
  "key": "2026-12-21-7",
  "version": 6,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T03:59:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-7-v6.mp4",
  "video_sha": "e785b11d278b4737925314581ee267800ff26b61",
@@ -740,7 +740,7 @@
   "facebook": "How many Sunday calls does your mom have left?\n\nShe called every Sunday at six. Grandpa was always busy. 'I'll call her back.' Then one Sunday the phone didn't ring.\n\nWho is waiting for you to look up?\n\n#mom #callyourmom #regret",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T19:24:21",
+ "updated": "2026-12-26T19:36:39",
  "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "save_sha": "93f5f54950eff0fad8404dde34db5e87234087ee",
  "muszter": {
@@ -803,5 +803,17 @@
    "hossz": 31.9
   }
  },
- "when": "2026-12-26T19:18:00"
+ "when": "2026-12-26T19:18:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/-K7_Jt827VU",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723775659465738262]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AVxt7nMdBEl0Bb9iOX3Zat6\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-26T19:31:23"
 }
