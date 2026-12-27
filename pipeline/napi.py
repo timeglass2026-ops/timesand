@@ -93,8 +93,8 @@ def write_status():
            "platforms": enabled(), "videos": vids}
     old = load_json(QUEUE / "_index.json", {})
     same = {k: v for k, v in old.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}
-    if same and old.get("checked", "") > (now() - dt.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%S"):
-        return  # nothing changed: no commit every 10 minutes
+    if same and old.get("checked", "") > (now() - dt.timedelta(minutes=30)).strftime("%Y-%m-%dT%H:%M:%S"):
+        return  # nothing changed and fresh enough (the studio shows this time as "Háttérfutás: … perce", 6 hours looked like a stall)
     save_json(QUEUE / "_index.json", new)
 
 
