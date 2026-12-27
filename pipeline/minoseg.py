@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles, nezoi, vegignezes, fejlodes, tortenetiro, helyszin, csapat
+import ismetles, nezoi, vegignezes, fejlodes, tortenetiro, helyszin, csapat, kivancsisag, ytcsapat
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -783,6 +783,8 @@ if __name__ == "__main__":
     extra = ismetles.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v])
     for k, x in tortenetiro.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v]).items():
         extra.setdefault(k, []).extend(x)          # owner 2026-12-21: engines / excuses / objects vary (0q)
+    for k, x in kivancsisag.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v]).items():
+        extra.setdefault(k, []).extend(x)          # owner 2026-12-27: the same opening shape never twice in a row (0r)
     for p, v in zip(sys.argv[1:], allv):
         try:
             others = [o for o in allv if o and o is not v]
@@ -796,7 +798,9 @@ if __name__ == "__main__":
             pr += tortenetiro.problems(p, v)                # owner 2026-12-15: pro storyteller (sad time, spectacular money, punch)
             pr += helyszin.problems(p, v, others)           # owner 2026-12-15: story places always different (den = narration)
             pr += csapat.problems(p, v)                     # owner 2026-12-21: the crew - every department did its job
-            advice = list(advice) + tortenetiro.advice(p, v)
+            pr += kivancsisag.problems(p, v)                # owner 2026-12-27: open questions, title (0r)
+            pr += ytcsapat.problems(p, v)                   # owner 2026-12-27: the YouTube team (length by the measured voice)
+            advice = list(advice) + tortenetiro.advice(p, v) + kivancsisag.advice(p, v) + ytcsapat.advice(p, v)
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:

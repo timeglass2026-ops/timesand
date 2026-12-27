@@ -1,0 +1,853 @@
+{
+ "updated": "2026-12-27 20:20 UTC",
+ "videos": [
+  {
+   "key": "2026-11-29-7",
+   "title": "She shouted: did you see?",
+   "posted": "2026-11-30",
+   "seconds": 47.9,
+   "views": 1257,
+   "avg_pct": 45.72,
+   "avg_s": 21,
+   "held_8s": 0.677,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.199,
+    "shot": null,
+    "set": null,
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-11-30-13",
+   "title": "Same raise. Two futures.",
+   "posted": "2026-11-30",
+   "seconds": 25.0,
+   "views": 595,
+   "avg_pct": 51.85999999999999,
+   "avg_s": 13,
+   "held_8s": 0.549,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.279,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-11-29-11",
+   "title": "Four people, four screens",
+   "posted": "2026-12-01",
+   "seconds": 47.8,
+   "views": 193,
+   "avg_pct": 36.52,
+   "avg_s": 17,
+   "held_8s": 0.738,
+   "leak": {
+    "at": 10.5,
+    "to": 12.5,
+    "loss": 0.161,
+    "shot": null,
+    "set": null,
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-11-30-9",
+   "title": "Same 2 hours. Two lives.",
+   "posted": "2026-12-01",
+   "seconds": 24.8,
+   "views": 1234,
+   "avg_pct": 51.61,
+   "avg_s": 12,
+   "held_8s": 0.586,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.219,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-11-30-10",
+   "title": "He said next weekend. Every weekend.",
+   "posted": "2026-12-02",
+   "seconds": 37.6,
+   "views": 368,
+   "avg_pct": 48.53,
+   "avg_s": 18,
+   "held_8s": 0.579,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.235,
+    "shot": 1,
+    "set": "",
+    "line": "Mia waited. Grandpa told her how it was back then."
+   }
+  },
+  {
+   "key": "2026-11-30-11",
+   "title": "10 minutes at bedtime. Who wins?",
+   "posted": "2026-12-02",
+   "seconds": 24.8,
+   "views": 1130,
+   "avg_pct": 53.54,
+   "avg_s": 13,
+   "held_8s": 0.544,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.271,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-02-11",
+   "title": "Same pay. One new phone every year.",
+   "posted": "2026-12-03",
+   "seconds": 41.4,
+   "views": 2113,
+   "avg_pct": 56.87,
+   "avg_s": 23,
+   "held_8s": 0.744,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.116,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-01-5",
+   "title": "What if your kid says \"later\" back?",
+   "posted": "2026-12-04",
+   "seconds": 43.5,
+   "views": 1339,
+   "avg_pct": 57.81,
+   "avg_s": 25,
+   "held_8s": 0.786,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.092,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-02-12",
+   "title": "Same evenings. 3 hours. Two different dads.",
+   "posted": "2026-12-04",
+   "seconds": 41.4,
+   "views": 1298,
+   "avg_pct": 46.49,
+   "avg_s": 19,
+   "held_8s": 0.691,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.176,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-11-30-12",
+   "title": "One hour of overtime. Every day.",
+   "posted": "2026-12-05",
+   "seconds": 24.8,
+   "views": 1319,
+   "avg_pct": 55.69,
+   "avg_s": 13,
+   "held_8s": 0.536,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.256,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-02-4",
+   "title": "Your phone will take 8 years",
+   "posted": "2026-12-05",
+   "seconds": 19.3,
+   "views": 973,
+   "avg_pct": 65.17,
+   "avg_s": 13,
+   "held_8s": 0.551,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.188,
+    "shot": 3,
+    "set": "icon",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-04-3",
+   "title": "40 visits left. Count again.",
+   "posted": "2026-12-06",
+   "seconds": 17.5,
+   "views": 900,
+   "avg_pct": 66.37,
+   "avg_s": 11,
+   "held_8s": 0.539,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.221,
+    "shot": 3,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-04-4",
+   "title": "A CEO quit his job. Because of a list.",
+   "posted": "2026-12-06",
+   "seconds": 41.9,
+   "views": 1153,
+   "avg_pct": 42.34,
+   "avg_s": 17,
+   "held_8s": 0.545,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.265,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-06-1",
+   "title": "2,920 bedtime stories. Then never again.",
+   "posted": "2026-12-07",
+   "seconds": 18.2,
+   "views": 446,
+   "avg_pct": 50.44,
+   "avg_s": 9,
+   "held_8s": 0.389,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.387,
+    "shot": 3,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-03-27",
+   "title": "Nearly broke. He said no to a fortune.",
+   "posted": "2026-12-09",
+   "seconds": 39.1,
+   "views": 122,
+   "avg_pct": 35.13,
+   "avg_s": 14,
+   "held_8s": 0.534,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.286,
+    "shot": 1,
+    "set": "",
+    "line": "Grandpa chuckled. Crazy? Wait till you hear why."
+   }
+  },
+  {
+   "key": "2026-12-03-24",
+   "title": "Same job. 2 free hours a night. Who's ahead in year 5?",
+   "posted": "2026-12-10",
+   "seconds": 30.2,
+   "views": 1014,
+   "avg_pct": 54.99000000000001,
+   "avg_s": 17,
+   "held_8s": 0.668,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.17,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-03-28",
+   "title": "$12,000 beat $38,400. Watch how.",
+   "posted": "2026-12-11",
+   "seconds": 27.2,
+   "views": 716,
+   "avg_pct": 61.08,
+   "avg_s": 17,
+   "held_8s": 0.674,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.212,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-09-7",
+   "title": "You have about 4,000 weeks. Watch where they go.",
+   "posted": "2026-12-11",
+   "seconds": 33.2,
+   "views": 990,
+   "avg_pct": 37.53,
+   "avg_s": 12,
+   "held_8s": 0.545,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.287,
+    "shot": 1,
+    "set": "",
+    "line": "Same desk. Same wheel. Forty years."
+   }
+  },
+  {
+   "key": "2026-12-04-1",
+   "title": "Why didn't the big rocks fit in the jar?",
+   "posted": "2026-12-12",
+   "seconds": 41.8,
+   "views": 743,
+   "avg_pct": 49.61,
+   "avg_s": 20,
+   "held_8s": 0.73,
+   "leak": {
+    "at": 5.0,
+    "to": 7.0,
+    "loss": 0.163,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-04-2",
+   "title": "\"And then?\" The fisherman's question",
+   "posted": "2026-12-13",
+   "seconds": 41.9,
+   "views": 414,
+   "avg_pct": 45.69,
+   "avg_s": 19,
+   "held_8s": 0.495,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.255,
+    "shot": 1,
+    "set": "",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-08-1",
+   "title": "What if you asked your 80-year-old self?",
+   "posted": "2026-12-14",
+   "seconds": 43.0,
+   "views": 453,
+   "avg_pct": 40.71,
+   "avg_s": 17,
+   "held_8s": 0.571,
+   "leak": {
+    "at": 5.0,
+    "to": 7.0,
+    "loss": 0.216,
+    "shot": 1,
+    "set": "",
+    "line": "Grandpa leaned in. Best question I know."
+   }
+  },
+  {
+   "key": "2026-12-15-4",
+   "title": "41 years of Fridays. Best deal I ever made.",
+   "posted": "2026-12-15",
+   "seconds": 28.0,
+   "views": 1102,
+   "avg_pct": 59.81999999999999,
+   "avg_s": 17,
+   "held_8s": 0.513,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.227,
+    "shot": 1,
+    "set": "den",
+    "line": "What if it was one evening a week?"
+   }
+  },
+  {
+   "key": "2026-12-15-6",
+   "title": "What if one hour a night made you rich?",
+   "posted": "2026-12-15",
+   "seconds": 32.4,
+   "views": 430,
+   "avg_pct": 53.06000000000001,
+   "avg_s": 17,
+   "held_8s": 0.521,
+   "leak": {
+    "at": 5.0,
+    "to": 7.0,
+    "loss": 0.196,
+    "shot": 2,
+    "set": "apartment",
+    "line": "Nineteen seventy-six. Twenty-five years old. Broke."
+   }
+  },
+  {
+   "key": "2026-12-15-12",
+   "title": "How many calls does your dad have left?",
+   "posted": "2026-12-16",
+   "seconds": 29.3,
+   "views": 1163,
+   "avg_pct": 44.87,
+   "avg_s": 13,
+   "held_8s": 0.576,
+   "leak": {
+    "at": 7.5,
+    "to": 9.5,
+    "loss": 0.288,
+    "shot": 2,
+    "set": "office",
+    "line": "Nineteen seventy-nine. Overtime. Every night."
+   }
+  },
+  {
+   "key": "2026-12-15-5",
+   "title": "He asked to play. I said later.",
+   "posted": "2026-12-16",
+   "seconds": 28.2,
+   "views": 1259,
+   "avg_pct": 69.02,
+   "avg_s": 20,
+   "held_8s": 0.583,
+   "leak": {
+    "at": 6.5,
+    "to": 8.5,
+    "loss": 0.151,
+    "shot": 2,
+    "set": "apartment",
+    "line": "Nineteen eighty-four. Every night, a ball at the door."
+   }
+  },
+  {
+   "key": "2026-12-15-14",
+   "title": "Same $50 a week. Two brothers. 40 years.",
+   "posted": "2026-12-17",
+   "seconds": 35.5,
+   "views": 375,
+   "avg_pct": 50.18,
+   "avg_s": 18,
+   "held_8s": 0.543,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.245,
+    "shot": 1,
+    "set": "bar",
+    "line": "Same fifty bucks. Who do you think won?"
+   }
+  },
+  {
+   "key": "2026-12-15-9",
+   "title": "What if your price is 8 hours a day?",
+   "posted": "2026-12-17",
+   "seconds": 32.2,
+   "views": 997,
+   "avg_pct": 54.29999999999999,
+   "avg_s": 17,
+   "held_8s": 0.511,
+   "leak": {
+    "at": 5.5,
+    "to": 7.5,
+    "loss": 0.233,
+    "shot": 2,
+    "set": "office",
+    "line": "Nineteen seventy-six. I sold mine for a paycheck."
+   }
+  },
+  {
+   "key": "2026-12-15-11",
+   "title": "Nobody bet on us. So we bet on each other.",
+   "posted": "2026-12-18",
+   "seconds": 30.6,
+   "views": 1047,
+   "avg_pct": 40.57,
+   "avg_s": 12,
+   "held_8s": 0.436,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.312,
+    "shot": 1,
+    "set": "den",
+    "line": "What if one person believing in you is enough?"
+   }
+  },
+  {
+   "key": "2026-12-15-15",
+   "title": "POV: your dad says you'll never make it",
+   "posted": "2026-12-18",
+   "seconds": 34.8,
+   "views": 1021,
+   "avg_pct": 59.089999999999996,
+   "avg_s": 20,
+   "held_8s": 0.611,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.21,
+    "shot": 1,
+    "set": "den",
+    "line": "POV: do you believe him? Or climb?"
+   }
+  },
+  {
+   "key": "2026-12-15-16",
+   "title": "Phone, Later, Excuses - watch who falls first",
+   "posted": "2026-12-19",
+   "seconds": 29.9,
+   "views": 961,
+   "avg_pct": 48.12,
+   "avg_s": 14,
+   "held_8s": 0.439,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.319,
+    "shot": 1,
+    "set": "den",
+    "line": "Want to guess who fell first?"
+   }
+  },
+  {
+   "key": "2026-12-15-17",
+   "title": "Fired at 30. Watch what he built.",
+   "posted": "2026-12-19",
+   "seconds": 36.3,
+   "views": 1018,
+   "avg_pct": 46.11,
+   "avg_s": 17,
+   "held_8s": 0.52,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.295,
+    "shot": 1,
+    "set": "den",
+    "line": "What would you grab? A job, or a dream?"
+   }
+  },
+  {
+   "key": "2026-12-21-10",
+   "title": "What if you opened a coffee shop?",
+   "posted": "2026-12-21",
+   "seconds": 32.9,
+   "views": 1032,
+   "avg_pct": 55.49000000000001,
+   "avg_s": 18,
+   "held_8s": 0.565,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.201,
+    "shot": 1,
+    "set": "den",
+    "line": "What if you opened a coffee shop?"
+   }
+  },
+  {
+   "key": "2026-12-21-9",
+   "title": "What if you opened a car dealership?",
+   "posted": "2026-12-21",
+   "seconds": 33.4,
+   "views": 1019,
+   "avg_pct": 57.879999999999995,
+   "avg_s": 19,
+   "held_8s": 0.591,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.191,
+    "shot": 1,
+    "set": "den",
+    "line": "What if you opened a car dealership?"
+   }
+  },
+  {
+   "key": "2026-12-21-11",
+   "title": "They said my bar would close in a year.",
+   "posted": "2026-12-22",
+   "seconds": 37.6,
+   "views": 1048,
+   "avg_pct": 35.21,
+   "avg_s": 13,
+   "held_8s": 0.521,
+   "leak": {
+    "at": 6.0,
+    "to": 8.0,
+    "loss": 0.287,
+    "shot": 2,
+    "set": "den",
+    "line": "Nineteen seventy-nine. Eight thousand borrowed. Three stools."
+   }
+  },
+  {
+   "key": "2026-12-21-2",
+   "title": "I came with eleven dollars. Nobody waited.",
+   "posted": "2026-12-22",
+   "seconds": 38.6,
+   "views": 982,
+   "avg_pct": 44.61,
+   "avg_s": 17,
+   "held_8s": 0.605,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.189,
+    "shot": 1,
+    "set": "den",
+    "line": "Want to know who got me off that platform?"
+   }
+  },
+  {
+   "key": "2026-12-21-3",
+   "title": "Same job. Two Fridays. Who had visitors?",
+   "posted": "2026-12-22",
+   "seconds": 31.9,
+   "views": 1046,
+   "avg_pct": 51.46000000000001,
+   "avg_s": 16,
+   "held_8s": 0.523,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.306,
+    "shot": 1,
+    "set": "den",
+    "line": "Guess which one had visitors at the end?"
+   }
+  },
+  {
+   "key": "2026-12-21-12",
+   "title": "Two dads. Same evenings. Different visitors.",
+   "posted": "2026-12-23",
+   "seconds": 24.0,
+   "views": 849,
+   "avg_pct": 73.82,
+   "avg_s": 18,
+   "held_8s": 0.579,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.175,
+    "shot": 1,
+    "set": "home",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-21-4",
+   "title": "Why was one seat empty at her school play?",
+   "posted": "2026-12-23",
+   "seconds": 36.1,
+   "views": 933,
+   "avg_pct": 40.37,
+   "avg_s": 14,
+   "held_8s": 0.569,
+   "leak": {
+    "at": 5.0,
+    "to": 7.0,
+    "loss": 0.238,
+    "shot": 1,
+    "set": "den",
+    "line": "Want to know what I was doing instead?"
+   }
+  },
+  {
+   "key": "2026-12-21-13",
+   "title": "He heard \"later\" every day. Then he had a son.",
+   "posted": "2026-12-24",
+   "seconds": 23.6,
+   "views": 699,
+   "avg_pct": 66.83,
+   "avg_s": 16,
+   "held_8s": 0.564,
+   "leak": {
+    "at": 5.0,
+    "to": 7.0,
+    "loss": 0.193,
+    "shot": 1,
+    "set": "home",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-21-14",
+   "title": "The bank said no. Grandma said hold on.",
+   "posted": "2026-12-24",
+   "seconds": 39.4,
+   "views": 129,
+   "avg_pct": 45.9,
+   "avg_s": 18,
+   "held_8s": 0.605,
+   "leak": {
+    "at": 7.5,
+    "to": 9.5,
+    "loss": 0.215,
+    "shot": 2,
+    "set": "street",
+    "line": "Nineteen seventy-one. No loan. No shop. Just rain."
+   }
+  },
+  {
+   "key": "2026-12-21-15",
+   "title": "Night school. 1,460 mornings at 5 a.m. Then?",
+   "posted": "2026-12-24",
+   "seconds": 35.6,
+   "views": 165,
+   "avg_pct": 34.38,
+   "avg_s": 12,
+   "held_8s": 0.436,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.375,
+    "shot": 1,
+    "set": "bar",
+    "line": "Want to know how I bought it, Jack?"
+   }
+  }
+ ],
+ "by_length": [
+  {
+   "len": "26 mp alatt",
+   "n": 9,
+   "avg_pct": 55.7,
+   "avg_s": 13,
+   "views": 900
+  },
+  {
+   "len": "26-31 mp",
+   "n": 7,
+   "avg_pct": 55.0,
+   "avg_s": 17,
+   "views": 1047
+  },
+  {
+   "len": "31-36 mp",
+   "n": 9,
+   "avg_pct": 53.1,
+   "avg_s": 17,
+   "views": 997
+  },
+  {
+   "len": "36 mp felett",
+   "n": 16,
+   "avg_pct": 45.7,
+   "avg_s": 17.5,
+   "views": 957.5
+  }
+ ],
+ "pace": 0.59,
+ "word_budget": 54,
+ "max_seconds": 32.0,
+ "waiting": 18,
+ "too_long": [
+  {
+   "key": "2026-12-22-1",
+   "title": "Same pay. Two dads. Whose son still visits?",
+   "seconds": 38.4
+  },
+  {
+   "key": "2026-12-22-2",
+   "title": "Dad got lost every night. The same ten-minute road.",
+   "seconds": 43.0
+  },
+  {
+   "key": "2026-12-22-3",
+   "title": "Another man walked my daughter down the aisle",
+   "seconds": 39.1
+  },
+  {
+   "key": "2026-12-23-1",
+   "title": "31 nights. He threw her ball into the dark.",
+   "seconds": 39.5
+  },
+  {
+   "key": "2026-12-23-2",
+   "title": "How long since you looked up, kid?",
+   "seconds": 40.0
+  },
+  {
+   "key": "2026-12-23-4",
+   "title": "Night school at 35. Who needed the light?",
+   "seconds": 42.9
+  },
+  {
+   "key": "2026-12-23-5",
+   "title": "Mom scrubbed floors. I bought her a house.",
+   "seconds": 43.6
+  },
+  {
+   "key": "2026-12-23-6",
+   "title": "Two dads. One book. Who was she reading to?",
+   "seconds": 46.5
+  },
+  {
+   "key": "2026-12-24-2",
+   "title": "Same table. One chair empty now.",
+   "seconds": 33.7
+  },
+  {
+   "key": "2026-12-24-3",
+   "title": "Swept floors at 19. Owned the bar at 38.",
+   "seconds": 39.6
+  },
+  {
+   "key": "2026-12-25-1",
+   "title": "What was in Dad's coat for 10 years?",
+   "seconds": 39.8
+  },
+  {
+   "key": "2026-12-25-2",
+   "title": "POV: your daughter stops showing you her drawings",
+   "seconds": 41.0
+  },
+  {
+   "key": "2026-12-25-3",
+   "title": "She forgot my name. Then she hummed.",
+   "seconds": 41.1
+  },
+  {
+   "key": "2026-12-26-2",
+   "title": "Two couples. Same Friday night. Who's ahead in year 10?",
+   "seconds": 38.7
+  }
+ ],
+ "titles": [],
+ "leak_at": 4.5,
+ "held_8s": 0.564,
+ "fix": "Túl hosszúak a filmek: a várakozó 18 videóból 14 hosszabb 32 mp-nél. Az új filmek legfeljebb 54 szóból álljanak."
+}
