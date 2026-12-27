@@ -264,16 +264,16 @@ def rug():
 def crystal():
     """cut glass: clear in the middle, bright where it turns away"""
     def build(n, bs):
-        f = n("ShaderNodeLayerWeight", Blend=.45).outputs[1]; n.put(bs, "Base Color", (.86, .78, .70, 1)); n.put(bs, "Roughness", .04); n.put(bs, "Specular IOR Level", 1.0); n.put(bs, "Alpha", n.math("ADD", .10, n.math("MULTIPLY", n.math("POWER", f, 1.6), .80))); n.put(bs, "Emission Color", (1.0, .70, .42, 1)); n.put(bs, "Emission Strength", n.math("MULTIPLY", n.math("POWER", f, 3.0), .22))
+        f = n("ShaderNodeLayerWeight", Blend=.45).outputs[1]; n.put(bs, "Base Color", (.16, .13, .11, 1)); n.put(bs, "Roughness", .04); n.put(bs, "Specular IOR Level", 1.0); n.put(bs, "Alpha", n.math("ADD", .06, n.math("MULTIPLY", n.math("POWER", f, 2.2), .85))); n.put(bs, "Emission Color", (1.0, .70, .42, 1)); n.put(bs, "Emission Strength", n.math("MULTIPLY", n.math("POWER", f, 3.0), .55))
     m = material("crystal", build); m.surface_render_method = "BLENDED"; return m
 
 
 def decanter(at):
-    gl = crystal(); wh = material("whisky", None, Base_Color=(.62, .20, .025, 1), Roughness=.05, Alpha=.86, Emission_Color=(.9, .28, .03, 1), Emission_Strength=.35); r = empty("decanter", None, at); q = Mesh(); q.lathe([(.001, .008), (.062, .008), (.066, .02), (.066, .105), (.050, .128), (.020, .150), (.018, .190), (.026, .196)], gl, 8); q.obj("glass", r); w = Mesh(); w.lathe([(.001, .014), (.058, .014), (.060, .085), (.001, .085)], wh, 8); w.obj("whisky", r); s = Mesh(); s.ball((0, 0, .228), (.030, .030, .034), gl, 8, 6); s.cyl((0, 0, .185), (0, 0, .21), .013, gl); s.obj("stopper", r); return r
+    gl = crystal(); wh = material("whisky", None, Base_Color=(.32, .062, .003, 1), Roughness=.05, Alpha=.90, Emission_Color=(.90, .19, .008, 1), Emission_Strength=.30); r = empty("decanter", None, at); q = Mesh(); q.lathe([(.001, .008), (.062, .008), (.066, .02), (.066, .105), (.050, .128), (.020, .150), (.018, .190), (.026, .196)], gl, 8); q.obj("glass", r); w = Mesh(); w.lathe([(.001, .014), (.058, .014), (.060, .085), (.001, .085)], wh, 8); w.obj("whisky", r); s = Mesh(); s.ball((0, 0, .228), (.030, .030, .034), gl, 8, 6); s.cyl((0, 0, .185), (0, 0, .21), .013, gl); s.obj("stopper", r); return r
 
 
 def tumbler(parent=None, ice=True):
-    gl = crystal(); wh = material("whisky", None, Base_Color=(.62, .20, .025, 1), Roughness=.05, Alpha=.86, Emission_Color=(.9, .28, .03, 1), Emission_Strength=.35); r = empty("tumbler", parent); q = Mesh(); q.lathe([(.001, .0), (.036, .0), (.040, .010), (.043, .092), (.040, .092), (.037, .012), (.001, .011)], gl, 12); q.obj("glass", r); w = Mesh(); w.lathe([(.001, .013), (.0365, .013), (.0385, .050), (.001, .050)], wh, 12); w.obj("whisky", r)
+    gl = crystal(); wh = material("whisky", None, Base_Color=(.32, .062, .003, 1), Roughness=.05, Alpha=.90, Emission_Color=(.90, .19, .008, 1), Emission_Strength=.30); r = empty("tumbler", parent); q = Mesh(); q.lathe([(.001, .0), (.036, .0), (.040, .010), (.043, .092), (.040, .092), (.037, .012), (.001, .011)], gl, 12); q.obj("glass", r); w = Mesh(); w.lathe([(.001, .013), (.0365, .013), (.0385, .050), (.001, .050)], wh, 12); w.obj("whisky", r)
     if ice:
         i = Mesh(); i.box((.008, .004, .048), (.028, .028, .028), material("ice", None, Base_Color=(.8, .85, .9, 1), Roughness=.1, Alpha=.5), Matrix.Rotation(.3, 4, "X")); i.obj("ice", r, .004)
     return r

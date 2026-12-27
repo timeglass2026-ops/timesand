@@ -63,9 +63,9 @@ def shop_room(name="shoproom"):
     """the lit inside of a shop: "lit" turns it on"""
     def build(n, bs):
         at = n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="lit").outputs[2]; uv = n("ShaderNodeSeparateXYZ", Vector=n("ShaderNodeTexCoord").outputs["Generated"]); z = uv.outputs[2]; q = n("ShaderNodeTexNoise", Vector=n("ShaderNodeTexCoord").outputs["Object"], Scale=1.1, Detail=2)
-        p = n("ShaderNodeSeparateXYZ", Vector=n("ShaderNodeTexCoord").outputs["Object"]); u = n("ShaderNodeCombineXYZ", X=n.math("ADD", p.outputs[0], p.outputs[1]), Y=p.outputs[2])
-        t = n("ShaderNodeTexBrick", Vector=u.outputs[0], Color1=(1.0, .30, .10, 1), Color2=(.55, .62, .22, 1), Mortar=(.10, .045, .02, 1), Scale=1.0, Mortar_Size=.022, Mortar_Smooth=.1, Bias=-.1, Brick_Width=.17, Row_Height=.44); t.offset = .37; wn = n("ShaderNodeTexNoise", Vector=n("ShaderNodeMapping", Vector=u.outputs[0], Scale=(5.9, 2.27, 1)).outputs[0], Scale=1.0, Detail=0)
-        k = n.math("MULTIPLY", n.ramp(z, [(0, .06), (.35, .26), (.80, .85), (.92, 1.0), (1.0, .5)]), n.ramp(q, [(.3, .55), (.7, 1.0)])); c = n.mix(n.ramp(wn, [(.40, .15), (.60, .85)]), t.outputs[0], (1.0, .52, .20, 1)); c = n.mix(n.ramp(z, [(.80, 0), (.86, 1)]), c, (1.0, .56, .22, 1)); n.put(bs, "Base Color", (.08, .05, .035, 1)); n.put(bs, "Emission Color", c); n.put(bs, "Emission Strength", n.math("MULTIPLY", n.math("MULTIPLY", k, 1.75), at)); n.put(bs, "Roughness", .8)
+        p = n("ShaderNodeSeparateXYZ", Vector=n("ShaderNodeTexCoord").outputs["Object"]); u = n("ShaderNodeCombineXYZ", X=n.math("DIVIDE", n.math("ADD", n.math("ADD", p.outputs[0], p.outputs[1]), 40.0), 4.0), Y=n.math("DIVIDE", p.outputs[2], 3.1))
+        t = n("ShaderNodeTexImage", Vector=u.outputs[0]); t.image = bpy.data.images.load(os.path.join(os.path.dirname(FONTS), "pics", "shelves.jpg"), check_existing=True)      # drawn by pics/polcok.py
+        k = n.math("MULTIPLY", n.ramp(z, [(0, .30), (.35, .62), (.75, 1.0), (1.0, .8)]), n.ramp(q, [(.3, .60), (.7, 1.0)])); c = n.mix(1.0, t.outputs[0], (1.0, .70, .42, 1), "MULTIPLY"); c = n.mix(n.ramp(z, [(.60, 0), (1.0, .10)]), c, (1.0, .50, .18, 1)); n.put(bs, "Base Color", n.mix(1.0, t.outputs[0], (.5, .5, .5, 1), "MULTIPLY")); n.put(bs, "Emission Color", c); n.put(bs, "Emission Strength", n.math("MULTIPLY", n.math("MULTIPLY", k, 3.8), at)); n.put(bs, "Roughness", .8)
     return material(name, build)
 
 
@@ -82,6 +82,68 @@ def blind(name="blind", col=(.52, .43, .29)):
     def build(n, bs):
         at = n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="lit").outputs[2]; n.put(bs, "Base Color", (*col, 1)); n.put(bs, "Roughness", .88); n.put(bs, "Emission Color", (1.0, .47, .15, 1)); n.put(bs, "Emission Strength", n.math("MULTIPLY", at, .62))
     return material(name, build)
+
+
+WARES = dict(HARDWARE=("can", "lantern", "bucket", "can", "toolbox", "rope", "can"), BAKERY=("loaf", "round", "cake", "loaf", "stand", "round"), BOOKS=("books", "pile", "books", "pile"), DINER=("stand", "pot", "cups", "stand", "pot"), MARKET=("crate", "bottle", "crate", "jar", "bottle", "crate"))
+WIDE = dict(can=.18, lantern=.18, bucket=.24, toolbox=.36, rope=.30, loaf=.28, round=.24, cake=.24, stand=.26, books=.34, pile=.26, pot=.22, cups=.22, crate=.34, bottle=.11, jar=.13)
+TINT = ((.42, .045, .035), (.55, .30, .06), (.05, .17, .12), (.62, .54, .40), (.08, .12, .28), (.36, .16, .07))
+
+
+def ware_kind(shop, seed):
+    k = WARES.get(shop, ("bottle", "jar", "books", "can", "jar", "bottle")); return k[int(rnd(seed, 1) * len(k)) % len(k)]
+
+
+def ware_w(shop, seed):
+    return WIDE[ware_kind(shop, seed)]
+
+
+def ware(q, shop, x, y, z, seed):
+    """one real thing in a shop window, standing at x, y, z; returns its width"""
+    k = ware_kind(shop, seed); c = TINT[int(rnd(seed, 2) * 6) % 6]; c2 = TINT[int(rnd(seed, 3) * 6) % 6]; T = Matrix.Translation((x, y, z)); h = .85 + .35 * rnd(seed, 4); M = city.mats(); M["black"] = flat("blackware", (.012, .011, .012), .35, 0, Coat_Weight=.5); st = flat("tin", (.70, .68, .64), .22, 1.0); m = flat("ware%.3f" % c[0], c, .42, 0, Coat_Weight=.3); cr = flat("warelabel", (.72, .64, .48), .6); bread = city.stone("crust", (.42, .19, .055), 7, .35)
+    if k == "can":
+        for j in range(1 + int(rnd(seed, 5) * 2.4)):
+            Z = Matrix.Translation((x + .012 * (j % 2), y, z + j * .185)); q.lathe([(.001, 0), (.078, 0), (.080, .010), (.080, .165), (.083, .172), (.083, .180), (.070, .178), (.001, .176)], st, 24, Z); q.lathe([(.0812, .022), (.0812, .150)], m, 24, Z); q.lathe([(.0818, .060), (.0818, .112)], cr, 24, Z)
+    elif k == "lantern":
+        q.lathe([(.001, 0), (.070, 0), (.074, .03), (.050, .055), (.045, .065)], m, 20, T); q.lathe([(.045, .065), (.058, .11), (.040, .165)], glow("lampglass", (1.0, .55, .20), 2.6), 20, T); q.lathe([(.045, .165), (.052, .175), (.030, .215), (.016, .235), (.001, .236)], m, 20, T); a = [(x + .072 * math.cos(t), y, z + .19 + .13 * math.sin(t)) for t in [math.pi * i / 12 for i in range(13)]]; q.pipe(a, .004, M["iron"], 6); [q.cyl((x + s * .070, y, z + .02), (x + s * .070, y, z + .20), .006, M["iron"], 6) for s in (-1, 1)]
+    elif k == "bucket":
+        q.lathe([(.001, 0), (.075, 0), (.108, .19), (.114, .195), (.108, .20), (.100, .19), (.072, .015), (.001, .015)], st, 26, T); q.pipe([(x + .108 * math.cos(t), y - .02, z + .19 + .10 * math.sin(t)) for t in [math.pi * i / 12 for i in range(13)]], .004, M["iron"], 6)
+    elif k == "toolbox":
+        q.box((x, y, z + .075), (.32, .17, .15), m); q.box((x, y, z + .165), (.32, .11, .05), m); q.pipe([(x - .07, y, z + .19), (x - .06, y, z + .235), (x + .06, y, z + .235), (x + .07, y, z + .19)], .010, M["iron"], 8); q.box((x, y - .088, z + .13), (.05, .012, .05), st)
+    elif k == "rope":
+        rp = city.stone("rope", (.42, .30, .15), 20, .6)
+        for j in range(5):
+            q.pipe([(x + (.105 - .004 * j) * math.cos(t), y + (.105 - .004 * j) * math.sin(t), z + .018 + j * .032) for t in [2 * math.pi * i / 20 for i in range(21)]], .017, rp, 7)
+    elif k == "loaf":
+        [q.ball((x + (j - .5) * .02, y + (j - .5) * .11, z + .055 + .0 * j), (.13, .055, .060), bread, 18, 10) for j in range(2)]; [q.ball((x + (i - 1) * .065, y - .055, z + .102), (.012, .040, .012), flat("crumb", (.70, .48, .24), .8), 8, 6) for i in range(3)]
+    elif k == "round":
+        q.ball((x, y, z + .06), (.115, .11, .075), bread, 20, 12); [q.box((x + d, y, z + .131), (.10 if d == 0 else .012, .012 if d == 0 else .10, .006), flat("crumb", (.70, .48, .24), .8)) for d in (0, .001)]
+    elif k in ("stand", "cake"):
+        q.lathe([(.001, 0), (.060, 0), (.050, .012), (.014, .03), (.014, .115), (.115, .125), (.118, .132), (.001, .132)], flat("china", (.70, .66, .58), .25, 0, Coat_Weight=.5), 28, T); Z = Matrix.Translation((x, y, z + .132))
+        if k == "cake":
+            q.lathe([(.001, 0), (.092, 0), (.094, .09), (.085, .104), (.001, .106)], flat("icing%.2f" % c[0], (.72, .56, .50) if rnd(seed, 6) > .5 else (.13, .050, .025), .5), 28, Z); [q.ball((x + .070 * math.cos(t), y + .070 * math.sin(t), z + .245), (.014, .014, .014), flat("cherry", (.42, .010, .012), .2), 8, 6) for t in [2 * math.pi * i / 8 for i in range(8)]]
+        else:
+            q.lathe([(.001, 0), (.080, 0), (.102, .035), (.096, .045), (.001, .058)], bread, 28, Z)
+    elif k == "books":
+        X = x - .16; j = 0
+        while X < x + .15:
+            t = .022 + .022 * rnd(seed + j, 5); H = .17 + .09 * rnd(seed + j, 6); cc = TINT[int(rnd(seed + j, 7) * 6) % 6]; q.box((X + t / 2, y, z + H / 2), (t - .002, .15, H), flat("ware%.3f" % cc[0], cc, .42, 0, Coat_Weight=.3)); q.box((X + t / 2, y - .0005, z + H * .8), (t - .001, .152, .006), M["brass"]); X += t; j += 1
+    elif k == "pile":
+        Z = 0.0
+        for j in range(3 + int(rnd(seed, 8) * 3)):
+            t = .028 + .020 * rnd(seed + j, 5); cc = TINT[int(rnd(seed + j, 9) * 6) % 6]; R = Matrix.Translation((x, y, z + Z + t / 2)) @ Matrix.Rotation((rnd(seed + j, 3) - .5) * .5, 4, "Z"); q.box((0, 0, 0), (.21, .15, t), flat("ware%.3f" % cc[0], cc, .42, 0, Coat_Weight=.3), R); q.box((.004, .004, 0), (.208, .150, t * .72), cr, R); Z += t
+    elif k == "pot":
+        q.lathe([(.001, 0), (.085, 0), (.088, .02), (.070, .15), (.052, .18), (.056, .19), (.001, .215)], st, 26, T); q.ball((x, y, z + .225), (.014, .014, .014), M["black"], 10, 6); q.cyl((x - .075, y, z + .08), (x - .125, y, z + .165), .014, st, 10, .009); q.pipe([(x + .06, y, z + .16), (x + .115, y, z + .15), (x + .118, y, z + .06), (x + .08, y, z + .04)], .009, M["black"], 8)
+    elif k == "cups":
+        for i in range(2):
+            for j in range(3):
+                q.lathe([(.001, .003), (.026, .003), (.040, .058), (.036, .058), (.024, .010), (.001, .010)], flat("china", (.70, .66, .58), .25, 0, Coat_Weight=.5), 20, Matrix.Translation((x + (i - .5) * .10, y, z + j * .045)))
+    elif k == "crate":
+        wd = city.wood("cratewood", (.30, .17, .075), 1.4, .6, 0); [q.box((x, y + s * .11, z + .03 + j * .055), (.32, .012, .045), wd) for s in (-1, 1) for j in range(2)]; [q.box((x + s * .155, y, z + .055), (.012, .22, .11), wd) for s in (-1, 1)]; fc = ((.45, .030, .020), (.62, .24, .02), (.22, .30, .04), (.55, .40, .04))[int(rnd(seed, 6) * 4) % 4]; fm = flat("fruit%.2f" % fc[0], fc, .35, 0, Coat_Weight=.2, Subsurface_Weight=.1); [q.ball((x - .115 + .058 * i + .012 * (j % 2), y - .07 + .060 * j, z + .115 + .018 * rnd(i * 3 + j, seed)), (.036, .036, .034), fm, 12, 8) for i in range(5) for j in range(3)]
+    elif k == "bottle":
+        g = flat("bottle%.2f" % c2[0], [v * .45 for v in c2], .12, 0, Coat_Weight=.8); q.lathe([(.001, 0), (.036, 0), (.038, .01), (.038, .15 * h), (.014, .20 * h), (.013, .26 * h), (.001, .262 * h)], g, 18, T); q.lathe([(.0386, .035), (.0386, .110)], cr, 18, T); q.lathe([(.016, .25 * h), (.016, .27 * h), (.001, .271 * h)], M["brass"], 12, T)
+    elif k == "jar":
+        q.lathe([(.001, 0), (.048, 0), (.052, .012), (.052, .115), (.044, .13)], flat("jam%.2f" % c[0], [v * .8 for v in c], .12, 0, Coat_Weight=.8), 20, T); q.lathe([(.048, .13), (.048, .155), (.001, .157)], M["brass"], 20, T); q.lathe([(.0527, .035), (.0527, .090)], cr, 20, T)
+    return WIDE[k]
 
 
 class Shop:
@@ -193,20 +255,14 @@ class Shop:
         # inside: walls, shelves with goods, lamps
         rm = Mesh(); D = 3.0; I = shop_room(); rm.add([(L, D, 0), (R_, D, 0), (R_, D, 3.1), (L, D, 3.1)], [(0, 1, 2, 3)], I); rm.add([(L, D, 0), (L, .3, 0), (L, .3, 3.1), (L, D, 3.1)], [(0, 1, 2, 3)], I); rm.add([(R_, D, 0), (R_, .3, 0), (R_, .3, 3.1), (R_, D, 3.1)], [(0, 1, 2, 3)], I); rm.add([(L, D, .02), (R_, D, .02), (R_, .12, .02), (L, .12, .02)], [(0, 1, 2, 3)], city.wood("shopfloor", (.14, .070, .035))); rm.add([(L, D, 3.1), (R_, D, 3.1), (R_, .12, 3.1), (L, .12, 3.1)], [(3, 2, 1, 0)], flat("shopceil", (.35, .26, .18), .9)); self.room = rm.obj("shoproom", r); self.room["lit"] = float(s["lit"]); self.room.visible_shadow = False
         if s["detail"]:
-            it = Mesh(); cols = [(.45, .05, .04), (.60, .34, .06), (.06, .20, .14), (.70, .62, .48), (.10, .14, .32), (.42, .20, .08)]; sh = city.wood("shelfw", (.16, .075, .035))
-            for z in (.9, 1.45, 2.0, 2.5):
-                it.box(((L + R_) / 2, D - .20, z), (R_ - L, .34, .04), sh)
-                for k in range(int((R_ - L) / .20)):
-                    if rnd(k + self.x, z) > .2:
-                        h = .14 + .24 * rnd(k, z + 1); it.box((L + .1 + k * .20, D - .22, z + .02 + h / 2), (.13, .16, h), flat("goods%d" % int(rnd(k * 3 + self.x, z) * 6), cols[int(rnd(k * 3 + self.x, z) * 6)], .6))
+            it = Mesh(); sh = city.wood("shelfw", (.16, .075, .035), 1.0, .42, 0)
             for a, b in panes:
                 w = b - a
                 if w < .5:
                     continue
-                it.box(((a + b) / 2, .42, z0 + .02), (w, .60, .04), sh)
-                for k in range(int(w / .34)):
-                    h = .12 + .30 * rnd(k * 7 + self.x, 3); x = a + .18 + k * .34; m = flat("goods%d" % int(rnd(k * 5 + self.x, 4) * 6), cols[int(rnd(k * 5 + self.x, 4) * 6)], .5)
-                    (it.box((x, .40, z0 + .04 + h / 2), (.20, .20, h), m) if rnd(k, self.x) > .5 else it.ball((x, .40, z0 + .04 + h * .4), (.11, .11, h * .4), m, 14, 10))
+                it.box(((a + b) / 2, .42, z0 + .02), (w, .60, .04), sh); x, k = a + .16, 0
+                while x < b - .14:
+                    x += ware(it, s["sign"], x, .34 + .10 * (k % 2), z0 + .04, k * 7.3 + self.x) * .5; k += 1; x += .09 + ware_w(s["sign"], k * 7.3 + self.x) * .5
             it.obj("goods", r); lm = Mesh()
             for k in range(max(2, int((R_ - L) / 1.8))):
                 x = L + (k + .5) * (R_ - L) / max(2, int((R_ - L) / 1.8)); lm.ball((x, 1.2, 2.48), (.13, .13, .12), glow("shoplamp", (1, .60, .26), 6.0), 16, 10); lm.cyl((x, 1.2, 2.6), (x, 1.2, 3.1), .012, M["iron"], 6)

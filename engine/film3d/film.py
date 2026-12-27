@@ -403,13 +403,13 @@ def shot6(n):
     f = Actor("flash", "oldflash", n, hands=("open", "open")); f.ground = lambda x, y: town.ground_z()(x, y) - .022; f.walk(.0, 1.55, [(1.05, -9.05), (1.9, -9.35), (2.75, -9.65)], .50, (.05, .30), .10, .85)
     f.do("handR", (0, (-.20, -.22, .20)), (1.0, (-.22, -.20, .20)), (1.35, (-.22, -.40, .62)), (1.95, (-.24, -.38, .60)), (2.5, (-.25, -.05, .03)), (3.5, (-.24, -.03, .0))); f.do("handL", (0, (.22, -.18, .22)), (1.3, (.24, -.14, .16)), (2.4, (.25, -.04, .02)), (3.5, (.24, -.03, .0)))
     f.do("lean", (0, .16), (1.3, .10), (1.8, .10), (2.6, .13), (3.5, .20)).do("head", (0, (.55, -.02, 0)), (1.3, (.75, .0, 0)), (2.2, (.62, .0, 0)), (2.8, (.25, .30, .04)), (3.5, (.05, .42, .06))).do("oh", (0, .6), (2.1, .5), (2.6, 0)).do("smile", (0, 0), (2.4, 0), (2.9, -1.0)).do("brow", (0, 1.0), (2.2, .8), (2.9, -.6)); f.bake()
-    m = props.smoke_mat("coldbreath", (.75, .80, .92), .55, .10); it = []
+    m = props.smoke_mat("coldbreath", (.75, .80, .92), .55, .10, 11.0); it = []
     for k, tt in enumerate((.35, .85, 1.45, 2.05, 2.75)):
         for j in range(5):
-            i = int(min(n - 1, (tt + .03 * j) * 60)); h = f.pos["head"][i]; a = f.yaw[i] + (.6 if tt < 2.4 else .2); d = Vector((math.sin(a), -math.cos(a), 0)); it.append((tt + .03 * j, h + d * .30 + Vector((0, 0, -.10)), d * .28 + Vector((.05 * j - .1, 0, .14)), .02, .13 + .02 * j, .95, .5))
+            i = int(min(n - 1, (tt + .03 * j) * 60)); h = f.pos["head"][i]; a = f.yaw[i] + (.6 if tt < 2.4 else .2); d = Vector((math.sin(a), -math.cos(a), 0)); it.append((tt + .03 * j, h + d * .30 + Vector((0, 0, -.10)), d * .28 + Vector((.05 * j - .1, 0, .14)), .02, .13 + .02 * j, .95, .26))
     props.puffs(n, it, m, 3.0)
     main_air(.010, (.62, .75, 1.0)); at = Vector((2.4, -9.4, 1.2)); light("AREA", at + Vector((-3.0, -1.6, 1.9)), 55, (.62, .74, 1.0), 1.0, look=at, name="key"); light("AREA", at + Vector((2.6, 1.6, 1.8)), 170, (1.0, .55, .24), .8, look=at, name="rim")
-    shoot(path([(0, (-4.4, -11.4, 1.55)), (1.5, (-3.6, -11.2, 1.50)), (3.5, (-1.35, -10.75, 1.52))], n), path([(0, (4.2, -9.6, 1.55)), (1.5, (4.6, -9.9, 1.50)), (3.5, (4.4, -9.75, 1.55))], n), 34, [p.copy() for p in f.pos["chest"]], 3.6); props.snow(n, ((-8, -16, 0), (12, -2, 9)), 700, .013, .5, 1.25, 3.0, 4, cam["p"]) if not PLAIN else None
+    shoot(path([(0, (-4.4, -11.4, 1.55)), (1.5, (-3.6, -11.2, 1.50)), (3.5, (-1.35, -10.75, 1.52))], n), path([(0, (4.2, -9.6, 1.55)), (1.5, (4.6, -9.9, 1.50)), (3.5, (4.4, -9.75, 1.55))], n), 34, [p.copy() for p in f.pos["chest"]], 3.6); props.snow(n, ((-8, -16, 0), (12, -2, 9)), 820, .0085, .5, 1.25, 3.0, 4, cam["p"], 2.2) if not PLAIN else None
     return dict(FLASH=[p + Vector((0, 0, .34)) for p in f.pos["head"]])
 
 
@@ -420,19 +420,19 @@ def shot7(n):
     f = Actor("flash", "oldflash", n, hands=("open", "hold")); f.ground = lambda x, y: town.ground_z(S[25].flat_x)(x, y) - .012; f.do("x", (0, FX_)).do("y", (0, FY)).do("yaw", (0, math.pi + .50), (1.62, math.pi + .50), (2.0, math.pi + .78)).do("footL", (0, (.09, .02, 0))).do("footR", (0, (-.09, -.03, 0)))
     slot = Vector((BX, BY - .135, BZ + .12)); hold = lambda p: tuple(Vector(p)); f.raw["worldR"] = [smooth(.45, .85, i / 60) * (1 - smooth(1.55, 1.85, i / 60)) for i in range(n)]
     f.do("wR", (0, hold(slot + Vector((.02, -.20, .05)))), (.85, hold(slot + Vector((.02, -.19, .03)))), (1.10, hold(slot + Vector((.02, -.19, .035)))), (1.36, hold(slot + Vector((.02, -.10, .015)))), (1.6, hold(slot + Vector((.02, -.15, .03)))))
-    f.do("handR", (0, (-.04, -.30, .28)), (.5, (-.04, -.30, .28)), (1.6, (-.10, -.36, .40)), (2.1, (-.22, -.12, .06)), (2.7, (-.23, -.08, .04))).do("handL", (0, (.06, -.28, .25)), (.7, (.18, -.14, .10)), (1.7, (.18, -.14, .10)), (2.15, (-.02, -.24, .33)), (2.7, (-.02, -.235, .34)))
-    f.do("head", (0, (.12, .26, .02)), (.55, (.05, .18, 0)), (1.3, (.05, .10, 0)), (1.65, (.10, .12, 0)), (2.05, (.18, -.30, .04)), (2.7, (.20, -.36, .04))).do("lean", (0, .10), (1.2, .12), (2.0, -.02), (2.7, -.05)).do("smile", (0, -.6), (2.7, -.3)).do("brow", (0, -.5), (1.6, -.4), (2.1, .9)); f.bake()
+    f.do("handR", (0, (-.04, -.30, .28)), (.5, (-.04, -.30, .28)), (1.6, (-.10, -.36, .40)), (2.1, (-.22, -.12, .06)), (2.7, (-.23, -.08, .04))).do("handL", (0, (.06, -.28, .25)), (.7, (.18, -.14, .10)), (1.7, (.18, -.14, .10)), (2.15, (.17, -.26, .27)), (2.7, (.17, -.255, .28)))
+    f.do("head", (0, (.12, .26, .02)), (.55, (.05, .18, 0)), (1.3, (.05, .10, 0)), (1.65, (.10, .12, 0)), (2.05, (.18, -.30, .04)), (2.7, (.20, -.36, .04))).do("lean", (0, .10), (1.2, .12), (2.0, -.02), (2.7, -.05)).do("smile", (0, -1.0), (2.7, -.9)).do("brow", (0, -.5), (1.6, -.4), (2.1, .9)); f.bake()
     e = props.envelope(cash=False); P = f.pos["handR"]; loc, q = [], []
     for i in range(n):
         t = i / 60; u = smooth(.45, .85, t); a = Quaternion((0, 0, 1), math.pi) @ Quaternion((1, 0, 0), math.radians(12)); b = Quaternion((0, 0, 1), math.pi) @ Quaternion((1, 0, 0), math.radians(-78)); p = P[i] + Vector((0, .055, .035)); s = slot + Vector((0, .02 + .12 * smooth(1.30, 1.50, t), -.02 * smooth(1.30, 1.5, t))); loc.append(p.lerp(s + Vector((0, -.12, 0)) * (1 - smooth(1.05, 1.36, t)), smooth(.80, 1.05, t))); q.append(a.slerp(b, u))
     animate(e, loc, q, [1.0 if i / 60 < 1.50 else .0001 for i in range(n)])
-    m = props.smoke_mat("coldbreath", (.75, .80, .92), .55, .10); it = []
+    m = props.smoke_mat("coldbreath", (.75, .80, .92), .55, .10, 11.0); it = []
     for tt in (.2, 1.0, 1.95):
         for j in range(5):
-            i = int((tt + .03 * j) * 60); h = f.pos["head"][i]; it.append((tt + .03 * j, h + Vector((-.17, .27, -.10)), Vector((-.16 - .03 * j, .18, .16)), .02, .11 + .02 * j, .95, .34))
+            i = int((tt + .03 * j) * 60); h = f.pos["head"][i]; it.append((tt + .03 * j, h + Vector((-.17, .27, -.10)), Vector((-.16 - .03 * j, .18, .16)), .02, .11 + .02 * j, .95, .20))
     props.puffs(n, it, m, 3.0)
     main_air(.010, (.70, .80, 1.0)); at = Vector((FX_, FY, 1.35)); light("AREA", at + Vector((-1.5, -1.5, 1.2)), 20, (.60, .72, 1.0), .8, look=at, name="key"); light("AREA", at + Vector((1.9, -.5, 1.5)), 60, (1.0, .58, .26), .6, look=at, name="rim"); light("SPOT", (BX + .35, -1.35, 3.0), 60, (1, .62, .30), .10, look=(BX, -.2, 1.4), spot=50, blend=.8, name="boxlight")
-    shoot(path([(0, (BX - 1.72, -1.20, 1.46)), (1.4, (BX - 1.50, -1.14, 1.50)), (2.7, (BX - 1.62, -1.28, 1.30))], n), path([(0, (BX + .22, -.66, 1.36)), (1.4, (BX + .22, -.64, 1.44)), (2.7, (BX + .24, -.74, 1.62))], n), 29, [p.copy() for p in f.pos["head"]], 3.2); props.snow(n, ((-2, -7, 0), (12, -.6, 6)), 420, .011, .35, 1.1, 5.0, 4, cam["p"]) if not PLAIN else None
+    shoot(path([(0, (BX - 1.72, -1.20, 1.46)), (1.4, (BX - 1.50, -1.14, 1.50)), (2.7, (BX - 1.62, -1.28, 1.30))], n), path([(0, (BX + .22, -.66, 1.36)), (1.4, (BX + .22, -.64, 1.44)), (2.7, (BX + .24, -.74, 1.62))], n), 29, [p.copy() for p in f.pos["head"]], 3.2); props.snow(n, ((-2, -7, 0), (12, -.6, 6)), 520, .0085, .35, 1.1, 5.0, 4, cam["p"], 2.0) if not PLAIN else None
     return dict(FLASH=[p + Vector((0, 0, .34)) for p in f.pos["head"]], BOX=[Vector((BX, BY - .1, BZ))] * n)
 
 
@@ -446,7 +446,7 @@ def shot9(n):
     g = Actor("grandpa", "oldgrandpa", n, hands=("hold", "relaxed")); g.ground = z; g.do("x", (0, DX + .56)).do("y", (0, -3.98)).do("yaw", (0, -.34), (1.3, -.30), (2.3, -.05), (3.4, .0))
     g.do("handL", (0, (.20, -.30, .13))).do("handR", (0, (-.24, -.06, .03)), (2.3, (-.24, -.06, .03)), (2.65, (-.185, -.30, .72)), (2.95, (-.185, -.31, .705)), (3.3, (-.22, -.16, .30))).do("side", (0, 0), (.45, -.03), (.55, -.05), (.7, -.02), (.98, -.045), (1.2, -.01), (3.4, 0))
     g.do("head", (0, (-.40, .02, 0)), (.9, (-.42, .06, 0)), (1.5, (-.38, .0, .0)), (2.2, (-.10, .04, .0)), (2.6, (.02, .02, 0)), (2.85, (.02, .20, .03)), (3.2, (.02, -.03, .03))).do("smile", (0, .2), (2.1, .3), (2.6, 1.05)).do("brow", (0, .1), (1.6, .5), (2.7, 1.0)); g.bake()
-    P = g.pos["handL"][30]; den.cane((P.x + .01, P.y - .03, 0), (0, 0, 0)); m = props.smoke_mat("coldbreath", (.85, .86, .92), .45, .08); it = []
+    P = g.pos["handL"][30]; den.cane((P.x + .01, P.y - .03, 0), (0, 0, 0)); m = props.smoke_mat("coldbreath", (.85, .86, .92), .45, .08, 11.0); it = []
     for a, ts in ((f, (.3, .9, 1.55, 2.0)), (g, (2.5, 3.0))):
         for tt in ts:
             for j in range(4):
@@ -511,12 +511,12 @@ def card(words, w=.25, h=.155):
 
 
 def ring_of_keys():
-    r = empty("ring"); m = flat("ringsteel", (.75, .72, .68), .2, 1.0); q = Mesh(); p = [(.040 * math.cos(a), 0, .040 * math.sin(a) - .040) for a in [2 * math.pi * i / 26 for i in range(27)]]
+    r = empty("ring"); m = flat("ringsteel", (.75, .72, .68), .2, 1.0); q = Mesh(); p = [(.052 * math.cos(a), 0, .052 * math.sin(a) - .052) for a in [2 * math.pi * i / 26 for i in range(27)]]
     for a, b in zip(p, p[1:]):
         q.cyl(a, b, .0030, m, 8, cap=False)
     q.obj("ring", r); ks = []
     for i, num in enumerate(city.NUMS):
-        a = math.radians(-90 + (i - 2) * 24); k = props.key(r, num, 1.2, (1.0, .62, .20) if i % 2 == 0 else (.74, .72, .68)); k.location = (.040 * math.cos(a), -.008 * (i % 2) - .003 * abs(i - 2), .040 * math.sin(a) - .040); ks.append((k, (i - 2) * .54))
+        a = math.radians(-90 + (i - 2) * 24); k = props.key(r, num, 1.2, (1.0, .62, .20) if i % 2 == 0 else (.74, .72, .68)); k.location = (.052 * math.cos(a), -.008 * (i % 2) - .003 * abs(i - 2), .052 * math.sin(a) - .052); ks.append((k, (i - 2) * .54))
     return r, ks
 
 

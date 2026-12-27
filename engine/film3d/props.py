@@ -90,8 +90,8 @@ def coffee_can(parent=None, h=.17, r=.066):
 def letter_box(parent=None):
     """brass box with a slot; stands in the x-z plane, front to -y"""
     r = empty("lbox", parent); b = flat("boxbrass", (.62, .38, .14), .32, 1.0); d = flat("boxdark", (.012, .008, .006), .6); g = flat("boxgreen", (.030, .055, .045), .35, .2, Coat_Weight=.6); q = Mesh()
-    q.box((0, 0, 0), (.36, .15, .46), g); q.box((0, -.015, .245), (.40, .20, .035), g); q.box((0, -.078, .13), (.27, .012, .070), b); q.box((0, -.085, .130), (.215, .004, .024), d); q.box((0, -.079, -.02), (.29, .010, .105), b); q.box((0, -.079, -.15), (.035, .012, .05), b)
-    q.obj("box", r, .008, 3); text("LANDLORD", .054, flat("engrave", (.03, .015, .008), .5), .001, r, (0, -.0855, -.02), font=city.FONT, bevel=0)
+    q.box((0, 0, 0), (.36, .15, .46), g); q.box((0, -.015, .245), (.40, .20, .035), g); q.box((0, -.078, .13), (.27, .012, .070), b); q.box((0, -.085, .130), (.215, .004, .024), d); q.box((0, -.079, -.02), (.315, .010, .125), b); q.box((0, -.0845, -.02), (.295, .004, .105), flat("enamel", (.80, .73, .58), .35, 0, Coat_Weight=.5)); q.box((0, -.079, -.15), (.035, .012, .05), b)
+    q.obj("box", r, .008, 3); text("LANDLORD", .058, flat("engrave", (.012, .008, .008), .5), .0015, r, (0, -.0878, -.02), font=city.FONT, bevel=0)
     return r
 
 
