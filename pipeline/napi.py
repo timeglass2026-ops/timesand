@@ -807,6 +807,12 @@ def sync_latest():
     import subprocess
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
     try:
+        # The "Állapot mentése" step after us runs a plain `git pull`. In the shallow checkout that downloaded every
+        # branch with its whole history (1,6 GB, ~50 s in EVERY run), and on 2026-12-25 14:40 it stalled for 62 minutes
+        # while every other run waited behind it. Only main is needed, and a stalled connection must fail (the step retries).
+        run("config", "remote.origin.fetch", "+refs/heads/main:refs/remotes/origin/main")
+        run("config", "http.lowSpeedLimit", "1000")   # bytes/s
+        run("config", "http.lowSpeedTime", "60")      # s
         # untracked files (e.g. the kokoro/ voice model cache the workflow downloads) are not a local change:
         # reset --hard leaves them alone, and counting them made every production run skip this sync
         dirty = [l[3:].strip('"') for l in run("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
