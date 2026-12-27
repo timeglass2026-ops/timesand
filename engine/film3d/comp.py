@@ -21,6 +21,7 @@ W, H, FPS = 1080, 1920, 60
 CREAM, GOLD, INK = 0xFFF6E9CE, 0xFFF2B743, 0xFF17100C
 TF = {k: skia.Typeface.MakeFromFile(os.path.join(HERE, "fonts", v)) for k, v in dict(serif="PlayfairDisplay-Black.ttf", deco="Limelight-Regular.ttf", sans="Poppins-Bold.ttf").items()}
 CAP_Y = 1440
+SNOW = 62.0                                                                    # brightness of a summer picture in shot 5
 clamp = lambda x, a=0.0, b=1.0: max(a, min(b, x))
 
 
@@ -67,17 +68,17 @@ def line(c, s, x, y, f, col, a=1.0, out=0.0, shader=None, track=0.0):
 
 # ------------------------------------------------------------------ captions
 def chunks(words, t0):
-    """phrases of up to four words, cut at the punctuation"""
-    out, cur = [], []
+    """phrases of even length, cut at the punctuation, never a lonely last word"""
+    out, cur, ph = [], [], []
     for w, a, b in words:
-        cur.append((w, a + t0, b + t0)); n = sum(len(x[0]) + 1 for x in cur)
-        if w[-1] in ".,?!" or len(cur) == 4 or n > 17:
-            out.append(cur); cur = []
-    if cur:
-        if out and len(cur) == 1 and out[-1][-1][0][-1] not in ".,?!" and len(out[-1]) < 4:
-            out[-1] += cur
-        else:
-            out.append(cur)
+        cur.append((w, float(a) + t0, float(b) + t0))
+        if w[-1] in ".,?!":
+            ph.append(cur); cur = []
+    for p in ph + ([cur] if cur else []):
+        size = lambda q: sum(len(x[0]) + 1 for x in q) - 1; best = {0: (0.0, [])}
+        for j in range(1, len(p) + 1):
+            best[j] = min(((best[i][0] + (size(p[i:j]) / 20.0) ** 2 * .6 + .8 + (9 if size(p[i:j]) > 21 and j - i > 1 else 0) + (.8 if j - i == 1 and len(p) > 1 else 0), best[i][1] + [p[i:j]]) for i in range(max(0, j - 5), j)), key=lambda z: z[0])
+        out += best[len(p)][1]
     return out
 
 
@@ -188,6 +189,8 @@ GR = [cv2.merge([np.clip(cv2.GaussianBlur(np.random.default_rng(s).normal(0, 1, 
 def grade(f, k, i):
     """f: rgb uint8; glow of the lights, colour of the time, dark corners, a breath of grain"""
     q = cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA); hi = cv2.subtract(q, (150, 150, 150, 0)); hi = cv2.GaussianBlur(hi, (0, 0), 14); f = cv2.scaleAdd(cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .55, f) if False else cv2.addWeighted(f, 1.0, cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .60, 0)
+    if k == 5:                                                                # twenty winters in two seconds: the snow must not flash
+        m = float(q.mean()); f = cv2.convertScaleAbs(f, alpha=(SNOW / m) ** .62) if m > SNOW else f
     L = GRADE[LOOK[k]]; f = cv2.merge([cv2.LUT(ch, l) for ch, l in zip(cv2.split(f), L)]); f = cv2.multiply(f, VIG, scale=1 / 255.0); g = GR[(i * 3) % 5]; return cv2.addWeighted(f, 1.0, g, .55, -128 * .55)
 
 
