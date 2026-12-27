@@ -1,0 +1,25 @@
+"""film3d.cut: the cut of the film. Which part of every shot is used and when every line is spoken.
+
+One place for the timeline: hang.py (sound) and comp.py (picture, captions) both read it.
+Owner's rules: at most 24 seconds, 6-8 short lines, a new open question after every line."""
+FPS = 60
+#        shot  from   seconds speed      (from = second inside the shot, speed 2 = every second picture)
+SHOTS = [(1, 0.00, 1.80, 1), (10, 0.35, 1.60, 1), (2, 0.75, 2.20, 1), (3, 0.85, 3.20, 1), (4, 0.35, 1.45, 1), (5, 0.00, 2.10, 2), (6, 0.30, 2.45, 1), (7, 0.35, 2.25, 1), (8, 0.17, 3.65, 1), (9, 1.10, 1.95, 1), (12, 0.00, 1.35, 1)]
+STARTS = [.03, 3.48, 5.80, 9.07, 12.23, 15.00, 17.22, 20.57]                   # when the lines are spoken
+START, t = {}, 0.0
+FRAMES = []                                                                   # (shot, first picture of the shot, number of pictures, speed, first picture in the film)
+for k, a, d, s in SHOTS:
+    START[k] = t; FRAMES.append((k, round(a * FPS), round(d * FPS), s, round(t * FPS))); t += round(d * FPS) / FPS
+END = t
+SRC = {k: (a, a + d * s, s) for k, a, d, s in SHOTS}
+
+
+def when(k, s):
+    """second s of shot k -> second of the film (None if it was cut away)"""
+    if k not in SRC:
+        return None
+    a, b, v = SRC[k]; return START[k] + (s - a) / v if a <= s < b else None
+
+
+if __name__ == "__main__":
+    [print("%2d  %6.2f - %6.2f   pictures %d-%d%s" % (k, st / FPS, (st + n) / FPS, a, a + (n - 1) * v, "  x%d" % v if v > 1 else "")) for k, a, n, v, st in FRAMES]; print("%.2f s" % END)

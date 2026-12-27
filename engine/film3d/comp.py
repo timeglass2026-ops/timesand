@@ -13,10 +13,11 @@ import cv2
 import numpy as np
 import skia
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cut                                                                    # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS = 1080, 1920, 60
-ORDER = [(1, 111), (10, 144), (2, 183), (3, 252), (4, 210), (5, 252), (6, 210), (7, 162), (8, 258), (9, 204), (11, 180), (12, 138)]
-STARTS = [.15, 4.55, 7.60, 11.70, 15.30, 19.40, 22.90, 25.70, 33.30]
 CREAM, GOLD, INK = 0xFFF6E9CE, 0xFFF2B743, 0xFF17100C
 TF = {k: skia.Typeface.MakeFromFile(os.path.join(HERE, "fonts", v)) for k, v in dict(serif="PlayfairDisplay-Black.ttf", deco="Limelight-Regular.ttf", sans="Poppins-Bold.ttf").items()}
 CAP_Y = 1440
@@ -84,7 +85,7 @@ def captions(c, CH, t):
     for j, ch in enumerate(CH):
         a, b = ch[0][1] - .05, (ch[-1][2] + .28 if j + 1 == len(CH) else min(ch[-1][2] + .28, CH[j + 1][0][1] - .05))
         if a <= t < b:
-            size = 88; f = font("serif", size); sp = 22; ws = [f.measureText(w) for w, *_ in ch]; tot = sum(ws) + sp * (len(ws) - 1)
+            size = 88; f = font("serif", size); sp = 28; ws = [f.measureText(w) for w, *_ in ch]; tot = sum(ws) + sp * (len(ws) - 1)
             if tot > 880:
                 size *= 880 / tot; f = font("serif", size); ws = [f.measureText(w) for w, *_ in ch]; tot = sum(ws) + sp * (len(ws) - 1)
             k = .92 + .08 * pop(t - a); c.save(); c.translate(W / 2, CAP_Y); c.scale(k, k); x = -tot / 2
@@ -148,7 +149,7 @@ BOUGHT = [(25, .55), (27, 1.05), (29, 1.55), (31, 2.05), ("THEATER", 2.45), ("PH
 def over(c, k, i, A):
     t = i / FPS; at = lambda n: (A[n][min(i, len(A[n]) - 1)] if A and n in A else None)
     if k == 1:
-        title(c, ["SAME PAY.", "SAME STREET."], 372, t, 1.80); tag(c, at("FLASH"), ["FLASH", "$600 A WEEK"], t, .16, 1.80, -30); tag(c, at("GRANDPA"), ["GRANDPA", "$600 A WEEK"], t, .42, 1.80, 30)
+        title(c, ["SAME PAY.", "SAME STREET."], 372, t, 1.95); tag(c, at("FLASH"), ["MY NEIGHBOR", "$600 A WEEK"], t, .10, 1.95, -30); tag(c, at("GRANDPA"), ["ME", "$600 A WEEK"], t, .28, 1.95, 30)
     if k == 2:
         bubble(c, at("FLASH"), ["NEW CAR!!"], t, 2.02, 3.04, -40, 78)
     if k == 3:
@@ -158,12 +159,13 @@ def over(c, k, i, A):
         c.save(); c.translate(W / 2, 250); c.scale(z, z); f = font("deco", 118); w = f.measureText("YEAR 20") + 120; plate(c, 0, 0, w, 178); line(c, "YEAR %d" % y, 0, 42, f, 0xFFFFFFFF, 1, 0, gold(-50, 42)); c.restore()
         [stamp(c, at("H%s" % n), t, s, clamp(900 / max(6, at("H%s" % n)[2]), 13, 74) if at("H%s" % n) else 50, -9 + 5 * (j % 3)) for j, (n, s) in enumerate(BOUGHT)]
         c.save(); c.translate(W / 2, 408); plate(c, 0, 0, 884, 104, .95); f1, f2 = font("sans", 28), font("deco", 46); c.drawRect(skia.Rect.MakeXYWH(-1.5, -30, 3, 60), P(0xFFFFFFFF, .9, shader=gold(-30, 30)))
-        for x, nm, v, zz in ((-221, "FLASH", "%d CAR%s" % (y, "" if y == 1 else "S"), z), (217, "GRANDPA", "1 TRUCK", 1.0)):
+        for x, nm, v, zz in ((-221, "HIM", "%d CAR%s" % (y, "" if y == 1 else "S"), z), (217, "ME", "1 TRUCK", 1.0)):
             w1, w2 = f1.measureText(nm) + 3 * (len(nm) - 1), f2.measureText(v); x0 = x - (w1 + 20 + w2) / 2; line(c, nm, x0 + w1 / 2, 11, f1, CREAM, 1, 0, None, 3); c.save(); c.translate(x0 + w1 + 20 + w2 / 2, 0); c.scale(zz, zz); line(c, v, 0, 18, f2, 0xFFFFFFFF, 1, 0, gold(-20, 18)); c.restore()
         c.restore()
     if k == 9:
-        bubble(c, at("FLASH"), ["You should meet", "my landlord."], t, .30, 1.36, 60); bubble(c, at("FLASH"), ["Now THAT's", "a rich man!"], t, 1.42, 2.42, 60, 72); bubble(c, at("GRANDPA"), ["Must be nice."], t, 2.50, 3.42, -40, 72)
+        bubble(c, at("FLASH"), ["Now THAT's", "a rich man!"], t, 1.42, 3.30, 60, 72)
     if k == 12:
+        t *= 1.7
         rows = ["REAL MONEY", "IS QUIET."]; f = font("deco", 122); n = 0; y0 = 352
         for r_, s in enumerate(rows):
             w = f.measureText(s) + 4 * (len(s) - 1); x = W / 2 - w / 2
@@ -204,37 +206,48 @@ def frames(path, a=0, n=None):
 
 
 def words(voice):
-    v = pickle.load(open(voice, "rb")); return [ch for ws, s in zip(v["words"], STARTS) for ch in chunks(ws, s)]
+    v = pickle.load(open(voice, "rb")); return [ch for ws, s in zip(v["words"], cut.STARTS) for ch in chunks(ws, s)]
+
+
+def clip(clips, k):
+    """(file, number of its first picture inside the shot, step)"""
+    p = os.path.join(clips, "s%d.json" % k); q = json.load(open(p)) if os.path.exists(p) else {}; return os.path.join(clips, "s%d.mp4" % k), int(q.get("first", 0)), int(q.get("step", 1))
+
+
+def anchors_of(folder, k):
+    p = os.path.join(folder, "a%d.json" % k); return json.load(open(p)) if os.path.exists(p) else {}
 
 
 def one(job):
     """one shot -> a finished piece"""
-    k, n, t0, clips, anchors, voice, out = job; CH = words(voice); p = os.path.join(anchors, "a%d.json" % k); A = json.load(open(p)) if os.path.exists(p) else {}; cv2.setNumThreads(1)
-    e = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p", "-threads", "2", out], stdin=subprocess.PIPE); last = None; i = 0
-    for f in frames(os.path.join(clips, "s%d.mp4" % k), 0, n):
-        last = f; e.stdin.write(paint(f, k, i, A, CH, t0 + i / FPS).tobytes()); i += 1
+    (k, a, n, v, at), clips, anchors, voice, out = job; CH = words(voice); A = anchors_of(anchors, k); cv2.setNumThreads(1); path, first, step = clip(clips, k); assert v % step == 0 and (a - first) % step == 0, (k, a, first, step, v)
+    e = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p", "-threads", "2", out + ".tmp.mp4"], stdin=subprocess.PIPE); i = 0
+    for j, f in enumerate(frames(path, (a - first) // step, n * (v // step))):
+        if j % (v // step) == 0:
+            e.stdin.write(paint(f, k, a + i * v, A, CH, (at + i) / FPS).tobytes()); i += 1
+    e.stdin.close(); e.wait()
     if i < n:
-        print("short clip", k, i, n)
-        while last is not None and i < n:
-            e.stdin.write(paint(last, k, i, A, CH, t0 + i / FPS).tobytes()); i += 1
-    e.stdin.close(); e.wait(); return k
+        raise SystemExit("shot %d is too short: %d of %d pictures" % (k, i, n))
+    os.replace(out + ".tmp.mp4", out); return k
 
 
 if __name__ == "__main__":
-    clips, anchors, voice, sound, out = sys.argv[1:6]; t0 = {}; t = 0
-    for k, n in ORDER:
-        t0[k] = t / FPS; t += n
+    clips, anchors, voice, sound, out = sys.argv[1:6]
     if "--still" in sys.argv:
         CH = words(voice)
         for q in sys.argv[sys.argv.index("--still") + 1:]:
-            k, i = map(int, q.split(":")); p = os.path.join(anchors, "a%d.json" % k); A = json.load(open(p)) if os.path.exists(p) else {}; f = next(frames(os.path.join(clips, "s%d.mp4" % k), i, 1), None) if os.path.exists(os.path.join(clips, "s%d.mp4" % k)) else cv2.cvtColor(cv2.resize(cv2.imread(os.path.join(clips, "s%d_%03d.jpg" % (k, i))), (W, H), interpolation=cv2.INTER_CUBIC), cv2.COLOR_BGR2RGB)
-            cv2.imwrite("%s_%d_%03d.jpg" % (out, k, i), cv2.cvtColor(paint(f, k, i, A, CH, t0[k] + i / FPS), cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 92])
+            k, i = map(int, q.split(":")); A = anchors_of(anchors, k); path, first, step = clip(clips, k); T = cut.when(k, i / FPS)
+            if os.path.exists(path):
+                f = next(frames(path, (i - first) // step, 1))
+            else:
+                f = cv2.cvtColor(cv2.resize(cv2.imread(os.path.join(clips, "s%d_%03d.jpg" % (k, i))), (W, H), interpolation=cv2.INTER_CUBIC), cv2.COLOR_BGR2RGB)
+            cv2.imwrite("%s_%d_%03d.jpg" % (out, k, i), cv2.cvtColor(paint(f, k, i, A, CH, -1 if T is None else T), cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 92])
     else:
         from multiprocessing import get_context
-        tmp = out + ".parts"; os.makedirs(tmp, exist_ok=True); jobs = [(k, n, t0[k], clips, anchors, voice, os.path.join(tmp, "p%02d.mp4" % j)) for j, (k, n) in enumerate(ORDER)]
-        only = os.environ.get("ONLY"); todo = [j for j in jobs if not only or str(j[0]) in only.split(",")]
+        tmp = out + ".parts"; os.makedirs(tmp, exist_ok=True); jobs = [(q, clips, anchors, voice, os.path.join(tmp, "p%02d.mp4" % j)) for j, q in enumerate(cut.FRAMES)]
+        only = os.environ.get("ONLY"); todo = [j for j in jobs if not only or str(j[0][0]) in only.split(",")]
         with get_context("spawn").Pool(4) as pool:
             [print("done", k, flush=True) for k in pool.imap_unordered(one, todo)]
         if not all(os.path.exists(j[-1]) for j in jobs):
-            sys.exit("pieces still missing: " + " ".join(str(j[0]) for j in jobs if not os.path.exists(j[-1])))
+            sys.exit("pieces still missing: " + " ".join(str(j[0][0]) for j in jobs if not os.path.exists(j[-1])))
         open(os.path.join(tmp, "l.txt"), "w").write("".join("file 'p%02d.mp4'\n" % j for j in range(len(jobs)))); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-i", os.path.join(tmp, "l.txt"), "-i", sound, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)

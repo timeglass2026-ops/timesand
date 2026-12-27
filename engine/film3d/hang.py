@@ -9,12 +9,37 @@ from scipy.signal import butter, resample_poly, sosfilt
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.environ.get("ANIM", os.path.join(HERE, "..")))
 from anim import audio as A                                                    # noqa: E402
+import cut                                                                    # noqa: E402
 
-SR = A.SR
-STARTS = [.15, 4.55, 7.60, 11.70, 15.30, 19.40, 22.90, 25.70, 33.30]
-CUT = {1: 0.0, 10: 1.85, 2: 4.25, 3: 7.30, 4: 11.50, 5: 15.00, 6: 19.20, 7: 22.70, 8: 25.40, 9: 29.70, 11: 33.10, 12: 36.10}
-END = 38.40
+SR, STARTS, END = A.SR, cut.STARTS, cut.END
 rg = np.random.default_rng(5)
+
+
+class At:
+    """a second inside a shot; the cut decides where in the film that is"""
+
+    def __init__(self, k, s=0.0):
+        self.k, self.s = k, s
+
+    def __add__(self, x):
+        return At(self.k, self.s + x)
+
+    def __sub__(self, x):
+        return At(self.k, self.s - x)
+
+    def place(self, x):
+        """-> (second of the film, sound), the sound without what was cut away"""
+        if self.k not in cut.SRC:
+            return None
+        a, b, v = cut.SRC[self.k]; d = len(x) / SR; s = self.s
+        if s >= b - .02 or (s < a - .12 and (d < .6 or s + d < a + .25)):
+            return None
+        if s < a and d >= .6:
+            x = x[int((a - s) * SR):] * np.minimum(1, np.arange(len(x) - int((a - s) * SR)) / (.05 * SR)); s = a
+        m = int(((b - s) / v + .15) * SR)
+        if d > 1.2 and len(x) > m:
+            x = x[:m] * np.clip((m - np.arange(m)) / (.18 * SR), 0, 1)
+        return cut.START[self.k] + (s - a) / v, x
 
 
 def t_(d):
@@ -86,6 +111,11 @@ def build(voice, out):
         x = resample_poly(np.asarray(a, float), SR, 24000); i = int(s * SR); V[i:i + len(x)] += x[:n - i]
 
     def put(t, x, g=.3, pan=0.0):
+        if isinstance(t, At):
+            q = t.place(x)
+            if q is None:
+                return
+            t, x = q
         i = int(t * SR); x = x[max(0, -i):]; i = max(0, i); m = min(len(x), n - i)
         if m > 0:
             S[i:i + m, 0] += x[:m] * g * min(1, 1 - pan); S[i:i + m, 1] += x[:m] * g * min(1, 1 + pan)
@@ -94,8 +124,11 @@ def build(voice, out):
         put(t, unit(np.asarray(A.make(name, seed), float)), g, pan)
 
     def bed(t0, t1, name, g, fade=.25, seed=0.0):
-        m = np.zeros(n); A.bed(m, t0, t1, name, g / (np.abs(A.make(name, seed)).max() + 1e-9), fade, seed); S[:, 0] += m; S[:, 1] += m
-    c = CUT
+        t0, t1 = (cut.START.get(q.k) if isinstance(q, At) else q for q in (t0, t1))
+        if t0 is None:
+            return
+        m = np.zeros(n); A.bed(m, t0, END if t1 is None else t1, name, g / (np.abs(A.make(name, seed)).max() + 1e-9), fade, seed); S[:, 0] += m; S[:, 1] += m
+    c = {k: At(k) for k in range(13)}
     # the street in the evening
     for a, b in ((c[1], c[10]), (c[2], c[4])):
         bed(a, b, "wind", .030); bed(a, b, "crickets", .018)
@@ -126,7 +159,7 @@ def build(voice, out):
     # the answer
     put(c[8] + .15, paper(.5, 21), .07); put(c[8] + 1.35, paper(.4, 22), .08); put(c[8] + 2.05, stamp(), .06); put(c[8] + 3.10, bells(6, 31), .09); put(c[8] + 3.62, bells(6, 35), .10); put(c[8] + 3.85, bells(4, 37), .06)
     # the morning after
-    bed(c[9], c[11], "birds", .045); bed(c[9], c[11], "wind", .025); [put(c[9] + t, unit(noise(.12, 90, 900, .002, .025)), .11, -.1) for t in (.56, 1.0)]; put(c[9] + 1.45, breath(.35), .03); lib(c[9] + .32, "pop", .06); lib(c[9] + 1.40, "pop", .06); lib(c[9] + 2.45, "pop", .06)
+    bed(c[9], c[12], "birds", .045); bed(c[9], c[12], "wind", .025); [put(c[9] + t, unit(noise(.12, 90, 900, .002, .025)), .11, -.1) for t in (.56, 1.0)]; put(c[9] + 1.45, breath(.35), .03); lib(c[9] + .32, "pop", .06); lib(c[9] + 1.40, "pop", .06); lib(c[9] + 2.45, "pop", .06)
     # the toast and the house
     put(c[11] + 1.45, unit(coin(2600, .8, .16)), .035); put(c[11] + 2.42, unit(coin(2350, 1.4, .34) + .5 * coin(3720, 1.4, .22)), .10)
     bed(c[12], END, "waves", .07, .4); bed(c[12], END, "crickets", .018, .3); m = motor(2.2, 44, 38, .25, .30) * np.interp(t_(2.2), [0, .5, 2.2], [.3, .8, .5]); put(c[12], m, .10); lib(c[12] + .05, "boom", .16)
