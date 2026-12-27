@@ -796,7 +796,7 @@
  "drop_at": 22.66,
  "key": "2026-12-21-8",
  "version": 6,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-21T04:03:23",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-8-v6.mp4",
  "video_sha": "11e599573c3ea31b38d322bc257b9008c2d96981",
@@ -806,7 +806,7 @@
   "facebook": "Two brothers. Same $200 a month. Who owns the building?\n\nFrankie put his $200 a month into shiny cars. Grandpa put his into the market and ate at the same diner for years. Forty years later Frankie pays rent. Guess to who. Example only, not advice.\n\nWho taught you this?\n\n#investing #money #brothers",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:22.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T19:52:48",
+ "updated": "2026-12-27T13:00:53",
  "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
  "save_sha": "f0565348066dd63c98d8d37e4028b3a3ec6ddf8a",
  "muszter": {
@@ -865,5 +865,17 @@
    "hossz": 31.67
   }
  },
- "when": "2026-12-27T12:36:00"
+ "when": "2026-12-27T12:36:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/FR_hhjiEFIg",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724045313706805270]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"As8JtQ7E8_P2BZALLyuf5ZE\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-27T12:55:40"
 }
