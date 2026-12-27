@@ -1,96 +1,288 @@
 {
- "title": "His coat stayed on the hook for 9 years.",
- "caption": "Grandpa's father asked him to go fishing every spring. Grandpa always said next spring.",
+ "title": "Dad's fishing box. Nine years. Not one hook.",
+ "caption": "My father asked me to go fishing nine springs in a row. He didn't own a hook. Wait for number nine on the list.",
  "hashtags": [
-  "dad",
-  "regret",
-  "fathersandsons",
+  "fathersday",
+  "fishingwithdad",
+  "askyourdad",
   "grandpaknows",
-  "timewithfamily"
+  "shortfilm"
  ],
  "topic": "parents_grandparents",
  "format": "film",
  "tema": "ido",
  "otlet": "f2401d75e4",
- "fejlesztes": "next_rules: parents_grandparents is our best topic (1,183 median) -> dad story; ONE object (his coat on the stand) + SPRINGS LEFT counter running down; 59 words, under 30 s",
+ "motor": "found_letter",
+ "targy": "the tackle box",
+ "mondanivalo": "My father never wanted a fish. He wanted one quiet morning to ask if I was angry with him.",
+ "csavar": "Dad never fished in his life: the box held only a notebook of things to ask his son, and the last question was whether the son was mad at him.",
+ "csavar_shot": 8,
+ "fejlesztes": "2026-12-27: our best topic (parents) without the next-spring excuse: one object, an empty fishing box on frame 0, a question by second 3, and a reveal readable without sound; under 32 s",
+ "note": "Kitalált történet, nincs pénzszámítás. 1979-1987: kilenc tavasz, kilenc kérés, kilenc kérdés a listán. Az utolsó kérés áprilisban volt, apa májusban halt meg.",
+ "stab": {
+  "otletes": {
+   "note": "Az üres horgászdoboz a film legfurcsább képe és egyben a kérdése: aki kilenc tavaszon át horgászni hív, annak miért nincs egyetlen horga sem?",
+   "shots": [
+    "empty_box",
+    "question",
+    "never_fished"
+   ]
+  },
+  "iro": {
+   "note": "A tonhalas hazugság a nevetés, a néma fejrázás a bűn, és a lista kilencedik kérdése adja vissza: apa azt hitte, haragszik rá a fia; a végén ezért kell lemosni a tiszta autót.",
+   "shots": [
+    "tuna",
+    "ninth",
+    "number_nine",
+    "go_wash_it"
+   ]
+  },
+  "latvany": {
+   "note": "A tó esős alkonyatban áll, mire Nagypapa végigolvassa a füzetet, besötétedik és eláll az eső, vagyis egyedül ülte végig azt a pár órát, amit apja kért tőle; a gyerek apjánál viszont fényes nappal van, ott még van idő. A kilencedik tavasznál apja egy CSALI feliratú (BAIT) horgászbolt előtt áll, ahova sosem ment be.",
+   "shots": [
+    "never_fished",
+    "alone",
+    "ninth",
+    "go_wash_it"
+   ]
+  },
+  "operator": {
+   "note": "A közelik a doboztól az arcig vezetnek: a 9. kérdés a film legközelebbi arca, és amikor kimondja, elsötétül körülötte az este; csak a végén, az autónál lesz megint nappali fény.",
+   "shots": [
+    "empty_box",
+    "number_nine",
+    "alone",
+    "go_wash_it"
+   ]
+  },
+  "animacio": {
+   "note": "Az üres dobozt megrázza és semmi nem esik ki; apja minden tavasszal két kézzel nyújtja, a kilencediken leengedi, a tóparton pedig egy másodpercre ott ül mellette, aztán csak a helye marad. A végén a srác apjának arca akkor derül fel, amikor a fia megérkezik a kocsihoz.",
+   "shots": [
+    "empty_box",
+    "ninth",
+    "alone",
+    "go_wash_it"
+   ]
+  },
+  "hang": {
+   "note": "A film hangja a doboz csatja: az elején kattan és üresen kong, a kilencedik tavasznál tompán lezárul; a füzetnél apa tollát halljuk, ami a kilencedik kérdés előtt megáll, a tücskök is elhallgatnak, a végén pedig a csat hangja a vödör füleként jön vissza a kocsimosásnál.",
+   "shots": [
+    "empty_box",
+    "ninth",
+    "number_nine",
+    "go_wash_it"
+   ]
+  },
+  "vago": {
+   "note": "Minden tábla a kilencet számolja (1. tavasz, 4. tavasz, 9. tavasz, 1. kérdés, 9. kérdés), és a kilences kérdés a film leghosszabb képe, hogy legyen idő az arcára; az utolsó tábla (APA AUTÓJA. MA.) az elsőre felel (APA HORGÁSZLÁDÁJA. 1987.).",
+   "shots": [
+    "in_may",
+    "number_nine",
+    "go_wash_it"
+   ]
+  },
+  "kritikus": {
+   "note": "A kilences kérdés képén a sapka eltakarta a film legfontosabb szemét, a zárókép kéztartása pedig rossz helyen nevettetett volna: most látszik a szeme, kiírjuk a kérdést, apa és a gyerek pedig pacsiznak a kocsinál.",
+   "shots": [
+    "number_nine",
+    "go_wash_it",
+    "spring_one"
+   ]
+  }
+ },
  "script": {
   "format": "film",
-  "title": "His coat stayed on the hook for 9 years.",
-  "seed": 101,
+  "title": "Dad's fishing box. Nine years. Not one hook.",
+  "seed": 1227,
+  "turn": 8,
   "palette": "cold",
-  "turn": 7,
-  "notes": "Grandpa's dad asked him fishing every spring 1979-1987; Grandpa worked; his dad died one March; the coat still hangs in the den. Turn: the kid's dad is free Saturday.",
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "The box is an excuse to sit beside his son; the kid's dad uses a clean car the same way. Invented story.",
   "shots": [
    {
-    "name": "punch",
+    "name": "empty_box",
     "set": {
-     "name": "den",
-     "fire": true,
-     "coat": {
-      "on": 1,
-      "hat": true
-     },
-     "rain": 0.6
+     "name": "beach",
+     "time": "dusk",
+     "season": "summer",
+     "rain": 0.35,
+     "umbrella": false
     },
-    "narration": "My father's coat hung there. Nine years.",
+    "grade": "storm",
+    "exposure": 0.92,
+    "narration": "My father's fishing box. Not one hook.",
+    "sub_gold": [
+     "hook"
+    ],
+    "mood": "gruff",
+    "voice_at": 0.15,
     "actors": [
      {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
+      "id": "jetty",
+      "kind": "adult",
+      "h": 3700,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.17,
+        0.13,
+        0.14
+       ],
+       "face": false
       },
+      "x": -640,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
       "do": [
        {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "point",
-        "at": [
-         1130,
-         1050
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1302
         ],
-        "t": 0.2,
-        "dur": 1.6,
-        "do": "gesture"
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
        }
-      ],
-      "face": "cool"
+      ]
      },
      {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1130,
       "f": -1,
       "props": {
-       "r": "phone"
+       "r": "briefcase"
       },
+      "auto_feel": false,
       "face": [
        [
         0,
-        "bored"
+        "focused"
        ],
        [
-        "v1-0.4",
+        "v0+0.8",
         "surprised"
+       ],
+       [
+        "v1-0.2",
+        "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": 14,
+         "r_sh": 60,
+         "r_el": 46,
+         "l_sh": 70,
+         "l_el": 40
+        }
+       },
+       {
+        "t": "v0+0.75",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -2,
+         "neck": -2,
+         "r_sh": 84,
+         "r_el": 34,
+         "l_sh": 88,
+         "l_el": 26
+        }
+       },
+       {
+        "t": "v0+1.1",
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": -2,
+         "neck": -2,
+         "r_sh": 70,
+         "r_el": 36,
+         "l_sh": 74,
+         "l_el": 30
+        }
+       },
+       {
+        "t": "v0+1.24",
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": -2,
+         "neck": -2,
+         "r_sh": 84,
+         "r_el": 34,
+         "l_sh": 88,
+         "l_el": 26
+        }
+       },
+       {
+        "t": "v0+1.38",
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": -2,
+         "neck": -2,
+         "r_sh": 70,
+         "r_el": 36,
+         "l_sh": 74,
+         "l_el": 30
+        }
+       },
+       {
+        "t": "v0+1.52",
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": -2,
+         "neck": -2,
+         "r_sh": 84,
+         "r_el": 34,
+         "l_sh": 88,
+         "l_el": 26
+        }
+       },
+       {
+        "t": "v1-0.25",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 11,
+         "neck": 20,
+         "r_sh": 50,
+         "r_el": 46,
+         "l_sh": 70,
+         "l_el": 40
+        }
        }
       ]
      }
@@ -100,56 +292,95 @@
       [
        0,
        [
-        780,
-        1050
+        1010,
+        1090
        ],
-       1.1
+       3.3
       ],
       [
        "d",
        [
-        700,
-        1070
+        1040,
+        1055
        ],
-       1.2,
+       2.7,
        "sine_inout"
       ]
      ]
     },
+    "move": "static",
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HIS COAT. 9 YEARS.",
+      "t": -0.3,
+      "dur": "d+0.7",
+      "box": "DAD'S FISHING BOX. 1987.",
       "gold": [
-       "9"
+       "1987"
       ]
      }
     ],
-    "sub_gold": [
-     "coat"
+    "bloom": 0.45,
+    "flare": 0.05,
+    "rays": 0,
+    "vignette": 0.55,
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.72,
+      0.6
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.45,
+     "air": 0.08,
+     "air_col": [
+      0.6,
+      0.7,
+      0.9
+     ]
+    },
+    "beds": [
+     [
+      "crickets",
+      0.7
+     ]
     ],
-    "voice_at": 0.35,
     "sfx": [
      [
-      0.05,
-      "riser",
-      0.12
+      0.02,
+      "click",
+      0.45
+     ],
+     [
+      0.08,
+      "clink",
+      0.3
+     ],
+     [
+      "v1+0.06",
+      "thud_snow",
+      0.35
      ]
-    ]
+    ],
+    "pause": 0.22,
+    "sub_y": 1480
    },
    {
     "name": "question",
     "set": {
      "name": "den",
      "fire": true,
-     "coat": {
-      "on": 1,
-      "hat": true
-     },
-     "rain": 0.6
+     "lamp": 0.35,
+     "rain": 0.4
     },
-    "narration": "Know why I never moved it, kid?",
+    "narration": "So why'd he keep asking me?",
+    "sub_gold": [
+     "why'd"
+    ],
+    "mood": "wry",
     "actors": [
      {
       "id": "gp",
@@ -159,6 +390,16 @@
       "props": {
        "r": "cigar"
       },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "focused"
+       ]
+      ],
       "do": [
        {
         "t": -4,
@@ -167,13 +408,12 @@
         "seat": "chair"
        },
        {
-        "kind": "lean_in",
         "t": 0.2,
-        "dur": 1.6,
-        "do": "gesture"
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
        }
-      ],
-      "face": "cool"
+      ]
      },
      {
       "id": "kid",
@@ -183,224 +423,42 @@
       "x": 700,
       "f": -1,
       "props": {
-       "r": "phone"
+       "r": "briefcase"
       },
+      "auto_feel": false,
       "face": [
        [
         0,
-        "surprised"
+        "focused"
        ],
        [
-        0.6,
-        "focused"
+        "v1-0.3",
+        "surprised"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
-        "style": "floor_phone",
+        "style": "floor",
         "seat": [
          700,
          1382
         ]
        }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
+      ],
+      "neck_add": [
        [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHY IS IT STILL THERE?",
-      "gold": [
-       "THERE?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "never"
-    ]
-   },
-   {
-    "name": "ask",
-    "set": {
-     "name": "apartment",
-     "rain": 0.8,
-     "door": [
-      [
-       0,
-       0
-      ],
-      [
-       0.6,
-       1
-      ]
-     ]
-    },
-    "narration": "Nineteen seventy-nine. Dad asked: fishing Saturday?",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 600,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "write",
-        "seat": "chair"
-       }
-      ],
-      "face": "tired"
-     },
-     {
-      "id": "dad",
-      "kind": "old",
-      "h": 470,
-      "look": "hero",
-      "x": 120,
-      "f": 1,
-      "do": [
-       {
-        "t": 0.2,
-        "do": "old",
-        "to": 330,
-        "speed": 90
-       }
-      ],
-      "face": [
-       [
-        0,
-        "hopeful"
-       ]
-      ],
-      "props": {
-       "r": "ball"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        420,
-        1130
-       ],
-       1.35
-      ],
-      [
-       "d",
-       [
-        460,
-        1120
-       ],
-       1.5,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.15,
-      "dur": 1.9,
-      "big": "1979",
-      "sub": "DAD, 58",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "fishing"
-    ],
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    }
-   },
-   {
-    "name": "next spring",
-    "set": {
-     "name": "apartment",
-     "rain": 0.8,
-     "door": [
-      [
-       0,
-       1
-      ],
-      [
-       "d-0.3",
-       0
-      ]
-     ]
-    },
-    "narration": "I said next spring. Work first.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 600,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "write",
-        "seat": "chair"
-       }
-      ],
-      "face": "tired"
-     },
-     {
-      "id": "dad",
-      "kind": "old",
-      "h": 470,
-      "look": "hero",
-      "x": 330,
-      "f": -1,
-      "do": [
-       {
-        "t": 0.9,
-        "do": "old",
-        "to": 60,
-        "speed": 90
-       }
-      ],
-      "face": [
-       [
-        0,
-        "hopeful"
+        "v0",
+        20
        ],
        [
-        0.5,
-        "sad"
+        "v0+0.6",
+        20
+       ],
+       [
+        "v1-0.5",
+        0
        ]
       ]
      }
@@ -410,53 +468,66 @@
       [
        0,
        [
-        450,
-        1130
+        475,
+        1115
        ],
-       1.5
+       1.8
       ],
       [
        "d",
        [
-        490,
-        1120
+        480,
+        1112
        ],
        1.7,
        "sine_inout"
       ]
      ]
     },
+    "move": "static",
     "text": [
      {
       "t": "v0+0.2",
       "dur": "d-0.2",
-      "box": "NEXT SPRING.",
+      "box": "HE ASKED 9 SPRINGS.",
       "gold": [
-       "SPRING."
+       "9"
       ]
      }
     ],
-    "sub_gold": [
-     "spring."
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "exposure": 1.11,
+    "beds": [
+     [
+      "clock",
+      0.12
+     ]
     ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": -1
-    }
+    "pause": 0.1,
+    "sub_y": 1480
    },
    {
-    "name": "springs",
+    "name": "spring_one",
     "set": {
      "name": "office",
      "lamps": [
       1,
-      0,
+      1,
       0
      ],
-     "rain": 0.9
+     "rain": 0
     },
-    "narration": "Every spring, the same answer.",
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "First spring, I was busy.",
+    "sub_gold": [
+     "busy"
+    ],
+    "mood": "gruff",
     "actors": [
      {
       "id": "young",
@@ -465,15 +536,130 @@
       "look": "young_grandpa",
       "x": 360,
       "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.6,
+        "tired"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
         "style": "type",
         "seat": "desk1"
        }
       ],
-      "face": "tired"
+      "neck_add": [
+       [
+        "v0+0.3",
+        0
+       ],
+       [
+        "v0+0.6",
+        -10
+       ],
+       [
+        "v0+0.95",
+        -10
+       ],
+       [
+        "v0+1.2",
+        4
+       ]
+      ]
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.27,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.15,
+        0.21,
+        0.28
+       ],
+       "tie": [
+        0.27,
+        0.36,
+        0.46
+       ]
+      },
+      "x": 760,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "d-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 3,
+         "neck": -4,
+         "l_sh": 8,
+         "l_el": 12,
+         "r_sh": 18,
+         "r_el": 30
+        }
+       },
+       {
+        "t": 2.3,
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 7,
+         "neck": -2,
+         "l_sh": 60,
+         "l_el": 26,
+         "r_sh": 56,
+         "r_el": 34
+        }
+       },
+       {
+        "t": "d-0.38",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 7,
+         "neck": 16,
+         "l_sh": 6,
+         "l_el": 12,
+         "r_sh": 8,
+         "r_el": 14
+        }
+       }
+      ]
      }
     ],
     "camera": {
@@ -481,82 +667,498 @@
       [
        0,
        [
-        420,
-        1140
+        520,
+        1100
        ],
-       1.6
+       1.3
       ],
       [
        "d",
        [
-        460,
-        1130
+        525,
+        1095
        ],
-       1.9,
+       1.36,
        "sine_inout"
       ]
      ]
     },
+    "move": "static",
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       9,
-       0
-      ],
-      "y": 560,
-      "suffix": " SPRINGS LEFT"
+      "t": 2.45,
+      "dur": "d-2.4",
+      "box": "1979. SPRING 1.",
+      "gold": [
+       "1"
+      ]
      }
     ],
-    "sub_gold": [
-     "same"
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
+    "bloom": 0.7,
+    "flare": 0.4,
+    "lux": {
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "air": 0.05
     },
     "beds": [
      [
-      "clock",
-      0.3
+      "hum",
+      0.22
+     ],
+     [
+      "rain",
+      0.08
      ]
-    ]
+    ],
+    "sfx": [
+     [
+      2.2,
+      "click",
+      0.14
+     ],
+     [
+      2.33,
+      "click",
+      0.11
+     ],
+     [
+      2.52,
+      "click",
+      0.13
+     ],
+     [
+      "v1+0.05",
+      "click",
+      0.3
+     ],
+     [
+      "v1+0.16",
+      "click",
+      0.25
+     ],
+     [
+      "v1+0.31",
+      "click",
+      0.32
+     ]
+    ],
+    "pause": 1.0,
+    "sub_y": 1470
    },
    {
-    "name": "phone",
+    "name": "tuna",
     "set": {
-     "name": "apartment",
-     "rain": 1.0,
-     "phone": "wall",
-     "ring": [
-      0.2,
-      2.4
-     ]
+     "name": "diner",
+     "time": "day",
+     "rain": 0,
+     "sign": " ",
+     "neon": "white"
     },
-    "narration": "One March night, the phone rang. Too late.",
+    "narration": "Fourth, allergic to fish. Eating tuna.",
+    "sub_gold": [
+     "tuna"
+    ],
+    "mood": "wry",
     "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.27,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.15,
+        0.21,
+        0.28
+       ],
+       "tie": [
+        0.27,
+        0.36,
+        0.46
+       ]
+      },
+      "x": 170,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v0+1.2",
+        "surprised"
+       ],
+       [
+        "v1-0.05",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "pose": {
+         "lean": 0,
+         "neck": -4
+        }
+       },
+       {
+        "t": "v0+1.1",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.4,
+        "pose": {
+         "lean": 16,
+         "neck": 2,
+         "l_sh": 40,
+         "l_el": 50
+        }
+       }
+      ]
+     },
      {
       "id": "young",
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 520,
+      "x": 560,
       "f": -1,
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
+      "props": {},
+      "auto_feel": false,
       "face": [
        [
         0,
         "worried"
        ],
        [
-        "v1-0.5",
-        "cry"
+        "v0+0.7",
+        "focused"
+       ],
+       [
+        "v1-0.3",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "pose": {
+         "lean": 0,
+         "neck": -4,
+         "l_sh": -20,
+         "r_sh": 30
+        }
+       },
+       {
+        "t": "v0+0.75",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.4,
+        "pose": {
+         "lean": 6,
+         "neck": 8,
+         "l_sh": 62,
+         "l_el": 104,
+         "r_sh": 30,
+         "r_el": 60
+        }
+       },
+       {
+        "t": "v1-0.25",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.3,
+        "pose": {
+         "lean": -8,
+         "neck": -6,
+         "l_sh": 54,
+         "l_el": 84,
+         "r_sh": 30,
+         "r_el": 60
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        375,
+        1090
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        385,
+        1085
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "1982. SPRING 4.",
+      "gold": [
+       "4"
+      ],
+      "y": 170
+     }
+    ],
+    "grade": "warm",
+    "bloom": 0.3,
+    "exposure": 0.92,
+    "flare": 0.2,
+    "rays": 0.2,
+    "sfx": [
+     [
+      0.0,
+      "catch",
+      0.35
+     ],
+     [
+      "v1+0.06",
+      "clink",
+      0.35
+     ]
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.25,
+     "dir": 1
+    },
+    "pause": 0.2
+   },
+   {
+    "name": "ninth",
+    "set": {
+     "name": "street",
+     "rain": 0.7,
+     "bar_x": 520,
+     "sign": "BAIT",
+     "neon": "gold",
+     "steam_x": 2600
+    },
+    "narration": "The ninth, I shook my head.",
+    "sub_gold": [
+     "shook"
+    ],
+    "mood": "cold",
+    "grade": "storm",
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.27,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.15,
+        0.21,
+        0.28
+       ],
+       "tie": [
+        0.27,
+        0.36,
+        0.46
+       ]
+      },
+      "x": 420,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 7,
+         "neck": -3,
+         "r_sh": 62,
+         "r_el": 32,
+         "l_sh": 66,
+         "l_el": 26
+        }
+       },
+       {
+        "t": "v1-0.15",
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": 9,
+         "neck": 24,
+         "r_sh": 30,
+         "r_el": 52,
+         "l_sh": 36,
+         "l_el": 46
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.3",
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v0+0.45",
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": -4,
+         "neck": 2,
+         "l_sh": 44,
+         "l_el": 54,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       },
+       {
+        "t": "v0+0.7",
+        "do": "pose",
+        "blend": 0.16,
+        "pose": {
+         "lean": -4,
+         "neck": 2,
+         "l_sh": 66,
+         "l_el": 18,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       },
+       {
+        "t": "v0+0.88",
+        "do": "pose",
+        "blend": 0.16,
+        "pose": {
+         "lean": -4,
+         "neck": 2,
+         "l_sh": 44,
+         "l_el": 54,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       },
+       {
+        "t": "v0+1.06",
+        "do": "pose",
+        "blend": 0.16,
+        "pose": {
+         "lean": -4,
+         "neck": 2,
+         "l_sh": 66,
+         "l_el": 18,
+         "r_sh": 4,
+         "r_el": 10
+        }
+       },
+       {
+        "t": "v1-0.35",
+        "do": "turn",
+        "f": 1
+       },
+       {
+        "t": "v1",
+        "do": "walk",
+        "to": 1500,
+        "speed": 230
+       }
+      ],
+      "neck_add": [
+       [
+        "v0+0.4",
+        0
+       ],
+       [
+        "v0+0.6",
+        12
+       ],
+       [
+        "v0+0.8",
+        -6
+       ],
+       [
+        "v0+1.0",
+        12
+       ],
+       [
+        "v0+1.2",
+        0
        ]
       ]
      }
@@ -566,55 +1168,1010 @@
       [
        0,
        [
-        400,
-        1100
+        570,
+        1075
        ],
-       1.5
+       1.75
       ],
       [
        "d",
        [
-        440,
-        1090
+        485,
+        1058
        ],
-       1.8,
+       2.15,
        "sine_inout"
       ]
      ]
     },
+    "move": "static",
+    "pause": 0.4,
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "TOO LATE.",
+      "t": 0.1,
+      "dur": "d",
+      "box": "SPRING 9. THE LAST ONE.",
       "gold": [
-       "LATE."
+       "LAST"
       ]
      }
     ],
+    "bloom": 0.7,
+    "flare": 0.3,
+    "exposure": 1.08,
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      0.7,
+      0.82,
+      1
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "air": 0.07
+    },
+    "beds": [
+     [
+      "rain",
+      0.25
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.05",
+      "click",
+      0.5
+     ],
+     [
+      "v1+0.09",
+      "thud_snow",
+      0.4
+     ]
+    ],
+    "sub_y": 1480
+   },
+   {
+    "name": "in_may",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "summer",
+     "rain": 0.4,
+     "flowers": true
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "We buried him that May.",
     "sub_gold": [
-     "late."
+     "May"
+    ],
+    "mood": "cold",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 700,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": "sad",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": 20,
+         "r_sh": 30,
+         "r_el": 48,
+         "l_sh": 34,
+         "l_el": 44
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": 14,
+         "neck": 18,
+         "r_sh": 16,
+         "r_el": 26,
+         "l_sh": 70,
+         "l_el": 8
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        830,
+        1110
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        850,
+        1090
+       ],
+       1.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "1987. 6 WEEKS LATER.",
+      "gold": [
+       "6"
+      ]
+     }
+    ],
+    "exposure": 0.88,
+    "bloom": 0.7,
+    "vignette": 0.6,
+    "lux": {
+     "rim_a": 0.9,
+     "shadow_a": 0.55,
+     "shadow_off": 60,
+     "air": 0.08
+    },
+    "beds": [
+     [
+      "wind",
+      0.14
+     ]
+    ],
+    "pause": 0.35,
+    "sub_y": 1490
+   },
+   {
+    "name": "never_fished",
+    "set": {
+     "name": "beach",
+     "time": "dusk",
+     "season": "summer",
+     "rain": 0.35,
+     "umbrella": false
+    },
+    "grade": "storm",
+    "exposure": 0.92,
+    "trans": {
+     "type": "fade",
+     "dur": 0.45
+    },
+    "narration": "Dad never fished in his life.",
+    "sub_gold": [
+     "never"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "jetty",
+      "kind": "adult",
+      "h": 3700,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.17,
+        0.13,
+        0.14
+       ],
+       "face": false
+      },
+      "x": -640,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1302
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1130,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.45",
+        "surprised"
+       ],
+       [
+        "v1+0.1",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": 16,
+         "r_sh": 60,
+         "r_el": 46,
+         "l_sh": 70,
+         "l_el": 40
+        }
+       },
+       {
+        "t": "v0+0.5",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 13,
+         "neck": 16,
+         "r_sh": 60,
+         "r_el": 46,
+         "l_sh": 60,
+         "l_el": 46
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 6,
+         "neck": 8,
+         "r_sh": 84,
+         "r_el": 50,
+         "l_sh": 52,
+         "l_el": 42
+        },
+        "props": {
+         "l": "briefcase",
+         "r": "book"
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1060,
+        1080
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1060,
+        1070
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": "v0+0.9",
+      "dur": "d",
+      "box": "SO WHY THE BOX?",
+      "gold": [
+       "WHY"
+      ]
+     }
+    ],
+    "bloom": 0.45,
+    "flare": 0.05,
+    "rays": 0,
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.72,
+      0.6
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.4,
+     "air": 0.1
+    },
+    "beds": [
+     [
+      "crickets",
+      0.5
+     ]
+    ],
+    "sfx": [
+     [
+      0,
+      "click",
+      0.36
+     ],
+     [
+      0.06,
+      "clink",
+      0.24
+     ],
+     [
+      "v1+0.08",
+      "thud_snow",
+      0.3
+     ]
+    ],
+    "pause": 0.2,
+    "sub_y": 1500
+   },
+   {
+    "name": "the_list",
+    "set": {
+     "name": "beach",
+     "time": "dusk",
+     "season": "summer",
+     "rain": 0.25,
+     "umbrella": false
+    },
+    "grade": "storm",
+    "exposure": 0.95,
+    "narration": "Just a notebook. Things to ask my son.",
+    "sub_gold": [
+     "son"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "jetty",
+      "kind": "adult",
+      "h": 3700,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.17,
+        0.13,
+        0.14
+       ],
+       "face": false
+      },
+      "x": -640,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1302
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1130,
+      "f": -1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v0+0.9",
+        "hopeful"
+       ],
+       [
+        "v1-0.2",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 5,
+         "neck": 12,
+         "r_sh": 56,
+         "r_el": 62,
+         "l_sh": 60,
+         "l_el": 50
+        }
+       },
+       {
+        "t": "v1-1.1",
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 8,
+         "neck": 12,
+         "r_sh": 62,
+         "r_el": 70,
+         "l_sh": 60,
+         "l_el": 50
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1040,
+        1050
+       ],
+       3.3
+      ],
+      [
+       "d",
+       [
+        1050,
+        1050
+       ],
+       3.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": "v1-1.1",
+      "dur": "d",
+      "box": "1. IS HE HAPPY?",
+      "gold": [
+       "HAPPY"
+      ]
+     }
+    ],
+    "bloom": 0.45,
+    "flare": 0.05,
+    "rays": 0,
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.72,
+      0.6
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.4,
+     "air": 0.1
+    },
+    "beds": [
+     [
+      "write",
+      0.6
+     ],
+     [
+      "crickets",
+      0.25
+     ]
+    ],
+    "pause": 0.25,
+    "sub_y": 1500
+   },
+   {
+    "name": "number_nine",
+    "set": {
+     "name": "beach",
+     "time": "dusk",
+     "season": "summer",
+     "rain": 0.15,
+     "umbrella": false
+    },
+    "grade": "storm",
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      "v1-0.4",
+      1.0
+     ],
+     [
+      "d",
+      0.92
+     ]
+    ],
+    "turn": true,
+    "narration": "Number nine: is he mad at me?",
+    "sub_gold": [
+     "mad"
+    ],
+    "mood": "sad",
+    "dur": 3.7,
+    "actors": [
+     {
+      "id": "jetty",
+      "kind": "adult",
+      "h": 3700,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.17,
+        0.13,
+        0.14
+       ],
+       "face": false
+      },
+      "x": -640,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1302
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1130,
+      "f": -1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.55",
+        "sad"
+       ],
+       [
+        "v1+0.35",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 5,
+         "neck": 8,
+         "r_sh": 56,
+         "r_el": 62,
+         "l_sh": 60,
+         "l_el": 50
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "pose",
+        "blend": 0.8,
+        "pose": {
+         "lean": 2,
+         "neck": 8,
+         "r_sh": 34,
+         "r_el": 96,
+         "l_sh": 30,
+         "l_el": 90
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1070,
+        1030
+       ],
+       3.6
+      ],
+      [
+       "d",
+       [
+        1085,
+        1015
+       ],
+       4.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "cine": false,
+    "bloom": 0.45,
+    "vignette": 0.75,
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      1,
+      0.72,
+      0.6
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.45,
+     "air": 0.1,
+     "dof": 12
+    },
+    "vfx": [],
+    "sfx": [],
+    "beds": [],
+    "sub_y": 1500,
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": "d",
+      "box": "9. IS HE MAD AT ME?",
+      "gold": [
+       "MAD"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "alone",
+    "set": {
+     "name": "beach",
+     "time": "night",
+     "season": "summer",
+     "rain": 0,
+     "umbrella": false
+    },
+    "grade": "storm",
+    "exposure": 1.06,
+    "narration": "",
+    "keep": true,
+    "dur": 1.7,
+    "actors": [
+     {
+      "id": "jetty",
+      "kind": "adult",
+      "h": 3700,
+      "look": {
+       "style": "line",
+       "fill": [
+        0.1,
+        0.1,
+        0.14
+       ],
+       "face": false
+      },
+      "x": -640,
+      "f": 1,
+      "z": -9,
+      "alpha": 1.0,
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         -640,
+         1302
+        ],
+        "pose": {
+         "rot": 0,
+         "lean": -90,
+         "neck": 0,
+         "l_sh": -180,
+         "r_sh": -180,
+         "l_el": 0,
+         "r_el": 0,
+         "l_hip": 90,
+         "r_hip": 90,
+         "l_knee": 0,
+         "r_knee": 0,
+         "l_ankle": 90,
+         "r_ankle": 90
+        }
+       }
+      ]
+     },
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.95,
+        0.94,
+        0.92
+       ],
+       "beard": true,
+       "suit": [
+        0.27,
+        0.36,
+        0.46
+       ],
+       "edge": [
+        0.15,
+        0.21,
+        0.28
+       ],
+       "tie": [
+        0.27,
+        0.36,
+        0.46
+       ]
+      },
+      "x": 985,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": "smile",
+      "alpha": [
+       [
+        0,
+        0.92
+       ],
+       [
+        0.8,
+        0.88
+       ],
+       [
+        1.45,
+        0
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         985,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1130,
+      "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.1,
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         1130,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        1.1,
+        -4
+       ],
+       [
+        1.6,
+        22
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1090,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        1050,
+        1110
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "cine": false,
+    "vignette": 0.55,
+    "lux": {
+     "rim": [
+      0.7,
+      0.82,
+      1
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.55,
+     "shadow_off": 70,
+     "air": 0.05
+    },
+    "sfx": [],
+    "beds": [
+     [
+      "wind",
+      0.08
+     ]
     ],
     "trans": {
      "type": "fade",
-     "dur": 0.4
-    },
-    "grade": "night",
-    "mood": "sad"
+     "dur": 0.5
+    }
    },
    {
-    "name": "never",
+    "name": "your_dad",
     "set": {
      "name": "den",
      "fire": true,
-     "coat": {
-      "on": 1,
-      "hat": true
-     },
-     "rain": 0.6,
-     "lamp_out": 2.2
+     "lamp": 0.4,
+     "rain": 0
     },
-    "narration": "I kept his coat. I never fished with him.",
+    "trans": {
+     "type": "unsmoke"
+    },
+    "narration": "Your dad wants help with the car?",
+    "sub_gold": [
+     "car"
+    ],
+    "mood": "tender",
     "actors": [
      {
       "id": "gp",
@@ -624,218 +2181,16 @@
       "props": {
        "r": "cigar"
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       }
-      ],
-      "face": "sad"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "sad",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "NOT ONCE.",
-      "gold": [
-       "ONCE."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "never"
-    ],
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    },
-    "mood": "tender"
-   },
-   {
-    "name": "turn",
-    "set": {
-     "name": "den",
-     "fire": true,
-     "coat": {
-      "on": 1,
-      "hat": true
-     },
-     "rain": 0.6
-    },
-    "narration": "Your dad's free Saturday. I checked.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "count",
-        "t": 0.2,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "cool"
-       ],
-       [
-        "v1-0.4",
-        "smirk"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
       "face": [
        [
         0,
         "sad"
        ],
        [
-        0.8,
-        "hopeful"
+        "v1-0.4",
+        "cool"
        ]
       ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HE'S FREE SATURDAY.",
-      "gold": [
-       "SATURDAY."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "Saturday."
-    ],
-    "turn": true,
-    "turn_at": 0.3,
-    "dur": 3.6
-   },
-   {
-    "name": "kicker",
-    "set": {
-     "name": "den",
-     "fire": true,
-     "coat": {
-      "on": 1,
-      "hat": true
-     },
-     "rain": 0.6
-    },
-    "narration": "Go. Take the rods.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
       "do": [
        {
         "t": -4,
@@ -844,13 +2199,16 @@
         "seat": "chair"
        },
        {
-        "kind": "wave_off",
-        "t": 0.3,
-        "dur": 1.6,
-        "do": "gesture"
+        "t": "v0+0.3",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1230
+        ],
+        "dur": 1.5
        }
-      ],
-      "face": "smirk"
+      ]
      },
      {
       "id": "kid",
@@ -859,27 +2217,44 @@
       "look": "kid",
       "x": 700,
       "f": -1,
-      "props": {},
-      "face": "smile",
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ],
+       [
+        "v1+0.1",
+        "hopeful"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
-        "style": "floor",
+        "style": "floor_phone",
         "seat": [
          700,
          1382
         ]
        },
        {
-        "t": 0.6,
-        "do": "stand_up"
-       },
-       {
-        "t": 1.6,
-        "do": "walk",
-        "to": 1150,
-        "speed": 160
+        "t": "v1-0.35",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.4,
+        "props": {}
        }
       ]
      }
@@ -889,37 +2264,348 @@
       [
        0,
        [
-        330,
-        1120
+        395,
+        1075
        ],
-       1.9
+       2.3
       ],
       [
-       "d",
+       "v1-1.2",
        [
-        300,
-        1105
+        395,
+        1075
        ],
-       2.2,
+       2.35,
+       "sine_inout"
+      ],
+      [
+       "v1-0.4",
+       [
+        478,
+        1112
+       ],
+       1.75,
        "sine_inout"
       ]
      ]
     },
+    "move": "static",
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "GO. TAKE THE RODS.",
+      "t": "v0+0.3",
+      "dur": "d",
+      "box": "YOUR DAD ASKED TWICE.",
       "gold": [
-       "GO."
+       "TWICE"
       ]
      }
     ],
-    "sub_gold": [
-     "Go."
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.5,
+    "exposure": 1.11,
+    "beds": [
+     [
+      "clock",
+      0.12
+     ]
     ],
-    "mood": "cold",
-    "tail": 1
+    "sfx": [
+     [
+      0.35,
+      "phone_buzz",
+      0.3
+     ],
+     [
+      "v1+0.03",
+      "phone_buzz",
+      0.35
+     ]
+    ],
+    "pause": 0.12,
+    "sub_y": 1480
+   },
+   {
+    "name": "go_wash_it",
+    "set": {
+     "name": "lot",
+     "kind": "wash",
+     "time": "day",
+     "rich": false,
+     "cars": [
+      {
+       "x": 3250,
+       "col": "blue",
+       "f": 1
+      }
+     ]
+    },
+    "voiceover": true,
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "It's spotless. Go wash it.",
+    "sub_gold": [
+     "wash"
+    ],
+    "mood": "wry",
+    "tail": 0.45,
+    "actors": [
+     {
+      "id": "kdad",
+      "kind": "adult",
+      "h": 450,
+      "look": "hero",
+      "x": 2690,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        1.05,
+        "surprised"
+       ],
+       [
+        1.35,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 16,
+         "neck": 2,
+         "r_sh": 70,
+         "r_el": 20,
+         "l_sh": 20,
+         "l_el": 30
+        }
+       },
+       {
+        "t": -0.4,
+        "do": "pose",
+        "blend": 0.24,
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "r_sh": 92,
+         "r_el": 4,
+         "l_sh": 20,
+         "l_el": 30
+        }
+       },
+       {
+        "t": -0.14,
+        "do": "pose",
+        "blend": 0.24,
+        "pose": {
+         "lean": 16,
+         "neck": 2,
+         "r_sh": 70,
+         "r_el": 20,
+         "l_sh": 20,
+         "l_el": 30
+        }
+       },
+       {
+        "t": 0.12,
+        "do": "pose",
+        "blend": 0.24,
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "r_sh": 92,
+         "r_el": 4,
+         "l_sh": 20,
+         "l_el": 30
+        }
+       },
+       {
+        "t": 0.38,
+        "do": "pose",
+        "blend": 0.24,
+        "pose": {
+         "lean": 16,
+         "neck": 2,
+         "r_sh": 70,
+         "r_el": 20,
+         "l_sh": 20,
+         "l_el": 30
+        }
+       },
+       {
+        "t": 0.64,
+        "do": "pose",
+        "blend": 0.24,
+        "pose": {
+         "lean": 20,
+         "neck": 2,
+         "r_sh": 92,
+         "r_el": 4,
+         "l_sh": 20,
+         "l_el": 30
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "turn",
+        "f": -1
+       },
+       {
+        "t": 1.3,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": 12,
+         "r_sh": 80,
+         "r_el": 4,
+         "l_sh": 14,
+         "l_el": 24
+        }
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 2300,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.3,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.4,
+        "do": "walk",
+        "to": 2500,
+        "speed": 190
+       },
+       {
+        "t": 1.4,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 2,
+         "neck": -14,
+         "r_sh": 142,
+         "r_el": 4,
+         "l_sh": 10,
+         "l_el": 16
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2722,
+        1150
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        2732,
+        1150
+       ],
+       1.72,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "DAD'S CAR. TODAY.",
+      "gold": [
+       "TODAY"
+      ]
+     }
+    ],
+    "grade": "warm",
+    "exposure": 1.0,
+    "bloom": 0.6,
+    "flare": 0.15,
+    "rays": 0.2,
+    "fx": {
+     "sparks": [
+      [
+       2790,
+       2880,
+       1240,
+       8,
+       70,
+       1.2,
+       [
+        0.8,
+        0.92,
+        1.0
+       ],
+       5,
+       2,
+       0
+      ]
+     ]
+    },
+    "beds": [
+     [
+      "birds",
+      0.4
+     ],
+     [
+      "wind",
+      0.06
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "catch",
+      0.3
+     ],
+     [
+      "v1+0.05",
+      "catch",
+      0.35
+     ],
+     [
+      "v1+0.20",
+      "click",
+      0.41
+     ],
+     [
+      "v1+0.26",
+      "clink",
+      0.27
+     ]
+    ],
+    "sub_y": 1500
    }
   ]
  }

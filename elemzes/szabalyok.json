@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26 19:48 UTC",
- "based_on": 36,
+ "updated": "2026-12-27 15:11 UTC",
+ "based_on": 37,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.089,
-  "short": 0.094,
-  "compare": 0.235,
-  "ages": 0.023,
-  "legend": 0.089,
-  "drama": 0.095,
-  "film": 0.287,
-  "rope": 0.089
+  "long": 0.087,
+  "short": 0.089,
+  "compare": 0.223,
+  "ages": 0.022,
+  "legend": 0.087,
+  "drama": 0.09,
+  "film": 0.3,
+  "rope": 0.101
  },
  "max_seconds": {
   "long": 47,
@@ -30,15 +30,13 @@
  "avoid_topics": [
   "work_life"
  ],
- "notes": [
-  "rope: elérés 594 nézés/48 óra (medián 994) -> arány x0.77"
- ],
+ "notes": [],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 55,
-   "views": 37470,
+   "videos": 57,
+   "views": 38806,
    "times_et": [
     "12:30",
     "16:00",
@@ -230,15 +228,27 @@
     },
     {
      "kind": "adat",
-     "text": "'They said my bar would close in a year.': átlag 36% végignézve, vagyis kb. 14 mp után mennek el."
+     "text": "'They said my bar would close in a year.': átlag 35% végignézve, vagyis kb. 13 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'Two dads. Same evenings. Different visitors.': átlag 73% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'Two dads. Same evenings. Different visitors.': átlag 74% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'I came with eleven dollars. Nobody waited.': átlag 44% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'He heard \"later\" every day. Then he had a son.': átlag 67% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'The bank said no. Grandma said hold on.': átlag 46% végignézve, vagyis kb. 18 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Night school. 1,460 mornings at 5 a.m. Then?': átlag 34% végignézve, vagyis kb. 12 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'I came with eleven dollars. Nobody waited.': átlag 45% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -246,11 +256,11 @@
     },
     {
      "kind": "adat",
-     "text": "'Why was one seat empty at her school play?': átlag 41% végignézve, vagyis kb. 15 mp után mennek el."
+     "text": "'Why was one seat empty at her school play?': átlag 40% végignézve, vagyis kb. 15 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'What if you opened a car dealership?': átlag 57% végignézve, vagyis kb. 19 mp után mennek el."
+     "text": "'What if you opened a car dealership?': átlag 58% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",

@@ -18,6 +18,7 @@ történeteken, az ötleteken, a hangokon, a vágásokon ... mindenkinek legyen 
 
 ## One film, step by step
 Work in a scratch folder outside the repo; only the finished script goes into forgatokonyvek/.
+0. **Numbers.** Read elemzes/YT-CSAPAT.md: the one fix of the week goes to every department in your briefing.
 1. **Idea.** `stab-otletes` gives 3 candidates per film. You pick one and say why.
 2. **Script.** `stab-iro` writes the complete film. You read it once as a viewer: if you can guess the end at the
    halfway point, it goes back before anybody else touches it.
@@ -42,7 +43,8 @@ Work in a scratch folder outside the repo; only the finished script goes into fo
   writing new films, the named department repairs the script of each one (max 3 per run): fix `script`, set
   `"stab_javitva": true` and `"status": "rerender"`. A film goes back only once, and never one the owner already approved.
 - **No free day.** When the stock is already full, the crew still works: take the next 3 scripts of forgatokonyvek/ (oldest
-  first, film/rope, no `"stab"` yet) and dress them: the writer tightens the lines and the hook (the story stays), the five
+  first, film/rope, no `"stab"` yet) and dress them: the writer cuts the lines to the word budget (CLAUDE_FELADAT.md 0r) and
+  tightens the hook (the story stays), adds `"hurkok"` and `"horog"`, the five
   departments and the critic do their full job, and the crew sheet goes on. The oldest are produced next, so this is
   what the viewers will see tomorrow.
 - What a department learns (a trick that worked, an engine limit) goes to the end of its section in csapat/TANULSAGOK.md, one

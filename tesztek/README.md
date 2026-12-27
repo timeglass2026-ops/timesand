@@ -7,6 +7,8 @@
 - `node tesztek/dash100.js docs 100` — 100 felhasználó kattintgat a pulton telefonon, tableten és gépen, lassú,
   ütköző és hibás GitHub-kapcsolattal. Ellenőrzi: nincs JS-hiba, nincs vízszintes görgetés, nincs XSS, csak
   szabályos állapotváltások mennek ki, frissítés után nem ugrik vissza a kártya. (Kell hozzá: Playwright.)
+- `python3 tesztek/kivancsisag_teszt.py` és `python3 tesztek/ytcsapat_teszt.py` — a YouTube-csapat ellenőrzései: nyitott kérdések,
+  cím, szókeret, hol mennek el a nézők, fejezetek.
 - `python3 tesztek/meta_teszt.py` — rossz Facebook-kulcsnál a videó az első körben lezárul (nem vár még két futást),
   átmeneti hibánál viszont marad a 3 próbálkozás.
 - `python3 tesztek/szinkron_teszt.py` — a feldolgozó a legfrissebb állapotból indul-e akkor is, ha a kulcsteszt

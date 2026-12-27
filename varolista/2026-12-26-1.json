@@ -2822,5 +2822,199 @@
   ],
   "turn_sfx": false,
   "cough": false
- }
+ },
+ "duration": 26.3,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "step one",
+   "set": "stairs",
+   "dur": 2.2,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.2
+  },
+  {
+   "type": "film",
+   "name": "grandpa",
+   "set": "den",
+   "dur": 1.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.2,
+   "end": 4.0
+  },
+  {
+   "type": "film",
+   "name": "the beach",
+   "set": "beach",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 4.0,
+   "end": 6.6
+  },
+  {
+   "type": "film",
+   "name": "the fall",
+   "set": "stairs",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 6.6,
+   "end": 9.6
+  },
+  {
+   "type": "film",
+   "name": "christmas",
+   "set": "home",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 9.6,
+   "end": 12.4
+  },
+  {
+   "type": "film",
+   "name": "the last step",
+   "set": "stairs",
+   "dur": 2.8,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 12.4,
+   "end": 15.2
+  },
+  {
+   "type": "film",
+   "name": "only the phone",
+   "set": "stairs",
+   "dur": 3.0,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 15.2,
+   "end": 18.2
+  },
+  {
+   "type": "film",
+   "name": "years later",
+   "set": "stairs",
+   "dur": 4.9,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 18.2,
+   "end": 23.1
+  },
+  {
+   "type": "film",
+   "name": "missed it",
+   "set": "den",
+   "dur": 3.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 23.1,
+   "end": 26.3
+  }
+ ],
+ "turn_time": 15.8,
+ "drop_at": 15.8,
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "step one",
+     "atlag": 97.3,
+     "kontraszt": 227.0
+    },
+    {
+     "shot": "grandpa",
+     "atlag": 35.9,
+     "kontraszt": 125.0
+    },
+    {
+     "shot": "the beach",
+     "atlag": 163.0,
+     "kontraszt": 133.0
+    },
+    {
+     "shot": "the fall",
+     "atlag": 78.2,
+     "kontraszt": 213.0
+    },
+    {
+     "shot": "christmas",
+     "atlag": 76.9,
+     "kontraszt": 171.0
+    },
+    {
+     "shot": "the last step",
+     "atlag": 134.0,
+     "kontraszt": 178.0
+    },
+    {
+     "shot": "only the phone",
+     "atlag": 98.5,
+     "kontraszt": 179.0
+    },
+    {
+     "shot": "years later",
+     "atlag": 89.9,
+     "kontraszt": 195.0
+    },
+    {
+     "shot": "missed it",
+     "atlag": 37.5,
+     "kontraszt": 118.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 2.448,
+    "moving_frames": 0.997,
+    "longest_still_s": 0.0,
+    "hard_cuts": 13
+   },
+   "hang": {
+    "lufs": -16.6,
+    "lra": 8.3,
+    "peak": -0.6,
+    "silences": []
+   },
+   "hossz": 26.3
+  }
+ },
+ "key": "2026-12-26-1",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-27T00:00:16",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-26-1-v1.mp4",
+ "video_sha": "83b8fb253314463a5280e707be966a3dc9e20c36",
+ "save_sha": "a841c9a7c0e55269291e44a92e5722932b484995",
+ "platform_text": {
+  "youtube": "Dad 2 was there for every single step. Watch what his daughter does at the top, then tell me: who was really there?\n\n#dadsoftiktok #screentime #daddaughter #presentparent #shortfilm",
+  "tiktok": "Two dads. 18 steps. One filmed it all. Who taught you this?\n\n#dadsoftiktok #screentime #daddaughter #presentparent #fyp",
+  "facebook": "Two dads. 18 steps. One filmed it all.\n\nDad 2 was there for every single step. Watch what his daughter does at the top, then tell me: who was really there?\n\nWho taught you this?\n\n#dadsoftiktok #screentime #daddaughter",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.8-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-27T00:01:37",
+ "when": "2027-01-01T16:05:00"
 }
