@@ -240,8 +240,29 @@ def over_theft(c, k, t, at):
 lerp_ = lambda a, b, u: a + (b - a) * u
 
 
+def over_lake(c, k, t, at):
+    """fifth film: no hook, 468 Sundays, what he practiced, the answer"""
+    if k == 51:
+        tag(c, at("END"), ["9 YEARS", "NO HOOK"], t, .55, 9, 1)
+    if k in (52, 53):
+        u = t + (0 if k == 52 else 2.05); j = min(9, max(0, int((u - .10) / .37))); d = u - .10 - j * .37; small_plate(c, ["%d SUNDAYS" % (52 * j if j else 1), "FISH: 0"], 215, t, .05 if k == 52 else -.5, 9, 96 + 9 * math.exp(-max(0, d) * 15))
+    if k == 54:
+        bubble(c, at("BOY"), [". . ."], t, 1.36, 2.02, -70, 88); bubble(c, at("DAD"), [". . ."], t, 1.90, 2.52, 30, 88)
+    if k == 57:
+        bubble(c, at("DAD"), ["Son, how", "was school?"], t, .14, 1.22, 120, 70); bubble(c, at("DAD"), ["Son, I am", "proud of you."], t, 2.18, 9, 130, 74)
+    if k == 58:
+        bubble(c, at("GRANDPA"), ["School was", "good, Dad."], t, 2.72, 9, 120, 78)
+    if k == 59:
+        f = font("deco", 132)
+        for j, r in enumerate(("HE WASN'T", "FISHING.")):
+            w = f.measureText(r); a = sm(.10 * j, .20 + .10 * j, t - .12); y = 290 + 142 * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - 100, y)))
+        line(c, "GRANDPA KNOWS", W / 2, 508, font("sans", 34), 0xFFF2B743, sm(.4, .7, t), 7, None, 10)
+
+
 def over(c, k, i, A):
     t = i / FPS; at = lambda n: (A[n][min(i, len(A[n]) - 1)] if A and n in A else None)
+    if k > 50:
+        return over_lake(c, k, t, at)
     if k > 40:
         return over_theft(c, k, t, at)
     if k > 30:

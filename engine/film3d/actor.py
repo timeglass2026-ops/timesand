@@ -78,6 +78,7 @@ LOOKS = {
     "ladyteal": dict(suit=(.045, .24, .25), stripe=None, shirt=(.70, .64, .56), tie=None, shoe=(.06, .03, .02), bun=(.10, .045, .022), line=(.008, .020, .022), coat=1),
     "ladygold": dict(suit=(.50, .28, .050), stripe=None, shirt=(.72, .66, .56), tie=None, shoe=(.10, .04, .02), bun=(.20, .135, .095), line=(.030, .016, .006), coat=1),
     "ladyold": dict(suit=(.24, .030, .050), stripe=None, shirt=(.78, .72, .62), tie=None, shoe=(.05, .02, .02), bun=(.60, .57, .54), line=(.026, .008, .010), coat=1),
+    "fisher": dict(suit=(.135,.110,.060), stripe=None, shirt=(.60,.46,.28), tie=None, shoe=(.055,.032,.018), beard=(.135,.080,.048), short=True, straw=True, line=(.024,.018,.010)),
     "driver": dict(suit=(.10, .10, .12), stripe=None, shirt=(.60, .30, .05), tie=None, shoe=(.03, .03, .03), cap=(.25, .12, .02), line=(.012, .012, .014)),
 }
 
@@ -256,6 +257,8 @@ class Actor:
         self._mouth(bool(L.get("beard")) and not L.get("short"))
         if L.get("cap"):
             self._cap(L["cap"])
+        if L.get("straw"):
+            h = __import__("lake").straw_hat(self.head); h.location = (0, .012, .082); h.rotation_euler = (-.10, 0, 0)
         if L.get("shades"):
             self._shades()
         if L.get("hair"):
