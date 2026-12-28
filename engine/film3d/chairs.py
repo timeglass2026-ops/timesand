@@ -82,7 +82,7 @@ def shot32(n):
         for o, x in ((plates[j], -.26), (mine[j], .24)):
             o.scale = (1.15,) * 3; drop = lambda t: .10 * max(0, 1 - (t - j * STEP) / .10) ** 2 if j else 0; animate(o, [(x, Y, TABLE + .002 + (drop(i / 60) if i / 60 >= j * STEP else 0)) for i in range(n)], [Quaternion((0, 0, 1), j * 1.1 + .25 * smooth(j * STEP, j * STEP + .2, i / 60)) for i in range(n)]); curve(o, "hide_render", 0, [0.0 if k(i) == j else 1.0 for i in range(n)])
     c = diner.cup(); c.location = (.40, -.40, TABLE); c2 = diner.cup(); c2.location = (-.18, -.44, TABLE); c.scale = c2.scale = (1.4,) * 3; g = Actor("grandpa", "grandpa", n, hands=("hold", "hold")); sit(g, 1, turn=.42)
-    HEAD = ((-.26, .05, -.05), (.10, .22, .04), (-.50, -.04, .06), (.05, .10, -.10), (-.30, .0, .08), (.12, .26, .02), (-.45, .02, -.06), (.0, .16, .10), (-.30, .16, -.04)); HL = ((.30, -.80, .10), (.26, -.84, .08), (.32, -.78, .10), (.40, -.80, .36), (.30, -.80, .08), (.24, -.84, .12), (.30, -.82, .08), (.40, -.78, .38), (.30, -.80, .08)); HR_ = ((.40, -.44, .12), (.28, -.52, .12), (.42, -.42, .30), (.36, -.44, .10), (.26, -.50, .12), (.36, -.44, .10), (.42, -.46, .32), (.34, -.44, .12), (.30, -.50, .10)); LEAN = (.05, .20, .02, .16, .06, .24, .04, .20, .12)
+    HEAD = ((-.26, .05, -.05), (-.12, .08, .04), (-.55, -.06, .06), (-.10, .04, -.10), (-.34, -.04, .08), (-.16, .10, .04), (-.48, -.02, -.06), (-.24, .03, .08), (-.34, .12, -.05)); HL = ((.30, -.80, .10), (.26, -.84, .08), (.32, -.78, .10), (.40, -.80, .36), (.30, -.80, .08), (.24, -.84, .12), (.30, -.82, .08), (.40, -.78, .38), (.30, -.80, .08)); HR_ = ((.40, -.44, .12), (.28, -.52, .12), (.42, -.42, .30), (.36, -.44, .10), (.26, -.50, .12), (.36, -.44, .10), (.42, -.46, .32), (.34, -.44, .12), (.30, -.50, .10)); LEAN = (.05, .12, .0, .08, .03, .14, .02, .10, .10)
     stair = lambda v: [q for j in range(9) for q in ((j * STEP - .03 if j else 0, v[j]), (j * STEP + STEP - .11, v[j]))]; up = lambda v: [(a, b, TABLE + z - .03) for a, b, z in v]; g.do("head", *stair(HEAD)).do("lean", *stair(LEAN)).do("wL", *stair(up(HL))).do("wR", *stair(up(HR_))); g.raw["worldL"] = g.raw["worldR"] = [1.0] * n; g.do("sad", (0, .3), (3.2, .9)).do("brow", (0, .3), (3.2, .1)); g.bake()
     sn = props.snow(n, ((-6, .6, 0), (6, 11, 6)), 420, .013, .25, 1.6, 3.0, 2) if not F.PLAIN else []; lv = props.leaves(n, ((-5, 1.2, 0), (5, 9, 5)), 70, 2.0, (.50, .15, .02), 1.8)
     for os_, w_ in ((sn or [], "winter"), (lv, "red")):
@@ -115,13 +115,13 @@ def shot34(n):
         for i in range(n):
             t = max(0, i / 60 - SL - .12); z = max(0, v * t - 4.2 * t * t); loc.append((x + (.10 * (j - 1.5)) * smooth(0, .6, t), y - .12 * smooth(0, .6, t), TABLE + .004 + .002 * j + z)); qt.append(Quaternion((0, 0, 1), .4 * (j - 1.4) + 1.2 * smooth(0, .7, t)) @ Quaternion((1, .3, 0), 3.0 * z))
         animate(o, loc, qt); o.scale = (1.5,) * 3
-    F.rig((0, -.6, 1.0), 46, 50, rc=(1.0, .50, .24)); props.dust(n, ((-1.2, -1.6, .6), (1.2, -.1, 2.0)), 40, .0014) if not F.PLAIN else None
+    F.rig((0, -.6, 1.0), 46, 50, rc=(1.0, .50, .24)); light("AREA", (0, -2.7, 1.9), 26, (1.0, .70, .44), 1.2, look=(0, -.7, 1.05), name="fill", shadow=False); props.dust(n, ((-1.2, -1.6, .6), (1.2, -.1, 2.0)), 40, .0014) if not F.PLAIN else None
     kick = lambda t: Vector((0, 0, .018 * math.exp(-max(0, t - SL - .12) * 12) * math.sin(max(0, t - SL - .12) * 60))); p = F.path([(0, (.16, -2.95, 1.24)), (1.3, (.06, -2.62, 1.18)), (2.5, (-.05, -2.85, 1.20))], n); F.shoot([q + kick(i / 60) for i, q in enumerate(p)], F.path([(0, (0, -.6, 1.08)), (2.5, (0, -.6, 1.08))], n), 28, (0, -.7, 1), 5.0); return heads(GRANDPA=g, BROTHER=b)
 
 
 # ------------------------------------------------------------------ 35: snow closed my diner, so I crossed the road
 def shot35(n):
-    both(n, 1.0, 0.0, 1.0, "CLOSED", .55, True, False); g = Actor("grandpa", "grandpa", n, hands=("relaxed", "relaxed")); z = lambda x, y: -.12 * smooth(2.8, 3.1, y); g.ground = z; g.do("x", (0, 1.98)).do("y", (0, 1.05)).do("yaw", (0, math.pi - .55), (.45, math.pi - .55), (.95, math.pi - .1)); g.walk(.80, 3.4, [(1.98, 1.05), (1.75, 3.0), (1.20, 5.9)], .46, (.25, .05))
+    both(n, 1.0, 0.0, 1.0, "CLOSED", .55, True, False); g = Actor("grandpa", "grandpa", n, hands=("relaxed", "relaxed")); z = lambda x, y: -.12 * smooth(2.8, 3.1, y); g.ground = z; g.do("x", (0, 1.86)).do("y", (0, 1.05)).do("yaw", (0, math.pi - .55), (.45, math.pi - .55), (.95, math.pi - .1)); g.walk(.80, 3.4, [(1.86, 1.05), (1.68, 3.0), (1.18, 5.9)], .46, (.25, .05))
     g.do("head", (0, (-.95, -.04, 0)), (.40, (-.95, .04, .0)), (.70, (-.35, .22, .05)), (1.05, (.05, -.06, 0)), (1.6, (0, .08, 0)), (3, (0, .16, 0))).do("lean", (0, .03), (1.2, .16), (3, .20)).do("sad", (0, .6)).do("handR", (0, (-.20, -.36, .36)), (.5, (-.20, -.34, .30)), (1.1, (-.10, -.24, .34)), (3, (-.10, -.24, .34))).do("handL", (0, (.25, -.05, .02)), (1.1, (.10, -.24, .30)), (3, (.10, -.24, .30))); g.bake()
     m = props.smoke_mat("coldbreath", (.85, .86, .92), .45, .08, 11.0); it = []
     for tt in (1.3, 2.0, 2.7):
@@ -146,7 +146,7 @@ def shot36(n, outside=False):
     animate(o, loc, qt); steam(n, (.24, G + .68, TABLE + .05)) if not F.PLAIN else None; props.snow(n, ((-6, 1, 0), (6, 11.6, 6)), 420, .013, .8, 1.1, 3.0, 2) if not F.PLAIN else None
     F.rig((.2, G + .7, 1.0), 44, 40, rc=(.40, .85, 1.0)); light("AREA", (-2.2, G + 3.2, 2.2), 40, (1.0, .74, .48), .9, look=(.6, G + .7, 1.1), name="key")
     if outside:
-        light("AREA", (-.7, G + .12, 2.15), 26, (1.0, .72, .42), .6, look=(.55, G + .66, 1.1), name="facelight")
+        light("AREA", (-.7, G + .12, 2.15), 26, (1.0, .72, .42), .6, look=(.55, G + .66, 1.1), name="facelight").data.specular_factor = 0
         F.shoot(F.path([(0, (-.95, G - 3.5, 1.82)), (1.4, (-.42, G - 2.45, 1.74))], n), F.path([(0, (-.02, G + .5, 1.24)), (1.4, (.0, G + .5, 1.12))], n), 32, (.4, G + .7, 1.1), 5.0); return heads(BROTHER=b)
     F.shoot(F.path([(1.1, (-1.85, G + 3.15, 1.56)), (3.0, (-1.35, G + 2.70, 1.40)), (5.0, (-.70, G + 2.00, 1.26))], n), F.path([(1.1, (-.02, G + .62, 1.00)), (3.0, (.02, G + .62, 1.02)), (5.0, (.38, G + .66, 1.12))], n), [track([[1.1, 25], [3.0, 27], [5.0, 32]], i / 60) for i in range(n)], [Vector((.5, G + .7, 1.1))] * n, 5.0); return heads(BROTHER=b)
 
@@ -173,12 +173,12 @@ def shot37(n):
     for x in (.22, -.26):
         d = diner.dish(5 if x > 0 else 0); d.location = (x, G + .52, TABLE + .002); d.scale = (1.1,) * 3
     cap = Mesh(); props.snow(n, ((-6, 1, 0), (6, 11.6, 6)), 420, .013, .25, .8, 3.0, 2) if not F.PLAIN else None
-    F.rig((0, G + .7, 1.0), 44, 40, rc=(.40, .85, 1.0)); light("AREA", (.9, G + 3.2, 2.2), 44, (1.0, .74, .48), .9, look=(0, G + .7, 1.1), name="key"); F.shoot(F.path([(0, (.20, G + 3.05, 1.46)), (2.2, (.05, G + 2.80, 1.40))], n), F.path([(0, (0, G + .55, 1.04)), (2.2, (0, G + .55, 1.06))], n), 27, (0, G + .66, 1.05), 5.0); return heads(BROTHER=b, GRANDPA=g)
+    F.rig((0, G + .7, 1.0), 44, 40, rc=(.40, .85, 1.0)); light("AREA", (.9, G + 3.2, 2.2), 44, (1.0, .74, .48), .9, look=(0, G + .7, 1.1), name="key"); F.shoot(F.path([(0, (.20, G + 3.05, 1.46)), (2.2, (.05, G + 2.80, 1.40))], n), F.path([(0, (0, G + .55, 1.04)), (2.2, (0, G + .55, 1.06))], n), 25.5, (0, G + .66, 1.05), 5.0); return heads(BROTHER=b, GRANDPA=g)
 
 
 # ------------------------------------------------------------------ 38: forty feet apart (ends where the film began)
 def shot38(n):
-    a, _ = both(n, 1.0, 0.0, 1.0, "CLOSED", .5, True, True); b, g = together(n, -.24); [light("AREA", (x, GAP + .10, 2.15), 22, (1.0, .72, .42), .6, look=(-x * .4, GAP + .66, 1.1), name="facelight%d" % (x > 0)) for x in (-.75, .75)]
+    a, _ = both(n, 1.0, 0.0, 1.0, "CLOSED", .5, True, True); b, g = together(n, -.24); [setattr(light("AREA", (x, GAP + .10, 2.15), 22, (1.0, .72, .42), .6, look=(-x * .4, GAP + .66, 1.1), name="facelight%d" % (x > 0)).data, "specular_factor", 0) for x in (-.75, .75)]
     for a_, sd in ((b, 1), (g, -1)):
         a_.do("lean", (0, .10), (.4, -.06), (.8, .12), (1.3, .0), (1.9, .12), (2.6, .02), (3.2, .10)).do("head", (0, (0, .0, 0)), (.5, (0, -.16, sd * .1)), (1.0, (0, .06, 0)), (1.6, (0, -.12, -sd * .08)), (2.4, (0, .04, 0)), (3.2, (0, -.08, 0))).do("grin", (0, 1.0)); a_.do("handL", (0, (.16, -.34, .16)), (.7, (.24, -.34, .34)), (1.4, (.16, -.34, .16))).do("handR", (0, (-.16, -.34, .16)), (1.5, (-.16, -.34, .16)), (2.0, (-.24, -.34, .34)), (2.7, (-.16, -.34, .16))); a_.bake()
     for x in (.24, -.26):

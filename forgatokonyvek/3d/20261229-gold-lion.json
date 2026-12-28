@@ -1,0 +1,65 @@
+{
+ "title": "My wife stole $20 from me every Friday.",
+ "titles": [
+  "My wife stole $20 from me every Friday.",
+  "She handed me a hammer. I'm glad I listened.",
+  "30 years of missing twenties."
+ ],
+ "first_lines": [
+  "My wife stole twenty dollars from me every Friday.",
+  "My wife handed me a hammer and pointed at a lion.",
+  "I knew my wife was stealing from me. I said nothing."
+ ],
+ "strongest": "The first: a crime inside a marriage, a sum and a day, and he is calm about it. The viewer has to know why.",
+ "tema3d": "hazassag",
+ "nyitas": "titok",
+ "helyszin": "nappali",
+ "description": "Every Friday a twenty went missing from my wallet. Then the bank took everything, and she handed me a hammer. This is an invented story.",
+ "question": "What did your grandma hide money in?",
+ "hashtags": [
+  "marriage",
+  "grandma",
+  "savings",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "lines": [
+  {
+   "say": "My wife stole twenty dollars from me every Friday.",
+   "see": "Living room at night, 1961. He 'sleeps' in the armchair, sunglasses on. She tiptoes in and pulls a twenty out of his wallet. The golden lion stands on the mantel in full view from the first second.",
+   "opens": "Why does she steal, and why is he calm?"
+  },
+  {
+   "say": "For thirty years. I never said a word.",
+   "see": "The same picture, years flick by on a counter: her hair, the wallpaper, the television change, the lion and the missing twenty do not.",
+   "opens": "Why did he stay silent?"
+  },
+  {
+   "say": "I figured she had a secret. I let her.",
+   "see": "He lifts one eyelid behind the glasses, puts a crisp twenty on top of the others so she finds it. Main street, Friday, she looks back over her shoulder.",
+   "opens": "What is the secret?"
+  },
+  {
+   "say": "Then I went broke. The bank took everything.",
+   "see": "Cold blue: men carry the furniture out into the rain, the armchair, the television, the lamp. Only the ugly lion is left on the bare mantel.",
+   "opens": "What now?"
+  },
+  {
+   "say": "That night, she handed me a hammer.",
+   "see": "Empty room, one candle. She holds a hammer out to him, dead serious.",
+   "opens": "A hammer? What for?"
+  },
+  {
+   "say": "Our ugly gold lion. Thirty-one thousand, all in twenties.",
+   "see": "One blow. The lion bursts and twenties pour out like a waterfall and fill the empty room.",
+   "opens": "Did they get their life back?"
+  },
+  {
+   "say": "I still leave my wallet open on Fridays.",
+   "see": "Today, the old money house. He pretends to sleep by the fire, wallet open on the armrest. Her old hand takes a twenty and drops it into a new, bigger golden lion.",
+   "opens": "closes: back to the first line"
+  }
+ ],
+ "numbers": "30 years x 52 Fridays x $20 = $31,200",
+ "notes_hu": "Az arany oroszlán az első másodperctől látszik. A pénzeső a látványos rész. Kitalált történet."
+}
