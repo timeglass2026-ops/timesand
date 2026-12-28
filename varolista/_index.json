@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-28T13:22:17",
+ "checked": "2026-12-28T14:11:32",
  "platforms": [
   "youtube",
   "facebook",
@@ -4589,15 +4589,42 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-10-v1.mp4",
+   "video_sha": "7964a82e059c8c36448e48ac1b5c5842850bbfcb",
+   "save_sha": "0ed0400c2f764814530877b780fdc4c14aba8c06",
    "when": "2026-12-30T12:38:00",
    "note": "A testvér halmán a 3. mondattól csak a kalapja fekszik: ez az elrejtett jel, amit másodszorra vesz észre a néző. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T13:21:28",
-   "updated": "2026-12-28T13:22:17",
+   "updated": "2026-12-28T14:09:17",
    "platform_text": {
     "youtube": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n#brothers #investing #compoundinterest #grandpaknows #3danimation",
     "tiktok": "My brother quit saving at 30. He still beat me. Who believed in you before you did?\n\n#brothers #investing #compoundinterest #grandpaknows #fyp",
     "facebook": "My brother quit saving at 30. He still beat me.\n\nHe paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\nWho believed in you before you did?\n\n#brothers #investing #compoundinterest"
+   }
+  },
+  {
+   "key": "2026-12-28-11",
+   "status": "approved",
+   "title": "The smartest kid failed every test. On purpose.",
+   "caption": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.",
+   "hashtags": [
+    "daughter",
+    "fatherhood",
+    "school",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-11-v1.mp4",
+   "when": "2026-12-30T15:49:00",
+   "note": "Az első jelenetben a lány az egyesnek ÖRÜL: másodszorra nézve ez már érthető. Kitalált történet.",
+   "format": "film3d",
+   "created": "2026-12-28T13:22:04",
+   "updated": "2026-12-28T13:26:18",
+   "platform_text": {
+    "youtube": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story. What did you do as a kid to get your parents' attention?\n\n#grandpaknows #3danimation #daughter #fatherhood #school",
+    "tiktok": "The smartest kid failed every test. On purpose. What did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school #grandpaknows #fyp",
+    "facebook": "The smartest kid failed every test. On purpose.\n\nShe knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.\n\nWhat did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school"
    }
   },
   {
