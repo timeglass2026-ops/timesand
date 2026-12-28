@@ -194,5 +194,23 @@
  },
  "when": "2026-12-28T15:55:00",
  "video_sha": "b805e12d6d67fd3787a4619b7b469a20e4efc65a",
- "save_sha": "182a710c62099e6d0b4f67ecac0e1a56bdf5ce2b"
+ "save_sha": "182a710c62099e6d0b4f67ecac0e1a56bdf5ce2b",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-5-hu-v1.mp4",
+   "sha256": "d9f4e18db71e44d8d6cae0ffa4bdc5c6bf809805ac9ad5779969f57ad3264361"
+  },
+  "title": "A lányom elásott egy üveget a nevemmel.",
+  "description": "Hatéves volt. Én elfoglalt. Háromszázszor írta le a válaszomat, és elásta a tölgyfa alá. Negyvenhárom év múlva megfordítottam egy cetlit. Kitalált történet, Nagypapa meséli.",
+  "question": "Te mit kértél apukádtól?",
+  "hashtags": [
+   "apa",
+   "lanyom",
+   "csalad",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

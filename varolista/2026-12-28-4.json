@@ -222,5 +222,23 @@
    "final": true
   }
  },
- "posted_at": "2026-12-28T12:51:12"
+ "posted_at": "2026-12-28T12:51:12",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-4-hu-v1.mp4",
+   "sha256": "3f235fc7df861ccecdf3d3f5fe1079b86358f033c78b4eedf8827a6276041264"
+  },
+  "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
+  "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
+  "question": "Te elmondtad volna neki?",
+  "hashtags": [
+   "penz",
+   "szomszed",
+   "oldmoney",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

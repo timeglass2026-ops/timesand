@@ -170,5 +170,23 @@
  },
  "when": "2026-12-29T12:24:00",
  "video_sha": "16a1a8b4ac2f155617052e46ef5eb94d01d985a1",
- "save_sha": "36c4dd0bec4aede3410a797ed5119a1458d7f5e2"
+ "save_sha": "36c4dd0bec4aede3410a797ed5119a1458d7f5e2",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-7-hu-v1.mp4",
+   "sha256": "29d3379c0f975ea76e497c56a5d242dd1a9444ba188bc1d0042eac4321ecbde2"
+  },
+  "title": "Minden pénteken meglopott a feleségem.",
+  "description": "Minden pénteken eltűnt egy húszas a tárcámból. Aztán a bank mindent elvitt, ő pedig a kezembe adott egy kalapácsot. Kitalált történet.",
+  "question": "A ti nagymamátok mibe dugta a pénzt?",
+  "hashtags": [
+   "hazassag",
+   "nagymama",
+   "sporolas",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

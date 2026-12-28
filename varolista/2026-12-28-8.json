@@ -170,5 +170,23 @@
  },
  "when": "2026-12-29T16:09:00",
  "video_sha": "f1e56954d0d67aa96c5e26a337e02e47af96a267",
- "save_sha": "93908853c788356296a402007aee79bf83a2c561"
+ "save_sha": "93908853c788356296a402007aee79bf83a2c561",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-8-hu-v1.mp4",
+   "sha256": "3eca5f51f0c683b80a7c37e29f3a1e395062c2e898982b01e69c56841efddbf8"
+  },
+  "title": "Apám kilenc évig horog nélkül horgászott.",
+  "description": "Minden vasárnap kiült a tóra, és egyetlen halat se hozott haza. Amikor elment, kinyitottam a horgászdobozát. Kitalált történet, Nagypapa meséli.",
+  "question": "Mit nem kérdeztél meg soha az apukádtól?",
+  "hashtags": [
+   "apa",
+   "fiam",
+   "csalad",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }
