@@ -32,4 +32,5 @@ assert json.loads((E / "keszlet.json").read_text(encoding="utf8")) == json.loads
 # a story becomes a first draft with all its lines
 p = sorted((ROOT / "forgatokonyvek" / "3d").glob("2*.json"))[-1]; s = json.loads(p.read_text(encoding="utf8"))
 d = vazlat.make("proba", str(p)); assert [l["say"] for l in d["lines"]] == [l["say"] for l in s["lines"]] and len(d["shots"]) >= 6
+(E / "films" / "proba.json").unlink(missing_ok=True)
 print("OK", len(films), "films")
