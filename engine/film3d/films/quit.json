@@ -47,7 +47,7 @@
    "things": [
      {"id": "HAT", "kind": "hat", "path": [[0, "on", "table", {"dx": -0.3}]]}],
    "camera": {"size": "full", "on": ["GRANDPA", "HAT"], "move": "pull"},
-   "fx": [["dark", 0.1, 0.6, 0.45]],
+   "fx": [["dark", 0.1, 0.6, 0.45], ["glow", "GRANDPA", "warm", 1.2]],
    "sound": [["door", 0.05]],
    "over": [["plate", 0.1, 1.5, ["1980", "HE STOPPED"]]]},
   {

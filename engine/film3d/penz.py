@@ -185,15 +185,23 @@ def clipped(name, like):
 
 
 # ------------------------------------------------------------------ the hill of gold
+def plates_far(N, b):
+    """white plates with a thin red line, side by side: the part of the hill that is too far for real ones"""
+    d = N("ShaderNodeTexVoronoi", Vector=N("ShaderNodeTexCoord").outputs["Object"], Scale=3.6).outputs[0]
+    c = N.mix(N.ramp(d, [(.395, 0), (.400, 1), (.425, 1), (.430, 0)]), (.80, .77, .70, 1), (.40, .05, .05, 1)); N.put(b, "Base Color", N.mix(N.ramp(d, [(.50, 0), (.56, 1)]), c, (.16, .13, .11, 1))); N.put(b, "Roughness", .25)
+    N.put(b, "Normal", N("ShaderNodeBump", Height=N.ramp(d, [(.28, 0), (.46, 1), (.52, .9), (.56, 0)]), Strength=.7, Distance=.03).outputs[0])
+
+
 def penzhegy(n, tol=0.0, ig=1.0, anyag="arany"):
     P = F(); H = 46.0; h = [H * lerp(tol, ig, smooth(-.10, n / 60 + .2, i / 60)) for i in range(n)]; city.sky((.010, .020, .070), (.050, .070, .20), (.62, .30, .16), 1.0, .35, ((.15, 1, .10), (1.0, .56, .22), .5))
-    body = Mesh(); m = city.stone("hillplates", (.60, .57, .50), 9.0, .9, rough=(.2, .5)) if anyag == "tanyer" else material("hillgold", lambda N, b: (N.put(b, "Metallic", 1.0), N.put(b, "Roughness", .30), N.put(b, "Base Color", N.mix(N("ShaderNodeTexVoronoi", Vector=N("ShaderNodeTexCoord").outputs["Object"], Scale=9.0).outputs[0], (1.0, .58, .16, 1), (.42, .18, .03, 1))), N.put(b, "Normal", N("ShaderNodeBump", Height=N("ShaderNodeTexVoronoi", Vector=N("ShaderNodeTexCoord").outputs["Object"], Scale=9.0).outputs[0], Strength=.9, Distance=.06).outputs[0]))); prof = lambda r: -.02 - .62 * max(0, r - .85) ** 1.12
-    body.loft([[(r * math.cos(a), r * math.sin(a), prof(r) - .03 + .05 * math.sin(a * 5 + r) * min(1, r - .5)) for a in [2 * math.pi * i / 72 for i in range(72)]] for r in (60, 36, 20, 11, 7, 4.6, 3.2, 2.3, 1.6, 1.1, .7, .3, .01)], m, True, False); body.obj("ground"); new = [copies(coin_mesh(.085, .020)), copies(bar_mesh(1.25) if anyag == "arany" else bundle_mesh(1.35))] if anyag != "tanyer" else [copies(plate_mesh(True)), copies(plate_mesh(False))]
-    for i in range(620):                                                        # real pieces near the top; the rest is far away
-        r = .10 + 4.4 * rnd(i, 1) ** .62; a = 2 * math.pi * rnd(i, 2); o = new[0 if rnd(i, 3) < (.70 if anyag == "arany" else .45) else 1](); sl = .52 * smooth(.6, 1.4, r); up = 0.0 if r < .85 else .012 + .02 * rnd(i, 5)
-        if r < .55 and rnd(i, 6) < .5:
+    body = Mesh(); m = material("hillplates", plates_far) if anyag == "tanyer" else material("hillgold", lambda N, b: (N.put(b, "Metallic", 1.0), N.put(b, "Roughness", .30), N.put(b, "Base Color", N.mix(N("ShaderNodeTexVoronoi", Vector=N("ShaderNodeTexCoord").outputs["Object"], Scale=9.0).outputs[0], (1.0, .58, .16, 1), (.42, .18, .03, 1))), N.put(b, "Normal", N("ShaderNodeBump", Height=N("ShaderNodeTexVoronoi", Vector=N("ShaderNodeTexCoord").outputs["Object"], Scale=9.0).outputs[0], Strength=.9, Distance=.06).outputs[0]))); prof = lambda r: -.02 - .62 * max(0, r - .85) ** 1.12
+    body.loft([[(r * math.cos(a), r * math.sin(a), prof(r) - .03 + .05 * math.sin(a * 5 + r) * min(1, r - .5)) for a in [2 * math.pi * i / 72 for i in range(72)]] for r in (60, 36, 20, 11, 7, 4.6, 3.2, 2.3, 1.6, 1.1, .7, .3, .01)], m, True, False); body.obj("ground"); new = [copies(coin_mesh(.085, .020)), copies(bar_mesh(1.25) if anyag == "arany" else bundle_mesh(1.35))] if anyag != "tanyer" else [copies(plate_mesh(False))] * 2
+    plates = 1300 if anyag == "tanyer" else 0
+    for i in range(plates or 620):                                              # real pieces near the top; the rest is far away
+        r = 5.2 * math.sqrt((i + .5) / plates) + .05 * (rnd(i, 1) - .5) if plates else .10 + 4.4 * rnd(i, 1) ** .62; a = 2.39996 * i if plates else 2 * math.pi * rnd(i, 2); o = new[0 if rnd(i, 3) < (.70 if anyag == "arany" else .45) else 1](); sl = .52 * smooth(.6, 1.4, r); up = 0.0 if r < .85 else .012 + .02 * rnd(i, 5)
+        if r < .55 and rnd(i, 6) < .5 and not plates:
             r += .5
-        o.location = (r * math.cos(a), r * math.sin(a), prof(r) + .005 + up); o.scale = (1.25 if anyag == "tanyer" else 1.0,) * 3; o.rotation_mode = "QUATERNION"; o.rotation_quaternion = Quaternion((-math.sin(a), math.cos(a), 0), sl) @ Quaternion((0, 0, 1), 6.3 * rnd(i, 4)) @ Quaternion((1, 0, 0), (.9 if r > .9 else .12) * (rnd(i, 7) - .5))
+        o.location = (r * math.cos(a), r * math.sin(a), prof(r) + .005 + up); o.scale = (1.30 if plates else 1.0,) * 3; o.rotation_mode = "QUATERNION"; o.rotation_quaternion = Quaternion((-math.sin(a), math.cos(a), 0), sl) @ Quaternion((0, 0, 1), 6.3 * rnd(i, 4)) @ Quaternion((1, 0, 0), (.45 if plates else .9 if r > .9 else .12) * (rnd(i, 7) - .5))
     for i in range(70 if anyag != "tanyer" else 0):                             # and some that slide down as it grows
         a = 2 * math.pi * rnd(i, 11); o = new[0](); r0 = .9 + 2.4 * rnd(i, 12); v = 1.0 + 1.2 * rnd(i, 13); loc, qt = [], []
         for f in range(n):
