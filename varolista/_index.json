@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-27T21:01:46",
+ "checked": "2026-12-27T22:20:05",
  "platforms": [
   "youtube",
   "facebook",
@@ -4223,7 +4223,7 @@
   },
   {
    "key": "2026-12-23-5",
-   "status": "rerender",
+   "status": "approved",
    "title": "Mom scrubbed floors. I bought her a house.",
    "caption": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.",
    "hashtags": [
@@ -4233,27 +4233,27 @@
     "visitmom",
     "success"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v1.mp4",
-   "video_sha": "8753e2267db36c92b6e21da7d6dd710ac9a7d2fc",
-   "save_sha": "da1b93f363936b8ccf97203560d5045586e4d61d",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v2.mp4",
+   "video_sha": "64bf3d56f8a4c5a9c29f87b7219c66d53f29dd96",
+   "save_sha": "16e9d6580e69b9adce2003f2d26ab8be291bfcfe",
    "when": "2026-12-29T19:41:00",
-   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "rope",
    "created": "2026-12-24T00:27:32",
-   "updated": "2026-12-24T00:29:15",
-   "duration": 43.6,
+   "updated": "2026-12-27T21:24:17",
+   "duration": 33.9,
    "platform_text": {
     "youtube": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it. What would you plan for this weekend?\n\n#visitmom #success #mom #mothersacrifice #grandpaknows",
     "tiktok": "Mom scrubbed floors. I bought her a house. What would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows #visitmom #fyp",
     "facebook": "Mom scrubbed floors. I bought her a house.\n\nGrandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.\n\nWhat would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.2-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.2-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 23.19
+   "drop_at": 16.17
   },
   {
    "key": "2026-12-23-6",
-   "status": "rerender",
+   "status": "approved",
    "title": "Two dads. One book. Who was she reading to?",
    "caption": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.",
    "hashtags": [
@@ -4263,24 +4263,24 @@
     "grandpaknows",
     "parenting"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v1.mp4",
-   "video_sha": "102da4d5c084316e68f2a037b9b3a7e2344bf6c5",
-   "save_sha": "c72e761fe26e17a4c823780e09b24ec62dcb57c6",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v2.mp4",
+   "video_sha": "03e2af1a8c57ab6ce9fd47f6116a495a0fbf608c",
+   "save_sha": "a4415a77fa2da58f37b650f76ab13111912e6975",
    "when": "2026-12-30T12:38:00",
-   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
    "format": "film",
    "created": "2026-12-24T00:47:08",
-   "updated": "2026-12-24T00:49:07",
-   "duration": 46.5,
+   "updated": "2026-12-27T21:42:51",
+   "duration": 33.7,
    "platform_text": {
     "youtube": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhat will you say yes to this week?\n\n#daughters #bedtimestories #grandpaknows #parenting #fatherhood",
     "tiktok": "Two dads. One book. Who was she reading to? When did you last do this?\n\n#fatherhood #daughters #bedtimestories #grandpaknows #fyp",
     "facebook": "Two dads. One book. Who was she reading to?\n\nEvery night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhen did you last do this?\n\n#fatherhood #daughters #bedtimestories",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.8-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.8-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 36.84
+   "drop_at": 24.77
   },
   {
    "key": "2026-12-24-1",
@@ -4314,7 +4314,7 @@
   },
   {
    "key": "2026-12-24-2",
-   "status": "rerender",
+   "status": "approved",
    "title": "Same table. One chair empty now.",
    "caption": "Every night Grandma set his plate at six and waited. He came home at ten.",
    "hashtags": [
@@ -4324,27 +4324,27 @@
     "grandpaknows",
     "love"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-2-v1.mp4",
-   "video_sha": "62930d5f842d9fd4f945a8c2faf93adcd6d7190a",
-   "save_sha": "3d93bff5390a203d9ab072bf14dc28b39c4e1324",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-2-v2.mp4",
+   "video_sha": "0290a775201996de49eaffcfd5b23d6c45a14087",
+   "save_sha": "f4770792d1ebeaa343e0f1c48311403f33d1e16d",
    "when": "2026-12-30T19:29:00",
-   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-25T00:12:22",
-   "updated": "2026-12-25T00:13:47",
-   "duration": 33.7,
+   "updated": "2026-12-27T22:01:16",
+   "duration": 33.2,
    "platform_text": {
     "youtube": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\n#worklifebalance #grandpaknows #love #grandma #marriage",
     "tiktok": "Same table. One chair empty now. What would you do with that hour?\n\n#grandma #marriage #worklifebalance #grandpaknows #fyp",
     "facebook": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\nWhat would you do with that hour?\n\n#grandma #marriage #worklifebalance",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.0-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.0-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 28.02
+   "drop_at": 26.96
   },
   {
    "key": "2026-12-24-3",
-   "status": "rerender",
+   "status": "approved",
    "title": "Swept floors at 19. Owned the bar at 38.",
    "caption": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.",
    "hashtags": [
@@ -4354,24 +4354,24 @@
     "grandpaknows",
     "hustle"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-3-v1.mp4",
-   "video_sha": "f6ca07101e0ada2ad1055e96d9eb547e0e5bf906",
-   "save_sha": "bf5af60ca4e257b1933b3b800fc3868bd3135f9b",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-3-v2.mp4",
+   "video_sha": "0f2e924e30ac5ef89ba323b64207b6f89c1e9448",
+   "save_sha": "399b596c044eaf1360d6c9b7fd551aeb99798384",
    "when": "2026-12-31T12:42:00",
-   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Példa: a borravaló fele, kb. $1.50 x heti 6 este x 52 = évi kb. $468, 19 év (1970-1989), évi 7% (példa, nem ígéret): 468 x 37.4 = kb. $17,500 - csődárverésen ennyiért vette meg a bárt (kitalált történet).",
    "format": "rope",
    "created": "2026-12-25T00:25:30",
-   "updated": "2026-12-25T00:26:58",
-   "duration": 39.6,
+   "updated": "2026-12-27T22:20:05",
+   "duration": 31.8,
    "platform_text": {
     "youtube": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\n— Grandpa\n\n#hustle #selfmade #savingmoney #smallbusiness #grandpaknows",
     "tiktok": "Swept floors at 19. Owned the bar at 38. Who taught you this?\n\n#selfmade #savingmoney #smallbusiness #grandpaknows #fyp",
     "facebook": "Swept floors at 19. Owned the bar at 38.\n\nGrandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\nWho taught you this?\n\n#selfmade #savingmoney #smallbusiness",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.5-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.3-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 27.47
+   "drop_at": 19.32
   },
   {
    "key": "2026-12-25-1",
