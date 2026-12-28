@@ -80,17 +80,27 @@ HU_TOKEN = "YT_HU_REFRESH_TOKEN"
 HU_PLATFORMS = ("youtube",)          # TikTok follows when the Hungarian TikTok account is connected
 
 
-def hu_when(en_when, tz):
-    """the Hungarian post time from the English slot (both in the queue's time zone): the same moment when it falls on a
-    Budapest day (08-23 h), else noon Budapest the same day, so nothing goes out in the Hungarian night"""
+HU_SLOTS = ("12:15", "19:30")     # owner 2026-12-28: Hungarian videos at Hungarian prime time (lunch + evening, Budapest)
+
+
+def hu_when(used, now_s, tz, key=""):
+    """the next free Hungarian prime-time slot (Budapest 12:15 / 19:30, +-10 min fixed per film), in the queue's time
+    zone; one film per slot, never in the past"""
     from zoneinfo import ZoneInfo
-    t = dt.datetime.strptime(en_when[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=ZoneInfo(tz))
-    b = t.astimezone(ZoneInfo("Europe/Budapest"))
-    if b.hour < 8:
-        b = b.replace(hour=12)
-    elif b.hour >= 23:
-        b = (b + dt.timedelta(days=1)).replace(hour=12)
-    return b.astimezone(ZoneInfo(tz)).strftime("%Y-%m-%dT%H:%M:%S")
+    bud = ZoneInfo("Europe/Budapest")
+    t0 = dt.datetime.strptime(now_s[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=ZoneInfo(tz)).astimezone(bud)
+    jit = (int(hashlib.sha1(key.encode()).hexdigest(), 16) % 21) - 10
+    used_days = {(u[:10], i) for u, i in used}
+    for d in range(60):
+        day = (t0 + dt.timedelta(days=d)).date()
+        for i, hm in enumerate(HU_SLOTS):
+            h, m = map(int, hm.split(":"))
+            b = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=bud) + dt.timedelta(minutes=jit)
+            if b <= t0 + dt.timedelta(minutes=5) or (day.isoformat(), i) in used_days:
+                continue
+            used.append((day.isoformat(), i))
+            return b.astimezone(ZoneInfo(tz)).strftime("%Y-%m-%dT%H:%M:%S")
+    return now_s
 
 
 def fogad_hu(items, save, out, tz):
@@ -140,11 +150,19 @@ def publish_hu(items, save, notify, now_s, tz, out):
     import github
     import youtube
     n = 0
-    for it in items:
+    from zoneinfo import ZoneInfo
+    bud = ZoneInfo("Europe/Budapest")
+    def slot(w):                          # (Budapest day, slot index) of a set Hungarian time
+        b = dt.datetime.strptime(w[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=ZoneInfo(tz)).astimezone(bud)
+        return (b.date().isoformat(), 0 if b.hour < 16 else 1)
+    used = [slot(i["hu"]["when"]) for i in items if (i.get("hu") or {}).get("when")]
+    for it in sorted(items, key=lambda i: i.get("when") or ""):
         h = it.get("hu") or {}
         if h.get("status") != "kesz" or it.get("status") not in ("approved", "posted") or not it.get("when"):
             continue
-        h.setdefault("when", hu_when(it["when"], tz))
+        if not h.get("when"):
+            h["when"] = hu_when(used, now_s, tz, it.get("key", ""))
+            it["hu"] = h; save(it)
         if h["when"] > now_s:
             continue
         done, errs = h.setdefault("published", {}), h.setdefault("errors", {})

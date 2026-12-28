@@ -11,6 +11,8 @@ assert tr("1,560 FRIDAYS") == "1 560 PÉNTEK"
 assert tr("GRANDPA KNOWS") == hu.CHANNEL
 assert tr("Z") == "Z" and tr("szék") == "szék" and not tr.missing
 tr("SOMETHING NEW"); assert tr.missing == {"SOMETHING NEW"}
-assert film3d.hu_when("2026-12-28T12:41:00", "America/New_York") == "2026-12-28T12:41:00"     # 18:41 Budapest
-assert film3d.hu_when("2026-12-28T19:30:00", "America/New_York") == "2026-12-29T06:30:00"     # 01:30 -> 12:30 Budapest
+_u = []                                                    # Hungarian prime time: 12:15 / 19:30 Budapest +-10 min, one film a slot
+_a = film3d.hu_when(_u, "2026-12-28T08:00:00", "America/New_York", "k1")   # 14:00 Budapest -> 19:30 today
+_b = film3d.hu_when(_u, "2026-12-28T08:00:00", "America/New_York", "k1")   # next: 12:15 tomorrow
+assert _a[:13] in ("2026-12-28T13", "2026-12-28T12") and _b[:10] == "2026-12-29" and _b[11:13] in ("06",), (_a, _b)
 print("magyar teszt OK")
