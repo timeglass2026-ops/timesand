@@ -58,8 +58,8 @@
    "sec": 3.25, "place": "veranda",
    "name": "he was four", "opts": {"ido": "dusk"},
    "cast": [
-     {"who": "BOY", "do": [[0, "look", [0.14, -0.6, 0.15]], [0, "feel", "puzzled"], [0, "reach", [0.24, -0.56, 0.27], "R"], [1.55, "feel", "joy"], [1.6, "hands", "up"], [1.7, "jump"]], "at": [0.36, -0.4, 0], "face": -22},
-     {"who": "GRANDPA_MID", "do": [[0, "look", [0.14, -0.6, 0.15]], [0, "feel", "tender"], [0, "reach", [0.02, -0.57, 0.27], "R"], [0, "reach", [0.12, -0.5, 0.25], "L"], [1.6, "look", "BOY"], [1.7, "feel", "joy"], [1.8, "clap"]], "at": [-0.39, -0.51, 0], "face": 58, "pose": "kneel"}],
+     {"who": "BOY", "do": [[0, "look", [0.14, -0.6, 0.15]], [0, "feel", "puzzled"], [0, "reach", [0.3, -0.56, 0.27], "R"], [1.55, "feel", "joy"], [1.6, "hands", "up"], [1.7, "jump"]], "at": [0.44, -0.42, 0], "face": -22},
+     {"who": "GRANDPA_MID", "do": [[0, "look", [0.14, -0.6, 0.15]], [0, "feel", "tender"], [0, "reach", [0.08, -0.57, 0.27], "R"], [0, "reach", [0.17, -0.5, 0.25], "L"], [1.6, "look", "BOY"], [1.7, "feel", "joy"], [1.8, "clap"]], "at": [-0.3, -0.54, 0], "face": 58, "pose": "kneel"}],
    "things": [],
    "camera": {"size": "medium", "move": "push", "on": ["BOY", "GRANDPA_MID"], "from": 24},
    "fx": [["fireflies"]],
