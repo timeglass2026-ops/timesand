@@ -183,6 +183,14 @@ def over_dad(c, k, t, at):
             z = pop(t - 1.60); f = font("deco", 196); w = f.measureText("TODAY"); c.save(); c.translate(W / 2, y + 196); c.scale(z, z); c.drawString("TODAY", -w / 2, 7, f, P(0xFF000000, .8, 18, blur=11)); c.drawString("TODAY", -w / 2, 0, f, P(0xFFFFFFFF, 1, shader=gold(-146, 0))); c.restore(); line(c, "GRANDPA KNOWS", W / 2, y + 268, font("sans", 38), CREAM, sm(2.0, 2.4, t), 7, None, 10)
 
 
+def flakes(c, t, count=110, seed=1, wind=70, k=1.0):
+    """light snow drawn over the picture: three depths, small and soft, each at its own pace"""
+    r = np.random.default_rng(seed); X, Y, Z, Q = r.uniform(0, 1, (4, count))
+    for x, y, z, q in zip(X, Y, Z, Q):
+        v = 210 + 330 * z; yy = (y * 2100 + v * t) % 2100 - 90; xx = (x * 1300 + wind * (.5 + z) * t + 16 * math.sin(t * 1.4 + q * 6.3)) % 1300 - 110; R = (1.8 + 4.2 * z * z) * k; d = v / 60 * .5
+        p = P(0xFFE9F0FF, .38 + .42 * z, 2 * R, blur=.6 + R * .30); p.setStrokeCap(skia.Paint.kRound_Cap); c.drawLine(xx, yy, xx - wind / 60 * .5, yy - d, p)
+
+
 def over_chairs(c, k, t, at):
     """third film: Sundays counted, the bet, "You're late.", forty feet"""
     if k == 31:
@@ -195,6 +203,8 @@ def over_chairs(c, k, t, at):
         u = t - 1.80; z = 1 + 1.5 * math.exp(-u * 24); f = font("deco", 250); w = f.measureText("$4"); c.save(); c.translate(W / 2, 640); c.rotate(-5 + 2 * math.exp(-u * 8)); c.scale(z, z); a = clamp(u / .05); c.drawString("$4", -w / 2, 8, f, P(0xFF000000, .8 * a, 20, blur=12)); c.drawString("$4", -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-186, 0))); c.restore()
     if k == 36:
         bubble(c, at("BROTHER"), ["You're late."], t, 4.30, 9, -90, 88)
+    if k == 39:
+        flakes(c, t, 120, 4)
     if k == 37:
         bubble(c, at("BROTHER"), ["Best of three?"], t, .62, 9, -60, 82)
     if k == 38:

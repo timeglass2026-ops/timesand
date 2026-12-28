@@ -1,0 +1,176 @@
+{
+ "title": "I bought dinner for an empty chair. 9 years.",
+ "caption": "Every Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.",
+ "hashtags": [
+  "brothers",
+  "family",
+  "forgiveness",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "testverek",
+ "nyitas": "tett",
+ "helyszin": "étterem",
+ "question": "Who are you keeping a chair for?",
+ "note": "Kitalált történet. A harmadik 3D film.",
+ "script": {
+  "format": "film3d",
+  "title": "Forty feet",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "For nine years, I bought dinner for an empty chair."
+   },
+   {
+    "t": 3.72,
+    "say": "Every Sunday. Two plates."
+   },
+   {
+    "t": 6.05,
+    "say": "That chair was for my brother."
+   },
+   {
+    "t": 8.2,
+    "say": "We had not talked since a four dollar bet."
+   },
+   {
+    "t": 11.25,
+    "say": "Snow closed my diner. So I crossed the street."
+   },
+   {
+    "t": 14.62,
+    "say": "There he sat. Two plates. One empty chair."
+   },
+   {
+    "t": 20.45,
+    "say": "Two empty chairs. Forty feet apart."
+   }
+  ]
+ },
+ "duration": 23.9,
+ "timeline": [
+  {
+   "type": "film3d",
+   "name": "dinner for two",
+   "label": "dinner for two",
+   "set": "diner in winter",
+   "dur": 3.35,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.35
+  },
+  {
+   "type": "film3d",
+   "name": "468 Sundays",
+   "label": "468 Sundays",
+   "set": "diner, nine years",
+   "dur": 3.1,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.35,
+   "end": 6.45
+  },
+  {
+   "type": "film3d",
+   "name": "one shake, two straws",
+   "label": "one shake, two straws",
+   "set": "diner 1958",
+   "dur": 1.8,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.45,
+   "end": 8.25
+  },
+  {
+   "type": "film3d",
+   "name": "the four dollar bet",
+   "label": "the four dollar bet",
+   "set": "diner at night",
+   "dur": 2.85,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.25,
+   "end": 11.1
+  },
+  {
+   "type": "film3d",
+   "name": "closed for snow",
+   "label": "closed for snow",
+   "set": "main street winter",
+   "dur": 3.0,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.1,
+   "end": 14.1
+  },
+  {
+   "type": "film3d",
+   "name": "there he sat",
+   "label": "there he sat",
+   "set": "main street winter",
+   "dur": 1.2,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 14.1,
+   "end": 15.3
+  },
+  {
+   "type": "film3d",
+   "name": "you're late",
+   "label": "you're late",
+   "set": "the other diner",
+   "dur": 3.85,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 15.3,
+   "end": 19.15
+  },
+  {
+   "type": "film3d",
+   "name": "best of three",
+   "label": "best of three",
+   "set": "the other diner",
+   "dur": 1.65,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 19.15,
+   "end": 20.8
+  },
+  {
+   "type": "film3d",
+   "name": "forty feet",
+   "label": "forty feet",
+   "set": "both diners",
+   "dur": 3.1,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 20.8,
+   "end": 23.9
+  }
+ ],
+ "turn_time": 14.62,
+ "drop_at": 14.62,
+ "key": "2026-12-28-6",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T05:28:39",
+ "updated": "2026-12-28T05:28:39",
+ "forras": {
+  "commit": "f36f0dbfe493f3106e5c769a323fe9007d1b20d2",
+  "path": "kesz/2026-12-28-6-v1.mp4",
+  "sha256": "b8b83ef2943e93a548db154f30985c8250ff2367aafff94659d1d641295d39b0"
+ }
+}
