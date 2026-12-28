@@ -184,7 +184,7 @@ def shot38(n):
     for x in (.24, -.26):
         d = diner.dish(0); d.location = (x, GAP + .66, TABLE); d.scale = (1.15,) * 3
     w = Mesh(); w.box((0, -.62, TABLE + .001), (.01, .01, .001), flat("tick", (.1, .1, .1))); light("AREA", (-1.2, -2.6, 2.4), 14, (.45, .62, 1.0), 1.4, look=(0, -.6, .8), name="moonroom"); light("AREA", (0, 1.6, 2.2), 30, (.40, .80, 1.0), 1.6, look=(0, -.7, .7), name="tealin")
-    F.shoot(F.path([(0, (.0, 8.7, 1.42)), (.35, (.0, 8.6, 1.42)), (2.2, (-.10, -2.6, 1.22)), (3.2, (-.16, -3.12, 1.20))], n), F.path([(0, (0, GAP + .6, 1.18)), (.35, (0, GAP + .6, 1.18)), (2.2, (0, 2.0, 1.14)), (3.2, (0, -.5, 1.12))], n), [track([[0, 34], [2.2, 27], [3.2, 25]], i / 60) for i in range(n)], [Vector((0, GAP + .6, 1.1)).lerp(Vector((0, 3.0, 1.1)), smooth(1.4, 2.6, i / 60)) for i in range(n)], 6.0); props.snow(n, ((-6, .6, 0), (6, 11, 6)), 520, .013, .25, .8, 3.0, 2, F.cam["p"], .8) if not F.PLAIN else None; return heads(BROTHER=b, GRANDPA=g)
+    F.shoot(F.path([(0, (.0, 8.7, 1.42)), (.35, (.0, 8.6, 1.42)), (2.2, (-.10, -2.6, 1.22)), (3.2, (-.16, -3.12, 1.20))], n), F.path([(0, (0, GAP + .6, 1.18)), (.35, (0, GAP + .6, 1.18)), (2.2, (0, 2.0, 1.14)), (3.2, (0, -.5, 1.12))], n), [track([[0, 34], [2.2, 27], [3.2, 25]], i / 60) for i in range(n)], [Vector((0, GAP + .6, 1.1)).lerp(Vector((0, 3.0, 1.1)), smooth(1.4, 2.6, i / 60)) for i in range(n)], 6.0); props.snow(n, ((-6, .6, 0), (6, 11, 6)), 520, .013, .25, .8, 3.0, 2, F.cam["p"], 2.4 if outside else .8) if not F.PLAIN else None; return heads(BROTHER=b, GRANDPA=g)
 
 
 SHOTS = {k: v for k, v in ((i, globals().get("shot%d" % i)) for i in range(31, 40)) if v}

@@ -306,9 +306,14 @@ yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); d = ((xx - W / 2) / (W * .78)) *
 GR = [cv2.merge([np.clip(cv2.GaussianBlur(np.random.default_rng(s).normal(0, 1, (H, W)).astype(np.float32), (0, 0), .7) * 5.2 + 128, 0, 255).astype(np.uint8)] * 3) for s in range(5)]
 
 
+EASE = {38: (84, 121, .855)}                                                    # shot: from picture, to picture, brightness after it
+
+
 def grade(f, k, i):
     """f: rgb uint8; glow of the lights, colour of the time, dark corners, a breath of grain"""
     q = cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA); hi = cv2.subtract(q, (150, 150, 150, 0)); hi = cv2.GaussianBlur(hi, (0, 0), 14); f = cv2.scaleAdd(cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .55, f) if False else cv2.addWeighted(f, 1.0, cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .60, 0)
+    if k in EASE and EASE[k][0] < i <= EASE[k][1]:                             # a step of the light becomes a slow change before it
+        f = cv2.convertScaleAbs(f, alpha=1 + (EASE[k][2] - 1) * sm(EASE[k][0], EASE[k][1], i))
     if k == 5:                                                                # twenty winters in two seconds: the snow must not flash
         m = float(q.mean()); f = cv2.convertScaleAbs(f, alpha=(SNOW / m) ** .62) if m > SNOW else f
     L = GRADE[LOOK[k]]; f = cv2.merge([cv2.LUT(ch, l) for ch, l in zip(cv2.split(f), L)]); f = cv2.multiply(f, VIG, scale=1 / 255.0); g = GR[(i * 3) % 5]; return cv2.addWeighted(f, 1.0, g, .55, -128 * .55)

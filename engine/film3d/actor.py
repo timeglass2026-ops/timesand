@@ -466,7 +466,8 @@ class Actor:
                 v = spring(v, *sp)
         return v
 
-    def bake(self):
+    def bake(self, dry=False):
+        """dry: only work out where body and head are (self.out), write nothing"""
         n, T, K = self.n, self.T, self.k; V = {c: self._values(c) for c in self.REST}; S = self.seed; G = self.ground
         X, Y, YAW = V["x"].copy(), V["y"].copy(), V["yaw"].copy(); feet = {s: np.zeros((n, 3)) for s in "LR"}; pitch = {s: V["pitch" + s].copy() for s in "LR"}; fyaw = {s: YAW + V["toe" + s] for s in "LR"}
         bob = np.zeros(n); sway = np.zeros(n); sw = np.zeros(n); going = np.zeros(n)
@@ -557,6 +558,9 @@ class Actor:
                 ball = ff + Quaternion((0, 0, 1), fyaw[s][i]) @ (Vector((0, -.085, 0)) * K); an = ball + qf @ (Vector((0, .085, ANK)) * K)
                 kn, k, pp = ik(ho, an, TH * K, SH * K, q0 @ Vector(V["knee" + s][i])); d1, d2 = kn - ho, an - kn; sd = d1.cross(pp); sd = sd.normalized() if sd.length > 1e-6 else qp @ Vector((1, 0, 0))
                 self._limb(BM, "th" + s, "kn" + s, "sh" + s, ho, kn, d1, d2, sd, TH, K, k); out["F" + s][0].append(an); out["F" + s][1].append(qf)
+        self.out = out
+        if dry:
+            return self
         for b, (l, q, c) in BM.items():
             pb = self.arm.pose.bones[b]; pb.rotation_mode = "QUATERNION"; p = 'pose.bones["%s"].' % b; last = None; qq = []
             for x in q:
