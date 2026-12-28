@@ -839,7 +839,7 @@
  "drop_at": 17.61,
  "key": "2026-12-22-2",
  "version": 4,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-23T00:21:30",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v4.mp4",
  "video_sha": "b5144e15e7e166b5ac7cb4b831ec03c384c12214",
@@ -850,7 +850,7 @@
   "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T18:11:42",
+ "updated": "2026-12-27T19:54:57",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
  "muszter": {
   "ok": false,
@@ -915,5 +915,17 @@
    "hossz": 33.43
   }
  },
- "when": "2026-12-27T19:34:00"
+ "when": "2026-12-27T19:34:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/WJ_sgcCVrTA",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724151294826629123]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ACZ2Fz7X2G_FFr9dCqVvV2h\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-27T19:49:30"
 }

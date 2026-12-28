@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-27T18:11:43",
+ "checked": "2026-12-27T19:54:57",
  "platforms": [
   "youtube",
   "facebook",
@@ -4028,7 +4028,7 @@
   },
   {
    "key": "2026-12-22-2",
-   "status": "approved",
+   "status": "posted",
    "title": "Dad got lost every night. The same ten-minute road.",
    "caption": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.",
    "hashtags": [
@@ -4043,10 +4043,22 @@
    "video_sha": "b5144e15e7e166b5ac7cb4b831ec03c384c12214",
    "save_sha": "43c2c5426febebeb98ef7937019a06db21bd35fb",
    "when": "2026-12-27T19:34:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/WJ_sgcCVrTA",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724151294826629123]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ACZ2Fz7X2G_FFr9dCqVvV2h\"}}",
+     "final": true
+    }
+   },
    "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-23T00:21:30",
-   "updated": "2026-12-27T18:11:42",
+   "updated": "2026-12-27T19:54:57",
+   "posted_at": "2026-12-27T19:49:30",
    "duration": 33.4,
    "platform_text": {
     "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
