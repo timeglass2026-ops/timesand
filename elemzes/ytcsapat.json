@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 21:28 UTC",
+ "updated": "2026-12-28 04:18 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -9,7 +9,7 @@
    "views": 1257,
    "avg_pct": 45.72,
    "avg_s": 21,
-   "held_8s": 0.677,
+   "held_8s": 0.678,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -603,7 +603,7 @@
    "views": 1048,
    "avg_pct": 35.21,
    "avg_s": 13,
-   "held_8s": 0.521,
+   "held_8s": 0.52,
    "leak": {
     "at": 6.0,
     "to": 8.0,
@@ -654,7 +654,7 @@
    "title": "Two dads. Same evenings. Different visitors.",
    "posted": "2026-12-23",
    "seconds": 24.0,
-   "views": 1074,
+   "views": 1059,
    "avg_pct": 72.59,
    "avg_s": 18,
    "held_8s": 0.573,
@@ -672,8 +672,8 @@
    "title": "Why was one seat empty at her school play?",
    "posted": "2026-12-23",
    "seconds": 36.1,
-   "views": 968,
-   "avg_pct": 40.28,
+   "views": 966,
+   "avg_pct": 40.32,
    "avg_s": 14,
    "held_8s": 0.571,
    "leak": {
@@ -693,7 +693,7 @@
    "views": 993,
    "avg_pct": 66.49,
    "avg_s": 15,
-   "held_8s": 0.547,
+   "held_8s": 0.546,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -803,82 +803,67 @@
    "n": 18,
    "avg_pct": 45.1,
    "avg_s": 17.5,
-   "views": 855.5
+   "views": 854.5
   }
  ],
- "pace": 0.59,
- "word_budget": 54,
+ "pace": 0.613,
+ "word_budget": 52,
  "max_seconds": 32.0,
- "waiting": 17,
+ "waiting": 16,
  "too_long": [
-  {
-   "key": "2026-12-22-2",
-   "title": "Dad got lost every night. The same ten-minute road.",
-   "seconds": 43.0
-  },
   {
    "key": "2026-12-22-3",
    "title": "Another man walked my daughter down the aisle",
-   "seconds": 39.1
+   "seconds": 35.4
   },
   {
    "key": "2026-12-23-1",
    "title": "31 nights. He threw her ball into the dark.",
-   "seconds": 39.5
+   "seconds": 32.9
   },
   {
    "key": "2026-12-23-2",
    "title": "How long since you looked up, kid?",
-   "seconds": 40.0
+   "seconds": 32.2
   },
   {
    "key": "2026-12-23-4",
    "title": "Night school at 35. Who needed the light?",
-   "seconds": 42.9
+   "seconds": 34.5
   },
   {
    "key": "2026-12-23-5",
    "title": "Mom scrubbed floors. I bought her a house.",
-   "seconds": 43.6
+   "seconds": 33.9
   },
   {
    "key": "2026-12-23-6",
    "title": "Two dads. One book. Who was she reading to?",
-   "seconds": 46.5
+   "seconds": 33.7
   },
   {
    "key": "2026-12-24-2",
    "title": "Same table. One chair empty now.",
-   "seconds": 33.7
-  },
-  {
-   "key": "2026-12-24-3",
-   "title": "Swept floors at 19. Owned the bar at 38.",
-   "seconds": 39.6
+   "seconds": 33.2
   },
   {
    "key": "2026-12-25-1",
    "title": "What was in Dad's coat for 10 years?",
-   "seconds": 39.8
-  },
-  {
-   "key": "2026-12-25-2",
-   "title": "POV: your daughter stops showing you her drawings",
-   "seconds": 41.0
+   "seconds": 33.6
   },
   {
    "key": "2026-12-25-3",
    "title": "She forgot my name. Then she hummed.",
-   "seconds": 41.1
+   "seconds": 32.3
   },
   {
    "key": "2026-12-26-2",
    "title": "Two couples. Same Friday night. Who's ahead in year 10?",
-   "seconds": 38.7
+   "seconds": 34.1
   }
  ],
  "titles": [],
  "leak_at": 4.5,
  "held_8s": 0.565,
- "fix": "Túl hosszúak a filmek: a várakozó 17 videóból 13 hosszabb 32 mp-nél. Az új filmek legfeljebb 54 szóból álljanak."
+ "fix": "Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az új filmek legfeljebb 52 szóból álljanak."
 }
