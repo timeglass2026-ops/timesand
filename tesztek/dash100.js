@@ -21,6 +21,7 @@ function world() {
       updated: `2026-11-28T0${Math.floor(rnd() * 9)}:00:00`, duration: 34.2 };
     if (rnd() < 0.7) v.video_sha = 'abc' + i;
     if (st === 'approved' || st === 'posted') v.when = `2026-11-${20 + i}T08:00:00`;
+    if (st === 'rerender' && rnd() < 0.6) { v.when = `2026-11-${20 + i}T08:00:00`; v.keep_slot = { status: 'approved', when: v.when } }   // re-made, keeps its slot
     if (st === 'posted') v.published = rnd() < 0.5 ? {} : { youtube: 'https://youtube.com/shorts/x', instagram: 'javascript:window.__xss=3' };
     if (st === 'revise') v.feedback = 'legyen <b>boldogabb</b>';
     if (rnd() < 0.15) v.errors = { youtube: { tries: 2, last: 'quota <i>exceeded</i>' } };
@@ -132,6 +133,15 @@ async function persona(browser, i) {
   const xss = await p.evaluate(() => window.__xss); if (xss) problems.push('XSS ran: ' + xss);
   const jsLinks = await p.$$eval('a[href^="javascript:"]', a => a.length); if (jsLinks) problems.push('javascript: link rendered');
   const over = await p.evaluate(() => document.scrollingElement.scrollWidth - innerWidth); if (over > 1) problems.push(`horizontal scroll ${over}px`);
+  try { // a re-made video that keeps its posting time stays in the schedule and out of "Módosul"
+    const mine = Object.entries(files).filter(([k, v]) => /^varolista\/2/.test(k) && v.status === 'rerender' && v.keep_slot).map(([, v]) => v.key);
+    if (mine.length && files['varolista/_index.json']) {
+      await clk('#tabs [data-tab=approved]'); await p.waitForTimeout(200);
+      const rows = await p.$$eval('[data-row]', a => a.map(x => x.dataset.row)); for (const k of mine) if (!rows.includes(k)) problems.push(`${k}: kept slot missing from the schedule`);
+      await clk('#tabs [data-tab=pending]'); await clk('#seg [data-tab=edit]'); await p.waitForTimeout(200);
+      const ed = await p.$$eval('[data-row]', a => a.map(x => x.dataset.row)); for (const k of mine) if (ed.includes(k)) problems.push(`${k}: kept slot listed as a change request`);
+    }
+  } catch (e) { problems.push('kept slot: ' + e.message.split('\n')[0]) }
   try { // Elemzés: short page at first, every row opens, nothing sticks out sideways
     await clk('[data-tab=elemzes]'); await p.waitForTimeout(400 + net.slow * 3);
     if (await p.locator('[data-open^="ana:"]').count()) {

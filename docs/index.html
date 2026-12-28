@@ -435,7 +435,11 @@ const GROUPS = {
   elemzes: { st:[] }, settings: { st:[] },
 };
 const mainOf = t => Object.keys(MAIN).find(k => MAIN[k].segs.includes(t)) || "pending";
-const inGroup = (g, x) => g.st.includes(x.status) && (g.long ? !!x.long : !x.long);   // long 16:9 videos live only in their own tab
+// an approved video that only gets a new version keeps its posting time (keep_slot, written by napi.mark_refresh): it belongs to the schedule,
+// not to the owner's change requests, and its time is not a free one
+const kept = x => x.status==="rerender" && (x.keep_slot||{}).status==="approved" ? x.keep_slot.when || "" : "";
+const slotOf = x => kept(x) || x.when || "";
+const inGroup = (g, x) => (kept(x) && !g.long ? g === GROUPS.approved : g.st.includes(x.status)) && (g.long ? !!x.long : !x.long);   // long 16:9 videos live only in their own tab
 const count = t => (IDX.videos||[]).filter(x => inGroup(GROUPS[t], x)).length;
 function setTab(t){ if (!GROUPS[t]) t = "pending"; const same = t === TAB; TAB = t; store.set("hs_tab", t); render(); if (!same) window.scrollTo({ top: 0 }) }
 
@@ -571,11 +575,12 @@ function rowItem(x, lead){
   let extra = "";
   if (x.status==="revise") extra = `<div class="note">Kérésed: „${esc(x.feedback)}”<br>Claude a következő futásakor átírja${CFG?.claude_runs?` (${esc(CFG.claude_runs)})`:""}, utána a Jóváhagyásnál jelenik meg.</div>
     <div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégse, maradjon az eredeti</button></div>`;
-  if (x.status==="rerender") extra = `<div class="note">Claude átírta, most készül az új változat.</div>`;
+  if (kept(x)) extra = `<div class="note">Új változat készül, addig a régi látszik. Az időpontja megmarad: <b>${esc(fmtWhen(kept(x)))}</b></div>`;
+  else if (x.status==="rerender") extra = `<div class="note">Claude átírta, most készül az új változat.</div>`;
   if (x.status==="ok_req" && !/^Nincs szabad időpont/.test(x.note||"")) extra = `<div class="note">Pár percen belül megkapja a következő szabad időpontot.</div>`;
   if (x.status==="approved") extra = `<div class="note">Kikerül: <b>${esc(fmtWhen(x.when))}</b></div><div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Visszavonás</button></div>`;
   if (x.status==="rejected") extra = `<div class="actions"><button class="tinted small" data-act="undo" data-key="${k}">${I.undo} Mégis megnézem újra</button></div>`;
-  const sub = [f, x.duration ? `${Math.round(x.duration)} mp` : "", x.status==="posted" && x.when ? fmtWhen(x.when).split(" · ")[0] : "", ["approved","posted"].includes(x.status) ? "" : b[0]].filter(Boolean).join(" · ");
+  const sub = [f, x.duration ? `${Math.round(x.duration)} mp` : "", x.status==="posted" && x.when ? fmtWhen(x.when).split(" · ")[0] : "", ["approved","posted"].includes(x.status) ? "" : kept(x) ? "új változat készül" : b[0]].filter(Boolean).join(" · ");
   return `<div class="item${SAVING.has(x.key)?" saving":""}" data-row="${k}"${SAVING.has(x.key)?' aria-busy="true"':""}>
     <button class="row-head" data-open="${k}" aria-expanded="${open}">
       ${lead || `<span class="thumb ${grad(x)}">${HG}</span>`}
@@ -592,7 +597,7 @@ document.addEventListener("click", e => { const h = e.target.closest("[data-open
 
 function statsBar(){
   const v = IDX.videos || [];
-  const ap = v.filter(x=>x.status==="approved" && x.when).sort((a,b)=>a.when.localeCompare(b.when));
+  const ap = v.filter(x=>x.status==="approved" && x.when || kept(x)).map(x=>({ when: slotOf(x) })).sort((a,b)=>a.when.localeCompare(b.when));
   const next = ap.find(x => x.when > nowIso()) || ap[0];
   const last = ap.length ? huOf(ap[ap.length-1].when).slice(0,10) : "";
   const per = Math.max(1, (CFG && CFG.videos_per_day) || 1);
@@ -620,7 +625,7 @@ function freeSlots(){
   const slots = ((CFG && CFG.post_times) || []).filter(t=>/^\d{1,2}:\d{2}$/.test(t||""));
   if (!slots.length) return [];
   const n = nowIso(), [Y,M,D] = n.slice(0,10).split("-").map(Number), soon = new Date(Date.parse(n+"Z") + 5*60000).toISOString().slice(0,19);
-  const used = (IDX.videos||[]).filter(x=>(x.status==="approved"||x.status==="posted") && x.when).map(x=>Date.parse(x.when+"Z"));
+  const used = (IDX.videos||[]).filter(x=>(x.status==="approved"||x.status==="posted") && x.when || kept(x)).map(x=>Date.parse(slotOf(x)+"Z"));
   const out = [];
   for (let d=0; d<2; d++){ const day = new Date(Date.UTC(Y,M-1,D+d)).toISOString().slice(0,10);
     for (const t of daySlots(day, slots)){ const [h,m] = t.split(":"); const iso = `${day}T${h.padStart(2,"0")}:${m}:00`;
@@ -792,7 +797,7 @@ function render(){
   if (TAB==="elemzes"){ renderAnalysis(); return }
   const g = GROUPS[TAB];
   let list = (IDX.videos||[]).filter(x=>inGroup(g, x));
-  list.sort((a,b)=> TAB==="approved" || TAB==="hosszu" && a.when && b.when ? (a.when||"~").localeCompare(b.when||"~") : (b.updated||b.key).localeCompare(a.updated||a.key));
+  list.sort((a,b)=> TAB==="approved" || TAB==="hosszu" && slotOf(a) && slotOf(b) ? (slotOf(a)||"~").localeCompare(slotOf(b)||"~") : (b.updated||b.key).localeCompare(a.updated||a.key));
   if (TAB==="posted" || TAB==="rejected") list = list.slice(0, 40);
   // keep half-written change requests when the list is redrawn
   const drafts = {}; document.querySelectorAll("[id^=ed-]").forEach(e=>{ const k=e.id.slice(3), t=document.getElementById("fb-"+k); if (!e.hidden || (t && t.value)) drafts[k] = t ? t.value : "" });
@@ -811,9 +816,9 @@ function render(){
     if (!list.length) html += empty("approved");
     else {
       // a timeline: one group per (Hungarian) day, the time in front of every row
-      const days = {}; for (const x of list) { const d = x.when ? huOf(x.when).slice(0,10) : "~"; (days[d] = days[d] || []).push(x) }
+      const days = {}; for (const x of list) { const d = slotOf(x) ? huOf(slotOf(x)).slice(0,10) : "~"; (days[d] = days[d] || []).push(x) }
       html += Object.entries(days).map(([d, xs]) => `<div class="group-h"><span>${d==="~" ? "Időpontra vár" : esc(dayLabel(d))}</span><span>${xs.length} videó</span></div>
-        <div class="list">${xs.map(x => rowItem(x, `<span class="time"><b>${x.when ? esc(huOf(x.when).slice(11,16)) : "…"}</b><small>${x.when && TZ()!=="Europe/Budapest" ? "NY " + esc(x.when.slice(11,16)) : ""}</small></span><span class="thumb ${grad(x)}">${HG}</span>`)).join("")}</div>`).join("");
+        <div class="list">${xs.map(x => rowItem(x, `<span class="time"><b>${slotOf(x) ? esc(huOf(slotOf(x)).slice(11,16)) : "…"}</b><small>${slotOf(x) && TZ()!=="Europe/Budapest" ? "NY " + esc(slotOf(x).slice(11,16)) : ""}</small></span><span class="thumb ${grad(x)}">${HG}</span>`)).join("")}</div>`).join("");
     }
   }
   else html = list.length ? `<div class="list fade">${list.map(x => rowItem(x)).join("")}</div>` : empty(TAB);
