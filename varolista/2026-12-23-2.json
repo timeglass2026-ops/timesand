@@ -20,7 +20,7 @@
   "title": "How long since you looked up, kid?",
   "seed": 2312,
   "palette": "cold",
-  "turn": 7,
+  "turn": 4,
   "notes": "2006-2017: young Grandpa always on the phone, daughter 6 -> 19; he looks up when she leaves with a suitcase. 11 years = 4,018 days.",
   "shots": [
    {
@@ -571,87 +571,8 @@
      "air": 0.08,
      "dof": 10
     },
-    "bloom": 0.5
-   },
-   {
-    "name": "across_the_table",
-    "set": {
-     "name": "diner",
-     "time": "night",
-     "neon": "blue"
-    },
-    "narration": null,
-    "keep": true,
-    "dur": 2.4,
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "f": 1,
-      "face": "sad",
-      "props": {},
-      "do": [
-       {
-        "t": -1,
-        "do": "sit",
-        "style": "phone",
-        "seat": "booth"
-       },
-       {
-        "t": 0.4,
-        "do": "reach"
-       }
-      ]
-     },
-     {
-      "id": "daughter",
-      "kind": "woman",
-      "h": 440,
-      "look": "woman",
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "bored",
-      "do": [
-       {
-        "t": -1,
-        "do": "sit",
-        "style": "phone",
-        "seat": "booth2"
-       }
-      ]
-     }
-    ],
-    "text": [],
-    "move": "crane_up",
-    "lux": {
-     "dir": [
-      -0.85,
-      -0.53
-     ],
-     "rim_a": 0.8,
-     "shadow_a": 0.6,
-     "air": 0.1,
-     "dof": 12
-    },
-    "exposure": 0.85,
-    "vignette": 0.85,
-    "sfx": [
-     [
-      0.3,
-      "cafe",
-      0.4
-     ],
-     [
-      1.4,
-      "phone_buzz",
-      0.3
-     ]
-    ],
-    "mood": "cold"
+    "bloom": 0.5,
+    "turn": true
    },
    {
     "name": "hours back",
@@ -660,7 +581,7 @@
      "fire": true,
      "rain": 0.5
     },
-    "narration": "She learned it from me, kid. Every minute of it.",
+    "narration": "She learned it from me, kid.",
     "actors": [
      {
       "id": "gp",
@@ -744,136 +665,6 @@
      "air": 0.05,
      "dof": 11
     }
-   },
-   {
-    "name": "turn",
-    "set": {
-     "name": "den",
-     "fire": true,
-     "rain": 0.5
-    },
-    "narration": "You just put yours down. Good.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "sad"
-       ],
-       [
-        1.2,
-        "smile"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": [
-       [
-        0,
-        "worried"
-       ],
-       [
-        0.8,
-        "smile"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       },
-       {
-        "t": 0.6,
-        "do": "sit",
-        "style": "floor",
-        "seat": [
-         700,
-         1382
-        ],
-        "props": {}
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        560,
-        1100
-       ],
-       1.25
-      ],
-      [
-       "d",
-       [
-        600,
-        1120
-       ],
-       1.45,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       0.2,
-       0.08
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "PHONE DOWN.",
-      "gold": [
-       "DOWN."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "Good."
-    ],
-    "turn": true,
-    "turn_at": 0.2,
-    "dur": 3,
-    "sfx": [
-     [
-      0.22,
-      "riser",
-      0.4
-     ]
-    ]
    },
    {
     "name": "kicker",
@@ -1007,15 +798,13 @@
    "note": "Lakás a 'majd később' éveinek, kék neonos diner a tükörképnek: két lehajtott fej egy asztalnál.",
    "shots": [
     "2006",
-    "looked up",
-    "across_the_table"
+    "looked up"
    ]
   },
   "operator": {
    "note": "Hideg paletta, a dinerben csak a két telefon világítja az arcokat; a néma képen a kamera lassan felemelkedik.",
    "shots": [
     "looked up",
-    "across_the_table",
     "hours back"
    ]
   },
@@ -1023,23 +812,20 @@
    "note": "A kislány odamegy, nyújtja a rajzot, majd elkullog; a dinerben ő nyúl át az asztalon, a lánya fel sem néz.",
    "shots": [
     "2006",
-    "later",
-    "across_the_table"
+    "later"
    ]
   },
   "hang": {
    "note": "A telefon rezeg, a falióra ketyeg, a dinerben a zsivajon át csak a lánya telefonja zümmög.",
    "shots": [
     "later",
-    "looked up",
-    "across_the_table"
+    "looked up"
    ]
   },
   "vago": {
    "note": "A napszámláló 4018-tól nulláig fogy, a csavar után 2,4 másodperc csend jön, mielőtt Grandpa megszólal.",
    "shots": [
     "later",
-    "across_the_table",
     "hours back"
    ]
   },
@@ -1236,7 +1022,7 @@
  },
  "key": "2026-12-23-2",
  "version": 2,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-23T14:36:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v2.mp4",
  "video_sha": "bcc03039ca905aa97d8f371771fe2243d8e8355b",
@@ -1249,5 +1035,10 @@
  },
  "updated": "2026-12-23T22:02:44",
  "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "when": "2026-12-28T19:23:00"
+ "when": "2026-12-28T19:23:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-28T19:23:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }
