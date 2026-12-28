@@ -1,0 +1,177 @@
+{
+ "title": "The smartest kid failed every test. On purpose.",
+ "caption": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.",
+ "hashtags": [
+  "daughter",
+  "fatherhood",
+  "school",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "gyerek",
+ "nyitas": "allitas",
+ "helyszin": "iskolai osztályterem",
+ "question": "What did you do as a kid to get your parents' attention?",
+ "note": "Az első jelenetben a lány az egyesnek ÖRÜL: másodszorra nézve ez már érthető. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "The smartest kid failed every test. On purpose.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My daughter was the smartest kid. She failed every test."
+   },
+   {
+    "t": 3.39,
+    "say": "The school called me in. Every single Thursday."
+   },
+   {
+    "t": 6.44,
+    "say": "I hired tutors. Her grades only got worse."
+   },
+   {
+    "t": 9.81,
+    "say": "Then I held one of her tests against the light."
+   },
+   {
+    "t": 12.71,
+    "say": "Every answer was right. She had erased them all."
+   },
+   {
+    "t": 16.13,
+    "say": "Thursday was the only hour I ever sat beside her."
+   },
+   {
+    "t": 19.53,
+    "say": "I still come on Thursdays. She teaches that class now."
+   }
+  ],
+  "duration": 24.0,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "she is proud of an F",
+    "label": "she is proud of an F",
+    "set": "osztaly",
+    "dur": 3.3333333333333335,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 3.33
+   },
+   {
+    "type": "film3d",
+    "name": "every single Thursday",
+    "label": "every single Thursday",
+    "set": "osztaly",
+    "dur": 1.0166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 3.33,
+    "end": 4.35
+   },
+   {
+    "type": "film3d",
+    "name": "every single Thursday",
+    "label": "every single Thursday",
+    "set": "osztaly",
+    "dur": 1.0166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 4.35,
+    "end": 5.37
+   },
+   {
+    "type": "film3d",
+    "name": "every single Thursday",
+    "label": "every single Thursday",
+    "set": "osztaly",
+    "dur": 1.0166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 5.37,
+    "end": 6.38
+   },
+   {
+    "type": "film3d",
+    "name": "a tutor, and a father on his way out",
+    "label": "a tutor, and a father on his way out",
+    "set": "konyha",
+    "dur": 3.3666666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 6.38,
+    "end": 9.75
+   },
+   {
+    "type": "film3d",
+    "name": "he holds it against the light",
+    "label": "he holds it against the light",
+    "set": "iroda",
+    "dur": 2.9,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 9.75,
+    "end": 12.65
+   },
+   {
+    "type": "film3d",
+    "name": "the answers under the answers",
+    "label": "the answers under the answers",
+    "set": "asztal",
+    "dur": 3.4166666666666665,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 12.65,
+    "end": 16.07
+   },
+   {
+    "type": "film3d",
+    "name": "her hour",
+    "label": "her hour",
+    "set": "osztaly",
+    "dur": 3.4,
+    "hook": false,
+    "turn": true,
+    "i": 7,
+    "start": 16.07,
+    "end": 19.47
+   },
+   {
+    "type": "film3d",
+    "name": "an A for him",
+    "label": "an A for him",
+    "set": "osztaly",
+    "dur": 4.516666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 19.47,
+    "end": 23.98
+   }
+  ],
+  "turn_time": 16.127,
+  "drop_at": 16.127,
+  "film": "test"
+ },
+ "key": "2026-12-28-11",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T13:22:04",
+ "updated": "2026-12-28T13:22:04",
+ "forras": {
+  "commit": "6e1636ea3e2628d7a63129cbed729fd305e60948",
+  "path": "kesz/2026-12-28-11-v1.mp4",
+  "sha256": "e5298e2d28f790823c79efbd39c2f84ed5ded1beea2a6dc3abca95957bedc2c4"
+ }
+}
