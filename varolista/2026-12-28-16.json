@@ -1,0 +1,189 @@
+{
+ "title": "My son made me a visitor badge. For our house.",
+ "caption": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.",
+ "hashtags": [
+  "son",
+  "fatherhood",
+  "worklife",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "gyerek",
+ "nyitas": "allitas",
+ "helyszin": "bejárati ajtó",
+ "question": "What would your badge say at home?",
+ "note": "Az üres mező a lista végén a zárás. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "My son made me a visitor badge. For our house.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My son made me a visitor badge. For our house."
+   },
+   {
+    "t": 3.36,
+    "say": "He was six. He made me sign in every night."
+   },
+   {
+    "t": 6.49,
+    "say": "Time in. Time out. Most nights, eleven minutes."
+   },
+   {
+    "t": 10.46,
+    "say": "So I quit the night shift. He tore it up."
+   },
+   {
+    "t": 13.36,
+    "say": "Last winter my house got too quiet. I knocked."
+   },
+   {
+    "t": 16.76,
+    "say": "He handed me a badge. It said: Lives here."
+   },
+   {
+    "t": 20.16,
+    "say": "Time in: tonight. Time out: blank."
+   }
+  ],
+  "duration": 24.0,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "visitor",
+    "label": "visitor",
+    "set": "bejarat",
+    "dur": 3.3,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 3.3
+   },
+   {
+    "type": "film3d",
+    "name": "sign in first",
+    "label": "sign in first",
+    "set": "nappali",
+    "dur": 3.1333333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 3.3,
+    "end": 6.43
+   },
+   {
+    "type": "film3d",
+    "name": "the list",
+    "label": "the list",
+    "set": "asztal",
+    "dur": 1.9833333333333334,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 6.43,
+    "end": 8.42
+   },
+   {
+    "type": "film3d",
+    "name": "eleven minutes",
+    "label": "eleven minutes",
+    "set": "gyerekszoba",
+    "dur": 1.9833333333333334,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 8.42,
+    "end": 10.4
+   },
+   {
+    "type": "film3d",
+    "name": "he tears it up",
+    "label": "he tears it up",
+    "set": "nappali",
+    "dur": 2.9,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 10.4,
+    "end": 13.3
+   },
+   {
+    "type": "film3d",
+    "name": "too quiet",
+    "label": "too quiet",
+    "set": "dolgozo",
+    "dur": 1.6,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 13.3,
+    "end": 14.9
+   },
+   {
+    "type": "film3d",
+    "name": "he knocks",
+    "label": "he knocks",
+    "set": "bejarat",
+    "dur": 1.8,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 14.9,
+    "end": 16.7
+   },
+   {
+    "type": "film3d",
+    "name": "lives here",
+    "label": "lives here",
+    "set": "bejarat",
+    "dur": 3.4,
+    "hook": false,
+    "turn": true,
+    "i": 7,
+    "start": 16.7,
+    "end": 20.1
+   },
+   {
+    "type": "film3d",
+    "name": "he left it blank",
+    "label": "he left it blank",
+    "set": "asztal",
+    "dur": 1.6666666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 20.1,
+    "end": 21.77
+   },
+   {
+    "type": "film3d",
+    "name": "home",
+    "label": "home",
+    "set": "nappali",
+    "dur": 2.2333333333333334,
+    "hook": false,
+    "turn": false,
+    "i": 9,
+    "start": 21.77,
+    "end": 24.0
+   }
+  ],
+  "turn_time": 16.76,
+  "drop_at": 16.76,
+  "film": "badge"
+ },
+ "key": "2026-12-28-16",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T15:51:08",
+ "updated": "2026-12-28T15:51:08",
+ "forras": {
+  "commit": "4e75687d5b97a8c083f70aae135b148ee1c35c6f",
+  "path": "kesz/2026-12-28-16-v1.mp4",
+  "sha256": "f5b980a906f6e201da4ee9894d12ad87281f6f35e758b89dd51d88d4c36b0faa"
+ }
+}
