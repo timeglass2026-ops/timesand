@@ -328,12 +328,12 @@ def over_kit(c, k, t, at):
     for j, o in enumerate(adat.of(k)[1].get("over", [])):
         kind, t0 = o[0], o[1]; rows = lambda v: [v] if isinstance(v, str) else list(v)
         if kind in ("plate", "name"):
-            x = o[4] if len(o) > 4 and isinstance(o[4], dict) else {}; r = rows(o[3]); size = x.get("size", 92); f = font("deco", size); g = font("sans", size * .42); m = max([f.measureText(r[-1])] + [g.measureText(q) + 4 * len(q) for q in r[:-1]]); small_plate(c, r, 215 if kind == "plate" else 1235, t, t0, o[2], size * min(1, 840 / m) * (1 if kind == "plate" else .8), x.get("red"))
+            x = o[4] if len(o) > 4 and isinstance(o[4], dict) else {}; r = rows(o[3]); size = x.get("size", 92); f = font("deco", size); g = font("sans", size * .42); m = max([f.measureText(r[-1])] + [g.measureText(q) + 4 * len(q) for q in r[:-1]]); small_plate(c, r, x.get("y", 215) if kind == "plate" else 1235, t, t0, o[2], size * min(1, 840 / m) * (1 if kind == "plate" else .8), x.get("red"))
         elif kind == "count":                                                    # ["count", t0, t1, words, from, to, {"fmt", "until", "step"}]
             x = o[6] if len(o) > 6 and isinstance(o[6], dict) else {}; a, b = o[4], o[5]; e = x.get("until", o[2] - .25); num = (lambda v: "%d" % v) if x.get("plain") else (lambda v: "{:,}".format(int(v))); head = [str(int(round(x["ev"][0] + (x["ev"][1] - x["ev"][0]) * clamp((t - t0) / max(.05, e - t0)))))] if x.get("ev") else rows(o[3])
             if x.get("keys"):                                                   # the number follows its own way, [[second, value], ...]
-                small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(round(along(x["keys"], t), x.get("round", 0))))], 222, t, t0, o[2], 104); continue
-            u = clamp((t - t0) / max(.05, e - t0)); st = x.get("step", 1); v = a + round((b - a) * u / st) * st; v = b if u >= 1 else v; n = max(1, abs(b - a) / st); d = (u * n) % 1 / n * (e - t0) if u < 1 else t - e; small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(v))], 222, t, t0, o[2], 104 + (12 * math.exp(-d * 15) if n < 40 else 0))
+                small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(round(along(x["keys"], t), x.get("round", 0))))], x.get("y", 222), t, t0, o[2], 104); continue
+            u = clamp((t - t0) / max(.05, e - t0)); st = x.get("step", 1); v = a + round((b - a) * u / st) * st; v = b if u >= 1 else v; n = max(1, abs(b - a) / st); d = (u * n) % 1 / n * (e - t0) if u < 1 else t - e; small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(v))], x.get("y", 222), t, t0, o[2], 104 + (12 * math.exp(-d * 15) if n < 40 else 0))
         elif kind == "duel":                                                     # ["duel", t0, t1, [words, [[sec, value], ...]], [words, [...]], {"fmt"}]
             duel(c, o[3], o[4], t, t0, o[2], (o[5] if len(o) > 5 else {}).get("fmt", "$%d"), (o[5] if len(o) > 5 else {}).get("ev"))
         elif kind == "say":

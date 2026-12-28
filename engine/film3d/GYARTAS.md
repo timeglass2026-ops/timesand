@@ -97,7 +97,7 @@ A távolságot és a pontos szöget a készlet számolja ki, hogy minden arc sza
 | | |
 |---|---|
 | plate | `["plate", 0.1, 2.0, ["1980", "HE STOPPED"], {"size": 80}]` tábla felül |
-| count | `["count", 0, 2, "WORTH", 0, 19541, {"fmt": "$%d", "until": 1.8, "keys": [[0, 0], [1.6, 8856]], "ev": [1980, 1991], "round": -1, "plain": true, "step": 5}]` pörgő szám |
+| count | `["count", 0, 2, "WORTH", 0, 19541, {"fmt": "$%d", "until": 1.8, "keys": [[0, 0], [1.6, 8856]], "ev": [1980, 1991], "round": -1, "plain": true, "step": 5, "y": 470}]` pörgő szám; `y` = magasság (222 az alap), ha cégtáblát takarna; a `plate` is tudja |
 | duel | `["duel", 0, 3, ["HIS", [[0, 17000], [2.9, 41221]]], ["MINE", [[0, 0], [2.9, 24935]]], {"ev": [1980, 1993]}]` két szám versenye |
 | say, tag, name | `["say", 0.5, 2.1, "MOTHER", "God bless that man."]`, `["tag", 0.1, 1.9, "BOY", "AGE 6"]` |
 | big, title, strike, zzz | nagy szó, cím, áthúzott szó, alvás |

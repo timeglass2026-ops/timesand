@@ -39,9 +39,9 @@
      {"id": "TICKET", "kind": "ticket", "text": ["SEAT 14", "FRIDAY"], "path": [[0, "in", "GRANDPA", {"side": "L"}], [0.12, "in", "OLDMAN", {"side": "R", "d": 0.3}]]}],
    "camera": {"size": "medium", "move": "hold"},
    "beats": [
-     {"sec": 0.633, "opts": {"bolt": "theater", "ido": "dusk"}, "over": [["count", 0, 0.8, "FRIDAY", 1, 60, {"until": 0.68}]]},
-     {"sec": 0.633, "opts": {"bolt": "theater", "ido": "night"}, "fx": [["rain"]], "over": [["count", 0, 0.8, "FRIDAY", 61, 300, {"until": 0.68}]]},
-     {"sec": 0.633, "opts": {"bolt": "theater", "ido": "snow"}, "fx": [["snow"]], "over": [["count", 0, 0.8, "FRIDAY", 301, 520, {"until": 0.68}]]}]},
+     {"sec": 0.633, "opts": {"bolt": "theater", "ido": "dusk"}, "over": [["count", 0, 0.8, "FRIDAY", 1, 60, {"until": 0.68, "y": 470}]]},
+     {"sec": 0.633, "opts": {"bolt": "theater", "ido": "night"}, "fx": [["rain"]], "over": [["count", 0, 0.8, "FRIDAY", 61, 300, {"until": 0.68, "y": 470}]]},
+     {"sec": 0.633, "opts": {"bolt": "theater", "ido": "snow"}, "fx": [["snow"]], "over": [["count", 0, 0.8, "FRIDAY", 301, 520, {"until": 0.68, "y": 470}]]}]},
   {
    "sec": 1.7, "place": "mozi",
    "name": "beside it",
