@@ -138,6 +138,14 @@ class Actor:
         self._dress(); self._head(face); [self._hand(s, h) for s, h in zip("LR", hands)]
         self.seed = sum(map(ord, name)) * .37
 
+    def parts(self):
+        """every mesh of this person, the face and the hands too"""
+        return {o for o in bpy.data.objects if o.type == "MESH" and o.name.startswith(self.name + "_")} | {o for r in (self.head, self.chest, *self.hand.values(), *self.foot.values()) for o in r.children_recursive if o.type == "MESH"}
+
+    def show(self, f):
+        """f(i) -> is the person there in picture i"""
+        v = [0.0 if f(i) else 1.0 for i in range(self.n)]; [curve(o, "hide_render", 0, v) for o in self.parts()]
+
     # ---- skeleton
     BONES = ["pelvis", "waist", "chest"] + [a + s for s in "LR" for a in ("ua", "el", "fa", "th", "kn", "sh")]
 
