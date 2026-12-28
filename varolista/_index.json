@@ -1,6 +1,6 @@
 {
  "stock": 0,
- "checked": "2026-12-28T01:38:32",
+ "checked": "2026-12-28T01:44:45",
  "platforms": [
   "youtube",
   "facebook",
@@ -4647,16 +4647,18 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-v1.mp4",
+   "video_sha": "3af0552e8927196279aacb4dbd56b96f523666ec",
+   "save_sha": "99c175f813e25b5d69792a41e47cc531bba7d0af",
    "when": "2026-12-28T12:41:00",
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-28T01:38:32",
+   "updated": "2026-12-28T01:44:45",
    "duration": 24.0,
    "platform_text": {
-    "youtube": "Same pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa. Who taught you this?\n\n#grandpaknows #3danimation #money #neighbors #oldmoney",
-    "tiktok": "I own my neighbor's house. He has no idea. Who is waiting for you to look up?\n\n#money #neighbors #oldmoney #grandpaknows #fyp",
-    "facebook": "I own my neighbor's house. He has no idea.\n\nSame pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.\n\nWho is waiting for you to look up?\n\n#money #neighbors #oldmoney",
+    "youtube": "Same pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa. Would you have told him?\n\n#grandpaknows #3danimation #money #neighbors #oldmoney",
+    "tiktok": "I own my neighbor's house. He has no idea. Would you have told him?\n\n#money #neighbors #oldmoney #grandpaknows #fyp",
+    "facebook": "I own my neighbor's house. He has no idea.\n\nSame pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.\n\nWould you have told him?\n\n#money #neighbors #oldmoney",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 17.22

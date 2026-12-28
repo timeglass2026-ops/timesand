@@ -194,7 +194,7 @@
  "version": 1,
  "status": "approved",
  "created": "2026-12-28T01:37:03",
- "updated": "2026-12-28T01:38:32",
+ "updated": "2026-12-28T01:44:45",
  "forras": {
   "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
   "path": "kesz/2026-12-28-4-v1.mp4",
@@ -208,5 +208,7 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
  },
  "when": "2026-12-28T12:41:00",
- "question": "Would you have told him?"
+ "question": "Would you have told him?",
+ "video_sha": "3af0552e8927196279aacb4dbd56b96f523666ec",
+ "save_sha": "99c175f813e25b5d69792a41e47cc531bba7d0af"
 }
