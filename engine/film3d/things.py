@@ -200,7 +200,60 @@ def _baby(col=(.62, .70, .76), **o):
     r = empty("baby"); q = Mesh(); w = city.stone("blanket%.2f" % col[0], col, 3.0, .12, rough=(.9, 1.0)); q.loft([[(x, .082 * k_ * math.cos(a), .082 * k_ * math.sin(a)) for a in [2 * math.pi * i / 22 for i in range(22)]] for x, k_ in ((-.17, .30), (-.13, .75), (-.03, 1.0), (.07, 1.02), (.12, .95), (.15, .92))], w); q.obj("wrap", r, ink=.005); q = Mesh(); sk = MATS.get("skin") or flat("skin2", (.90, .85, .78), .48); q.ball((.155, -.022, .012), (.068, .066, .072), sk, 24, 16); q.obj("babyhead", r, ink=.005); e = Mesh(); bk = flat("babylid", (.05, .03, .03), .5); [e.pipe([Vector((.155 + s * .026 + d, -.086 + abs(d) * .3, .022 - .006 * (1 - (d / .011) ** 2))) for d in (-.011, -.005, 0, .005, .011)], .0022, bk, 6) for s in (-1, 1)]; e.obj("lids", r); return Thing(r, .10, (0, 0, -.02), True, (.20, .09, .09), "leaves", extra=dict(centre=True))
 
 
-KINDS = dict(jar=_jar, gift=lambda **o: _box("gift", **o), cardboard=lambda **o: _box("cardboard", **o), shoebox=lambda **o: _box("shoebox", **{"col": (.30, .16, .09), **o}), book=_book, frame=_frame, ball=_ball, baseball=_baseball, glove=_glove, cup=_cup, phone=_phone, dialphone=_dial, handset=_handset, key=_key, watch=_watch, flowers=_flowers, suitcase=_suitcase, hat=_hat, cake=_cake, bear=_bear, radio=_radio, recorder=_recorder, umbrella=_umbrella, medal=_medal, wrench=lambda **o: _tool("wrench"), hammer=lambda **o: _tool("hammer"), brush=lambda **o: _tool("brush"), money=_money, twenty=_twenty, whisky=_whisky, plane=_plane, lantern=_lantern, baby=_baby, lion=lambda k=.5, **o: Thing(den.lion(k), .10, (0, 0, -.05), True, (.12, .2, .4 * k), "metal"), can=lambda **o: Thing(props.coffee_can(), .075, (0, 0, -.09), True, (.07, .07, .17), "coin"), lunchbox=lambda **o: _suitcase((.035, .070, .095), .55), **{k: (lambda k: lambda **o: _paper(k, **o))(k) for k in ("note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign")})
+def _plate(food="dinner", **o):
+    """a plate of food that still steams"""
+    r = empty("plate"); q = Mesh(); q.lathe([(.001, .010), (.075, .010), (.125, .022), (.128, .026), (.122, .026), (.074, .015), (.001, .015)], flat("china", (.82, .79, .72), .15, 0, Coat_Weight=.8), 44); q.lathe([(.108, .0235), (.114, .0250)], flat("chinaline", (.40, .05, .05), .3), 44)
+    if food == "dinner":
+        q.ball((-.022, .010, .030), (.052, .040, .020), city.stone("meat", (.20, .075, .030), 9.0, .4, rough=(.35, .6)), 20, 12); [q.ball((.050 + .014 * math.cos(i * 1.9), -.012 + .016 * math.sin(i * 1.9), .028 + .006 * (i % 3)), (.0085,) * 3, flat("peas", (.10, .24, .035), .4), 10, 8) for i in range(12)]; q.ball((.022, .052, .032), (.040, .028, .020), flat("mash", (.74, .62, .36), .7), 16, 10)
+    elif food == "pie":
+        q.box((0, 0, .040), (.11, .085, .045), city.stone("crust", (.46, .24, .085), 7.0, .4)); q.box((0, -.044, .036), (.10, .004, .024), flat("cherry", (.42, .018, .022), .25, 0, Coat_Weight=.6))
+    q.obj("plate", r, ink=.003); return Thing(r, .13, (0, 0, .0), True, (.13, .13, .06), "clink")
+
+
+def _popcorn(**o):
+    r = empty("popcorn"); q = Mesh()
+    for i in range(12):
+        a0, a1 = 2 * math.pi * i / 12, 2 * math.pi * (i + 1) / 12; q.loft([[((.055 + .025 * u) * math.cos(a), (.055 + .025 * u) * math.sin(a), .20 * u) for a in (a0, (a0 + a1) / 2, a1)] for u in (0, 1)], flat("popstripe%d" % (i % 2), ((.60, .025, .03), (.84, .80, .72))[i % 2], .6), False, False)
+    q.cyl((0, 0, 0), (0, 0, .004), .055, flat("popstripe1", (.84, .80, .72), .6), 24); m = flat("popcorn", (.88, .74, .42), .8); [q.ball((.062 * (rnd(i, 1) ** .5) * math.cos(i * 2.4), .062 * (rnd(i, 1) ** .5) * math.sin(i * 2.4), .198 + .030 * rnd(i, 2)), (.017, .015, .014), m, 8, 6) for i in range(40)]; q.obj("popcorn", r, ink=.003); return Thing(r, .085, (0, 0, -.10), True, (.085, .085, .24), "leaves")
+
+
+def _ring(k=1.6, **o):
+    """a ring in its open box"""
+    r = empty("ringbox"); q = Mesh(); v = flat("ringvelvet", (.10, .012, .030), .85, 0, Sheen_Weight=.6); g = den.gold("ringgold", (1.0, .60, .18), .18); q.box((0, 0, .018 * k), (.060 * k, .055 * k, .036 * k), v); q.box((0, .030 * k, .062 * k), (.060 * k, .016 * k, .055 * k), v); q.obj("ringbox", r, .006, 3, ink=.003); q = Mesh(); R = .0125 * k; q.pipe([Vector((R * math.cos(a), 0, .050 * k + R * math.sin(a))) for a in [2 * math.pi * i / 24 for i in range(25)]], .0022 * k, g, 8)
+    q.lathe([(.001, -.006 * k), (.006 * k, .0), (.0045 * k, .003 * k), (.001, .003 * k)], glow("diamond", (.86, .93, 1.0), 2.6), 8, Matrix.Translation((0, 0, .069 * k))); q.obj("ring", r); return Thing(r, .045 * k, (0, -.01, -.02), False, (.03 * k, .03 * k, .09 * k), "coin")
+
+
+def _bat(**o):
+    r = empty("bat"); q = Mesh(); q.lathe([(.001, 0), (.024, .002), (.024, .012), (.014, .022), (.013, .22), (.020, .42), (.032, .60), (.034, .74), (.026, .80), (.001, .815)], city.wood("batwood", (.40, .21, .085), 1.6, .3, 2), 24); q.obj("bat", r, ink=.004); return Thing(r, .05, (0, -.02, -.10), False, (.04, .04, .82), "wood")
+
+
+def _cane(**o):
+    r = empty("caneroot"); before = set(bpy.data.objects); den.cane((0, 0, 0)); [setattr(x, "parent", r) for x in set(bpy.data.objects) - before if x.parent is None and x is not r]; return Thing(r, .05, (0, -.01, -.86), False, (.06, .06, .9), "wood")
+
+
+def _guitar(**o):
+    r = empty("guitar"); q = Mesh(); wd = city.wood("guitarwood", (.42, .17, .045), 1.0, .2); dk = city.wood("guitarneck", (.08, .035, .018), 1.0, .3); pr = [(-.24, .14), (-.18, .165), (-.10, .160), (-.02, .115), (.05, .112), (.12, .130), (.18, .115), (.21, .06)]
+    q.loft([[(x * s, y, z + .24) for z, x in pr for s in (1,)] + [(-x, y, z + .24) for z, x in pr[::-1]] for y in (-.045, .045)], wd, True, True); q.cyl((0, -.046, .25), (0, -.050, .25), .045, flat("hole", (.01, .008, .006), .9), 28); q.box((0, -.040, .64), (.048, .024, .42), dk); q.box((0, -.038, .89), (.066, .020, .12), dk); [q.cyl((-.016 + .0064 * i, -.056, .13), (-.016 + .0064 * i, -.055, .84), .0010, flat("steel", (.42, .42, .44), .28, 1.0), 5) for i in range(6)]
+    q.obj("guitar", r, .004, 2, ink=.005); return Thing(r, .20, (0, 0, -.30), True, (.17, .06, .95), "wood")
+
+
+def _blanket(col=(.36, .05, .045), w=1.5, d=1.1, **o):
+    """a checked blanket on the ground"""
+    r = empty("blanketroot"); q = Mesh()
+    for i in range(10):
+        for j in range(8):
+            c = tuple(lerp(a, b, ((i % 2) + (j % 2)) / 2) for a, b in zip(col, (.72, .66, .54))); q.box((-w / 2 + (i + .5) * w / 10, -d / 2 + (j + .5) * d / 8, .010), (w / 10, d / 8, .014), flat("check%d" % ((i % 2) + (j % 2)), c, .95))
+    q.obj("blanket", r); return Thing(r, .2, (0, 0, 0), True, (w / 2, d / 2, .03), "cloth")
+
+
+def _tv(on=True, k=1, **o):
+    r = empty("tvroot"); x = home.telly(k, 1.0 if on else 0.0); x = x if hasattr(x, "location") else None
+    if x is not None:
+        x.parent = r; x.location = (0, 0, 0)
+    return Thing(r, .25, (0, 0, 0), True, (.32, .25, .6), "click")
+
+
+KINDS = dict(jar=_jar, gift=lambda **o: _box("gift", **o), cardboard=lambda **o: _box("cardboard", **o), shoebox=lambda **o: _box("shoebox", **{"col": (.30, .16, .09), **o}), book=_book, frame=_frame, ball=_ball, baseball=_baseball, glove=_glove, cup=_cup, phone=_phone, dialphone=_dial, handset=_handset, key=_key, watch=_watch, flowers=_flowers, suitcase=_suitcase, hat=_hat, cake=_cake, bear=_bear, radio=_radio, recorder=_recorder, umbrella=_umbrella, medal=_medal, plate=_plate, popcorn=_popcorn, ring=_ring, bat=_bat, cane=_cane, guitar=_guitar, blanket=_blanket, tv=_tv, wrench=lambda **o: _tool("wrench"), hammer=lambda **o: _tool("hammer"), brush=lambda **o: _tool("brush"), money=_money, twenty=_twenty, whisky=_whisky, plane=_plane, lantern=_lantern, baby=_baby, lion=lambda k=.5, **o: Thing(den.lion(k), .10, (0, 0, -.05), True, (.12, .2, .4 * k), "metal"), can=lambda **o: Thing(props.coffee_can(), .075, (0, 0, -.09), True, (.07, .07, .17), "coin"), lunchbox=lambda **o: _suitcase((.035, .070, .095), .55), **{k: (lambda k: lambda **o: _paper(k, **o))(k) for k in ("note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign")})
 
 
 def make(kind, **o):

@@ -269,8 +269,65 @@ def over_lake(c, k, t, at):
         line(c, "GRANDPA KNOWS", W / 2, 508, font("sans", 34), 0xFFF2B743, sm(.4, .7, t), 7, None, 10)
 
 
+def slam(c, s, y, t, size=230, a=1.0):
+    """a number or a word that lands with a bang"""
+    z = 1 + 1.5 * math.exp(-t * 24); f = font("deco", size); w = f.measureText(s); size *= min(1, 900 / w); f = font("deco", size); w = f.measureText(s); a *= clamp(t / .05); c.save(); c.translate(W / 2, y); c.rotate(-4 + 2 * math.exp(-t * 8)); c.scale(z, z); c.drawString(s, -w / 2, 8, f, P(0xFF000000, .8 * a, 20, blur=12)); c.drawString(s, -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-size * .72, 0))); c.restore()
+
+
+def struck(c, word, new, t, y=330):
+    """a word crossed out by hand, the right one lands under it"""
+    f = font("deco", 150); w = f.measureText(word); size = 150 * min(1, 820 / w); f = font("deco", size); w = f.measureText(word); a = sm(0, .24, t); dim = 1 - .45 * sm(.95, 1.15, t); c.drawString(word, W / 2 - w / 2, y + 6, f, P(0xFF000000, .7 * a, 14, blur=9)); c.drawString(word, W / 2 - w / 2, y, f, P(CREAM, a * dim)); s = sm(.40, .64, t)
+    if s > 0:
+        p = skia.Path()
+        for j in range(35):
+            u = j / 34 * s; x_ = W / 2 - w / 2 - 34 + (w + 68) * u; y_ = y - size * .33 + 15 * math.sin(u * 7) - 16 * u; p.moveTo(x_, y_) if j == 0 else p.lineTo(x_, y_)
+        z = P(0xFFD8281E, 1, 21); z.setStrokeCap(skia.Paint.kRound_Cap); c.drawPath(p, P(0xFF000000, .5, 25, blur=7)); c.drawPath(p, z)
+    if new and t > 1.0:
+        z = pop(t - 1.0); f = font("deco", 190); w = f.measureText(new); f = font("deco", 190 * min(1, 880 / w)); w = f.measureText(new); c.save(); c.translate(W / 2, y + 190); c.scale(z, z); c.drawString(new, -w / 2, 7, f, P(0xFF000000, .8, 18, blur=11)); c.drawString(new, -w / 2, 0, f, P(0xFFFFFFFF, 1, shader=gold(-142, 0))); c.restore()
+
+
+def ending(c, rows, sub, t):
+    """the last words of the film and whose they are"""
+    size = min([132] + [132 * 900 / font("deco", 132).measureText(r) for r in rows]); f = font("deco", size); y = 290
+    for j, r in enumerate(rows):
+        w = f.measureText(r); a = sm(.10 * j, .22 + .10 * j, t); y = 290 + (size + 10) * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - size * .76, y)))
+    y += 62
+    if sub:
+        line(c, sub, W / 2, y, font("sans", min(42, 42 * 900 / font("sans", 42).measureText(sub))), CREAM, sm(.30, .60, t), 8, None, 2); y += 58
+    line(c, "GRANDPA KNOWS", W / 2, y, font("sans", 34), 0xFFF2B743, sm(.5, .8, t), 7, None, 10)
+
+
+def over_kit(c, k, t, at):
+    """what the film's data ask for; the words are in GYARTAS.md"""
+    import adat
+    for j, o in enumerate(adat.of(k)[1].get("over", [])):
+        kind, t0 = o[0], o[1]; rows = lambda v: [v] if isinstance(v, str) else list(v)
+        if kind in ("plate", "name"):
+            x = o[4] if len(o) > 4 and isinstance(o[4], dict) else {}; r = rows(o[3]); size = x.get("size", 92); f = font("deco", size); g = font("sans", size * .42); m = max([f.measureText(r[-1])] + [g.measureText(q) + 4 * len(q) for q in r[:-1]]); small_plate(c, r, 215 if kind == "plate" else 1235, t, t0, o[2], size * min(1, 840 / m) * (1 if kind == "plate" else .8), x.get("red"))
+        elif kind == "count":                                                    # ["count", t0, t1, words, from, to, {"fmt", "until", "step"}]
+            x = o[6] if len(o) > 6 and isinstance(o[6], dict) else {}; a, b = o[4], o[5]; e = x.get("until", o[2] - .25); u = clamp((t - t0) / max(.05, e - t0)); st = x.get("step", 1); v = a + round((b - a) * u / st) * st; v = b if u >= 1 else v; n = max(1, abs(b - a) / st); d = (u * n) % 1 / n * (e - t0) if u < 1 else t - e; small_plate(c, rows(o[3]) + [x.get("fmt", "%d").replace("%d", "{:,}".format(int(v)))], 222, t, t0, o[2], 104 + (12 * math.exp(-d * 15) if n < 40 else 0))
+        elif kind == "say":
+            h = at(o[3]); x = o[5] if len(o) > 5 and isinstance(o[5], dict) else {}; r = rows(o[4]) if len(o) > 4 else ["..."]; dx = x.get("dx", 0 if h is None else (-70 if h[0] > W * .55 else 70)); bubble(c, h, r, t, t0, o[2], dx, x.get("size", 84 if max(map(len, r)) < 13 else 70))
+        elif kind == "tag":
+            tag(c, at(o[3]), rows(o[4]), t, t0, o[2], 0)
+        elif kind == "title" and t >= t0:
+            r = rows(o[3]); title(c, r, 330, t - t0, o[2] - t0, min(92, 92 * 820 / max(font("deco", 92).measureText(q) for q in r)))
+        elif kind == "big" and t0 <= t < o[2]:
+            slam(c, o[3], 400, t - t0, 230, 1 - sm(o[2] - .12, o[2], t))
+        elif kind == "strike" and t0 <= t < o[2]:
+            struck(c, o[3], o[4] if len(o) > 4 else None, t - t0)
+        elif kind == "zzz":
+            zzz(c, at(o[3]), t, t0, o[2])
+        elif kind == "end" and t >= t0:
+            ending(c, rows(o[2]), o[3] if len(o) > 3 else None, t - t0)
+        elif kind == "flakes":
+            flakes(c, t, int(120 * o[1]), 4 + k % 9)
+
+
 def over(c, k, i, A):
     t = i / FPS; at = lambda n: (A[n][min(i, len(A[n]) - 1)] if A and n in A else None)
+    if k >= 100:
+        return over_kit(c, k, t, at)
     if k > 50:
         return over_lake(c, k, t, at)
     if k > 40:
@@ -319,6 +376,17 @@ GR = [cv2.merge([np.clip(cv2.GaussianBlur(np.random.default_rng(s).normal(0, 1, 
 EASE = {38: (84, 121, .855)}                                                    # shot: from picture, to picture, brightness after it
 
 
+def look_of(k):
+    """the colours of a shot: from the table, or those of its place"""
+    if k < 100:
+        return LOOK[k]
+    if k not in LOOK:
+        import adat
+        from helyek import PLACES
+        q = adat.of(k)[1]; LOOK[k] = q.get("grade") or {"night": 6, "snow": 35, "cold": 24, "storm": 24}.get(q.get("opts", {}).get("ido") if PLACES[q["place"]]["grade"] not in (8, 32) else None) or PLACES[q["place"]]["grade"]
+    return LOOK[k]
+
+
 def grade(f, k, i):
     """f: rgb uint8; glow of the lights, colour of the time, dark corners, a breath of grain"""
     q = cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA); hi = cv2.subtract(q, (150, 150, 150, 0)); hi = cv2.GaussianBlur(hi, (0, 0), 14); f = cv2.scaleAdd(cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .55, f) if False else cv2.addWeighted(f, 1.0, cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .60, 0)
@@ -326,7 +394,7 @@ def grade(f, k, i):
         f = cv2.convertScaleAbs(f, alpha=1 + (EASE[k][2] - 1) * sm(EASE[k][0], EASE[k][1], i))
     if k == 5:                                                                # twenty winters in two seconds: the snow must not flash
         m = float(q.mean()); f = cv2.convertScaleAbs(f, alpha=(SNOW / m) ** .62) if m > SNOW else f
-    L = GRADE[LOOK[k]]; f = cv2.merge([cv2.LUT(ch, l) for ch, l in zip(cv2.split(f), L)]); f = cv2.multiply(f, VIG, scale=1 / 255.0); g = GR[(i * 3) % 5]; return cv2.addWeighted(f, 1.0, g, .55, -128 * .55)
+    L = GRADE[look_of(k)]; f = cv2.merge([cv2.LUT(ch, l) for ch, l in zip(cv2.split(f), L)]); f = cv2.multiply(f, VIG, scale=1 / 255.0); g = GR[(i * 3) % 5]; return cv2.addWeighted(f, 1.0, g, .55, -128 * .55)
 
 
 def paint(f, k, i, A, CH, T, plain=False):

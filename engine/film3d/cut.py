@@ -18,6 +18,9 @@ FILMS = {                                                                     # 
     "lake": ([(51, 0.00, 2.70, 1), (52, 0.05, 2.10, 1), (53, 0.05, 1.90, 1), (54, 0.05, 3.00, 1), (55, 0.05, 2.85, 1), (56, 0.05, 3.65, 1), (57, 0.05, 3.30, 1), (58, 0.05, 4.10, 1)],
              [.03, 2.86, 6.84, 9.80, 12.85, 16.58, 19.56])}
 FILM = os.environ.get("FILM", "street")
+if FILM not in FILMS:                                                         # a film written as data: films/FILM.json
+    import adat
+    FILMS[FILM] = adat.cut_of(adat.read(FILM))
 SHOTS, STARTS = FILMS[FILM]
 START, t = {}, 0.0
 FRAMES = []                                                                   # (shot, first picture of the shot, number of pictures, speed, first picture in the film)
