@@ -204,11 +204,46 @@ def over_chairs(c, k, t, at):
         line(c, "HE WAS IN THE WINDOW ALL ALONG", W / 2, y + 78, font("sans", 42), CREAM, sm(.40, .70, t), 8, None, 2); line(c, "GRANDPA KNOWS", W / 2, y + 140, font("sans", 32), 0xFFF2B743, sm(.7, 1.0, t), 7, None, 10)
 
 
+def zzz(c, at, t, t0, t1):
+    """he sleeps (he says)"""
+    for j in range(8):
+        u = (t - t0 - j * .62) / 1.5
+        if 0 < u < 1 and t0 <= t0 + j * .62 < t1 and at is not None:
+            f = font("deco", 54 + 60 * u); a = sm(0, .15, u) * (1 - sm(.65, 1, u)); x, y = at[0] + 70 + 90 * u + 16 * math.sin(u * 7), at[1] - 40 - 230 * u; c.save(); c.translate(x, y); c.rotate(-8 + 14 * u); c.drawString("Z", 0, 5, f, P(0xFF000000, .7 * a, 12, blur=8)); c.drawString("Z", 0, 0, f, P(CREAM, a)); c.restore()
+
+
+def total(c, v, y, t, size=190, a=1.0):
+    """the sum, counted up in gold"""
+    s = "${:,}".format(int(v)); f = font("deco", size); w = f.measureText(s); z = 1 + .05 * math.sin(t * 40) * (v < 31200); c.save(); c.translate(W / 2, y); c.scale(z, z); c.drawString(s, -w / 2, 8, f, P(0xFF000000, .85 * a, 22, blur=13)); c.drawString(s, -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-size * .75, 0))); c.restore()
+
+
+FRIDAYS = (1961, 1965, 1968, 1972, 1976, 1980, 1983, 1987, 1991)
+
+
+def over_theft(c, k, t, at):
+    """fourth film: Fridays counted, the bank, the lion"""
+    if k == 41:
+        small_plate(c, ["EVERY FRIDAY NIGHT", "MINUS $20"], 215, t, .30, 3.2, 92); zzz(c, at("GRANDPA"), t, -.9, 1.2); zzz(c, at("GRANDPA"), t, 2.25, 9)
+    if k == 42:
+        j = min(8, int(t / .345)); d = t - j * .345; small_plate(c, ["%s FRIDAYS" % "{:,}".format(max(1, 52 * (FRIDAYS[j] - 1961))), "%d" % FRIDAYS[j]], 222, t, -.5, 9, 104 + 12 * math.exp(-d * 15))
+    if k == 46 and t > 1.97:
+        total(c, 31200 * min(1, (t - 1.97) / 2.1) ** .8 // 20 * 20, 330, t, 190, sm(1.97, 2.10, t))
+    if k == 47:
+        total(c, 31200, 330, t, 190); g = font("sans", 44); line(c, "1,560 FRIDAYS  x  $20", W / 2, 410, g, CREAM, sm(.10, .30, t), 8, None, 4)
+    if k == 48:
+        f = font("deco", 132); t -= 1.90
+        for j, r in enumerate(("SHE WASN'T", "STEALING.")):
+            w = f.measureText(r); a = sm(.10 * j, .22 + .10 * j, t); y = 290 + 142 * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - 100, y)))
+        line(c, "GRANDPA KNOWS", W / 2, 508, font("sans", 34), 0xFFF2B743, sm(.5, .8, t), 7, None, 10)
+
+
 lerp_ = lambda a, b, u: a + (b - a) * u
 
 
 def over(c, k, i, A):
     t = i / FPS; at = lambda n: (A[n][min(i, len(A[n]) - 1)] if A and n in A else None)
+    if k > 40:
+        return over_theft(c, k, t, at)
     if k > 30:
         return over_chairs(c, k, t, at)
     if k > 20:
@@ -245,7 +280,7 @@ def curve3(r, g, b, con=.10, lift=(0, 0, 0)):
 
 
 GRADE = {1: curve3(1.05, 1.0, .93, .12, (.004, .002, .008)), 6: curve3(.94, 1.0, 1.10, .12, (0, .004, .016)), 8: curve3(1.04, .99, .92, .16, (.006, .002, .004)), 9: curve3(1.03, 1.0, .97, .08), 24: curve3(.93, 1.0, 1.12, .12, (0, .003, .014)), 25: curve3(.97, 1.0, 1.05, .16), 32: curve3(1.05, 1.02, .98, .03, (.014, .012, .018)), 35: curve3(1.0, 1.05, 1.12, .05, (.008, .013, .024)), 30: curve3(1.07, 1.0, .88, .14, (.006, .002, 0)), 12: curve3(1.02, 1.0, .99, .12, (0, .002, .008))}
-LOOK = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 6, 7: 6, 8: 8, 10: 8, 11: 8, 9: 9, 12: 12, 21: 1, 22: 6, 23: 1, 24: 24, 25: 25, 26: 8, 27: 8, 28: 1, 29: 8, 30: 30, 31: 32, 32: 32, 33: 30, 34: 32, 35: 35, 36: 32, 37: 32, 38: 32, 39: 35}
+LOOK = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 6, 7: 6, 8: 8, 10: 8, 11: 8, 9: 9, 12: 12, 21: 1, 22: 6, 23: 1, 24: 24, 25: 25, 26: 8, 27: 8, 28: 1, 29: 8, 30: 30, 31: 32, 32: 32, 33: 30, 34: 32, 35: 35, 36: 32, 37: 32, 38: 32, 39: 35, 41: 32, 42: 32, 43: 32, 44: 35, 45: 32, 46: 9, 47: 9, 48: 8}
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); d = ((xx - W / 2) / (W * .78)) ** 2 + ((yy - H * .47) / (H * .66)) ** 2; VIG = cv2.merge([(255 * np.clip(1.0 - .46 * np.clip(d - .18, 0, 1), 0, 1)).astype(np.uint8)] * 3); del yy, xx, d
 GR = [cv2.merge([np.clip(cv2.GaussianBlur(np.random.default_rng(s).normal(0, 1, (H, W)).astype(np.float32), (0, 0), .7) * 5.2 + 128, 0, 255).astype(np.uint8)] * 3) for s in range(5)]
 

@@ -73,6 +73,11 @@ LOOKS = {
     "brother": dict(suit=(.115, .175, .085), stripe=None, shirt=(.72, .66, .54), tie=(.45, .22, .03), shoe=(.10, .045, .020), beard=(.060, .032, .018), short=True, hair=(.070, .036, .018), watch=False, line=(.020, .022, .012)),
     "boyone": dict(suit=(.36, .020, .020), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.05, .03, .02), cap=(.040, .034, .036), line=(.030, .012, .010)),
     "boytwo": dict(suit=(.115, .200, .085), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.10, .045, .020), hair=(.090, .042, .020), line=(.012, .020, .008)),
+    "midgrandpa": dict(suit=(.034, .031, .040), stripe=(.36, .30, .24), shirt=(.78, .74, .66), tie=(.36, .018, .020), shoe=(.035, .016, .010), beard=(.22, .20, .185), cap=(.040, .034, .036), shades=True, watch=False, line=(.030, .021, .017)),
+    "mover": dict(suit=(.105, .125, .150), stripe=None, shirt=(.42, .40, .36), tie=None, shoe=(.05, .035, .025), beanie=(.055, .070, .10), line=(.012, .014, .018)),
+    "ladyteal": dict(suit=(.045, .24, .25), stripe=None, shirt=(.70, .64, .56), tie=None, shoe=(.06, .03, .02), bun=(.10, .045, .022), line=(.008, .020, .022), coat=1),
+    "ladygold": dict(suit=(.50, .28, .050), stripe=None, shirt=(.72, .66, .56), tie=None, shoe=(.10, .04, .02), bun=(.20, .135, .095), line=(.030, .016, .006), coat=1),
+    "ladyold": dict(suit=(.24, .030, .050), stripe=None, shirt=(.78, .72, .62), tie=None, shoe=(.05, .02, .02), bun=(.60, .57, .54), line=(.026, .008, .010), coat=1),
     "driver": dict(suit=(.10, .10, .12), stripe=None, shirt=(.60, .30, .05), tie=None, shoe=(.03, .03, .03), cap=(.25, .12, .02), line=(.012, .012, .014)),
 }
 
