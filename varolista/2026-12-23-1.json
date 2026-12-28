@@ -18,7 +18,7 @@
  "csavar": "The daughter everyone believes is dead was in the hospital across the park, catching every throw from her window; she came home, and she is the grandchild's mother.",
  "csavar_shot": 4,
  "fejlesztes": "No 'I was too late' ending: the viewer's own certainty that the child is dead is the trap, the ball is in the grandchild's hands from frame 0, dread turns to joy in one catch at night 32; number in the title and on frame 0.",
- "note": "Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
  "script": {
   "format": "film",
   "title": "31 nights. He threw her ball into the dark.",
@@ -2084,7 +2084,7 @@
  },
  "key": "2026-12-23-1",
  "version": 4,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-23T14:24:53",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v4.mp4",
  "video_sha": "8c2fd8d5ec75f1b2e08ae5a768e0d4e6727b2828",
@@ -2095,7 +2095,8 @@
   "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T20:30:36",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-28T15:55:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-28T15:55:00"
 }

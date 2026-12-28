@@ -13,7 +13,7 @@
  "tema": "penz",
  "otlet": "sajat",
  "fejlesztes": "rope = best format; two_beat title (best shape) with the before/after numbers 19 -> 38; Grandpa's own climb in HIS bar (old era -> now), extras drop their thread, $17,500 jar counter at the auction + 3 money storms",
- "note": "Példa: a borravaló fele, kb. $1.50 x heti 6 este x 52 = évi kb. $468, 19 év (1970-1989), évi 7% (példa, nem ígéret): 468 x 37.4 = kb. $17,500 - csődárverésen ennyiért vette meg a bárt (kitalált történet).",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Példa: a borravaló fele, kb. $1.50 x heti 6 este x 52 = évi kb. $468, 19 év (1970-1989), évi 7% (példa, nem ígéret): 468 x 37.4 = kb. $17,500 - csődárverésen ennyiért vette meg a bárt (kitalált történet).",
  "script": {
   "format": "film",
   "title": "Swept floors at 19. Owned the bar at 38.",
@@ -1176,7 +1176,7 @@
  },
  "key": "2026-12-24-3",
  "version": 2,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-25T00:25:30",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-3-v2.mp4",
  "video_sha": "0f2e924e30ac5ef89ba323b64207b6f89c1e9448",
@@ -1187,7 +1187,8 @@
   "facebook": "Swept floors at 19. Owned the bar at 38.\n\nGrandpa swept a diner floor for three bucks a night. He put half of it in a jar.\n\nWho taught you this?\n\n#selfmade #savingmoney #smallbusiness",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:19.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T22:20:05",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-31T12:42:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-31T12:42:00"
 }

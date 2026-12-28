@@ -953,7 +953,7 @@
  "drop_at": 20.32,
  "key": "2026-12-22-3",
  "version": 4,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-23T00:38:58",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v4.mp4",
  "video_sha": "5ccd15ed2235160ca10b8595972d3c9f7e3c3afc",
@@ -964,7 +964,7 @@
   "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T20:16:48",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
  "muszter": {
   "ok": true,
@@ -1027,5 +1027,7 @@
    "hossz": 35.43
   }
  },
- "when": "2026-12-28T12:41:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-28T12:41:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }

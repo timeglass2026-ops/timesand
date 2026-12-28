@@ -18,7 +18,7 @@
  "csavar": "The hiding spot was never only a game: at sixteen she hides there again for real, and only the dad who used to play knows where to look.",
  "csavar_shot": 12,
  "fejlesztes": "Lesson: the wordless two-dads split kept 73% of viewers and ours now lose them early (34% average watch), so frame 0 is the strangest picture (a girl hiding in plain sight, a running count) and the film stays at 24 s; the same count and the same two words come back at 16.",
- "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 7-es index, \"found you again\". DAD 1 családja kék, DAD 2 családja narancs, a lány piros sapkája 5 és 16 évesen ugyanaz. Az AGE a lány kora. Párok: \"NOBODY FOUND HER\" kétszer, \"Found you\" kétszer.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 7-es index, \"found you again\". DAD 1 családja kék, DAD 2 családja narancs, a lány piros sapkája 5 és 16 évesen ugyanaz. Az AGE a lány kora. Párok: \"NOBODY FOUND HER\" kétszer, \"Found you\" kétszer.",
  "stab": {
   "otletes": {
    "note": "A néző azt hiszi, a bújócskát az nyeri, akit nem találnak meg, pedig tizenhat évesen a lány azért bújik ugyanoda, hogy valaki végre megtalálja.",
@@ -2960,7 +2960,7 @@
  },
  "key": "2026-12-28-1",
  "version": 1,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-28T00:16:03",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-1-v1.mp4",
  "video_sha": "74322b93d52c66552b70190715085cb7fb7f4ddb",
@@ -2971,6 +2971,7 @@
   "facebook": "Two dads. One hide-and-seek. Who won?\n\nOne dad stopped looking. One walked past her twice on purpose. Eleven years later she hid there again. Which dad came looking for you?\n\nWhen did you last do this?\n\n#hideandseek #girldad #daddaughter",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.9-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-28T00:17:32",
- "when": "2027-01-02T15:50:00"
+ "updated": "2026-12-28T01:37:03",
+ "archived_from": "approved",
+ "archived_when": "2027-01-02T15:50:00"
 }

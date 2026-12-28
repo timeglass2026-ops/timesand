@@ -2099,7 +2099,7 @@
  },
  "key": "2026-12-25-3",
  "version": 2,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-26T00:24:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-3-v2.mp4",
  "video_sha": "90b149328c41fdb6d429ea5a1f218636a7e14cf6",
@@ -2110,7 +2110,9 @@
   "facebook": "She forgot my name. Then she hummed.\n\nGrandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was.\n\nWho is waiting for you to look up?\n\n#grandma #marriage #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T23:02:52",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2027-01-01T12:21:00"
+ "archived_from": "approved",
+ "archived_when": "2027-01-01T12:21:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }
