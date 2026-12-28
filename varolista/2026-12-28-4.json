@@ -1,0 +1,214 @@
+{
+ "title": "I own my neighbor's house. He has no idea.",
+ "caption": "Same pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.",
+ "hashtags": [
+  "money",
+  "neighbors",
+  "oldmoney",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "money",
+ "format": "film3d",
+ "tema": "penz",
+ "tema3d": "penz_szomszed",
+ "nyitas": "titok",
+ "helyszin": "amerikai főutca",
+ "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
+ "script": {
+  "format": "film3d",
+  "title": "Same pay. Same street.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "I own my neighbor's house. He has no idea."
+   },
+   {
+    "t": 3.48,
+    "say": "Everybody thought he was the rich one."
+   },
+   {
+    "t": 5.8,
+    "say": "I fixed my old truck, and kept my mouth shut."
+   },
+   {
+    "t": 9.07,
+    "say": "Every few years, I signed one piece of paper."
+   },
+   {
+    "t": 12.23,
+    "say": "Then one winter, he couldn't pay his rent."
+   },
+   {
+    "t": 15.0,
+    "say": "So he wrote the landlord he'd never met."
+   },
+   {
+    "t": 17.22,
+    "say": "I wrote back three words. Take your time."
+   },
+   {
+    "t": 20.57,
+    "say": "He still says I should meet the guy."
+   }
+  ]
+ },
+ "duration": 24.0,
+ "timeline": [
+  {
+   "type": "film3d",
+   "name": "same pay",
+   "label": "same pay",
+   "set": "main street",
+   "dur": 1.8,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 1.8
+  },
+  {
+   "type": "film3d",
+   "name": "grandpa today",
+   "label": "grandpa today",
+   "set": "den",
+   "dur": 1.6,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 1.8,
+   "end": 3.4
+  },
+  {
+   "type": "film3d",
+   "name": "the new car",
+   "label": "the new car",
+   "set": "main street",
+   "dur": 2.2,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 3.4,
+   "end": 5.6
+  },
+  {
+   "type": "film3d",
+   "name": "the old truck",
+   "label": "the old truck",
+   "set": "main street",
+   "dur": 3.2,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 5.6,
+   "end": 8.8
+  },
+  {
+   "type": "film3d",
+   "name": "signing at night",
+   "label": "signing at night",
+   "set": "kitchen",
+   "dur": 1.45,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 8.8,
+   "end": 10.25
+  },
+  {
+   "type": "film3d",
+   "name": "twenty years",
+   "label": "twenty years",
+   "set": "main street",
+   "dur": 2.1,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 10.25,
+   "end": 12.35
+  },
+  {
+   "type": "film3d",
+   "name": "tow truck in the snow",
+   "label": "tow truck in the snow",
+   "set": "main street night",
+   "dur": 2.45,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 12.35,
+   "end": 14.8
+  },
+  {
+   "type": "film3d",
+   "name": "letter to the landlord",
+   "label": "letter to the landlord",
+   "set": "shop door",
+   "dur": 2.25,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 14.8,
+   "end": 17.05
+  },
+  {
+   "type": "film3d",
+   "name": "take your time",
+   "label": "take your time",
+   "set": "den",
+   "dur": 3.65,
+   "hook": false,
+   "turn": true,
+   "i": 8,
+   "start": 17.05,
+   "end": 20.7
+  },
+  {
+   "type": "film3d",
+   "name": "meet the guy",
+   "label": "meet the guy",
+   "set": "main street winter",
+   "dur": 1.95,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 20.7,
+   "end": 22.65
+  },
+  {
+   "type": "film3d",
+   "name": "quiet money",
+   "label": "quiet money",
+   "set": "manor",
+   "dur": 1.35,
+   "hook": false,
+   "turn": false,
+   "i": 10,
+   "start": 22.65,
+   "end": 24.0
+  }
+ ],
+ "turn_time": 17.22,
+ "drop_at": 17.22,
+ "key": "2026-12-28-4",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-28T01:37:03",
+ "updated": "2026-12-28T01:44:45",
+ "forras": {
+  "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
+  "path": "kesz/2026-12-28-4-v1.mp4",
+  "sha256": "44be0dc0c81b3fe502a5512fe8c22fe143bcca0bc46da1d64548b1f72ee9f56b"
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-v1.mp4",
+ "platform_text": {
+  "youtube": "Same pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa. Would you have told him?\n\n#grandpaknows #3danimation #money #neighbors #oldmoney",
+  "tiktok": "I own my neighbor's house. He has no idea. Would you have told him?\n\n#money #neighbors #oldmoney #grandpaknows #fyp",
+  "facebook": "I own my neighbor's house. He has no idea.\n\nSame pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.\n\nWould you have told him?\n\n#money #neighbors #oldmoney",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-28T12:41:00",
+ "question": "Would you have told him?",
+ "video_sha": "3af0552e8927196279aacb4dbd56b96f523666ec",
+ "save_sha": "99c175f813e25b5d69792a41e47cc531bba7d0af"
+}

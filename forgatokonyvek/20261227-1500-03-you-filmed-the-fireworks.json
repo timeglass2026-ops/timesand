@@ -1,0 +1,10505 @@
+{
+ "title": "What if you filmed it all and missed it?",
+ "caption": "Thirty people on that roof kept the fireworks. One little girl keeps the words. If you had to describe the gold one to her, what would you say?",
+ "hashtags": [
+  "fireworks",
+  "grandfather",
+  "putthephonedown",
+  "grandpaknows",
+  "shortfilm"
+ ],
+ "topic": "phone",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "other_side",
+ "targy": "Grandpa's empty hands",
+ "mondanivalo": "Everyone on that roof has the fireworks saved; only the blind girl can tell you what they looked like.",
+ "csavar": "The old man you shushed was not chatting: the girl facing him is blind, and he was telling her every firework you were filming.",
+ "csavar_shot": 6,
+ "fejlesztes": "2026-12-27: 34% average watch -> under 27 s, strangest picture on frame 0 (thirty phones, one man with empty hands), the viewer is the 'you' of the story, and the reveal is heard on the viewer's own video; readable without sound",
+ "note": "Kitalált történet, nincs benne számítás. A tűzijáték sosem látszik, csak a fénye az arcokon: a néző sem látta. A kislány az első képtől Nagypapa felé fordul, háttal az égnek, csukott szemmel.",
+ "stab": {
+  "otletes": {
+   "note": "Harminc telefon a magasban, és egyetlen öregember üres kézzel, aki be nem áll a szája: a néző idegesítőnek hiszi, pedig ő az egyetlen, aki tényleg megmutatja valakinek a tűzijátékot.",
+   "shots": [
+    "phones_up",
+    "shush",
+    "best_seat"
+   ]
+  },
+  "iro": {
+   "note": "A néző maga pisszegi le Nagypapát, aztán otthon a saját videóján hallja vissza a kislány kérdését; az eget sosem mutatjuk, ezért a végén ő sem tudná elmondani neki, mit látott.",
+   "shots": [
+    "shush",
+    "her_question",
+    "best_seat",
+    "your_turn"
+   ]
+  },
+  "latvany": {
+   "note": "A tető meleg fényfüzéres éjszaka maradt, az otthoni kanapé viszont hideg sötétkék lett, bekapcsolt tévé és játékok nélkül, hogy a videót néző ember egyedül legyen a telefonja fényével.",
+   "shots": [
+    "press_play",
+    "best_seat"
+   ]
+  },
+  "operator": {
+   "note": "A tűzijátékot csak az arcokon látjuk: minden robbanás felvillan és kihuny, otthon pedig ugyanez a fény a telefonból éri el az arcodat, egyre közelebbről.",
+   "shots": [
+    "best_seat",
+    "your_turn",
+    "her_question"
+   ]
+  },
+  "animacio": {
+   "note": "A vak kislány keze Nagypapa kezén ül, és vele együtt emelkedik, amikor a robbanást mutatja: így lát; a tűzijáték fénye pedig felvillan és kihuny az arcokon, nem áll rajtuk barna folyásként.",
+   "shots": [
+    "phones_up",
+    "best_seat",
+    "her_question",
+    "your_turn"
+   ]
+  },
+  "hang": {
+   "note": "A tetőn a tűzijáték csak a mondatok között dörren, otthon ugyanaz a telefonból már csak apró, mély nélküli pattogás, a kislány kérdésénél ez is elnémul; a legvégén, a neki szóló kérdés után nincs több dörrenés, a csend a nézőre vár.",
+   "shots": [
+    "on_your_video",
+    "her_question",
+    "best_seat",
+    "your_turn"
+   ]
+  },
+  "vago": {
+   "note": "Hazafelé áttűnés (telt az idő), vissza a tetőre villanás, mint egy tűzijáték, és ott két tábla mondja ki egymás után, mi maradt le a videódról: \"SHE HAS NEVER SEEN ONE.\"; ez a leghosszabb középső kép.",
+   "shots": [
+    "press_play",
+    "best_seat",
+    "your_turn"
+   ]
+  },
+  "kritikus": {
+   "note": "Az első körben visszaküldte: a telefonok nem látszottak a kezekben, és túl hosszú volt a kanapés rész; most világítanak a kijelzők, a kanapé rövidebb, a végén pedig letérdel a kislányhoz.",
+   "shots": [
+    "phones_up",
+    "press_play",
+    "her_question",
+    "your_turn"
+   ]
+  }
+ },
+ "script": {
+  "format": "film",
+  "title": "You filmed the fireworks. He described them.",
+  "seed": 412,
+  "turn": 6,
+  "palette": "teal_orange",
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "The sky is never shown. The girl always has her back to it and her eyes closed. YOU = the teal shirt. Invented story.",
+  "shots": [
+   {
+    "grade": "warm",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      -0.1,
+      0.74
+     ],
+     [
+      -0.01,
+      1.0
+     ],
+     [
+      1.09,
+      0.74
+     ],
+     [
+      1.18,
+      0.74
+     ],
+     [
+      1.27,
+      1.0
+     ],
+     [
+      2.28,
+      0.74
+     ],
+     [
+      2.37,
+      1.0
+     ],
+     [
+      3.47,
+      0.74
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.08
+     ],
+     [
+      "cafe",
+      0.12
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "phones_up",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "summer"
+    },
+    "narration": "Thirty phones up. And me, talking.",
+    "sub_gold": [
+     "talking"
+    ],
+    "mood": "wry",
+    "voice_at": 0.15,
+    "actors": [
+     {
+      "id": "fan0",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.44,
+        0.42,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 250,
+      "f": 1,
+      "z": -5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 6,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 0.7,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 6,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan1",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.48,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 375,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 885,
+      "f": 1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 126,
+         "r_el": 18
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan2",
+      "kind": "adult",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.52,
+        0.42,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 985,
+      "f": 1,
+      "z": -5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.2999999999999998,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan3",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.44,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 1080,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 15,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.5999999999999999,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 15,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_free",
+      "x": 500,
+      "f": 1,
+      "z": 2,
+      "props": {},
+      "auto_feel": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.4,
+        "pose": {
+         "lean": 8,
+         "neck": 0,
+         "r_sh": 66,
+         "r_el": 42,
+         "l_sh": 60,
+         "l_el": 50
+        }
+       },
+       {
+        "t": 0.3,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2,
+         "neck": -8,
+         "r_sh": 112,
+         "r_el": 26,
+         "l_sh": 122,
+         "l_el": 22
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 1.1,
+        "pose": {
+         "lean": 10,
+         "neck": 6,
+         "r_sh": 52,
+         "r_el": 36,
+         "l_sh": 58,
+         "l_el": 34
+        }
+       },
+       {
+        "t": 2.4,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 3,
+         "neck": -6,
+         "r_sh": 104,
+         "r_el": 34,
+         "l_sh": 116,
+         "l_el": 20
+        }
+       },
+       {
+        "t": 3.0999999999999996,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 1.0,
+        "pose": {
+         "lean": 10,
+         "neck": 6,
+         "r_sh": 56,
+         "r_el": 36,
+         "l_sh": 62,
+         "l_el": 32
+        }
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": {
+       "style": "pure",
+       "hair": "pigtails",
+       "fill": [
+        1.0,
+        0.84,
+        0.45
+       ]
+      },
+      "x": 712,
+      "f": -1,
+      "z": 3,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "face": {
+       "smile": 1.0,
+       "open": 0.45,
+       "eye": 0.0,
+       "teeth": 1.0,
+       "brow": 0.45,
+       "tilt": -0.1
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -2,
+         "neck": -6,
+         "l_sh": 26,
+         "l_el": 70,
+         "r_sh": 24,
+         "r_el": 72
+        }
+       },
+       {
+        "t": 0.9,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 3,
+         "neck": -10,
+         "l_sh": 46,
+         "l_el": 78,
+         "r_sh": 44,
+         "r_el": 80
+        }
+       },
+       {
+        "t": 1.7,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -2,
+         "neck": -4,
+         "l_sh": 26,
+         "l_el": 70,
+         "r_sh": 24,
+         "r_el": 72
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        -0.03,
+        0
+       ],
+       [
+        -0.02,
+        0.012
+       ],
+       [
+        0.06,
+        0.012
+       ],
+       [
+        0.07,
+        0
+       ],
+       [
+        2.29,
+        0
+       ],
+       [
+        2.3,
+        0.012
+       ],
+       [
+        2.38,
+        0.012
+       ],
+       [
+        2.39,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        -0.03,
+        0
+       ],
+       [
+        -0.02,
+        0.012
+       ],
+       [
+        0.2,
+        0.012
+       ],
+       [
+        0.21,
+        0
+       ],
+       [
+        2.29,
+        0
+       ],
+       [
+        2.3,
+        0.012
+       ],
+       [
+        2.52,
+        0.012
+       ],
+       [
+        2.53,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        -0.03,
+        0
+       ],
+       [
+        -0.02,
+        0.012
+       ],
+       [
+        0.39,
+        0.012
+       ],
+       [
+        0.4,
+        0
+       ],
+       [
+        2.29,
+        0
+       ],
+       [
+        2.3,
+        0.012
+       ],
+       [
+        2.71,
+        0.012
+       ],
+       [
+        2.72,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        -0.03,
+        0
+       ],
+       [
+        -0.02,
+        0.012
+       ],
+       [
+        0.61,
+        0.012
+       ],
+       [
+        0.62,
+        0
+       ],
+       [
+        2.29,
+        0
+       ],
+       [
+        2.3,
+        0.012
+       ],
+       [
+        2.93,
+        0.012
+       ],
+       [
+        2.94,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        -0.03,
+        0
+       ],
+       [
+        -0.02,
+        0.012
+       ],
+       [
+        0.85,
+        0.012
+       ],
+       [
+        0.86,
+        0
+       ],
+       [
+        2.29,
+        0
+       ],
+       [
+        2.3,
+        0.012
+       ],
+       [
+        3.17,
+        0.012
+       ],
+       [
+        3.18,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        -0.03,
+        0
+       ],
+       [
+        -0.02,
+        0.012
+       ],
+       [
+        1.13,
+        0.012
+       ],
+       [
+        1.14,
+        0
+       ],
+       [
+        2.29,
+        0
+       ],
+       [
+        2.3,
+        0.012
+       ],
+       [
+        3.45,
+        0.012
+       ],
+       [
+        3.46,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.19,
+        0
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.28,
+        0.012
+       ],
+       [
+        1.29,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.19,
+        0
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.42,
+        0.012
+       ],
+       [
+        1.43,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.19,
+        0
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.61,
+        0.012
+       ],
+       [
+        1.62,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.19,
+        0
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.83,
+        0.012
+       ],
+       [
+        1.84,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.19,
+        0
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        2.07,
+        0.012
+       ],
+       [
+        2.08,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.19,
+        0
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        2.35,
+        0.012
+       ],
+       [
+        2.36,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "far0",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.3,
+        0.3,
+        0.38
+       ],
+       "line": [
+        0.06,
+        0.06,
+        0.09
+       ]
+      },
+      "x": 505,
+      "f": 1,
+      "z": -9,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 140,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 0.6,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": -5,
+         "neck": -15,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 147,
+         "r_el": 8
+        }
+       }
+      ]
+     },
+     {
+      "id": "far1",
+      "kind": "adult",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.3,
+        0.3,
+        0.38
+       ],
+       "line": [
+        0.06,
+        0.06,
+        0.09
+       ]
+      },
+      "x": 628,
+      "f": 1,
+      "z": -9,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 132,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": -5,
+         "neck": -15,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 139,
+         "r_el": 8
+        }
+       }
+      ]
+     },
+     {
+      "id": "far2",
+      "kind": "adult",
+      "h": 505,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.3,
+        0.3,
+        0.38
+       ],
+       "line": [
+        0.06,
+        0.06,
+        0.09
+       ]
+      },
+      "x": 755,
+      "f": 1,
+      "z": -9,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 143,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 1.2999999999999998,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": -5,
+         "neck": -15,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 150,
+         "r_el": 8
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1085
+       ],
+       1.36
+      ],
+      [
+       "d",
+       [
+        670,
+        1090
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.3,
+      "dur": "d+0.7",
+      "box": "YOU FILMED IT TOO.",
+      "gold": [
+       "YOU"
+      ]
+     }
+    ],
+    "lux": {
+     "dir": [
+      0.75,
+      -0.66
+     ],
+     "rim": [
+      1,
+      0.76,
+      0.3
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.76,
+      0.3
+     ]
+    },
+    "sfx": [
+     [
+      0,
+      "boom",
+      0.4
+     ],
+     [
+      0,
+      "thud_snow",
+      0.45
+     ],
+     [
+      0.2,
+      "fizz",
+      0.18
+     ],
+     [
+      "v1+0.04",
+      "boom",
+      0.36
+     ],
+     [
+      "v1+0.04",
+      "thud_snow",
+      0.41
+     ],
+     [
+      "v1+0.24",
+      "fizz",
+      0.16
+     ]
+    ],
+    "pause": 0.4,
+    "beats": true
+   },
+   {
+    "grade": "warm",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0.08,
+      0.74
+     ],
+     [
+      0.17,
+      1.0
+     ],
+     [
+      1.27,
+      0.74
+     ],
+     [
+      1.48,
+      0.74
+     ],
+     [
+      1.57,
+      1.0
+     ],
+     [
+      2.67,
+      0.74
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.08
+     ],
+     [
+      "cafe",
+      0.08
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "shush",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "summer"
+    },
+    "narration": "Guess who shushed me? You.",
+    "sub_gold": [
+     "You"
+    ],
+    "mood": "wry",
+    "actors": [
+     {
+      "id": "fan2",
+      "kind": "adult",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.52,
+        0.42,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 1050,
+      "f": 1,
+      "z": -5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.2999999999999998,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan1",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.48,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 330,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 885,
+      "f": 1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.3,
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 126,
+         "l_el": 18,
+         "r_sh": 8,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 0.12,
+        "do": "turn",
+        "f": -1
+       },
+       {
+        "t": 0.35,
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": 7,
+         "neck": 6,
+         "l_sh": 70,
+         "l_el": 112,
+         "r_sh": 10,
+         "r_el": 26
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_free",
+      "x": 500,
+      "f": 1,
+      "z": 2,
+      "props": {},
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.6,
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.4,
+        "pose": {
+         "lean": 8,
+         "neck": 0,
+         "r_sh": 100,
+         "r_el": 30,
+         "l_sh": 110,
+         "l_el": 22
+        }
+       },
+       {
+        "t": 0.6,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.4,
+        "pose": {
+         "lean": -2,
+         "neck": -4,
+         "r_sh": 52,
+         "r_el": 62,
+         "l_sh": 58,
+         "l_el": 60
+        }
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": {
+       "style": "pure",
+       "hair": "pigtails",
+       "fill": [
+        1.0,
+        0.84,
+        0.45
+       ]
+      },
+      "x": 712,
+      "f": -1,
+      "z": 3,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "face": {
+       "smile": 1.0,
+       "open": 0.45,
+       "eye": 0.0,
+       "teeth": 1.0,
+       "brow": 0.45,
+       "tilt": -0.1
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -2,
+         "neck": -6,
+         "l_sh": 26,
+         "l_el": 70,
+         "r_sh": 24,
+         "r_el": 72
+        }
+       },
+       {
+        "t": 0.9,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 3,
+         "neck": -10,
+         "l_sh": 46,
+         "l_el": 78,
+         "r_sh": 44,
+         "r_el": 80
+        }
+       },
+       {
+        "t": 1.7,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -2,
+         "neck": -4,
+         "l_sh": 26,
+         "l_el": 70,
+         "r_sh": 24,
+         "r_el": 72
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.09,
+        0
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        0.18,
+        0.012
+       ],
+       [
+        0.19,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.09,
+        0
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        0.32,
+        0.012
+       ],
+       [
+        0.33,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.09,
+        0
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        0.51,
+        0.012
+       ],
+       [
+        0.52,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.09,
+        0
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        0.73,
+        0.012
+       ],
+       [
+        0.74,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.09,
+        0
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        0.97,
+        0.012
+       ],
+       [
+        0.98,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.09,
+        0
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        1.25,
+        0.012
+       ],
+       [
+        1.26,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.49,
+        0
+       ],
+       [
+        1.5,
+        0.012
+       ],
+       [
+        1.58,
+        0.012
+       ],
+       [
+        1.59,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.49,
+        0
+       ],
+       [
+        1.5,
+        0.012
+       ],
+       [
+        1.72,
+        0.012
+       ],
+       [
+        1.73,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.49,
+        0
+       ],
+       [
+        1.5,
+        0.012
+       ],
+       [
+        1.91,
+        0.012
+       ],
+       [
+        1.92,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.49,
+        0
+       ],
+       [
+        1.5,
+        0.012
+       ],
+       [
+        2.13,
+        0.012
+       ],
+       [
+        2.14,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.49,
+        0
+       ],
+       [
+        1.5,
+        0.012
+       ],
+       [
+        2.37,
+        0.012
+       ],
+       [
+        2.38,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.49,
+        0
+       ],
+       [
+        1.5,
+        0.012
+       ],
+       [
+        2.65,
+        0.012
+       ],
+       [
+        2.66,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        690,
+        1130
+       ],
+       1.65
+      ],
+      [
+       "d",
+       [
+        710,
+        1140
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d",
+      "say": "SHHH!",
+      "at": "you",
+      "size": 52
+     }
+    ],
+    "lux": {
+     "dir": [
+      0.75,
+      -0.66
+     ],
+     "rim": [
+      0.35,
+      1,
+      0.55
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.05,
+     "air_col": [
+      0.35,
+      1,
+      0.55
+     ]
+    },
+    "sfx": [
+     [
+      "v1+0.02",
+      "blow",
+      0.6
+     ]
+    ],
+    "pause": 0.45,
+    "trans": {
+     "type": "whip",
+     "dur": 0.25,
+     "dir": 1
+    },
+    "beats": true
+   },
+   {
+    "grade": "none",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0.03,
+      0.74
+     ],
+     [
+      0.12,
+      1.0
+     ],
+     [
+      0.93,
+      0.74
+     ],
+     [
+      1.02,
+      1.0
+     ],
+     [
+      1.78,
+      0.74
+     ],
+     [
+      1.87,
+      1.0
+     ],
+     [
+      2.67,
+      0.74
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.08
+     ],
+     [
+      "cafe",
+      0.12
+     ]
+    ],
+    "sub_y": 1525,
+    "name": "you_film",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "summer"
+    },
+    "narration": "You never missed a second.",
+    "sub_gold": [
+     "never"
+    ],
+    "mood": "gruff",
+    "actors": [
+     {
+      "id": "fan1",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.48,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 1010,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan3",
+      "kind": "adult",
+      "h": 490,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.44,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 560,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 15,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.5999999999999999,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 15,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 770,
+      "f": 1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v0+0.8",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 126,
+         "r_el": 18
+        }
+       },
+       {
+        "t": 0.8,
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": -3,
+         "neck": -14,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 132,
+         "r_el": 18
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.13,
+        0.012
+       ],
+       [
+        0.14,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.22,
+        0.4,
+        1
+       ],
+       "line": [
+        0.22,
+        0.4,
+        1
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.06,
+       "glow_col": [
+        0.22,
+        0.4,
+        1
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.27,
+        0.012
+       ],
+       [
+        0.28,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.22,
+        0.4,
+        1
+       ],
+       "line": [
+        0.22,
+        0.4,
+        1
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.06,
+       "glow_col": [
+        0.22,
+        0.4,
+        1
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.46,
+        0.012
+       ],
+       [
+        0.47,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.22,
+        0.4,
+        1
+       ],
+       "line": [
+        0.22,
+        0.4,
+        1
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.06,
+       "glow_col": [
+        0.22,
+        0.4,
+        1
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.68,
+        0.012
+       ],
+       [
+        0.69,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.22,
+        0.4,
+        1
+       ],
+       "line": [
+        0.22,
+        0.4,
+        1
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.06,
+       "glow_col": [
+        0.22,
+        0.4,
+        1
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.92,
+        0.012
+       ],
+       [
+        0.93,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.22,
+        0.4,
+        1
+       ],
+       "line": [
+        0.22,
+        0.4,
+        1
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.06,
+       "glow_col": [
+        0.22,
+        0.4,
+        1
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.21,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.22,
+        0.4,
+        1
+       ],
+       "line": [
+        0.22,
+        0.4,
+        1
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.06,
+       "glow_col": [
+        0.22,
+        0.4,
+        1
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.94,
+        0
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        1.03,
+        0.012
+       ],
+       [
+        1.04,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.94,
+        0
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        1.17,
+        0.012
+       ],
+       [
+        1.18,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.94,
+        0
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        1.36,
+        0.012
+       ],
+       [
+        1.37,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.94,
+        0
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        1.58,
+        0.012
+       ],
+       [
+        1.59,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.94,
+        0
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        1.82,
+        0.012
+       ],
+       [
+        1.83,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.94,
+        0
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        2.1,
+        0.012
+       ],
+       [
+        2.11,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        1.88,
+        0.012
+       ],
+       [
+        1.89,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.02,
+        0.012
+       ],
+       [
+        2.03,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.21,
+        0.012
+       ],
+       [
+        2.22,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.43,
+        0.012
+       ],
+       [
+        2.44,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.67,
+        0.012
+       ],
+       [
+        2.68,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.95,
+        0.012
+       ],
+       [
+        2.96,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        815,
+        1010
+       ],
+       2.45
+      ],
+      [
+       "d",
+       [
+        812,
+        985
+       ],
+       2.85,
+       "sine_inout"
+      ]
+     ]
+    },
+    "voiceover": true,
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "LAST ONE. KEEP FILMING.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ],
+    "lux": {
+     "dir": [
+      0.75,
+      -0.66
+     ],
+     "rim": [
+      1,
+      0.3,
+      0.3
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.3,
+      0.3
+     ]
+    },
+    "sfx": [
+     [
+      "v1+0.04",
+      "boom",
+      0.44
+     ],
+     [
+      "v1+0.04",
+      "thud_snow",
+      0.5
+     ],
+     [
+      "v1+0.24",
+      "fizz",
+      0.2
+     ]
+    ],
+    "pause": 0.35,
+    "beats": true
+   },
+   {
+    "grade": "night",
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.6,
+    "exposure": 0.86,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.3
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "press_play",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "summer",
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.17,
+      0.24,
+      0.46
+     ]
+    },
+    "narration": "Back home, you hit play. Blur. Smoke. Me.",
+    "sub_gold": [
+     "Me"
+    ],
+    "mood": "wry",
+    "voiceover": true,
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v0+1.4",
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.4,
+        "pose": {
+         "lean": -10,
+         "neck": 16,
+         "r_sh": 34,
+         "r_el": 88,
+         "l_sh": 14,
+         "l_el": 30
+        }
+       },
+       {
+        "t": "v1-1.0",
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.35,
+        "pose": {
+         "lean": -4,
+         "neck": 20,
+         "r_sh": 40,
+         "r_el": 84,
+         "l_sh": 30,
+         "l_el": 70
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2,
+         "neck": 2,
+         "r_sh": 34,
+         "r_el": 60,
+         "l_sh": 52,
+         "l_el": 88
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.44,
+        0
+       ],
+       [
+        0.45,
+        0.012
+       ],
+       [
+        0.51,
+        0.012
+       ],
+       [
+        0.52,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.032,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.44,
+        0
+       ],
+       [
+        0.45,
+        0.012
+       ],
+       [
+        0.63,
+        0.012
+       ],
+       [
+        0.64,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.032,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.44,
+        0
+       ],
+       [
+        0.45,
+        0.012
+       ],
+       [
+        0.78,
+        0.012
+       ],
+       [
+        0.79,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.032,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.44,
+        0
+       ],
+       [
+        0.45,
+        0.012
+       ],
+       [
+        0.95,
+        0.012
+       ],
+       [
+        0.96,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.032,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.44,
+        0
+       ],
+       [
+        0.45,
+        0.012
+       ],
+       [
+        1.15,
+        0.012
+       ],
+       [
+        1.16,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.032,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.14,
+        0
+       ],
+       [
+        1.15,
+        0.012
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.21,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.14,
+        0
+       ],
+       [
+        1.15,
+        0.012
+       ],
+       [
+        1.3,
+        0.012
+       ],
+       [
+        1.31,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.14,
+        0
+       ],
+       [
+        1.15,
+        0.012
+       ],
+       [
+        1.43,
+        0.012
+       ],
+       [
+        1.44,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.14,
+        0
+       ],
+       [
+        1.15,
+        0.012
+       ],
+       [
+        1.58,
+        0.012
+       ],
+       [
+        1.59,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.14,
+        0
+       ],
+       [
+        1.15,
+        0.012
+       ],
+       [
+        1.75,
+        0.012
+       ],
+       [
+        1.76,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        1.85,
+        0.012
+       ],
+       [
+        1.86,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        1.95,
+        0.012
+       ],
+       [
+        1.96,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.08,
+        0.012
+       ],
+       [
+        2.09,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.23,
+        0.012
+       ],
+       [
+        2.24,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l2_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        1.79,
+        0
+       ],
+       [
+        1.8,
+        0.012
+       ],
+       [
+        2.4,
+        0.012
+       ],
+       [
+        2.41,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.026,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l3_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.46",
+        0
+       ],
+       [
+        "v1-0.45",
+        0.012
+       ],
+       [
+        "v1-0.39",
+        0.012
+       ],
+       [
+        "v1-0.38",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.03,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l3_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.46",
+        0
+       ],
+       [
+        "v1-0.45",
+        0.012
+       ],
+       [
+        "v1-0.27",
+        0.012
+       ],
+       [
+        "v1-0.26",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.03,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l3_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.46",
+        0
+       ],
+       [
+        "v1-0.45",
+        0.012
+       ],
+       [
+        "v1-0.13",
+        0.012
+       ],
+       [
+        "v1-0.12",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.03,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l3_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.46",
+        0
+       ],
+       [
+        "v1-0.45",
+        0.012
+       ],
+       [
+        "v1+0.05",
+        0.012
+       ],
+       [
+        "v1+0.06",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.03,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        545,
+        1125
+       ],
+       1.42,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "SAME NIGHT. YOUR PHONE.",
+      "gold": [
+       "YOUR"
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0,
+      "click",
+      0.4
+     ],
+     [
+      "v1+0.05",
+      "thud_snow",
+      0.12
+     ],
+     [
+      "v1+0.15",
+      "fizz",
+      0.08
+     ]
+    ],
+    "pause": 0,
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "beats": true,
+    "lux": {
+     "dir": [
+      0.93,
+      0.28
+     ],
+     "rim": [
+      0.45,
+      0.6,
+      1
+     ],
+     "rim_a": 1.3,
+     "shadow_a": 0.65,
+     "shadow_off": 70,
+     "air": 0.03,
+     "air_col": [
+      0.45,
+      0.6,
+      1
+     ],
+     "dof": 12
+    }
+   },
+   {
+    "grade": "warm",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.6,
+    "exposure": [
+     [
+      0,
+      0.72
+     ],
+     [
+      "v0",
+      0.72
+     ],
+     [
+      "v0+0.12",
+      1.04
+     ],
+     [
+      "v0+1.1",
+      0.8
+     ],
+     [
+      "v1-0.7",
+      0.8
+     ],
+     [
+      "v1-0.58",
+      1.0
+     ],
+     [
+      "d",
+      0.82
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "cafe",
+      0.09
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "on_your_video",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "summer",
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.17,
+      0.24,
+      0.46
+     ]
+    },
+    "narration": "Gold. Falling slow. Like warm rain.",
+    "sub_gold": [
+     "Gold",
+     "rain"
+    ],
+    "mood": "tender",
+    "voiceover": true,
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v0+0.5",
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.4,
+        "pose": {
+         "lean": 0,
+         "neck": 6,
+         "r_sh": 44,
+         "r_el": 66,
+         "l_sh": 30,
+         "l_el": 60
+        }
+       },
+       {
+        "t": "v0+0.7",
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.8,
+        "pose": {
+         "lean": 13,
+         "neck": 16,
+         "r_sh": 56,
+         "r_el": 84,
+         "l_sh": 48,
+         "l_el": 82
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+0.06",
+        0.012
+       ],
+       [
+        "v0+0.07",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.64",
+        0.012
+       ],
+       [
+        "v1-0.63",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+0.17",
+        0.012
+       ],
+       [
+        "v0+0.18",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.53",
+        0.012
+       ],
+       [
+        "v1-0.52",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+0.31",
+        0.012
+       ],
+       [
+        "v0+0.32",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.39",
+        0.012
+       ],
+       [
+        "v1-0.38",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+0.48",
+        0.012
+       ],
+       [
+        "v0+0.49",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.22",
+        0.012
+       ],
+       [
+        "v1-0.21",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+0.66",
+        0.012
+       ],
+       [
+        "v0+0.67",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.04",
+        0.012
+       ],
+       [
+        "v1-0.03",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+0.87",
+        0.012
+       ],
+       [
+        "v0+0.88",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1+0.17",
+        0.012
+       ],
+       [
+        "v1+0.18",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_6",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0-0.01",
+        0
+       ],
+       [
+        "v0",
+        0.012
+       ],
+       [
+        "v0+1.10",
+        0.012
+       ],
+       [
+        "v0+1.11",
+        0
+       ],
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1+0.40",
+        0.012
+       ],
+       [
+        "v1+0.41",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0286,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        490,
+        1130
+       ],
+       2.15
+      ],
+      [
+       "d",
+       [
+        485,
+        1125
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d+0.3",
+      "box": "GRANDPA, ON YOUR VIDEO:",
+      "gold": [
+       "GRANDPA"
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      "v1+0.04",
+      "thud_snow",
+      0.14
+     ],
+     [
+      "v1+0.14",
+      "fizz",
+      0.1
+     ]
+    ],
+    "pause": 0.2,
+    "beats": true,
+    "lux": {
+     "dir": [
+      0.93,
+      0.28
+     ],
+     "rim": [
+      1,
+      0.76,
+      0.3
+     ],
+     "rim_a": 1.3,
+     "shadow_a": 0.65,
+     "shadow_off": 70,
+     "air": 0.03,
+     "air_col": [
+      1,
+      0.76,
+      0.3
+     ],
+     "dof": 12
+    }
+   },
+   {
+    "grade": "night",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.6,
+    "exposure": [
+     [
+      0,
+      0.8
+     ],
+     [
+      0.9,
+      0.92
+     ],
+     [
+      "d",
+      0.92
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.35
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "her_question",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "season": "summer",
+     "tv": false,
+     "toys": false,
+     "sofa_col": [
+      0.17,
+      0.24,
+      0.46
+     ]
+    },
+    "dur": 1.9,
+    "keep": true,
+    "actors": [
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 400,
+      "f": 1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.9,
+        "surprised"
+       ],
+       [
+        1.75,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.4,
+        "pose": {
+         "lean": 13,
+         "neck": 16,
+         "r_sh": 56,
+         "r_el": 84,
+         "l_sh": 48,
+         "l_el": 82
+        }
+       },
+       {
+        "t": 0.9,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.45,
+        "pose": {
+         "lean": 3,
+         "neck": -3,
+         "r_sh": 46,
+         "r_el": 74,
+         "l_sh": 30,
+         "l_el": 60
+        }
+       },
+       {
+        "t": 1.75,
+        "do": "sit",
+        "style": "idle",
+        "seat": "sofa",
+        "blend": 0.5,
+        "pose": {
+         "lean": 1,
+         "neck": 12,
+         "r_sh": 28,
+         "r_el": 58,
+         "l_sh": 20,
+         "l_el": 40
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        468,
+        1085
+       ],
+       3.2
+      ],
+      [
+       "d",
+       [
+        455,
+        1078
+       ],
+       3.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": "d+0.3",
+      "say": "What color now, Grandpa?",
+      "at": [
+       533,
+       1035
+      ],
+      "size": 44
+     }
+    ],
+    "sfx": [
+     [
+      0.95,
+      "click",
+      0.4
+     ]
+    ],
+    "beats": true,
+    "lux": {
+     "dir": [
+      0.93,
+      0.28
+     ],
+     "rim": [
+      0.55,
+      0.8,
+      1
+     ],
+     "rim_a": 1.3,
+     "shadow_a": 0.65,
+     "shadow_off": 70,
+     "air": 0.03,
+     "air_col": [
+      0.55,
+      0.8,
+      1
+     ],
+     "dof": 12
+    }
+   },
+   {
+    "grade": "warm",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0,
+      0.8
+     ],
+     [
+      "v0+1.0",
+      0.78
+     ],
+     [
+      "v0+1.15",
+      1.08
+     ],
+     [
+      "d",
+      0.94
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.06
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "best_seat",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "summer"
+    },
+    "narration": "She's blind. Best seat on the roof.",
+    "sub_gold": [
+     "blind",
+     "Best"
+    ],
+    "mood": "tender",
+    "actors": [
+     {
+      "id": "fan1",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.48,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 860,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_free",
+      "x": 500,
+      "f": 1,
+      "z": 2,
+      "props": {},
+      "auto_feel": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.4,
+        "pose": {
+         "lean": 10,
+         "neck": 6,
+         "r_sh": 40,
+         "r_el": 44,
+         "l_sh": 46,
+         "l_el": 40
+        }
+       },
+       {
+        "t": "v0+0.8",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 4,
+         "neck": -8,
+         "r_sh": 50,
+         "r_el": 48,
+         "l_sh": 57,
+         "l_el": 46
+        }
+       },
+       {
+        "t": "v0+1.7",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 1.0,
+        "pose": {
+         "lean": 11,
+         "neck": 6,
+         "r_sh": 38,
+         "r_el": 44,
+         "l_sh": 46,
+         "l_el": 40
+        }
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": {
+       "style": "pure",
+       "hair": "pigtails",
+       "fill": [
+        1.0,
+        0.84,
+        0.45
+       ]
+      },
+      "x": 712,
+      "f": -1,
+      "z": 3,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        {
+         "smile": 0.6,
+         "open": 0,
+         "eye": 0,
+         "brow": 0.5,
+         "tilt": -0.2
+        }
+       ],
+       [
+        "v0+1.0",
+        {
+         "smile": 1,
+         "open": 0.4,
+         "eye": 0,
+         "teeth": 1,
+         "brow": 0.7,
+         "tilt": -0.2
+        }
+       ],
+       [
+        "v0+2.1",
+        {
+         "smile": 0.85,
+         "open": 0,
+         "eye": 0,
+         "brow": 0.6,
+         "tilt": -0.2
+        }
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 3,
+         "neck": -8,
+         "l_sh": 20,
+         "l_el": 72,
+         "r_sh": 28,
+         "r_el": 52
+        }
+       },
+       {
+        "t": "v0+0.85",
+        "do": "pose",
+        "blend": 0.38,
+        "pose": {
+         "lean": 1,
+         "neck": -14,
+         "l_sh": 44,
+         "l_el": 116,
+         "r_sh": 32,
+         "r_el": 104
+        }
+       },
+       {
+        "t": "v0+1.75",
+        "do": "pose",
+        "blend": 1.0,
+        "pose": {
+         "lean": 3,
+         "neck": -8,
+         "l_sh": 20,
+         "l_el": 68,
+         "r_sh": 36,
+         "r_el": 32
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+1.12",
+        0.012
+       ],
+       [
+        "v0+1.13",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+1.25",
+        0.012
+       ],
+       [
+        "v0+1.26",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+1.42",
+        0.012
+       ],
+       [
+        "v0+1.43",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+1.62",
+        0.012
+       ],
+       [
+        "v0+1.63",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+1.84",
+        0.012
+       ],
+       [
+        "v0+1.85",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+2.09",
+        0.012
+       ],
+       [
+        "v0+2.10",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_6",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+2.36",
+        0.012
+       ],
+       [
+        "v0+2.37",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_7",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+1.04",
+        0
+       ],
+       [
+        "v0+1.05",
+        0.012
+       ],
+       [
+        "v0+2.65",
+        0.012
+       ],
+       [
+        "v0+2.66",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0625,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        605,
+        1165
+       ],
+       2.1
+      ],
+      [
+       "d",
+       [
+        618,
+        1150
+       ],
+       2.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 1.25,
+      "box": "WHAT YOUR VIDEO MISSED:",
+      "gold": [
+       "MISSED"
+      ]
+     },
+     {
+      "t": 1.4,
+      "dur": "d",
+      "box": "SHE HAS NEVER SEEN ONE.",
+      "gold": [
+       "NEVER"
+      ]
+     }
+    ],
+    "lux": {
+     "dir": [
+      0.75,
+      -0.66
+     ],
+     "rim": [
+      1,
+      0.76,
+      0.3
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.08,
+     "air_col": [
+      1,
+      0.76,
+      0.3
+     ]
+    },
+    "sfx": [
+     [
+      "v1+0.05",
+      "boom",
+      0.36
+     ],
+     [
+      "v1+0.05",
+      "thud_snow",
+      0.41
+     ],
+     [
+      "v1+0.25",
+      "fizz",
+      0.16
+     ]
+    ],
+    "pause": 0.45,
+    "trans": {
+     "type": "flash",
+     "dur": 0.4
+    },
+    "beats": true,
+    "hold": 0.55
+   },
+   {
+    "grade": "none",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      "v0",
+      0.76
+     ],
+     [
+      "v0+0.12",
+      1.04
+     ],
+     [
+      "v0+1.1",
+      0.76
+     ],
+     [
+      "v1-0.8",
+      0.76
+     ],
+     [
+      "v1-0.68",
+      1.04
+     ],
+     [
+      "d",
+      0.84
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.08
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "hot_stove",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "summer"
+    },
+    "narration": "Red's a hot stove. Green is mint.",
+    "sub_gold": [
+     "stove",
+     "mint"
+    ],
+    "mood": "wry",
+    "actors": [
+     {
+      "id": "fan1",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.48,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 345,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.0,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 9,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan2",
+      "kind": "adult",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.52,
+        0.42,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 860,
+      "f": 1,
+      "z": -5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.2999999999999998,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_free",
+      "x": 500,
+      "f": 1,
+      "z": 2,
+      "props": {},
+      "auto_feel": false,
+      "face": "grin",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.4,
+        "pose": {
+         "lean": 8,
+         "neck": 0,
+         "r_sh": 60,
+         "r_el": 44,
+         "l_sh": 64,
+         "l_el": 44
+        }
+       },
+       {
+        "t": "v0+0.2",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.25,
+        "pose": {
+         "lean": 2,
+         "neck": -6,
+         "r_sh": 100,
+         "r_el": 34,
+         "l_sh": 110,
+         "l_el": 26
+        }
+       },
+       {
+        "t": "v0+0.9",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.6,
+        "pose": {
+         "lean": 10,
+         "neck": 4,
+         "r_sh": 56,
+         "r_el": 40,
+         "l_sh": 60,
+         "l_el": 38
+        }
+       },
+       {
+        "t": "v1-0.7",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2,
+         "neck": -6,
+         "r_sh": 100,
+         "r_el": 34,
+         "l_sh": 110,
+         "l_el": 26
+        }
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": {
+       "style": "pure",
+       "hair": "pigtails",
+       "fill": [
+        1.0,
+        0.84,
+        0.45
+       ]
+      },
+      "x": 712,
+      "f": -1,
+      "z": 3,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "face": {
+       "smile": 1.0,
+       "open": 0.8,
+       "eye": 0.0,
+       "teeth": 1.0,
+       "brow": 0.45,
+       "tilt": -0.1
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 0,
+         "neck": -6,
+         "l_sh": 40,
+         "l_el": 60,
+         "r_sh": 36,
+         "r_el": 60
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "blend": 0.25,
+        "pose": {
+         "lean": -4,
+         "neck": -12,
+         "l_sh": -112,
+         "r_sh": 112,
+         "l_el": 10,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+0.09",
+        0
+       ],
+       [
+        "v0+0.1",
+        0.012
+       ],
+       [
+        "v0+0.18",
+        0.012
+       ],
+       [
+        "v0+0.19",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+0.09",
+        0
+       ],
+       [
+        "v0+0.1",
+        0.012
+       ],
+       [
+        "v0+0.32",
+        0.012
+       ],
+       [
+        "v0+0.33",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+0.09",
+        0
+       ],
+       [
+        "v0+0.1",
+        0.012
+       ],
+       [
+        "v0+0.51",
+        0.012
+       ],
+       [
+        "v0+0.52",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+0.09",
+        0
+       ],
+       [
+        "v0+0.1",
+        0.012
+       ],
+       [
+        "v0+0.73",
+        0.012
+       ],
+       [
+        "v0+0.74",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+0.09",
+        0
+       ],
+       [
+        "v0+0.1",
+        0.012
+       ],
+       [
+        "v0+0.97",
+        0.012
+       ],
+       [
+        "v0+0.98",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v0+0.09",
+        0
+       ],
+       [
+        "v0+0.1",
+        0.012
+       ],
+       [
+        "v0+1.25",
+        0.012
+       ],
+       [
+        "v0+1.26",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.14,
+        0.2
+       ],
+       "line": [
+        1,
+        0.14,
+        0.2
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        1,
+        0.14,
+        0.2
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.62",
+        0.012
+       ],
+       [
+        "v1-0.61",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.48",
+        0.012
+       ],
+       [
+        "v1-0.47",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.29",
+        0.012
+       ],
+       [
+        "v1-0.28",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1-0.07",
+        0.012
+       ],
+       [
+        "v1-0.06",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1+0.17",
+        0.012
+       ],
+       [
+        "v1+0.18",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1-0.71",
+        0
+       ],
+       [
+        "v1-0.7",
+        0.012
+       ],
+       [
+        "v1+0.45",
+        0.012
+       ],
+       [
+        "v1+0.46",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "line": [
+        0.1,
+        0.9,
+        0.38
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.045,
+       "glow_col": [
+        0.1,
+        0.9,
+        0.38
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        615,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        620,
+        1135
+       ],
+       1.68,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d",
+      "box": "THAT WAS THE TALKING.",
+      "gold": [
+       "TALKING"
+      ]
+     }
+    ],
+    "lux": {
+     "dir": [
+      0.75,
+      -0.66
+     ],
+     "rim": [
+      1,
+      0.76,
+      0.3
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.76,
+      0.3
+     ]
+    },
+    "sfx": [
+     [
+      "v1+0.05",
+      "boom",
+      0.32
+     ],
+     [
+      "v1+0.05",
+      "thud_snow",
+      0.36
+     ],
+     [
+      "v1+0.25",
+      "fizz",
+      0.14
+     ],
+     [
+      "v1+0.15",
+      "sparkle",
+      0.2
+     ]
+    ],
+    "pause": 0.3,
+    "beats": true
+   },
+   {
+    "grade": "warm",
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.15,
+    "rays": 0,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0,
+      0.78
+     ],
+     [
+      0.1,
+      1.0
+     ],
+     [
+      1.6,
+      0.8
+     ],
+     [
+      "v1",
+      0.8
+     ],
+     [
+      "v1+0.12",
+      1.02
+     ],
+     [
+      "d",
+      1.05
+     ]
+    ],
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.1
+     ],
+     [
+      "hum",
+      0.08
+     ]
+    ],
+    "sub_y": 1490,
+    "name": "your_turn",
+    "set": {
+     "name": "rooftop",
+     "time": "night",
+     "season": "summer"
+    },
+    "narration": "You've got it on video. Could you tell her?",
+    "sub_gold": [
+     "tell"
+    ],
+    "mood": "tender",
+    "tail": 1.0,
+    "actors": [
+     {
+      "id": "fan0",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.44,
+        0.42,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 300,
+      "f": 1,
+      "z": -5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 6,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 0.7,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 6,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan2",
+      "kind": "adult",
+      "h": 470,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.52,
+        0.42,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 1040,
+      "f": 1,
+      "z": -5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.2999999999999998,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 12,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "fan3",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.44,
+        0.44999999999999996,
+        0.5
+       ],
+       "line": [
+        0.07,
+        0.07,
+        0.1
+       ]
+      },
+      "x": 1130,
+      "f": 1,
+      "z": -6,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 15,
+         "l_el": 16,
+         "r_sh": 128,
+         "r_el": 16
+        }
+       },
+       {
+        "t": 1.5999999999999999,
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": -5,
+         "neck": -14,
+         "l_sh": 15,
+         "l_el": 16,
+         "r_sh": 135,
+         "r_el": 10
+        }
+       }
+      ]
+     },
+     {
+      "id": "you",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "suit": [
+        0.08,
+        0.5,
+        0.56
+       ],
+       "edge": [
+        0.02,
+        0.18,
+        0.22
+       ]
+      },
+      "x": 900,
+      "f": -1,
+      "z": 5,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v0+1.0",
+        "worried"
+       ],
+       [
+        "v1+0.1",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 3,
+         "neck": 10,
+         "l_sh": 14,
+         "l_el": 24,
+         "r_sh": 56,
+         "r_el": 60
+        }
+       },
+       {
+        "t": "v0+0.9",
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 3,
+         "neck": 14,
+         "l_sh": 14,
+         "l_el": 24,
+         "r_sh": -14,
+         "r_el": 36
+        }
+       },
+       {
+        "t": "v0+1.3",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 5,
+         "neck": 14,
+         "l_sh": 14,
+         "l_el": 24,
+         "r_sh": -10,
+         "r_el": 20
+        },
+        "props": {
+         "r": null
+        }
+       },
+       {
+        "t": "v0+1.7",
+        "do": "pose",
+        "blend": 0.6,
+        "pose": {
+         "lean": 10,
+         "neck": 4,
+         "l_hip": 75,
+         "r_hip": 20,
+         "l_knee": 80,
+         "r_knee": 95,
+         "l_sh": 44,
+         "l_el": 14,
+         "r_sh": 14,
+         "r_el": 40
+        }
+       }
+      ]
+     },
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 520,
+      "look": "grandpa_free",
+      "x": 500,
+      "f": 1,
+      "z": 2,
+      "props": {},
+      "auto_feel": false,
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.4,
+        "pose": {
+         "lean": 2,
+         "neck": 0,
+         "r_sh": 40,
+         "r_el": 40,
+         "l_sh": 44,
+         "l_el": 44
+        }
+       },
+       {
+        "t": "v0+1.6",
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair1",
+        "blend": 0.5,
+        "pose": {
+         "lean": 6,
+         "neck": 2,
+         "r_sh": 30,
+         "r_el": 40,
+         "l_sh": 74,
+         "l_el": 14
+        }
+       }
+      ]
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 320,
+      "look": {
+       "style": "pure",
+       "hair": "pigtails",
+       "fill": [
+        1.0,
+        0.84,
+        0.45
+       ]
+      },
+      "x": 712,
+      "f": -1,
+      "z": 3,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "face": {
+       "smile": 0.75,
+       "open": 0.0,
+       "eye": 0.0,
+       "brow": 0.6,
+       "tilt": -0.2
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": 0,
+         "neck": -6,
+         "l_sh": 26,
+         "l_el": 60,
+         "r_sh": 24,
+         "r_el": 60
+        }
+       },
+       {
+        "t": 0.35,
+        "do": "turn",
+        "f": 1
+       },
+       {
+        "t": "v0+1.4",
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 4,
+         "neck": -14,
+         "l_sh": 66,
+         "l_el": 24,
+         "r_sh": 20,
+         "r_el": 30
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.13,
+        0.012
+       ],
+       [
+        0.14,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.27,
+        0.012
+       ],
+       [
+        0.28,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.46,
+        0.012
+       ],
+       [
+        0.47,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.68,
+        0.012
+       ],
+       [
+        0.69,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        0.92,
+        0.012
+       ],
+       [
+        0.93,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l0_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.05,
+        0.012
+       ],
+       [
+        1.2,
+        0.012
+       ],
+       [
+        1.21,
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.0667,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_0",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+0.17",
+        0.012
+       ],
+       [
+        "v1+0.18",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_1",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+0.30",
+        0.012
+       ],
+       [
+        "v1+0.31",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_2",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+0.47",
+        0.012
+       ],
+       [
+        "v1+0.48",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_3",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+0.67",
+        0.012
+       ],
+       [
+        "v1+0.68",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_4",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+0.89",
+        0.012
+       ],
+       [
+        "v1+0.90",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_5",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+1.14",
+        0.012
+       ],
+       [
+        "v1+1.15",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_6",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+1.41",
+        0.012
+       ],
+       [
+        "v1+1.42",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "l1_7",
+      "kind": "adult",
+      "h": 20000,
+      "x": 650,
+      "f": 1,
+      "z": -20,
+      "alpha": [
+       [
+        "v1+0.09",
+        0
+       ],
+       [
+        "v1+0.1",
+        0.012
+       ],
+       [
+        "v1+1.70",
+        0.012
+       ],
+       [
+        "v1+1.71",
+        0
+       ]
+      ],
+      "lux": false,
+      "posture": "sit",
+      "auto_feel": false,
+      "talks": false,
+      "look": {
+       "style": "pure",
+       "fill": [
+        1,
+        0.62,
+        0.18
+       ],
+       "line": [
+        1,
+        0.62,
+        0.18
+       ],
+       "far": 1.0,
+       "face": false,
+       "glow": 0.05,
+       "glow_col": [
+        1,
+        0.62,
+        0.18
+       ]
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         650,
+         4000
+        ],
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "rot": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "far0",
+      "kind": "adult",
+      "h": 490,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.3,
+        0.3,
+        0.38
+       ],
+       "line": [
+        0.06,
+        0.06,
+        0.09
+       ]
+      },
+      "x": 455,
+      "f": 1,
+      "z": -9,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 138,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 0.6,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": -5,
+         "neck": -15,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 145,
+         "r_el": 8
+        }
+       }
+      ]
+     },
+     {
+      "id": "far1",
+      "kind": "adult",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.3,
+        0.3,
+        0.38
+       ],
+       "line": [
+        0.06,
+        0.06,
+        0.09
+       ]
+      },
+      "x": 600,
+      "f": 1,
+      "z": -9,
+      "props": {
+       "r": "phone"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "pose": {
+         "lean": -3,
+         "neck": -10,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 134,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 0.95,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": -5,
+         "neck": -15,
+         "l_sh": 8,
+         "l_el": 14,
+         "r_sh": 141,
+         "r_el": 8
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1110
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        712,
+        1125
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.0,
+      "dur": "d+1",
+      "box": "YOUR TURN. NO PHONE.",
+      "gold": [
+       "YOUR"
+      ]
+     }
+    ],
+    "lux": {
+     "dir": [
+      0.75,
+      -0.66
+     ],
+     "rim": [
+      1,
+      0.76,
+      0.3
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.07,
+     "air_col": [
+      1,
+      0.76,
+      0.3
+     ]
+    },
+    "sfx": [],
+    "beats": true
+   }
+  ]
+ }
+}

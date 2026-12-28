@@ -10,9 +10,24 @@ def _tok():
     return os.environ["META_PAGE_TOKEN"]
 
 
+class PermanentError(RuntimeError):
+    """The token or its permissions are wrong: trying again on the next run cannot help, the owner must renew the key."""
+
+
+def _bad_key(r):
+    """Graph API: 190 = invalid/expired token, 102 = session, 10 and 200-299 = missing permission."""
+    try:
+        e = r.json()["error"]
+        code = int(e["code"])
+    except Exception:
+        return False
+    return not e.get("is_transient") and (code in (10, 102, 190) or 200 <= code <= 299)
+
+
 def _check(r, what):
     if r.status_code >= 300:
-        raise RuntimeError(f"{what} error {r.status_code}: {r.text[:300]}")
+        kind = PermanentError if _bad_key(r) else RuntimeError
+        raise kind(f"{what} error {r.status_code}: {r.text[:300]}")
     return r.json()
 
 

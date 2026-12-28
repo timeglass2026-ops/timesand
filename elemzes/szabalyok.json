@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21 09:05 UTC",
- "based_on": 27,
+ "updated": "2026-12-28 04:18 UTC",
+ "based_on": 38,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.088,
-  "short": 0.117,
-  "compare": 0.291,
-  "ages": 0.023,
-  "legend": 0.088,
-  "drama": 0.116,
-  "film": 0.189,
-  "rope": 0.088
+  "long": 0.087,
+  "short": 0.087,
+  "compare": 0.223,
+  "ages": 0.022,
+  "legend": 0.087,
+  "drama": 0.09,
+  "film": 0.308,
+  "rope": 0.095
  },
  "max_seconds": {
   "long": 47,
@@ -18,11 +18,11 @@
   "compare": 24,
   "legend": 30,
   "drama": 30,
-  "film": 21,
-  "rope": 21
+  "film": 20,
+  "rope": 20
  },
  "cut_scene_types": [],
- "hook_rule": "",
+ "hook_rule": "A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.",
  "favour_topics": [
   "parents_grandparents",
   "money"
@@ -35,8 +35,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 42,
-   "views": 28257,
+   "videos": 60,
+   "views": 40165,
    "times_et": [
     "12:30",
     "16:00",
@@ -184,7 +184,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Nobody bet on us. So we bet on each other.': átlag 40% végignézve, vagyis kb. 12 mp után mennek el."
+     "text": "'Nobody bet on us. So we bet on each other.': átlag 41% végignézve, vagyis kb. 12 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -192,11 +192,19 @@
     },
     {
      "kind": "adat",
-     "text": "'Same $50 a week. Two brothers. 40 years.': átlag 49% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'Same $50 a week. Two brothers. 40 years.': átlag 50% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'POV: your dad says you'll never make it': átlag 64% végignézve, vagyis kb. 22 mp után mennek el."
+     "text": "'POV: your dad says you'll never make it': átlag 59% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Phone, Later, Excuses - watch who falls first': átlag 48% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Fired at 30. Watch what he built.': átlag 46% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -213,6 +221,54 @@
     {
      "kind": "adat",
      "text": "'What if your price is 8 hours a day?': átlag 54% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you opened a coffee shop?': átlag 55% végignézve, vagyis kb. 18 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'They said my bar would close in a year.': átlag 35% végignézve, vagyis kb. 13 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Two dads. Same evenings. Different visitors.': átlag 73% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'He heard \"later\" every day. Then he had a son.': átlag 66% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'The bank said no. Grandma said hold on.': átlag 47% végignézve, vagyis kb. 18 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Night school. 1,460 mornings at 5 a.m. Then?': átlag 36% végignézve, vagyis kb. 13 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Two brothers. One grave. Six hours apart.': átlag 44% végignézve, vagyis kb. 20 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if Grandma had let go in 1974?': átlag 39% végignézve, vagyis kb. 14 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'I came with eleven dollars. Nobody waited.': átlag 45% végignézve, vagyis kb. 17 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Same job. Two Fridays. Who had visitors?': átlag 51% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Why was one seat empty at her school play?': átlag 40% végignézve, vagyis kb. 15 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'What if you opened a car dealership?': átlag 58% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",

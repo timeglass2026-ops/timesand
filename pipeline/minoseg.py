@@ -24,7 +24,7 @@ The rules come from the viewer-panel review (tesztek/nezoi-panel.md):
 """
 import json, re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ismetles, nezoi, vegignezes, fejlodes, tortenetiro, helyszin
+import ismetles, nezoi, vegignezes, fejlodes, tortenetiro, helyszin, csapat, kivancsisag, ytcsapat
 
 # owner 2026-11-30 (anti-repetition): these beats stay, but each may be worded many ways; never the same sentence
 BACK = r"back then|when he was young|young days|long ago|in his day|years ago|at (his|her|your) age|before phones|when i was|old days|as a boy|as a young man|in (19|the )\d\d|once upon"
@@ -526,7 +526,7 @@ def film_problems(v):
         return []
     out = ["RENDERER REJECTS IT: " + e for e in film.validate(v.get("script", {}))]
     shots = v.get("script", {}).get("shots", [])
-    if len(shots) > 1:
+    if len(shots) > 1 and not v.get("script", {}).get("silent"):     # a silent film asks with its title + pictures
         q = " ".join(str(s.get("narration") or "") for s in shots[:2]).lower()
         if "?" not in q:
             out.append("film: shots 1-2 = punch line, then ONE curiosity question (0k: What if ... ?)")
@@ -568,7 +568,16 @@ def opener_problems(v):
     import re as _re
     out = []
     op = v.get("script", {}).get("opener")
-    if isinstance(op, dict):
+    try:
+        import sys as _s, os as _o
+        _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "..", "engine"))
+        import nyito as _ny
+        _on = _ny.ENABLED
+    except ImportError:
+        _on = False
+    if isinstance(op, dict) and not _on:
+        out.append('opener: owner 2026-12-23 "no swearing at the start" - leave "opener" out (no bleeped line any more)')
+    elif isinstance(op, dict):
         if not op.get("word") or "*" not in op["word"]:
             out.append('opener: "word" must be the masked swear word (sh*t, f*ck, d*mn, h*ll)')
         if _re.search(r"\b(shit\w*|damn\w*|fuck\w*|bitch\w*|hell|crap|ass|piss\w*|bullshit)\b", op.get("pre", "") + " " + op.get("post", ""), _re.I):
@@ -772,6 +781,10 @@ if __name__ == "__main__":
         except Exception:
             allv.append(None)
     extra = ismetles.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v])
+    for k, x in tortenetiro.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v]).items():
+        extra.setdefault(k, []).extend(x)          # owner 2026-12-21: engines / excuses / objects vary (0q)
+    for k, x in kivancsisag.stock_problems([(p, v) for p, v in zip(sys.argv[1:], allv) if v]).items():
+        extra.setdefault(k, []).extend(x)          # owner 2026-12-27: the same opening shape never twice in a row (0r)
     for p, v in zip(sys.argv[1:], allv):
         try:
             others = [o for o in allv if o and o is not v]
@@ -784,7 +797,10 @@ if __name__ == "__main__":
             pr += place_spread_problems(p, v)               # owner 2026-12-10: every video other places
             pr += tortenetiro.problems(p, v)                # owner 2026-12-15: pro storyteller (sad time, spectacular money, punch)
             pr += helyszin.problems(p, v, others)           # owner 2026-12-15: story places always different (den = narration)
-            advice = list(advice) + tortenetiro.advice(p, v)
+            pr += csapat.problems(p, v)                     # owner 2026-12-21: the crew - every department did its job
+            pr += kivancsisag.problems(p, v)                # owner 2026-12-27: open questions, title (0r)
+            pr += ytcsapat.problems(p, v)                   # owner 2026-12-27: the YouTube team (length by the measured voice)
+            advice = list(advice) + tortenetiro.advice(p, v) + kivancsisag.advice(p, v) + ytcsapat.advice(p, v)
         except Exception as e:
             pr, advice = [f"unreadable: {e}"], []
         if advice:

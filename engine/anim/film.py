@@ -139,6 +139,10 @@ class Shot:
                     item.setdefault("rest", list(sp["rest"]))
                 if sp.get("desk"):
                     item.setdefault("desk", list(sp["desk"]))
+                if sp.get("style") and item.get("style") in (None, "idle"):
+                    item["style"] = sp["style"]        # the car's driver seat: hands on the wheel ("drive")
+                if sp.get("car"):
+                    item["car"] = True
                 if sp.get("front"):
                     a["in_chair"] = nm
                 if sp.get("f"):
@@ -363,7 +367,10 @@ class Shot:
     def overlay(self, surf, t_out, texts=True, subs=True):
         c = cairo.Context(surf)
         if texts:
-            text.draw_items(c, self.texts, t_out)
+            text.draw_items(c, [x for x in self.texts if "say" not in x], t_out)
+            for x in self.texts:                  # speech bubbles over a speaker's head (silent films)
+                if "say" in x:
+                    self._say(c, x, t_out)
         if subs and self.spec.get("narration") and self.spec.get("subtitles", True):
             words = self.spec["narration"].split()
             va = self.v_at
@@ -376,6 +383,29 @@ class Shot:
             else:
                 text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1385)), lead=0.0,
                               gold=self.spec.get("sub_gold", ()), times=wt)
+
+    def _say(self, c, it, t_out):
+        t0, d = float(it.get("t", 0.0)), float(it.get("dur", 2.4))
+        if not t0 <= t_out <= t0 + d or self.cam is None:
+            return
+        lt = self.local(t_out)
+        at = it.get("at")
+        if isinstance(at, str) and at in self.actors:
+            a = self.actors[at]
+            J = rig.fk(a.body, a.pose_at(lt))
+            x, y = self.cam.to_screen(lt, J["head"][0], J["head"][1] - a.body.head_r * 1.2)
+        elif isinstance(at, str) and any(at in h.actors for h in getattr(self, "halves", [])):
+            j = next(k for k, h in enumerate(self.halves) if at in h.actors)
+            h = self.halves[j]
+            a = h.actors[at]
+            J = rig.fk(a.body, a.pose_at(lt))
+            x, y = h.cam.to_screen(lt, J["head"][0], J["head"][1] - a.body.head_r * 1.2)
+            y = y - H / 4 + j * H / 2
+        elif isinstance(at, (list, tuple)):
+            x, y = self.cam.to_screen(lt, float(at[0]), float(at[1]))
+        else:
+            x, y = W / 2, H * 0.4
+        text.bubble(c, it["say"], t_out - t0, d, x, y, size=float(it.get("size", 34)) * TS)
 
     voice_len = 0.0
     v_at = 0.25
@@ -776,6 +806,75 @@ def _blow_geom(sh, t):
     return {"cloud": (cx, cy, rx, ry), "head": (hx, hy, r0), "frame": frame, "push": push, "draw": draw}
 
 
+class SplitShot(Shot):
+    """owner 2026-12-21 "make the comparison videos, the wordless ones": two lives on one screen. "split": [top, bottom]
+    - each half is a shot of its own (set, actors, camera, vfx, move) painted full frame, and the middle band of each
+    (the frame's rows H/4..3H/4) is laid in the top / bottom half, with a thin gold rule between them. "labels":
+    ["TONY", "ME"] are small art deco plates in each half. Camera centres: put the subject at y 960 of its half's
+    world as usual - the band shows the middle of the frame. The shot's own "text" items draw over both halves."""
+
+    def __init__(self, spec, idx, seed=0, fps=FPS):
+        halves = spec["split"]
+        base = dict(spec)
+        base.pop("split")
+        base["set"] = halves[0].get("set", "den")
+        base["actors"] = []
+        super().__init__(base, idx, seed, fps)
+        self.spec = spec
+        self.halves = []
+        for j, h in enumerate(halves[:2]):
+            hs = dict(h)
+            hs.setdefault("dur", spec.get("dur", 3.0))
+            hs.pop("text", None)
+            self.halves.append(Shot(hs, idx * 10 + j, seed + 17 * j, fps))
+        self.labels = list(spec.get("labels") or [])
+        self._bufs = None
+
+    def finalize(self, dur):
+        super().finalize(dur)
+        for j, h in enumerate(self.halves):
+            h.film_lux = getattr(self, "film_lux", None)
+            h.film_cine = getattr(self, "film_cine", True)
+            if "move" not in h.spec:
+                h.auto_move = [{"name": ("dolly_in", "arc_right")[j % 2], "amt": 0.1 if j % 2 == 0 else 60}]
+            vfx.auto(h.spec, 1, 3)
+            h.finalize(dur)
+            if self.grade is not None and h.grade is None:
+                h.grade = self.grade
+
+    def paint(self, surf, gsurf, t_out, gt=0.0, post=True, overlay=True):
+        if self._bufs is None:
+            self._bufs = [new_surfaces() for _ in self.halves]
+        for h, (s2, g2) in zip(self.halves, self._bufs):
+            h.palette_grade = getattr(self, "palette_grade", None)
+            h.paint(s2, g2, t_out, gt, post=post, overlay=False)
+        clear(surf, (0, 0, 0))
+        clear(gsurf, (0, 0, 0, 0))
+        c = cairo.Context(surf)
+        hh = H / 2
+        for j, (s2, g2) in enumerate(self._bufs):
+            c.save()
+            c.rectangle(0, j * hh, W, hh)
+            c.clip()
+            c.set_source_surface(s2, 0, j * hh - H / 4)
+            c.paint()
+            c.restore()
+        # the gold rule between the two lives, with a small diamond
+        c.set_source_rgba(0.0, 0.0, 0.0, 0.55); c.rectangle(0, hh - 7, W, 14); c.fill()
+        c.set_source_rgb(0.86, 0.70, 0.38); c.rectangle(0, hh - 2.5, W, 5); c.fill()
+        c.save(); c.translate(W / 2, hh); c.rotate(math.pi / 4)
+        c.rectangle(-13, -13, 26, 26); c.fill(); c.restore()
+        for j, lab in enumerate(self.labels[:2]):
+            if lab:
+                text.box(c, str(lab), 1.0, 99.0, y=j * hh + 70 + (40 if j == 0 else 0), size=34 * TS)
+        if overlay:
+            self.overlay(surf, t_out, subs=overlay != "texts")
+        return None
+
+    def local(self, t):
+        return t
+
+
 class Film:
     """Shot lengths follow the voice (owner 2026-12-14: "a hang ... darabos"): the lines sit on ONE track,
     one after the other with natural pauses (anim.voice.pause_after), and a cut comes just before each new line
@@ -793,7 +892,7 @@ class Film:
         raw = list(spec["shots"])
         # owner 2026-12-11: EVERY video opens with Grandpa's funny line, the swear word BLEEPED + masked (engine/nyito.py)
         self.opener = None
-        if True:          # 9:16 Shorts and (owner 2026-12-15 "ezeket is tedd bele") the long 16:9 films too
+        if not spec.get("silent"):    # 9:16 Shorts and the long 16:9 films; a silent film (no narration) has none
             try:
                 import nyito
                 self.opener = nyito.film_opener(spec)
@@ -826,7 +925,7 @@ class Film:
             s2 = resolve_times(s, {"v0": va, "v1": va + vl, "d": d})
             s2 = _place_cough(s2)
             s2 = _place_blow(s2, d)
-            sh = Shot(s2, i, self.seed, self.fps)
+            sh = (SplitShot if s2.get("split") else Shot)(s2, i, self.seed, self.fps)
             sh.v_at, sh.voice_len = va, vl
             self.shots.append(sh)
         self.durs = [d for d, _, _ in plan]
@@ -1292,6 +1391,10 @@ class Film:
                         audio.play(foley, T, "cough", 0.9, seed=int(data.get("variant", 0)))
                     elif name == "place":
                         audio.play(foley, T, "place", 0.30, seed=te)
+                    elif name == "bounce":                  # a ball hitting the floor
+                        audio.play(foley, T, "thud", 0.22, seed=te)
+                    elif name == "whoosh_s":                # a throw
+                        audio.play(foley, T, "whoosh", 0.18, seed=te)
                     elif name == "grab":
                         audio.play(foley, T, "step_soft", 0.2, seed=te)
             # transitions
@@ -1437,6 +1540,11 @@ def _render_other_aspect(spec, out_mp4, aspect, **kw):
     with open(sp, "w") as f:
         json.dump(spec, f)
     env = dict(os.environ, ANIM_ASPECT=aspect)
+    try:                        # the lifelike voice model (~9 GB) must not sit in this process while the child loads it
+        from . import voice_qwen
+        voice_qwen.release()
+    except Exception:
+        pass
     eng = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     env["PYTHONPATH"] = eng + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
     code = ("import json, sys\nfrom anim import film\n"
@@ -1502,7 +1610,7 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
     return dict(path=out_mp4, duration=film.total, scene_durations=film.durs, zone_hits=[], look={"anim": True},
                 aspect=ASPECT, size=[W, H],
                 turn_time=None if film.turn_time is None else round(float(film.turn_time), 2),
-                timeline=[dict(type="film", set=sh.set.name, dur=round(d, 2),
+                timeline=[dict(type="film", name=str(sh.spec.get("name") or i + 1), set=sh.set.name, dur=round(d, 2),
                                words=len(str(sh.spec.get("narration") or "").split()), hook=i == 0,
                                turn=bool(sh.spec.get("turn"))) for i, (sh, d) in enumerate(zip(film.shots, film.durs))])
 
@@ -1510,9 +1618,9 @@ def render(spec, out_mp4, voice=True, cache=None, workers=None, crf=16, preview=
 TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubble", "smoke", "unsmoke")
 TRANS_STYLES = {"smoke": ("exhale", "fill"), "unsmoke": ("exhale", "fill"), "bubble": ("cloud",), "unbubble": ("cloud",)}
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
-SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh")
+SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh", "drive")
 PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", "cup", None)
-TEXT_KEYS = ("box", "counter", "year", "big")
+TEXT_KEYS = ("box", "counter", "year", "big", "say")
 
 
 # story props for sad beats (sets.py): which sets have them
@@ -1598,6 +1706,10 @@ def validate(spec):
             for side, pr in (a.get("props") or {}).items():
                 if pr not in PROPS:
                     out.append("%s: unknown prop %r" % (where, pr))
+            fe = a.get("feel")
+            for nm in ([fe] if isinstance(fe, str) else [k[1] for k in fe] if isinstance(fe, list) else []):
+                if nm not in Actor.FEELS:
+                    out.append("%s: actor %s: unknown feel %r (have %s)" % (where, a.get("id"), nm, ", ".join(Actor.FEELS)))
             for it in a.get("do", []):
                 d = it.get("do", "idle")
                 if d not in ACTIONS:
@@ -1624,6 +1736,29 @@ def validate(spec):
         for item in sh.get("beds", []):
             if not isinstance(item, (list, tuple)) or len(item) != 2 or item[0] not in audio.BEDS:
                 out.append("%s: bed %r: want [sound, gain], beds: %s" % (where, item, ", ".join(audio.BEDS)))
+    if spec.get("silent"):          # owner 2026-12-21: wordless comparisons / metaphor films (refs: moneyinmono...)
+        tot = sum(float(s.get("dur", 0) or 0) for s in shots)
+        if words:
+            out.append("silent film: no narration (%d words found) - tell it with pictures, captions, bubbles" % words)
+        if not 14 <= tot <= 45:
+            out.append("silent film: every shot needs \"dur\"; total %.1f s (want 14-45)" % tot)
+        for i, sh in enumerate(shots):
+            for j, half in enumerate(sh.get("split") or []):
+                if not isinstance(half, dict) or half.get("set", {"name": "den"}) is None:
+                    out.append("shot %d: split half %d must be a dict with set/actors/camera" % (i + 1, j + 1))
+                    continue
+                hs = half.get("set", "den"); hs = hs.get("name") if isinstance(hs, dict) else hs
+                if hs not in sets.SETS:
+                    out.append("shot %d: split half %d: unknown set %r" % (i + 1, j + 1, hs))
+                for a in half.get("actors", []):
+                    if str(a.get("look", "")).startswith("grandpa"):
+                        grandpa = True
+                    for it in a.get("do", []):
+                        if it.get("do", "idle") not in ACTIONS:
+                            out.append("shot %d: split half %d: unknown action %r" % (i + 1, j + 1, it.get("do")))
+        if not grandpa:
+            out.append("Grandpa must be on screen (owner: Grandpa in every video)")
+        return out
     if shots:
         first = len(str(shots[0].get("narration") or "").split())
         if not 2 <= first <= 9:

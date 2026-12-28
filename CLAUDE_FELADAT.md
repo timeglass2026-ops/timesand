@@ -3,12 +3,73 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+## !! 0s. ONLY 3D FILMS NOW - THIS SECTION BEATS EVERYTHING BELOW (owner 2026-12-28: "Nagyon szuper, ezek menjenek, cseréld le az összes videót a stúdióban, ezeket kezdjük el gyártani, figyeljük meg melyik megy jobban, és az alapján gyártsd le") !!
+- The studio makes ONLY real 3D films (`"format": "film3d"`, engine/film3d, Blender). The pictures are computed on the
+  owner's own computer and built by the 3D thread, NOT by this task and NOT on GitHub Actions. config.json "only_3d": true.
+- YOUR JOB IN A RUN: 1. read elemzes/3D-MERES.md (which 3D film goes better) and elemzes/FEJLODESI-NAPLO.md; 2. if
+  fewer than 6 stories wait in `forgatokonyvek/3d/`, write 1-2 new ones there; 3. `python3 pipeline/film3d.py ellenoriz
+  forgatokonyvek/3d/*.json` must print 0 errors; 4. commit. Enough stories waiting? Then change nothing and stop.
+- Do NOT write film / rope / any other old format, do not dress old scripts, do not start the crew, do not touch
+  varolista items with format film3d (a change request on one is done by the 3D thread).
+- The old stock in `forgatokonyvek/*.json` is a store of good ideas: a story may be retold for 3D (new words, new turn).
+- THE STORY (the owner's own prompt, 2026-12-27): at most 24 s, 6-8 lines, a line has at most 10 words and ONE new
+  piece of information. Line 1 = one concrete, strange fact ("wait, what?"), no greeting, no question, no swearing. Every
+  next line answers the last question AND opens a new one. The biggest question is answered only in the last but one
+  line, with a turn nobody can guess. The last line closes the story and points back to line 1. About time or family
+  (money only tied to them). Invented stories are never shown as true: say so in "description"; numbers must be right.
+- THE PICTURE: Grandpa's PAST plays on an American small-town main street or places like it, warm gold, with a YOUNG
+  Grandpa (or a child, or whoever he tells about); TODAY plays in his dark old-money house (whisky, cigar, fireplace,
+  golden lions, cane, sea, elegant black car, never flashy); hard times and phones are cold blue. 8-11 shots, every shot
+  another place or camera angle, one big readable prop per shot, something new at seconds 4-6 (most people leave there).
+- FILE `forgatokonyvek/3d/YYYYMMDD-short-name.json`: {"title", "titles": [3], "first_lines": [3], "strongest": "which and
+  why", "tema3d": "penz_csalad | ido_gyerek | szulok | testverek | hazassag | munka", "nyitas": "titok | szam | targy |
+  tett | ellentet", "helyszin": "main place", "description": "... This is an invented story.", "question": "one short question for
+  the comments that fits THIS story", "hashtags": [..],
+  "lines": [{"say": "Grandpa's line", "see": "what the viewer sees", "opens": "which question opens"}], "notes_hu"}.
+  Never the same tema3d + nyitas pair as the last 3 films; follow "Mit csinál a következő film" in 3D-MERES.md.
+
+> THE CREW (owner 2026-12-21 23:31 Budapest: "build a whole agency that works on my videos all the time, on the lights,
+> the stories, the ideas, the sounds, the cuts ... a professional team, everyone has a job, and make the videos like
+> that"): every new film is made by the crew in csapat/CSAPAT.md: idea scout, writer, production designer,
+> cinematographer + gaffer, animation director, sound designer, editor, viewer critic. READ csapat/CSAPAT.md FIRST AND
+> WORK BY IT; the role files are .claude/agents/stab-*.md. The owner asked for the crew, so starting one agent per
+> department for the run's batch is approved here. Steps: `python3 pipeline/csapat.py javitando` (repair what the
+> dailies found) -> idea -> script -> the five departments in parallel (each writes a patch with its own keys) ->
+> `csapat.py osszerak` -> stills -> critic -> one correction round -> `"stab"` crew sheet (Hungarian sentences, shown in
+> the studio) -> validate. Hard check in minoseg for film/rope files named 20261222-0200 or later.
+> Stock already full? The crew then dresses the next 3 old scripts (CSAPAT.md "No free day"). csapat/TANULSAGOK.md may be committed too.
+
+> SILENT FILMS (owner 2026-12-21 14:48: "make the comparison videos, the ones WITHOUT speech, they go big" + 3 wordless
+> TikTok refs: money balls in red pipes from wallet to house/cart/TV; hurtful words flying into a kid across AGE 10..30;
+> a husband digging a tunnel to a diamond while his wife hauls rocks): about 1 in 3 new films is SILENT:
+> "silent": true, NO narration, every shot has "dur", 18-30 s total, told by pictures + short boxes + "say" bubbles
+> ({"say": "Later.", "at": actor id}) + big counters ({"year": [6, 6], "label": "AGE", "size": 80}).
+> Grandpa opens (den, puffs, one box) and closes (points, one box). Two kinds:
+> 1. SPLIT comparison: shot "split": [top half, bottom half] (each {set, actors, camera, vfx}) + "labels": ["DAD 1",
+>    "DAD 2"]; year counter on the gold divider (x 540, y 1020, size 70); same moments, two lives, years pass.
+> 2. METAPHOR: one image carries it - vfx "words" ({"actor": id, "words": ["LATER", "NOT NOW"], "from": -1|1,
+>    "col": "red"|"gold"}) flying in, ages ticking, the cycle breaks at the turn (gold words).
+> Example scripts: forgatokonyvek 20261221-1500-01 (split), -02 (words). Still: one countdown/LEFT/LAST caption (0o).
+
 > CAMERA (owner 2026-12-21 "work like Higgsfield"): every shot gets a director's move automatically (engine/anim/cine.py).
 > You MAY set "move" yourself for a strong moment: "crash_in" on the reveal, "vertigo" on the loss, "crane_up" on a
 > new place, "arc_left/right" on Grandpa's lesson, "handheld" in panic. Kid sits on the rug FACING Grandpa (side view).
 > EFFECTS (engine/anim/vfx.py): give every film 2-3 "vfx" moments that fit the story: "disintegrate" (+actor) when
 > someone is gone, "frost" on loneliness, "glitch" on phones/rat race, "light_leak" on happy memories, "flash" or
 > "money_rain" on big money, "snow"/"petals"/"embers" for atmosphere, "film_burn" on a hard memory cut.
+> BREAKING (owner 2026-12-21 "nyugodtan törhet szét valami darabokra"): "shatter" (+actor, "from": -1|1) = the
+> figure cracks and breaks into pieces that fall to the floor (a marriage, a dad who is gone, "too late");
+> "glass_break" ("t", "at": [x, y]) = the whole picture cracks like glass and falls apart (the moment everything
+> changes - put it in the last second of the shot before the cut). Use one of them in most sad films.
+> ACTIONS THAT ARE REALLY DONE (owner 2026-12-21 "csinálják is"): when the narration says it, the figures DO it:
+> "dribble" / "toss" / "kick" ("to": x) / "throw" ("to": [x, y], "caught": true) + "catch" (ball play with a real
+> bouncing ball), driving = `car` set + seat "driver" (hands on the turning wheel, the car rides the road),
+> walk/run with "speed" (steps scale by themselves), "turn", "sit_down", "fall", "cheer", "reach", "point".
+> HUMAN BEHAVIOUR (owner 2026-12-21 "izzadás, elfáradás, szomorú, vidám, izgatott ... mint egy ember"): give
+> actors a "feel" ("sad" | "tired" | "sweat" | "happy" | "excited" | "nervous" | "angry" | "proud", or keyed
+> [[t, name], ...]); it bends whatever they do (slump + sighs + tears, panting + hands on knees + sweat + wiping
+> the brow, a spring in the step, bouncing + fist pulls, fidgeting, fists, chest out). Without it the body follows
+> the "face" (sad/cry, tired, laugh/grin, angry/shout, worried/scared, proud), and a run leaves them out of breath.
 
 ## !! GRANDPA'S OFFICE + MANY PLACES + FILM QUALITY (owner 2026-12-21 08:45 Budapest, with the new profile picture: "olyan irodában legyen ... ne egy bár ... nagyon sok helyszín ... olyan minőségi mint egy film és tartsa ott a nézőket") !!
 - UPDATE owner 2026-12-21 10:18 Budapest: Grandpa sits SIDE-ON again with the kid facing him, in the restyled
@@ -145,13 +206,86 @@ No preaching (`you should`, `remember to`, `the lesson is` are rejected): show i
 **5. Before you keep it: the read-aloud test.** Read the narration aloud in the boss voice. Every line that does not
 make you see a picture or feel a pull gets cut. If the hook would not stop YOUR thumb, rewrite it first.
 
+## !! 0q. DEEPER: SADDER, MUCH MORE INTERESTING, A DEEP MESSAGE IN EVERY ONE, INVESTING = SPECTACULAR (owner 2026-12-21 23:05 Budapest: "a történetíró szálon dolgozz többet, mert még kell a szomorúbb és sokkal érdekesebb videók, fejleszd, legyen nagyon mély mondanivalója mindegyiknek, a befektetéses meg legyen látványos") !!
+Checked by `pipeline/tortenetiro.py` for every film/rope named 20261222 or later; the stock-wide limits run over the
+whole stock and flag the OLDEST offenders: rewrite those in place (step 2), that is how the stock gets refreshed.
+**Why the old stock is not enough:** 12 of 28 stories ran on the same engine ("I said next week -> they died -> go
+call yours"). Viewers learn the pattern by the third video and swipe. A deep story makes the viewer realise something
+about THEIR OWN life that they did not know 30 seconds ago; an order at the end ("Call her.") is not a message.
+**1. Write the message first, then the story.** `"mondanivalo"`: ONE sentence, 8-25 words, the truth only this story
+can tell. Not a cliche (time is money, life is short, cherish every moment = rejected). It usually flips who we
+thought the story was about. Examples of the depth we want:
+- "She didn't keep my plate warm for me. She kept it warm so she wouldn't have to eat alone."
+- "I thought I was buying my son a future. He only wanted the hours I sold to buy it."
+- "The rich man in this story is the one who never checked the price of his Saturdays."
+- "My father wasn't asking me to go fishing. He was asking if I still needed him."
+- "Compound interest works on regrets too. Every year you wait, the bill doubles."
+- "Money doesn't grow while you sleep. It grows while you don't spend it - that's the hard part."
+- "Kids don't remember what you bought them. They remember whether you looked up."
+**2. Pick a story engine (`"motor"`) - never the same as the file before, one engine max 25% of the stock:**
+`reveal_object` (a thing found late tells the truth: the box of drawings was all pictures of Dad at a desk),
+`role_reversal` (the kid now does to Grandpa what Grandpa did to his father - "Later, Grandpa."),
+`wrong_winner` (the one who won turns out to have lost, or the reverse), `secret_sacrifice` (someone paid quietly for
+years; Grandpa learns it at the end), `other_side` (the same night told again from the one who waited),
+`the_math` (a tiny habit multiplied becomes a truck of a number), `found_letter` (a letter, a note, a diary page),
+`last_chance` (a second chance appears - this time someone takes it), `inheritance` (what you leave: money, a habit,
+or a hurt), `mirror` (Grandpa sees his young self in the kid's father and stops it in time).
+The "next week / later / soon / I let it ring" excuse may carry max 30% of the stock - find other ways people lose
+each other: pride, a fight nobody ended, a move, a secret, a promotion, embarrassment, a misunderstanding, money.
+**3. The reveal (`"csavar"` + `"csavar_shot"`).** Every story hides one fact until the second half (never the last
+shot): who really paid, what the object really was, what the other one was doing, what the number really means.
+Plant it early (the object is on screen in shot 3; the line that sounded normal turns out to mean the opposite).
+After the reveal the viewer re-watches the start in their head - that is what makes them comment and replay.
+Write the reveal in words in `"csavar"` and put the shot index in `"csavar_shot"`.
+**4. Sadder (tema ido / mindketto).** One WORDLESS beat after the hard line (a shot with no narration, `"keep":
+true`, 1.8-3 s: the empty chair, the phone ringing out in the dark car, the cemetery in fog, the school seat with
+RESERVED DAD, `vfx` frost / disintegrate / glass_break, the lamp dying). The turn comes LATE (60%+ of the shots).
+Make the loss specific and irreversible, and let the guilt be Grandpa's own, said plainly, never pitied. Use the new
+places for it: `cemetery`, `school` (`empty`), `car` (`phone` + `ring`), `rooftop`, and props `empty_chair`, `coat`,
+`lamp_out`, `phone` + `ring`. Faces and `feel` (sad, tired) on the ones who wait; tears on the saddest beat.
+**5. Investing = jaw-dropping (tema penz / mindketto).** Money storm (`fx coins`) or `vfx` `money_rain` in 3+ shots,
+a racing year ticker (`{"year": [1975, 2025], "size": 86}` gets the art deco plate), one counter that ENDS at 100,000+
+or 10x+ its start, and the OTHER side as a second counter (spent / lost / what the boat is worth now: $0). Make the
+growth visible as an event, not a statement: the doubling beats (every ~10 years at 7% it doubles - tick 4 doublings
+on screen: $26k -> $52k -> $104k -> $208k), `glow_up` on the winner at the summit, `disintegrate` on the boat / car /
+pile of receipts, `split` two lives on one screen, `crash_in` on the final number. Still: a person and a family cost
+in every money story (data), "EXAMPLE ... NOT ADVICE." on the money moment, honest maths in `"note"`.
+**6. Interesting = the viewer must not guess the end.** If the panel (2b) can predict the last line from the first
+two, rewrite. Open with the strangest true sentence of the story ("I paid my son to visit me. Fifty bucks an hour."),
+not with the theme. Also set `"targy"`: the one object of the story (an object may carry max 2 stories in the stock).
+
+## !! 0r. THE YOUTUBE TEAM: SHORT FILMS, AND EVERY ANSWER OPENS THE NEXT QUESTION (owner 2026-12-27: "Epitsd bele ezt nekünk" with the youtube-agent skill; the same day, two videos: "use every word they say so that our videos get more views") !!
+
+The skill is in `.claude/skills/youtube-agent` (11 roles). In a scheduled run you do not start it; its work is in the steps
+below. This file wins over the skill. Checked for films/ropes named 20261228 or later by `pipeline/ytcsapat.py` and
+`pipeline/kivancsisag.py` (both run inside minoseg.py).
+- **Read `elemzes/YT-CSAPAT.md` first** (rebuilt after every analyzer run): the ONE fix of the week, and for every video the 2
+  seconds where most people left and the line they heard. Apply the fix in every script of this run.
+- **Length = words.** Stay under `word_budget` in `elemzes/ytcsapat.json` (2026-12-27: 54 words = 32 s; the film engine needs 45). Why:
+  the voice got slower, so a 65-word film grew from 29 to 39 s, and people watch about 17 s of a film whatever its length:
+  under 31 s they see 55% of it, over 36 s 46%. This replaces "50-75 words" everywhere in this file. Cut lines, never speed up the voice.
+- **Seconds 4-6 lose the most people** (15-38% in 2 s), usually while Grandpa asks the question of 0k in his den. Keep the
+  question, but something new must happen in the picture under it: the object, the person, the place of the story.
+- **Open loops.** Every line answers one question and opens the next: "My brother went missing for two days." (What happened?)
+  "We found his car at the airport." (Why there?) "One-way ticket to Vegas." (Why Vegas?) In the item:
+  `"hurkok": [{"nyit": 0, "kerdes": "Did she ever forgive him?", "zar": 7}, ...]`: `nyit` / `zar` = the shot that opens / answers it,
+  `kerdes` = what the VIEWER asks. The biggest one opens in shot 0 and is answered in the last third; never answer one while no
+  other is open; about one question for every three lines.
+- **First line:** `"horog"` = one of the 21 opening shapes in `kivancsisag.HOROG`, never the same twice in a row. Write 5, pick by ear.
+  `hookscore()` only finds vague or slow lines: on our own videos the score did not follow views, so never choose by it.
+- **Title:** max 55 characters, not the same sentence as the first line, no vague words (thing, secret, amazing).
+- **From somebody else's hit** (2x+ its channel's own median, `elemzes/trendek.json`) take only the title shape and the structure.
+- **Long 16:9 videos** carry `"fejezetek": [{"shot": 0, "cim": "3-5 words"}, ...]` in the item (3 or more, the first at shot 0, each 10 s+):
+  the upload puts them into the description as chapters.
+- **Old stock:** scripts over the budget are printed as tips. When the crew dresses an old script, the writer first cuts it to the budget.
+
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
 it only changes once videos have 300+ views). Follow it in everything you write today:
 - `kind_weights`: write more of the kinds with a high weight (long story / short summary / comparison / ages).
 - `max_seconds`: keep each kind under that length.
 - `cut_scene_types`: people swipe away in these scene types: make them shorter and livelier, or leave them out.
-- `hook_rule`: if set, the first 2 seconds lose too many people: stronger hook (number, contrast, motion, frame 0).
+- `hook_rule`: if set, too many people are gone by second 8: do what it says (see also 0r).
 - `favour_topics` / `avoid_topics`: more of the topics people watch, fewer of the weak ones (still keep the mix).
 Also look in `uploads/` or the latest owner message for TikTok Studio screenshots (watch-time graph): read where people
 leave and apply it the same way. Keep at least 10% of new scripts for experiments, so we keep learning.
@@ -242,18 +376,16 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
   stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
   Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
-- **BLEEPED OPENER in EVERY video** (owner 2026-12-11, replaces "never in the first seconds"): the video starts with
-  Grandpa snapping a funny line with ONE swear word, BLEEPED in the audio and masked on screen. Top level
-  `"opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}`
-  (max 13 words besides `word`, about 3 s, leads into the story's topic; `word` masked; NO swear word in `pre`/`post`
-  because those are voiced). Leave it out and `ismetles.rotate_opener` picks one of the 30 lines in `engine/nyito.py`
-  that was not used in the last 8 videos. Never any swear word (masked or not) in the title, caption, hashtags or
-  thumbnail. Other swearing stays masked in `say` bubbles only, at most 2 per video.
+- **NO SWEARING AT THE START ANY MORE** (owner 2026-12-23: "nem kell a csúnya beszéd az elejére"; replaces the
+  2026-12-11 bleeped opener). Do NOT write `"opener"`; the engine no longer adds a bleeped line (`engine/nyito.py`
+  ENABLED = False) and minoseg rejects an `"opener"` object. The first shot is the story's own punch line, clean,
+  attention-grabbing: a number, a shocking fact or a question (0k). No swear word (masked or not) in the first shots,
+  the title, caption, hashtags or thumbnail. Elsewhere at most one masked swear in a `say` bubble, only if it truly fits.
 
 ### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
 Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
 - `elemzes/fejlodes.json` (Hungarian twin `elemzes/FEJLODESI-NAPLO.md`, made by `pipeline/fejlodes.py` after every
-  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % stayed, % watched)
+  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % still watching at 8 s, % watched)
   -> `videos[].lesson` (better / worse and what was different) and `next_rules` (best/weakest format, title shape,
   topic, length, strongest hook). If `last.lesson.verdict` is "rosszabb", the next script must NOT repeat that
   format + title shape + length combination.
@@ -336,10 +468,9 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
 
 ### 0k. HOOK ORDER: PUNCH FIRST, THEN THE QUESTION, "WHAT IF" FIRST (owner 2026-12-11: "start with something punchy like the swearing, then ask this attention-grabbing question, but What if should be first")
-- **Every video opens in this order:** (1) the punch: Grandpa's short bleeped opener line (the rotating bleeped
-  openers from the new Grandpa voice work, PR #39, once merged; until then a blunt line without swearing) ->
+- **Every video opens in this order:** (1) the punch: Grandpa's short, CLEAN, blunt line, no swearing (owner
+  2026-12-23: no bleeped opener any more) ->
   (2) right after it, within the first 3 s, ONE curiosity question in the second person -> (3) the story.
-  This owner rule overrides "never in the hook scene" in 0f for the bleeped opener only; titles and captions stay clean.
 - **Question openers, in priority order.** "What if" is the first choice and the most used, about every second video.
   The others rotate, and none repeats in 3 videos in a row:
   1. **What if ...?** - "What if every minute on your phone cost you $1?"
@@ -371,7 +502,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - **Shape:** shot 1 punch (2-9 words, 0k) -> shot 2 the question (0k) -> `bubble` into the memory (office 1978, the
   apartment, the rainy street, the stairs) -> one hard TURN (`"turn"`: coin storm, lightning, a door, a decision) ->
   payoff (years tick on the stairs, the summit) -> `unbubble` back to Grandpa -> the felt number (counter) -> a short
-  closing order to the kid. 8-10 shots, 50-75 words (about 25-30 s with the boss voice; data: under 30 s ~8x the
+  closing order to the kid. 8-10 shots, word budget: 0r (under 32 s; data: under 30 s ~8x the
   views), max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money moments get the money
   storm (`"fx": {"coins": [...]}`), money stories carry "EXAMPLE. NOT ADVICE." (small box, `"size": 28, "y": 250`).
 - **Sad beats have props now (2026-12-15):** in `den` / `apartment` sets: `"empty_chair": true` (Grandma's chair,
@@ -425,7 +556,8 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - Every run, at least one script uses a look or motion the last videos have not had (the newest INSPIRACIO day, an
   unused film/rope variant, a new prop, a new transition). Say it in `fejlesztes`.
 - Nightly maintainer run (2:17, reads this file): the owner allows (2026-12-11) that its "one small improvement" is
-  ONE visual improvement of the video engine (engine/*.py) taken from the newest INSPIRACIO.md ideas or the best video
+  ONE visual improvement of the video engine (engine/*.py) taken from the crew's wish list (csapat/TANULSAGOK.md,
+  "Kérések a motorhoz", best first; delete it there when done), the newest INSPIRACIO.md ideas or the best video
   in FEJLODESI-NAPLO.md: render a before/after sample, keep it only if it clearly looks better and every script still
   renders, and note it under today's date in INSPIRACIO.md ("Beépítve éjjel: ...").
 - Still hard limits: the owner's fixed rules above (Grandpa in every video, safe zone, no copyrighted music, masked
@@ -452,7 +584,7 @@ First run `python3 pipeline/minoseg.py forgatokonyvek/*.json`: every existing st
 place until it passes (the rules get stricter as the owner refines the concept). Then count `forgatokonyvek/*.json`.
 If there are fewer than 12 film/rope scripts, write new films until there are 12 (2026-12-14: films are richer, 12 is the floor).
 - One file per video, named `YYYYMMDD-HHMM-NN-short-slug.json` (time of writing, so they sort oldest first).
-- Content: `{"title": ..., "caption": ..., "hashtags": [...], "tema": "ido|penz|mindketto", "otlet": "<seed id from tortenetek/OTLETBANK.md or sajat>", "script": {...}}` (0o)
+- Content: `{"title": ..., "caption": ..., "hashtags": [...], "tema": "ido|penz|mindketto", "otlet": "<seed id from tortenetek/OTLETBANK.md or sajat>", "mondanivalo": "<the deep truth, 1 sentence>", "motor": "<engine 0q>", "csavar": "<the reveal>", "csavar_shot": <index>, "targy": "<the object>", "script": {...}}` (0o)
   - `title`: max 60 chars. `caption`: 1-2 warm sentences, no hashtags. `hashtags`: 4-6 words without `#`.
   - `script`: the grandpa_engine format in `engine/SCRIPT_FORMAT.md` (cine scenes, see Style below).
 - Never repeat an idea from `tortenetek/elozmenyek.json` (titles already used) or from the files already in

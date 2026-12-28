@@ -359,7 +359,7 @@
     "text": [
      {
       "t": 0.2,
-      "dur": 2.0,
+      "dur": 2,
       "big": "1981",
       "sub": "FRIDAY, 6 PM",
       "y": 560,
@@ -504,7 +504,7 @@
         "t": "v1-1.0",
         "do": "gesture",
         "kind": "count",
-        "dur": 1.0
+        "dur": 1
        }
       ]
      },
@@ -710,7 +710,7 @@
         "cool"
        ],
        [
-        1.0,
+        1,
         "smile"
        ]
       ]
@@ -783,7 +783,7 @@
      "fire": true,
      "rain": 0.4
     },
-    "tail": 1.0,
+    "tail": 1,
     "narration": "Take the Friday. Forty bucks won't visit you.",
     "mood": "cold",
     "sub_gold": [
@@ -868,24 +868,24 @@
    }
   ],
   "opener": {
-   "pre": "You bet I'm",
-   "word": "p*ssed.",
-   "post": "I wasted ten years. You won't.",
-   "kind": "any"
+   "pre": "Christmas",
+   "word": "cr*p",
+   "post": "on credit again? Oh, kid.",
+   "kind": "money"
   }
  },
- "duration": 32.4,
+ "duration": 31.9,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.1,
-   "words": 10,
+   "dur": 3.63,
+   "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.1
+   "end": 3.63
   },
   {
    "type": "film",
@@ -895,8 +895,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.1,
-   "end": 7.66
+   "start": 3.63,
+   "end": 7.19
   },
   {
    "type": "film",
@@ -906,8 +906,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.66,
-   "end": 10.66
+   "start": 7.19,
+   "end": 10.19
   },
   {
    "type": "film",
@@ -917,8 +917,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 10.66,
-   "end": 15.26
+   "start": 10.19,
+   "end": 14.79
   },
   {
    "type": "film",
@@ -928,8 +928,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 15.26,
-   "end": 17.7
+   "start": 14.79,
+   "end": 17.23
   },
   {
    "type": "film",
@@ -939,8 +939,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.7,
-   "end": 20.61
+   "start": 17.23,
+   "end": 20.14
   },
   {
    "type": "film",
@@ -950,8 +950,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.61,
-   "end": 24.08
+   "start": 20.14,
+   "end": 23.61
   },
   {
    "type": "film",
@@ -961,8 +961,8 @@
    "hook": false,
    "turn": true,
    "i": 7,
-   "start": 24.08,
-   "end": 27.86
+   "start": 23.61,
+   "end": 27.39
   },
   {
    "type": "film",
@@ -972,24 +972,37 @@
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 27.86,
-   "end": 32.35
+   "start": 27.39,
+   "end": 31.88
   }
  ],
- "turn_time": 24.28,
- "drop_at": 24.28,
+ "turn_time": 23.81,
+ "drop_at": 23.81,
  "key": "2026-12-21-3",
- "version": 2,
- "status": "pending",
+ "version": 4,
+ "status": "posted",
  "created": "2026-12-21T03:39:41",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v2.mp4",
- "video_sha": "56095e5640edc88bc3eaff67cf9d174a61e18040",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-3-v4.mp4",
+ "video_sha": "2d65321b7f04cdc79084ca2f912bc51d8433fb0c",
  "platform_text": {
   "youtube": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\n#worklifebalance #grandpaknows #daughter #fridaynight #dad",
   "tiktok": "Same job. Two Fridays. Who had visitors? Who would you call tonight?\n\n#fridaynight #dad #worklifebalance #grandpaknows #fyp",
   "facebook": "Same job. Two Fridays. Who had visitors?\n\n1981. Frank and Grandpa had the same job and the same pay. Friday at six, Frank took the overtime. Grandpa took his little girl for pancakes. Forty years later, only one of them had visitors.\n\nWho would you call tonight?\n\n#fridaynight #dad #worklifebalance",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T06:19:23",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-22T22:07:19",
+ "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+ "save_sha": "ddc01ee85cfa83b50e459e37509636fc912055ca",
+ "when": "2026-12-22T19:29:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/SMRz_ekxhMk",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722305769336899586]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5kq3cLz6A2FkH3uNY82Lzt\"}}"
+  }
+ },
+ "posted_at": "2026-12-22T22:05:21"
 }

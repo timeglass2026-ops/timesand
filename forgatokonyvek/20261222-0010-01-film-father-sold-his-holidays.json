@@ -1,0 +1,957 @@
+{
+ "title": "My father never took a day off. Forty-one years.",
+ "caption": "Grandpa hated his father for missing every school play. Then, after the funeral, his father's boss handed him an envelope.",
+ "hashtags": [
+  "dad",
+  "fathers",
+  "sacrifice",
+  "grandpaknows",
+  "family"
+ ],
+ "topic": "time_parents_sacrifice",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "secret_sacrifice",
+ "targy": "envelope",
+ "mondanivalo": "My father bought my future with the only thing I ever wanted from him: his time.",
+ "csavar": "The father who missed everything had sold every holiday for 41 years to pay for his son's college.",
+ "csavar_shot": 7,
+ "fejlesztes": "0q deep rules: secret_sacrifice engine (not the 'later' excuse), the reveal lands at shot 7 and reframes the hate, wordless hospital beat, school seat RESERVED DAD, winter station; new places station/school/home/hospital",
+ "note": "Kitalált történet. 9 -> 0 iskolai előadás.",
+ "script": {
+  "format": "film",
+  "title": "My father never took a day off. Forty-one years.",
+  "seed": 211,
+  "palette": "cold",
+  "turn": 7,
+  "notes": "Dad worked every holiday 1958-1999; Grandpa hated him; at the funeral his boss handed over the college money bought with 41 years of sold holidays.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Dad never took a day off. Forty-one years.",
+    "mood": "gruff",
+    "sub_gold": [
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "41 YEARS. NO DAY OFF.",
+      "gold": [
+       "41"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Know what he did with all those days?",
+    "sub_gold": [
+     "days?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHERE DID THEY GO?",
+      "gold": [
+       "GO?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "train",
+    "set": {
+     "name": "station",
+     "time": "dusk",
+     "season": "winter",
+     "train": "leave",
+     "train_t": [
+      1.2,
+      3.4
+     ]
+    },
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "narration": "Fifty-eight. Every holiday, he caught the six-ten train.",
+    "mood": "tender",
+    "sub_gold": [
+     "holiday,"
+    ],
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 470,
+      "look": "extra",
+      "x": 600,
+      "f": 1,
+      "props": {
+       "r": "briefcase"
+      },
+      "face": "tired",
+      "feel": "tired",
+      "do": [
+       {
+        "t": 0.1,
+        "do": "walk",
+        "to": 1100,
+        "speed": 140
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 380,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1120
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        900,
+        1120
+       ],
+       1.45,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1958",
+      "sub": "CHRISTMAS EVE",
+      "y": 600,
+      "size": 150
+     }
+    ]
+   },
+   {
+    "name": "play",
+    "set": {
+     "name": "school",
+     "spot": true,
+     "empty": 1
+    },
+    "narration": "Every school play, one seat said: reserved, Dad.",
+    "mood": "sad",
+    "sub_gold": [
+     "reserved,"
+    ],
+    "actors": [
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1500,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.6",
+        "cry"
+       ]
+      ],
+      "feel": "sad",
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-0.8",
+        "do": "turn"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1400,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1300,
+        1180
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       9,
+       0
+      ],
+      "suffix": " PLAYS LEFT",
+      "y": 520
+     }
+    ]
+   },
+   {
+    "name": "hate",
+    "set": {
+     "name": "home",
+     "time": "night",
+     "tv": false,
+     "lamp": true
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "I stopped saving him a seat. I hated him.",
+    "mood": "cold",
+    "sub_gold": [
+     "hated"
+    ],
+    "actors": [
+     {
+      "id": "teen",
+      "kind": "adult",
+      "h": 430,
+      "look": "young_grandpa",
+      "x": 400,
+      "f": 1,
+      "face": "angry",
+      "feel": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "sofa"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1130
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        430,
+        1140
+       ],
+       1.9
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "I HATED HIM.",
+      "gold": [
+       "HATED"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hospital",
+    "set": {
+     "name": "hospital",
+     "time": "night",
+     "flatline": "v1-0.2"
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "Then the hospital. He was gone by Friday.",
+    "mood": "sad",
+    "sub_gold": [
+     "gone"
+    ],
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "old",
+      "h": 470,
+      "look": "extra",
+      "x": 960,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "do": "lie",
+        "style": "none",
+        "at": "bed"
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "adult",
+      "h": 470,
+      "look": "young_grandpa",
+      "x": 470,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "slump",
+        "seat": "chair"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        800,
+        1150
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        760,
+        1160
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "silence",
+    "set": {
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "winter",
+     "flowers": true
+    },
+    "dur": 2.4,
+    "keep": true,
+    "actors": [],
+    "trans": {
+     "type": "fade",
+     "dur": 0.6
+    },
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        900,
+        1150
+       ],
+       1.3
+      ],
+      [
+       "d",
+       [
+        900,
+        1160
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": 1.9,
+      "box": "LAST DAY. NO DAY OFF.",
+      "gold": [
+       "LAST"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "envelope",
+    "turn": true,
+    "turn_at": 0.3,
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "narration": "His boss handed me an envelope. My college. Paid in full.",
+    "mood": "tender",
+    "sub_gold": [
+     "envelope.",
+     "college."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ],
+     "punch": [
+      [
+       0.3,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE SOLD HIS HOLIDAYS.",
+      "gold": [
+       "SOLD"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "trade",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "I'd trade the diploma for one Christmas.",
+    "mood": "tender",
+    "sub_gold": [
+     "Christmas."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2.0
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cry"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        440,
+        1150
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "ONE CHRISTMAS.",
+      "gold": [
+       "ONE"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "tail": 1.0,
+    "narration": "Ask your dad what he gave up. Give it back.",
+    "mood": "cold",
+    "sub_gold": [
+     "gave",
+     "back."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1300
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        300,
+        1110
+       ],
+       2.1
+      ],
+      [
+       1.1,
+       [
+        440,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        455,
+        1150
+       ],
+       1.42
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.05
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "GIVE IT BACK.",
+      "gold": [
+       "BACK."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

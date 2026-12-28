@@ -1,0 +1,931 @@
+{
+ "title": "Dad got lost every night. The same ten-minute road.",
+ "caption": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.",
+ "hashtags": [
+  "dadstories",
+  "fatherandson",
+  "longwayhome",
+  "grandpaknows",
+  "memories"
+ ],
+ "topic": "parents_grandparents",
+ "motor": "found_letter",
+ "targy": "notebook",
+ "mondanivalo": "My father was never lost. He was buying twenty more minutes of me with gas money he didn't have.",
+ "csavar": "The father took the long way on purpose and wrote down in a notebook every night his son had talked to him.",
+ "csavar_shot": 4,
+ "fejlesztes": "0q refresh: the old voicemail story replaced by the found_letter engine; two-beat title (best shape, 978 median), parent topic (best); night car is a new main place, RIDES LEFT countdown, empty back seat beat",
+ "format": "film",
+ "otlet": "sajat",
+ "tema": "ido",
+ "script": {
+  "format": "film",
+  "title": "Dad got lost every night. The same ten-minute road.",
+  "seed": 312,
+  "palette": "cold",
+  "turn": 4,
+  "notes": "A ten-minute ride took thirty every night. The son was embarrassed. After the funeral he finds Dad's notebook: long way tonight, he talked. Dad drove the long way to have him for twenty minutes more.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "My father got lost driving me home. Every night.",
+    "mood": "gruff",
+    "sub_gold": [
+     "lost"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.6",
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1110
+       ],
+       2.0
+      ],
+      [
+       1.0,
+       [
+        450,
+        1150
+       ],
+       1.5,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        460,
+        1150
+       ],
+       1.4
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "LOST. EVERY NIGHT.",
+      "gold": [
+       "LOST."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "One road. How do you get lost?",
+    "mood": "cold",
+    "sub_gold": [
+     "lost?"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.8,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        420,
+        1140
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        390,
+        1130
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "10 MINUTES. HOW?",
+      "gold": [
+       "HOW?"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ride",
+    "set": {
+     "name": "car",
+     "speed": 0.6,
+     "rain": 0.5
+    },
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 760,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        "v1-0.8",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "drive",
+        "seat": "driver"
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "x": 380,
+      "f": 1,
+      "face": "bored",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "back"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1130
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        600,
+        1120
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.8,
+      "big": "1959",
+      "sub": "10 MINUTES FROM HOME",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Nineteen fifty-nine. Always left. Thirty minutes.",
+    "mood": "tender",
+    "sub_gold": [
+     "left."
+    ]
+   },
+   {
+    "name": "window",
+    "set": {
+     "name": "car",
+     "speed": 0.8,
+     "rain": 0.9
+    },
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 760,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "drive",
+        "seat": "driver"
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 290,
+      "look": "kid",
+      "x": 380,
+      "f": 1,
+      "face": "angry",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": "back"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        460,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        520,
+        1120
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.3",
+      "counter": [
+       600,
+       1
+      ],
+      "suffix": " RIDES LEFT",
+      "y": 520
+     }
+    ],
+    "narration": "I was fifteen. I said nothing.",
+    "mood": "gruff",
+    "sub_gold": [
+     "nothing."
+    ]
+   },
+   {
+    "name": "glove box",
+    "set": {
+     "name": "car",
+     "speed": 0,
+     "rain": 0.3
+    },
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 760,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-1.2",
+        "surprised"
+       ],
+       [
+        "v1-0.4",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "idle",
+        "seat": [
+         760,
+         1262
+        ]
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        760,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        800,
+        1120
+       ],
+       2.0,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE WROTE IT ALL DOWN.",
+      "gold": [
+       "ALL"
+      ]
+     }
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "narration": "Then he died. In his glove box: Long way tonight. He talked!",
+    "mood": "tender",
+    "sub_gold": [
+     "talked!"
+    ]
+   },
+   {
+    "name": "minutes",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "He was never lost. He was buying minutes.",
+    "mood": "tender",
+    "sub_gold": [
+     "minutes."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.8,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.6",
+        "cry"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1118
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.2,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "HE WAS BUYING MINUTES.",
+      "gold": [
+       "MINUTES."
+      ]
+     }
+    ],
+    "trans": {
+     "type": "unsmoke"
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true
+    },
+    "narration": "Take the long way, kid.",
+    "mood": "cold",
+    "sub_gold": [
+     "long",
+     "way."
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        450,
+        1150
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        430,
+        1140
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "TAKE THE LONG WAY.",
+      "gold": [
+       "LONG"
+      ]
+     }
+    ],
+    "tail": 1.0
+   }
+  ],
+  "opener": false
+ },
+ "duration": 33.4,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 4.85,
+   "words": 9,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.85
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 3.22,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.85,
+   "end": 8.07
+  },
+  {
+   "type": "film",
+   "name": "ride",
+   "set": "car",
+   "dur": 6.29,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 8.07,
+   "end": 14.36
+  },
+  {
+   "type": "film",
+   "name": "window",
+   "set": "car",
+   "dur": 3.05,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 14.36,
+   "end": 17.41
+  },
+  {
+   "type": "film",
+   "name": "glove box",
+   "set": "car",
+   "dur": 6.73,
+   "words": 12,
+   "hook": false,
+   "turn": true,
+   "i": 4,
+   "start": 17.41,
+   "end": 24.14
+  },
+  {
+   "type": "film",
+   "name": "minutes",
+   "set": "den",
+   "dur": 6.45,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 24.14,
+   "end": 30.59
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 2.82,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 30.59,
+   "end": 33.41
+  }
+ ],
+ "turn_time": 17.61,
+ "drop_at": 17.61,
+ "key": "2026-12-22-2",
+ "version": 4,
+ "status": "posted",
+ "created": "2026-12-23T00:21:30",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-2-v4.mp4",
+ "video_sha": "b5144e15e7e166b5ac7cb4b831ec03c384c12214",
+ "save_sha": "43c2c5426febebeb98ef7937019a06db21bd35fb",
+ "platform_text": {
+  "youtube": "Grandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWho would you call tonight?\n\n#fatherandson #longwayhome #grandpaknows #memories #dadstories",
+  "tiktok": "Dad got lost every night. The same ten-minute road. What will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome #grandpaknows #fyp",
+  "facebook": "Dad got lost every night. The same ten-minute road.\n\nGrandpa was fifteen and embarrassed by his father's driving. Then he opened the glove box and guess what was inside.\n\nWhat will you say yes to this week?\n\n#dadstories #fatherandson #longwayhome",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.6-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-27T19:54:57",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "operator": [
+    "window: too dark on a phone (brightest areas 59/255)"
+   ],
+   "vago": [
+    "glove box: 6.7 s long, cut into it"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 41.1,
+     "kontraszt": 171.0
+    },
+    {
+     "shot": "question",
+     "atlag": 46.7,
+     "kontraszt": 194.0
+    },
+    {
+     "shot": "ride",
+     "atlag": 66.3,
+     "kontraszt": 82.5
+    },
+    {
+     "shot": "window",
+     "atlag": 29.4,
+     "kontraszt": 51.0
+    },
+    {
+     "shot": "glove box",
+     "atlag": 106.8,
+     "kontraszt": 165.0
+    },
+    {
+     "shot": "minutes",
+     "atlag": 55.1,
+     "kontraszt": 221.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 42.7,
+     "kontraszt": 173.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.347,
+    "moving_frames": 0.989,
+    "longest_still_s": 0.03,
+    "hard_cuts": 46
+   },
+   "hang": {
+    "lufs": -14.4,
+    "lra": 3.5,
+    "peak": -1.5,
+    "silences": []
+   },
+   "hossz": 33.43
+  }
+ },
+ "when": "2026-12-27T19:34:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/WJ_sgcCVrTA",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724151294826629123]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ACZ2Fz7X2G_FFr9dCqVvV2h\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-27T19:49:30"
+}

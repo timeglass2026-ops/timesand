@@ -223,7 +223,7 @@
     "set": {
      "name": "home",
      "time": "night",
-     "lamp": 1.0
+     "lamp": 1
     },
     "trans": {
      "type": "smoke"
@@ -458,7 +458,7 @@
      "season": "autumn",
      "train": "leave",
      "train_t": [
-      1.0,
+      1,
       3.6
      ]
     },
@@ -810,129 +810,196 @@
     }
    }
   ],
-  "opener": {
-   "pre": "Oh, for",
-   "word": "f*ck's",
-   "post": "sake. Put the phone down, kid.",
-   "kind": "time"
-  }
+  "opener": false
  },
- "duration": 31.5,
+ "duration": 32.9,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 3.77,
-   "words": 9,
+   "dur": 3.81,
+   "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.77
+   "end": 3.81
   },
   {
    "type": "film",
+   "name": "two dads",
    "set": "den",
-   "dur": 2.57,
+   "dur": 4.55,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.77,
-   "end": 6.34
+   "start": 3.81,
+   "end": 8.36
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 3.64,
+   "name": "eddie reads",
+   "set": "home",
+   "dur": 4.9,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.34,
-   "end": 9.98
+   "start": 8.36,
+   "end": 13.26
   },
   {
    "type": "film",
+   "name": "me tomorrow",
    "set": "home",
-   "dur": 3.73,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 3,
-   "start": 9.98,
-   "end": 13.71
-  },
-  {
-   "type": "film",
-   "set": "home",
-   "dur": 3.81,
+   "dur": 3.83,
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 13.71,
-   "end": 17.52
+   "i": 3,
+   "start": 13.26,
+   "end": 17.09
   },
   {
    "type": "film",
+   "name": "they leave",
    "set": "station",
-   "dur": 3.71,
+   "dur": 4.06,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 17.09,
+   "end": 21.15
+  },
+  {
+   "type": "film",
+   "name": "eddie's summer",
+   "set": "beach",
+   "dur": 3.15,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.52,
-   "end": 21.23
+   "start": 21.15,
+   "end": 24.3
   },
   {
    "type": "film",
-   "set": "beach",
-   "dur": 2.55,
+   "name": "turn",
+   "set": "den",
+   "dur": 4.91,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 21.23,
-   "end": 23.78
+   "start": 24.3,
+   "end": 29.21
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
-   "dur": 4.12,
+   "dur": 3.64,
    "words": 6,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 23.78,
-   "end": 27.9
-  },
-  {
-   "type": "film",
-   "set": "den",
-   "dur": 3.61,
-   "words": 6,
-   "hook": false,
-   "turn": false,
-   "i": 8,
-   "start": 27.9,
-   "end": 31.51
+   "start": 29.21,
+   "end": 32.85
   }
  ],
- "turn_time": 23.78,
- "drop_at": 23.78,
+ "turn_time": 24.3,
+ "drop_at": 24.3,
  "key": "2026-12-21-5",
- "version": 2,
- "status": "pending",
+ "version": 6,
+ "status": "posted",
  "created": "2026-12-21T03:49:19",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v2.mp4",
- "video_sha": "d0bcae84e76d0e33ee5ba6953607f270bcd0f9a6",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-5-v6.mp4",
+ "video_sha": "5eb24de3b52addf2e0be49ee456b3c0f5481389a",
  "platform_text": {
   "youtube": "Eddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\n— Grandpa\n\n#whowins #dad #bedtimestory #parenting #grandpaknows",
   "tiktok": "Ten minutes a night. Two dads. Whose son came back? When did you last do this?\n\n#dad #bedtimestory #parenting #grandpaknows #fyp",
   "facebook": "Ten minutes a night. Two dads. Whose son came back?\n\nEddie read to his boy ten minutes every night. Grandpa said 'tomorrow, kid.' Both boys left at eighteen. Only one comes home every summer.\n\nWhen did you last do this?\n\n#dad #bedtimestory #parenting",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T06:46:05",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-26T13:01:06",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "save_sha": "9b7809fde9c032d228f2707f24a66d40c141a40e",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 47.3,
+     "kontraszt": 173.5
+    },
+    {
+     "shot": "two dads",
+     "atlag": 43.5,
+     "kontraszt": 154.0
+    },
+    {
+     "shot": "eddie reads",
+     "atlag": 80.3,
+     "kontraszt": 170.0
+    },
+    {
+     "shot": "me tomorrow",
+     "atlag": 63.4,
+     "kontraszt": 155.0
+    },
+    {
+     "shot": "they leave",
+     "atlag": 83.7,
+     "kontraszt": 174.5
+    },
+    {
+     "shot": "eddie's summer",
+     "atlag": 169.3,
+     "kontraszt": 112.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 60.6,
+     "kontraszt": 217.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 49.8,
+     "kontraszt": 169.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.272,
+    "moving_frames": 0.991,
+    "longest_still_s": 0.03,
+    "hard_cuts": 49
+   },
+   "hang": {
+    "lufs": -14.4,
+    "lra": 3.1,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 32.87
+  }
+ },
+ "when": "2026-12-26T12:24:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/wn-LgnUgOZk",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723674296198989846]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ANzkaw0iQxryjDMkjtJwop7\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-26T12:55:00"
 }

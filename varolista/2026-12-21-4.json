@@ -225,7 +225,7 @@
     "set": {
      "name": "school",
      "empty": 2,
-     "spot": 1.0
+     "spot": 1
     },
     "trans": {
      "type": "smoke"
@@ -256,7 +256,7 @@
         "t": 1.2,
         "do": "gesture",
         "kind": "open",
-        "dur": 1.0
+        "dur": 1
        }
       ],
       "x": 1500
@@ -301,7 +301,7 @@
     "text": [
      {
       "t": 0.2,
-      "dur": 2.0,
+      "dur": 2,
       "big": "1981",
       "sub": "SHE WAS SEVEN",
       "y": 520,
@@ -397,7 +397,7 @@
     "set": {
      "name": "school",
      "empty": 2,
-     "spot": 1.0
+     "spot": 1
     },
     "narration": "She looked at that seat the whole play.",
     "mood": "sad",
@@ -597,7 +597,7 @@
      "dur": 0.5
     },
     "keep": true,
-    "dur": 3.0,
+    "dur": 3,
     "narration": "The lights were already off.",
     "mood": "sad",
     "sub_gold": [
@@ -645,7 +645,7 @@
     "vfx": [
      {
       "name": "film_burn",
-      "t": 0.0,
+      "t": 0,
       "dur": 0.6,
       "amt": 0.5
      }
@@ -823,24 +823,24 @@
    }
   ],
   "opener": {
-   "pre": "Ah,",
-   "word": "d*mn it,",
-   "post": "the Wi-Fi is down. Good. Now we talk.",
+   "pre": "Oh, for",
+   "word": "f*ck's",
+   "post": "sake. Put the phone down, kid.",
    "kind": "time"
   }
  },
- "duration": 36.5,
+ "duration": 36.1,
  "timeline": [
   {
    "type": "film",
    "set": "den",
-   "dur": 4.4,
-   "words": 11,
+   "dur": 3.77,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.4
+   "end": 3.77
   },
   {
    "type": "film",
@@ -850,8 +850,8 @@
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.4,
-   "end": 7.22
+   "start": 3.77,
+   "end": 6.59
   },
   {
    "type": "film",
@@ -861,8 +861,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.22,
-   "end": 9.74
+   "start": 6.59,
+   "end": 9.11
   },
   {
    "type": "film",
@@ -872,8 +872,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 9.74,
-   "end": 13.91
+   "start": 9.11,
+   "end": 13.28
   },
   {
    "type": "film",
@@ -883,8 +883,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 13.91,
-   "end": 17.34
+   "start": 13.28,
+   "end": 16.71
   },
   {
    "type": "film",
@@ -894,8 +894,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 17.34,
-   "end": 20.0
+   "start": 16.71,
+   "end": 19.37
   },
   {
    "type": "film",
@@ -905,8 +905,8 @@
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 20.0,
-   "end": 22.66
+   "start": 19.37,
+   "end": 22.03
   },
   {
    "type": "film",
@@ -916,19 +916,19 @@
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 22.66,
-   "end": 25.66
+   "start": 22.03,
+   "end": 25.03
   },
   {
    "type": "film",
    "set": "den",
-   "dur": 7.03,
+   "dur": 7.3,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 8,
-   "start": 25.66,
-   "end": 32.69
+   "start": 25.03,
+   "end": 32.33
   },
   {
    "type": "film",
@@ -938,24 +938,38 @@
    "hook": false,
    "turn": false,
    "i": 9,
-   "start": 32.69,
-   "end": 36.48
+   "start": 32.33,
+   "end": 36.12
   }
  ],
- "turn_time": 25.66,
- "drop_at": 25.66,
+ "turn_time": 25.03,
+ "drop_at": 25.03,
  "key": "2026-12-21-4",
- "version": 2,
- "status": "pending",
+ "version": 4,
+ "status": "posted",
  "created": "2026-12-21T03:44:51",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v2.mp4",
- "video_sha": "e0f7385b83e7b7cae1aea255578a7c1a1adef1a4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-4-v4.mp4",
+ "video_sha": "5fdceff16ea6e7eed5bba00e31717d36e242d0bb",
  "platform_text": {
   "youtube": "1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\n— Grandpa\n\n#regret #dad #daughter #familytime #grandpaknows",
   "tiktok": "Why was one seat empty at her school play? What would you do with that hour?\n\n#dad #daughter #familytime #grandpaknows #fyp",
   "facebook": "Why was one seat empty at her school play?\n\n1981. Her first school play. One seat had a card on it: RESERVED - DAD. Grandpa was closing a deal. Twenty minutes, he said.\n\nWhat would you do with that hour?\n\n#dad #daughter #familytime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T06:33:19",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-23T14:18:43",
+ "last_feedback": "Tulajdonos 2026-12-21: emberi viselkedés (fáradtság, izzadás, szomorúság, öröm, izgatottság) a figurákon.",
+ "save_sha": "38d33c42e68e21da02edb16f9abd7ddec9b9f2de",
+ "when": "2026-12-23T12:38:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/ojwArGoh4bo",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722567077391140887]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A89FNK8vy1AXsxCMDN8CYrY\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-23T14:16:58"
 }

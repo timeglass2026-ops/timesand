@@ -327,7 +327,7 @@
     "set": {
      "name": "car",
      "time": "dusk",
-     "rain": 0.0,
+     "rain": 0,
      "speed": 0.8
     },
     "trans": {
@@ -354,7 +354,7 @@
         "smile"
        ],
        [
-        1.0,
+        1,
         "laugh"
        ]
       ],
@@ -545,7 +545,7 @@
         700,
         1060
        ],
-       1.0
+       1
       ],
       [
        "d",
@@ -618,7 +618,7 @@
         "do": "idle"
        },
        {
-        "t": 1.0,
+        "t": 1,
         "do": "cheer"
        }
       ],
@@ -846,140 +846,224 @@
     }
    }
   ],
-  "opener": {
-   "pre": "What the",
-   "word": "f*ck",
-   "post": "is a 'subscription'? You pay every month for WHAT?",
-   "kind": "money"
-  }
+  "opener": false
  },
- "duration": 39.5,
+ "duration": 42.8,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 4.83,
-   "words": 12,
+   "dur": 4.73,
+   "words": 9,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.83
+   "end": 4.73
   },
   {
    "type": "film",
+   "name": "question",
    "set": "den",
-   "dur": 3.63,
-   "words": 9,
+   "dur": 3.37,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.83,
-   "end": 8.46
+   "start": 4.73,
+   "end": 8.1
   },
   {
    "type": "film",
-   "set": "den",
-   "dur": 2.69,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 2,
-   "start": 8.46,
-   "end": 11.15
-  },
-  {
-   "type": "film",
+   "name": "six o'clock",
    "set": "office",
-   "dur": 3.98,
+   "dur": 4.61,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 11.15,
-   "end": 15.13
+   "i": 2,
+   "start": 8.1,
+   "end": 12.71
   },
   {
    "type": "film",
+   "name": "tony drives home",
    "set": "car",
-   "dur": 2.59,
+   "dur": 4.08,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 15.13,
-   "end": 17.72
+   "i": 3,
+   "start": 12.71,
+   "end": 16.79
   },
   {
    "type": "film",
+   "name": "me at night",
    "set": "office",
-   "dur": 3.95,
+   "dur": 5.1,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 17.72,
-   "end": 21.67
+   "i": 4,
+   "start": 16.79,
+   "end": 21.89
   },
   {
    "type": "film",
+   "name": "rooftop alone",
    "set": "rooftop",
-   "dur": 3.46,
+   "dur": 3.65,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 21.89,
+   "end": 25.54
+  },
+  {
+   "type": "film",
+   "name": "tony's table",
+   "set": "home",
+   "dur": 3.67,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 6,
-   "start": 21.67,
-   "end": 25.13
+   "start": 25.54,
+   "end": 29.21
   },
   {
    "type": "film",
-   "set": "home",
-   "dur": 2.77,
+   "name": "turn",
+   "set": "den",
+   "dur": 8.17,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 7,
-   "start": 25.13,
-   "end": 27.9
+   "start": 29.21,
+   "end": 37.38
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
-   "dur": 7.17,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 8,
-   "start": 27.9,
-   "end": 35.07
-  },
-  {
-   "type": "film",
-   "set": "den",
-   "dur": 4.47,
+   "dur": 5.4,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 35.07,
-   "end": 39.54
+   "i": 8,
+   "start": 37.38,
+   "end": 42.78
   }
  ],
- "turn_time": 27.9,
- "drop_at": 27.9,
+ "turn_time": 29.21,
+ "drop_at": 29.21,
  "key": "2026-12-21-6",
- "version": 2,
- "status": "pending",
+ "version": 6,
+ "status": "posted",
  "created": "2026-12-21T03:54:41",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v2.mp4",
- "video_sha": "20de51dd91016a1a7453df72cd9d9be4861b21db",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-6-v6.mp4",
+ "video_sha": "a22c367c9f3cb382993ddc88d0e3c64b385043c9",
  "platform_text": {
   "youtube": "Tony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\n— Grandpa\n\n#whowins #worklifebalance #family #overtime #grandpaknows",
   "tiktok": "Same pay. One went home at six. Who won? What would you do with that hour?\n\n#worklifebalance #family #overtime #grandpaknows #fyp",
   "facebook": "Same pay. One went home at six. Who won?\n\nTony and Grandpa had the same desk, the same pay. Tony went home at six. Grandpa stayed for the promotions. Forty years later, guess whose phone rings on Sundays.\n\nWhat would you do with that hour?\n\n#worklifebalance #family #overtime",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.9-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:29.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T07:25:41",
- "last_feedback": "Owner 2026-12-21: side-on Grandpa, old money den, lights, smoke cloud, Higgsfield-style camera + effects."
+ "updated": "2026-12-26T16:26:30",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "save_sha": "61b6805163099dd3a71dc2141df9b566529fd0af",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "operator": [
+    "rooftop alone: too dark on a phone (brightest areas 68/255)"
+   ],
+   "vago": [
+    "turn: 8.2 s long, cut into it",
+    "43 s long (target 25-35 s)"
+   ],
+   "hang": [
+    "clipping: true peak 0.3 dBTP"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 46.1,
+     "kontraszt": 179.5
+    },
+    {
+     "shot": "question",
+     "atlag": 43.9,
+     "kontraszt": 157.5
+    },
+    {
+     "shot": "six o'clock",
+     "atlag": 70.8,
+     "kontraszt": 191.5
+    },
+    {
+     "shot": "tony drives home",
+     "atlag": 53.5,
+     "kontraszt": 147.0
+    },
+    {
+     "shot": "me at night",
+     "atlag": 52.1,
+     "kontraszt": 144.0
+    },
+    {
+     "shot": "rooftop alone",
+     "atlag": 26.5,
+     "kontraszt": 62.5
+    },
+    {
+     "shot": "tony's table",
+     "atlag": 67.9,
+     "kontraszt": 150.5
+    },
+    {
+     "shot": "turn",
+     "atlag": 59.8,
+     "kontraszt": 224.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 50.1,
+     "kontraszt": 174.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.167,
+    "moving_frames": 0.982,
+    "longest_still_s": 0.03,
+    "hard_cuts": 52
+   },
+   "hang": {
+    "lufs": -14.0,
+    "lra": 3.9,
+    "peak": 0.3,
+    "silences": []
+   },
+   "hossz": 42.8
+  }
+ },
+ "when": "2026-12-26T15:58:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/dPpUAvmuDIc",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723726691315075094]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ArdrluzaQRk12JNcLpHdJ88\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-26T16:17:30"
 }

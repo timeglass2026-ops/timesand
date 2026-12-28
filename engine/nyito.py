@@ -24,6 +24,9 @@ import legend as LEGEND
 
 W, H, FLOOR = M.W, M.H, M.FLOOR
 TYPES = ("opener",)
+# owner 2026-12-23: "nem kell a csúnya beszéd az elejére" - NO swear opener any more. Off = no opener is added by
+# any engine and every script's "opener" is ignored. The 30 lines stay here only for the record.
+ENABLED = False
 FORMATS = ("film", "rope", "mono", "legend", "drama", "house", "quad", "escape", "pulse", "whatif", "ages")   # the new-graphics formats
 RED = (0.93, 0.18, 0.2)
 
@@ -227,7 +230,7 @@ def sfx_events(scene, dur, first=False, voiced=True):
 def film_opener(spec):
     """{"op", "text", "beep_est", "shot"} for a 9:16 film, or None ("opener": false)."""
     op = spec.get("opener")
-    if op is False:
+    if op is False or not ENABLED:
         return None
     if not isinstance(op, dict) or not op.get("word"):
         op = pick(spec, name=str(spec.get("title", "")))
@@ -243,8 +246,9 @@ def film_opener_shot(op, beep_t):
     pops and the camera punches in. Times are shot-relative to the line start (v0)."""
     B = lambda dt=0.0: "v0+%.2f" % max(0.0, beep_t + dt)
     w = op["word"]
+    holds = op.get("kid", "phone")      # "kid": "ball" = the child already holds the story's object
     return {
-        "name": "opener", "set": {"name": "den", "fire": True}, "narration": "", "mood": op.get("mood", "hot"),
+        "name": "opener", "set": {"name": "den", "fire": True}, "narration": "", "mood": op.get("mood", "hot"), "sub_y": 1470,
         "voice_at": 0.2, "dur": 1.0, "pause": 0.25,
         "sub_gold": [w], "beats": True,
         "actors": [
@@ -252,13 +256,14 @@ def film_opener_shot(op, beep_t):
              "do": [{"t": -4, "do": "sit", "style": "boss", "seat": "chair"},
                     {"t": B(-0.05), "do": "gesture", "kind": "wave_off", "dur": 1.1}],
              "face": [[0, "cool"], [B(-0.1), "shout"], [B(0.6), "smirk"]]},
-            {"id": "kid", "kind": "kid", "h": 300, "look": "kid", "x": 700, "f": -1, "props": {"r": "phone"},
+            {"id": "kid", "kind": "kid", "h": 300, "look": "kid", "x": 700, "f": -1, "props": {"r": holds},
              "face": [[0, "bored"], [B(0.02), "surprised"], [B(0.9), "scared"]],
-             "do": [{"t": 0, "do": "sit", "style": "floor_phone", "seat": [700, 1382]}],
+             "do": [{"t": 0, "do": "sit", "style": "floor_phone" if holds == "phone" else "floor", "seat": [700, 1382]}],
              "neck_add": [[0, 0], [B(), 0], [B(0.12), -34, "back_out"], [B(0.7), -10]]},
         ],
-        "camera": {"keys": [[0, [470, 1160], 1.25], [B(), [460, 1160], 1.3], [B(0.18), [380, 1130], 1.75, "expo_out"],
-                            ["d", [370, 1125], 1.8]]},
+        "camera": {"keys": [[0, [470, 1160], 1.25], [B(), [460, 1160], 1.3], [B(0.18), [470, 1145], 1.5, "expo_out"],
+                            ["d", [470, 1140], 1.54]]},   # the kid stays whole in the frame
+        "exposure": 0.92, "bloom": 0.45, "flare": 0.25,   # the floor lamp must not burn out the first picture
         "text": [{"t": B(0.02), "dur": 1.1, "box": "#@$%!", "gold": ["#@$%!"]}],
         "sfx": [[0.0, "boom", 0.35], [B(0.02), "pop", 0.4]],
     }

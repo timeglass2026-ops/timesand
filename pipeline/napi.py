@@ -89,7 +89,8 @@ def write_status():
     from posztolo import enabled
     limit = (now() - dt.timedelta(days=45)).date().isoformat()
     vids = [{k: i[k] for k in INDEX_FIELDS if k in i} for i in items() if i.get("key", "") >= limit]
-    new = {"stock": len(list(SCRIPTS.glob("*.json"))), "checked": now().strftime("%Y-%m-%dT%H:%M:%S"),
+    stock = SCRIPTS / "3d" if CFG.get("only_3d") else SCRIPTS       # stories waiting to be made
+    new = {"stock": len(list(stock.glob("*.json"))), "checked": now().strftime("%Y-%m-%dT%H:%M:%S"),
            "platforms": enabled(), "videos": vids}
     old = load_json(QUEUE / "_index.json", {})
     same = {k: v for k, v in old.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}
@@ -134,6 +135,13 @@ def make_video(v: dict, name: str, test=False) -> str:
         if info.get("turn_time") is not None:      # the story's turn: TikTok drop sync (owner 2026-12-14)
             v["turn_time"] = info["turn_time"]
             v["drop_at"] = info["turn_time"]       # same field as ROPE: studio toast + TikTok sound hint
+        if not v.get("long"):                      # dailies (owner 2026-12-21: the crew): light, motion, cuts, sound measured
+            try:
+                import csapat
+                v["muszter"] = csapat.muszter(mp4, tl)
+                print("muszter:", v["muszter"]["jelentes"] or "rendben")
+            except Exception as e:                 # a failed measurement never stops a video
+                v.pop("muszter", None); print("muszter kihagyva:", e)
         return mp4
     if fmt_of(v) == "whatif":     # owner 2026-12-11: WHAT IF format (engine/whatif.py); the studio gets the 9:16 Short
         import whatif
@@ -267,7 +275,7 @@ def save_file(mp4):
     full 1080x1920, 30 fps (what TikTok plays), x264 slow + tune animation, the highest bitrate that still fits the
     GitHub blob limit (25 MB), TikTok's sound track (no music: the owner adds a trending sound in the app)."""
     import subprocess
-    import posztolo
+    import posztolo, kiadas
     src = posztolo.platform_copy(mp4, "tiktok")
     out = str(pathlib.Path(mp4).with_suffix("")) + "-mentes.mp4"
     try:
@@ -279,7 +287,7 @@ def save_file(mp4):
         return None                    # long 16:9 videos: the full file is on the release page
     kbps = int(min(12000, (PLAYER_MAX * 0.93 * 8 / 1000) / dur - 192))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
-                    "-vf", "scale=1080:1920:flags=lanczos,fps=30", "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
+                    "-vf", "scale=1080:1920:flags=lanczos,fps=%d" % kiadas.fps(src), "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
                     "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.25)}k", "-bufsize", f"{kbps * 2}k",
                     "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
                     "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out],
@@ -394,10 +402,21 @@ def day_slots(day):
     return sorted(set(out))
 
 
+def held_slot(it):
+    """The slot a video being re-made keeps (mark_refresh keep_slot): it is still booked while it renders."""
+    if it.get("status") == "rerender":
+        return (it.get("keep_slot") or {}).get("when")
+    return None
+
+
+def booked_whens():
+    out = [i["when"] for i in items() if i.get("status") in ("approved", "posted") and i.get("when")]
+    return out + [w for w in (held_slot(i) for i in items()) if w]
+
+
 def next_slot():
     n = now()
-    used = [dt.datetime.strptime(i["when"], "%Y-%m-%dT%H:%M:%S") for i in items()
-            if i.get("status") in ("approved", "posted") and i.get("when")]
+    used = [dt.datetime.strptime(w, "%Y-%m-%dT%H:%M:%S") for w in booked_whens()]
     for day in range(0, 30):
         d = n + dt.timedelta(days=day)
         for sl in day_slots(d.strftime("%Y-%m-%d")):
@@ -480,7 +499,11 @@ def publish_due():
                 errors.pop(p, None)
             except Exception as e:
                 er = errors.setdefault(p, {"tries": 0}); er["tries"] += 1; er["last"] = str(e)[:300]
-                if er["tries"] >= 3:
+                if type(e).__name__ == "PermanentError":
+                    # wrong key: waiting for 2 more runs only delayed the "Kint van" note (and the TikTok caption) by ~100 min
+                    er["tries"], er["final"] = 3, True
+                    notify(f"⚠️ **{it['title']}**: {p} feltöltés nem sikerült, mert a kulcs jogosultsága nem jó (új kulcs kell).\n\n`{er['last']}`")
+                elif er["tries"] >= 3:
                     notify(f"⚠️ **{it['title']}**: {p} feltöltés 3 próbálkozás után sem sikerült.\n\n`{er['last']}`")
             save_item(it)
         if any(p not in done and errors.get(p, {}).get("tries", 0) < 3 for p in plats):
@@ -513,8 +536,11 @@ KINDS = ("film", "rope")
 TARGET = {"film": 0.8, "rope": 0.2}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("film", "rope")        # 12-14: only engine/anim; legend/drama/mono/house/quad/escape/pulse/whatif retired
+NEW_FORMATS = ("film", "rope", "film3d")        # 12-14: only engine/anim; legend/drama/mono/house/quad/escape/pulse/whatif retired
 OLD_DIR = "regi-grafika"
+# owner 2026-12-28: "ezek menjenek, cseréld le az összes videót a stúdióban és ezeket kezdjük el gyártani" -> only the 3D
+# films (pipeline/film3d.py, rendered on the owner's computer). The old engine renders nothing while this is on.
+ONLY_3D = bool(CFG.get("only_3d"))
 
 
 def fmt_of(v):
@@ -572,6 +598,7 @@ def kind_of(v):
     if f == "legend": return "legend"
     if f == "rope": return "rope"                     # owner 2026-12-14: ROPE (engine/anim + threads), main direction
     if f == "film": return "film"                     # owner 2026-12-14: animated boss-Grandpa film (engine/anim)
+    if f == "film3d": return "film3d"                 # owner 2026-12-28: 3D film
     if f == "drama": return "drama"
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
@@ -720,6 +747,10 @@ def queue_swap():
 def gyart(test=False):
     if not test:
         sync_latest()
+    if ONLY_3D and not test:
+        print("csak 3D film készül, és azt a tulaj gépe számolja: itt nincs mit gyártani")
+        write_status()
+        return
     today = now().date().isoformat()
     if test:
         examples = [load_json(p, {}) for p in sorted((ROOT / "engine" / "examples").glob("hourglass*.json"))]
@@ -772,6 +803,9 @@ def gyart(test=False):
         write_status()
 
 
+TOKEN_FILE = "tiktok/token.enc"
+
+
 def sync_latest():
     """GitHub Actions queues runs (concurrency group) but each one checks out the commit it was STARTED on.
     A run that waited behind another one therefore saw old state: on 2026-12-02 22:25 two runs booked two videos
@@ -784,11 +818,23 @@ def sync_latest():
     try:
         # untracked files (e.g. the kokoro/ voice model cache the workflow downloads) are not a local change:
         # reset --hard leaves them alone, and counting them made every production run skip this sync
-        if run("status", "--porcelain", "--untracked-files=no").stdout.strip():
-            print("friss állapot kihagyva: van helyi változás")
+        dirty = [l[3:].strip('"') for l in run("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
+        # the key test before this step rotates the TikTok token, so tiktok/token.enc is ALWAYS changed here. That made
+        # every feldolgozo run skip the sync (2026-12-21: 3 films rendered twice, one video announced twice). The new
+        # token is the only valid one, so it is carried over the reset; any other change still stops the sync.
+        if any(p != TOKEN_FILE for p in dirty):
+            print("friss állapot kihagyva: van helyi változás:", ", ".join(dirty)[:200])
             return
+        token = (ROOT / TOKEN_FILE).read_bytes() if dirty and (ROOT / TOKEN_FILE).exists() else None
         f = run("fetch", "--depth=1", "origin", "main")
-        if f.returncode == 0 and run("reset", "--hard", "FETCH_HEAD").returncode == 0:
+        if f.returncode == 0:
+            try:
+                ok = run("reset", "--hard", "FETCH_HEAD").returncode == 0
+            finally:
+                if token:
+                    (ROOT / TOKEN_FILE).parent.mkdir(exist_ok=True)
+                    (ROOT / TOKEN_FILE).write_bytes(token)
+        if f.returncode == 0 and ok:
             print("friss állapot:", run("log", "-1", "--format=%h %s").stdout.strip())
         else:
             print("friss állapot kihagyva:", (f.stderr or "")[:200])
@@ -799,7 +845,7 @@ def sync_latest():
 def fix_double_bookings():
     """Two approved videos on the same slot would go out together and leave another slot empty.
     The one approved first keeps the slot, the others get the next free one."""
-    seen = set()
+    seen = {w for w in (held_slot(i) for i in items()) if w}   # 2026-12-23: a re-made video keeps its slot
     for it in sorted((i for i in items() if i.get("status") == "approved" and i.get("when")),
                      key=lambda i: (i["when"], i.get("updated", ""), i["key"])):
         if it["when"] not in seen:
@@ -813,6 +859,8 @@ def feldolgoz():
     """Applies the dashboard's clicks and publishes what is due. Light: needs only `requests`."""
     sync_latest()
     fix_double_bookings()
+    import film3d
+    film3d.fogad(items(), save_item, approve if AUTO else (lambda it: "jóváhagyásra vár"), notify, OUT)
     for it in items():
         if it.get("status") == "ok_req":
             print("beütemezve:", it["key"], approve(it) or "nincs szabad időpont")
@@ -823,7 +871,7 @@ def feldolgoz():
     if mark_refresh():
         write_status()
     write_status()
-    need = any(i.get("status") == "rerender" or (API and i.get("status") == "revise") for i in items())
+    need = any((i.get("status") == "rerender" and fmt_of(i) != "film3d") or (API and i.get("status") == "revise") for i in items())
     need_player = ON_GITHUB and bool(missing_player())
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
@@ -848,12 +896,12 @@ def mark_refresh():
     keys = set(req.get("keys") or [])
     n = 0
     for it in items():
-        if it.get("status") not in ("pending", "approved", "ok_req") or not is_new_graphics(it) or fmt_of(it) == "pulse":
+        if it.get("status") not in ("pending", "approved", "ok_req") or not is_new_graphics(it) or fmt_of(it) in ("pulse", "film3d"):
             continue
         if keys and it["key"] not in keys:
             continue
-        if it.get("status") == "approved":
-            it["keep_slot"] = {"status": "approved", "when": it.get("when")}
+        if it.get("status") in ("approved", "ok_req"):     # the owner already said yes: the new look keeps it
+            it["keep_slot"] = {"status": it["status"], "when": it.get("when")}
         it["status"] = "rerender"
         it["feedback"] = req.get("why", "Új látvány: más helyszín, átmenetek, gondolatfelhők, animált mesélés.")
         save_item(it); n += 1
@@ -880,7 +928,7 @@ def modosit():
             except Exception as e:
                 it["status"] = "pending"; it["note"] = f"Nem sikerült átírni: {e}"; save_item(it)
                 continue
-        if st != "rerender":
+        if st != "rerender" or fmt_of(it) == "film3d":     # a 3D film is re-made on the owner's computer
             continue
         try:
             nxt = dict(it, version=it["version"] + 1, last_feedback=it.get("feedback"))
@@ -888,8 +936,13 @@ def modosit():
             keep = nxt.pop("keep_slot", None)
             mp4 = make_video(nxt, f"{nxt['key']}-v{nxt['version']}")
             offer(nxt, mp4)
-            if keep and keep.get("when") and nxt.get("status") == "pending":   # same story, new look: keeps its slot
-                nxt["status"], nxt["when"] = keep["status"], keep["when"]
+            fresh = latest_item(nxt["key"]) or {}        # a dashboard "ok" may have landed while it rendered
+            if fresh.get("status") in ("ok_req", "approved") and fresh.get("version") == it.get("version") and not keep:
+                keep = {"status": fresh["status"], "when": fresh.get("when")}
+            if keep and nxt.get("status") == "pending":   # same story, new look: keeps the owner's yes (and its slot)
+                nxt["status"] = keep["status"]
+                if keep.get("when"):
+                    nxt["when"] = keep["when"]
                 save_item(nxt)
             it = nxt
             if keep:

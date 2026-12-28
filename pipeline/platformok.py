@@ -184,7 +184,7 @@ def platform_numbers(rec, api, manual):
     return out
 
 
-MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30, "drama": 30, "film": 20, "rope": 20}
+MIN_LEN = {"long": 30, "short": 9, "compare": 15, "ages": 30, "legend": 30, "drama": 30, "film": 20, "rope": 20, "film3d": 15}
 
 
 def stayer_seconds(x, dur):
@@ -264,6 +264,7 @@ def platform_text(it, platform):
     sc = it.get("script", {})
     if (it.get("format") or sc.get("format")) in ("mono", "compare", "allegory", "metaphor", "house", "quad"):
         q = ("Which one are you?", "Be honest: which one are you?", "Which side are you on tonight?")[h % 3]
+    q = it.get("question") or q              # a film may bring its own question that fits its story (3D films, 2026-12-28)
     if platform == "tiktok":                 # short: the title (it carries the number/contrast) + one question
         return f"{it.get('title', '').strip()} {q}\n\n{_tags(it, 4)} #fyp".strip()   # owner 2026-12-03: always #fyp on TikTok
     if platform == "facebook":

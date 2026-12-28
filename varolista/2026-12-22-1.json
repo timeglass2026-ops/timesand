@@ -1,0 +1,1125 @@
+{
+ "title": "Same pay. Two dads. Whose son still visits?",
+ "caption": "Grandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.",
+ "hashtags": [
+  "dads",
+  "fatherhood",
+  "grandpaknows",
+  "twolives",
+  "saturdays",
+  "family"
+ ],
+ "topic": "kids",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "fejlesztes": "two lives, same start (our top-10 shape: Same pay. One new phone every year. 2,113 views) + question title; Saturdays counter 936 -> 0 for the busy dad; 63 words, under 30 s; places refresh 2026-12-22: dealership (SOLD slam) and night car wash instead of the street",
+ "script": {
+  "seed": 82,
+  "palette": "teal_orange",
+  "turn": 7,
+  "notes": "Two neighbours, same pay. Tony bought a Cadillac and worked Saturdays (18 years x 52 = 936 Saturdays with his boy, gone); Grandpa fixed bikes with his son. 30 years later Tony alone, Grandpa's son at the table every Sunday.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Tony and me. Same pay. Same street.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "count",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "SAME PAY. SAME STREET.",
+      "gold": [
+       "SAME"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Same"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Guess whose son still visits every Sunday?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.6
+       }
+      ],
+      "face": "cool"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.6,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "WHOSE SON VISITS?",
+      "gold": [
+       "VISITS?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "visits"
+    ]
+   },
+   {
+    "name": "cadillac",
+    "set": {
+     "name": "lot",
+     "kind": "cars",
+     "time": "golden",
+     "sign": "TEAL CITY CARS",
+     "neon": "teal",
+     "sold": [
+      [
+       "v1-0.4",
+       0
+      ]
+     ],
+     "cars": [
+      {
+       "x": 1950,
+       "col": "red",
+       "price": "$14,900",
+       "f": 1
+      },
+      {
+       "x": 3050,
+       "col": "white",
+       "price": "$9,900",
+       "f": 1
+      }
+     ]
+    },
+    "narration": "Nineteen eighty. Tony bought a red Cadillac.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 420,
+      "look": "young_grandpa",
+      "x": 1150,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1290,
+        "speed": 80
+       }
+      ]
+     },
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 420,
+      "look": "hero",
+      "x": 1330,
+      "f": 1,
+      "face": "grin",
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1430,
+        "speed": 100
+       },
+       {
+        "t": 1.6,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1500,
+        1110
+       ],
+       1.0
+      ],
+      [
+       "d",
+       [
+        1720,
+        1130
+       ],
+       1.05,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "1980",
+      "sub": "SAME PAY",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "Cadillac."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    }
+   },
+   {
+    "name": "tony saturdays",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      0
+     ],
+     "rain": 0.8
+    },
+    "narration": "Tony worked every Saturday to pay it off.",
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1160,
+      "f": 1,
+      "face": "tired",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1160,
+        1140
+       ],
+       1.6
+      ],
+      [
+       "d",
+       [
+        1180,
+        1130
+       ],
+       1.9
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       936,
+       0
+      ],
+      "suffix": " SATURDAYS LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Saturday"
+    ],
+    "mood": "cold"
+   },
+   {
+    "name": "my saturdays",
+    "set": {
+     "name": "apartment",
+     "rain": 0,
+     "book_glow": 0.6
+    },
+    "narration": "I fixed bikes with my boy. Every Saturday.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 560,
+      "f": 1,
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "crouch",
+        "at": [
+         640,
+         1400
+        ]
+       }
+      ]
+     },
+     {
+      "id": "son",
+      "kind": "kid",
+      "h": 280,
+      "look": "kid",
+      "x": 800,
+      "f": -1,
+      "props": {
+       "r": "ball"
+      },
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.2,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.6,
+        "do": "cheer"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        680,
+        1160
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        700,
+        1170
+       ],
+       1.75
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "box": "EVERY SATURDAY.",
+      "gold": [
+       "SATURDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "boy."
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3
+    }
+   },
+   {
+    "name": "alone",
+    "set": {
+     "name": "lot",
+     "kind": "wash",
+     "time": "night",
+     "sign": "CAR WASH",
+     "neon": "blue",
+     "wash_col": "red",
+     "car_x": [
+      [
+       0,
+       1050
+      ],
+      [
+       6,
+       1080
+      ]
+     ]
+    },
+    "narration": "Thirty years later. Tony still washes that Cadillac. Alone.",
+    "actors": [
+     {
+      "id": "tony",
+      "kind": "old",
+      "h": 420,
+      "look": "extra",
+      "x": 1900,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.6",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ],
+      "feel": "sad"
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1450,
+        1130
+       ],
+       0.95
+      ],
+      [
+       "d",
+       [
+        1700,
+        1160
+       ],
+       1.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.4,
+      "dur": "d-0.2",
+      "box": "NOBODY VISITS.",
+      "gold": [
+       "NOBODY"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Alone."
+    ],
+    "mood": "sad"
+   },
+   {
+    "name": "my son",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "My son? Your dad. At my table every Sunday.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "EVERY SUNDAY.",
+      "gold": [
+       "SUNDAY."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Your",
+     "dad."
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.9
+    },
+    "mood": "tender"
+   },
+   {
+    "name": "turn",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "He's outside with a ball. Go.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.2,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.3,
+        "at": [
+         2600,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        1.0,
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 330,
+      "look": "kid",
+      "x": 2090,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.5,
+        "do": "run",
+        "to": 2700,
+        "speed": 330
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1940,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1925,
+        1100
+       ],
+       1.7
+      ]
+     ],
+     "punch": [
+      [
+       0.2,
+       0.08
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "GO.",
+      "gold": [
+       "GO."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Go."
+    ],
+    "turn": true,
+    "turn_at": 0.2,
+    "dur": 3,
+    "sfx": [
+     [
+      0.22,
+      "riser",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "neon": "pink"
+    },
+    "narration": "Saturdays. Not Cadillacs.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "booth"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "wave_off",
+        "dur": 1.4
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1830,
+        1070
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        1880,
+        1085
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SATURDAYS. NOT CADILLACS.",
+      "gold": [
+       "SATURDAYS."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Saturdays."
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "format": "film",
+  "title": "Same pay. Two dads. Whose son still visits?",
+  "opener": false
+ },
+ "duration": 38.4,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "bar",
+   "dur": 4.36,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 4.36
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "bar",
+   "dur": 3.34,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 4.36,
+   "end": 7.7
+  },
+  {
+   "type": "film",
+   "name": "cadillac",
+   "set": "lot",
+   "dur": 4.85,
+   "words": 7,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 7.7,
+   "end": 12.55
+  },
+  {
+   "type": "film",
+   "name": "tony saturdays",
+   "set": "office",
+   "dur": 2.92,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 12.55,
+   "end": 15.47
+  },
+  {
+   "type": "film",
+   "name": "my saturdays",
+   "set": "apartment",
+   "dur": 3.86,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 15.47,
+   "end": 19.33
+  },
+  {
+   "type": "film",
+   "name": "alone",
+   "set": "lot",
+   "dur": 5.07,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 19.33,
+   "end": 24.4
+  },
+  {
+   "type": "film",
+   "name": "my son",
+   "set": "bar",
+   "dur": 7.2,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 24.4,
+   "end": 31.6
+  },
+  {
+   "type": "film",
+   "name": "turn",
+   "set": "bar",
+   "dur": 3.36,
+   "words": 6,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 31.6,
+   "end": 34.96
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "bar",
+   "dur": 3.45,
+   "words": 3,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 34.96,
+   "end": 38.41
+  }
+ ],
+ "turn_time": 31.8,
+ "drop_at": 31.8,
+ "key": "2026-12-22-1",
+ "version": 3,
+ "status": "posted",
+ "created": "2026-12-23T00:04:10",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-1-v3.mp4",
+ "save_sha": "a0a9c18c996fd35f6c19714e834e631a968cd718",
+ "platform_text": {
+  "youtube": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\n#fatherhood #grandpaknows #twolives #saturdays #family #dads",
+  "tiktok": "Same pay. Two dads. Whose son still visits? Who would you call tonight?\n\n#dads #fatherhood #grandpaknows #twolives #fyp",
+  "facebook": "Same pay. Two dads. Whose son still visits?\n\nGrandpa and Tony earned the same. Tony bought the red Cadillac, Grandpa bought Saturdays.\n\nWho would you call tonight?\n\n#dads #fatherhood #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:31.8-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-27T16:28:07",
+ "video_sha": "6ea80d462958d903ed68f3fc9c29afa02ba0b000",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "my son: 7.2 s long, cut into it"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 44.1,
+     "kontraszt": 182.5
+    },
+    {
+     "shot": "question",
+     "atlag": 34.3,
+     "kontraszt": 155.0
+    },
+    {
+     "shot": "cadillac",
+     "atlag": 89.1,
+     "kontraszt": 143.0
+    },
+    {
+     "shot": "tony saturdays",
+     "atlag": 47.7,
+     "kontraszt": 146.0
+    },
+    {
+     "shot": "my saturdays",
+     "atlag": 54.2,
+     "kontraszt": 207.0
+    },
+    {
+     "shot": "alone",
+     "atlag": 48.1,
+     "kontraszt": 174.0
+    },
+    {
+     "shot": "my son",
+     "atlag": 34.1,
+     "kontraszt": 149.0
+    },
+    {
+     "shot": "turn",
+     "atlag": 61.0,
+     "kontraszt": 168.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 40.2,
+     "kontraszt": 165.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.791,
+    "moving_frames": 0.996,
+    "longest_still_s": 0.0,
+    "hard_cuts": 52
+   },
+   "hang": {
+    "lufs": -14.5,
+    "lra": 4.2,
+    "peak": -1.4,
+    "silences": [
+     [
+      37.3,
+      1.1
+     ]
+    ]
+   },
+   "hossz": 38.43
+  }
+ },
+ "when": "2026-12-27T16:09:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/m5ltXUCgS8k",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724098137245714454]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AfQ9lcZzrIgWr4lIoRa911V\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-27T16:23:18"
+}

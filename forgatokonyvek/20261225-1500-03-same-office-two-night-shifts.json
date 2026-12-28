@@ -1,0 +1,2163 @@
+{
+ "title": "Same office. Two night shifts. One hot coffee.",
+ "caption": "Winter of 1976. Every night the cleaner left Grandpa a hot coffee. He said thanks and kept his eyes on his papers. Then one night the coffee didn't come.",
+ "hashtags": [
+  "nightshift",
+  "workaholic",
+  "husbandandwife",
+  "grandpaknows",
+  "lookup"
+ ],
+ "topic": "partner",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "sajat",
+ "motor": "other_side",
+ "targy": "coffee cup",
+ "mondanivalo": "She didn't take that job for the money. She took it to be in the same room as her husband.",
+ "csavar": "The night cleaner he thanked for ninety nights without looking up was his own wife; the job he called 'Good' was in his office.",
+ "csavar_shot": 6,
+ "fejlesztes": "The first seconds ask how you can miss a whole person, a counter runs down toward an unknown night, and the same desk is replayed from her side with her face shown.",
+ "note": "Fictional story. One winter, 90 nights.",
+ "script": {
+  "format": "film",
+  "title": "Same office. Two night shifts. One hot coffee.",
+  "seed": 1976,
+  "palette": "cold",
+  "turn": 6,
+  "turn_sfx": false,
+  "cough": false,
+  "notes": "Winter of 1976. Every night the cleaner left Grandpa a hot coffee. He said thanks and kept his eyes on his papers. Then one night the coffee didn't come.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0,
+     "screens": false
+    },
+    "narration": "Ninety coffees. I never saw who brought them.",
+    "mood": "gruff",
+    "sub_gold": [
+     "never"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       }
+      ]
+     },
+     {
+      "id": "cleaner",
+      "kind": "woman",
+      "h": 460,
+      "look": {
+       "style": "sil",
+       "fill": [
+        0.02,
+        0.02,
+        0.03
+       ],
+       "line": [
+        0.02,
+        0.02,
+        0.03
+       ],
+       "rim": [
+        0.55,
+        0.72,
+        1.0
+       ],
+       "hair": "bun"
+      },
+      "x": 760,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -0.6,
+        "do": "walk",
+        "to": 700,
+        "speed": 120
+       },
+       {
+        "t": 0.25,
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 7,
+         "neck": 10,
+         "r_sh": 28.6,
+         "r_el": 89.8
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1",
+        10
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        535,
+        1100
+       ],
+       1.8
+      ],
+      [
+       "d",
+       [
+        500,
+        1110
+       ],
+       1.62,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.3,
+      "dur": "d+0.1",
+      "box": "90 COFFEES. ONE STRANGER.",
+      "gold": [
+       "STRANGER"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.8,
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      0.72,
+      0.95,
+      1.0
+     ],
+     "rim_a": 0.75,
+     "shadow_a": 0.5
+    },
+    "beds": [
+     [
+      "wind",
+      0.12
+     ],
+     [
+      "write",
+      0.22
+     ],
+     [
+      "hum",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      0.06,
+      "clink",
+      0.5
+     ],
+     [
+      0.06,
+      "step_soft",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "lamp": 0.6
+    },
+    "narration": "How do you miss a whole person?",
+    "mood": "cold",
+    "sub_gold": [
+     "whole"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.4,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.6
+       }
+      ],
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        0.6,
+        "surprised"
+       ],
+       [
+        "v1",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": 0.5,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.45
+       }
+      ],
+      "auto_feel": false,
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        505,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        505,
+        1135
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.4",
+      "box": "90 NIGHTS. SAME DESK.",
+      "gold": [
+       "SAME"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.65,
+    "flare": 0.3,
+    "rays": 0.45,
+    "beds": [
+     [
+      "rain",
+      0.05
+     ],
+     [
+      "clock",
+      0.06
+     ]
+    ]
+   },
+   {
+    "name": "plant",
+    "dur": 4.0,
+    "keep": true,
+    "set": {
+     "name": "apartment",
+     "year": "1976",
+     "rain": 0,
+     "book": false,
+     "empty_chair": true,
+     "coat": {
+      "x": 865,
+      "hat": false,
+      "col": [
+       0.46,
+       0.07,
+       0.08
+      ],
+      "on": 1
+     }
+    },
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "My wife found work. Good, I said.",
+    "mood": "wry",
+    "sub_gold": [
+     "Good"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair",
+        "desk": [
+         610,
+         1192
+        ]
+       },
+       {
+        "t": 2.55,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair",
+        "blend": 0.3,
+        "pose": {
+         "lean": 14,
+         "neck": 18,
+         "r_sh": 40.0,
+         "r_el": 100.8,
+         "l_sh": 136.3,
+         "l_el": -0.4
+        }
+       },
+       {
+        "t": 3.2,
+        "do": "sit",
+        "style": "write",
+        "seat": "chair",
+        "desk": [
+         610,
+         1192
+        ],
+        "blend": 0.4
+       }
+      ]
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "hair": "bun",
+       "suit": [
+        0.66,
+        0.1,
+        0.11
+       ],
+       "edge": [
+        0.3,
+        0.04,
+        0.05
+       ]
+      },
+      "x": 955,
+      "f": -1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        3.0,
+        "worried"
+       ],
+       [
+        3.4,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": 1.6,
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 7,
+         "neck": -4,
+         "l_sh": 58,
+         "l_el": 34,
+         "r_sh": 34,
+         "r_el": 50
+        }
+       },
+       {
+        "t": 3.15,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": 2,
+         "neck": 6,
+         "l_sh": 2,
+         "l_el": 14,
+         "r_sh": 4,
+         "r_el": 14
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        3.2,
+        0
+       ],
+       [
+        3.8,
+        18
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        670,
+        1170
+       ],
+       1.45
+      ],
+      [
+       "v1-0.6",
+       [
+        672,
+        1170
+       ],
+       1.5,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        732,
+        1140
+       ],
+       1.8,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "EXTRA MONEY, I FIGURED.",
+      "gold": [
+       "MONEY"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.5,
+    "exposure": 1.04,
+    "beds": [
+     [
+      "write",
+      0.22
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "cleaner",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0,
+     "screens": false
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "The cleaner brought me coffee. Thanks, ma'am.",
+    "mood": "neutral",
+    "sub_gold": [
+     "ma'am"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "sit",
+        "style": "idle",
+        "seat": "desk1",
+        "blend": 0.3,
+        "pose": {
+         "lean": 14,
+         "neck": 18,
+         "r_sh": 35.5,
+         "r_el": 107.9,
+         "l_sh": 136.0,
+         "l_el": -0.4
+        }
+       },
+       {
+        "t": "v1-0.15",
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1",
+        "blend": 0.35
+       }
+      ]
+     },
+     {
+      "id": "cleaner",
+      "kind": "woman",
+      "h": 460,
+      "look": {
+       "style": "sil",
+       "fill": [
+        0.02,
+        0.02,
+        0.03
+       ],
+       "line": [
+        0.02,
+        0.02,
+        0.03
+       ],
+       "rim": [
+        0.55,
+        0.72,
+        1.0
+       ],
+       "hair": "bun"
+      },
+      "x": 960,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -0.2,
+        "do": "walk",
+        "to": 700,
+        "speed": 190
+       },
+       {
+        "t": 1.2,
+        "do": "pose",
+        "blend": 0.45,
+        "pose": {
+         "lean": 7,
+         "neck": 10,
+         "r_sh": 28.6,
+         "r_el": 89.8
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.2",
+        0
+       ],
+       [
+        "v1+0.2",
+        12
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        450,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        455,
+        1125
+       ],
+       1.62,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.15",
+      "counter": [
+       1,
+       90
+      ],
+      "suffix": "",
+      "y": 400,
+      "prefix": "NIGHT "
+     }
+    ],
+    "move": "static",
+    "bloom": 0.8,
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      0.72,
+      0.95,
+      1.0
+     ],
+     "rim_a": 0.75,
+     "shadow_a": 0.5
+    },
+    "beds": [
+     [
+      "wind",
+      0.12
+     ],
+     [
+      "write",
+      0.22
+     ],
+     [
+      "hum",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      0.3,
+      "clink",
+      0.14
+     ],
+     [
+      0.8,
+      "clink",
+      0.18
+     ],
+     [
+      "v1-0.18",
+      "step_soft",
+      0.45
+     ],
+     [
+      "v1-0.16",
+      "clink",
+      0.55
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "no_coffee",
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0,
+     "screens": false
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.3
+    },
+    "narration": "No coffee. So I looked up.",
+    "mood": "cold",
+    "sub_gold": [
+     "up"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        0.7,
+        "surprised"
+       ],
+       [
+        "v1-0.7",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       },
+       {
+        "t": 0.25,
+        "do": "sit",
+        "style": "idle",
+        "seat": "desk1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 16,
+         "neck": 16,
+         "r_sh": 56.1,
+         "r_el": 79.7,
+         "l_sh": 18.8,
+         "l_el": 133.3
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "sit",
+        "style": "idle",
+        "seat": "desk1",
+        "blend": 0.2,
+        "pose": {
+         "lean": 16,
+         "neck": 16,
+         "r_sh": 40.6,
+         "r_el": 106.0,
+         "l_sh": 18.8,
+         "l_el": 133.3
+        }
+       },
+       {
+        "t": "v1-0.95",
+        "do": "sit",
+        "style": "idle",
+        "seat": "desk1",
+        "blend": 0.4,
+        "pose": {
+         "lean": 4,
+         "neck": -6,
+         "r_sh": 38.0,
+         "r_el": 86.6,
+         "l_sh": 13.5,
+         "l_el": 121.1
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.9",
+        0
+       ],
+       [
+        "v1-0.4",
+        -10
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        330,
+        1090
+       ],
+       2.2
+      ],
+      [
+       "v1-0.9",
+       [
+        340,
+        1090
+       ],
+       2.25
+      ],
+      [
+       "d",
+       [
+        425,
+        1080
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": "d-0.3",
+      "box": "NIGHT 91. NOBODY.",
+      "gold": [
+       "NOBODY"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.75,
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      "v1-0.6",
+      1.0
+     ],
+     [
+      "d",
+      0.88
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.6,
+      -0.8
+     ],
+     "rim": [
+      0.72,
+      0.95,
+      1.0
+     ],
+     "rim_a": 0.75,
+     "shadow_a": 0.5
+    },
+    "beds": [
+     [
+      "clock",
+      0.24
+     ],
+     [
+      "hum",
+      0.07
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "guard",
+    "set": {
+     "name": "street",
+     "season": "winter",
+     "snow": 0.6,
+     "sign": "OFFICES",
+     "neon": "white",
+     "bar_x": 3400
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "I asked her name. Same as yours, sir.",
+    "mood": "cold",
+    "sub_gold": [
+     "yours"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 150,
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.55",
+        "surprised"
+       ],
+       [
+        "v1+0.2",
+        "scared"
+       ]
+      ],
+      "lean_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1",
+        -8
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.3,
+        "do": "brisk",
+        "to": 440,
+        "speed": 300
+       },
+       {
+        "t": 0.8,
+        "do": "pose",
+        "blend": 0.35,
+        "pose": {
+         "lean": 6,
+         "neck": -4,
+         "l_sh": 60,
+         "l_el": 30,
+         "r_sh": 10,
+         "r_el": 14
+        }
+       },
+       {
+        "t": "v1-1.5",
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 2,
+         "neck": 2,
+         "l_sh": 6,
+         "l_el": 14,
+         "r_sh": 4,
+         "r_el": 12
+        }
+       }
+      ]
+     },
+     {
+      "id": "guard",
+      "kind": "adult",
+      "h": 500,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.8,
+        0.79,
+        0.77
+       ],
+       "suit": [
+        0.12,
+        0.17,
+        0.3
+       ],
+       "edge": [
+        0.05,
+        0.07,
+        0.12
+       ]
+      },
+      "x": 800,
+      "f": -1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        "v1-1.4",
+        "surprised"
+       ],
+       [
+        "v1-0.3",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "idle"
+       },
+       {
+        "t": "v1-1.05",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": 5,
+         "neck": 2,
+         "l_sh": 46,
+         "l_el": 44
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        600,
+        1070
+       ],
+       1.35
+      ],
+      [
+       "v1-1.4",
+       [
+        610,
+        1070
+       ],
+       1.45,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        605,
+        1060
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": 2.0,
+      "box": "THE NIGHT GUARD KNEW.",
+      "gold": [
+       "KNEW"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.3,
+    "beds": [
+     [
+      "wind",
+      0.08
+     ],
+     [
+      "hum",
+      0.05
+     ]
+    ],
+    "sub_y": 1450
+   },
+   {
+    "name": "reveal",
+    "turn": true,
+    "set": {
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
+     ],
+     "rain": 0,
+     "screens": false
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "My wife. Ninety nights, three feet away.",
+    "mood": "sad",
+    "sub_gold": [
+     "wife"
+    ],
+    "voiceover": true,
+    "auto_vfx": false,
+    "grade": "night",
+    "beds": [
+     [
+      "clock",
+      0.18
+     ],
+     [
+      "hum",
+      0.04
+     ]
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-1.75",
+        "surprised"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "write",
+        "seat": "desk1"
+       },
+       {
+        "t": "v1-1.8",
+        "do": "sit",
+        "style": "idle",
+        "seat": "desk1",
+        "blend": 0.35,
+        "pose": {
+         "lean": 8,
+         "neck": -8,
+         "r_sh": 37.4,
+         "r_el": 95.0,
+         "l_sh": 19.0,
+         "l_el": 120.1
+        }
+       },
+       {
+        "t": "v1-1.4",
+        "do": "stand_up",
+        "dur": 3.0,
+        "dx": 0.1
+       }
+      ],
+      "talks": false,
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-1.5",
+        0
+       ],
+       [
+        "v1-0.7",
+        -16
+       ]
+      ]
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 460,
+      "look": {
+       "style": "pure",
+       "hair": "bun",
+       "suit": [
+        0.66,
+        0.1,
+        0.11
+       ],
+       "edge": [
+        0.3,
+        0.04,
+        0.05
+       ]
+      },
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "cup"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.7",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 7,
+         "neck": 10,
+         "r_sh": 28.6,
+         "r_el": 89.8
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": 3,
+         "neck": 16,
+         "r_sh": 4.7,
+         "r_el": 59.7
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        655,
+        1060
+       ],
+       3.0
+      ],
+      [
+       "v0+1.0",
+       [
+        655,
+        1060
+       ],
+       2.9,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        470,
+        1105
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.15,
+      "dur": "d-0.3",
+      "box": "THE CLEANER WAS MY WIFE.",
+      "gold": [
+       "MY",
+       "WIFE"
+      ]
+     }
+    ],
+    "cine": false,
+    "bloom": 0.6,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0,
+      1.1
+     ],
+     [
+      "v0+1.0",
+      1.1
+     ],
+     [
+      "d",
+      0.95
+     ]
+    ],
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.6
+     ],
+     "rim": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.5,
+     "dof": 16,
+     "air": 0.02
+    },
+    "vfx": [],
+    "sub_y": 1450,
+    "dur": 3.2,
+    "pause": 0.4
+   },
+   {
+    "name": "cold_cup",
+    "set": {
+     "name": "apartment",
+     "year": "1976",
+     "rain": 0,
+     "book": false,
+     "empty_chair": {
+      "plate": false
+     },
+     "coat": {
+      "x": 865,
+      "hat": false,
+      "col": [
+       0.46,
+       0.07,
+       0.08
+      ],
+      "on": 0
+     },
+     "bulb": 0.75
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "Home. One cup. Cold.",
+    "grade": "night",
+    "beds": [
+     [
+      "clock",
+      0.24
+     ]
+    ],
+    "mood": "sad",
+    "sub_gold": [
+     "Cold"
+    ],
+    "auto_vfx": false,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 350,
+      "f": 1,
+      "props": {
+       "r": "cup"
+      },
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "scared"
+       ],
+       [
+        "v1-0.8",
+        "sad"
+       ],
+       [
+        "v1",
+        "cry"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        "v1-0.7",
+        0
+       ],
+       [
+        "v1-0.1",
+        22
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 3,
+         "neck": -4,
+         "r_sh": 34,
+         "r_el": 70
+        }
+       },
+       {
+        "t": "v1-0.7",
+        "do": "pose",
+        "blend": 0.45,
+        "pose": {
+         "lean": 6,
+         "neck": 6,
+         "r_sh": 40,
+         "r_el": 78,
+         "l_sh": 34,
+         "l_el": 80
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        620,
+        1080
+       ],
+       1.36
+      ],
+      [
+       "v1-0.7",
+       [
+        615,
+        1080
+       ],
+       1.38,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        590,
+        1080
+       ],
+       1.55,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.3",
+      "box": "HER COAT WAS GONE.",
+      "gold": [
+       "GONE"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.25,
+    "exposure": [
+     [
+      0,
+      0.96
+     ],
+     [
+      "d",
+      0.86
+     ]
+    ],
+    "lux": {
+     "shadow_a": 0.6,
+     "shadow_off": 60,
+     "air": 0.0
+    },
+    "sub_y": 1450
+   },
+   {
+    "name": "silence",
+    "set": {
+     "name": "station",
+     "time": "night",
+     "season": "winter",
+     "train": "leave",
+     "train_t": [
+      -0.4,
+      2.0
+     ]
+    },
+    "dur": 2.6,
+    "keep": true,
+    "trans": {
+     "type": "cut"
+    },
+    "auto_vfx": false,
+    "grade": "storm",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 350,
+      "f": 1,
+      "auto_feel": false,
+      "face": [
+       [
+        0,
+        "scared"
+       ],
+       [
+        1.3,
+        "worried"
+       ],
+       [
+        1.8,
+        "sad"
+       ],
+       [
+        2.3,
+        "cry"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.5,
+        0
+       ],
+       [
+        2.2,
+        20
+       ]
+      ],
+      "do": [
+       {
+        "t": -0.3,
+        "do": "run",
+        "to": 800,
+        "speed": 480
+       },
+       {
+        "t": 0.8,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 10,
+         "neck": -6,
+         "l_sh": 82,
+         "l_el": 8,
+         "r_sh": 24,
+         "r_el": 60
+        }
+       },
+       {
+        "t": 1.5,
+        "do": "pose",
+        "blend": 0.7,
+        "pose": {
+         "lean": 5,
+         "neck": 4,
+         "l_sh": 4,
+         "l_el": 12,
+         "r_sh": 14,
+         "r_el": 24
+        }
+       }
+      ],
+      "props": {
+       "r": "cup"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        740,
+        1060
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        780,
+        1040
+       ],
+       0.92,
+       "sine_inout"
+      ]
+     ]
+    },
+    "move": "static",
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 1.6,
+      "box": "THE LAST TRAIN. HERS.",
+      "gold": [
+       "LAST"
+      ],
+      "y": 600
+     }
+    ],
+    "beds": [
+     [
+      "wind",
+      0.14
+     ]
+    ],
+    "bloom": 0.65,
+    "flare": 0.2,
+    "rays": 0.2,
+    "vignette": 0.8,
+    "exposure": [
+     [
+      0,
+      0.98
+     ],
+     [
+      "d",
+      0.78
+     ]
+    ],
+    "vfx": []
+   },
+   {
+    "name": "guilt",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "lamp": [
+      [
+       0,
+       0.6
+      ],
+      [
+       2.5,
+       0.3
+      ]
+     ]
+    },
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "narration": "She just wanted a room with me in it.",
+    "mood": "tender",
+    "sub_gold": [
+     "me"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       }
+      ],
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.9",
+        "sad"
+       ],
+       [
+        "v1",
+        "cry"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        -4
+       ],
+       [
+        "v1-0.8",
+        -4
+       ],
+       [
+        "v1",
+        18
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        366,
+        1105
+       ],
+       2.6
+      ],
+      [
+       "v1-0.9",
+       [
+        366,
+        1105
+       ],
+       2.65
+      ],
+      [
+       "d",
+       [
+        528,
+        1140
+       ],
+       1.42,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.3",
+      "dur": 2.2,
+      "box": "NOT FOR THE MONEY.",
+      "gold": [
+       "MONEY"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.55,
+    "flare": 0.25,
+    "rays": 0.3,
+    "exposure": 1.04,
+    "lux": {
+     "shadow_a": 0.6
+    },
+    "auto_vfx": false,
+    "beds": [
+     [
+      "clock",
+      0.08
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "empty_chair": true,
+     "lamp": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.2,
+       0.7
+      ]
+     ]
+    },
+    "tail": 0.8,
+    "narration": "Somebody's standing there, kid. Look up.",
+    "mood": "gruff",
+    "sub_gold": [
+     "up"
+    ],
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.8,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.7,
+        "at": [
+         700,
+         1230
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.3",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ],
+       [
+        "v1+0.3",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.5",
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.45
+       }
+      ],
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        14
+       ],
+       [
+        "v1-0.4",
+        14
+       ],
+       [
+        "v1",
+        -14
+       ]
+      ],
+      "props": {
+       "r": "phone"
+      }
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        505,
+        1130
+       ],
+       1.5
+      ],
+      [
+       "v1-0.6",
+       [
+        510,
+        1130
+       ],
+       1.55,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        500,
+        1155
+       ],
+       1.68,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.4",
+      "box": "BEFORE THE COFFEE STOPS.",
+      "gold": [
+       "STOPS"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.5,
+    "beds": [
+     [
+      "rain",
+      0.05
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.38",
+      "step_soft",
+      0.4
+     ],
+     [
+      "v1+0.4",
+      "clink",
+      0.5
+     ]
+    ]
+   }
+  ]
+ },
+ "stab": {
+  "otletes": {
+   "note": "Az ötlet: a férj kilencven éjszakán át úgy köszöni meg a kávét a takarítónőnek, hogy nem néz fel, pedig a saját felesége az.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  },
+  "iro": {
+   "note": "A feleség új munkája egy odavetett \"Good, I said\" mögé bújik, a férj csak a kávé hiánya miatt néz fel, és ugyanaz az íróasztal másodszor már a nő oldaláról fáj.",
+   "shots": [
+    "plant",
+    "cleaner",
+    "no_coffee",
+    "guard",
+    "reveal",
+    "cold_cup",
+    "silence",
+    "guilt",
+    "kicker"
+   ]
+  },
+  "latvany": {
+   "note": "A feleség piros kabátja és terítéke az elején ott van a konyhában, később csak az üres fogas és az üres szék marad; az irodában egyetlen asztali lámpa ég, a peronról pedig a snitt végére eltűnik a vonat.",
+   "shots": [
+    "plant",
+    "reveal",
+    "cold_cup",
+    "silence"
+   ]
+  },
+  "operator": {
+   "note": "Végig hideg irodafény, a takarítónő csak sötét folt a kép szélén, a fordulónál viszont a kamera rögtön az arcán áll és ő a film legvilágosabb pontja; innen hátrál ki, amíg meg nem látjuk mellette a papírjait néző férjét.",
+   "shots": [
+    "cleaner",
+    "reveal",
+    "silence",
+    "guilt"
+   ]
+  },
+  "animacio": {
+   "note": "A takarítónő és a feleség ugyanabban a tartásban nyújtja a kávét, ezért hang nélkül is látszik, hogy ő az; a férfi írás közben csak a kezével int, és csak a leleplezésben néz fel és emelkedik fel félig az asztaltól.",
+   "shots": [
+    "cleaner",
+    "no_coffee",
+    "reveal",
+    "silence"
+   ]
+  },
+  "hang": {
+   "note": "A letett csésze koccanása minden este megszólal, a 91. éjjelen kimarad és csak az óra ketyeg tovább, a legvégén pedig a képen kívülről koccan egy utolsót, mert ott tényleg áll valaki.",
+   "shots": [
+    "cleaner",
+    "no_coffee",
+    "reveal",
+    "kicker"
+   ]
+  },
+  "vago": {
+   "note": "A leleplezés átúsztatás helyett hideg kemény vágással jön, hogy arcul csapjon, a visszatérés Nagypapához füst helyett egyetlen halk áttűnés, és minden képen egy felirat maradt, a pénzről szólóra a végén felel a másik.",
+   "shots": [
+    "guard",
+    "reveal",
+    "silence",
+    "guilt"
+   ]
+  },
+  "kritikus": {
+   "note": "A visszaszámláló értelmetlenül két hátralévő éjszakát írt, a kávéról szóló nyitóképen nem volt kávé, a végén a gyereknek nem volt miről felnéznie: most az éjszakák 1-től 90-ig peregnek, a film a kávét hozó árnnyal nyit, a gyerek pedig a telefonjáról néz fel.",
+   "shots": [
+    "punch",
+    "cleaner",
+    "cold_cup",
+    "kicker"
+   ]
+  }
+ }
+}
