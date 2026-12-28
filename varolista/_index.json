@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-28T06:38:52",
+ "checked": "2026-12-28T10:26:45",
  "platforms": [
   "youtube",
   "facebook",
@@ -4722,6 +4722,62 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.6-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 14.62
+  },
+  {
+   "key": "2026-12-28-7",
+   "status": "approved",
+   "title": "My wife stole $20 from me every Friday.",
+   "caption": "Thirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.",
+   "hashtags": [
+    "marriage",
+    "savings",
+    "grandma",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-v1.mp4",
+   "when": "2026-12-29T12:24:00",
+   "note": "Kitalált történet. A negyedik 3D film.",
+   "format": "film3d",
+   "created": "2026-12-28T10:21:52",
+   "updated": "2026-12-28T10:25:41",
+   "duration": 23.9,
+   "platform_text": {
+    "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
+    "tiktok": "My wife stole $20 from me every Friday. Where did your grandma hide her money?\n\n#marriage #savings #grandma #grandpaknows #fyp",
+    "facebook": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\nWhere did your grandma hide her money?\n\n#marriage #savings #grandma",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.4-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 14.42
+  },
+  {
+   "key": "2026-12-28-8",
+   "status": "approved",
+   "title": "My dad fished 9 years without a hook.",
+   "caption": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.",
+   "hashtags": [
+    "dad",
+    "fatherandson",
+    "fishing",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-v1.mp4",
+   "when": "2026-12-29T16:09:00",
+   "note": "Kitalált történet. Az ötödik 3D film.",
+   "format": "film3d",
+   "created": "2026-12-28T10:23:52",
+   "updated": "2026-12-28T10:26:45",
+   "duration": 23.6,
+   "platform_text": {
+    "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
+    "tiktok": "My dad fished 9 years without a hook. What did you never get to ask your dad?\n\n#dad #fatherandson #fishing #grandpaknows #fyp",
+    "facebook": "My dad fished 9 years without a hook.\n\nNine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.\n\nWhat did you never get to ask your dad?\n\n#dad #fatherandson #fishing",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 16.58
   }
  ]
 }

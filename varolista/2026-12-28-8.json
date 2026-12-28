@@ -153,12 +153,20 @@
  "drop_at": 16.58,
  "key": "2026-12-28-8",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T10:23:52",
- "updated": "2026-12-28T10:23:52",
+ "updated": "2026-12-28T10:26:45",
  "forras": {
   "commit": "d759331761ab48ec3fbbbfde3e111de6386a963d",
   "path": "kesz/2026-12-28-8-v1.mp4",
   "sha256": "533199ee400f33e9972dcf16cd40b3645d90e09688aab41ef2476dccd940addc"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-v1.mp4",
+ "platform_text": {
+  "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
+  "tiktok": "My dad fished 9 years without a hook. What did you never get to ask your dad?\n\n#dad #fatherandson #fishing #grandpaknows #fyp",
+  "facebook": "My dad fished 9 years without a hook.\n\nNine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.\n\nWhat did you never get to ask your dad?\n\n#dad #fatherandson #fishing",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-29T16:09:00"
 }
