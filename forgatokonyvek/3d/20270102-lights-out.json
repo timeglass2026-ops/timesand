@@ -1,0 +1,154 @@
+{
+ "title": "Every Friday I cut the power in my own restaurant.",
+ "titles": [
+  "Every Friday I cut the power in my own restaurant.",
+  "40 guests. 40 phones. I pull the fuse.",
+  "He pulled the fuse. I found out why too late."
+ ],
+ "first_lines": [
+  "Every Friday, I cut the power in my own restaurant.",
+  "I sabotage my own restaurant once a week.",
+  "The best night of my life was a power cut."
+ ],
+ "strongest": "The first: a man harms his own business on purpose and on schedule. It can be seen at once, and it asks why.",
+ "tema": "barat",
+ "motivum": "felnez",
+ "nyitas": "tett",
+ "motor": "last_chance",
+ "targy": "the fuse",
+ "trend": "'What If You Were the Only One Who Looked Up?' has 30 million views this week: a room full of people looking down at phones. Here somebody makes them all look up.",
+ "mag": "We say the important things only when there is nothing left to hide behind.",
+ "gondolat": "Who would I finally talk to if the lights went out tonight?",
+ "csavar": "The power cut that gave them their best night was no accident: his friend had pulled the fuse, because the doctor had given him only weeks.",
+ "tippek": [
+  "He does it to save money on electricity",
+  "He met his wife during that power cut",
+  "He wants people to order more wine by candlelight"
+ ],
+ "vissza": "The last line is the first one again, but now we know whose hand taught him to pull the fuse.",
+ "helyszin": "étterem",
+ "description": "Forty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.",
+ "question": "Who would you call if your phone worked for one more hour?",
+ "hashtags": [
+  "friendship",
+  "phones",
+  "lookup",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "uj_kellek": [
+  "régi, nagy karos biztosíték a falon"
+ ],
+ "notes_hu": "Az első kép és a fordulat ugyanaz a mozdulat, két ember kezével. Kitalált történet.",
+ "tema3d": "barat",
+ "lines": [
+  {
+   "say": "Every Friday, I cut the power in my own restaurant.",
+   "see": "A full restaurant at night. In the back room old Grandpa, cigar in his mouth, grips a big fuse and pulls. Everything goes black.",
+   "opens": "Why would he hurt his own place?",
+   "hely": "etterem",
+   "ido": "night",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "whisky"
+   ],
+   "erzelem": "sly"
+  },
+  {
+   "say": "Forty guests. Forty phones. Then, slowly, forty faces.",
+   "see": "In the dark only the blue faces over the phones are left. One by one the screens go down, a match flares, a face turns warm and gold and looks up.",
+   "opens": "Where did he get this idea?",
+   "hely": "etterem",
+   "ido": "night",
+   "kik": {
+    "guest": "lady",
+    "guest2": "groom",
+    "waitress": "waitress"
+   },
+   "targyak": [
+    "phone",
+    "lantern"
+   ],
+   "erzelem": "wonder",
+   "esemeny": "Darkness falls, and the blue phone light on the faces turns to gold candlelight."
+  },
+  {
+   "say": "My friend Sal started it. One August, lights out.",
+   "see": "A rooftop above a dark town, decades ago. The strings of bulbs die. Two young men stand there with their beers, embarrassed.",
+   "opens": "What happened in the dark?",
+   "hely": "tetoterasz",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa",
+    "sal": "worker"
+   },
+   "targyak": [
+    "lantern",
+    "radio"
+   ],
+   "erzelem": "calm"
+  },
+  {
+   "say": "We worked side by side for years. We never talked.",
+   "see": "Two men in one truck, day after day. Both look straight ahead, only the radio speaks. The seasons change behind the glass.",
+   "opens": "What changed on the roof?",
+   "hely": "auto",
+   "ido": "dusk",
+   "kik": {
+    "grandpa": "grandpa",
+    "sal": "worker"
+   },
+   "targyak": [
+    "radio"
+   ],
+   "erzelem": "tired"
+  },
+  {
+   "say": "That night we talked until the sun came up.",
+   "see": "The rooftop again, stars, then the first gold. They laugh, one of them wipes his eyes, the bottle between them is empty.",
+   "opens": "Who made the lights go out?",
+   "hely": "tetoterasz",
+   "ido": "dusk",
+   "kik": {
+    "grandpa": "grandpa",
+    "sal": "worker"
+   },
+   "targyak": [
+    "lantern"
+   ],
+   "erzelem": "joy"
+  },
+  {
+   "say": "Sal pulled that fuse himself. The doctor gave him weeks.",
+   "see": "The same evening an hour earlier: Sal alone in the cellar light, a hospital bill in one hand. He looks at it, folds it, and pulls the fuse.",
+   "opens": "What does he do with that now?",
+   "hely": "garazs",
+   "ido": "night",
+   "kik": {
+    "sal": "worker"
+   },
+   "targyak": [
+    "bill"
+   ],
+   "erzelem": "sad"
+  },
+  {
+   "say": "So every Friday, somebody gets their night with Sal.",
+   "see": "The restaurant by candlelight, everybody talks and laughs. Old Grandpa sits down beside an empty chair and lifts his glass to it.",
+   "opens": "closed: now we know why he pulls the fuse",
+   "hely": "etterem",
+   "ido": "night",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "guest": "lady",
+    "guest2": "groom"
+   },
+   "targyak": [
+    "whisky"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}
