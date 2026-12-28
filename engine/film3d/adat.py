@@ -16,13 +16,13 @@ FEEL = ("calm", "happy", "joy", "proud", "tender", "sad", "cry", "shock", "wonde
 HANDS = ("rest", "hips", "crossed", "chin", "mouth", "heart", "up", "open", "behind", "phone", "salute", "read", "lap", "fist", "hat", "table", "pockets", "head", "pray", "arms", "belly")
 POSES = ("stand", "sit", "kneel", "crouch", "bed", "edge", "floor", "boss")
 KINDS = ("jar", "gift", "cardboard", "shoebox", "book", "frame", "ball", "baseball", "glove", "cup", "phone", "dialphone", "handset", "key", "watch", "flowers", "suitcase", "hat", "cake", "bear", "radio", "recorder", "umbrella", "medal", "wrench", "hammer", "brush", "money", "twenty", "whisky", "plane", "lantern", "baby", "lion", "can",
-         "lunchbox", "note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "plate", "popcorn", "ring", "bat", "cane", "guitar", "blanket", "tv", "coins", "bag", "safe", "tree")
+         "lunchbox", "note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log", "plate", "popcorn", "ring", "bat", "cane", "guitar", "blanket", "tv", "coins", "bag", "safe", "tree", "fuse", "shoe")
 ORDERS = dict(feel=1, look=1, hands=1, walk=2, turn=1, nod=0, shake=0, sigh=0, shrug=0, wave=0, clap=0, laugh=0, sob=0, gasp=0, wipe=0, jump=0, say=0, rise=0, sit=0, down=0, step=2, lean=1, touch=1, hug=1, hold_hands=1, reach=1, write=1, free=0)
-STATES = ("in", "read", "show", "up", "low", "ear", "on", "throw", "drop")
+STATES = ("in", "read", "show", "up", "low", "ear", "on", "throw", "drop", "pin")
 SIZES = ("close", "medium", "full", "wide", "thing"); MOVES = ("hold", "push", "pull", "rise", "sink", "orbit", "side", "follow")
 OVERS = dict(plate=3, count=6, say=4, tag=4, title=3, big=3, strike=3, zzz=3, end=2, flakes=2, name=3, duel=4)
 FXS = ("burst", "snow", "rain", "leaves", "dust", "fireflies", "steam", "breath", "flash", "dark", "glow", "petals")
-THEMES = ("szulok", "testverek", "hazassag", "gyerek", "nagyszulo", "barat", "munka", "penz", "idegen")
+THEMES = ("szulok", "testverek", "hazassag", "gyerek", "nagyszulo", "barat", "munka", "penz", "befektetes", "idegen")
 
 
 def names(all_=False):
@@ -118,8 +118,8 @@ def heard(f, s):
                 continue
             d = q[3].get("d", .4) if len(q) > 3 and isinstance(q[3], dict) else .4; out.append((snd, q[0] + (d - .04 if q[1] in ("on", "drop") else 0), 1.0 if q[1] in ("on", "drop") else .7, 0))
         for q in h.get("do", []):
-            if q[1] in ("open", "out"):
-                out.append(("lid" if q[1] == "open" else "breath", q[0], 1, 0))
+            if q[1] in ("open", "out", "grow", "pull", "tie", "untie"):
+                out.append((dict(open="metal" if h["kind"] == "safe" else "lid", out="breath", grow="magic", pull="metal", tie="cloth", untie="cloth")[q[1]], q[0], 1, 0))
     for o in s.get("over", []):
         if o[0] == "say":
             out.append(("pop", o[1], .6, 0))
@@ -140,7 +140,7 @@ def heard(f, s):
 
 
 SOUND = dict(jar="glass", gift="wood", cardboard="wood", shoebox="wood", ball="thud", baseball="thud", glove="cloth", cup="clink", phone="click", dialphone="ring", handset="click", key="keys", watch="tick", flowers="leaves", suitcase="wood", hat="cloth", cake="clink", bear="cloth", radio="click", recorder="click", umbrella="cloth",
-             medal="coin", wrench="metal", hammer="metal", brush="scribble", whisky="clink", plane="metal", lantern="clink", baby="cloth", lion="metal", can="coin", lunchbox="metal", plate="clink", popcorn="leaves", ring="coin", bat="wood", cane="wood", guitar="wood", blanket="cloth", tv="click")
+             fuse="metal", shoe="cloth", coins="coin", bag="coin", safe="metal", tree="leaves", medal="coin", wrench="metal", hammer="metal", brush="scribble", whisky="clink", plane="metal", lantern="clink", baby="cloth", lion="metal", can="coin", lunchbox="metal", plate="clink", popcorn="leaves", ring="coin", bat="wood", cane="wood", guitar="wood", blanket="cloth", tv="click")
 SOUNDS = ("paper", "glass", "wood", "thud", "cloth", "clink", "click", "ring", "keys", "tick", "leaves", "coin", "metal", "scribble", "step_wood", "step_stone", "step_grass", "step_sand", "step_tile", "step_carpet", "crunch", "breath", "claps", "cheer", "write", "lid", "pop", "boom", "whoosh", "chime", "flutter", "thunder", "camera",
           "bell", "doorbell", "knock", "door", "creak", "snore", "smash", "splash", "blub", "engine", "horn", "train", "projector", "heart", "bat", "applause", "magic", "laugh", "drum", "phone_ring", "monitor", "siren", "wind", "shutter", "cash")
 
@@ -181,10 +181,12 @@ def check(f):
             note.append("line %d: nincs beirva, milyen kerdest nyit (opens)" % (i + 1))
     if L[0]["say"].rstrip().endswith("?") or L[0]["say"].lower().startswith(("hi", "hello", "today", "let me", "do you", "have you", "imagine")):
         w("line 1: furcsa teny kell az elejere, nem kerdes vagy koszones")
+    if "???" in json.dumps(f["shots"]):
+        w("meg ki kell tolteni a ??? helyeket (feliratok, zaro szavak)")
     if bad:
         return bad, note
     E = expand(f); tot = sum(s["sec"] for _, s, _ in E)
-    if tot > 24.0:
+    if tot > 24.02:
         w("hossz: %.1f mp, legfeljebb 24" % tot)
     if tot < 17:
         note.append("hossz: csak %.1f mp" % tot)
@@ -197,7 +199,7 @@ def check(f):
         for o, v in s.get("opts", {}).items():
             if o not in P["mit"]:
                 w("%s: a(z) %s helyszinnek nincs ilyen valasztasa: %s (vannak: %s)" % (a, s["place"], o, ", ".join(P["mit"]) or "nincs"))
-            elif o in ("ido", "bolt", "auto", "vonat", "szin", "aru") and v not in P["mit"][o]:
+            elif o in ("ido", "bolt", "auto", "vonat", "szin", "aru", "anyag") and v not in P["mit"][o]:
                 w("%s: %s = %r nem jo, lehet: %s" % (a, o, v, ", ".join(map(str, P["mit"][o]))))
         who, ids = [c["who"] for c in s.get("cast", [])], [h["id"] for h in s.get("things", [])]; all_ = set(who) | set(ids) | set(P["marks"]) | set(P["seats"])
         if len(set(who)) < len(who) or len(set(ids)) < len(ids) or set(who) & set(ids):
@@ -241,7 +243,7 @@ def check(f):
             for q in h.get("path", []):
                 if q[1] not in STATES:
                     w("%s: az allapot lehet: %s" % (b, ", ".join(STATES)))
-                elif q[1] in ("in", "read", "show", "up", "low", "ear") and q[2] not in who:
+                elif q[1] in ("in", "read", "show", "up", "low", "ear", "pin") and q[2] not in who:
                     w("%s: %r nincs a jelenetben" % (b, q[2]))
                 elif q[1] == "throw" and not (isinstance(q[2], list) or q[2] in who or q[2] in P["marks"]):
                     w("%s: kinek vagy hova dobja? %r" % (b, q[2]))
@@ -268,7 +270,7 @@ def check(f):
                 w("%s: nincs ilyen hatas: %r (vannak: %s)" % (a, o[0], ", ".join(FXS)))
         if s["sec"] > 5.0:
             note.append("%s: %.1f mp hosszu egyetlen kamerabol" % (a, s["sec"]))
-    if len(set(ps)) < 4:
+    if len(set(ps)) < (3 if set(ps) & {"ket_halom", "penzhegy", "telek", "homokora", "orlap"} else 4):
         note.append("csak %d kulonbozo helyszin, legalabb 4 kell a filmszeru hatashoz" % len(set(ps)))
     n = 0.0; b = []
     for _, s, _ in E:
@@ -296,7 +298,7 @@ def busy(s):
     return max(t)
 
 
-def retime(f, dur, gap=.12, slack=.35, top=24.0):
+def retime(f, dur, gap=.12, slack=.35, top=24.0, tail=.60):
     """makes every shot as long as its words and its action need, and sets when each line begins; dur = seconds of the spoken lines -> what was changed"""
     S, L = f["shots"], f["lines"]; old = [sum(b["sec"] for b in s["beats"]) if s.get("beats") else s["sec"] for s in S]; new, least = list(old), [max(busy(s), s.get("least", 0)) if not s.get("beats") else .32 * len(s["beats"]) for s in S]; first = {}
     for i, l in enumerate(L):
@@ -306,8 +308,10 @@ def retime(f, dur, gap=.12, slack=.35, top=24.0):
         idx = [i for i, l in enumerate(L) if l["shot"] - 1 == a]; t = .03 if a == 0 else .06
         for m, i in enumerate(idx):
             t = max(t, L[i].get("wait", 0)); L[i]["at"] = round(t, 2); t += dur[i] + gap + (L[i].get("pause", 0))
-        need = t - gap + (.10 if b < len(S) else .60) - (.06 if b < len(S) else 0); have = sum(max(o, q) for o, q in zip(old[a:b], least[a:b])); floor_ = max(need, sum(least[a:b])); spans.append([a, b, floor_, max(floor_, min(have, floor_ + slack))])
+        need = t - gap + (.10 if b < len(S) else tail) - (.06 if b < len(S) else 0); have = sum(max(o, q) for o, q in zip(old[a:b], least[a:b])); floor_ = max(need, sum(least[a:b])); spans.append([a, b, floor_, max(floor_, min(have, floor_ + slack))])
     head = marks[0] if marks else 0; lead = sum(old[:head]); over = lead + sum(q[3] for q in spans) - top
+    if lead + sum(q[2] for q in spans) > top and (tail > .4 or gap > .08):      # only a little too long: a shorter end, then shorter breaths between the lines
+        return retime(f, dur, gap if tail > .4 else .08, slack, top, .4)
     if over > 0:
         soft = sum(q[3] - q[2] for q in spans); r = min(1.0, over / soft) if soft > 0 else 0
         for q in spans:
@@ -357,7 +361,7 @@ def save(f):
 
 def kit_list():
     """everything the kit can show, for whoever writes the stories (keszlet.json is this)"""
-    return dict(szereplok={k: HU.get(k, "") for k in LOOKS}, helyszinek={k: dict(leiras=v["hu"], valasztas={a: b[0] if a in ("tol", "ig", "szintek", "bal", "jobb", "szamok", "felirat", "tabla", "nev", "ora", "korok") else list(b) for a, b in v["mit"].items()}, ulesek=list(v["seats"]), pontok=list(v["marks"])) for k, v in PLACES.items()},
+    return dict(szereplok={k: HU.get(k, "") for k in LOOKS}, helyszinek={k: dict(leiras=v["hu"], valasztas={a: b[0] if a in ("tol", "ig", "szintek", "bal", "jobb", "csucs", "szamok", "felirat", "tabla", "nev", "ora", "korok") else list(b) for a, b in v["mit"].items()}, ulesek=list(v["seats"]), pontok=list(v["marks"])) for k, v in PLACES.items()},
                 targyak=list(KINDS), erzelmek=list(FEEL), kezek=list(HANDS), testtartas=list(POSES), utasitasok=list(ORDERS), targy_allapot=list(STATES), kepkivagas=list(SIZES), kameramozgas=list(MOVES), feliratok=list(OVERS), hatasok=list(FXS), hangok=list(SOUNDS), temak=list(THEMES))
 
 

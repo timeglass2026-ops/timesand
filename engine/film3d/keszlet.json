@@ -488,11 +488,17 @@
     ],
     "tabla": [
      "MY HERO"
+    ],
+    "szek": [
+     false,
+     true
     ]
    },
    "ulesek": [
     "desk1",
-    "desk2"
+    "desk2",
+    "small_left",
+    "small_right"
    ],
    "pontok": [
     "ground",
@@ -661,7 +667,8 @@
     "ig": 1.0,
     "anyag": [
      "arany",
-     "bankjegy"
+     "bankjegy",
+     "tanyer"
     ]
    },
    "ulesek": [
@@ -737,7 +744,8 @@
     "anyag": [
      "bankjegy",
      "arany"
-    ]
+    ],
+    "csucs": null
    },
    "ulesek": [],
    "pontok": [
@@ -745,7 +753,9 @@
     "left",
     "right",
     "pile_left",
-    "pile_right"
+    "pile_right",
+    "top_left",
+    "top_right"
    ]
   },
   "orlap": {
@@ -808,6 +818,9 @@
   "photo",
   "calendar",
   "sign",
+  "badge",
+  "exam",
+  "log",
   "plate",
   "popcorn",
   "ring",
@@ -819,7 +832,9 @@
   "coins",
   "bag",
   "safe",
-  "tree"
+  "tree",
+  "fuse",
+  "shoe"
  ],
  "erzelmek": [
   "calm",
@@ -913,7 +928,8 @@
   "ear",
   "on",
   "throw",
-  "drop"
+  "drop",
+  "pin"
  ],
  "kepkivagas": [
   "close",
@@ -1029,6 +1045,7 @@
   "barat",
   "munka",
   "penz",
+  "befektetes",
   "idegen"
  ]
 }

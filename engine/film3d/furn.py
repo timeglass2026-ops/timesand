@@ -180,7 +180,7 @@ def bed(w=1.02, L=2.0, h=.52, frame="walnut", cover=(.10, .20, .30), kind="home"
         [b.box((s * (w / 2 + .01), 0, h - .20), (.03, L, .05), m) for s in (-1, 1)]
     b.obj("bedframe", r, .006, 2); p = Mesh(); p.ball((0, L / 2 - .27, h + .10 + (.10 if person else 0)), (w * .40, .22, .13), sh, 28, 16, Matrix.Translation((0, L / 2 - .27, h + .1)) @ Matrix.Rotation(-.75 if person else -.12, 4, "X") @ Matrix.Translation((0, -(L / 2 - .27), -(h + .1)))); p.obj("pillow", r); c = Mesh(); rows = []
     for j in range(25):
-        v = j / 24; y = lerp(L * .16 if person else L * .20, -L / 2 - .015, v); hump = (.17 * math.exp(-((v - .10) / .22) ** 2) + .09 * math.exp(-((v - .86) / .10) ** 2) + .07) if person else .0; rows.append([((w / 2 + .035) * x, y, h + .025 + hump * max(0, 1 - abs(x) ** 2.4) + .006 * math.sin(i * 1.3 + j * .7) - (.0 if abs(x) < .97 else .02)) for i in range(29) for x in [-1 + 2 * i / 28]])
+        v = j / 24; y = lerp(L * .16 if person else L * .20, -L / 2 - .015, v); hump = (.20 * min(1, max(0, v / .07)) * (1 - min(1, max(0, (v - .52) / .16)) ** 2 * (3 - 2 * min(1, max(0, (v - .52) / .16)))) + .08 * math.exp(-((v - .80) / .08) ** 2) + .07) if person else .0; rows.append([((w / 2 + .035) * x, y, h + .025 + hump * max(0, 1 - abs(x) ** 2.4) + .006 * math.sin(i * 1.3 + j * .7) - (.0 if abs(x) < .97 else .02)) for i in range(29) for x in [-1 + 2 * i / 28]])
     c.loft([[(-w / 2 - .045, q_[0][1], h - .24), *q_, (w / 2 + .045, q_[0][1], h - .24)] for q_ in rows], cv, False, False); c.obj("blanket", r); f = Mesh(); f.box((0, L * .17 if person else L * .21, h + .05 + (.10 if person else 0)), (w * .92, .16, .03), sh); f.obj("fold", r, .012, 3); return r
 
 
@@ -285,11 +285,12 @@ def pew(w=1.8, tone="walnut"):
     r = empty("pew"); q = Mesh(); m = wood(tone, 1.0, .3, 0); q.box((0, 0, .43), (w, .40, .05), m); q.box((0, .21, .70), (w, .04, .55), m); [q.box((s * (w / 2 + .02), .04, .46), (.05, .50, .92), m) for s in (-1, 1)]; q.box((0, .20, .99), (w + .04, .09, .04), m); q.obj("pewbody", r, .010, 3); return r
 
 
-def cinema_seat(col=(.28, .018, .020), number=None, down=True):
+def cinema_seat(col=(.40, .022, .024), number=None, down=True):
     """a folding velvet chair; down = its seat is down"""
     r = empty("cinemaseat"); q = Mesh(); v = city.stone("velvet%.2f" % col[0], col, 16.0, .25, rough=(.80, 1.0)); w = wood("dark", 1.0, .3, 2); q.box((0, .20, .72), (.50, .12, .66), v)
     q.box((0, -.04, .44), (.46, .46, .12), v) if down else q.box((0, .08, .62), (.46, .12, .44), v); q.obj("velvetparts", r, .040, 4); a = Mesh(); [a.box((s * .285, .02, .34), (.045, .42, .60), w) for s in (-1, 1)]; [a.box((s * .285, -.02, .655), (.075, .46, .04), w) for s in (-1, 1)]; a.box((0, .275, .76), (.52, .025, .66), w); a.obj("woodparts", r, .012, 3)
     if number is not None:
+        text(str(number), .185, flat("seatgoldthread", (.95, .60, .18), .5, 0, Emission_Color=(1.0, .55, .16, 1), Emission_Strength=.10), .003, r, (0, .134, .885), (math.pi / 2, 0, 0), font=town.F("AlfaSlabOne-Regular.ttf"), bevel=.002)
         for y, rot, z in ((.292, math.pi, .92), (-.255, 0, .66)):
             b = Mesh(); X = 0 if rot else .285; b.cyl((X, y, z), (X, y + (.008 if rot else -.008), z), .042 if rot else .030, den.gold("seatbrass", (.95, .60, .20), .28), 24); b.obj("numplate", r); text(str(number), .055 if rot else .040, flat("numink", (.03, .015, .01), .5), .002, r, (X, y + (.010 if rot else -.010), z), (math.pi / 2, 0, rot), font=town.F("AlfaSlabOne-Regular.ttf"), bevel=0)
     return r

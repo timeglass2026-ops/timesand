@@ -1,0 +1,133 @@
+{
+ "no": 9,
+ "title": "Every Friday I cut the power in my own restaurant.",
+ "caption": "Forty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.",
+ "hashtags": ["friendship", "phones", "lookup", "grandpaknows", "3danimation"],
+ "question": "Who would you call if your phone worked for one more hour?",
+ "theme": "barat",
+ "topic": "time",
+ "note": "Az első kép és a fordulat ugyanaz a mozdulat, két ember kezével. Kitalált történet.",
+ "story": "20270102-lights-out.json",
+ "cast": {"GRANDPA_OLD": "oldgrandpa", "GUEST": "lady", "GUEST2": "groom", "GRANDPA": "grandpa", "SAL": "worker"},
+ "lines": [
+  {"say": "Every Friday, I cut the power in my own restaurant.", "shot": 1, "opens": "Why would he hurt his own place?", "at": 0.03},
+  {"say": "Forty guests. Forty phones. Then, forty faces.", "shot": 3, "opens": "Where did he get this idea?", "at": 0.06},
+  {"say": "My friend Sal did it first. Lights out.", "shot": 4, "opens": "What happened in the dark?", "at": 0.06},
+  {"say": "We worked side by side for years. We never talked.", "shot": 5, "opens": "What changed on the roof?", "at": 0.06},
+  {"say": "That night we talked until the sun came up.", "shot": 6, "opens": "Who made the lights go out?", "at": 0.06},
+  {"say": "Sal pulled that fuse himself. He had weeks left.", "shot": 7, "opens": "What does he do with that now?", "at": 0.06},
+  {"say": "So every Friday, somebody gets their night with Sal.", "shot": 9, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 2.15, "place": "garazs",
+   "name": "he pulls the fuse", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "camera"], [0, "feel", "sly"], [0, "reach", "FUSE", "L"], [0.75, "look", "FUSE"], [1.3, "look", "camera"], [1.4, "laugh"]], "at": [-0.3, 0.1, 0], "face": 28, "cigar": "R"}],
+   "things": [
+     {"id": "FUSE", "kind": "fuse", "path": [[0, "on", [0.1, 0.02, 1.05]]], "do": [[1.05, "pull"]]}],
+   "camera": {"size": "medium", "move": "push", "on": ["GRANDPA_OLD", "FUSE"]},
+   "fx": [["dark", 1.08, 1.35, 0.4]],
+   "over": [["plate", 0.05, 1.0, ["FRIDAY", "8:00 PM"]]]},
+  {
+   "sec": 1.267, "place": "etterem",
+   "name": "lights out", "opts": {"ido": "night", "szin": "red"},
+   "cast": [
+     {"who": "GUEST", "do": [[0, "look", "PHONE1"], [0, "feel", "calm"], [0.35, "look", "up"], [0.4, "feel", "shock"]], "seat": "left"},
+     {"who": "GUEST2", "do": [[0, "look", "PHONE2"], [0, "feel", "tired"], [0.4, "look", "up"], [0.45, "feel", "shock"]], "seat": "right"}],
+   "things": [
+     {"id": "PHONE1", "kind": "phone", "path": [[0, "in", "GUEST", {"side": "R"}]]},
+     {"id": "PHONE2", "kind": "phone", "path": [[0, "in", "GUEST2", {"side": "L"}]]}],
+   "camera": {"size": "full", "move": "hold", "on": ["GUEST", "GUEST2"]},
+   "fx": [["dark", 0.18, 0.32, 0.1]],
+   "sound": [["thud", 0.18]]},
+  {
+   "sec": 3.733, "place": "etterem",
+   "name": "forty faces", "opts": {"ido": "night", "szin": "red"},
+   "cast": [
+     {"who": "GUEST", "do": [[0, "look", "PHONE1"], [0, "feel", "calm"], [1.75, "look", "GUEST2"], [1.95, "feel", "wonder"], [2.6, "feel", "joy"]], "seat": "left"},
+     {"who": "GUEST2", "do": [[0, "look", "PHONE2"], [0, "feel", "calm"], [1.35, "look", "LANTERN"], [2.0, "look", "GUEST"], [2.2, "feel", "joy"]], "seat": "right"}],
+   "things": [
+     {"id": "PHONE1", "kind": "phone", "path": [[0, "in", "GUEST", {"side": "R"}], [1.2, "on", "table_left", {"d": 0.4, "dy": -0.12}]]},
+     {"id": "PHONE2", "kind": "phone", "path": [[0, "in", "GUEST2", {"side": "L"}], [0.75, "on", "table_right", {"d": 0.4, "dy": -0.12}]]},
+     {"id": "LANTERN", "kind": "lantern", "path": [[0, "on", "table", {"dy": 0.06}]], "show": [1.45, 99]}],
+   "camera": {"size": "medium", "move": "push", "amount": 1.3, "on": ["GUEST", "GUEST2"]},
+   "fx": [["dark", -1, -0.5, 0.16]],
+   "over": [["count", 0.1, 3.2, "PHONES ON", 40, 0, {"plain": true, "keys": [[0.3, 40], [2.2, 0]], "until": 2.3}]],
+   "sound": [["magic", 1.4]]},
+  {
+   "sec": 3.3, "place": "tetoterasz",
+   "name": "August, on the roof", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "SAL", "do": [[0, "look", "front"], [0, "feel", "calm"], [1.2, "look", "up"], [1.3, "feel", "shock"], [2.1, "look", "GRANDPA"], [2.2, "feel", "puzzled"]], "seat": "crate_left"},
+     {"who": "GRANDPA", "do": [[0, "look", "camera"], [0, "feel", "tired"], [1.25, "look", "up"], [1.35, "feel", "shock"], [2.2, "look", "SAL"], [2.3, "shrug"]], "seat": "crate_right"}],
+   "things": [
+     {"id": "CUP1", "kind": "cup", "path": [[0, "in", "SAL", {"side": "L"}]]},
+     {"id": "CUP2", "kind": "cup", "path": [[0, "in", "GRANDPA", {"side": "R"}]]}],
+   "camera": {"size": "full", "move": "push", "on": ["SAL", "GRANDPA"]},
+   "fx": [["dark", 1.08, 1.3, 0.42]],
+   "sound": [["thud", 1.08]],
+   "over": [["plate", 0.05, 1.05, ["AUGUST", "1974"]], ["tag", 1.5, 2.9, "SAL", "SAL"]]},
+  {
+   "sec": 3.0, "place": "auto",
+   "name": "side by side, no words",
+   "cast": [
+     {"who": "GRANDPA", "do": [[0, "look", "front"], [0, "feel", "tired"], [0.4, "nod"]], "seat": "driver"},
+     {"who": "SAL", "do": [[0, "look", "front"], [0, "feel", "sad"], [0.35, "sigh"]], "seat": "passenger"}],
+   "things": [],
+   "camera": {"size": "medium", "move": "hold", "on": ["GRANDPA", "SAL"]},
+   "beats": [
+     {"sec": 1.217, "opts": {"ido": "dusk"}, "over": [["plate", 0, 1.05, ["YEAR 1", "0 QUESTIONS"]]]},
+     {"sec": 1.217, "opts": {"ido": "rain"}, "fx": [["rain"]], "over": [["plate", 0, 1.05, ["YEAR 4", "0 QUESTIONS"]]]},
+     {"sec": 1.217, "opts": {"ido": "snow"}, "fx": [["snow"]], "over": [["plate", 0, 1.05, ["YEAR 9", "0 QUESTIONS"]]]}]},
+  {
+   "sec": 2.7, "place": "tetoterasz",
+   "name": "until the sun came up",
+   "cast": [],
+   "things": [],
+   "camera": {"size": "medium", "move": "push", "on": ["SAL", "GRANDPA"]},
+   "beats": [
+     {"sec": 1.183, "opts": {"ido": "night"}, "cast": [{"who": "SAL", "do": [[0, "look", "GRANDPA"], [0, "feel", "joy"], [0.1, "laugh"]], "seat": "crate_left", "look": null}, {"who": "GRANDPA", "do": [[0, "look", "SAL"], [0, "feel", "joy"], [0.2, "hands", "open"], [0.25, "say", 0.9]], "seat": "crate_right", "look": null}], "things": [{"id": "LANTERN", "kind": "lantern", "path": [[0, "on", [0, -0.1, 0.02]]]}], "fx": [["fireflies"]], "over": [["plate", 0.05, 1.3, ["1:20 AM"]]]},
+     {"sec": 1.283, "opts": {"ido": "dusk"}, "cast": [{"who": "SAL", "do": [[0, "look", "GRANDPA"], [0, "feel", "moved"], [0.3, "say", 0.8], [0.35, "hands", "heart"]], "seat": "crate_left", "look": null}, {"who": "GRANDPA", "do": [[0, "look", "SAL"], [0, "feel", "tender"], [0.25, "wipe"]], "seat": "crate_right", "look": null}], "things": [{"id": "CUP1", "kind": "cup", "path": [[0, "on", [0.0, -0.05, 0.02]]]}], "over": [["plate", 0.05, 1.4, ["5:41 AM"]]]}]},
+  {
+   "sec": 1.75, "place": "garazs",
+   "name": "Sal did it", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "SAL", "do": [[0, "look", "BILL"], [0, "feel", "sad"], [0.45, "look", "FUSE"], [0.5, "feel", "firm"], [0.2, "reach", "FUSE", "L"], [1.25, "look", "up"]], "at": [-0.3, 0.1, 0], "face": 28}],
+   "things": [
+     {"id": "FUSE", "kind": "fuse", "path": [[0, "on", [0.1, 0.02, 1.05]]], "do": [[0.95, "pull"]]},
+     {"id": "BILL", "kind": "bill", "path": [[0, "in", "SAL", {"side": "R"}]], "text": ["CITY HOSPITAL", "PATIENT: SAL", "TIME LEFT:", "3 WEEKS"]}],
+   "camera": {"size": "full", "move": "push", "on": ["SAL", "FUSE"]},
+   "fx": [["dark", 0.98, 1.2, 0.34]],
+   "over": [["plate", 0.05, 0.95, ["THAT NIGHT", "7:59 PM"], {"size": 84}]]},
+  {
+   "sec": 1.75, "place": "asztal",
+   "name": "the bill", "opts": {"ido": "cold"},
+   "cast": [],
+   "things": [
+     {"id": "BILL", "kind": "bill", "path": [[0, "on", "table"]], "text": ["CITY HOSPITAL", "PATIENT: SAL", "TIME LEFT:", "3 WEEKS"]}],
+   "camera": {"size": "thing", "move": "push", "amount": 1.4, "on": ["BILL"]}},
+  {
+   "sec": 1.267, "place": "etterem",
+   "name": "their night", "opts": {"ido": "night", "szin": "teal"},
+   "cast": [
+     {"who": "GUEST", "do": [[0, "look", "GUEST2"], [0, "feel", "joy"], [0.1, "laugh"]], "seat": "left"},
+     {"who": "GUEST2", "do": [[0, "look", "GUEST"], [0, "feel", "happy"], [0.1, "say", 1.2], [0.2, "hands", "open"]], "seat": "right"}],
+   "things": [
+     {"id": "LANTERN", "kind": "lantern", "path": [[0, "on", "table", {"dy": 0.06}]]}],
+   "camera": {"size": "medium", "move": "orbit", "dir": 1, "on": ["GUEST", "GUEST2"]},
+   "fx": [["dark", -1, -0.5, 0.3]]},
+  {
+   "sec": 2.683, "place": "etterem",
+   "name": "the empty seat has a glass too", "opts": {"ido": "night", "szin": "red"},
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "HAT"], [0, "feel", "tender"], [1.1, "nod"], [1.7, "look", "camera"], [1.9, "feel", "moved"]], "seat": "left"}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "table_right", {"dx": 0.1}]]},
+     {"id": "GLASS", "kind": "whisky", "path": [[0, "in", "GRANDPA_OLD", {"side": "R"}], [0.35, "in", "GRANDPA_OLD", {"side": "R", "own": [-0.1, -0.38, 0.44], "d": 0.5}]]},
+     {"id": "LANTERN", "kind": "lantern", "path": [[0, "on", "table", {"dy": 0.1}]]}],
+   "camera": {"size": "full", "move": "pull", "on": ["GRANDPA_OLD", "HAT"]},
+   "fx": [["dark", -1, -0.5, 0.34]],
+   "over": [["end", 1.5, ["PUT IT DOWN.", "LOOK UP."]]]}
+ ]
+}

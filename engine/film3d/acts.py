@@ -78,7 +78,7 @@ class Role:
         elif pose == "crouch":
             self.base("hip", (0, .10, -.33)); self.base("footL", (.13, -.10, 0)); self.base("footR", (-.13, .06, 0)); self.base("kneeL", (.35, -1, .1)); self.base("kneeR", (-.35, -1, .1)); self.base("lean0", .42)
         elif pose == "bed":                                                      # half sitting, the legs lie in front of it under a blanket
-            z = (h + .11) / K - HIP; self.base("hip", (0, .0, z)); self.base("footL", (.09, -.70, (h - .14) / K)); self.base("footR", (-.09, -.70, (h - .14) / K)); self.base("kneeL", (.03, -1, .25)); self.base("kneeR", (-.03, -1, .25)); self.base("lean0", -.42)
+            z = (h + .11) / K - HIP; self.base("hip", (0, .0, z)); self.base("footL", (.09, -.70, (h - .14) / K)); self.base("footR", (-.09, -.70, (h - .14) / K)); self.base("kneeL", (.03, -1, .05)); self.base("kneeR", (-.03, -1, .05)); self.base("lean0", -.42)
         elif pose == "floor":                                                    # on a blanket or a rug, knees up, arms around them
             self.base("hip", (0, .10, (h + .10) / K - HIP)); self.base("footL", (.12, -.50, 0)); self.base("footR", (-.12, -.44, 0)); self.base("kneeL", (.14, -.55, 1)); self.base("kneeR", (-.14, -.55, 1)); self.base("lean0", .16)
         elif pose == "boss":                                                     # deep in the red armchair, one leg over the other
@@ -228,7 +228,9 @@ class Role:
         for ch in ("x", "y", "yaw", "hip", "footL", "footR", "kneeL", "kneeR", "pitchL", "pitchR", "toeL", "toeR", "side", "twist", "neck", "jump", *FACE):
             if ch in self.K and not (self.moved and ch in ("footL", "footR")):
                 v = self.series(ch); R[ch] = spring(v, *a.SPRING[ch]) if ch in a.SPRING and ch != "jump" else v
-        R["lean"] = spring(self.series("lean0") + self.series("leanf") + self.series("leang"), 2.3, .72)
+        if getattr(self, "low", None) is not None:
+            R["hip"] = np.array(R["hip"], float); R["hip"][:, 2] -= spring(self.low, 2.0, .8)
+        R["lean"] = spring(self.series("lean0") + self.series("leanf") + self.series("leang") + getattr(self, "ext", 0.0), 2.3, .72)
         talk = self.series("talk")
         for t0, t1 in self.says:
             for i in range(max(0, int(t0 * 60)), min(self.n, int(t1 * 60))):
@@ -266,8 +268,8 @@ class Role:
         yaw = np.clip(cur[:, 0], -1.9, 1.9); pit = np.clip(cur[:, 1], -.75, .75); tw = np.clip(yaw, -1.5, 1.5) * np.clip((np.abs(yaw) - .45) / .8, 0, 1) * .42
         self.a.raw["twist"] = spring(self.series("twist") + tw, 2.0, .8); hy = np.clip(yaw - tw, -1.10, 1.10); hp = pit * .72 + nod * (1 - .5 * np.clip(np.abs(pit) / .5, 0, 1)); H = np.stack([hy * .92 + g[:, 0] + gy, np.clip(hp + g[:, 1] + gp, -.62, .62), tilt + g[:, 2]], 1); self.a.raw["head"] = spring(H, 2.8, .72); self.a.raw["eye"] = np.stack([np.clip((yaw - tw) * .55, -.8, .8), np.clip(-pit * .7, -.6, .6)], 1)
 
-    def arms(self, roles):
-        """the hands: their own marks, or a point of the world (a thing, a shoulder)"""
+    def wants(self, roles):
+        """which points of the world the hands go to, and when"""
         a, n = self.a, self.n
         for kind, t, who, part, side, d in getattr(self, "pend", []):
             o = roles.get(who) if isinstance(who, str) else None; me = self.chest(int(clamp(t * 60, 0, n - 1)))
@@ -285,6 +287,32 @@ class Role:
                     def f(i, o=o, sg=sg):
                         u = (o.chest(i) - self.chest(i)); u.z = 0; u.normalize(); sd = Vector((-u.y, u.x, 0)) * -1 if False else Vector((u.y, -u.x, 0)) * -1; z = min(self.chest(i, (0, 0, .30)).z, o.chest(i, (0, 0, .40)).z) + (.05 if sg > 0 else -.07); c = o.chest(i); return Vector((c.x, c.y, z)) + u * .115 * o.k + sd * sg * .085
                     self.tasks[s].append((t + .05 * (sg < 0), d, f))
+        self.pend = []
+
+    def stretch(self):
+        """nobody has rubber arms: who wants something far away bends towards it -> True if the body has to be made again"""
+        n, k = self.n, self.k; E = np.zeros(n); G = np.zeros(n); low = dict(kneel=.22, crouch=.14, stand=.28).get(self.pose, 0) * k; top = dict(boss=.55, bed=.75, crouch=.5, kneel=.85).get(self.pose, .70)
+        for s, g in (("L", 1), ("R", -1)):
+            ts = sorted(self.tasks[s], key=lambda q: q[0])
+            for j, (t0, d, f) in enumerate(ts):
+                if f is None:
+                    continue
+                a = int(clamp((max(t0, 0) + (d if t0 > -.5 else 0)) * 60, 0, n - 1)); b = int(clamp((ts[j + 1][0] if j + 1 < len(ts) else n / 60) * 60, a, n - 1)); first = True
+                for i in range(a, b + 1, 6):
+                    o = self.chest(i); S = self.chest(i, (g * .168, .01, .40)) - o; ax = self.yawq(i) @ Vector((1, 0, 0)); T = Vector(f(i)) - o; D = [(T - Quaternion(ax, .05 * m) @ S).length for m in range(int(top / .05) + 1)]
+                    m = next((m for m, x in enumerate(D) if x <= .53 * k), None); m = min(range(len(D)), key=lambda m: D[m]) if m is None else m
+                    w = slice(int(max(t0, 0) * 60) if first else max(0, i - 6), i + 7); first = False
+                    if m and D[0] - D[m] > .02:
+                        E[w] = np.maximum(E[w], .05 * m)
+                    if D[m] > .53 * k and T.z < -.10 * k:                       # still too deep: the knees bend too
+                        v = T - Quaternion(ax, .05 * m) @ S; G[w] = np.maximum(G[w], min(low, -v.z - math.sqrt(max(.0, (.53 * k) ** 2 - v.x ** 2 - v.y ** 2))))
+        if E.max() < .03 and G.max() < .02:
+            return False
+        soft = lambda v: np.convolve(np.pad(v, 8, mode="edge"), np.ones(17) / 17, "valid"); self.ext, self.low = soft(E), soft(G) / k; return True
+
+    def arms(self):
+        """the hands: their own marks, or a point of the world (a thing, a shoulder)"""
+        a, n = self.a, self.n
         for s in "LR":
             own = self.series("hand" + s); a.raw["hand" + s] = spring(own, 3.2, .70); pole = self.series("pole" + s); a.raw["pole" + s] = pole; W, P = np.zeros(n), np.zeros((n, 3)); cur, last = None, None; ts = sorted(self.tasks[s], key=lambda q: q[0])
             for i in range(n):

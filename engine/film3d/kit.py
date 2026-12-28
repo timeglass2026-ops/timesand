@@ -7,6 +7,7 @@ import math
 import bpy
 from mathutils import Quaternion, Vector
 
+import actor
 import adat
 import den
 import film as F
@@ -27,6 +28,14 @@ def lerpq(a, b, u):
     return a.slerp(b, u)
 
 
+SURFACE = ("table", "desk", "counter", "bench", "lap", "bar")
+
+
+def within(own, gap=None):
+    """a place in front of the chest that both hands (gap: half of what is between them) or one hand can really hold"""
+    x, y, z = own; side = abs(gap - .168) + abs(x) if gap is not None else abs(abs(x) - .168); room = math.sqrt(max(.01, .55 ** 2 - side * side)); far = math.hypot(y - .01, z - .40); return own if far <= room else (x, .01 + (y - .01) * room / far, .40 + (z - .40) * room / far)
+
+
 class Piece:
     """a thing with its way through the shot"""
 
@@ -36,7 +45,7 @@ class Piece:
             o["pic"] = "../films/pics/" + S.f["name"] + "_" + spec["id"] + ".jpg"
         if spec.get("scale"):
             o["k"] = spec["scale"]
-        self.id, self.spec, self.S = spec["id"], spec, S; before = set(bpy.data.objects); self.t = things.make(spec["kind"], **o); self.objects = set(bpy.data.objects) - before; self.path = [[q[0], q[1], q[2] if len(q) > 2 else None, dict(q[3]) if len(q) > 3 else {}] for q in spec["path"]]; [q.__setitem__(slice(1, 4), ["in" if q[2] in S.roles else "on", q[2], {"throw": True, "d": .60, **q[3]}]) for q in self.path if q[1] == "throw"]; self.C, self.O, self.Q = [], [], []
+        self.id, self.spec, self.S = spec["id"], spec, S; before = set(bpy.data.objects); self.t = things.make(spec["kind"], **o); self.objects = set(bpy.data.objects) - before; self.path = [[q[0], q[1], q[2] if len(q) > 2 else None, dict(q[3]) if len(q) > 3 else {}] for q in spec["path"]]; [q.__setitem__(slice(1, 4), ["in" if isinstance(q[2], str) and q[2] in S.roles else "on", q[2], {"throw": True, "d": .60, **q[3]}]) for q in self.path if q[1] == "throw"]; self.C, self.O, self.Q = [], [], []
 
     def centre(self, i):
         return self.O[i] + Vector((0, 0, 0 if self.t.flat or self.t.extra.get("centre") else self.t.size[2] / 2))
@@ -48,15 +57,17 @@ class Piece:
         """where it is in picture i in this state: the middle between the hands, its turn"""
         _, how, arg, o = st; t = self.t
         if how in ("on", "drop"):
-            p = self.S.pt(arg) + Vector((o.get("dx", 0), o.get("dy", 0), o.get("dz", 0))); q = Quaternion((0, 0, 1), math.radians(o.get("deg", self.spec.get("rot", 0))))
+            p = self.S.pt(arg, i) + Vector((o.get("dx", 0), o.get("dy", 0), o.get("dz", 0))); q = Quaternion((0, 0, 1), math.radians(o.get("deg", self.spec.get("rot", 0))))
             if t.flat and not o.get("stand"):
                 q = q @ Quaternion((1, 0, 0), math.radians(-90)); p = p + Vector((0, 0, .006))
             elif t.flat:
                 p = p + Vector((0, 0, t.size[2]))
             elif t.extra.get("centre"):
                 p = p + Vector((0, 0, t.size[2]))
-            return p - q @ t.off, q
+            return p - q @ t.off + Vector((*o.get("near", (0, 0)), 0)), q
         r = self.S.roles[arg]; own = o.get("own")
+        if how == "pin":                                                         # on the chest of somebody: badge, medal, photograph
+            sg = -1 if self.side(st) == "R" else 1; x = sg * o.get("x", .070); z = o.get("z", .285); a, b = actor.torso_r(z); own = actor.front(x, z, .030 + t.size[1]); return r.chest(i, own), r.a.out["chest"][1][i] @ Quaternion((0, 0, 1), .95 * x / a) @ Quaternion((0, 1, 0), o.get("tilt", -.06))
         if own is None:
             if how == "in":
                 own = (0, -.26 - t.size[1], .17 + (.10 if t.flat else 0)) if t.two else (-.20 if self.side(st) == "R" else .20, -.27, .27)
@@ -68,7 +79,7 @@ class Piece:
                 own = HOLD[how]
                 if how == "ear" and self.side(st) == "L":
                     own = (-own[0], own[1], own[2])
-        q = r.yawq(i)
+        own = within(own, t.gap / r.k if t.two and not o.get("one") else None); q = r.yawq(i)
         if how == "read":
             q = q @ Quaternion((1, 0, 0), .50) @ Quaternion((0, 0, 1), math.pi)
         elif how == "show":
@@ -79,13 +90,28 @@ class Piece:
             q = q @ Quaternion((0, 0, 1), -1.3 if self.side(st) == "R" else 1.3)
         return r.chest(i, own), q @ Quaternion((0, 0, 1), math.radians(self.spec.get("rot", 0)))
 
+    def near(self):
+        """people put things down and take them where their arm gets to, not in the middle of a wide table"""
+        P = self.path; held = lambda m: 0 <= m < len(P) and P[m][1] not in ("on", "drop", "pin") and not P[m][3].get("throw")
+        for j, (t0, how, arg, o) in enumerate(P):
+            if how != "on" or not isinstance(arg, str) or arg.split("_")[0] not in SURFACE or o.get("throw"):
+                continue
+            o["near"] = (0, 0); w = [(P[m][2], t) for m, t in ((j - 1, t0 + o.get("d", .40)), (j + 1, P[j + 1][0] if j + 1 < len(P) else 0)) if held(m)]
+            if len({a for a, _ in w}) != 1:
+                continue
+            r = self.S.roles[w[0][0]]; i = int(clamp(w[0][1] * 60, 0, self.S.n - 1)); v = self.state(i, P[j])[0] - r.chest(i, (0, .01, .40)); L = .53 * r.k; far = math.hypot(v.x, v.y); can = math.sqrt(max(.04, L * L - v.z * v.z))
+            if far > can:
+                m = min(far - can, .42) / far; o["near"] = (-v.x * m, -v.y * m)
+
     def ways(self):
-        self.C, self.O, self.Q = [], [], []; P = self.path; seat = None
+        self.C, self.O, self.Q = [], [], []; P = self.path; self.near()
         for i in range(self.S.n):
-            t = i / 60; j = max([m for m, q in enumerate(P) if q[0] <= t + 1e-6] or [0]); c, q = self.state(i, P[j]); t0, how, _, o = P[j]; d = o.get("d", .55 if how == "throw" else .40)
+            t = i / 60; j = max([m for m, q in enumerate(P) if q[0] <= t + 1e-6] or [0]); c, q = self.state(i, P[j]); t0, how, _, o = P[j]; d = self.takes(j)
             if j and t < t0 + d:
                 c0, q0 = self.state(i, P[j - 1]); u = clamp((t - t0) / d)
-                if how == "drop":
+                if self.given(j):                                                 # from hand to hand: they meet half-way, then it is his
+                    m = c0.lerp(c, .5); v = (lambda x: x * x * (3 - 2 * x))(clamp(u * 2) if u < .5 else clamp(u * 2 - 1)); c = c0.lerp(m, v) if u < .5 else m.lerp(c, v); q = q0.slerp(q, u * u * (3 - 2 * u))
+                elif how == "drop":
                     v = u * u; c = Vector((lerp(c0.x, c.x, u), lerp(c0.y, c.y, u), lerp(c0.z, c.z, v))); q = q0.slerp(q, min(1, u * 1.2))
                 else:
                     v = u if o.get("throw") else u * u * (3 - 2 * u); c = c0.lerp(c, v) + Vector((0, 0, 4 * u * (1 - u) * o.get("arc", .55 if o.get("throw") else .05))); q = q0.slerp(q, v)
@@ -96,13 +122,21 @@ class Piece:
                     q = q @ Quaternion((0, 0, 1), (t - x[0]) * (x[2] if len(x) > 2 else 2.0))
             self.C.append(c); self.Q.append(q); self.O.append(c + q @ self.t.off)
 
+    def given(self, j):
+        """goes straight from one person to another"""
+        P = self.path; free = ("on", "drop", "pin"); return 0 < j < len(P) and P[j][1] not in free and P[j - 1][1] not in free and P[j][2] != P[j - 1][2] and not P[j][3].get("throw")
+
+    def takes(self, j):
+        """seconds of the way into this state"""
+        return self.path[j][3].get("d", .60 if self.given(j) else .40)
+
     def hands(self):
         """tell the people when to reach for it, hold it and let it go"""
         P = self.path; two = self.t.two; gap = self.t.gap
         for j, (t0, how, who, o) in enumerate(P):
-            if how in ("on", "drop"):
+            if how in ("on", "drop", "pin"):
                 continue
-            r = self.S.roles[who]; d = o.get("d", .40); first = j == 0 or t0 <= 0; same = j and P[j - 1][2] == who and P[j - 1][1] not in ("on", "drop"); a = -1 if first else (t0 + d - .24 if o.get("throw") else t0 - .34); nx = P[j + 1] if j + 1 < len(P) else None
+            r = self.S.roles[who]; d = self.takes(j); first = j == 0 or t0 <= 0; same = j and P[j - 1][2] == who and P[j - 1][1] not in ("on", "drop", "pin"); a = -1 if first else (t0 + d - .24 if o.get("throw") else t0 + d * .5 - .40 if self.given(j) else t0 - .34); nx = P[j + 1] if j + 1 < len(P) else None
             for s in ("LR" if two and not o.get("one") else self.side(P[j])):
                 sg = 1 if s == "L" else -1
 
@@ -110,8 +144,8 @@ class Piece:
                     return self.C[i] + (r.yawq(i) @ Vector((sg * gap, 0, 0)) if two and not o.get("one") else Vector((0, 0, 0)))
                 if not same:
                     r.tasks[s].append((a, .32, f))
-                if nx is not None and not (nx[2] == who and nx[1] not in ("on", "drop")):
-                    dn = nx[3].get("d", .40); e = nx[0] + (0.0 if nx[3].get("throw") or nx[1] == "drop" else dn * (1.0 if nx[1] == "on" else .8)); r.tasks[s].append((e, .34, None))
+                if nx is not None and not (nx[2] == who and nx[1] not in ("on", "drop", "pin")):
+                    dn = self.takes(j + 1); e = nx[0] + (dn * .54 if self.given(j + 1) else 0.0 if nx[3].get("throw") or nx[1] == "drop" or (two and nx[3].get("one") and s != self.side(nx)) else dn * (1.0 if nx[1] in ("on", "pin") else .8)); r.tasks[s].append((e, .34, None))
 
     def show(self):
         n = self.S.n; k = self.spec.get("show"); animate(self.t.o, self.O, self.Q, None if k is None else [1.0 if k[0] <= i / 60 <= k[1] else .0001 for i in range(n)]); X = self.t.extra
@@ -119,6 +153,16 @@ class Piece:
             t0 = x[0]
             if x[1] == "open" and X.get("lid"):
                 l = X["lid"]; p = Vector(l.location); u = [smooth(t0, t0 + .55, i / 60) for i in range(n)]; animate(l, [p + Vector((.17 * v, .02 * v, .11 * math.sin(math.pi * min(1, v * .75)))) for v in u], [Quaternion((0, 1, 0), 1.0 * v) for v in u])
+            elif x[1] == "open" and X.get("door"):
+                animate(X["door"], None, [Quaternion((0, 0, 1), -1.95 * smooth(t0 + .25, t0 + .95, i / 60)) for i in range(n)]); animate(X["wheel"], None, [Quaternion((0, 1, 0), 3.4 * smooth(t0, t0 + .35, i / 60)) for i in range(n)])
+            elif x[1] == "pull" and X.get("lever"):
+                u = [smooth(t0, t0 + .16, i / 60) for i in range(n)]; animate(X["lever"], None, [Quaternion((1, 0, 0), 1.25 * v + .05 * math.sin((i / 60 - t0) * 40) * math.exp(-max(0, i / 60 - t0) * 9) * (v >= 1)) for i, v in enumerate(u)]); curve(X["spark"].data, "energy", 0, [.01 + 70 * (t0 + .04 <= i / 60 < t0 + .34) * abs(math.sin(i * 2.7)) * math.exp(-max(0, i / 60 - t0) * 7) for i in range(n)])
+            elif x[1] in ("tie", "untie") and X.get("bow"):
+                on = [smooth(t0, t0 + .45, i / 60) if x[1] == "tie" else 1 - smooth(t0, t0 + .28, i / 60) for i in range(n)]; animate(X["bow"], None, [Quaternion((0, 0, 1), .9 * (1 - v)) for v in on], [(max(.0001, v), max(.0001, v), max(.0001, v)) for v in on]); animate(X["ends"], None, None, [(1.0 + .25 * (1 - v), 1.0 + .3 * (1 - v), 1.0) for v in on])
+            elif x[1] == "grow" and X.get("grow"):                              # its parts come one after the other
+                T = x[2] if len(x) > 2 else 2.0
+                for o, a in X["grow"]:
+                    u = [clamp((i / 60 - t0 - a * T) / .45) for i in range(n)]; animate(o, None, None, [max(.0001, 1 - math.exp(-6 * v) * math.cos(8 * v) if 0 < v < 1 else v) * X.get("k", 1.0) for v in u])
             elif x[1] == "out":
                 for f in X.get("flames", []):
                     if f.type == "LIGHT":
@@ -145,14 +189,24 @@ class Scene:
             r.gaze(self.find); r.a.bake(dry=True)
         [t.ways() for t in self.things.values()]; [t.hands() for t in self.things.values()]
         for r in self.roles.values():
-            r.arms(self.roles)
+            r.wants(self.roles)
+        if any([r.stretch() for r in self.roles.values()]):                       # somebody bends: the bodies once more, then the things they hold
+            for r in self.roles.values():
+                r.body()
+            for r in self.roles.values():
+                r.gaze(self.find); r.a.bake(dry=True)
+            [t.ways() for t in self.things.values()]
+        for r in self.roles.values():
+            r.arms()
         for r in self.roles.values():
             r.finish()
         [t.show() for t in self.things.values()]; [self.extra(c) for c in s.get("cast", [])]; self.eye(); self.light(); [self.effect(x) for x in s.get("fx", [])]; self.reach()
 
     # ---- where things are
-    def pt(self, v):
+    def pt(self, v, i=None):
         if isinstance(v, str):
+            if v in self.P.move:                                               # a point that moves by itself: the top of a heap that grows
+                return self.P.at(self.P.move[v](int(clamp(self.n - 1 if i is None else i, 0, self.n - 1))))
             m = self.info["marks"].get(v); return self.P.at(m if m is not None else self.info["seats"][v][:3])
         v = list(v) + [0] * (3 - len(v)); return self.P.at(v)
 
@@ -167,7 +221,7 @@ class Scene:
         return self.pt(who)
 
     def person(self, c):
-        q = adat.look_of(self.f, self.s, c); n = self.n; seat = self.info["seats"].get(c.get("seat")); face = c.get("face"); pose = c.get("pose"); held = any(p[1] not in ("on", "drop") and len(p) > 2 and p[2] == c["who"] for h in self.s.get("things", []) for p in h.get("path", []))
+        q = adat.look_of(self.f, self.s, c); n = self.n; seat = self.info["seats"].get(c.get("seat")); face = c.get("face"); pose = c.get("pose"); held = any(p[1] not in ("on", "drop", "pin") and len(p) > 2 and p[2] == c["who"] for h in self.s.get("things", []) for p in h.get("path", []))
         if seat:
             p = self.P.at(seat[:3]); h, face = seat[2], seat[3] if face is None else face; nm = c["seat"]; pose = pose or ("boss" if self.s["place"] == "dolgozo" else "edge" if nm.startswith("edge_") else "floor" if nm.startswith("blanket") else "bed" if nm in ("bed", "bed_left", "bed_right") else "sit")
         else:
@@ -181,7 +235,7 @@ class Scene:
             elif o[1] == "look" and isinstance(o[2], (list, tuple)):
                 o[2] = tuple(o[2])
             elif o[1] in ("reach", "write"):
-                if o[2] in self.info["marks"] or isinstance(o[2], list):
+                if isinstance(o[2], list) or o[2] in self.info["marks"]:
                     o[2] = tuple(self.pt(o[2]))
                 else:
                     r.later = getattr(r, "later", []) + [o]; continue
@@ -217,7 +271,7 @@ class Scene:
                 t = self.things[w]; a, b, h = t.t.size; c = t.centre(i); a = max(a, b); hh = h if t.t.flat or t.t.extra.get("centre") else h / 2; out += [c + right * a, c - right * a, c + Vector((0, 0, hh)), c - Vector((0, 0, hh))]
             else:
                 p = self.pt(w); out += [p + right * .25, p - right * .25, p + Vector((0, 0, .25)), p]
-        return out
+        return out + ([self.P.o + v for v in self.P.view] if size == "wide" else [])
 
     def fit(self, get, az, el, lens, room, tight=1.0, fixed=None, floor=.0):
         """distance and aim for which all points are inside "room"; with a fixed place of the camera: the lens instead"""
@@ -235,13 +289,13 @@ class Scene:
         return aim, D, d, lens
 
     def eye(self):
-        c = dict(self.s.get("camera", {})); n = self.n; size = c.get("size", "medium"); on = c.get("on") or list(self.roles) or list(self.things); move = c.get("move", "push"); o = [x[0] for x in self.s.get("over", [])]; top = .245 if {"plate", "count", "title", "end", "big", "strike"} & set(o) else .195 if "say" in o else SAFE["y0"]
+        c = dict(self.s.get("camera", {})); n = self.n; size = c.get("size", "medium"); on = c.get("on") or list(self.roles) or list(self.things); move = c.get("move", "push"); o = [x[0] for x in self.s.get("over", [])]; top = .245 if {"plate", "count", "title", "end", "big", "strike", "duel"} & set(o) else .195 if "say" in o else SAFE["y0"]
         base = c.get("lens", dict(close=50, medium=38, full=32, wide=28, thing=50)[size]); room = (2 * SAFE["x0"] - 1, 2 * SAFE["x1"] - 1, 1 - 2 * (SAFE["y1"] if size not in ("full", "wide") else SAFE["feet"]), 1 - 2 * top); el = {"low": -.10, "eye": .04, "high": .34, "top": 1.02}.get(c.get("height", "eye"), c.get("height") if isinstance(c.get("height"), (int, float)) else .04)
         if c.get("height") is None and any(self.roles[w].spec.get("seat") in ("bed", "bed_left", "bed_right") for w in on if w in self.roles):
             el = .24
         if self.s["place"] == "asztal":
             el = 1.0 if c.get("height") is None else el
-        tight = c.get("loose", dict(close=1.06, medium=1.04, full=1.03, wide=1.45, thing=1.12)[size]); floor = dict(close=1.05, medium=1.35, full=1.7, wide=2.6, thing=.34)[size]; T = [0, n // 4, n // 2, 3 * n // 4, n - 1]; b = self.P.cam; lo, hi = self.P.o + Vector((b[0], b[2], b[4])), self.P.o + Vector((b[1], b[3], b[5])); box = lambda p: Vector(tuple(clamp(p[j], lo[j], hi[j]) for j in range(3)))
+        tight = c.get("loose", dict(close=1.06, medium=1.04, full=1.03, wide=1.03 if self.P.view else 1.45, thing=1.12)[size]); floor = dict(close=1.05, medium=1.35, full=1.7, wide=2.6, thing=.34)[size]; T = [0, n // 4, n // 2, 3 * n // 4, n - 1]; b = self.P.cam; lo, hi = self.P.o + Vector((b[0], b[2], b[4])), self.P.o + Vector((b[1], b[3], b[5])); box = lambda p: Vector(tuple(clamp(p[j], lo[j], hi[j]) for j in range(3)))
         get = lambda t: (lambda right: [p for i in {max(0, t - 12), t, min(n - 1, t + 12)} for p in self.points(i, on, size, right)])
         if c.get("shoulder"):                                                    # over somebody's shoulder
             r = self.roles[c["shoulder"]]; sg = 1 if c.get("from", 1) >= 0 else -1; P_, L_ = [], []

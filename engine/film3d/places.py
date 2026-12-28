@@ -14,6 +14,7 @@ import diner
 import furn
 import home
 import lake
+import penz
 import props
 import town
 import yard
@@ -25,7 +26,7 @@ from helyek import PLACES
 
 class Place:
     def __init__(self, name, o=(0, 0, 0), cam=(-2.1, 2.1, -4.6, -1.2, .35, 2.5), ground=None, rig=None, lens=32):
-        self.name, self.o, self.cam, self.ground, self.rig, self.lens, self.live = name, Vector(o), cam, ground, rig, lens, {}
+        self.name, self.o, self.cam, self.ground, self.rig, self.lens, self.live = name, Vector(o), cam, ground, rig, lens, {}; self.view, self.move = [], {}
 
     def at(self, p):
         """a point of the place (its own numbers) in the world"""
@@ -91,7 +92,7 @@ def shop_x(key):
 
 
 def foutca(n, ido="dusk", bolt="diner", auto=None):
-    P = F(); snow = ido == "snow"; day = ido == "morning"; X = shop_x(SHOPS[bolt]); town.CLEAR = (X - 2.9, X + 2.9); M, S = town.street(lit=.35 if day else 1.0, lamps=0.0 if day else 1.0, trees=not snow, skip=(0, 1, 3), leaves=None if snow else (.42, .085, .012)); s = S[SHOPS[bolt]]; o = Vector((s.x, -2.55, 0))
+    P = F(); snow = ido == "snow"; day = ido == "morning"; X = shop_x(SHOPS[bolt]); town.CLEAR = (X - 2.9, X + 2.9); M, S = town.street(lit=.35 if day else 1.0, lamps=0.0 if day else 1.0, trees=not snow, skip=tuple(i for i, x in enumerate((-15.5, 23.5, 30.5, 14.0, 26.0, 40.0)) if i in (0, 1, 3) or abs(x - X) < 4.6), leaves=None if snow else (.42, .085, .012)); s = S[SHOPS[bolt]]; o = Vector((s.x, -2.55, 0))
     {"dusk": town.sky_dusk, "morning": town.sky_morning, "night": lambda: (city.sky((.004, .008, .026), (.012, .026, .070), (.07, .07, .13), 1.0, .5), light("AREA", (-9, -14, 12), 900, (.36, .52, 1.0), 5 * small(), look=(1, -2, 1), name="moon")), "snow": town.sky_winter}[ido]()
     P.lit_windows(S, P.evening([25, 27, 29, 23, 21]) if not day else {}); town.snow_all(.97) if snow else None
     if auto:
@@ -319,11 +320,11 @@ def mozi(n, szamok=(12, 13, 14, 15, 16), sotet=False):
                 base = o
             put(o, (x, .05 + j * 1.05, .13 * j))
     g = Mesh(); [g.lathe([(.05, 0), (.10, .10), (.05, .26)], glow("sconce", (1.0, .52, .22), 3.0), 18, Matrix.Translation((s * (W / 2 + .30), y, 2.05))) for s in (-1, 1) for y in (.4, 3.0, 5.6)]; o = g.obj("sconces"); o.visible_shadow = False; [light("POINT", (s * (W / 2 + .15), y, 2.25), 14, (1, .50, .22), .10, name="lantern") for s in (-1, 1) for y in (.4, 3.0)]
-    p = Mesh(); p.box((0, 6.9, 2.85), (.42, .10, .30), glow("booth", (.92, .95, 1.0), 24)); o = p.obj("projector"); o.visible_shadow = False; b = light("SPOT", (0, 6.75, 2.85), 5200, (.84, .90, 1.0), .02, look=(0, -6, 2.2), spot=20, blend=.35, name="beam"); b.data.volume_factor = 2.6; fl_ = [1 + .16 * math.sin(i / 60 * 21) * math.sin(i / 60 * 7.3) + .12 * math.sin(i / 60 * 13 + 1) for i in range(n)]; curve(b.data, "energy", 0, [5200 * v for v in fl_])
-    P.air(.020, (.90, .88, .94), ((-3.5, -4.5, 0), (3.5, 6.8, 4.2))); dust(n, ((-1.5, -1.5, .8), (1.5, 4, 2.6)), 70, .0014, (.80, .88, 1.0))
+    p = Mesh(); p.box((0, 6.9, 2.85), (.42, .10, .30), glow("booth", (.92, .95, 1.0), 24)); o = p.obj("projector"); o.visible_shadow = False; b = light("SPOT", (0, 6.75, 2.85), 5200, (.84, .90, 1.0), .02, look=(0, -6, 2.2), spot=20, blend=.35, name="beam"); b.data.volume_factor = 2.2; fl_ = [1 + .16 * math.sin(i / 60 * 21) * math.sin(i / 60 * 7.3) + .12 * math.sin(i / 60 * 13 + 1) for i in range(n)]; curve(b.data, "energy", 0, [5200 * v for v in fl_])
+    P.air(.012, (1.0, .90, .84), ((-3.5, -4.5, 0), (3.5, 6.8, 4.2))); dust(n, ((-1.5, -1.5, .8), (1.5, 4, 2.6)), 70, .0014, (.80, .88, 1.0))
 
     def rig(p):                                                                 # what falls back from the screen
-        t = small(); p = Vector(p); s = light("AREA", (p.x * .5, p.y - 3.6, 2.0), 46 if not sotet else 26, (.80, .87, 1.0), 1.8 * t, look=p, name="key"); curve(s.data, "energy", 0, [(46 if not sotet else 26) * (1 + (v - 1) * .8) for v in fl_]); light("AREA", (p.x + 1.8, p.y + 1.5, 2.6), 60, (1.0, .50, .26), .8 * t, look=p, name="rim"); light("AREA", (p.x - 1.8, p.y + 1.5, 2.6), 40, (1.0, .50, .26), .8 * t, look=p, name="rim2"); light("AREA", (p.x - 1.7, p.y - 2.0, 1.9), 13, (1.0, .70, .44), .9 * t, look=p, name="fill")
+        t = small(); p = Vector(p); s = light("AREA", (p.x * .5, p.y - 3.6, 2.0), 46 if not sotet else 26, (.94, .92, 1.0), 1.8 * t, look=p, name="key"); curve(s.data, "energy", 0, [(46 if not sotet else 26) * (1 + (v - 1) * .8) for v in fl_]); light("AREA", (p.x + 1.8, p.y + 1.5, 2.6), 60, (1.0, .50, .26), .8 * t, look=p, name="rim"); light("AREA", (p.x - 1.8, p.y + 1.5, 2.6), 40, (1.0, .50, .26), .8 * t, look=p, name="rim2"); light("AREA", (p.x - 1.7, p.y - 2.0, 1.9), 24, (1.0, .66, .38), .9 * t, look=p, name="fill"); light("AREA", (0, -1.2, 3.4), 60 if not sotet else 44, (1.0, .58, .30), 2.4 * t, look=(0, .3, .6), name="skyfill")
     return Place("mozi", (0, 0, 0), (-2.4, 2.4, -4.4, -1.4, .55, 2.4), None, rig, 34)
 
 
@@ -346,7 +347,8 @@ def szinpad(n, felirat="SCHOOL PLAY", kozonseg=True):
     return Place("szinpad", (0, 0, 0), (-2.4, 2.4, -5.2, -1.4, .30, 2.5), None, rig, 32)
 
 
-def osztaly(n, ido="morning", tabla=("MY HERO",)):
+def osztaly(n, ido="morning", tabla=("MY HERO",), szek=False):
+    [put(furn.chair("oak", .30, None, .72), (x, -.52), 0) for x in (-.36, .36)] if szek else None
     wins = furn.shell(5.4, 2.2, -4.6, 3.0, (.46, .44, .32), "wood", "oak", "oak", (), ((.55, 1.75, 1.0, 1.35), (-1.0, 1.75, 1.0, 1.35)), wains="green", bars=(1, 2)); tabla = (tabla,) if isinstance(tabla, str) else tabla; furn.blackboard((0, 2.17, 1.58), 2.3, 1.12, tabla, .24 if max(map(len, tabla)) < 12 else 2.5 / max(map(len, tabla)) * 1.1); put(furn.desk(1.25, .60, .76, "walnut"), (-1.55, 1.10), 14); furn.wall_clock((1.62, 2.17, 2.35), .95, (8, 5)); furn.picture_frame((1.72, 2.18, 1.55), .46, .34, "son0.jpg", "back", "oak")
     [put(furn.school_desk(), (x, y), 180) for x in (-.62, .62) for y in (-1.45,)]; [put(furn.school_desk(), (x, y), 180) for x in (-1.9, 1.9) for y in (-1.45, -.35)]; b = Mesh(); [b.box((-1.70 + .02 * i, 1.12, .785 + .045 * i), (.26 - .02 * i, .20, .042), flat("goods%d" % i, c, .55, 0, Coat_Weight=.2)) for i, c in enumerate(((.24, .035, .030), (.050, .11, .075), (.055, .080, .17)))]; b.ball((-1.70, 1.10, .965), (.042, .042, .040), flat("apple", (.50, .020, .018), .2, 0, Coat_Weight=.8), 18, 12); b.obj("books", None, .003, 1)
     return Place("osztaly", (0, 0, 0), (-2.3, 2.3, -4.5, -1.3, .45, 2.5), None, indoor(ido, wins, 5.4, 2.2, -4.6, 3.0, n=n), 32)
@@ -387,7 +389,7 @@ def borbely(n, ido="morning"):
 def bolt(n, ido="gold", felirat="PAWN SHOP", aru="jars"):
     wins = furn.shell(5.0, 2.0, -4.4, 2.9, (.34, .26, .16), "wood", "oak", "walnut", (), ((-.5, 1.55, 1.1, 1.4),), beams=3); [put(furn.shelf(1.18, 2.05, .32, "walnut", f, s, 6), (x, 1.82)) for x, f, s in ((-1.85, aru, 2.0), (-.62, aru, 5.0), (.62, "books" if aru != "books" else "boxes", 7.0), (1.85, aru, 9.0))]; q = Mesh(); m = furn.wood("walnut", 1.0, .3, 0); q.box((0, .0, .46), (2.7, .52, .92), m); q.box((0, -.02, .94), (2.85, .66, .05), m); [q.box((-1.35 + .54 * (i + .5), -.268, .46), (.44, .02, .66), m) for i in range(5)]; q.obj("shopcounter", None, .010, 3)
     t = empty("till", None, (1.02, .02, .965)); br = den.gold("tillbrass", (.80, .50, .18), .3); q = Mesh(); q.box((0, 0, .06), (.40, .34, .12), m); q.box((0, .05, .22), (.38, .24, .24), br); q.box((0, .02, .40), (.30, .12, .14), br); q.box((0, -.045, .40), (.24, .006, .09), flat("tillface", (.80, .75, .60), .5)); [q.cyl((-.13 + .065 * i, -.10 - .03 * j, .13 + .07 * (2 - j)), (-.13 + .065 * i, -.13 - .03 * j, .14 + .07 * (2 - j)), .016, flat("tillkey", (.78, .74, .64), .3), 12) for i in range(5) for j in range(2)]; q.obj("tillbody", t, .012, 3)
-    s = empty("shopsign", None, (0, 1.62, 2.52)); b = Mesh(); b.box((0, 0, 0), (2.5, .05, .40), furn.paint("green", .5, .3)); b.obj("signboard", s, .01, 2); text(felirat, min(.27, 2.2 / max(4, len(felirat)) * 1.3), den.gold("signgold", (1.0, .64, .22), .3), .012, s, (0, -.035, -.09), font=town.F("AlfaSlabOne-Regular.ttf")); furn.pendant((-.75, -.05, 2.10), 2.9, "green", 46); furn.pendant((.75, -.05, 2.10), 2.9, "green", 46)
+    s = empty("shopsign", None, (0, 1.62, 2.52)); b = Mesh(); b.box((0, 0, 0), (2.5, .05, .40), furn.paint("green", .5, .3)); b.obj("signboard", s, .01, 2); felirat = felirat if isinstance(felirat, str) else " ".join(felirat); text(felirat, min(.27, 2.2 / max(4, len(felirat)) * 1.3), den.gold("signgold", (1.0, .64, .22), .3), .012, s, (0, -.035, -.09), font=town.F("AlfaSlabOne-Regular.ttf")); furn.pendant((-.75, -.05, 2.10), 2.9, "green", 46); furn.pendant((.75, -.05, 2.10), 2.9, "green", 46)
     return Place("bolt", (0, 0, 0), (-2.1, 2.1, -4.3, -1.3, .60, 2.4), None, indoor(ido, wins, 5.0, 2.0, -4.4, 2.9, n=n), 32)
 
 
@@ -415,6 +417,31 @@ def asztal(n, ido="lamp"):
     """only a table top, for things that are read from above; z = 0 is the wood"""
     P = F(); q = Mesh(); q.box((0, .1, -.03), (3.2, 2.2, .06), furn.wood("walnut", 1.0, .22, 0)); q.obj("tabletop", None, .01); c = Mesh(); c.lathe([(.001, .001), (.36, .001), (.37, .003), (.36, .005), (.001, .005)], city.stone("doily", (.60, .52, .38), 22, .5, rough=(.9, 1.0)), 60, Matrix.Translation((.72, .62, 0))); c.obj("doily"); city.sky((.010, .008, .010), (.030, .018, .014), (.06, .03, .02), 1.0, .2); K = dict(lamp=((1, .72, .42), (1, .84, .64), 15), cold=((.55, .70, 1.0), (.70, .80, 1.0), 17), morning=((1.0, .82, .58), (.84, .90, 1.0), 20))[ido]; t = small()
     light("AREA", (-.85, .80, 1.05), K[2], K[0], .40 * t, look=(0, 0, .05), name="key"); light("AREA", (.15, -.85, 1.20), K[2] * .62, K[1], .60 * t, look=(0, 0, .05), name="fill"); light("SPOT", (-1.3, 1.5, 1.6), K[2] * 5, K[0], .04 * t, look=(.05, .05, 0), spot=34, blend=.5, name="lampcone"); dust(n, ((-.5, -.3, .05), (.5, .6, .6)), 40, .0006); return Place("asztal", (0, 0, 0), (-.5, .5, -1.0, -.02, .30, 1.5), None, None, 40)
+
+
+# ------------------------------------------------------------------ money and time, larger than life (built in penz.py)
+def _large(name, d):
+    p = Place(name, d["o"], d["cam"], d.get("ground"), d["rig"], d["lens"]); p.view, p.move = [Vector(v) for v in d["view"]], d.get("move", {}); return p
+
+
+def homokora(n, tol=1.0, ig=0.0, anyag="homok"):
+    return _large("homokora", penz.homokora(n, tol, ig, anyag))
+
+
+def penzhegy(n, tol=0.0, ig=1.0, anyag="arany"):
+    return _large("penzhegy", penz.penzhegy(n, tol, ig, anyag))
+
+
+def telek(n, szintek=((0, 0), (.8, 1), (1.6, 2), (2.4, 3), (3.2, 4)), ido="morning"):
+    return _large("telek", penz.telek(n, szintek, ido))
+
+
+def ket_halom(n, bal=((0, 1000), (3, 4000)), jobb=((0, 1000), (3, 90000)), anyag="bankjegy", csucs=None):
+    return _large("ket_halom", penz.ket_halom(n, bal, jobb, anyag, csucs))
+
+
+def orlap(n, ora=12.0, korok=3.0):
+    return _large("orlap", penz.orlap(n, ora, korok))
 
 
 def make(name, n, **o):

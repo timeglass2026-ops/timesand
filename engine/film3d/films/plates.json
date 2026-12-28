@@ -1,0 +1,107 @@
+{
+ "no": 11,
+ "title": "I paid my daughter $5 for every dinner I missed.",
+ "caption": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "hashtags": ["investing", "daughter", "worklife", "grandpaknows", "3danimation"],
+ "question": "How many dinners did you miss last month?",
+ "theme": "befektetes",
+ "topic": "money",
+ "note": "A látványos rész: az aranyhegy a felhők fölé nő, aztán kiderül, hogy kihagyott vacsorákból van. Havi 100 dollár, évi 7%, 15 év befizetés, 40 év. Kitalált történet.",
+ "story": "20270104-five-dollar-dinners.json",
+ "cast": {"GRANDPA": "grandpa", "GIRL": "girl", "GRANDPA_MID": "midgrandpa", "GRANDPA_OLD": "oldgrandpa", "DAUGHTER": "daughter", "BOSS": "boss", "BOY": "smallboy"},
+ "lines": [
+  {"say": "Every dinner I missed, I paid my daughter five dollars.", "shot": 1, "opens": "What does she do with the money?", "at": 0.03},
+  {"say": "Twenty a month. My wife put every dollar in stocks.", "shot": 3, "opens": "What does it grow into?", "at": 0.06},
+  {"say": "I stopped after fifteen years. The money didn't.", "shot": 4, "opens": "How high can it go by itself?", "at": 0.06},
+  {"say": "Eighteen thousand became one hundred sixty-eight thousand.", "shot": 5, "opens": "So why is he not happy?", "at": 0.06},
+  {"say": "Then I looked down. Thirty-six hundred empty plates.", "shot": 6, "opens": "What did she do with a fortune like that?", "at": 0.06},
+  {"say": "She bought one thing with it. All her evenings.", "shot": 8, "opens": "And her father?", "at": 0.06},
+  {"say": "Dinner's at six. She keeps a plate warm for me.", "shot": 9, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 2.233, "place": "konyha",
+   "name": "five dollars for a missed dinner", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "GRANDPA", "at": [0.8, -0.62, 0], "face": -52, "do": [[0, "look", "PLATE"], [0, "feel", "tired"], [1.3, "look", "GIRL"], [1.4, "feel", "sad"]]},
+     {"who": "GIRL", "seat": "left", "do": [[0, "look", "GRANDPA"], [0, "feel", "sad"], [0.9, "look", "MONEY"]]}],
+   "things": [
+     {"id": "PLATE", "kind": "plate", "path": [[0, "on", "table", {"dx": 0.05}]]},
+     {"id": "MONEY", "kind": "twenty", "path": [[0, "in", "GRANDPA", {"side": "R"}], [0.55, "on", [0.24, -0.36, 0.775], {"d": 0.35}]]}],
+   "camera": {"size": "full", "on": ["GRANDPA", "GIRL"], "move": "push", "amount": 1.3},
+   "over": [["plate", 0.7, 2.3, ["MISSED DINNER", "$5"]]]},
+  {
+   "sec": 1.25, "place": "konyha",
+   "name": "she looks at the money", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "GIRL", "seat": "left", "do": [[0, "look", "PLATE"], [0, "feel", "sad"], [0.5, "sigh"], [0.7, "look", "camera"]]}],
+   "things": [
+     {"id": "PLATE", "kind": "plate", "path": [[0, "on", [-0.42, -0.18, 0.765]]]}],
+   "camera": {"size": "medium", "on": ["GIRL", "PLATE"], "move": "push", "height": 0.1}},
+  {
+   "sec": 3.9, "place": "penzhegy",
+   "name": "the ground turns to gold", "opts": {"tol": 0.0, "ig": 0.116},
+   "cast": [
+     {"who": "GRANDPA", "at": "ground", "face": 6, "do": [[0, "look", [0, -0.7, 0]], [0, "feel", "shock"], [0.4, "jump"], [1.1, "hands", "open"], [1.3, "feel", "wonder"], [1.9, "look", "camera"]]}],
+   "things": [],
+   "camera": {"size": "full", "move": "rise", "height": 0.1},
+   "fx": [["burst", 0.15, "money", [0, -0.2, 0.8], 46]],
+   "over": [["count", 0.05, 3.4, "WORTH", 0, 19541, {"fmt": "$%d", "keys": [[0, 0], [1.6, 8856], [3.1, 19541]], "round": -1, "ev": [1980, 1991], "until": 3.1}]]},
+  {
+   "sec": 3.267, "place": "penzhegy",
+   "name": "it does not stop", "opts": {"tol": 0.179, "ig": 0.503},
+   "cast": [
+     {"who": "GRANDPA_MID", "at": "ground", "face": -8, "do": [[0, "look", "COINS"], [0, "feel", "firm"], [0.9, "hands", "crossed"], [1.2, "look", [0.6, -1.2, -0.8]], [1.4, "feel", "shock"], [2.2, "look", "camera"]]}],
+   "things": [
+     {"id": "COINS", "kind": "coins", "path": [[0, "in", "GRANDPA_MID", {"side": "L"}], [0.45, "throw", [1.1, -1.1, -0.2], {"d": 0.5}]]}],
+   "camera": {"size": "wide", "move": "pull", "height": 0.14},
+   "over": [["plate", 0.05, 1.1, ["1995", "LAST PAYMENT"]], ["count", 1.15, 3.3, "WORTH", 30259, 85000, {"fmt": "$%d", "keys": [[1.15, 30259], [2.1, 53454], [3.0, 85000]], "round": -1, "ev": [1995, 2010], "until": 3.0}]]},
+  {
+   "sec": 3.167, "place": "penzhegy",
+   "name": "on the top", "opts": {"tol": 0.503, "ig": 1.0},
+   "cast": [
+     {"who": "GRANDPA_OLD", "at": "ground", "face": 0, "do": [[0, "look", "camera"], [0, "feel", "proud"], [0.5, "hands", "up"], [1.2, "look", "up"], [1.3, "feel", "joy"]]}],
+   "things": [],
+   "camera": {"size": "wide", "move": "rise", "height": -0.02, "amount": 1.4},
+   "fx": [["glow", "GRANDPA_OLD", "gold", 2.0]],
+   "over": [["count", 0.05, 2.6, "WORTH", 85000, 168850, {"fmt": "$%d", "keys": [[0, 85000], [1.1, 112512], [2.2, 168850]], "ev": [2010, 2020], "until": 2.2}]]},
+  {
+   "sec": 1.55, "place": "penzhegy",
+   "name": "he looks down", "opts": {"tol": 1.0, "ig": 1.0},
+   "cast": [
+     {"who": "GRANDPA_OLD", "at": "ground", "face": 0, "do": [[0, "look", "camera"], [0, "feel", "proud"], [0.35, "look", [0.15, -0.75, -0.1]], [0.7, "feel", "shock"], [1.0, "hands", "mouth"]]}],
+   "things": [],
+   "camera": {"size": "medium", "move": "push", "height": 0.12, "amount": 1.5}},
+  {
+   "sec": 1.933, "place": "penzhegy",
+   "name": "the hill is made of dinners", "opts": {"tol": 1.0, "ig": 1.0, "anyag": "tanyer"},
+   "cast": [
+     {"who": "GRANDPA_OLD", "at": "ground", "face": 0, "do": [[0, "look", [0.2, -0.8, -0.1]], [0, "feel", "cry"], [0.6, "look", [-0.4, -1.0, -0.2]], [1.2, "sob"]]}],
+   "things": [],
+   "camera": {"size": "full", "move": "pull", "height": 0.42, "amount": 1.6},
+   "over": [["plate", 0.15, 2.1, ["3,600", "MISSED DINNERS"], {"size": 80}]]},
+  {
+   "sec": 3.133, "place": "iroda",
+   "name": "she goes home", "opts": {"ido": "gold"},
+   "cast": [
+     {"who": "BOSS", "seat": "chair", "do": [[0, "look", "DAUGHTER"], [0, "feel", "puzzled"], [1.0, "feel", "shock"]]},
+     {"who": "DAUGHTER", "at": [-0.55, -1.25, 0], "face": 20, "do": [[0, "look", "BOSS"], [0, "feel", "calm"], [0.45, "wave"], [1.0, "walk", [1.05, -1.55], 3.1], [1.2, "look", "camera"], [1.3, "feel", "joy"]]}],
+   "things": [
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "in", "DAUGHTER", {"side": "L"}]]}],
+   "camera": {"size": "medium", "on": ["DAUGHTER", "BOSS"], "move": "side", "dir": 1},
+   "over": [["plate", 0.1, 2.2, ["5:00 PM", "GOING HOME"], {"size": 80}]]},
+  {
+   "sec": 3.583, "place": "konyha",
+   "name": "a warm plate for him", "opts": {"ido": "gold"},
+   "cast": [
+     {"who": "DAUGHTER", "seat": "left", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "joy"], [1.2, "hands", "open"], [2.2, "look", "BOY"]]},
+     {"who": "BOY", "seat": "back", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "joy"], [0.3, "clap"], [1.8, "laugh"]]},
+     {"who": "GRANDPA_OLD", "seat": "right", "do": [[0, "look", "PLATE"], [0, "feel", "moved"], [1.0, "look", "DAUGHTER"], [1.2, "feel", "tender"], [2.0, "nod"], [2.6, "look", "camera"]]}],
+   "things": [
+     {"id": "PLATE", "kind": "plate", "path": [[0, "on", "table", {"dx": 0.34, "dy": -0.05}]]},
+     {"id": "P2", "kind": "plate", "path": [[0, "on", "table", {"dx": -0.34, "dy": -0.05}]]}],
+   "camera": {"size": "full", "on": ["DAUGHTER", "GRANDPA_OLD", "BOY"], "move": "push"},
+   "fx": [["steam", "PLATE"]],
+   "over": [["end", 1.9, ["BE HOME", "FOR DINNER"], "7% a year. An example, not a promise."]]}
+ ]
+}
