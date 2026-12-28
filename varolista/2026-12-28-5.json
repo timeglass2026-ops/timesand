@@ -177,12 +177,20 @@
  "drop_at": 14.95,
  "key": "2026-12-28-5",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T05:22:00",
- "updated": "2026-12-28T05:22:00",
+ "updated": "2026-12-28T05:23:20",
  "forras": {
   "commit": "7e8527e72512ad79d7503c956ff2ba695cde5f9e",
   "path": "kesz/2026-12-28-5-v1.mp4",
   "sha256": "7f53315e7706ef8fccf2a1110fbfb604c49e5c52c74b2a4087c55829b4df6c76"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-v1.mp4",
+ "platform_text": {
+  "youtube": "She was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa. What did you ask your dad for?\n\n#grandpaknows #3danimation #dad #daughter #fatherhood",
+  "tiktok": "She buried a jar with my name on it What did you ask your dad for?\n\n#dad #daughter #fatherhood #grandpaknows #fyp",
+  "facebook": "She buried a jar with my name on it\n\nShe was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa.\n\nWhat did you ask your dad for?\n\n#dad #daughter #fatherhood",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.9-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-28T15:55:00"
 }

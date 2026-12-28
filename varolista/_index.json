@@ -1,6 +1,6 @@
 {
- "stock": 0,
- "checked": "2026-12-28T01:44:45",
+ "stock": 2,
+ "checked": "2026-12-28T05:23:20",
  "platforms": [
   "youtube",
   "facebook",
@@ -4662,6 +4662,34 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 17.22
+  },
+  {
+   "key": "2026-12-28-5",
+   "status": "approved",
+   "title": "She buried a jar with my name on it",
+   "caption": "She was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa.",
+   "hashtags": [
+    "dad",
+    "daughter",
+    "fatherhood",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-v1.mp4",
+   "when": "2026-12-28T15:55:00",
+   "note": "Kitalált történet. A második 3D film.",
+   "format": "film3d",
+   "created": "2026-12-28T05:22:00",
+   "updated": "2026-12-28T05:23:20",
+   "duration": 23.6,
+   "platform_text": {
+    "youtube": "She was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa. What did you ask your dad for?\n\n#grandpaknows #3danimation #dad #daughter #fatherhood",
+    "tiktok": "She buried a jar with my name on it What did you ask your dad for?\n\n#dad #daughter #fatherhood #grandpaknows #fyp",
+    "facebook": "She buried a jar with my name on it\n\nShe was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa.\n\nWhat did you ask your dad for?\n\n#dad #daughter #fatherhood",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.9-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 14.95
   }
  ]
 }
