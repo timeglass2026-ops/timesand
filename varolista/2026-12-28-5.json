@@ -1,0 +1,188 @@
+{
+ "title": "She buried a jar with my name on it",
+ "caption": "She was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa.",
+ "hashtags": [
+  "dad",
+  "daughter",
+  "fatherhood",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "ido_gyerek",
+ "nyitas": "targy",
+ "helyszin": "hátsó kert",
+ "question": "What did you ask your dad for?",
+ "note": "Kitalált történet. A második 3D film.",
+ "script": {
+  "format": "film3d",
+  "title": "Three hundred notes",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My daughter buried a jar with my name on it."
+   },
+   {
+    "t": 3.08,
+    "say": "Inside were three hundred notes with the same word."
+   },
+   {
+    "t": 6.45,
+    "say": "Later. My answer every time she asked to play."
+   },
+   {
+    "t": 10.42,
+    "say": "I thought she was counting my failures."
+   },
+   {
+    "t": 13.08,
+    "say": "Then I turned one over."
+   },
+   {
+    "t": 14.95,
+    "say": "Good for one afternoon with Dad, she'd written on each."
+   },
+   {
+    "t": 18.42,
+    "say": "We share that jar now. Two hundred ninety-nine to go."
+   }
+  ]
+ },
+ "duration": 23.6,
+ "timeline": [
+  {
+   "type": "film3d",
+   "name": "the DAD jar",
+   "label": "the DAD jar",
+   "set": "back yard summer night",
+   "dur": 2.8,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.8
+  },
+  {
+   "type": "film3d",
+   "name": "three hundred notes",
+   "label": "three hundred notes",
+   "set": "back yard autumn",
+   "dur": 3.6,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.8,
+   "end": 6.4
+  },
+  {
+   "type": "film3d",
+   "name": "under the hood",
+   "label": "under the hood",
+   "set": "main street",
+   "dur": 1.1,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.4,
+   "end": 7.5
+  },
+  {
+   "type": "film3d",
+   "name": "at the office",
+   "label": "at the office",
+   "set": "office at night",
+   "dur": 1.25,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 7.5,
+   "end": 8.75
+  },
+  {
+   "type": "film3d",
+   "name": "the snowman",
+   "label": "the snowman",
+   "set": "back yard winter",
+   "dur": 1.6,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 8.75,
+   "end": 10.35
+  },
+  {
+   "type": "film3d",
+   "name": "counting",
+   "label": "counting",
+   "set": "den",
+   "dur": 2.65,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 10.35,
+   "end": 13.0
+  },
+  {
+   "type": "film3d",
+   "name": "the other side",
+   "label": "the other side",
+   "set": "den macro",
+   "dur": 3.9,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 13.0,
+   "end": 16.9
+  },
+  {
+   "type": "film3d",
+   "name": "she wrote them",
+   "label": "she wrote them",
+   "set": "kitchen table 1983",
+   "dur": 1.6,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 16.9,
+   "end": 18.5
+  },
+  {
+   "type": "film3d",
+   "name": "one afternoon",
+   "label": "one afternoon",
+   "set": "den",
+   "dur": 1.9,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 18.5,
+   "end": 20.4
+  },
+  {
+   "type": "film3d",
+   "name": "the swing",
+   "label": "the swing",
+   "set": "back yard sunset",
+   "dur": 3.2,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 20.4,
+   "end": 23.6
+  }
+ ],
+ "turn_time": 14.95,
+ "drop_at": 14.95,
+ "key": "2026-12-28-5",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T05:22:00",
+ "updated": "2026-12-28T05:22:00",
+ "forras": {
+  "commit": "7e8527e72512ad79d7503c956ff2ba695cde5f9e",
+  "path": "kesz/2026-12-28-5-v1.mp4",
+  "sha256": "7f53315e7706ef8fccf2a1110fbfb604c49e5c52c74b2a4087c55829b4df6c76"
+ }
+}
