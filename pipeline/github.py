@@ -92,6 +92,15 @@ def upload_video(path, name, ctype="video/mp4"):
 FILES_BRANCH = "videofajlok"
 
 
+def _tree(body):
+    """Create a git tree; GitHub reports its own timeout as 422 "your request timed out", so that one is tried again."""
+    for i in range(3):
+        r = _req("post", f"{API}/repos/{repo()}/git/trees", headers=_h(), timeout=60, json=body)
+        if not (r.status_code == 422 and "timed out" in r.text) or i == 2:
+            return _ok(r, "tree")["sha"]
+        time.sleep(5 * (i + 1))
+
+
 def store_for_player(path, name, keep=()):
     """Also store the MP4 as a git blob on a separate branch that holds only the videos still needed.
     Release downloads are 'application/octet-stream' attachments, which iPhones refuse to play; the dashboard
@@ -101,18 +110,23 @@ def store_for_player(path, name, keep=()):
     with open(path, "rb") as f:
         b = _ok(_req("post", f"{API}/repos/{repo()}/git/blobs", headers=_h(), timeout=600,
                      json={"content": base64.b64encode(f.read()).decode(), "encoding": "base64"}), "blob")["sha"]
-    entries = []
+    new, count = {"path": name, "mode": "100644", "type": "blob", "sha": b}, 1
+    body = {"tree": [new]}
     r = _req("get", f"{API}/repos/{repo()}/git/ref/heads/{FILES_BRANCH}", headers=_h(), timeout=60)
     exists = r.status_code == 200
     if exists:
         commit = _ok(_req("get", r.json()["object"]["url"], headers=_h(), timeout=60), "commit")
         tree = _ok(_req("get", commit["tree"]["url"], headers=_h(), timeout=60), "tree")
-        entries = [{"path": e["path"], "mode": "100644", "type": "blob", "sha": e["sha"]}
-                   for e in tree.get("tree", []) if e["type"] == "blob" and e["path"] in set(keep) and e["path"] != name]
-    entries.append({"path": name, "mode": "100644", "type": "blob", "sha": b})
-    t = _ok(_req("post", f"{API}/repos/{repo()}/git/trees", headers=_h(), timeout=60, json={"tree": entries}), "tree")["sha"]
+        old = {e["path"] for e in tree.get("tree", []) if e["path"] != name}
+        drop = sorted(old - set(keep))
+        count += len(old) - len(drop)
+        # only the difference goes up: re-sending all ~110 files (1.4 GB) made GitHub time out (422, 2026-12-23 and 12-26)
+        if count > 1:
+            body = {"base_tree": commit["tree"]["sha"],
+                    "tree": [{"path": p, "mode": "100644", "type": "blob", "sha": None} for p in drop] + [new]}
+    t = _tree(body)
     c = _ok(_req("post", f"{API}/repos/{repo()}/git/commits", headers=_h(), timeout=60,
-                 json={"message": f"Videófájlok a pulthoz ({len(entries)} db)", "tree": t, "parents": []}), "commit")["sha"]
+                 json={"message": f"Videófájlok a pulthoz ({count} db)", "tree": t, "parents": []}), "commit")["sha"]
     if exists:
         _ok(_req("patch", f"{API}/repos/{repo()}/git/refs/heads/{FILES_BRANCH}", headers=_h(), timeout=60, json={"sha": c, "force": True}), "ref")
     else:
