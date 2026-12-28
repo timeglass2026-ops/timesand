@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-28 10:23 UTC
+Frissítve: 2026-12-28 17:07 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 60 videó, 40349 megtekintés)
+### YouTube Shorts (adat, 60 videó, 40564 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -217,9 +217,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Ten minutes a night. Two dads. Whose son came back?** (film, 33 s): 747 megtekintés (YouTube Shorts 747), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **How many Sunday calls does your mom have left?** (film, 32 s): 725 megtekintés (YouTube Shorts 725), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Two brothers. Same $200 a month. Who owns the building?** (film, 32 s): 533 megtekintés (YouTube Shorts 533), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Dad got lost every night. The same ten-minute road.** (film, 33 s): 301 megtekintés (YouTube Shorts 301), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **How many Sunday calls does your mom have left?** (film, 32 s): 726 megtekintés (YouTube Shorts 726), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Two brothers. Same $200 a month. Who owns the building?** (film, 32 s): 594 megtekintés (YouTube Shorts 594), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Dad got lost every night. The same ten-minute road.** (film, 33 s): 450 megtekintés (YouTube Shorts 450), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, 8 mp-nél még nézi: 48%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
   - jobb jelenet kell: 2. (figurák): a figurák csak állnak: kapjanak mozdulatot és egy sor szöveget
 - **A janitor left $8 million. Nobody knew.** (legend, 60 s): 56 megtekintés (YouTube Shorts 56), átlag 56% végignézve, 8 mp-nél még nézi: 53%; itt mennek el a legtöbben: 2. jelenet (jelenet, 4-7 s)
@@ -268,13 +268,13 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 4. (jelenet): rövidebb jelenet, az első másodpercben új látvánnyal
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 100%
 - **Same pay. Two dads. Whose son still visits?** (film, 38 s): 203 megtekintés (YouTube Shorts 203), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Same pay. One went home at six. Who won?** (film, 43 s): 65 megtekintés (YouTube Shorts 65), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Same pay. One went home at six. Who won?** (film, 43 s): 69 megtekintés (YouTube Shorts 69), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 1 megtekintés (YouTube Shorts 1), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 6%, short 6%, compare 15%, ages 2%, legend 6%, drama 6%, film 22%, rope 7%, film3d 31%
+- Formátum-arányok a következő videóknál: long 6%, short 6%, compare 15%, ages 2%, legend 6%, drama 6%, film 22%, rope 6%, film3d 31%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 20 s, rope 20 s
 - A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.
 - Ezek a témák mennek a legjobban, ezekből több lesz: parents_grandparents, money

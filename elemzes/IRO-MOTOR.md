@@ -1,6 +1,6 @@
 # Történetíró motor
 
-Frissítve: 2026-12-28 11:05 UTC. 56 mért rövid videóból, ebből 3D: 0.
+Frissítve: 2026-12-28 17:07 UTC. 56 mért rövid videóból, ebből 3D: 0.
 
 **Figyelem:** a téma-számok a régi kinézetű videókból jönnek, ezért csak harmad súllyal számítanak. Az 5. mért 3D filmtől a 3D döntenek.
 
@@ -8,9 +8,9 @@ A középső videónk 928 nézést kap, a legjobb 2113-at. A videók 52%-a ér e
 
 ## A következő történetek (ebben a sorrendben)
 
-Vár: 9, cél: 8. Most írni kell: 0.
+Vár: 8, cél: 8. Most írni kell: 0.
 
-1. **szulok** · motivum `te` · nyitas `tett` · motor `wrong_winner`. Idősödő szülők: a mért 11 videó 1.06x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
+1. **szulok** · motivum `te` · nyitas `tett` · motor `wrong_winner`. Idősödő szülők: a mért 11 videó 1.04x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
 2. **befektetes** · motivum `ket_fele` · nyitas `titok` · motor `secret_sacrifice`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
    - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
@@ -31,10 +31,10 @@ Vár: 9, cél: 8. Most írni kell: 0.
 |---|---|---|---|
 | gyerek és szülő ideje | 1.21 | 15 | 0 |
 | pénz a családban | 1.07 | 11 | 0 |
-| idősödő szülők | 1.06 | 11 | 0 |
+| idősödő szülők | 1.04 | 11 | 0 |
 | barátság | 1.03 | 1 | 0 |
 | házasság | 1.01 | 6 | 0 |
-| munka vagy család | 1.00 | 12 | 0 |
+| munka vagy család | 1.01 | 12 | 0 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
@@ -45,12 +45,12 @@ Vár: 9, cél: 8. Most írni kell: 0.
 
 ## Mi megy most a világban
 
-- `te` (11,244,922 nézés/nap): What If You Were the Only One Who Looked Up?; What If You Were the Only One Who Looked Up
-- `felnez` (11,110,130 nézés/nap): What If You Were the Only One Who Looked Up?; What If You Were the Only One Who Looked Up
-- `anya` (3,611,475 nézés/nap): Moms Who Always Pick The Little One 💔; How did your mom wake you up for school?
-- `hos` (1,554,286 nézés/nap): He Looked Up… And Saved Everyone 📵; He Saved Everyone. Then He Fell.
-- `ket_fele` (487,252 nézés/nap): Which Mom Did You Have? 👶💔
-- `alarc` (260,128 nézés/nap): Drop The Fake Smile 😔💔
+- `te` (10,167,510 nézés/nap): What If You Were the Only One Who Looked Up?; What If You Were the Only One Who Looked Up
+- `felnez` (9,692,230 nézés/nap): What If You Were the Only One Who Looked Up?; What If You Were the Only One Who Looked Up
+- `anya` (3,354,674 nézés/nap): Moms Who Always Pick The Little One 💔; Which Mom Did You Have? 👶💔
+- `hos` (1,249,824 nézés/nap): He Looked Up… And Saved Everyone 📵; He Saved Everyone. Then He Fell.
+- `ket_fele` (613,596 nézés/nap): Which Mom Did You Have? 👶💔; Which Mom Did You Have? 📸💔
+- `alarc` (235,823 nézés/nap): Drop The Fake Smile 😔💔
 
 ## Ötletmagok (csak a helyzet, soha nem a valódi ember)
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:05 UTC",
+ "updated": "2026-12-28 17:07 UTC",
  "mert": 56,
  "mert_3d": 0,
  "plafon": {
@@ -18,79 +18,79 @@
   {
    "tema": "penz",
    "nev": "pénz a családban",
-   "index": 1.068,
+   "index": 1.072,
    "videok": 11,
    "uj": 0
   },
   {
    "tema": "szulok",
    "nev": "idősödő szülők",
-   "index": 1.056,
+   "index": 1.044,
    "videok": 11,
    "uj": 0
   },
   {
    "tema": "barat",
    "nev": "barátság",
-   "index": 1.027,
+   "index": 1.028,
    "videok": 1,
    "uj": 0
   },
   {
    "tema": "hazassag",
    "nev": "házasság",
-   "index": 1.007,
+   "index": 1.01,
    "videok": 6,
    "uj": 0
   },
   {
    "tema": "munka",
    "nev": "munka vagy család",
-   "index": 1.002,
+   "index": 1.006,
    "videok": 12,
    "uj": 0
   }
  ],
  "motivumok": {
   "felnez": {
-   "ho": 0.999,
-   "nezes": 11110130,
+   "ho": 0.998,
+   "nezes": 9692230,
    "peldak": [
     {
      "cim": "What If You Were the Only One Who Looked Up?",
      "url": "https://youtube.com/shorts/Grp0cPUgx88",
-     "nezes": 30231278
+     "nezes": 30725924
     },
     {
      "cim": "What If You Were the Only One Who Looked Up",
      "url": "https://youtube.com/shorts/WH3ogPbPT4E",
-     "nezes": 10728934
+     "nezes": 11372501
     },
     {
      "cim": "When did you last look up?",
      "url": "https://youtube.com/shorts/mx7-CzohYnw",
-     "nezes": 7487203
+     "nezes": 7574354
     }
    ]
   },
   "anya": {
-   "ho": 0.93,
-   "nezes": 3611475,
+   "ho": 0.931,
+   "nezes": 3354674,
    "peldak": [
     {
      "cim": "Moms Who Always Pick The Little One 💔",
      "url": "https://youtube.com/shorts/9NzVzmBgqW8",
-     "nezes": 5670857
-    },
-    {
-     "cim": "How did your mom wake you up for school?",
-     "url": "https://youtube.com/shorts/0-B6iuqEOzw",
-     "nezes": 1475783
+     "nezes": 5754264
     },
     {
      "cim": "Which Mom Did You Have? 👶💔",
      "url": "https://youtube.com/shorts/nzbqRvWIuVI",
-     "nezes": 2621678
+     "nezes": 2745597
+    },
+    {
+     "cim": "How did your mom wake you up for school?",
+     "url": "https://youtube.com/shorts/0-B6iuqEOzw",
+     "nezes": 1600980
     }
    ]
   },
@@ -100,66 +100,71 @@
    "peldak": []
   },
   "hos": {
-   "ho": 0.878,
-   "nezes": 1554286,
+   "ho": 0.872,
+   "nezes": 1249824,
    "peldak": [
     {
      "cim": "He Looked Up… And Saved Everyone 📵",
      "url": "https://youtube.com/shorts/ao3I6vopGJY",
-     "nezes": 2149119
+     "nezes": 2174967
     },
     {
      "cim": "He Saved Everyone. Then He Fell.",
      "url": "https://youtube.com/shorts/d4r5fVY9G-A",
-     "nezes": 677010
+     "nezes": 1013383
     },
     {
      "cim": "She Gave Him Her Last Thread ❤️",
      "url": "https://youtube.com/shorts/MfIYmocWyKM",
-     "nezes": 442901
+     "nezes": 464198
     }
    ]
   },
   "ket_fele": {
-   "ho": 0.807,
-   "nezes": 487252,
+   "ho": 0.82,
+   "nezes": 613596,
    "peldak": [
     {
      "cim": "Which Mom Did You Have? 👶💔",
      "url": "https://youtube.com/shorts/nzbqRvWIuVI",
-     "nezes": 2621678
+     "nezes": 2745597
+    },
+    {
+     "cim": "Which Mom Did You Have? 📸💔",
+     "url": "https://youtube.com/shorts/dPWdVsIsdSQ",
+     "nezes": 903431
     }
    ]
   },
   "te": {
    "ho": 1.0,
-   "nezes": 11244922,
+   "nezes": 10167510,
    "peldak": [
     {
      "cim": "What If You Were the Only One Who Looked Up?",
      "url": "https://youtube.com/shorts/Grp0cPUgx88",
-     "nezes": 30231278
+     "nezes": 30725924
     },
     {
      "cim": "What If You Were the Only One Who Looked Up",
      "url": "https://youtube.com/shorts/WH3ogPbPT4E",
-     "nezes": 10728934
+     "nezes": 11372501
     },
     {
      "cim": "When did you last look up?",
      "url": "https://youtube.com/shorts/mx7-CzohYnw",
-     "nezes": 7487203
+     "nezes": 7574354
     }
    ]
   },
   "alarc": {
-   "ho": 0.768,
-   "nezes": 260128,
+   "ho": 0.767,
+   "nezes": 235823,
    "peldak": [
     {
      "cim": "Drop The Fake Smile 😔💔",
      "url": "https://youtube.com/shorts/jAgysps6Md0",
-     "nezes": 1054485
+     "nezes": 1157323
     }
    ]
   },
@@ -195,7 +200,7 @@
    "minta": "The viewer finds themselves in it: a thing everybody has done.",
    "nyitas": "tett",
    "motor": "wrong_winner",
-   "index": 1.056,
+   "index": 1.044,
    "videok": 11,
    "uj_videok": 0,
    "peldak": [
@@ -203,7 +208,7 @@
     "What If You Were the Only One Who Looked Up",
     "When did you last look up?"
    ],
-   "miert": "Idősödő szülők: a mért 11 videó 1.06x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
+   "miert": "Idősödő szülők: a mért 11 videó 1.04x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
   },
   {
    "tema": "befektetes",
@@ -212,11 +217,12 @@
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "titok",
    "motor": "secret_sacrifice",
-   "index": 1.068,
+   "index": 1.072,
    "videok": 0,
    "uj_videok": 0,
    "peldak": [
-    "Which Mom Did You Have? 👶💔"
+    "Which Mom Did You Have? 👶💔",
+    "Which Mom Did You Have? 📸💔"
    ],
    "miert": "Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik."
   },
@@ -227,7 +233,7 @@
    "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
    "nyitas": "szam",
    "motor": "other_side",
-   "index": 1.027,
+   "index": 1.028,
    "videok": 1,
    "uj_videok": 0,
    "peldak": [
@@ -249,8 +255,8 @@
    "uj_videok": 0,
    "peldak": [
     "Moms Who Always Pick The Little One 💔",
-    "How did your mom wake you up for school?",
-    "Which Mom Did You Have? 👶💔"
+    "Which Mom Did You Have? 👶💔",
+    "How did your mom wake you up for school?"
    ],
    "miert": "Gyerek és szülő ideje: a mért 15 videó 1.21x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”."
   },
@@ -261,11 +267,12 @@
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "targy",
    "motor": "reveal_object",
-   "index": 1.068,
+   "index": 1.072,
    "videok": 11,
    "uj_videok": 0,
    "peldak": [
-    "Which Mom Did You Have? 👶💔"
+    "Which Mom Did You Have? 👶💔",
+    "Which Mom Did You Have? 📸💔"
    ],
    "miert": "Pénz a családban: a mért 11 videó 1.07x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👶💔”."
   },
@@ -276,11 +283,12 @@
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "tett",
    "motor": "wrong_winner",
-   "index": 1.068,
+   "index": 1.072,
    "videok": 0,
    "uj_videok": 0,
    "peldak": [
-    "Which Mom Did You Have? 👶💔"
+    "Which Mom Did You Have? 👶💔",
+    "Which Mom Did You Have? 📸💔"
    ],
    "miert": "Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik."
   }
@@ -307,15 +315,10 @@
    "pont": 8.2
   }
  ],
- "keszlet": 9,
+ "keszlet": 8,
  "irj": 0,
  "cel": 8,
  "var": [
-  {
-   "file": "20261229-gold-lion.json",
-   "cim": "My wife stole $20 from me every Friday.",
-   "tema": "hazassag"
-  },
   {
    "file": "20261230-no-hook.json",
    "cim": "My dad fished 9 years without a hook.",
