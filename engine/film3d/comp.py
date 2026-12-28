@@ -147,8 +147,49 @@ SWAP = lambda j: .10 + 3.55 * (j / 20) ** .92
 BOUGHT = [(25, .55), (27, 1.05), (29, 1.55), (31, 2.05), ("THEATER", 2.45), ("PHARMACY", 2.85), ("FURNITURE", 3.2)]
 
 
+def small_plate(c, rows, y, t, t0, t1, size=66, red=None):
+    """a date or a counter on dark lacquer; the word "red" stays crayon red"""
+    if not t0 < t < t1:
+        return
+    a = sm(t0, t0 + .10, t) * (1 - sm(t1 - .14, t1, t)); z = .90 + .10 * pop(t - t0); f = font("deco", size); g = font("sans", size * .42); c.save(); c.translate(W / 2, y); c.scale(z, z); top = rows[0] if len(rows) > 1 else None; s = rows[-1]; parts = s.split(" "); sp = f.measureText(" ") * 1.1; w = sum(f.measureText(p) for p in parts) + sp * (len(parts) - 1); w0 = max(w, (g.measureText(top) + 4 * (len(top) - 1)) if top else 0) + 96; h = size * 1.62 + (size * .56 if top else 0); plate(c, 0, 0, w0, h, a); by = h / 2 - size * .48; x = -w / 2
+    if top:
+        line(c, top, 0, -h / 2 + size * .80, g, CREAM, a, 0, None, 4)
+    for p in parts:
+        q = f.measureText(p); line(c, p, x + q / 2, by, f, 0xFFE2382C if p == red else 0xFFFFFFFF, a, 0, None if p == red else gold(by - size * .75, by)); x += q + sp
+    c.restore()
+
+
+def over_dad(c, k, t, at):
+    """second film: the years, the three "Later.", the counters, LATER struck out"""
+    if k == 21:
+        small_plate(c, ["1983"], 250, t, -.5, 1.75, 84)
+    if k == 22:
+        small_plate(c, ["43 YEARS LATER"], 158, t, .10, 1.42, 78, "LATER")
+    if k in (23, 24, 25):
+        bubble(c, at("GRANDPA"), ["Later."], t, .24, 2.0, {23: -30, 24: 60, 25: 20}[k], 92)
+    if k == 26:
+        u = sm(.15, 1.45, t); n = int(round(lerp_(168, 300, u))); small_plate(c, ["HER NOTES", "LATER × %d" % n], 268, t, .10, 9, 88 + (5 * math.exp(-(t - 1.45) * 9) if t > 1.45 else 0), "LATER")
+    if k == 29:
+        n = 300 if t < 1.02 else 299; small_plate(c, ["AFTERNOONS LEFT", "%d" % n], 268, t, .10, 9, 96 + (9 * math.exp(-(t - 1.02) * 9) if t > 1.02 else 0))
+    if k == 30:
+        f = font("deco", 150); y = 330; w = f.measureText("LATER"); a = sm(.18, .42, t); q = sm(1.55, 1.75, t); dim = 1 - .45 * q; c.drawString("LATER", W / 2 - w / 2, y + 6, f, P(0xFF000000, .7 * a, 14, blur=9)); c.drawString("LATER", W / 2 - w / 2, y, f, P(0xFFF6E9CE, a * dim)); s = sm(1.02, 1.26, t)
+        if s > 0:                                                               # her red crayon through the word
+            p = skia.Path(); m = 34
+            for j in range(m + 1):
+                u = j / m * s; x_ = W / 2 - w / 2 - 34 + (w + 68) * u; y_ = y - 50 + 15 * math.sin(u * 7) - 16 * u
+                p.moveTo(x_, y_) if j == 0 else p.lineTo(x_, y_)
+            z = P(0xFFD8281E, 1, 21); z.setStrokeCap(skia.Paint.kRound_Cap); c.drawPath(p, P(0xFF000000, .5, 25, blur=7)); c.drawPath(p, z)
+        if t > 1.60:
+            z = pop(t - 1.60); f = font("deco", 196); w = f.measureText("TODAY"); c.save(); c.translate(W / 2, y + 196); c.scale(z, z); c.drawString("TODAY", -w / 2, 7, f, P(0xFF000000, .8, 18, blur=11)); c.drawString("TODAY", -w / 2, 0, f, P(0xFFFFFFFF, 1, shader=gold(-146, 0))); c.restore(); line(c, "GRANDPA KNOWS", W / 2, y + 268, font("sans", 38), CREAM, sm(2.0, 2.4, t), 7, None, 10)
+
+
+lerp_ = lambda a, b, u: a + (b - a) * u
+
+
 def over(c, k, i, A):
     t = i / FPS; at = lambda n: (A[n][min(i, len(A[n]) - 1)] if A and n in A else None)
+    if k > 20:
+        return over_dad(c, k, t, at)
     if k == 1:
         title(c, ["SAME PAY.", "SAME STREET."], 372, t, 1.95); tag(c, at("FLASH"), ["MY NEIGHBOR", "$600 A WEEK"], t, .10, 1.95, -30); tag(c, at("GRANDPA"), ["ME", "$600 A WEEK"], t, .28, 1.95, 30)
     if k == 2:
@@ -180,8 +221,8 @@ def curve3(r, g, b, con=.10, lift=(0, 0, 0)):
     x = np.arange(256) / 255.0; s = x + con * (x - .5) * 4 * x * (1 - x); return [np.clip((l + (1 - l) * s * m) * 255, 0, 255).astype(np.uint8) for m, l in zip((r, g, b), lift)]
 
 
-GRADE = {1: curve3(1.05, 1.0, .93, .12, (.004, .002, .008)), 6: curve3(.94, 1.0, 1.10, .12, (0, .004, .016)), 8: curve3(1.04, .99, .92, .16, (.006, .002, .004)), 9: curve3(1.03, 1.0, .97, .08), 12: curve3(1.02, 1.0, .99, .12, (0, .002, .008))}
-LOOK = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 6, 7: 6, 8: 8, 10: 8, 11: 8, 9: 9, 12: 12}
+GRADE = {1: curve3(1.05, 1.0, .93, .12, (.004, .002, .008)), 6: curve3(.94, 1.0, 1.10, .12, (0, .004, .016)), 8: curve3(1.04, .99, .92, .16, (.006, .002, .004)), 9: curve3(1.03, 1.0, .97, .08), 24: curve3(.93, 1.0, 1.12, .12, (0, .003, .014)), 25: curve3(.97, 1.0, 1.05, .16), 30: curve3(1.07, 1.0, .88, .14, (.006, .002, 0)), 12: curve3(1.02, 1.0, .99, .12, (0, .002, .008))}
+LOOK = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 6, 7: 6, 8: 8, 10: 8, 11: 8, 9: 9, 12: 12, 21: 1, 22: 6, 23: 1, 24: 24, 25: 25, 26: 8, 27: 8, 28: 1, 29: 8, 30: 30}
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); d = ((xx - W / 2) / (W * .78)) ** 2 + ((yy - H * .47) / (H * .66)) ** 2; VIG = cv2.merge([(255 * np.clip(1.0 - .46 * np.clip(d - .18, 0, 1), 0, 1)).astype(np.uint8)] * 3); del yy, xx, d
 GR = [cv2.merge([np.clip(cv2.GaussianBlur(np.random.default_rng(s).normal(0, 1, (H, W)).astype(np.float32), (0, 0), .7) * 5.2 + 128, 0, 255).astype(np.uint8)] * 3) for s in range(5)]
 

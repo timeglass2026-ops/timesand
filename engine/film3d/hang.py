@@ -105,30 +105,8 @@ def crunch():
     return unit(noise(.20, 700, 5200, .015, .05) * (1 + .8 * np.sign(np.sin(2 * np.pi * 47 * t_(.20)))) + .5 * noise(.20, 90, 300, .004, .04))
 
 
-def build(voice, out):
-    v = pickle.load(open(voice, "rb")); n = int(END * SR); V = np.zeros(n); S = np.zeros((n, 2))
-    for a, s in zip(v["a"], STARTS):
-        x = resample_poly(np.asarray(a, float), SR, 24000); i = int(s * SR); V[i:i + len(x)] += x[:n - i]
-
-    def put(t, x, g=.3, pan=0.0):
-        if isinstance(t, At):
-            q = t.place(x)
-            if q is None:
-                return
-            t, x = q
-        i = int(t * SR); x = x[max(0, -i):]; i = max(0, i); m = min(len(x), n - i)
-        if m > 0:
-            S[i:i + m, 0] += x[:m] * g * min(1, 1 - pan); S[i:i + m, 1] += x[:m] * g * min(1, 1 + pan)
-
-    def lib(t, name, g=.3, seed=0.0, pan=0.0):
-        put(t, unit(np.asarray(A.make(name, seed), float)), g, pan)
-
-    def bed(t0, t1, name, g, fade=.25, seed=0.0):
-        t0, t1 = (cut.START.get(q.k) if isinstance(q, At) else q for q in (t0, t1))
-        if t0 is None:
-            return
-        m = np.zeros(n); A.bed(m, t0, END if t1 is None else t1, name, g / (np.abs(A.make(name, seed)).max() + 1e-9), fade, seed); S[:, 0] += m; S[:, 1] += m
-    c = {k: At(k) for k in range(13)}
+def street(c, put, lib, bed):
+    """first film: same pay, same street"""
     # the street in the evening
     for a, b in ((c[1], c[10]), (c[2], c[4])):
         bed(a, b, "wind", .030); bed(a, b, "crickets", .018)
@@ -163,6 +141,63 @@ def build(voice, out):
     # the toast and the house
     put(c[11] + 1.45, unit(coin(2600, .8, .16)), .035); put(c[11] + 2.42, unit(coin(2350, 1.4, .34) + .5 * coin(3720, 1.4, .22)), .10)
     bed(c[12], END, "waves", .07, .4); bed(c[12], END, "crickets", .018, .3); m = motor(2.2, 44, 38, .25, .30) * np.interp(t_(2.2), [0, .5, 2.2], [.3, .8, .5]); put(c[12], m, .10); lib(c[12] + .05, "boom", .16)
+
+
+def flutter(d=2.2, n=34):
+    """many sheets of paper in the air at once"""
+    x = np.zeros(int((d + .4) * SR))
+    for i in range(n):
+        q = paper(rg.uniform(.10, .30), 100 + i); a = int(d * rg.uniform(0, 1) ** 1.4 * SR); q = q[:len(x) - a]; x[a:a + len(q)] += q * rg.uniform(.25, 1)
+    return unit(x)
+
+
+def scribble(d=.5, f=11.0):
+    """a wax crayon on paper"""
+    t = t_(d); return unit(band(rg.normal(0, 1, len(t)), 900, 5200) * (.15 + np.abs(np.sin(np.pi * f * t))) * np.minimum(1, t / .02) * np.minimum(1, (d - t) / .04))
+
+
+def thud(f=95, d=.25, k=.05):
+    t = t_(d); return unit(np.sin(2 * np.pi * f * t * (1 - .5 * t)) * np.exp(-t / k) + .25 * noise(d, 200, 1600, .001, .02))
+
+
+def dad(c, put, lib, bed):
+    """second film: the jar"""
+    bed(c[21], c[22], "crickets", .040); bed(c[21], c[22], "wind", .022); put(c[21] + .05, coin(2100, .4, .05), .035); put(c[21] + 1.05, paper(.35, 5), .05); put(c[21] + 1.92, thud(80), .22); [put(c[21] + 2.05 + .16 * i, crunch(), .055, -.1 + .1 * i) for i in range(3)]
+    bed(c[22], c[23], "wind", .055); bed(c[22], c[23], "crickets", .012); [put(c[22] + t, crunch(), g) for t, g in ((.06, .12), (.22, .09), (.42, .07))]; put(c[22] + .82, unit(np.repeat(1, 1) * scribble(.40, 9) * .6 + .5 * noise(.40, 1800, 6000, .05, .3)), .055); put(c[22] + 1.32, unit(thud(210, .30, .035) + .5 * noise(.30, 700, 5000, .001, .03)), .34); lib(c[22] + 1.32, "whoosh", .20); put(c[22] + 1.40, flutter(2.0, 46), .20); put(c[22] + 1.9, coin(2400, .5, .06), .05, .5); [put(c[22] + 1.55 + .11 * i, coin(1800 + 210 * i, .9, .22), .016, (-1) ** i * .5) for i in range(7)]
+    bed(c[23], c[24], "wind", .030); bed(c[23], c[24], "crickets", .016); [put(c[23] + .16 + i * .33, coin(1450 + 140 * (i % 3), .22, .035), .050, -.2) for i in range(4)]
+    bed(c[24], c[25], "clock", .070); [put(c[24] + .10 + .45 * i, paper(.12, 60 + i), .05, -.3) for i in range(2)]; put(c[24] + .06, unit(band(rg.normal(0, 1, int(1.2 * SR)), 380, 2600) * (.4 + .6 * np.abs(np.sin(2 * np.pi * 2.3 * t_(1.2))))), .010, -.3)
+    bed(c[25], c[26], "wind", .085); [put(c[25] + .02 + .275 * i, crunch(), .13, -.5 + .2 * i) for i in range(6)]
+    bed(c[26], c[28], "fire", .085); bed(c[26], c[27], "clock", .040); [put(c[26] + .18 + .13 * i, paper(.09, 70 + i), .040, (-1) ** i * .3) for i in range(9)]; put(c[26] + 1.36, paper(.22, 82), .10); put(c[26] + 1.40, thud(140, .15, .02), .06)
+    put(c[27] + .56, paper(.30, 84), .09); put(c[27] + 1.30, paper(.42, 85), .15); lib(c[27] + 1.28, "whoosh", .045); [put(c[27] + 1.84 + .09 * i, coin(f, 1.6, .42), .020, (-1) ** i * .4) for i, f in enumerate((1046, 1318, 1568, 2093))]
+    bed(c[28], c[29], "crickets", .020); put(c[28] + .02, scribble(.46, 10), .075, .1); put(c[28] + .60, paper(.22, 88), .06); put(c[28] + 1.30, paper(.16, 89), .07, -.2); put(c[28] + 1.42, coin(3100, .5, .07), .040, -.2)
+    bed(c[29], c[30], "fire", .085); bed(c[29], c[30], "waves", .035, .4); put(c[29] + .92, paper(.26, 90), .08); put(c[29] + 1.02, coin(1568, 1.2, .30), .018)
+    bed(c[30], END, "birds", .050); bed(c[30], END, "wind", .030); [put(c[30] + t, thud(150, .18, .03), .16, p) for t, p in ((.45, .3), (1.55, -.3), (2.72, .3))]; [lib(c[30] + t - .1, "whoosh", .035) for t in (.9, 2.0)]; put(c[30] + 1.02, scribble(.24, 6), .10); lib(c[30] + 1.62, "pop", .10); [put(c[30] + 1.66 + .07 * i, coin(f, 1.5, .4), .018, (-1) ** i * .4) for i, f in enumerate((1318, 1568, 2093, 2637))]
+
+
+def build(voice, out):
+    v = pickle.load(open(voice, "rb")); n = int(END * SR); V = np.zeros(n); S = np.zeros((n, 2))
+    for a, s in zip(v["a"], STARTS):
+        x = resample_poly(np.asarray(a, float), SR, 24000); i = int(s * SR); V[i:i + len(x)] += x[:n - i]
+
+    def put(t, x, g=.3, pan=0.0):
+        if isinstance(t, At):
+            q = t.place(x)
+            if q is None:
+                return
+            t, x = q
+        i = int(t * SR); x = x[max(0, -i):]; i = max(0, i); m = min(len(x), n - i)
+        if m > 0:
+            S[i:i + m, 0] += x[:m] * g * min(1, 1 - pan); S[i:i + m, 1] += x[:m] * g * min(1, 1 + pan)
+
+    def lib(t, name, g=.3, seed=0.0, pan=0.0):
+        put(t, unit(np.asarray(A.make(name, seed), float)), g, pan)
+
+    def bed(t0, t1, name, g, fade=.25, seed=0.0):
+        t0, t1 = (cut.START.get(q.k) if isinstance(q, At) else q for q in (t0, t1))
+        if t0 is None:
+            return
+        m = np.zeros(n); A.bed(m, t0, END if t1 is None else t1, name, g / (np.abs(A.make(name, seed)).max() + 1e-9), fade, seed); S[:, 0] += m; S[:, 1] += m
+    c = {k: At(k) for k in range(40)}; {"street": street, "dad": dad}[cut.FILM](c, put, lib, bed)
     # the sounds step back while he talks
     e = np.abs(V); k = int(.06 * SR); e = np.convolve(e, np.ones(k) / k, "same"); g = 1 - .45 * np.clip(e / .05, 0, 1); k = int(.12 * SR); g = np.convolve(g, np.ones(k) / k, "same"); fade = np.ones(n); fade[-int(.5 * SR):] = np.linspace(1, 0, int(.5 * SR))
     V *= .82 / (np.abs(V).max() + 1e-9); A.write_wav(out, (V[:, None] + S * g[:, None] * 1.25) * fade[:, None]); A.loudnorm(out)

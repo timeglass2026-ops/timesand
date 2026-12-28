@@ -2,10 +2,17 @@
 
 One place for the timeline: hang.py (sound) and comp.py (picture, captions) both read it.
 Owner's rules: at most 24 seconds, 6-8 short lines, a new open question after every line."""
+import os
+
 FPS = 60
-#        shot  from   seconds speed      (from = second inside the shot, speed 2 = every second picture)
-SHOTS = [(1, 0.05, 1.80, 1), (10, 0.35, 1.60, 1), (2, 0.75, 2.20, 1), (3, 0.85, 3.20, 1), (4, 0.35, 1.45, 1), (5, 0.00, 2.10, 2), (6, 0.26, 2.45, 1), (7, 0.35, 2.25, 1), (8, 0.17, 3.65, 1), (9, 1.10, 1.95, 1), (12, 0.00, 1.35, 1)]
-STARTS = [.03, 3.48, 5.80, 9.07, 12.23, 15.00, 17.22, 20.57]                   # when the lines are spoken
+FILMS = {                                                                     # FILM=dad python comp.py ... picks the second one
+    #        shot  from   seconds speed      (from = second inside the shot, speed 2 = every second picture); then the second every line starts
+    "street": ([(1, 0.05, 1.80, 1), (10, 0.35, 1.60, 1), (2, 0.75, 2.20, 1), (3, 0.85, 3.20, 1), (4, 0.35, 1.45, 1), (5, 0.00, 2.10, 2), (6, 0.26, 2.45, 1), (7, 0.35, 2.25, 1), (8, 0.17, 3.65, 1), (9, 1.10, 1.95, 1), (12, 0.00, 1.35, 1)],
+               [.03, 3.48, 5.80, 9.07, 12.23, 15.00, 17.22, 20.57]),
+    "dad": ([(21, 0.00, 2.80, 1), (22, 0.05, 3.60, 1), (23, 0.15, 1.10, 1), (24, 0.10, 1.25, 1), (25, 0.05, 1.60, 1), (26, 0.10, 2.65, 1), (27, 0.10, 3.90, 1), (28, 0.25, 1.60, 1), (29, 0.20, 1.90, 1), (30, 0.10, 3.20, 1)],
+            [.03, 3.08, 6.45, 10.42, 13.08, 14.95, 18.42])}
+FILM = os.environ.get("FILM", "street")
+SHOTS, STARTS = FILMS[FILM]
 START, t = {}, 0.0
 FRAMES = []                                                                   # (shot, first picture of the shot, number of pictures, speed, first picture in the film)
 for k, a, d, s in SHOTS:
