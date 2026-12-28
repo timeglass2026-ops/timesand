@@ -1903,31 +1903,31 @@
   }
  },
  "elsobbseg": true,
- "duration": 39.5,
+ "duration": 32.9,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 4.27,
+   "dur": 4.62,
    "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.27
+   "end": 4.62
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 3.32,
+   "dur": 3.07,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.27,
-   "end": 7.59
+   "start": 4.62,
+   "end": 7.69
   },
   {
    "type": "film",
@@ -1938,8 +1938,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.59,
-   "end": 11.19
+   "start": 7.69,
+   "end": 11.29
   },
   {
    "type": "film",
@@ -1950,44 +1950,20 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 11.19,
-   "end": 14.09
-  },
-  {
-   "type": "film",
-   "name": "neighbors",
-   "set": "street",
-   "dur": 3.21,
-   "words": 4,
-   "hook": false,
-   "turn": false,
-   "i": 4,
-   "start": 14.09,
-   "end": 17.3
-  },
-  {
-   "type": "film",
-   "name": "one_light",
-   "set": "park",
-   "dur": 3.0,
-   "words": 0,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 17.3,
-   "end": 20.3
+   "start": 11.29,
+   "end": 14.19
   },
   {
    "type": "film",
    "name": "window",
    "set": "hospital",
-   "dur": 3.26,
+   "dur": 3.61,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 20.3,
-   "end": 23.56
+   "i": 4,
+   "start": 14.19,
+   "end": 17.8
   },
   {
    "type": "film",
@@ -1997,21 +1973,21 @@
    "words": 4,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 23.56,
-   "end": 25.36
+   "i": 5,
+   "start": 17.8,
+   "end": 19.6
   },
   {
    "type": "film",
    "name": "night_32",
    "set": "park",
-   "dur": 6.13,
+   "dur": 6.06,
    "words": 6,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 25.36,
-   "end": 31.49
+   "i": 6,
+   "start": 19.6,
+   "end": 25.66
   },
   {
    "type": "film",
@@ -2021,25 +1997,25 @@
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 31.49,
-   "end": 34.01
+   "i": 7,
+   "start": 25.66,
+   "end": 28.18
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 5.44,
-   "words": 10,
+   "dur": 4.73,
+   "words": 9,
    "hook": false,
    "turn": false,
-   "i": 10,
-   "start": 34.01,
-   "end": 39.45
+   "i": 8,
+   "start": 28.18,
+   "end": 32.91
   }
  ],
- "turn_time": 27.4,
- "drop_at": 27.4,
+ "turn_time": 21.64,
+ "drop_at": 21.64,
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -2052,43 +2028,33 @@
     },
     {
      "shot": "question",
-     "atlag": 24.0,
-     "kontraszt": 105.0
+     "atlag": 24.1,
+     "kontraszt": 104.0
     },
     {
      "shot": "empty_bed",
-     "atlag": 67.6,
+     "atlag": 69.0,
      "kontraszt": 140.0
     },
     {
      "shot": "throw",
      "atlag": 27.5,
-     "kontraszt": 96.0
-    },
-    {
-     "shot": "neighbors",
-     "atlag": 39.2,
-     "kontraszt": 100.0
-    },
-    {
-     "shot": "one_light",
-     "atlag": 46.9,
-     "kontraszt": 157.5
+     "kontraszt": 95.0
     },
     {
      "shot": "window",
-     "atlag": 100.6,
+     "atlag": 103.3,
      "kontraszt": 131.0
     },
     {
      "shot": "never_dropped",
-     "atlag": 114.0,
-     "kontraszt": 155.0
+     "atlag": 113.8,
+     "kontraszt": 154.0
     },
     {
      "shot": "night_32",
-     "atlag": 74.2,
-     "kontraszt": 186.5
+     "atlag": 74.3,
+     "kontraszt": 183.0
     },
     {
      "shot": "her_ball",
@@ -2097,44 +2063,39 @@
     },
     {
      "shot": "kicker",
-     "atlag": 42.3,
-     "kontraszt": 119.5
+     "atlag": 42.5,
+     "kontraszt": 122.5
     }
    ],
    "mozgas": {
-    "mean_diff": 4.054,
-    "moving_frames": 0.983,
+    "mean_diff": 4.149,
+    "moving_frames": 0.98,
     "longest_still_s": 0.03,
-    "hard_cuts": 58
+    "hard_cuts": 57
    },
    "hang": {
-    "lufs": -14.7,
-    "lra": 4.3,
+    "lufs": -15.0,
+    "lra": 3.9,
     "peak": -1.5,
     "silences": []
    },
-   "hossz": 39.47
+   "hossz": 32.93
   }
  },
  "key": "2026-12-23-1",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-23T14:24:53",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v3.mp4",
- "video_sha": "ce8f412899ff02141820e2a732b847343acc47aa",
- "save_sha": "29d25953f950613e3285e706298917dda78ce391",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v4.mp4",
+ "video_sha": "8c2fd8d5ec75f1b2e08ae5a768e0d4e6727b2828",
+ "save_sha": "cb2e9c8ad6f81c2a3fceaf37ddb6766d29edb40c",
  "platform_text": {
   "youtube": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhen did you last do this?\n\n#fatherhood #winter #grandpaknows #familystory #dadanddaughter",
   "tiktok": "31 nights. He threw her ball into the dark. What would you do with that hour?\n\n#dadanddaughter #fatherhood #winter #grandpaknows #fyp",
   "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T21:40:19",
- "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
- "when": "2026-12-28T15:55:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-28T15:55:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "updated": "2026-12-27T20:30:36",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "when": "2026-12-28T15:55:00"
 }

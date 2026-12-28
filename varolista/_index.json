@@ -1,6 +1,6 @@
 {
  "stock": 21,
- "checked": "2026-12-27T19:54:57",
+ "checked": "2026-12-27T21:01:46",
  "platforms": [
   "youtube",
   "facebook",
@@ -4081,23 +4081,23 @@
     "showup",
     "parenting"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v3.mp4",
-   "video_sha": "bff0ead9bf97f04cacc0ee6d54ae15f8def8278f",
-   "save_sha": "10018444d071061f396ad448b787f550012a2163",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v4.mp4",
+   "video_sha": "5ccd15ed2235160ca10b8595972d3c9f7e3c3afc",
+   "save_sha": "6433a7feeeeaca7dfe2cb4e4c3ac429f436918e0",
    "when": "2026-12-28T12:41:00",
-   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-23T00:38:58",
-   "updated": "2026-12-23T20:53:35",
-   "duration": 39.1,
+   "updated": "2026-12-27T20:16:48",
+   "duration": 35.4,
    "platform_text": {
     "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
     "tiktok": "Another man walked my daughter down the aisle What would you do with that hour?\n\n#dadanddaughter #wedding #workaholic #grandpaknows #fyp",
     "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.6-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.3-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 24.6
+   "drop_at": 20.32
   },
   {
    "key": "2026-12-23-1",
@@ -4111,24 +4111,24 @@
     "grandpaknows",
     "familystory"
    ],
-   "version": 3,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v3.mp4",
-   "video_sha": "ce8f412899ff02141820e2a732b847343acc47aa",
-   "save_sha": "29d25953f950613e3285e706298917dda78ce391",
+   "version": 4,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v4.mp4",
+   "video_sha": "8c2fd8d5ec75f1b2e08ae5a768e0d4e6727b2828",
+   "save_sha": "cb2e9c8ad6f81c2a3fceaf37ddb6766d29edb40c",
    "when": "2026-12-28T15:55:00",
-   "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
    "format": "film",
    "created": "2026-12-23T14:24:53",
-   "updated": "2026-12-23T21:40:19",
-   "duration": 39.5,
+   "updated": "2026-12-27T20:30:36",
+   "duration": 32.9,
    "platform_text": {
     "youtube": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhen did you last do this?\n\n#fatherhood #winter #grandpaknows #familystory #dadanddaughter",
     "tiktok": "31 nights. He threw her ball into the dark. What would you do with that hour?\n\n#dadanddaughter #fatherhood #winter #grandpaknows #fyp",
     "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.4-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.6-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 27.4
+   "drop_at": 21.64
   },
   {
    "key": "2026-12-23-2",
@@ -4142,24 +4142,24 @@
     "grandpaknows",
     "dadanddaughter"
    ],
-   "version": 2,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v2.mp4",
-   "video_sha": "bcc03039ca905aa97d8f371771fe2243d8e8355b",
-   "save_sha": "d77db1f44f6189622dee5ae421e7aa7cd200da64",
+   "version": 3,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v3.mp4",
+   "video_sha": "2da6601f250b922d80174c7bdcf795f54685cf68",
+   "save_sha": "9db6d46bbe8a22c50192f1ea864c171f05bc9e38",
    "when": "2026-12-28T19:23:00",
-   "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Kitalált történet. 11 év telefonozás, a lánya 6-tól 19 éves koráig.",
    "format": "film",
    "created": "2026-12-23T14:36:26",
-   "updated": "2026-12-23T22:02:44",
-   "duration": 40.0,
+   "updated": "2026-12-27T20:45:51",
+   "duration": 32.2,
    "platform_text": {
     "youtube": "For eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either. What would you plan for this weekend?\n\n#grandpaknows #dadanddaughter #phoneaddiction #screentime #fyp",
     "tiktok": "How long since you looked up, kid? When did you last do this?\n\n#phoneaddiction #screentime #grandpaknows #dadanddaughter #fyp",
     "facebook": "How long since you looked up, kid?\n\nFor eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.\n\nWhen did you last do this?\n\n#phoneaddiction #screentime #grandpaknows",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:32.9-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 32.94
+   "drop_at": 18.02
   },
   {
    "key": "2026-12-23-3",
@@ -4203,26 +4203,27 @@
     "grandma",
     "parents"
    ],
-   "version": 1,
-   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v1.mp4",
-   "video_sha": "d184e8711c8b50ad0a7d6ccf6e39f9cd0e42e136",
-   "save_sha": "384f80f38eb8ef390494a1c0bd64ac83b40ccff3",
+   "version": 2,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v2.mp4",
+   "video_sha": "8993c1c7930ff0f0cf2bfef560dac337bf229f36",
+   "save_sha": "f09c6716d514ebf52f61d47a05cfc44834e88de5",
    "when": "2026-12-29T16:09:00",
+   "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "rope",
    "created": "2026-12-24T00:09:14",
-   "updated": "2026-12-24T00:11:03",
-   "duration": 42.9,
+   "updated": "2026-12-27T21:01:46",
+   "duration": 34.5,
    "platform_text": {
     "youtube": "Grandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\n— Grandpa\n\n#parents #nightschool #neverstoplearning #grandpaknows #grandma",
     "tiktok": "Night school at 35. Who needed the light? What will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows #grandma #fyp",
     "facebook": "Night school at 35. Who needed the light?\n\nGrandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\nWhat will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows",
-    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.3-nél szóljon (itt jön a fordulat)."
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.1-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 36.27
+   "drop_at": 28.14
   },
   {
    "key": "2026-12-23-5",
-   "status": "approved",
+   "status": "rerender",
    "title": "Mom scrubbed floors. I bought her a house.",
    "caption": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.",
    "hashtags": [
@@ -4237,6 +4238,7 @@
    "video_sha": "8753e2267db36c92b6e21da7d6dd710ac9a7d2fc",
    "save_sha": "da1b93f363936b8ccf97203560d5045586e4d61d",
    "when": "2026-12-29T19:41:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "rope",
    "created": "2026-12-24T00:27:32",
    "updated": "2026-12-24T00:29:15",
@@ -4251,7 +4253,7 @@
   },
   {
    "key": "2026-12-23-6",
-   "status": "approved",
+   "status": "rerender",
    "title": "Two dads. One book. Who was she reading to?",
    "caption": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.",
    "hashtags": [
@@ -4266,6 +4268,7 @@
    "video_sha": "102da4d5c084316e68f2a037b9b3a7e2344bf6c5",
    "save_sha": "c72e761fe26e17a4c823780e09b24ec62dcb57c6",
    "when": "2026-12-30T12:38:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
    "format": "film",
    "created": "2026-12-24T00:47:08",
@@ -4311,7 +4314,7 @@
   },
   {
    "key": "2026-12-24-2",
-   "status": "approved",
+   "status": "rerender",
    "title": "Same table. One chair empty now.",
    "caption": "Every night Grandma set his plate at six and waited. He came home at ten.",
    "hashtags": [
@@ -4326,6 +4329,7 @@
    "video_sha": "62930d5f842d9fd4f945a8c2faf93adcd6d7190a",
    "save_sha": "3d93bff5390a203d9ab072bf14dc28b39c4e1324",
    "when": "2026-12-30T19:29:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-25T00:12:22",
    "updated": "2026-12-25T00:13:47",
@@ -4340,7 +4344,7 @@
   },
   {
    "key": "2026-12-24-3",
-   "status": "approved",
+   "status": "rerender",
    "title": "Swept floors at 19. Owned the bar at 38.",
    "caption": "Grandpa swept a diner floor for three bucks a night. He put half of it in a jar.",
    "hashtags": [
@@ -4355,6 +4359,7 @@
    "video_sha": "f6ca07101e0ada2ad1055e96d9eb547e0e5bf906",
    "save_sha": "bf5af60ca4e257b1933b3b800fc3868bd3135f9b",
    "when": "2026-12-31T12:42:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Példa: a borravaló fele, kb. $1.50 x heti 6 este x 52 = évi kb. $468, 19 év (1970-1989), évi 7% (példa, nem ígéret): 468 x 37.4 = kb. $17,500 - csődárverésen ennyiért vette meg a bárt (kitalált történet).",
    "format": "rope",
    "created": "2026-12-25T00:25:30",
@@ -4370,7 +4375,7 @@
   },
   {
    "key": "2026-12-25-1",
-   "status": "approved",
+   "status": "rerender",
    "title": "What was in Dad's coat for 10 years?",
    "caption": "They stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.",
    "hashtags": [
@@ -4385,6 +4390,7 @@
    "video_sha": "e91be744da8470e285327780e781c80c6c13fc67",
    "save_sha": "dde9cfae0a9c4c55da116a9bf04cc48b654fddfc",
    "when": "2026-12-31T16:09:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Kitalált történet. 10 év x 52 vasárnap = 520; a számláló ezt mutatja.",
    "format": "film",
    "created": "2026-12-25T23:56:36",
@@ -4400,7 +4406,7 @@
   },
   {
    "key": "2026-12-25-2",
-   "status": "approved",
+   "status": "rerender",
    "title": "POV: your daughter stops showing you her drawings",
    "caption": "Every night she brought him a drawing. He always said later. Years later he found the box.",
    "hashtags": [
@@ -4415,6 +4421,7 @@
    "video_sha": "de72443b68514806b66f67e4b22206c81bfa9b05",
    "save_sha": "7cbbeaab12c94ccf0b795f4903b147808bab7596",
    "when": "2026-12-31T19:32:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-26T00:10:40",
    "updated": "2026-12-26T00:12:04",
@@ -4429,7 +4436,7 @@
   },
   {
    "key": "2026-12-25-3",
-   "status": "approved",
+   "status": "rerender",
    "title": "She forgot my name. Then she hummed.",
    "caption": "Grandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was.",
    "hashtags": [
@@ -4444,6 +4451,7 @@
    "video_sha": "ed04ce87a54796ab09888a455239f6b054324925",
    "save_sha": "d5608445136447e1af003bee8bb8a6c3c38dcc29",
    "when": "2027-01-01T12:21:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "format": "film",
    "created": "2026-12-26T00:24:08",
    "updated": "2026-12-26T00:25:45",
@@ -4488,7 +4496,7 @@
   },
   {
    "key": "2026-12-26-2",
-   "status": "approved",
+   "status": "rerender",
    "title": "Two couples. Same Friday night. Who's ahead in year 10?",
    "caption": "Vic and Donna ate out every Friday. Grandpa and Grandma cooked at home and danced in the kitchen.",
    "hashtags": [
@@ -4503,6 +4511,7 @@
    "video_sha": "871155330e9301f792dc958c8e6b536bbe8aa7db",
    "save_sha": "74e7eb38dc12b0541c821e143aaa57c4966a9cf3",
    "when": "2027-01-01T19:40:00",
+   "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
    "note": "Példa: heti $60 = évi $3,120, 10 év, évi 7% (példa, nem ígéret): 3120 x 13.8 = kb. $43,100.",
    "format": "rope",
    "created": "2026-12-27T00:15:54",

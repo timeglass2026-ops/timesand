@@ -836,7 +836,7 @@
    ]
   }
  },
- "duration": 40.0,
+ "duration": 32.2,
  "timeline": [
   {
    "type": "film",
@@ -866,73 +866,49 @@
    "type": "film",
    "name": "2006",
    "set": "apartment",
-   "dur": 6.12,
+   "dur": 6.69,
    "words": 9,
    "hook": false,
    "turn": false,
    "i": 2,
    "start": 6.13,
-   "end": 12.25
+   "end": 12.82
   },
   {
    "type": "film",
    "name": "later",
    "set": "apartment",
-   "dur": 5.38,
+   "dur": 5.2,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 12.25,
-   "end": 17.63
+   "start": 12.82,
+   "end": 18.02
   },
   {
    "type": "film",
    "name": "looked up",
    "set": "diner",
-   "dur": 5.8,
+   "dur": 5.1,
    "words": 10,
    "hook": false,
-   "turn": false,
+   "turn": true,
    "i": 4,
-   "start": 17.63,
-   "end": 23.43
-  },
-  {
-   "type": "film",
-   "name": "across_the_table",
-   "set": "diner",
-   "dur": 2.4,
-   "words": 0,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 23.43,
-   "end": 25.83
+   "start": 18.02,
+   "end": 23.12
   },
   {
    "type": "film",
    "name": "hours back",
    "set": "den",
-   "dur": 6.91,
-   "words": 10,
-   "hook": false,
-   "turn": false,
-   "i": 6,
-   "start": 25.83,
-   "end": 32.74
-  },
-  {
-   "type": "film",
-   "name": "turn",
-   "set": "den",
-   "dur": 3.53,
+   "dur": 5.33,
    "words": 6,
    "hook": false,
-   "turn": true,
-   "i": 7,
-   "start": 32.74,
-   "end": 36.27
+   "turn": false,
+   "i": 5,
+   "start": 23.12,
+   "end": 28.45
   },
   {
    "type": "film",
@@ -942,19 +918,18 @@
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 36.27,
-   "end": 40.01
+   "i": 6,
+   "start": 28.45,
+   "end": 32.19
   }
  ],
- "turn_time": 32.94,
- "drop_at": 32.94,
+ "turn_time": 18.02,
+ "drop_at": 18.02,
  "muszter": {
   "ok": false,
   "jelentes": {
    "vago": [
-    "hours back: 6.9 s long, cut into it",
-    "40 s long (target 25-35 s)"
+    "2006: 6.7 s long, cut into it"
    ]
   },
   "meres": {
@@ -962,7 +937,7 @@
     {
      "shot": "punch",
      "atlag": 42.7,
-     "kontraszt": 180.0
+     "kontraszt": 179.0
     },
     {
      "shot": "question",
@@ -971,8 +946,8 @@
     },
     {
      "shot": "2006",
-     "atlag": 69.9,
-     "kontraszt": 159.0
+     "atlag": 68.2,
+     "kontraszt": 159.5
     },
     {
      "shot": "later",
@@ -981,64 +956,49 @@
     },
     {
      "shot": "looked up",
-     "atlag": 81.7,
-     "kontraszt": 200.0
-    },
-    {
-     "shot": "across_the_table",
-     "atlag": 75.0,
-     "kontraszt": 166.0
+     "atlag": 103.1,
+     "kontraszt": 202.5
     },
     {
      "shot": "hours back",
-     "atlag": 49.4,
-     "kontraszt": 185.5
-    },
-    {
-     "shot": "turn",
-     "atlag": 63.0,
-     "kontraszt": 163.0
+     "atlag": 50.0,
+     "kontraszt": 192.5
     },
     {
      "shot": "kicker",
-     "atlag": 44.1,
+     "atlag": 44.2,
      "kontraszt": 168.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.273,
-    "moving_frames": 0.988,
+    "mean_diff": 3.45,
+    "moving_frames": 0.989,
     "longest_still_s": 0.03,
-    "hard_cuts": 53
+    "hard_cuts": 47
    },
    "hang": {
-    "lufs": -14.5,
-    "lra": 5.4,
+    "lufs": -14.7,
+    "lra": 4.0,
     "peak": -1.3,
     "silences": []
    },
-   "hossz": 40.03
+   "hossz": 32.2
   }
  },
  "key": "2026-12-23-2",
- "version": 2,
- "status": "rerender",
+ "version": 3,
+ "status": "approved",
  "created": "2026-12-23T14:36:26",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v2.mp4",
- "video_sha": "bcc03039ca905aa97d8f371771fe2243d8e8355b",
- "save_sha": "d77db1f44f6189622dee5ae421e7aa7cd200da64",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v3.mp4",
+ "video_sha": "2da6601f250b922d80174c7bdcf795f54685cf68",
+ "save_sha": "9db6d46bbe8a22c50192f1ea864c171f05bc9e38",
  "platform_text": {
   "youtube": "For eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either. What would you plan for this weekend?\n\n#grandpaknows #dadanddaughter #phoneaddiction #screentime #fyp",
   "tiktok": "How long since you looked up, kid? When did you last do this?\n\n#phoneaddiction #screentime #grandpaknows #dadanddaughter #fyp",
   "facebook": "How long since you looked up, kid?\n\nFor eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.\n\nWhen did you last do this?\n\n#phoneaddiction #screentime #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:32.9-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T22:02:44",
- "last_feedback": "Tulaj 2026-12-23: nincs csúnya beszéd az elején, a sípolt nyitómondat kikerül.",
- "when": "2026-12-28T19:23:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-28T19:23:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "updated": "2026-12-27T20:45:51",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "when": "2026-12-28T19:23:00"
 }

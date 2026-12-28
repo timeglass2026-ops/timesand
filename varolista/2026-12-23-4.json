@@ -2010,103 +2010,79 @@
    ]
   }
  },
- "duration": 42.9,
+ "duration": 34.5,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 4.33,
+   "dur": 4.43,
    "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.33
+   "end": 4.43
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 4.57,
-   "words": 9,
+   "dur": 3.63,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.33,
-   "end": 8.9
+   "start": 4.43,
+   "end": 8.06
   },
   {
    "type": "film",
    "name": "kitchen",
    "set": "apartment",
-   "dur": 6.23,
-   "words": 9,
+   "dur": 5.26,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 8.9,
-   "end": 15.13
+   "start": 8.06,
+   "end": 13.32
   },
   {
    "type": "film",
    "name": "climb",
    "set": "stairs",
-   "dur": 4.21,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 3,
-   "start": 15.13,
-   "end": 19.34
-  },
-  {
-   "type": "film",
-   "name": "failed",
-   "set": "stairs",
-   "dur": 3.27,
+   "dur": 4.03,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 19.34,
-   "end": 22.61
-  },
-  {
-   "type": "film",
-   "name": "again",
-   "set": "apartment",
-   "dur": 2.81,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 22.61,
-   "end": 25.42
+   "i": 3,
+   "start": 13.32,
+   "end": 17.35
   },
   {
    "type": "film",
    "name": "diploma",
    "set": "school",
-   "dur": 4.31,
-   "words": 8,
+   "dur": 3.77,
+   "words": 7,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 25.42,
-   "end": 29.73
+   "i": 4,
+   "start": 17.35,
+   "end": 21.12
   },
   {
    "type": "film",
    "name": "her_name",
    "set": "school",
-   "dur": 5.64,
-   "words": 9,
+   "dur": 6.12,
+   "words": 7,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 29.73,
-   "end": 35.37
+   "i": 5,
+   "start": 21.12,
+   "end": 27.24
   },
   {
    "type": "film",
@@ -2116,31 +2092,30 @@
    "words": 0,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 35.37,
-   "end": 38.77
+   "i": 6,
+   "start": 27.24,
+   "end": 30.64
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.14,
+   "dur": 3.83,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 38.77,
-   "end": 42.91
+   "i": 7,
+   "start": 30.64,
+   "end": 34.47
   }
  ],
- "turn_time": 36.27,
- "drop_at": 36.27,
+ "turn_time": 28.14,
+ "drop_at": 28.14,
  "muszter": {
   "ok": false,
   "jelentes": {
    "vago": [
-    "weak first 2 seconds: almost nothing moves",
-    "43 s long (target 25-35 s)"
+    "weak first 2 seconds: almost nothing moves"
    ]
   },
   "meres": {
@@ -2148,87 +2123,73 @@
     {
      "shot": "punch",
      "atlag": 47.3,
-     "kontraszt": 124.0
+     "kontraszt": 125.0
     },
     {
      "shot": "question",
-     "atlag": 51.4,
-     "kontraszt": 137.0
+     "atlag": 51.5,
+     "kontraszt": 138.0
     },
     {
      "shot": "kitchen",
-     "atlag": 75.0,
-     "kontraszt": 195.0
+     "atlag": 78.4,
+     "kontraszt": 194.0
     },
     {
      "shot": "climb",
-     "atlag": 56.5,
+     "atlag": 56.4,
      "kontraszt": 222.0
     },
     {
-     "shot": "failed",
-     "atlag": 51.0,
-     "kontraszt": 199.0
-    },
-    {
-     "shot": "again",
-     "atlag": 54.4,
-     "kontraszt": 180.0
-    },
-    {
      "shot": "diploma",
-     "atlag": 79.7,
-     "kontraszt": 154.5
+     "atlag": 75.7,
+     "kontraszt": 155.5
     },
     {
      "shot": "her_name",
-     "atlag": 79.6,
+     "atlag": 79.5,
      "kontraszt": 199.0
     },
     {
      "shot": "till_three",
-     "atlag": 61.2,
-     "kontraszt": 180.0
+     "atlag": 61.4,
+     "kontraszt": 182.0
     },
     {
      "shot": "kicker",
-     "atlag": 52.2,
-     "kontraszt": 143.0
+     "atlag": 52.8,
+     "kontraszt": 142.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.574,
-    "moving_frames": 0.977,
+    "mean_diff": 3.31,
+    "moving_frames": 0.978,
     "longest_still_s": 0.03,
-    "hard_cuts": 57
+    "hard_cuts": 41
    },
    "hang": {
     "lufs": -14.4,
-    "lra": 7.5,
-    "peak": -1.3,
+    "lra": 9.8,
+    "peak": -1.5,
     "silences": []
    },
-   "hossz": 42.93
+   "hossz": 34.47
   }
  },
  "key": "2026-12-23-4",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "approved",
  "created": "2026-12-24T00:09:14",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v1.mp4",
- "video_sha": "d184e8711c8b50ad0a7d6ccf6e39f9cd0e42e136",
- "save_sha": "384f80f38eb8ef390494a1c0bd64ac83b40ccff3",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v2.mp4",
+ "video_sha": "8993c1c7930ff0f0cf2bfef560dac337bf229f36",
+ "save_sha": "f09c6716d514ebf52f61d47a05cfc44834e88de5",
  "platform_text": {
   "youtube": "Grandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\n— Grandpa\n\n#parents #nightschool #neverstoplearning #grandpaknows #grandma",
   "tiktok": "Night school at 35. Who needed the light? What will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows #grandma #fyp",
   "facebook": "Night school at 35. Who needed the light?\n\nGrandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\nWhat will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.3-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-24T00:11:03",
- "when": "2026-12-29T16:09:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-29T16:09:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "updated": "2026-12-27T21:01:46",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "when": "2026-12-29T16:09:00"
 }

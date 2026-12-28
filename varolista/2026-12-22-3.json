@@ -850,7 +850,7 @@
   ],
   "opener": false
  },
- "duration": 39.1,
+ "duration": 35.4,
  "timeline": [
   {
    "type": "film",
@@ -868,49 +868,37 @@
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 3.87,
-   "words": 9,
+   "dur": 3.33,
+   "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
    "start": 3.59,
-   "end": 7.46
+   "end": 6.92
   },
   {
    "type": "film",
    "name": "play",
    "set": "school",
-   "dur": 5.88,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "i": 2,
-   "start": 7.46,
-   "end": 13.34
-  },
-  {
-   "type": "film",
-   "name": "deals",
-   "set": "office",
-   "dur": 3.68,
+   "dur": 6.18,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 13.34,
-   "end": 17.02
+   "i": 2,
+   "start": 6.92,
+   "end": 13.1
   },
   {
    "type": "film",
    "name": "twelve",
    "set": "school",
-   "dur": 4.58,
-   "words": 10,
+   "dur": 4.22,
+   "words": 6,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 17.02,
-   "end": 21.6
+   "i": 3,
+   "start": 13.1,
+   "end": 17.32
   },
   {
    "type": "film",
@@ -920,64 +908,64 @@
    "words": 0,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 21.6,
-   "end": 24.4
+   "i": 4,
+   "start": 17.32,
+   "end": 20.12
   },
   {
    "type": "film",
    "name": "janitor",
    "set": "school",
-   "dur": 4.78,
+   "dur": 5.19,
    "words": 10,
    "hook": false,
    "turn": true,
-   "i": 6,
-   "start": 24.4,
-   "end": 29.18
+   "i": 5,
+   "start": 20.12,
+   "end": 25.31
   },
   {
    "type": "film",
    "name": "paid",
    "set": "den",
-   "dur": 5.8,
-   "words": 7,
+   "dur": 5.63,
+   "words": 5,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 29.18,
-   "end": 34.98
+   "i": 6,
+   "start": 25.31,
+   "end": 30.94
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.1,
+   "dur": 4.48,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 34.98,
-   "end": 39.08
+   "i": 7,
+   "start": 30.94,
+   "end": 35.42
   }
  ],
- "turn_time": 24.6,
- "drop_at": 24.6,
+ "turn_time": 20.32,
+ "drop_at": 20.32,
  "key": "2026-12-22-3",
- "version": 3,
- "status": "rerender",
+ "version": 4,
+ "status": "approved",
  "created": "2026-12-23T00:38:58",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v3.mp4",
- "video_sha": "bff0ead9bf97f04cacc0ee6d54ae15f8def8278f",
- "save_sha": "10018444d071061f396ad448b787f550012a2163",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v4.mp4",
+ "video_sha": "5ccd15ed2235160ca10b8595972d3c9f7e3c3afc",
+ "save_sha": "6433a7feeeeaca7dfe2cb4e4c3ac429f436918e0",
  "platform_text": {
   "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
   "tiktok": "Another man walked my daughter down the aisle What would you do with that hour?\n\n#dadanddaughter #wedding #workaholic #grandpaknows #fyp",
   "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T20:53:35",
- "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "updated": "2026-12-27T20:16:48",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -986,68 +974,58 @@
     {
      "shot": "punch",
      "atlag": 45.4,
-     "kontraszt": 170.0
+     "kontraszt": 169.0
     },
     {
      "shot": "question",
      "atlag": 49.3,
-     "kontraszt": 190.0
+     "kontraszt": 193.0
     },
     {
      "shot": "play",
-     "atlag": 68.8,
-     "kontraszt": 147.0
-    },
-    {
-     "shot": "deals",
-     "atlag": 46.3,
-     "kontraszt": 131.0
+     "atlag": 68.6,
+     "kontraszt": 148.0
     },
     {
      "shot": "twelve",
-     "atlag": 49.2,
-     "kontraszt": 147.0
+     "atlag": 51.1,
+     "kontraszt": 146.0
     },
     {
      "shot": "aisle",
-     "atlag": 153.1,
-     "kontraszt": 125.0
+     "atlag": 149.2,
+     "kontraszt": 126.0
     },
     {
      "shot": "janitor",
-     "atlag": 84.5,
-     "kontraszt": 177.0
+     "atlag": 83.8,
+     "kontraszt": 175.0
     },
     {
      "shot": "paid",
-     "atlag": 57.6,
-     "kontraszt": 218.0
+     "atlag": 58.2,
+     "kontraszt": 219.0
     },
     {
      "shot": "kicker",
      "atlag": 45.8,
-     "kontraszt": 169.0
+     "kontraszt": 170.0
     }
    ],
    "mozgas": {
-    "mean_diff": 2.863,
-    "moving_frames": 0.962,
+    "mean_diff": 3.028,
+    "moving_frames": 0.965,
     "longest_still_s": 0.03,
-    "hard_cuts": 51
+    "hard_cuts": 47
    },
    "hang": {
-    "lufs": -14.9,
-    "lra": 5.0,
+    "lufs": -14.6,
+    "lra": 4.1,
     "peak": -1.4,
     "silences": []
    },
-   "hossz": 39.1
+   "hossz": 35.43
   }
  },
- "when": "2026-12-28T12:41:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-28T12:41:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "when": "2026-12-28T12:41:00"
 }
