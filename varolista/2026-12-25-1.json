@@ -1427,79 +1427,67 @@
    ]
   }
  },
- "duration": 39.8,
+ "duration": 33.6,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 4.71,
-   "words": 9,
+   "dur": 5.5,
+   "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.71
+   "end": 5.5
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 4.99,
-   "words": 10,
+   "dur": 4.35,
+   "words": 9,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.71,
-   "end": 9.7
+   "start": 5.5,
+   "end": 9.85
   },
   {
    "type": "film",
    "name": "the fight",
    "set": "diner",
-   "dur": 5.7,
-   "words": 9,
+   "dur": 5.22,
+   "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 9.7,
-   "end": 15.4
+   "start": 9.85,
+   "end": 15.07
   },
   {
    "type": "film",
    "name": "pride",
    "set": "car",
-   "dur": 4.72,
-   "words": 9,
+   "dur": 2.89,
+   "words": 6,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 15.4,
-   "end": 20.12
-  },
-  {
-   "type": "film",
-   "name": "the call",
-   "set": "car",
-   "dur": 3.98,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 4,
-   "start": 20.12,
-   "end": 24.1
+   "start": 15.07,
+   "end": 17.96
   },
   {
    "type": "film",
    "name": "the pocket",
    "set": "den",
-   "dur": 6.35,
-   "words": 12,
+   "dur": 5.5,
+   "words": 11,
    "hook": false,
    "turn": true,
-   "i": 5,
-   "start": 24.1,
-   "end": 30.45
+   "i": 4,
+   "start": 17.96,
+   "end": 23.46
   },
   {
    "type": "film",
@@ -1509,25 +1497,25 @@
    "words": 0,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 30.45,
-   "end": 34.45
+   "i": 5,
+   "start": 23.46,
+   "end": 27.46
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 5.36,
+   "dur": 6.12,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 34.45,
-   "end": 39.81
+   "i": 6,
+   "start": 27.46,
+   "end": 33.58
   }
  ],
- "turn_time": 24.5,
- "drop_at": 24.5,
+ "turn_time": 18.36,
+ "drop_at": 18.36,
  "muszter": {
   "ok": false,
   "jelentes": {
@@ -1539,78 +1527,69 @@
    "feny": [
     {
      "shot": "punch",
-     "atlag": 52.0,
-     "kontraszt": 164.0
+     "atlag": 50.5,
+     "kontraszt": 165.0
     },
     {
      "shot": "question",
-     "atlag": 32.7,
-     "kontraszt": 132.0
+     "atlag": 32.8,
+     "kontraszt": 132.5
     },
     {
      "shot": "the fight",
-     "atlag": 91.8,
-     "kontraszt": 239.0
+     "atlag": 91.3,
+     "kontraszt": 230.0
     },
     {
      "shot": "pride",
-     "atlag": 57.8,
-     "kontraszt": 134.5
-    },
-    {
-     "shot": "the call",
-     "atlag": 29.7,
-     "kontraszt": 86.0
+     "atlag": 58.9,
+     "kontraszt": 138.0
     },
     {
      "shot": "the pocket",
-     "atlag": 22.9,
-     "kontraszt": 68.5
+     "atlag": 24.4,
+     "kontraszt": 68.0
     },
     {
      "shot": "my window",
      "atlag": 77.9,
-     "kontraszt": 170.0
+     "kontraszt": 169.0
     },
     {
      "shot": "kicker",
-     "atlag": 30.4,
-     "kontraszt": 89.0
+     "atlag": 30.2,
+     "kontraszt": 88.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.519,
-    "moving_frames": 0.968,
+    "mean_diff": 3.242,
+    "moving_frames": 0.952,
     "longest_still_s": 0.03,
-    "hard_cuts": 60
+    "hard_cuts": 56
    },
    "hang": {
-    "lufs": -14.9,
-    "lra": 7.8,
+    "lufs": -15.0,
+    "lra": 11.2,
     "peak": -1.4,
     "silences": []
    },
-   "hossz": 39.83
+   "hossz": 33.6
   }
  },
  "key": "2026-12-25-1",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "approved",
  "created": "2026-12-25T23:56:36",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-1-v1.mp4",
- "save_sha": "dde9cfae0a9c4c55da116a9bf04cc48b654fddfc",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-1-v2.mp4",
+ "save_sha": "b7d0e7a9f901a23a40e01132d81e2ba5b2dcdb99",
  "platform_text": {
   "youtube": "They stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.\n\n#fathersandsons #family #forgiveness #grandpaknows #pride",
   "tiktok": "What was in Dad's coat for 10 years? Who taught you this?\n\n#fathersandsons #family #forgiveness #grandpaknows #fyp",
   "facebook": "What was in Dad's coat for 10 years?\n\nThey stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.\n\nWho taught you this?\n\n#fathersandsons #family #forgiveness",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.5-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-26T01:06:10",
- "when": "2026-12-31T16:09:00",
- "video_sha": "e91be744da8470e285327780e781c80c6c13fc67",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-31T16:09:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "updated": "2026-12-27T22:38:33",
+ "video_sha": "ca2e36e3e2cfac1c07a739e6d26a5cdd327c045f",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "when": "2026-12-31T16:09:00"
 }
