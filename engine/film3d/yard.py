@@ -36,7 +36,7 @@ def pic_mat(file, k=0.0, rough=.8):
         c = picture(n, file, n("ShaderNodeUVMap").outputs[0]); n.put(bs, "Base Color", c); n.put(bs, "Roughness", rough)
         if k:
             n.put(bs, "Emission Color", c); n.put(bs, "Emission Strength", k)
-    return material("pic_%s_%.1f" % (file[:5], k), build)
+    return material("pic_%s_%.1f" % (file, k), build)
 
 
 def grid(name, fn, nu, nv, m, parent=None):

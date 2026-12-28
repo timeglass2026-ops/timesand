@@ -568,6 +568,10 @@ SHOTS = {k: v for k, v in ((i, globals().get("shot%d" % i)) for i in range(1, 12
 
 def build(k, w=1080, h=1920, samples=16, plain=False, percent=100):
     global PLAIN
+    if k >= 100:                                                              # films written as data: films/*.json
+        import adat
+        import kit
+        FR[k] = adat.frames(adat.of(k)[1]); SHOTS[k] = lambda n: kit.shot(k)
     if k not in SHOTS:                                                        # the other films keep their shots in their own file
         __import__("dad" if k < 31 else "chairs" if k < 41 else "theft" if k < 51 else "fishing")
     PLAIN = plain; city.AO = not plain; MATS.clear(); clear(); s = bpy.context.scene; n = FR[k]; s.render.fps = 60; s.frame_start, s.frame_end = 0, n - 1
@@ -576,6 +580,8 @@ def build(k, w=1080, h=1920, samples=16, plain=False, percent=100):
     if plain:
         s.eevee.use_fast_gi = False; s.eevee.use_raytracing = False
     out = {key: [[round(v, 1) for v in screen(p, i)] for i, p in enumerate(ps)] for key, ps in a.items()}
+    if k >= 100:
+        out["_"] = kit.REPORT
     return out
 
 

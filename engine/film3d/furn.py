@@ -56,7 +56,7 @@ def floor_of(kind, x0, x1, y0, y1, tone="oak"):
         for i in range(n):
             q.box((x0 + (i + .5) * w, (y0 + y1) / 2, -.02), (w - .005, y1 - y0, .04), m)
         return q.obj("floor", None, .002)
-    m = dict(tile=lambda: diner.checker("ftile%s" % tone, (.62, .57, .46), TONE.get(tone, (.02, .02, .02)), 2.6), lino=lambda: city.stone("lino%s" % tone, TONE.get(tone, (.4, .4, .4)), .8, .03, rough=(.16, .34)), concrete=lambda: city.stone("fconcrete", (.23, .22, .21), 1.1, .16, rough=(.45, .8)), carpet=lambda: city.stone("carpet%s" % tone, TONE.get(tone, (.3, .04, .03)), 14.0, .5, rough=(.95, 1.0)), slabs=lambda: city.stone("fslabs", (.30, .27, .23), 1.0, .3, (1.6, 1.6)))[kind]()
+    m = dict(tile=lambda: diner.checker("ftile%s" % (tone,), (.62, .57, .46), TONE.get(tone, (.02, .02, .02)), 2.6), lino=lambda: city.stone("lino%s" % (tone,), TONE.get(tone, (.4, .4, .4)), .8, .03, rough=(.16, .34)), concrete=lambda: city.stone("fconcrete", (.23, .22, .21), 1.1, .16, rough=(.45, .8)), carpet=lambda: city.stone("carpet%s" % (tone,), TONE.get(tone, (.3, .04, .03)), 14.0, .5, rough=(.95, 1.0)), slabs=lambda: city.stone("fslabs", (.30, .27, .23), 1.0, .3, (1.6, 1.6)))[kind]()
     q.box(((x0 + x1) / 2, (y0 + y1) / 2, -.02), (x1 - x0, y1 - y0, .04), m); return q.obj("floor")
 
 
@@ -167,12 +167,12 @@ def sofa(w=1.9, col=(.23, .060, .045), tufted=True, h=.44):
     r = empty("sofa"); q = Mesh(); m = city.stone("sofa%.2f%.2f" % tuple(col[:2]), col, 7.0, .14, rough=(.7, .95)); q.box((0, .05, .20), (w, .78, .26), m); q.box((0, .36, .62), (w - .10, .22, .62), m); [q.box((s * (w / 2 - .02), -.0, .38), (.20, .84, .50), m) for s in (-1, 1)]; n = max(1, round(w / .75)); [q.box((-w / 2 + .10 + (w - .20) * (i + .5) / n, -.03, h - .06), ((w - .20) / n - .012, .66, .17), m) for i in range(n)]; [q.box((-w / 2 + .10 + (w - .20) * (i + .5) / n, .25, h + .28), ((w - .20) / n - .015, .16, .46), m) for i in range(n)]; q.obj("sofabody", r, .055, 4); f = Mesh(); [f.cyl((sx * (w / 2 - .12), sy, 0), (sx * (w / 2 - .12), sy, .09), .022, wood("dark"), 12, .032) for sx in (-1, 1) for sy in (-.26, .34)]; f.obj("sofafeet", r); return r
 
 
-def bed(w=1.02, L=2.0, h=.52, frame="walnut", cover=(.10, .20, .30), kind="home", person=False):
+def bed(w=1.02, L=2.0, h=.52, frame="walnut", cover=(.10, .20, .30), kind="home", person=False, foot=.72):
     """the head end is at +y. kind: home, brass, hospital; person: the blanket has room for somebody half sitting"""
     r = empty("bed"); q = Mesh(); sh = city.stone("sheet", (.74, .72, .66), 6.0, .06, rough=(.8, 1.0)); cv = city.stone("cover%.2f%.2f" % tuple(cover[:2]), cover, 6.0, .16, rough=(.85, 1.0)); q.box((0, 0, h - .09), (w, L, .20), sh); q.obj("mattress", r, .05, 4)
     b = Mesh(); y0, y1 = -L / 2 - .03, L / 2 + .03
     if kind == "home":
-        m = wood(frame, 1.0, .3, 2); b.box((0, y1, .56), (w + .12, .06, 1.12), m); b.box((0, y0, .36), (w + .12, .06, .72), m); [b.box((s * (w / 2 + .03), 0, .30), (.04, L, .18), m) for s in (-1, 1)]; [b.lathe([(.04, 0), (.04, z), (.055, z + .02), (.035, z + .05), (.05, z + .09), (.001, z + .13)], m, 18, Matrix.Translation((s * (w / 2 + .05), y, 0))) for s in (-1, 1) for y, z in ((y1, 1.12), (y0, .72))]
+        m = wood(frame, 1.0, .3, 2); b.box((0, y1, .56), (w + .12, .06, 1.12), m); b.box((0, y0, foot / 2), (w + .12, .06, foot), m); [b.box((s * (w / 2 + .03), 0, .30), (.04, L, .18), m) for s in (-1, 1)]; [b.lathe([(.04, 0), (.04, z), (.055, z + .02), (.035, z + .05), (.05, z + .09), (.001, z + .13)], m, 18, Matrix.Translation((s * (w / 2 + .05), y, 0))) for s in (-1, 1) for y, z in ((y1, 1.12), (y0, foot))]
     else:
         m = den.gold("bedbrass", (.85, .52, .17), .25) if kind == "brass" else flat("hospitalwhite", (.62, .64, .62), .3, 0, Coat_Weight=.5)
         for y, z in ((y1, 1.15), (y0, .80)):
