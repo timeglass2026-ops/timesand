@@ -16,7 +16,7 @@
  "script": {
   "seed": 90,
   "palette": "golden",
-  "turn": 8,
+  "turn": 6,
   "notes": "1973, age 35, two small kids; 4 years x 365 = 1,460 nights; failed the exam once; 1977 engineer. Grandma could not read in 1973 and hid it: 'Looks right to me' is the plant (she looks worried while she 'reads'). The gold thread always leads from HER hand, she is one step ahead of him on the stairs; in 'till_three' it grows from his book to her.",
   "shots": [
    {
@@ -173,9 +173,9 @@
      "rain": 0.4,
      "lamp": 0.5
     },
-    "narration": "One kitchen light, on till three. Who needed it?",
+    "narration": "One kitchen light, on till three. Why?",
     "sub_gold": [
-     "Who"
+     "light,"
     ],
     "actors": [
      {
@@ -322,7 +322,7 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "Seventy-three. Kids asleep. Looks right to me, she'd say.",
+    "narration": "Seventy-three. Looks right to me, she'd say.",
     "sub_gold": [
      "right"
     ],
@@ -603,7 +603,7 @@
       1000
      ]
     },
-    "narration": "Four years of nights. She pulled. I climbed.",
+    "narration": "Four years. She pulled. I climbed.",
     "sub_gold": [
      "pulled"
     ],
@@ -744,509 +744,6 @@
     "sub_y": 690
    },
    {
-    "name": "failed",
-    "set": {
-     "name": "stairs",
-     "storm": 1.0,
-     "sky": 0.05,
-     "grow": 14,
-     "strikes": [
-      0.8
-     ],
-     "break": [
-      0.85,
-      11,
-      3
-     ]
-    },
-    "narration": "Then I failed. I wanted out.",
-    "mood": "sad",
-    "sub_gold": [
-     "failed"
-    ],
-    "keep": true,
-    "dur": 3.2,
-    "sfx": [
-     [
-      "v1+0.3",
-      "heart",
-      0.45
-     ]
-    ],
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 1440,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        0.9,
-        "scared"
-       ],
-       [
-        2.4,
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 1540,
-        "speed": 200
-       },
-       {
-        "t": 0.85,
-        "do": "drop",
-        "to": 1335,
-        "dx": -0.5,
-        "lie": 0.6
-       },
-       {
-        "t": 2.4,
-        "do": "getup",
-        "dur": 1.6
-       }
-      ],
-      "z": 1
-     },
-     {
-      "id": "gm",
-      "kind": "woman",
-      "h": 300,
-      "look": "woman",
-      "x": 1200,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        0.95,
-        "scared"
-       ],
-       [
-        2.0,
-        "hopeful"
-       ]
-      ],
-      "do": [
-       {
-        "t": 1.4,
-        "do": "reach",
-        "dur": 1.6
-       }
-      ],
-      "z": 0,
-      "auto_feel": false
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1400,
-        720
-       ],
-       1.7
-      ],
-      [
-       0.85,
-       [
-        1420,
-        700
-       ],
-       1.75
-      ],
-      [
-       2.2,
-       [
-        1345,
-        760
-       ],
-       1.65,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        1345,
-        760
-       ],
-       1.85,
-       "sine_inout"
-      ]
-     ],
-     "shake": [
-      [
-       0.82,
-       0.9,
-       36
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 1.1,
-      "dur": 3.0,
-      "box": "FAILED THE BIG EXAM.",
-      "gold": [
-       "FAILED"
-      ]
-     }
-    ],
-    "threads": [
-     {
-      "from": "gm:r_hand",
-      "to": "young:l_hand",
-      "t": [
-       0,
-       2.2
-      ],
-      "sag": 10,
-      "tension": 1.0
-     }
-    ],
-    "move": "static",
-    "bloom": 0.6,
-    "flare": 0.4,
-    "exposure": [
-     [
-      0,
-      0.95
-     ],
-     [
-      1.2,
-      0.85
-     ]
-    ],
-    "lux": {
-     "dir": [
-      0.8,
-      -0.6
-     ],
-     "rim": [
-      0.62,
-      0.74,
-      1.0
-     ],
-     "rim_a": 0.95,
-     "shadow_a": 0.4,
-     "shadow_off": 40,
-     "air": 0.03,
-     "air_col": [
-      0.7,
-      0.8,
-      1
-     ]
-    },
-    "auto_vfx": false,
-    "vfx": [],
-    "beds": [
-     [
-      "wind",
-      0.15
-     ]
-    ]
-   },
-   {
-    "name": "again",
-    "set": {
-     "name": "apartment",
-     "year": "1976",
-     "empty_chair": {
-      "plate": false
-     },
-     "rain": 0.9,
-     "book_glow": [
-      [
-       0,
-       0
-      ],
-      [
-       0.9,
-       0
-      ],
-      [
-       1.8,
-       0.7
-      ]
-     ],
-     "bulb": 0.7
-    },
-    "trans": {
-     "type": "cut"
-    },
-    "narration": "She opened the book. Again, she said.",
-    "mood": "tender",
-    "sub_gold": [
-     "Again"
-    ],
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 492,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "sad"
-       ],
-       [
-        "v1-0.7",
-        "surprised"
-       ],
-       [
-        "v1-0.1",
-        "hopeful"
-       ]
-      ],
-      "do": [
-       {
-        "t": -1,
-        "do": "sit",
-        "style": "idle",
-        "seat": [
-         492,
-         1262
-        ],
-        "pose": {
-         "lean": 44.0,
-         "neck": 34.0,
-         "l_sh": 118.9,
-         "l_el": 28.6,
-         "r_sh": 105.3,
-         "r_el": 53.2
-        }
-       },
-       {
-        "t": "v1-0.75",
-        "do": "sit",
-        "style": "idle",
-        "seat": [
-         492,
-         1262
-        ],
-        "blend": 0.45,
-        "pose": {
-         "lean": 4,
-         "neck": -8,
-         "l_sh": 40,
-         "l_el": 42,
-         "r_sh": 44,
-         "r_el": 44
-        }
-       },
-       {
-        "t": "v1+0.05",
-        "do": "sit",
-        "style": "write",
-        "seat": [
-         492,
-         1262
-        ],
-        "desk": [
-         610,
-         1192
-        ],
-        "blend": 0.35
-       }
-      ],
-      "auto_feel": false
-     },
-     {
-      "id": "gm",
-      "kind": "woman",
-      "h": 460,
-      "look": "woman",
-      "x": 836,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        "v1-0.9",
-        "proud"
-       ]
-      ],
-      "do": [
-       {
-        "t": -1,
-        "do": "idle",
-        "blend": 0.4,
-        "pose": {
-         "rot": 0.0,
-         "lean": 6.0,
-         "neck": 14.0,
-         "l_hip": -3.0,
-         "r_hip": 4.0,
-         "l_knee": 4.0,
-         "r_knee": 3.0,
-         "l_ankle": 0.0,
-         "r_ankle": 0.0,
-         "l_sh": 11.7,
-         "r_sh": 20.7,
-         "l_el": 94.9,
-         "r_el": 92.3
-        }
-       },
-       {
-        "t": "v0+0.2",
-        "do": "idle",
-        "blend": 0.45,
-        "pose": {
-         "rot": 0.0,
-         "lean": 18.0,
-         "neck": 16.0,
-         "l_hip": -3.0,
-         "r_hip": 4.0,
-         "l_knee": 4.0,
-         "r_knee": 3.0,
-         "l_ankle": 0.0,
-         "r_ankle": 0.0,
-         "l_sh": 19.5,
-         "r_sh": 37.8,
-         "l_el": 69.7,
-         "r_el": 53.4
-        }
-       },
-       {
-        "t": "v1-0.95",
-        "do": "idle",
-        "blend": 0.3,
-        "pose": {
-         "rot": 0.0,
-         "lean": 16.0,
-         "neck": 6.0,
-         "l_hip": -3.0,
-         "r_hip": 4.0,
-         "l_knee": 4.0,
-         "r_knee": 3.0,
-         "l_ankle": 0.0,
-         "r_ankle": 0.0,
-         "l_sh": -0.9,
-         "r_sh": 65.3,
-         "l_el": 84.4,
-         "r_el": 0.4
-        }
-       }
-      ],
-      "props": {
-       "r": "book"
-      },
-      "auto_feel": false
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        650,
-        1135
-       ],
-       1.65
-      ],
-      [
-       "d",
-       [
-        655,
-        1120
-       ],
-       2.0,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v1-0.9",
-      "dur": 3.0,
-      "box": "BACK TO PAGE ONE.",
-      "gold": [
-       "ONE"
-      ]
-     }
-    ],
-    "threads": [
-     {
-      "from": "gm:r_hand",
-      "to": "young:r_hand",
-      "t": [
-       "v1-0.7",
-       99
-      ],
-      "sag": -26,
-      "tension": 0.8,
-      "grow": 0.6
-     }
-    ],
-    "move": "static",
-    "bloom": 0.42,
-    "flare": 0.25,
-    "rays": 0.4,
-    "exposure": [
-     [
-      0,
-      0.88
-     ],
-     [
-      "v1-0.8",
-      1.05
-     ]
-    ],
-    "lux": {
-     "dir": [
-      -0.1,
-      -0.99
-     ],
-     "rim": [
-      1.0,
-      0.78,
-      0.48
-     ],
-     "rim_a": 0.95,
-     "shadow_a": 0.45,
-     "shadow_off": 40,
-     "air": 0.05,
-     "air_col": [
-      1,
-      0.82,
-      0.6
-     ]
-    },
-    "auto_vfx": false,
-    "vfx": [],
-    "beds": [
-     [
-      "clock",
-      0.12
-     ]
-    ],
-    "sfx": [
-     [
-      "v1+0.1",
-      "catch",
-      0.3
-     ]
-    ],
-    "pause": 0.25
-   },
-   {
     "name": "diploma",
     "set": {
      "name": "school",
@@ -1256,7 +753,7 @@
      "type": "flash",
      "dur": 0.3
     },
-    "narration": "Seventy-seven. My diploma. She read it out loud.",
+    "narration": "Seventy-seven. She read my diploma out loud.",
     "mood": "tender",
     "sub_gold": [
      "out",
@@ -1630,11 +1127,11 @@
       ]
      ]
     },
-    "narration": "Slowly. Four years before, she couldn't read her name.",
+    "narration": "Slowly. Four years before, she couldn't read.",
     "mood": "slow",
     "sub_gold": [
      "couldn't",
-     "name"
+     "read."
     ],
     "pause": 0.9,
     "actors": [
@@ -2443,14 +1940,13 @@
  "targy": "kitchen light",
  "mondanivalo": "I thought she stayed up for my future. She was building her own, one page behind me.",
  "csavar": "The wife who checked his homework every night could not read: when he fell asleep she stayed under the kitchen light and taught herself from his books.",
- "csavar_shot": 7,
+ "csavar_shot": 5,
  "stab": {
   "iro": {
    "note": "A 'szerintem jó' mondat először vicc, a diplománál derül ki, hogy a feleség olvasni sem tudott, a konyhai lámpa neki égett.",
    "shots": [
     "punch",
     "kitchen",
-    "again",
     "her_name",
     "till_three",
     "kicker"
@@ -2467,7 +1963,6 @@
    "note": "A konyhában végig ott áll egy második, üres szék, amelyre a nagymama sosem ül le, csak hajnali háromkor, amikor elállt az eső és a papa alszik: akkor derül ki, hogy a lámpa az ő tanulásához égett.",
    "shots": [
     "kitchen",
-    "again",
     "her_name",
     "till_three"
    ]
@@ -2494,7 +1989,6 @@
    "note": "A konyhai lámpa kattanása nyitja a kérdést és a hajnali jelenetet is, de hajnali háromkor a toll már nem a papa kezében serceg, hanem a nagymamáéban, zene és szó nélkül.",
    "shots": [
     "kitchen",
-    "failed",
     "her_name",
     "till_three"
    ]
@@ -2512,108 +2006,83 @@
    "note": "A számláló nullára ért, mielőtt megbukott, ezt kijavítottuk 365 hátralévő éjszakára, a csavar pedig nagy feliratot kapott: SHE COULDN'T READ.",
    "shots": [
     "climb",
-    "again",
     "her_name"
    ]
   }
  },
- "duration": 42.9,
+ "duration": 34.5,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 4.33,
+   "dur": 4.43,
    "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.33
+   "end": 4.43
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 4.57,
-   "words": 9,
+   "dur": 3.63,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.33,
-   "end": 8.9
+   "start": 4.43,
+   "end": 8.06
   },
   {
    "type": "film",
    "name": "kitchen",
    "set": "apartment",
-   "dur": 6.23,
-   "words": 9,
+   "dur": 5.26,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 8.9,
-   "end": 15.13
+   "start": 8.06,
+   "end": 13.32
   },
   {
    "type": "film",
    "name": "climb",
    "set": "stairs",
-   "dur": 4.21,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 3,
-   "start": 15.13,
-   "end": 19.34
-  },
-  {
-   "type": "film",
-   "name": "failed",
-   "set": "stairs",
-   "dur": 3.27,
+   "dur": 4.03,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 19.34,
-   "end": 22.61
-  },
-  {
-   "type": "film",
-   "name": "again",
-   "set": "apartment",
-   "dur": 2.81,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 22.61,
-   "end": 25.42
+   "i": 3,
+   "start": 13.32,
+   "end": 17.35
   },
   {
    "type": "film",
    "name": "diploma",
    "set": "school",
-   "dur": 4.31,
-   "words": 8,
+   "dur": 3.77,
+   "words": 7,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 25.42,
-   "end": 29.73
+   "i": 4,
+   "start": 17.35,
+   "end": 21.12
   },
   {
    "type": "film",
    "name": "her_name",
    "set": "school",
-   "dur": 5.64,
-   "words": 9,
+   "dur": 6.12,
+   "words": 7,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 29.73,
-   "end": 35.37
+   "i": 5,
+   "start": 21.12,
+   "end": 27.24
   },
   {
    "type": "film",
@@ -2623,31 +2092,30 @@
    "words": 0,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 35.37,
-   "end": 38.77
+   "i": 6,
+   "start": 27.24,
+   "end": 30.64
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.14,
+   "dur": 3.83,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 38.77,
-   "end": 42.91
+   "i": 7,
+   "start": 30.64,
+   "end": 34.47
   }
  ],
- "turn_time": 36.27,
- "drop_at": 36.27,
+ "turn_time": 28.14,
+ "drop_at": 28.14,
  "muszter": {
   "ok": false,
   "jelentes": {
    "vago": [
-    "weak first 2 seconds: almost nothing moves",
-    "43 s long (target 25-35 s)"
+    "weak first 2 seconds: almost nothing moves"
    ]
   },
   "meres": {
@@ -2655,82 +2123,75 @@
     {
      "shot": "punch",
      "atlag": 47.3,
-     "kontraszt": 124.0
+     "kontraszt": 125.0
     },
     {
      "shot": "question",
-     "atlag": 51.4,
-     "kontraszt": 137.0
+     "atlag": 51.5,
+     "kontraszt": 138.0
     },
     {
      "shot": "kitchen",
-     "atlag": 75.0,
-     "kontraszt": 195.0
+     "atlag": 78.4,
+     "kontraszt": 194.0
     },
     {
      "shot": "climb",
-     "atlag": 56.5,
+     "atlag": 56.4,
      "kontraszt": 222.0
     },
     {
-     "shot": "failed",
-     "atlag": 51.0,
-     "kontraszt": 199.0
-    },
-    {
-     "shot": "again",
-     "atlag": 54.4,
-     "kontraszt": 180.0
-    },
-    {
      "shot": "diploma",
-     "atlag": 79.7,
-     "kontraszt": 154.5
+     "atlag": 75.7,
+     "kontraszt": 155.5
     },
     {
      "shot": "her_name",
-     "atlag": 79.6,
+     "atlag": 79.5,
      "kontraszt": 199.0
     },
     {
      "shot": "till_three",
-     "atlag": 61.2,
-     "kontraszt": 180.0
+     "atlag": 61.4,
+     "kontraszt": 182.0
     },
     {
      "shot": "kicker",
-     "atlag": 52.2,
-     "kontraszt": 143.0
+     "atlag": 52.8,
+     "kontraszt": 142.0
     }
    ],
    "mozgas": {
-    "mean_diff": 3.574,
-    "moving_frames": 0.977,
+    "mean_diff": 3.31,
+    "moving_frames": 0.978,
     "longest_still_s": 0.03,
-    "hard_cuts": 57
+    "hard_cuts": 41
    },
    "hang": {
     "lufs": -14.4,
-    "lra": 7.5,
-    "peak": -1.3,
+    "lra": 9.8,
+    "peak": -1.5,
     "silences": []
    },
-   "hossz": 42.93
+   "hossz": 34.47
   }
  },
  "key": "2026-12-23-4",
- "version": 1,
- "status": "approved",
+ "version": 2,
+ "status": "archived",
  "created": "2026-12-24T00:09:14",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v1.mp4",
- "video_sha": "d184e8711c8b50ad0a7d6ccf6e39f9cd0e42e136",
- "save_sha": "384f80f38eb8ef390494a1c0bd64ac83b40ccff3",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v2.mp4",
+ "video_sha": "8993c1c7930ff0f0cf2bfef560dac337bf229f36",
+ "save_sha": "f09c6716d514ebf52f61d47a05cfc44834e88de5",
  "platform_text": {
   "youtube": "Grandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\n— Grandpa\n\n#parents #nightschool #neverstoplearning #grandpaknows #grandma",
   "tiktok": "Night school at 35. Who needed the light? What will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows #grandma #fyp",
   "facebook": "Night school at 35. Who needed the light?\n\nGrandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\nWhat will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.3-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-24T00:11:03",
- "when": "2026-12-29T16:09:00"
+ "updated": "2026-12-28T01:37:03",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "archived_from": "approved",
+ "archived_when": "2026-12-29T16:09:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }

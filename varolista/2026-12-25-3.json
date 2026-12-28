@@ -16,7 +16,7 @@
  "script": {
   "seed": 84,
   "palette": "rose",
-  "turn": 8,
+  "turn": 6,
   "notes": "Grandma has memory loss, she is ALIVE at the end. Plants: in 1962 and in 'fridge' her hand is held out while she hums (he does not see it); same hand in 'asking' and 'the_dance'. He always left before the chorus, so he never recognised the song until he stayed. Her chair in the den is empty because she is in the hospital.",
   "shots": [
    {
@@ -310,7 +310,7 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "Sixty-two. Every morning, she hummed. I left before the chorus.",
+    "narration": "Every morning, she hummed. I left before the chorus.",
     "sub_gold": [
      "hummed",
      "chorus"
@@ -496,197 +496,6 @@
     "pause": 0.25
    },
    {
-    "name": "fridge",
-    "set": {
-     "name": "home",
-     "time": "dusk",
-     "season": "autumn",
-     "tv": true,
-     "lamp": true,
-     "toys": false
-    },
-    "narration": "Forty years. To me, she hummed like the fridge.",
-    "mood": "wry",
-    "sub_gold": [
-     "fridge"
-    ],
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 400,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "tired"
-       ],
-       [
-        "v1-1.2",
-        "bored"
-       ]
-      ],
-      "do": [
-       {
-        "t": -1,
-        "do": "sit",
-        "style": "idle",
-        "seat": "sofa",
-        "blend": 0.3,
-        "pose": {
-         "lean": 10.0,
-         "neck": 20.0,
-         "l_sh": 15.6,
-         "r_sh": 23.9,
-         "l_el": 121.3,
-         "r_el": 115.0
-        }
-       },
-       {
-        "t": "v1-1.2",
-        "do": "sit",
-        "style": "idle",
-        "seat": "sofa",
-        "blend": 0.45,
-        "pose": {
-         "lean": 2.0,
-         "neck": 10.0,
-         "l_sh": 45.2,
-         "r_sh": 51.4,
-         "l_el": 107.1,
-         "r_el": 97.5
-        }
-       }
-      ],
-      "props": {
-       "r": "book"
-      },
-      "auto_feel": false
-     },
-     {
-      "id": "gmy",
-      "kind": "woman",
-      "h": 460,
-      "look": "woman",
-      "x": 725,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.6",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": -1,
-        "do": "idle",
-        "blend": 0.4,
-        "pose": {
-         "lean": 5,
-         "neck": 0,
-         "r_sh": 80,
-         "r_el": 6,
-         "l_sh": 6,
-         "l_el": 18
-        }
-       },
-       {
-        "t": "v1-0.6",
-        "do": "idle",
-        "blend": 0.7,
-        "pose": {
-         "lean": 6,
-         "neck": 22,
-         "r_sh": 12,
-         "r_el": 20,
-         "l_sh": 4,
-         "l_el": 16
-        }
-       }
-      ],
-      "auto_feel": false
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        600,
-        1140
-       ],
-       1.45
-      ],
-      [
-       "d",
-       [
-        610,
-        1130
-       ],
-       1.68,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.1,
-      "dur": "d-0.1",
-      "year": [
-       1962,
-       2002
-      ],
-      "y": 360,
-      "size": 86
-     },
-     {
-      "t": 0.2,
-      "dur": 1.7,
-      "say": "Hmm hm hmmm...",
-      "at": "gmy"
-     }
-    ],
-    "move": {
-     "name": "arc_left",
-     "amt": 60
-    },
-    "lux": {
-     "dir": [
-      0.8,
-      -0.6
-     ],
-     "rim": [
-      1,
-      0.62,
-      0.5
-     ],
-     "rim_a": 0.8,
-     "shadow_a": 0.42,
-     "shadow_off": 48,
-     "air": 0.04,
-     "air_col": [
-      1,
-      0.75,
-      0.7
-     ]
-    },
-    "auto_vfx": false,
-    "vfx": [],
-    "beds": [
-     [
-      "hum",
-      0.25
-     ]
-    ],
-    "pause": 0.25
-   },
-   {
     "name": "good_days",
     "set": {
      "name": "hospital",
@@ -695,7 +504,7 @@
     "trans": {
      "type": "cut"
     },
-    "narration": "First she lost the years. Then the kids. Then me.",
+    "narration": "First she lost the years. Then me.",
     "mood": "sad",
     "sub_gold": [
      "Then",
@@ -857,188 +666,6 @@
      ]
     ],
     "pause": 0.15
-   },
-   {
-    "name": "empty_chair",
-    "set": {
-     "name": "hospital",
-     "time": "night",
-     "monitor": false,
-     "flowers": false
-    },
-    "narration": "",
-    "dur": 2.5,
-    "keep": true,
-    "trans": {
-     "type": "fade",
-     "dur": 0.6
-    },
-    "actors": [
-     {
-      "id": "gm",
-      "kind": "woman",
-      "h": 460,
-      "look": "woman",
-      "x": 900,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "tired"
-       ],
-       [
-        0.5,
-        "hopeful"
-       ],
-       [
-        1.95,
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": -1,
-        "do": "idle",
-        "style": "free",
-        "seat": "bed",
-        "blend": 0.5,
-        "pose": {
-         "rot": -90,
-         "lean": 0,
-         "neck": 14,
-         "l_hip": 8,
-         "r_hip": 4,
-         "l_knee": 14,
-         "r_knee": 8,
-         "l_ankle": 0,
-         "r_ankle": 0,
-         "l_sh": -10,
-         "l_el": 30,
-         "r_sh": 12,
-         "r_el": 36
-        }
-       },
-       {
-        "t": 1.0,
-        "do": "idle",
-        "style": "free",
-        "seat": "bed",
-        "blend": 0.6,
-        "pose": {
-         "rot": -90,
-         "lean": 0,
-         "neck": 20,
-         "l_hip": 8,
-         "r_hip": 4,
-         "l_knee": 14,
-         "r_knee": 8,
-         "l_ankle": 0,
-         "r_ankle": 0,
-         "l_sh": -10,
-         "l_el": 30,
-         "r_sh": 104,
-         "r_el": 6
-        }
-       },
-       {
-        "t": 2.6,
-        "do": "idle",
-        "style": "free",
-        "seat": "bed",
-        "blend": 0.55,
-        "pose": {
-         "rot": -90,
-         "lean": 0,
-         "neck": 14,
-         "l_hip": 8,
-         "r_hip": 4,
-         "l_knee": 14,
-         "r_knee": 8,
-         "l_ankle": 0,
-         "r_ankle": 0,
-         "l_sh": -10,
-         "l_el": 30,
-         "r_sh": 12,
-         "r_el": 36
-        }
-       }
-      ],
-      "posture": "sit",
-      "y": 1196,
-      "auto_feel": false
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        725,
-        1180
-       ],
-       2.2
-      ],
-      [
-       0.6,
-       [
-        725,
-        1180
-       ],
-       2.2,
-       "sine_inout"
-      ],
-      [
-       "d",
-       [
-        600,
-        1160
-       ],
-       1.4,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.15,
-      "dur": 0.9,
-      "say": "Hmm hm hmmm...",
-      "at": "gm"
-     }
-    ],
-    "move": "static",
-    "exposure": 0.82,
-    "vignette": 0.75,
-    "flare": 0.2,
-    "bloom": 0.6,
-    "lux": {
-     "dir": [
-      -0.95,
-      -0.3
-     ],
-     "rim": [
-      0.62,
-      0.74,
-      1.0
-     ],
-     "rim_a": 0.95,
-     "shadow_a": 0.5,
-     "shadow_off": 75,
-     "air": 0.02,
-     "air_col": [
-      0.7,
-      0.8,
-      1
-     ]
-    },
-    "auto_vfx": false,
-    "vfx": [],
-    "beds": [
-     [
-      "clock",
-      0.25
-     ]
-    ]
    },
    {
     "name": "i_stayed",
@@ -2238,13 +1865,12 @@
  "targy": "her song",
  "mondanivalo": "For forty years she asked me to dance, every single morning, and I left before the chorus.",
  "csavar": "The humming he tuned out for forty years was the start of their wedding song: every morning at the door she was asking him to dance.",
- "csavar_shot": 7,
+ "csavar_shot": 5,
  "stab": {
   "iro": {
    "note": "A dúdolás kétszer hétköznapi zajként hangzik el, és csak a kórházban derül ki, hogy a feleség minden reggel táncolni hívta.",
    "shots": [
     "door_1962",
-    "fridge",
     "i_stayed",
     "asking",
     "the_dance"
@@ -2261,7 +1887,6 @@
    "note": "A nagymama hiányát egy szék meséli el: otthon az ő bársonyfotele áll üresen a kendőjével, a kórházban a látogatószék, virág nélkül, kék éjszakában, és a fali lámpa csak akkor gyullad fel, amikor a papa végre ott marad és megismeri a dalt.",
    "shots": [
     "door_1962",
-    "empty_chair",
     "i_stayed",
     "kicker"
    ]
@@ -2270,7 +1895,6 @@
    "note": "Hideg kórházi kékben a párnától húzok ki az üres székig, ez a mélypont; amikor végre ott marad, felgyullad az éjjelilámpa, és a tánc már végig meleg fényben áll.",
    "shots": [
     "punch",
-    "empty_chair",
     "asking",
     "the_dance"
    ]
@@ -2279,7 +1903,6 @@
    "note": "Nagymama ugyanazzal a kinyújtott, nyitott kézzel áll az ajtóban, a kanapénál és az üres széknél is, Nagypapa csak a kórházban néz rá először, a táncnál pedig végre megfogja.",
    "shots": [
     "door_1962",
-    "empty_chair",
     "asking",
     "the_dance"
    ]
@@ -2288,7 +1911,6 @@
    "note": "A hűtő búgása és a kórházi éjszaka zúgása ugyanaz a hang, így halljuk, mit hallott a papa negyven évig a dal helyett; a tánc alatt visszatérnek az 1962-es reggel madarai és három puha lépés.",
    "shots": [
     "door_1962",
-    "fridge",
     "asking",
     "the_dance"
    ]
@@ -2296,7 +1918,6 @@
   "vago": {
    "note": "Az üres székről kemény vágással jutunk ahhoz az éjszakához, amikor már ül benne valaki; a kinyújtott kéz képén nincs felirat, a 'negyven év késés' csak a táncnál jelenik meg.",
    "shots": [
-    "empty_chair",
     "i_stayed",
     "asking",
     "the_dance"
@@ -2306,120 +1927,95 @@
    "note": "A „4 GOOD DAYS LEFT” felirat halált ígért, pedig a nagymama él: most havi jó napokat számol, és a dúdolás buboréka nem takarja a kinyújtott kezét.",
    "shots": [
     "good_days",
-    "empty_chair",
     "i_stayed"
    ]
   }
  },
- "duration": 41.1,
+ "duration": 32.3,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 4.06,
+   "dur": 3.79,
    "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.06
+   "end": 3.79
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 3.0,
+   "dur": 2.58,
    "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.06,
-   "end": 7.06
+   "start": 3.79,
+   "end": 6.37
   },
   {
    "type": "film",
    "name": "door_1962",
    "set": "apartment",
-   "dur": 6.76,
-   "words": 10,
-   "hook": false,
-   "turn": false,
-   "i": 2,
-   "start": 7.06,
-   "end": 13.82
-  },
-  {
-   "type": "film",
-   "name": "fridge",
-   "set": "home",
-   "dur": 4.17,
+   "dur": 5.74,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 13.82,
-   "end": 17.99
+   "i": 2,
+   "start": 6.37,
+   "end": 12.11
   },
   {
    "type": "film",
    "name": "good_days",
    "set": "hospital",
-   "dur": 4.86,
-   "words": 10,
+   "dur": 3.43,
+   "words": 7,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 17.99,
-   "end": 22.85
-  },
-  {
-   "type": "film",
-   "name": "empty_chair",
-   "set": "hospital",
-   "dur": 2.5,
-   "words": 0,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 22.85,
-   "end": 25.35
+   "i": 3,
+   "start": 12.11,
+   "end": 15.54
   },
   {
    "type": "film",
    "name": "i_stayed",
    "set": "hospital",
-   "dur": 4.04,
+   "dur": 4.29,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 25.35,
-   "end": 29.39
+   "i": 4,
+   "start": 15.54,
+   "end": 19.83
   },
   {
    "type": "film",
    "name": "asking",
    "set": "hospital",
-   "dur": 4.57,
+   "dur": 5.38,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 29.39,
-   "end": 33.96
+   "i": 5,
+   "start": 19.83,
+   "end": 25.21
   },
   {
    "type": "film",
    "name": "the_dance",
    "set": "hospital",
-   "dur": 4.26,
+   "dur": 4.2,
    "words": 9,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 33.96,
-   "end": 38.22
+   "i": 6,
+   "start": 25.21,
+   "end": 29.41
   },
   {
    "type": "film",
@@ -2429,103 +2025,94 @@
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 38.22,
-   "end": 41.15
+   "i": 7,
+   "start": 29.41,
+   "end": 32.34
   }
  ],
- "turn_time": 34.46,
- "drop_at": 34.46,
+ "turn_time": 25.71,
+ "drop_at": 25.71,
  "muszter": {
   "ok": false,
   "jelentes": {
    "vago": [
-    "weak first 2 seconds: almost nothing moves",
-    "door_1962: 6.8 s long, cut into it",
-    "41 s long (target 25-35 s)"
+    "weak first 2 seconds: almost nothing moves"
    ]
   },
   "meres": {
    "feny": [
     {
      "shot": "punch",
-     "atlag": 43.6,
-     "kontraszt": 121.5
+     "atlag": 43.7,
+     "kontraszt": 121.0
     },
     {
      "shot": "question",
-     "atlag": 45.4,
+     "atlag": 45.5,
      "kontraszt": 134.0
     },
     {
      "shot": "door_1962",
-     "atlag": 71.5,
-     "kontraszt": 186.0
-    },
-    {
-     "shot": "fridge",
-     "atlag": 105.0,
-     "kontraszt": 150.0
+     "atlag": 74.5,
+     "kontraszt": 185.5
     },
     {
      "shot": "good_days",
-     "atlag": 93.0,
-     "kontraszt": 151.5
-    },
-    {
-     "shot": "empty_chair",
-     "atlag": 74.7,
-     "kontraszt": 124.0
+     "atlag": 92.8,
+     "kontraszt": 152.0
     },
     {
      "shot": "i_stayed",
-     "atlag": 86.6,
-     "kontraszt": 127.0
+     "atlag": 85.6,
+     "kontraszt": 126.0
     },
     {
      "shot": "asking",
-     "atlag": 120.4,
+     "atlag": 120.3,
      "kontraszt": 169.0
     },
     {
      "shot": "the_dance",
-     "atlag": 131.3,
-     "kontraszt": 179.0
+     "atlag": 131.4,
+     "kontraszt": 178.0
     },
     {
      "shot": "kicker",
-     "atlag": 51.8,
-     "kontraszt": 118.0
+     "atlag": 52.0,
+     "kontraszt": 117.5
     }
    ],
    "mozgas": {
-    "mean_diff": 2.482,
-    "moving_frames": 0.965,
+    "mean_diff": 2.635,
+    "moving_frames": 0.962,
     "longest_still_s": 0.03,
-    "hard_cuts": 23
+    "hard_cuts": 22
    },
    "hang": {
-    "lufs": -14.5,
-    "lra": 4.5,
+    "lufs": -14.9,
+    "lra": 3.1,
     "peak": -1.3,
     "silences": []
    },
-   "hossz": 41.17
+   "hossz": 32.33
   }
  },
  "key": "2026-12-25-3",
- "version": 1,
- "status": "approved",
+ "version": 2,
+ "status": "archived",
  "created": "2026-12-26T00:24:08",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-3-v1.mp4",
- "video_sha": "ed04ce87a54796ab09888a455239f6b054324925",
- "save_sha": "d5608445136447e1af003bee8bb8a6c3c38dcc29",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-3-v2.mp4",
+ "video_sha": "90b149328c41fdb6d429ea5a1f218636a7e14cf6",
+ "save_sha": "5d441ffb32b99a53c17e05324be15806425a8aee",
  "platform_text": {
   "youtube": "Grandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was. Who would you call tonight?\n\n#lovestory #memories #grandma #marriage #grandpaknows",
   "tiktok": "She forgot my name. Then she hummed. Who is waiting for you to look up?\n\n#grandma #marriage #grandpaknows #lovestory #fyp",
   "facebook": "She forgot my name. Then she hummed.\n\nGrandma hummed at the door every morning. Grandpa never stayed long enough to hear which song it was.\n\nWho is waiting for you to look up?\n\n#grandma #marriage #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:34.5-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.7-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-26T00:25:45",
- "when": "2027-01-01T12:21:00"
+ "updated": "2026-12-28T01:37:03",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "archived_from": "approved",
+ "archived_when": "2027-01-01T12:21:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }
