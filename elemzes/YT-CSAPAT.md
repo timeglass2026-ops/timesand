@@ -1,6 +1,6 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2026-12-28 17:07 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2026-12-28 23:25 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
@@ -10,10 +10,10 @@ A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mond
 
 | hossz | videó | végignézve | nézett mp | nézés (medián) |
 |---|---|---|---|---|
-| 26 mp alatt | 9 | 56% | 13 | 993 |
+| 26 mp alatt | 9 | 56% | 13 | 994 |
 | 26-31 mp | 7 | 55% | 17 | 1047 |
-| 31-36 mp | 9 | 53% | 17 | 998 |
-| 36 mp felett | 18 | 45% | 18 | 854 |
+| 31-36 mp | 11 | 53% | 17 | 990 |
+| 36 mp felett | 18 | 45% | 18 | 855 |
 
 Egy kimondott szó most 0.62 mp film, ezért 32 mp-be 51 szó fér.
 
@@ -21,10 +21,12 @@ Egy kimondott szó most 0.62 mp film, ezért 32 mp-be 51 szó fér.
 
 A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb felül.
 
-- **What if Grandma had let go in 1974?** (37 mp): 4.5-6.5 mp, -25%, „What if she'd let go too, Ella?”; 8 mp-nél még nézi: 58%
-- **Two brothers. One grave. Six hours apart.** (46 mp): 6.5-8.5 mp, -24%, „Fresh flowers. No name. Who would you guess?”; 8 mp-nél még nézi: 61%
-- **Night school. 1,460 mornings at 5 a.m. Then?** (36 mp): 4.5-6.5 mp, -33%, „Want to know how I bought it, Jack?”; 8 mp-nél még nézi: 48%
-- **The bank said no. Grandma said hold on.** (39 mp): 7.5-9.5 mp, -21%, „Nineteen seventy-one. No loan. No shop. Just rain.”; 8 mp-nél még nézi: 61%
+- **How many Sunday calls does your mom have left?** (32 mp): 4.5-6.5 mp, -18%, „How many calls does yours have left?”; 8 mp-nél még nézi: 62%
+- **Ten minutes a night. Two dads. Whose son came back?** (33 mp): 5.0-7.0 mp, -22%, „Two dads. Same hours. Whose son came back?”; 8 mp-nél még nézi: 56%
+- **What if Grandma had let go in 1974?** (37 mp): 4.5-6.5 mp, -25%, „What if she'd let go too, Ella?”; 8 mp-nél még nézi: 56%
+- **Two brothers. One grave. Six hours apart.** (46 mp): 6.0-8.0 mp, -25%, „Fresh flowers. No name. Who would you guess?”; 8 mp-nél még nézi: 60%
+- **Night school. 1,460 mornings at 5 a.m. Then?** (36 mp): 4.5-6.5 mp, -32%, „Want to know how I bought it, Jack?”; 8 mp-nél még nézi: 48%
+- **The bank said no. Grandma said hold on.** (39 mp): 7.5-9.5 mp, -22%, „Nineteen seventy-one. No loan. No shop. Just rain.”; 8 mp-nél még nézi: 62%
 - **He heard "later" every day. Then he had a son.** (24 mp): 4.5-6.5 mp, -21%, beszéd nélkül; 8 mp-nél még nézi: 55%
 - **Why was one seat empty at her school play?** (36 mp): 5.0-7.0 mp, -23%, „Want to know what I was doing instead?”; 8 mp-nél még nézi: 57%
 - **Two dads. Same evenings. Different visitors.** (24 mp): 4.5-6.5 mp, -19%, beszéd nélkül; 8 mp-nél még nézi: 57%
@@ -39,5 +41,3 @@ A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb fe
 - **Nobody bet on us. So we bet on each other.** (31 mp): 4.5-6.5 mp, -31%, „What if one person believing in you is enough?”; 8 mp-nél még nézi: 44%
 - **What if your price is 8 hours a day?** (32 mp): 5.5-7.5 mp, -23%, „Nineteen seventy-six. I sold mine for a paycheck.”; 8 mp-nél még nézi: 51%
 - **Same $50 a week. Two brothers. 40 years.** (36 mp): 4.5-6.5 mp, -24%, „Same fifty bucks. Who do you think won?”; 8 mp-nél még nézi: 54%
-- **He asked to play. I said later.** (28 mp): 6.5-8.5 mp, -15%, „Nineteen eighty-four. Every night, a ball at the door.”; 8 mp-nél még nézi: 58%
-- **How many calls does your dad have left?** (29 mp): 7.5-9.5 mp, -29%, „Nineteen seventy-nine. Overtime. Every night.”; 8 mp-nél még nézi: 58%

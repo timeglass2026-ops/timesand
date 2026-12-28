@@ -1,6 +1,6 @@
 # Történetíró motor
 
-Frissítve: 2026-12-28 17:07 UTC. 56 mért rövid videóból, ebből 3D: 0.
+Frissítve: 2026-12-28 23:25 UTC. 56 mért rövid videóból, ebből 3D: 0.
 
 **Figyelem:** a téma-számok a régi kinézetű videókból jönnek, ezért csak harmad súllyal számítanak. Az 5. mért 3D filmtől a 3D döntenek.
 
@@ -8,20 +8,20 @@ A középső videónk 928 nézést kap, a legjobb 2113-at. A videók 52%-a ér e
 
 ## A következő történetek (ebben a sorrendben)
 
-Vár: 8, cél: 8. Most írni kell: 0.
+Vár: 1, cél: 8. Most írni kell: 7.
 
-1. **szulok** · motivum `te` · nyitas `tett` · motor `wrong_winner`. Idősödő szülők: a mért 11 videó 1.04x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
+1. **befektetes** · motivum `ket_fele` · nyitas `targy` · motor `reveal_object`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
+   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
+2. **gyerek** · motivum `te` · nyitas `titok` · motor `role_reversal`. Gyerek és szülő ideje: a mért 15 videó 1.20x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-2. **befektetes** · motivum `ket_fele` · nyitas `titok` · motor `secret_sacrifice`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-3. **barat** · motivum `felnez` · nyitas `szam` · motor `other_side`. Barátság: a mért 1 videó 1.03x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
+3. **barat** · motivum `felnez` · nyitas `tett` · motor `wrong_winner`. Barátság: a mért 1 videó 1.02x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
    - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
-4. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `role_reversal`. Gyerek és szülő ideje: a mért 15 videó 1.21x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
+4. **penz** · motivum `ket_fele` · nyitas `ellentet` · motor `secret_sacrifice`. Pénz a családban: a mért 11 videó 1.05x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👶💔”.
+   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
+5. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `other_side`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
+   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
+6. **gyerek** · motivum `anya` · nyitas `targy` · motor `reveal_object`. Gyerek és szülő ideje: a mért 15 videó 1.20x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
    - pattern: A small thing mom did that the child only understands as a grown-up.
-5. **penz** · motivum `ket_fele` · nyitas `targy` · motor `reveal_object`. Pénz a családban: a mért 11 videó 1.07x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👶💔”.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-6. **befektetes** · motivum `ket_fele` · nyitas `tett` · motor `wrong_winner`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
 
 ## Témák a saját számaink szerint
 
@@ -29,18 +29,18 @@ Vár: 8, cél: 8. Most írni kell: 0.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.21 | 15 | 0 |
-| pénz a családban | 1.07 | 11 | 0 |
-| idősödő szülők | 1.04 | 11 | 0 |
-| barátság | 1.03 | 1 | 0 |
-| házasság | 1.01 | 6 | 0 |
-| munka vagy család | 1.01 | 12 | 0 |
+| gyerek és szülő ideje | 1.20 | 15 | 0 |
+| idősödő szülők | 1.06 | 11 | 0 |
+| pénz a családban | 1.05 | 11 | 0 |
+| barátság | 1.02 | 1 | 0 |
+| házasság | 0.99 | 6 | 0 |
+| munka vagy család | 0.99 | 12 | 0 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
 - kérdezte a nézőt (Want to guess...?): 30% ment el 2 mp alatt (7 videó)
-- a történetet vitte tovább: 24% ment el 2 mp alatt (11 videó)
-- évszámmal indult (Nineteen seventy-six...): 22% ment el 2 mp alatt (6 videó)
+- évszámmal indult (Nineteen seventy-six...): 23% ment el 2 mp alatt (6 videó)
+- a történetet vitte tovább: 23% ment el 2 mp alatt (13 videó)
 - nem volt beszéd: 21% ment el 2 mp alatt (18 videó)
 
 ## Mi megy most a világban

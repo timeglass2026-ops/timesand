@@ -1,12 +1,12 @@
 # 3D filmek mérése
 
-Frissítve: 2026-12-28 17:07 UTC. Minden videót 48 órásan mérünk, így egyforma az összehasonlítás.
+Frissítve: 2026-12-28 23:25 UTC. Minden videót 48 órásan mérünk, így egyforma az összehasonlítás.
 
 | | 3D filmek | régi kinézet (utolsó 20) |
 |---|---|---|
-| nézés 48 óra alatt | még nincs | 964 |
-| 8 mp-nél még nézi | még nincs | 57% |
-| átlagosan végignézve | még nincs | 47% |
+| nézés 48 óra alatt | még nincs | 922 |
+| 8 mp-nél még nézi | még nincs | 56% |
+| átlagosan végignézve | még nincs | 48% |
 
 ## Mit csinál a következő film
 
