@@ -4,16 +4,22 @@ import os, sys, requests
 sys.path.insert(0, os.path.dirname(__file__))
 
 
-def youtube():
-    if not os.environ.get("YT_REFRESH_TOKEN"):
+def youtube(token_env="YT_REFRESH_TOKEN"):
+    if not os.environ.get(token_env):
         return "nincs beállítva"
     miss = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET") if not os.environ.get(k)]
     if miss:
         return "HIÁNYZIK: " + ", ".join(miss)
     try:
         import youtube as yt
-        yt._token()
-        return "OK (a kulcsok működnek)"
+        tok = yt._token(token_env)
+        try:                                   # which channel the key posts to (needs youtube.readonly)
+            r = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=60)
+            name = r.json()["items"][0]["snippet"]["title"]
+        except Exception:
+            name = "?"
+        return f"OK ({name})"
     except Exception as e:
         msg = str(e)
         if "invalid_client" in msg: return "HIBA: a Client ID vagy a Client secret rossz"
@@ -50,7 +56,12 @@ def analytics():
 
 
 if __name__ == "__main__":
-    print("KULCSTESZT YouTube:", youtube())
+    res = {"youtube": youtube(), "youtube_hu": youtube("YT_HU_REFRESH_TOKEN")}
+    print("KULCSTESZT YouTube:", res["youtube"])
+    print("KULCSTESZT YouTube magyar:", res["youtube_hu"])
+    import json                                # no key in it, only OK/HIBA + channel name; read by Claude (logs are not)
+    with open(os.path.join(os.path.dirname(__file__), "..", "varolista", "_kulcsteszt.json"), "w") as f:
+        json.dump(res, f, ensure_ascii=False, indent=1)
     print("KULCSTESZT YouTube-statisztika:", analytics())
     print("KULCSTESZT Facebook/Instagram:", meta())
     import tiktok
