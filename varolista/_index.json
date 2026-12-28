@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-28T14:15:19",
+ "checked": "2026-12-28T14:28:14",
  "platforms": [
   "youtube",
   "facebook",
@@ -4718,7 +4718,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-28T12:57:15",
+   "updated": "2026-12-28T14:28:14",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4727,7 +4727,27 @@
     "facebook": "I own my neighbor's house. He has no idea.\n\nSame pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.\n\nWould you have told him?\n\n#money #neighbors #oldmoney",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 17.22
+   "drop_at": 17.22,
+   "hu": {
+    "status": "kesz",
+    "forras": {
+     "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+     "path": "kesz/2026-12-28-4-hu-v1.mp4",
+     "sha256": "3f235fc7df861ccecdf3d3f5fe1079b86358f033c78b4eedf8827a6276041264"
+    },
+    "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
+    "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
+    "question": "Te elmondtad volna neki?",
+    "hashtags": [
+     "penz",
+     "szomszed",
+     "oldmoney",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v1.mp4",
+    "when": "2026-12-29T06:14:00"
+   }
   },
   {
    "key": "2026-12-28-5",
@@ -4749,7 +4769,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-28T05:31:46",
+   "updated": "2026-12-28T14:28:14",
    "duration": 23.6,
    "platform_text": {
     "youtube": "She was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa. What did you ask your dad for?\n\n#grandpaknows #3danimation #dad #daughter #fatherhood",
@@ -4757,7 +4777,27 @@
     "facebook": "She buried a jar with my name on it\n\nShe was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa.\n\nWhat did you ask your dad for?\n\n#dad #daughter #fatherhood",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.9-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 14.95
+   "drop_at": 14.95,
+   "hu": {
+    "status": "kesz",
+    "forras": {
+     "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+     "path": "kesz/2026-12-28-5-hu-v1.mp4",
+     "sha256": "d9f4e18db71e44d8d6cae0ffa4bdc5c6bf809805ac9ad5779969f57ad3264361"
+    },
+    "title": "A lányom elásott egy üveget a nevemmel.",
+    "description": "Hatéves volt. Én elfoglalt. Háromszázszor írta le a válaszomat, és elásta a tölgyfa alá. Negyvenhárom év múlva megfordítottam egy cetlit. Kitalált történet, Nagypapa meséli.",
+    "question": "Te mit kértél apukádtól?",
+    "hashtags": [
+     "apa",
+     "lanyom",
+     "csalad",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v1.mp4",
+    "when": "2026-12-29T13:24:00"
+   }
   },
   {
    "key": "2026-12-28-6",
@@ -4779,7 +4819,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-28T05:58:05",
+   "updated": "2026-12-28T14:28:14",
    "duration": 23.9,
    "platform_text": {
     "youtube": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\n#forgiveness #grandpaknows #3danimation #brothers #family",
@@ -4787,7 +4827,27 @@
     "facebook": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\nWho are you keeping a chair for?\n\n#brothers #family #forgiveness",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.6-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 14.62
+   "drop_at": 14.62,
+   "hu": {
+    "status": "kesz",
+    "forras": {
+     "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+     "path": "kesz/2026-12-28-6-hu-v1.mp4",
+     "sha256": "53c83955f66cfc8d1845da6eaa041c22d0ceaaf585433d8ded96d290c5410a00"
+    },
+    "title": "Kilenc évig vettem vacsorát egy üres széknek.",
+    "description": "Minden vasárnap két tányér. A szék a bátyámé volt, egy négydolláros fogadás óta nem beszéltünk. Aztán leesett a hó. Kitalált történet, Nagypapa meséli.",
+    "question": "Te kinek tartasz egy széket?",
+    "hashtags": [
+     "testver",
+     "csalad",
+     "megbocsatas",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v1.mp4",
+    "when": "2026-12-30T06:20:00"
+   }
   },
   {
    "key": "2026-12-28-7",
@@ -4809,7 +4869,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-28T10:36:43",
+   "updated": "2026-12-28T14:28:14",
    "duration": 23.9,
    "platform_text": {
     "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
@@ -4817,7 +4877,27 @@
     "facebook": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\nWhere did your grandma hide her money?\n\n#marriage #savings #grandma",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.4-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 14.42
+   "drop_at": 14.42,
+   "hu": {
+    "status": "kesz",
+    "forras": {
+     "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+     "path": "kesz/2026-12-28-7-hu-v1.mp4",
+     "sha256": "29d3379c0f975ea76e497c56a5d242dd1a9444ba188bc1d0042eac4321ecbde2"
+    },
+    "title": "Minden pénteken meglopott a feleségem.",
+    "description": "Minden pénteken eltűnt egy húszas a tárcámból. Aztán a bank mindent elvitt, ő pedig a kezembe adott egy kalapácsot. Kitalált történet.",
+    "question": "A ti nagymamátok mibe dugta a pénzt?",
+    "hashtags": [
+     "hazassag",
+     "nagymama",
+     "sporolas",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v1.mp4",
+    "when": "2026-12-30T13:34:00"
+   }
   },
   {
    "key": "2026-12-28-8",
@@ -4839,7 +4919,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-28T10:38:48",
+   "updated": "2026-12-28T14:28:14",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
@@ -4847,7 +4927,27 @@
     "facebook": "My dad fished 9 years without a hook.\n\nNine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.\n\nWhat did you never get to ask your dad?\n\n#dad #fatherandson #fishing",
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
    },
-   "drop_at": 16.58
+   "drop_at": 16.58,
+   "hu": {
+    "status": "kesz",
+    "forras": {
+     "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+     "path": "kesz/2026-12-28-8-hu-v1.mp4",
+     "sha256": "3eca5f51f0c683b80a7c37e29f3a1e395062c2e898982b01e69c56841efddbf8"
+    },
+    "title": "Apám kilenc évig horog nélkül horgászott.",
+    "description": "Minden vasárnap kiült a tóra, és egyetlen halat se hozott haza. Amikor elment, kinyitottam a horgászdobozát. Kitalált történet, Nagypapa meséli.",
+    "question": "Mit nem kérdeztél meg soha az apukádtól?",
+    "hashtags": [
+     "apa",
+     "fiam",
+     "csalad",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v1.mp4",
+    "when": "2026-12-31T06:06:00"
+   }
   },
   {
    "key": "2026-12-28-9",
@@ -4869,11 +4969,31 @@
    "note": "Kitalált történet. Az első film a kelléktárból.",
    "format": "film3d",
    "created": "2026-12-28T10:33:27",
-   "updated": "2026-12-28T11:18:21",
+   "updated": "2026-12-28T14:28:14",
    "platform_text": {
     "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
     "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
     "facebook": "Seat 14 was sold every Friday. Nobody sat there.\n\nAn old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa.\n\nWho is still waiting for you to say yes?\n\n#marriage #love #movienight"
+   },
+   "hu": {
+    "status": "kesz",
+    "forras": {
+     "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+     "path": "kesz/2026-12-28-9-hu-v1.mp4",
+     "sha256": "a2fc214bcdd000cc619ed07e0b268168549f227e4374248a6642ea0175bfea5d"
+    },
+    "title": "A 14-es széket minden pénteken eladták. Senki se ült rajta.",
+    "description": "Egy öregúr vette meg minden héten, és mindig mellette ült. Megkérdeztem, kire vár. Kitalált történet, Nagypapa meséli.",
+    "question": "Ki vár még mindig arra, hogy igent mondj?",
+    "hashtags": [
+     "szerelem",
+     "feleseg",
+     "hazassag",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v1.mp4",
+    "when": "2026-12-31T13:21:00"
    }
   }
  ]

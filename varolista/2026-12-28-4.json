@@ -194,7 +194,7 @@
  "version": 1,
  "status": "posted",
  "created": "2026-12-28T01:37:03",
- "updated": "2026-12-28T12:57:15",
+ "updated": "2026-12-28T14:28:14",
  "forras": {
   "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
   "path": "kesz/2026-12-28-4-v1.mp4",
@@ -224,7 +224,7 @@
  },
  "posted_at": "2026-12-28T12:51:12",
  "hu": {
-  "status": "erkezik",
+  "status": "kesz",
   "forras": {
    "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
    "path": "kesz/2026-12-28-4-hu-v1.mp4",
@@ -239,6 +239,8 @@
    "oldmoney",
    "nagyfatertudja",
    "3d"
-  ]
+  ],
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v1.mp4",
+  "when": "2026-12-29T06:14:00"
  }
 }

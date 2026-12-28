@@ -204,7 +204,7 @@
  "version": 1,
  "status": "approved",
  "created": "2026-12-28T10:33:27",
- "updated": "2026-12-28T11:18:21",
+ "updated": "2026-12-28T14:28:14",
  "forras": {
   "commit": "20495a81d9ea520c0023a6056502bbf08a6873d5",
   "path": "kesz/2026-12-28-9-v1.mp4",
@@ -220,7 +220,7 @@
  "video_sha": "39aa7e520cda59ae13b8b8ce58e25456c75f9eb2",
  "save_sha": "45b0228d0cc61a3726e2e71cfd749e02f856ceed",
  "hu": {
-  "status": "erkezik",
+  "status": "kesz",
   "forras": {
    "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
    "path": "kesz/2026-12-28-9-hu-v1.mp4",
@@ -235,6 +235,8 @@
    "hazassag",
    "nagyfatertudja",
    "3d"
-  ]
+  ],
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v1.mp4",
+  "when": "2026-12-31T13:21:00"
  }
 }
