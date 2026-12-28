@@ -28,7 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.environ.get("ANIM", os.path.join(HERE, "..")))
 
-CHANNEL = "NAGYPAPA TUDJA"            # the Hungarian "GRANDPA KNOWS" (owner picks the name; config "hu_channel")
+CHANNEL = "NAGYFATER TUDJA"            # the Hungarian "GRANDPA KNOWS" (owner picks the name; config "hu_channel")
 KSR = 24000
 
 
