@@ -18,7 +18,7 @@
   "format": "film",
   "title": "What was in Dad's coat for 10 years?",
   "seed": 115,
-  "turn": 5,
+  "turn": 4,
   "palette": "silver",
   "notes": "Pride is two people standing on both sides of the same door, each one sure the other should knock.",
   "shots": [
@@ -36,7 +36,7 @@
       ]
      }
     },
-    "narration": "That's my father's coat. Ten years, we didn't speak.",
+    "narration": "My father's coat. Ten years, we didn't speak.",
     "actors": [
      {
       "id": "gp",
@@ -217,7 +217,7 @@
       ]
      }
     },
-    "narration": "It hung by his door. Except Sundays. Know why, Nora?",
+    "narration": "It hung by his door. Except Sundays. Know why?",
     "actors": [
      {
       "id": "gp",
@@ -377,7 +377,7 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "Supper, seventy-nine. I told him: I don't need you.",
+    "narration": "Seventy-nine. I told him: I don't need you.",
     "sub_gold": [
      "need"
     ],
@@ -624,7 +624,7 @@
      "type": "whip",
      "dur": 0.3
     },
-    "narration": "He never called. I never called. Two proud fools.",
+    "narration": "He never called. Two proud fools.",
     "sub_gold": [
      "proud"
     ],
@@ -773,155 +773,6 @@
     "pause": 0.3
    },
    {
-    "name": "the call",
-    "set": {
-     "name": "car",
-     "time": "night",
-     "rain": 1.0,
-     "speed": 1.8,
-     "phone": true,
-     "ring": [
-      0,
-      1.0
-     ]
-    },
-    "narration": "Then the hospital called. I drove. Too late.",
-    "sub_gold": [
-     "late"
-    ],
-    "mood": "sad",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "f": 1,
-      "auto_feel": false,
-      "face": [
-       [
-        0,
-        "surprised"
-       ],
-       [
-        0.9,
-        "scared"
-       ],
-       [
-        "v1-0.35",
-        "cry"
-       ]
-      ],
-      "neck_add": [
-       [
-        0,
-        14
-       ],
-       [
-        0.5,
-        14
-       ],
-       [
-        0.85,
-        -8
-       ],
-       [
-        "v1-0.7",
-        -8
-       ],
-       [
-        "v1-0.1",
-        26
-       ]
-      ],
-      "do": [
-       {
-        "do": "sit",
-        "style": "idle",
-        "seat": "driver",
-        "t": -4
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        860,
-        1030
-       ],
-       1.5
-      ],
-      [
-       "d",
-       [
-        850,
-        1050
-       ],
-       2.3,
-       "sine_inout"
-      ]
-     ],
-     "shake": [
-      [
-       0.4,
-       2.5,
-       6
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v1-0.9",
-      "dur": 1.1,
-      "box": "0 SUNDAYS LEFT",
-      "gold": [
-       "0"
-      ]
-     }
-    ],
-    "move": "handheld",
-    "grade": "storm",
-    "exposure": [
-     [
-      0,
-      1.05
-     ],
-     [
-      "v1-0.5",
-      1.05
-     ],
-     [
-      "v1",
-      0.88
-     ]
-    ],
-    "vignette": 0.75,
-    "lux": {
-     "dir": [
-      0.8,
-      0.5
-     ],
-     "rim": [
-      0.45,
-      0.75,
-      1.0
-     ],
-     "rim_a": 1.0,
-     "shadow_a": 0.5
-    },
-    "beds": [
-     [
-      "rain",
-      0.12
-     ]
-    ],
-    "pause": 0.6,
-    "auto_vfx": false
-   },
-   {
     "name": "the pocket",
     "set": {
      "name": "den",
@@ -936,7 +787,7 @@
      },
      "lamp": 0.9
     },
-    "narration": "After the funeral, I got his coat. Pockets full of bus tickets.",
+    "narration": "After the funeral, I got it. Pockets full of bus tickets.",
     "actors": [
      {
       "id": "gp",
@@ -1506,7 +1357,7 @@
  "mondanivalo": "Pride is two people standing on both sides of the same door, each one sure the other should knock.",
  "motor": "reveal_object",
  "csavar": "The father was not staying away: every Sunday he took the bus to his son's street and never dared to knock.",
- "csavar_shot": 5,
+ "csavar_shot": 4,
  "targy": "the coat with the bus tickets",
  "stab": {
   "otletes": {
@@ -1522,7 +1373,6 @@
     "punch",
     "question",
     "the fight",
-    "the call",
     "the pocket",
     "my window"
    ]
@@ -1531,8 +1381,7 @@
    "note": "Az apa világos kabátja a piros sállal végig ott áll a nagypapa szobájában; az utolsó vasárnapon hó esik, és a fia meleg fényű ablaka előtt áll meg, a büszkeség autója még alkonyi, a kórházi hívásé már sötét és zuhog.",
    "shots": [
     "the pocket",
-    "my window",
-    "the call"
+    "my window"
    ]
   },
   "operator": {
@@ -1540,8 +1389,7 @@
    "shots": [
     "punch",
     "the pocket",
-    "my window",
-    "the call"
+    "my window"
    ]
   },
   "animacio": {
@@ -1565,7 +1413,6 @@
   "vago": {
    "note": "A vasárnapok számlálója csak a kórházi hívásnál ér nullára, a buszjegyekről kemény vágás visz az esőbe, ott felirat és szó nélkül tartom ki az apát, és csak utána mondja ki a felirat, hogy sosem kopogott.",
    "shots": [
-    "the call",
     "the pocket",
     "my window",
     "kicker"
@@ -1576,7 +1423,6 @@
    "shots": [
     "my window",
     "the pocket",
-    "the call",
     "punch"
    ]
   }
@@ -1749,7 +1595,7 @@
  },
  "key": "2026-12-25-1",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-25T23:56:36",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-1-v1.mp4",
  "save_sha": "dde9cfae0a9c4c55da116a9bf04cc48b654fddfc",
@@ -1761,5 +1607,10 @@
  },
  "updated": "2026-12-26T01:06:10",
  "when": "2026-12-31T16:09:00",
- "video_sha": "e91be744da8470e285327780e781c80c6c13fc67"
+ "video_sha": "e91be744da8470e285327780e781c80c6c13fc67",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2026-12-31T16:09:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }

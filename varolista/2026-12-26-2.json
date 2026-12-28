@@ -229,7 +229,7 @@
      "car_col": "gold",
      "rain": 0.2
     },
-    "narration": "Nineteen eighty-one. Vic and Donna ate out. Eighty bucks.",
+    "narration": "Eighty-one. Vic and Donna ate out. Eighty bucks.",
     "actors": [
      {
       "id": "vic",
@@ -807,105 +807,6 @@
     ]
    },
    {
-    "name": "still",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "teal"
-    },
-    "narration": "And we danced every Friday. Forty more years.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": "v1-0.6",
-        "dur": 2,
-        "do": "puff"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "cool"
-       ],
-       [
-        "v1-0.5",
-        "smile"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "smile",
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1760,
-        1100
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        1745,
-        1090
-       ],
-       2.1
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "STILL DANCING.",
-      "gold": [
-       "DANCING."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "danced"
-    ],
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    },
-    "mood": "tender"
-   },
-   {
     "name": "kicker",
     "set": {
      "name": "bar",
@@ -1026,7 +927,11 @@
       "tension": 0.8,
       "grow": 0.6
      }
-    ]
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    }
    }
   ]
  },
@@ -1211,7 +1116,7 @@
  },
  "key": "2026-12-26-2",
  "version": 1,
- "status": "approved",
+ "status": "rerender",
  "created": "2026-12-27T00:15:54",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-26-2-v1.mp4",
  "video_sha": "871155330e9301f792dc958c8e6b536bbe8aa7db",
@@ -1223,5 +1128,10 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.8-nél szóljon (itt jön a fordulat)."
  },
  "updated": "2026-12-27T00:17:28",
- "when": "2027-01-01T19:40:00"
+ "when": "2027-01-01T19:40:00",
+ "keep_slot": {
+  "status": "approved",
+  "when": "2027-01-01T19:40:00"
+ },
+ "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
 }
