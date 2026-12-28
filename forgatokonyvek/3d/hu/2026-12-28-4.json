@@ -1,0 +1,34 @@
+{
+ "film": "street",
+ "key": "2026-12-28-4",
+ "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
+ "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
+ "question": "Te elmondtad volna neki?",
+ "hashtags": ["penz", "szomszed", "oldmoney", "nagypapatudja", "3d"],
+ "lines": [
+  "Az enyém a szomszédom háza. Fogalma sincs róla.",
+  "Mindenki azt hitte, ő a gazdag.",
+  "Én megjavítottam a régi furgonom, és hallgattam.",
+  "Pár évente aláírtam egy papírt.",
+  "Aztán egy télen nem tudta fizetni a lakbért.",
+  "Írt a főbérlőnek, akit sosem látott.",
+  "Három szóval válaszoltam: Nem kell sietni.",
+  "Most is mondja, hogy ismerjem meg a fickót."
+ ],
+ "plates": {
+  "SAME PAY.": "UGYANANNYI PÉNZ.",
+  "SAME STREET.": "UGYANAZ AZ UTCA.",
+  "MY NEIGHBOR": "A SZOMSZÉDOM",
+  "$600 A WEEK": "HETI $600",
+  "ME": "ÉN",
+  "HIM": "Ő",
+  "NEW CAR!!": "ÚJ AUTÓ!!",
+  "Poor guy.": "Szegény pára.",
+  "1 TRUCK": "1 FURGON",
+  "SOLD": "ELADVA",
+  "Now THAT's": "Na, EZ aztán",
+  "a rich man!": "a gazdag ember!"
+ },
+ "patterns": [["^YEAR (\\d+)$", "\\1. ÉV"], ["^(\\d+) CARS?$", "\\1 AUTÓ"]],
+ "endcard": {"k": 12, "rows": ["AZ IGAZI PÉNZ", "CSENDES."]}
+}

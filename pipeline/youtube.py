@@ -3,19 +3,20 @@ Needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (see BEALLITAS.md)."""
 import json, os, requests
 
 
-def _token():
+def _token(token_env="YT_REFRESH_TOKEN"):
     r = requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
+        "refresh_token": os.environ[token_env], "grant_type": "refresh_token"}, timeout=60)
     if r.status_code != 200:
         raise RuntimeError(f"YouTube login error {r.status_code}: {r.text[:300]}")
     return r.json()["access_token"]
 
 
-def upload(mp4, title, description, tags, shorts=True, thumb_url=None):
-    tok = _token()
+def upload(mp4, title, description, tags, shorts=True, thumb_url=None, token_env="YT_REFRESH_TOKEN", lang="en"):
+    """token_env = which channel: YT_REFRESH_TOKEN (Grandpa Knows) or YT_HU_REFRESH_TOKEN (the Hungarian channel)"""
+    tok = _token(token_env)
     meta = {"snippet": {"title": title[:100], "description": description[:5000], "tags": tags[:15], "categoryId": "22",
-                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                        "defaultLanguage": lang, "defaultAudioLanguage": lang},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True}}
     size = os.path.getsize(mp4)
