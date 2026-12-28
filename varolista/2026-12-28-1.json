@@ -2774,5 +2774,203 @@
     ]
    }
   ]
- }
+ },
+ "duration": 23.3,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "the count",
+   "set": "park",
+   "dur": 2.6,
+   "words": 0,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.6
+  },
+  {
+   "type": "film",
+   "name": "grandpa",
+   "set": "den",
+   "dur": 1.7,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.6,
+   "end": 4.3
+  },
+  {
+   "type": "film",
+   "name": "he walks past",
+   "set": "park",
+   "dur": 3.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 4.3,
+   "end": 7.5
+  },
+  {
+   "type": "film",
+   "name": "found you",
+   "set": "park",
+   "dur": 2.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 7.5,
+   "end": 9.9
+  },
+  {
+   "type": "film",
+   "name": "leave me alone",
+   "set": "home",
+   "dur": 2.6,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 9.9,
+   "end": 12.5
+  },
+  {
+   "type": "film",
+   "name": "same spot",
+   "set": "park",
+   "dur": 1.9,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 12.5,
+   "end": 14.4
+  },
+  {
+   "type": "film",
+   "name": "nobody came",
+   "set": "park",
+   "dur": 2.2,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 14.4,
+   "end": 16.6
+  },
+  {
+   "type": "film",
+   "name": "found you again",
+   "set": "park",
+   "dur": 4.4,
+   "words": 0,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 16.6,
+   "end": 21.0
+  },
+  {
+   "type": "film",
+   "name": "go look",
+   "set": "den",
+   "dur": 2.3,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 21.0,
+   "end": 23.3
+  }
+ ],
+ "turn_time": 18.9,
+ "drop_at": 18.9,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "operator": [
+    "nobody came: too dark on a phone (brightest areas 68/255)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "the count",
+     "atlag": 122.6,
+     "kontraszt": 153.0
+    },
+    {
+     "shot": "grandpa",
+     "atlag": 40.2,
+     "kontraszt": 119.5
+    },
+    {
+     "shot": "he walks past",
+     "atlag": 120.3,
+     "kontraszt": 158.0
+    },
+    {
+     "shot": "found you",
+     "atlag": 113.9,
+     "kontraszt": 163.5
+    },
+    {
+     "shot": "leave me alone",
+     "atlag": 63.1,
+     "kontraszt": 150.5
+    },
+    {
+     "shot": "same spot",
+     "atlag": 32.8,
+     "kontraszt": 68.0
+    },
+    {
+     "shot": "nobody came",
+     "atlag": 27.2,
+     "kontraszt": 58.0
+    },
+    {
+     "shot": "found you again",
+     "atlag": 46.0,
+     "kontraszt": 133.0
+    },
+    {
+     "shot": "go look",
+     "atlag": 37.6,
+     "kontraszt": 107.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 2.57,
+    "moving_frames": 0.994,
+    "longest_still_s": 0.0,
+    "hard_cuts": 7
+   },
+   "hang": {
+    "lufs": -15.9,
+    "lra": 5.2,
+    "peak": -0.7,
+    "silences": []
+   },
+   "hossz": 23.3
+  }
+ },
+ "key": "2026-12-28-1",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-28T00:16:03",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-1-v1.mp4",
+ "video_sha": "74322b93d52c66552b70190715085cb7fb7f4ddb",
+ "save_sha": "f5684dce0c647bd032dfa8a4d6c55da5b955483d",
+ "platform_text": {
+  "youtube": "Two dads. One hide-and-seek. Who won?\n\nOne dad stopped looking. One walked past her twice on purpose. Eleven years later she hid there again. Which dad came looking for you?\n\n#daddaughter #grandpaknows #shortfilm #hideandseek #girldad",
+  "tiktok": "Two dads. One hide-and-seek. Who won? When did you last do this?\n\n#hideandseek #girldad #daddaughter #grandpaknows #fyp",
+  "facebook": "Two dads. One hide-and-seek. Who won?\n\nOne dad stopped looking. One walked past her twice on purpose. Eleven years later she hid there again. Which dad came looking for you?\n\nWhen did you last do this?\n\n#hideandseek #girldad #daddaughter",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.9-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-28T00:17:32",
+ "when": "2027-01-02T15:50:00"
 }

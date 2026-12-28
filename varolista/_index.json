@@ -1,6 +1,6 @@
 {
- "stock": 21,
- "checked": "2026-12-27T23:15:08",
+ "stock": 18,
+ "checked": "2026-12-28T01:02:20",
  "platforms": [
   "youtube",
   "facebook",
@@ -4554,6 +4554,96 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.4-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 17.4
+  },
+  {
+   "key": "2026-12-28-1",
+   "status": "approved",
+   "title": "Two dads. One hide-and-seek. Who won?",
+   "caption": "One dad stopped looking. One walked past her twice on purpose. Eleven years later she hid there again. Which dad came looking for you?",
+   "hashtags": [
+    "hideandseek",
+    "girldad",
+    "daddaughter",
+    "grandpaknows",
+    "shortfilm"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-1-v1.mp4",
+   "video_sha": "74322b93d52c66552b70190715085cb7fb7f4ddb",
+   "save_sha": "f5684dce0c647bd032dfa8a4d6c55da5b955483d",
+   "when": "2027-01-02T15:50:00",
+   "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 7-es index, \"found you again\". DAD 1 családja kék, DAD 2 családja narancs, a lány piros sapkája 5 és 16 évesen ugyanaz. Az AGE a lány kora. Párok: \"NOBODY FOUND HER\" kétszer, \"Found you\" kétszer.",
+   "format": "film",
+   "created": "2026-12-28T00:16:03",
+   "updated": "2026-12-28T00:17:32",
+   "duration": 23.3,
+   "platform_text": {
+    "youtube": "Two dads. One hide-and-seek. Who won?\n\nOne dad stopped looking. One walked past her twice on purpose. Eleven years later she hid there again. Which dad came looking for you?\n\n#daddaughter #grandpaknows #shortfilm #hideandseek #girldad",
+    "tiktok": "Two dads. One hide-and-seek. Who won? When did you last do this?\n\n#hideandseek #girldad #daddaughter #grandpaknows #fyp",
+    "facebook": "Two dads. One hide-and-seek. Who won?\n\nOne dad stopped looking. One walked past her twice on purpose. Eleven years later she hid there again. Which dad came looking for you?\n\nWhen did you last do this?\n\n#hideandseek #girldad #daddaughter",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.9-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 18.9
+  },
+  {
+   "key": "2026-12-28-2",
+   "status": "approved",
+   "title": "A stranger brings my wife flowers. Every Sunday.",
+   "caption": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and what she had been doing every Tuesday.",
+   "hashtags": [
+    "marriage",
+    "kindness",
+    "secrets",
+    "grandpaknows",
+    "lovestory"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-2-v1.mp4",
+   "video_sha": "f471e0fe62922cfc3717bbe03ef15386827935b0",
+   "save_sha": "c1eb3208e0f8d5edcddeae306d05b38b4ca48f4f",
+   "when": "2027-01-02T19:22:00",
+   "note": "Kitalált történet. 9 év x 52 kedd = 468 kedd.",
+   "format": "film",
+   "created": "2026-12-28T00:38:17",
+   "updated": "2026-12-28T00:40:25",
+   "duration": 44.9,
+   "platform_text": {
+    "youtube": "Six years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and what she had been doing every Tuesday. Tag someone who needs to hear this.\n\n#grandpaknows #lovestory #marriage #kindness #secrets",
+    "tiktok": "A stranger brings my wife flowers. Every Sunday. What would you do with that hour?\n\n#marriage #kindness #secrets #grandpaknows #fyp",
+    "facebook": "A stranger brings my wife flowers. Every Sunday.\n\nSix years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and what she had been doing every Tuesday.\n\nWhat would you do with that hour?\n\n#marriage #kindness #secrets",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 26.28
+  },
+  {
+   "key": "2026-12-28-3",
+   "status": "approved",
+   "title": "11 voicemails from Mom. I kept every one.",
+   "caption": "Every Friday his mother rang the house when nobody was in. Grandpa thought it was bad timing, until the last tape kept rolling.",
+   "hashtags": [
+    "mom",
+    "voicemail",
+    "answeringmachine",
+    "grandpaknows",
+    "familystories"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-3-v1.mp4",
+   "video_sha": "6b003accec483c09c954be0e7d2b15ad4ca87bd9",
+   "save_sha": "dfd580940733802daa86c3d863dcaff8084f4cbd",
+   "when": "2027-01-03T12:34:00",
+   "note": "Kitalált történet, nincs pénzszámítás. 11 üzenet: a számláló a mai péntek esti visszahallgatást mutatja (1-től 11-ig). 1989, péntek este 7: a fiú 9-ig dolgozik, anyja tudja, hogy üres a ház.",
+   "format": "film",
+   "created": "2026-12-28T01:00:04",
+   "updated": "2026-12-28T01:02:16",
+   "duration": 41.6,
+   "platform_text": {
+    "youtube": "Every Friday his mother rang the house when nobody was in. Grandpa thought it was bad timing, until the last tape kept rolling. What's one hour you'd take back?\n\n#grandpaknows #familystories #mom #voicemail #answeringmachine",
+    "tiktok": "11 voicemails from Mom. I kept every one. Who would you call tonight?\n\n#mom #voicemail #answeringmachine #grandpaknows #fyp",
+    "facebook": "11 voicemails from Mom. I kept every one.\n\nEvery Friday his mother rang the house when nobody was in. Grandpa thought it was bad timing, until the last tape kept rolling.\n\nWho would you call tonight?\n\n#mom #voicemail #answeringmachine",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 26.34
   }
  ]
 }
