@@ -37,8 +37,9 @@ def say(ok, what):
     print(("OK    " if ok else "HIBA  ") + what); return ok
 
 
-def text(f):
-    b, r = adat.check(f); [print("HIBA  ", x) for x in b]; [print("jegyzet ", x) for x in r]; return say(not b, "szoveg es adatok: %d hiba, %d jegyzet" % (len(b), len(r)))
+def text(f, timed=True):
+    """timed=False: the lengths come from the voice later, so a film that is still too long on paper is only a note"""
+    b, r = adat.check(f); r += [x for x in b if not timed and x.startswith("hossz")]; b = [x for x in b if x not in r]; [print("HIBA  ", x) for x in b]; [print("jegyzet ", x) for x in r]; return say(not b, "szoveg es adatok: %d hiba, %d jegyzet" % (len(b), len(r)))
 
 
 # ------------------------------------------------------------------ pictures with words
@@ -208,7 +209,7 @@ def item(f, commit, path, key):
     E = adat.expand(f); S, L = adat.cut_of(f); t, tl = 0.0, []; now = dt.datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%dT%H:%M:%S"); turn = f["lines"][-2]["shot"] - 1
     for i, ((k, s, j), (_, _, d, _)) in enumerate(zip(E, S)):
         tl.append(dict(type="film3d", name=s.get("name") or s["place"], label=s.get("name") or s["place"], set=s["place"], dur=d, hook=i == 0, turn=j == turn, i=i, start=round(t, 2), end=round(t + d, 2))); t += d
-    money = f["theme"] == "penz"
+    money = f["theme"] in ("penz", "befektetes")
     return dict(title=f["title"], caption=f["caption"], hashtags=f["hashtags"], topic=f.get("topic", "money" if money else "time"), format="film3d", tema="penz" if money else "csalad", tema3d=f["theme"], nyitas=f.get("nyitas", "allitas"), helyszin=f.get("helyszin") or adat.PLACES[E[0][1]["place"]]["hu"].split(",")[0], question=f["question"], note=f.get("note", "Kitalált történet."), script=dict(format="film3d", title=f["title"], lines=[dict(t=round(a, 2), say=l["say"]) for a, l in zip(L, f["lines"])], duration=round(t, 1), timeline=tl, turn_time=L[-2], drop_at=L[-2], film=f["name"]),
                 key=key, version=1, status="erkezik", created=now, updated=now, forras=dict(commit=commit, path=path, sha256=sha(work(f["name"], "film.mp4"))))
 
@@ -252,4 +253,4 @@ if __name__ == "__main__":
         if os.path.exists(p) and "ujra" not in sys.argv:
             sys.exit("mar van ilyen film: %s  (felulirni: ujra)" % p)
         q = sys.argv[3]; f = vazlat.make(sys.argv[1], q if os.path.exists(q) else os.path.join(ROOT, "forgatokonyvek", "3d", q + ("" if q.endswith(".json") else ".json"))); print("vazlat: films/%s.json, %d. film, %d jelenet" % (sys.argv[1], f["no"], len(f["shots"]))); sys.exit(0 if text(adat.read(sys.argv[1])) else 1)
-    f = adat.read(sys.argv[1]); a = sys.argv[3:]; ok = dict(ellenor=lambda: text(f), rajz=lambda: draw(f), hang=lambda: text(f) and voice(f), ido=lambda: length(f), terv=lambda: text(f) and plan(f, a), kep=lambda: stills(f, a), csomag=lambda: text(f) and package(f, a), fogad=lambda: receive(f), vag=lambda: compose(f), film=lambda: film(f), kesz=lambda: deliver(f), allapot=lambda: state(f))[sys.argv[2]](); sys.exit(0 if ok else 1)
+    f = adat.read(sys.argv[1]); a = sys.argv[3:]; ok = dict(ellenor=lambda: text(f), rajz=lambda: draw(f), hang=lambda: text(f, False) and voice(f), ido=lambda: length(f), terv=lambda: text(f) and plan(f, a), kep=lambda: stills(f, a), csomag=lambda: text(f) and package(f, a), fogad=lambda: receive(f), vag=lambda: compose(f), film=lambda: film(f), kesz=lambda: deliver(f), allapot=lambda: state(f))[sys.argv[2]](); sys.exit(0 if ok else 1)

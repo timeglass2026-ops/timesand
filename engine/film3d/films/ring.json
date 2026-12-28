@@ -11,7 +11,7 @@
  "cast": {"MOTHER": "lady", "BROKER": "oldman", "BOY": "kid", "BOY2": "boyone", "FATHER": "worker", "GRANDPA_OLD": "oldgrandpa"},
  "lines": [
   {"say": "My mother sold her wedding ring eleven times.", "shot": 1, "opens": "How can you sell a ring eleven times?", "at": 0.03},
-  {"say": "Same ring. Same counter. Every September.", "shot": 2, "opens": "Why always September?", "at": 0.06},
+  {"say": "Same counter. Every September.", "shot": 2, "opens": "Why always September?", "at": 0.06},
   {"say": "It paid for our school shoes. Dad never knew.", "shot": 3, "opens": "Will he notice the missing ring?", "at": 0.06},
   {"say": "But every Christmas, it was back in her drawer.", "shot": 4, "opens": "Who brings it back?", "at": 0.06},
   {"say": "She thought the pawnbroker had a good heart.", "shot": 5, "opens": "Was it really the pawnbroker?", "at": 0.06},
@@ -20,7 +20,7 @@
  ],
  "shots": [
   {
-   "sec": 3.1, "place": "bolt",
+   "sec": 2.85, "place": "bolt",
    "name": "she sells her ring", "opts": {"ido": "gold", "felirat": ["PAWN SHOP"], "aru": "tins"},
    "cast": [
      {"who": "MOTHER", "do": [[0, "look", "RING"], [0, "feel", "sad"], [1.4, "look", "BROKER"], [2.0, "look", "camera"], [2.1, "sigh"]], "at": [-0.55, -0.52, 0], "face": 70},
@@ -41,11 +41,11 @@
      {"id": "MONEY", "kind": "money", "path": [[0, "in", "BROKER", {"side": "R"}], [0.12, "in", "MOTHER", {"side": "L", "d": 0.38}]]}],
    "camera": {"size": "medium", "move": "hold", "on": ["MOTHER", "BROKER"]},
    "beats": [
-     {"sec": 0.85, "opts": {"ido": "gold", "felirat": ["PAWN SHOP"], "aru": "tins"}, "looks": {"MOTHER": "ladyteal"}, "over": [["plate", 0, 0.9, ["SEPTEMBER", "1951"]]]},
-     {"sec": 0.85, "opts": {"ido": "morning", "felirat": ["PAWN SHOP"], "aru": "tins"}, "looks": {"MOTHER": "ladygold"}, "over": [["plate", 0, 0.9, ["SEPTEMBER", "1955"]]]},
-     {"sec": 0.85, "opts": {"ido": "night", "felirat": ["PAWN SHOP"], "aru": "tins"}, "looks": {"MOTHER": "lady"}, "over": [["plate", 0, 0.9, ["SEPTEMBER", "1959"]]]}]},
+     {"sec": 1.0, "opts": {"ido": "gold", "felirat": ["PAWN SHOP"], "aru": "tins"}, "looks": {"MOTHER": "ladyteal"}, "over": [["plate", 0, 0.9, ["SEPTEMBER", "1951"]]]},
+     {"sec": 1.0, "opts": {"ido": "morning", "felirat": ["PAWN SHOP"], "aru": "tins"}, "looks": {"MOTHER": "ladygold"}, "over": [["plate", 0, 0.9, ["SEPTEMBER", "1955"]]]},
+     {"sec": 1.0, "opts": {"ido": "night", "felirat": ["PAWN SHOP"], "aru": "tins"}, "looks": {"MOTHER": "lady"}, "over": [["plate", 0, 0.9, ["SEPTEMBER", "1959"]]]}]},
   {
-   "sec": 3.1, "place": "foutca",
+   "sec": 3.717, "place": "foutca",
    "name": "new shoes, a bare hand", "opts": {"ido": "morning", "bolt": "market"},
    "cast": [
      {"who": "BOY", "do": [[0, "look", [-0.95, -0.6, 0.1]], [0, "feel", "joy"], [0.25, "jump"], [1.2, "look", "MOTHER"]], "at": [-0.78, -0.62, 0], "face": 10},
@@ -56,7 +56,7 @@
    "camera": {"size": "full", "move": "side", "dir": 1, "free": true, "on": ["BOY", "BOY2", "MOTHER"]},
    "over": [["plate", 0.15, 1.6, ["11 PAIRS", "OF NEW SHOES"], {"size": 84}]]},
   {
-   "sec": 2.7, "place": "haloszoba",
+   "sec": 2.883, "place": "haloszoba",
    "name": "it is back", "opts": {"ido": "morning"},
    "cast": [
      {"who": "MOTHER", "do": [[0, "look", "GIFT"], [0, "feel", "scared"], [0.7, "feel", "shock"], [1.3, "feel", "joy"], [1.9, "look", "up"]], "seat": "edge"}],
@@ -67,7 +67,7 @@
    "fx": [["glow", "RING", "gold", 1.4], ["dust"]],
    "over": [["plate", 0.1, 1.6, ["CHRISTMAS", "MORNING"]]]},
   {
-   "sec": 2.9, "place": "templom",
+   "sec": 2.55, "place": "templom",
    "name": "God bless that man", "opts": {"ido": "gold"},
    "cast": [
      {"who": "MOTHER", "do": [[0, "look", "up"], [0, "feel", "tender"], [0, "hands", "pray"], [0.5, "say", 1.3], [2.0, "feel", "joy"]], "seat": "pew_left"},
@@ -76,7 +76,7 @@
    "camera": {"size": "medium", "move": "push", "on": ["MOTHER", "FATHER"]},
    "over": [["say", 0.5, 2.1, "MOTHER", "God bless that man."], ["zzz", 1.0, 2.9, "FATHER"]]},
   {
-   "sec": 1.7, "place": "iroda",
+   "sec": 1.933, "place": "iroda",
    "name": "he scrubs floors at night", "opts": {"ido": "night"},
    "cast": [
      {"who": "FATHER", "do": [[0, "look", "BRUSH"], [0, "feel", "tired"], [1.15, "wipe"]], "at": [0.05, -1.45, 0], "face": 24, "pose": "kneel"}],
@@ -86,7 +86,7 @@
    "camera": {"size": "full", "move": "push", "height": 0.1, "on": ["FATHER"]},
    "over": [["plate", 0.05, 1.7, ["3:10 AM"]]]},
   {
-   "sec": 2.3, "place": "bolt",
+   "sec": 2.617, "place": "bolt",
    "name": "he buys it back", "opts": {"ido": "night", "felirat": ["PAWN SHOP"], "aru": "tins"},
    "cast": [
      {"who": "FATHER", "do": [[0, "look", "BROKER"], [0, "feel", "tired"], [1.0, "look", "RING"], [1.3, "feel", "joy"]], "at": [-0.55, -0.52, 0], "face": 70},
@@ -98,14 +98,14 @@
    "fx": [["glow", "RING", "gold", 0.8]],
    "over": [["count", 0.1, 2.3, "TIMES BOUGHT BACK", 1, 11, {"plain": true, "keys": [[0.3, 1], [1.8, 11]], "until": 1.8}]]},
   {
-   "sec": 1.6, "place": "asztal",
+   "sec": 1.35, "place": "asztal",
    "name": "the book", "opts": {"ido": "lamp"},
    "cast": [],
    "things": [
      {"id": "LOG", "kind": "log", "path": [[0, "on", "table"]], "text": ["SOLD|BOUGHT", "1951 Mary|1951 Joe", "1952 Mary|1952 Joe", "1953 Mary|1953 Joe", "1954 Mary|1954 Joe", "1955 Mary|1955 Joe"]}],
    "camera": {"size": "thing", "move": "push", "amount": 1.4, "on": ["LOG"]}},
   {
-   "sec": 3.4, "place": "bolt",
+   "sec": 2.85, "place": "bolt",
    "name": "not for sale", "opts": {"ido": "gold", "felirat": ["GRANDPA'S"], "aru": "boxes"},
    "cast": [
      {"who": "GRANDPA_OLD", "do": [[0, "look", "SIGN"], [0, "feel", "tender"], [1.1, "look", "RING"], [1.7, "look", "camera"], [1.9, "feel", "proud"]], "at": [0.02, 0.6, 0], "face": 0}],

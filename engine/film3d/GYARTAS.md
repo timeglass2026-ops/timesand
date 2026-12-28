@@ -37,7 +37,8 @@ A történetmotor írja (`tortenetek/`, `forgatokonyvek/3d/`). Amit a filmnek tu
 - Minden mondat új kérdést nyit. A fordulat az utolsó előtti mondatban van. Az utolsó visszautal az elsőre.
 - A 4-6. másodperc között mindig jöjjön új kép: itt megy el a legtöbb néző.
 - Kitalált történet: a `caption` tartalmazza, hogy *invented story*. Pénzes filmben a számokat program számolja, és a képen legyen ott a feltétel (`7% a year. An example, not a promise.`).
-- Túl hosszú? Rövidebb mondat kell, ne gyorsabb beszéd. Három szó kb. egy másodperc.
+- Túl hosszú? Rövidebb mondat kell, ne gyorsabb beszéd. Három szó kb. egy másodperc. A 7 mondat együtt 58-65 szó legyen (a hosszú szavak számítanak): afölött nem fér bele.
+- `theme`: szulok, testverek, hazassag, gyerek, nagyszulo, barat, munka, penz, befektetes, idegen (ugyanaz, mint a történet `tema3d` mezője).
 
 ## 2. Az adatfájl
 

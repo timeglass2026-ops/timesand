@@ -101,7 +101,7 @@
    "erzelem": "joy"
   },
   {
-   "say": "Last winter my big house got too quiet. I knocked.",
+   "say": "Last winter my house got too quiet. I knocked.",
    "see": "Snow. Old Grandpa with one suitcase and his cane before a warm lit door. He takes his hat off, puts it on again.",
    "opens": "Will his son let him in, and for how long?",
    "hely": "bejarat",
@@ -131,7 +131,7 @@
    "erzelem": "moved"
   },
   {
-   "say": "Time in: tonight. Time out: he left that blank.",
+   "say": "Time in: tonight. Time out: blank.",
    "see": "The hall table, the old list. The son writes the time in, holds the pen over the second field, and puts it down.",
    "opens": "closed: the list from the start, one field stays empty",
    "hely": "asztal",

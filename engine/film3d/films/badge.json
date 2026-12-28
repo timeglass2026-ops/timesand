@@ -14,9 +14,9 @@
   {"say": "He was six. He made me sign in every night.", "shot": 2, "opens": "What is on that list?", "at": 0.06},
   {"say": "Time in. Time out. Most nights, eleven minutes.", "shot": 3, "opens": "Does he see it at last?", "at": 0.06},
   {"say": "So I quit the night shift. He tore it up.", "shot": 5, "opens": "Then why does he tell us this?", "at": 0.06},
-  {"say": "Last winter my big house got too quiet. I knocked.", "shot": 6, "opens": "Will his son let him in, and for how long?", "at": 0.06},
+  {"say": "Last winter my house got too quiet. I knocked.", "shot": 6, "opens": "Will his son let him in, and for how long?", "at": 0.06},
   {"say": "He handed me a badge. It said: Lives here.", "shot": 8, "opens": "Is there a list again?", "at": 0.06},
-  {"say": "Time in: tonight. Time out: he left that blank.", "shot": 9, "at": 0.06}
+  {"say": "Time in: tonight. Time out: blank.", "shot": 9, "at": 0.06}
  ],
  "shots": [
   {

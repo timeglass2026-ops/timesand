@@ -133,11 +133,11 @@ def make(style, rows, out, seed=1, **kw):
             if not lit:
                 cv2.ellipse(a, (W - 235, H // 2), (215, 300), 6, 0, 352, c, 15, cv2.LINE_AA)
     elif style == "log":                                                         # rows: "TIME IN|TIME OUT", then "7:49|8:00" ...
-        a = plain(seed, (250, 244, 226), .10); m = n - 1; col = (190, 40, 30); cv2.line(a, (W // 2, 50), (W // 2, H - 46), col, 9, cv2.LINE_AA); cv2.line(a, (60, 176), (W - 60, 176), col, 9, cv2.LINE_AA); size = min(150, 640 / max(2, m))
+        a = plain(seed, (250, 244, 226), .10); m = n - 1; col = (190, 40, 30); cv2.line(a, (W // 2, 50), (W // 2, H - 46), col, 9, cv2.LINE_AA); cv2.line(a, (60, 176), (W - 60, 176), col, 9, cv2.LINE_AA); size = min(150, 600 / max(2, m))
         for i, s in enumerate(rows):
             for j, v in enumerate(s.split("|")):
                 if v:
-                    a = hand(a, v, 138 if i == 0 else 176 + (i - .28) * (H - 214) / max(1, m), 118 if i == 0 else size, col if i == 0 else INKB, seed + 7 * i + j, W * (.26 + .49 * j), 480, 1.6)
+                    a = hand(a, v, 138 if i == 0 else 184 + (i - .17) * (H - 222) / max(1, m), 118 if i == 0 else size, col if i == 0 else INKB, seed + 7 * i + j, W * (.26 + .49 * j), 480, 1.6)
     elif style == "photo":
         a = photo(rows, seed, kw.get("place", "house"), kw.get("year"))
     else:
