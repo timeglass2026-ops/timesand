@@ -202,12 +202,19 @@
  },
  "key": "2026-12-28-9",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T10:33:27",
- "updated": "2026-12-28T10:33:27",
+ "updated": "2026-12-28T10:34:19",
  "forras": {
   "commit": "20495a81d9ea520c0023a6056502bbf08a6873d5",
   "path": "kesz/2026-12-28-9-v1.mp4",
   "sha256": "54b73441c494c51c28b7434c7b6fcab02a3beffac2864fe9c9e6ac3e2dd2d947"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-v1.mp4",
+ "platform_text": {
+  "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
+  "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
+  "facebook": "Seat 14 was sold every Friday. Nobody sat there.\n\nAn old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa.\n\nWho is still waiting for you to say yes?\n\n#marriage #love #movienight"
+ },
+ "when": "2026-12-29T19:41:00"
 }

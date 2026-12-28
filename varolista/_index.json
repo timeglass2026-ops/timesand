@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-28T10:26:45",
+ "checked": "2026-12-28T10:41:01",
  "platforms": [
   "youtube",
   "facebook",
@@ -4737,11 +4737,13 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-v1.mp4",
+   "video_sha": "16a1a8b4ac2f155617052e46ef5eb94d01d985a1",
+   "save_sha": "36c4dd0bec4aede3410a797ed5119a1458d7f5e2",
    "when": "2026-12-29T12:24:00",
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-28T10:25:41",
+   "updated": "2026-12-28T10:36:43",
    "duration": 23.9,
    "platform_text": {
     "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
@@ -4765,11 +4767,13 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-v1.mp4",
+   "video_sha": "f1e56954d0d67aa96c5e26a337e02e47af96a267",
+   "save_sha": "93908853c788356296a402007aee79bf83a2c561",
    "when": "2026-12-29T16:09:00",
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-28T10:26:45",
+   "updated": "2026-12-28T10:38:48",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
@@ -4778,6 +4782,31 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 16.58
+  },
+  {
+   "key": "2026-12-28-9",
+   "status": "approved",
+   "title": "Seat 14 was sold every Friday. Nobody sat there.",
+   "caption": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa.",
+   "hashtags": [
+    "marriage",
+    "love",
+    "movienight",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-v1.mp4",
+   "when": "2026-12-29T19:41:00",
+   "note": "Kitalált történet. Az első film a kelléktárból.",
+   "format": "film3d",
+   "created": "2026-12-28T10:33:27",
+   "updated": "2026-12-28T10:34:19",
+   "platform_text": {
+    "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
+    "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
+    "facebook": "Seat 14 was sold every Friday. Nobody sat there.\n\nAn old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa.\n\nWho is still waiting for you to say yes?\n\n#marriage #love #movienight"
+   }
   }
  ]
 }
