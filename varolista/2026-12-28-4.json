@@ -192,12 +192,20 @@
  "drop_at": 17.22,
  "key": "2026-12-28-4",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T01:37:03",
- "updated": "2026-12-28T01:37:03",
+ "updated": "2026-12-28T01:38:32",
  "forras": {
   "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
   "path": "kesz/2026-12-28-4-v1.mp4",
   "sha256": "44be0dc0c81b3fe502a5512fe8c22fe143bcca0bc46da1d64548b1f72ee9f56b"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-v1.mp4",
+ "platform_text": {
+  "youtube": "Same pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa. Who taught you this?\n\n#grandpaknows #3danimation #money #neighbors #oldmoney",
+  "tiktok": "I own my neighbor's house. He has no idea. Who is waiting for you to look up?\n\n#money #neighbors #oldmoney #grandpaknows #fyp",
+  "facebook": "I own my neighbor's house. He has no idea.\n\nSame pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.\n\nWho is waiting for you to look up?\n\n#money #neighbors #oldmoney",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-28T12:41:00"
 }
