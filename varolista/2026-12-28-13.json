@@ -190,12 +190,19 @@
  },
  "key": "2026-12-28-13",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T15:50:05",
- "updated": "2026-12-28T15:50:05",
+ "updated": "2026-12-28T15:57:23",
  "forras": {
   "commit": "f3e90de21bc8c52d9b47e93e3e138423c12a7042",
   "path": "kesz/2026-12-28-13-v1.mp4",
   "sha256": "df26bc9b4fc9863cc37f839cd7502c3c81d4ce4bd9b0291560dc46f1cfc37f7c"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-13-v1.mp4",
+ "platform_text": {
+  "youtube": "My mother sold her wedding ring 11 times.\n\nEvery September it went over the counter. Every Christmas it was back on her finger. She thought the pawnbroker had a good heart. This is an invented story.\n\n#family #grandpaknows #3danimation #mom #marriage",
+  "tiktok": "My mother sold her wedding ring 11 times. What did your parents give up for you?\n\n#mom #marriage #family #grandpaknows #fyp",
+  "facebook": "My mother sold her wedding ring 11 times.\n\nEvery September it went over the counter. Every Christmas it was back on her finger. She thought the pawnbroker had a good heart. This is an invented story.\n\nWhat did your parents give up for you?\n\n#mom #marriage #family"
+ },
+ "when": "2026-12-31T12:42:00"
 }

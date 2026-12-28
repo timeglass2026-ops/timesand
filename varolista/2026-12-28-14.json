@@ -166,12 +166,19 @@
  },
  "key": "2026-12-28-14",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T15:50:26",
- "updated": "2026-12-28T15:50:26",
+ "updated": "2026-12-28T15:57:52",
  "forras": {
   "commit": "5a7ed28528a1072d914cf8b97fc262e57e987615",
   "path": "kesz/2026-12-28-14-v1.mp4",
   "sha256": "00ed1faf766516fe16be11eeb3c0311b6dc73ac47dfd12a99577c77d0f9360e2"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-14-v1.mp4",
+ "platform_text": {
+  "youtube": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n— Grandpa\n\n#3danimation #investing #daughter #worklife #grandpaknows",
+  "tiktok": "I paid my daughter $5 for every dinner I missed. How many dinners did you miss last month?\n\n#investing #daughter #worklife #grandpaknows #fyp",
+  "facebook": "I paid my daughter $5 for every dinner I missed.\n\nFive dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\nHow many dinners did you miss last month?\n\n#investing #daughter #worklife"
+ },
+ "when": "2026-12-31T16:09:00"
 }

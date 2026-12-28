@@ -177,9 +177,9 @@
  "drop_at": 14.95,
  "key": "2026-12-28-5",
  "version": 1,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-28T05:22:00",
- "updated": "2026-12-28T15:48:55",
+ "updated": "2026-12-28T16:04:51",
  "forras": {
   "commit": "7e8527e72512ad79d7503c956ff2ba695cde5f9e",
   "path": "kesz/2026-12-28-5-v1.mp4",
@@ -216,5 +216,17 @@
   "when": "2026-12-29T13:24:00",
   "video_sha": "863843b8879e43c9946a9d59d6c4059e559ecb9f",
   "save_sha": "ab573adac30d492927deadccb7b39d26d9ce72ba"
- }
+ },
+ "published": {
+  "youtube": "https://youtube.com/shorts/gWaAPC7iX_E",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724463739021510678]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A2KdZaiozjNCCy_oRQ0aWzc\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-28T15:58:17"
 }
