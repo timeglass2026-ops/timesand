@@ -282,6 +282,8 @@ class Role:
                 s = side or near; g = lambda i, o=o: 1 if (Quaternion((0, 0, 1), -float(o.a.yaw[i])) @ (self.chest(i) - o.chest(i))).x > 0 else -1; P = dict(shoulder=(.150, -.02, .455), back=(.06, .16, .30), arm=(.225, -.02, .24), head=(.05, -.02, .86), cheek=(.14, -.14, .62))[part]; self.tasks[s].append((t, d, lambda i, o=o, P=P, g=g: o.chest(i, (g(i) * P[0], P[1], P[2]))))
             elif kind == "hold":
                 s = near; self.tasks[s].append((t, d, lambda i, o=o: (self.chest(i, (0, -.05, .02)) + o.chest(i, (0, -.05, .02))) / 2))
+                if not any(q[0] == "hold" for q in getattr(o, "pend", [])):       # the other one's hand comes too
+                    v = Quaternion((0, 0, 1), -float(o.a.yaw[i0])) @ (self.chest(i0) - o.chest(i0)); o.tasks["L" if v.x > 0 else "R"].append((t + .25, d, lambda i, o=o: (self.chest(i, (0, -.05, .02)) + o.chest(i, (0, -.05, .02))) / 2))
             elif kind == "hug":
                 for s, sg in (("L", 1), ("R", -1)):                              # round the other one, a little apart
                     def f(i, o=o, sg=sg):

@@ -210,10 +210,10 @@ def palya(n, ido="night", tabla="HOME 3  GUEST 3"):
 
 def tetoterasz(n, ido="night"):
     P = F(); (city.sky((.006, .010, .034), (.030, .026, .080), (.16, .09, .15), 1.1, .5), light("AREA", (-8, -10, 9), 500, (.38, .50, 1.0), 5 * small(), look=(0, 0, 1), name="moon")) if ido == "night" else lake.golden(.80) if ido == "morning" else P.dusk(1.0)
-    q = Mesh(); q.box((0, 0, -.05), (14, 9, .1), city.stone("rooffelt", (.13, .125, .12), 2.2, .3, (1.1, 1.1), cracks=.25)); br = city.brick("parapet", (.24, .085, .055), (.14, .050, .036)); q.box((0, 1.55, .46), (14, .26, .92), br); q.box((0, 1.55, .95), (14, .36, .07), city.stone("coping", (.40, .36, .30), 1.0, .2)); q.obj("roof"); city.far_city(1.0, 26)
+    q = Mesh(); q.box((0, 0, -.05), (14, 9, .1), city.stone("rooffelt", (.13, .125, .12), 2.2, .3, (1.1, 1.1), cracks=.25)); br = city.brick("parapet", (.24, .085, .055), (.14, .050, .036)); q.box((0, 1.55, .46), (14, .26, .92), br); q.box((0, 1.55, .95), (14, .36, .07), city.stone("coping", (.40, .36, .30), 1.0, .2)); q.obj("roof"); city.far_city(1.0, 26) if ido != "morning" else None
     r2 = lambda j, k: rnd(j * 3.1, k)
     for j in range(16):                                                         # towers with lit windows, near and far
-        x = -17 + j * 2.25 + .8 * r2(j, 1); y = 9 + 8 * r2(j, 2); h = 2 + 6.5 * r2(j, 3); w = 1.6 + 1.2 * r2(j, 4); b = Mesh(); b.box((x, y, h / 2 - 3), (w, w, h + 6), flat("tower%d" % (j % 3), ((.030, .028, .045), (.045, .034, .042), (.024, .030, .052))[j % 3], .8)); g = [glow("tw%d" % c, col, 1.6) for c, col in enumerate(((1.0, .62, .26), (1.0, .76, .46), (.70, .82, 1.0)))]
+        x = -17 + j * 2.25 + .8 * r2(j, 1); y = 9 + 8 * r2(j, 2); h = .5 + 2.1 * r2(j, 3) if ido == "morning" else 2 + 6.5 * r2(j, 3); w = 1.6 + 1.2 * r2(j, 4); b = Mesh(); b.box((x, y, h / 2 - 3), (w, w, h + 6), flat("tower%d" % (j % 3), ((.030, .028, .045), (.045, .034, .042), (.024, .030, .052))[j % 3], .8)); g = [glow("tw%d" % c, col, 1.6) for c, col in enumerate(((1.0, .62, .26), (1.0, .76, .46), (.70, .82, 1.0)))]
         for a in range(int(w / .34)):
             for c in range(int((h + 2) / .5)):
                 if r2(j * 31 + a * 7 + c, 5) < (.10 if ido == "morning" else .34):

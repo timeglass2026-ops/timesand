@@ -87,7 +87,7 @@
    "fx": [["glow", "GRANDPA_OLD", "warm", 1.6]]},
   {
    "sec": 1.583, "place": "foutca",
-   "name": "he can tie them", "opts": {"ido": "snow", "bolt": "hotel"},
+   "name": "he can tie them", "opts": {"ido": "snow", "bolt": "books"},
    "cast": [
      {"who": "GRANDSON", "do": [[0, "look", [0.17, -0.45, 0.1]], [0, "feel", "firm"], [0, "reach", [0.15, -0.42, 0.17], "R"], [0, "reach", [0.22, -0.4, 0.17], "L"], [1.0, "look", "camera"], [1.1, "feel", "sly"]], "at": [0.1, -0.18, 0], "face": -12, "pose": "crouch"}],
    "things": [],

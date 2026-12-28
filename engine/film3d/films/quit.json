@@ -36,7 +36,7 @@
      {"who": "BROTHER", "seat": "left", "do": [[0, "look", "MONEY"], [0, "feel", "happy"], [0.9, "look", "GRANDPA"]]},
      {"who": "GRANDPA", "seat": "right", "do": [[0, "look", "BROTHER"], [0, "feel", "happy"], [0.7, "nod"], [1.0, "look", "MONEY"]]}],
    "things": [
-     {"id": "MONEY", "kind": "money", "path": [[0, "in", "BROTHER", {"side": "L"}], [0.45, "on", "table", {"d": 0.35}]]}],
+     {"id": "MONEY", "kind": "money", "path": [[0, "show", "BROTHER"], [1.0, "on", "table", {"d": 0.35}]]}],
    "camera": {"size": "medium", "on": ["BROTHER", "GRANDPA"], "move": "push"},
    "over": [["count", 0.05, 2.0, "YEAR", 1970, 1980, {"plain": true, "until": 1.7}]]},
   {
@@ -86,7 +86,7 @@
      {"who": "BROTHER", "seat": "bed", "do": [[0, "look", "BOY"], [0, "feel", "tender"], [0.9, "sigh"]]},
      {"who": "BOY", "seat": "chair", "do": [[0, "feel", "asleep"], [0, "look", "down"]]}],
    "things": [
-     {"id": "HAT", "kind": "hat", "path": [[0, "on", "night"]]}],
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "bed"]]}],
    "camera": {"size": "full", "on": ["BROTHER", "BOY"], "move": "push"},
    "over": [["plate", 0.1, 1.6, ["1980"]]]},
   {
@@ -101,10 +101,11 @@
    "name": "he left him plenty",
    "cast": [
      {"who": "GRANDPA_OLD", "seat": "armchair", "do": [[0, "look", "SON"], [0, "feel", "tender"], [1.3, "nod"], [2.2, "look", "camera"], [2.3, "feel", "moved"]]},
-     {"who": "SON", "at": [0.42, -0.52, 0], "face": -60, "do": [[0, "look", "HAT"], [0, "feel", "moved"], [1.6, "look", "GRANDPA_OLD"], [2.4, "feel", "joy"]]}],
+     {"who": "SON", "at": [0.56, -0.5, 0], "face": -50, "do": [[0, "look", "HAT"], [0, "feel", "moved"], [1.6, "look", "GRANDPA_OLD"], [2.4, "feel", "joy"]]}],
    "things": [
-     {"id": "HAT", "kind": "hat", "path": [[0, "in", "GRANDPA_OLD"], [0.35, "in", "SON", {"d": 0.9, "one": true, "side": "L"}]]}],
+     {"id": "HAT", "kind": "hat", "path": [[0, "in", "GRANDPA_OLD"], [0.35, "low", "SON", {"d": 0.8}]]}],
    "camera": {"size": "full", "on": ["GRANDPA_OLD", "SON"], "move": "pull", "from": -14},
-   "over": [["end", 1.9, ["HE GAVE HIM", "TIME"], "7% a year. An example, not a promise."]]}
+   "over": [["end", 1.9, ["HE GAVE HIM", "TIME"], "7% a year. An example, not a promise."]],
+   "fx": [["glow", "GRANDPA_OLD", "warm", 1.3], ["glow", "SON", "warm", 1.3]]}
  ]
 }

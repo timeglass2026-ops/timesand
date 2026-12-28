@@ -69,7 +69,7 @@ Két ember egymás felé: a bal oldali `face` 30..60, a jobb oldali -30..-60. Ak
 | look | `[1.2, "look", "GIRL"]` | ember, tárgy, pont, `camera`, `up`, `down`, `front`, `left`, `right`, vagy [x, y, z] |
 | hands | `[1, "hands", "hips"]` | rest hips crossed chin mouth heart up open behind phone salute fist hat table pockets head pray arms belly |
 | walk | `[0.3, "walk", [[0.7, 0.9]], 2.3]` | hova, és **mikorra ér oda** (nem az időtartam) |
-| touch, hug, hold_hands | `[0.8, "hold_hands", "GRANDPA"]` | |
+| touch, hug, hold_hands | `[0.8, "hold_hands", "GRANDPA"]` | kézfogásnál a másik keze magától odajön |
 | reach | `[0.4, "reach", "FUSE", "L"]` | tárgy vagy pont, melyik kézzel |
 | write | `[0.6, "write", "desk"]` | |
 | say | `[0.4, "say", 1.2]` | mozog a szája (a hang mindig Nagypapáé) |
@@ -80,7 +80,7 @@ Két ember egymás felé: a bal oldali `face` 30..60, a jobb oldali -30..-60. Ak
 `id`, `kind`, `path`, ha kell: `text` (felirat a lapra), `scale`, `rot`, `show` [mettől, meddig látszik], `do`, `style`.
 
 `path` = hol van és mikor: `[másodperc, állapot, ki vagy hova, {beállítások}]`
-- kézben: `in`; olvassa: `read`; mutatja a kamerának: `show`; magasra tartja: `up`; leengedve: `low`; fülénél: `ear`; **a mellkasára tűzve: `pin`** (kitűző, érem)
+- kézben: `in`; olvassa: `read`; mutatja a kamerának: `show`; magasra tartja: `up`; leengedve: `low`; fülénél: `ear`; **a mellkasára tűzve: `pin`** (kitűző, érem; ha szakálla van: `{"z": 0.22}` lejjebb teszi; 1.5-1.7-es `scale` telefonon is olvasható)
 - letéve: `on` + pont neve vagy [x, y, z]; leejtve: `drop`; eldobva: `throw`
 - beállítások: `d` (meddig tart az út), `side` "R"/"L" (melyik kéz), `one` (egy kézzel), `dx dy dz` (arrébb), `deg` (elforgatva), `stand` (a lap állva), `own` [x, y, z] (saját pont a mellkashoz képest), `arc` (milyen ívben)
 

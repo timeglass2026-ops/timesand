@@ -29,7 +29,7 @@
      {"id": "BADGE", "kind": "badge", "path": [[0, "show", "BOY"], [1.05, "pin", "GRANDPA", {"d": 0.45, "side": "L", "one": true}]], "text": ["VISITOR"], "scale": 1.6},
      {"id": "CASE", "kind": "suitcase", "path": [[0, "on", [-0.72, -0.12, 0]]]}],
    "camera": {"size": "full", "move": "push", "amount": 1.4, "on": ["GRANDPA", "BOY"]},
-   "fx": [["glow", "BADGE", "warm", 0.7], ["glow", "BOY", "warm", 0.9], ["glow", "GRANDPA", "warm", 0.9]]},
+   "fx": [["glow", "BADGE", "warm", 0.35], ["glow", "BOY", "warm", 0.9], ["glow", "GRANDPA", "warm", 0.9]]},
   {
    "sec": 3.133, "place": "nappali",
    "name": "sign in first", "opts": {"korszak": 1},
@@ -41,7 +41,8 @@
      {"id": "LOG", "kind": "log", "path": [[0, "on", [0.06, -0.94, 0.392]]], "text": ["TIME IN|TIME OUT", "7:49|8:00", "7:52|8:03", "7:50|8:01", "7:44|7:55"]},
      {"id": "BADGE", "kind": "badge", "path": [[0, "pin", "GRANDPA", {"side": "L"}]], "text": ["VISITOR"], "scale": 1.5}],
    "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA"]},
-   "over": [["tag", 0.1, 1.5, "BOY", "AGE 6"]]},
+   "over": [["tag", 0.1, 1.5, "BOY", "AGE 6"]],
+   "fx": [["glow", "GRANDPA", "warm", 0.9]]},
   {
    "sec": 1.983, "place": "asztal",
    "name": "the list", "opts": {"ido": "cold"},
@@ -97,9 +98,9 @@
      {"who": "SON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [1.5, "feel", "moved"], [1.7, "hands", "heart"]], "at": [0.46, 0.0, 0], "face": -46},
      {"who": "GRANDPA_OLD", "do": [[0, "look", "SON"], [0, "feel", "scared"], [1.3, "look", "BADGE2"], [1.6, "feel", "cry"], [1.95, "look", "SON"], [2.4, "feel", "joy"]], "at": [-0.38, -0.14, 0], "face": 24}],
    "things": [
-     {"id": "BADGE2", "kind": "badge", "path": [[0, "in", "SON", {"side": "R"}], [0.55, "pin", "GRANDPA_OLD", {"d": 0.5, "side": "L"}]], "text": ["LIVES", "HERE"], "scale": 1.6}],
+     {"id": "BADGE2", "kind": "badge", "path": [[0, "in", "SON", {"side": "R"}], [0.55, "pin", "GRANDPA_OLD", {"d": 0.5, "side": "L", "z": 0.225}]], "text": ["LIVES", "HERE"], "scale": 1.6}],
    "camera": {"size": "medium", "move": "push", "amount": 1.5, "on": ["SON", "GRANDPA_OLD"]},
-   "fx": [["snow"], ["glow", "BADGE2", "warm", 0.7], ["glow", "GRANDPA_OLD", "warm", 0.9], ["glow", "SON", "warm", 0.9]]},
+   "fx": [["snow"], ["glow", "BADGE2", "warm", 0.35], ["glow", "GRANDPA_OLD", "warm", 0.9], ["glow", "SON", "warm", 0.9]]},
   {
    "sec": 1.667, "place": "asztal",
    "name": "he left it blank", "opts": {"ido": "lamp"},
@@ -115,7 +116,7 @@
      {"who": "KID", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "joy"], [0.2, "clap"]], "at": [-0.62, -0.72, 0], "face": 34},
      {"who": "SON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [0.6, "nod"]], "at": [0.66, -0.3, 0], "face": -32}],
    "things": [
-     {"id": "BADGE2", "kind": "badge", "path": [[0, "pin", "GRANDPA_OLD", {"side": "L"}]], "text": ["LIVES", "HERE"], "scale": 1.5}],
+     {"id": "BADGE2", "kind": "badge", "path": [[0, "pin", "GRANDPA_OLD", {"side": "L", "z": 0.225}]], "text": ["LIVES", "HERE"], "scale": 1.5}],
    "camera": {"size": "full", "move": "pull", "on": ["GRANDPA_OLD", "KID", "SON"]},
    "over": [["end", 0.5, ["LEAVE THE LAST", "ONE BLANK"]]]}
  ]

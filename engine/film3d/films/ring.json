@@ -79,9 +79,9 @@
    "sec": 1.933, "place": "iroda",
    "name": "he scrubs floors at night", "opts": {"ido": "night"},
    "cast": [
-     {"who": "FATHER", "do": [[0, "look", "BRUSH"], [0, "feel", "tired"], [1.15, "wipe"]], "at": [0.05, -1.45, 0], "face": 24, "pose": "kneel"}],
+     {"who": "FATHER", "do": [[0, "look", "BRUSH"], [0, "feel", "tired"], [0, "reach", [0.05, -1.72, 0.1], "L"], [0.05, "reach", [0.23, -1.65, 0.1], "L"], [0.35, "reach", [0.05, -1.72, 0.1], "L"], [0.65, "reach", [0.23, -1.65, 0.1], "L"], [0.95, "reach", [0.05, -1.72, 0.1], "L"], [1.2, "wipe"]], "at": [0.05, -1.45, 0], "face": 24, "pose": "kneel"}],
    "things": [
-     {"id": "BRUSH", "kind": "scrub", "path": [[0, "in", "FATHER", {"side": "L", "own": [0.14, -0.42, 0.1]}], [0.02, "in", "FATHER", {"side": "L", "own": [-0.08, -0.42, 0.1], "d": 0.3}], [0.32, "in", "FATHER", {"side": "L", "own": [0.18, -0.42, 0.1], "d": 0.3}], [0.62, "in", "FATHER", {"side": "L", "own": [-0.08, -0.42, 0.1], "d": 0.3}], [0.92, "in", "FATHER", {"side": "L", "own": [0.14, -0.42, 0.1], "d": 0.3}]]},
+     {"id": "BRUSH", "kind": "scrub", "path": [[0, "on", [0.05, -1.72, 0.037]], [0.05, "on", [0.23, -1.65, 0.037], {"d": 0.3}], [0.35, "on", [0.05, -1.72, 0.037], {"d": 0.3}], [0.65, "on", [0.23, -1.65, 0.037], {"d": 0.3}], [0.95, "on", [0.05, -1.72, 0.037], {"d": 0.3}]]},
      {"id": "LANTERN", "kind": "lantern", "path": [[0, "on", [0.62, -1.35, 0]]]}],
    "camera": {"size": "full", "move": "push", "height": 0.1, "on": ["FATHER"]},
    "over": [["plate", 0.05, 1.7, ["3:10 AM"]]],
