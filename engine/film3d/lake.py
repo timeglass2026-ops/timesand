@@ -250,9 +250,9 @@ def line(n, top, end, m=None, r=.0016, sag=0.0):
     animate(o, lo, qt, sc); return o
 
 
-def bare_end(k=1.0):
+def bare_end(k=1.0, dark=False):
     """the end of the line: a little lead ball, a knot and nothing else"""
-    r = empty("bareend"); q = Mesh(); q.ball((0, 0, .045), (.014, .014, .017), flat("lead", (.30, .30, .33), .35, 1.0), 18, 12); m = flat("linecream", (.92, .90, .82), .6); q.cyl((0, 0, .06), (0, 0, -.012), .0024, m, 8); q.ball((0, 0, -.012), (.0060, .0060, .0050), m, 12, 8); q.pipe([(0, 0, -.012), (.006, 0, -.022), (.003, .002, -.034)], .0018, m, 6); q.obj("bare", r); r.scale = (k,) * 3; return r
+    r = empty("bareend"); q = Mesh(); q.ball((0, 0, .045), (.014, .014, .017), flat("lead", (.30, .30, .33), .35, 1.0), 18, 12); m = flat("linecream", (.92, .90, .82), .6) if not dark else flat("darkline", (.035, .028, .026), .6); q.cyl((0, 0, .06), (0, 0, -.012), .0024, m, 8); q.ball((0, 0, -.012), (.0060, .0060, .0050), m, 12, 8); q.pipe([(0, 0, -.012), (.006, 0, -.022), (.003, .002, -.034)], .0018, m, 6); q.obj("bare", r); r.scale = (k,) * 3; return r
 
 
 # ------------------------------------------------------------------ under water

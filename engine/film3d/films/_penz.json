@@ -35,11 +35,11 @@
       [
        0.5,
        "hands",
-       "up"
+       "heart"
       ]
      ],
      "at": "left",
-     "face": 25
+     "face": 5
     },
     {
      "who": "B",
@@ -62,7 +62,7 @@
       ]
      ],
      "at": "right",
-     "face": -30
+     "face": -5
     }
    ],
    "things": [],
@@ -350,7 +350,7 @@
    "things": [],
    "camera": {
     "size": "wide",
-    "height": 0.62
+    "height": 0.36
    }
   },
   {
@@ -378,7 +378,11 @@
        "open"
       ]
      ],
-     "at": "left",
+     "at": [
+      -0.62,
+      -0.95,
+      0
+     ],
      "face": 10
     }
    ],
@@ -392,7 +396,7 @@
        "on",
        [
         0.55,
-        -0.55,
+        -0.85,
         0
        ]
       ]
@@ -474,6 +478,116 @@
      "BAG",
      "C"
     ]
+   }
+  },
+  {
+   "sec": 2.4,
+   "place": "garazs",
+   "opts": {},
+   "cast": [
+    {
+     "who": "A",
+     "look": "oldgrandpa",
+     "at": [
+      -0.3,
+      0.2,
+      0
+     ],
+     "face": -150,
+     "do": [
+      [
+       0,
+       "look",
+       "FUSE"
+      ],
+      [
+       0,
+       "feel",
+       "sly"
+      ],
+      [
+       0.3,
+       "reach",
+       "FUSE"
+      ],
+      [
+       1.2,
+       "look",
+       "camera"
+      ]
+     ]
+    }
+   ],
+   "things": [
+    {
+     "id": "FUSE",
+     "kind": "fuse",
+     "path": [
+      [
+       0,
+       "on",
+       [
+        0.25,
+        0.62,
+        1.25
+       ]
+      ]
+     ],
+     "do": [
+      [
+       0.7,
+       "pull"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "size": "medium",
+    "on": [
+     "A",
+     "FUSE"
+    ]
+   }
+  },
+  {
+   "sec": 2.4,
+   "place": "bejarat",
+   "opts": {
+    "ido": "dusk"
+   },
+   "cast": [],
+   "things": [
+    {
+     "id": "SHOE",
+     "kind": "shoe",
+     "path": [
+      [
+       0,
+       "on",
+       [
+        0,
+        -0.3,
+        0
+       ],
+       {
+        "deg": 35
+       }
+      ]
+     ],
+     "do": [
+      [
+       0.7,
+       "tie"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "size": "thing",
+    "on": [
+     "SHOE"
+    ],
+    "height": 0.35
    }
   }
  ]

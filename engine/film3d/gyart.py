@@ -1,5 +1,6 @@
 """gyart.py : a film from data to the studio, one step per command.  The whole way is described in GYARTAS.md.
 
+  python3 gyart.py NAME vazlat STORY.json   the first draft of the film from a story of the story engine (vazlat.py); then direct it by hand
   python3 gyart.py NAME ellenor             the text and the data: hibak (must be 0) and jegyzetek
   python3 gyart.py NAME rajz                draws the pictures of notes, letters, tickets ... that the film asks for with "text"
   python3 gyart.py NAME hang                Grandpa says the lines, the dead air goes, the shots get the length of the words (writes the film's file)
@@ -41,7 +42,7 @@ def text(f):
 
 
 # ------------------------------------------------------------------ pictures with words
-STYLE = dict(note="note", letter="letter", card="card", ticket="ticket", bill="bill", list="list", photo="photo", calendar="calendar", sign="sign")
+STYLE = dict(note="note", letter="letter", card="card", ticket="ticket", bill="bill", list="list", photo="photo", calendar="calendar", sign="sign", badge="badge", exam="exam", log="log")
 
 
 def draw(f):
@@ -246,4 +247,9 @@ def state(f):
 if __name__ == "__main__":
     if len(sys.argv) < 3:
         sys.exit(__doc__)
+    if sys.argv[2] == "vazlat":
+        import vazlat; p = os.path.join(HERE, "films", sys.argv[1] + ".json")
+        if os.path.exists(p) and "ujra" not in sys.argv:
+            sys.exit("mar van ilyen film: %s  (felulirni: ujra)" % p)
+        q = sys.argv[3]; f = vazlat.make(sys.argv[1], q if os.path.exists(q) else os.path.join(ROOT, "forgatokonyvek", "3d", q + ("" if q.endswith(".json") else ".json"))); print("vazlat: films/%s.json, %d. film, %d jelenet" % (sys.argv[1], f["no"], len(f["shots"]))); sys.exit(0 if text(adat.read(sys.argv[1])) else 1)
     f = adat.read(sys.argv[1]); a = sys.argv[3:]; ok = dict(ellenor=lambda: text(f), rajz=lambda: draw(f), hang=lambda: text(f) and voice(f), ido=lambda: length(f), terv=lambda: text(f) and plan(f, a), kep=lambda: stills(f, a), csomag=lambda: text(f) and package(f, a), fogad=lambda: receive(f), vag=lambda: compose(f), film=lambda: film(f), kesz=lambda: deliver(f), allapot=lambda: state(f))[sys.argv[2]](); sys.exit(0 if ok else 1)

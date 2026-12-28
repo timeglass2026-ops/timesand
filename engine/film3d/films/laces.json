@@ -1,0 +1,126 @@
+{
+ "no": 12,
+ "title": "My grandson is 30. I still tie his shoes.",
+ "caption": "He taught him when he was four. Now look at who is helping whom. This is an invented story.",
+ "hashtags": ["grandson", "grandparents", "memory", "grandpaknows", "3danimation"],
+ "question": "Who still needs you to need them?",
+ "theme": "nagyszulo",
+ "topic": "time",
+ "note": "A néző azt hiszi, a fiatallal van baj. A fordulatnál a cipő a kocsiból kiszállva még be van kötve. Kitalált történet.",
+ "story": "20270105-grandson-shoes.json",
+ "cast": {"GRANDPA_OLD": "oldgrandpa", "GRANDSON": "groom", "LEFT": "boss", "RIGHT": "daughter", "GRANDPA_MID": "midgrandpa", "BOY": "smallboy"},
+ "lines": [
+  {"say": "My grandson is thirty. Every morning, I tie his shoes.", "shot": 1, "opens": "What is wrong with him?", "at": 0.03},
+  {"say": "He runs a company. He can't manage two laces.", "shot": 3, "opens": "How can that be?", "at": 0.06},
+  {"say": "I taught him when he was four. Took all summer.", "shot": 5, "opens": "So did he forget it?", "at": 0.06},
+  {"say": "Lately, I'm the one who forgets. Names. Streets. This kitchen.", "shot": 6, "opens": "What does he still remember?", "at": 0.06},
+  {"say": "But my hands still know that knot.", "shot": 7, "opens": "What does the grandson know about it?", "at": 0.06},
+  {"say": "He can tie them. He unties them at my door.", "shot": 8, "opens": "Will he ever tell the old man?", "at": 0.06},
+  {"say": "For one minute, he's four. And I'm still his grandpa.", "shot": 10, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 1.6, "place": "bejarat",
+   "name": "the knot", "opts": {"ido": "dusk"},
+   "cast": [],
+   "things": [
+     {"id": "SHOE", "kind": "shoe", "path": [[0, "on", [0, -0.3, 0], {"deg": 35}]], "do": [[0.45, "tie"]]}],
+   "camera": {"size": "thing", "move": "push", "height": 0.35, "on": ["SHOE"]}},
+  {
+   "sec": 1.9, "place": "bejarat",
+   "name": "he is thirty", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "GRANDSON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [1.0, "look", "camera"], [1.1, "shrug"]], "at": [0.22, -0.3, 0], "face": -24},
+     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "calm"], [0, "reach", [0.06, -0.46, 0.16], "R"], [0, "reach", [0.12, -0.4, 0.18], "L"], [1.1, "look", "GRANDSON"], [1.2, "feel", "happy"]], "at": [-0.42, -0.4, 0], "face": 58, "pose": "kneel"}],
+   "things": [],
+   "camera": {"size": "full", "move": "rise", "on": ["GRANDSON", "GRANDPA_OLD"]},
+   "over": [["tag", 0.1, 1.9, "GRANDSON", "AGE 30"]]},
+  {
+   "sec": 1.9, "place": "iroda",
+   "name": "he runs a company", "opts": {"ido": "morning"},
+   "cast": [
+     {"who": "GRANDSON", "do": [[0, "look", "PAPER"], [0, "feel", "firm"], [0.1, "write", "desk"], [0.8, "look", "LEFT"], [0.9, "say", 0.6]], "seat": "chair"},
+     {"who": "LEFT", "do": [[0, "look", "GRANDSON"], [0, "feel", "scared"], [0.95, "hands", "salute"], [1.1, "nod"]], "at": [-1.05, -0.62, 0], "face": 50},
+     {"who": "RIGHT", "do": [[0, "look", "GRANDSON"], [0, "feel", "scared"], [0.95, "nod"], [1.2, "nod"]], "at": [1.05, -0.62, 0], "face": -50}],
+   "things": [
+     {"id": "PAPER", "kind": "letter", "path": [[0, "on", "desk"]], "text": ["THE COMPANY", "SIGN HERE"]}],
+   "camera": {"size": "full", "move": "push", "on": ["GRANDSON", "LEFT", "RIGHT"]},
+   "over": [["plate", 0.05, 1.9, ["THE BOSS"]]]},
+  {
+   "sec": 1.4, "place": "iroda",
+   "name": "both laces open", "opts": {"ido": "morning"},
+   "cast": [],
+   "things": [
+     {"id": "SHOE", "kind": "shoe", "path": [[0, "on", [-0.12, -1.2, 0], {"deg": 28}]], "do": [[-1, "untie"]]},
+     {"id": "SHOE2", "kind": "shoe", "path": [[0, "on", [0.16, -1.12, 0], {"deg": 16}]], "do": [[-1, "untie"]]}],
+   "camera": {"size": "thing", "move": "push", "height": 0.3, "on": ["SHOE", "SHOE2"]}},
+  {
+   "sec": 3.0, "place": "veranda",
+   "name": "he was four", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "BOY", "do": [[0, "look", [0.05, -0.62, 0.15]], [0, "feel", "puzzled"], [0, "reach", [0.1, -0.6, 0.24], "R"], [1.55, "feel", "joy"], [1.6, "hands", "up"], [1.7, "jump"]], "at": [0.26, -0.42, 0], "face": -22},
+     {"who": "GRANDPA_MID", "do": [[0, "look", [0.05, -0.62, 0.15]], [0, "feel", "tender"], [0, "reach", [0.04, -0.56, 0.2], "R"], [0, "reach", [0.1, -0.5, 0.2], "L"], [1.6, "look", "BOY"], [1.7, "feel", "joy"], [1.8, "clap"]], "at": [-0.42, -0.52, 0], "face": 58, "pose": "kneel"}],
+   "things": [],
+   "camera": {"size": "medium", "move": "push", "on": ["BOY", "GRANDPA_MID"]},
+   "fx": [["fireflies"]],
+   "over": [["plate", 0.1, 1.5, ["AGE 4", "LESSON NO. 61"]]],
+   "sound": [["cheer", 1.7]]},
+  {
+   "sec": 4.2, "place": "konyha",
+   "name": "the notes on the cupboards", "opts": {"ido": "night", "szin": "green"},
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "CUP"], [0, "feel", "puzzled"], [0.7, "look", "N1"], [1.4, "look", "N2"], [1.7, "feel", "scared"], [2.3, "look", "N3"], [3.0, "look", "CUP"], [3.1, "feel", "sad"], [3.3, "sigh"]], "at": [0.05, 0.55, 0], "face": -14}],
+   "things": [
+     {"id": "CUP", "kind": "cup", "path": [[0, "in", "GRANDPA_OLD", {"side": "R"}]]},
+     {"id": "N1", "kind": "note", "path": [[0, "on", [-1.05, 1.12, 1.3], {"stand": true}]], "text": ["CUPS", "GO HERE"], "scale": 1.5},
+     {"id": "N2", "kind": "note", "path": [[0, "on", [-0.42, 1.12, 1.3], {"stand": true}]], "text": ["STOVE:", "OFF!"], "scale": 1.5},
+     {"id": "N3", "kind": "note", "path": [[0, "on", [0.72, 1.12, 1.36], {"stand": true}]], "text": ["YOUR SON", "IS DAVID"], "scale": 1.5}],
+   "camera": {"size": "full", "move": "push", "amount": 1.3, "on": ["GRANDPA_OLD", "N1", "N3"]}},
+  {
+   "sec": 2.3, "place": "dolgozo",
+   "name": "his hands remember",
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "camera"], [0, "feel", "calm"], [0.0, "reach", "SHOE", "R"], [0.9, "look", "SHOE"], [1.2, "feel", "tender"]], "seat": "armchair"}],
+   "things": [
+     {"id": "SHOE", "kind": "shoe", "path": [[0, "on", [0.1, -0.66, 0.6], {"deg": 20}]], "do": [[0.5, "tie"]], "leg": false}],
+   "camera": {"size": "medium", "move": "push", "height": 0.12, "on": ["GRANDPA_OLD", "SHOE"]}},
+  {
+   "sec": 1.6, "place": "foutca",
+   "name": "he can tie them", "opts": {"ido": "snow", "bolt": "hotel", "auto": "sedan"},
+   "cast": [
+     {"who": "GRANDSON", "do": [[0, "look", [-0.05, -0.62, 0.1]], [0, "feel", "firm"], [0, "reach", [-0.05, -0.6, 0.16], "R"], [0, "reach", [0.03, -0.56, 0.16], "L"], [1.0, "look", "camera"], [1.1, "feel", "sly"]], "at": [0.1, -0.18, 0], "face": -12, "pose": "kneel"}],
+   "things": [],
+   "camera": {"size": "medium", "move": "push", "on": ["GRANDSON"]},
+   "fx": [["snow"]],
+   "over": [["plate", 0.05, 1.6, ["7:40 AM"]]]},
+  {
+   "sec": 1.8, "place": "bejarat",
+   "name": "he unties them", "opts": {"ido": "snow"},
+   "cast": [],
+   "things": [
+     {"id": "SHOE", "kind": "shoe", "path": [[0, "on", [-0.1, -0.3, 0], {"deg": 35}]], "do": [[0.3, "untie"]]},
+     {"id": "SHOE2", "kind": "shoe", "path": [[0, "on", [0.2, -0.18, 0], {"deg": 22}]], "do": [[0.75, "untie"]]}],
+   "camera": {"size": "thing", "move": "push", "height": 0.35, "on": ["SHOE", "SHOE2"]},
+   "fx": [["snow"]],
+   "over": [["plate", 0.05, 1.8, ["7:59 AM"]]],
+   "sound": [["doorbell", 1.35]]},
+  {
+   "sec": 1.6, "place": "bejarat",
+   "name": "for one minute he is four", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "BOY", "do": [[0, "look", "GRANDPA_MID"], [0, "feel", "joy"], [0.4, "laugh"]], "at": [0.22, -0.3, 0], "face": -24},
+     {"who": "GRANDPA_MID", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [0.06, -0.46, 0.16], "R"], [0, "reach", [0.12, -0.4, 0.18], "L"], [0.7, "look", "BOY"]], "at": [-0.42, -0.4, 0], "face": 58, "pose": "kneel"}],
+   "things": [],
+   "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA_MID"]},
+   "fx": [["fireflies"]]},
+  {
+   "sec": 3.0, "place": "bejarat",
+   "name": "still his grandpa", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "GRANDSON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [0.9, "look", "right"], [1.0, "feel", "moved"], [1.5, "wipe"]], "at": [0.22, -0.3, 0], "face": -24},
+     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [0.06, -0.46, 0.16], "R"], [0, "reach", [0.12, -0.4, 0.18], "L"], [0.7, "look", "GRANDSON"], [0.9, "feel", "joy"]], "at": [-0.42, -0.4, 0], "face": 58, "pose": "kneel"}],
+   "things": [],
+   "camera": {"size": "full", "move": "push", "on": ["GRANDSON", "GRANDPA_OLD"]},
+   "over": [["end", 1.1, ["LET THEM", "NEED YOU"]]]}
+ ]
+}

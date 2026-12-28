@@ -113,6 +113,31 @@ def make(style, rows, out, seed=1, **kw):
         a = frame(plain(seed, kw.get("bg", (28, 62, 48)), .14), 30, 9, (226, 190, 110), 26); size = {1: 330, 2: 230}.get(n, 160)
         for i, s in enumerate(rows):
             a = ink(a, s, W / 2, Y(i, size, .98), fit(s, T["slab"], size, 1040), "slab", (244, 226, 180), seed + i, .10)
+    elif style == "badge":                                                       # a child's work: crayon frame, crayon words, a star
+        col = kw.get("col", (34, 120, 60) if "HERE" in " ".join(rows) else RED); a = frame(frame(plain(seed, (250, 246, 232), .06), 34, 26, col, 60), 78, 7, (236, 176, 40), 40); size = {1: 330, 2: 290}.get(n, 190)
+        for i, s in enumerate(rows):
+            a = hand(a, s, Y(i, size, .82), size, col if i == 0 or n == 2 else INKB, seed + 10 * i, w=960, tilt=1.8)
+    elif style in ("exam", "examlight"):                                         # rows: the mark, then "7 x 8 =|54" or "7 x 8 =|54|56": the third is what was rubbed out
+        lit = style == "examlight"; a = plain(seed, (252, 226, 160) if lit else (240, 236, 222), .30 if lit else .12); [cv2.line(a, (60, y), (W - 60, y), (214, 190, 140) if lit else (196, 204, 214), 3) for y in range(120, H - 30, 122)]
+        q = rows[1:]; m = (len(q) + 1) // 2 if len(q) > 4 else len(q); size = min(112, 560 / max(1, m))
+        for i, s in enumerate(q):
+            c = [v.strip() for v in s.split("|")]; x0 = 90 + (i // m) * 560; y = 160 + (i % m) * (H - 190) / m + size * .3; f_ = skia.Font(T["hand"], size); w0 = f_.measureText(c[0]) / 2; a = hand(a, c[0], y, size, (120, 100, 76) if lit else PENCIL, seed + i, x0 + w0, 420, .8); X = x0 + 2 * w0 + 30
+            wr = f_.measureText(c[1]); a = hand(a, c[1], y, size, (196, 150, 104) if lit else INKB, seed + i + 40, X + wr / 2, 300, .8)
+            if len(c) > 2:
+                if lit:
+                    cv2.line(a, (int(X - 6), int(y - size * .30)), (int(X + wr + 6), int(y - size * .36)), (196, 150, 104), 7, cv2.LINE_AA); big_ = size * 1.42; f_ = skia.Font(T["hand"], big_); w2 = f_.measureText(c[2]); a = hand(a, c[2], y + size * .10, big_, (22, 96, 44), seed + i + 80, X + wr + 34 + w2 / 2, 300, .8)
+                else:
+                    k = np.zeros((H, W), np.float32); cv2.ellipse(k, (int(X + wr + 50), int(y - size * .3)), (56, 26), -8, 0, 360, 1.0, -1); k = cv2.GaussianBlur(k, (0, 0), 12)[..., None] * .16; a = (a * (1 - k) + np.float32((120, 116, 118)) * k).astype(np.uint8)
+        if rows[0]:
+            z = 560 if not lit else 420; c = (196, 26, 22) if rows[0][0] != "A" else (190, 30, 26); f_ = skia.Font(T["hand"], z); a = hand(a, rows[0], H * .5 + z * .30, z, c if not lit else (226, 130, 96), seed + 7, W - 235, 420, 3.0)
+            if not lit:
+                cv2.ellipse(a, (W - 235, H // 2), (215, 300), 6, 0, 352, c, 15, cv2.LINE_AA)
+    elif style == "log":                                                         # rows: "TIME IN|TIME OUT", then "7:49|8:00" ...
+        a = plain(seed, (250, 244, 226), .10); m = n - 1; col = (190, 40, 30); cv2.line(a, (W // 2, 50), (W // 2, H - 46), col, 9, cv2.LINE_AA); cv2.line(a, (60, 176), (W - 60, 176), col, 9, cv2.LINE_AA); size = min(150, 640 / max(2, m))
+        for i, s in enumerate(rows):
+            for j, v in enumerate(s.split("|")):
+                if v:
+                    a = hand(a, v, 138 if i == 0 else 176 + (i - .28) * (H - 214) / max(1, m), 118 if i == 0 else size, col if i == 0 else INKB, seed + 7 * i + j, W * (.26 + .49 * j), 480, 1.6)
     elif style == "photo":
         a = photo(rows, seed, kw.get("place", "house"), kw.get("year"))
     else:

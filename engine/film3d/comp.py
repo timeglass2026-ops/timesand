@@ -297,20 +297,25 @@ def ending(c, rows, sub, t):
     line(c, "GRANDPA KNOWS", W / 2, y, font("sans", 34), 0xFFF2B743, sm(.5, .8, t), 7, None, 10)
 
 
-def duel(c, l, r, t, t0, t1, fmt="$%d"):
+def along(K, t):
+    """the value of [[second, value], ...] at t"""
+    if t <= K[0][0]:
+        return K[0][1]
+    for (a, x), (b, y) in zip(K, K[1:]):
+        if t <= b:
+            return x + (y - x) * (t - a) / max(1e-6, b - a)
+    return K[-1][1]
+
+
+def duel(c, l, r, t, t0, t1, fmt="$%d", ev=None):
     """two counters side by side; the numbers run along their own keys [[second, value], ...], the bigger one turns gold and grows"""
     if not t0 < t < t1:
         return
-    def now(K):
-        if t <= K[0][0]:
-            return K[0][1]
-        for (a, x), (b, y) in zip(K, K[1:]):
-            if t <= b:
-                return x + (y - x) * (t - a) / max(1e-6, b - a)
-        return K[-1][1]
-    v = [now(l[1]), now(r[1])]; a = sm(t0, t0 + .10, t) * (1 - sm(t1 - .14, t1, t)); z = .90 + .10 * pop(t - t0); lead = clamp((v[1] - v[0]) / max(1, max(v)) * 2.2) - clamp((v[0] - v[1]) / max(1, max(v)) * 2.2)
+    v = [along(l[1], t), along(r[1], t)]; a = sm(t0, t0 + .10, t) * (1 - sm(t1 - .14, t1, t)); z = .90 + .10 * pop(t - t0); lead = clamp((v[1] - v[0]) / max(1, max(v)) * 2.2) - clamp((v[0] - v[1]) / max(1, max(v)) * 2.2)
     for s, (name, _), x, w in ((-1, l, v[0], -lead), (1, r, v[1], lead)):
         big = 1 + .10 * max(0, w); txt = fmt.replace("%d", "{:,}".format(int(round(x)))); last = fmt.replace("%d", "{:,}".format(int(max(q[1] for q in (l if s < 0 else r)[1])))); size = min(96, 96 * 372 / font("deco", 96).measureText(last)); f = font("deco", size); c.save(); c.translate(W / 2 + s * 247, 236); c.scale(z * big, z * big); plate(c, 0, 0, 446, 196, a); line(c, name, 0, -38, font("sans", min(40, 40 * 380 / (font("sans", 40).measureText(name) + 4 * len(name)))), CREAM, a, 0, None, 4); line(c, txt, 0, 62, f, 0xFFFFFFFF, a, 0, gold(62 - size * .75, 62) if w > .02 or lead == 0 else P_SILVER(62 - size * .75, 62)); c.restore()
+    if ev:                                                                      # the year between the two
+        e = max(q[0] for q in l[1] + r[1]); small_plate(c, [str(int(round(ev[0] + (ev[1] - ev[0]) * clamp((t - t0) / max(.05, e - t0)))))], 400, t, t0, t1, 74)
 
 
 def P_SILVER(y0, y1):
@@ -325,9 +330,12 @@ def over_kit(c, k, t, at):
         if kind in ("plate", "name"):
             x = o[4] if len(o) > 4 and isinstance(o[4], dict) else {}; r = rows(o[3]); size = x.get("size", 92); f = font("deco", size); g = font("sans", size * .42); m = max([f.measureText(r[-1])] + [g.measureText(q) + 4 * len(q) for q in r[:-1]]); small_plate(c, r, 215 if kind == "plate" else 1235, t, t0, o[2], size * min(1, 840 / m) * (1 if kind == "plate" else .8), x.get("red"))
         elif kind == "count":                                                    # ["count", t0, t1, words, from, to, {"fmt", "until", "step"}]
-            x = o[6] if len(o) > 6 and isinstance(o[6], dict) else {}; a, b = o[4], o[5]; e = x.get("until", o[2] - .25); u = clamp((t - t0) / max(.05, e - t0)); st = x.get("step", 1); v = a + round((b - a) * u / st) * st; v = b if u >= 1 else v; n = max(1, abs(b - a) / st); d = (u * n) % 1 / n * (e - t0) if u < 1 else t - e; small_plate(c, rows(o[3]) + [x.get("fmt", "%d").replace("%d", "{:,}".format(int(v)))], 222, t, t0, o[2], 104 + (12 * math.exp(-d * 15) if n < 40 else 0))
+            x = o[6] if len(o) > 6 and isinstance(o[6], dict) else {}; a, b = o[4], o[5]; e = x.get("until", o[2] - .25); num = (lambda v: "%d" % v) if x.get("plain") else (lambda v: "{:,}".format(int(v))); head = [str(int(round(x["ev"][0] + (x["ev"][1] - x["ev"][0]) * clamp((t - t0) / max(.05, e - t0)))))] if x.get("ev") else rows(o[3])
+            if x.get("keys"):                                                   # the number follows its own way, [[second, value], ...]
+                small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(round(along(x["keys"], t), x.get("round", 0))))], 222, t, t0, o[2], 104); continue
+            u = clamp((t - t0) / max(.05, e - t0)); st = x.get("step", 1); v = a + round((b - a) * u / st) * st; v = b if u >= 1 else v; n = max(1, abs(b - a) / st); d = (u * n) % 1 / n * (e - t0) if u < 1 else t - e; small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(v))], 222, t, t0, o[2], 104 + (12 * math.exp(-d * 15) if n < 40 else 0))
         elif kind == "duel":                                                     # ["duel", t0, t1, [words, [[sec, value], ...]], [words, [...]], {"fmt"}]
-            duel(c, o[3], o[4], t, t0, o[2], (o[5] if len(o) > 5 else {}).get("fmt", "$%d"))
+            duel(c, o[3], o[4], t, t0, o[2], (o[5] if len(o) > 5 else {}).get("fmt", "$%d"), (o[5] if len(o) > 5 else {}).get("ev"))
         elif kind == "say":
             h = at(o[3]); x = o[5] if len(o) > 5 and isinstance(o[5], dict) else {}; r = rows(o[4]) if len(o) > 4 else ["..."]; dx = x.get("dx", 0 if h is None else (-70 if h[0] > W * .55 else 70)); bubble(c, h, r, t, t0, o[2], dx, x.get("size", 84 if max(map(len, r)) < 13 else 70))
         elif kind == "tag":

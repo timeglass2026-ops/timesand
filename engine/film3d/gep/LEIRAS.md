@@ -74,24 +74,38 @@ To join: ffmpeg `-f concat -c copy` over the pieces in order. Clip picture 0 is 
 1. `egesz.ps1` must print a line starting with `brightness:`; if it does not, the shot is not finished.
 2. `& 'E:\Claude App\motor\test\ugras.ps1' s41 .5 v5` lists pictures whose lower third is lighter or darker than both neighbours. Look at each listed place picture by picture: camera movement or a meant flash is fine, a blink is not.
 3. Look at the sheet: faces free, one face per figure, hands not through things, text readable, nothing huge right in front of the lens, no empty picture.
-4. The sheet is only 8 stills. Enlarge the faces, and say plainly that the motion itself was not watched.
+4. Thin things (rod, line, letters): do they stand out from what is behind them, and does nothing pass through a head or hat? Is the one thing the story needs really visible?
+5. The sheet is only 8 stills. Enlarge the faces, and say plainly that the motion itself was not watched.
 
 Faults met so far and the repair scenes here:
 - `s22_feny.py`: a small strong light covered by moving things makes the ground blink. Shadow off for that one light. A larger shadow scale did not help.
+- `s46_feny.py`: the same with a light inside flying notes; the wall jumped between 60 and 90 of 255. A light inside flying things gets no shadow.
 - `s39_ho.py`: a snowflake right in front of a face. Snow must know the camera path, so it is made after `F.shoot`.
 - `s42_arc.py`: stacked figures hidden by name prefix left all three faces visible. Hide everything below the figure (`children_recursive`).
 
-## 7. A whole film without a break
+## 7. A whole film without a break: sor.ps1
 
-`sor5.ps1` is the pattern: wait for the queue before, install, all previews, then all full shots in the wanted order. Start it in the background. It writes `oldal\sor5.txt`: `=== sNN`, `DONE sNN`, `QUEUE READY`, `QUEUE STOPPED ...`.
+```powershell
+& 'E:\Claude App\motor\test\sor.ps1' -Name film6 -Scenes film3d_6 -Shots 's601:3-273;s602:3-43' -Preview el7 -Final v7 -Version '1798456609-5e4f'
+```
 
-- Leave a shot out: write its name into `oldal\kihagy.txt`.
-- A repair between two shots: write it as `oldal\kozbe.ps1`; the queue runs it once before the next shot.
-- Wait for a shot: `var.ps1 'E:\Claude App\motor\ki\film3d\oldal\sor5.txt' s51`
-- For shots with hundreds of objects draw five pictures first. Leave the shot out above 7 GB of card memory or 5 s per picture. (This probe is in the film 4 queue, not in `sor5.ps1`.)
+| Parameter | Meaning |
+|---|---|
+| `-Name` | name of the queue; its log is `oldal\sor_NAME.txt` |
+| `-Scenes` | folder in MOTOR with the scene files |
+| `-Shots` | `shot:first-last`, separated by `;`. `shot:first-last:from` draws again from picture `from` on and first moves the old pictures and pieces to `regi\` |
+| `-Preview`, `-Final` | folders for previews and full shots; leave one out to skip that part |
+| `-Version` | script version, written into every json |
+| `-Order` | other order for the full shots, `s602;s601` |
+| `-After` | log of another queue to wait for (it ends with `QUEUE READY`) |
 
-For a new film change in `sor5.ps1`: the two file names of the queues, the script version, the list of sums, the shot list with ranges, and the two folders (`el5`, `v6`).
+Run it in the background. First all previews, then all full shots, one at a time. Look at the previews while the full shots are already running.
+- Hold a faulty shot back: write its name into `oldal\kihagy_NAME.txt` (read before every full shot).
+- A repair between two shots: write it as `oldal\kozbe_NAME.ps1`; it runs once before the next shot.
+- A shot that fails is written as `FAILED sNN` and the queue goes on. If the temperature guard stopped it (code 90 or 91), the whole queue stops.
+- Wait for a shot: `var.ps1 'E:\Claude App\motor\ki\film3d\oldal\sor_film6.txt' s601`
 
+Give every new film its own scene folder (copy of `film3d` plus the new files), so that a running film never changes. `sor5.ps1` is the older script made for film 5 only.
 ## 8. Upload
 
 There is no upload script and no key. Claude uploads with the artifact tool `publish_files`: the artifact's slug, `base_version` = the version live now, and per file the served path (`v5/s41_00.mp4`) and the path on the disk. Patch mode: files not named stay. Read the new version from the answer and use it for the next upload. If a shot now has fewer pieces than before, remove the left-over ones by name.

@@ -26,7 +26,7 @@ from helyek import PLACES
 
 class Place:
     def __init__(self, name, o=(0, 0, 0), cam=(-2.1, 2.1, -4.6, -1.2, .35, 2.5), ground=None, rig=None, lens=32):
-        self.name, self.o, self.cam, self.ground, self.rig, self.lens, self.live = name, Vector(o), cam, ground, rig, lens, {}; self.view = []
+        self.name, self.o, self.cam, self.ground, self.rig, self.lens, self.live = name, Vector(o), cam, ground, rig, lens, {}; self.view, self.move = [], {}
 
     def at(self, p):
         """a point of the place (its own numbers) in the world"""
@@ -92,7 +92,7 @@ def shop_x(key):
 
 
 def foutca(n, ido="dusk", bolt="diner", auto=None):
-    P = F(); snow = ido == "snow"; day = ido == "morning"; X = shop_x(SHOPS[bolt]); town.CLEAR = (X - 2.9, X + 2.9); M, S = town.street(lit=.35 if day else 1.0, lamps=0.0 if day else 1.0, trees=not snow, skip=(0, 1, 3), leaves=None if snow else (.42, .085, .012)); s = S[SHOPS[bolt]]; o = Vector((s.x, -2.55, 0))
+    P = F(); snow = ido == "snow"; day = ido == "morning"; X = shop_x(SHOPS[bolt]); town.CLEAR = (X - 2.9, X + 2.9); M, S = town.street(lit=.35 if day else 1.0, lamps=0.0 if day else 1.0, trees=not snow, skip=tuple(i for i, x in enumerate((-15.5, 23.5, 30.5, 14.0, 26.0, 40.0)) if i in (0, 1, 3) or abs(x - X) < 4.6), leaves=None if snow else (.42, .085, .012)); s = S[SHOPS[bolt]]; o = Vector((s.x, -2.55, 0))
     {"dusk": town.sky_dusk, "morning": town.sky_morning, "night": lambda: (city.sky((.004, .008, .026), (.012, .026, .070), (.07, .07, .13), 1.0, .5), light("AREA", (-9, -14, 12), 900, (.36, .52, 1.0), 5 * small(), look=(1, -2, 1), name="moon")), "snow": town.sky_winter}[ido]()
     P.lit_windows(S, P.evening([25, 27, 29, 23, 21]) if not day else {}); town.snow_all(.97) if snow else None
     if auto:
@@ -324,7 +324,7 @@ def mozi(n, szamok=(12, 13, 14, 15, 16), sotet=False):
     P.air(.012, (1.0, .90, .84), ((-3.5, -4.5, 0), (3.5, 6.8, 4.2))); dust(n, ((-1.5, -1.5, .8), (1.5, 4, 2.6)), 70, .0014, (.80, .88, 1.0))
 
     def rig(p):                                                                 # what falls back from the screen
-        t = small(); p = Vector(p); s = light("AREA", (p.x * .5, p.y - 3.6, 2.0), 46 if not sotet else 26, (.94, .92, 1.0), 1.8 * t, look=p, name="key"); curve(s.data, "energy", 0, [(46 if not sotet else 26) * (1 + (v - 1) * .8) for v in fl_]); light("AREA", (p.x + 1.8, p.y + 1.5, 2.6), 60, (1.0, .50, .26), .8 * t, look=p, name="rim"); light("AREA", (p.x - 1.8, p.y + 1.5, 2.6), 40, (1.0, .50, .26), .8 * t, look=p, name="rim2"); light("AREA", (p.x - 1.7, p.y - 2.0, 1.9), 24, (1.0, .66, .38), .9 * t, look=p, name="fill"); light("AREA", (0, -1.2, 3.4), 60 if not sotet else 20, (1.0, .58, .30), 2.4 * t, look=(0, .3, .6), name="skyfill")
+        t = small(); p = Vector(p); s = light("AREA", (p.x * .5, p.y - 3.6, 2.0), 46 if not sotet else 26, (.94, .92, 1.0), 1.8 * t, look=p, name="key"); curve(s.data, "energy", 0, [(46 if not sotet else 26) * (1 + (v - 1) * .8) for v in fl_]); light("AREA", (p.x + 1.8, p.y + 1.5, 2.6), 60, (1.0, .50, .26), .8 * t, look=p, name="rim"); light("AREA", (p.x - 1.8, p.y + 1.5, 2.6), 40, (1.0, .50, .26), .8 * t, look=p, name="rim2"); light("AREA", (p.x - 1.7, p.y - 2.0, 1.9), 24, (1.0, .66, .38), .9 * t, look=p, name="fill"); light("AREA", (0, -1.2, 3.4), 60 if not sotet else 44, (1.0, .58, .30), 2.4 * t, look=(0, .3, .6), name="skyfill")
     return Place("mozi", (0, 0, 0), (-2.4, 2.4, -4.4, -1.4, .55, 2.4), None, rig, 34)
 
 
@@ -347,7 +347,8 @@ def szinpad(n, felirat="SCHOOL PLAY", kozonseg=True):
     return Place("szinpad", (0, 0, 0), (-2.4, 2.4, -5.2, -1.4, .30, 2.5), None, rig, 32)
 
 
-def osztaly(n, ido="morning", tabla=("MY HERO",)):
+def osztaly(n, ido="morning", tabla=("MY HERO",), szek=False):
+    [put(furn.chair("oak", .30, None, .72), (x, -.52), 0) for x in (-.36, .36)] if szek else None
     wins = furn.shell(5.4, 2.2, -4.6, 3.0, (.46, .44, .32), "wood", "oak", "oak", (), ((.55, 1.75, 1.0, 1.35), (-1.0, 1.75, 1.0, 1.35)), wains="green", bars=(1, 2)); tabla = (tabla,) if isinstance(tabla, str) else tabla; furn.blackboard((0, 2.17, 1.58), 2.3, 1.12, tabla, .24 if max(map(len, tabla)) < 12 else 2.5 / max(map(len, tabla)) * 1.1); put(furn.desk(1.25, .60, .76, "walnut"), (-1.55, 1.10), 14); furn.wall_clock((1.62, 2.17, 2.35), .95, (8, 5)); furn.picture_frame((1.72, 2.18, 1.55), .46, .34, "son0.jpg", "back", "oak")
     [put(furn.school_desk(), (x, y), 180) for x in (-.62, .62) for y in (-1.45,)]; [put(furn.school_desk(), (x, y), 180) for x in (-1.9, 1.9) for y in (-1.45, -.35)]; b = Mesh(); [b.box((-1.70 + .02 * i, 1.12, .785 + .045 * i), (.26 - .02 * i, .20, .042), flat("goods%d" % i, c, .55, 0, Coat_Weight=.2)) for i, c in enumerate(((.24, .035, .030), (.050, .11, .075), (.055, .080, .17)))]; b.ball((-1.70, 1.10, .965), (.042, .042, .040), flat("apple", (.50, .020, .018), .2, 0, Coat_Weight=.8), 18, 12); b.obj("books", None, .003, 1)
     return Place("osztaly", (0, 0, 0), (-2.3, 2.3, -4.5, -1.3, .45, 2.5), None, indoor(ido, wins, 5.4, 2.2, -4.6, 3.0, n=n), 32)
@@ -420,7 +421,7 @@ def asztal(n, ido="lamp"):
 
 # ------------------------------------------------------------------ money and time, larger than life (built in penz.py)
 def _large(name, d):
-    p = Place(name, d["o"], d["cam"], d.get("ground"), d["rig"], d["lens"]); p.view = [Vector(v) for v in d["view"]]; return p
+    p = Place(name, d["o"], d["cam"], d.get("ground"), d["rig"], d["lens"]); p.view, p.move = [Vector(v) for v in d["view"]], d.get("move", {}); return p
 
 
 def homokora(n, tol=1.0, ig=0.0, anyag="homok"):
@@ -435,8 +436,8 @@ def telek(n, szintek=((0, 0), (.8, 1), (1.6, 2), (2.4, 3), (3.2, 4)), ido="morni
     return _large("telek", penz.telek(n, szintek, ido))
 
 
-def ket_halom(n, bal=((0, 1000), (3, 4000)), jobb=((0, 1000), (3, 90000)), anyag="bankjegy"):
-    return _large("ket_halom", penz.ket_halom(n, bal, jobb, anyag))
+def ket_halom(n, bal=((0, 1000), (3, 4000)), jobb=((0, 1000), (3, 90000)), anyag="bankjegy", csucs=None):
+    return _large("ket_halom", penz.ket_halom(n, bal, jobb, anyag, csucs))
 
 
 def orlap(n, ora=12.0, korok=3.0):

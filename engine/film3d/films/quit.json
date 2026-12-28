@@ -1,0 +1,110 @@
+{
+ "no": 7,
+ "title": "My brother quit saving at 30. He still beat me.",
+ "caption": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "hashtags": ["brothers", "investing", "compoundinterest", "grandpaknows", "3danimation"],
+ "question": "Who believed in you before you did?",
+ "theme": "penz",
+ "topic": "money",
+ "note": "A testvér halmán a 3. mondattól csak a kalapja fekszik: ez az elrejtett jel, amit másodszorra vesz észre a néző. Kitalált történet.",
+ "story": "20261231-brother-quit.json",
+ "cast": {"BROTHER": "brother", "GRANDPA": "grandpa", "GRANDPA_MID": "midgrandpa", "GRANDPA_OLD": "oldgrandpa", "BOY": {"look": "smallboy"}, "SON": "groom"},
+ "lines": [
+  {"say": "My brother quit saving at thirty and still beat me.", "shot": 1, "opens": "How can the one who quits win?", "at": 0.03},
+  {"say": "Ten years, a hundred a month. Then he just stopped.", "shot": 2, "opens": "Why did he stop?", "at": 0.06},
+  {"say": "I started the day he quit. I never stopped.", "shot": 4, "opens": "Can he catch up in thirty years?", "at": 0.06},
+  {"say": "Thirty years. I paid in three times as much.", "shot": 5, "opens": "So who is ahead now?", "at": 0.06},
+  {"say": "His still stood taller. It had ten more years.", "shot": 6, "opens": "But why did he quit when he was winning?", "at": 0.06},
+  {"say": "He'd been dying. The account was in my son's name.", "shot": 7, "opens": "What did the boy become?", "at": 0.06},
+  {"say": "He ran out of time. He left my boy plenty.", "shot": 9, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 3.4, "place": "ket_halom",
+   "name": "his pile is higher", "opts": {"bal": [[0, 130209]], "jobb": [[0, 116945]], "csucs": 130209},
+   "cast": [
+     {"who": "BROTHER", "at": "left", "face": 16, "do": [[0, "look", "camera"], [0, "feel", "proud"], [1.5, "look", "GRANDPA"], [1.6, "laugh"]]},
+     {"who": "GRANDPA", "at": "right", "face": -18, "do": [[0, "feel", "puzzled"], [0, "look", "top_left"], [1.2, "feel", "shock"], [1.3, "hands", "head"], [2.2, "look", "camera"]]}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "in", "BROTHER", {"side": "R"}], [0.9, "up", "BROTHER", {"side": "R", "d": 0.35}]]}],
+   "camera": {"size": "wide", "move": "push", "amount": 1.3},
+   "over": [["duel", 0.05, 3.4, ["MY BROTHER", [[0, 130209]]], ["ME", [[0, 116945]]]]]},
+  {
+   "sec": 2.033, "place": "konyha",
+   "name": "a hundred a month", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "BROTHER", "seat": "left", "do": [[0, "look", "MONEY"], [0, "feel", "happy"], [0.9, "look", "GRANDPA"]]},
+     {"who": "GRANDPA", "seat": "right", "do": [[0, "look", "BROTHER"], [0, "feel", "happy"], [0.7, "nod"], [1.0, "look", "MONEY"]]}],
+   "things": [
+     {"id": "MONEY", "kind": "money", "path": [[0, "in", "BROTHER", {"side": "L"}], [0.45, "on", "table", {"d": 0.35}]]}],
+   "camera": {"size": "medium", "on": ["BROTHER", "GRANDPA"], "move": "push"},
+   "over": [["count", 0.05, 2.0, "YEAR", 1970, 1980, {"plain": true, "until": 1.7}]]},
+  {
+   "sec": 1.533, "place": "konyha",
+   "name": "his chair is empty", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "GRANDPA", "seat": "right", "do": [[0, "look", [-0.82, -0.02, 1.0]], [0, "feel", "puzzled"], [0.7, "feel", "sad"], [0.8, "shrug"]]}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "table", {"dx": -0.3}]]}],
+   "camera": {"size": "full", "on": ["GRANDPA", "HAT"], "move": "pull"},
+   "fx": [["dark", 0.1, 0.6, 0.45]],
+   "sound": [["door", 0.05]],
+   "over": [["plate", 0.1, 1.5, ["1980", "HE STOPPED"]]]},
+  {
+   "sec": 2.967, "place": "ket_halom",
+   "name": "I start", "opts": {"bal": [[0, 17000], [2.9, 41221]], "jobb": [[0, 0], [2.9, 24935]], "csucs": 130209},
+   "cast": [
+     {"who": "GRANDPA_MID", "at": [0.3, -0.45, 0], "face": 10, "do": [[0, "look", "MONEY"], [0, "feel", "firm"], [1.4, "look", "camera"], [1.6, "hands", "hips"]]}],
+   "things": [
+     {"id": "MONEY", "kind": "money", "path": [[0, "in", "GRANDPA_MID", {"side": "L"}], [0.55, "throw", "pile_right", {"d": 0.5}]]},
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "top_left"]]}],
+   "camera": {"size": "wide", "move": "side", "dir": 1},
+   "over": [["duel", 0, 3.2, ["HIS", [[0, 17000], [2.9, 41221]]], ["MINE", [[0, 0], [2.9, 24935]]], {"ev": [1980, 1993]}]]},
+  {
+   "sec": 3.2, "place": "ket_halom",
+   "name": "thirty years", "opts": {"bal": [[0, 41221], [0.8, 61861], [1.6, 86764], [2.9, 130209]], "jobb": [[0, 24935], [0.8, 46276], [1.6, 72024], [2.9, 116945]], "csucs": 130209},
+   "cast": [
+     {"who": "GRANDPA_OLD", "at": [0.0, -0.75, 0], "face": 0, "do": [[0, "look", "camera"], [0, "feel", "tired"], [0.5, "wipe"], [1.3, "look", "top_left"], [1.4, "feel", "puzzled"], [2.2, "look", "top_right"]]}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "top_left"]]}],
+   "camera": {"size": "wide", "move": "rise", "amount": 1.5},
+   "fx": [["burst", 0.2, "money", [0, 0.6, 2.6], 40]],
+   "over": [["duel", 0, 3.2, ["HE PAID $12,000", [[0, 41221], [0.8, 61861], [1.6, 86764], [2.9, 130209]]], ["I PAID $36,000", [[0, 24935], [0.8, 46276], [1.6, 72024], [2.9, 116945]]], {"ev": [1993, 2010]}]]},
+  {
+   "sec": 3.417, "place": "ket_halom",
+   "name": "ten more years", "opts": {"bal": [[0, 130209]], "jobb": [[0, 116945]], "csucs": 130209},
+   "cast": [
+     {"who": "GRANDPA_OLD", "at": [-0.3, -0.35, 0], "face": -8, "do": [[0, "look", "HAT"], [0, "feel", "wonder"], [1.2, "feel", "moved"], [1.3, "hands", "heart"]]}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "top_left"]]}],
+   "camera": {"size": "full", "on": ["GRANDPA_OLD", "HAT"], "move": "rise", "height": -0.06},
+   "over": [["plate", 0.9, 2.8, ["HIS MONEY HAD", "10 MORE YEARS"], {"size": 76}]]},
+  {
+   "sec": 1.6, "place": "korhaz",
+   "name": "he was dying", "opts": {"ido": "snow"},
+   "cast": [
+     {"who": "BROTHER", "seat": "bed", "do": [[0, "look", "BOY"], [0, "feel", "tender"], [0.9, "sigh"]]},
+     {"who": "BOY", "seat": "chair", "do": [[0, "feel", "asleep"], [0, "look", "down"]]}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "on", "night"]]}],
+   "camera": {"size": "full", "on": ["BROTHER", "BOY"], "move": "push"},
+   "over": [["plate", 0.1, 1.6, ["1980"]]]},
+  {
+   "sec": 2.0, "place": "asztal",
+   "name": "the account", "opts": {"ido": "cold"},
+   "cast": [],
+   "things": [
+     {"id": "PAPER", "kind": "letter", "text": ["FIRST BANK", "THIS ACCOUNT IS FOR", "DANNY, AGE 4"], "path": [[0, "on", "table"]]}],
+   "camera": {"size": "thing", "on": ["PAPER"], "move": "push"}},
+  {
+   "sec": 3.8, "place": "dolgozo",
+   "name": "he left him plenty",
+   "cast": [
+     {"who": "GRANDPA_OLD", "seat": "armchair", "do": [[0, "look", "SON"], [0, "feel", "tender"], [1.3, "nod"], [2.2, "look", "camera"], [2.3, "feel", "moved"]]},
+     {"who": "SON", "at": [0.74, -0.8, 0], "face": -48, "do": [[0, "look", "HAT"], [0, "feel", "moved"], [1.6, "look", "GRANDPA_OLD"], [2.4, "feel", "joy"]]}],
+   "things": [
+     {"id": "HAT", "kind": "hat", "path": [[0, "in", "GRANDPA_OLD"], [0.35, "in", "SON", {"d": 0.5}]]}],
+   "camera": {"size": "full", "on": ["GRANDPA_OLD", "SON"], "move": "pull"},
+   "over": [["end", 1.9, ["HE GAVE HIM", "TIME"], "7% a year. An example, not a promise."]]}
+ ]
+}

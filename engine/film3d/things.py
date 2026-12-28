@@ -36,7 +36,7 @@ def plate(name, file, w, h, back=None, thick=.006, col=(.80, .74, .60), parent=N
 
 
 def _paper(kind, pic=None, back=None, k=1.0, **o):
-    w = dict(note=.20, letter=.27, card=.23, ticket=.21, bill=.27, list=.24, photo=.25, calendar=.27, sign=.46).get(kind, .22) * k; h = w * .633; return Thing(plate(kind, pic or "later.jpg", w, h, back, .0045 if kind != "sign" else .022), w / 2 + .012, (0, 0, h * .42), True, (w / 2, .01, h / 2), "paper", True)
+    w = dict(note=.20, letter=.27, card=.23, ticket=.21, bill=.27, list=.24, photo=.25, calendar=.27, sign=.46, badge=.20, exam=.30, log=.30).get(kind, .22) * k; h = w * .633; return Thing(plate(kind, pic or "later.jpg", w, h, back, dict(sign=.022, badge=.007).get(kind, .0045)), w / 2 + .012, (0, 0, h * .42), True, (w / 2, .01, h / 2), "paper", True)
 
 
 def _frame(pic="later.jpg", k=1.0, col=None, **o):
@@ -283,14 +283,14 @@ def _safe(k=1.0, **o):
         for i in range(3):
             x = u(); x.parent = r; x.location = ((i - 1) * .160 * k, -.05 * k, H * .50 + .024 * k + row * .029 * k); x.rotation_euler = (0, 0, .10 * math.sin(n * 1.7)); n += 1
     [bpy.data.objects.remove(x) for x in list(bpy.data.objects) if x.parent is None and x.type == "MESH" and (x.name.startswith("bar") or x.name.startswith("bundle"))]
-    l = light("POINT", (0, -.10 * k, H * .47), 5 * k * k, (1.0, .66, .26), .05, name="safelight", shadow=False); l.parent = r; return Thing(r, W / 2 + .02, (0, 0, 0), True, (W / 2, D / 2, H), "metal", extra=dict(door=d, wheel=h))
+    l = city.light("POINT", (0, -.10 * k, H * .47), 5 * k * k, (1.0, .66, .26), .05, name="safelight", shadow=False); l.parent = r; return Thing(r, W / 2 + .02, (0, 0, 0), True, (W / 2, D / 2, H), "metal", extra=dict(door=d, wheel=h))
 
 
 def _tree(k=1.0, **o):
     """a tree in a pot whose leaves are bank notes and whose fruit is gold; do: [[t, "grow", seconds]] grows it from a seedling"""
     r = empty("moneytree"); q = Mesh(); q.lathe([(.001, 0), (.13 * k, 0), (.175 * k, .20 * k), (.195 * k, .205 * k), (.195 * k, .245 * k), (.165 * k, .245 * k), (.160 * k, .215 * k), (.001, .215 * k)], city.stone("treepot", (.40, .15, .07), 2.0, .06), 40); q.lathe([(.158 * k, .222 * k), (.001, .230 * k)], flat("potsoil", (.045, .028, .016), .95), 30); q.obj("pot", r); w = city.wood("treewood", (.16, .085, .040), 1.6, .6, 2); G = []; tips = []
     def limb(p, d, L, R, lv, a):
-        e = empty("limb", r, p); q = Mesh(); pts = [Vector((0, 0, 0)), d * L * .5 + Vector((.05 * L * math.sin(a * 40), .05 * L * math.cos(a * 31), 0)), d * L]; q.pipe(pts, [R, R * .82, R * .62], w, 10); q.obj("limbmesh", e); G.append((e, a)); end = Vector(p) + d * L
+        e = empty("limb", r, p); q = Mesh(); pts = [Vector((0, 0, 0)), d * L * .5 + Vector((.05 * L * math.sin(a * 40), .05 * L * math.cos(a * 31), 0)), d * L]; q.cyl(pts[0], pts[1], R, w, 10, R * .82); q.ball(pts[1], (R * .82,) * 3, w, 10, 8); q.cyl(pts[1], pts[2], R * .82, w, 10, R * .62); q.obj("limbmesh", e); G.append((e, a)); end = Vector(p) + d * L
         if lv == 0:
             tips.append((end, a)); return
         for j in range(3):
@@ -308,7 +308,32 @@ def _tree(k=1.0, **o):
     [bpy.data.objects.remove(x) for x in meshes + [coin]]; return Thing(r, .20 * k, (0, 0, -.12 * k), True, (.52 * k, .48 * k, 1.55 * k), "leaves", extra=dict(grow=G))
 
 
-KINDS = dict(coins=_coins, bag=_bag, safe=_safe, tree=_tree, jar=_jar, gift=lambda **o: _box("gift", **o), cardboard=lambda **o: _box("cardboard", **o), shoebox=lambda **o: _box("shoebox", **{"col": (.30, .16, .09), **o}), book=_book, frame=_frame, ball=_ball, baseball=_baseball, glove=_glove, cup=_cup, phone=_phone, dialphone=_dial, handset=_handset, key=_key, watch=_watch, flowers=_flowers, suitcase=_suitcase, hat=_hat, cake=_cake, bear=_bear, radio=_radio, recorder=_recorder, umbrella=_umbrella, medal=_medal, plate=_plate, popcorn=_popcorn, ring=_ring, bat=_bat, cane=_cane, guitar=_guitar, blanket=_blanket, tv=_tv, wrench=lambda **o: _tool("wrench"), hammer=lambda **o: _tool("hammer"), brush=lambda **o: _tool("brush"), money=_money, twenty=_twenty, whisky=_whisky, plane=_plane, lantern=_lantern, baby=_baby, lion=lambda k=.5, **o: Thing(den.lion(k), .10, (0, 0, -.05), True, (.12, .2, .4 * k), "metal"), can=lambda **o: Thing(props.coffee_can(), .075, (0, 0, -.09), True, (.07, .07, .17), "coin"), lunchbox=lambda **o: _suitcase((.035, .070, .095), .55), **{k: (lambda k: lambda **o: _paper(k, **o))(k) for k in ("note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign")})
+def _fuse(k=1.0, **o):
+    """an old fuse board for the wall with a big switch; do: [[t, "pull"]] pulls the lever down, sparks fly"""
+    r = empty("fuse"); q = Mesh(); iron = city.stone("fuseiron", (.050, .058, .054), 2.0, .06, rough=(.4, .6)); br = flat("fusebrass", (.80, .46, .16), .28, 1.0); cu = flat("fusecopper", (.75, .30, .13), .3, 1.0); W, H = .46 * k, .66 * k; q.box((0, .05 * k, 0), (W, .10 * k, H), iron); q.box((0, -.004 * k, 0), (W * .86, .02 * k, H * .90), city.stone("fuseslate", (.13, .125, .13), 1.5, .05)); [q.cyl((x * W * .43, -.002, z * H * .45), (x * W * .43, -.016 * k, z * H * .45), .014 * k, br, 12) for x in (-1, 1) for z in (-1, 1)]
+    for x in (-.11, .11):
+        [q.box((x * k, -.030 * k, z * k), (.035 * k, .045 * k, .060 * k), br) for z in (-.17, .17)]; q.pipe([(x * k, -.02 * k, .19 * k), (x * k, -.02 * k, .30 * k), (x * 1.3 * k, .02 * k, .34 * k), (x * 1.3 * k, .03 * k, .70 * k)], .012 * k, flat("fusecable", (.02, .018, .018), .7), 8)
+    q.obj("fuseboard", r, .006 * k, 2); q = Mesh(); q.box((0, .13 * k, -.42), (.15 * k, .07 * k, 1.75), city.wood("fusepost", (.085, .048, .026), 2.0, .8, 2)); q.obj("fusepost", r, .006, 1); l = empty("fuselever", r, (0, -.045 * k, -.17 * k)); q = Mesh(); [q.box((x * k, 0, .17 * k), (.020 * k, .012 * k, .36 * k), cu) for x in (-.11, .11)]; q.box((0, 0, .33 * k), (.26 * k, .030 * k, .040 * k), city.wood("fusewood", (.10, .035, .016), 2.0, .3)); q.cyl((0, -.01 * k, .33 * k), (0, -.17 * k, .36 * k), .021 * k, br, 14); q.ball((0, -.19 * k, .365 * k), (.036 * k,) * 3, flat("fuseknob", (.55, .02, .015), .25, 0, Coat_Weight=.8), 20, 14); q.obj("leverbody", l, .004 * k, 2); text("MAIN", .055 * k, flat("fusepaint", (.85, .80, .66), .6), .002, r, (0, -.016 * k, -.27 * k), font=__import__("town").F("AlfaSlabOne-Regular.ttf"), bevel=0)
+    s = city.light("POINT", (0, -.10 * k, .17 * k), .01, (.62, .80, 1.0), .03, name="glowlight", shadow=False); s.parent = r; return Thing(r, .20 * k, (0, 0, 0), False, (W / 2, .10 * k, H), "metal", extra=dict(lever=l, spark=s, centre=True))
+
+
+def _shoe(k=1.0, leg=True, col=(.045, .018, .010), tied=True, **o):
+    """a fine man's shoe, 30 cm long, toe to -y, with a bow; do: [[t, "tie"]] or [[t, "untie"]]; leg: the trouser leg above it"""
+    r = empty("shoe"); q = Mesh(); L = flat("shoeleather", col, .16, 0, Coat_Weight=.9); so = flat("shoesole", (.020, .012, .010), .5); prof = [(.105, .036, .012, .105), (.085, .046, .012, .112), (.03, .047, .012, .108), (-.03, .047, .012, .086), (-.08, .052, .012, .066), (-.13, .050, .012, .055), (-.17, .036, .012, .044), (-.19, .012, .014, .030)]; k *= 1.0
+    q.loft([[(w * k * math.copysign(abs(math.cos(a)) ** .75, math.cos(a)), y * k, (z0 + (z1 - z0) * (.5 + .5 * math.copysign(abs(math.sin(a)) ** .9, math.sin(a)))) * k) for a in [2 * math.pi * i / 28 for i in range(28)]] for y, w, z0, z1 in prof], L, True, True); q.loft([[((w + .006) * k * math.cos(a), (y * 1.03) * k, z * k) for z, a in ((.0, 0), (.016, 0), (.016, math.pi), (.0, math.pi))] for y, w, _, _ in prof], so, True, True); q.box((0, .070 * k, .006 * k), (.082 * k, .070 * k, .026 * k), so); q.lathe([(.043 * k, .100 * k), (.047 * k, .112 * k), (.040 * k, .118 * k), (.034 * k, .104 * k)], L, 28, Matrix.Translation((0, .055 * k, 0))); q.pipe([(.044 * k * math.cos(a), -.110 * k + .018 * k * math.sin(a), (.0635 - .012 * math.sin(a)) * k) for a in [math.pi * i / 12 for i in range(13)]], .0016 * k, so, 6); q.obj("shoebody", r, None, ink=.0025)
+    lc = flat("shoelace", (.60, .50, .34), .8); q = Mesh()
+    for i in range(4):
+        y, z = (-.050 + .024 * i) * k, (.0815 + .0085 * i) * k; [q.pipe([(s * .024 * k, y, z), (0, y + .006 * k, z + .006 * k), (-s * .024 * k, y + .012 * k, z + .003 * k)], .0030 * k, lc, 8) for s in (-1, 1)]; [q.cyl((s * .025 * k, y, z - .003 * k), (s * .025 * k, y, z + .002 * k), .0042 * k, flat("eyelet", (.75, .5, .2), .3, 1.0), 10) for s in (-1, 1)]
+    q.obj("laces", r); K = Vector((0, .030 * k, .121 * k)); bow = empty("bow", r, K); q = Mesh(); q.ball((0, 0, 0), (.0085 * k, .0075 * k, .0070 * k), lc, 14, 10)
+    for s in (-1, 1):
+        q.pipe([Vector((s * (.036 * (1 - math.cos(u)) + .004 * math.sin(u)), -.020 * (1 - math.cos(u)) * .55 - .004, .017 * math.sin(u) + .006 * math.sin(u / 2))) * k for u in [2 * math.pi * j / 22 for j in range(23)]], .0036 * k, lc, 8)
+    q.obj("bowmesh", bow); ends = empty("laceends", r, K); q = Mesh(); [q.pipe([Vector((s * x, y, z)) * k for x, y, z in ((0, 0, 0), (.020, -.020, -.004), (.036, -.044, -.030), (.052, -.052, -.066), (.075, -.070, -.105), (.10, -.085, -.114))], .0032 * k, lc, 8) for s in (-1, 1)]; q.obj("endsmesh", ends)
+    if leg:
+        q = Mesh(); m = city.stone("shoetrouser", (.055, .055, .068), 9.0, .10, rough=(.8, .95)); q.loft([[(w * k * math.cos(a), (.062 + d * .5) * k + d * k * math.sin(a), z * k) for a in [2 * math.pi * i / 36 for i in range(36)]] for z, w, d in ((.108, .064, .076), (.116, .067, .080), (.22, .068, .080), (.45, .074, .086), (.80, .082, .092))], m, True, True); q.obj("trouser", r)
+    return Thing(r, .10 * k, (0, 0, -.06 * k), True, (.075 * k, .15 * k, .15 * k), "cloth", extra=dict(bow=bow, ends=ends, tied=tied))
+
+
+KINDS = dict(fuse=_fuse, shoe=_shoe, coins=_coins, bag=_bag, safe=_safe, tree=_tree, jar=_jar, gift=lambda **o: _box("gift", **o), cardboard=lambda **o: _box("cardboard", **o), shoebox=lambda **o: _box("shoebox", **{"col": (.30, .16, .09), **o}), book=_book, frame=_frame, ball=_ball, baseball=_baseball, glove=_glove, cup=_cup, phone=_phone, dialphone=_dial, handset=_handset, key=_key, watch=_watch, flowers=_flowers, suitcase=_suitcase, hat=_hat, cake=_cake, bear=_bear, radio=_radio, recorder=_recorder, umbrella=_umbrella, medal=_medal, plate=_plate, popcorn=_popcorn, ring=_ring, bat=_bat, cane=_cane, guitar=_guitar, blanket=_blanket, tv=_tv, wrench=lambda **o: _tool("wrench"), hammer=lambda **o: _tool("hammer"), brush=lambda **o: _tool("brush"), money=_money, twenty=_twenty, whisky=_whisky, plane=_plane, lantern=_lantern, baby=_baby, lion=lambda k=.5, **o: Thing(den.lion(k), .10, (0, 0, -.05), True, (.12, .2, .4 * k), "metal"), can=lambda **o: Thing(props.coffee_can(), .075, (0, 0, -.09), True, (.07, .07, .17), "coin"), lunchbox=lambda **o: _suitcase((.035, .070, .095), .55), **{k: (lambda k: lambda **o: _paper(k, **o))(k) for k in ("note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log")})
 
 
 def make(kind, **o):

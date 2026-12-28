@@ -71,18 +71,18 @@
    "sec": 2.6, "place": "mozi",
    "name": "two empty seats", "opts": {"sotet": true},
    "cast": [
-     {"who": "GRANDPA", "at": [-0.75, -0.75, 0], "face": 30, "do": [[0, "feel", "sad"], [0, "look", "HAT"], [0.9, "sigh"], [1.6, "hands", "heart"]]}],
+     {"who": "GRANDPA", "at": [-0.75, -0.75, 0], "face": 30, "do": [[0, "feel", "sad"], [0, "look", "FLOWERS"], [0.9, "sigh"], [1.6, "hands", "heart"]]}],
    "things": [
-     {"id": "HAT", "kind": "hat", "path": [[0, "on", "seat_right"]]},
+     {"id": "FLOWERS", "kind": "flowers", "path": [[0, "on", "seat_right"]]},
      {"id": "POPCORN", "kind": "popcorn", "path": [[0, "on", "seat_mid"]]}],
-   "camera": {"size": "full", "on": ["GRANDPA", "HAT"], "move": "pull"}},
+   "camera": {"size": "full", "on": ["GRANDPA", "FLOWERS"], "move": "pull"}},
   {
    "sec": 2.033, "place": "asztal",
    "name": "the note",
    "cast": [],
    "things": [
      {"id": "NOTE", "kind": "note", "text": ["I NEVER ONCE", "TOOK HER.", "TAKE YOURS."], "path": [[0, "on", "table"]]},
-     {"id": "TWO", "kind": "ticket", "text": ["SEATS 14 + 15", "FRIDAY"], "path": [[0, "on", [0.12, 0.17, 0.0], {"deg": 14}]]}],
+     {"id": "TWO", "kind": "ticket", "text": ["SEATS 14 + 15", "FRIDAY"], "path": [[0, "on", [0.035, 0.165, 0], {"deg": 9}]]}],
    "camera": {"size": "thing", "on": ["NOTE"], "move": "push"}},
   {
    "sec": 1.75, "place": "konyha",
