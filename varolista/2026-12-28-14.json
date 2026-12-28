@@ -1,0 +1,177 @@
+{
+ "title": "I paid my daughter $5 for every dinner I missed.",
+ "caption": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "hashtags": [
+  "investing",
+  "daughter",
+  "worklife",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "money",
+ "format": "film3d",
+ "tema": "penz",
+ "tema3d": "befektetes",
+ "nyitas": "allitas",
+ "helyszin": "konyha",
+ "question": "How many dinners did you miss last month?",
+ "note": "A látványos rész: az aranyhegy a felhők fölé nő, aztán kiderül, hogy kihagyott vacsorákból van. Havi 100 dollár, évi 7%, 15 év befizetés, 40 év. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "I paid my daughter $5 for every dinner I missed.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "Every dinner I missed, I paid my daughter five dollars."
+   },
+   {
+    "t": 3.54,
+    "say": "Twenty a month. My wife put every dollar in stocks."
+   },
+   {
+    "t": 7.44,
+    "say": "I stopped after fifteen years. The money didn't."
+   },
+   {
+    "t": 10.71,
+    "say": "Eighteen thousand became one hundred sixty-eight thousand."
+   },
+   {
+    "t": 13.88,
+    "say": "Then I looked down. Thirty-six hundred empty plates."
+   },
+   {
+    "t": 17.36,
+    "say": "She bought one thing with it. All her evenings."
+   },
+   {
+    "t": 20.49,
+    "say": "Dinner's at six. She keeps a plate warm for me."
+   }
+  ],
+  "duration": 24.0,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "five dollars for a missed dinner",
+    "label": "five dollars for a missed dinner",
+    "set": "konyha",
+    "dur": 2.2333333333333334,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 2.23
+   },
+   {
+    "type": "film3d",
+    "name": "she looks at the money",
+    "label": "she looks at the money",
+    "set": "konyha",
+    "dur": 1.25,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 2.23,
+    "end": 3.48
+   },
+   {
+    "type": "film3d",
+    "name": "the ground turns to gold",
+    "label": "the ground turns to gold",
+    "set": "penzhegy",
+    "dur": 3.9,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 3.48,
+    "end": 7.38
+   },
+   {
+    "type": "film3d",
+    "name": "it does not stop",
+    "label": "it does not stop",
+    "set": "penzhegy",
+    "dur": 3.2666666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 7.38,
+    "end": 10.65
+   },
+   {
+    "type": "film3d",
+    "name": "on the top",
+    "label": "on the top",
+    "set": "penzhegy",
+    "dur": 3.1666666666666665,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 10.65,
+    "end": 13.82
+   },
+   {
+    "type": "film3d",
+    "name": "he looks down",
+    "label": "he looks down",
+    "set": "penzhegy",
+    "dur": 1.55,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 13.82,
+    "end": 15.37
+   },
+   {
+    "type": "film3d",
+    "name": "the hill is made of dinners",
+    "label": "the hill is made of dinners",
+    "set": "penzhegy",
+    "dur": 1.9333333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 15.37,
+    "end": 17.3
+   },
+   {
+    "type": "film3d",
+    "name": "she goes home",
+    "label": "she goes home",
+    "set": "iroda",
+    "dur": 3.1333333333333333,
+    "hook": false,
+    "turn": true,
+    "i": 7,
+    "start": 17.3,
+    "end": 20.43
+   },
+   {
+    "type": "film3d",
+    "name": "a warm plate for him",
+    "label": "a warm plate for him",
+    "set": "konyha",
+    "dur": 3.5833333333333335,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 20.43,
+    "end": 24.02
+   }
+  ],
+  "turn_time": 17.36,
+  "drop_at": 17.36,
+  "film": "plates"
+ },
+ "key": "2026-12-28-14",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T15:50:26",
+ "updated": "2026-12-28T15:50:26",
+ "forras": {
+  "commit": "5a7ed28528a1072d914cf8b97fc262e57e987615",
+  "path": "kesz/2026-12-28-14-v1.mp4",
+  "sha256": "00ed1faf766516fe16be11eeb3c0311b6dc73ac47dfd12a99577c77d0f9360e2"
+ }
+}
