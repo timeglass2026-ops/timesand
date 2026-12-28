@@ -1,43 +1,518 @@
 {
- "title": "My father never took a day off. Forty-one years.",
- "caption": "Grandpa hated his father for missing every school play. Then, after the funeral, his father's boss handed him an envelope.",
+ "title": "The one day off Dad lied about",
+ "caption": "Forty-one years on the night shift and one blank on his time card. Only that card ever told Grandpa where his father really was that night. Who clapped for you where you could not see it?",
  "hashtags": [
   "dad",
-  "fathers",
-  "sacrifice",
+  "fatherandson",
+  "graduation",
   "grandpaknows",
-  "family"
+  "shortfilm"
  ],
- "topic": "time_parents_sacrifice",
+ "topic": "parents_grandparents",
  "format": "film",
  "tema": "ido",
  "otlet": "sajat",
- "motor": "secret_sacrifice",
- "targy": "envelope",
- "mondanivalo": "My father bought my future with the only thing I ever wanted from him: his time.",
- "csavar": "The father who missed everything had sold every holiday for 41 years to pay for his son's college.",
+ "motor": "other_side",
+ "targy": "the time card",
+ "horog": "szam_utes",
+ "mondanivalo": "I told my father not to come, and he did exactly what I asked: he made sure I never knew he was there.",
+ "csavar": "The only blank on 41 years of time cards is the night of my graduation: I had told him to go to work, so he stood in the rain across the street, clapped when they called my name, and came home saying it was a long shift.",
  "csavar_shot": 7,
- "fejlesztes": "0q deep rules: secret_sacrifice engine (not the 'later' excuse), the reveal lands at shot 7 and reframes the hate, wordless hospital beat, school seat RESERVED DAD, winter station; new places station/school/home/hospital",
- "note": "Kitalált történet. 9 -> 0 iskolai előadás.",
+ "hurkok": [
+  {
+   "nyit": 0,
+   "kerdes": "What did he take that one day off for?",
+   "zar": 7
+  },
+  {
+   "nyit": 0,
+   "kerdes": "Who is that man clapping for, alone in the rain?",
+   "zar": 7
+  },
+  {
+   "nyit": 3,
+   "kerdes": "Come to what? And did he really go to work?",
+   "zar": 7
+  },
+  {
+   "nyit": 4,
+   "kerdes": "Why is he soaked if he was inside all night?",
+   "zar": 7
+  },
+  {
+   "nyit": 6,
+   "kerdes": "Which day is the blank one?",
+   "zar": 7
+  }
+ ],
+ "fejlesztes": "2026-12-28: 53 words, opens on the strangest picture instead of the den (a man clapping alone in the rain), and the same picture comes back at the end with the one bubble that was missing; the clue (he is soaked) is in plain sight",
+ "note": "Kitalált történet. Éjszakai műszak 1951-1992 = 41 év. 1968. június 7. péntek: a ballagás estéje és az egyetlen üres mező. A kártya szélén apa kézírása: 'Heard his name. Clapped.' Ebből tudja Nagypapa, hogy ott volt.",
+ "stab": {
+  "otletes": {
+   "note": "A régi változatban a szabadságát eladó apa fordulata sejthető volt; az új film megfordítja: egyetlen napot vett ki, és éppen azt az estét, amelyikről a fia kitiltotta.",
+   "shots": [
+    "clapping_alone",
+    "one_blank",
+    "across_street"
+   ]
+  },
+  "iro": {
+   "note": "A film ugyanazzal a képpel nyit és fordul: elöl egy bolond tapsol az esőben, a végén már halljuk, kinek a nevét mondták be, és értjük, miért jött haza bőrig ázva.",
+   "shots": [
+    "clapping_alone",
+    "go_to_work",
+    "soaked",
+    "across_street"
+   ]
+  },
+  "latvany": {
+   "note": "Az első és a hetedik kép pontosan ugyanaz az esős járda ugyanazzal a lámpával, semmi iskolára utaló jel nincs rajta, így csak a kiáltott név árulja el, hogy apa mit nézett a túloldalról.",
+   "shots": [
+    "clapping_alone",
+    "across_street"
+   ]
+  },
+  "operator": {
+   "note": "Az első és a hetedik snitt ugyanabból a gépállásból, ugyanaz alatt az utcalámpa alatt indul, de a végén a kamera addig megy közel apához, amíg az arca tölti be azt, ami elöl csak egy bolond alakja volt.",
+   "shots": [
+    "clapping_alone",
+    "soaked",
+    "across_street"
+   ]
+  },
+  "animacio": {
+   "note": "Apa tapsa az elején és a végén ugyanaz a mozdulat, de a végén előbb meghallja a nevet, és az utolsó taps után a két keze összezárva marad; az üres mezőt a kártyán a fiú kezében rajzoljuk ki.",
+   "shots": [
+    "clapping_alone",
+    "go_to_work",
+    "one_blank",
+    "across_street"
+   ]
+  },
+  "hang": {
+   "note": "Egyetlen ember nedves tapsa a film visszatérő hangja: elöl a zuhogó eső félig elnyomja, a fordulatnál az eső elhalkul mögötte, a végén pedig valaki odakint a gyereknek is tapsol.",
+   "shots": [
+    "clapping_alone",
+    "one_blank",
+    "across_street",
+    "check_the_street"
+   ]
+  },
+  "vago": {
+   "note": "Az 1968. június 7. arannyal ég be az első képen és ugyanígy jön vissza az üres mezőnél, így a fordulatnál hang nélkül is összeáll: a ballagó évfolyamot kiáltják be, és a záró tábla ugyanarra a napra feleli: eljött.",
+   "shots": [
+    "clapping_alone",
+    "one_blank",
+    "across_street"
+   ]
+  },
+  "kritikus": {
+   "note": "Az OK, SON buborék eltakarta a MILL feliratot, a láthatatlan cetli pedig zavart; a cégér arrébb került, és a tábla most az üres napra felel: eljött.",
+   "shots": [
+    "go_to_work",
+    "across_street"
+   ]
+  }
+ },
  "script": {
   "format": "film",
-  "title": "My father never took a day off. Forty-one years.",
-  "seed": 211,
+  "title": "The one day off Dad lied about",
   "palette": "cold",
   "turn": 7,
-  "notes": "Dad worked every holiday 1958-1999; Grandpa hated him; at the funeral his boss handed over the college money bought with 41 years of sold holidays.",
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "Shot 0 and shot 7 are the same place, lamp, pose and side: Dad right of centre under the lamp, facing LEFT (the school is off screen left). In 0 nobody explains the clapping, in 7 the called name comes from the left. Dad wears the green work clothes and the hard hat in every shot.",
   "shots": [
    {
-    "name": "punch",
+    "name": "clapping_alone",
+    "set": {
+     "name": "street",
+     "rain": 0.8,
+     "sign": "DINER",
+     "neon": "teal",
+     "bar_x": 3300
+    },
+    "narration": "Forty-one years. Dad took one day off.",
+    "sub_gold": [
+     "one"
+    ],
+    "mood": "gruff",
+    "voice_at": 0.15,
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 490,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.42,
+        0.55,
+        0.46
+       ],
+       "line": [
+        0.07,
+        0.1,
+        0.08
+       ],
+       "hat": "hardhat"
+      },
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "x": 2330,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.2,
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1.02,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": -0.7,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": -0.42,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": -0.1,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": 0.18,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": 0.5,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": 0.78,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": 1.1,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": 1.38,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": 1.7,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": 1.98,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": 2.3,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": 2.58,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": 2.9,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": 3.18,
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": 3.5,
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        2250,
+        1120
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        2275,
+        1110
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": -0.3,
+      "dur": "d+0.5",
+      "box": "JUNE 7, 1968. HIS DAY OFF",
+      "gold": [
+       "JUNE",
+       "7",
+       "1968"
+      ],
+      "y": 300
+     }
+    ],
+    "sfx": [
+     [
+      0.1,
+      "catch",
+      0.4
+     ],
+     [
+      0.1,
+      "tick",
+      0.2
+     ],
+     [
+      0.7,
+      "catch",
+      0.4
+     ],
+     [
+      0.7,
+      "tick",
+      0.2
+     ],
+     [
+      1.3,
+      "catch",
+      0.4
+     ],
+     [
+      1.3,
+      "tick",
+      0.2
+     ],
+     [
+      1.9,
+      "catch",
+      0.4
+     ],
+     [
+      1.9,
+      "tick",
+      0.2
+     ],
+     [
+      2.5,
+      "catch",
+      0.4
+     ],
+     [
+      2.5,
+      "tick",
+      0.2
+     ]
+    ],
+    "beds": [
+     [
+      "rain",
+      0.35
+     ]
+    ],
+    "vfx": [],
+    "move": "static",
+    "lux": {
+     "dir": [
+      -0.25,
+      -0.97
+     ],
+     "rim": [
+      1.0,
+      0.86,
+      0.6
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.5,
+     "shadow_off": 50,
+     "air": 0.05,
+     "air_col": [
+      0.7,
+      0.8,
+      1.0
+     ],
+     "dof": 10
+    },
+    "bloom": 0.6,
+    "flare": 0.25,
+    "rays": 0.5,
+    "sub_y": 1530
+   },
+   {
+    "name": "guess",
     "set": {
      "name": "den",
-     "fire": true
+     "fire": true,
+     "lamp": 0.5
     },
-    "narration": "Dad never took a day off. Forty-one years.",
-    "mood": "gruff",
-    "sub_gold": [
-     "never"
-    ],
+    "narration": "Guess what for?",
     "actors": [
      {
       "id": "gp",
@@ -47,129 +522,16 @@
       "props": {
        "r": "cigar"
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": 0.3,
-        "do": "gesture",
-        "kind": "count",
-        "dur": 1.6
-       }
-      ],
       "face": [
        [
         0,
         "cool"
        ],
        [
-        "v1-0.4",
-        "tired"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": [
-       [
-        0,
-        "bored"
-       ],
-       [
-        "v1-0.4",
-        "surprised"
+        "v1",
+        "focused"
        ]
       ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        300,
-        1110
-       ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
-        1150
-       ],
-       1.5,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        455,
-        1150
-       ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "41 YEARS. NO DAY OFF.",
-      "gold": [
-       "41"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "question",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "Know what he did with all those days?",
-    "sub_gold": [
-     "days?"
-    ],
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
       "do": [
        {
         "t": -4,
@@ -178,13 +540,12 @@
         "seat": "chair"
        },
        {
-        "t": 0.1,
+        "t": 0,
         "do": "gesture",
         "kind": "lean_in",
-        "dur": 1.6
+        "dur": 1.7
        }
-      ],
-      "face": "cool"
+      ]
      },
      {
       "id": "kid",
@@ -193,29 +554,41 @@
       "look": "kid",
       "x": 700,
       "f": -1,
-      "props": {
-       "r": "phone"
-      },
+      "props": {},
       "face": [
        [
         0,
         "surprised"
        ],
        [
-        0.6,
+        "v0+0.6",
         "focused"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
-        "style": "floor_phone",
+        "style": "floor",
         "seat": [
          700,
          1382
         ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v0+0.7",
+        0
+       ],
+       [
+        "v1",
+        14
+       ]
       ]
      }
     ],
@@ -224,98 +597,117 @@
       [
        0,
        [
-        380,
-        1130
+        490,
+        1112
        ],
-       1.7
+       1.55
       ],
       [
        "d",
        [
-        420,
-        1140
+        478,
+        1105
        ],
-       1.85
+       1.68,
+       "sine_inout"
       ]
      ]
     },
+    "sub_y": 1500,
+    "sub_gold": [
+     "what"
+    ],
+    "mood": "wry",
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHERE DID THEY GO?",
+      "t": 0,
+      "dur": "d",
+      "box": "10,000 NIGHTS. 1 DAY OFF.",
       "gold": [
-       "GO?"
-      ]
+       "1"
+      ],
+      "y": 300
      }
-    ]
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.4
    },
    {
-    "name": "train",
+    "name": "empty_seats",
     "set": {
-     "name": "station",
-     "time": "dusk",
-     "season": "winter",
-     "train": "leave",
-     "train_t": [
-      1.2,
-      3.4
-     ]
+     "name": "school",
+     "empty": 4,
+     "spot": 1
     },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Fifty-eight. Every holiday, he caught the six-ten train.",
-    "mood": "tender",
+    "narration": "I hated him for the empty seats.",
     "sub_gold": [
-     "holiday,"
+     "empty"
     ],
+    "mood": "cold",
+    "trans": {
+     "type": "smoke"
+    },
+    "pause": 0.7,
     "actors": [
-     {
-      "id": "dad",
-      "kind": "adult",
-      "h": 470,
-      "look": "extra",
-      "x": 600,
-      "f": 1,
-      "props": {
-       "r": "briefcase"
-      },
-      "face": "tired",
-      "feel": "tired",
-      "do": [
-       {
-        "t": 0.1,
-        "do": "walk",
-        "to": 1100,
-        "speed": 140
-       }
-      ]
-     },
      {
       "id": "boy",
       "kind": "kid",
-      "h": 280,
-      "look": "kid",
-      "x": 380,
-      "f": 1,
+      "h": 320,
+      "look": {
+       "style": "pure",
+       "cap": true,
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ]
+      },
+      "x": 1130,
+      "f": -1,
+      "props": {},
+      "talks": false,
       "face": [
        [
         0,
         "hopeful"
        ],
        [
-        "v1-0.6",
+        "v1-0.7",
         "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -2,
+         "neck": 2,
+         "l_sh": 112,
+         "l_el": 26,
+         "r_sh": -4,
+         "r_el": 10
+        }
+       },
+       {
+        "t": "v1-0.75",
+        "do": "pose",
+        "blend": 0.55,
+        "pose": {
+         "lean": 8,
+         "neck": 26,
+         "l_sh": 4,
+         "l_el": 8,
+         "r_sh": 2,
+         "r_el": 8
+        }
        }
-      ]
+      ],
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -323,72 +715,202 @@
       [
        0,
        [
-        700,
-        1120
+        1030,
+        1130
        ],
-       1.3
+       1.5
       ],
       [
        "d",
        [
-        900,
+        1010,
         1120
        ],
-       1.45,
+       1.8,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.15,
-      "dur": 1.8,
-      "big": "1958",
-      "sub": "CHRISTMAS EVE",
-      "y": 600,
-      "size": 150
+      "t": 2.4,
+      "dur": "d-2.4",
+      "box": "EVERY SCHOOL PLAY",
+      "gold": [
+       "EVERY"
+      ],
+      "y": 300
      }
+    ],
+    "vfx": [],
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.06
+    },
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.5,
+    "lux": {
+     "dir": [
+      0.1,
+      -1
+     ],
+     "rim": [
+      1.0,
+      0.92,
+      0.74
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "shadow_off": 60,
+     "air": 0.06
+    },
+    "beds": [
+     [
+      "hum",
+      0.25
+     ]
     ]
    },
    {
-    "name": "play",
+    "name": "go_to_work",
     "set": {
-     "name": "school",
-     "spot": true,
-     "empty": 1
+     "name": "street",
+     "rain": 0,
+     "sign": "MILL",
+     "neon": "gold",
+     "bar_x": 1400
     },
-    "narration": "Every school play, one seat said: reserved, Dad.",
-    "mood": "sad",
+    "narration": "I told him: don't come. Go to work.",
     "sub_gold": [
-     "reserved,"
+     "work"
     ],
+    "mood": "hot",
     "actors": [
      {
-      "id": "boy",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 1500,
+      "id": "dad",
+      "kind": "adult",
+      "h": 490,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.42,
+        0.55,
+        0.46
+       ],
+       "line": [
+        0.07,
+        0.1,
+        0.08
+       ],
+       "hat": "hardhat"
+      },
       "f": -1,
+      "props": {
+       "r": "briefcase"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1640,
       "face": [
        [
         0,
         "hopeful"
        ],
        [
-        "v1-0.6",
-        "cry"
+        "v0+0.75",
+        "worried"
+       ],
+       [
+        "v1-0.5",
+        "sad"
        ]
       ],
-      "feel": "sad",
       "do": [
        {
-        "t": 0,
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2,
+         "neck": 0,
+         "l_sh": 39.5,
+         "l_el": 0.4,
+         "r_sh": 8.0,
+         "r_el": 10.0
+        }
+       },
+       {
+        "t": "v0+0.75",
+        "do": "pose",
+        "blend": 0.4,
+        "pose": {
+         "lean": -3,
+         "neck": 4,
+         "l_sh": 0,
+         "l_el": 12,
+         "r_sh": 2,
+         "r_el": 8
+        }
+       }
+      ],
+      "neck_add": [
+       [
+        "v1-0.55",
+        0
+       ],
+       [
+        "v1-0.15",
+        18
+       ]
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 460,
+      "look": "young_grandpa",
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 1400,
+      "talks": true,
+      "face": [
+       [
+        0,
+        "angry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
         "do": "idle"
        },
        {
-        "t": "v1-0.8",
+        "t": "v0+0.25",
+        "do": "point",
+        "at": [
+         1560,
+         1065
+        ],
+        "dur": 1.55
+       },
+       {
+        "t": "v1-0.75",
         "do": "turn"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 6,
+         "neck": 12,
+         "l_sh": 34,
+         "l_el": 100,
+         "r_sh": 30,
+         "r_el": 104
+        }
        }
       ]
      }
@@ -398,69 +920,239 @@
       [
        0,
        [
-        1400,
-        1150
+        1515,
+        1115
        ],
-       1.4
+       1.55
       ],
       [
        "d",
        [
-        1300,
-        1180
+        1500,
+        1110
        ],
-       1.7,
+       1.75,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       9,
-       0
-      ],
-      "suffix": " PLAYS LEFT",
-      "y": 520
+      "t": "v1-0.7",
+      "dur": "d",
+      "say": "OK, SON.",
+      "at": "dad",
+      "size": 46
      }
-    ]
+    ],
+    "vfx": [],
+    "move": {
+     "name": "crash_in",
+     "t": "v0+1.3",
+     "amt": 0.1,
+     "blur": 0.5
+    },
+    "bloom": 0.4,
+    "flare": 0.1,
+    "rays": 0.2,
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.5
+     ],
+     "rim": [
+      1.0,
+      0.76,
+      0.42
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.55,
+     "shadow_off": 60,
+     "air": 0.04
+    },
+    "sfx": [
+     [
+      0.0,
+      "whistle",
+      0.16
+     ]
+    ],
+    "beds": [
+     [
+      "hum",
+      0.3
+     ],
+     [
+      "train",
+      0.12
+     ]
+    ],
+    "sub_y": 1530
    },
    {
-    "name": "hate",
+    "name": "soaked",
     "set": {
-     "name": "home",
-     "time": "night",
-     "tv": false,
-     "lamp": true
+     "name": "apartment",
+     "rain": 1.0,
+     "book": false,
+     "year": "1968",
+     "door": [
+      [
+       0,
+       0.8
+      ],
+      [
+       0.8,
+       0
+      ]
+     ]
     },
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
-    },
-    "narration": "I stopped saving him a seat. I hated him.",
-    "mood": "cold",
+    "narration": "He came home soaked. Long shift, he said.",
     "sub_gold": [
-     "hated"
+     "soaked"
     ],
+    "mood": "wry",
+    "trans": {
+     "type": "cut"
+    },
     "actors": [
      {
-      "id": "teen",
+      "id": "dad",
       "kind": "adult",
-      "h": 430,
-      "look": "young_grandpa",
-      "x": 400,
+      "h": 490,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.29,
+        0.41,
+        0.35
+       ],
+       "line": [
+        0.07,
+        0.1,
+        0.08
+       ],
+       "hat": "hardhat"
+      },
       "f": 1,
-      "face": "angry",
-      "feel": "angry",
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "x": 245,
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v0+1.5",
+        "smile"
+       ],
+       [
+        "v1+0.35",
+        "sad"
+       ]
+      ],
+      "feel": "sweat",
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": "sofa"
+        "t": -0.4,
+        "do": "walk",
+        "to": 345,
+        "speed": 150
+       },
+       {
+        "t": "v0+0.75",
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 10,
+         "neck": 16,
+         "l_sh": 34,
+         "l_el": 20,
+         "r_sh": 30,
+         "r_el": 14
+        }
+       },
+       {
+        "t": "v0+1.0",
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": 8,
+         "neck": 12,
+         "l_sh": 16,
+         "l_el": 6,
+         "r_sh": 12,
+         "r_el": 4
+        }
+       },
+       {
+        "t": "v0+1.2",
+        "do": "pose",
+        "blend": 0.12,
+        "pose": {
+         "lean": 10,
+         "neck": 14,
+         "l_sh": 34,
+         "l_el": 20,
+         "r_sh": 30,
+         "r_el": 14
+        }
+       },
+       {
+        "t": "v0+1.45",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2,
+         "neck": 4,
+         "l_sh": -4,
+         "l_el": 10,
+         "r_sh": 0,
+         "r_el": 10
+        }
+       },
+       {
+        "t": "v0+1.75",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.4
        }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 460,
+      "look": "young_grandpa",
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 492,
+      "talks": false,
+      "face": "angry",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "chair"
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        -6
+       ],
+       [
+        "v0+1.6",
+        -6
+       ],
+       [
+        "v0+2.0",
+        10
+       ]
       ]
      }
     ],
@@ -469,89 +1161,168 @@
       [
        0,
        [
-        420,
-        1130
+        470,
+        1120
        ],
-       1.6
+       1.5
       ],
       [
        "d",
        [
-        430,
-        1140
+        440,
+        1095
        ],
-       1.9
+       1.85,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "I HATED HIM.",
+      "t": 0.05,
+      "dur": "v0+1.3",
+      "box": "SAME NIGHT. MIDNIGHT.",
       "gold": [
-       "HATED"
-      ]
+       "SAME"
+      ],
+      "y": 300
+     },
+     {
+      "t": "v0+1.6",
+      "dur": "d",
+      "say": "LONG WALK HOME.",
+      "at": "dad",
+      "size": 46
      }
-    ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "door",
+      1.4
+     ],
+     [
+      1.1,
+      "pop",
+      0.3
+     ],
+     [
+      1.65,
+      "pop",
+      0.22
+     ],
+     [
+      2.75,
+      "pop",
+      0.28
+     ]
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.45,
+    "flare": 0.15,
+    "rays": 0.3,
+    "lux": {
+     "dir": [
+      0.85,
+      -0.5
+     ],
+     "rim": [
+      1.0,
+      0.86,
+      0.6
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "shadow_off": 65,
+     "air": 0.03
+    },
+    "beds": [
+     [
+      "rain",
+      0.12
+     ]
+    ],
+    "sub_y": 1520
    },
    {
-    "name": "hospital",
+    "name": "last_shift",
     "set": {
-     "name": "hospital",
-     "time": "night",
-     "flatline": "v1-0.2"
+     "name": "cemetery",
+     "time": "dusk",
+     "season": "autumn",
+     "flowers": true
     },
+    "narration": "",
+    "keep": true,
+    "dur": 2.1,
     "trans": {
      "type": "fade",
      "dur": 0.4
     },
-    "narration": "Then the hospital. He was gone by Friday.",
-    "mood": "sad",
-    "sub_gold": [
-     "gone"
-    ],
+    "move": "static",
     "actors": [
      {
-      "id": "dad",
-      "kind": "old",
-      "h": 470,
-      "look": "extra",
-      "x": 960,
-      "f": 1,
-      "face": "tired",
-      "do": [
-       {
-        "do": "lie",
-        "style": "none",
-        "at": "bed"
-       }
-      ]
-     },
-     {
-      "id": "son",
+      "id": "young",
       "kind": "adult",
-      "h": 470,
+      "h": 480,
       "look": "young_grandpa",
-      "x": 470,
       "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 725,
+      "talks": false,
       "face": [
        [
         0,
-        "worried"
+        "tired"
        ],
        [
-        "v1-0.4",
-        "cry"
+        1.0,
+        "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": "chair"
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 2,
+         "neck": 4,
+         "l_sh": 2,
+         "l_el": 10,
+         "r_sh": 2,
+         "r_el": 8
+        }
+       },
+       {
+        "t": 0.25,
+        "do": "pose",
+        "blend": 0.75,
+        "pose": {
+         "lean": 7,
+         "neck": 4,
+         "l_sh": 26.0,
+         "l_el": 0.4,
+         "r_sh": 42.7,
+         "r_el": 0.4
+        }
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        10
+       ],
+       [
+        0.5,
+        10
+       ],
+       [
+        1.2,
+        24
+       ]
       ]
      }
     ],
@@ -561,307 +1332,92 @@
        0,
        [
         800,
-        1150
+        1130
        ],
-       1.35
+       1.25
       ],
       [
        "d",
        [
-        760,
-        1160
+        800,
+        1130
        ],
-       1.6,
-       "sine_inout"
-      ]
-     ]
-    }
-   },
-   {
-    "name": "silence",
-    "set": {
-     "name": "cemetery",
-     "time": "dusk",
-     "season": "winter",
-     "flowers": true
-    },
-    "dur": 2.4,
-    "keep": true,
-    "actors": [],
-    "trans": {
-     "type": "fade",
-     "dur": 0.6
-    },
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        900,
-        1150
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        900,
-        1160
-       ],
-       1.5,
+       1.2,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.4,
+      "t": 0.1,
       "dur": 1.9,
-      "box": "LAST DAY. NO DAY OFF.",
+      "box": "1992. HIS LAST SHIFT.",
       "gold": [
        "LAST"
-      ]
+      ],
+      "y": 300
      }
+    ],
+    "beds": [
+     [
+      "wind",
+      0.3
+     ]
+    ],
+    "vfx": [],
+    "grade": "storm",
+    "bloom": 0.5,
+    "rays": 0.2,
+    "flare": 0.1,
+    "exposure": 0.88,
+    "sfx": [
+     [
+      0.25,
+      "whistle",
+      0.2
+     ]
     ]
    },
    {
-    "name": "envelope",
-    "turn": true,
-    "turn_at": 0.3,
+    "name": "one_blank",
     "set": {
-     "name": "den",
-     "fire": true
-    },
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    },
-    "narration": "His boss handed me an envelope. My college. Paid in full.",
-    "mood": "tender",
-    "sub_gold": [
-     "envelope.",
-     "college."
-    ],
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": "v1-1.0",
-        "do": "gesture",
-        "kind": "open",
-        "dur": 1.4
-       }
-      ],
-      "face": [
-       [
-        0,
-        "sad"
-       ],
-       [
-        "v1-0.5",
-        "cry"
-       ]
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        320,
-        1118
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1100
-       ],
-       2.3
-      ]
+     "name": "office",
+     "lamps": [
+      1,
+      0,
+      0
      ],
-     "punch": [
-      [
-       0.3,
-       0.08
-      ]
-     ]
+     "rain": 0.4
     },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HE SOLD HIS HOLIDAYS.",
-      "gold": [
-       "SOLD"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "trade",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "narration": "I'd trade the diploma for one Christmas.",
+    "narration": "His boss kept the time cards. One blank.",
+    "sub_gold": [
+     "blank"
+    ],
     "mood": "tender",
-    "sub_gold": [
-     "Christmas."
-    ],
     "actors": [
      {
-      "id": "gp",
+      "id": "boss",
       "kind": "old",
-      "h": 540,
-      "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": "v1-0.6",
-        "do": "puff",
-        "dur": 2.0
-       }
-      ],
-      "face": [
-       [
-        0,
-        "cry"
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "beard": true,
+       "suit": [
+        0.3,
+        0.26,
+        0.24
        ],
-       [
-        "v1-0.5",
-        "sad"
+       "edge": [
+        0.5,
+        0.42,
+        0.36
        ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
+      },
+      "x": 985,
       "f": -1,
-      "props": {
-       "r": "ball"
-      },
-      "face": [
-       [
-        0,
-        "sad"
-       ],
-       [
-        "v1-0.4",
-        "worried"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "floor",
-        "seat": [
-         700,
-         1382
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        420,
-        1140
-       ],
-       1.6
-      ],
-      [
-       "d",
-       [
-        440,
-        1150
-       ],
-       1.75
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "ONE CHRISTMAS.",
-      "gold": [
-       "ONE"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "kicker",
-    "set": {
-     "name": "den",
-     "fire": true
-    },
-    "tail": 1.0,
-    "narration": "Ask your dad what he gave up. Give it back.",
-    "mood": "cold",
-    "sub_gold": [
-     "gave",
-     "back."
-    ],
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "t": 0.3,
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         700,
-         1300
-        ]
-       }
-      ],
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
       "face": [
        [
         0,
@@ -869,39 +1425,757 @@
        ],
        [
         "v1-0.4",
-        "cool"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "ball"
-      },
-      "face": [
-       [
-        0,
-        "worried"
-       ],
-       [
-        "v1-0.4",
-        "hopeful"
+        "sad"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "floor",
-        "seat": [
-         700,
-         1382
-        ]
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "point",
+        "at": [
+         884,
+         1078
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 700,
+      "talks": false,
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.45",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 3,
+         "neck": 4,
+         "l_sh": -14.9,
+         "l_el": 107.7,
+         "r_sh": -8.8,
+         "r_el": 91.3
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 8,
+         "neck": 10,
+         "l_sh": -14.9,
+         "l_el": 107.7,
+         "r_sh": -8.8,
+         "r_el": 91.3
+        }
+       }
+      ],
+      "neck_add": 4
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        825,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        795,
+        1060
+       ],
+       2.3,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "v0+1.7",
+      "box": "41 YEARS OF TIME CARDS",
+      "gold": [
+       "41"
+      ],
+      "y": 300
+     },
+     {
+      "t": "v0+1.9",
+      "dur": "d",
+      "box": "JUNE 7, 1968: BLANK",
+      "gold": [
+       "JUNE",
+       "7",
+       "1968"
+      ],
+      "y": 300
+     }
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.5,
+    "flare": 0.05,
+    "rays": 0.15,
+    "threads": [
+     {
+      "from": [
+       786,
+       1008
+      ],
+      "to": [
+       870,
+       1008
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2,
+      "a": 0.55,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       786,
+       1130
+      ],
+      "to": [
+       870,
+       1130
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2,
+      "a": 0.55,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       786,
+       1008
+      ],
+      "to": [
+       786,
+       1130
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2,
+      "a": 0.55,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       870,
+       1008
+      ],
+      "to": [
+       870,
+       1130
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2,
+      "a": 0.55,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       804,
+       1020
+      ],
+      "to": [
+       852,
+       1020
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.5,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       797,
+       1040
+      ],
+      "to": [
+       813,
+       1040
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       820,
+       1040
+      ],
+      "to": [
+       836,
+       1040
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       843,
+       1040
+      ],
+      "to": [
+       859,
+       1040
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       797,
+       1059
+      ],
+      "to": [
+       813,
+       1059
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       820,
+       1059
+      ],
+      "to": [
+       836,
+       1059
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       843,
+       1059
+      ],
+      "to": [
+       859,
+       1059
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       797,
+       1078
+      ],
+      "to": [
+       813,
+       1078
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       843,
+       1078
+      ],
+      "to": [
+       859,
+       1078
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       797,
+       1097
+      ],
+      "to": [
+       813,
+       1097
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       820,
+       1097
+      ],
+      "to": [
+       836,
+       1097
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       843,
+       1097
+      ],
+      "to": [
+       859,
+       1097
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       797,
+       1116
+      ],
+      "to": [
+       813,
+       1116
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       820,
+       1116
+      ],
+      "to": [
+       836,
+       1116
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       843,
+       1116
+      ],
+      "to": [
+       859,
+       1116
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3,
+      "a": 0.45,
+      "grow": 0,
+      "pulses": false
+     },
+     {
+      "from": [
+       817,
+       1069
+      ],
+      "to": [
+       839,
+       1069
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.8,
+      "grow": 0.25,
+      "pulses": false,
+      "t": [
+       "v1-0.5",
+       99
+      ]
+     },
+     {
+      "from": [
+       839,
+       1069
+      ],
+      "to": [
+       839,
+       1087
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.8,
+      "grow": 0.25,
+      "pulses": false,
+      "t": [
+       "v1-0.5",
+       99
+      ]
+     },
+     {
+      "from": [
+       839,
+       1087
+      ],
+      "to": [
+       817,
+       1087
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.8,
+      "grow": 0.25,
+      "pulses": false,
+      "t": [
+       "v1-0.5",
+       99
+      ]
+     },
+     {
+      "from": [
+       817,
+       1087
+      ],
+      "to": [
+       817,
+       1069
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.8,
+      "grow": 0.25,
+      "pulses": false,
+      "t": [
+       "v1-0.5",
+       99
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      "v0+0.2",
+      "click",
+      0.28
+     ],
+     [
+      "v0+0.2",
+      "thud_snow",
+      0.2
+     ],
+     [
+      "v0+0.7",
+      "click",
+      0.28
+     ],
+     [
+      "v0+0.7",
+      "thud_snow",
+      0.2
+     ],
+     [
+      "v0+1.2",
+      "click",
+      0.28
+     ],
+     [
+      "v0+1.2",
+      "thud_snow",
+      0.2
+     ]
+    ],
+    "beds": [
+     [
+      "hum",
+      0.2
+     ],
+     [
+      "rain",
+      0.08
+     ]
+    ],
+    "sub_y": 1530
+   },
+   {
+    "name": "across_street",
+    "set": {
+     "name": "street",
+     "rain": 0.8,
+     "sign": "DINER",
+     "neon": "teal",
+     "bar_x": 3300
+    },
+    "narration": "My graduation. He clapped from across the street.",
+    "sub_gold": [
+     "clapped"
+    ],
+    "mood": "tender",
+    "turn": true,
+    "keep": true,
+    "dur": 4.4,
+    "cine": false,
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "actors": [
+     {
+      "id": "dad",
+      "kind": "adult",
+      "h": 490,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.42,
+        0.55,
+        0.46
+       ],
+       "line": [
+        0.07,
+        0.1,
+        0.08
+       ],
+       "hat": "hardhat"
+      },
+      "f": -1,
+      "props": {},
+      "auto_feel": false,
+      "talks": false,
+      "x": 2330,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v0+0.85",
+        "proud"
+       ],
+       [
+        "v0+3.10",
+        "cry"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 6,
+         "l_sh": 2,
+         "l_el": 12,
+         "r_sh": 2,
+         "r_el": 10
+        }
+       },
+       {
+        "t": 0.15,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -3,
+         "neck": -12,
+         "l_sh": 4,
+         "l_el": 20,
+         "r_sh": 4,
+         "r_el": 16
+        }
+       },
+       {
+        "t": "v0+0.58",
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": "v0+0.90",
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": "v0+1.18",
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": "v0+1.50",
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": "v0+1.78",
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": "v0+2.10",
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": "v0+2.38",
+        "do": "pose",
+        "blend": 0.2,
+        "pose": {
+         "lean": 1,
+         "neck": -6,
+         "l_sh": 44.3,
+         "l_el": 110.4,
+         "r_sh": 19.2,
+         "r_el": 52.3
+        }
+       },
+       {
+        "t": "v0+2.70",
+        "do": "pose",
+        "blend": 0.1,
+        "pose": {
+         "lean": 5,
+         "neck": -4,
+         "l_sh": 30.0,
+         "l_el": 87.9,
+         "r_sh": 29.0,
+         "r_el": 81.6
+        }
+       },
+       {
+        "t": "v0+3.10",
+        "do": "pose",
+        "blend": 0.5,
+        "pose": {
+         "lean": 6,
+         "neck": 14,
+         "l_sh": 11.0,
+         "l_el": 80.1,
+         "r_sh": 8.8,
+         "r_el": 77.3
+        }
        }
       ]
      }
@@ -911,47 +2185,295 @@
       [
        0,
        [
-        300,
-        1110
+        2250,
+        1120
        ],
-       2.1
-      ],
-      [
-       1.1,
-       [
-        440,
-        1150
-       ],
-       1.5,
-       "expo_out"
+       1.35
       ],
       [
        "d",
        [
-        455,
-        1150
+        2285,
+        1015
        ],
-       1.42
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.05
+       2.6,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "GIVE IT BACK.",
+      "t": 0.1,
+      "dur": 1.9,
+      "say": "CLASS OF '68: MILLER!",
+      "at": [
+       2010,
+       900
+      ],
+      "size": 46
+     },
+     {
+      "t": "v0+2.1",
+      "dur": "d",
+      "box": "JUNE 7, 1968: HE CAME.",
       "gold": [
-       "BACK."
+       "CAME"
+      ],
+      "y": 300
+     }
+    ],
+    "sfx": [
+     [
+      "v0+1.4",
+      "catch",
+      0.55
+     ],
+     [
+      "v0+1.4",
+      "tick",
+      0.28
+     ],
+     [
+      "v0+2.0",
+      "catch",
+      0.55
+     ],
+     [
+      "v0+2.0",
+      "tick",
+      0.28
+     ],
+     [
+      "v0+2.6",
+      "catch",
+      0.55
+     ],
+     [
+      "v0+2.6",
+      "tick",
+      0.28
+     ],
+     [
+      "v0+3.2",
+      "catch",
+      0.55
+     ],
+     [
+      "v0+3.2",
+      "tick",
+      0.28
+     ]
+    ],
+    "beds": [
+     [
+      "rain",
+      0.14
+     ]
+    ],
+    "vfx": [],
+    "lux": {
+     "dir": [
+      -0.25,
+      -0.97
+     ],
+     "rim": [
+      1.0,
+      0.86,
+      0.6
+     ],
+     "rim_a": 0.95,
+     "shadow_a": 0.5,
+     "shadow_off": 50,
+     "air": 0.05,
+     "air_col": [
+      0.7,
+      0.8,
+      1.0
+     ],
+     "dof": 10
+    },
+    "bloom": 0.55,
+    "vignette": 0.7,
+    "exposure": [
+     [
+      0,
+      0.86
+     ],
+     [
+      "v0+0.8",
+      0.86
+     ],
+     [
+      "v0+1.3",
+      1.0
+     ]
+    ],
+    "sub_y": 1530
+   },
+   {
+    "name": "check_the_street",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "Check across the street, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v0+0.1",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         1000,
+         1100
+        ],
+        "dur": 1.7
+       }
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v0+0.6",
+        "surprised"
+       ],
+       [
+        "v1-0.2",
+        "hopeful"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.5",
+        "do": "stand_up",
+        "dur": 0.6
+       },
+       {
+        "do": "turn"
+       },
+       {
+        "do": "brisk",
+        "to": 1150,
+        "speed": 180
+       }
       ]
      }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1115
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        495,
+        1108
+       ],
+       1.65,
+       "sine_inout"
+      ]
+     ]
+    },
+    "sub_y": 1500,
+    "sub_gold": [
+     "street"
+    ],
+    "mood": "tender",
+    "tail": 0.8,
+    "trans": {
+     "type": "unsmoke"
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d",
+      "box": "YOUR DAD'S SEAT IS EMPTY?",
+      "gold": [
+       "EMPTY"
+      ],
+      "y": 300
+     }
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.8,
+    "flare": 0.3,
+    "rays": 0.5,
+    "sfx": [
+     [
+      "v1+0.35",
+      "catch",
+      0.3
+     ],
+     [
+      "v1+0.35",
+      "tick",
+      0.15
+     ],
+     [
+      "v1+0.95",
+      "catch",
+      0.3
+     ],
+     [
+      "v1+0.95",
+      "tick",
+      0.15
+     ]
     ]
    }
-  ]
+  ],
+  "seed": 211
  }
 }

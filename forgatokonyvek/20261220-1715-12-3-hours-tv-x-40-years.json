@@ -1,91 +1,263 @@
 {
- "title": "40 years of 3-hour TV nights",
- "caption": "Grandpa watched TV three hours a night while Grandma read alone. He did the math too late.",
+ "title": "Same couch. Same book. Nineteen years.",
+ "caption": "Nineteen years on the same couch. He had his shows, she had her book, and the bookmark never moved. Who sits next to you with a book open tonight?",
  "hashtags": [
-  "screentime",
   "marriage",
-  "timemath",
+  "grandma",
+  "putthephonedown",
   "grandpaknows",
-  "putthephonedown"
+  "shortfilm"
  ],
- "topic": "phone",
+ "topic": "partner",
  "format": "film",
  "tema": "ido",
  "otlet": "sajat",
- "fejlesztes": "inspiracio 2026-12-13 #3 scaling number joke (1 hour x 365 x years); equation title for rotation (none in recent videos); 1,095 -> 43,800 hours counter, then EVENINGS LEFT down + Grandma fading from her chair; 64 words",
- "note": "Számítás: 3 óra x 365 = 1,095 óra/év; x 40 év = 43,800 óra = kb. 5 év (43,800 / 8,760).",
+ "motor": "reveal_object",
+ "targy": "the bookmark",
+ "horog": "furcsa_targy",
+ "mondanivalo": "I thought we had a quiet marriage; she was only being polite to my television.",
+ "csavar": "Her bookmark, stuck on page eleven for nineteen years, was his own TV schedule with ten o'clock circled: she never read, she waited for the set to go off, and at ten he went to bed.",
+ "csavar_shot": 7,
+ "hurkok": [
+  {
+   "nyit": 0,
+   "kerdes": "Why did she never finish it?",
+   "zar": 7
+  },
+  {
+   "nyit": 3,
+   "kerdes": "Why does she only look up when the ads come on?",
+   "zar": 8
+  },
+  {
+   "nyit": 4,
+   "kerdes": "What did she want to say at ten?",
+   "zar": 8
+  },
+  {
+   "nyit": 6,
+   "kerdes": "Nineteen years and only page eleven?",
+   "zar": 7
+  }
+ ],
+ "fejlesztes": "2026-12-28: the lesson of the week is length and seconds 4-6: 54 words instead of 64, the book itself enters the picture under the question, and no arithmetic lecture; the reveal is one circled hour on a bookmark, readable without sound",
+ "note": "Kitalált történet. 1971-1990 = 19 év. 19 x 365 = 6 935 este (a számláló). A műsor este héttől tízig megy (napi 3 óra); a könyvjelző az ő műsorfüzetének lapja, a tíz óra bekarikázva.",
+ "stab": {
+  "otletes": {
+   "note": "A régi filmet az első mondatból ki lehetett találni (sok tévé, elment idő); az új kérdés egy könyv, amit tizenkilenc évig nem lehetett kiolvasni, és a választ a könyvjelző adja meg.",
+   "shots": [
+    "same_book",
+    "page_eleven",
+    "bookmark"
+   ]
+  },
+  "iro": {
+   "note": "A tíz óra ártatlanul hangzik el az elején, a szendvicsen még nevetünk is, aztán a bekarikázott tízesnél derül ki, hogy Nagymama nem olvasott, hanem a sorára várt.",
+   "shots": [
+    "my_shows",
+    "sandwich",
+    "ten_oclock",
+    "bookmark",
+    "her_turn"
+   ]
+  },
+  "latvany": {
+   "note": "Ugyanaz a nappali öregszik velük: 1971-ben teli fényű a lámpa és száraz az ablak, 1990-re félig kihuny és szakad az eső, a végén pedig visszatér az első este melege, amikor még lehetett volna beszélgetni.",
+   "shots": [
+    "same_book",
+    "ten_oclock",
+    "her_side",
+    "her_turn"
+   ]
+  },
+  "operator": {
+   "note": "Tíz óráig a lámpa és a tévé melegíti a kanapét, a könyvjelzőnél kihűl és lesötétedik a park, és csak Nagymama saját képén jön vissza a legmelegebb fény, mellette az üres hellyel.",
+   "shots": [
+    "my_shows",
+    "her_side",
+    "bookmark",
+    "her_turn"
+   ]
+  },
+  "animacio": {
+   "note": "Valahányszor Nagymama felnéz a könyvből, a kezét is Nagypapa felé nyújtja, és mire visszahúzza, ő már ment is; a padon aztán Nagypapa maga húzza ki a könyvből a lapot, és azon rajzolódik körbe a tízes.",
+   "shots": [
+    "sandwich",
+    "ten_oclock",
+    "bookmark",
+    "her_turn"
+   ]
+  },
+  "hang": {
+   "note": "A film a tévé bekapcsolásával indul, a nevetős tévézaj pontosan tízkor, egy kattanással vágódik el, és ugyanez a kattanás tér vissza a bekarikázott tízes után és a lány telefonjánál.",
+   "shots": [
+    "same_book",
+    "ten_oclock",
+    "bookmark",
+    "what_page"
+   ]
+  },
+  "vago": {
+   "note": "Tízkor a szövegtábla még ártatlan (TV OFF), ugyanez a tízes tér vissza bekarikázva a könyvjelzőn, és utána nem vágok el Nagymamáról: a mondat után is tartom az arcát, míg a kimondatlan kérdése ott áll fölötte.",
+   "shots": [
+    "ten_oclock",
+    "bookmark",
+    "her_turn"
+   ]
+  },
+  "kritikus": {
+   "note": "Nagypapa átgyalogolt Nagymamán, a könyvjelző-tábla pedig túl korán elárulta a csattanót; most jobbra megy ki, és a tábla csak a tizenkilenc évet mondja.",
+   "shots": [
+    "ten_oclock",
+    "slow_reader"
+   ]
+  }
+ },
  "script": {
   "format": "film",
-  "title": "40 years of 3-hour TV nights",
-  "seed": 112,
-  "palette": "classic",
+  "title": "Same couch. Same book. Nineteen years.",
+  "palette": "rose",
   "turn": 7,
-  "notes": "1979 Grandpa on the couch, TV three hours a night, Grandma read alone at the kitchen table; 3 x 365 x 40 = 43,800 hours = 5 years of her evenings; turn: the kid's screen says four hours.",
+  "cough": false,
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "notes": "The couch frame is the same picture three times: 0 (we think she reads), 5 (she is gone), 8 (her side of it). She never turns a page in any shot. Grandma left, young Grandpa right, facing the TV on the right. The TV is never in frame when it must be off.",
   "shots": [
    {
-    "name": "punch",
+    "name": "same_book",
     "set": {
-     "name": "den",
-     "fire": true,
-     "empty_chair": true
+     "name": "apartment",
+     "rain": 0.5,
+     "book": false,
+     "year": "1971",
+     "lamp": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.7,
+       0.45
+      ]
+     ]
     },
-    "narration": "I watched TV three hours a night.",
+    "narration": "Nineteen years. Grandma never finished that book.",
+    "sub_gold": [
+     "never"
+    ],
+    "mood": "gruff",
+    "voice_at": 0.15,
     "actors": [
      {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "count",
-        "t": 0.25,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 1730,
+      "posture": "sit",
       "face": [
        [
         0,
         "bored"
        ],
        [
-        "v1-0.4",
-        "surprised"
+        "v0+1.0",
+        "smile"
        ]
       ],
+      "talks": false,
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
+        "t": -1,
+        "do": "idle",
+        "style": "free",
         "seat": [
-         700,
-         1382
-        ]
+         1730,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": -8,
+         "neck": 2,
+         "l_sh": -7.9,
+         "l_el": 83.9,
+         "r_sh": -1.0,
+         "r_el": 79.6
+        }
+       },
+       {
+        "t": "v0+0.9",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1730,
+         1268
+        ],
+        "blend": 0.45,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": -12,
+         "neck": -6,
+         "l_sh": -20.3,
+         "l_el": 103.9,
+         "r_sh": -3.6,
+         "r_el": 94.8
+        }
        }
       ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1520,
+      "posture": "sit",
+      "face": "smile",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 2,
+         "neck": 14,
+         "l_sh": 22.1,
+         "l_el": 105.0,
+         "r_sh": 29.2,
+         "r_el": 99.0
+        }
+       }
+      ],
+      "z": 1
      }
     ],
     "camera": {
@@ -93,53 +265,77 @@
       [
        0,
        [
-        262,
-        1078
+        1650,
+        1130
        ],
-       2.5
-      ],
-      [
-       1.1,
-       [
-        430,
-        1150
-       ],
-       1.45,
-       "expo_out"
+       1.5
       ],
       [
        "d",
        [
-        445,
-        1150
+        1625,
+        1115
        ],
-       1.4
+       1.75,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "3 HOURS A NIGHT.",
-      "gold": [
-       "3"
-      ]
+      "t": -0.2,
+      "dur": 1.9,
+      "year": [
+       1971,
+       1990
+      ],
+      "x": 540,
+      "y": 330,
+      "size": 80
+     },
+     {
+      "t": 1.3,
+      "dur": 4,
+      "year": [
+       1990,
+       1990
+      ],
+      "x": 540,
+      "y": 330,
+      "size": 80
      }
     ],
-    "sub_gold": [
-     "three"
+    "beds": [
+     [
+      "tv",
+      0.3
+     ]
     ],
-    "voice_at": 0.35
+    "vfx": [],
+    "bloom": 0.65,
+    "flare": 0.3,
+    "rays": 0.3,
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.08
+    },
+    "sfx": [
+     [
+      0.0,
+      "click",
+      0.5
+     ]
+    ],
+    "sub_y": 1530
    },
    {
-    "name": "question",
+    "name": "slow_reader",
     "set": {
      "name": "den",
      "fire": true,
-     "empty_chair": true
+     "lamp": 0.5
     },
-    "narration": "Times forty years? Do the math, kid.",
+    "narration": "Slow reader, right?",
     "actors": [
      {
       "id": "gp",
@@ -147,8 +343,18 @@
       "h": 540,
       "look": "grandpa",
       "props": {
-       "r": "cigar"
+       "r": "book"
       },
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.3",
+        "smirk"
+       ]
+      ],
       "do": [
        {
         "t": -4,
@@ -157,34 +363,36 @@
         "seat": "chair"
        },
        {
-        "kind": "point",
-        "at": [
-         700,
-         1250
-        ],
-        "t": 0.1,
-        "dur": 1.6,
-        "do": "gesture"
+        "t": "v0",
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.2
        }
-      ],
-      "face": "cool"
+      ]
      },
      {
       "id": "kid",
       "kind": "kid",
       "h": 300,
-      "look": "kid",
+      "look": "girl",
       "x": 700,
       "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "focused",
+      "props": {},
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        "v1-0.45",
+        "grin"
+       ]
+      ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
-        "style": "floor_phone",
+        "style": "floor",
         "seat": [
          700,
          1382
@@ -198,223 +406,227 @@
       [
        0,
        [
-        330,
-        1120
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        300,
-        1105
-       ],
-       2.2,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "x 40 YEARS = ?",
-      "gold": [
-       "40"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "forty"
-    ]
-   },
-   {
-    "name": "couch",
-    "set": {
-     "name": "apartment",
-     "rain": 0.5
-    },
-    "narration": "Nineteen seventy-nine. Me, the couch, the TV.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 1600,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "idle",
-        "seat": [
-         1600,
-         1270
-        ]
-       }
-      ],
-      "face": "bored",
-      "props": {
-       "r": "bottle"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1800,
-        1140
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        1840,
-        1130
-       ],
-       1.5,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.15,
-      "dur": 1.9,
-      "big": "1979",
-      "sub": "PRIME TIME",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "TV."
-    ],
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "beds": [
-     [
-      "tv",
-      0.35
-     ]
-    ]
-   },
-   {
-    "name": "alone",
-    "set": {
-     "name": "apartment",
-     "rain": 0.6
-    },
-    "narration": "Your grandma read alone. Every night.",
-    "actors": [
-     {
-      "id": "gm",
-      "kind": "woman",
-      "h": 460,
-      "look": "woman",
-      "x": 492,
-      "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "idle",
-        "seat": "chair"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.5",
-        "sad"
-       ]
-      ],
-      "props": {
-       "r": "book"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        560,
-        1160
+        485,
+        1115
        ],
        1.6
       ],
       [
        "d",
        [
-        600,
-        1150
+        455,
+        1105
        ],
-       1.85,
+       1.7,
        "sine_inout"
       ]
      ]
     },
+    "sub_y": 1500,
+    "sub_gold": [
+     "Slow"
+    ],
+    "mood": "wry",
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SHE READ ALONE.",
+      "t": 0,
+      "dur": "d",
+      "box": "NINETEEN YEARS. ONE BOOK.",
       "gold": [
-       "ALONE."
-      ]
+       "ONE"
+      ],
+      "y": 300
      }
     ],
-    "sub_gold": [
-     "alone."
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": -1
-    },
-    "beds": [
-     [
-      "tv",
-      0.2
-     ]
-    ]
+    "vfx": [],
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.4,
+    "move": "static"
    },
    {
-    "name": "year",
+    "name": "my_shows",
     "set": {
-     "name": "street",
-     "sign": "TV",
-     "neon": "blue",
-     "rain": 0.8
+     "name": "apartment",
+     "rain": 0.0,
+     "book": false,
+     "year": "1971",
+     "lamp": 1.0
     },
-    "narration": "One year: a thousand ninety-five hours.",
+    "narration": "I had my shows. Seven to ten.",
+    "sub_gold": [
+     "ten"
+    ],
+    "mood": "wry",
+    "trans": {
+     "type": "iris",
+     "dur": 0.6,
+     "at": [
+      540,
+      1000
+     ]
+    },
     "actors": [
      {
       "id": "young",
       "kind": "adult",
       "h": 480,
       "look": "young_grandpa",
-      "x": 1300,
-      "f": -1,
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 1730,
+      "posture": "sit",
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v0+0.4",
+        "laugh"
+       ],
+       [
+        "v1-0.6",
+        "smile"
+       ]
+      ],
+      "talks": false,
       "do": [
        {
-        "t": 0,
-        "do": "walk",
-        "to": 1100,
-        "speed": 100
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1730,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 12,
+         "neck": -6,
+         "l_sh": -1.8,
+         "l_el": 106.1,
+         "r_sh": 5.9,
+         "r_el": 104.3
+        }
+       },
+       {
+        "t": "v0+0.45",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1730,
+         1268
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": -14,
+         "neck": -12,
+         "l_sh": 19.9,
+         "l_el": 102.2,
+         "r_sh": 34.9,
+         "r_el": 88.2
+        }
+       },
+       {
+        "t": "v0+0.85",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1730,
+         1268
+        ],
+        "blend": 0.16,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": -4,
+         "neck": -8,
+         "l_sh": -2.9,
+         "l_el": 86.0,
+         "r_sh": 2.7,
+         "r_el": 85.2
+        }
+       },
+       {
+        "t": "v1-0.7",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1730,
+         1268
+        ],
+        "blend": 0.45,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": -13,
+         "neck": 2,
+         "l_sh": -19.8,
+         "l_el": 103.0,
+         "r_sh": -7.9,
+         "r_el": 98.9
+        }
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1520,
+      "posture": "sit",
+      "face": "neutral",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 2,
+         "neck": 14,
+         "l_sh": 22.1,
+         "l_el": 105.0,
+         "r_sh": 29.2,
+         "r_el": 99.0
+        }
        }
       ],
-      "face": "surprised"
+      "z": 1
      }
     ],
     "camera": {
@@ -422,190 +634,699 @@
       [
        0,
        [
-        1250,
-        1120
+        1865,
+        1130
        ],
-       1.4
+       1.22
       ],
       [
        "d",
        [
-        1290,
-        1110
+        1825,
+        1125
        ],
-       1.6,
+       1.28,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       0,
-       1095
+      "t": 0.5,
+      "dur": "d-0.5",
+      "box": "TV SCHEDULE: 7 TO 10",
+      "gold": [
+       "10"
       ],
-      "y": 560,
-      "suffix": " HOURS"
+      "y": 300
      }
     ],
-    "sub_gold": [
-     "thousand"
+    "beds": [
+     [
+      "tv",
+      0.35
+     ]
     ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
+    "vfx": [],
+    "move": {
+     "name": "crash_in",
+     "t": "v0+0.75",
+     "amt": 0.1,
+     "blur": 0.6
+    },
+    "bloom": 0.7,
+    "flare": 0.5,
+    "lux": {
+     "dir": [
+      0.9,
+      -0.3
+     ],
+     "rim": [
+      0.62,
+      0.76,
+      1.0
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 55,
+     "air": 0.05,
+     "air_col": [
+      0.7,
+      0.8,
+      1.0
+     ]
     }
    },
    {
-    "name": "forty",
+    "name": "sandwich",
     "set": {
-     "name": "stairs",
-     "storm": 0.3,
-     "sky": [
-      [
-       0,
-       0.1
-      ],
-      [
-       4,
-       0.3
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       0
-      ],
-      [
-       3.6,
-       16
-      ]
-     ]
+     "name": "apartment",
+     "rain": 0.3,
+     "book": false,
+     "year": "1978",
+     "lamp": 0.8
     },
-    "narration": "Forty years: forty-three thousand. Five whole years.",
+    "narration": "Commercials, she looked up. I made a sandwich.",
+    "sub_gold": [
+     "sandwich"
+    ],
+    "mood": "wry",
     "actors": [
      {
       "id": "young",
       "kind": "adult",
-      "h": 320,
+      "h": 480,
       "look": "young_grandpa",
-      "x": 30,
       "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 1730,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v0+1.2",
+        "cool"
+       ]
+      ],
+      "talks": false,
+      "z": 0,
       "do": [
        {
-        "t": 0,
-        "do": "walk",
-        "to": 1100,
-        "speed": 260
+        "t": -2,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1730,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": -4,
+         "neck": 0,
+         "l_sh": -9.6,
+         "l_el": 88.6,
+         "r_sh": -2.8,
+         "r_el": 85.2
+        }
+       },
+       {
+        "t": -0.35,
+        "do": "stand_up",
+        "dur": 0.8
+       },
+       {
+        "t": "v0+1.15",
+        "do": "brisk",
+        "to": 2350,
+        "speed": 420
        }
       ],
-      "face": "worried"
+      "posture": "sit"
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1520,
+      "posture": "sit",
+      "face": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        0.25,
+        "hopeful"
+       ],
+       [
+        "v0+1.8",
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 2,
+         "neck": 14,
+         "l_sh": 22.1,
+         "l_el": 105.0,
+         "r_sh": 29.2,
+         "r_el": 99.0
+        }
+       },
+       {
+        "t": 0.2,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 6,
+         "neck": -14,
+         "l_sh": 21.4,
+         "l_el": 112.2,
+         "r_sh": 28.7,
+         "r_el": 106.6
+        }
+       },
+       {
+        "t": "v0+0.75",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.4,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 9,
+         "neck": -14,
+         "l_sh": 73.4,
+         "l_el": 79.8,
+         "r_sh": 15.7,
+         "r_el": 109.6
+        }
+       },
+       {
+        "t": "v0+1.75",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.5,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 5,
+         "neck": -6,
+         "l_sh": 29.0,
+         "l_el": 94.9,
+         "r_sh": 16.9,
+         "r_el": 102.6
+        }
+       },
+       {
+        "t": "v1-0.4",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.5,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 3,
+         "neck": 22,
+         "l_sh": 17.1,
+         "l_el": 108.6,
+         "r_sh": 26.1,
+         "r_el": 101.6
+        }
+       }
+      ],
+      "z": 1
      }
     ],
     "camera": {
-     "follow": "young",
-     "follow_offset": [
-      40,
-      -100
-     ],
-     "follow_lag": 4,
      "keys": [
       [
        0,
        [
-        300,
-        1300
+        1625,
+        1110
        ],
-       1.3
+       1.6
       ],
       [
        "d",
        [
-        1100,
-        900
+        1590,
+        1115
        ],
-       1.2
+       1.8,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.2,
-      "dur": "d-0.3",
-      "counter": [
-       1095,
-       43800
+      "t": 0.1,
+      "dur": "d-0.2",
+      "box": "COMMERCIAL BREAK",
+      "gold": [
+       "BREAK"
       ],
-      "y": 520,
-      "suffix": " HOURS"
-     },
-     {
-      "t": 2.4,
-      "dur": "d-2.5",
-      "big": "5 YEARS",
-      "sub": "OF HER EVENINGS",
-      "y": 760,
-      "size": 120
+      "y": 300
      }
     ],
-    "sub_gold": [
-     "Five",
-     "whole",
-     "years."
-    ],
-    "trans": {
-     "type": "iris",
-     "dur": 0.7,
-     "at": [
-      540,
-      1000
+    "beds": [
+     [
+      "tv",
+      0.2
      ]
-    },
-    "keep": true,
-    "dur": 4.2
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.6,
+    "flare": 0.25,
+    "rays": 0.25,
+    "sfx": [
+     [
+      0.1,
+      "sparkle",
+      0.22
+     ]
+    ],
+    "sub_y": 1530
    },
    {
-    "name": "gone",
+    "name": "ten_oclock",
     "set": {
      "name": "apartment",
-     "empty_chair": true,
-     "rain": 1.0,
-     "bulb_out": 2.8
+     "rain": 0.6,
+     "book": false,
+     "year": "1984",
+     "lamp": 0.62
     },
-    "narration": "Her evenings. Gone. And then the last ones too.",
+    "narration": "Then I went to bed.",
+    "sub_gold": [
+     "bed"
+    ],
+    "mood": "gruff",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "props": {},
+      "auto_feel": false,
+      "x": 1720,
+      "face": "tired",
+      "talks": false,
+      "z": 0,
+      "do": [
+       {
+        "t": -1,
+        "do": "pose",
+        "blend": 0.3,
+        "pose": {
+         "lean": -8,
+         "neck": -12,
+         "l_sh": 128,
+         "l_el": 60,
+         "r_sh": -6,
+         "r_el": 14
+        }
+       },
+       {
+        "t": 0.35,
+        "do": "walk",
+        "to": 2450,
+        "speed": 330
+       }
+      ]
+     },
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1520,
+      "posture": "sit",
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v0+1.1",
+        "worried"
+       ],
+       [
+        "v1-0.1",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 5,
+         "neck": -12,
+         "l_sh": 21.5,
+         "l_el": 110.4,
+         "r_sh": 16.9,
+         "r_el": 102.6
+        }
+       },
+       {
+        "t": 0.25,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 10,
+         "neck": -14,
+         "l_sh": 79.0,
+         "l_el": 74.6,
+         "r_sh": 13.8,
+         "r_el": 108.8
+        }
+       },
+       {
+        "t": "v0+1.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.5,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 4,
+         "neck": -4,
+         "l_sh": 31.0,
+         "l_el": 85.9,
+         "r_sh": 18.0,
+         "r_el": 98.1
+        }
+       },
+       {
+        "t": "v1-0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.5,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 3,
+         "neck": 20,
+         "l_sh": 17.1,
+         "l_el": 108.6,
+         "r_sh": 25.2,
+         "r_el": 101.0
+        }
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1610,
+        1110
+       ],
+       1.55
+      ],
+      [
+       "d",
+       [
+        1570,
+        1095
+       ],
+       1.95,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": "d-0.1",
+      "box": "10:00. TV OFF.",
+      "gold": [
+       "10:00"
+      ],
+      "y": 300
+     }
+    ],
+    "sfx": [
+     [
+      -5.95,
+      "tv",
+      0.18
+     ],
+     [
+      0.05,
+      "click",
+      0.8
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ],
+    "exposure": [
+     [
+      0,
+      1.0
+     ],
+     [
+      0.12,
+      0.8
+     ],
+     [
+      "d",
+      0.72
+     ]
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.5,
+    "flare": 0.2,
+    "rays": 0.2,
+    "lux": {
+     "dir": [
+      -0.9,
+      -0.35
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.03
+    },
+    "sub_y": 1530
+   },
+   {
+    "name": "her_side",
+    "set": {
+     "name": "apartment",
+     "rain": 1.0,
+     "book": false,
+     "year": "1990",
+     "lamp_out": 2.3,
+     "lamp": 0.45
+    },
+    "narration": "",
+    "keep": true,
+    "dur": 2.5,
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "grade": "night",
+    "move": "static",
     "actors": [
      {
       "id": "gm",
       "kind": "woman",
       "h": 460,
       "look": "woman",
-      "x": 492,
       "f": 1,
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "idle",
-        "seat": "chair2"
-       }
-      ],
-      "face": "sad",
       "props": {
        "r": "book"
       },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1520,
+      "posture": "sit",
+      "face": "tired",
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 2,
+         "neck": 14,
+         "l_sh": 22.1,
+         "l_el": 105.0,
+         "r_sh": 29.2,
+         "r_el": 99.0
+        }
+       },
+       {
+        "t": 0.1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.9,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 5,
+         "neck": 24,
+         "l_sh": 14.6,
+         "l_el": 110.0,
+         "r_sh": 21.1,
+         "r_el": 104.4
+        }
+       }
+      ],
+      "z": 1,
       "alpha": [
        [
         0,
         1
        ],
        [
-        0.8,
+        0.6,
         1
        ],
        [
-        2.4,
+        1.7,
         0
        ]
       ]
@@ -616,80 +1337,103 @@
       [
        0,
        [
-        620,
-        1160
+        1590,
+        1125
        ],
-       1.45
+       1.6
       ],
       [
        "d",
        [
-        660,
-        1150
+        1600,
+        1125
        ],
-       1.65,
+       1.5,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.3,
-      "dur": "d-0.3",
+      "t": -0.2,
+      "dur": 2.0,
       "counter": [
-       14600,
+       6935,
        0
       ],
-      "y": 560,
-      "suffix": " EVENINGS LEFT"
+      "prefix": "EVENINGS LEFT: ",
+      "y": 330
+     },
+     {
+      "t": 1.3,
+      "dur": 2,
+      "counter": [
+       0,
+       0
+      ],
+      "prefix": "EVENINGS LEFT: ",
+      "y": 330
      }
     ],
-    "sub_gold": [
-     "last"
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
     ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.4
-    },
-    "grade": "night",
-    "mood": "sad",
-    "keep": true
+    "vfx": [],
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.2,
+    "lux": {
+     "dir": [
+      -0.95,
+      -0.3
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.65,
+     "shadow_off": 80,
+     "air": 0.02
+    }
    },
    {
-    "name": "turn",
+    "name": "page_eleven",
     "set": {
-     "name": "den",
-     "fire": true,
-     "empty_chair": true
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0
     },
-    "narration": "Your screen says four hours today, kid.",
+    "narration": "I opened it. Page eleven.",
+    "sub_gold": [
+     "eleven"
+    ],
+    "mood": "tender",
     "actors": [
      {
-      "id": "gp",
+      "id": "young",
       "kind": "old",
-      "h": 540,
-      "look": "grandpa_bare",
-      "props": {
-       "r": "cigar"
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "cap": true,
+       "fill": [
+        0.86,
+        0.86,
+        0.88
+       ]
       },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "chair"
-       },
-       {
-        "kind": "point",
-        "at": [
-         700,
-         1250
-        ],
-        "t": 0.2,
-        "dur": 1.6,
-        "do": "gesture"
-       }
-      ],
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "x": 450,
       "face": [
        [
         0,
@@ -697,39 +1441,78 @@
        ],
        [
         "v1-0.4",
-        "cool"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 300,
-      "look": "kid",
-      "x": 700,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": [
-       [
-        0,
-        "worried"
-       ],
-       [
-        "v1-0.4",
-        "tired"
+        "surprised"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "floor_phone",
+        "t": -1,
+        "do": "idle",
+        "style": "free",
         "seat": [
-         700,
-         1382
-        ]
+         450,
+         1278
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 80,
+         "r_hip": 84,
+         "l_knee": 62,
+         "r_knee": 60,
+         "lean": 6,
+         "neck": 18,
+         "l_sh": 22.6,
+         "l_el": 94.5,
+         "r_sh": 29.3,
+         "r_el": 85.2
+        }
+       },
+       {
+        "t": "v0+0.25",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         450,
+         1278
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 80,
+         "r_hip": 84,
+         "l_knee": 62,
+         "r_knee": 60,
+         "lean": 8,
+         "neck": 12,
+         "l_sh": 32.8,
+         "l_el": 100.4,
+         "r_sh": 38.6,
+         "r_el": 98.6
+        }
+       },
+       {
+        "t": "v1-0.5",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         450,
+         1278
+        ],
+        "blend": 0.25,
+        "pose": {
+         "rot": 0,
+         "l_hip": 80,
+         "r_hip": 84,
+         "l_knee": 62,
+         "r_knee": 60,
+         "lean": 12,
+         "neck": 14,
+         "l_sh": 33.6,
+         "l_el": 108.5,
+         "r_sh": 39.9,
+         "r_el": 106.7
+        }
        }
       ]
      }
@@ -739,52 +1522,1060 @@
       [
        0,
        [
-        330,
-        1120
+        490,
+        1130
        ],
-       1.9
+       1.65
       ],
       [
        "d",
        [
-        300,
-        1105
+        510,
+        1125
        ],
-       2.2,
+       2.1,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "4 HOURS. TODAY.",
+      "t": "v0+0.8",
+      "dur": "d",
+      "box": "19 YEARS. PAGE 11.",
       "gold": [
-       "4"
+       "11"
+      ],
+      "y": 300
+     }
+    ],
+    "beds": [
+     [
+      "wind",
+      0.2
+     ]
+    ],
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.6,
+    "flare": 0.1,
+    "rays": 0.2,
+    "exposure": 0.94,
+    "threads": [
+     {
+      "from": [
+       576,
+       1158
+      ],
+      "to": [
+       576,
+       1140
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 3.4,
+      "a": 0.6,
+      "grow": 0.3,
+      "pulses": false,
+      "t": [
+       "v0+0.6",
+       99
       ]
      }
     ],
-    "sub_gold": [
-     "four"
+    "sfx": [
+     [
+      "v0+0.1",
+      "catch",
+      0.25
+     ]
     ],
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    },
-    "mood": "tender",
-    "turn": true,
-    "turn_at": 0.3,
-    "dur": 3.6
+    "sub_y": 1530
    },
    {
-    "name": "kicker",
+    "name": "bookmark",
+    "set": {
+     "name": "park",
+     "time": "dusk",
+     "season": "autumn",
+     "rain": 0
+    },
+    "narration": "Her bookmark? My TV schedule. Ten o'clock, circled.",
+    "sub_gold": [
+     "circled"
+    ],
+    "mood": "sad",
+    "turn": true,
+    "keep": true,
+    "dur": 3.6,
+    "cine": false,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "old",
+      "h": 480,
+      "look": {
+       "style": "pure",
+       "cap": true,
+       "fill": [
+        0.86,
+        0.86,
+        0.88
+       ]
+      },
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "x": 450,
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v0+0.8",
+        "focused"
+       ],
+       [
+        "v1-0.45",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         450,
+         1278
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 80,
+         "r_hip": 84,
+         "l_knee": 62,
+         "r_knee": 60,
+         "lean": 12,
+         "neck": 14,
+         "l_sh": 33.6,
+         "l_el": 108.5,
+         "r_sh": 39.9,
+         "r_el": 106.7
+        }
+       },
+       {
+        "t": "v0+0.05",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         450,
+         1278
+        ],
+        "blend": 0.4,
+        "pose": {
+         "rot": 0,
+         "l_hip": 80,
+         "r_hip": 84,
+         "l_knee": 62,
+         "r_knee": 60,
+         "lean": 8,
+         "neck": 8,
+         "l_sh": 85.4,
+         "l_el": 46.3,
+         "r_sh": 31.6,
+         "r_el": 102.2
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         450,
+         1278
+        ],
+        "blend": 0.6,
+        "pose": {
+         "rot": 0,
+         "l_hip": 80,
+         "r_hip": 84,
+         "l_knee": 62,
+         "r_knee": 60,
+         "lean": 12,
+         "neck": 20,
+         "l_sh": 84.5,
+         "l_el": 59.0,
+         "r_sh": 29.7,
+         "r_el": 108.5
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        515,
+        1110
+       ],
+       2.5
+      ],
+      [
+       "d",
+       [
+        525,
+        1105
+       ],
+       3.0,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "v0+1.7",
+      "box": "BOOKMARK: MY TV SCHEDULE",
+      "gold": [
+       "TV"
+      ],
+      "y": 300
+     },
+     {
+      "t": "v0+1.9",
+      "dur": "d",
+      "box": "CIRCLED: 10:00. TV OFF.",
+      "gold": [
+       "10:00"
+      ],
+      "y": 300
+     }
+    ],
+    "beds": [
+     [
+      "wind",
+      0.06
+     ]
+    ],
+    "vfx": [],
+    "grade": "storm",
+    "bloom": 0.4,
+    "vignette": 0.8,
+    "exposure": [
+     [
+      0,
+      0.92
+     ],
+     [
+      "v0+1.7",
+      0.9
+     ],
+     [
+      "v0+2.1",
+      0.76
+     ]
+    ],
+    "lux": {
+     "dir": [
+      0.8,
+      -0.6
+     ],
+     "rim": [
+      1.0,
+      0.66,
+      0.5
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.6,
+     "air": 0.02,
+     "dof": 15
+    },
+    "threads": [
+     {
+      "from": [
+       596,
+       1022
+      ],
+      "to": [
+       664,
+       1022
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.55,
+      "grow": 0.35,
+      "pulses": false,
+      "t": [
+       "v0+0.45",
+       99
+      ]
+     },
+     {
+      "from": [
+       596,
+       1022
+      ],
+      "to": [
+       596,
+       1124
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.55,
+      "grow": 0.35,
+      "pulses": false,
+      "t": [
+       "v0+0.45",
+       99
+      ]
+     },
+     {
+      "from": [
+       664,
+       1022
+      ],
+      "to": [
+       664,
+       1124
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.55,
+      "grow": 0.35,
+      "pulses": false,
+      "t": [
+       "v0+0.45",
+       99
+      ]
+     },
+     {
+      "from": [
+       596,
+       1124
+      ],
+      "to": [
+       664,
+       1124
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.8,
+      "a": 0.55,
+      "grow": 0.35,
+      "pulses": false,
+      "t": [
+       "v0+0.45",
+       99
+      ]
+     },
+     {
+      "from": [
+       607,
+       1034
+      ],
+      "to": [
+       653,
+       1034
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.4,
+      "a": 0.3,
+      "grow": 0.25,
+      "pulses": false,
+      "t": [
+       "v0+0.7",
+       99
+      ]
+     },
+     {
+      "from": [
+       607,
+       1044
+      ],
+      "to": [
+       653,
+       1044
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.4,
+      "a": 0.3,
+      "grow": 0.25,
+      "pulses": false,
+      "t": [
+       "v0+0.7",
+       99
+      ]
+     },
+     {
+      "from": [
+       621.0,
+       1070.0
+      ],
+      "to": [
+       621.0,
+       1092.0
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.6,
+      "a": 0.9,
+      "grow": 0.2,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       644.0,
+       1081.0
+      ],
+      "to": [
+       641.9497383775787,
+       1088.778188878454
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       641.9497383775787,
+       1088.778188878454
+      ],
+      "to": [
+       636.9999742875643,
+       1091.9999999999259
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       636.9999742875643,
+       1091.9999999999259
+      ],
+      "to": [
+       632.0502252596128,
+       1088.778131736688
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       632.0502252596128,
+       1088.778131736688
+      ],
+      "to": [
+       630.000000000189,
+       1080.9999191894876
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       630.000000000189,
+       1080.9999191894876
+      ],
+      "to": [
+       632.050297985497,
+       1073.2217539801993
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       632.050297985497,
+       1073.2217539801993
+      ],
+      "to": [
+       637.0000771373071,
+       1070.0000000006678
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       637.0000771373071,
+       1070.0000000006678
+      ],
+      "to": [
+       641.9498111029286,
+       1073.2219254054978
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       641.9498111029286,
+       1073.2219254054978
+      ],
+      "to": [
+       643.9999999992444,
+       1081.0001616210245
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 2.4,
+      "a": 0.8,
+      "grow": 0,
+      "pulses": false,
+      "t": [
+       "v0+0.9",
+       99
+      ]
+     },
+     {
+      "from": [
+       640.1460171253468,
+       1059.5631010227537
+      ],
+      "to": [
+       627.8181406616935,
+       1058.0699352366885
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.85",
+       99
+      ]
+     },
+     {
+      "from": [
+       627.8181406616935,
+       1058.0699352366885
+      ],
+      "to": [
+       615.9224081987405,
+       1061.1183499957865
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.82",
+       99
+      ]
+     },
+     {
+      "from": [
+       615.9224081987405,
+       1061.1183499957865
+      ],
+      "to": [
+       606.8149154423602,
+       1068.1045693706549
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.79",
+       99
+      ]
+     },
+     {
+      "from": [
+       606.8149154423602,
+       1068.1045693706549
+      ],
+      "to": [
+       602.2995130290224,
+       1077.6448869337428
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.76",
+       99
+      ]
+     },
+     {
+      "from": [
+       602.2995130290224,
+       1077.6448869337428
+      ],
+      "to": [
+       603.2705317844649,
+       1087.8497257873644
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.73",
+       99
+      ]
+     },
+     {
+      "from": [
+       603.2705317844649,
+       1087.8497257873644
+      ],
+      "to": [
+       609.5356495354089,
+       1096.6978924424247
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.70",
+       99
+      ]
+     },
+     {
+      "from": [
+       609.5356495354089,
+       1096.6978924424247
+      ],
+      "to": [
+       619.8539828746532,
+       1102.4368989772463
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.67",
+       99
+      ]
+     },
+     {
+      "from": [
+       619.8539828746532,
+       1102.4368989772463
+      ],
+      "to": [
+       632.1818593383065,
+       1103.9300647633115
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.64",
+       99
+      ]
+     },
+     {
+      "from": [
+       632.1818593383065,
+       1103.9300647633115
+      ],
+      "to": [
+       644.0775918012595,
+       1100.8816500042135
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.61",
+       99
+      ]
+     },
+     {
+      "from": [
+       644.0775918012595,
+       1100.8816500042135
+      ],
+      "to": [
+       653.1850845576398,
+       1093.8954306293454
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.58",
+       99
+      ]
+     },
+     {
+      "from": [
+       653.1850845576398,
+       1093.8954306293454
+      ],
+      "to": [
+       657.7004869709776,
+       1084.3551130662572
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.55",
+       99
+      ]
+     },
+     {
+      "from": [
+       657.7004869709776,
+       1084.3551130662572
+      ],
+      "to": [
+       656.7294682155351,
+       1074.1502742126356
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.52",
+       99
+      ]
+     },
+     {
+      "from": [
+       656.7294682155351,
+       1074.1502742126356
+      ],
+      "to": [
+       650.4643504645911,
+       1065.3021075575753
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.49",
+       99
+      ]
+     },
+     {
+      "from": [
+       650.4643504645911,
+       1065.3021075575753
+      ],
+      "to": [
+       640.1460171253468,
+       1059.5631010227537
+      ],
+      "sag": 0,
+      "tension": 1,
+      "w": 1.9,
+      "a": 0.45,
+      "grow": 0.03,
+      "pulses": false,
+      "t": [
+       "v1-0.46",
+       99
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      "v1+0.3",
+      "click",
+      0.5
+     ]
+    ],
+    "sub_y": 1530
+   },
+   {
+    "name": "her_turn",
+    "set": {
+     "name": "apartment",
+     "rain": 0.0,
+     "book": false,
+     "year": "1971",
+     "lamp": 1.0
+    },
+    "narration": "She was waiting her turn.",
+    "sub_gold": [
+     "waiting"
+    ],
+    "mood": "tender",
+    "trans": {
+     "type": "fade",
+     "dur": 0.35
+    },
+    "grade": "warm",
+    "actors": [
+     {
+      "id": "gm",
+      "kind": "woman",
+      "h": 460,
+      "look": "woman",
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "talks": false,
+      "x": 1520,
+      "posture": "sit",
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.45",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 9,
+         "neck": -14,
+         "l_sh": 75.7,
+         "l_el": 73.8,
+         "r_sh": 6.6,
+         "r_el": 106.6
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.55,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 3,
+         "neck": 10,
+         "l_sh": 19.0,
+         "l_el": 87.2,
+         "r_sh": 11.8,
+         "r_el": 96.1
+        }
+       },
+       {
+        "t": "v1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         1520,
+         1268
+        ],
+        "blend": 0.4,
+        "pose": {
+         "rot": 0,
+         "l_hip": 84,
+         "r_hip": 84,
+         "l_knee": 84,
+         "r_knee": 84,
+         "lean": 4,
+         "neck": 24,
+         "l_sh": 16.9,
+         "l_el": 110.3,
+         "r_sh": 23.8,
+         "r_el": 104.7
+        }
+       }
+      ],
+      "z": 1
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1625,
+        1140
+       ],
+       1.65
+      ],
+      [
+       "d",
+       [
+        1605,
+        1090
+       ],
+       2.1,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": "d",
+      "say": "So. How was your day?",
+      "at": "gm",
+      "size": 46
+     }
+    ],
+    "beds": [
+     [
+      "clock",
+      0.3
+     ]
+    ],
+    "vfx": [],
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.1
+    },
+    "bloom": 0.75,
+    "flare": 0.2,
+    "rays": 0.35,
+    "vignette": 0.75,
+    "lux": {
+     "dir": [
+      -0.8,
+      -0.55
+     ],
+     "rim": [
+      1.0,
+      0.8,
+      0.5
+     ],
+     "rim_a": 1.1,
+     "shadow_a": 0.4,
+     "air": 0.08,
+     "dof": 12
+    },
+    "keep": true,
+    "dur": 2.9,
+    "sub_y": 1530
+   },
+   {
+    "name": "what_page",
     "set": {
      "name": "den",
      "fire": true,
-     "empty_chair": true
+     "lamp": 0.5
     },
-    "narration": "Put it down. Go find your mom.",
+    "narration": "What page is your mom on?",
     "actors": [
      {
       "id": "gp",
@@ -794,6 +2585,16 @@
       "props": {
        "r": "cigar"
       },
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.4",
+        "cool"
+       ]
+      ],
       "do": [
        {
         "t": -4,
@@ -802,52 +2603,87 @@
         "seat": "chair"
        },
        {
-        "kind": "wave_off",
-        "t": 0.3,
-        "dur": 1.6,
-        "do": "gesture"
+        "t": "v0+0.1",
+        "do": "gesture",
+        "kind": "point",
+        "at": [
+         700,
+         1250
+        ],
+        "dur": 1.6
        }
-      ],
-      "face": "smirk"
+      ]
      },
      {
       "id": "kid",
       "kind": "kid",
       "h": 300,
-      "look": "kid",
+      "look": "girl",
       "x": 700,
       "f": -1,
-      "props": {},
+      "props": {
+       "r": "phone"
+      },
       "face": [
        [
         0,
-        "tired"
+        "focused"
        ],
        [
-        "v1-0.4",
-        "smile"
+        "v0+0.5",
+        "surprised"
+       ],
+       [
+        "v1-0.2",
+        "worried"
        ]
       ],
       "do": [
        {
-        "t": 0,
+        "t": -1,
         "do": "sit",
-        "style": "floor",
+        "style": "floor_phone",
         "seat": [
          700,
          1382
         ]
        },
        {
-        "t": 0.6,
-        "do": "stand_up"
+        "t": "v1-0.45",
+        "do": "stand_up",
+        "dur": 0.65,
+        "props": {}
        },
        {
-        "t": 1.6,
-        "do": "walk",
-        "to": 1150,
-        "speed": 160
+        "do": "turn"
+       },
+       {
+        "do": "brisk",
+        "to": 1250,
+        "speed": 260
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v0+0.35",
+        0
+       ],
+       [
+        "v0+0.6",
+        -34
+       ],
+       [
+        "v1-0.45",
+        -34
+       ],
+       [
+        "v1-0.15",
+        0
+       ]
       ]
      }
     ],
@@ -856,38 +2692,53 @@
       [
        0,
        [
-        330,
-        1120
+        500,
+        1115
        ],
-       1.9
+       1.55
       ],
       [
        "d",
        [
-        300,
-        1105
+        490,
+        1108
        ],
-       2.2,
+       1.66,
        "sine_inout"
       ]
      ]
     },
+    "sub_y": 1500,
+    "sub_gold": [
+     "mom"
+    ],
+    "mood": "tender",
+    "tail": 0.6,
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "PUT IT DOWN.",
+      "dur": "d",
+      "box": "MOM'S STILL UP. GO.",
       "gold": [
-       "DOWN."
-      ]
+       "UP"
+      ],
+      "y": 300
      }
     ],
-    "sub_gold": [
-     "down."
-    ],
-    "mood": "cold",
-    "tail": 1
+    "vfx": [],
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.3,
+    "rays": 0.4,
+    "sfx": [
+     [
+      "v1+0.3",
+      "click",
+      0.5
+     ]
+    ]
    }
-  ]
+  ],
+  "seed": 112
  }
 }

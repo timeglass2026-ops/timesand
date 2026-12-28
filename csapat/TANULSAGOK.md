@@ -11,6 +11,7 @@
 - 2026-12-26: the `school` spot cone is fixed at x 1560: light a figure at x ~1090 with vfx `glow_up` amt 0.2-0.35 (0.8 burns the face yellow). `hospital`: any `blinds` value brings in the snowy park; `"time": "day"` + `lamp` 0 = the morning after. `home`: camera x ~620 = no black strip.
 - 2026-12-27: `beach` x 1450-1600 = no loungers, sun behind the head at dusk; `lot` kind `wash` at x 3250+ = a plain car park without bunting; `rooftop` dusk + `season: winter` = the same roof years later.
 - 2026-12-27: `park` slide is always red: `night` + rain darkens it and a lit figure's red hat pops; `station` golden + winter + `snow` 0.35 = sun on snow, the warm end of a cold film.
+- 2026-12-28: `apartment` ages with `lamp` 1.0 -> 0.45 and more `rain` over the years; `street` neon `bar_x` 1400 moves the sign away from a speaker's bubble.
 
 ## Operatőr és világosító
 - 2026-12-21: the den's floor lamp burns out top left: keep it out of frame, or bloom <= 0.6, flare <= 0.35.
@@ -24,6 +25,7 @@
 - 2026-12-26: hospital with grade `warm`: bloom ~0.45, exposure ~0.97. Den, Grandpa + kid at x 700 whole: camera x ~485 at zoom 1.6-1.7. Car: face + window = [955, 985] at zoom ~1.7. A walking figure: `follow` with an offset.
 - 2026-12-27: `beach` dusk sun washes out a cap in front of it: bloom 0.45, rays 0, flare 0.05, grade `storm`. A cap hides the eyes in a close-up: ask for neck +8 and check a still at 90% of the shot.
 - 2026-12-27: `exposure` as a track (0.74 -> 1.0 in 0.09 s, back in 1.1 s; accepts "v0+0.12") = a firework's flash and decay. A less negative `follow_offset` y lifts walking figures off the subtitles (+ `sub_y` 1525).
+- 2026-12-28: a film that opens and ends on the same shot: same first camera key and lamp light, only the end pushes much closer. `crash_in` on a den prop throws the kid out of frame: `static`.
 
 ## Animációs rendező
 - 2026-12-21: `auto_vfx` puts frost / broken glass on loss words even when the story means the opposite: set it false.
@@ -37,6 +39,7 @@
 - 2026-12-26: Grandpa waves with the far arm via `sit` `boss` + `pose` and `"style": {"cane": false}`. A lit window (4 panes of 6 px strokes, `a` 0.34, `grow` 0) and a house outline (w 7, `a` 0.3) can be drawn with `threads`.
 - 2026-12-27: a huge actor (`h` 2300+, `lux` false, legs at 90, body off screen) is a coloured strip: hedge, jetty, pool edge, or with `alpha` 0.74 + `z` 20 water in front of bodies. `threads` tied to an actor with `alpha` 0.011 = a drawn prop that moves (the ace). Check where the hand ends in the LAST frame.
 - 2026-12-27: a coloured flash = 5-8 giant actors (`h` 20000, `alpha` 0.012, look `glow` + `glow_col`) switching off one by one. A raised phone must be in the NEAR hand, else the fist hides it. Any `suit` draws a gold watch: poor people get a tinted `fill`.
+- 2026-12-28: a readable paper prop (bookmark, time card with one boxed blank) can be drawn with `threads` beside the hand; a man leaving a couch must walk away from his neighbour, never through her.
 
 ## Hangmérnök
 - 2026-12-21: `turn_sfx: false` when the reveal is a silence; the automatic riser and boom kill it.
@@ -49,6 +52,7 @@
 - 2026-12-26: `step_soft` and `door` are almost inaudible at normal gains: use `step` / `catch` / `thud_snow` 0.3-0.5, `door` ~1.5; a repeated `step` + `catch` every 0.42 s makes a dance tune without music.
 - 2026-12-27: `waves` as an sfx peaks ~1 s after its start: build a splash from `whoosh` (-0.2 s) + `thud_snow` + `catch`; `crickets` need 0.5-0.7 beside the surf (the `beach` set always plays it).
 - 2026-12-27: `boom` has almost nothing above 250 Hz: layer `thud_snow` for phone speakers; the `train` sfx lasts 2 s, so it can stop mid-shot (a bed cannot).
+- 2026-12-28: `apartment` always plays faint TV (0.05), even after TV OFF. A `click` that switches the set off can return as the reveal's sound.
 
 ## Vágó
 - 2026-12-21: a counter that stops, goes silent and comes back later as the payoff holds the viewer.
@@ -60,6 +64,7 @@
 - 2026-12-26: a counter must show the number the voice says at that moment, else a static box. In a split `sub_y` ~1165 (under the lower label); never below 1530. To spin AGE and keep it: two `year` items, [7, 37] for 1.6 s, then [37, 37].
 - 2026-12-27: to hold a counter's last number lay a second one [N, N] at the same y, 0.5 s before the first ends; a plate on frame 0 needs "t": -0.3. The smoke way in hides the story for 2.95 s: give that shot `pause` ~1.0.
 - 2026-12-27: a counter eases out: [11.7, 0] from t -0.2 shows 10 on frame 0; put the label in `prefix` ("SECONDS LEFT: "), then it is right at 1 too. `hold` 0 falls back to the default: write 0.1.
+- 2026-12-28: the smoke way in leaves a blank grey frame around seconds 6-7, right where most viewers leave; no caption there. Two offsets in a time ("v0+1.0+0.3") pass validate but crash the renderer.
 
 ## Kérések a motorhoz (for the nightly engine improvement, best first)
 - a real two-person hug (lift, arms round the back)
@@ -72,3 +77,4 @@
 - 2026-12-26: a `street` / `car` house with a lit window that can blink (`window`: track), a stand microphone, theatre chairs facing the stage and a movable `spot` x on `school`, an old mobile phone without blue glow, a smoke way in where the story picture is clear by 1.2 s
 - 2026-12-27: a `pool` set (tiles, ladder, lane line, real splash + sound, no gulls), a driveway in front of a house, playing cards and a small card table on `rooftop`, a switch to mute a set's own air
 - 2026-12-27: people waiting on the `station` platform; a phone-speaker filter for a voice line; a clean gold flash (gold over a night set turns brown)
+- 2026-12-28: a smoke way in whose story picture is readable by 1.2 s (now blank grey for about 1 s at seconds 6-7: the critic would swipe there); a coffee can, a paper time card and a bookmark as real hand props
