@@ -114,7 +114,7 @@ def shot54(n):
     d = Actor("dad", "fisher", n, hands=("hold", "hold")); d.ground = G; d.walk(-.6, 1.12, [(.42, 2.35), (.46, .12)], step=.42).do("yaw", (0, 0), (1.05, 0), (1.45, -.34), (3.4, -.30)); d.do("handL", (0, (.27, -.05, .06))).do("handR", (0, (-.20, -.16, .33)), (1.2, (-.20, -.16, .33)))
     d.do("head", (0, (0, .06, 0)), (1.0, (-.10, .10, 0)), (1.4, (-.50, .24, -.04)), (2.2, (-.50, .24, -.04)), (2.55, (.32, -.02, .04)), (3.4, (.36, .10, .04))).do("oh", (0, 0), (1.85, 0), (2.0, .8), (2.2, .6), (2.36, 0)).do("brow", (0, 0), (1.5, .5), (2.1, .9), (2.6, .1)).do("sad", (0, .1), (2.2, .2), (2.6, .8), (3.4, .9)).do("lean", (0, .04), (1.4, .10), (2.1, .14), (2.6, .0)); b.bake(); d.bake()
     k = lake.bucket(None, 1.0); animate(k, [tuple(p + Vector((0, 0, -.225))) for p in d.pos["handL"]], [Quaternion((0, 1, 0), .12 * math.sin(i / 60 * 7) * (1 - smooth(1.0, 1.7, i / 60))) @ Quaternion((1, 0, 0), .55 * smooth(1.55, 1.95, i / 60) * (1 - smooth(2.3, 2.7, i / 60))) for i in range(n)]); r, tip = lake.rod(None, 1.9); animate(r, [tuple(p + Vector((0, 0, .02))) for p in d.pos["handR"]], [Quaternion((0, 0, 1), math.pi / 2 - .25) @ Quaternion((0, 1, 0), -.95 + .02 * math.sin(i / 60 * 7)) for i in range(n)])
-    lake.rings(n, (-.30, -.70, 0), (.2, 1.4, 2.5), .55); F.rig((.1, 0, 1.0), 40, 130, (1.0, .78, .52), (1.0, .58, .26), -1); mist(.8, (1.0, .66, .40)); props.dust(n, ((-1.6, -2.4, .3), (1.6, 3, 2.4)), 60, .0018) if not F.PLAIN else None; yard.fireflies(n, ((-2.4, .6, .3), (2.2, 5, 1.6)), 16, 4.0, 2)
+    lake.rings(n, (-.26, -.66, 0), (.1, .25, 1.3, 1.45, 2.4, 2.55), .36); F.rig((.1, 0, 1.0), 40, 130, (1.0, .78, .52), (1.0, .58, .26), -1); mist(.8, (1.0, .66, .40)); props.dust(n, ((-1.6, -2.4, .3), (1.6, 3, 2.4)), 60, .0018) if not F.PLAIN else None; yard.fireflies(n, ((-2.4, .6, .3), (2.2, 5, 1.6)), 16, 4.0, 2)
     F.shoot(F.path([(0, (-.10, -3.35, 1.02)), (1.4, (-.06, -3.10, 1.12)), (n / 60, (-.02, -2.85, 1.18))], n), F.path([(0, (.08, 1.2, 1.06)), (1.4, (.08, .4, 1.10)), (n / 60, (.08, .1, 1.10))], n), 30, (0, -.2, 1.0), 4.0); return heads(BOY=b, DAD=d)
 
 
@@ -174,11 +174,11 @@ def shot56(n):
 # ------------------------------------------------------------------ 57, 58: he talks to a bucket with a cap on it; years later his son answers
 def talk(n, who, look, golden=False):
     """one composition for both: the match cut of the film"""
-    ship, place = lake.boat(n, .9, -.80, (-.02, .15), seed=2.0 if golden else 1.0); lake.oars(ship); bk = lake.bucket(ship, 1.45); bk.location = (.84, 0, SEAT); bk.rotation_euler = (0, 0, .4)
+    ship, place = lake.boat(n, .9, -.80, (-.02, .15), seed=2.0 if golden else 1.0); lake.oars(ship); bk = lake.bucket(ship, 1.45, True); bk.location = (.84, 0, SEAT); bk.rotation_euler = (0, 0, -.14)
     if golden:
-        h = lake.straw_hat(ship, .74); h.location = (.835, 0, SEAT + .345); h.rotation_euler = (.03, -.13, .3)
+        h = lake.straw_hat(ship, .74); h.location = (.835, 0, SEAT + .345); h.rotation_euler = (.10, -.06, -.14)
     else:
-        h = lake.flat_cap(ship, .74); h.location = (.845, 0, SEAT + .285); h.rotation_euler = (0, .0, -math.pi / 2 - .15)
+        h = lake.flat_cap(ship, .74); h.location = (.845, 0, SEAT + .285); h.rotation_euler = (0, .0, -.14)
     return ship, place
 
 

@@ -28,7 +28,7 @@ def note_mat(front="later.jpg", back="kupon.jpg"):
     def build(n, bs):
         uv = n("ShaderNodeSeparateXYZ", Vector=n("ShaderNodeUVMap")); g = n("ShaderNodeNewGeometry"); a = picture(n, front, n("ShaderNodeCombineXYZ", X=uv.outputs[0], Y=uv.outputs[1]).outputs[0]); b = picture(n, back, n("ShaderNodeCombineXYZ", X=n.math("SUBTRACT", 1.0, uv.outputs[0]), Y=uv.outputs[1]).outputs[0])
         n.put(bs, "Base Color", n.mix(g.outputs["Backfacing"], a, b)); n.put(bs, "Roughness", .82); n.put(bs, "Subsurface Weight", .12)
-    return material("note_%s_%s" % (front[:3], back[:3]), build)
+    return material("note_%s_%s" % (front[:-4], back[:-4]), build)
 
 
 def pic_mat(file, k=0.0, rough=.8):

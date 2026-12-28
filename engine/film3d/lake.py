@@ -42,7 +42,7 @@ def _fcurves(idb):
 
 def rings(n, at, times, r=.8, m=None, life=1.6, w=.010):
     """circles that run away over the water from a point; at = point or fn(t)"""
-    m = m or material("ring", None, Base_Color=(.75, .82, .90, 1), Roughness=.08, Alpha=.30, Emission_Color=(.70, .78, .86, 1), Emission_Strength=.12)
+    m = m or material("ring", None, Base_Color=(.75, .82, .90, 1), Roughness=.08, Alpha=.15, Emission_Color=(.70, .78, .86, 1), Emission_Strength=.08)
     m.surface_render_method = "BLENDED"
     for t0 in times:
         q = Mesh(); k = 48
@@ -183,8 +183,12 @@ def aboard(ship, make):
     return out
 
 
-def bucket(parent=None, k=1.0, wood=False):
-    r = empty("bucket", parent); m = flat("zinc", (.36, .38, .40), .38, .9); q = Mesh(); q.lathe([(.001, .006), (.088, .006), (.092, 0), (.098, .004), (.128, .215), (.134, .222), (.134, .232), (.126, .232), (.120, .215), (.092, .014), (.001, .014)], m, 36); q.lathe([(.104, .075), (.109, .080), (.106, .085)], m, 36); q.lathe([(.116, .155), (.121, .160), (.118, .165)], m, 36); q.pipe([(.132 * math.cos(t), .02 * math.sin(t) - .11 * math.sin(t) * .55, .20 + .03 * math.sin(t)) for t in [math.pi * i / 14 for i in range(15)]], .0045, m, 6); q.obj("bucket", r); r.scale = (k,) * 3; return r
+def bucket(parent=None, k=1.0, face=False):
+    """a zinc bucket; face = somebody painted two eyes and a smile on it (towards -y)"""
+    r = empty("bucket", parent); m = flat("zinc", (.36, .38, .40), .38, .9); q = Mesh(); q.lathe([(.001, .006), (.088, .006), (.092, 0), (.098, .004), (.128, .215), (.134, .222), (.134, .232), (.126, .232), (.120, .215), (.092, .014), (.001, .014)], m, 36); q.lathe([(.104, .075), (.109, .080), (.106, .085)], m, 36); q.lathe([(.116, .155), (.121, .160), (.118, .165)], m, 36); q.pipe([(.132 * math.cos(t), .02 * math.sin(t) - .11 * math.sin(t) * .55, .20 + .03 * math.sin(t)) for t in [math.pi * i / 14 for i in range(15)]], .0045, m, 6); q.obj("bucket", r)
+    if face:
+        p = flat("bucketface", (.012, .010, .014), .35, 0, Coat_Weight=.5); R = lambda z: .0985 + .030 * z / .215; at = lambda a, z, o=.002: ((R(z) + o) * math.sin(a), -(R(z) + o) * math.cos(a), z); q = Mesh(); [q.ball(at(s * .36, .150), (.0125, .0065, .0190), p, 16, 12) for s in (1, -1)]; q.pipe([at(a, .088 + .055 * a * a) for a in [-.62 + 1.24 * i / 14 for i in range(15)]], .0048, p, 8); q.obj("face", r)
+    r.scale = (k,) * 3; return r
 
 
 def straw_hat(parent=None, k=1.0, band=(.10, .030, .018)):
