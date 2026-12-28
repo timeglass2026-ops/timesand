@@ -23,7 +23,7 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 - Do NOT write film / rope / any other old format, do not dress old scripts, do not start the crew, do not touch
   varolista items with format film3d (a change request on one is done by the 3D thread).
 - The old stock in `forgatokonyvek/*.json` is a store of good ideas: a story may be retold for 3D (new words, new turn).
-- THE STORY (the owner's own prompt, 2026-12-27): at most 24 s, 6-8 lines, a line has at most 10 words and ONE new
+- THE STORY (the owner's own prompt, 2026-12-27): at most 24 s = 58-65 spoken words in total, 6-8 lines, a line has at most 10 words and ONE new
   piece of information. Line 1 = one concrete, strange fact ("wait, what?"), no greeting, no question, no swearing. Every
   next line answers the last question AND opens a new one. The biggest question is answered only in the last but one
   line, with a turn nobody can guess. The last line closes the story and points back to line 1. About time or family

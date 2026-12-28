@@ -21,6 +21,7 @@ STORIES = ROOT / "forgatokonyvek" / "3d"
 KIT = ROOT / "engine" / "film3d" / "keszlet.json"
 OLD_W, HALF_LIFE, PRIOR = .35, 21.0, 3.0     # weight of an old-look video; days until a result counts half; pull to the average
 STOCK = 8                                     # stories that should always wait
+WORDS = (58, 65)                              # spoken words of a whole film
 SLOTS = 6                                     # orders written ahead
 LEGACY = {"20261229-gold-lion.json", "20261230-no-hook.json"}     # written before this engine, already being built
 
@@ -394,6 +395,9 @@ def problems(name, v):
     if len(lines) < 6:
         return ["story: 6-8 lines"]
     say = [str(x.get("say", "")) for x in lines]
+    n = sum(len(x.split()) for x in say)
+    if n > WORDS[1] and name >= "20270107":              # the stories before are already voiced; measured on the first 7 voiced stories, 2026-12-28
+        out.append(f"length: {n} words, write {WORDS[0]}-{WORDS[1]}: with this voice that fills 24 s")
     # ATTENTION
     if re.search(ASKS, say[1].lower()) or say[1].strip().endswith("?"):
         out.append("attention: line 2 asks the viewer. In our videos that lost the most people (IRO-MOTOR.md): something must HAPPEN there")
