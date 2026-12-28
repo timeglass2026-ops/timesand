@@ -23,10 +23,10 @@
    "sec": 3.3, "place": "bejarat",
    "name": "visitor", "opts": {"ido": "night", "nyit": 1.0},
    "cast": [
-     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "tired"], [0.8, "feel", "puzzled"], [1.5, "look", "BADGE"], [1.7, "feel", "shock"], [2.15, "look", "camera"]], "at": [-0.36, -0.32, 0], "face": 22, "pose": "kneel"},
-     {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "firm"], [1.8, "hands", "hips"], [2.0, "nod"]], "at": [0.05, -0.56, 0], "face": -55}],
+     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "tired"], [0.8, "feel", "puzzled"], [1.3, "look", "BADGE"], [1.6, "feel", "shock"], [2.4, "look", "camera"]], "at": [-0.46, -0.24, 0], "face": 30, "pose": "kneel"},
+     {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "firm"], [1.8, "hands", "hips"], [2.0, "nod"]], "at": [0.15, -0.53, 0], "face": -52}],
    "things": [
-     {"id": "BADGE", "kind": "badge", "path": [[0, "show", "BOY"], [1.05, "pin", "GRANDPA", {"d": 0.45, "side": "L", "one": true}]], "text": ["VISITOR"], "scale": 1.6},
+     {"id": "BADGE", "kind": "badge", "path": [[0, "show", "BOY"], [0.9, "show", "GRANDPA", {"d": 0.6}], [1.75, "pin", "GRANDPA", {"d": 0.4, "side": "L", "one": true}]], "text": ["VISITOR"], "scale": 1.6},
      {"id": "CASE", "kind": "suitcase", "path": [[0, "on", [-0.72, -0.12, 0]]]}],
    "camera": {"size": "full", "move": "push", "amount": 1.4, "on": ["GRANDPA", "BOY"]},
    "fx": [["glow", "BADGE", "warm", 0.35], ["glow", "BOY", "warm", 0.9], ["glow", "GRANDPA", "warm", 0.9]]},
@@ -55,11 +55,12 @@
    "name": "eleven minutes", "opts": {"ido": "night"},
    "cast": [
      {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "sad"], [1.0, "sigh"]], "seat": "bed"},
-     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "sad"], [0.35, "walk", [[-0.8, -0.85]], 1.75], [0.8, "look", "down"]], "at": [-0.25, -0.35, 0], "face": 40}],
+     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "sad"], [0.35, "walk", [[-0.6, -0.62]], 1.9], [0.8, "look", "down"]], "at": [-0.1, -0.22, 0], "face": 40}],
    "things": [
      {"id": "CASE", "kind": "suitcase", "path": [[0, "in", "GRANDPA", {"side": "R"}]]}],
-   "camera": {"size": "full", "on": ["BOY"], "move": "hold"},
-   "over": [["plate", 0.05, 1.8, ["11 MINUTES", "A NIGHT"]]]},
+   "camera": {"size": "medium", "on": ["BOY", "GRANDPA"], "move": "hold"},
+   "over": [["plate", 0.05, 1.8, ["11 MINUTES", "A NIGHT"]]],
+   "fx": [["glow", "GRANDPA", "warm", 0.9], ["glow", "BOY", "warm", 0.7]]},
   {
    "sec": 2.9, "place": "nappali",
    "name": "he tears it up", "opts": {"korszak": 1},
@@ -85,9 +86,9 @@
    "sec": 1.8, "place": "bejarat",
    "name": "he knocks", "opts": {"ido": "snow"},
    "cast": [
-     {"who": "GRANDPA_OLD", "do": [[0, "look", "door"], [0, "feel", "scared"], [0.4, "reach", [0.05, 0.7, 1.1]], [1.2, "look", "down"], [1.3, "sigh"]], "at": [-0.1, 0.1, 0], "face": 150, "profile": true}],
+     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.5, 0.45, 1.35]], [0, "feel", "scared"], [0.2, "reach", [-0.08, 0.9, 1.24], "L", 0.35], [0.6, "reach", [-0.06, 1.0, 1.26], "L", 0.1], [0.72, "reach", [-0.08, 0.9, 1.24], "L", 0.1], [0.84, "reach", [-0.06, 1.0, 1.26], "L", 0.1], [0.96, "reach", [-0.08, 0.9, 1.24], "L", 0.1], [1.2, "look", "down"], [1.3, "sigh"]], "at": [-0.5, 0.6, 0], "face": 96, "profile": true}],
    "things": [
-     {"id": "CASE", "kind": "suitcase", "path": [[0, "on", [-0.52, -0.1, 0]]]}],
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "on", [-1.0, 0.25, 0]]]}],
    "camera": {"size": "full", "move": "push", "on": ["GRANDPA_OLD", "CASE"]},
    "fx": [["snow"]],
    "sound": [["knock", 0.75]]},

@@ -198,6 +198,16 @@ class Role:
     def o_reach(self, t, point, side="R", d=.40):
         self._pend("reach", t, tuple(point), None, side, d)
 
+    def o_foot(self, t, side="R", fwd=.30, d=.40):
+        """one foot a little forward: for whoever gets a shoe tied, or stands at ease"""
+        if self.pose in ("sit", "edge"):                                         # on a chair: the leg is held out towards whoever kneels there
+            x, y, z = self.now("foot" + side, t); self.to("foot" + side, t, (x, -max(fwd, -y), z + .5 * max(0.0, fwd + y)), d); return
+        self.to("foot" + side, t, ((.105 if side == "L" else -.105), -fwd, 0), d); self.to("hip", t, (.045 if side == "R" else -.045, .02, -.006 - .16 * fwd * fwd), d)
+
+    def o_tie(self, t, who, side="R", d=.40):
+        """both hands on the laces of the other one's shoe (kneel or crouch in front of it)"""
+        self._pend("tie", t, who, side, None, d)
+
     def o_write(self, t, point, d=2.0):
         """the right hand writes at a point of the table"""
         P = Vector(point); self.tasks["R"].append((t, .3, lambda i: P + Vector((.045 * ((i / 60 - t) * .7 % 1.0) - .02 + .004 * math.sin(i * 1.3), .006 * math.sin(i * 1.05), .045 + .004 * abs(math.sin(i * .9)))))); self.o_hands(t + d, "table", .4, "R")
@@ -280,6 +290,10 @@ class Role:
             i0 = int(clamp((t + d) * 60, 0, n - 1)); loc = Quaternion((0, 0, 1), -float(a.yaw[i0])) @ (o.chest(i0) - self.chest(i0)); near = "L" if loc.x > 0 else "R"
             if kind == "touch":
                 s = side or near; g = lambda i, o=o: 1 if (Quaternion((0, 0, 1), -float(o.a.yaw[i])) @ (self.chest(i) - o.chest(i))).x > 0 else -1; P = dict(shoulder=(.150, -.02, .455), back=(.06, .16, .30), arm=(.225, -.02, .24), head=(.05, -.02, .86), cheek=(.14, -.14, .62))[part]; self.tasks[s].append((t, d, lambda i, o=o, P=P, g=g: o.chest(i, (g(i) * P[0], P[1], P[2]))))
+            elif kind == "tie":
+                pt, q = o.a.out["F" + part]; av = Quaternion((0, 0, 1), float(a.yaw[i0])) @ Vector((1, 0, 0))
+                for s, g in (("L", 1), ("R", -1)):                               # a loop, a pull: the hands part and meet again above the knot
+                    self.tasks[s].append((t, d, lambda i, g=g: pt[i] + q[i] @ (Vector((0, -.045, .045)) * o.k) + av * g * (.050 + .024 * math.sin(max(0, i / 60 - t) * 7.5) ** 2) * self.k + Vector((0, 0, (.038 + .016 * math.sin(max(0, i / 60 - t) * 7.5 + g)) * self.k))))
             elif kind == "hold":
                 s = near; self.tasks[s].append((t, d, lambda i, o=o: (self.chest(i, (0, -.05, .02)) + o.chest(i, (0, -.05, .02))) / 2))
                 if not any(q[0] == "hold" for q in getattr(o, "pend", [])):       # the other one's hand comes too

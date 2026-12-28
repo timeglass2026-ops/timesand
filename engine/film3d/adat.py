@@ -17,7 +17,7 @@ HANDS = ("rest", "hips", "crossed", "chin", "mouth", "heart", "up", "open", "beh
 POSES = ("stand", "sit", "kneel", "crouch", "bed", "edge", "floor", "boss")
 KINDS = ("jar", "gift", "cardboard", "shoebox", "book", "frame", "ball", "baseball", "glove", "cup", "phone", "dialphone", "handset", "key", "watch", "flowers", "suitcase", "hat", "cake", "bear", "radio", "recorder", "umbrella", "medal", "wrench", "hammer", "brush", "money", "twenty", "whisky", "plane", "lantern", "baby", "lion", "can",
          "lunchbox", "note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log", "plate", "popcorn", "ring", "bat", "cane", "guitar", "blanket", "tv", "coins", "bag", "safe", "tree", "fuse", "shoe", "scrub")
-ORDERS = dict(feel=1, look=1, hands=1, walk=2, turn=1, nod=0, shake=0, sigh=0, shrug=0, wave=0, clap=0, laugh=0, sob=0, gasp=0, wipe=0, jump=0, say=0, rise=0, sit=0, down=0, step=2, lean=1, touch=1, hug=1, hold_hands=1, reach=1, write=1, free=0)
+ORDERS = dict(feel=1, look=1, hands=1, walk=2, turn=1, nod=0, shake=0, sigh=0, shrug=0, wave=0, clap=0, laugh=0, sob=0, gasp=0, wipe=0, jump=0, say=0, rise=0, sit=0, down=0, step=2, lean=1, touch=1, hug=1, hold_hands=1, reach=1, write=1, free=0, foot=0, tie=1)
 STATES = ("in", "read", "show", "up", "low", "ear", "on", "throw", "drop", "pin")
 SIZES = ("close", "medium", "full", "wide", "thing"); MOVES = ("hold", "push", "pull", "rise", "sink", "orbit", "side", "follow")
 OVERS = dict(plate=3, count=6, say=4, tag=4, title=3, big=3, strike=3, zzz=3, end=2, flakes=2, name=3, duel=4)
@@ -230,7 +230,7 @@ def check(f):
                     w("%s: feel lehet: %s" % (b, ", ".join(FEEL)))
                 if o[1] == "hands" and o[2] not in HANDS:
                     w("%s: hands lehet: %s" % (b, ", ".join(HANDS)))
-                if o[1] in ("touch", "hug", "hold_hands") and o[2] not in who:
+                if o[1] in ("touch", "hug", "hold_hands", "tie") and o[2] not in who:
                     w("%s: %s kit? %r nincs a jelenetben" % (b, o[1], o[2]))
                 if o[1] in ("look", "reach", "write") and not (ok(o[2]) or o[2] in ("front", "down", "up", "left", "right", "away", "camera")):
                     w("%s: %s hova? %r nincs a jelenetben" % (b, o[1], o[2]))

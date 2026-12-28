@@ -263,6 +263,20 @@ class Actor:
         q.loft(r[::-1], m); o = q.obj(self.name + "_shoe", self.foot[s], ink=INK, ink_mat=self.line)
         k = Mesh(); k.loft([[(x * .93, y * .985, z) for x, y in [(w[0], w[1]) for w in _outline()]] for z in (-ANK, -ANK + .014)], so); k.obj("sole", self.foot[s])
 
+    def laces(self, tied=True):
+        """bright laces on both shoes: a bow, or two loose ends"""
+        lc = flat("shoelace", (.60, .50, .34), .8)
+        for s in "LR":
+            q = Mesh()
+            for i in range(3):
+                y = -.088 + .020 * i; z = -.004 + .012 * i; [q.pipe([(g * .032, y, z - .006), (0, y + .006, z + .006), (-g * .032, y + .012, z)], .0042, lc, 8) for g in (-1, 1)]
+            q.ball((0, -.034, .034), (.0115, .0100, .0095), lc, 14, 10)
+            for g in (-1, 1):
+                if tied:
+                    q.pipe([(g * (.034 * (1 - math.cos(u)) + .006 * math.sin(u)), -.034 - .014 * (1 - math.cos(u)), .036 + .024 * math.sin(u) + .008 * math.sin(u / 2)) for u in [2 * math.pi * j / 20 for j in range(21)]], .0050, lc, 8)
+                q.pipe([(0, -.034, .034), (g * .034, -.050, .024), (g * .062, -.060, -.012), (g * .076, -.064, -.050)] + ([] if tied else [(g * .104, -.082, -.078), (g * .150, -.104, -.080)]), .0044, lc, 8)
+            q.obj(self.name + "_laces" + s, self.foot[s])
+
     # ---- head
     def _sp(self, u, v, off=0.0, r=None):
         """a point on the head: u to its left, v up (radians), off metres above the skin"""

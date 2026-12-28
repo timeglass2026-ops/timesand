@@ -59,7 +59,7 @@ Minden név és választék benne van a `keszlet.json` fájlban (újraírás: `p
 Két ember egymás felé: a bal oldali `face` 30..60, a jobb oldali -30..-60. Aki átad valamit, kb. 0,7 m-re álljon a másiktól.
 
 ### Emberek (`cast` a jelenetben)
-`who`, `at` [x, y, z] vagy a hely pontjának neve, vagy `seat` (az ülés neve), `face`, `pose` (stand, sit, kneel, crouch, bed, edge, floor, boss), `look` (másik kinézet), `cigar` "R"/"L", `profile` true (ne forduljon a kamera felé).
+`who`, `at` [x, y, z] vagy a hely pontjának neve, vagy `seat` (az ülés neve), `face`, `pose` (stand, sit, kneel, crouch, bed, edge, floor, boss), `look` (másik kinézet), `cigar` "R"/"L", `laces` true (világos fűző a cipőn, `"open"` = kibomolva), `profile` true (ne forduljon a kamera felé).
 
 `do` = mit csinál: `[másodperc, utasítás, ...]`
 
@@ -71,6 +71,8 @@ Két ember egymás felé: a bal oldali `face` 30..60, a jobb oldali -30..-60. Ak
 | walk | `[0.3, "walk", [[0.7, 0.9]], 2.3]` | hova, és **mikorra ér oda** (nem az időtartam) |
 | touch, hug, hold_hands | `[0.8, "hold_hands", "GRANDPA"]` | kézfogásnál a másik keze magától odajön |
 | reach | `[0.4, "reach", "FUSE", "L"]` | tárgy vagy pont, melyik kézzel |
+| tie | `[0, "tie", "GRANDSON", "R"]` | térdelve beköti a másik cipőjét, a két kéz tényleg a fűzőn van; a másiknak kell hozzá a `foot` |
+| foot | `[0, "foot", "R", 0.34]` | egyik lábát előreteszi; ülve kinyújtja (0.64) |
 | write | `[0.6, "write", "desk"]` | |
 | say | `[0.4, "say", 1.2]` | mozog a szája (a hang mindig Nagypapáé) |
 | nod shake sigh shrug wave clap laugh sob gasp wipe jump rise sit down | `[0.9, "nod"]` | |
@@ -152,6 +154,10 @@ Gyakori hibák és a javításuk:
 | `a kamera nem fér el` | kisebb `size`, vagy kevesebb név az `on` listában |
 | sötét arc | `["glow", "KI", "warm", 1.5]`, vagy világosabb `ido` |
 | pici ember egy nagy helyen | `full` helyett `medium`, `on` csak a főszereplő |
+| két nagy fej egymásba ér (gyerek és térdelő felnőtt) | a gyerek üljön székre, vagy adja kézbe a tárgyat (`show` egyiknél, aztán a másiknál), ne ő tűzze fel |
+| csak a sapka teteje látszik | `height` 0.1, és egyszer nézzen fel (`camera`) |
+| kopogás, mutatás hátulról | álljon oldalt az ajtóhoz (`face` 96), és a túlsó keze nyúljon: így látszik |
+| ide-oda rángó fej munka közben | a szeme egy ponton maradjon, ne a mozgó tárgyat kövesse |
 | túl hosszú film | rövidebb mondat; `sec` nem segít, a szavak döntenek |
 
 ## 5. A rajzoló gép
