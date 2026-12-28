@@ -18,7 +18,7 @@
  "csavar": "The dad who filmed every step was there every time, but his girl never once saw his face, only the phone; when he is old she films him instead of taking his hand.",
  "csavar_shot": 11,
  "fejlesztes": "Builds on our best kept topic, the phone, and the silent two-lives split; lesson used: a wordless turn needs one plate that explains it without sound, so the reveal leaves the split for one full-frame shot.",
- "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 6-os index, \"only the phone\". DAD 1 családja narancs, DAD 2 családja kék. DAD 2 arcát a telefon takarja, először öregen látjuk.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 6-os index, \"only the phone\". DAD 1 családja narancs, DAD 2 családja kék. DAD 2 arcát a telefon takarja, először öregen látjuk.",
  "stab": {
   "otletes": {
    "note": "A telefonozó apa itt végig jelen van és mindent felvesz, ezért sokáig ő tűnik a jobbiknak, pedig a lánya csak a telefonját látta.",
@@ -3004,7 +3004,7 @@
  },
  "key": "2026-12-26-1",
  "version": 1,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-27T00:00:16",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-26-1-v1.mp4",
  "video_sha": "83b8fb253314463a5280e707be966a3dc9e20c36",
@@ -3015,6 +3015,7 @@
   "facebook": "Two dads. 18 steps. One filmed it all.\n\nDad 2 was there for every single step. Watch what his daughter does at the top, then tell me: who was really there?\n\nWho taught you this?\n\n#dadsoftiktok #screentime #daddaughter",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:15.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T00:01:37",
- "when": "2027-01-01T16:05:00"
+ "updated": "2026-12-28T01:37:03",
+ "archived_from": "approved",
+ "archived_when": "2027-01-01T16:05:00"
 }

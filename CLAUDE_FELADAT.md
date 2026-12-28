@@ -3,6 +3,30 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+## !! 0s. ONLY 3D FILMS NOW - THIS SECTION BEATS EVERYTHING BELOW (owner 2026-12-28: "Nagyon szuper, ezek menjenek, cseréld le az összes videót a stúdióban, ezeket kezdjük el gyártani, figyeljük meg melyik megy jobban, és az alapján gyártsd le") !!
+- The studio makes ONLY real 3D films (`"format": "film3d"`, engine/film3d, Blender). The pictures are computed on the
+  owner's own computer and built by the 3D thread, NOT by this task and NOT on GitHub Actions. config.json "only_3d": true.
+- YOUR JOB IN A RUN: 1. read elemzes/3D-MERES.md (which 3D film goes better) and elemzes/FEJLODESI-NAPLO.md; 2. if
+  fewer than 6 stories wait in `forgatokonyvek/3d/`, write 1-2 new ones there; 3. `python3 pipeline/film3d.py ellenoriz
+  forgatokonyvek/3d/*.json` must print 0 errors; 4. commit. Enough stories waiting? Then change nothing and stop.
+- Do NOT write film / rope / any other old format, do not dress old scripts, do not start the crew, do not touch
+  varolista items with format film3d (a change request on one is done by the 3D thread).
+- The old stock in `forgatokonyvek/*.json` is a store of good ideas: a story may be retold for 3D (new words, new turn).
+- THE STORY (the owner's own prompt, 2026-12-27): at most 24 s, 6-8 lines, a line has at most 10 words and ONE new
+  piece of information. Line 1 = one concrete, strange fact ("wait, what?"), no greeting, no question, no swearing. Every
+  next line answers the last question AND opens a new one. The biggest question is answered only in the last but one
+  line, with a turn nobody can guess. The last line closes the story and points back to line 1. About time or family
+  (money only tied to them). Invented stories are never shown as true: say so in "description"; numbers must be right.
+- THE PICTURE: Grandpa's PAST plays on an American small-town main street or places like it, warm gold, with a YOUNG
+  Grandpa (or a child, or whoever he tells about); TODAY plays in his dark old-money house (whisky, cigar, fireplace,
+  golden lions, cane, sea, elegant black car, never flashy); hard times and phones are cold blue. 8-11 shots, every shot
+  another place or camera angle, one big readable prop per shot, something new at seconds 4-6 (most people leave there).
+- FILE `forgatokonyvek/3d/YYYYMMDD-short-name.json`: {"title", "titles": [3], "first_lines": [3], "strongest": "which and
+  why", "tema3d": "penz_csalad | ido_gyerek | szulok | testverek | hazassag | munka", "nyitas": "titok | szam | targy |
+  tett | ellentet", "helyszin": "main place", "description": "... This is an invented story.", "hashtags": [..],
+  "lines": [{"say": "Grandpa's line", "see": "what the viewer sees", "opens": "which question opens"}], "notes_hu"}.
+  Never the same tema3d + nyitas pair as the last 3 films; follow "Mit csinál a következő film" in 3D-MERES.md.
+
 > THE CREW (owner 2026-12-21 23:31 Budapest: "build a whole agency that works on my videos all the time, on the lights,
 > the stories, the ideas, the sounds, the cuts ... a professional team, everyone has a job, and make the videos like
 > that"): every new film is made by the crew in csapat/CSAPAT.md: idea scout, writer, production designer,

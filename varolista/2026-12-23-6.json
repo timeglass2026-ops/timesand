@@ -18,7 +18,7 @@
  "csavar": "She was reading to the seat she kept for her father, he was in the same room, and that father was Grandpa himself.",
  "csavar_shot": 6,
  "fejlesztes": "data: TWO LIVES SAME START is our top shape -> kept two dads, but the 'later' excuse is gone: other_side engine, double reveal (she reads to Daddy's empty seat; Eddie is Grandpa), wordless last-page beat; new places home + park",
- "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
  "script": {
   "format": "film",
   "title": "Two dads. One book. Who was she reading to?",
@@ -887,248 +887,183 @@
    }
   ]
  },
- "duration": 46.5,
+ "duration": 33.7,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 3.5,
+   "dur": 3.35,
    "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.5
+   "end": 3.35
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 5.23,
-   "words": 9,
+   "dur": 4.14,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.5,
-   "end": 8.73
+   "start": 3.35,
+   "end": 7.49
   },
   {
    "type": "film",
    "name": "eddie",
    "set": "home",
-   "dur": 6.77,
-   "words": 10,
+   "dur": 4.57,
+   "words": 6,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 8.73,
-   "end": 15.5
+   "start": 7.49,
+   "end": 12.06
   },
   {
    "type": "film",
    "name": "frank",
    "set": "park",
-   "dur": 4.3,
-   "words": 10,
+   "dur": 4.02,
+   "words": 7,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 15.5,
-   "end": 19.8
+   "start": 12.06,
+   "end": 16.08
   },
   {
    "type": "film",
    "name": "sofa",
    "set": "home",
-   "dur": 5.25,
-   "words": 11,
+   "dur": 4.81,
+   "words": 9,
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 19.8,
-   "end": 25.05
-  },
-  {
-   "type": "film",
-   "name": "silence",
-   "set": "home",
-   "dur": 2.6,
-   "words": 0,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 25.05,
-   "end": 27.65
-  },
-  {
-   "type": "film",
-   "name": "goodnight",
-   "set": "home",
-   "dur": 4.2,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 6,
-   "start": 27.65,
-   "end": 31.85
+   "start": 16.08,
+   "end": 20.89
   },
   {
    "type": "film",
    "name": "ten feet",
    "set": "home",
-   "dur": 4.69,
-   "words": 8,
+   "dur": 3.58,
+   "words": 6,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 31.85,
-   "end": 36.54
+   "i": 5,
+   "start": 20.89,
+   "end": 24.47
   },
   {
    "type": "film",
    "name": "confession",
    "set": "den",
-   "dur": 5.25,
+   "dur": 5.05,
    "words": 8,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 36.54,
-   "end": 41.79
+   "i": 6,
+   "start": 24.47,
+   "end": 29.52
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 4.66,
-   "words": 9,
+   "dur": 4.18,
+   "words": 6,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 41.79,
-   "end": 46.45
+   "i": 7,
+   "start": 29.52,
+   "end": 33.7
   }
  ],
- "turn_time": 36.84,
- "drop_at": 36.84,
+ "turn_time": 24.77,
+ "drop_at": 24.77,
  "muszter": {
-  "ok": false,
-  "jelentes": {
-   "vago": [
-    "eddie: 6.8 s long, cut into it",
-    "46 s long (target 25-35 s)"
-   ],
-   "hang": [
-    "dead air at 12.3 s (0.8 s): no room tone",
-    "dead air at 24.1 s (1.3 s): no room tone",
-    "dead air at 25.5 s (2.0 s): no room tone",
-    "dead air at 30.2 s (1.5 s): no room tone"
-   ]
-  },
+  "ok": true,
+  "jelentes": {},
   "meres": {
    "feny": [
     {
      "shot": "punch",
-     "atlag": 42.2,
+     "atlag": 42.3,
      "kontraszt": 176.0
     },
     {
      "shot": "question",
      "atlag": 46.3,
-     "kontraszt": 186.0
+     "kontraszt": 186.5
     },
     {
      "shot": "eddie",
-     "atlag": 87.7,
-     "kontraszt": 134.0
+     "atlag": 89.0,
+     "kontraszt": 190.0
     },
     {
      "shot": "frank",
-     "atlag": 128.1,
-     "kontraszt": 141.0
-    },
-    {
-     "shot": "sofa",
-     "atlag": 62.8,
+     "atlag": 129.1,
      "kontraszt": 140.0
     },
     {
-     "shot": "silence",
-     "atlag": 93.0,
-     "kontraszt": 126.0
-    },
-    {
-     "shot": "goodnight",
-     "atlag": 80.4,
-     "kontraszt": 126.0
+     "shot": "sofa",
+     "atlag": 62.3,
+     "kontraszt": 140.0
     },
     {
      "shot": "ten feet",
-     "atlag": 49.3,
+     "atlag": 48.6,
      "kontraszt": 106.0
     },
     {
      "shot": "confession",
-     "atlag": 139.5,
-     "kontraszt": 186.0
+     "atlag": 138.1,
+     "kontraszt": 187.0
     },
     {
      "shot": "kicker",
      "atlag": 42.5,
-     "kontraszt": 167.5
+     "kontraszt": 167.0
     }
    ],
    "mozgas": {
-    "mean_diff": 2.981,
-    "moving_frames": 0.96,
+    "mean_diff": 3.148,
+    "moving_frames": 0.975,
     "longest_still_s": 0.03,
-    "hard_cuts": 71
+    "hard_cuts": 51
    },
    "hang": {
-    "lufs": -14.3,
-    "lra": 5.5,
-    "peak": -1.1,
-    "silences": [
-     [
-      12.3,
-      0.8
-     ],
-     [
-      24.1,
-      1.3
-     ],
-     [
-      25.5,
-      2.0
-     ],
-     [
-      30.2,
-      1.5
-     ]
-    ]
+    "lufs": -14.9,
+    "lra": 3.6,
+    "peak": -1.5,
+    "silences": []
    },
-   "hossz": 46.47
+   "hossz": 33.7
   }
  },
  "key": "2026-12-23-6",
- "version": 1,
- "status": "rerender",
+ "version": 2,
+ "status": "archived",
  "created": "2026-12-24T00:47:08",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v1.mp4",
- "video_sha": "102da4d5c084316e68f2a037b9b3a7e2344bf6c5",
- "save_sha": "c72e761fe26e17a4c823780e09b24ec62dcb57c6",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v2.mp4",
+ "video_sha": "03e2af1a8c57ab6ce9fd47f6116a495a0fbf608c",
+ "save_sha": "a4415a77fa2da58f37b650f76ab13111912e6975",
  "platform_text": {
   "youtube": "Every night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhat will you say yes to this week?\n\n#daughters #bedtimestories #grandpaknows #parenting #fatherhood",
   "tiktok": "Two dads. One book. Who was she reading to? When did you last do this?\n\n#fatherhood #daughters #bedtimestories #grandpaknows #fyp",
   "facebook": "Two dads. One book. Who was she reading to?\n\nEvery night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhen did you last do this?\n\n#fatherhood #daughters #bedtimestories",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:36.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-24T00:49:07",
- "when": "2026-12-30T12:38:00",
- "keep_slot": {
-  "status": "approved",
-  "when": "2026-12-30T12:38:00"
- },
- "feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése)."
+ "updated": "2026-12-28T01:37:03",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "archived_from": "approved",
+ "archived_when": "2026-12-30T12:38:00"
 }

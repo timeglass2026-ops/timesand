@@ -1,10 +1,10 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2026-12-27 21:28 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2026-12-28 04:18 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
-Túl hosszúak a filmek: a várakozó 17 videóból 13 hosszabb 32 mp-nél. Az új filmek legfeljebb 54 szóból álljanak.
+Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az új filmek legfeljebb 52 szóból álljanak.
 
 ## Hossz
 
@@ -13,24 +13,21 @@ Túl hosszúak a filmek: a várakozó 17 videóból 13 hosszabb 32 mp-nél. Az �
 | 26 mp alatt | 9 | 56% | 13 | 993 |
 | 26-31 mp | 7 | 55% | 17 | 1047 |
 | 31-36 mp | 9 | 53% | 17 | 998 |
-| 36 mp felett | 18 | 45% | 18 | 856 |
+| 36 mp felett | 18 | 45% | 18 | 854 |
 
-Egy kimondott szó most 0.59 mp film, ezért 32 mp-be 54 szó fér.
+Egy kimondott szó most 0.61 mp film, ezért 32 mp-be 52 szó fér.
 
 Várakozó, 32 mp-nél hosszabb videók:
-- Dad got lost every night. The same ten-minute road. (43 mp)
-- Another man walked my daughter down the aisle (39 mp)
-- 31 nights. He threw her ball into the dark. (40 mp)
-- How long since you looked up, kid? (40 mp)
-- Night school at 35. Who needed the light? (43 mp)
-- Mom scrubbed floors. I bought her a house. (44 mp)
-- Two dads. One book. Who was she reading to? (46 mp)
-- Same table. One chair empty now. (34 mp)
-- Swept floors at 19. Owned the bar at 38. (40 mp)
-- What was in Dad's coat for 10 years? (40 mp)
-- POV: your daughter stops showing you her drawings (41 mp)
-- She forgot my name. Then she hummed. (41 mp)
-- Two couples. Same Friday night. Who's ahead in year 10? (39 mp)
+- Another man walked my daughter down the aisle (35 mp)
+- 31 nights. He threw her ball into the dark. (33 mp)
+- How long since you looked up, kid? (32 mp)
+- Night school at 35. Who needed the light? (34 mp)
+- Mom scrubbed floors. I bought her a house. (34 mp)
+- Two dads. One book. Who was she reading to? (34 mp)
+- Same table. One chair empty now. (33 mp)
+- What was in Dad's coat for 10 years? (34 mp)
+- She forgot my name. Then she hummed. (32 mp)
+- Two couples. Same Friday night. Who's ahead in year 10? (34 mp)
 
 ## Hol mennek el
 
