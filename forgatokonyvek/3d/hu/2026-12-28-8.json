@@ -1,0 +1,45 @@
+{
+ "film": "lake",
+ "key": "2026-12-28-8",
+ "title": "Apám kilenc évig horog nélkül horgászott.",
+ "description": "Minden vasárnap kiült a tóra, és egyetlen halat se hozott haza. Amikor elment, kinyitottam a horgászdobozát. Kitalált történet, Nagypapa meséli.",
+ "question": "Mit nem kérdeztél meg soha az apukádtól?",
+ "hashtags": [
+  "apa",
+  "fiam",
+  "csalad",
+  "nagypapatudja",
+  "3d"
+ ],
+ "lines": [
+  "Apám kilenc évig horog nélkül horgászott.",
+  "Minden vasárnap. Egyetlen halat se hozott haza.",
+  "Alig beszéltünk, így sosem kérdeztem, miért.",
+  "Amikor elment, kinyitottam a horgászdobozát.",
+  "Csak több száz kártya. Mindegyiken: Fiam.",
+  "Kint ült, és gyakorolta, hogyan beszéljen velem.",
+  "Most én ülök ott. Horog nélkül. Válaszolok."
+ ],
+ "plates": {
+  "9 YEARS OF FISHING": "9 ÉV HORGÁSZAT",
+  "NO HOOK": "NINCS HOROG",
+  "FISH: 0": "HAL: 0",
+  "HE WASN'T": "NEM",
+  "FISHING.": "HORGÁSZOTT.",
+  "BOY": "FIÚ",
+  "DAD": "APA",
+  "GRANDPA": "NAGYPAPA",
+  "Son, how": "Fiam, milyen",
+  "was school?": "volt a suli?",
+  "Son, I am": "Fiam, büszke",
+  "proud of you.": "vagyok rád.",
+  "School was": "Jó volt a",
+  "good, Dad.": "suli, apa."
+ },
+ "patterns": [
+  [
+   "^(\\d+) SUNDAYS$",
+   "\\1 VASÁRNAP"
+  ]
+ ]
+}

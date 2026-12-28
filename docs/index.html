@@ -535,6 +535,17 @@ function infoBlock(x){
     ${x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : ""}
     ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}${stabBlock(x)}`;
 }
+function huText(h){ const tags=(h.hashtags||[]).map(t=>"#"+String(t).replace(/^#/,"")).join(" "); let t=[h.title,h.description,h.question].filter(Boolean).join("\n\n")+"\n\n"+tags; if(!/#fyp\b/i.test(t)) t=t.trimEnd()+" #fyp"; return t; }
+function huBlock(x){            /* owner 2026-12-28: the Hungarian version (NagyFater Tudja) in the same card */
+  const h = x.hu; if (!h || !h.video_url) return "";
+  const yt = (h.published||{}).youtube;
+  return `<details class="stab" open><summary>🇭🇺 Magyar változat</summary>
+    <div class="player"><video src="${esc(safeUrl(h.video_url))}" controls playsinline preload="metadata"></video></div>
+    ${h.title ? `<p class="cap"><b>${esc(h.title)}</b></p>` : ""}
+    <div class="note">${yt ? `Kint: <a href="${esc(safeUrl(yt))}" target="_blank" rel="noopener">YouTube</a>` : h.when ? `Kikerül (magyar csúcsidő): <b>${esc(fmtWhen(h.when))}</b>` : "A jóváhagyás után magyar csúcsidőben kerül ki (12:15 vagy 19:30)."}</div>
+    <div class="actions"><a href="${esc(safeUrl(h.video_url))}" download target="_blank" rel="noopener"><button class="tinted small">${I.down} Magyar videó</button></a>
+    <button class="tinted small" data-act="copyhu" data-key="${esc(x.key)}">${I.copy} Magyar TikTok-szöveg</button></div></details>`;
+}
 function shareRow(x){
   if (!["posted","approved"].includes(x.status)) return "";
   const links = x.status==="posted" ? Object.entries(x.published||{}).map(([p,u]) => /^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(PLAT_HU[p]||p)}</a>` : `<span>${esc(PLAT_HU[p]||p)}: ${esc(u)}</span>`).join("") : "";
@@ -583,7 +594,7 @@ function rowItem(x, lead){
       ${x.status==="approved" && b[0]==="Most kerül ki" ? `<span class="pill p-edit">most</span>` : ""}${Object.keys(x.errors||{}).length ? `<span class="pill p-no">hiba</span>` : ""}
       ${I.chev}
     </button>
-    <div class="detail" ${open ? "" : "hidden"}>${player(x)}${infoBlock(x)}${extra}${shareRow(x)}</div>
+    <div class="detail" ${open ? "" : "hidden"}>${player(x)}${infoBlock(x)}${extra}${shareRow(x)}${huBlock(x)}</div>
   </div>`;
 }
 document.addEventListener("click", e => { const h = e.target.closest("[data-open]"); if (!h) return; const k = h.dataset.open, d = h.nextElementSibling;
@@ -840,6 +851,7 @@ async function act(a, key, btn){
     } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false }
     return }
   if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }
+  if (a==="copyhu"){ try { await navigator.clipboard.writeText(huText(x.hu||{})); toast("Magyar szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
   if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
     let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!" + (x.drop_at!=null ? ` Zene: a drop ${Number(x.drop_at).toFixed(1)} mp-nél jöjjön (fordulat).` : "")) } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
@@ -931,7 +943,7 @@ function demo(){
   IDX = { stock: 19, checked: nowIso(), platforms:["youtube","facebook","tiktok"], videos:[
     mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend",updated:day(-4)+"T08:00:00"}), mk("d-2","pending","Same pay. One new phone.",{format:"house",updated:day(-1)+"T07:00:00"}),
     mk("d-3","revise","Paid in time",{feedback:"legyen boldogabb a vége",format:"drama"}),
-    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
+    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend",hu:{status:"kesz",video_url:"demo.mp4",title:"Az enyém a szomszéd háza",hashtags:["nagyfater"],when:day(1)+"T13:30:00"}}),
     mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),
     mk("d-6","approved","40 visits left",{when:day(1)+"T19:30:00",format:"pulse"}),
     mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"},errors:{facebook:{tries:3,final:true,last:'Facebook start error 400: {"error":{"message":"Cannot call API for app 1 on behalf of user 2","type":"OAuthException","code":200}}'}}}) ]};

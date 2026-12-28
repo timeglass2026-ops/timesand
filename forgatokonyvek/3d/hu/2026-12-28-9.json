@@ -1,0 +1,38 @@
+{
+ "film": "seat14",
+ "key": "2026-12-28-9",
+ "title": "A 14-es széket minden pénteken eladták. Senki se ült rajta.",
+ "description": "Egy öregúr vette meg minden héten, és mindig mellette ült. Megkérdeztem, kire vár. Kitalált történet, Nagypapa meséli.",
+ "question": "Ki vár még mindig arra, hogy igent mondj?",
+ "hashtags": [
+  "szerelem",
+  "feleseg",
+  "hazassag",
+  "nagypapatudja",
+  "3d"
+ ],
+ "lines": [
+  "A tizennégyes széket minden pénteken eladták. Senki se ült rajta.",
+  "Egy öregúr vette meg. Mindig mellette ült.",
+  "Megkérdeztem, kire vár.",
+  "A feleségemre, mondta. Késik.",
+  "Amikor meghalt, rám hagyott két jegyet.",
+  "És egy cetlit: Egyszer se vittem el. Te vidd el a tiédet.",
+  "A tizennégyes ma is el van adva. A feleségem mindig késik."
+ ],
+ "plates": {
+  "SEAT 14": "14-ES SZÉK",
+  "FRIDAY": "PÉNTEK",
+  "SEATS 14 + 15": "14 + 15-ÖS SZÉK",
+  "I NEVER ONCE": "EGYSZER SE",
+  "TOOK HER.": "VITTEM EL.",
+  "TAKE YOURS.": "TE VIDD EL!",
+  "SOLD": "ELADVA",
+  "STILL SOLD": "MA IS ELADVA",
+  "STILL": "MA IS",
+  "She's late.": "Késik.",
+  "DON'T WAIT": "NE VÁRJ",
+  "FOR FRIDAY": "PÉNTEKIG"
+ },
+ "patterns": []
+}

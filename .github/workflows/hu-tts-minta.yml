@@ -1,0 +1,21 @@
+name: Magyar Google hang minta
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-7lxte9]
+    paths: [tools/hu_tts_minta.py, tools/hu_tts_inditas.txt]
+permissions:
+  contents: write
+jobs:
+  minta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/hu_tts_minta.py
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      - run: |
+          gh release delete hu-tts-minta -y --cleanup-tag || true
+          gh release create hu-tts-minta hu_tts/*.mp3 --prerelease --target "$GITHUB_SHA" -t "Magyar Google hang minta" -n "Chirp 3 HD minták"
+        env:
+          GH_TOKEN: ${{ github.token }}
