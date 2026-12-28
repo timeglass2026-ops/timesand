@@ -6,6 +6,28 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-28
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (részleges visszaállás)
+- Felfelé: "How many Sunday calls does your mom have left?" 895 (2,8x), "Ten minutes a night. Two dads…" 788 (2,5x):
+  fogyó szám + két apa kérdés újra működik.
+- Lefelé: minden 40 mp feletti: "Same pay. One went home at six." 43 mp → 74; "Two brothers. One grave." 46 mp → 173.
+  A 30 mp alatti videók 1008 vs 667 nézés/48 óra. A hossz most a legerősebb jel.
+
+### YouTube Shorts – a hét nyertesei
+- "What If You Were the Only One Who Looked Up?" 30,7M; új: "His Battery Died. Facebook Kept Watching." (stickman, 3,7M):
+  csavar a telefon-témán – nem ő nézi a telefont, hanem a telefon őt.
+- Brazil "Sua mãe começou a contar até três" (anya háromig számol) 84 s, napi 0,6M: a számolás feszültsége tartja a nézőt.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. KEMÉNY HATÁR: 32 mp felett ne menjen ki film (a 40+ mp-esek 0,2x-et hoznak).
+2. "The phone remembers everything. You don't." – Grandpa telefonja megmutatja a fotókat, amiken ő nincs rajta
+   (mindig ő fényképezett / mindig máshol volt); fordított nézőpont, mint a "Facebook kept watching", de saját.
+3. Visszaszámlálós feszültség: Grandpa háromig számol, és minden számnál egy évtized telik el ("One… you're 10.
+   Two… you're 20. Three… where were you?"), 25 mp.
+
 ## 2026-12-27
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
