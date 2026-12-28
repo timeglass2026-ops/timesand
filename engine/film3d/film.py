@@ -569,7 +569,7 @@ SHOTS = {k: v for k, v in ((i, globals().get("shot%d" % i)) for i in range(1, 12
 def build(k, w=1080, h=1920, samples=16, plain=False, percent=100):
     global PLAIN
     if k not in SHOTS:                                                        # the other films keep their shots in their own file
-        __import__("dad")
+        __import__("dad" if k < 31 else "chairs")
     PLAIN = plain; city.AO = not plain; MATS.clear(); clear(); s = bpy.context.scene; n = FR[k]; s.render.fps = 60; s.frame_start, s.frame_end = 0, n - 1
     a = SHOTS[k](n) or {}
     look.render(w, h, samples, blur=0 if plain else .5); s.render.resolution_percentage = percent

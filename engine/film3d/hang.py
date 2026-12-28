@@ -174,6 +174,36 @@ def dad(c, put, lib, bed):
     bed(c[30], END, "birds", .050); bed(c[30], END, "wind", .030); [put(c[30] + t, thud(150, .18, .03), .16, p) for t, p in ((.45, .3), (1.55, -.3), (2.72, .3))]; [lib(c[30] + t - .1, "whoosh", .035) for t in (.9, 2.0)]; put(c[30] + 1.02, scribble(.24, 6), .10); lib(c[30] + 1.62, "pop", .10); [put(c[30] + 1.66 + .07 * i, coin(f, 1.5, .4), .018, (-1) ** i * .4) for i, f in enumerate((1318, 1568, 2093, 2637))]
 
 
+def diner_bed(put, bed, a, b, g=1.0):
+    """a small room at night: the wall clock, the neon's hum, wind behind the glass"""
+    bed(a, b, "clock", .040 * g); bed(a, b, "wind", .030 * g)
+
+
+def hum(d, f=120):
+    t = t_(d); return unit(np.sin(2 * np.pi * f * t) * .5 + np.sin(2 * np.pi * 2 * f * t) * .3 + np.sin(2 * np.pi * 5 * f * t) * .08) * np.minimum(1, np.minimum(t / .15, (d - t) / .15))
+
+
+def shopbell():
+    """the bell over the door"""
+    d = 1.6; t = t_(d); return unit(sum(np.sin(2 * np.pi * f * t) * np.exp(-t / k) * a for f, k, a in ((2093, .50, 1), (3140, .32, .5), (4186, .22, .4), (5400, .12, .25))) + .8 * np.roll(np.sin(2 * np.pi * 2349 * t) * np.exp(-t / .4), int(.11 * SR)) * (t > .11))
+
+
+def slide(d=.7):
+    t = t_(d); return unit(noise(d, 500, 2600, .06, d * .5) * (1 + .3 * np.sin(2 * np.pi * 17 * t)))
+
+
+def chairs(c, put, lib, bed):
+    """third film: the empty chair"""
+    diner_bed(put, bed, c[31], c[33]); put(c[31] + 0, hum(6.2), .010, -.3); put(c[31] + .14, slide(.75), .075); put(c[31] + .92, coin(1900, .5, .06), .050, -.2); put(c[31] + 1.62, coin(2500, .4, .05), .030, .2); put(c[31] + 2.45, coin(1750, .5, .06), .045, .3)
+    for j in range(1, 9):
+        t = c[32] + j * .355; put(t, coin(1700 + 90 * j, .30, .045), .055, -.2); put(t + .02, thud(170, .10, .02), .07); lib(t - .07, "whoosh", .022)
+    bed(c[33], c[34], "birds", .050); q = noise(.9, 260, 1500, .05, .8); put(c[33] + .35, unit(q * (.5 + .5 * np.sign(np.sin(2 * np.pi * 14 * t_(.9))))), .050); put(c[33] + 1.30, unit(noise(.35, 200, 900, .01, .10) * (.5 + .5 * np.sin(2 * np.pi * 32 * t_(.35)))), .075)
+    diner_bed(put, bed, c[34], c[35], .7); [put(c[34] + x, breath(.35), .05, p) for x, p in ((.10, .3), (.55, -.3), (.95, .3))]; put(c[34] + 1.30, breath(.35), .05, -.3); put(c[34] + 1.78, thud(75, .35, .06), .42); put(c[34] + 1.80, coin(2300, .6, .07), .07); put(c[34] + 1.82, coin(3100, .5, .05), .05, .3); put(c[34] + 1.91, flutter(.7, 14), .07)
+    bed(c[35], c[36], "wind", .16); [put(c[35] + 1.02 + .30 * i, crunch(), .13, .2 - .06 * i) for i in range(7)]; put(c[35] + .12, coin(900, .25, .03), .05, .3)
+    diner_bed(put, bed, c[36], c[38]); put(c[36] + 1.45, coin(2900, .3, .04), .03, .2); put(c[36] + 3.26, shopbell(), .085, -.3); put(c[36] + 3.97, coin(3300, .5, .06), .085, .2); put(c[36] + 4.05, coin(2700, .5, .07), .055, .2); put(c[36] + 1.2, hum(4.0, 118), .008, .3); put(c[39] + .05, crunch(), .10); put(c[39] + .40, crunch(), .10)
+    put(c[37] + .12, paper(.55, 95), .085); put(c[37] + .80, thud(150, .12, .02), .06); bed(c[38], END, "wind", .085); lib(c[38] + .45, "whoosh", .040); put(c[38] + 1.80, coin(1568, 1.6, .40), .022); put(c[38] + 1.88, coin(2093, 1.6, .40), .018); diner_bed(put, bed, c[38], END, .5)
+
+
 def build(voice, out):
     v = pickle.load(open(voice, "rb")); n = int(END * SR); V = np.zeros(n); S = np.zeros((n, 2))
     for a, s in zip(v["a"], STARTS):
@@ -197,7 +227,7 @@ def build(voice, out):
         if t0 is None:
             return
         m = np.zeros(n); A.bed(m, t0, END if t1 is None else t1, name, g / (np.abs(A.make(name, seed)).max() + 1e-9), fade, seed); S[:, 0] += m; S[:, 1] += m
-    c = {k: At(k) for k in range(40)}; {"street": street, "dad": dad}[cut.FILM](c, put, lib, bed)
+    c = {k: At(k) for k in range(40)}; {"street": street, "dad": dad, "chairs": chairs}[cut.FILM](c, put, lib, bed)
     # the sounds step back while he talks
     e = np.abs(V); k = int(.06 * SR); e = np.convolve(e, np.ones(k) / k, "same"); g = 1 - .45 * np.clip(e / .05, 0, 1); k = int(.12 * SR); g = np.convolve(g, np.ones(k) / k, "same"); fade = np.ones(n); fade[-int(.5 * SR):] = np.linspace(1, 0, int(.5 * SR))
     V *= .82 / (np.abs(V).max() + 1e-9); A.write_wav(out, (V[:, None] + S * g[:, None] * 1.25) * fade[:, None]); A.loudnorm(out)

@@ -70,6 +70,9 @@ LOOKS = {
     "girl": dict(suit=(.62, .34, .045), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.36, .020, .018), bun=(.115, .050, .020), tails=(.50, .016, .018), legs=(.78, .74, .66), line=(.034, .016, .006), coat=.62),
     "wintergirl": dict(suit=(.62, .34, .045), stripe=None, shirt=(.46, .020, .020), tie=None, shoe=(.36, .020, .018), bun=(.115, .050, .020), tails=(.50, .016, .018), legs=(.12, .10, .12), line=(.034, .016, .006), coat=.62, hat=(.46, .020, .020)),
     "daughter": dict(suit=(.58, .32, .050), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.16, .045, .020), bun=(.115, .050, .020), long=(.50, .016, .018), line=(.034, .016, .006), coat=1, legs=(.055, .045, .050)),
+    "brother": dict(suit=(.115, .175, .085), stripe=None, shirt=(.72, .66, .54), tie=(.45, .22, .03), shoe=(.10, .045, .020), beard=(.060, .032, .018), short=True, hair=(.070, .036, .018), watch=False, line=(.020, .022, .012)),
+    "boyone": dict(suit=(.36, .020, .020), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.05, .03, .02), cap=(.040, .034, .036), line=(.030, .012, .010)),
+    "boytwo": dict(suit=(.115, .200, .085), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.10, .045, .020), hair=(.090, .042, .020), line=(.012, .020, .008)),
     "driver": dict(suit=(.10, .10, .12), stripe=None, shirt=(.60, .30, .05), tie=None, shoe=(.03, .03, .03), cap=(.25, .12, .02), line=(.012, .012, .014)),
 }
 
