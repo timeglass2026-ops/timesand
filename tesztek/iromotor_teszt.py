@@ -43,6 +43,7 @@ def bad(word, change, v=v0):
     w = copy.deepcopy(v); change(w)
     assert any(word in x for x in M.problems("x.json", w)), (word, M.problems("x.json", w))
 bad("line 2 asks", lambda v: v["lines"][1].update(say="Want to know why he can't?"))
+bad("length", lambda v: [x.update(say="one two three four five six seven eight nine ten") for x in v["lines"]])
 bad("esemeny", lambda v: v["lines"][1].pop("esemeny"))
 bad("same question", lambda v: v["lines"][2].update(opens=v["lines"][0]["opens"]))
 bad("sees it coming", lambda v: v["tippek"].__setitem__(0, v["csavar"]))
