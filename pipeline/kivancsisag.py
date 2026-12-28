@@ -7,7 +7,7 @@ OPEN LOOPS (@seo.bros: "Every line answered something and gave you something to 
   nyit = the shot whose line makes the viewer ask, kerdes = the question in the viewer's own words, zar = the shot
   that answers it. The big question opens in shot 0 and is answered near the end; whenever one closes, another is
   still open; no stretch of the film goes by without a new question.
-HOOK (@contentlab.cc: 21 formulas and a score for the first line): "horog": one of HOROG; hookscore() scores the line.
+HOOK (@contentlab.cc: 21 formulas and a score for the first line): "horog": one of HOROG; hookscore() only finds vague or slow lines, it forecasts nothing.
 TITLE (same video: truncation, duplication, vagueness): cut off on a phone, the same as the first line, empty words.
 DEAD AIR (same video): dead_air(words) lists the silences of a finished voice track that are too long.
 
@@ -146,18 +146,19 @@ def problems(path, v):
     out = loop_problems(v)
     if v.get("horog") not in HOROG:
         out.append('hook: "horog" = the opening shape, one of: ' + ", ".join(HOROG))
-    if first:
-        s, miss = hookscore(first)
-        if s < 7:
-            out.append(f"hook: '{first}' scores {s}/10 (7 needed); missing: " + "; ".join(miss))
     return out + title_problems(v.get("title") or v.get("script", {}).get("title"), first)
 
 
 def advice(path, v):
     if not _gated(path, v):
         return []
+    out, first = [], (_spoken(v) or [""])[0]
+    if first and hookscore(first)[0] < 7:
+        # only a tip: on our own 24 narrated videos (2026-12-27) the score did not follow views (rank correlation 0.16)
+        # or the share watched (0.02)
+        out.append(f"hook: '{first}' may be vague or slow; missing: " + "; ".join(hookscore(first)[1]))
     flat = [x for x in _spoken(v)[1:-1] if not re.search(GAP, x.lower())]
-    return [f"curiosity: '{x}' only tells; end it so that the viewer needs the next line" for x in flat[:3]]
+    return out + [f"curiosity: '{x}' only tells; end it so that the viewer needs the next line" for x in flat[:3]]
 
 
 def stock_problems(pairs):

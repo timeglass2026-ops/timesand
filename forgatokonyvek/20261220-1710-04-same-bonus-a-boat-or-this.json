@@ -1,35 +1,115 @@
 {
  "title": "Same $2,000 bonus in 1985. A boat or this?",
- "caption": "Sal and Grandpa got the same bonus in 1985. Sal bought a little boat, Grandpa let his money sit for forty years.",
+ "caption": "Sal and Grandpa got the same bonus in 1985. Sal bought a little boat, and somebody else ended up at the wheel every Saturday.",
  "hashtags": [
   "investing",
   "compoundinterest",
-  "moneytips",
+  "fathersandsons",
   "grandpaknows",
-  "patience"
+  "boatlife"
  ],
  "topic": "money",
  "format": "film",
  "tema": "penz",
  "otlet": "0dfbd3b8f2",
- "fejlesztes": "data: money only works as TWO PEOPLE + family angle -> Sal's boat vs Grandpa's untouched $2,000; coins in 3 shots, $62,800 counter, Sal never mocked; 58 words; places refresh 2026-12-22: the boat lives on a real beach, bright day then an empty dusk",
- "note": "Példa: $2,000 egyszeri befektetés, 40 év, évi 9% (példa, nem ígéret): 2000 x 1.09^40 = 2000 x 31.41 = kb. $62,800. A csónak értéke ma kb. $0.",
+ "motor": "the_math",
+ "targy": "the boat",
+ "mondanivalo": "Sal owned the boat, but I owned my Saturdays, so his son learned the sea from me.",
+ "csavar": "The boat was out every Saturday after all: with Sal's boy and Grandpa on it, because Sal was at work paying its bills.",
+ "csavar_shot": 8,
+ "fejlesztes": "2026-12-25 rewrite: a money film that ends on a person; the $62,800 comes before the reveal and is not the point; the boat's own bills as second counter, five doublings on the stairs, a wordless Saturday with the boy alone on the beach; Sal is never mocked",
+ "note": "PÉLDA, nem ígéret, nem tanács. $2,000 egyszeri befektetés, 40 év (1985-2025), évi 9%: 2000 x 1.09^40 = 2000 x 31.409 = $62,819, kb. $62,800. Duplázás kb. 8 évente (72/9): 8 év 3,985 (~$4,000), 16 év 7,941 (~$8,000), 24 év 15,822 (~$16,000), 32 év 31,527 (~$32,000), 40 év 62,819. Csónak: $2,000 az ára, havi $150 (kikötőhely, biztosítás, üzemanyag, festés) = évi $1,800; 12 év (1985-1997, amíg a fiú felnő): 12 x 1,800 = $21,600. Szombatok: 12 x 52 = 624.",
+ "stab": {
+  "iro": {
+   "note": "A pénz összege nem a csattanó: utána derül ki, hogy Sal hajójával minden szombaton a papa vitte ki Sal fiát, mert Sal a hajó számláira dolgozott.",
+   "shots": [
+    "punch",
+    "fed_the_boat",
+    "boy_waits",
+    "who_sailed",
+    "captain"
+   ]
+  },
+  "latvany": {
+   "note": "Ugyanaz a part négyszer: fényes nappal új a hajó, aranyfényben jönnek a számlák, alkonyatban a hajó üresen vár a homokvára mellett ülő fiúval, majd visszatér az arany, amikor kiderül, ki vitte ki őt.",
+   "shots": [
+    "his_floated",
+    "boy_waits",
+    "untouched",
+    "who_sailed"
+   ]
+  },
+  "operator": {
+   "note": "Ugyanaz a part háromszor más fényt kap: a számláknál elsötétül, a várakozó kisfiúra ráesteledik, a leleplezésnél aranyban ragyog, a végén pedig a kamera kihátrál, és magára hagyja a papát a bűntudatával.",
+   "shots": [
+    "boy_waits",
+    "untouched",
+    "who_sailed",
+    "captain"
+   ]
+  },
+  "animacio": {
+   "note": "Sal zsebből fizet a hajónak háttal, a fia hiába integet a tengernek, aztán a papának tiszteleg takaratlan arccal, és a mai papa a fotelból emeli rá a szivarját, mielőtt elszomorodik.",
+   "shots": [
+    "the_bills",
+    "boy_waits",
+    "who_sailed",
+    "captain"
+   ]
+  },
+  "hang": {
+   "note": "A kikötött hajó árbocának koccanása és a pénz csörrenése ugyanaz a hang: Sal hajója csak koccan a parton, amikor viszont a papával kifut, elhallgat a koccanás, és a tenger a papa szobájába is hazajön vele.",
+   "shots": [
+    "fed_the_boat",
+    "boy_waits",
+    "who_sailed",
+    "captain"
+   ]
+  },
+  "vago": {
+   "note": "A hajó és a pénz gyors vágásokkal pörög, aztán a „velem” szó után megáll a kép, és csak a fiú buborékja szól: Aye, Captain; ott fordul a nevetés bűntudatba.",
+   "shots": [
+    "his_floated",
+    "doubled",
+    "who_sailed",
+    "captain"
+   ]
+  },
+  "kritikus": {
+   "note": "A kritikus szerint a váró kisfiú képe szinte fekete volt, és nem derült ki, kinek a hajója: a jelenet alkonyi fényt kapott, a fordulat pedig kiírja, hogy Sal hajója és Sal fia.",
+   "shots": [
+    "his_floated",
+    "boy_waits",
+    "untouched",
+    "who_sailed"
+   ]
+  },
+  "otletes": {
+   "note": "A 2000 dolláros csónak ötlete megmaradt, de a kérdés már nem az, ki lett gazdagabb, hanem hogy kié lett a szombat.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  }
+ },
  "script": {
   "format": "film",
   "title": "Same $2,000 bonus in 1985. A boat or this?",
   "seed": 129,
-  "turn": 6,
-  "palette": "amber",
-  "notes": "Sal and Grandpa got the same bonus in 1985. Sal bought a little boat, Grandpa let his money sit for forty years.",
+  "palette": "golden",
+  "turn": 8,
+  "cough": false,
+  "auto_vfx": false,
+  "notes": "Sal is a friend, never a fool: he works himself tired for something he loved. EXAMPLE maths: $2,000 at 9% a year for 40 years = about $62,800 (not promised). Boat bills: $150 a month x 12 x 12 years = $21,600. 12 x 52 = 624 Saturdays. Invented story.",
   "shots": [
    {
     "name": "punch",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "gold"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
     },
-    "narration": "Sal bought a boat. I bought patience.",
+    "narration": "Sal bought a boat. He barely sailed it.",
     "actors": [
      {
       "id": "gp",
@@ -44,818 +124,19 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": 0.15,
+        "do": "gesture",
+        "kind": "open",
+        "dur": 1.2
+       },
+       {
+        "t": "v1-1.05",
         "do": "gesture",
         "kind": "wave_off",
-        "dur": 1.6
-       }
-      ],
-      "face": [
-       [
-        0,
-        "cool"
-       ],
-       [
-        "v1-0.4",
-        "smirk"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "bored"
-       ],
-       [
-        "v1-0.4",
-        "surprised"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1830,
-        1070
-       ],
-       2.25
-      ],
-      [
-       "d",
-       [
-        1880,
-        1085
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "A BOAT OR PATIENCE?",
-      "gold": [
-       "PATIENCE?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "patience."
-    ]
-   },
-   {
-    "name": "question",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "gold"
-    },
-    "narration": "Same two grand. Who's laughing now, Finn?",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": 0.1,
-        "do": "gesture",
-        "kind": "point",
-        "dur": 1.6,
-        "at": [
-         2080,
-         1150
-        ]
-       }
-      ],
-      "face": "cool"
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "surprised"
-       ],
-       [
-        0.6,
-        "focused"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ],
-      "props": {
-       "r": "phone"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1830,
-        1070
-       ],
-       2.25
-      ],
-      [
-       "d",
-       [
-        1880,
-        1085
-       ],
-       1.95,
-       "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SAME $2,000. WHO WON?",
-      "gold": [
-       "WON?"
-      ]
-     }
-    ],
-    "sub_gold": [
-     "laughing"
-    ],
-    "fx": {
-     "coins": [
-      {
-       "t": "v1-0.5",
-       "n": 16,
-       "dur": 1.1,
-       "seed": 4
-      }
-     ]
-    }
-   },
-   {
-    "name": "bonus",
-    "set": {
-     "name": "office",
-     "lamps": [
-      1,
-      1,
-      0
-     ],
-     "screen": "green"
-    },
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    },
-    "narration": "Nineteen eighty-five. Same bonus. Two thousand each.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 360,
-      "f": 1,
-      "face": "smile",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "write",
-        "seat": "desk1"
-       }
-      ]
-     },
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 1160,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "grin"
-       ],
-       [
-        "v1-0.5",
-        "laugh"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "laugh",
-        "seat": "desk2"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        760,
-        1140
-       ],
-       1.15
-      ],
-      [
-       "d",
-       [
-        760,
-        1130
-       ],
-       1.3,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": 1.8,
-      "big": "1985",
-      "sub": "$2,000 EACH",
-      "y": 600,
-      "size": 150
-     }
-    ],
-    "sub_gold": [
-     "Two",
-     "thousand"
-    ],
-    "fx": {
-     "coins": [
-      {
-       "t": 0.6,
-       "n": 22,
-       "dur": 1.2,
-       "seed": 6
-      }
-     ]
-    }
-   },
-   {
-    "name": "boat",
-    "set": {
-     "name": "beach",
-     "time": "day",
-     "yacht": true,
-     "umbrella": false
-    },
-    "narration": "Sal bought a shiny boat. Weekends on the water.",
-    "actors": [
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "extra",
-      "x": 880,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "grin"
-       ],
-       [
-        "v1-0.4",
-        "laugh"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "cheer"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1130,
-        1110
-       ],
-       1.05
-      ],
-      [
-       "d",
-       [
-        1090,
-        1100
-       ],
-       1.15,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "ONE SHINY BOAT.",
-      "gold": [
-       "BOAT."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "boat."
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    }
-   },
-   {
-    "name": "sit",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.1
-      ],
-      [
-       4,
-       0.6
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       0
-      ],
-      [
-       1,
-       6
-      ],
-      [
-       3.2,
-       14
-      ]
-     ]
-    },
-    "narration": "Mine sat in stocks. Forty years. Never touched.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 30,
-      "f": 1,
-      "face": "focused",
-      "do": [
-       {
-        "t": 0.1,
-        "do": "place",
-        "at": [
-         120,
-         1468
-        ]
-       },
-       {
-        "t": 1.2,
-        "do": "place",
-        "at": [
-         480,
-         1276
-        ]
-       },
-       {
-        "t": 2.4,
-        "do": "place",
-        "at": [
-         960,
-         1020
-        ]
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        160,
-        1380
-       ],
-       1.7
-      ],
-      [
-       2.4,
-       [
-        480,
-        1260
-       ],
-       1.4
-      ],
-      [
-       "d",
-       [
-        960,
-        1020
-       ],
-       1.1,
-       "cubic_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.3",
-      "year": [
-       1985,
-       2025
-      ],
-      "x": 540,
-      "y": 520,
-      "size": 86
-     },
-     {
-      "t": 0.4,
-      "dur": "d-0.3",
-      "box": "EXAMPLE. NOT ADVICE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "Forty"
-    ],
-    "trans": {
-     "type": "iris",
-     "dur": 0.7,
-     "at": [
-      540,
-      1000
-     ]
-    },
-    "keep": true,
-    "dur": 4
-   },
-   {
-    "name": "rust",
-    "set": {
-     "name": "beach",
-     "time": "dusk",
-     "umbrella": false
-    },
-    "narration": "The boat rotted at the pier.",
-    "actors": [
-     {
-      "id": "sal",
-      "kind": "old",
-      "h": 470,
-      "look": "extra",
-      "x": 560,
-      "f": 1,
-      "face": "sad",
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 720,
-        "speed": 70
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        700,
-        1120
-       ],
-       1.35
-      ],
-      [
-       "d",
-       [
-        760,
-        1140
-       ],
-       1.65,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.2",
-      "counter": [
-       2000,
-       0
-      ],
-      "prefix": "$",
-      "suffix": " LEFT",
-      "y": 520
-     }
-    ],
-    "sub_gold": [
-     "rotted"
-    ],
-    "trans": {
-     "type": "fade",
-     "dur": 0.35
-    },
-    "mood": "sad"
-   },
-   {
-    "name": "summit",
-    "set": {
-     "name": "stairs",
-     "storm": 0,
-     "sky": [
-      [
-       0,
-       0.5
-      ],
-      [
-       2.4,
-       1
-      ]
-     ],
-     "grow": [
-      [
-       0,
-       14
-      ],
-      [
-       1.6,
-       24
-      ]
-     ],
-     "summit": 24,
-     "sun_screen": [
-      700,
-      700
-     ]
-    },
-    "narration": "My two grand grew to sixty-two thousand.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 1300,
-      "f": 1,
-      "face": "proud",
-      "do": [
-       {
-        "t": 0.05,
-        "do": "run",
-        "to": 3060,
-        "speed": 900
-       }
-      ],
-      "alpha": [
-       [
-        0,
-        1
-       ],
-       [
-        3,
-        1
-       ],
-       [
-        3.4,
-        0
-       ]
-      ]
-     },
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 330,
-      "look": "grandpa_cane",
-      "x": 3060,
-      "f": 1,
-      "props": {
-       "r": "cigar"
-      },
-      "alpha": [
-       [
-        0,
-        0
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        3.4,
-        1
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       },
-       {
-        "t": 3.5,
-        "do": "cheer"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "follow": "young",
-     "follow_offset": [
-      190,
-      -60
-     ],
-     "follow_lag": 5,
-     "keys": [
-      [
-       0,
-       [
-        1300,
-        800
-       ],
-       1.12
-      ],
-      [
-       3,
-       [
-        3150,
-        -120
-       ],
-       1.12
-      ],
-      [
-       4.4,
-       [
-        3150,
-        -120
-       ],
-       1.3
-      ]
-     ],
-     "punch": [
-      [
-       0.6,
-       0.1
-      ]
-     ],
-     "shake": [
-      [
-       0.6,
-       0.6,
-       20
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.7,
-      "dur": 3.5,
-      "counter": [
-       2000,
-       62800
-      ],
-      "prefix": "$",
-      "y": 560
-     },
-     {
-      "t": 1,
-      "dur": 3.2,
-      "box": "9% A YEAR. EXAMPLE.",
-      "size": 28,
-      "y": 250
-     }
-    ],
-    "sub_gold": [
-     "sixty-two"
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3,
-     "dir": 1
-    },
-    "turn": true,
-    "turn_at": 0.6,
-    "dur": 4.4,
-    "keep": true,
-    "fx": {
-     "coins": [
-      {
-       "t": 0.6,
-       "n": 46,
-       "dur": 2.2,
-       "seed": 9
-      }
-     ]
-    },
-    "sfx": [
-     [
-      0.6,
-      "boom",
-      0.5
-     ]
-    ]
-   },
-   {
-    "name": "back",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "gold"
-    },
-    "narration": "Sal fishes off my dock now. Free.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": "v1-0.6",
-        "do": "puff",
-        "dur": 2
+        "dur": 1.3
        }
       ],
       "face": [
@@ -865,7 +146,61 @@
        ],
        [
         "v1-0.6",
-        "smirk"
+        "tired"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": true
+      },
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.5",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.7",
+        0
+       ],
+       [
+        "v1-0.35",
+        -40
        ]
       ]
      }
@@ -875,48 +210,66 @@
       [
        0,
        [
-        1760,
-        1100
+        345,
+        1130
        ],
-       1.9
+       2.45
       ],
       [
        "d",
        [
-        1745,
-        1090
+        435,
+        1135
        ],
-       2.1
+       1.8,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "$62,800 VS ONE BOAT",
+      "t": -0.3,
+      "dur": "d+0.1",
+      "box": "$2,000 BOAT. NO CAPTAIN.",
       "gold": [
-       "$62,800"
+       "CAPTAIN"
       ]
      }
     ],
     "sub_gold": [
-     "Free."
+     "barely"
     ],
-    "mood": "tender",
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    }
+    "mood": "gruff",
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "sfx": [
+     [
+      0.03,
+      "clink",
+      0.4
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
+    ],
+    "voice_at": 0.15,
+    "pause": 0.15
    },
    {
-    "name": "kicker",
+    "name": "question",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "gold"
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
     },
-    "narration": "Bonus comes? Let it sit, kid.",
+    "narration": "I bought nothing. Who had more fun, Finn?",
     "actors": [
      {
       "id": "gp",
@@ -931,47 +284,81 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
-        "t": 0.3,
+        "t": "v1-1.3",
         "do": "gesture",
         "kind": "point",
-        "dur": 1.6,
+        "dur": 1.5,
         "at": [
-         2080,
-         1150
+         700,
+         1200
         ]
        }
       ],
-      "face": "cool"
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.4",
+        "smirk"
+       ]
+      ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": true
+      },
+      "x": 700,
       "f": -1,
+      "props": {},
       "face": [
        [
         0,
-        "focused"
+        "surprised"
        ],
        [
         "v1-0.4",
-        "smile"
+        "focused"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
        }
       ],
-      "props": {
-       "r": "phone"
-      }
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.35",
+        0
+       ],
+       [
+        "v1",
+        9
+       ]
+      ]
      }
     ],
     "camera": {
@@ -979,54 +366,1811 @@
       [
        0,
        [
-        1830,
-        1070
+        510,
+        1150
        ],
-       2.25
+       1.66
       ],
       [
        "d",
        [
-        1880,
-        1085
+        505,
+        1155
        ],
-       1.95,
+       1.48,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "LET IT SIT.",
+      "dur": "d-0.35",
+      "box": "SAME $2,000. WHO WON?",
       "gold": [
-       "SIT."
+       "WON"
       ]
      }
     ],
     "sub_gold": [
-     "sit,"
+     "fun"
     ],
-    "mood": "cold",
+    "mood": "wry",
     "fx": {
      "coins": [
       {
-       "t": "v1-0.2",
-       "n": 20,
-       "dur": 1.2,
-       "seed": 12
+       "t": "v0+0.3",
+       "n": 14,
+       "dur": 1.1,
+       "seed": 4
       }
      ]
     },
-    "tail": 1
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.08,
+    "move": "static",
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
+    ],
+    "pause": 0.15
+   },
+   {
+    "name": "his_floated",
+    "set": {
+     "name": "beach",
+     "yacht": true,
+     "umbrella": false,
+     "time": "day"
+    },
+    "narration": "Eighty-five. Two grand each. His floated.",
+    "actors": [
+     {
+      "id": "sal",
+      "auto_feel": false,
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1400,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        "v1-0.4",
+        "proud"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": 0,
+         "r_sh": 8,
+         "r_el": 18,
+         "l_sh": -4,
+         "l_el": 16
+        }
+       },
+       {
+        "t": 1.95,
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": 5.0,
+         "neck": -2.0,
+         "r_sh": 2.9,
+         "r_el": 0.4,
+         "l_sh": 104.0,
+         "l_el": 36.2
+        }
+       },
+       {
+        "t": "v1-0.3",
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": -5.0,
+         "neck": -12.0,
+         "r_sh": -27.5,
+         "r_el": 146.0,
+         "l_sh": -34.4,
+         "l_el": 147.0
+        }
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1570,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        2.3,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 2.3,
+        "do": "pose",
+        "pose": {
+         "l_sh": -112,
+         "r_sh": 112,
+         "lean": -3,
+         "neck": -10,
+         "l_el": -8,
+         "r_el": 8
+        },
+        "blend": 0.3
+       }
+      ],
+      "props": {},
+      "feel": [
+       [
+        2.3,
+        "excited"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1560,
+        1060
+       ],
+       1.15
+      ],
+      [
+       "d",
+       [
+        1540,
+        1080
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 2.45,
+      "dur": "d-2.5",
+      "box": "1985. $2,000 BONUS EACH.",
+      "gold": [
+       "$2,000"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "floated"
+    ],
+    "trans": {
+     "type": "smoke"
+    },
+    "move": "static",
+    "bloom": 0.7,
+    "flare": 0.4,
+    "rays": 0.7,
+    "vignette": 0.35,
+    "exposure": 1.05,
+    "lux": {
+     "rim_a": 1.0,
+     "shadow_a": 0.3,
+     "air": 0.05
+    },
+    "sfx": [
+     [
+      0.85,
+      "clink",
+      0.25
+     ],
+     [
+      "v1+0.05",
+      "gulls",
+      0.4
+     ]
+    ],
+    "beds": [
+     [
+      "wind",
+      0.06
+     ]
+    ],
+    "pause": 0.15,
+    "hold": 0.4,
+    "sub_y": 1450
+   },
+   {
+    "name": "the_bills",
+    "set": {
+     "name": "beach",
+     "yacht": true,
+     "umbrella": false,
+     "time": "golden"
+    },
+    "narration": "Then the boat sent bills. Monthly.",
+    "actors": [
+     {
+      "id": "sal",
+      "auto_feel": false,
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1460,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.75,
+        "worried"
+       ],
+       [
+        "v1-0.4",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 3.0,
+         "neck": 16.0,
+         "r_sh": -16.5,
+         "r_el": 27.7,
+         "l_sh": -1.6,
+         "l_el": 8.7
+        }
+       },
+       {
+        "t": 0.25,
+        "do": "idle",
+        "blend": 0.28,
+        "pose": {
+         "lean": 6.0,
+         "neck": 6.0,
+         "r_sh": 51.9,
+         "r_el": 66.5,
+         "l_sh": -2.2,
+         "l_el": 11.3
+        }
+       },
+       {
+        "t": 0.8,
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": 4.0,
+         "neck": 18.0,
+         "r_sh": -16.1,
+         "r_el": 27.4,
+         "l_sh": -1.8,
+         "l_el": 9.6
+        }
+       },
+       {
+        "t": 1.12,
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": 6.0,
+         "neck": 6.0,
+         "r_sh": 51.9,
+         "r_el": 66.5,
+         "l_sh": -2.2,
+         "l_el": 11.3
+        }
+       },
+       {
+        "t": "v1-0.4",
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": 9.0,
+         "neck": 24.0,
+         "r_sh": 3.9,
+         "r_el": 98.6,
+         "l_sh": -7.5,
+         "l_el": 92.6
+        }
+       }
+      ],
+      "props": {}
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1650,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.25",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle"
+       },
+       {
+        "t": 0.35,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 8.0,
+         "neck": -14.0,
+         "r_sh": 144.8,
+         "r_el": -29.1,
+         "l_sh": -40.8,
+         "l_el": 93.7
+        }
+       },
+       {
+        "t": "v1-0.25",
+        "do": "idle",
+        "blend": 0.45,
+        "pose": {
+         "lean": 5.0,
+         "neck": 26.0,
+         "r_sh": -38.4,
+         "r_el": 83.6,
+         "l_sh": -35.8,
+         "l_el": 83.8
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1560,
+        1100
+       ],
+       1.35
+      ],
+      [
+       "d",
+       [
+        1545,
+        1090
+       ],
+       1.6,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.05,
+      "dur": 0.8,
+      "box": "YEAR 1: $1,800",
+      "gold": [
+       "$1,800"
+      ]
+     },
+     {
+      "t": 0.85,
+      "dur": "d-0.75",
+      "box": "YEAR 12: $21,600",
+      "gold": [
+       "$21,600"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "bills"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "fx": {
+     "coins": [
+      {
+       "t": 0.35,
+       "n": 9,
+       "dur": 1.0,
+       "seed": 21
+      },
+      {
+       "t": 1.2,
+       "n": 6,
+       "dur": 1.0,
+       "seed": 22
+      }
+     ]
+    },
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.55,
+    "flare": 0.2,
+    "rays": 0.3,
+    "exposure": [
+     [
+      0,
+      0.95
+     ],
+     [
+      "d",
+      0.78
+     ]
+    ],
+    "vignette": 0.7,
+    "lux": {
+     "rim_a": 0.8,
+     "shadow_a": 0.5,
+     "shadow_off": 65,
+     "air": 0.02
+    },
+    "sfx": [
+     [
+      0.0,
+      "catch",
+      0.3
+     ],
+     [
+      "v1+0.06",
+      "catch",
+      0.38
+     ]
+    ],
+    "beds": [
+     [
+      "wind",
+      0.05
+     ]
+    ],
+    "pause": 0.15,
+    "sub_y": 1450
+   },
+   {
+    "name": "fed_the_boat",
+    "set": {
+     "name": "office",
+     "lamps": [
+      0,
+      1,
+      0
+     ],
+     "screen": "green",
+     "rain": 0
+    },
+    "narration": "So Sal worked Saturdays to feed it.",
+    "actors": [
+     {
+      "id": "sal",
+      "auto_feel": false,
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 1160,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-1.1",
+        "tired"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "type",
+        "seat": "desk2"
+       },
+       {
+        "t": "v1-0.5",
+        "do": "sit",
+        "style": "slump",
+        "seat": "desk2",
+        "blend": 0.7
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1190,
+        1120
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1130,
+        1110
+       ],
+       2.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.5",
+      "dur": "d-0.6",
+      "box": "624 DAYS OFF. GONE.",
+      "gold": [
+       "624"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Saturdays"
+    ],
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "mood": "sad",
+    "move": "static",
+    "grade": "night",
+    "bloom": 0.9,
+    "flare": 0.3,
+    "rays": 0.3,
+    "exposure": 0.92,
+    "vignette": 0.75,
+    "lux": {
+     "dir": [
+      0.95,
+      -0.2
+     ],
+     "rim": [
+      0.55,
+      1,
+      0.7
+     ],
+     "rim_a": 1.2,
+     "shadow_a": 0.6,
+     "shadow_off": 70,
+     "air": 0.03
+    },
+    "sfx": [
+     [
+      0.12,
+      "tick",
+      0.16
+     ],
+     [
+      0.27,
+      "tick",
+      0.12
+     ],
+     [
+      0.38,
+      "tick",
+      0.18
+     ],
+     [
+      0.71,
+      "tick",
+      0.13
+     ],
+     [
+      0.84,
+      "tick",
+      0.17
+     ],
+     [
+      0.93,
+      "tick",
+      0.11
+     ],
+     [
+      1.35,
+      "tick",
+      0.16
+     ],
+     [
+      1.47,
+      "tick",
+      0.12
+     ],
+     [
+      1.62,
+      "tick",
+      0.18
+     ],
+     [
+      2.05,
+      "tick",
+      0.13
+     ],
+     [
+      2.21,
+      "tick",
+      0.16
+     ],
+     [
+      2.33,
+      "tick",
+      0.12
+     ]
+    ],
+    "beds": [
+     [
+      "hum",
+      0.2
+     ],
+     [
+      "clock",
+      0.22
+     ]
+    ],
+    "pause": 0.1
+   },
+   {
+    "name": "boy_waits",
+    "set": {
+     "name": "beach",
+     "yacht": true,
+     "umbrella": false,
+     "time": "dusk",
+     "castle": true,
+     "castle_x": 1760
+    },
+    "narration": "",
+    "actors": [
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1530,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        1.05,
+        "worried"
+       ],
+       [
+        1.6,
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         1530,
+         1382
+        ]
+       }
+      ],
+      "props": {},
+      "auto_feel": false,
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        1.2,
+        0
+       ],
+       [
+        1.85,
+        36
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1200
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1600,
+        1160
+       ],
+       1.5,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 2.0,
+      "box": "FIRST SATURDAY. NO DAD.",
+      "gold": [
+       "DAD"
+      ]
+     }
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "keep": true,
+    "dur": 2.2,
+    "auto_vfx": false,
+    "move": "static",
+    "grade": "storm",
+    "bloom": 0.6,
+    "flare": 0.2,
+    "rays": 0.5,
+    "exposure": 1.0,
+    "vignette": 0.7,
+    "lux": {
+     "rim": [
+      1,
+      0.6,
+      0.45
+     ],
+     "rim_a": 1.1,
+     "shadow_a": 0.55,
+     "shadow_off": 70,
+     "air": 0.03
+    },
+    "sfx": [
+     [
+      0.6,
+      "clink",
+      0.3
+     ],
+     [
+      1.55,
+      "clink",
+      0.24
+     ]
+    ],
+    "beds": [
+     [
+      "wind",
+      0.14
+     ]
+    ]
+   },
+   {
+    "name": "doubled",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.3
+      ],
+      [
+       3.8,
+       0.8
+      ]
+     ],
+     "grow": [
+      [
+       0,
+       4
+      ],
+      [
+       3.8,
+       20
+      ]
+     ]
+    },
+    "narration": "Mine doubled every eight years.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 320,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        2.0,
+        "hopeful"
+       ],
+       [
+        3.2,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 560,
+        "speed": 180
+       },
+       {
+        "t": 1.3,
+        "do": "brisk",
+        "to": 1000,
+        "speed": 340
+       },
+       {
+        "t": 2.6,
+        "do": "run",
+        "to": 1560,
+        "speed": 520
+       }
+      ],
+      "props": {}
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      40,
+      -130
+     ],
+     "follow_lag": 4,
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1200
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        1560,
+        640
+       ],
+       1.35,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "year": [
+       1985,
+       2017
+      ],
+      "y": 600,
+      "size": 86
+     },
+     {
+      "t": 0.08,
+      "dur": 0.76,
+      "box": "$4,000",
+      "gold": [
+       "$4,000"
+      ],
+      "y": 380,
+      "size": 60
+     },
+     {
+      "t": 0.84,
+      "dur": 0.76,
+      "box": "$8,000",
+      "gold": [
+       "$8,000"
+      ],
+      "y": 380,
+      "size": 64
+     },
+     {
+      "t": 1.6,
+      "dur": 0.76,
+      "box": "$16,000",
+      "gold": [
+       "$16,000"
+      ],
+      "y": 380,
+      "size": 70
+     },
+     {
+      "t": 2.36,
+      "dur": 0.69,
+      "box": "$32,000",
+      "gold": [
+       "$32,000"
+      ],
+      "y": 380,
+      "size": 78
+     },
+     {
+      "t": 0.1,
+      "dur": "d-0.1",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 262
+     }
+    ],
+    "sub_gold": [
+     "doubled"
+    ],
+    "trans": {
+     "type": "flash",
+     "dur": 0.25
+    },
+    "keep": true,
+    "dur": 3.05,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.1,
+       "n": 10,
+       "dur": 0.8,
+       "seed": 5
+      },
+      {
+       "t": 1.05,
+       "n": 20,
+       "dur": 0.9,
+       "seed": 6
+      },
+      {
+       "t": 2.0,
+       "n": 40,
+       "dur": 1,
+       "seed": 7
+      },
+      {
+       "t": 2.95,
+       "n": 80,
+       "dur": 1.2,
+       "seed": 8
+      }
+     ]
+    },
+    "sub_y": 740,
+    "bloom": 1.0,
+    "flare": 0.8,
+    "rays": 0.8,
+    "vignette": 0.5,
+    "exposure": [
+     [
+      0,
+      0.9
+     ],
+     [
+      "d",
+      1.08
+     ]
+    ],
+    "lux": {
+     "rim": [
+      1,
+      0.8,
+      0.4
+     ],
+     "rim_a": 1.2,
+     "air": 0.05
+    },
+    "sfx": [
+     [
+      "d-2.2",
+      "riser",
+      0.2
+     ]
+    ],
+    "beds": [
+     [
+      "wind",
+      0.1
+     ],
+     [
+      "birds",
+      0.12
+     ]
+    ],
+    "speed": 1.25,
+    "voice_at": 0.35
+   },
+   {
+    "name": "untouched",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.78
+      ],
+      [
+       2.0,
+       1
+      ]
+     ],
+     "grow": 24,
+     "summit": 24,
+     "sun_screen": [
+      760,
+      860
+     ]
+    },
+    "narration": "Forty years. Sixty-two thousand, untouched.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 2350,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.6,
+        "surprised"
+       ],
+       [
+        2.1,
+        "laugh"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.05,
+        "do": "run",
+        "to": 3080,
+        "speed": 450
+       },
+       {
+        "t": 1.75,
+        "do": "pose",
+        "pose": {
+         "l_sh": -112,
+         "r_sh": 112,
+         "lean": -7,
+         "neck": -16,
+         "l_el": -8,
+         "r_el": 8
+        },
+        "blend": 0.35
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      90,
+      -90
+     ],
+     "follow_lag": 5,
+     "keys": [
+      [
+       0,
+       [
+        2400,
+        160
+       ],
+       1.9
+      ],
+      [
+       1.4,
+       [
+        2800,
+        0
+       ],
+       1.75,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        3150,
+        -120
+       ],
+       1.42,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       2000,
+       62800
+      ],
+      "prefix": "$",
+      "y": 560,
+      "size": 100
+     },
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 262
+     }
+    ],
+    "sub_gold": [
+     "untouched"
+    ],
+    "trans": {
+     "type": "cut"
+    },
+    "keep": true,
+    "dur": 2.9,
+    "fx": {
+     "coins": [
+      {
+       "t": 0.3,
+       "n": 30,
+       "dur": 1.2,
+       "seed": 9
+      },
+      {
+       "t": 1.5,
+       "n": 30,
+       "dur": 2.0,
+       "seed": 10
+      }
+     ]
+    },
+    "sub_y": 720,
+    "bloom": 1.15,
+    "flare": 1.2,
+    "rays": 1.5,
+    "vignette": 0.3,
+    "exposure": [
+     [
+      0,
+      0.85
+     ],
+     [
+      1.5,
+      0.95
+     ],
+     [
+      2.4,
+      1.1
+     ]
+    ],
+    "lux": {
+     "rim": [
+      1,
+      0.84,
+      0.5
+     ],
+     "rim_a": 1.4,
+     "air": 0.08
+    },
+    "vfx": [
+     {
+      "name": "glow_up",
+      "actor": "young",
+      "t": 1.7,
+      "amt": 0.22
+     }
+    ],
+    "mood": "wry",
+    "sfx": [
+     [
+      -0.22,
+      "boom",
+      0.22
+     ],
+     [
+      "v1+0.1",
+      "sparkle",
+      0.35
+     ]
+    ],
+    "beds": [
+     [
+      "birds",
+      0.1
+     ]
+    ],
+    "pause": 0.4
+   },
+   {
+    "name": "who_sailed",
+    "set": {
+     "name": "beach",
+     "yacht": true,
+     "umbrella": false,
+     "time": "golden"
+    },
+    "narration": "His boy sailed every Saturday. With me.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1475,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        "v1-0.6",
+        "grin"
+       ],
+       [
+        "v1+0.3",
+        "smile"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 1.0,
+         "neck": 4.0,
+         "r_sh": 9.1,
+         "r_el": 0.4,
+         "l_sh": -1.7,
+         "l_el": 0.4
+        }
+       },
+       {
+        "t": 0.25,
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": 3.0,
+         "neck": -4.0,
+         "r_sh": 2.4,
+         "r_el": 0.4,
+         "l_sh": 117.8,
+         "l_el": 0.4
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": 2.0,
+         "neck": 2.0,
+         "r_sh": 2.1,
+         "r_el": 0.4,
+         "l_sh": 113.2,
+         "l_el": 96.5
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     },
+     {
+      "id": "boy",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 1665,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        0.45,
+        "laugh"
+       ],
+       [
+        "v1-0.7",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.3,
+        "pose": {
+         "lean": 0,
+         "neck": -6,
+         "r_sh": 6,
+         "r_el": 14,
+         "l_sh": -4,
+         "l_el": 12
+        }
+       },
+       {
+        "t": 0.45,
+        "do": "pose",
+        "pose": {
+         "l_sh": -112,
+         "r_sh": 112,
+         "lean": -3,
+         "neck": -10,
+         "l_el": -8,
+         "r_el": 8
+        },
+        "blend": 0.3
+       },
+       {
+        "t": "v1-0.95",
+        "do": "idle",
+        "blend": 0.35,
+        "pose": {
+         "lean": -3.0,
+         "neck": -10.0,
+         "r_sh": 2.0,
+         "r_el": 6.0,
+         "l_sh": 121.6,
+         "l_el": 56.9
+        },
+        "f": -1
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1570,
+        1080
+       ],
+       1.2
+      ],
+      [
+       "d",
+       [
+        1550,
+        1090
+       ],
+       1.75,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": 2.2,
+      "box": "SAL'S BOAT. SAL'S BOY.",
+      "gold": [
+       "BOY"
+      ]
+     },
+     {
+      "t": "v1+0.05",
+      "dur": 1.3,
+      "say": "Aye, Captain!",
+      "at": "boy"
+     }
+    ],
+    "sub_gold": [
+     "me"
+    ],
+    "trans": {
+     "type": "fade",
+     "dur": 0.4
+    },
+    "turn": true,
+    "turn_at": "v1-0.6",
+    "mood": "tender",
+    "pause": 0.9,
+    "vfx": [],
+    "auto_vfx": false,
+    "exposure": [
+     [
+      0,
+      0.82
+     ],
+     [
+      "v1-0.8",
+      0.95
+     ],
+     [
+      "v1",
+      1.1
+     ]
+    ],
+    "move": "static",
+    "grade": "none",
+    "bloom": 0.85,
+    "flare": 0.8,
+    "rays": 1.2,
+    "vignette": 0.35,
+    "lux": {
+     "rim": [
+      1,
+      0.82,
+      0.5
+     ],
+     "rim_a": 1.3,
+     "shadow_a": 0.3,
+     "air": 0.09
+    },
+    "sfx": [
+     [
+      "v1+0.12",
+      "gulls",
+      0.38
+     ]
+    ],
+    "beds": [
+     [
+      "wind",
+      0.1
+     ]
+    ],
+    "hold": 0.35,
+    "sub_y": 1450
+   },
+   {
+    "name": "captain",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.4
+    },
+    "narration": "That boy still calls me Captain.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.25",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.45,
+        "at": [
+         500,
+         1080
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "tired"
+       ],
+       [
+        "v1-0.7",
+        "smile"
+       ],
+       [
+        "v1+0.3",
+        "sad"
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1+0.3",
+        0
+       ],
+       [
+        "v1+0.75",
+        12
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        335,
+        1120
+       ],
+       2.65
+      ],
+      [
+       "d",
+       [
+        410,
+        1140
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v1-0.6",
+      "dur": 1.0,
+      "box": "NOT HIS DAD. ME.",
+      "gold": [
+       "DAD"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Captain"
+    ],
+    "trans": {
+     "type": "unsmoke"
+    },
+    "mood": "sad",
+    "pause": 0.45,
+    "auto_vfx": false,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": [
+     [
+      0,
+      1.08
+     ],
+     [
+      "d",
+      0.92
+     ]
+    ],
+    "move": "static",
+    "sfx": [
+     [
+      0.4,
+      "clink",
+      0.22
+     ]
+    ],
+    "beds": [
+     [
+      "waves",
+      0.12
+     ]
+    ]
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "lamp": 0.5
+    },
+    "narration": "Ask what it eats first, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.3,
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.6,
+        "at": [
+         700,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.2",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": {
+       "style": "pure",
+       "fill": [
+        0.96,
+        0.96,
+        0.95
+       ],
+       "cap": true
+      },
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1+0.05",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.35,
+        "pose": {
+         "lean": -3.0,
+         "neck": -8.0,
+         "l_hip": 144.4,
+         "l_knee": 128.5,
+         "l_ankle": 15.9,
+         "r_hip": 141.0,
+         "r_knee": 118.7,
+         "r_ankle": 22.4,
+         "r_sh": 14.9,
+         "r_el": 106.6,
+         "l_sh": 122.0,
+         "l_el": 54.5
+        }
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        500,
+        1155
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        505,
+        1165
+       ],
+       1.66,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.35",
+      "box": "SAL'S ATE SATURDAYS.",
+      "gold": [
+       "SATURDAYS"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "eats"
+    ],
+    "mood": "wry",
+    "tail": 0.7,
+    "bloom": 0.75,
+    "flare": 0.35,
+    "rays": 0.45,
+    "vignette": 0.45,
+    "exposure": 1.1,
+    "move": "static",
+    "sfx": [
+     [
+      "v1+0.25",
+      "clink",
+      0.4
+     ]
+    ],
+    "beds": [
+     [
+      "clock",
+      0.1
+     ]
+    ]
    }
-  ]
+  ],
+  "turn_sfx": false
  }
 }

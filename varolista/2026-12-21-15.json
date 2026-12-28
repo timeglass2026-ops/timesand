@@ -1211,141 +1211,222 @@
     "tail": 1
    }
   ],
-  "opener": {
-   "pre": "Stop that",
-   "word": "cr*p",
-   "post": "and look at me. I'm eighty. Listen.",
-   "kind": "any"
-  }
+  "opener": false
  },
- "duration": 36.5,
+ "duration": 35.6,
  "timeline": [
   {
    "type": "film",
-   "set": "den",
-   "dur": 3.95,
-   "words": 10,
+   "name": "punch",
+   "set": "bar",
+   "dur": 2.94,
+   "words": 6,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 3.95
+   "end": 2.94
   },
   {
    "type": "film",
+   "name": "question",
    "set": "bar",
-   "dur": 2.46,
-   "words": 6,
+   "dur": 2.8,
+   "words": 8,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 3.95,
-   "end": 6.41
+   "start": 2.94,
+   "end": 5.74
   },
   {
    "type": "film",
-   "set": "bar",
-   "dur": 2.14,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 2,
-   "start": 6.41,
-   "end": 8.55
-  },
-  {
-   "type": "film",
+   "name": "sweep",
    "set": "office",
-   "dur": 5.6,
+   "dur": 6.98,
    "words": 9,
    "hook": false,
    "turn": false,
-   "i": 3,
-   "start": 8.55,
-   "end": 14.15
+   "i": 2,
+   "start": 5.74,
+   "end": 12.72
   },
   {
    "type": "film",
+   "name": "friends",
    "set": "stairs",
-   "dur": 2.83,
+   "dur": 3.75,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 14.15,
-   "end": 16.98
+   "i": 3,
+   "start": 12.72,
+   "end": 16.47
   },
   {
    "type": "film",
+   "name": "mornings",
    "set": "stairs",
-   "dur": 4.59,
+   "dur": 3.86,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 16.98,
-   "end": 21.57
+   "i": 4,
+   "start": 16.47,
+   "end": 20.33
   },
   {
    "type": "film",
+   "name": "failed",
    "set": "stairs",
    "dur": 3.6,
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 21.57,
-   "end": 25.17
+   "i": 5,
+   "start": 20.33,
+   "end": 23.93
   },
   {
    "type": "film",
+   "name": "again",
    "set": "stairs",
-   "dur": 1.84,
+   "dur": 2.55,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 25.17,
-   "end": 27.01
+   "i": 6,
+   "start": 23.93,
+   "end": 26.48
   },
   {
    "type": "film",
+   "name": "summit",
    "set": "stairs",
    "dur": 4.4,
    "words": 8,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 27.01,
-   "end": 31.41
+   "i": 7,
+   "start": 26.48,
+   "end": 30.88
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "bar",
-   "dur": 5.12,
+   "dur": 4.69,
    "words": 7,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 31.41,
-   "end": 36.53
+   "i": 8,
+   "start": 30.88,
+   "end": 35.57
   }
  ],
- "turn_time": 27.61,
- "drop_at": 27.61,
+ "turn_time": 27.08,
+ "drop_at": 27.08,
  "key": "2026-12-21-15",
- "version": 1,
- "status": "approved",
+ "version": 3,
+ "status": "posted",
  "created": "2026-12-21T23:58:24",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v1.mp4",
- "video_sha": "b4445d08753a444f69441d5bfd22b8f7f65996de",
- "save_sha": "a640edd1fb1bbc5068f49a032ddd06cde1b71048",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-15-v3.mp4",
+ "video_sha": "7df22dc1131136ade20cc3c7da01e252a7276ba4",
+ "save_sha": "782f51303617922b1317087d8f2be87bf68169c8",
  "platform_text": {
   "youtube": "Grandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one. What will you say yes to this week?\n\n#grandpaknows #5am #discipline #nightschool #selfmade",
   "tiktok": "Night school. 1,460 mornings at 5 a.m. Then? What will you say yes to this week?\n\n#discipline #nightschool #selfmade #grandpaknows #fyp",
   "facebook": "Night school. 1,460 mornings at 5 a.m. Then?\n\nGrandpa swept floors by day and studied at five every morning for four years. His friends let go of their threads one by one.\n\nWhat will you say yes to this week?\n\n#discipline #nightschool #selfmade",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.6-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-22T00:00:01",
- "when": "2026-12-26T12:24:00"
+ "updated": "2026-12-24T20:37:09",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "sweep: 7.0 s long, cut into it"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 43.4,
+     "kontraszt": 177.0
+    },
+    {
+     "shot": "question",
+     "atlag": 44.6,
+     "kontraszt": 175.0
+    },
+    {
+     "shot": "sweep",
+     "atlag": 60.5,
+     "kontraszt": 161.5
+    },
+    {
+     "shot": "friends",
+     "atlag": 39.7,
+     "kontraszt": 216.5
+    },
+    {
+     "shot": "mornings",
+     "atlag": 43.3,
+     "kontraszt": 197.0
+    },
+    {
+     "shot": "failed",
+     "atlag": 63.3,
+     "kontraszt": 206.5
+    },
+    {
+     "shot": "again",
+     "atlag": 40.9,
+     "kontraszt": 147.0
+    },
+    {
+     "shot": "summit",
+     "atlag": 128.1,
+     "kontraszt": 221.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 46.1,
+     "kontraszt": 190.5
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 5.046,
+    "moving_frames": 0.999,
+    "longest_still_s": 0.0,
+    "hard_cuts": 56
+   },
+   "hang": {
+    "lufs": -14.1,
+    "lra": 3.8,
+    "peak": -1.2,
+    "silences": [
+     [
+      34.6,
+      1.0
+     ]
+    ]
+   },
+   "hossz": 35.57
+  }
+ },
+ "when": "2026-12-24T19:24:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/nJCWz0m7Ac4",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7723049118016342038]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ACSeyvW-QEQ82qPXxODPjWM\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-24T20:29:44"
 }

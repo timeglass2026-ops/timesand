@@ -1,0 +1,1004 @@
+{
+ "title": "How long since you looked up, kid?",
+ "caption": "For eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.",
+ "hashtags": [
+  "phoneaddiction",
+  "screentime",
+  "fyp",
+  "grandpaknows",
+  "dadanddaughter"
+ ],
+ "topic": "phone",
+ "format": "film",
+ "tema": "ido",
+ "otlet": "trend",
+ "elsobbseg": true,
+ "fejlesztes": "Trend 2026-12-23 (phone-addiction Short, 4M): our own twist is the MIRROR, the daughter copies his head-down habit; the 2026-12-23 sample in the other thread does time-passing, so ours avoids years-in-the-room; question title, 4,018-days counter, wordless diner beat.",
+ "note": "Kitalált történet. 11 év telefonozás, a lánya 6-tól 19 éves koráig.",
+ "script": {
+  "format": "film",
+  "title": "How long since you looked up, kid?",
+  "seed": 2312,
+  "palette": "cold",
+  "turn": 4,
+  "notes": "2006-2017: young Grandpa always on the phone, daughter 6 -> 19; he looks up when she leaves with a suitcase. 11 years = 4,018 days.",
+  "shots": [
+   {
+    "name": "punch",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5,
+     "phone": "mobile",
+     "ring": [
+      0.4,
+      1.6
+     ]
+    },
+    "narration": "Kid. How long since you looked up?",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.0",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.3,
+        "at": [
+         560,
+         1180
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "sad"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "bored"
+       ],
+       [
+        "v1-0.4",
+        "surprised"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        262,
+        1078
+       ],
+       2.7
+      ],
+      [
+       1.1,
+       [
+        430,
+        1150
+       ],
+       1.45,
+       "expo_out"
+      ],
+      [
+       "d",
+       [
+        445,
+        1150
+       ],
+       1.4
+      ]
+     ],
+     "punch": [
+      [
+       "v1-0.3",
+       0.06
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.1",
+      "dur": "d-0.2",
+      "box": "WHEN DID YOU LOOK UP?",
+      "gold": [
+       "UP?"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "looked",
+     "up?"
+    ],
+    "mood": "gruff"
+   },
+   {
+    "name": "question",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "I didn't. Not for eleven years.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": 0.1,
+        "do": "gesture",
+        "kind": "lean_in",
+        "dur": 1.5
+       }
+      ],
+      "face": "sad"
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.7,
+        "focused"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "11 YEARS. HEAD DOWN.",
+      "gold": [
+       "11"
+      ]
+     }
+    ],
+    "sub_gold": [
+     "eleven"
+    ]
+   },
+   {
+    "name": "2006",
+    "set": {
+     "name": "apartment",
+     "rain": 0.3,
+     "book_glow": 0
+    },
+    "narration": "Two thousand six. Her first drawing. I said, later.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1500,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 260,
+      "look": "girl",
+      "x": 1950,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 1690,
+        "speed": 120
+       },
+       {
+        "t": 1.8,
+        "do": "reach"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1600,
+        1140
+       ],
+       1.4
+      ],
+      [
+       "d",
+       [
+        1560,
+        1150
+       ],
+       1.65
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.15,
+      "dur": 1.6,
+      "big": "2006",
+      "sub": "SHE WAS 6",
+      "y": 600,
+      "size": 150
+     }
+    ],
+    "sub_gold": [
+     "later."
+    ],
+    "trans": {
+     "type": "bubble",
+     "dur": 0.9
+    },
+    "sfx": [
+     [
+      1.8,
+      "step_soft",
+      0.4
+     ]
+    ]
+   },
+   {
+    "name": "later",
+    "set": {
+     "name": "apartment",
+     "rain": 0.5,
+     "book_glow": 0
+    },
+    "narration": "Her first bike. Later. Her first heartbreak. Later.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 1500,
+      "f": 1,
+      "face": "focused",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": [
+         1500,
+         1270
+        ]
+       }
+      ],
+      "props": {
+       "r": "phone"
+      }
+     },
+     {
+      "id": "girl",
+      "kind": "kid",
+      "h": 300,
+      "look": "girl",
+      "x": 1680,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.4",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0.4,
+        "do": "trudge",
+        "to": 600,
+        "speed": 150
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        1650,
+        1150
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        1620,
+        1160
+       ],
+       1.9,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.3,
+      "dur": "d-0.2",
+      "counter": [
+       4018,
+       0
+      ],
+      "suffix": " DAYS WITH HER LEFT",
+      "y": 520
+     }
+    ],
+    "sub_gold": [
+     "Later."
+    ],
+    "mood": "sad",
+    "beds": [
+     [
+      "clock",
+      0.35
+     ]
+    ],
+    "sfx": [
+     [
+      0.5,
+      "phone_buzz",
+      0.3
+     ]
+    ]
+   },
+   {
+    "name": "looked up",
+    "set": {
+     "name": "diner",
+     "time": "night",
+     "neon": "blue"
+    },
+    "narration": "Then I looked up. She was nineteen. Head down. Phone.",
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.6",
+        "surprised"
+       ]
+      ],
+      "props": {},
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": "booth"
+       },
+       {
+        "t": "v1-0.6",
+        "do": "idle",
+        "style": "sit",
+        "seat": "booth"
+       }
+      ]
+     },
+     {
+      "id": "daughter",
+      "kind": "woman",
+      "h": 440,
+      "look": "woman",
+      "f": -1,
+      "props": {
+       "r": "phone"
+      },
+      "face": "bored",
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "phone",
+        "seat": "booth2"
+       }
+      ]
+     }
+    ],
+    "text": [
+     {
+      "t": "v1",
+      "dur": "d-0.2",
+      "box": "HEAD DOWN. LIKE ME.",
+      "gold": [
+       "LIKE",
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "Head",
+     "down."
+    ],
+    "mood": "cold",
+    "sfx": [
+     [
+      "v1-0.1",
+      "phone_buzz",
+      0.4
+     ]
+    ],
+    "move": "crash_in",
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.53
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "air": 0.08,
+     "dof": 10
+    },
+    "bloom": 0.5,
+    "turn": true
+   },
+   {
+    "name": "hours back",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "She learned it from me, kid.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa_bare",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-0.4",
+        "do": "puff",
+        "dur": 2
+       }
+      ],
+      "face": [
+       [
+        0,
+        "sad"
+       ],
+       [
+        "v1-0.3",
+        "cry"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        320,
+        1118
+       ],
+       1.9
+      ],
+      [
+       "d",
+       [
+        300,
+        1100
+       ],
+       2.3
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "SHE LEARNED IT FROM ME.",
+      "gold": [
+       "ME."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "learned"
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    },
+    "mood": "tender",
+    "bloom": 0.45,
+    "lux": {
+     "dir": [
+      -0.85,
+      -0.53
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.55,
+     "air": 0.05,
+     "dof": 11
+    }
+   },
+   {
+    "name": "kicker",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.5
+    },
+    "narration": "Look up. Somebody's learning from you.",
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 540,
+      "look": "grandpa",
+      "props": {
+       "r": "cigar"
+      },
+      "do": [
+       {
+        "t": -4,
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair"
+       },
+       {
+        "t": "v1-1.2",
+        "do": "gesture",
+        "kind": "point",
+        "dur": 1.4,
+        "at": [
+         700,
+         1200
+        ]
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.5",
+        "smirk"
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": "smile",
+      "do": [
+       {
+        "t": 0,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        380,
+        1130
+       ],
+       1.7
+      ],
+      [
+       "d",
+       [
+        420,
+        1140
+       ],
+       1.85
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.2",
+      "box": "THEY LEARN FROM YOU.",
+      "gold": [
+       "YOU."
+      ]
+     }
+    ],
+    "sub_gold": [
+     "learning"
+    ],
+    "tail": 1,
+    "mood": "cold"
+   }
+  ],
+  "opener": false
+ },
+ "motor": "mirror",
+ "targy": "phone",
+ "mondanivalo": "I spent eleven years teaching my daughter one thing without a word: the phone matters more than you.",
+ "csavar": "When he finally looks up, his nineteen-year-old daughter is sitting across from him with her own head down in a phone, exactly like he taught her.",
+ "csavar_shot": 4,
+ "stab": {
+  "otletes": {
+   "note": "A hét legnézettebb Shortsa (telefonfüggőség, 4 millió) a mi témánk: saját történetet írtunk rá, egy apa, aki 11 évig nem nézett fel.",
+   "shots": [
+    "punch",
+    "looked up"
+   ]
+  },
+  "iro": {
+   "note": "Kérdéssel nyit, a 'later' kétszer szól, a csavar tükör: amikor felnéz, a lánya ugyanúgy lehajtott fejjel ül.",
+   "shots": [
+    "punch",
+    "later",
+    "looked up"
+   ]
+  },
+  "latvany": {
+   "note": "Lakás a 'majd később' éveinek, kék neonos diner a tükörképnek: két lehajtott fej egy asztalnál.",
+   "shots": [
+    "2006",
+    "looked up"
+   ]
+  },
+  "operator": {
+   "note": "Hideg paletta, a dinerben csak a két telefon világítja az arcokat; a néma képen a kamera lassan felemelkedik.",
+   "shots": [
+    "looked up",
+    "hours back"
+   ]
+  },
+  "animacio": {
+   "note": "A kislány odamegy, nyújtja a rajzot, majd elkullog; a dinerben ő nyúl át az asztalon, a lánya fel sem néz.",
+   "shots": [
+    "2006",
+    "later"
+   ]
+  },
+  "hang": {
+   "note": "A telefon rezeg, a falióra ketyeg, a dinerben a zsivajon át csak a lánya telefonja zümmög.",
+   "shots": [
+    "later",
+    "looked up"
+   ]
+  },
+  "vago": {
+   "note": "A napszámláló 4018-tól nulláig fogy, a csavar után 2,4 másodperc csend jön, mielőtt Grandpa megszólal.",
+   "shots": [
+    "later",
+    "hours back"
+   ]
+  },
+  "kritikus": {
+   "note": "Első olvasásra a nyitás volt gyenge; kérdésre cseréltük, ami a felkapott Shortsnál is működik.",
+   "shots": [
+    "punch"
+   ]
+  }
+ },
+ "duration": 32.2,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 3.21,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.21
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 2.92,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.21,
+   "end": 6.13
+  },
+  {
+   "type": "film",
+   "name": "2006",
+   "set": "apartment",
+   "dur": 6.69,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.13,
+   "end": 12.82
+  },
+  {
+   "type": "film",
+   "name": "later",
+   "set": "apartment",
+   "dur": 5.2,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 12.82,
+   "end": 18.02
+  },
+  {
+   "type": "film",
+   "name": "looked up",
+   "set": "diner",
+   "dur": 5.1,
+   "words": 10,
+   "hook": false,
+   "turn": true,
+   "i": 4,
+   "start": 18.02,
+   "end": 23.12
+  },
+  {
+   "type": "film",
+   "name": "hours back",
+   "set": "den",
+   "dur": 5.33,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 23.12,
+   "end": 28.45
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 3.74,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 28.45,
+   "end": 32.19
+  }
+ ],
+ "turn_time": 18.02,
+ "drop_at": 18.02,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "2006: 6.7 s long, cut into it"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 42.7,
+     "kontraszt": 179.0
+    },
+    {
+     "shot": "question",
+     "atlag": 46.3,
+     "kontraszt": 189.0
+    },
+    {
+     "shot": "2006",
+     "atlag": 68.2,
+     "kontraszt": 159.5
+    },
+    {
+     "shot": "later",
+     "atlag": 50.7,
+     "kontraszt": 163.0
+    },
+    {
+     "shot": "looked up",
+     "atlag": 103.1,
+     "kontraszt": 202.5
+    },
+    {
+     "shot": "hours back",
+     "atlag": 50.0,
+     "kontraszt": 192.5
+    },
+    {
+     "shot": "kicker",
+     "atlag": 44.2,
+     "kontraszt": 168.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.45,
+    "moving_frames": 0.989,
+    "longest_still_s": 0.03,
+    "hard_cuts": 47
+   },
+   "hang": {
+    "lufs": -14.7,
+    "lra": 4.0,
+    "peak": -1.3,
+    "silences": []
+   },
+   "hossz": 32.2
+  }
+ },
+ "key": "2026-12-23-2",
+ "version": 3,
+ "status": "approved",
+ "created": "2026-12-23T14:36:26",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v3.mp4",
+ "video_sha": "2da6601f250b922d80174c7bdcf795f54685cf68",
+ "save_sha": "9db6d46bbe8a22c50192f1ea864c171f05bc9e38",
+ "platform_text": {
+  "youtube": "For eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either. What would you plan for this weekend?\n\n#grandpaknows #dadanddaughter #phoneaddiction #screentime #fyp",
+  "tiktok": "How long since you looked up, kid? When did you last do this?\n\n#phoneaddiction #screentime #grandpaknows #dadanddaughter #fyp",
+  "facebook": "How long since you looked up, kid?\n\nFor eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.\n\nWhen did you last do this?\n\n#phoneaddiction #screentime #grandpaknows",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-27T20:45:51",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "when": "2026-12-28T19:23:00"
+}

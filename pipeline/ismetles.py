@@ -266,6 +266,10 @@ def rotate_opener(script, recent_scripts, seed):
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
     import nyito
     op = script.get("opener")
+    if not nyito.ENABLED:                 # owner 2026-12-23: no swearing at the start any more
+        if op:
+            script["opener"] = False
+        return None
     if op is False:
         return None
     if script.get("format") not in nyito.FORMATS and not op:

@@ -3,6 +3,30 @@
 You are run on a schedule (twice a day) in this repository. You are the writer of the series
 "TimeGlass" (TimeGlass Studio). Do these steps, then commit and push to the default branch.
 
+## !! 0s. ONLY 3D FILMS NOW - THIS SECTION BEATS EVERYTHING BELOW (owner 2026-12-28: "Nagyon szuper, ezek menjenek, cseréld le az összes videót a stúdióban, ezeket kezdjük el gyártani, figyeljük meg melyik megy jobban, és az alapján gyártsd le") !!
+- The studio makes ONLY real 3D films (`"format": "film3d"`, engine/film3d, Blender). The pictures are computed on the
+  owner's own computer and built by the 3D thread, NOT by this task and NOT on GitHub Actions. config.json "only_3d": true.
+- YOUR JOB IN A RUN: 1. read elemzes/3D-MERES.md (which 3D film goes better) and elemzes/FEJLODESI-NAPLO.md; 2. if
+  fewer than 6 stories wait in `forgatokonyvek/3d/`, write 1-2 new ones there; 3. `python3 pipeline/film3d.py ellenoriz
+  forgatokonyvek/3d/*.json` must print 0 errors; 4. commit. Enough stories waiting? Then change nothing and stop.
+- Do NOT write film / rope / any other old format, do not dress old scripts, do not start the crew, do not touch
+  varolista items with format film3d (a change request on one is done by the 3D thread).
+- The old stock in `forgatokonyvek/*.json` is a store of good ideas: a story may be retold for 3D (new words, new turn).
+- THE STORY (the owner's own prompt, 2026-12-27): at most 24 s, 6-8 lines, a line has at most 10 words and ONE new
+  piece of information. Line 1 = one concrete, strange fact ("wait, what?"), no greeting, no question, no swearing. Every
+  next line answers the last question AND opens a new one. The biggest question is answered only in the last but one
+  line, with a turn nobody can guess. The last line closes the story and points back to line 1. About time or family
+  (money only tied to them). Invented stories are never shown as true: say so in "description"; numbers must be right.
+- THE PICTURE: Grandpa's PAST plays on an American small-town main street or places like it, warm gold, with a YOUNG
+  Grandpa (or a child, or whoever he tells about); TODAY plays in his dark old-money house (whisky, cigar, fireplace,
+  golden lions, cane, sea, elegant black car, never flashy); hard times and phones are cold blue. 8-11 shots, every shot
+  another place or camera angle, one big readable prop per shot, something new at seconds 4-6 (most people leave there).
+- FILE `forgatokonyvek/3d/YYYYMMDD-short-name.json`: {"title", "titles": [3], "first_lines": [3], "strongest": "which and
+  why", "tema3d": "penz_csalad | ido_gyerek | szulok | testverek | hazassag | munka", "nyitas": "titok | szam | targy |
+  tett | ellentet", "helyszin": "main place", "description": "... This is an invented story.", "hashtags": [..],
+  "lines": [{"say": "Grandpa's line", "see": "what the viewer sees", "opens": "which question opens"}], "notes_hu"}.
+  Never the same tema3d + nyitas pair as the last 3 films; follow "Mit csinál a következő film" in 3D-MERES.md.
+
 > THE CREW (owner 2026-12-21 23:31 Budapest: "build a whole agency that works on my videos all the time, on the lights,
 > the stories, the ideas, the sounds, the cuts ... a professional team, everyone has a job, and make the videos like
 > that"): every new film is made by the crew in csapat/CSAPAT.md: idea scout, writer, production designer,
@@ -229,20 +253,30 @@ in every money story (data), "EXAMPLE ... NOT ADVICE." on the money moment, hone
 two, rewrite. Open with the strangest true sentence of the story ("I paid my son to visit me. Fifty bucks an hour."),
 not with the theme. Also set `"targy"`: the one object of the story (an object may carry max 2 stories in the stock).
 
-## !! 0r. EVERY LINE ANSWERS ONE QUESTION AND OPENS THE NEXT (owner 2026-12-27, two videos he sent: "use every word they say so that our videos get more views") !!
+## !! 0r. THE YOUTUBE TEAM: SHORT FILMS, AND EVERY ANSWER OPENS THE NEXT QUESTION (owner 2026-12-27: "Epitsd bele ezt nekünk" with the youtube-agent skill; the same day, two videos: "use every word they say so that our videos get more views") !!
 
-Checked by `pipeline/kivancsisag.py` for films/ropes named 20261228 or later. How to write it:
-- **Open loops.** Say something that makes people go "wait, what?". They stay to find out. Then answer it, and let that answer make
-  them go "wait, what, again?". Do it to the end. "My brother went missing for two days." (What happened?) "We found his car at the
-  airport." (Why the airport?) "One-way ticket to Vegas." (Why Vegas?) "He flew there to marry a girl he met that week." (Who is she?)
-- In the item: `"hurkok": [{"nyit": 0, "kerdes": "Did she ever forgive him?", "zar": 7}, ...]`. `kerdes` is what the VIEWER asks, in his
-  words. The biggest question opens in shot 0 and is answered in the last third. Never answer a question while no other one is open.
-  About one question for every three lines or more.
-- **First line.** `"horog"`: one of the 21 opening shapes in `HOROG` (never the same twice in a row). Write 5 first lines, score them with
-  `kivancsisag.hookscore()`, keep the best (7+ of 10): max 9 words, a gap, a person, a number, no slow start, no vague words.
-- **Title.** Not cut off on a phone (55 characters), not the same sentence as the first line, no vague words (thing, secret, amazing).
-- **From somebody else's hit (2x+ its channel's own median) take only the title shape, the hook shape and the structure** (hook, test,
-  verdict), then write it new in Grandpa's voice. Never their words, pictures or story.
+The skill is in `.claude/skills/youtube-agent` (11 roles). In a scheduled run you do not start it; its work is in the steps
+below. This file wins over the skill. Checked for films/ropes named 20261228 or later by `pipeline/ytcsapat.py` and
+`pipeline/kivancsisag.py` (both run inside minoseg.py).
+- **Read `elemzes/YT-CSAPAT.md` first** (rebuilt after every analyzer run): the ONE fix of the week, and for every video the 2
+  seconds where most people left and the line they heard. Apply the fix in every script of this run.
+- **Length = words.** Stay under `word_budget` in `elemzes/ytcsapat.json` (2026-12-27: 54 words = 32 s; the film engine needs 45). Why:
+  the voice got slower, so a 65-word film grew from 29 to 39 s, and people watch about 17 s of a film whatever its length:
+  under 31 s they see 55% of it, over 36 s 46%. This replaces "50-75 words" everywhere in this file. Cut lines, never speed up the voice.
+- **Seconds 4-6 lose the most people** (15-38% in 2 s), usually while Grandpa asks the question of 0k in his den. Keep the
+  question, but something new must happen in the picture under it: the object, the person, the place of the story.
+- **Open loops.** Every line answers one question and opens the next: "My brother went missing for two days." (What happened?)
+  "We found his car at the airport." (Why there?) "One-way ticket to Vegas." (Why Vegas?) In the item:
+  `"hurkok": [{"nyit": 0, "kerdes": "Did she ever forgive him?", "zar": 7}, ...]`: `nyit` / `zar` = the shot that opens / answers it,
+  `kerdes` = what the VIEWER asks. The biggest one opens in shot 0 and is answered in the last third; never answer one while no
+  other is open; about one question for every three lines.
+- **First line:** `"horog"` = one of the 21 opening shapes in `kivancsisag.HOROG`, never the same twice in a row. Write 5, pick by ear.
+  `hookscore()` only finds vague or slow lines: on our own videos the score did not follow views, so never choose by it.
+- **Title:** max 55 characters, not the same sentence as the first line, no vague words (thing, secret, amazing).
+- **From somebody else's hit** (2x+ its channel's own median, `elemzes/trendek.json`) take only the title shape and the structure.
+- **Long 16:9 videos** carry `"fejezetek": [{"shot": 0, "cim": "3-5 words"}, ...]` in the item (3 or more, the first at shot 0, each 10 s+):
+  the upload puts them into the description as chapters.
+- **Old stock:** scripts over the budget are printed as tips. When the crew dresses an old script, the writer first cuts it to the budget.
 
 ## 0. Read what the viewers told us (analyzer, owner 2026-11-30)
 Read `elemzes/jelentes.md` and `elemzes/szabalyok.json` (written by `pipeline/elemzo.py` from YouTube retention data;
@@ -250,7 +284,7 @@ it only changes once videos have 300+ views). Follow it in everything you write 
 - `kind_weights`: write more of the kinds with a high weight (long story / short summary / comparison / ages).
 - `max_seconds`: keep each kind under that length.
 - `cut_scene_types`: people swipe away in these scene types: make them shorter and livelier, or leave them out.
-- `hook_rule`: if set, the first 2 seconds lose too many people: stronger hook (number, contrast, motion, frame 0).
+- `hook_rule`: if set, too many people are gone by second 8: do what it says (see also 0r).
 - `favour_topics` / `avoid_topics`: more of the topics people watch, fewer of the weak ones (still keep the mix).
 Also look in `uploads/` or the latest owner message for TikTok Studio screenshots (watch-time graph): read where people
 leave and apply it the same way. Keep at least 10% of new scripts for experiments, so we keep learning.
@@ -341,18 +375,16 @@ Mix: of the comparison slots, alternate HEAP and LOSS houses; legends keep their
   parent did that you never saw (she set your plate, he stood on tiptoe), a counter that grows on their side and
   stays near 0 on yours, the loss, then the number. Caption ends with a share line ("Send this to your mom.").
   Model `forgatokonyvek/minta/house-her-sundays.json` (house `act: "away"`, `plate`).
-- **BLEEPED OPENER in EVERY video** (owner 2026-12-11, replaces "never in the first seconds"): the video starts with
-  Grandpa snapping a funny line with ONE swear word, BLEEPED in the audio and masked on screen. Top level
-  `"opener": {"pre": "Oh, for", "word": "f*ck's", "post": "sake. Put the phone down, kid.", "kind": "time"}`
-  (max 13 words besides `word`, about 3 s, leads into the story's topic; `word` masked; NO swear word in `pre`/`post`
-  because those are voiced). Leave it out and `ismetles.rotate_opener` picks one of the 30 lines in `engine/nyito.py`
-  that was not used in the last 8 videos. Never any swear word (masked or not) in the title, caption, hashtags or
-  thumbnail. Other swearing stays masked in `say` bubbles only, at most 2 per video.
+- **NO SWEARING AT THE START ANY MORE** (owner 2026-12-23: "nem kell a csúnya beszéd az elejére"; replaces the
+  2026-12-11 bleeped opener). Do NOT write `"opener"`; the engine no longer adds a bleeped line (`engine/nyito.py`
+  ENABLED = False) and minoseg rejects an `"opener"` object. The first shot is the story's own punch line, clean,
+  attention-grabbing: a number, a shocking fact or a question (0k). No swear word (masked or not) in the first shots,
+  the title, caption, hashtags or thumbnail. Elsewhere at most one masked swear in a `say` bubble, only if it truly fits.
 
 ### 0g. BETTER AFTER EVERY VIDEO (owner 2026-12-10: "always analyse the YT Shorts and the famous channels, every video must be better, improve after every video") - HARD RULE, checked by `pipeline/fejlodes.py`
 Two files are refreshed automatically by the dashboard workflow; read both before writing anything:
 - `elemzes/fejlodes.json` (Hungarian twin `elemzes/FEJLODESI-NAPLO.md`, made by `pipeline/fejlodes.py` after every
-  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % stayed, % watched)
+  analyzer run): every posted video compared with the 5 before it at the same age (views at 48 h, % still watching at 8 s, % watched)
   -> `videos[].lesson` (better / worse and what was different) and `next_rules` (best/weakest format, title shape,
   topic, length, strongest hook). If `last.lesson.verdict` is "rosszabb", the next script must NOT repeat that
   format + title shape + length combination.
@@ -435,10 +467,9 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
   `forgatokonyvek/minta/whatif-hours-left.json` (never copy it; topic list in the elemzes file).
 
 ### 0k. HOOK ORDER: PUNCH FIRST, THEN THE QUESTION, "WHAT IF" FIRST (owner 2026-12-11: "start with something punchy like the swearing, then ask this attention-grabbing question, but What if should be first")
-- **Every video opens in this order:** (1) the punch: Grandpa's short bleeped opener line (the rotating bleeped
-  openers from the new Grandpa voice work, PR #39, once merged; until then a blunt line without swearing) ->
+- **Every video opens in this order:** (1) the punch: Grandpa's short, CLEAN, blunt line, no swearing (owner
+  2026-12-23: no bleeped opener any more) ->
   (2) right after it, within the first 3 s, ONE curiosity question in the second person -> (3) the story.
-  This owner rule overrides "never in the hook scene" in 0f for the bleeped opener only; titles and captions stay clean.
 - **Question openers, in priority order.** "What if" is the first choice and the most used, about every second video.
   The others rotate, and none repeats in 3 videos in a row:
   1. **What if ...?** - "What if every minute on your phone cost you $1?"
@@ -470,7 +501,7 @@ Never copy a title, a character, a series name or a picture; build the SHAPE wit
 - **Shape:** shot 1 punch (2-9 words, 0k) -> shot 2 the question (0k) -> `bubble` into the memory (office 1978, the
   apartment, the rainy street, the stairs) -> one hard TURN (`"turn"`: coin storm, lightning, a door, a decision) ->
   payoff (years tick on the stairs, the summit) -> `unbubble` back to Grandpa -> the felt number (counter) -> a short
-  closing order to the kid. 8-10 shots, 50-75 words (about 25-30 s with the boss voice; data: under 30 s ~8x the
+  closing order to the kid. 8-10 shots, word budget: 0r (under 32 s; data: under 30 s ~8x the
   views), max 16 words per shot, a boxed CAPS caption (max 26 characters) on most shots, money moments get the money
   storm (`"fx": {"coins": [...]}`), money stories carry "EXAMPLE. NOT ADVICE." (small box, `"size": 28, "y": 250`).
 - **Sad beats have props now (2026-12-15):** in `den` / `apartment` sets: `"empty_chair": true` (Grandma's chair,

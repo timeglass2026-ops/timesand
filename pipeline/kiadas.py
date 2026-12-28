@@ -8,7 +8,7 @@ So before each upload we make a high-bitrate copy that the platforms treat as a 
 - Facebook / Instagram Reels: 1080x1920 at ~12 Mbit/s (above that Meta just compresses harder).
 - TikTok: 1080x1920 at ~15 Mbit/s (same as the hand-made "-HQ.mp4" files).
 Landscape (16:9 long) sources keep 16:9: YouTube 2560x1440, others 1920x1080; over 2 min max 16 Mbit/s.
-All: H.264 High, 30 fps, 1 s keyframes, BT.709, AAC 320k 48 kHz, faststart.
+All: H.264 High, 30 fps (60 when the film itself has 60: the 3D films, 2026-12-28), 1 s keyframes, BT.709, AAC 320k 48 kHz, faststart.
 If ffmpeg is missing or fails, the master is uploaded unchanged (never blocks a post)."""
 import os
 import shutil
@@ -41,22 +41,33 @@ def probe(src):
         return 1080, 1920, 60.0
 
 
+def fps(src):
+    """60 for a film made with 60 pictures a second (owner 2026-12-27: smooth motion), else 30"""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=avg_frame_rate",
+                            "-of", "default=nw=1:nk=1", src], capture_output=True, text=True, timeout=60).stdout.strip()
+        a, b = r.split("/")
+        return 60 if float(a) / float(b) > 45 else 30
+    except Exception:
+        return 30
+
+
 def command(src, out, platform):
     p = dict(PROFILES[platform])
     r = p["rate"]
     w, h, secs = probe(src)
-    preset = "slow"
+    preset, f = "slow", fps(src)
     if w > h:   # 16:9 long video (WHAT IF --long, 2026-12-11): same quality, landscape frame
         p["w"], p["h"] = p["h"], p["w"]
     if secs > 120:   # long videos: keep the file and the encode time sane on the 2-core runner
         r = min(r, 16)
         preset = "medium"
     return ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
-            "-vf", f"scale={p['w']}:{p['h']}:flags=lanczos+accurate_rnd+full_chroma_int:out_color_matrix=bt709,fps=30,format=yuv420p",
+            "-vf", f"scale={p['w']}:{p['h']}:flags=lanczos+accurate_rnd+full_chroma_int:out_color_matrix=bt709,fps={f},format=yuv420p",
             "-c:v", "libx264", "-preset", preset, "-profile:v", "high", "-level", "5.1",
             "-b:v", f"{r}M", "-minrate", f"{int(r * 0.8)}M", "-maxrate", f"{int(r * 1.25)}M", "-bufsize", f"{r * 2}M",
             "-x264-params", "aq-mode=3:aq-strength=1.0:deblock=-1,-1",
-            "-g", "30", "-keyint_min", "30", "-sc_threshold", "0", "-bf", "2",
+            "-g", str(f), "-keyint_min", str(f), "-sc_threshold", "0", "-bf", "2",
             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
             "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-ac", "2",
             "-movflags", "+faststart", out]

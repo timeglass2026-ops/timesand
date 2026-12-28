@@ -25,7 +25,9 @@ bad(lambda v: v.pop("hurkok"), "hurkok")
 bad(lambda v: v["hurkok"].__setitem__(0, {"nyit": 0, "kerdes": "Did she forgive him?", "zar": 4}), "big question")
 bad(lambda v: v.update(hurkok=v["hurkok"][:1]), "no new question")
 bad(lambda v: v["hurkok"].__setitem__(1, {"nyit": 5, "kerdes": "Why wasn't he there?", "zar": 3}), "nyit < zar")
-bad(lambda v: v["script"]["shots"][0].update(narration="Today let me tell you an important story about responsibility"), "scores")
+slow = copy.deepcopy(GOOD)
+slow["script"]["shots"][0]["narration"] = "Today let me tell you an important story about responsibility"
+assert K.problems(P, slow) == [] and any(x.startswith("hook:") for x in K.advice(P, slow))      # a tip, never a refusal
 bad(lambda v: v.update(title="The amazing lesson"), "vague")
 bad(lambda v: v.update(title="One seat stayed empty and it was mine"), "same as the first line")
 bad(lambda v: v.update(title="x" * 70), "phone")

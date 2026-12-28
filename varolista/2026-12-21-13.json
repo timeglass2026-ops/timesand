@@ -807,17 +807,13 @@
     0.12
    ]
   ],
-  "opener": {
-   "pre": "Hey!",
-   "word": "Sh*t!",
-   "post": "Did you just say you're BORED? At your age?",
-   "kind": "time"
-  }
+  "opener": false
  },
  "duration": 23.6,
  "timeline": [
   {
    "type": "film",
+   "name": "grandpa",
    "set": "den",
    "dur": 2.8,
    "words": 0,
@@ -829,6 +825,7 @@
   },
   {
    "type": "film",
+   "name": "age 6",
    "set": "home",
    "dur": 3.6,
    "words": 0,
@@ -840,6 +837,7 @@
   },
   {
    "type": "film",
+   "name": "age 10",
    "set": "park",
    "dur": 3.4,
    "words": 0,
@@ -851,6 +849,7 @@
   },
   {
    "type": "film",
+   "name": "age 16",
    "set": "park",
    "dur": 3.2,
    "words": 0,
@@ -862,6 +861,7 @@
   },
   {
    "type": "film",
+   "name": "age 35",
    "set": "home",
    "dur": 3.6,
    "words": 0,
@@ -873,6 +873,7 @@
   },
   {
    "type": "film",
+   "name": "breaks it",
    "set": "home",
    "dur": 4.0,
    "words": 0,
@@ -884,6 +885,7 @@
   },
   {
    "type": "film",
+   "name": "kicker",
    "set": "den",
    "dur": 3.0,
    "words": 0,
@@ -897,18 +899,87 @@
  "turn_time": 16.8,
  "drop_at": 16.8,
  "key": "2026-12-21-13",
- "version": 1,
- "status": "approved",
+ "version": 3,
+ "status": "posted",
  "created": "2026-12-21T14:16:38",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-13-v1.mp4",
- "video_sha": "65c162bccac5126d608c1580389a164d6731e6ed",
- "save_sha": "77dd97ad68057e42f68286d3f6e04a776b391fc1",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-21-13-v3.mp4",
+ "video_sha": "c94053a5330c955ae89727af2585e70e560e0ede",
+ "save_sha": "9ef87b9317d9b34a9d3477547eb3340b4bd7bde5",
  "platform_text": {
   "youtube": "Every day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\n#dad #parenting #later #familytime #grandpaknows",
   "tiktok": "He heard \"later\" every day. Then he had a son. Who is waiting for you to look up?\n\n#dad #parenting #later #familytime #fyp",
   "facebook": "He heard \"later\" every day. Then he had a son.\n\nEvery day he heard \"later\". At 35 his own son asked him to look. This time he put the phone down.\n\nWho is waiting for you to look up?\n\n#dad #parenting #later",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-21T14:17:59",
- "when": "2026-12-25T12:28:00"
+ "updated": "2026-12-24T12:42:18",
+ "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "grandpa",
+     "atlag": 56.7,
+     "kontraszt": 216.5
+    },
+    {
+     "shot": "age 6",
+     "atlag": 69.5,
+     "kontraszt": 144.0
+    },
+    {
+     "shot": "age 10",
+     "atlag": 72.2,
+     "kontraszt": 119.0
+    },
+    {
+     "shot": "age 16",
+     "atlag": 62.9,
+     "kontraszt": 136.5
+    },
+    {
+     "shot": "age 35",
+     "atlag": 145.4,
+     "kontraszt": 151.0
+    },
+    {
+     "shot": "breaks it",
+     "atlag": 156.8,
+     "kontraszt": 167.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 47.0,
+     "kontraszt": 164.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.344,
+    "moving_frames": 0.983,
+    "longest_still_s": 0.03,
+    "hard_cuts": 20
+   },
+   "hang": {
+    "lufs": -15.0,
+    "lra": 6.0,
+    "peak": -0.5,
+    "silences": []
+   },
+   "hossz": 23.6
+  }
+ },
+ "when": "2026-12-24T12:36:00",
+ "published": {
+  "youtube": "https://youtube.com/shorts/KIDmwWiGMbY",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7722926948980705302]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Apla_eXZC-kdXj4-9Yi5FVe\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-24T12:39:10"
 }

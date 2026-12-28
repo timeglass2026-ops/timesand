@@ -6,6 +6,90 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-27
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (a visszaesés tart)
+- 12-24 óta minden videó 160-610 nézés/48 óra (előtte ~1000). "Two brothers. One grave." 46 mp: 188; "Night school" 317,
+  átlagos végignézés 34% (előtte 51%). A végignézés esése nem csak ünnepi hatás: a nézők hamarabb mennek el.
+- Ezek mind az új hanggal újragyártott filmek (12-23 este óta): az ünnep és az új hang együtt jött, külön nem látszik,
+  melyik a ok. Figyelni: ha 12-28 után is 50% alatt marad a végignézés, a hangot/tempót kell vizsgálni.
+- Egyetlen felfelé: "What if Grandma had let go in 1974?" 612 (1,93x a mostani mediánhoz): a What if cím tart.
+
+### YouTube Shorts – a hét nyertesei
+- A "felnézés" téma még mindig nő: 29M + 10M + 7M + 2M. "Two Kinds of Parents" anya-témák 5-7M.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. Csak ≤30 mp: a 46 mp-es film 0,2x lett. A hosszú filmeket vágni kell.
+2. What if címek elsőbbséggel: "What if your dad had said yes that night?" típus, 25-30 mp.
+3. Szilveszteri felnézés-film (tegnapi ötlet) 12-31 előtt kint legyen.
+
+## 2026-12-26
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (karácsonyi visszaesés)
+- A karácsonyi videók gyengébbek: "Night school…" 390 (0,48x), "The bank said no…" ROPE 193 (0,2x), "He heard later…" 806.
+  Valószínűleg részben ünnepi hatás (kevesebb görgetés), de a minta egyértelmű: pénz/kitartás ROPE és állító cím most nem megy.
+- A győztes: "Two dads. Same evenings. Different visitors." 24 mp, 73% átlagos végignézés (előtte 44%): RÖVID + KÉT ÉLET.
+
+### YouTube Shorts – a hét nyertesei
+- "What If You Were the Only One Who Looked Up?" 28M; a téma másolatai is 0,8-8,8M ("He Looked Up… And Saved Everyone",
+  "The World Was Busy on Their Phones" 3D, 27 s). A "felnézés" ma a legnagyobb téma a Shortsban.
+- "Moms Who Always Pick The Little One" 5,4M, "Two Kinds of Moms at the Pool" 4M: a "kétféle szülő" sorozat ontja a milliókat.
+- Animációs mémek ("Commas Matter" 4,8M, 28 s; 11 s-os mém 2,6M): nagyon rövid, egy poén.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. Két-élet filmek 24 mp-re vágva, ez a fő irány az ünnepek alatt (73% végignézés).
+2. "Two kinds of dads" saját sorozat: "Dads who always say 'later' vs dads who say 'show me'" – osztott kép, néma, 25 s.
+3. Felnézés-film saját csavarral: "Everyone filmed it. One grandpa watched it." (tűzijáték/szilveszter, mindenki
+   telefonnal veszi, egy ember csak nézi; aktuális szilveszterre, néma, 30 s).
+4. ROPE most pihen 1-2 napot (0,2x), utána rövidebben (≤30 s) teszteljük újra.
+
+## 2026-12-25
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- "Two dads. Same evenings. Different visitors." 24 mp-es film: 1266/48 óra (1,24x) – a legrövidebb, és jobb lett.
+- "Two Fridays" 48 órára 1,02x-re állt be: a két-élet forma stabil ~1000, a rövidség adja a pluszt.
+- Legerősebb nyitókép: "Same $50 a week. Two brothers. 40 years." – szám + két ember + évek, egy sorban.
+
+### YouTube Shorts – a hét nyertesei
+- "What If You Were the Only One Who Looked Up?" már 26,6M (Simply Wordless) + a másolata 6,8M: a téma ünnepekkor is nő.
+- "Which Mom did you have?" (Two Kinds of Parents) 5,9M, 42 s: választós kérdés, a néző magát keresi.
+- "It's your life, not theirs." (ToonVex) 1,8M, 42 s: rövid, kijelentő, de "you"-val.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. 24-26 mp-es két-élet filmek: a "Two dads" hossza legyen a cél (minden felesleges kép ki).
+2. "Which dad did you have?" választós film: 3 apa egy képen (telefonos, túlórás, aki ott van), a néző választ,
+   Grandpa a végén: "I was the first one." – saját forma, nem másolat.
+3. Karácsonyi idő-film (most aktuális): "How many Christmases with your parents are left?" fogyó számmal, 25 mp.
+
+## 2026-12-24
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink
+- "Same job. Two Fridays. Who had visitors?" 1411/48 óra (1,38x): a kérdés-cím + két élet összehasonlítás most a legjobb.
+- Legerősebb nyitókép: "How many calls does your dad have left?" (100% maradt): fogyó szám a szülőről.
+- Állító címek (bar, eleven dollars) 0,9-1,1x: maradjunk a kérdéseknél.
+
+### YouTube Shorts – a hét nyertesei (a "felnézés" téma robban)
+- "What If You Were the Only One Who Looked Up?" (Simply Wordless): 22,4M, napi 10M, 61 s, SZÖVEG/BESZÉD NÉLKÜL.
+  Egy második csatorna ugyanerre a címre 1,3M-et csinált: a téma maga visz, nem a csatorna.
+- "You're Not Scrolling. You're Aging." 4,3M (napi 1,8M), "When did you last look up?" 4,7M.
+- "Two Kinds of Parents" és "Stick With It" anya-témák stabilan 1-2,7M.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. NÉMA "felnézés" film ("silent": true, 40-60 s): egy utcán/vonaton mindenki lehajtott fejjel, egy ember felnéz, és
+   csak ő látja, ami körülötte történik (a lánya integet a buszról, az első hó, egy nagypapa, aki rámosolyog).
+   Saját cím: "Everyone looked down. One man saw it." – 1 a 3 új filmből úgyis néma, ez legyen az első.
+2. A "Two Fridays" siker folytatása: "Same phone. Two dads. Whose kid still calls?" – kérdés + kettéosztott kép.
+3. Fogyó szám a szülőről a nyitóképen (a legjobb nyitás): "How many hugs does your mom have left?" 25-30 s.
+4. Kétütemű cím-sor tesztre: "You're not tired. You're scrolling." (rövid, 25 s, Grandpa egy mondattal zár).
+
 ## 2026-12-23
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)

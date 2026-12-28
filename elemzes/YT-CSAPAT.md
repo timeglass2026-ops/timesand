@@ -1,0 +1,55 @@
+# YouTube-csapat: heti kép
+
+Frissítve: 2026-12-28 04:18 UTC. A saját YouTube-számainkból, automatikusan.
+
+## Az egy javítás
+
+Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az új filmek legfeljebb 52 szóból álljanak.
+
+## Hossz
+
+| hossz | videó | végignézve | nézett mp | nézés (medián) |
+|---|---|---|---|---|
+| 26 mp alatt | 9 | 56% | 13 | 993 |
+| 26-31 mp | 7 | 55% | 17 | 1047 |
+| 31-36 mp | 9 | 53% | 17 | 998 |
+| 36 mp felett | 18 | 45% | 18 | 854 |
+
+Egy kimondott szó most 0.61 mp film, ezért 32 mp-be 52 szó fér.
+
+Várakozó, 32 mp-nél hosszabb videók:
+- Another man walked my daughter down the aisle (35 mp)
+- 31 nights. He threw her ball into the dark. (33 mp)
+- How long since you looked up, kid? (32 mp)
+- Night school at 35. Who needed the light? (34 mp)
+- Mom scrubbed floors. I bought her a house. (34 mp)
+- Two dads. One book. Who was she reading to? (34 mp)
+- Same table. One chair empty now. (33 mp)
+- What was in Dad's coat for 10 years? (34 mp)
+- She forgot my name. Then she hummed. (32 mp)
+- Two couples. Same Friday night. Who's ahead in year 10? (34 mp)
+
+## Hol mennek el
+
+A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb felül.
+
+- **What if Grandma had let go in 1974?** (37 mp): 4.5-6.5 mp, -25%, „What if she'd let go too, Ella?”; 8 mp-nél még nézi: 58%
+- **Two brothers. One grave. Six hours apart.** (46 mp): 6.5-8.5 mp, -24%, „Fresh flowers. No name. Who would you guess?”; 8 mp-nél még nézi: 61%
+- **Night school. 1,460 mornings at 5 a.m. Then?** (36 mp): 4.5-6.5 mp, -33%, „Want to know how I bought it, Jack?”; 8 mp-nél még nézi: 48%
+- **The bank said no. Grandma said hold on.** (39 mp): 7.5-9.5 mp, -21%, „Nineteen seventy-one. No loan. No shop. Just rain.”; 8 mp-nél még nézi: 61%
+- **He heard "later" every day. Then he had a son.** (24 mp): 4.5-6.5 mp, -21%, beszéd nélkül; 8 mp-nél még nézi: 55%
+- **Why was one seat empty at her school play?** (36 mp): 5.0-7.0 mp, -23%, „Want to know what I was doing instead?”; 8 mp-nél még nézi: 57%
+- **Two dads. Same evenings. Different visitors.** (24 mp): 4.5-6.5 mp, -19%, beszéd nélkül; 8 mp-nél még nézi: 57%
+- **Same job. Two Fridays. Who had visitors?** (32 mp): 4.5-6.5 mp, -31%, „Guess which one had visitors at the end?”; 8 mp-nél még nézi: 52%
+- **I came with eleven dollars. Nobody waited.** (39 mp): 4.5-6.5 mp, -19%, „Want to know who got me off that platform?”; 8 mp-nél még nézi: 60%
+- **They said my bar would close in a year.** (38 mp): 6.0-8.0 mp, -29%, „Nineteen seventy-nine. Eight thousand borrowed. Three stools.”; 8 mp-nél még nézi: 52%
+- **What if you opened a car dealership?** (33 mp): 4.5-6.5 mp, -19%, „What if you opened a car dealership?”; 8 mp-nél még nézi: 59%
+- **What if you opened a coffee shop?** (33 mp): 4.5-6.5 mp, -20%, „What if you opened a coffee shop?”; 8 mp-nél még nézi: 56%
+- **Fired at 30. Watch what he built.** (36 mp): 4.0-6.0 mp, -30%, „What would you grab? A job, or a dream?”; 8 mp-nél még nézi: 52%
+- **Phone, Later, Excuses - watch who falls first** (30 mp): 4.0-6.0 mp, -32%, „Want to guess who fell first?”; 8 mp-nél még nézi: 44%
+- **POV: your dad says you'll never make it** (35 mp): 4.5-6.5 mp, -21%, „POV: do you believe him? Or climb?”; 8 mp-nél még nézi: 61%
+- **Nobody bet on us. So we bet on each other.** (31 mp): 4.5-6.5 mp, -31%, „What if one person believing in you is enough?”; 8 mp-nél még nézi: 44%
+- **What if your price is 8 hours a day?** (32 mp): 5.5-7.5 mp, -23%, „Nineteen seventy-six. I sold mine for a paycheck.”; 8 mp-nél még nézi: 51%
+- **Same $50 a week. Two brothers. 40 years.** (36 mp): 4.5-6.5 mp, -24%, „Same fifty bucks. Who do you think won?”; 8 mp-nél még nézi: 54%
+- **He asked to play. I said later.** (28 mp): 6.5-8.5 mp, -15%, „Nineteen eighty-four. Every night, a ball at the door.”; 8 mp-nél még nézi: 58%
+- **How many calls does your dad have left?** (29 mp): 7.5-9.5 mp, -29%, „Nineteen seventy-nine. Overtime. Every night.”; 8 mp-nél még nézi: 58%

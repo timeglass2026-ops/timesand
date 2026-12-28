@@ -2547,8 +2547,8 @@ def render(script, out_mp4, scene_audio=None, seed=0, fps=FPS, look=None, opener
         scenes = [{"type": "intro", "duration": INTRO}] + scenes
         voices = [None] + voices
     # owner 2026-12-11: every video opens with Grandpa snapping a funny line, the swear word BLEEPED + masked (engine/nyito.py)
-    op = script.get("opener")
-    if op is None and script.get("format") in NYITO.FORMATS:
+    op = script.get("opener") if NYITO.ENABLED else None   # owner 2026-12-23: no swear opener any more
+    if op is None and NYITO.ENABLED and script.get("format") in NYITO.FORMATS:
         op = NYITO.pick(script, name=str(script.get("title", "")))
     if op:
         ov = decode_audio(opener_audio[0]) if opener_audio else None

@@ -154,8 +154,6 @@ class Shot:
 
     def finalize(self, dur):
         self.dur = dur
-        if hasattr(self.set, "talk"):                # sets that paint Grandpa themselves (hearth): his lips follow the voice
-            self.set.talk = self.talk_at
         boss.fix_auto_camera(self, self.idx, 0)
         cs = dict(self.spec.get("camera") or {})
         if WIDE and getattr(self, "wide_zoom", None) is not None:
@@ -250,7 +248,7 @@ class Shot:
             fx.vignette(c, float(self.spec.get("vignette", 0.62)))
             if self.spec.get("letterbox"):
                 fx.letterbox(c, float(Track.of(self.spec["letterbox"])(t)))
-            fx.grain(surf, t + self.idx * 3.1, float(self.spec.get("grain", 0.018)))
+            fx.grain(surf, t + self.idx * 3.1, float(self.spec.get("grain", 0.03)))
         if overlay:
             self.overlay(surf, t_out, subs=overlay != "texts")
         return F
@@ -383,7 +381,7 @@ class Shot:
                 text.subtitle(c, words, t_out - va, vd, y=y, size=48, max_w=1500, lead=0.0,
                               gold=self.spec.get("sub_gold", ()), times=wt)
             else:
-                text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1462)), lead=0.0,
+                text.subtitle(c, words, t_out - va, vd, y=float(self.spec.get("sub_y", 1385)), lead=0.0,
                               gold=self.spec.get("sub_gold", ()), times=wt)
 
     def _say(self, c, it, t_out):
@@ -1261,9 +1259,6 @@ class Film:
             lt = sh.local(t)
             p = sh.set.cigar_world(lt) or sh.set.head_world(lt)
             src = sh.cam.to_screen(lt, p[0], p[1])
-        elif hasattr(sh.set, "tip_world"):
-            lt = sh.local(t)
-            src = sh.cam.to_screen(lt, *sh.set.tip_world(lt))
         for a in ([] if src is not None else sh.actors.values()):
             if a.spec.get("look") in Shot.GRANDPA_LOOKS:
                 try:
@@ -1545,6 +1540,11 @@ def _render_other_aspect(spec, out_mp4, aspect, **kw):
     with open(sp, "w") as f:
         json.dump(spec, f)
     env = dict(os.environ, ANIM_ASPECT=aspect)
+    try:                        # the lifelike voice model (~9 GB) must not sit in this process while the child loads it
+        from . import voice_qwen
+        voice_qwen.release()
+    except Exception:
+        pass
     eng = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     env["PYTHONPATH"] = eng + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
     code = ("import json, sys\nfrom anim import film\n"
@@ -1619,7 +1619,7 @@ TRANSITIONS = ("cut", "fade", "flash", "whip", "iris", "zoom", "bubble", "unbubb
 TRANS_STYLES = {"smoke": ("exhale", "fill"), "unsmoke": ("exhale", "fill"), "bubble": ("cloud",), "unbubble": ("cloud",)}
 GESTURES = ("point", "wave_off", "lean_in", "open", "count")
 SIT_STYLES = ("idle", "write", "type", "slump", "phone", "boss", "floor", "floor_phone", "laugh", "drive")
-PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "suitcase", "ball", "cup", None)
+PROPS = ("phone", "cigar", "cigar_mouth", "glass", "bottle", "book", "block", "briefcase", "ball", "cup", None)
 TEXT_KEYS = ("box", "counter", "year", "big", "say")
 
 

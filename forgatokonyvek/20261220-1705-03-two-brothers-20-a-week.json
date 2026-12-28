@@ -1,32 +1,38 @@
 {
- "title": "Two brothers. $20 a week. Who wins?",
- "caption": "Sal bought lottery tickets every Friday for forty years. Grandpa put the same twenty in a boring fund.",
+ "title": "Two brothers. 2,080 Fridays. Who won?",
+ "caption": "Sal spent every Friday in the ticket line. Grandpa put the same twenty in a boring fund. Then he turned one of Sal's tickets over.",
  "hashtags": [
   "brothers",
   "lottery",
   "grandpaknows",
   "investing",
-  "compoundinterest"
+  "family"
  ],
  "topic": "money",
  "format": "film",
  "tema": "penz",
  "otlet": "8b18faca7b",
- "fejlesztes": "money only as a two-person comparison with a family cost (data: money with no people flops); question title 'Who wins?' + $20 on frame 0; coin storm in 3 shots, $207,000 counter; 61 words; places refresh 2026-12-22: Sal scratches his tickets in an old bar instead of the street",
+ "fejlesztes": "crew dressing 2026-12-24: opens on Fridays, not on dollars; the 'who won' answer flips twice (the back of the tickets, then the secret payout); nobody dies, no advice at the end; doubling beats $14k/$42k/$98k/$207k + year ticker + $41,600 spent; money storm in 3 shots; 75 words",
  "script": {
   "seed": 83,
-  "palette": "emerald",
-  "turn": 5,
-  "notes": "EXAMPLE math (7% a year, not promised): $20/week = $1,040/year. Tickets: 1,040 x 40 = $41,600 spent. Fund: 1,040 x ((1.07^40 - 1) / 0.07) = 1,040 x 199.6 = $207,600 (~$207,000). Not advice.",
+  "palette": "teal_orange",
+  "turn": 8,
+  "notes": "EXAMPLE maths (7% a year, not promised): $20/week = $1,040/year, invested yearly: after 10 y 14,369 (~$14,000), 20 y 42,635 (~$42,000), 30 y 98,239 (~$98,000), 40 y 207,621 (~$207,000); each decade more than doubles the pile because new money keeps going in. Tickets: 1,040 x 40 = $41,600; 52 x 40 = 2,080 Fridays. Sal is alive and is never mocked. Plant: he writes on the BACK of every ticket (shot tickets). Invented story, not advice.",
   "shots": [
    {
     "name": "punch",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "pink"
+     "name": "den",
+     "fire": true,
+     "rain": 0.4,
+     "lamp": 0.62,
+     "phone": "rotary"
     },
-    "narration": "Twenty bucks a week. Two brothers.",
+    "narration": "My brother stood in line two thousand Fridays.",
+    "mood": "gruff",
+    "sub_gold": [
+     "Fridays"
+    ],
     "actors": [
      {
       "id": "gp",
@@ -41,13 +47,13 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
         "t": 0.3,
         "do": "gesture",
         "kind": "count",
-        "dur": 1.6
+        "dur": 1.5
        }
       ],
       "face": [
@@ -57,16 +63,16 @@
        ],
        [
         "v1-0.4",
-        "smirk"
+        "tired"
        ]
       ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
       "props": {
        "r": "phone"
@@ -83,9 +89,28 @@
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.5",
+        0
+       ],
+       [
+        "v1-0.1",
+        -34
+       ]
       ]
      }
     ],
@@ -94,61 +119,72 @@
       [
        0,
        [
-        1830,
-        1070
+        350,
+        1175
        ],
-       2.25
+       2.05
       ],
       [
        "d",
        [
-        1880,
-        1085
+        440,
+        1165
        ],
-       1.95,
+       1.6,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.1",
+      "t": 0,
       "dur": "d-0.2",
-      "box": "$20 A WEEK. 2 BROTHERS.",
+      "box": "2,080 FRIDAYS. ONE LINE.",
       "gold": [
-       "$20"
+       "2,080"
       ]
      }
     ],
-    "sub_gold": [
-     "Twenty"
-    ],
-    "mood": "gruff",
-    "fx": {
-     "coins": [
-      {
-       "t": "v1-0.5",
-       "n": 10,
-       "dur": 0.9,
-       "seed": 2
-      }
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": 1.08,
+    "vignette": 0.45,
+    "move": "static",
+    "auto_vfx": false,
+    "beds": [
+     [
+      "clock",
+      0.12
+     ],
+     [
+      "rain",
+      0.05
      ]
-    }
+    ],
+    "sfx": [
+     [
+      0.05,
+      "clink",
+      0.35
+     ]
+    ],
+    "voice_at": 0.15,
+    "pause": 0.2
    },
    {
     "name": "question",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "pink"
+     "name": "den",
+     "fire": true,
+     "rain": 0.4,
+     "lamp": 0.62,
+     "phone": "rotary"
     },
-    "narration": "Tickets or a fund. Who's richer at sixty?",
+    "narration": "Same twenty a week. Which brother won?",
+    "sub_gold": [
+     "won"
+    ],
     "actors": [
      {
       "id": "gp",
@@ -163,13 +199,13 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair"
        },
        {
         "t": 0.1,
         "do": "gesture",
-        "kind": "open",
-        "dur": 1.6
+        "kind": "lean_in",
+        "dur": 1.5
        }
       ],
       "face": "cool"
@@ -177,9 +213,9 @@
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
       "props": {
        "r": "phone"
@@ -196,9 +232,28 @@
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor_phone",
+        "seat": [
+         700,
+         1382
+        ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        -34
+       ],
+       [
+        "v1-0.6",
+        -34
+       ],
+       [
+        "v1-0.2",
+        -8
+       ]
       ]
      }
     ],
@@ -207,34 +262,52 @@
       [
        0,
        [
-        1940,
-        1110
+        345,
+        1185
        ],
-       1.55
+       2.4
       ],
       [
        "d",
        [
-        1925,
-        1100
+        330,
+        1185
        ],
-       1.7
+       2.65,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
       "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "WHO WINS AT 60?",
+      "dur": "d-0.3",
+      "box": "TICKETS OR A BORING FUND?",
       "gold": [
-       "WINS"
+       "TICKETS",
+       "FUND"
       ]
      }
     ],
-    "sub_gold": [
-     "richer"
-    ]
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": 1.08,
+    "vignette": 0.5,
+    "move": "static",
+    "auto_vfx": false,
+    "beds": [
+     [
+      "clock",
+      0.18
+     ],
+     [
+      "rain",
+      0.05
+     ]
+    ],
+    "mood": "wry",
+    "pause": 0.25
    },
    {
     "name": "tickets",
@@ -244,7 +317,16 @@
      "sign": "LOTTO",
      "neon": "gold"
     },
-    "narration": "Sal bought tickets every Friday. Forty years.",
+    "trans": {
+     "type": "smoke"
+    },
+    "narration": "Eighty-six. Sal scribbled something on every ticket.",
+    "mood": "tender",
+    "keep": true,
+    "dur": 4.7,
+    "sub_gold": [
+     "every"
+    ],
     "actors": [
      {
       "id": "sal",
@@ -253,102 +335,324 @@
       "look": "hero",
       "x": 330,
       "f": 1,
-      "face": "hopeful",
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "laugh",
-        "seat": "stool1"
-       }
-      ],
-      "props": {
-       "r": "book"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        420,
-        1110
-       ],
-       1.3
-      ],
-      [
-       "d",
-       [
-        380,
-        1120
-       ],
-       1.6,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.3,
-      "dur": "d-0.2",
-      "counter": [
-       0,
-       41600
-      ],
-      "prefix": "$",
-      "suffix": " ON TICKETS",
-      "y": 520
-     }
-    ],
-    "sub_gold": [
-     "Friday."
-    ],
-    "trans": {
-     "type": "bubble",
-     "dur": 0.9
-    }
-   },
-   {
-    "name": "fund",
-    "set": {
-     "name": "apartment",
-     "rain": 0.2,
-     "book_glow": 1
-    },
-    "narration": "Me? Same twenty into an index fund. Boring.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 492,
-      "f": 1,
       "face": [
        [
         0,
         "focused"
        ],
        [
-        "v1-0.4",
-        "smirk"
+        "d-0.85",
+        "smile"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "sit",
-        "style": "write",
+        "t": -1,
+        "do": "idle",
+        "style": "free",
         "seat": [
-         492,
-         1262
-        ]
+         330,
+         1188
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0.0,
+         "lean": 4.0,
+         "neck": 16.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 13.9,
+         "r_sh": 32.1,
+         "l_el": 99.0,
+         "r_el": 96.4
+        }
+       },
+       {
+        "t": "d-3.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0.0,
+         "lean": 2.0,
+         "neck": 2.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 35.4,
+         "r_sh": 52.5,
+         "l_el": 105.0,
+         "r_el": 90.0
+        }
+       },
+       {
+        "t": "d-2.6",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 36.7,
+         "r_sh": 27.3,
+         "l_el": 110.0,
+         "r_el": 94.9
+        }
+       },
+       {
+        "t": "d-2.40",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 42.9,
+         "r_sh": 27.3,
+         "l_el": 94.4,
+         "r_el": 94.9
+        }
+       },
+       {
+        "t": "d-2.21",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 11.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 33.9,
+         "r_sh": 27.0,
+         "l_el": 106.2,
+         "r_el": 96.8
+        }
+       },
+       {
+        "t": "d-2.02",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 46.4,
+         "r_sh": 27.3,
+         "l_el": 91.1,
+         "r_el": 94.9
+        }
+       },
+       {
+        "t": "d-1.83",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 11.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 36.9,
+         "r_sh": 27.0,
+         "l_el": 111.8,
+         "r_el": 96.8
+        }
+       },
+       {
+        "t": "d-1.64",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 42.9,
+         "r_sh": 27.3,
+         "l_el": 94.4,
+         "r_el": 94.9
+        }
+       },
+       {
+        "t": "d-1.45",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 11.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 33.9,
+         "r_sh": 27.0,
+         "l_el": 106.2,
+         "r_el": 96.8
+        }
+       },
+       {
+        "t": "d-1.26",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 10.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 46.4,
+         "r_sh": 27.3,
+         "l_el": 91.1,
+         "r_el": 94.9
+        }
+       },
+       {
+        "t": "d-1.07",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.17,
+        "pose": {
+         "rot": 0.0,
+         "lean": 11.0,
+         "neck": 24.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 36.9,
+         "r_sh": 27.0,
+         "l_el": 111.8,
+         "r_el": 96.8
+        }
+       },
+       {
+        "t": "d-0.85",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0.0,
+         "lean": 0.0,
+         "neck": 0.0,
+         "l_hip": 72.6,
+         "r_hip": 76.6,
+         "l_knee": 91.9,
+         "r_knee": 89.3,
+         "l_ankle": -19.4,
+         "r_ankle": -12.6,
+         "l_sh": 3.2,
+         "r_sh": 53.3,
+         "l_el": 110.3,
+         "r_el": 79.3
+        }
        }
       ],
       "props": {
        "r": "book"
-      }
+      },
+      "posture": "sit",
+      "y": 1188,
+      "auto_feel": false
      }
     ],
     "camera": {
@@ -356,175 +660,631 @@
       [
        0,
        [
-        600,
-        1140
+        500,
+        900
        ],
-       1.4
+       1.12
+      ],
+      [
+       3.0,
+       [
+        500,
+        900
+       ],
+       1.12,
+       "sine_inout"
       ],
       [
        "d",
        [
-        560,
-        1150
+        400,
+        1085
        ],
-       1.7
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.2,
-      "dur": "d-0.2",
-      "year": [
-       1986,
-       2026
-      ],
-      "y": 520,
-      "size": 86
-     }
-    ],
-    "sub_gold": [
-     "Boring."
-    ],
-    "fx": {
-     "coins": [
-      {
-       "t": 1.2,
-       "n": 16,
-       "dur": 1.2,
-       "seed": 5
-      }
-     ]
-    }
-   },
-   {
-    "name": "sal lost",
-    "set": {
-     "name": "bar",
-     "era": "old",
-     "sign": "LOTTO",
-     "neon": "red"
-    },
-    "narration": "Sal won fifty bucks. Twice. Then nothing.",
-    "actors": [
-     {
-      "id": "sal",
-      "kind": "adult",
-      "h": 480,
-      "look": "hero",
-      "x": 950,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "hopeful"
-       ],
-       [
-        "v1-0.6",
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "slump",
-        "seat": "stool3"
-       }
-      ],
-      "props": {
-       "r": "glass"
-      }
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        900,
-        1110
-       ],
-       1.35
-      ],
-      [
-       "d",
-       [
-        950,
-        1130
-       ],
-       1.75,
+       2.3,
        "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.4,
-      "dur": "d-0.2",
-      "box": "$100 BACK.",
+      "t": 2.6,
+      "dur": "d-2.7",
+      "box": "1986. EVERY FRIDAY.",
       "gold": [
-       "$100"
+       "1986"
+      ],
+      "y": 560
+     }
+    ],
+    "move": "static",
+    "bloom": 0.4,
+    "flare": 0.2,
+    "rays": 0.35,
+    "exposure": 0.92,
+    "lux": {
+     "dir": [
+      -0.5,
+      -0.86
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.42,
+     "shadow_off": 42,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.82,
+      0.6
+     ],
+     "dof": 12
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ],
+     [
+      "hum",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      "d-2.4",
+      "write",
+      1.4
+     ]
+    ],
+    "pause": 0.25
+   },
+   {
+    "name": "fund",
+    "set": {
+     "name": "diner",
+     "time": "golden",
+     "sign": "DINER",
+     "neon": "teal"
+    },
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "Mine? Boring fund. Quit, Sal, I said.",
+    "sub_gold": [
+     "Quit"
+    ],
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 480,
+      "look": "young_grandpa",
+      "x": 170,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-1.2",
+        "focused"
+       ],
+       [
+        "v1-0.1",
+        "worried"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.3,
+        "pose": {
+         "lean": 6.0,
+         "neck": 6.0,
+         "l_sh": 43.7,
+         "l_el": 91.3,
+         "r_sh": 36.4,
+         "r_el": 106.7
+        }
+       },
+       {
+        "t": "v1-1.35",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.25,
+        "pose": {
+         "lean": 2.0,
+         "neck": -2.0,
+         "l_sh": 37.5,
+         "l_el": 94.9,
+         "r_sh": 54.3,
+         "r_el": 110.0
+        }
+       },
+       {
+        "t": "v1-1.1",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.22,
+        "pose": {
+         "lean": 16.0,
+         "neck": -4.0,
+         "l_sh": 42.0,
+         "l_el": 116.8,
+         "r_sh": 110.4,
+         "r_el": 18.2
+        }
+       },
+       {
+        "t": "v1+0.0",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth",
+        "blend": 0.45,
+        "pose": {
+         "lean": 4.0,
+         "neck": 10.0,
+         "l_sh": 42.7,
+         "l_el": 89.1,
+         "r_sh": 38.3,
+         "r_el": 99.2
+        }
+       }
+      ],
+      "props": {},
+      "auto_feel": false
+     },
+     {
+      "id": "sal",
+      "kind": "adult",
+      "h": 480,
+      "look": "hero",
+      "x": 560,
+      "f": -1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        "v1-0.95",
+        "surprised"
+       ],
+       [
+        "v1-0.55",
+        "smirk"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.3,
+        "pose": {
+         "lean": 10.0,
+         "neck": 20.0,
+         "l_sh": 64.9,
+         "l_el": 109.5,
+         "r_sh": 44.5,
+         "r_el": 121.6
+        }
+       },
+       {
+        "t": "v0+0.35",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.2,
+        "pose": {
+         "lean": 11.0,
+         "neck": 20.0,
+         "l_sh": 60.6,
+         "l_el": 123.5,
+         "r_sh": 45.2,
+         "r_el": 123.2
+        }
+       },
+       {
+        "t": "v0+0.6",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.2,
+        "pose": {
+         "lean": 10.0,
+         "neck": 20.0,
+         "l_sh": 63.9,
+         "l_el": 108.3,
+         "r_sh": 44.5,
+         "r_el": 121.6
+        }
+       },
+       {
+        "t": "v0+0.85",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.2,
+        "pose": {
+         "lean": 11.0,
+         "neck": 20.0,
+         "l_sh": 59.2,
+         "l_el": 122.4,
+         "r_sh": 45.2,
+         "r_el": 123.2
+        }
+       },
+       {
+        "t": "v1-0.95",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.25,
+        "pose": {
+         "lean": 4.0,
+         "neck": -4.0,
+         "l_sh": 16.7,
+         "l_el": 132.5,
+         "r_sh": 47.7,
+         "r_el": 117.0
+        }
+       },
+       {
+        "t": "v1-0.6",
+        "do": "sit",
+        "style": "idle",
+        "seat": "booth2",
+        "blend": 0.3,
+        "pose": {
+         "lean": -4.0,
+         "neck": -4.0,
+         "l_sh": 26.0,
+         "l_el": 122.5,
+         "r_sh": 32.0,
+         "r_el": 127.1
+        }
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        365,
+        1140
+       ],
+       1.5
+      ],
+      [
+       "d",
+       [
+        365,
+        1135
+       ],
+       1.68,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": "v0+0.2",
+      "dur": "d-0.3",
+      "box": "SAME $20. NO LINE.",
+      "gold": [
+       "NO",
+       "LINE"
       ]
      }
     ],
-    "sub_gold": [
-     "nothing."
+    "move": {
+     "name": "arc_right",
+     "amt": 60
+    },
+    "bloom": 0.6,
+    "flare": 0.4,
+    "vignette": 0.7,
+    "lux": {
+     "dir": [
+      0.45,
+      -0.89
+     ],
+     "rim": [
+      1,
+      0.66,
+      0.4
+     ],
+     "rim_a": 0.9,
+     "shadow_a": 0.42,
+     "shadow_off": 44,
+     "air": 0.05,
+     "air_col": [
+      1,
+      0.8,
+      0.6
+     ]
+    },
+    "auto_vfx": false,
+    "beds": [
+     [
+      "write",
+      0.2
+     ]
     ],
-    "mood": "sad",
-    "trans": {
-     "type": "whip",
-     "dur": 0.3
-    }
+    "mood": "gruff",
+    "pause": 0.2
    },
    {
-    "name": "turn",
+    "name": "doubling",
     "set": {
      "name": "stairs",
      "storm": 0,
      "sky": [
       [
        0,
-       0.4
+       0.05
       ],
       [
-       3.0,
-       0.97
+       3.6,
+       0.5
       ]
      ],
      "grow": [
       [
        0,
-       12
+       6
       ],
       [
-       2.8,
-       24
+       3.4,
+       20
       ]
-     ],
-     "summit": 24,
-     "sun_screen": [
-      700,
-      700
      ]
     },
-    "narration": "Year forty. My boring fund: two hundred seven thousand.",
+    "trans": {
+     "type": "cut"
+    },
+    "narration": "Every ten years, it more than doubled.",
+    "sub_gold": [
+     "doubled"
+    ],
+    "keep": true,
+    "dur": 3.6,
     "actors": [
      {
       "id": "young",
       "kind": "adult",
       "h": 320,
       "look": "young_grandpa",
-      "x": 1650,
+      "x": 560,
       "f": 1,
-      "z": 1,
       "face": [
        [
         0,
         "focused"
        ],
        [
-        3.0,
+        1.35,
+        "hopeful"
+       ],
+       [
+        2.4,
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": 0,
+        "do": "walk",
+        "to": 770,
+        "speed": 175
+       },
+       {
+        "t": 1.25,
+        "do": "brisk",
+        "to": 1130,
+        "speed": 335
+       },
+       {
+        "t": 2.35,
+        "do": "run",
+        "to": 1690,
+        "speed": 520
+       }
+      ],
+      "z": 1,
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "follow": "young",
+     "follow_offset": [
+      20,
+      -150
+     ],
+     "follow_lag": 4.0,
+     "keys": [
+      [
+       0,
+       [
+        560,
+        1080
+       ],
+       1.75
+      ],
+      [
+       "d",
+       [
+        1650,
+        560
+       ],
+       1.4,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.1,
+      "dur": 3.5,
+      "year": [
+       1986,
+       2016
+      ],
+      "y": 600,
+      "size": 86
+     },
+     {
+      "t": 0.15,
+      "dur": 1.1,
+      "box": "YEAR 10: $14,000",
+      "gold": [
+       "$14,000"
+      ],
+      "y": 370
+     },
+     {
+      "t": 1.25,
+      "dur": 1.1,
+      "box": "YEAR 20: $42,000",
+      "gold": [
+       "$42,000"
+      ],
+      "y": 370
+     },
+     {
+      "t": 2.35,
+      "dur": 1.25,
+      "box": "YEAR 30: $98,000",
+      "gold": [
+       "$98,000"
+      ],
+      "y": 370
+     },
+     {
+      "t": 0.15,
+      "dur": "d-0.2",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 262
+     }
+    ],
+    "fx": {
+     "coins": [
+      {
+       "t": 0.15,
+       "n": 7,
+       "dur": 0.9,
+       "seed": 4,
+       "size": 40
+      },
+      {
+       "t": 1.25,
+       "n": 24,
+       "dur": 1.0,
+       "seed": 5,
+       "size": 46
+      },
+      {
+       "t": 2.35,
+       "n": 50,
+       "dur": 1.5,
+       "seed": 11,
+       "size": 54
+      }
+     ]
+    },
+    "move": "static",
+    "bloom": 0.75,
+    "flare": 0.6,
+    "rays": 0.6,
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.08
+     ]
+    ],
+    "sfx": [
+     [
+      1.35,
+      "thud",
+      0.25
+     ],
+     [
+      "v1+0.12",
+      "thud",
+      0.45
+     ]
+    ],
+    "sub_y": 740
+   },
+   {
+    "name": "summit",
+    "set": {
+     "name": "stairs",
+     "storm": 0,
+     "sky": [
+      [
+       0,
+       0.5
+      ],
+      [
+       2.4,
+       0.97
+      ]
+     ],
+     "grow": 24,
+     "summit": 24,
+     "sun_screen": [
+      760,
+      860
+     ]
+    },
+    "narration": "Year forty. Two hundred seven thousand.",
+    "sub_gold": [
+     "thousand"
+    ],
+    "keep": true,
+    "dur": 3.6,
+    "actors": [
+     {
+      "id": "young",
+      "kind": "adult",
+      "h": 320,
+      "look": "young_grandpa",
+      "x": 2350,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "focused"
+       ],
+       [
+        1.75,
+        "surprised"
+       ],
+       [
+        2.25,
         "laugh"
        ]
       ],
@@ -533,143 +1293,486 @@
         "t": 0.05,
         "do": "run",
         "to": 3080,
-        "speed": 520
+        "speed": 450
        },
        {
-        "t": 3.4,
+        "t": 1.72,
+        "do": "pose",
+        "pose": "lookup",
+        "blend": 0.3
+       },
+       {
+        "t": 2.2,
         "do": "cheer"
        }
-      ]
+      ],
+      "z": 1,
+      "auto_feel": false
      }
     ],
     "camera": {
      "follow": "young",
      "follow_offset": [
-      160,
-      -60
+      90,
+      -70
      ],
      "follow_lag": 5.0,
      "keys": [
       [
        0,
        [
-        1700,
-        500
+        2400,
+        160
        ],
-       1.12
+       1.55
       ],
       [
-       3.2,
+       1.9,
        [
         3150,
         -120
        ],
-       1.12
+       1.35,
+       "sine_inout"
       ],
       [
-       4.6,
+       "d",
        [
         3150,
         -120
        ],
-       1.3
-      ]
-     ],
-     "punch": [
-      [
-       0.05,
-       0.12
+       1.5,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": 0.6,
-      "dur": 3.8,
+      "t": 0.2,
+      "dur": 3.4,
       "counter": [
-       1040,
+       98000,
        207000
       ],
       "prefix": "$",
-      "y": 560
+      "y": 560,
+      "size": 96
      },
      {
-      "t": 1.0,
-      "dur": 3.4,
+      "t": 0.2,
+      "dur": "d-0.2",
       "box": "EXAMPLE. NOT ADVICE.",
       "size": 28,
-      "y": 250
+      "y": 262
      }
     ],
-    "sub_gold": [
-     "thousand."
-    ],
-    "trans": {
-     "type": "flash",
-     "dur": 0.3
-    },
-    "turn": true,
-    "turn_at": 0.1,
-    "dur": 4.6,
-    "keep": true,
     "fx": {
      "coins": [
       {
-       "t": 0.8,
-       "n": 48,
-       "dur": 2.2,
-       "seed": 3
+       "t": 1.1,
+       "n": 90,
+       "dur": 2.4,
+       "seed": 3,
+       "size": 50
       }
      ]
-    }
+    },
+    "bloom": 0.7,
+    "flare": 0.5,
+    "rays": 0.7,
+    "exposure": 0.92,
+    "move": "static",
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "wind",
+      0.12
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.15",
+      "place",
+      0.5
+     ]
+    ],
+    "sub_y": 720
    },
    {
-    "name": "cost",
+    "name": "sal_lost",
     "set": {
      "name": "bar",
-     "era": "now",
-     "neon": "pink"
+     "era": "old",
+     "sign": "LOTTO",
+     "neon": "blue"
     },
-    "narration": "Sal worked Saturdays to buy more tickets. Missed his kids.",
+    "trans": {
+     "type": "whip",
+     "dur": 0.3,
+     "dir": -1
+    },
+    "narration": "Sal? Forty-one thousand spent. A hundred back.",
+    "mood": "sad",
+    "sub_gold": [
+     "hundred"
+    ],
+    "actors": [
+     {
+      "id": "sal",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "x": 330,
+      "f": 1,
+      "face": [
+       [
+        0,
+        "hopeful"
+       ],
+       [
+        "v1-0.9",
+        "worried"
+       ],
+       [
+        "v1-0.45",
+        "sad"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.3,
+        "pose": {
+         "rot": 0.0,
+         "lean": 6.0,
+         "neck": 6.0,
+         "l_hip": 70.1,
+         "r_hip": 74.0,
+         "l_knee": 86.9,
+         "r_knee": 83.9,
+         "l_ankle": -16.8,
+         "r_ankle": -9.9,
+         "l_sh": 22.2,
+         "r_sh": 43.6,
+         "l_el": 108.5,
+         "r_el": 100.2
+        }
+       },
+       {
+        "t": "v1-1.0",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0.0,
+         "lean": 14.0,
+         "neck": 20.0,
+         "l_hip": 70.1,
+         "r_hip": 74.0,
+         "l_knee": 86.9,
+         "r_knee": 83.9,
+         "l_ankle": -16.8,
+         "r_ankle": -9.9,
+         "l_sh": 8.7,
+         "r_sh": 26.6,
+         "l_el": 115.6,
+         "r_el": 112.0
+        }
+       },
+       {
+        "t": "v1-0.45",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         330,
+         1188
+        ],
+        "blend": 0.5,
+        "pose": {
+         "rot": 0.0,
+         "lean": 20.0,
+         "neck": 34.0,
+         "l_hip": 70.1,
+         "r_hip": 74.0,
+         "l_knee": 86.9,
+         "r_knee": 83.9,
+         "l_ankle": -16.8,
+         "r_ankle": -9.9,
+         "l_sh": -12.5,
+         "r_sh": 2.6,
+         "l_el": 106.3,
+         "r_el": 95.0
+        }
+       }
+      ],
+      "props": {
+       "r": "book"
+      },
+      "style": {
+       "beard": true
+      },
+      "posture": "sit",
+      "y": 1188,
+      "auto_feel": false
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        510,
+        905
+       ],
+       1.12
+      ],
+      [
+       0.8,
+       [
+        510,
+        905
+       ],
+       1.12,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        430,
+        1110
+       ],
+       1.7,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.2,
+      "dur": "d-0.2",
+      "counter": [
+       0,
+       41600
+      ],
+      "prefix": "$",
+      "suffix": " SPENT",
+      "y": 560
+     },
+     {
+      "t": "v1-0.8",
+      "dur": 2.0,
+      "box": "$100 BACK.",
+      "gold": [
+       "$100"
+      ]
+     }
+    ],
+    "move": "static",
+    "bloom": 0.35,
+    "flare": 0.12,
+    "rays": 0.2,
+    "exposure": [
+     [
+      0,
+      0.95
+     ],
+     [
+      "d",
+      0.8
+     ]
+    ],
+    "vignette": 0.65,
+    "lux": {
+     "dir": [
+      0.95,
+      -0.3
+     ],
+     "rim": [
+      0.62,
+      0.74,
+      1.0
+     ],
+     "rim_a": 0.75,
+     "shadow_a": 0.6,
+     "shadow_off": 85,
+     "air": 0.02,
+     "air_col": [
+      0.7,
+      0.8,
+      1
+     ],
+     "dof": 13
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "hum",
+      0.14
+     ],
+     [
+      "clock",
+      0.25
+     ]
+    ],
+    "sfx": [
+     [
+      "v1+0.08",
+      "clink",
+      0.4
+     ]
+    ],
+    "pause": 0.3
+   },
+   {
+    "name": "the_back",
+    "set": {
+     "name": "den",
+     "fire": true,
+     "rain": 0.8,
+     "lamp": 0.6,
+     "phone": "rotary"
+    },
+    "trans": {
+     "type": "unsmoke"
+    },
+    "narration": "I turned a ticket over. My name. All of them.",
+    "mood": "tender",
+    "sub_gold": [
+     "My",
+     "name"
+    ],
+    "pause": 0.7,
     "actors": [
      {
       "id": "gp",
       "kind": "old",
       "h": 540,
-      "look": "grandpa",
+      "look": "grandpa_bare",
       "props": {
-       "r": "cigar"
+       "r": "book"
       },
       "do": [
        {
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair",
+        "rest": [
+         432,
+         1172
+        ],
+        "blend": 0.35
        },
        {
-        "t": "v1-0.6",
-        "do": "puff",
-        "dur": 2
+        "t": "v0+0.35",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "rest": [
+         448,
+         1120
+        ],
+        "blend": 0.3
+       },
+       {
+        "t": "v0+0.7",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "rest": [
+         418,
+         1108
+        ],
+        "blend": 0.18
+       },
+       {
+        "t": "v0+0.95",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "rest": [
+         436,
+         1118
+        ],
+        "blend": 0.2
+       },
+       {
+        "t": "v1+0.1",
+        "do": "sit",
+        "style": "boss",
+        "seat": "chair",
+        "rest": [
+         372,
+         1142
+        ],
+        "blend": 0.6
        }
       ],
       "face": [
        [
         0,
-        "cool"
+        "tired"
        ],
        [
-        "v1-0.6",
+        "v1-1.4",
+        "surprised"
+       ],
+       [
+        "v1-0.5",
         "sad"
+       ],
+       [
+        "v1+0.25",
+        {
+         "brow": 0.3,
+         "tilt": -1,
+         "smile": -0.2,
+         "open": 0,
+         "eye": 0.12
+        }
+       ]
+      ],
+      "neck_add": [
+       [
+        0,
+        6
+       ],
+       [
+        "v1-1.5",
+        6
+       ],
+       [
+        "v1-1.2",
+        -8
+       ],
+       [
+        "v1-0.4",
+        -4
+       ],
+       [
+        "v1+0.3",
+        12
        ]
       ]
      },
      {
       "id": "kid",
       "kind": "kid",
-      "h": 330,
+      "h": 300,
       "look": "kid",
-      "x": 2090,
+      "x": 700,
       "f": -1,
       "props": {},
       "face": [
@@ -678,15 +1781,34 @@
         "focused"
        ],
        [
-        "v1-0.4",
-        "sad"
+        "v1-0.6",
+        "surprised"
        ]
       ],
       "do": [
        {
-        "t": 0,
-        "do": "idle"
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
        }
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1-0.6",
+        0
+       ],
+       [
+        "v1-0.2",
+        10
+       ]
       ]
      }
     ],
@@ -695,48 +1817,441 @@
       [
        0,
        [
-        1940,
-        1110
+        345,
+        1165
        ],
-       1.55
+       2.1
+      ],
+      [
+       "v0+0.8",
+       [
+        345,
+        1160
+       ],
+       2.2,
+       "sine_inout"
+      ],
+      [
+       "v1-1.0",
+       [
+        325,
+        1140
+       ],
+       3.0,
+       "sine_inout"
       ],
       [
        "d",
        [
-        1925,
-        1100
+        325,
+        1140
        ],
-       1.7
+       3.05,
+       "sine_inout"
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "HE MISSED HIS KIDS.",
+      "t": "v1-1.3",
+      "dur": 3.0,
+      "box": "BACK: \"FOR MY BROTHER\"",
       "gold": [
-       "KIDS."
+       "BROTHER"
       ]
      }
     ],
-    "sub_gold": [
-     "kids."
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": [
+     [
+      0,
+      0.92
+     ],
+     [
+      "v0+0.8",
+      0.92
+     ],
+     [
+      "v1-1.0",
+      1.12
+     ]
     ],
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.9
+    "vignette": 0.55,
+    "move": "static",
+    "lux": {
+     "dir": [
+      0.75,
+      -0.35
+     ],
+     "rim": [
+      1,
+      0.7,
+      0.4
+     ],
+     "rim_a": 1.0,
+     "shadow_a": 0.5,
+     "shadow_off": 60,
+     "air": 0.04,
+     "air_col": [
+      1,
+      0.75,
+      0.5
+     ],
+     "dof": 14
     },
-    "mood": "tender"
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "write",
+      0.25
+     ]
+    ]
+   },
+   {
+    "name": "payout",
+    "turn": true,
+    "turn_at": 0.6,
+    "set": {
+     "name": "bar",
+     "era": "now",
+     "sign": "WINNER",
+     "neon": "gold"
+    },
+    "trans": {
+     "type": "flash",
+     "dur": 0.3
+    },
+    "narration": "Last Friday, Sal finally won. My whole fund.",
+    "sub_gold": [
+     "whole",
+     "fund"
+    ],
+    "keep": true,
+    "dur": 3.8,
+    "actors": [
+     {
+      "id": "gp",
+      "kind": "old",
+      "h": 510,
+      "look": "grandpa_cane",
+      "x": 398,
+      "f": 1,
+      "z": -1,
+      "talks": false,
+      "props": {
+       "r": "glass"
+      },
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "r_sh": 24,
+         "r_el": 70,
+         "l_sh": 14,
+         "l_el": 26,
+         "lean": 2,
+         "neck": 6
+        }
+       },
+       {
+        "t": "v1-0.9",
+        "do": "idle",
+        "blend": 0.5,
+        "pose": {
+         "r_sh": 62,
+         "r_el": 52,
+         "l_sh": 14,
+         "l_el": 26,
+         "lean": 4,
+         "neck": 2
+        }
+       },
+       {
+        "t": "v1+0.1",
+        "do": "idle",
+        "blend": 0.5,
+        "pose": {
+         "r_sh": 40,
+         "r_el": 80,
+         "l_sh": 14,
+         "l_el": 26,
+         "lean": 0,
+         "neck": 14
+        }
+       }
+      ],
+      "face": [
+       [
+        0,
+        "cool"
+       ],
+       [
+        "v1-0.9",
+        "smirk"
+       ],
+       [
+        "v1+0.1",
+        "smile"
+       ]
+      ]
+     },
+     {
+      "id": "sal",
+      "kind": "old",
+      "h": 470,
+      "look": "hero",
+      "style": {
+       "beard": true
+      },
+      "x": 660,
+      "f": 1,
+      "props": {
+       "r": "book"
+      },
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 6,
+         "neck": 22,
+         "r_sh": 46,
+         "r_el": 60,
+         "l_sh": 40,
+         "l_el": 58
+        }
+       },
+       {
+        "t": 0.4,
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": -4,
+         "neck": -8,
+         "r_sh": 30,
+         "r_el": 125,
+         "l_sh": 26,
+         "l_el": 120
+        }
+       },
+       {
+        "t": 0.75,
+        "do": "cheer"
+       },
+       {
+        "t": 1.8,
+        "do": "pose",
+        "pose": "cheer",
+        "blend": 0.3
+       }
+      ],
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.75,
+        "laugh"
+       ]
+      ]
+     },
+     {
+      "id": "wife",
+      "kind": "woman",
+      "h": 440,
+      "look": "woman",
+      "x": 970,
+      "f": -1,
+      "auto_feel": false,
+      "do": [
+       {
+        "t": -1,
+        "do": "idle",
+        "blend": 0.4,
+        "pose": {
+         "lean": 8,
+         "neck": 8,
+         "r_sh": 10,
+         "r_el": 30
+        }
+       },
+       {
+        "t": 0.85,
+        "do": "idle",
+        "blend": 0.25,
+        "pose": {
+         "lean": 4,
+         "neck": -4,
+         "r_sh": 62,
+         "r_el": 112,
+         "l_sh": 58,
+         "l_el": 108
+        }
+       },
+       {
+        "t": 1.45,
+        "do": "cheer"
+       },
+       {
+        "t": 2.65,
+        "do": "pose",
+        "pose": "cheer",
+        "blend": 0.3
+       }
+      ],
+      "face": [
+       [
+        0,
+        "worried"
+       ],
+       [
+        0.85,
+        "surprised"
+       ],
+       [
+        1.5,
+        "laugh"
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "keys": [
+      [
+       0,
+       [
+        700,
+        1100
+       ],
+       1.65
+      ],
+      [
+       0.6,
+       [
+        700,
+        1100
+       ],
+       1.65,
+       "sine_inout"
+      ],
+      [
+       "d",
+       [
+        690,
+        1100
+       ],
+       1.32,
+       "sine_inout"
+      ]
+     ]
+    },
+    "text": [
+     {
+      "t": 0.6,
+      "dur": "v1-1.5",
+      "counter": [
+       0,
+       207000
+      ],
+      "prefix": "$",
+      "y": 410,
+      "size": 96
+     },
+     {
+      "t": 0.6,
+      "dur": "d-0.2",
+      "box": "EXAMPLE. NOT ADVICE.",
+      "size": 28,
+      "y": 262
+     },
+     {
+      "t": "v1-0.8",
+      "dur": 3.0,
+      "box": "NOT THE LOTTERY. ME.",
+      "gold": [
+       "ME"
+      ],
+      "y": 380
+     }
+    ],
+    "vfx": [
+     {
+      "name": "money_rain",
+      "t": 0.6,
+      "dur": 3.2
+     }
+    ],
+    "move": {
+     "name": "crash_in",
+     "t": 0.6,
+     "amt": 0.12
+    },
+    "bloom": 0.2,
+    "flare": 0.15,
+    "rays": 0.15,
+    "exposure": 0.85,
+    "vignette": 0.5,
+    "lux": {
+     "dir": [
+      -0.3,
+      -0.95
+     ],
+     "rim": [
+      1.0,
+      0.78,
+      0.48
+     ],
+     "rim_a": 0.8,
+     "shadow_a": 0.35,
+     "shadow_off": 34,
+     "air": 0.04,
+     "air_col": [
+      1,
+      0.85,
+      0.6
+     ]
+    },
+    "auto_vfx": false,
+    "beds": [
+     [
+      "cafe",
+      0.25
+     ],
+     [
+      "hum",
+      0.08
+     ]
+    ],
+    "mood": "wry"
    },
    {
     "name": "kicker",
     "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "pink"
+     "name": "den",
+     "fire": true,
+     "rain": 0,
+     "lamp": 0.62,
+     "phone": "rotary",
+     "ring": [
+      "v1+0.15",
+      "d"
+     ]
     },
-    "narration": "Skip the ticket. Keep your Saturdays.",
+    "narration": "He thinks it was luck. Not a word, kid.",
+    "mood": "wry",
+    "sub_gold": [
+     "Not",
+     "word"
+    ],
+    "tail": 0.7,
     "actors": [
      {
       "id": "gp",
@@ -751,16 +2266,17 @@
         "t": -4,
         "do": "sit",
         "style": "boss",
-        "seat": "booth"
+        "seat": "chair",
+        "blend": 0.35
        },
        {
-        "t": 0.3,
+        "t": "v1-1.25",
         "do": "gesture",
         "kind": "point",
-        "dur": 1.4,
+        "dur": 1.35,
         "at": [
-         2090,
-         1100
+         700,
+         1230
         ]
        }
       ],
@@ -770,9 +2286,82 @@
         "cool"
        ],
        [
-        "v1-0.4",
+        "v1-0.2",
         "smirk"
        ]
+      ],
+      "neck_add": [
+       [
+        0,
+        0
+       ],
+       [
+        "v1+0.2",
+        0
+       ],
+       [
+        "v1+0.5",
+        -7
+       ]
+      ]
+     },
+     {
+      "id": "kid",
+      "kind": "kid",
+      "h": 300,
+      "look": "kid",
+      "x": 700,
+      "f": -1,
+      "props": {},
+      "face": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        "v1-0.6",
+        "focused"
+       ],
+       [
+        "v1+0.15",
+        "grin"
+       ]
+      ],
+      "do": [
+       {
+        "t": -1,
+        "do": "sit",
+        "style": "floor",
+        "seat": [
+         700,
+         1382
+        ]
+       },
+       {
+        "t": "v1-0.1",
+        "do": "idle",
+        "style": "free",
+        "seat": [
+         700,
+         1382
+        ],
+        "blend": 0.35,
+        "pose": {
+         "rot": 0.0,
+         "lean": -2.0,
+         "neck": -12.0,
+         "l_hip": 144.4,
+         "r_hip": 141.0,
+         "l_knee": 128.5,
+         "r_knee": 118.7,
+         "l_ankle": 15.9,
+         "r_ankle": 22.4,
+         "l_sh": -2.9,
+         "r_sh": 84.5,
+         "l_el": 100.0,
+         "r_el": 105.9
+        }
+       }
       ]
      }
     ],
@@ -781,46 +2370,143 @@
       [
        0,
        [
-        1830,
-        1070
+        460,
+        1165
        ],
-       2.25
+       1.58
       ],
       [
        "d",
        [
-        1880,
-        1085
+        460,
+        1165
        ],
-       1.95,
+       1.58,
        "sine_inout"
-      ]
-     ],
-     "punch": [
-      [
-       "v1-0.3",
-       0.06
       ]
      ]
     },
     "text": [
      {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "SKIP THE TICKET.",
+      "t": "v1-1.0",
+      "dur": 3.0,
+      "box": "FRIDAY 2,081: OUR SECRET.",
       "gold": [
-       "SKIP"
+       "2,081"
       ]
      }
     ],
-    "sub_gold": [
-     "Saturdays."
+    "bloom": 0.8,
+    "flare": 0.35,
+    "rays": 0.5,
+    "exposure": 1.08,
+    "vignette": 0.45,
+    "move": {
+     "name": "dolly_in",
+     "amt": 0.08
+    },
+    "auto_vfx": false,
+    "vfx": [],
+    "beds": [
+     [
+      "clock",
+      0.12
+     ],
+     [
+      "rain",
+      0.05
+     ]
     ],
-    "tail": 1,
-    "mood": "cold"
+    "sfx": [
+     [
+      "v1+0.4",
+      "clink",
+      0.3
+     ]
+    ]
    }
   ],
   "format": "film",
-  "title": "Two brothers. $20 a week. Who wins?"
+  "title": "Two brothers. 2,080 Fridays. Who won?",
+  "auto_vfx": false,
+  "turn_sfx": false,
+  "cough": false
+ },
+ "motor": "secret_sacrifice",
+ "targy": "lottery ticket",
+ "mondanivalo": "I counted every dollar my brother lost in that line. I never asked who he was standing there for.",
+ "csavar": "Every ticket Sal bought in forty years had Grandpa's name on the back: if it wins, it's my brother's. So Grandpa cashed out his fund and let Sal believe he had won.",
+ "csavar_shot": 7,
+ "stab": {
+  "iro": {
+   "note": "A nyitás a pénteki sorban állásról szól, nem a dollárról; a szelvényre írt név kétszer fordítja meg, melyik testvér nyert.",
+   "shots": [
+    "punch",
+    "tickets",
+    "the_back",
+    "payout",
+    "kicker"
+   ]
+  },
+  "otletes": {
+   "note": "Négy cím közül a 2080 péntek maradt, mert az időt méri, nem a húsz dollárt; az eredeti két testvér, két szokás ötletet megtartottuk.",
+   "shots": [
+    "punch",
+    "question"
+   ]
+  },
+  "latvany": {
+   "note": "Ugyanaz a lottós kocsma háromszor: arany neon a remény idején, hideg kék, amikor Sal már negyvenegyezret elköltött, végül kifényesítve, WINNER felirattal; a két testvér egyetlen közös, naplementés helye a diner, a papa asztalán pedig végig ott a fekete telefon, ami az utolsó mondatra megcsörren.",
+   "shots": [
+    "tickets",
+    "fund",
+    "sal_lost",
+    "kicker"
+   ]
+  },
+  "operator": {
+   "note": "Sal bárpultjától kihúzok, hogy egyedül maradjon, a szelvény hátuljánál a film legsötétebb szobájában megyek rá a papa arcára, és a kifizetésnél gyullad fel az egész bár, kiégés nélkül.",
+   "shots": [
+    "tickets",
+    "sal_lost",
+    "the_back",
+    "payout"
+   ]
+  },
+  "animacio": {
+   "note": "Sal minden mozdulata a szelvényről szól: fiatalon megfordítja és a hátára ír, Nagypapa ugyanezzel a mozdulattal fordítja meg és a szívéhez húzza, a nyereménynél pedig Sal háta mögül, csendben emeli rá a poharát.",
+   "shots": [
+    "tickets",
+    "the_back",
+    "payout",
+    "sal_lost"
+   ]
+  },
+  "hang": {
+   "note": "Sal tollának sercegését a kocsmában ültetjük el, és amikor a papa megfordítja a szelvényt, ugyanaz a toll szól a kandalló mellett; a vesztes Salnak egyetlen érme koppan, a nyertesnek egész eső.",
+   "shots": [
+    "tickets",
+    "sal_lost",
+    "the_back",
+    "payout"
+   ]
+  },
+  "vago": {
+   "note": "Egyetlen villanás van a filmben, a kifizetésnél, hogy a titok visszafizetése üssön; a szelvény megfordítása a leghosszabb kép, és a testvér felirata csak a 'My name' után jön elő.",
+   "shots": [
+    "doubling",
+    "sal_lost",
+    "the_back",
+    "payout"
+   ]
+  },
+  "kritikus": {
+   "note": "A kritikus szerint a kifizetés némán igazi lottónyereménynek látszott, ezért kiírtuk: NOT THE LOTTERY. ME., és Sal karja már nem ér a nő arcához.",
+   "shots": [
+    "payout",
+    "sal_lost",
+    "the_back"
+   ]
+  }
  }
 }

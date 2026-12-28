@@ -14,7 +14,7 @@
  "targy": "wedding",
  "mondanivalo": "I paid for every stage she stood on, and a man with a mop gave her the only thing she was looking for.",
  "csavar": "The man she chose was the school janitor, who had sat down in her father's empty seat at all twelve shows.",
- "csavar_shot": 6,
+ "csavar_shot": 5,
  "fejlesztes": "0q refresh: the old 'next year, Mom' Christmas story replaced by the wrong_winner engine; opens on the strangest true sentence; SHOWS LEFT countdown, school stage as main place, sunset wedding beat",
  "format": "film",
  "otlet": "sajat",
@@ -24,7 +24,7 @@
   "title": "Another man walked my daughter down the aisle",
   "seed": 313,
   "palette": "rose",
-  "turn": 6,
+  "turn": 5,
   "notes": "Grandpa paid for everything and missed 12 school shows. The janitor saw the girl looking at the empty RESERVED seat and sat down in it, every time. At the wedding she asked the janitor.",
   "shots": [
    {
@@ -151,7 +151,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "I paid for that wedding. So why not me?",
+    "narration": "I paid for it. So why not me?",
     "mood": "cold",
     "sub_gold": [
      "me?"
@@ -313,92 +313,10 @@
     "trans": {
      "type": "smoke"
     },
-    "narration": "Nineteen eighty-six. Her first play. She searched the seats.",
+    "narration": "Eighty-six. Her first play. She searched the seats.",
     "mood": "tender",
     "sub_gold": [
      "searched"
-    ]
-   },
-   {
-    "name": "deals",
-    "set": {
-     "name": "office",
-     "lamps": [
-      0,
-      1,
-      0
-     ],
-     "rain": 0.9
-    },
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 480,
-      "look": "young_grandpa",
-      "x": 1160,
-      "f": 1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        "v1-0.4",
-        "tired"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "sit",
-        "style": "type",
-        "seat": "desk2"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1160,
-        1140
-       ],
-       1.5
-      ],
-      [
-       "d",
-       [
-        1180,
-        1130
-       ],
-       1.85,
-       "sine_inout"
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 0.3,
-      "dur": "d-0.3",
-      "counter": [
-       12,
-       0
-      ],
-      "suffix": " SHOWS LEFT",
-      "y": 520
-     }
-    ],
-    "trans": {
-     "type": "whip",
-     "dur": 0.3
-    },
-    "narration": "I was closing deals. I sent bigger flowers.",
-    "mood": "gruff",
-    "sub_gold": [
-     "bigger"
     ]
    },
    {
@@ -479,7 +397,7 @@
      "type": "fade",
      "dur": 0.4
     },
-    "narration": "Twelve shows. One empty seat with my name on it.",
+    "narration": "Twelve shows. My seat stayed empty.",
     "mood": "sad",
     "sub_gold": [
      "empty"
@@ -714,7 +632,7 @@
      "name": "den",
      "fire": true
     },
-    "narration": "I paid for everything. He showed up.",
+    "narration": "I paid. He showed up.",
     "mood": "tender",
     "sub_gold": [
      "showed",
@@ -930,141 +848,184 @@
     "tail": 1.0
    }
   ],
-  "opener": {
-   "pre": "Bloody",
-   "word": "h*ll,",
-   "post": "kid. Your phone's been on longer than me today.",
-   "kind": "time"
-  }
+  "opener": false
  },
- "duration": 40.8,
+ "duration": 35.4,
  "timeline": [
   {
    "type": "film",
+   "name": "punch",
    "set": "den",
-   "dur": 4.56,
-   "words": 11,
+   "dur": 3.59,
+   "words": 8,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.56
+   "end": 3.59
   },
   {
    "type": "film",
+   "name": "question",
    "set": "den",
-   "dur": 3.06,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 1,
-   "start": 4.56,
-   "end": 7.62
-  },
-  {
-   "type": "film",
-   "set": "den",
-   "dur": 3.21,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "i": 2,
-   "start": 7.62,
-   "end": 10.83
-  },
-  {
-   "type": "film",
-   "set": "school",
-   "dur": 5.26,
-   "words": 9,
-   "hook": false,
-   "turn": false,
-   "i": 3,
-   "start": 10.83,
-   "end": 16.09
-  },
-  {
-   "type": "film",
-   "set": "office",
    "dur": 3.33,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 4,
-   "start": 16.09,
-   "end": 19.42
+   "i": 1,
+   "start": 3.59,
+   "end": 6.92
   },
   {
    "type": "film",
+   "name": "play",
    "set": "school",
-   "dur": 4.62,
-   "words": 10,
+   "dur": 6.18,
+   "words": 8,
    "hook": false,
    "turn": false,
-   "i": 5,
-   "start": 19.42,
-   "end": 24.04
+   "i": 2,
+   "start": 6.92,
+   "end": 13.1
   },
   {
    "type": "film",
+   "name": "twelve",
+   "set": "school",
+   "dur": 4.22,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 13.1,
+   "end": 17.32
+  },
+  {
+   "type": "film",
+   "name": "aisle",
    "set": "beach",
    "dur": 2.8,
    "words": 0,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 24.04,
-   "end": 26.84
+   "i": 4,
+   "start": 17.32,
+   "end": 20.12
   },
   {
    "type": "film",
+   "name": "janitor",
    "set": "school",
-   "dur": 3.94,
+   "dur": 5.19,
    "words": 10,
    "hook": false,
    "turn": true,
+   "i": 5,
+   "start": 20.12,
+   "end": 25.31
+  },
+  {
+   "type": "film",
+   "name": "paid",
+   "set": "den",
+   "dur": 5.63,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 25.31,
+   "end": 30.94
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 4.48,
+   "words": 7,
+   "hook": false,
+   "turn": false,
    "i": 7,
-   "start": 26.84,
-   "end": 30.78
-  },
-  {
-   "type": "film",
-   "set": "den",
-   "dur": 5.95,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 8,
-   "start": 30.78,
-   "end": 36.73
-  },
-  {
-   "type": "film",
-   "set": "den",
-   "dur": 4.07,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 9,
-   "start": 36.73,
-   "end": 40.8
+   "start": 30.94,
+   "end": 35.42
   }
  ],
- "turn_time": 27.04,
- "drop_at": 27.04,
+ "turn_time": 20.32,
+ "drop_at": 20.32,
  "key": "2026-12-22-3",
- "version": 1,
+ "version": 4,
  "status": "approved",
  "created": "2026-12-23T00:38:58",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v1.mp4",
- "video_sha": "8c7ff02d2c2ac17313ff0fe752b20816bed20bd9",
- "save_sha": "f2c3b1a1c0b677230bfff1588554face9a6438fe",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-22-3-v4.mp4",
+ "video_sha": "5ccd15ed2235160ca10b8595972d3c9f7e3c3afc",
+ "save_sha": "6433a7feeeeaca7dfe2cb4e4c3ac429f436918e0",
  "platform_text": {
   "youtube": "Grandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWho is waiting for your time?\n\n#workaholic #grandpaknows #showup #parenting #dadanddaughter #wedding",
   "tiktok": "Another man walked my daughter down the aisle What would you do with that hour?\n\n#dadanddaughter #wedding #workaholic #grandpaknows #fyp",
   "facebook": "Another man walked my daughter down the aisle\n\nGrandpa paid for the whole wedding. Wait until you hear who she picked instead of him.\n\nWhat would you do with that hour?\n\n#dadanddaughter #wedding #workaholic",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.0-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:20.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T00:40:58",
+ "updated": "2026-12-27T20:16:48",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "muszter": {
+  "ok": true,
+  "jelentes": {},
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 45.4,
+     "kontraszt": 169.0
+    },
+    {
+     "shot": "question",
+     "atlag": 49.3,
+     "kontraszt": 193.0
+    },
+    {
+     "shot": "play",
+     "atlag": 68.6,
+     "kontraszt": 148.0
+    },
+    {
+     "shot": "twelve",
+     "atlag": 51.1,
+     "kontraszt": 146.0
+    },
+    {
+     "shot": "aisle",
+     "atlag": 149.2,
+     "kontraszt": 126.0
+    },
+    {
+     "shot": "janitor",
+     "atlag": 83.8,
+     "kontraszt": 175.0
+    },
+    {
+     "shot": "paid",
+     "atlag": 58.2,
+     "kontraszt": 219.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 45.8,
+     "kontraszt": 170.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 3.028,
+    "moving_frames": 0.965,
+    "longest_still_s": 0.03,
+    "hard_cuts": 47
+   },
+   "hang": {
+    "lufs": -14.6,
+    "lra": 4.1,
+    "peak": -1.4,
+    "silences": []
+   },
+   "hossz": 35.43
+  }
+ },
  "when": "2026-12-28T12:41:00"
 }

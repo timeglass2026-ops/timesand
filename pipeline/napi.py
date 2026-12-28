@@ -89,7 +89,8 @@ def write_status():
     from posztolo import enabled
     limit = (now() - dt.timedelta(days=45)).date().isoformat()
     vids = [{k: i[k] for k in INDEX_FIELDS if k in i} for i in items() if i.get("key", "") >= limit]
-    new = {"stock": len(list(SCRIPTS.glob("*.json"))), "checked": now().strftime("%Y-%m-%dT%H:%M:%S"),
+    stock = SCRIPTS / "3d" if CFG.get("only_3d") else SCRIPTS       # stories waiting to be made
+    new = {"stock": len(list(stock.glob("*.json"))), "checked": now().strftime("%Y-%m-%dT%H:%M:%S"),
            "platforms": enabled(), "videos": vids}
     old = load_json(QUEUE / "_index.json", {})
     same = {k: v for k, v in old.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}
@@ -274,7 +275,7 @@ def save_file(mp4):
     full 1080x1920, 30 fps (what TikTok plays), x264 slow + tune animation, the highest bitrate that still fits the
     GitHub blob limit (25 MB), TikTok's sound track (no music: the owner adds a trending sound in the app)."""
     import subprocess
-    import posztolo
+    import posztolo, kiadas
     src = posztolo.platform_copy(mp4, "tiktok")
     out = str(pathlib.Path(mp4).with_suffix("")) + "-mentes.mp4"
     try:
@@ -286,7 +287,7 @@ def save_file(mp4):
         return None                    # long 16:9 videos: the full file is on the release page
     kbps = int(min(12000, (PLAYER_MAX * 0.93 * 8 / 1000) / dur - 192))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
-                    "-vf", "scale=1080:1920:flags=lanczos,fps=30", "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
+                    "-vf", "scale=1080:1920:flags=lanczos,fps=%d" % kiadas.fps(src), "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
                     "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.25)}k", "-bufsize", f"{kbps * 2}k",
                     "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
                     "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out],
@@ -401,10 +402,21 @@ def day_slots(day):
     return sorted(set(out))
 
 
+def held_slot(it):
+    """The slot a video being re-made keeps (mark_refresh keep_slot): it is still booked while it renders."""
+    if it.get("status") == "rerender":
+        return (it.get("keep_slot") or {}).get("when")
+    return None
+
+
+def booked_whens():
+    out = [i["when"] for i in items() if i.get("status") in ("approved", "posted") and i.get("when")]
+    return out + [w for w in (held_slot(i) for i in items()) if w]
+
+
 def next_slot():
     n = now()
-    used = [dt.datetime.strptime(i["when"], "%Y-%m-%dT%H:%M:%S") for i in items()
-            if i.get("status") in ("approved", "posted") and i.get("when")]
+    used = [dt.datetime.strptime(w, "%Y-%m-%dT%H:%M:%S") for w in booked_whens()]
     for day in range(0, 30):
         d = n + dt.timedelta(days=day)
         for sl in day_slots(d.strftime("%Y-%m-%d")):
@@ -524,8 +536,11 @@ KINDS = ("film", "rope")
 TARGET = {"film": 0.8, "rope": 0.2}
 # owner 2026-12-03: "a stúdióban csak az új grafika kell" -> ONLY the new-graphics engines may be produced.
 # Old looks (cine story, compare/split, summary, allegory, metaphor, ages) are archived, never rendered again.
-NEW_FORMATS = ("film", "rope")        # 12-14: only engine/anim; legend/drama/mono/house/quad/escape/pulse/whatif retired
+NEW_FORMATS = ("film", "rope", "film3d")        # 12-14: only engine/anim; legend/drama/mono/house/quad/escape/pulse/whatif retired
 OLD_DIR = "regi-grafika"
+# owner 2026-12-28: "ezek menjenek, cseréld le az összes videót a stúdióban és ezeket kezdjük el gyártani" -> only the 3D
+# films (pipeline/film3d.py, rendered on the owner's computer). The old engine renders nothing while this is on.
+ONLY_3D = bool(CFG.get("only_3d"))
 
 
 def fmt_of(v):
@@ -583,6 +598,7 @@ def kind_of(v):
     if f == "legend": return "legend"
     if f == "rope": return "rope"                     # owner 2026-12-14: ROPE (engine/anim + threads), main direction
     if f == "film": return "film"                     # owner 2026-12-14: animated boss-Grandpa film (engine/anim)
+    if f == "film3d": return "film3d"                 # owner 2026-12-28: 3D film
     if f == "drama": return "drama"
     if f == "whatif": return "whatif"                 # owner 2026-12-11: What if (Ifverse study)
     if f in ("compare", "allegory", "metaphor", "mono", "house", "quad"): return "compare"
@@ -731,6 +747,10 @@ def queue_swap():
 def gyart(test=False):
     if not test:
         sync_latest()
+    if ONLY_3D and not test:
+        print("csak 3D film készül, és azt a tulaj gépe számolja: itt nincs mit gyártani")
+        write_status()
+        return
     today = now().date().isoformat()
     if test:
         examples = [load_json(p, {}) for p in sorted((ROOT / "engine" / "examples").glob("hourglass*.json"))]
@@ -825,7 +845,7 @@ def sync_latest():
 def fix_double_bookings():
     """Two approved videos on the same slot would go out together and leave another slot empty.
     The one approved first keeps the slot, the others get the next free one."""
-    seen = set()
+    seen = {w for w in (held_slot(i) for i in items()) if w}   # 2026-12-23: a re-made video keeps its slot
     for it in sorted((i for i in items() if i.get("status") == "approved" and i.get("when")),
                      key=lambda i: (i["when"], i.get("updated", ""), i["key"])):
         if it["when"] not in seen:
@@ -839,6 +859,8 @@ def feldolgoz():
     """Applies the dashboard's clicks and publishes what is due. Light: needs only `requests`."""
     sync_latest()
     fix_double_bookings()
+    import film3d
+    film3d.fogad(items(), save_item, approve if AUTO else (lambda it: "jóváhagyásra vár"), notify, OUT)
     for it in items():
         if it.get("status") == "ok_req":
             print("beütemezve:", it["key"], approve(it) or "nincs szabad időpont")
@@ -849,7 +871,7 @@ def feldolgoz():
     if mark_refresh():
         write_status()
     write_status()
-    need = any(i.get("status") == "rerender" or (API and i.get("status") == "revise") for i in items())
+    need = any((i.get("status") == "rerender" and fmt_of(i) != "film3d") or (API and i.get("status") == "revise") for i in items())
     need_player = ON_GITHUB and bool(missing_player())
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
@@ -874,7 +896,7 @@ def mark_refresh():
     keys = set(req.get("keys") or [])
     n = 0
     for it in items():
-        if it.get("status") not in ("pending", "approved", "ok_req") or not is_new_graphics(it) or fmt_of(it) == "pulse":
+        if it.get("status") not in ("pending", "approved", "ok_req") or not is_new_graphics(it) or fmt_of(it) in ("pulse", "film3d"):
             continue
         if keys and it["key"] not in keys:
             continue
@@ -906,7 +928,7 @@ def modosit():
             except Exception as e:
                 it["status"] = "pending"; it["note"] = f"Nem sikerült átírni: {e}"; save_item(it)
                 continue
-        if st != "rerender":
+        if st != "rerender" or fmt_of(it) == "film3d":     # a 3D film is re-made on the owner's computer
             continue
         try:
             nxt = dict(it, version=it["version"] + 1, last_feedback=it.get("feedback"))
