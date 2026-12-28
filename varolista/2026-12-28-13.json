@@ -1,0 +1,201 @@
+{
+ "title": "My mother sold her wedding ring 11 times.",
+ "caption": "Every September it went over the counter. Every Christmas it was back on her finger. She thought the pawnbroker had a good heart. This is an invented story.",
+ "hashtags": [
+  "mom",
+  "marriage",
+  "family",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "money",
+ "format": "film3d",
+ "tema": "penz",
+ "tema3d": "penz",
+ "nyitas": "allitas",
+ "helyszin": "régi bolt pultja: polcok",
+ "question": "What did your parents give up for you?",
+ "note": "Az apa az 5. mondatnál alszik a templomban, a keze repedezett: ez a jel. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "My mother sold her wedding ring 11 times.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My mother sold her wedding ring eleven times."
+   },
+   {
+    "t": 2.91,
+    "say": "Same counter. Every September."
+   },
+   {
+    "t": 5.91,
+    "say": "It paid for our school shoes. Dad never knew."
+   },
+   {
+    "t": 9.63,
+    "say": "But every Christmas, it was back in her drawer."
+   },
+   {
+    "t": 12.51,
+    "say": "She thought the pawnbroker had a good heart."
+   },
+   {
+    "t": 15.06,
+    "say": "Dad scrubbed floors nights. Eleven times, he bought it back."
+   },
+   {
+    "t": 19.61,
+    "say": "I own that shop now. That ring isn't for sale."
+   }
+  ],
+  "duration": 23.8,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "she sells her ring",
+    "label": "she sells her ring",
+    "set": "bolt",
+    "dur": 2.85,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 2.85
+   },
+   {
+    "type": "film3d",
+    "name": "every September",
+    "label": "every September",
+    "set": "bolt",
+    "dur": 1.0,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 2.85,
+    "end": 3.85
+   },
+   {
+    "type": "film3d",
+    "name": "every September",
+    "label": "every September",
+    "set": "bolt",
+    "dur": 1.0,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 3.85,
+    "end": 4.85
+   },
+   {
+    "type": "film3d",
+    "name": "every September",
+    "label": "every September",
+    "set": "bolt",
+    "dur": 1.0,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 4.85,
+    "end": 5.85
+   },
+   {
+    "type": "film3d",
+    "name": "new shoes, a bare hand",
+    "label": "new shoes, a bare hand",
+    "set": "foutca",
+    "dur": 3.716666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 5.85,
+    "end": 9.57
+   },
+   {
+    "type": "film3d",
+    "name": "it is back",
+    "label": "it is back",
+    "set": "haloszoba",
+    "dur": 2.8833333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 9.57,
+    "end": 12.45
+   },
+   {
+    "type": "film3d",
+    "name": "God bless that man",
+    "label": "God bless that man",
+    "set": "templom",
+    "dur": 2.55,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 12.45,
+    "end": 15.0
+   },
+   {
+    "type": "film3d",
+    "name": "he scrubs floors at night",
+    "label": "he scrubs floors at night",
+    "set": "iroda",
+    "dur": 1.9333333333333333,
+    "hook": false,
+    "turn": true,
+    "i": 7,
+    "start": 15.0,
+    "end": 16.93
+   },
+   {
+    "type": "film3d",
+    "name": "he buys it back",
+    "label": "he buys it back",
+    "set": "bolt",
+    "dur": 2.6166666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 16.93,
+    "end": 19.55
+   },
+   {
+    "type": "film3d",
+    "name": "the book",
+    "label": "the book",
+    "set": "asztal",
+    "dur": 1.35,
+    "hook": false,
+    "turn": false,
+    "i": 9,
+    "start": 19.55,
+    "end": 20.9
+   },
+   {
+    "type": "film3d",
+    "name": "not for sale",
+    "label": "not for sale",
+    "set": "bolt",
+    "dur": 2.85,
+    "hook": false,
+    "turn": false,
+    "i": 10,
+    "start": 20.9,
+    "end": 23.75
+   }
+  ],
+  "turn_time": 15.06,
+  "drop_at": 15.06,
+  "film": "ring"
+ },
+ "key": "2026-12-28-13",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T15:50:05",
+ "updated": "2026-12-28T15:50:05",
+ "forras": {
+  "commit": "f3e90de21bc8c52d9b47e93e3e138423c12a7042",
+  "path": "kesz/2026-12-28-13-v1.mp4",
+  "sha256": "df26bc9b4fc9863cc37f839cd7502c3c81d4ce4bd9b0291560dc46f1cfc37f7c"
+ }
+}
