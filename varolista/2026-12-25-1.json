@@ -13,7 +13,7 @@
  "tema": "ido",
  "otlet": "3717a0e1d2",
  "fejlesztes": "2026-12-24: rewritten without the 'next month' excuse; pride instead; coat pocket reveal; car, diner and street instead of apartment and office; 2026-12-24 (író): az első mondat a tíz év hallgatás, tiszta, hogy a kabát az apa ajtajánál lógott és a jegyek a temetés után kerülnek elő; új cím és nyitás, mert a 1715-01 is 'apám kabátja lógott' mondattal indul",
- "note": "Kitalált történet. 10 év x 52 vasárnap = 520; a számláló ezt mutatja.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. 10 év x 52 vasárnap = 520; a számláló ezt mutatja.",
  "script": {
   "format": "film",
   "title": "What was in Dad's coat for 10 years?",
@@ -1578,7 +1578,7 @@
  },
  "key": "2026-12-25-1",
  "version": 2,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-25T23:56:36",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-25-1-v2.mp4",
  "save_sha": "b7d0e7a9f901a23a40e01132d81e2ba5b2dcdb99",
@@ -1588,8 +1588,9 @@
   "facebook": "What was in Dad's coat for 10 years?\n\nThey stopped talking over one sentence in a diner. Ten years later, after the funeral, Grandpa put his hand in his father's coat pocket.\n\nWho taught you this?\n\n#fathersandsons #family #forgiveness",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T22:38:33",
+ "updated": "2026-12-28T01:37:03",
  "video_sha": "ca2e36e3e2cfac1c07a739e6d26a5cdd327c045f",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-31T16:09:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-31T16:09:00"
 }

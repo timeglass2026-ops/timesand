@@ -18,7 +18,7 @@
  "csavar": "The dance he did so badly in front of everyone was never for the crowd: thirty years later he is the one frozen on that stage, and she stands up and gives him back the same steps.",
  "csavar_shot": 11,
  "fejlesztes": "Lesson: the 24 s wordless two-lives film kept 73% of viewers, so this keeps that length and split, takes the two kinds of dads idea (inspiracio 2026-12-26 #2), and adds a laugh before the lump.",
- "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 6-os index, \"she stands up\". DAD 1 családja kék, DAD 2 családja narancs, felnőve is. A buta tánc végig ugyanaz a két póz. Párok: \"SHE FORGOT EVERY STEP\" és \"SHE STILL KNEW EVERY STEP\". Az AGE a lány kora.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja: a valódi snitt a 6-os index, \"she stands up\". DAD 1 családja kék, DAD 2 családja narancs, felnőve is. A buta tánc végig ugyanaz a két póz. Párok: \"SHE FORGOT EVERY STEP\" és \"SHE STILL KNEW EVERY STEP\". Az AGE a lány kora.",
  "stab": {
   "otletes": {
    "note": "A néző azt hiszi, a hülyén táncoló apa égeti le a lányát, pedig ő az egyetlen, akit harminc év múlva is van miért visszahívni.",
@@ -5923,7 +5923,7 @@
  },
  "key": "2026-12-26-3",
  "version": 1,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-27T00:27:16",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-26-3-v1.mp4",
  "video_sha": "f8c723aaf1e4b8362293198a96a66d07bb9fa46c",
@@ -5934,6 +5934,7 @@
   "facebook": "Two dads. Same stage. One looked silly.\n\nEverybody stared at Dad 2 that night. Thirty years later, watch who stands up. Which dad was yours?\n\nWho would you call tonight?\n\n#daddaughter #girldad #talentshow",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.4-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T00:28:25",
- "when": "2027-01-02T12:21:00"
+ "updated": "2026-12-28T01:37:03",
+ "archived_from": "approved",
+ "archived_when": "2027-01-02T12:21:00"
 }

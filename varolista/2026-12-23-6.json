@@ -18,7 +18,7 @@
  "csavar": "She was reading to the seat she kept for her father, he was in the same room, and that father was Grandpa himself.",
  "csavar_shot": 6,
  "fejlesztes": "data: TWO LIVES SAME START is our top shape -> kept two dads, but the 'later' excuse is gone: other_side engine, double reveal (she reads to Daddy's empty seat; Eddie is Grandpa), wordless last-page beat; new places home + park",
- "note": "Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet, nincs pénzszámítás. 200 -> 1 oldal a könyvből.",
  "script": {
   "format": "film",
   "title": "Two dads. One book. Who was she reading to?",
@@ -1051,7 +1051,7 @@
  },
  "key": "2026-12-23-6",
  "version": 2,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-24T00:47:08",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-6-v2.mp4",
  "video_sha": "03e2af1a8c57ab6ce9fd47f6116a495a0fbf608c",
@@ -1062,7 +1062,8 @@
   "facebook": "Two dads. One book. Who was she reading to?\n\nEvery night a little girl read out loud to an empty seat on the sofa. Her father was home the whole time.\n\nWhen did you last do this?\n\n#fatherhood #daughters #bedtimestories",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:24.8-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T21:42:51",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-30T12:38:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-30T12:38:00"
 }

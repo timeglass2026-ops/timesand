@@ -14,7 +14,7 @@
  "otlet": "trend",
  "elsobbseg": true,
  "fejlesztes": "Trend 2026-12-23 (phone-addiction Short, 4M): our own twist is the MIRROR, the daughter copies his head-down habit; the 2026-12-23 sample in the other thread does time-passing, so ours avoids years-in-the-room; question title, 4,018-days counter, wordless diner beat.",
- "note": "Kitalált történet. 11 év telefonozás, a lánya 6-tól 19 éves koráig.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. 11 év telefonozás, a lánya 6-tól 19 éves koráig.",
  "script": {
   "format": "film",
   "title": "How long since you looked up, kid?",
@@ -987,7 +987,7 @@
  },
  "key": "2026-12-23-2",
  "version": 3,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-23T14:36:26",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-2-v3.mp4",
  "video_sha": "2da6601f250b922d80174c7bdcf795f54685cf68",
@@ -998,7 +998,8 @@
   "facebook": "How long since you looked up, kid?\n\nFor eleven years Grandpa said 'later' to his daughter. When he finally looked up, she wasn't looking at him either.\n\nWhen did you last do this?\n\n#phoneaddiction #screentime #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:18.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T20:45:51",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-28T19:23:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-28T19:23:00"
 }

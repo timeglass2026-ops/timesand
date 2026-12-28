@@ -1070,7 +1070,7 @@
  },
  "key": "2026-12-24-2",
  "version": 2,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-25T00:12:22",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-2-v2.mp4",
  "video_sha": "0290a775201996de49eaffcfd5b23d6c45a14087",
@@ -1081,7 +1081,9 @@
   "facebook": "Same table. One chair empty now.\n\nEvery night Grandma set his plate at six and waited. He came home at ten.\n\nWhat would you do with that hour?\n\n#grandma #marriage #worklifebalance",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.0-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T22:01:16",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-30T19:29:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-30T19:29:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }

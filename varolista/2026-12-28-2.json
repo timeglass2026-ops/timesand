@@ -18,7 +18,7 @@
  "csavar": "The stranger was the hungry boy she fed every Tuesday for nine years, while Grandpa thought she had a lover; she never told him.",
  "csavar_shot": 6,
  "fejlesztes": "0q: a stock legrégebbi 'majd holnap' története helyett új motor (titkos áldozat); a szégyen és a féltékenység az ok, nem a halogatás; új fő helyszín: temető; néma jelenet a fordulat után; 2026-12-24 (író): a sült krumpli illata előre elrejti a megoldást, a nagypapa egy tölgy mögött leskelődik (nevetés a fájdalom előtt), a férfi kiléte egyértelmű (HE WAS EIGHT), a nagymama titka és a nagypapa hallgatása egy mondatpárban; a számláló 468 keddig nő",
- "note": "Kitalált történet. 9 év x 52 kedd = 468 kedd.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. 9 év x 52 kedd = 468 kedd.",
  "script": {
   "format": "film",
   "title": "A stranger brings my wife flowers. Every Sunday.",
@@ -2214,7 +2214,7 @@
  },
  "key": "2026-12-28-2",
  "version": 1,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-28T00:38:17",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-2-v1.mp4",
  "video_sha": "f471e0fe62922cfc3717bbe03ef15386827935b0",
@@ -2225,6 +2225,7 @@
   "facebook": "A stranger brings my wife flowers. Every Sunday.\n\nSix years after the funeral, somebody still brings Grandma flowers. Grandpa went to the cemetery to find out who, and what she had been doing every Tuesday.\n\nWhat would you do with that hour?\n\n#marriage #kindness #secrets",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-28T00:40:25",
- "when": "2027-01-02T19:22:00"
+ "updated": "2026-12-28T01:37:03",
+ "archived_from": "approved",
+ "archived_when": "2027-01-02T19:22:00"
 }

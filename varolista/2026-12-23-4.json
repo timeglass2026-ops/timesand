@@ -2178,7 +2178,7 @@
  },
  "key": "2026-12-23-4",
  "version": 2,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-24T00:09:14",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-4-v2.mp4",
  "video_sha": "8993c1c7930ff0f0cf2bfef560dac337bf229f36",
@@ -2189,7 +2189,9 @@
   "facebook": "Night school at 35. Who needed the light?\n\nGrandma checked Grandpa's homework every night for four years. Looks right to me, she said. There was one thing she never told him.\n\nWhat will you say yes to this week?\n\n#nightschool #neverstoplearning #grandpaknows",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:28.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T21:01:46",
+ "updated": "2026-12-28T01:37:03",
  "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
- "when": "2026-12-29T16:09:00"
+ "archived_from": "approved",
+ "archived_when": "2026-12-29T16:09:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }
