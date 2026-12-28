@@ -1,0 +1,146 @@
+{
+ "title": "The smartest kid failed every test. On purpose.",
+ "titles": [
+  "The smartest kid failed every test. On purpose.",
+  "Why did she erase the right answers?",
+  "My daughter needed an F every week."
+ ],
+ "first_lines": [
+  "My daughter was the smartest kid. She failed every test.",
+  "My daughter erased her right answers. Every single week.",
+  "I was proud of nothing but her worst grade."
+ ],
+ "strongest": "The first: two facts that cannot both be true, and every parent wants to know which one is wrong.",
+ "tema": "gyerek",
+ "motivum": "te",
+ "nyitas": "ellentet",
+ "motor": "other_side",
+ "targy": "the erased test",
+ "trend": "'What if you were the only one who looked up' is the week's biggest Short: it catches the viewer in a thing they do themselves. Here every busy parent finds themselves in the tiny chair.",
+ "mag": "A child does not always ask for you in words; sometimes the bad grade is the invitation.",
+ "gondolat": "What is my child doing right now just to get an hour of me?",
+ "csavar": "The meetings at school were the only hour of the week her father sat next to her, so she earned one every week.",
+ "tippek": [
+  "The teacher marked her unfairly",
+  "She was protecting a friend who copied from her",
+  "She could not see the board and was ashamed"
+ ],
+ "vissza": "Old Grandpa is squeezed into the same tiny chair on a Thursday, and the smartest kid is the teacher.",
+ "helyszin": "osztályterem",
+ "description": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.",
+ "question": "What did you do as a kid to get your parents' attention?",
+ "hashtags": [
+  "daughter",
+  "fatherhood",
+  "school",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "notes_hu": "Az első jelenetben a lány az egyesnek ÖRÜL: másodszorra nézve ez már érthető. Kitalált történet.",
+ "tema3d": "gyerek",
+ "lines": [
+  {
+   "say": "My daughter was the smartest kid. She failed every test.",
+   "see": "Classroom, morning. A small girl with pigtails holds up a test with a huge red F and smiles as if she had won.",
+   "opens": "Why does she smile at an F?",
+   "hely": "osztaly",
+   "ido": "morning",
+   "kik": {
+    "girl": "schoolgirl"
+   },
+   "targyak": [
+    "list"
+   ],
+   "erzelem": "puzzled"
+  },
+  {
+   "say": "The school called me in. Every single Thursday.",
+   "see": "The door flies open, young Grandpa in his fine suit squeezes himself into a tiny chair, knees at his ears. The girl moves her chair closer to his.",
+   "opens": "What is wrong with her?",
+   "hely": "osztaly",
+   "ido": "gold",
+   "kik": {
+    "grandpa": "grandpa",
+    "teacher": "teacher",
+    "girl": "schoolgirl"
+   },
+   "targyak": [
+    "list",
+    "hat"
+   ],
+   "erzelem": "tired",
+   "esemeny": "The big man in the pinstripe suit gets stuck in the tiny school chair."
+  },
+  {
+   "say": "I hired tutors. Her grades only got worse.",
+   "see": "Kitchen at night, three books, a tutor. Her father is already putting on his coat behind her; she watches the door, not the book.",
+   "opens": "Why does help make it worse?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa",
+    "girl": "schoolgirl"
+   },
+   "targyak": [
+    "book",
+    "hat"
+   ],
+   "erzelem": "firm"
+  },
+  {
+   "say": "Then I held one of her tests against the light.",
+   "see": "His office at night. He lifts the paper to the lamp: under the wrong answers the erased ones shine through.",
+   "opens": "What is under the F?",
+   "hely": "iroda",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "list"
+   ],
+   "erzelem": "wonder"
+  },
+  {
+   "say": "Every answer was right. She had erased them all.",
+   "see": "Close: the light goes through the paper, ten perfect answers in a child's hand, rubbed out. Eraser crumbs fall like snow.",
+   "opens": "Why would a child do that?",
+   "hely": "asztal",
+   "ido": "lamp",
+   "kik": {},
+   "targyak": [
+    "list"
+   ],
+   "erzelem": "shock"
+  },
+  {
+   "say": "Thursday was the only hour I ever sat beside her.",
+   "see": "Back in the classroom, the same meeting from her side: she does not look at the teacher at all, only at her father's hand beside hers.",
+   "opens": "Did he understand in time?",
+   "hely": "osztaly",
+   "ido": "gold",
+   "kik": {
+    "grandpa": "grandpa",
+    "girl": "schoolgirl"
+   },
+   "targyak": [],
+   "erzelem": "cry"
+  },
+  {
+   "say": "I still come on Thursdays. She teaches that class now.",
+   "see": "Today: old Grandpa squeezes into the same tiny chair. The teacher turns from the board, it is her. She puts a red A on his chest.",
+   "opens": "closed: the same chair, the same Thursday",
+   "hely": "osztaly",
+   "ido": "morning",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "daughter": "teacher"
+   },
+   "targyak": [
+    "cane",
+    "list"
+   ],
+   "erzelem": "joy"
+  }
+ ]
+}

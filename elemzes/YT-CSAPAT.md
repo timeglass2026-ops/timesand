@@ -1,10 +1,10 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2026-12-28 04:18 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2026-12-28 17:07 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
-Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az új filmek legfeljebb 52 szóból álljanak.
+A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen.
 
 ## Hossz
 
@@ -15,19 +15,7 @@ Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az �
 | 31-36 mp | 9 | 53% | 17 | 998 |
 | 36 mp felett | 18 | 45% | 18 | 854 |
 
-Egy kimondott szó most 0.61 mp film, ezért 32 mp-be 52 szó fér.
-
-Várakozó, 32 mp-nél hosszabb videók:
-- Another man walked my daughter down the aisle (35 mp)
-- 31 nights. He threw her ball into the dark. (33 mp)
-- How long since you looked up, kid? (32 mp)
-- Night school at 35. Who needed the light? (34 mp)
-- Mom scrubbed floors. I bought her a house. (34 mp)
-- Two dads. One book. Who was she reading to? (34 mp)
-- Same table. One chair empty now. (33 mp)
-- What was in Dad's coat for 10 years? (34 mp)
-- She forgot my name. Then she hummed. (32 mp)
-- Two couples. Same Friday night. Who's ahead in year 10? (34 mp)
+Egy kimondott szó most 0.62 mp film, ezért 32 mp-be 51 szó fér.
 
 ## Hol mennek el
 

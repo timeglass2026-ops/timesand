@@ -239,7 +239,7 @@ def card(file, w=.15, parent=None, bend=.008):
 # ------------------------------------------------------------------ rod and line
 def rod(parent=None, L=2.1):
     """bamboo; the butt at the origin, the tip along +x"""
-    r = empty("rod", parent); m = city.wood("bamboo", (.50, .33, .12), 3.0, .4); q = Mesh(); q.loft([[(x, a * math.cos(t), a * math.sin(t) - .05 * (x / L) ** 3) for t in [2 * math.pi * i / 10 for i in range(10)]] for x, a in [(-.25 + (L + .25) * i / 16, lerp(.014, .0035, i / 16) * (1.12 if i % 3 == 0 else 1)) for i in range(17)]], m); q.cyl((-.27, 0, 0), (.02, 0, 0), .019, flat("cork", (.42, .26, .13), .9), 14); q.cyl((.05, 0, -.035), (.05, 0, .0), .030, flat("reel", (.30, .30, .32), .3, 1.0), 18); q.obj("rod", r); return r, Vector((L, 0, -.05))
+    r = empty("rod", parent); m = city.wood("bamboo", (.20, .095, .030), 3.0, .4); q = Mesh(); q.loft([[(x, a * math.cos(t), a * math.sin(t) - .05 * (x / L) ** 3) for t in [2 * math.pi * i / 10 for i in range(10)]] for x, a in [(-.25 + (L + .25) * i / 16, lerp(.014, .0035, i / 16) * (1.12 if i % 3 == 0 else 1)) for i in range(17)]], m); q.cyl((-.27, 0, 0), (.02, 0, 0), .019, flat("cork", (.42, .26, .13), .9), 14); q.cyl((.05, 0, -.035), (.05, 0, .0), .030, flat("reel", (.30, .30, .32), .3, 1.0), 18); q.obj("rod", r); return r, Vector((L, 0, -.05))
 
 
 def line(n, top, end, m=None, r=.0016, sag=0.0):
@@ -250,9 +250,9 @@ def line(n, top, end, m=None, r=.0016, sag=0.0):
     animate(o, lo, qt, sc); return o
 
 
-def bare_end(k=1.0):
+def bare_end(k=1.0, dark=False):
     """the end of the line: a little lead ball, a knot and nothing else"""
-    r = empty("bareend"); q = Mesh(); q.ball((0, 0, .045), (.014, .014, .017), flat("lead", (.30, .30, .33), .35, 1.0), 18, 12); m = flat("linecream", (.92, .90, .82), .6); q.cyl((0, 0, .06), (0, 0, -.012), .0024, m, 8); q.ball((0, 0, -.012), (.0060, .0060, .0050), m, 12, 8); q.pipe([(0, 0, -.012), (.006, 0, -.022), (.003, .002, -.034)], .0018, m, 6); q.obj("bare", r); r.scale = (k,) * 3; return r
+    r = empty("bareend"); q = Mesh(); q.ball((0, 0, .045), (.014, .014, .017), flat("lead", (.30, .30, .33), .35, 1.0), 18, 12); m = flat("linecream", (.92, .90, .82), .6) if not dark else flat("darkline", (.035, .028, .026), .6); q.cyl((0, 0, .06), (0, 0, -.012), .0024, m, 8); q.ball((0, 0, -.012), (.0060, .0060, .0050), m, 12, 8); q.pipe([(0, 0, -.012), (.006, 0, -.022), (.003, .002, -.034)], .0018, m, 6); q.obj("bare", r); r.scale = (k,) * 3; return r
 
 
 # ------------------------------------------------------------------ under water

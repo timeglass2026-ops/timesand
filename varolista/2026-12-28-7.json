@@ -1,0 +1,174 @@
+{
+ "title": "My wife stole $20 from me every Friday.",
+ "caption": "Thirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.",
+ "hashtags": [
+  "marriage",
+  "savings",
+  "grandma",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "money",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "hazassag",
+ "nyitas": "titok",
+ "helyszin": "nappali",
+ "question": "Where did your grandma hide her money?",
+ "note": "Kitalált történet. A negyedik 3D film.",
+ "script": {
+  "format": "film3d",
+  "title": "The gold lion",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My wife stole twenty dollars from me every Friday."
+   },
+   {
+    "t": 3.25,
+    "say": "For thirty years. I never said a word."
+   },
+   {
+    "t": 6.38,
+    "say": "I figured she had a secret. I let her."
+   },
+   {
+    "t": 8.98,
+    "say": "Then I went broke. The bank took everything."
+   },
+   {
+    "t": 12.06,
+    "say": "That night, she handed me a hammer."
+   },
+   {
+    "t": 14.42,
+    "say": "Our ugly gold lion. Thirty-one thousand, all in twenties."
+   },
+   {
+    "t": 21.02,
+    "say": "I still leave my wallet open on Fridays."
+   }
+  ]
+ },
+ "duration": 23.9,
+ "timeline": [
+  {
+   "type": "film3d",
+   "name": "the twenty",
+   "label": "the twenty",
+   "set": "living room 1961",
+   "dur": 3.15,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.15
+  },
+  {
+   "type": "film3d",
+   "name": "1,560 Fridays",
+   "label": "1,560 Fridays",
+   "set": "living room, thirty years",
+   "dur": 3.1,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.15,
+   "end": 6.25
+  },
+  {
+   "type": "film3d",
+   "name": "he knows",
+   "label": "he knows",
+   "set": "living room 1974",
+   "dur": 2.6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.25,
+   "end": 8.85
+  },
+  {
+   "type": "film3d",
+   "name": "foreclosed",
+   "label": "foreclosed",
+   "set": "empty living room in the rain",
+   "dur": 3.1,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 8.85,
+   "end": 11.95
+  },
+  {
+   "type": "film3d",
+   "name": "the hammer",
+   "label": "the hammer",
+   "set": "candle light",
+   "dur": 2.4,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 11.95,
+   "end": 14.35
+  },
+  {
+   "type": "film3d",
+   "name": "the lion breaks",
+   "label": "the lion breaks",
+   "set": "mantel",
+   "dur": 4.65,
+   "hook": false,
+   "turn": true,
+   "i": 5,
+   "start": 14.35,
+   "end": 19.0
+  },
+  {
+   "type": "film3d",
+   "name": "$31,200",
+   "label": "$31,200",
+   "set": "a hill of twenties",
+   "dur": 1.9,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 19.0,
+   "end": 20.9
+  },
+  {
+   "type": "film3d",
+   "name": "still every Friday",
+   "label": "still every Friday",
+   "set": "den",
+   "dur": 3.05,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 20.9,
+   "end": 23.95
+  }
+ ],
+ "turn_time": 14.42,
+ "drop_at": 14.42,
+ "key": "2026-12-28-7",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-28T10:21:52",
+ "updated": "2026-12-28T10:36:43",
+ "forras": {
+  "commit": "03d8947ca6782a72295dee4a1760ab76b3e0413a",
+  "path": "kesz/2026-12-28-7-v1.mp4",
+  "sha256": "7bd7422383d061bedea48c234b0d74bd577e110810cab1cc2f81d6f1988f582d"
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-v1.mp4",
+ "platform_text": {
+  "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
+  "tiktok": "My wife stole $20 from me every Friday. Where did your grandma hide her money?\n\n#marriage #savings #grandma #grandpaknows #fyp",
+  "facebook": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\nWhere did your grandma hide her money?\n\n#marriage #savings #grandma",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.4-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-29T12:24:00",
+ "video_sha": "16a1a8b4ac2f155617052e46ef5eb94d01d985a1",
+ "save_sha": "36c4dd0bec4aede3410a797ed5119a1458d7f5e2"
+}

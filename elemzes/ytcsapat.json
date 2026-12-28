@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 04:18 UTC",
+ "updated": "2026-12-28 17:07 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -806,64 +806,13 @@
    "views": 854.5
   }
  ],
- "pace": 0.613,
- "word_budget": 52,
+ "pace": 0.616,
+ "word_budget": 51,
  "max_seconds": 32.0,
- "waiting": 16,
- "too_long": [
-  {
-   "key": "2026-12-22-3",
-   "title": "Another man walked my daughter down the aisle",
-   "seconds": 35.4
-  },
-  {
-   "key": "2026-12-23-1",
-   "title": "31 nights. He threw her ball into the dark.",
-   "seconds": 32.9
-  },
-  {
-   "key": "2026-12-23-2",
-   "title": "How long since you looked up, kid?",
-   "seconds": 32.2
-  },
-  {
-   "key": "2026-12-23-4",
-   "title": "Night school at 35. Who needed the light?",
-   "seconds": 34.5
-  },
-  {
-   "key": "2026-12-23-5",
-   "title": "Mom scrubbed floors. I bought her a house.",
-   "seconds": 33.9
-  },
-  {
-   "key": "2026-12-23-6",
-   "title": "Two dads. One book. Who was she reading to?",
-   "seconds": 33.7
-  },
-  {
-   "key": "2026-12-24-2",
-   "title": "Same table. One chair empty now.",
-   "seconds": 33.2
-  },
-  {
-   "key": "2026-12-25-1",
-   "title": "What was in Dad's coat for 10 years?",
-   "seconds": 33.6
-  },
-  {
-   "key": "2026-12-25-3",
-   "title": "She forgot my name. Then she hummed.",
-   "seconds": 32.3
-  },
-  {
-   "key": "2026-12-26-2",
-   "title": "Two couples. Same Friday night. Who's ahead in year 10?",
-   "seconds": 34.1
-  }
- ],
+ "waiting": 6,
+ "too_long": [],
  "titles": [],
  "leak_at": 4.5,
  "held_8s": 0.565,
- "fix": "Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az új filmek legfeljebb 52 szóból álljanak."
+ "fix": "A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen."
 }

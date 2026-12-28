@@ -143,12 +143,12 @@ def shot36(n, outside=False):
     f = Mesh(); st = diner.CH(); f.cyl((0, 0, 0), (0, 0, .13), .005, st, 8); f.box((0, 0, .150), (.026, .004, .05), st); [f.cyl(((j - 1) * .010, 0, .17), ((j - 1) * .010, 0, .215), .0028, st, 6) for j in range(3)]; o = f.obj("fork"); o.scale = (1.3,) * 3; DR = SEE + .22; loc, qt = [], []
     for i in range(n):
         t = i / 60; p = fork(min(t, DR)) + Vector((-.05, .0, -.06)); u = max(0, t - DR); z = p.z - 4.9 * u * u; loc.append((p.x - .1 * min(u, .28), p.y, max(z, TABLE + .012))); qt.append(Quaternion((0, 1, 0), -.7 - (.87 + .4 * math.exp(-u * 9) * math.sin(u * 50)) * smooth(0, .22, u)))
-    animate(o, loc, qt); steam(n, (.24, G + .68, TABLE + .05)) if not F.PLAIN else None; props.snow(n, ((-6, 1, 0), (6, 11.6, 6)), 420, .013, .8, 1.1, 3.0, 2) if not F.PLAIN else None
+    animate(o, loc, qt); steam(n, (.24, G + .68, TABLE + .05)) if not F.PLAIN else None; flakes = lambda *lens: props.snow(n, ((-6, 1, 0), (6, 11.6, 6)), 420, .013, .8, 1.1, 3.0, 2, *lens) if not F.PLAIN else None
     F.rig((.2, G + .7, 1.0), 44, 40, rc=(.40, .85, 1.0)); light("AREA", (-2.2, G + 3.2, 2.2), 40, (1.0, .74, .48), .9, look=(.6, G + .7, 1.1), name="key")
     if outside:
         light("AREA", (-.7, G + .12, 2.15), 26, (1.0, .72, .42), .6, look=(.55, G + .66, 1.1), name="facelight").data.specular_factor = 0
-        F.shoot(F.path([(0, (-.95, G - 3.5, 1.82)), (1.4, (-.42, G - 2.45, 1.74))], n), F.path([(0, (-.02, G + .5, 1.24)), (1.4, (.0, G + .5, 1.12))], n), 32, (.4, G + .7, 1.1), 5.0); return heads(BROTHER=b)
-    F.shoot(F.path([(1.1, (-1.85, G + 3.15, 1.56)), (3.0, (-1.35, G + 2.70, 1.40)), (5.0, (-.70, G + 2.00, 1.26))], n), F.path([(1.1, (-.02, G + .62, 1.00)), (3.0, (.02, G + .62, 1.02)), (5.0, (.38, G + .66, 1.12))], n), [track([[1.1, 25], [3.0, 27], [5.0, 32]], i / 60) for i in range(n)], [Vector((.5, G + .7, 1.1))] * n, 5.0); return heads(BROTHER=b)
+        F.shoot(F.path([(0, (-.95, G - 3.5, 1.82)), (1.4, (-.42, G - 2.45, 1.74))], n), F.path([(0, (-.02, G + .5, 1.24)), (1.4, (.0, G + .5, 1.12))], n), 32, (.4, G + .7, 1.1), 5.0); flakes(F.cam["p"], 2.4); return heads(BROTHER=b)
+    F.shoot(F.path([(1.1, (-1.85, G + 3.15, 1.56)), (3.0, (-1.35, G + 2.70, 1.40)), (5.0, (-.70, G + 2.00, 1.26))], n), F.path([(1.1, (-.02, G + .62, 1.00)), (3.0, (.02, G + .62, 1.02)), (5.0, (.38, G + .66, 1.12))], n), [track([[1.1, 25], [3.0, 27], [5.0, 32]], i / 60) for i in range(n)], [Vector((.5, G + .7, 1.1))] * n, 5.0); flakes(); return heads(BROTHER=b)
 
 
 # ------------------------------------------------------------------ 39: the same table, seen from the road, with snow on the glass
@@ -184,7 +184,7 @@ def shot38(n):
     for x in (.24, -.26):
         d = diner.dish(0); d.location = (x, GAP + .66, TABLE); d.scale = (1.15,) * 3
     w = Mesh(); w.box((0, -.62, TABLE + .001), (.01, .01, .001), flat("tick", (.1, .1, .1))); light("AREA", (-1.2, -2.6, 2.4), 14, (.45, .62, 1.0), 1.4, look=(0, -.6, .8), name="moonroom"); light("AREA", (0, 1.6, 2.2), 30, (.40, .80, 1.0), 1.6, look=(0, -.7, .7), name="tealin")
-    F.shoot(F.path([(0, (.0, 8.7, 1.42)), (.35, (.0, 8.6, 1.42)), (2.2, (-.10, -2.6, 1.22)), (3.2, (-.16, -3.12, 1.20))], n), F.path([(0, (0, GAP + .6, 1.18)), (.35, (0, GAP + .6, 1.18)), (2.2, (0, 2.0, 1.14)), (3.2, (0, -.5, 1.12))], n), [track([[0, 34], [2.2, 27], [3.2, 25]], i / 60) for i in range(n)], [Vector((0, GAP + .6, 1.1)).lerp(Vector((0, 3.0, 1.1)), smooth(1.4, 2.6, i / 60)) for i in range(n)], 6.0); props.snow(n, ((-6, .6, 0), (6, 11, 6)), 520, .013, .25, .8, 3.0, 2, F.cam["p"], 2.4 if outside else .8) if not F.PLAIN else None; return heads(BROTHER=b, GRANDPA=g)
+    F.shoot(F.path([(0, (.0, 8.7, 1.42)), (.35, (.0, 8.6, 1.42)), (2.2, (-.10, -2.6, 1.22)), (3.2, (-.16, -3.12, 1.20))], n), F.path([(0, (0, GAP + .6, 1.18)), (.35, (0, GAP + .6, 1.18)), (2.2, (0, 2.0, 1.14)), (3.2, (0, -.5, 1.12))], n), [track([[0, 34], [2.2, 27], [3.2, 25]], i / 60) for i in range(n)], [Vector((0, GAP + .6, 1.1)).lerp(Vector((0, 3.0, 1.1)), smooth(1.4, 2.6, i / 60)) for i in range(n)], 6.0); props.snow(n, ((-6, .6, 0), (6, 11, 6)), 520, .013, .25, .8, 3.0, 2, F.cam["p"], .8) if not F.PLAIN else None; return heads(BROTHER=b, GRANDPA=g)
 
 
 SHOTS = {k: v for k, v in ((i, globals().get("shot%d" % i)) for i in range(31, 40)) if v}

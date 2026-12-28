@@ -258,6 +258,70 @@ def lake(c, put, lib, bed):
     deep(put, c[59], 1.7, .9, 3); put(c[59] + .02, coin(1318, 1.5, .4), .034); put(c[59] + .10, coin(1976, 1.5, .4), .022); put(c[59] + .42, blub(420, .2, .5), .12)
 
 
+def applause(d=1.6):
+    return unit(claps(d, 260) * np.interp(t_(d + .2), [0, .25, d * .7, d + .2], [0, 1, .9, 0]))
+
+
+def whinny(f0, f1, d, a=.02, h=6, w=0.0):
+    """a voiced glide: horns, sirens, a violin far away"""
+    t = t_(d); f = np.interp(t, [0, d], [f0, f1]) * (1 + w * np.sin(2 * np.pi * 5.5 * t)); p = 2 * np.pi * np.cumsum(f) / SR; return unit(sum(np.sin(p * k) / k ** 1.3 for k in range(1, h)) * np.minimum(1, t / a) * np.minimum(1, (d - t) / .05))
+
+
+def chuckle(d=1.0, f=190):
+    """a warm short laugh, no words"""
+    x = np.zeros(int((d + .3) * SR)); m = int(d / .17)
+    for i in range(m):
+        q = .13; t = t_(q); s = sum(np.sin(2 * np.pi * f * (1.15 - .30 * i / m) * h * t * (1 - .5 * t)) / h for h in range(1, 10)); s = (band(s, 420, 1300) + .25 * rg.normal(0, .3, len(t))) * np.sin(np.pi * t / q) ** 1.2; a = int(i * .17 * SR); x[a:a + len(s)] += s * (1 - .5 * i / m)
+    return unit(x)
+
+
+def named(name, seed=0):
+    """(sound, loudness) of a name used in the data; None: it is in the library of engine/anim/audio.py"""
+    s = int(seed)
+    return {
+        "paper": lambda: (paper(.32, 200 + s), .095), "glass": lambda: (unit(coin(1450, .5, .06) + .5 * thud(210, .5, .03)), .080), "wood": lambda: (unit(thud(190, .22, .035) + .4 * noise(.22, 700, 2600, .001, .02)), .13), "thud": lambda: (thud(95, .30, .05), .20), "cloth": lambda: (unit(noise(.30, 300, 1900, .06, .12)), .045),
+        "clink": lambda: (coin(2700, .5, .07), .055), "click": lambda: (coin(1900, .10, .012), .080), "ring": lambda: (unit(np.sin(2 * np.pi * 1180 * t_(.7)) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 22 * t_(.7)))) * np.minimum(1, (.7 - t_(.7)) / .1)), .045), "keys": lambda: (bells(6, 31 + s), .085), "tick": lambda: (coin(3300, .08, .008), .060), "leaves": lambda: (unit(noise(.35, 1500, 7000, .05, .14)), .045),
+        "coin": lambda: (coin(2900, .7, .12), .070), "metal": lambda: (unit(coin(980, .6, .09) + .6 * coin(2210, .6, .05)), .10), "scribble": lambda: (scribble(.42, 9), .080), "step_wood": lambda: (unit(thud(118, .16, .030) + .25 * noise(.16, 900, 2600, .001, .012)), .13), "step_stone": lambda: (unit(noise(.12, 90, 900, .002, .025) + .3 * noise(.12, 1800, 5200, .001, .010)), .11),
+        "step_grass": lambda: (unit(noise(.16, 500, 4200, .02, .05)), .060), "step_sand": lambda: (unit(noise(.20, 400, 3000, .03, .07)), .060), "step_tile": lambda: (unit(noise(.10, 200, 1500, .001, .018) + .4 * coin(1700, .10, .012)), .10), "step_carpet": lambda: (thud(85, .14, .03), .085), "crunch": lambda: (crunch(), .12), "breath": lambda: (breath(.45), .060),
+        "claps": lambda: (claps(1.2, 24), .060), "applause": lambda: (applause(1.8), .11), "cheer": lambda: (cheer(1.8), .11), "lid": lambda: (unit(np.concatenate([creak(.28, 420, 5), np.zeros(int(.02 * SR))])[:int(.30 * SR)] * .6 + thud(180, .30, .03) * .8), .085), "chime": lambda: (unit(sum(np.pad(coin(f, 1.8, .45), (int(.09 * i * SR), 0))[:int(1.8 * SR)] * (1 - .15 * i) for i, f in enumerate((1318, 1568, 1976)))), .050),
+        "flutter": lambda: (flutter(2.0, 34), .10), "camera": lambda: (unit(np.concatenate([noise(.05, 900, 6000, .001, .012), np.zeros(int(.07 * SR)), noise(.06, 700, 5000, .001, .016)])), .11), "bell": lambda: (shopbell(), .080), "doorbell": lambda: (unit(np.concatenate([coin(988, .42, .30), coin(784, 1.0, .40)])), .075), "knock": lambda: (unit(np.concatenate([thud(165, .20, .028)] * 3)), .20),
+        "door": lambda: (unit(np.concatenate([creak(.55, 260, 2) * .5, thud(110, .30, .05)])), .12), "creak": lambda: (creak(.6, 230, s + 1), .040), "snore": lambda: (snore(.8), .080), "smash": lambda: (smash(), .42), "splash": lambda: (unit(noise(.8, 300, 5200, .01, .20)), .16), "blub": lambda: (blub(420, .2, .5), .11), "engine": lambda: (motor(2.2, 58, 92, .5, .35) * np.interp(t_(2.2), [0, .4, 1.6, 2.2], [.2, 1, .8, .1]), .16),
+        "horn": lambda: (unit(np.tanh(3 * (np.sin(2 * np.pi * 392 * t_(.35)) + np.sin(2 * np.pi * 494 * t_(.35)))) * np.minimum(1, t_(.35) / .012) * np.minimum(1, (.35 - t_(.35)) / .03)), .050), "projector": lambda: (unit(noise(2.6, 700, 3600, .1, 9.0) * (.2 + np.maximum(0, np.sin(2 * np.pi * 21 * t_(2.6))) ** 3)), .040), "heart": lambda: (unit(np.concatenate([thud(58, .22, .06), thud(52, .60, .06) * .8])), .26),
+        "bat": lambda: (unit(thud(420, .25, .02) + .8 * noise(.25, 900, 4200, .0008, .012)), .30), "magic": lambda: (bells(12, 7, 2200, 6800, 1.0, .055), .055), "laugh": lambda: (chuckle(.9), .070), "drum": lambda: (unit(np.concatenate([thud(170, .09, .03) * (.4 + .06 * i) for i in range(10)])), .10), "monitor": lambda: (np.sin(2 * np.pi * 980 * t_(.12)) * np.hanning(int(.12 * SR)), .030), "siren": lambda: (whinny(620, 980, 1.6, .3, 4), .030),
+        "shutter": lambda: (unit(np.concatenate([noise(.05, 260, 2600, .001, .02) * (.5 + .05 * i) for i in range(11)])), .10), "cash": lambda: (unit(np.pad(coin(2350, .9, .20), (int(.12 * SR), 0)) + np.pad(noise(.2, 400, 3000, .001, .03), (0, int(.82 * SR)))[:int(1.02 * SR)] * .7), .10), "rain_start": lambda: (unit(noise(1.5, 900, 7000, .5, 1.0)), .06),
+    }.get(name)
+
+
+LIB = dict(thunder=.24, whoosh=.09, boom=.22, pop=.07, write=.11, train=.12, phone_ring=.09, wind=.05)       # sounds that come from the library
+
+
+def kit(c, put, lib, bed):
+    """a film written as data: the places are heard, then what people and things do, then what the data ask for"""
+    import adat
+    from helyek import PLACES
+    E = adat.expand(adat.read(cut.FILM)); last = {}
+    for m, (k, s, j) in enumerate(E):
+        nx = c[E[m + 1][0]] if m + 1 < len(E) else END; o = s.get("opts", {}); beds = [list(b) for b in PLACES[s["place"]]["bed"]]
+        if o.get("ido") in ("snow", "storm", "rain", "morning", "dawn"):
+            beds = [b for b in beds if b[0] != "crickets"] + ([["birds", .030]] if o["ido"] in ("morning", "dawn") and not any(b[0] == "birds" for b in beds) else [])
+        if o.get("ido") in ("storm", "rain") or o.get("eso") or any(x[0] == "rain" for x in s.get("fx", [])):
+            beds = [b for b in beds if b[0] != "birds"] + [["rain", .10]]
+        if o.get("ido") in ("snow",) and s["place"] in ("foutca", "kert", "allomas", "veranda", "bejarat", "temeto"):
+            beds = [b for b in beds if b[0] != "wind"] + [["wind", .085]]
+        for b in s.get("bed", beds):
+            bed(c[k], nx, b[0], b[1], .10 if "beat" in s else .25)
+        if m == 0 or s["place"] != E[m - 1][1]["place"]:
+            lib(c[k] - .05, "whoosh", .030 if m else .001, m * .7)
+        for n, (name, t, g, pan) in enumerate(adat.heard(adat.read(cut.FILM), s) + [(q[0], q[1], q[2] if len(q) > 2 else 1.0, q[3] if len(q) > 3 else 0.0) for q in s.get("sound", [])]):
+            f = named(name, k * 3 + n)
+            if f:
+                x, a = f(); put(c[k] + t, x, a * g * (1.0 + .12 * np.sin(n * 2.1)), pan)
+            elif name in LIB:
+                lib(c[k] + t, name, LIB[name] * g, n * .37, pan)
+            else:
+                raise SystemExit("nincs ilyen hang: " + name)
+
+
 def build(voice, out):
     v = pickle.load(open(voice, "rb")); n = int(END * SR); V = np.zeros(n); S = np.zeros((n, 2))
     for a, s in zip(v["a"], STARTS):
@@ -281,7 +345,7 @@ def build(voice, out):
         if t0 is None:
             return
         m = np.zeros(n); A.bed(m, t0, END if t1 is None else t1, name, g / (np.abs(A.make(name, seed)).max() + 1e-9), fade, seed); S[:, 0] += m; S[:, 1] += m
-    c = {k: At(k) for k in range(200)}; {"street": street, "dad": dad, "chairs": chairs, "theft": theft, "lake": lake}[cut.FILM](c, put, lib, bed)
+    c = {k: At(k) for k in [*range(200), *cut.SRC]}; {"street": street, "dad": dad, "chairs": chairs, "theft": theft, "lake": lake}.get(cut.FILM, kit)(c, put, lib, bed)
     # the sounds step back while he talks
     e = np.abs(V); k = int(.06 * SR); e = np.convolve(e, np.ones(k) / k, "same"); g = 1 - .45 * np.clip(e / .05, 0, 1); k = int(.12 * SR); g = np.convolve(g, np.ones(k) / k, "same"); fade = np.ones(n); fade[-int(.5 * SR):] = np.linspace(1, 0, int(.5 * SR))
     V *= .82 / (np.abs(V).max() + 1e-9); A.write_wav(out, (V[:, None] + S * g[:, None] * 1.25) * fade[:, None]); A.loudnorm(out)

@@ -1,0 +1,124 @@
+{
+ "no": 13,
+ "title": "My son made me a visitor badge. For our house.",
+ "caption": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.",
+ "hashtags": ["son", "fatherhood", "worklife", "grandpaknows", "3danimation"],
+ "question": "What would your badge say at home?",
+ "theme": "gyerek",
+ "topic": "time",
+ "note": "Az üres mező a lista végén a zárás. Kitalált történet.",
+ "story": "20270106-visitor-badge.json",
+ "cast": {"GRANDPA": "grandpa", "BOY": "smallboy", "GRANDPA_OLD": "oldgrandpa", "SON": "brother", "KID": "girl"},
+ "lines": [
+  {"say": "My son made me a visitor badge. For our house.", "shot": 1, "opens": "A visitor in his own house?", "at": 0.03},
+  {"say": "He was six. He made me sign in every night.", "shot": 2, "opens": "What is on that list?", "at": 0.06},
+  {"say": "Time in. Time out. Most nights, eleven minutes.", "shot": 3, "opens": "Does he see it at last?", "at": 0.06},
+  {"say": "So I quit the night shift. He tore it up.", "shot": 5, "opens": "Then why does he tell us this?", "at": 0.06},
+  {"say": "Last winter my house got too quiet. I knocked.", "shot": 6, "opens": "Will his son let him in, and for how long?", "at": 0.06},
+  {"say": "He handed me a badge. It said: Lives here.", "shot": 8, "opens": "Is there a list again?", "at": 0.06},
+  {"say": "Time in: tonight. Time out: blank.", "shot": 9, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 3.3, "place": "bejarat",
+   "name": "visitor", "opts": {"ido": "night", "nyit": 1.0},
+   "cast": [
+     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "tired"], [0.8, "feel", "puzzled"], [1.3, "look", "BADGE"], [1.6, "feel", "shock"], [2.4, "look", "camera"]], "at": [-0.46, -0.24, 0], "face": 30, "pose": "kneel"},
+     {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "firm"], [1.8, "hands", "hips"], [2.0, "nod"]], "at": [0.15, -0.53, 0], "face": -52}],
+   "things": [
+     {"id": "BADGE", "kind": "badge", "path": [[0, "show", "BOY"], [0.9, "show", "GRANDPA", {"d": 0.6}], [1.75, "pin", "GRANDPA", {"d": 0.4, "side": "L", "one": true}]], "text": ["VISITOR"], "scale": 1.6},
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "on", [-0.72, -0.12, 0]]]}],
+   "camera": {"size": "full", "move": "push", "amount": 1.4, "on": ["GRANDPA", "BOY"]},
+   "fx": [["glow", "BADGE", "warm", 0.35], ["glow", "BOY", "warm", 0.9], ["glow", "GRANDPA", "warm", 0.9]]},
+  {
+   "sec": 3.133, "place": "nappali",
+   "name": "sign in first", "opts": {"korszak": 1},
+   "cast": [
+     {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "firm"], [0, "hands", "crossed"], [1.5, "nod"], [2.0, "look", "LOG"]], "at": [0.62, -0.72, 0], "face": -40},
+     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "tired"], [0.5, "look", "LOG"], [0.6, "write", [-0.02, -0.92, 0.41]], [2.2, "look", "BOY"], [2.3, "sigh"]], "at": [-0.55, -0.62, 0], "face": 52, "pose": "kneel"}],
+   "things": [
+     {"id": "DESK", "kind": "cardboard", "path": [[0, "on", [0.06, -0.92, 0]]], "scale": 2.03},
+     {"id": "LOG", "kind": "log", "path": [[0, "on", [0.06, -0.94, 0.392]]], "text": ["TIME IN|TIME OUT", "7:49|8:00", "7:52|8:03", "7:50|8:01", "7:44|7:55"]},
+     {"id": "BADGE", "kind": "badge", "path": [[0, "pin", "GRANDPA", {"side": "L"}]], "text": ["VISITOR"], "scale": 1.5}],
+   "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA"]},
+   "over": [["tag", 0.1, 1.5, "BOY", "AGE 6"]],
+   "fx": [["glow", "GRANDPA", "warm", 0.9]]},
+  {
+   "sec": 1.983, "place": "asztal",
+   "name": "the list", "opts": {"ido": "cold"},
+   "cast": [],
+   "things": [
+     {"id": "LOG", "kind": "log", "path": [[0, "on", "table"]], "text": ["TIME IN|TIME OUT", "7:49|8:00", "7:52|8:03", "7:50|8:01", "7:44|7:55"]}],
+   "camera": {"size": "thing", "move": "push", "amount": 1.4, "on": ["LOG"]}},
+  {
+   "sec": 1.983, "place": "gyerekszoba",
+   "name": "eleven minutes", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "sad"], [1.0, "sigh"]], "seat": "bed"},
+     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "sad"], [0.35, "walk", [[-0.6, -0.62]], 1.9], [0.8, "look", "down"]], "at": [-0.1, -0.22, 0], "face": 40}],
+   "things": [
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "in", "GRANDPA", {"side": "R"}]]}],
+   "camera": {"size": "medium", "on": ["BOY", "GRANDPA"], "move": "hold"},
+   "over": [["plate", 0.05, 1.8, ["11 MINUTES", "A NIGHT"]]],
+   "fx": [["glow", "GRANDPA", "warm", 0.9], ["glow", "BOY", "warm", 0.7]]},
+  {
+   "sec": 2.9, "place": "nappali",
+   "name": "he tears it up", "opts": {"korszak": 1},
+   "cast": [
+     {"who": "BOY", "do": [[0, "look", "GRANDPA"], [0, "feel", "hope"], [0.8, "feel", "joy"], [0.9, "hands", "up"], [0.95, "jump"], [1.45, "walk", [[-0.03, -0.63]], 1.95], [1.9, "hug", "GRANDPA"]], "at": [0.3, -0.66, 0], "face": -48},
+     {"who": "GRANDPA", "do": [[0, "look", "BOY"], [0, "feel", "tender"], [1.2, "feel", "joy"], [1.3, "look", "up"], [1.9, "hug", "BOY"]], "at": [-0.3, -0.6, 0], "face": 48, "pose": "kneel"}],
+   "things": [
+     {"id": "BADGE", "kind": "badge", "path": [[0, "in", "BOY", {"own": [0, -0.3, 0.34]}]], "text": ["VISITOR"], "scale": 1.1, "show": [0, 1.2]}],
+   "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA"], "from": -22},
+   "fx": [["burst", 1.18, "paper", [0.1, -0.85, 0.85], 60]],
+   "sound": [["paper", 0.7], ["paper", 1.15]],
+   "over": [["plate", 0.1, 1.1, ["NIGHT SHIFT:", "QUIT"]]]},
+  {
+   "sec": 1.6, "place": "dolgozo",
+   "name": "too quiet",
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "down"], [0, "feel", "sad"], [0.5, "sigh"], [1.0, "look", "left"]], "seat": "armchair"}],
+   "things": [],
+   "camera": {"size": "wide", "move": "pull"},
+   "fx": [["dark", -1, -0.5, 0.5], ["glow", "GRANDPA_OLD", "warm", 1.5]],
+   "over": [["plate", 0.05, 1.6, ["LAST WINTER"]]]},
+  {
+   "sec": 1.8, "place": "bejarat",
+   "name": "he knocks", "opts": {"ido": "snow"},
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.5, 0.45, 1.35]], [0, "feel", "scared"], [0.2, "reach", [-0.08, 0.9, 1.24], "L", 0.35], [0.6, "reach", [-0.06, 1.0, 1.26], "L", 0.1], [0.72, "reach", [-0.08, 0.9, 1.24], "L", 0.1], [0.84, "reach", [-0.06, 1.0, 1.26], "L", 0.1], [0.96, "reach", [-0.08, 0.9, 1.24], "L", 0.1], [1.2, "look", "down"], [1.3, "sigh"]], "at": [-0.5, 0.6, 0], "face": 96, "profile": true}],
+   "things": [
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "on", [-1.0, 0.25, 0]]]}],
+   "camera": {"size": "full", "move": "push", "on": ["GRANDPA_OLD", "CASE"]},
+   "fx": [["snow"]],
+   "sound": [["knock", 0.75]]},
+  {
+   "sec": 3.4, "place": "bejarat",
+   "name": "lives here", "opts": {"ido": "snow", "nyit": 1.0},
+   "cast": [
+     {"who": "SON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [1.5, "feel", "moved"], [1.7, "hands", "heart"]], "at": [0.46, 0.0, 0], "face": -46},
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "SON"], [0, "feel", "scared"], [1.3, "look", "BADGE2"], [1.6, "feel", "cry"], [1.95, "look", "SON"], [2.4, "feel", "joy"]], "at": [-0.38, -0.14, 0], "face": 24}],
+   "things": [
+     {"id": "BADGE2", "kind": "badge", "path": [[0, "in", "SON", {"side": "R"}], [0.55, "pin", "GRANDPA_OLD", {"d": 0.5, "side": "L", "z": 0.225}]], "text": ["LIVES", "HERE"], "scale": 1.6}],
+   "camera": {"size": "medium", "move": "push", "amount": 1.5, "on": ["SON", "GRANDPA_OLD"]},
+   "fx": [["snow"], ["glow", "BADGE2", "warm", 0.35], ["glow", "GRANDPA_OLD", "warm", 0.9], ["glow", "SON", "warm", 0.9]]},
+  {
+   "sec": 1.667, "place": "asztal",
+   "name": "he left it blank", "opts": {"ido": "lamp"},
+   "cast": [],
+   "things": [
+     {"id": "LOG2", "kind": "log", "path": [[0, "on", "table"]], "text": ["TIME IN|TIME OUT", "TONIGHT|"]}],
+   "camera": {"size": "thing", "move": "push", "amount": 1.4, "on": ["LOG2"]}},
+  {
+   "sec": 2.233, "place": "nappali",
+   "name": "home", "opts": {"korszak": 2, "fa": true},
+   "cast": [
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "KID"], [0, "feel", "joy"], [0.9, "look", "camera"], [1.0, "feel", "moved"]], "seat": "armchair"},
+     {"who": "KID", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "joy"], [0.2, "clap"]], "at": [-0.62, -0.72, 0], "face": 34},
+     {"who": "SON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [0.6, "nod"]], "at": [0.66, -0.3, 0], "face": -32}],
+   "things": [
+     {"id": "BADGE2", "kind": "badge", "path": [[0, "pin", "GRANDPA_OLD", {"side": "L", "z": 0.225}]], "text": ["LIVES", "HERE"], "scale": 1.5}],
+   "camera": {"size": "full", "move": "pull", "on": ["GRANDPA_OLD", "KID", "SON"]},
+   "over": [["end", 0.5, ["LEAVE THE LAST", "ONE BLANK"]]]}
+ ]
+}

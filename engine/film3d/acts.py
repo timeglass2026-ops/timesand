@@ -10,10 +10,10 @@ import math
 import numpy as np
 from mathutils import Quaternion, Vector
 
-from actor import FPS, HIP, SH, TH, ANK, Actor, spring
+from actor import FPS, HIP, SH, TH, ANK, LOOKS, Actor, spring
 from base import clamp, lerp, noise, rnd, smooth, track
 
-SIZE = dict(girl=.66, wintergirl=.66, kid=.74, boyone=.74, boytwo=.74, schoolgirl=.70, smallboy=.60, lady=.95, ladyteal=.95, ladygold=.95, ladyold=.93, bride=.95, nurse=.95, waitress=.95, teacher=.95, daughter=.96)
+SIZE = dict(girl=.66, wintergirl=.66, kid=.74, boyone=.74, boytwo=.74, schoolgirl=.70, smallboy=.60, lady=.95, ladyteal=.95, ladygold=.95, ladyold=.93, bride=.95, nurse=.95, waitress=.95, teacher=.95, daughter=.96, oldman=.97)
 
 FACE = ("smile", "grin", "sad", "oh", "brow", "frown", "lid")
 FEEL = {  # face, then lean of the body, nod (+ = down) and tilt of the head
@@ -25,8 +25,8 @@ FEEL = {  # face, then lean of the body, nod (+ = down) and tilt of the head
 HANDS = {  # left hand, right hand in the space of the chest (x to its left, y to its back, z up); None = stays
     "rest": ((.255, -.045, .02), (-.255, -.045, .02)), "hips": ((.235, -.02, .115), (-.235, -.02, .115)), "crossed": ((-.055, -.215, .215), (.055, -.190, .180)), "chin": (None, (-.035, -.235, .500)), "mouth": ((.055, -.250, .545), (-.055, -.250, .545)),
     "heart": (None, (.025, -.200, .300)), "up": ((.30, -.10, .86), (-.30, -.10, .86)), "open": ((.36, -.24, .25), (-.36, -.24, .25)), "behind": ((.10, .20, .02), (-.10, .20, .02)), "phone": (None, (-.215, -.120, .600)), "salute": (None, (-.165, -.200, .660)),
-    "read": ((.115, -.300, .270), (-.115, -.300, .270)), "lap": ((.09, -.25, .02), (-.09, -.25, .02)), "fist": (None, (-.27, -.24, .60)), "hat": (None, (-.20, -.13, .72)), "table": ((.19, -.36, .10), (-.19, -.36, .10)), "pockets": ((.215, -.06, .075), (-.215, -.06, .075)), "head": ((.20, -.06, .66), (-.20, -.06, .66)), "pray": ((.022, -.24, .34), (-.022, -.24, .34))}
-POSES = ("stand", "sit", "kneel", "crouch", "bed", "edge")
+    "read": ((.115, -.300, .270), (-.115, -.300, .270)), "lap": ((.09, -.25, .02), (-.09, -.25, .02)), "fist": (None, (-.27, -.24, .60)), "hat": (None, (-.20, -.13, .72)), "table": ((.19, -.36, .10), (-.19, -.36, .10)), "pockets": ((.215, -.06, .075), (-.215, -.06, .075)), "head": ((.20, -.06, .66), (-.20, -.06, .66)), "pray": ((.022, -.24, .34), (-.022, -.24, .34)), "arms": ((.40, -.23, .245), (-.40, -.23, .245)), "belly": ((.02, -.25, .20), (-.06, -.25, .26))}
+POSES = ("stand", "sit", "kneel", "crouch", "bed", "edge", "floor", "boss")
 
 
 def heading(d):
@@ -39,11 +39,16 @@ def turn(a):
 
 class Role:
     def __init__(self, n, name, look, at=(0, 0), face=0.0, pose="stand", seat=.46, scale=None, grip=("hold", "hold"), ground=None, legs=0.0):
-        self.n, self.name, self.look_ = n, name, look; self.k = scale or SIZE.get(look, 1.0); self.a = Actor(name, look, n, scale=self.k, hands=grip); self.at, self.face0, self.pose, self.seat, self.legs = at, math.radians(face), pose, seat, legs
+        self.n, self.name, self.look_ = n, name, look; self.k = scale or SIZE.get(look, 1.0); short = {"coat": .30} if LOOKS[look].get("coat") and pose not in ("stand", "crouch") else None     # a long coat must not hang through the chair
+        self.a = Actor(name, look, n, scale=self.k, hands=grip, change=short); self.at, self.face0, self.pose, self.seat, self.legs = at, math.radians(face), pose, seat, legs
         if ground:
             self.a.ground = ground
-        self.K, self.O, self.tasks, self.looks, self.says, self.steps, self.lastfeel, self.moved = {}, [], {"L": [], "R": []}, [], [], [], "calm", False
+        self.K, self.O, self.tasks, self.looks, self.says, self.steps, self.lastfeel, self.moved = {}, [], {"L": [], "R": []}, [], [], [], "calm", False; self.camera = 0.0
         self._pose(pose, seat); self.o_feel(-1, "calm")
+
+    def home(self):
+        """where the hands lie when they do nothing"""
+        return {"stand": "rest", "kneel": "rest", "crouch": "table", "boss": "arms"}.get(self.pose, "lap")
 
     # ---- keys that can be added one after the other
     def base(self, ch, v):
@@ -63,7 +68,7 @@ class Role:
         if pose == "stand":
             self.base("hip", (.022 * (1 if s > 0 else -1), 0, -.004)); self.base("footL", (.105, -.02 - .05 * (s > 0), 0)); self.base("footR", (-.105, .02 - .05 * (s <= 0), 0)); self.base("lean0", .03)
         elif pose == "sit":
-            z = (h + .100) / K - HIP; hang = max(0.0, h + .10 - .425 * K - .02) / K; self.base("hip", (0, .02, z)); self.base("footL", (.125, -.40, hang)); self.base("footR", (-.125, -.35, hang)); self.base("kneeL", (.20 + w, -1, .25)); self.base("kneeR", (-.20 - w, -1, .25)); self.base("lean0", .06)
+            z = (h + .100) / K - HIP; hang = max(0.0, (h + .08) / K - .425 - .13); self.base("hip", (0, .02, z)); self.base("footL", (.125, -.40, hang)); self.base("footR", (-.125, -.35, hang)); self.base("kneeL", (.20 + w, -1, .25)); self.base("kneeR", (-.20 - w, -1, .25)); self.base("lean0", .06)
         elif pose == "edge":                                                      # on an edge, legs hang down
             z = (h + .09) / K - HIP; self.base("hip", (0, .02, z)); self.base("footL", (.09, -.34, h / K - .42)); self.base("footR", (-.09, -.32, h / K - .42)); self.base("kneeL", (.12, -1, .4)); self.base("kneeR", (-.12, -1, .4)); self.base("lean0", .06)
         elif pose == "kneel":
@@ -73,10 +78,14 @@ class Role:
         elif pose == "crouch":
             self.base("hip", (0, .10, -.33)); self.base("footL", (.13, -.10, 0)); self.base("footR", (-.13, .06, 0)); self.base("kneeL", (.35, -1, .1)); self.base("kneeR", (-.35, -1, .1)); self.base("lean0", .42)
         elif pose == "bed":                                                      # half sitting, the legs lie in front of it under a blanket
-            z = (h + .11) / K - HIP; self.base("hip", (0, .0, z)); self.base("footL", (.10, -.74, (h + .02) / K)); self.base("footR", (-.10, -.74, (h + .02) / K)); self.base("kneeL", (.05, -1, .8)); self.base("kneeR", (-.05, -1, .8)); self.base("lean0", -.42)
+            z = (h + .11) / K - HIP; self.base("hip", (0, .0, z)); self.base("footL", (.09, -.70, (h - .14) / K)); self.base("footR", (-.09, -.70, (h - .14) / K)); self.base("kneeL", (.03, -1, .05)); self.base("kneeR", (-.03, -1, .05)); self.base("lean0", -.42)
+        elif pose == "floor":                                                    # on a blanket or a rug, knees up, arms around them
+            self.base("hip", (0, .10, (h + .10) / K - HIP)); self.base("footL", (.12, -.50, 0)); self.base("footR", (-.12, -.44, 0)); self.base("kneeL", (.14, -.55, 1)); self.base("kneeR", (-.14, -.55, 1)); self.base("lean0", .16)
+        elif pose == "boss":                                                     # deep in the red armchair, one leg over the other
+            self.base("hip", (0, .02, -.262)); self.base("lean0", -.03); self.base("footR", (-.11, -.42, 0)); self.base("kneeR", (-.10, -1, .3)); self.base("footL", (-.17, -.60, .27)); self.base("toeL", -.10); self.base("kneeL", (.55, -1, .5)); self.K["pitchL"] = [[-9, -.25], [0, -.25], [.8, -.10], [1.7, -.30], [2.6, -.08], [3.6, -.28], [4.6, -.12]]
         else:
             raise ValueError("pose %r: use one of %s" % (pose, ", ".join(POSES)))
-        L, R = HANDS["lap" if pose in ("sit", "edge", "bed") else "table" if pose == "crouch" else "rest"]; self.base("handL", L); self.base("handR", R)
+        L, R = HANDS[self.home()]; self.base("handL", L); self.base("handR", R)
         for ch in FACE:
             self.base(ch, 0.0)
         for ch in ("leanf", "leang", "nod", "tilt", "talk", "side", "twist", "neck", "jump"):
@@ -132,7 +141,7 @@ class Role:
         self.to("leang", t, -.06, .40).to("leang", t + .42, .06, .45); self.to("gest", t, (0, -.10, 0), .40).to("gest", t + .42, (0, .10, 0), .45); self.to("jump", t, .012, .38).to("jump", t + .40, -.012, .45)
 
     def o_shrug(self, t, d=.8):
-        self.o_hands(t, "open", .22); self.to("gest", t, (0, 0, .16), .22).to("gest", t + d, (0, 0, 0), .30); self.o_hands(t + d, "rest" if self.pose == "stand" else "lap", .35)
+        self.o_hands(t, "open", .22); self.to("gest", t, (0, 0, .16), .22).to("gest", t + d, (0, 0, 0), .30); self.o_hands(t + d, self.home(), .35)
 
     def o_wave(self, t, d=1.2, side="R"):
         self.o_hands(t, "hat", .26, side); g = -1 if side == "R" else 1; self.to("hand" + side, t, (g * .36, -.18, .64), .26); self.osc("hand" + side, t + .22, t + d, .075, 2.6, 0, 0); self.o_hands(t + d, "rest", .35, side)
@@ -150,7 +159,7 @@ class Role:
         self.o_feel(t, "shock"); self.to("jump", t, .020, .12).to("jump", t + .14, 0.0, .25); self.to("leang", t, -.07, .12).to("leang", t + .3, 0.0, .6)
 
     def o_wipe(self, t, d=.8):
-        self.to("handR", t, (-.075, -.255, .600), .28); self.osc("handR", t + .25, t + d, .030, 2.2, 0, 0); self.tasks["R"].append((t, .28, None)); self.to("poleR", t, (-.75, .3, -.6), .28); self.o_hands(t + d, "rest" if self.pose == "stand" else "lap", .4, "R")
+        self.to("handR", t, (-.075, -.255, .600), .28); self.osc("handR", t + .25, t + d, .030, 2.2, 0, 0); self.tasks["R"].append((t, .28, None)); self.to("poleR", t, (-.75, .3, -.6), .28); self.o_hands(t + d, self.home(), .4, "R")
 
     def o_jump(self, t, h=.22):
         self.to("hip", t - .16, tuple(Vector(self.now("hip", t)) + Vector((0, 0, -.12))), .16).to("hip", t, tuple(Vector(self.now("hip", t - .17)) * 1.0), .12); self.to("jump", t, h * self.k, .17, "out").to("jump", t + .17, 0.0, .17, "in"); self.o_hands(t - .02, "up", .18); self.o_hands(t + .5, "rest", .3)
@@ -189,13 +198,23 @@ class Role:
     def o_reach(self, t, point, side="R", d=.40):
         self._pend("reach", t, tuple(point), None, side, d)
 
+    def o_foot(self, t, side="R", fwd=.30, d=.40):
+        """one foot a little forward: for whoever gets a shoe tied, or stands at ease"""
+        if self.pose in ("sit", "edge"):                                         # on a chair: the leg is held out towards whoever kneels there
+            x, y, z = self.now("foot" + side, t); self.to("foot" + side, t, (x, -max(fwd, -y), z + .5 * max(0.0, fwd + y)), d); return
+        self.to("foot" + side, t, ((.105 if side == "L" else -.105), -fwd, 0), d); self.to("hip", t, (.045 if side == "R" else -.045, .02, -.006 - .16 * fwd * fwd), d)
+
+    def o_tie(self, t, who, side="R", d=.40):
+        """both hands on the laces of the other one's shoe (kneel or crouch in front of it)"""
+        self._pend("tie", t, who, side, None, d)
+
     def o_write(self, t, point, d=2.0):
         """the right hand writes at a point of the table"""
         P = Vector(point); self.tasks["R"].append((t, .3, lambda i: P + Vector((.045 * ((i / 60 - t) * .7 % 1.0) - .02 + .004 * math.sin(i * 1.3), .006 * math.sin(i * 1.05), .045 + .004 * abs(math.sin(i * .9)))))); self.o_hands(t + d, "table", .4, "R")
 
     def o_free(self, t, side=None, d=.4):
         for s in side or "LR":
-            self.o_hands(t, "rest" if self.pose == "stand" else "lap", d, s)
+            self.o_hands(t, self.home(), d, s)
 
     def _pend(self, kind, t, who, part, side, d):
         self.pend = getattr(self, "pend", []) + [(kind, t, who, part, side, d)]
@@ -219,7 +238,9 @@ class Role:
         for ch in ("x", "y", "yaw", "hip", "footL", "footR", "kneeL", "kneeR", "pitchL", "pitchR", "toeL", "toeR", "side", "twist", "neck", "jump", *FACE):
             if ch in self.K and not (self.moved and ch in ("footL", "footR")):
                 v = self.series(ch); R[ch] = spring(v, *a.SPRING[ch]) if ch in a.SPRING and ch != "jump" else v
-        R["lean"] = spring(self.series("lean0") + self.series("leanf") + self.series("leang"), 2.3, .72)
+        if getattr(self, "low", None) is not None:
+            R["hip"] = np.array(R["hip"], float); R["hip"][:, 2] -= spring(self.low, 2.0, .8)
+        R["lean"] = spring(self.series("lean0") + self.series("leanf") + self.series("leang") + getattr(self, "ext", 0.0), 2.3, .72)
         talk = self.series("talk")
         for t0, t1 in self.says:
             for i in range(max(0, int(t0 * 60)), min(self.n, int(t1 * 60))):
@@ -241,20 +262,24 @@ class Role:
             out = np.zeros((n, 2))
             if what in ("front", None):
                 return out
+            soft = what not in ("down", "up", "left", "right", "away") and self.camera is not None
             for i in range(n):
                 if what in ("down", "up", "left", "right"):
                     out[i] = dict(down=(0, .42), up=(0, -.42), left=(-.7, .02), right=(.7, .02))[what]; continue
                 if what == "away":
                     out[i] = (.85, .16); continue
-                h = self.H0[i]; d = Vector(find(what, i)) - h; out[i] = (turn(heading(d) - float(self.a.yaw[i])), math.atan2(-d.z, max(.05, math.hypot(d.x, d.y))))
+                h = self.H0[i]; d = Vector(find(what, i)) - h; w = turn(heading(d) - float(self.a.yaw[i]))
+                if soft:                                                     # actors never show a bare profile: the face stays half turned to the lens
+                    y = float(self.a.yaw[i]); q = turn(heading(d) - self.camera); w = turn(self.camera + (1.0 if q > 0 else -1.0) * min(abs(q), 1.0 + .10 * max(0.0, abs(q) - 1.0)) - y) if 1.0 < abs(q) < 2.2 else w
+                out[i] = (w, math.atan2(-d.z, max(.05, math.hypot(d.x, d.y))))
             return out
         for j, (t, what, d) in enumerate(keys):
             new = aim(what); u = np.array([smooth(t, t + d, i / 60) if t > -.5 else 1.0 for i in range(n)])[:, None]; cur = cur * (1 - u) + new * u
         yaw = np.clip(cur[:, 0], -1.9, 1.9); pit = np.clip(cur[:, 1], -.75, .75); tw = np.clip(yaw, -1.5, 1.5) * np.clip((np.abs(yaw) - .45) / .8, 0, 1) * .42
         self.a.raw["twist"] = spring(self.series("twist") + tw, 2.0, .8); hy = np.clip(yaw - tw, -1.10, 1.10); hp = pit * .72 + nod * (1 - .5 * np.clip(np.abs(pit) / .5, 0, 1)); H = np.stack([hy * .92 + g[:, 0] + gy, np.clip(hp + g[:, 1] + gp, -.62, .62), tilt + g[:, 2]], 1); self.a.raw["head"] = spring(H, 2.8, .72); self.a.raw["eye"] = np.stack([np.clip((yaw - tw) * .55, -.8, .8), np.clip(-pit * .7, -.6, .6)], 1)
 
-    def arms(self, roles):
-        """the hands: their own marks, or a point of the world (a thing, a shoulder)"""
+    def wants(self, roles):
+        """which points of the world the hands go to, and when"""
         a, n = self.a, self.n
         for kind, t, who, part, side, d in getattr(self, "pend", []):
             o = roles.get(who) if isinstance(who, str) else None; me = self.chest(int(clamp(t * 60, 0, n - 1)))
@@ -265,13 +290,45 @@ class Role:
             i0 = int(clamp((t + d) * 60, 0, n - 1)); loc = Quaternion((0, 0, 1), -float(a.yaw[i0])) @ (o.chest(i0) - self.chest(i0)); near = "L" if loc.x > 0 else "R"
             if kind == "touch":
                 s = side or near; g = lambda i, o=o: 1 if (Quaternion((0, 0, 1), -float(o.a.yaw[i])) @ (self.chest(i) - o.chest(i))).x > 0 else -1; P = dict(shoulder=(.150, -.02, .455), back=(.06, .16, .30), arm=(.225, -.02, .24), head=(.05, -.02, .86), cheek=(.14, -.14, .62))[part]; self.tasks[s].append((t, d, lambda i, o=o, P=P, g=g: o.chest(i, (g(i) * P[0], P[1], P[2]))))
+            elif kind == "tie":
+                pt, q = o.a.out["F" + part]; av = Quaternion((0, 0, 1), float(a.yaw[i0])) @ Vector((1, 0, 0))
+                for s, g in (("L", 1), ("R", -1)):                               # a loop, a pull: the hands part and meet again above the knot
+                    self.tasks[s].append((t, d, lambda i, g=g: pt[i] + q[i] @ (Vector((0, -.045, .045)) * o.k) + av * g * (.050 + .024 * math.sin(max(0, i / 60 - t) * 7.5) ** 2) * self.k + Vector((0, 0, (.038 + .016 * math.sin(max(0, i / 60 - t) * 7.5 + g)) * self.k))))
             elif kind == "hold":
                 s = near; self.tasks[s].append((t, d, lambda i, o=o: (self.chest(i, (0, -.05, .02)) + o.chest(i, (0, -.05, .02))) / 2))
+                if not any(q[0] == "hold" for q in getattr(o, "pend", [])):       # the other one's hand comes too
+                    v = Quaternion((0, 0, 1), -float(o.a.yaw[i0])) @ (self.chest(i0) - o.chest(i0)); o.tasks["L" if v.x > 0 else "R"].append((t + .25, d, lambda i, o=o: (self.chest(i, (0, -.05, .02)) + o.chest(i, (0, -.05, .02))) / 2))
             elif kind == "hug":
                 for s, sg in (("L", 1), ("R", -1)):                              # round the other one, a little apart
                     def f(i, o=o, sg=sg):
                         u = (o.chest(i) - self.chest(i)); u.z = 0; u.normalize(); sd = Vector((-u.y, u.x, 0)) * -1 if False else Vector((u.y, -u.x, 0)) * -1; z = min(self.chest(i, (0, 0, .30)).z, o.chest(i, (0, 0, .40)).z) + (.05 if sg > 0 else -.07); c = o.chest(i); return Vector((c.x, c.y, z)) + u * .115 * o.k + sd * sg * .085
                     self.tasks[s].append((t + .05 * (sg < 0), d, f))
+        self.pend = []
+
+    def stretch(self):
+        """nobody has rubber arms: who wants something far away bends towards it -> True if the body has to be made again"""
+        n, k = self.n, self.k; E = np.zeros(n); G = np.zeros(n); low = dict(kneel=.22, crouch=.14, stand=.28).get(self.pose, 0) * k; top = dict(boss=.55, bed=.75, crouch=.5, kneel=.85).get(self.pose, .70)
+        for s, g in (("L", 1), ("R", -1)):
+            ts = sorted(self.tasks[s], key=lambda q: q[0])
+            for j, (t0, d, f) in enumerate(ts):
+                if f is None:
+                    continue
+                a = int(clamp((max(t0, 0) + (d if t0 > -.5 else 0)) * 60, 0, n - 1)); b = int(clamp((ts[j + 1][0] if j + 1 < len(ts) else n / 60) * 60, a, n - 1)); first = True
+                for i in range(a, b + 1, 6):
+                    o = self.chest(i); S = self.chest(i, (g * .168, .01, .40)) - o; ax = self.yawq(i) @ Vector((1, 0, 0)); T = Vector(f(i)) - o; D = [(T - Quaternion(ax, .05 * m) @ S).length for m in range(int(top / .05) + 1)]
+                    m = next((m for m, x in enumerate(D) if x <= .53 * k), None); m = min(range(len(D)), key=lambda m: D[m]) if m is None else m
+                    w = slice(int(max(t0, 0) * 60) if first else max(0, i - 6), i + 7); first = False
+                    if m and D[0] - D[m] > .02:
+                        E[w] = np.maximum(E[w], .05 * m)
+                    if D[m] > .53 * k and T.z < -.10 * k:                       # still too deep: the knees bend too
+                        v = T - Quaternion(ax, .05 * m) @ S; G[w] = np.maximum(G[w], min(low, -v.z - math.sqrt(max(.0, (.53 * k) ** 2 - v.x ** 2 - v.y ** 2))))
+        if E.max() < .03 and G.max() < .02:
+            return False
+        soft = lambda v: np.convolve(np.pad(v, 8, mode="edge"), np.ones(17) / 17, "valid"); self.ext, self.low = soft(E), soft(G) / k; return True
+
+    def arms(self):
+        """the hands: their own marks, or a point of the world (a thing, a shoulder)"""
+        a, n = self.a, self.n
         for s in "LR":
             own = self.series("hand" + s); a.raw["hand" + s] = spring(own, 3.2, .70); pole = self.series("pole" + s); a.raw["pole" + s] = pole; W, P = np.zeros(n), np.zeros((n, 3)); cur, last = None, None; ts = sorted(self.tasks[s], key=lambda q: q[0])
             for i in range(n):

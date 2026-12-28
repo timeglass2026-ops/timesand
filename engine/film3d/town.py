@@ -374,6 +374,9 @@ def hills(col=((.075, .040, .020), (.026, .034, .018), (.100, .036, .014)), n=34
     t.obj("woods")
 
 
+CLEAR = None                                                                  # (x0, x1): our kerb without posts and meters, so that nothing stands before the actors
+
+
 def globe_lamp(M, x, y, on=1.0, real=True, k=1.0):
     p = Mesh(); T = Matrix.Translation((x, y, 0)); p.lathe([(.19, 0), (.19, .10), (.13, .17), (.115, .62), (.075, .72), (.058, .84), (.048, 3.35), (.085, 3.42), (.06, 3.50), (.10, 3.58), (.13, 3.64), (.02, 3.66)], M["iron"], 18, T); p.obj("post"); g = Mesh(); g.ball((x, y, 3.86), (.225, .225, .235), glow("globe%.2f" % on, (1, .64, .30), 7.5 * on + .02), 26, 18); o = g.obj("globe"); o.visible_shadow = False; c = Mesh(); c.lathe([(.06, 4.08), (.05, 4.13), (.001, 4.22)], M["iron"], 14, T); c.obj("finial")
     if on and real:
@@ -425,6 +428,8 @@ def furniture(M, winter=False, tubs=None):
         for s in (-1, 1):
             b.box((bx + s * .7, -.90, .22), (.05, .45, .44), M["iron"]); b.box((bx + s * .7, -.63, .60), (.05, .05, .60), M["iron"])
     for mx in range(-24, 34, 6):
+        if CLEAR and CLEAR[0] < mx + .5 < CLEAR[1]:
+            continue
         b.cyl((mx + .5, -WALK + .30, 0), (mx + .5, -WALK + .30, 1.05), .028, M["iron"], 10); b.ball((mx + .5, -WALK + .30, 1.18), (.085, .06, .13), flat("meter", (.20, .21, .23), .3, .8), 14, 10)
     for tx, ty in tubs or ((-2.9, -.65), (1.9, -.65), (10.6, -.7), (17.6, -.7), (-13, -.7)):
         b.lathe([(.18, 0), (.26, .40), (.28, .42), (.24, .42), (.23, .36), (.001, .36)], flat("tub", (.22, .10, .055), .8), 20, Matrix.Translation((tx, ty, 0)))
@@ -517,7 +522,8 @@ def street(lit=1.0, lamps=1.0, uplit=None, trees=True, wet=1.0, skip=(), near=(-
         for x, y, sd, h in ((-12.6, -WALK + .75, 2.0, 6.0), (12.2, -WALK + .75, 3.0, 6.4), (25.5, -WALK + .75, 4.0, 6.0), (-6.5, FARY + WALK - .8, 5.0, 6.2), (9.0, FARY + WALK - .8, 6.0, 6.6), (27.0, FARY + WALK - .8, 7.0, 6.2)):
             maple(x, y, h, sd, leaves, 3400 if leaves else 0)
     for i, x in enumerate((-20.2, -10.6, -1.0, 9.6, 19.0, 29.0, 39.0, 50.0, 62.0)):
-        globe_lamp(M, x, -WALK + .42, lamps, (x, 0) in real)
+        X = x if not CLEAR or not CLEAR[0] < x < CLEAR[1] else (CLEAR[0] if x < sum(CLEAR) / 2 else CLEAR[1])
+        globe_lamp(M, X, -WALK + .42, lamps, (x, 0) in real)
     for i, x in enumerate((-18.0, -7.6, 3.6, 15.0, 25.0, 36.0, 47.0, 60.0)):
         globe_lamp(M, x, FARY + WALK - .42, lamps, (x, 1) in real)
     parked(skip) if parks else None
