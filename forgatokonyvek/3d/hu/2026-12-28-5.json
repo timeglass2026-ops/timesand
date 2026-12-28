@@ -4,14 +4,20 @@
  "title": "A lányom elásott egy üveget a nevemmel.",
  "description": "Hatéves volt. Én elfoglalt. Háromszázszor írta le a válaszomat, és elásta a tölgyfa alá. Negyvenhárom év múlva megfordítottam egy cetlit. Kitalált történet, Nagypapa meséli.",
  "question": "Te mit kértél apukádtól?",
- "hashtags": ["apa", "lanyom", "csalad", "nagypapatudja", "3d"],
+ "hashtags": [
+  "apa",
+  "lanyom",
+  "csalad",
+  "nagypapatudja",
+  "3d"
+ ],
  "lines": [
   "A lányom elásott egy üveget a nevemmel.",
   "Benne háromszáz cetli, mind ugyanazzal a szóval.",
   "Majd. Ezt feleltem, valahányszor játszani hívott.",
   "Azt hittem, a kudarcaimat számolja.",
   "Aztán megfordítottam egyet.",
-  "Mindegyik hátára ezt írta: egy délután apával.",
+  "A hátukon: egy délután apával.",
   "Most együtt bontogatjuk. Még kétszázkilencvenkilenc."
  ],
  "plates": {
@@ -22,5 +28,10 @@
   "LATER": "MAJD",
   "TODAY": "MA"
  },
- "patterns": [["^LATER × (\\d+)$", "MAJD × \\1"]]
+ "patterns": [
+  [
+   "^LATER × (\\d+)$",
+   "MAJD × \\1"
+  ]
+ ]
 }

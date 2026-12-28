@@ -4,14 +4,20 @@
  "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
  "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
  "question": "Te elmondtad volna neki?",
- "hashtags": ["penz", "szomszed", "oldmoney", "nagypapatudja", "3d"],
+ "hashtags": [
+  "penz",
+  "szomszed",
+  "oldmoney",
+  "nagypapatudja",
+  "3d"
+ ],
  "lines": [
   "Az enyém a szomszédom háza. Fogalma sincs róla.",
   "Mindenki azt hitte, ő a gazdag.",
   "Én megjavítottam a régi furgonom, és hallgattam.",
   "Pár évente aláírtam egy papírt.",
   "Aztán egy télen nem tudta fizetni a lakbért.",
-  "Írt a főbérlőnek, akit sosem látott.",
+  "Írt az ismeretlen főbérlőnek.",
   "Három szóval válaszoltam: Nem kell sietni.",
   "Most is mondja, hogy ismerjem meg a fickót."
  ],
@@ -29,6 +35,21 @@
   "Now THAT's": "Na, EZ aztán",
   "a rich man!": "a gazdag ember!"
  },
- "patterns": [["^YEAR (\\d+)$", "\\1. ÉV"], ["^(\\d+) CARS?$", "\\1 AUTÓ"]],
- "endcard": {"k": 12, "rows": ["AZ IGAZI PÉNZ", "CSENDES."]}
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) CARS?$",
+   "\\1 AUTÓ"
+  ]
+ ],
+ "endcard": {
+  "k": 12,
+  "rows": [
+   "AZ IGAZI PÉNZ",
+   "CSENDES."
+  ]
+ }
 }

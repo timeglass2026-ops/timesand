@@ -74,6 +74,60 @@ def voice(story, out, cache=None):
     return report
 
 
+def voice_el(story, out, mp3, words_json):
+    """the ElevenLabs voice (owner pick 12-28, "Nagypapa Tudja - magyar"): the whole film read in ONE take
+    (mp3 + its word timings json [{"text","start","end"}]), cut into the film's lines at the word boundaries;
+    a line longer than its window is sped up (ffmpeg atempo, max 1.38x)"""
+    import json, subprocess, tempfile
+    import numpy as np
+    import cut
+    s, hu = story_hu(story)
+    texts = [x if isinstance(x, str) else x.get("say", "") for x in hu["lines"]]
+    starts = list(cut.STARTS)[:len(texts)]
+    wins = [(starts[i + 1] if i + 1 < len(starts) else cut.END - .45) - starts[i] - .12 for i in range(len(texts))]
+    W = [w for w in json.load(open(words_json)) if w.get("type", "word") == "word"]
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", str(KSR), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    y = np.frombuffer(raw, np.float32)
+    n = [len(t.split()) for t in texts]
+    if sum(n) != len(W):
+        raise SystemExit("szószám nem egyezik: %d sor-szó, %d hang-szó" % (sum(n), len(W)))
+    clips, words, report, j = [], [], [], 0
+    for i, t in enumerate(texts):
+        ws = W[j:j + n[i]]; j += n[i]
+        prev = W[j - n[i] - 1]["end"] if j - n[i] > 0 else 0.0
+        nxt = W[j]["start"] if j < len(W) else len(y) / KSR
+        a = max(prev, ws[0]["start"] - .06); b = min(nxt, ws[-1]["end"] + .14)
+        # pauses inside a line (between its sentences) are shortened first, so less speed-up is needed
+        parts, wt, pos, cur = [], [], 0.0, a
+        for q, w in enumerate(ws):
+            s0 = w["start"] if q else a
+            if q:
+                g = w["start"] - ws[q - 1]["end"]
+                s0 = ws[q - 1]["end"] + min(g, .16) * .5; cut0 = w["start"] - min(g, .16) * .5
+                parts.append(y[int(cur * KSR):int(s0 * KSR)]); pos += s0 - cur; cur = cut0
+            wt.append((w["text"], pos + (w["start"] - cur), pos + (w["end"] - cur)))
+        parts.append(y[int(cur * KSR):int(b * KSR)])
+        x = np.concatenate(parts).astype(np.float64)
+        L = len(x) / KSR; f = 1.0
+        if L > wins[i]:
+            f = min(1.38, L / wins[i] * 1.01)
+            with tempfile.NamedTemporaryFile(suffix=".f32") as tf:
+                tf.write(x.astype(np.float32).tobytes()); tf.flush()
+                x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(KSR), "-ac", "1", "-i", tf.name,
+                                                  "-af", "atempo=%.4f" % f, "-f", "f32le", "-"], capture_output=True, check=True).stdout,
+                                  np.float32).astype(np.float64)
+        k = int(.012 * KSR); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k)
+        x = x / (np.abs(x).max() + 1e-9) * .7
+        clips.append(x.astype(np.float32))
+        words.append([(t_, t0 / f, t1 / f) for t_, t0, t1 in wt])
+        L2 = len(x) / KSR
+        report.append("%d. %.2f s / %.2f s%s%s  %s" % (i + 1, L2, wins[i], "  (x%.2f)" % f if f > 1 else "", "  TÚL HOSSZÚ" if L2 > wins[i] + .05 else "", t))
+    pickle.dump({"a": clips, "words": words, "lang": "hu", "texts": texts, "voice": "elevenlabs 6FHyhtHNB9gVCqbzkNK5"}, open(out, "wb"))
+    print("\n".join(report))
+    return report
+
+
 # ------------------------------------------------------------------ plates
 class Tr:
     def __init__(self, hu):
@@ -246,6 +300,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "voice":
         voice(sys.argv[2], sys.argv[3], cache=os.environ.get("HU_CACHE"))
+    elif cmd == "voice-el":                     # hu.py voice-el STORY OUT.pkl TAKE.mp3 WORDS.json
+        voice_el(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
     elif cmd == "comp":
         run_comp(sys.argv[2], sys.argv[3:])
     elif cmd == "meta":
