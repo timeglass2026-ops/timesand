@@ -566,8 +566,10 @@ def shot11(n):
 SHOTS = {k: v for k, v in ((i, globals().get("shot%d" % i)) for i in range(1, 12)) if v}
 
 
-def build(k, w=1080, h=1920, samples=40, plain=False, percent=100):
+def build(k, w=1080, h=1920, samples=16, plain=False, percent=100):
     global PLAIN
+    if k not in SHOTS:                                                        # the other films keep their shots in their own file
+        __import__("dad" if k < 31 else "chairs" if k < 41 else "theft" if k < 51 else "fishing")
     PLAIN = plain; city.AO = not plain; MATS.clear(); clear(); s = bpy.context.scene; n = FR[k]; s.render.fps = 60; s.frame_start, s.frame_end = 0, n - 1
     a = SHOTS[k](n) or {}
     look.render(w, h, samples, blur=0 if plain else .5); s.render.resolution_percentage = percent
@@ -578,6 +580,7 @@ def build(k, w=1080, h=1920, samples=40, plain=False, percent=100):
 
 
 if __name__ == "__main__":
+    sys.modules["film"] = sys.modules["__main__"]
     q = argparse.ArgumentParser(); q.add_argument("--shot", type=int); q.add_argument("--frame", type=str, default="0"); q.add_argument("--out", default="/tmp/k/f"); q.add_argument("--w", type=int, default=540); q.add_argument("--h", type=int, default=960); q.add_argument("--samples", type=int, default=12); q.add_argument("--plain", action="store_true"); q.add_argument("--anchors"); q.add_argument("--fast", action="store_true"); q.add_argument("--draft", action="store_true")
     a = q.parse_args(); DRAFT = a.draft; A = build(a.shot, a.w, a.h, a.samples, a.plain); s = bpy.context.scene
     if a.anchors:
