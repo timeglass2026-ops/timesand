@@ -313,7 +313,7 @@ def kit(c, put, lib, bed):
         if m == 0 or s["place"] != E[m - 1][1]["place"]:
             lib(c[k] - .05, "whoosh", .030 if m else .001, m * .7)
         for n, (name, t, g, pan) in enumerate(adat.heard(adat.read(cut.FILM), s) + [(q[0], q[1], q[2] if len(q) > 2 else 1.0, q[3] if len(q) > 3 else 0.0) for q in s.get("sound", [])]):
-            f = named(name, k * 3 + n)
+            f = named("crunch" if name == "step_crunch" else name, k * 3 + n)
             if f:
                 x, a = f(); put(c[k] + t, x, a * g * (1.0 + .12 * np.sin(n * 2.1)), pan)
             elif name in LIB:

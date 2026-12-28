@@ -289,6 +289,8 @@ def struck(c, word, new, t, y=330):
 def ending(c, rows, sub, t):
     """the last words of the film and whose they are"""
     size = min([132] + [132 * 900 / font("deco", 132).measureText(r) for r in rows]); f = font("deco", size); y = 290
+    # a soft shade behind the words: signs of the set must not mix with them
+    k = sm(0, .30, t); g = skia.GradientShader.MakeLinear([(0, 90), (0, 620)], [0, P(0xFF000000, .78 * k).getColor(), P(0xFF000000, .78 * k).getColor(), 0], [0, .22, .62, 1]); c.drawRect(skia.Rect.MakeLTRB(0, 90, W, 620), skia.Paint(Shader=g))
     for j, r in enumerate(rows):
         w = f.measureText(r); a = sm(.10 * j, .22 + .10 * j, t); y = 290 + (size + 10) * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - size * .76, y)))
     y += 62
@@ -339,7 +341,7 @@ def over_kit(c, k, t, at):
         elif kind == "say":
             h = at(o[3]); x = o[5] if len(o) > 5 and isinstance(o[5], dict) else {}; r = rows(o[4]) if len(o) > 4 else ["..."]; dx = x.get("dx", 0 if h is None else (-70 if h[0] > W * .55 else 70)); bubble(c, h, r, t, t0, o[2], dx, x.get("size", 84 if max(map(len, r)) < 13 else 70))
         elif kind == "tag":
-            tag(c, at(o[3]), rows(o[4]), t, t0, o[2], 0)
+            tag(c, at(o[3]), [o[3], o[4]] if isinstance(o[4], str) else rows(o[4]), t, t0, o[2], 0)
         elif kind == "title" and t >= t0:
             r = rows(o[3]); title(c, r, 330, t - t0, o[2] - t0, min(92, 92 * 820 / max(font("deco", 92).measureText(q) for q in r)))
         elif kind == "big" and t0 <= t < o[2]:

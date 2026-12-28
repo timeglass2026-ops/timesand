@@ -182,3 +182,7 @@ A nehéz munka Erik otthoni gépén megy (`E:\Claude App\motor`, lásd `gep/LEIR
 - Fény mozgó tárgyban: mindig `shadow=False`, különben villog a talaj.
 - Utána: `python3 adat.py keszlet`, hogy a történetíró is tudjon róla.
 - Erik saját képe, fotói és az azokból készült képek nem kerülhetnek a nyilvános tárba.
+
+
+Hirtelen fényugrás egy jeleneten belül (a gép jelzi): nem kell újrarajzolni, `python3 gep/feny.py KLIP.mp4 KEP 40` elsimítja (ha a jelenet első képeinél van: `KEP 0`).
+Címke (`tag`) két saját sorral: `["tag", 1.5, 2.9, "SAL", ["MY FRIEND", "SAL"]]`; ha az arc a kép tetején van, `plate` kell helyette, mert eltakarja.

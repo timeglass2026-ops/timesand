@@ -1,0 +1,225 @@
+{
+ "title": "Every Friday I cut the power in my own restaurant.",
+ "caption": "Forty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.",
+ "hashtags": [
+  "friendship",
+  "phones",
+  "lookup",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "barat",
+ "nyitas": "allitas",
+ "helyszin": "garázs",
+ "question": "Who would you call if your phone worked for one more hour?",
+ "note": "Az első kép és a fordulat ugyanaz a mozdulat, két ember kezével. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "Every Friday I cut the power in my own restaurant.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "Every Friday, I cut the power in my own restaurant."
+   },
+   {
+    "t": 3.48,
+    "say": "Forty guests. Forty phones. Then, forty faces."
+   },
+   {
+    "t": 7.21,
+    "say": "My friend Sal did it first. Lights out."
+   },
+   {
+    "t": 10.51,
+    "say": "We worked side by side for years. We never talked."
+   },
+   {
+    "t": 14.16,
+    "say": "That night we talked until the sun came up."
+   },
+   {
+    "t": 16.63,
+    "say": "Sal pulled that fuse himself. He had weeks left."
+   },
+   {
+    "t": 20.13,
+    "say": "So every Friday, somebody gets their night with Sal."
+   }
+  ],
+  "duration": 24.0,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "he pulls the fuse",
+    "label": "he pulls the fuse",
+    "set": "garazs",
+    "dur": 2.15,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 2.15
+   },
+   {
+    "type": "film3d",
+    "name": "lights out",
+    "label": "lights out",
+    "set": "etterem",
+    "dur": 1.2666666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 2.15,
+    "end": 3.42
+   },
+   {
+    "type": "film3d",
+    "name": "forty faces",
+    "label": "forty faces",
+    "set": "etterem",
+    "dur": 3.7333333333333334,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 3.42,
+    "end": 7.15
+   },
+   {
+    "type": "film3d",
+    "name": "August, on the roof",
+    "label": "August, on the roof",
+    "set": "tetoterasz",
+    "dur": 3.3,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 7.15,
+    "end": 10.45
+   },
+   {
+    "type": "film3d",
+    "name": "side by side, no words",
+    "label": "side by side, no words",
+    "set": "auto",
+    "dur": 1.2166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 10.45,
+    "end": 11.67
+   },
+   {
+    "type": "film3d",
+    "name": "side by side, no words",
+    "label": "side by side, no words",
+    "set": "auto",
+    "dur": 1.2166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 11.67,
+    "end": 12.88
+   },
+   {
+    "type": "film3d",
+    "name": "side by side, no words",
+    "label": "side by side, no words",
+    "set": "auto",
+    "dur": 1.2166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 12.88,
+    "end": 14.1
+   },
+   {
+    "type": "film3d",
+    "name": "until the sun came up",
+    "label": "until the sun came up",
+    "set": "tetoterasz",
+    "dur": 1.1833333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 7,
+    "start": 14.1,
+    "end": 15.28
+   },
+   {
+    "type": "film3d",
+    "name": "until the sun came up",
+    "label": "until the sun came up",
+    "set": "tetoterasz",
+    "dur": 1.2833333333333334,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 15.28,
+    "end": 16.57
+   },
+   {
+    "type": "film3d",
+    "name": "Sal did it",
+    "label": "Sal did it",
+    "set": "garazs",
+    "dur": 1.75,
+    "hook": false,
+    "turn": true,
+    "i": 9,
+    "start": 16.57,
+    "end": 18.32
+   },
+   {
+    "type": "film3d",
+    "name": "the bill",
+    "label": "the bill",
+    "set": "asztal",
+    "dur": 1.75,
+    "hook": false,
+    "turn": false,
+    "i": 10,
+    "start": 18.32,
+    "end": 20.07
+   },
+   {
+    "type": "film3d",
+    "name": "their night",
+    "label": "their night",
+    "set": "etterem",
+    "dur": 1.2666666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 11,
+    "start": 20.07,
+    "end": 21.33
+   },
+   {
+    "type": "film3d",
+    "name": "the empty seat has a glass too",
+    "label": "the empty seat has a glass too",
+    "set": "etterem",
+    "dur": 2.683333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 12,
+    "start": 21.33,
+    "end": 24.02
+   }
+  ],
+  "turn_time": 16.627,
+  "drop_at": 16.627,
+  "film": "fuse"
+ },
+ "key": "2026-12-28-12",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T15:49:43",
+ "updated": "2026-12-28T15:49:43",
+ "forras": {
+  "commit": "51049ad8f8ebc44387c223b25a1b3ff4d93e0d1f",
+  "path": "kesz/2026-12-28-12-v1.mp4",
+  "sha256": "d4d9f6a28a3779bd01f68e021e1d0f23077a9d88e0a1a9d69c21426d84055d5c"
+ }
+}
