@@ -23,7 +23,8 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
   another place or camera angle, one big readable prop per shot, something new at seconds 4-6 (most people leave there).
 - FILE `forgatokonyvek/3d/YYYYMMDD-short-name.json`: {"title", "titles": [3], "first_lines": [3], "strongest": "which and
   why", "tema3d": "penz_csalad | ido_gyerek | szulok | testverek | hazassag | munka", "nyitas": "titok | szam | targy |
-  tett | ellentet", "helyszin": "main place", "description": "... This is an invented story.", "hashtags": [..],
+  tett | ellentet", "helyszin": "main place", "description": "... This is an invented story.", "question": "one short question for
+  the comments that fits THIS story", "hashtags": [..],
   "lines": [{"say": "Grandpa's line", "see": "what the viewer sees", "opens": "which question opens"}], "notes_hu"}.
   Never the same tema3d + nyitas pair as the last 3 films; follow "Mit csinál a következő film" in 3D-MERES.md.
 

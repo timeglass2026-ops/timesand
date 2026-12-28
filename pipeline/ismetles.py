@@ -214,7 +214,7 @@ def post_text(it):
     tags = tags[h % len(tags):] + tags[:h % len(tags)] if tags else []
     tag_txt = " ".join("#" + t.lstrip("#").replace(" ", "") for t in tags)
     lay = LAYOUTS[h % len(LAYOUTS)]
-    return lay.format(caption=it.get("caption", ""), tags=tag_txt, question=QUESTIONS[(h // 7) % len(QUESTIONS)],
+    return lay.format(caption=it.get("caption", ""), tags=tag_txt, question=it.get("question") or QUESTIONS[(h // 7) % len(QUESTIONS)],
                       hook=it.get("title", "")).strip(), tag_txt
 
 
