@@ -4,7 +4,7 @@ One place for the timeline: hang.py (sound) and comp.py (picture, captions) both
 Owner's rules: at most 24 seconds, 6-8 short lines, a new open question after every line."""
 FPS = 60
 #        shot  from   seconds speed      (from = second inside the shot, speed 2 = every second picture)
-SHOTS = [(1, 0.00, 1.80, 1), (10, 0.35, 1.60, 1), (2, 0.75, 2.20, 1), (3, 0.85, 3.20, 1), (4, 0.35, 1.45, 1), (5, 0.00, 2.10, 2), (6, 0.30, 2.45, 1), (7, 0.35, 2.25, 1), (8, 0.17, 3.65, 1), (9, 1.10, 1.95, 1), (12, 0.00, 1.35, 1)]
+SHOTS = [(1, 0.00, 1.80, 1), (10, 0.35, 1.60, 1), (2, 0.75, 2.20, 1), (3, 0.85, 3.20, 1), (4, 0.35, 1.45, 1), (5, 0.00, 2.10, 2), (6, 0.26, 2.45, 1), (7, 0.35, 2.25, 1), (8, 0.17, 3.65, 1), (9, 1.10, 1.95, 1), (12, 0.00, 1.35, 1)]
 STARTS = [.03, 3.48, 5.80, 9.07, 12.23, 15.00, 17.22, 20.57]                   # when the lines are spoken
 START, t = {}, 0.0
 FRAMES = []                                                                   # (shot, first picture of the shot, number of pictures, speed, first picture in the film)
