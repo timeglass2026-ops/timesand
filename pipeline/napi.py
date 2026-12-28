@@ -321,6 +321,13 @@ def missing_player():
             and str(i.get("video_url", "")).startswith("https://")]
 
 
+def missing_player_hu():
+    """Hungarian copies the phone can't play/save yet (owner 2026-12-28: "nem tudom letölteni, elindítani")"""
+    return [i for i in items() if i.get("status") != "rejected" and (i.get("hu") or {}).get("status") == "kesz"
+            and str(i["hu"].get("video_url", "")).startswith("https://")
+            and not (i["hu"].get("video_sha") and i["hu"].get("save_sha")) and not (i["hu"].get("published") or {}).get("youtube")]
+
+
 def latest_item(key):
     """The item as it is on main right now (None off Actions or on error)."""
     if os.environ.get("GITHUB_ACTIONS") != "true":
@@ -354,6 +361,27 @@ def lejatszo():
                     fresh["save_sha"] = it["save_sha"]
                 save_item(fresh)
                 print("lejátszható másolat kész:", it["key"])
+    for it in missing_player_hu():
+        h = it["hu"]
+        n = f"{it['key']}-hu-v{h.get('version', 1)}"
+        try:
+            mp4 = github.download(h["video_url"], str(OUT / f"{n}.mp4"))
+            keep = player_keep() | {n + ".mp4", n + "-hq.mp4"}
+            vs = github.store_for_player(player_file(mp4), n + ".mp4", keep=keep)
+            f = save_file(mp4)
+            ss = github.store_for_player(f, n + "-hq.mp4", keep=keep) if f else None
+        except Exception as e:
+            print("magyar lejátszható másolat kihagyva:", it["key"], e)
+            continue
+        fresh = latest_item(it["key"]) or it
+        fh = fresh.get("hu") or {}
+        if fh.get("video_url") == h["video_url"]:
+            fh["video_sha"] = vs
+            if ss:
+                fh["save_sha"] = ss
+            fresh["hu"] = fh
+            save_item(fresh)
+            print("magyar lejátszható másolat kész:", it["key"])
     write_status()
 
 
@@ -364,6 +392,9 @@ def player_keep():
     for i in items():
         if i.get("status") != "rejected" and i.get("key", "") >= limit:
             out |= {f"{i['key']}-v{i.get('version', 1)}.mp4", f"{i['key']}-v{i.get('version', 1)}-hq.mp4"}
+            if i.get("hu"):                       # the Hungarian copy (owner 2026-12-28)
+                n = f"{i['key']}-hu-v{i['hu'].get('version', 1)}"
+                out |= {n + ".mp4", n + "-hq.mp4"}
     return out
 
 
@@ -877,7 +908,7 @@ def feldolgoz():
         write_status()
     write_status()
     need = any((i.get("status") == "rerender" and fmt_of(i) != "film3d") or (API and i.get("status") == "revise") for i in items())
-    need_player = ON_GITHUB and bool(missing_player())
+    need_player = ON_GITHUB and bool(missing_player() or missing_player_hu())
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"need_render={'true' if need else 'false'}\n")

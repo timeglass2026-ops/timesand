@@ -536,14 +536,15 @@ function infoBlock(x){
     ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}${stabBlock(x)}`;
 }
 function huText(h){ const tags=(h.hashtags||[]).map(t=>"#"+String(t).replace(/^#/,"")).join(" "); let t=[h.title,h.description,h.question].filter(Boolean).join("\n\n")+"\n\n"+tags; if(!/#fyp\b/i.test(t)) t=t.trimEnd()+" #fyp"; return t; }
+function huItem(x){ const h=x.hu||{}; return {...x, key:x.key+"~hu", title:h.title||x.title, video_url:h.video_url, video_sha:h.video_sha, save_sha:h.save_sha, long:false}; }
 function huBlock(x){            /* owner 2026-12-28: the Hungarian version (NagyFater Tudja) in the same card */
   const h = x.hu; if (!h || !h.video_url) return "";
-  const yt = (h.published||{}).youtube;
+  const yt = (h.published||{}).youtube, y = huItem(x), k = esc(y.key);
   return `<details class="stab" open><summary>🇭🇺 Magyar változat</summary>
-    <div class="player"><video src="${esc(safeUrl(h.video_url))}" controls playsinline preload="metadata"></video></div>
+    ${player(y)}
     ${h.title ? `<p class="cap"><b>${esc(h.title)}</b></p>` : ""}
     <div class="note">${yt ? `Kint: <a href="${esc(safeUrl(yt))}" target="_blank" rel="noopener">YouTube</a>` : h.when ? `Kikerül (magyar csúcsidő): <b>${esc(fmtWhen(h.when))}</b>` : "A jóváhagyás után magyar csúcsidőben kerül ki (12:15 vagy 19:30)."}</div>
-    <div class="actions"><a href="${esc(safeUrl(h.video_url))}" download target="_blank" rel="noopener"><button class="tinted small">${I.down} Magyar videó</button></a>
+    <div class="actions">${y.video_sha ? `<button class="tinted small" data-act="save" data-key="${k}">${I.down} Magyar videó mentése</button>` : `<a href="${esc(safeUrl(h.video_url))}" download target="_blank" rel="noopener"><button class="tinted small">${I.down} Magyar videó</button></a>`}
     <button class="tinted small" data-act="copyhu" data-key="${esc(x.key)}">${I.copy} Magyar TikTok-szöveg</button></div></details>`;
 }
 function shareRow(x){
@@ -833,7 +834,8 @@ function render(){
 document.addEventListener("click", e => { const b = e.target.closest("[data-act]"); if (b && !b.disabled) act(b.dataset.act, b.dataset.key, b) });
 
 async function act(a, key, btn){
-  const x = (IDX.videos||[]).find(v=>v.key===key); if (!x) return;
+  const hu = /~hu$/.test(key||""), x0 = (IDX.videos||[]).find(v=>v.key===(hu ? key.slice(0,-3) : key)); if (!x0) return;
+  const x = hu ? huItem(x0) : x0;
   if (a==="play"){
     btn.classList.add("loading"); btn.disabled = true;
     try { await videoBlob(x.video_sha); const box = btn.parentElement, v = box.querySelector("video"); v.src = BLOBS[x.video_sha]; v.preload = "auto"; box.querySelector(".poster")?.remove(); btn.remove(); v.play().catch(()=>{}) }
