@@ -1,6 +1,6 @@
 {
  "stock": 2,
- "checked": "2026-12-28T05:23:20",
+ "checked": "2026-12-28T05:33:23",
  "platforms": [
   "youtube",
   "facebook",
@@ -4677,11 +4677,13 @@
    ],
    "version": 1,
    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-v1.mp4",
+   "video_sha": "b805e12d6d67fd3787a4619b7b469a20e4efc65a",
+   "save_sha": "182a710c62099e6d0b4f67ecac0e1a56bdf5ce2b",
    "when": "2026-12-28T15:55:00",
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-28T05:23:20",
+   "updated": "2026-12-28T05:31:46",
    "duration": 23.6,
    "platform_text": {
     "youtube": "She was six. I was busy. She wrote my answer down three hundred times and buried it under the oak. Forty-three years later I turned one note over. An invented story, told by Grandpa. What did you ask your dad for?\n\n#grandpaknows #3danimation #dad #daughter #fatherhood",
@@ -4690,6 +4692,34 @@
     "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.9-nél szóljon (itt jön a fordulat)."
    },
    "drop_at": 14.95
+  },
+  {
+   "key": "2026-12-28-6",
+   "status": "approved",
+   "title": "I bought dinner for an empty chair. 9 years.",
+   "caption": "Every Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.",
+   "hashtags": [
+    "brothers",
+    "family",
+    "forgiveness",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-v1.mp4",
+   "when": "2026-12-28T19:23:00",
+   "note": "Kitalált történet. A harmadik 3D film.",
+   "format": "film3d",
+   "created": "2026-12-28T05:28:39",
+   "updated": "2026-12-28T05:29:42",
+   "duration": 23.9,
+   "platform_text": {
+    "youtube": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\n#forgiveness #grandpaknows #3danimation #brothers #family",
+    "tiktok": "I bought dinner for an empty chair. 9 years. Who are you keeping a chair for?\n\n#brothers #family #forgiveness #grandpaknows #fyp",
+    "facebook": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\nWho are you keeping a chair for?\n\n#brothers #family #forgiveness",
+    "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.6-nél szóljon (itt jön a fordulat)."
+   },
+   "drop_at": 14.62
   }
  ]
 }

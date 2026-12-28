@@ -165,12 +165,20 @@
  "drop_at": 14.62,
  "key": "2026-12-28-6",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T05:28:39",
- "updated": "2026-12-28T05:28:39",
+ "updated": "2026-12-28T05:29:42",
  "forras": {
   "commit": "f36f0dbfe493f3106e5c769a323fe9007d1b20d2",
   "path": "kesz/2026-12-28-6-v1.mp4",
   "sha256": "b8b83ef2943e93a548db154f30985c8250ff2367aafff94659d1d641295d39b0"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-v1.mp4",
+ "platform_text": {
+  "youtube": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\n#forgiveness #grandpaknows #3danimation #brothers #family",
+  "tiktok": "I bought dinner for an empty chair. 9 years. Who are you keeping a chair for?\n\n#brothers #family #forgiveness #grandpaknows #fyp",
+  "facebook": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\nWho are you keeping a chair for?\n\n#brothers #family #forgiveness",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.6-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-28T19:23:00"
 }
