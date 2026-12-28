@@ -166,12 +166,19 @@
  },
  "key": "2026-12-28-10",
  "version": 1,
- "status": "erkezik",
+ "status": "approved",
  "created": "2026-12-28T13:21:28",
- "updated": "2026-12-28T13:21:28",
+ "updated": "2026-12-28T13:22:17",
  "forras": {
   "commit": "6133309e80bc2d2770991a0c82e6d1ae7bc29c57",
   "path": "kesz/2026-12-28-10-v1.mp4",
   "sha256": "622100317b25375d34a34447628fea484095284cfa2d97c8d66db71094c74161"
- }
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-10-v1.mp4",
+ "platform_text": {
+  "youtube": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n#brothers #investing #compoundinterest #grandpaknows #3danimation",
+  "tiktok": "My brother quit saving at 30. He still beat me. Who believed in you before you did?\n\n#brothers #investing #compoundinterest #grandpaknows #fyp",
+  "facebook": "My brother quit saving at 30. He still beat me.\n\nHe paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\nWho believed in you before you did?\n\n#brothers #investing #compoundinterest"
+ },
+ "when": "2026-12-30T12:38:00"
 }
