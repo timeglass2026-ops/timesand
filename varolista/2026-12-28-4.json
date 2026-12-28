@@ -192,9 +192,9 @@
  "drop_at": 17.22,
  "key": "2026-12-28-4",
  "version": 1,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-28T01:37:03",
- "updated": "2026-12-28T01:44:45",
+ "updated": "2026-12-28T12:57:15",
  "forras": {
   "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
   "path": "kesz/2026-12-28-4-v1.mp4",
@@ -210,5 +210,17 @@
  "when": "2026-12-28T12:41:00",
  "question": "Would you have told him?",
  "video_sha": "3af0552e8927196279aacb4dbd56b96f523666ec",
- "save_sha": "99c175f813e25b5d69792a41e47cc531bba7d0af"
+ "save_sha": "99c175f813e25b5d69792a41e47cc531bba7d0af",
+ "published": {
+  "youtube": "https://youtube.com/shorts/Lcy4EfOG19c",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724415254427633686]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ApBNnby6bJGd-ODK8WcBpYp\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-28T12:51:12"
 }
