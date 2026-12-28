@@ -1,0 +1,192 @@
+{
+ "title": "My dad fished 9 years without a hook.",
+ "caption": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.",
+ "hashtags": [
+  "dad",
+  "fatherandson",
+  "fishing",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "szulok",
+ "nyitas": "szam",
+ "helyszin": "tó",
+ "question": "What did you never get to ask your dad?",
+ "note": "Kitalált történet. Az ötödik 3D film.",
+ "script": {
+  "format": "film3d",
+  "title": "No hook",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My dad fished nine years without a hook."
+   },
+   {
+    "t": 2.86,
+    "say": "Every Sunday. He never brought home one fish."
+   },
+   {
+    "t": 6.84,
+    "say": "We barely talked, so I never asked why."
+   },
+   {
+    "t": 9.8,
+    "say": "When he was gone, I opened his tackle box."
+   },
+   {
+    "t": 12.85,
+    "say": "Just hundreds of cards. They all said: Son."
+   },
+   {
+    "t": 16.58,
+    "say": "He sat out there, practicing how to talk to me."
+   },
+   {
+    "t": 19.56,
+    "say": "I still fish his lake. No hook. I just answer."
+   }
+  ]
+ },
+ "duration": 23.6,
+ "timeline": [
+  {
+   "type": "film3d",
+   "name": "no hook",
+   "label": "no hook",
+   "set": "under the lake",
+   "dur": 2.7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 2.7
+  },
+  {
+   "type": "film3d",
+   "name": "468 Sundays",
+   "label": "468 Sundays",
+   "set": "lake at dawn",
+   "dur": 2.1,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 2.7,
+   "end": 4.8
+  },
+  {
+   "type": "film3d",
+   "name": "in the rain",
+   "label": "in the rain",
+   "set": "lake in autumn rain",
+   "dur": 1.9,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 4.8,
+   "end": 6.7
+  },
+  {
+   "type": "film3d",
+   "name": "nobody speaks",
+   "label": "nobody speaks",
+   "set": "dock at evening",
+   "dur": 3.0,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 6.7,
+   "end": 9.7
+  },
+  {
+   "type": "film3d",
+   "name": "the tackle box",
+   "label": "the tackle box",
+   "set": "boat house",
+   "dur": 2.85,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 9.7,
+   "end": 12.55
+  },
+  {
+   "type": "film3d",
+   "name": "the cards",
+   "label": "the cards",
+   "set": "boat house bench",
+   "dur": 3.65,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 12.55,
+   "end": 16.2
+  },
+  {
+   "type": "film3d",
+   "name": "practicing",
+   "label": "practicing",
+   "set": "lake at dawn",
+   "dur": 3.3,
+   "hook": false,
+   "turn": true,
+   "i": 6,
+   "start": 16.2,
+   "end": 19.5
+  },
+  {
+   "type": "film3d",
+   "name": "the answer",
+   "label": "the answer",
+   "set": "lake at sunset",
+   "dur": 4.1,
+   "hook": false,
+   "turn": false,
+   "i": 7,
+   "start": 19.5,
+   "end": 23.6
+  }
+ ],
+ "turn_time": 16.58,
+ "drop_at": 16.58,
+ "key": "2026-12-28-8",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-28T10:23:52",
+ "updated": "2026-12-28T10:38:48",
+ "forras": {
+  "commit": "d759331761ab48ec3fbbbfde3e111de6386a963d",
+  "path": "kesz/2026-12-28-8-v1.mp4",
+  "sha256": "533199ee400f33e9972dcf16cd40b3645d90e09688aab41ef2476dccd940addc"
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-v1.mp4",
+ "platform_text": {
+  "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
+  "tiktok": "My dad fished 9 years without a hook. What did you never get to ask your dad?\n\n#dad #fatherandson #fishing #grandpaknows #fyp",
+  "facebook": "My dad fished 9 years without a hook.\n\nNine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.\n\nWhat did you never get to ask your dad?\n\n#dad #fatherandson #fishing",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-29T16:09:00",
+ "video_sha": "f1e56954d0d67aa96c5e26a337e02e47af96a267",
+ "save_sha": "93908853c788356296a402007aee79bf83a2c561",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-8-hu-v1.mp4",
+   "sha256": "3eca5f51f0c683b80a7c37e29f3a1e395062c2e898982b01e69c56841efddbf8"
+  },
+  "title": "Apám kilenc évig horog nélkül horgászott.",
+  "description": "Minden vasárnap kiült a tóra, és egyetlen halat se hozott haza. Amikor elment, kinyitottam a horgászdobozát. Kitalált történet, Nagypapa meséli.",
+  "question": "Mit nem kérdeztél meg soha az apukádtól?",
+  "hashtags": [
+   "apa",
+   "fiam",
+   "csalad",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
+}

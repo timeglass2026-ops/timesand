@@ -70,6 +70,126 @@ def _store(it, out):
     it["video_url"] = github.upload_video(mp4, os.path.basename(mp4))
 
 
+# ---------------------------------------------------------------- the Hungarian channel (owner 2026-12-28)
+# "Na csináljuk meg a magyar oldalakat yt Facebook TikTok, először csak a yt és a TikTok": the SAME 3D film with the
+# Hungarian voice and captions (engine/film3d/hu.py, made on the owner's computer next to the English film) goes to the
+# Hungarian channel. It arrives like the English one, inside the same queue item:
+#   "hu": {"status": "erkezik", "forras": {"commit", "path", "sha256"}, "title", "description", "question", "hashtags"}
+# and goes out once the English film is approved (owner approves once in the studio), at a Hungarian evening time.
+HU_TOKEN = "YT_HU_REFRESH_TOKEN"
+HU_PLATFORMS = ("youtube",)          # TikTok follows when the Hungarian TikTok account is connected
+
+
+HU_SLOTS = ("12:15", "19:30")     # owner 2026-12-28: Hungarian videos at Hungarian prime time (lunch + evening, Budapest)
+
+
+def hu_when(used, now_s, tz, key=""):
+    """the next free Hungarian prime-time slot (Budapest 12:15 / 19:30, +-10 min fixed per film), in the queue's time
+    zone; one film per slot, never in the past"""
+    from zoneinfo import ZoneInfo
+    bud = ZoneInfo("Europe/Budapest")
+    t0 = dt.datetime.strptime(now_s[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=ZoneInfo(tz)).astimezone(bud)
+    jit = (int(hashlib.sha1(key.encode()).hexdigest(), 16) % 21) - 10
+    used_days = {(u[:10], i) for u, i in used}
+    for d in range(60):
+        day = (t0 + dt.timedelta(days=d)).date()
+        for i, hm in enumerate(HU_SLOTS):
+            h, m = map(int, hm.split(":"))
+            b = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=bud) + dt.timedelta(minutes=jit)
+            if b <= t0 + dt.timedelta(minutes=5) or (day.isoformat(), i) in used_days:
+                continue
+            used.append((day.isoformat(), i))
+            return b.astimezone(ZoneInfo(tz)).strftime("%Y-%m-%dT%H:%M:%S")
+    return now_s
+
+
+def fogad_hu(items, save, out, tz):
+    """"hu"."status" "erkezik" -> the Hungarian file on the release, ready to go with the approved English film"""
+    import github
+    n = 0
+    for it in items:
+        h = it.get("hu") or {}
+        if h.get("status") != "erkezik":
+            continue
+        try:
+            f = h["forras"]
+            if not (re.fullmatch(r"[0-9a-f]{40}", f["commit"]) and re.fullmatch(r"[\w./-]+\.mp4", f["path"]) and ".." not in f["path"]):
+                raise ValueError("hibás forrás")
+            pathlib.Path(out).mkdir(exist_ok=True)
+            mp4 = str(pathlib.Path(out) / f"{it['key']}-hu-v{h.get('version', 1)}.mp4")
+            github.download(f"https://raw.githubusercontent.com/{github.repo()}/{f['commit']}/{f['path']}", mp4)
+            if hashlib.sha256(pathlib.Path(mp4).read_bytes()).hexdigest() != f["sha256"]:
+                os.unlink(mp4)
+                raise ValueError("a fájl sérülten érkezett")
+            h["video_url"] = github.upload_video(mp4, os.path.basename(mp4))
+            h["status"] = "kesz"
+            h.pop("hiba", None)
+            n += 1
+        except Exception as e:
+            h["hiba"] = int(h.get("hiba") or 0) + 1
+            print("magyar film nem érkezett meg:", it.get("key"), e)
+            if h["hiba"] >= MAX_TRIES:
+                h["status"] = "hibas"
+        it["hu"] = h
+        save(it)
+    return n
+
+
+def hu_text(it):
+    h = it["hu"]
+    tags = [t.lstrip("#") for t in (h.get("hashtags") or [])]
+    q = (h.get("question") or "").strip()
+    text = (h.get("description") or "").strip() + ("\n\n" + q if q else "") + "\n\n" + " ".join("#" + t for t in tags)
+    return h.get("title") or it.get("title"), text.strip(), tags
+
+
+def publish_hu(items, save, notify, now_s, tz, out):
+    """post the Hungarian copies that are due (only after the English film was approved by the owner)"""
+    if not os.environ.get(HU_TOKEN):
+        return 0
+    import github
+    import youtube
+    n = 0
+    from zoneinfo import ZoneInfo
+    bud = ZoneInfo("Europe/Budapest")
+    def slot(w):                          # (Budapest day, slot index) of a set Hungarian time
+        b = dt.datetime.strptime(w[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=ZoneInfo(tz)).astimezone(bud)
+        return (b.date().isoformat(), 0 if b.hour < 16 else 1)
+    used = [slot(i["hu"]["when"]) for i in items if (i.get("hu") or {}).get("when")]
+    for it in sorted(items, key=lambda i: i.get("when") or ""):
+        h = it.get("hu") or {}
+        if h.get("status") != "kesz" or it.get("status") not in ("approved", "posted") or not it.get("when"):
+            continue
+        if not h.get("when"):
+            h["when"] = hu_when(used, now_s, tz, it.get("key", ""))
+            it["hu"] = h; save(it)
+        if h["when"] > now_s:
+            continue
+        done, errs = h.setdefault("published", {}), h.setdefault("errors", {})
+        mp4 = str(pathlib.Path(out) / f"{it['key']}-hu-v{h.get('version', 1)}.mp4")
+        title = h.get("title") or it.get("title")
+        for p in HU_PLATFORMS:
+            if p in done or errs.get(p, {}).get("tries", 0) >= 3:
+                continue
+            try:
+                if not os.path.exists(mp4):
+                    pathlib.Path(out).mkdir(exist_ok=True)
+                    github.download(h["video_url"], mp4)
+                title, text, tags = hu_text(it)
+                import kiadas
+                done[p] = youtube.upload(kiadas.for_platform(mp4, "youtube"), title, text + " #shorts", tags,
+                                         token_env=HU_TOKEN, lang="hu")
+                errs.pop(p, None); n += 1
+                notify(f"🇭🇺 Kint van magyarul: **{title}**\n- {p}: {done[p]}")
+            except Exception as e:
+                er = errs.setdefault(p, {"tries": 0}); er["tries"] += 1; er["last"] = str(e)[:300]
+                if er["tries"] >= 3:
+                    notify(f"⚠️ **{title}**: a magyar {p} feltöltés nem sikerült.\n\n`{er['last']}`")
+        it["hu"] = h
+        save(it)
+    return n
+
+
 # ---------------------------------------------------------------- which one goes better
 FIELDS = (("tema3d", "Téma"), ("nyitas", "Nyitás"), ("helyszin", "Fő helyszín"), ("title_shape", "Címforma"))
 
@@ -88,7 +208,9 @@ def build(measured, items, at=None):
             old.append(m)
             continue
         it = by.get(m["key"], {})
-        new.append(dict(m, **{k: it.get(k) for k, _ in FIELDS if it.get(k)}))
+        import iromotor
+        row = dict(m, **{k: it.get(k) for k, _ in FIELDS if it.get(k)})
+        new.append(dict(row, tema3d=iromotor.theme(it) or row.get("tema3d")))      # one name per theme, old and new ones
     old = [m for m in old if m.get("v48") is not None][-OLD_WINDOW:]
     cmp_ = {k: dict(uj=_med([m.get(k) for m in new]), regi=_med([m.get(k) for m in old])) for k in ("v48", "stayed", "avg_pct")}
     ready = [m for m in new if m.get("v48") is not None]
@@ -167,7 +289,9 @@ def script_problems(v):
         e.append(f"{words} words are about {words / PACE:.0f} s, at most {MAX_S:.0f} s")
     if lines and (GREETING.search(lines[0]["say"]) or lines[0]["say"].rstrip().endswith("?")):
         e.append("line 1 must be one concrete, strange fact (no greeting, no question)")
-    for k in ("title", "tema3d", "nyitas", "helyszin", "titles", "first_lines", "strongest", "description"):
+    if not (v.get("tema3d") or v.get("tema")):
+        e.append("\"tema\" missing")
+    for k in ("title", "nyitas", "helyszin", "titles", "first_lines", "strongest", "description"):
         if not v.get(k):
             e.append(f"\"{k}\" missing")
     if re.search(r"\b(fuck|shit|damn|bitch|ass)\b", " ".join(x["say"] for x in lines[:2]), re.I):
@@ -175,14 +299,21 @@ def script_problems(v):
     return e
 
 
+def ellenoriz(paths):
+    """the length rules here + the story engine's checks (attention, depth, trend, kit, money, stock); 0 = all good"""
+    import iromotor
+    bad = [(os.path.basename(p), x) for p in paths for x in script_problems(json.loads(pathlib.Path(p).read_text(encoding="utf-8")))]
+    bad += iromotor.check(paths)
+    for n, x in sorted(bad):
+        print(n + ":", x)
+    print("hibák:", len(bad))
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
     sys.path.insert(0, str(ROOT / "pipeline"))
     if sys.argv[1:2] == ["ellenoriz"]:
-        bad = 0
-        for p in sys.argv[2:]:
-            for x in script_problems(json.loads(pathlib.Path(p).read_text(encoding="utf-8"))):
-                bad += 1; print(os.path.basename(p) + ":", x)
-        print("hibák:", bad); sys.exit(1 if bad else 0)
+        sys.exit(ellenoriz(sys.argv[2:]))
     elif sys.argv[1:2] == ["meres"]:
         meres()
     else:

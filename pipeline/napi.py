@@ -81,7 +81,7 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "save_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at", "long", "thumb_url",
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at", "long", "thumb_url", "hu",
                 "keep_slot")   # the studio shows a re-made video at the posting time it keeps
 
 
@@ -869,6 +869,7 @@ def feldolgoz():
     fix_double_bookings()
     import film3d
     film3d.fogad(items(), save_item, approve if AUTO else (lambda it: "jóváhagyásra vár"), notify, OUT)
+    film3d.fogad_hu(items(), save_item, OUT, TZ)          # the Hungarian copy of a 3D film (engine/film3d/hu.py)
     full = False   # calendar full for this run: the ones that already wait need no new search (and no re-save) each
     for it in items():
         if it.get("status") == "ok_req":
@@ -881,6 +882,10 @@ def feldolgoz():
         publish_due()
     except Exception as e:
         notify(f"⚠️ Közzétételi hiba: `{str(e)[:300]}`")
+    try:                                                   # the Hungarian channel (owner 2026-12-28)
+        film3d.publish_hu(items(), save_item, notify, now().strftime("%Y-%m-%dT%H:%M:%S"), TZ, OUT)
+    except Exception as e:
+        notify(f"⚠️ Magyar közzétételi hiba: `{str(e)[:300]}`")
     if mark_refresh():
         write_status()
     write_status()

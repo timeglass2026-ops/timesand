@@ -1,0 +1,249 @@
+{
+ "title": "My brother quit saving at 30. He still beat me.",
+ "titles": [
+  "My brother quit saving at 30. He still beat me.",
+  "He saved 10 years. I saved 30. Who won?",
+  "Why did my brother stop at thirty?"
+ ],
+ "first_lines": [
+  "My brother quit saving at thirty and still beat me.",
+  "I saved three times more than my brother. I lost.",
+  "My brother won a race he left at thirty."
+ ],
+ "strongest": "The first: a quitter who wins. It breaks the rule everybody was taught, and it hides the real question: why did he quit?",
+ "tema": "penz",
+ "motivum": "ket_fele",
+ "nyitas": "ellentet",
+ "motor": "inheritance",
+ "targy": "the brother's hat",
+ "trend": "Two people, the same start and one visible difference is what holds people in the comparison Shorts; here the winner is the one who is no longer there.",
+ "mag": "Money he could not take with him kept working in the time he did not get.",
+ "gondolat": "If I ran out of time tomorrow, what would keep growing for the people I love?",
+ "csavar": "He had not lost interest: he was dying, and the account he filled for ten years belonged to the narrator's little son.",
+ "tippek": [
+  "He spent it all on a car and got lucky",
+  "He won because he started earlier and was smarter",
+  "He found a secret stock nobody knew"
+ ],
+ "vissza": "The hat that lay on his pile from the third line on now sits on the grown son's head, and the pile is still growing: he quit, and he still beats me.",
+ "helyszin": "két pénzhalom",
+ "description": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "question": "Who believed in you before you did?",
+ "hashtags": [
+  "brothers",
+  "investing",
+  "compoundinterest",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "novekedes": {
+  "hozam": 0.07,
+  "ev_tol": 1970,
+  "ev_ig": 2010,
+  "lepes": 8,
+  "bal": {
+   "nev": "MY BROTHER",
+   "havi": 100,
+   "befizet_ev": 10,
+   "pontok": [
+    [
+     1970,
+     0,
+     0
+    ],
+    [
+     1976,
+     7200,
+     8856
+    ],
+    [
+     1981,
+     12000,
+     18303
+    ],
+    [
+     1987,
+     12000,
+     27467
+    ],
+    [
+     1993,
+     12000,
+     41221
+    ],
+    [
+     1999,
+     12000,
+     61861
+    ],
+    [
+     2004,
+     12000,
+     86764
+    ],
+    [
+     2010,
+     12000,
+     130209
+    ]
+   ]
+  },
+  "jobb": {
+   "nev": "ME",
+   "havi": 100,
+   "kesobb": 10,
+   "pontok": [
+    [
+     1970,
+     0,
+     0
+    ],
+    [
+     1976,
+     0,
+     0
+    ],
+    [
+     1981,
+     1200,
+     1238
+    ],
+    [
+     1987,
+     8400,
+     10714
+    ],
+    [
+     1993,
+     15600,
+     24935
+    ],
+    [
+     1999,
+     22800,
+     46276
+    ],
+    [
+     2004,
+     28800,
+     72024
+    ],
+    [
+     2010,
+     36000,
+     116945
+    ]
+   ]
+  }
+ },
+ "notes_hu": "A testvér halmán a 3. mondattól csak a kalapja fekszik: ez az elrejtett jel, amit másodszorra vesz észre a néző. Kitalált történet.",
+ "tema3d": "befektetes",
+ "lines": [
+  {
+   "say": "My brother quit saving at thirty and still beat me.",
+   "see": "Two men stand beside their money on a black stage: the brother's pile towers over young Grandpa's. The brother tips his hat and is proud.",
+   "opens": "How can the one who quits win?",
+   "hely": "ket_halom",
+   "kik": {
+    "brother": "brother",
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "hat"
+   ],
+   "erzelem": "proud",
+   "szamlalo": "penz"
+  },
+  {
+   "say": "Ten years, a hundred a month. Then he just stopped.",
+   "see": "1970, a kitchen at night, two brothers push a hundred each across the table. A hard cut: his chair is empty, his hundred is not there.",
+   "opens": "Why did he stop?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "brother": "brother",
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "money",
+    "calendar"
+   ],
+   "erzelem": "puzzled",
+   "szamlalo": "ev",
+   "esemeny": "His chair is suddenly empty and the light over it goes out."
+  },
+  {
+   "say": "I started the day he quit. I never stopped.",
+   "see": "The same black stage. The brother is gone, only his hat lies on his pile. Young Grandpa throws bills on his own, year after year, his beard turns grey.",
+   "opens": "Can he catch up in thirty years?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "midgrandpa"
+   },
+   "targyak": [
+    "hat"
+   ],
+   "erzelem": "firm",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "Thirty years. I paid in three times as much.",
+   "see": "The camera races up beside the two piles, the years fly past. Nobody touches the brother's pile, and it grows like a living thing.",
+   "opens": "So who is ahead now?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "hat"
+   ],
+   "erzelem": "tired",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "His still stood taller. It had ten more years.",
+   "see": "Old Grandpa looks up from his own mountain: the other one still throws its shadow on him. The hat is on the top, tiny, in the light.",
+   "opens": "But why did he quit when he was winning?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "hat"
+   ],
+   "erzelem": "wonder",
+   "szamlalo": "penz"
+  },
+  {
+   "say": "He'd been dying. The account was in my son's name.",
+   "see": "Hospital, 1980, snow in the window. The thin brother signs the last slip and puts his finger to his lips. On the paper: the name of a four-year-old boy, who is asleep on his bed.",
+   "opens": "What did the boy become?",
+   "hely": "korhaz",
+   "ido": "snow",
+   "kik": {
+    "brother": "brother",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "letter",
+    "hat"
+   ],
+   "erzelem": "moved"
+  },
+  {
+   "say": "He ran out of time. He left my boy plenty.",
+   "see": "Today, the old money study. The grown son puts on his uncle's hat. Behind the window the pile of gold light is still growing.",
+   "opens": "closed: he quit, and he still beats me",
+   "hely": "dolgozo",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "son": "boss"
+   },
+   "targyak": [
+    "hat",
+    "whisky"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

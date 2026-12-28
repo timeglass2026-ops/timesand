@@ -147,8 +147,225 @@ SWAP = lambda j: .10 + 3.55 * (j / 20) ** .92
 BOUGHT = [(25, .55), (27, 1.05), (29, 1.55), (31, 2.05), ("THEATER", 2.45), ("PHARMACY", 2.85), ("FURNITURE", 3.2)]
 
 
+def small_plate(c, rows, y, t, t0, t1, size=66, red=None):
+    """a date or a counter on dark lacquer; the word "red" stays crayon red"""
+    if not t0 < t < t1:
+        return
+    a = sm(t0, t0 + .10, t) * (1 - sm(t1 - .14, t1, t)); z = .90 + .10 * pop(t - t0); f = font("deco", size); g = font("sans", size * .42); c.save(); c.translate(W / 2, y); c.scale(z, z); top = rows[0] if len(rows) > 1 else None; s = rows[-1]; parts = s.split(" "); sp = f.measureText(" ") * 1.1; w = sum(f.measureText(p) for p in parts) + sp * (len(parts) - 1); w0 = max(w, (g.measureText(top) + 4 * (len(top) - 1)) if top else 0) + 96; h = size * 1.62 + (size * .56 if top else 0); plate(c, 0, 0, w0, h, a); by = h / 2 - size * .48; x = -w / 2
+    if top:
+        line(c, top, 0, -h / 2 + size * .80, g, CREAM, a, 0, None, 4)
+    for p in parts:
+        q = f.measureText(p); line(c, p, x + q / 2, by, f, 0xFFE2382C if p == red else 0xFFFFFFFF, a, 0, None if p == red else gold(by - size * .75, by)); x += q + sp
+    c.restore()
+
+
+def over_dad(c, k, t, at):
+    """second film: the years, the three "Later.", the counters, LATER struck out"""
+    if k == 21:
+        small_plate(c, ["1983"], 250, t, -.5, 1.75, 84)
+    if k == 22:
+        small_plate(c, ["43 YEARS LATER"], 158, t, .10, 1.42, 78, "LATER")
+    if k in (23, 24, 25):
+        bubble(c, at("GRANDPA"), ["Later."], t, .24, 2.0, {23: -30, 24: 60, 25: 20}[k], 92)
+    if k == 26:
+        u = sm(.15, 1.45, t); n = int(round(lerp_(168, 300, u))); small_plate(c, ["HER NOTES", "LATER × %d" % n], 268, t, .10, 9, 88 + (5 * math.exp(-(t - 1.45) * 9) if t > 1.45 else 0), "LATER")
+    if k == 29:
+        n = 300 if t < 1.02 else 299; small_plate(c, ["AFTERNOONS LEFT", "%d" % n], 268, t, .10, 9, 96 + (9 * math.exp(-(t - 1.02) * 9) if t > 1.02 else 0))
+    if k == 30:
+        f = font("deco", 150); y = 330; w = f.measureText("LATER"); a = sm(.18, .42, t); q = sm(1.55, 1.75, t); dim = 1 - .45 * q; c.drawString("LATER", W / 2 - w / 2, y + 6, f, P(0xFF000000, .7 * a, 14, blur=9)); c.drawString("LATER", W / 2 - w / 2, y, f, P(0xFFF6E9CE, a * dim)); s = sm(1.02, 1.26, t)
+        if s > 0:                                                               # her red crayon through the word
+            p = skia.Path(); m = 34
+            for j in range(m + 1):
+                u = j / m * s; x_ = W / 2 - w / 2 - 34 + (w + 68) * u; y_ = y - 50 + 15 * math.sin(u * 7) - 16 * u
+                p.moveTo(x_, y_) if j == 0 else p.lineTo(x_, y_)
+            z = P(0xFFD8281E, 1, 21); z.setStrokeCap(skia.Paint.kRound_Cap); c.drawPath(p, P(0xFF000000, .5, 25, blur=7)); c.drawPath(p, z)
+        if t > 1.60:
+            z = pop(t - 1.60); f = font("deco", 196); w = f.measureText("TODAY"); c.save(); c.translate(W / 2, y + 196); c.scale(z, z); c.drawString("TODAY", -w / 2, 7, f, P(0xFF000000, .8, 18, blur=11)); c.drawString("TODAY", -w / 2, 0, f, P(0xFFFFFFFF, 1, shader=gold(-146, 0))); c.restore(); line(c, "GRANDPA KNOWS", W / 2, y + 268, font("sans", 38), CREAM, sm(2.0, 2.4, t), 7, None, 10)
+
+
+def flakes(c, t, count=110, seed=1, wind=70, k=1.0):
+    """light snow drawn over the picture: three depths, small and soft, each at its own pace"""
+    r = np.random.default_rng(seed); X, Y, Z, Q = r.uniform(0, 1, (4, count))
+    for x, y, z, q in zip(X, Y, Z, Q):
+        v = 210 + 330 * z; yy = (y * 2100 + v * t) % 2100 - 90; xx = (x * 1300 + wind * (.5 + z) * t + 16 * math.sin(t * 1.4 + q * 6.3)) % 1300 - 110; R = (1.8 + 4.2 * z * z) * k; d = v / 60 * .5
+        p = P(0xFFE9F0FF, .38 + .42 * z, 2 * R, blur=.6 + R * .30); p.setStrokeCap(skia.Paint.kRound_Cap); c.drawLine(xx, yy, xx - wind / 60 * .5, yy - d, p)
+
+
+def over_chairs(c, k, t, at):
+    """third film: Sundays counted, the bet, "You're late.", forty feet"""
+    if k == 31:
+        small_plate(c, ["EVERY SUNDAY", "1 MAN. 2 DINNERS."], 215, t, .12, 3.05, 74)
+    if k == 32:
+        j = min(8, int(t / .355)); d = t - j * .355; small_plate(c, ["SUNDAYS WAITING", "%d" % (52 * (j + 1))], 222, t, -.5, 9, 104 + 12 * math.exp(-d * 15))
+    if k == 33:
+        small_plate(c, ["SAME BOOTH. ONE SHAKE.", "1958"], 215, t, -.5, 9, 92)
+    if k == 34 and t > 1.80:                                                    # the hand is down: four dollars
+        u = t - 1.80; z = 1 + 1.5 * math.exp(-u * 24); f = font("deco", 250); w = f.measureText("$4"); c.save(); c.translate(W / 2, 640); c.rotate(-5 + 2 * math.exp(-u * 8)); c.scale(z, z); a = clamp(u / .05); c.drawString("$4", -w / 2, 8, f, P(0xFF000000, .8 * a, 20, blur=12)); c.drawString("$4", -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-186, 0))); c.restore()
+    if k == 36:
+        bubble(c, at("BROTHER"), ["You're late."], t, 4.30, 9, -90, 88)
+    if k == 39:
+        flakes(c, t, 120, 4)
+    if k == 37:
+        bubble(c, at("BROTHER"), ["Best of three?"], t, .62, 9, -60, 82)
+    if k == 38:
+        f = font("deco", 176); y = 292; t -= 1.80
+        for j, r in enumerate(("40 FEET",)):
+            w = f.measureText(r); a = sm(0, .22, t); z = .9 + .1 * pop(t); c.save(); c.translate(W / 2, y); c.scale(z, z); c.drawString(r, -w / 2, 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-132, 0))); c.restore()
+        line(c, "HE WAS IN THE WINDOW ALL ALONG", W / 2, y + 78, font("sans", 42), CREAM, sm(.40, .70, t), 8, None, 2); line(c, "GRANDPA KNOWS", W / 2, y + 140, font("sans", 32), 0xFFF2B743, sm(.7, 1.0, t), 7, None, 10)
+
+
+def zzz(c, at, t, t0, t1):
+    """he sleeps (he says)"""
+    for j in range(8):
+        u = (t - t0 - j * .62) / 1.5
+        if 0 < u < 1 and t0 <= t0 + j * .62 < t1 and at is not None:
+            f = font("deco", 54 + 60 * u); a = sm(0, .15, u) * (1 - sm(.65, 1, u)); x, y = at[0] + 70 + 90 * u + 16 * math.sin(u * 7), at[1] - 40 - 230 * u; c.save(); c.translate(x, y); c.rotate(-8 + 14 * u); c.drawString("Z", 0, 5, f, P(0xFF000000, .7 * a, 12, blur=8)); c.drawString("Z", 0, 0, f, P(CREAM, a)); c.restore()
+
+
+def total(c, v, y, t, size=190, a=1.0):
+    """the sum, counted up in gold"""
+    s = "${:,}".format(int(v)); f = font("deco", size); w = f.measureText(s); z = 1 + .05 * math.sin(t * 40) * (v < 31200); c.save(); c.translate(W / 2, y); c.scale(z, z); c.drawString(s, -w / 2, 8, f, P(0xFF000000, .85 * a, 22, blur=13)); c.drawString(s, -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-size * .75, 0))); c.restore()
+
+
+FRIDAYS = (1961, 1965, 1968, 1972, 1976, 1980, 1983, 1987, 1991)
+
+
+def over_theft(c, k, t, at):
+    """fourth film: Fridays counted, the bank, the lion"""
+    if k == 41:
+        small_plate(c, ["EVERY FRIDAY NIGHT", "MINUS $20"], 215, t, .30, 3.2, 92); zzz(c, at("GRANDPA"), t, -.9, 1.2); zzz(c, at("GRANDPA"), t, 2.25, 9)
+    if k == 42:
+        j = min(8, int(t / .345)); d = t - j * .345; small_plate(c, ["%s FRIDAYS" % "{:,}".format(max(1, 52 * (FRIDAYS[j] - 1961))), "%d" % FRIDAYS[j]], 222, t, -.5, 9, 104 + 12 * math.exp(-d * 15))
+    if k == 46 and t > 1.97:
+        total(c, 31200 * min(1, (t - 1.97) / 2.1) ** .8 // 20 * 20, 330, t, 190, sm(1.97, 2.10, t))
+    if k == 47:
+        total(c, 31200, 330, t, 190); g = font("sans", 44); line(c, "1,560 FRIDAYS  x  $20", W / 2, 410, g, CREAM, sm(.10, .30, t), 8, None, 4)
+    if k == 48:
+        f = font("deco", 132); t -= 1.90
+        for j, r in enumerate(("SHE WASN'T", "STEALING.")):
+            w = f.measureText(r); a = sm(.10 * j, .22 + .10 * j, t); y = 290 + 142 * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - 100, y)))
+        line(c, "GRANDPA KNOWS", W / 2, 508, font("sans", 34), 0xFFF2B743, sm(.5, .8, t), 7, None, 10)
+
+
+lerp_ = lambda a, b, u: a + (b - a) * u
+
+
+def over_lake(c, k, t, at):
+    """fifth film: no hook, 468 Sundays, what he practiced, the answer"""
+    if k == 51:
+        small_plate(c, ["9 YEARS OF FISHING", "NO HOOK"], 215, t, .30, 9, 100)
+    if k in (52, 53):
+        u = t + (0 if k == 52 else 2.05); j = min(9, max(0, int((u - .10) / .37))); d = u - .10 - j * .37; small_plate(c, ["%d SUNDAYS" % (52 * j if j else 1), "FISH: 0"], 215, t, .05 if k == 52 else -.5, 9, 96 + 9 * math.exp(-max(0, d) * 15))
+    if k == 54:
+        bubble(c, at("BOY"), [". . ."], t, 1.36, 2.02, -70, 88); bubble(c, at("DAD"), [". . ."], t, 1.90, 2.52, 30, 88)
+    if k == 57:
+        bubble(c, at("DAD"), ["Son, how", "was school?"], t, .14, 1.22, 120, 70); bubble(c, at("DAD"), ["Son, I am", "proud of you."], t, 2.18, 9, 130, 74)
+    if k == 58:
+        bubble(c, at("GRANDPA"), ["School was", "good, Dad."], t, 2.72, 9, 120, 78)
+    if k == 59:
+        f = font("deco", 132)
+        for j, r in enumerate(("HE WASN'T", "FISHING.")):
+            w = f.measureText(r); a = sm(.10 * j, .20 + .10 * j, t - .12); y = 290 + 142 * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - 100, y)))
+        line(c, "GRANDPA KNOWS", W / 2, 508, font("sans", 34), 0xFFF2B743, sm(.4, .7, t), 7, None, 10)
+
+
+def slam(c, s, y, t, size=230, a=1.0):
+    """a number or a word that lands with a bang"""
+    z = 1 + 1.5 * math.exp(-t * 24); f = font("deco", size); w = f.measureText(s); size *= min(1, 900 / w); f = font("deco", size); w = f.measureText(s); a *= clamp(t / .05); c.save(); c.translate(W / 2, y); c.rotate(-4 + 2 * math.exp(-t * 8)); c.scale(z, z); c.drawString(s, -w / 2, 8, f, P(0xFF000000, .8 * a, 20, blur=12)); c.drawString(s, -w / 2, 0, f, P(0xFFFFFFFF, a, shader=gold(-size * .72, 0))); c.restore()
+
+
+def struck(c, word, new, t, y=330):
+    """a word crossed out by hand, the right one lands under it"""
+    f = font("deco", 150); w = f.measureText(word); size = 150 * min(1, 820 / w); f = font("deco", size); w = f.measureText(word); a = sm(0, .24, t); dim = 1 - .45 * sm(.95, 1.15, t); c.drawString(word, W / 2 - w / 2, y + 6, f, P(0xFF000000, .7 * a, 14, blur=9)); c.drawString(word, W / 2 - w / 2, y, f, P(CREAM, a * dim)); s = sm(.40, .64, t)
+    if s > 0:
+        p = skia.Path()
+        for j in range(35):
+            u = j / 34 * s; x_ = W / 2 - w / 2 - 34 + (w + 68) * u; y_ = y - size * .33 + 15 * math.sin(u * 7) - 16 * u; p.moveTo(x_, y_) if j == 0 else p.lineTo(x_, y_)
+        z = P(0xFFD8281E, 1, 21); z.setStrokeCap(skia.Paint.kRound_Cap); c.drawPath(p, P(0xFF000000, .5, 25, blur=7)); c.drawPath(p, z)
+    if new and t > 1.0:
+        z = pop(t - 1.0); f = font("deco", 190); w = f.measureText(new); f = font("deco", 190 * min(1, 880 / w)); w = f.measureText(new); c.save(); c.translate(W / 2, y + 190); c.scale(z, z); c.drawString(new, -w / 2, 7, f, P(0xFF000000, .8, 18, blur=11)); c.drawString(new, -w / 2, 0, f, P(0xFFFFFFFF, 1, shader=gold(-142, 0))); c.restore()
+
+
+def ending(c, rows, sub, t):
+    """the last words of the film and whose they are"""
+    size = min([132] + [132 * 900 / font("deco", 132).measureText(r) for r in rows]); f = font("deco", size); y = 290
+    for j, r in enumerate(rows):
+        w = f.measureText(r); a = sm(.10 * j, .22 + .10 * j, t); y = 290 + (size + 10) * j; c.drawString(r, W / 2 - w / 2, y + 7, f, P(0xFF000000, .8 * a, 18, blur=11)); c.drawString(r, W / 2 - w / 2, y, f, P(0xFFFFFFFF, a, shader=gold(y - size * .76, y)))
+    y += 62
+    if sub:
+        line(c, sub, W / 2, y, font("sans", min(42, 42 * 900 / font("sans", 42).measureText(sub))), CREAM, sm(.30, .60, t), 8, None, 2); y += 58
+    line(c, "GRANDPA KNOWS", W / 2, y, font("sans", 34), 0xFFF2B743, sm(.5, .8, t), 7, None, 10)
+
+
+def along(K, t):
+    """the value of [[second, value], ...] at t"""
+    if t <= K[0][0]:
+        return K[0][1]
+    for (a, x), (b, y) in zip(K, K[1:]):
+        if t <= b:
+            return x + (y - x) * (t - a) / max(1e-6, b - a)
+    return K[-1][1]
+
+
+def duel(c, l, r, t, t0, t1, fmt="$%d", ev=None):
+    """two counters side by side; the numbers run along their own keys [[second, value], ...], the bigger one turns gold and grows"""
+    if not t0 < t < t1:
+        return
+    v = [along(l[1], t), along(r[1], t)]; a = sm(t0, t0 + .10, t) * (1 - sm(t1 - .14, t1, t)); z = .90 + .10 * pop(t - t0); lead = clamp((v[1] - v[0]) / max(1, max(v)) * 2.2) - clamp((v[0] - v[1]) / max(1, max(v)) * 2.2)
+    for s, (name, _), x, w in ((-1, l, v[0], -lead), (1, r, v[1], lead)):
+        big = 1 + .10 * max(0, w); txt = fmt.replace("%d", "{:,}".format(int(round(x)))); last = fmt.replace("%d", "{:,}".format(int(max(q[1] for q in (l if s < 0 else r)[1])))); size = min(96, 96 * 372 / font("deco", 96).measureText(last)); f = font("deco", size); c.save(); c.translate(W / 2 + s * 247, 236); c.scale(z * big, z * big); plate(c, 0, 0, 446, 196, a); line(c, name, 0, -38, font("sans", min(40, 40 * 380 / (font("sans", 40).measureText(name) + 4 * len(name)))), CREAM, a, 0, None, 4); line(c, txt, 0, 62, f, 0xFFFFFFFF, a, 0, gold(62 - size * .75, 62) if w > .02 or lead == 0 else P_SILVER(62 - size * .75, 62)); c.restore()
+    if ev:                                                                      # the year between the two
+        e = max(q[0] for q in l[1] + r[1]); small_plate(c, [str(int(round(ev[0] + (ev[1] - ev[0]) * clamp((t - t0) / max(.05, e - t0)))))], 400, t, t0, t1, 74)
+
+
+def P_SILVER(y0, y1):
+    return skia.GradientShader.MakeLinear([(0, y0), (0, y1)], [0xFFF4F1EA, 0xFFC4BDB0, 0xFF857C70, 0xFFD6CFC2], [0, .45, .62, 1])
+
+
+def over_kit(c, k, t, at):
+    """what the film's data ask for; the words are in GYARTAS.md"""
+    import adat
+    for j, o in enumerate(adat.of(k)[1].get("over", [])):
+        kind, t0 = o[0], o[1]; rows = lambda v: [v] if isinstance(v, str) else list(v)
+        if kind in ("plate", "name"):
+            x = o[4] if len(o) > 4 and isinstance(o[4], dict) else {}; r = rows(o[3]); size = x.get("size", 92); f = font("deco", size); g = font("sans", size * .42); m = max([f.measureText(r[-1])] + [g.measureText(q) + 4 * len(q) for q in r[:-1]]); small_plate(c, r, x.get("y", 215) if kind == "plate" else 1235, t, t0, o[2], size * min(1, 840 / m) * (1 if kind == "plate" else .8), x.get("red"))
+        elif kind == "count":                                                    # ["count", t0, t1, words, from, to, {"fmt", "until", "step"}]
+            x = o[6] if len(o) > 6 and isinstance(o[6], dict) else {}; a, b = o[4], o[5]; e = x.get("until", o[2] - .25); num = (lambda v: "%d" % v) if x.get("plain") else (lambda v: "{:,}".format(int(v))); head = [str(int(round(x["ev"][0] + (x["ev"][1] - x["ev"][0]) * clamp((t - t0) / max(.05, e - t0)))))] if x.get("ev") else rows(o[3])
+            if x.get("keys"):                                                   # the number follows its own way, [[second, value], ...]
+                small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(round(along(x["keys"], t), x.get("round", 0))))], x.get("y", 222), t, t0, o[2], 104); continue
+            u = clamp((t - t0) / max(.05, e - t0)); st = x.get("step", 1); v = a + round((b - a) * u / st) * st; v = b if u >= 1 else v; n = max(1, abs(b - a) / st); d = (u * n) % 1 / n * (e - t0) if u < 1 else t - e; small_plate(c, head + [x.get("fmt", "%d").replace("%d", num(v))], x.get("y", 222), t, t0, o[2], 104 + (12 * math.exp(-d * 15) if n < 40 else 0))
+        elif kind == "duel":                                                     # ["duel", t0, t1, [words, [[sec, value], ...]], [words, [...]], {"fmt"}]
+            duel(c, o[3], o[4], t, t0, o[2], (o[5] if len(o) > 5 else {}).get("fmt", "$%d"), (o[5] if len(o) > 5 else {}).get("ev"))
+        elif kind == "say":
+            h = at(o[3]); x = o[5] if len(o) > 5 and isinstance(o[5], dict) else {}; r = rows(o[4]) if len(o) > 4 else ["..."]; dx = x.get("dx", 0 if h is None else (-70 if h[0] > W * .55 else 70)); bubble(c, h, r, t, t0, o[2], dx, x.get("size", 84 if max(map(len, r)) < 13 else 70))
+        elif kind == "tag":
+            tag(c, at(o[3]), rows(o[4]), t, t0, o[2], 0)
+        elif kind == "title" and t >= t0:
+            r = rows(o[3]); title(c, r, 330, t - t0, o[2] - t0, min(92, 92 * 820 / max(font("deco", 92).measureText(q) for q in r)))
+        elif kind == "big" and t0 <= t < o[2]:
+            slam(c, o[3], 400, t - t0, 230, 1 - sm(o[2] - .12, o[2], t))
+        elif kind == "strike" and t0 <= t < o[2]:
+            struck(c, o[3], o[4] if len(o) > 4 else None, t - t0)
+        elif kind == "zzz":
+            zzz(c, at(o[3]), t, t0, o[2])
+        elif kind == "end" and t >= t0:
+            ending(c, rows(o[2]), o[3] if len(o) > 3 else None, t - t0)
+        elif kind == "flakes":
+            flakes(c, t, int(120 * o[1]), 4 + k % 9)
+
+
 def over(c, k, i, A):
     t = i / FPS; at = lambda n: (A[n][min(i, len(A[n]) - 1)] if A and n in A else None)
+    if k >= 100:
+        return over_kit(c, k, t, at)
+    if k > 50:
+        return over_lake(c, k, t, at)
+    if k > 40:
+        return over_theft(c, k, t, at)
+    if k > 30:
+        return over_chairs(c, k, t, at)
+    if k > 20:
+        return over_dad(c, k, t, at)
     if k == 1:
         title(c, ["SAME PAY.", "SAME STREET."], 372, t, 1.95); tag(c, at("FLASH"), ["MY NEIGHBOR", "$600 A WEEK"], t, .10, 1.95, -30); tag(c, at("GRANDPA"), ["ME", "$600 A WEEK"], t, .28, 1.95, 30)
     if k == 2:
@@ -180,18 +397,34 @@ def curve3(r, g, b, con=.10, lift=(0, 0, 0)):
     x = np.arange(256) / 255.0; s = x + con * (x - .5) * 4 * x * (1 - x); return [np.clip((l + (1 - l) * s * m) * 255, 0, 255).astype(np.uint8) for m, l in zip((r, g, b), lift)]
 
 
-GRADE = {1: curve3(1.05, 1.0, .93, .12, (.004, .002, .008)), 6: curve3(.94, 1.0, 1.10, .12, (0, .004, .016)), 8: curve3(1.04, .99, .92, .16, (.006, .002, .004)), 9: curve3(1.03, 1.0, .97, .08), 12: curve3(1.02, 1.0, .99, .12, (0, .002, .008))}
-LOOK = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 6, 7: 6, 8: 8, 10: 8, 11: 8, 9: 9, 12: 12}
+GRADE = {1: curve3(1.05, 1.0, .93, .12, (.004, .002, .008)), 6: curve3(.94, 1.0, 1.10, .12, (0, .004, .016)), 8: curve3(1.04, .99, .92, .16, (.006, .002, .004)), 9: curve3(1.03, 1.0, .97, .08), 24: curve3(.93, 1.0, 1.12, .12, (0, .003, .014)), 25: curve3(.97, 1.0, 1.05, .16), 32: curve3(1.05, 1.02, .98, .03, (.014, .012, .018)), 35: curve3(1.0, 1.05, 1.12, .05, (.008, .013, .024)), 30: curve3(1.07, 1.0, .88, .14, (.006, .002, 0)), 12: curve3(1.02, 1.0, .99, .12, (0, .002, .008))}
+LOOK = {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 6, 7: 6, 8: 8, 10: 8, 11: 8, 9: 9, 12: 12, 21: 1, 22: 6, 23: 1, 24: 24, 25: 25, 26: 8, 27: 8, 28: 1, 29: 8, 30: 30, 31: 32, 32: 32, 33: 30, 34: 32, 35: 35, 36: 32, 37: 32, 38: 32, 39: 35, 41: 32, 42: 32, 43: 32, 44: 35, 45: 32, 46: 9, 47: 9, 48: 8, 51: 9, 52: 9, 53: 24, 54: 1, 55: 1, 56: 1, 57: 9, 58: 30, 59: 1}
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); d = ((xx - W / 2) / (W * .78)) ** 2 + ((yy - H * .47) / (H * .66)) ** 2; VIG = cv2.merge([(255 * np.clip(1.0 - .46 * np.clip(d - .18, 0, 1), 0, 1)).astype(np.uint8)] * 3); del yy, xx, d
 GR = [cv2.merge([np.clip(cv2.GaussianBlur(np.random.default_rng(s).normal(0, 1, (H, W)).astype(np.float32), (0, 0), .7) * 5.2 + 128, 0, 255).astype(np.uint8)] * 3) for s in range(5)]
+
+
+EASE = {38: (84, 121, .855)}                                                    # shot: from picture, to picture, brightness after it
+
+
+def look_of(k):
+    """the colours of a shot: from the table, or those of its place"""
+    if k < 100:
+        return LOOK[k]
+    if k not in LOOK:
+        import adat
+        from helyek import PLACES
+        q = adat.of(k)[1]; LOOK[k] = q.get("grade") or {"night": 6, "snow": 35, "cold": 24, "storm": 24}.get(q.get("opts", {}).get("ido") if PLACES[q["place"]]["grade"] not in (8, 32) else None) or PLACES[q["place"]]["grade"]
+    return LOOK[k]
 
 
 def grade(f, k, i):
     """f: rgb uint8; glow of the lights, colour of the time, dark corners, a breath of grain"""
     q = cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA); hi = cv2.subtract(q, (150, 150, 150, 0)); hi = cv2.GaussianBlur(hi, (0, 0), 14); f = cv2.scaleAdd(cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .55, f) if False else cv2.addWeighted(f, 1.0, cv2.resize(hi, (W, H), interpolation=cv2.INTER_LINEAR), .60, 0)
+    if k in EASE and EASE[k][0] < i <= EASE[k][1]:                             # a step of the light becomes a slow change before it
+        f = cv2.convertScaleAbs(f, alpha=1 + (EASE[k][2] - 1) * sm(EASE[k][0], EASE[k][1], i))
     if k == 5:                                                                # twenty winters in two seconds: the snow must not flash
         m = float(q.mean()); f = cv2.convertScaleAbs(f, alpha=(SNOW / m) ** .62) if m > SNOW else f
-    L = GRADE[LOOK[k]]; f = cv2.merge([cv2.LUT(ch, l) for ch, l in zip(cv2.split(f), L)]); f = cv2.multiply(f, VIG, scale=1 / 255.0); g = GR[(i * 3) % 5]; return cv2.addWeighted(f, 1.0, g, .55, -128 * .55)
+    L = GRADE[look_of(k)]; f = cv2.merge([cv2.LUT(ch, l) for ch, l in zip(cv2.split(f), L)]); f = cv2.multiply(f, VIG, scale=1 / 255.0); g = GR[(i * 3) % 5]; return cv2.addWeighted(f, 1.0, g, .55, -128 * .55)
 
 
 def paint(f, k, i, A, CH, T, plain=False):

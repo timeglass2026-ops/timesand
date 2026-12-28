@@ -1,0 +1,213 @@
+{
+ "no": 90,
+ "title": "t",
+ "caption": "invented",
+ "cast": {"A": "grandpa", "B": "lady"},
+ "lines": [
+
+ ],
+ "shots": [
+  {
+   "sec": 1.0, "place": "foutca",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": "left", "face": 40},
+     {"who": "B", "look": "lady", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": "right", "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "kert",
+   "cast": [
+     {"who": "A", "look": "midgrandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": "left", "face": 40},
+     {"who": "B", "look": "girl", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": "right", "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "to",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [-0.5, -0.7], "face": 40},
+     {"who": "B", "look": "kid", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [0.5, -0.7], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "csonak",
+   "cast": [
+     {"who": "A", "look": "fisher", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "left"},
+     {"who": "B", "look": "boyone", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "right"}],
+   "things": [],
+   "camera": {"size": "medium"}},
+  {
+   "sec": 1.0, "place": "tengerpart",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": "left", "face": 40},
+     {"who": "B", "look": "bride", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": "right", "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "allomas",
+   "cast": [
+     {"who": "A", "look": "conductor", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": "left", "face": 40},
+     {"who": "B", "look": "soldier", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": "right", "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "veranda",
+   "cast": [
+     {"who": "A", "look": "ladyold", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "left"},
+     {"who": "B", "look": "oldman", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "right"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "bejarat",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [0.5, -0.35], "face": 40},
+     {"who": "B", "look": "waitress", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [-0.35, 0.35], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "palya",
+   "cast": [
+     {"who": "A", "look": "coach", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": "left", "face": 40},
+     {"who": "B", "look": "player", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": "right", "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "tetoterasz",
+   "cast": [
+     {"who": "A", "look": "groom", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "crate_left"},
+     {"who": "B", "look": "ladygold", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "crate_right"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "temeto",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [-0.55, -0.2], "face": 40},
+     {"who": "B", "look": "daughter", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [0.55, -0.1], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "dolgozo",
+   "cast": [
+     {"who": "A", "look": "oldgrandpa", "do": [[0, "feel", "happy"], [0.0, "look", "A"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "armchair"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "nappali",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "armchair"},
+     {"who": "B", "look": "ladyteal", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [-0.95, -0.35], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "konyha",
+   "cast": [
+     {"who": "A", "look": "cook", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "left"},
+     {"who": "B", "look": "schoolgirl", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "right"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "gyerekszoba",
+   "cast": [
+     {"who": "A", "look": "lady", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "bed_edge"},
+     {"who": "B", "look": "smallboy", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [-0.75, -0.5], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "haloszoba",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "bed_left"},
+     {"who": "B", "look": "ladygold", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "bed_right"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "padlas",
+   "cast": [
+     {"who": "A", "look": "worker", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [-0.55, -0.1], "face": 40},
+     {"who": "B", "look": "kid", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [0.6, -0.1], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "garazs",
+   "cast": [
+     {"who": "A", "look": "brother", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [-0.6, 0.55], "face": 40},
+     {"who": "B", "look": "boytwo", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "stool"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "etterem",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "left"},
+     {"who": "B", "look": "brother", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "right"}],
+   "things": [],
+   "camera": {"size": "medium"}},
+  {
+   "sec": 1.0, "place": "mozi",
+   "cast": [
+     {"who": "A", "look": "usher", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "s2"},
+     {"who": "B", "look": "ladyteal", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "s3"}],
+   "things": [],
+   "camera": {"size": "medium"}},
+  {
+   "sec": 1.0, "place": "szinpad",
+   "cast": [
+     {"who": "A", "look": "schoolgirl", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": "left", "face": 40},
+     {"who": "B", "look": "smallboy", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": "right", "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "osztaly",
+   "cast": [
+     {"who": "A", "look": "teacher", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [-0.55, 0.4], "face": 40},
+     {"who": "B", "look": "boyone", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [0.5, 0.5], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "korhaz",
+   "cast": [
+     {"who": "A", "look": "nurse", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "chair"},
+     {"who": "B", "look": "oldman", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "bed"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "iroda",
+   "cast": [
+     {"who": "A", "look": "boss", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "chair"},
+     {"who": "B", "look": "grandpa", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [-1.1, -0.6], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "templom",
+   "cast": [
+     {"who": "A", "look": "priest", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "pew_mid"},
+     {"who": "B", "look": "ladyold", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "pew_right"}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "borbely",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "chair"},
+     {"who": "B", "look": "barber", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [0.75, -0.1], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "bolt",
+   "cast": [
+     {"who": "A", "look": "farmer", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "at": [-0.5, 0.55], "face": 40},
+     {"who": "B", "look": "kid", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "at": [0.55, -0.9], "face": -40}],
+   "things": [],
+   "camera": {"size": "full"}},
+  {
+   "sec": 1.0, "place": "auto",
+   "cast": [
+     {"who": "A", "look": "grandpa", "do": [[0, "feel", "happy"], [0.0, "look", "B"], [0.6, "feel", "moved"], [0.8, "hands", "heart"]], "seat": "driver"},
+     {"who": "B", "look": "lady", "do": [[0, "feel", "calm"], [0.0, "look", "A"], [0.6, "feel", "joy"], [0.8, "hands", "open"]], "seat": "passenger"}],
+   "things": [],
+   "camera": {"size": "medium"}},
+  {
+   "sec": 1.0, "place": "asztal",
+   "cast": [],
+   "things": [
+     {"id": "LETTER", "kind": "letter", "text": ["Dear Frank,", "I kept the seat.", "Mom"], "path": [[0, "on", "table"]]},
+     {"id": "KEY", "kind": "key", "path": [[0, "on", [0.22, 0.02]]]}],
+   "camera": {"size": "thing", "on": ["LETTER"]}}
+ ]
+}

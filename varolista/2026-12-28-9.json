@@ -1,0 +1,240 @@
+{
+ "title": "Seat 14 was sold every Friday. Nobody sat there.",
+ "caption": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa.",
+ "hashtags": [
+  "marriage",
+  "love",
+  "movienight",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "hazassag",
+ "nyitas": "allitas",
+ "helyszin": "régi mozi",
+ "question": "Who is still waiting for you to say yes?",
+ "note": "Kitalált történet. Az első film a kelléktárból.",
+ "script": {
+  "format": "film3d",
+  "title": "Seat 14 was sold every Friday. Nobody sat there.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "Seat fourteen was sold every Friday. Nobody ever sat there."
+   },
+   {
+    "t": 4.53,
+    "say": "An old man bought it. He always sat beside it."
+   },
+   {
+    "t": 8.13,
+    "say": "I asked who he was waiting for."
+   },
+   {
+    "t": 10.41,
+    "say": "My wife, he said. She's late."
+   },
+   {
+    "t": 12.99,
+    "say": "When he died, he left me two tickets."
+   },
+   {
+    "t": 15.59,
+    "say": "And a note: I never once took her. Take yours."
+   },
+   {
+    "t": 19.38,
+    "say": "Seat fourteen is still sold. My wife's always late."
+   }
+  ],
+  "duration": 23.7,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "the empty seat",
+    "label": "the empty seat",
+    "set": "mozi",
+    "dur": 4.466666666666667,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 4.47
+   },
+   {
+    "type": "film3d",
+    "name": "every Friday",
+    "label": "every Friday",
+    "set": "foutca",
+    "dur": 0.6333333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 4.47,
+    "end": 5.1
+   },
+   {
+    "type": "film3d",
+    "name": "every Friday",
+    "label": "every Friday",
+    "set": "foutca",
+    "dur": 0.6333333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 5.1,
+    "end": 5.73
+   },
+   {
+    "type": "film3d",
+    "name": "every Friday",
+    "label": "every Friday",
+    "set": "foutca",
+    "dur": 0.6333333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 5.73,
+    "end": 6.37
+   },
+   {
+    "type": "film3d",
+    "name": "beside it",
+    "label": "beside it",
+    "set": "mozi",
+    "dur": 1.7,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 6.37,
+    "end": 8.07
+   },
+   {
+    "type": "film3d",
+    "name": "the question",
+    "label": "the question",
+    "set": "mozi",
+    "dur": 2.283333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 8.07,
+    "end": 10.35
+   },
+   {
+    "type": "film3d",
+    "name": "she is late",
+    "label": "she is late",
+    "set": "mozi",
+    "dur": 2.5833333333333335,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 10.35,
+    "end": 12.93
+   },
+   {
+    "type": "film3d",
+    "name": "two empty seats",
+    "label": "two empty seats",
+    "set": "mozi",
+    "dur": 2.6,
+    "hook": false,
+    "turn": false,
+    "i": 7,
+    "start": 12.93,
+    "end": 15.53
+   },
+   {
+    "type": "film3d",
+    "name": "the note",
+    "label": "the note",
+    "set": "asztal",
+    "dur": 2.033333333333333,
+    "hook": false,
+    "turn": true,
+    "i": 8,
+    "start": 15.53,
+    "end": 17.57
+   },
+   {
+    "type": "film3d",
+    "name": "take yours",
+    "label": "take yours",
+    "set": "konyha",
+    "dur": 1.75,
+    "hook": false,
+    "turn": false,
+    "i": 9,
+    "start": 17.57,
+    "end": 19.32
+   },
+   {
+    "type": "film3d",
+    "name": "still sold",
+    "label": "still sold",
+    "set": "mozi",
+    "dur": 1.8,
+    "hook": false,
+    "turn": false,
+    "i": 10,
+    "start": 19.32,
+    "end": 21.12
+   },
+   {
+    "type": "film3d",
+    "name": "always late",
+    "label": "always late",
+    "set": "mozi",
+    "dur": 2.55,
+    "hook": false,
+    "turn": false,
+    "i": 11,
+    "start": 21.12,
+    "end": 23.67
+   }
+  ],
+  "turn_time": 15.593,
+  "drop_at": 15.593,
+  "film": "seat14"
+ },
+ "key": "2026-12-28-9",
+ "version": 1,
+ "status": "approved",
+ "created": "2026-12-28T10:33:27",
+ "updated": "2026-12-28T11:18:21",
+ "forras": {
+  "commit": "20495a81d9ea520c0023a6056502bbf08a6873d5",
+  "path": "kesz/2026-12-28-9-v1.mp4",
+  "sha256": "54b73441c494c51c28b7434c7b6fcab02a3beffac2864fe9c9e6ac3e2dd2d947"
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-v1.mp4",
+ "platform_text": {
+  "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
+  "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
+  "facebook": "Seat 14 was sold every Friday. Nobody sat there.\n\nAn old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa.\n\nWho is still waiting for you to say yes?\n\n#marriage #love #movienight"
+ },
+ "when": "2026-12-29T19:41:00",
+ "video_sha": "39aa7e520cda59ae13b8b8ce58e25456c75f9eb2",
+ "save_sha": "45b0228d0cc61a3726e2e71cfd749e02f856ceed",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-9-hu-v1.mp4",
+   "sha256": "a2fc214bcdd000cc619ed07e0b268168549f227e4374248a6642ea0175bfea5d"
+  },
+  "title": "A 14-es széket minden pénteken eladták. Senki se ült rajta.",
+  "description": "Egy öregúr vette meg minden héten, és mindig mellette ült. Megkérdeztem, kire vár. Kitalált történet, Nagypapa meséli.",
+  "question": "Ki vár még mindig arra, hogy igent mondj?",
+  "hashtags": [
+   "szerelem",
+   "feleseg",
+   "hazassag",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
+}

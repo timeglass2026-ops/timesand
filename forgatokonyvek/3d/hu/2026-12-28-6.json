@@ -1,0 +1,40 @@
+{
+ "film": "chairs",
+ "key": "2026-12-28-6",
+ "title": "Kilenc évig vettem vacsorát egy üres széknek.",
+ "description": "Minden vasárnap két tányér. A szék a bátyámé volt, egy négydolláros fogadás óta nem beszéltünk. Aztán leesett a hó. Kitalált történet, Nagypapa meséli.",
+ "question": "Te kinek tartasz egy széket?",
+ "hashtags": [
+  "testver",
+  "csalad",
+  "megbocsatas",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "Kilenc évig vettem vacsorát egy üres széknek.",
+  "Minden vasárnap. Két tányér.",
+  "Az a szék a bátyámé volt.",
+  "Egy négydolláros fogadás óta nem beszéltünk.",
+  "A hó bezáratta a büfémet. Átmentem az utcán.",
+  "Ott ült. Két tányér. Egy üres szék.",
+  "Két üres szék. Tizenkét méterre egymástól."
+ ],
+ "plates": {
+  "1 MAN. 2 DINNERS.": "1 EMBER. 2 VACSORA.",
+  "40 FEET": "12 MÉTER",
+  "BROTHER": "BÁTYÁM",
+  "Best of three?": "Három menetből kettő?",
+  "HE WAS IN THE WINDOW ALL ALONG": "VÉGIG OTT ÜLT AZ ABLAKBAN",
+  "SUNDAYS WAITING": "VÁRAKOZÓ VASÁRNAP",
+  "You're late.": "Késtél.",
+  "EVERY SUNDAY": "MINDEN VASÁRNAP",
+  "SAME BOOTH. ONE SHAKE.": "UGYANAZ A BOKSZ. EGY TURMIX."
+ },
+ "patterns": [
+  [
+   "^(\\d+) SUNDAYS$",
+   "\\1 VASÁRNAP"
+  ]
+ ]
+}

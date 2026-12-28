@@ -1,0 +1,95 @@
+{
+ "no": 8,
+ "title": "The smartest kid failed every test. On purpose.",
+ "caption": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.",
+ "hashtags": ["daughter", "fatherhood", "school", "grandpaknows", "3danimation"],
+ "question": "What did you do as a kid to get your parents' attention?",
+ "theme": "gyerek",
+ "topic": "time",
+ "note": "Az első jelenetben a lány az egyesnek ÖRÜL: másodszorra nézve ez már érthető. Kitalált történet.",
+ "story": "20270101-failed-every-test.json",
+ "cast": {"GIRL": "schoolgirl", "GRANDPA": "grandpa", "TEACHER": "teacher", "TUTOR": "oldman", "GRANDPA_OLD": "oldgrandpa", "DAUGHTER": "daughter"},
+ "lines": [
+  {"say": "My daughter was the smartest kid. She failed every test.", "shot": 1, "opens": "Why does she smile at an F?", "at": 0.03},
+  {"say": "The school called me in. Every single Thursday.", "shot": 2, "opens": "What is wrong with her?", "at": 0.06},
+  {"say": "I hired tutors. Her grades only got worse.", "shot": 3, "opens": "Why does help make it worse?", "at": 0.06},
+  {"say": "Then I held one of her tests against the light.", "shot": 4, "opens": "What is under the F?", "at": 0.06},
+  {"say": "Every answer was right. She had erased them all.", "shot": 5, "opens": "Why would a child do that?", "at": 0.06},
+  {"say": "Thursday was the only hour I ever sat beside her.", "shot": 6, "opens": "Did he understand in time?", "at": 0.06},
+  {"say": "I still come on Thursdays. She teaches that class now.", "shot": 7, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 3.333, "place": "osztaly",
+   "name": "she is proud of an F", "opts": {"ido": "morning", "tabla": ["MATH TEST"]},
+   "cast": [
+     {"who": "GIRL", "do": [[0, "look", "camera"], [0, "feel", "joy"], [1.5, "look", "EXAM"], [1.6, "feel", "proud"], [2.0, "look", "camera"], [2.4, "laugh"]], "at": [0, -0.75, 0], "face": 0}],
+   "things": [
+     {"id": "EXAM", "kind": "exam", "path": [[0, "show", "GIRL", {"own": [0, -0.36, 0.26]}]], "text": ["F", "7 x 8 =|54|56", "6 x 9 =|51|54", "12 x 4 =|44|48", "9 x 9 =|80|81"], "style": "exam"}],
+   "camera": {"size": "medium", "move": "push", "amount": 1.2, "on": ["GIRL"]},
+   "over": [["plate", 0.9, 3.4, ["SMARTEST KID", "GRADE: F"]]]},
+  {
+   "sec": 2.7, "place": "osztaly",
+   "name": "every single Thursday",
+   "cast": [
+     {"who": "GIRL", "do": [[0, "look", "GRANDPA"], [0, "feel", "joy"]], "seat": "small_left"},
+     {"who": "GRANDPA", "do": [[0, "look", "TEACHER"], [0, "feel", "puzzled"], [0.35, "shrug"]], "seat": "small_right"},
+     {"who": "TEACHER", "do": [[0, "look", "GRANDPA"], [0, "feel", "firm"], [0.05, "hands", "hips"], [0.2, "shake"]], "at": [1.0, -0.05, 0], "face": -35}],
+   "things": [],
+   "camera": {"size": "full", "move": "hold", "on": ["GIRL", "GRANDPA", "TEACHER"]},
+   "beats": [
+     {"sec": 1.017, "opts": {"ido": "morning", "tabla": ["THURSDAY"], "szek": true}, "over": [["count", 0, 0.95, "THURSDAY", 1, 9, {"plain": true, "until": 0.8}]]},
+     {"sec": 1.017, "opts": {"ido": "gold", "tabla": ["THURSDAY"], "szek": true}, "fx": [["leaves"]], "over": [["count", 0, 0.95, "THURSDAY", 10, 18, {"plain": true, "until": 0.8}]]},
+     {"sec": 1.017, "opts": {"ido": "snow", "tabla": ["THURSDAY"], "szek": true}, "over": [["count", 0, 0.95, "THURSDAY", 19, 27, {"plain": true, "until": 0.8}]]}]},
+  {
+   "sec": 3.367, "place": "konyha",
+   "name": "a tutor, and a father on his way out", "opts": {"ido": "night", "szin": "teal"},
+   "cast": [
+     {"who": "GIRL", "do": [[0, "look", "BOOK"], [0, "feel", "tired"], [0.9, "look", "down"], [1.0, "feel", "sad"], [1.6, "sigh"]], "seat": "left"},
+     {"who": "TUTOR", "do": [[0, "look", "GIRL"], [0, "feel", "puzzled"], [1.2, "sigh"]], "seat": "right"},
+     {"who": "GRANDPA", "do": [[0, "look", "GIRL"], [0, "feel", "calm"], [0, "hands", "crossed"], [0.9, "feel", "sad"], [1.5, "sigh"], [2.3, "look", "camera"]], "at": [0.0, 0.98, 0], "face": 0}],
+   "things": [
+     {"id": "BOOK", "kind": "book", "path": [[0, "on", [-0.26, -0.16, 0.765]]]},
+     {"id": "BOOK2", "kind": "book", "path": [[0, "on", [0.3, -0.2, 0.765], {"deg": 20}]], "col": [0.05, 0.12, 0.2]}],
+   "camera": {"size": "full", "move": "push", "on": ["GIRL", "TUTOR", "GRANDPA"]},
+   "over": [["plate", 0.2, 2.7, ["TUTOR NO. 3", "STILL AN F"]]]},
+  {
+   "sec": 2.9, "place": "iroda",
+   "name": "he holds it against the light", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "GRANDPA", "do": [[0, "look", "EXAM"], [0, "feel", "tired"], [1.0, "feel", "puzzled"], [1.7, "lean", 0.15], [1.9, "feel", "shock"]], "seat": "chair"}],
+   "things": [
+     {"id": "EXAM", "kind": "exam", "path": [[0, "on", "desk", {"dx": 0.05, "dy": -0.05}], [0.45, "show", "GRANDPA", {"own": [-0.24, -0.34, 0.52], "d": 0.6}]], "text": ["F", "7 x 8 =|54|56", "6 x 9 =|51|54", "12 x 4 =|44|48", "9 x 9 =|80|81"], "style": "exam"}],
+   "camera": {"size": "medium", "move": "push", "amount": 1.4, "from": 12, "on": ["GRANDPA", "EXAM"]},
+   "fx": [["glow", "EXAM", "warm", 1.6]]},
+  {
+   "sec": 3.417, "place": "asztal",
+   "name": "the answers under the answers", "opts": {"ido": "lamp"},
+   "cast": [],
+   "things": [
+     {"id": "EXAM2", "kind": "exam", "path": [[0, "on", "table"]], "text": ["F", "7 x 8 =|54|56", "6 x 9 =|51|54", "12 x 4 =|44|48", "9 x 9 =|80|81"], "style": "examlight"}],
+   "camera": {"size": "thing", "move": "push", "amount": 1.5, "on": ["EXAM2"]},
+   "fx": [["dust"]],
+   "sound": [["magic", 0.3]]},
+  {
+   "sec": 3.4, "place": "osztaly",
+   "name": "her hour", "opts": {"ido": "gold", "tabla": ["THURSDAY"], "szek": true},
+   "cast": [
+     {"who": "GIRL", "do": [[0, "look", [0.1, -0.75, 0.42]], [0, "feel", "tender"], [0.8, "hold_hands", "GRANDPA"], [1.3, "look", "GRANDPA"], [1.5, "feel", "joy"]], "seat": "small_left"},
+     {"who": "GRANDPA", "do": [[0, "look", "front"], [0, "feel", "calm"], [1.5, "look", "GIRL"], [1.8, "feel", "moved"]], "seat": "small_right"}],
+   "things": [],
+   "camera": {"size": "medium", "move": "push", "amount": 1.3, "on": ["GIRL", "GRANDPA"]},
+   "over": [["plate", 0.2, 2.4, ["ONE HOUR", "A WEEK"]]]},
+  {
+   "sec": 4.517, "place": "osztaly",
+   "name": "an A for him", "opts": {"ido": "morning", "tabla": ["7 x 8 = 56"], "szek": true},
+   "cast": [
+     {"who": "DAUGHTER", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "joy"], [1.7, "hands", "heart"], [2.4, "look", "camera"], [2.6, "feel", "happy"]], "at": [-0.28, -0.6, 0], "face": 62},
+     {"who": "GRANDPA_OLD", "do": [[0, "look", "DAUGHTER"], [0, "feel", "happy"], [1.3, "look", "MARK"], [1.5, "feel", "moved"], [2.0, "look", "camera"], [2.7, "feel", "joy"]], "seat": "small_right"}],
+   "things": [
+     {"id": "MARK", "kind": "badge", "path": [[0, "in", "DAUGHTER", {"side": "L"}], [0.8, "pin", "GRANDPA_OLD", {"d": 0.45, "side": "R", "z": 0.215}]], "text": ["A +"], "scale": 1.7}],
+   "camera": {"size": "full", "move": "push", "on": ["DAUGHTER", "GRANDPA_OLD"]},
+   "over": [["plate", 0.1, 2.4, ["THURSDAY", "3 TO 4 PM"]], ["end", 2.7, ["SIT DOWN", "BESIDE THEM"]]],
+   "fx": [["glow", "MARK", "warm", 0.12]]}
+ ]
+}

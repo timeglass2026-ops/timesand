@@ -1,0 +1,33 @@
+{
+ "updated": "2026-12-28 17:07 UTC",
+ "min_films": 5,
+ "films": [],
+ "waiting": [],
+ "compare": {
+  "v48": {
+   "uj": null,
+   "regi": 963.5
+  },
+  "stayed": {
+   "uj": null,
+   "regi": 57
+  },
+  "avg_pct": {
+   "uj": null,
+   "regi": 47
+  }
+ },
+ "old_n": 20,
+ "groups": {
+  "tema3d": [],
+  "nyitas": [],
+  "helyszin": [],
+  "title_shape": []
+ },
+ "next_hu": [
+  "Eddig 0 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál."
+ ],
+ "next_rules": [
+  "Only 0 measured 3D films: every next film tries ANOTHER theme and ANOTHER kind of opening (explore)."
+ ]
+}

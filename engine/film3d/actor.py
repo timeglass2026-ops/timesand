@@ -67,7 +67,39 @@ LOOKS = {
     "lady": dict(suit=(.42, .10, .20), stripe=None, shirt=(.70, .64, .56), tie=None, shoe=(.06, .02, .02), bun=(.10, .045, .022), line=(.03, .010, .016), coat=1),
     "worker": dict(suit=(.36, .20, .055), stripe=None, shirt=(.55, .50, .42), tie=None, shoe=(.05, .035, .025), beanie=(.32, .03, .025), line=(.03, .018, .008)),
     "kid": dict(suit=(.10, .26, .12), stripe=None, shirt=(.75, .70, .60), tie=None, shoe=(.50, .05, .04), hair=(.17, .075, .025), line=(.010, .020, .012)),
+    "girl": dict(suit=(.62, .34, .045), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.36, .020, .018), bun=(.115, .050, .020), tails=(.50, .016, .018), legs=(.78, .74, .66), line=(.034, .016, .006), coat=.62),
+    "wintergirl": dict(suit=(.62, .34, .045), stripe=None, shirt=(.46, .020, .020), tie=None, shoe=(.36, .020, .018), bun=(.115, .050, .020), tails=(.50, .016, .018), legs=(.12, .10, .12), line=(.034, .016, .006), coat=.62, hat=(.46, .020, .020)),
+    "daughter": dict(suit=(.58, .32, .050), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.16, .045, .020), bun=(.115, .050, .020), long=(.50, .016, .018), line=(.034, .016, .006), coat=1, legs=(.055, .045, .050)),
+    "brother": dict(suit=(.115, .175, .085), stripe=None, shirt=(.72, .66, .54), tie=(.45, .22, .03), shoe=(.10, .045, .020), beard=(.060, .032, .018), short=True, hair=(.070, .036, .018), watch=False, line=(.020, .022, .012)),
+    "boyone": dict(suit=(.36, .020, .020), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.05, .03, .02), cap=(.040, .034, .036), line=(.030, .012, .010)),
+    "boytwo": dict(suit=(.115, .200, .085), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.10, .045, .020), hair=(.090, .042, .020), line=(.012, .020, .008)),
+    "midgrandpa": dict(suit=(.034, .031, .040), stripe=(.36, .30, .24), shirt=(.78, .74, .66), tie=(.36, .018, .020), shoe=(.035, .016, .010), beard=(.22, .20, .185), cap=(.040, .034, .036), shades=True, watch=False, line=(.030, .021, .017)),
+    "mover": dict(suit=(.105, .125, .150), stripe=None, shirt=(.42, .40, .36), tie=None, shoe=(.05, .035, .025), beanie=(.055, .070, .10), line=(.012, .014, .018)),
+    "ladyteal": dict(suit=(.045, .24, .25), stripe=None, shirt=(.70, .64, .56), tie=None, shoe=(.06, .03, .02), bun=(.10, .045, .022), line=(.008, .020, .022), coat=1),
+    "ladygold": dict(suit=(.50, .28, .050), stripe=None, shirt=(.72, .66, .56), tie=None, shoe=(.10, .04, .02), bun=(.20, .135, .095), line=(.030, .016, .006), coat=1),
+    "ladyold": dict(suit=(.24, .030, .050), stripe=None, shirt=(.78, .72, .62), tie=None, shoe=(.05, .02, .02), bun=(.60, .57, .54), line=(.026, .008, .010), coat=1),
+    "fisher": dict(suit=(.135,.110,.060), stripe=None, shirt=(.60,.46,.28), tie=None, shoe=(.055,.032,.018), beard=(.135,.080,.048), short=True, straw=True, line=(.024,.018,.010)),
     "driver": dict(suit=(.10, .10, .12), stripe=None, shirt=(.60, .30, .05), tie=None, shoe=(.03, .03, .03), cap=(.25, .12, .02), line=(.012, .012, .014)),
+    # ---- more people for the kit (hats and glasses: _peak, _nurse, _glasses, _apron, _veil)
+    "bride": dict(suit=(.78, .75, .70), stripe=None, shirt=(.84, .80, .74), tie=None, shoe=(.70, .66, .60), bun=(.10, .045, .022), veil=(.90, .88, .84), line=(.10, .08, .07), coat=1.18),
+    "nurse": dict(suit=(.62, .68, .70), stripe=None, shirt=(.84, .84, .82), tie=None, shoe=(.74, .73, .70), bun=(.165, .075, .030), nurse=(.84, .85, .84), apron=(.82, .82, .80), line=(.05, .06, .07), coat=1),
+    "waitress": dict(suit=(.10, .33, .34), stripe=None, shirt=(.84, .80, .72), tie=None, shoe=(.70, .66, .60), bun=(.30, .115, .030), nurse=(.84, .80, .72), apron=(.82, .77, .68), line=(.010, .024, .024), coat=.92),
+    "teacher": dict(suit=(.18, .13, .30), stripe=None, shirt=(.78, .72, .62), tie=None, shoe=(.06, .03, .03), bun=(.24, .15, .09), glasses=(.05, .03, .02), line=(.016, .010, .026), coat=1),
+    "schoolgirl": dict(suit=(.055, .095, .22), stripe=None, shirt=(.82, .78, .70), tie=(.46, .03, .03), shoe=(.05, .025, .02), bun=(.22, .095, .030), tails=(.50, .016, .018), legs=(.80, .77, .70), line=(.008, .010, .024), coat=.62),
+    "smallboy": dict(suit=(.42, .26, .050), stripe=None, shirt=(.80, .75, .66), tie=None, shoe=(.10, .16, .30), hair=(.30, .14, .040), line=(.030, .018, .006)),
+    "soldier": dict(suit=(.135, .125, .060), stripe=None, shirt=(.42, .36, .22), tie=(.16, .13, .06), shoe=(.06, .030, .014), hair=(.060, .032, .018), peak=((.135, .125, .060), (.07, .045, .020)), line=(.022, .020, .010)),
+    "usher": dict(suit=(.36, .018, .026), stripe=None, shirt=(.82, .78, .70), tie=(.03, .03, .03), shoe=(.03, .02, .02), hair=(.050, .028, .018), peak=((.36, .018, .026), (.90, .56, .16)), line=(.030, .008, .008)),
+    "conductor": dict(suit=(.030, .040, .080), stripe=None, shirt=(.80, .77, .70), tie=(.03, .03, .05), shoe=(.03, .02, .02), beard=(.30, .28, .26), short=True, peak=((.030, .040, .080), (.90, .56, .16)), watch=True, line=(.008, .010, .018)),
+    "barber": dict(suit=(.64, .62, .57), stripe=None, shirt=(.60, .66, .70), tie=(.05, .10, .22), shoe=(.05, .03, .02), beard=(.080, .040, .018), short=True, hair=(.070, .036, .018), line=(.05, .05, .05)),
+    "doctor": dict(suit=(.80, .80, .78), stripe=None, shirt=(.42, .56, .66), tie=(.06, .10, .20), shoe=(.05, .03, .02), hair=(.34, .32, .30), glasses=(.03, .03, .04), line=(.06, .06, .07), coat=.80),
+    "boss": dict(suit=(.090, .080, .070), stripe=(.30, .26, .20), shirt=(.82, .80, .74), tie=(.05, .16, .10), shoe=(.03, .018, .012), hair=(.24, .22, .20), watch=True, line=(.016, .014, .012)),
+    "farmer": dict(suit=(.075, .125, .24), stripe=None, shirt=(.52, .10, .06), tie=None, shoe=(.11, .055, .025), beard=(.44, .40, .34), short=True, straw=True, line=(.012, .016, .028)),
+    "groom": dict(suit=(.022, .022, .028), stripe=None, shirt=(.86, .84, .80), tie=(.80, .76, .70), shoe=(.02, .015, .015), hair=(.045, .024, .014), watch=True, line=(.010, .010, .012)),
+    "oldman": dict(suit=(.26, .17, .090), stripe=None, shirt=(.66, .62, .54), tie=(.12, .20, .14), shoe=(.09, .045, .022), hair=(.62, .60, .56), glasses=(.10, .06, .03), line=(.024, .018, .012)),
+    "priest": dict(suit=(.018, .018, .022), stripe=None, shirt=(.86, .85, .82), tie=None, shoe=(.02, .015, .015), hair=(.40, .38, .36), glasses=(.05, .04, .03), line=(.008, .008, .010)),
+    "cook": dict(suit=(.090, .125, .19), stripe=None, shirt=(.78, .77, .73), tie=(.46, .024, .022), shoe=(.05, .03, .02), beard=(.045, .025, .016), short=True, beanie=(.82, .81, .77), apron=(.80, .78, .72), line=(.012, .016, .026)),
+    "coach": dict(suit=(.040, .070, .17), stripe=None, shirt=(.80, .77, .70), tie=None, shoe=(.55, .53, .50), beard=(.24, .22, .20), short=True, cap=(.36, .022, .026), line=(.010, .012, .022)),
+    "player": dict(suit=(.72, .69, .62), stripe=(.10, .14, .34), shirt=(.050, .085, .22), tie=None, shoe=(.03, .03, .04), cap=(.050, .085, .22), line=(.05, .05, .06)),
 }
 
 
@@ -113,8 +145,8 @@ def frame_z(d, side):
 
 
 class Actor:
-    def __init__(self, name, look, n, scale=1.0, t0=0.0, hands=("open", "open"), face=True):
-        self.name, self.n, self.k, self.look, self.t0 = name, n, scale, dict(LOOKS[look]), t0
+    def __init__(self, name, look, n, scale=1.0, t0=0.0, hands=("open", "open"), face=True, change=None):
+        self.name, self.n, self.k, self.look, self.t0 = name, n, scale, {**LOOKS[look], **(change or {})}, t0
         self.T = np.arange(n) / FPS + t0
         self.ch, self.springs = {}, {}
         self.ground = lambda x, y: 0.0
@@ -125,6 +157,14 @@ class Actor:
         L = self.look; self.line = ink_material("ink_" + look, L["line"]); self.skin = skin()
         self._dress(); self._head(face); [self._hand(s, h) for s, h in zip("LR", hands)]
         self.seed = sum(map(ord, name)) * .37
+
+    def parts(self):
+        """every mesh of this person, the face and the hands too"""
+        return {o for o in bpy.data.objects if o.type == "MESH" and o.name.startswith(self.name + "_")} | {o for r in (self.head, self.chest, *self.hand.values(), *self.foot.values()) for o in r.children_recursive if o.type == "MESH"}
+
+    def show(self, f):
+        """f(i) -> is the person there in picture i"""
+        v = [0.0 if f(i) else 1.0 for i in range(self.n)]; [curve(o, "hide_render", 0, v) for o in self.parts()]
 
     # ---- skeleton
     BONES = ["pelvis", "waist", "chest"] + [a + s for s in "LR" for a in ("ua", "el", "fa", "th", "kn", "sh")]
@@ -200,14 +240,19 @@ class Actor:
         c = Mesh(); c.lathe([(.082, .440), (.078, .475), (.070, .505)], sh, 24); self._skin(c, "collar", self._tw, None, True)
         nk = Mesh(); nk.cyl((0, 0, .44), (0, 0, .60), .050, self.skin, 18); self._skin(nk, "neck", self._tw, None, False)
         if L.get("coat"):                                                     # a long skirt-like coat
-            q = Mesh(); q.loft([[(a * math.cos(2 * math.pi * i / N), b_ * math.sin(2 * math.pi * i / N), z) for i in range(N)] for z, a, b_ in ((-.42, .235, .200), (-.30, .215, .182), (-.17, .192, .156), (-.05, .178, .140))], su, True, False); self._skin(q, "skirt", self._tw, ang)
+            q = Mesh(); q.loft([[(a * math.cos(2 * math.pi * i / N), b_ * math.sin(2 * math.pi * i / N), z) for i in range(N)] for z, a, b_ in ((-.42 * L["coat"], .235, .200), (-.30 * L["coat"], .215, .182), (-.17 * L["coat"], .192, .156), (-.05, .178, .140))], su, True, False); self._skin(q, "skirt", self._tw, ang)
+        if L.get("apron"):                                                    # a white cloth over the front
+            q = Mesh(); am = cloth("apron%.2f" % L["apron"][0], L["apron"], rough=.8); K = L.get("coat") or 0; rad = lambda z: track([[-.42 * K, (.243, .208)], [-.17 * K - .001, (.200, .164)], [-.05, (.190, .152)], [.0, (.186, .148)]], z) if K and z < 0 else tuple(v + .011 for v in torso_r(max(-.17, z)))
+            for z0, z1, w0, w1 in ((-.36 * K if K else -.17, .05, 1.15, 1.10), (.05, .33, .62, .52)):
+                q.loft([[(rad(z)[0] * math.sin(a), -rad(z)[1] * math.cos(a) - .004, z) for a in [lerp(-1, 1, i / 16) * lerp(w0, w1, j / 10) for i in range(17)]] for j, z in ((j, lerp(z0, z1, j / 10)) for j in range(11))], am, False, False)
+            self._skin(q, "apron", self._tw, None, True)
         ls = Mesh(); ls.lathe([(.082, -.165), (.13, -.14)], su, 12)
         for s in "LR":
             a = Mesh(); a.loft(limb_rings(UA + FA - .025, [[0, .064], [.12, .064], [.5, .054], [.8, .051], [1, .056]], cap=True), su); w = self._lw("ua" + s, "el" + s, "fa" + s, UA, .062); self._skin(a, "arm" + s, w, lambda c: math.atan2(c[1], c[0]) * .058)
             b = Mesh(); b.cyl((0, 0, -(UA + FA) + .042), (0, 0, -(UA + FA) + .004), .051, sh, 18); self._skin(b, "cuff" + s, w)
             if L.get("watch") and s == "L":
                 g = flat("gold", (1.0, .66, .20), .18, 1.0); b = Mesh(); z = -(UA + FA) + .012; b.cyl((0, 0, z - .012), (0, 0, z + .012), .0535, g, 24); b.cyl((0, .046, z), (0, .066, z), .030, g, 24); b.cyl((0, .064, z), (0, .069, z), .024, flat("dial", (.80, .76, .66), .3), 24); self._skin(b, "watch", w)
-            l = Mesh(); l.loft(limb_rings(TH + SH - .01, [[0, .088], [.2, .086], [.5, .068], [.8, .060], [1, .068]]), su); w = self._lw("th" + s, "kn" + s, "sh" + s, TH, .085); self._skin(l, "leg" + s, w, lambda c: math.atan2(c[1], c[0]) * .070)
+            lm = cloth("legs%.2f" % L["legs"][0], L["legs"]) if L.get("legs") else su; l = Mesh(); l.loft(limb_rings(TH + SH - .01, [[0, .088], [.2, .086], [.5, .068], [.8, .060], [1, .068]] if not L.get("legs") else [[0, .084], [.2, .080], [.5, .058], [.8, .050], [1, .050]]), lm); w = self._lw("th" + s, "kn" + s, "sh" + s, TH, .085); self._skin(l, "leg" + s, w, lambda c: math.atan2(c[1], c[0]) * .070)
             self._shoe(s)
 
     def _shoe(self, s):
@@ -217,6 +262,20 @@ class Actor:
             r.append([(w * math.copysign(abs(math.cos(a)) ** .8, math.cos(a)), y, -ANK + .008 + h * (.5 + .5 * math.copysign(abs(math.sin(a)) ** .75, math.sin(a)))) for a in [2 * math.pi * i / 18 for i in range(18)]])
         q.loft(r[::-1], m); o = q.obj(self.name + "_shoe", self.foot[s], ink=INK, ink_mat=self.line)
         k = Mesh(); k.loft([[(x * .93, y * .985, z) for x, y in [(w[0], w[1]) for w in _outline()]] for z in (-ANK, -ANK + .014)], so); k.obj("sole", self.foot[s])
+
+    def laces(self, tied=True):
+        """bright laces on both shoes: a bow, or two loose ends"""
+        lc = flat("shoelace", (.60, .50, .34), .8)
+        for s in "LR":
+            q = Mesh()
+            for i in range(3):
+                y = -.088 + .020 * i; z = -.004 + .012 * i; [q.pipe([(g * .032, y, z - .006), (0, y + .006, z + .006), (-g * .032, y + .012, z)], .0042, lc, 8) for g in (-1, 1)]
+            q.ball((0, -.034, .034), (.0115, .0100, .0095), lc, 14, 10)
+            for g in (-1, 1):
+                if tied:
+                    q.pipe([(g * (.034 * (1 - math.cos(u)) + .006 * math.sin(u)), -.034 - .014 * (1 - math.cos(u)), .036 + .024 * math.sin(u) + .008 * math.sin(u / 2)) for u in [2 * math.pi * j / 20 for j in range(21)]], .0050, lc, 8)
+                q.pipe([(0, -.034, .034), (g * .034, -.050, .024), (g * .062, -.060, -.012), (g * .076, -.064, -.050)] + ([] if tied else [(g * .104, -.082, -.078), (g * .150, -.104, -.080)]), .0044, lc, 8)
+            q.obj(self.name + "_laces" + s, self.foot[s])
 
     # ---- head
     def _sp(self, u, v, off=0.0, r=None):
@@ -245,6 +304,8 @@ class Actor:
         self._mouth(bool(L.get("beard")) and not L.get("short"))
         if L.get("cap"):
             self._cap(L["cap"])
+        if L.get("straw"):
+            h = __import__("lake").straw_hat(self.head); h.location = (0, .012, .082); h.rotation_euler = (-.10, 0, 0)
         if L.get("shades"):
             self._shades()
         if L.get("hair"):
@@ -255,7 +316,57 @@ class Actor:
             m = hair("bunhair", L["bun"]); b = Mesh(); r = []
             for i in range(15):
                 v = lerp(.05, math.pi / 2, i / 14); r.append([tuple(self._sp(a, v + (.55 * math.exp(-((a if a < math.pi else a - 2 * math.pi) / .9) ** 2) * (1 - i / 14)) - .75 * (1 - i / 14) * (0.5 - .5 * math.cos(a)), .016)) for a in [2 * math.pi * k / 40 for k in range(40)]])
-            b.loft(r, m); b.obj("hair", H, ink=INK, ink_mat=self.line); c = Mesh(); c.ball((0, .07, .285), (.075, .075, .066), m, 20, 14); c.obj("bun", H, ink=INK, ink_mat=self.line)
+            b.loft(r, m); b.obj("hair", H, ink=INK, ink_mat=self.line); 
+            if L.get("tails"):
+                self._tails(m, L["tails"])
+            elif L.get("long"):
+                self._long(m, L["long"])
+            else:
+                c = Mesh(); c.ball((0, .07, .285), (.075, .075, .066), m, 20, 14); c.obj("bun", H, ink=INK, ink_mat=self.line)
+        if L.get("peak"):
+            self._peak(*L["peak"])
+        if L.get("nurse"):
+            q = Mesh(); m = cloth("nursecap", L["nurse"], rough=.7); r = [[(x * k_, y_ - .015 * (1 - abs(x) / .13), z) for x in [(-.13 + .26 * j / 14) for j in range(15)]] for k_, y_, z in ((1.0, -.120, .205), (1.08, -.128, .262), (.92, -.080, .300), (.80, -.020, .262))]; q.loft(r, m, False, False); o = q.obj("nursecap", H, ink=INK * .8, ink_mat=self.line); d = o.modifiers.new("t", "SOLIDIFY"); d.thickness = .008
+        if L.get("glasses"):
+            q = Mesh(); m = flat("rims%.2f" % L["glasses"][0], L["glasses"], .3, 0, Coat_Weight=.6)
+            for sg in (-1, 1):
+                q.pipe([self._sp(sg * .37 + .235 * math.cos(a), .09 + .235 * math.sin(a), .030) for a in [2 * math.pi * i / 28 for i in range(29)]], .0062, m, 8); q.pipe([self._sp(sg * lerp(.60, 1.50, i / 6), .12, .024) for i in range(7)], .0055, m, 6)
+            q.pipe([self._sp(lerp(-.135, .135, i / 6), .11 + .05 * math.sin(math.pi * i / 6), .036) for i in range(7)], .0055, m, 6); q.obj("glasses", H)
+        if L.get("veil"):
+            m = material("veil", None, Base_Color=(*L["veil"], 1), Roughness=.8, Alpha=.42); m.surface_render_method = "BLENDED"; q = Mesh(); q.loft([[((.235 + .10 * u + .016 * math.sin(7 * a + 5 * u)) * math.sin(a), .030 + (.215 + .15 * u) * math.cos(a), .235 - .98 * u + .055 * math.cos(a) * (1 - u)) for a in [lerp(-1.75, 1.75, i / 40) for i in range(41)]] for u in [j / 16 for j in range(17)]], m, False, False); o = q.obj("veil", H); c = Mesh(); fl = flat("veilflower", (.84, .80, .76), .6)
+            [c.ball((.235 * math.sin(a), .030 + .215 * math.cos(a) - .02, .250 + .055 * math.cos(a)), (.030, .030, .026), fl, 10, 8) for a in [lerp(-1.75, 1.75, i / 12) for i in range(13)]]; c.obj("veilband", H, ink=INK * .5, ink_mat=self.line)
+        if L.get("hat"):
+            m = cloth("bobble", L["hat"], rough=.9, tweed=.25); b = Mesh(); b.lathe([(.246, .075), (.264, .08), (.268, .125), (.256, .13), (.250, .16), (.205, .235), (.12, .282), (.001, .295)], m, 36); b.ball((0, .01, .315), (.052, .052, .050), cloth("bobblecream", (.80, .74, .62), rough=.95, tweed=.4), 18, 12); b.obj("hat", H, ink=INK, ink_mat=self.line)
+
+    def _tails(self, m, col):
+        """two plaits with ribbons; they swing after the head (bake)"""
+        rb = flat("ribbon", col, .45, 0, Coat_Weight=.3); self.tails = []
+        for s in (-1, 1):
+            r = empty("tail", self.head, (s * (HR.x + .010), .055, .010)); q = Mesh(); q.ball((0, 0, 0), (.036, .036, .032), m, 14, 10); p = [(s * .018 + s * .020 * math.sin(i * .9), .0, -.030 - i * .034) for i in range(6)]
+            for i, a in enumerate(p):
+                w = .036 - .0028 * i; q.ball(a, (w, w * .95, .027), m, 14, 10)
+            q.obj("plait", r, ink=INK * .8, ink_mat=self.line); e = p[-1]; q = Mesh(); q.ball((e[0], 0, e[2] - .026), (.019, .019, .012), rb, 12, 8); q.ball((e[0], 0, e[2] - .060), (.024, .022, .034), m, 12, 8)
+            for a in (-1, 1):
+                q.ball((e[0] + a * .032, -.012, e[2] - .022), (.030, .010, .019), rb, 12, 8); q.cyl((e[0], -.012, e[2] - .028), (e[0] + a * .026, -.016, e[2] - .070), .006, rb, 6, .010)
+            q.obj("bow", r, ink=INK * .5, ink_mat=self.line); self.tails.append((r, s))
+
+    def _long(self, m, col):
+        """grown up: the same hair falls to the shoulders under the same ribbon"""
+        q = Mesh(); r = []
+        for i in range(7):                                                        # the top hugs the head from the ribbon down, so there is no edge
+            k = i / 6; ring = []
+            for j in range(23):
+                a = lerp(-1.92, 1.92, j / 22); ring.append(tuple(self._sp(math.pi - a, lerp(1.02, .10, k) - .10 * (abs(a) / 1.92) ** 2 * (1 - k), lerp(-.004, .030, smooth_step(0, .7, k)) + .006 * math.sin(a * 13) * k)))
+            r.append(ring)
+        top = r[-1]
+        for i in range(1, 10):
+            k = i / 9; ring = []
+            for j in range(23):
+                a = lerp(-1.92, 1.92, j / 22); ed = clamp((abs(a) - 1.25) / .67) ** 2; w = 1 + .05 * math.sin(math.pi * min(1, k * 1.1)) - .10 * max(0, k - .75) * 2 - .12 * ed * smooth_step(.1, .7, k); g = .008 * math.sin(a * 13 + k * 3) * k; t = top[j]
+                ring.append((t[0] * w + g * math.sin(a), t[1] * w + g * math.cos(a), t[2] - (.30 - .08 * ed) * k + .012 * math.cos(a * 6) * k))
+            r.append(ring)
+        q.loft(r, m, False, False); o = q.obj("longhair"); o.parent = self.head; k = o.modifiers.new("t", "SOLIDIFY"); k.thickness = .034; k.offset = -1; b_ = o.modifiers.new("r", "BEVEL"); b_.width = .013; b_.segments = 3; b_.limit_method = "ANGLE"; b_.angle_limit = 1.0; w = o.modifiers.new("i", "SOLIDIFY"); w.thickness = INK; w.offset = 1; w.use_flip_normals = True; w.use_rim = False; o.data.materials.append(self.line); w.material_offset = 1
+        rb = flat("ribbon", col, .45, 0, Coat_Weight=.3); q = Mesh(); pts = [tuple(self._sp(s_, v_, .030)) for s_, v_ in [(math.pi / 2, .05 + i * .14) for i in range(11)] + [(-math.pi / 2, .05 + (10 - i) * .14) for i in range(11)]]; q.pipe(pts, .0135, rb, 10); q.obj("band", self.head, ink=INK * .5, ink_mat=self.line)
 
     def _mouth(self, bearded):
         """one strip of skin with shapes: smile, grin, sad, oh"""
@@ -326,6 +437,15 @@ class Actor:
                 lst.append([(c_ * (.226 + o * q), s_ * (.232 + o * q) - .004, .076 + dz - .036 * (q * o / .128) - .020 * q * o / .128 * math.cos(a) + .012 * (1 - abs(a))) for q in (0, .35, .7, 1.0)])
         rr = [a + b_[::-1] for a, b_ in zip(up, lo)]; b.loft(rr[::-1], m, True, True); b.obj("brim", self.cap, ink=INK, ink_mat=self.line)
 
+    def _peak(self, col, band):
+        """the cap of a uniform: flat round top, dark visor, a badge"""
+        m = cloth("peak%.3f%.3f" % col[:2], col, rough=.8); g = flat("peakband%.2f" % band[0], band, .35, .7 if band[0] > .5 else 0); k = flat("visor", (.010, .010, .012), .10, 0, Coat_Weight=1.0); c = Mesh(); N = 44
+        r = [[(a * math.cos(t), dy + a * 1.02 * math.sin(t), z - tl * a * math.sin(t)) for t in [2 * math.pi * i / N for i in range(N)]] for z, a, dy, tl in ((.095, .236, .0, 0), (.165, .243, .0, .02), (.215, .288, -.004, .10), (.236, .290, -.006, .12), (.250, .262, -.006, .12), (.256, .10, -.004, .12), (.257, .002, 0, .12))]; c.loft(r, m); self.cap = empty("cap", self.head); c.obj("cap", self.cap, ink=INK * 1.1, ink_mat=self.line)
+        b = Mesh(); b.lathe([(.238, .100), (.246, .102), (.247, .140), (.243, .142)], g, 44); b.ball((0, -.252, .172), (.024, .010, .028), flat("peakbadge", (1.0, .62, .18), .2, 1.0), 14, 10); b.obj("band", self.cap); v = Mesh(); up, lo = [], []
+        for i in range(25):
+            a = lerp(-1.15, 1.15, i / 24); o = .115 * max(0, math.cos(a * 1.25)) ** .7; x, y = math.sin(a), -math.cos(a); [lst.append([(x * (.236 + o * q), y * (.240 + o * q), .098 + dz - .55 * o * q) for q in (0, .35, .7, 1.0)]) for lst, dz in ((up, .006), (lo, -.006))]
+        v.loft([a + b_[::-1] for a, b_ in zip(up, lo)][::-1], k, True, True); v.obj("visor", self.cap, ink=INK * .6, ink_mat=self.line)
+
     def _shades(self):
         f = flat("shadeframe", (.006, .006, .008), .16, 0, Coat_Weight=1.0)
 
@@ -365,7 +485,7 @@ class Actor:
     def _hand(self, s, pose="open", mat=None):
         sg = -1 if s == "L" else 1; m = mat or self.skin; q = Mesh(); H = self.hand[s]
         q.ball((0, 0, -.045), (.031, .046, .052), m, 20, 14)
-        curl = dict(open=(.25, .30), relaxed=(.55, .7), fist=(1.45, 1.6), hold=(.95, 1.15), flat=(.05, .05), pen=(1.0, 1.0))[pose]
+        curl = dict(open=(.25, .30), relaxed=(.55, .7), fist=(1.45, 1.6), hold=(.95, 1.15), pinch=(1.30, 1.55), flat=(.05, .05), pen=(1.0, 1.0))[pose]
         for i, y in enumerate((-.032, -.0, .032)):
             L1, L2 = (.040, .034); base = Vector((0, y, -.080)); a = curl[0] * (1 + .06 * i); fan = (y / .032) * (.16 if pose in ("open", "flat") else .02)
             d1 = Vector((sg * math.sin(a), math.sin(fan) * math.cos(a), -math.cos(a) * math.cos(fan))); p = base + d1 * L1; b = a + curl[1]; d2 = Vector((sg * math.sin(b), math.sin(fan) * math.cos(a), -math.cos(b)))
@@ -373,6 +493,8 @@ class Actor:
             for c in (base, p, pp):
                 q.ball(c, (.0165, .0165, .0165), m, 12, 8)
             q.cyl(base, p, .0165, m, 12, cap=False); q.cyl(p, pp, .0165, m, 12, cap=False)
+        if pose == "pinch":                                                     # no gap between fingers and palm
+            q.ball((sg * .026, .0, -.066), (.030, .044, .030), m, 14, 10); q.ball((sg * .020, -.036, -.056), (.028, .026, .030), m, 14, 10)
         t0, t1 = Vector((sg * .012, -.036, -.030)), Vector((sg * (.030 if pose == "open" else .046), -.066 if pose in ("open", "flat") else -.050, -.066)); t2 = t1 + Vector((sg * .010, -.010 if pose in ("open", "flat") else .016, -.028))
         for a, b in ((t0, t1), (t1, t2)):
             q.cyl(a, b, .0165, m, 12, cap=False); q.ball(b, (.0165, .0165, .0165), m, 12, 8)
@@ -412,7 +534,8 @@ class Actor:
                 v = spring(v, *sp)
         return v
 
-    def bake(self):
+    def bake(self, dry=False):
+        """dry: only work out where body and head are (self.out), write nothing"""
         n, T, K = self.n, self.T, self.k; V = {c: self._values(c) for c in self.REST}; S = self.seed; G = self.ground
         X, Y, YAW = V["x"].copy(), V["y"].copy(), V["yaw"].copy(); feet = {s: np.zeros((n, 3)) for s in "LR"}; pitch = {s: V["pitch" + s].copy() for s in "LR"}; fyaw = {s: YAW + V["toe" + s] for s in "LR"}
         bob = np.zeros(n); sway = np.zeros(n); sw = np.zeros(n); going = np.zeros(n)
@@ -503,6 +626,9 @@ class Actor:
                 ball = ff + Quaternion((0, 0, 1), fyaw[s][i]) @ (Vector((0, -.085, 0)) * K); an = ball + qf @ (Vector((0, .085, ANK)) * K)
                 kn, k, pp = ik(ho, an, TH * K, SH * K, q0 @ Vector(V["knee" + s][i])); d1, d2 = kn - ho, an - kn; sd = d1.cross(pp); sd = sd.normalized() if sd.length > 1e-6 else qp @ Vector((1, 0, 0))
                 self._limb(BM, "th" + s, "kn" + s, "sh" + s, ho, kn, d1, d2, sd, TH, K, k); out["F" + s][0].append(an); out["F" + s][1].append(qf)
+        self.out = out
+        if dry:
+            return self
         for b, (l, q, c) in BM.items():
             pb = self.arm.pose.bones[b]; pb.rotation_mode = "QUATERNION"; p = 'pose.bones["%s"].' % b; last = None; qq = []
             for x in q:
@@ -516,8 +642,20 @@ class Actor:
         sc = [K] * n
         for k, o in (("head", self.head), ("chest", self.chest), ("HL", self.hand["L"]), ("HR", self.hand["R"]), ("FL", self.foot["L"]), ("FR", self.foot["R"])):
             animate(o, *out[k], sc)
+        self._swing_tails(out["head"])
         self._face(V)
         return self
+
+    def _swing_tails(self, head):
+        """the plaits hang down whatever the head does and lag behind every move"""
+        for r, sg in getattr(self, "tails", []):
+            P = [p + q @ Vector((sg * (HR.x + .01), .055, .01)) * self.k for p, q in zip(*head)]; n = len(P); d = Vector((sg * .10, 0, -1)); v = Vector((0, 0, 0)); out = []
+            for i in range(n):
+                a = (P[min(i + 1, n - 1)] - 2 * P[i] + P[max(i - 1, 0)]) * 3600 if 0 < i < n - 1 else Vector((0, 0, 0)); a = a * min(1, 40 / max(a.length, 1e-6)); q = head[1][i]; rest = (q @ Vector((sg * .16, .02, -1))).lerp(Vector((0, 0, -1)), .72); v += ((rest - d) * 130 - v * 9 - a * 1.1) / 60; d = d + v / 60; d.normalize(); loc = q.inverted() @ d
+                if loc.x * sg < .04:
+                    loc.x = .04 * sg
+                out.append(Vector((0, 0, -1)).rotation_difference(loc))
+            animate(r, None, out)
 
     def _put(self, bag, loc, m3, k, kz=1.0):
         M = Matrix.Translation(loc) @ (m3.to_4x4() @ Matrix.Diagonal((k, k, k * kz, 1))); B = self.rest_i @ M @ self.rest

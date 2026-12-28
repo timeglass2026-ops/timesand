@@ -1,0 +1,1055 @@
+{
+ "szereplok": {
+  "grandpa": "fiatal nagypapa, sapka, napszemüveg, fekete szakáll, csíkos öltöny",
+  "midgrandpa": "nagypapa 45-50 évesen, őszülő",
+  "oldgrandpa": "nagypapa ma, ősz szakáll",
+  "lady": "fiatal nő, barna konty, bordó kabát",
+  "ladyteal": "nő türkiz kabátban",
+  "ladygold": "nő mustár kabátban",
+  "ladyold": "idős nő, ősz konty",
+  "bride": "menyasszony fátyollal",
+  "nurse": "nővér",
+  "waitress": "pincérnő",
+  "teacher": "tanárnő szemüveggel",
+  "daughter": "felnőtt lány, hajpánt",
+  "girl": "kislány",
+  "wintergirl": "kislány téli ruhában",
+  "schoolgirl": "iskolás lány copfokkal",
+  "kid": "kisfiú sapkában",
+  "boyone": "kisfiú 1",
+  "boytwo": "kisfiú 2",
+  "smallboy": "óvodás fiú",
+  "brother": "testvér, szakáll",
+  "flash": "hivalkodó szomszéd",
+  "oldflash": "hivalkodó szomszéd idősen",
+  "worker": "munkás",
+  "mover": "költöztető",
+  "driver": "sofőr",
+  "fisher": "horgász",
+  "soldier": "katona",
+  "usher": "mozis jegyszedő",
+  "conductor": "kalauz",
+  "barber": "borbély",
+  "doctor": "orvos",
+  "boss": "főnök öltönyben",
+  "farmer": "gazda szalmakalapban",
+  "groom": "vőlegény",
+  "oldman": "idős férfi szemüveggel",
+  "priest": "lelkész",
+  "cook": "szakács",
+  "coach": "edző",
+  "player": "baseballjátékos"
+ },
+ "helyszinek": {
+  "foutca": {
+   "leiras": "amerikai főutca, járda a boltok előtt",
+   "valasztas": {
+    "ido": [
+     "dusk",
+     "morning",
+     "night",
+     "snow"
+    ],
+    "bolt": [
+     "diner",
+     "barber",
+     "bakery",
+     "bank",
+     "hardware",
+     "books",
+     "market",
+     "theater",
+     "hotel",
+     "pharmacy"
+    ],
+    "auto": [
+     null,
+     "pickup",
+     "sedan",
+     "coupe",
+     "cabrio"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right",
+    "door"
+   ]
+  },
+  "kert": {
+   "leiras": "hátsó kert, tölgyfa, kerítés, ház",
+   "valasztas": {
+    "ido": [
+     "summer",
+     "autumn",
+     "snow",
+     "gold"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right",
+    "tree"
+   ]
+  },
+  "to": {
+   "leiras": "tó hajnalban, móló",
+   "valasztas": {
+    "ido": [
+     "dawn",
+     "golden",
+     "storm"
+    ]
+   },
+   "ulesek": [
+    "edge_left",
+    "edge_right"
+   ],
+   "pontok": [
+    "ground",
+    "end"
+   ]
+  },
+  "csonak": {
+   "leiras": "csónak a tavon, két ember egymással szemben",
+   "valasztas": {
+    "ido": [
+     "dawn",
+     "golden",
+     "storm"
+    ]
+   },
+   "ulesek": [
+    "left",
+    "right"
+   ],
+   "pontok": [
+    "ground",
+    "middle"
+   ]
+  },
+  "tengerpart": {
+   "leiras": "tengerpart naplementében, móló a háttérben",
+   "valasztas": {
+    "ido": [
+     "golden",
+     "morning",
+     "night"
+    ]
+   },
+   "ulesek": [
+    "blanket_left",
+    "blanket_right"
+   ],
+   "pontok": [
+    "ground",
+    "left",
+    "right"
+   ]
+  },
+  "allomas": {
+   "leiras": "vasútállomás peronja, álló vagy induló vonat",
+   "valasztas": {
+    "ido": [
+     "night",
+     "morning",
+     "snow"
+    ],
+    "vonat": [
+     "all",
+     "indul",
+     "nincs"
+    ]
+   },
+   "ulesek": [
+    "bench_left",
+    "bench_right"
+   ],
+   "pontok": [
+    "ground",
+    "left",
+    "right",
+    "bench"
+   ]
+  },
+  "veranda": {
+   "leiras": "veranda hintaszékkel, este a ház előtt",
+   "valasztas": {
+    "ido": [
+     "dusk",
+     "morning",
+     "snow"
+    ]
+   },
+   "ulesek": [
+    "left",
+    "right"
+   ],
+   "pontok": [
+    "ground",
+    "table",
+    "step"
+   ]
+  },
+  "bejarat": {
+   "leiras": "bejárati ajtó, verandalámpa, valaki áll előtte",
+   "valasztas": {
+    "ido": [
+     "snow",
+     "night",
+     "dusk"
+    ],
+    "nyit": [
+     null,
+     1.0
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "mat",
+    "door"
+   ]
+  },
+  "palya": {
+   "leiras": "baseballpálya, reflektorok, eredményjelző",
+   "valasztas": {
+    "ido": [
+     "night",
+     "golden"
+    ],
+    "tabla": "HOME 3  GUEST 3"
+   },
+   "ulesek": [
+    "bench_left",
+    "bench_right"
+   ],
+   "pontok": [
+    "ground",
+    "left",
+    "right"
+   ]
+  },
+  "tetoterasz": {
+   "leiras": "háztető a város felett, lámpafüzér",
+   "valasztas": {
+    "ido": [
+     "night",
+     "dusk",
+     "morning"
+    ]
+   },
+   "ulesek": [
+    "crate_left",
+    "crate_right"
+   ],
+   "pontok": [
+    "ground",
+    "wall"
+   ]
+  },
+  "temeto": {
+   "leiras": "domb sírkővel és egy fával, napfelkelte",
+   "valasztas": {
+    "ido": [
+     "morning",
+     "snow",
+     "autumn"
+    ],
+    "nev": "MOM"
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "stone"
+   ]
+  },
+  "dolgozo": {
+   "leiras": "az öreg nagypapa dolgozója MA: bőrfotel, kandalló, arany oroszlánok",
+   "valasztas": {},
+   "ulesek": [
+    "armchair"
+   ],
+   "pontok": [
+    "table",
+    "rug",
+    "lap"
+   ]
+  },
+  "nappali": {
+   "leiras": "nappali a múltban (60-as, 70-es, 80-as évek)",
+   "valasztas": {
+    "korszak": [
+     0,
+     1,
+     2
+    ],
+    "ures": [
+     false,
+     true
+    ],
+    "eso": [
+     false,
+     true
+    ],
+    "fa": [
+     false,
+     true
+    ]
+   },
+   "ulesek": [
+    "armchair"
+   ],
+   "pontok": [
+    "rug",
+    "mantel",
+    "table"
+   ]
+  },
+  "konyha": {
+   "leiras": "konyha, asztal, tűzhely, ablak",
+   "valasztas": {
+    "ido": [
+     "morning",
+     "night",
+     "gold",
+     "snow"
+    ],
+    "szin": [
+     "green",
+     "teal",
+     "yellow",
+     "red"
+    ]
+   },
+   "ulesek": [
+    "left",
+    "right",
+    "back"
+   ],
+   "pontok": [
+    "table",
+    "counter",
+    "stove",
+    "ground"
+   ]
+  },
+  "gyerekszoba": {
+   "leiras": "gyerekszoba, ágy, ablak, játékok",
+   "valasztas": {
+    "ido": [
+     "night",
+     "gold",
+     "morning",
+     "snow"
+    ]
+   },
+   "ulesek": [
+    "bed",
+    "bed_edge"
+   ],
+   "pontok": [
+    "ground",
+    "bed",
+    "night"
+   ]
+  },
+  "haloszoba": {
+   "leiras": "hálószoba, franciaágy, éjjeli lámpa",
+   "valasztas": {
+    "ido": [
+     "night",
+     "morning",
+     "gold"
+    ]
+   },
+   "ulesek": [
+    "bed_left",
+    "bed_right",
+    "edge"
+   ],
+   "pontok": [
+    "ground",
+    "night_left",
+    "night_right"
+   ]
+  },
+  "padlas": {
+   "leiras": "padlás, dobozok, kerek ablak fénycsóvája",
+   "valasztas": {
+    "ido": [
+     "gold",
+     "night",
+     "morning"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "trunk",
+    "box"
+   ]
+  },
+  "garazs": {
+   "leiras": "garázs, munkapad szerszámokkal, letakart autó",
+   "valasztas": {
+    "ido": [
+     "night",
+     "morning",
+     "gold"
+    ]
+   },
+   "ulesek": [
+    "stool"
+   ],
+   "pontok": [
+    "bench",
+    "ground",
+    "stool"
+   ]
+  },
+  "etterem": {
+   "leiras": "étterem bokszban, ablak az utcára",
+   "valasztas": {
+    "szin": [
+     "red",
+     "teal"
+    ],
+    "ido": [
+     "night",
+     "snow"
+    ]
+   },
+   "ulesek": [
+    "left",
+    "right"
+   ],
+   "pontok": [
+    "table",
+    "table_left",
+    "table_right"
+   ]
+  },
+  "mozi": {
+   "leiras": "régi mozi, piros bársonyszékek számmal, vetítőfény",
+   "valasztas": {
+    "szamok": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sotet": [
+     false,
+     true
+    ]
+   },
+   "ulesek": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pontok": [
+    "ground",
+    "seat_left",
+    "seat_mid",
+    "seat_right"
+   ]
+  },
+  "szinpad": {
+   "leiras": "iskolai színpad, bársonyfüggöny, reflektor, nézők",
+   "valasztas": {
+    "felirat": "SCHOOL PLAY",
+    "kozonseg": [
+     true,
+     false
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right"
+   ]
+  },
+  "osztaly": {
+   "leiras": "iskolai osztályterem, tábla, padok",
+   "valasztas": {
+    "ido": [
+     "morning",
+     "gold",
+     "snow"
+    ],
+    "tabla": [
+     "MY HERO"
+    ],
+    "szek": [
+     false,
+     true
+    ]
+   },
+   "ulesek": [
+    "desk1",
+    "desk2",
+    "small_left",
+    "small_right"
+   ],
+   "pontok": [
+    "ground",
+    "desk",
+    "board"
+   ]
+  },
+  "korhaz": {
+   "leiras": "kórházi szoba, ágy, monitor, ablak",
+   "valasztas": {
+    "ido": [
+     "night",
+     "morning",
+     "snow"
+    ]
+   },
+   "ulesek": [
+    "bed",
+    "chair"
+   ],
+   "pontok": [
+    "ground",
+    "bed",
+    "night"
+   ]
+  },
+  "iroda": {
+   "leiras": "iroda éjjel, íróasztal, lámpa, város az ablakban",
+   "valasztas": {
+    "ido": [
+     "night",
+     "morning",
+     "gold"
+    ]
+   },
+   "ulesek": [
+    "chair"
+   ],
+   "pontok": [
+    "desk",
+    "desk_left",
+    "desk_right",
+    "ground"
+   ]
+  },
+  "templom": {
+   "leiras": "kis fatemplom, padok, színes ablak",
+   "valasztas": {
+    "ido": [
+     "morning",
+     "gold",
+     "night"
+    ]
+   },
+   "ulesek": [
+    "pew_left",
+    "pew_mid",
+    "pew_right"
+   ],
+   "pontok": [
+    "ground",
+    "altar"
+   ]
+  },
+  "borbely": {
+   "leiras": "borbély: szék, tükör, polc",
+   "valasztas": {
+    "ido": [
+     "morning",
+     "gold",
+     "night"
+    ]
+   },
+   "ulesek": [
+    "chair"
+   ],
+   "pontok": [
+    "ground",
+    "shelf"
+   ]
+  },
+  "bolt": {
+   "leiras": "régi bolt pultja: polcok, pénztárgép",
+   "valasztas": {
+    "ido": [
+     "gold",
+     "night",
+     "morning"
+    ],
+    "felirat": "PAWN SHOP",
+    "aru": [
+     "jars",
+     "toys",
+     "books",
+     "tins",
+     "boxes"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "counter",
+    "counter_left",
+    "counter_right",
+    "ground"
+   ]
+  },
+  "auto": {
+   "leiras": "autó belseje szemből, két ülés, fények suhannak",
+   "valasztas": {
+    "ido": [
+     "night",
+     "dusk",
+     "snow",
+     "rain"
+    ],
+    "megy": [
+     true,
+     false
+    ]
+   },
+   "ulesek": [
+    "driver",
+    "passenger"
+   ],
+   "pontok": [
+    "dash",
+    "middle"
+   ]
+  },
+  "asztal": {
+   "leiras": "csak egy asztallap felülről: levél, fénykép, kulcs közelről",
+   "valasztas": {
+    "ido": [
+     "lamp",
+     "cold",
+     "morning"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "table"
+   ]
+  },
+  "homokora": {
+   "leiras": "óriás homokóra sötét, arany fényű térben; a homok (vagy pénz) közben lefolyik, az emberek eltörpülnek mellette",
+   "valasztas": {
+    "tol": 1.0,
+    "ig": 0.0,
+    "anyag": [
+     "homok",
+     "penz"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right",
+    "glass"
+   ]
+  },
+  "penzhegy": {
+   "leiras": "aranyhegy tetején áll, a hegy nő alatta: utca, háztetők, felhők, csillagok maradnak le",
+   "valasztas": {
+    "tol": 0.0,
+    "ig": 1.0,
+    "anyag": [
+     "arany",
+     "bankjegy",
+     "tanyer"
+    ]
+   },
+   "ulesek": [
+    "top"
+   ],
+   "pontok": [
+    "ground",
+    "left",
+    "right"
+   ]
+  },
+  "telek": {
+   "leiras": "egy telek gyorsított időben: üres telek, bódé, kis ház, nagy ház, villa nő ki a földből",
+   "valasztas": {
+    "szintek": [
+     [
+      0,
+      0
+     ],
+     [
+      0.8,
+      1
+     ],
+     [
+      1.6,
+      2
+     ],
+     [
+      2.4,
+      3
+     ],
+     [
+      3.2,
+      4
+     ]
+    ],
+    "ido": [
+     "morning",
+     "gold",
+     "dusk"
+    ]
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right"
+   ]
+  },
+  "ket_halom": {
+   "leiras": "két ember, mellettük a pénzük: a bal és a jobb halom közben nő (vagy fogy)",
+   "valasztas": {
+    "bal": [
+     [
+      0,
+      1000
+     ],
+     [
+      3,
+      4000
+     ]
+    ],
+    "jobb": [
+     [
+      0,
+      1000
+     ],
+     [
+      3,
+      90000
+     ]
+    ],
+    "anyag": [
+     "bankjegy",
+     "arany"
+    ],
+    "csucs": null
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right",
+    "pile_left",
+    "pile_right",
+    "top_left",
+    "top_right"
+   ]
+  },
+  "orlap": {
+   "leiras": "óriás óralapon állnak, a mutatók körbeszáguldanak, évek rohannak el",
+   "valasztas": {
+    "ora": 12.0,
+    "korok": 3.0
+   },
+   "ulesek": [],
+   "pontok": [
+    "ground",
+    "left",
+    "right"
+   ]
+  }
+ },
+ "targyak": [
+  "jar",
+  "gift",
+  "cardboard",
+  "shoebox",
+  "book",
+  "frame",
+  "ball",
+  "baseball",
+  "glove",
+  "cup",
+  "phone",
+  "dialphone",
+  "handset",
+  "key",
+  "watch",
+  "flowers",
+  "suitcase",
+  "hat",
+  "cake",
+  "bear",
+  "radio",
+  "recorder",
+  "umbrella",
+  "medal",
+  "wrench",
+  "hammer",
+  "brush",
+  "money",
+  "twenty",
+  "whisky",
+  "plane",
+  "lantern",
+  "baby",
+  "lion",
+  "can",
+  "lunchbox",
+  "note",
+  "letter",
+  "card",
+  "ticket",
+  "bill",
+  "list",
+  "photo",
+  "calendar",
+  "sign",
+  "badge",
+  "exam",
+  "log",
+  "plate",
+  "popcorn",
+  "ring",
+  "bat",
+  "cane",
+  "guitar",
+  "blanket",
+  "tv",
+  "coins",
+  "bag",
+  "safe",
+  "tree",
+  "fuse",
+  "shoe",
+  "scrub"
+ ],
+ "erzelmek": [
+  "calm",
+  "happy",
+  "joy",
+  "proud",
+  "tender",
+  "sad",
+  "cry",
+  "shock",
+  "wonder",
+  "angry",
+  "puzzled",
+  "scared",
+  "tired",
+  "firm",
+  "sly",
+  "moved",
+  "hope",
+  "asleep"
+ ],
+ "kezek": [
+  "rest",
+  "hips",
+  "crossed",
+  "chin",
+  "mouth",
+  "heart",
+  "up",
+  "open",
+  "behind",
+  "phone",
+  "salute",
+  "read",
+  "lap",
+  "fist",
+  "hat",
+  "table",
+  "pockets",
+  "head",
+  "pray",
+  "arms",
+  "belly"
+ ],
+ "testtartas": [
+  "stand",
+  "sit",
+  "kneel",
+  "crouch",
+  "bed",
+  "edge",
+  "floor",
+  "boss"
+ ],
+ "utasitasok": [
+  "feel",
+  "look",
+  "hands",
+  "walk",
+  "turn",
+  "nod",
+  "shake",
+  "sigh",
+  "shrug",
+  "wave",
+  "clap",
+  "laugh",
+  "sob",
+  "gasp",
+  "wipe",
+  "jump",
+  "say",
+  "rise",
+  "sit",
+  "down",
+  "step",
+  "lean",
+  "touch",
+  "hug",
+  "hold_hands",
+  "reach",
+  "write",
+  "free",
+  "foot",
+  "tie"
+ ],
+ "targy_allapot": [
+  "in",
+  "read",
+  "show",
+  "up",
+  "low",
+  "ear",
+  "on",
+  "throw",
+  "drop",
+  "pin"
+ ],
+ "kepkivagas": [
+  "close",
+  "medium",
+  "full",
+  "wide",
+  "thing"
+ ],
+ "kameramozgas": [
+  "hold",
+  "push",
+  "pull",
+  "rise",
+  "sink",
+  "orbit",
+  "side",
+  "follow"
+ ],
+ "feliratok": [
+  "plate",
+  "count",
+  "say",
+  "tag",
+  "title",
+  "big",
+  "strike",
+  "zzz",
+  "end",
+  "flakes",
+  "name",
+  "duel"
+ ],
+ "hatasok": [
+  "burst",
+  "snow",
+  "rain",
+  "leaves",
+  "dust",
+  "fireflies",
+  "steam",
+  "breath",
+  "flash",
+  "dark",
+  "glow",
+  "petals"
+ ],
+ "hangok": [
+  "paper",
+  "glass",
+  "wood",
+  "thud",
+  "cloth",
+  "clink",
+  "click",
+  "ring",
+  "keys",
+  "tick",
+  "leaves",
+  "coin",
+  "metal",
+  "scribble",
+  "step_wood",
+  "step_stone",
+  "step_grass",
+  "step_sand",
+  "step_tile",
+  "step_carpet",
+  "crunch",
+  "breath",
+  "claps",
+  "cheer",
+  "write",
+  "lid",
+  "pop",
+  "boom",
+  "whoosh",
+  "chime",
+  "flutter",
+  "thunder",
+  "camera",
+  "bell",
+  "doorbell",
+  "knock",
+  "door",
+  "creak",
+  "snore",
+  "smash",
+  "splash",
+  "blub",
+  "engine",
+  "horn",
+  "train",
+  "projector",
+  "heart",
+  "bat",
+  "applause",
+  "magic",
+  "laugh",
+  "drum",
+  "phone_ring",
+  "monitor",
+  "siren",
+  "wind",
+  "shutter",
+  "cash"
+ ],
+ "temak": [
+  "szulok",
+  "testverek",
+  "hazassag",
+  "gyerek",
+  "nagyszulo",
+  "barat",
+  "munka",
+  "penz",
+  "befektetes",
+  "idegen"
+ ]
+}

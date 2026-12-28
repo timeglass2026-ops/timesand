@@ -47,7 +47,7 @@ def brick(name, a, b, mortar=(.075, .062, .058)):
     return material(name, build)
 
 
-def stone(name, col, scale=1.0, bump=.35, slabs=None, wet=False, rough=(.55, .9)):
+def stone(name, col, scale=1.0, bump=.35, slabs=None, wet=False, rough=(.55, .9), cracks=1.0):
     """worn limestone / concrete; slabs = size of paving slabs with cracks; wet leaves shining puddles"""
     def build(n, bs):
         g = n("ShaderNodeNewGeometry"); P = g.outputs["Position"]
@@ -67,7 +67,7 @@ def stone(name, col, scale=1.0, bump=.35, slabs=None, wet=False, rough=(.55, .9)
             warp = n("ShaderNodeVectorMath", operation="ADD"); n.put(warp, 0, P); n.put(warp, 1, n("ShaderNodeVectorMath", operation="SCALE").outputs[0])
             sc = warp.inputs[1].links[0].from_node; n.put(sc, 0, n("ShaderNodeTexNoise", Vector=P, Scale=2.4, Detail=4).outputs[1]); n.put(sc, 3, .55)
             v = n("ShaderNodeTexVoronoi", Vector=warp.outputs[0], Scale=.62); v.feature = "DISTANCE_TO_EDGE"
-            crack = n.math("MULTIPLY", n.math("LESS_THAN", v.outputs[0], .010), n.ramp(a, [(.46, 0), (.52, 1)]))
+            crack = n.math("MULTIPLY", n.math("LESS_THAN", v.outputs[0], .010 * cracks), n.ramp(a, [(.46, 0), (.52, 1)]))
             d = n.math("MAXIMUM", lines, crack)
             c = n.mix(n.math("MULTIPLY", d, .88), c, (.010, .008, .010, 1))
             h = n.math("SUBTRACT", h, n.math("MULTIPLY", d, 1.6))
@@ -462,8 +462,8 @@ def light(kind, loc, energy, col, size=.5, look=None, spot=None, blend=.6, name=
     if kind == "SPOT":
         d.spot_size, d.spot_blend = math.radians(spot or 60), blend
     d.use_shadow = shadow
-    if name in ("key", "rim", "rim2", "fill", "skyfill", "moon", "shoplight"):          # helpers must not show in the air or as spots on paint
-        d.volume_factor = 0.0; d.specular_factor = .12 if name in ("key", "shoplight") else .5
+    if name in ("key", "rim", "rim2", "fill", "skyfill", "moon", "shoplight", "glowlight"):          # helpers must not show in the air or as spots on paint
+        d.volume_factor = 0.0; d.specular_factor = .12 if name in ("key", "shoplight") else 0.0 if name == "glowlight" else .5     # a glow beside a face would be a white disc in the window
     if name in ("post", "lantern", "lamp", "candle", "chandelier", "fire", "picturelight"):                      # a bare bulb this near would burn a patch into the air
         d.volume_factor = .25
     o = link(bpy.data.objects.new(name, d)); o.location = loc

@@ -1,0 +1,147 @@
+{
+ "title": "My son made me a visitor badge. For our house.",
+ "titles": [
+  "My son made me a visitor badge. For our house.",
+  "Sign in, Dad. Reason for visit?",
+  "He was six and he kept a log of me."
+ ],
+ "first_lines": [
+  "My son made me a visitor badge. For our house.",
+  "My six-year-old asked me for my reason for visiting.",
+  "I had to sign in at my own front door."
+ ],
+ "strongest": "The first: one small object that says everything, and it is funny before it hurts.",
+ "tema": "gyerek",
+ "motivum": "apa",
+ "nyitas": "targy",
+ "motor": "reveal_object",
+ "targy": "the visitor badge",
+ "trend": "Which-dad and which-mom Shorts let people recognise their own home. Here a child turns the father's office rules against him.",
+ "mag": "A home is the place where nobody writes down when you have to leave.",
+ "gondolat": "Would my child give me a badge for our own house?",
+ "csavar": "Decades on, the old man stands at his grown son's door, and the badge he is given says that he lives there.",
+ "tippek": [
+  "The son throws the badge away and forgives him",
+  "The son makes him wait outside like he once waited",
+  "The old man finds the badge in a drawer after years"
+ ],
+ "vissza": "The log with time in and time out from the start comes back, and this time one field stays empty.",
+ "helyszin": "bejárat",
+ "description": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.",
+ "question": "What would your badge say at home?",
+ "hashtags": [
+  "son",
+  "fatherhood",
+  "worklife",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "notes_hu": "Az üres mező a lista végén a zárás. Kitalált történet.",
+ "tema3d": "gyerek",
+ "lines": [
+  {
+   "say": "My son made me a visitor badge. For our house.",
+   "see": "Front door at night. Young Grandpa comes home, a small boy behind a cardboard desk holds a crayon badge out to him: VISITOR.",
+   "opens": "A visitor in his own house?",
+   "hely": "bejarat",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "card",
+    "cardboard"
+   ],
+   "erzelem": "puzzled"
+  },
+  {
+   "say": "He was six. He made me sign in every night.",
+   "see": "The boy bangs a toy stamp on a list, dead serious, and lifts one hand: stop, sign first. The big man bends down and signs.",
+   "opens": "What is on that list?",
+   "hely": "nappali",
+   "kik": {
+    "grandpa": "grandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "list",
+    "card"
+   ],
+   "erzelem": "happy",
+   "esemeny": "A six-year-old stops his father like a guard and stamps his hand."
+  },
+  {
+   "say": "Time in. Time out. Most nights, eleven minutes.",
+   "see": "Close: column after column in crayon, 7:49, 8:00. In the boy's room the light goes out, the father is already back in his coat.",
+   "opens": "Does he see it at last?",
+   "hely": "gyerekszoba",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "list"
+   ],
+   "erzelem": "sad"
+  },
+  {
+   "say": "So I quit the night shift. He tore it up.",
+   "see": "Daylight for the first time: father on the floor with a toy train, paper scraps of the badge fly like confetti.",
+   "opens": "Then why does he tell us this?",
+   "hely": "nappali",
+   "kik": {
+    "grandpa": "grandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "card"
+   ],
+   "erzelem": "joy"
+  },
+  {
+   "say": "Last winter my house got too quiet. I knocked.",
+   "see": "Snow. Old Grandpa with one suitcase and his cane before a warm lit door. He takes his hat off, puts it on again.",
+   "opens": "Will his son let him in, and for how long?",
+   "hely": "bejarat",
+   "ido": "snow",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "suitcase",
+    "hat"
+   ],
+   "erzelem": "scared"
+  },
+  {
+   "say": "He handed me a badge. It said: Lives here.",
+   "see": "The door opens, the grown son has no words either. He pins a crayon badge on the pinstripe coat: LIVES HERE.",
+   "opens": "Is there a list again?",
+   "hely": "bejarat",
+   "ido": "snow",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "son": "midgrandpa"
+   },
+   "targyak": [
+    "card"
+   ],
+   "erzelem": "moved"
+  },
+  {
+   "say": "Time in: tonight. Time out: blank.",
+   "see": "The hall table, the old list. The son writes the time in, holds the pen over the second field, and puts it down.",
+   "opens": "closed: the list from the start, one field stays empty",
+   "hely": "asztal",
+   "ido": "lamp",
+   "kik": {},
+   "targyak": [
+    "list",
+    "card"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

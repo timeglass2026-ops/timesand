@@ -540,6 +540,17 @@ function infoBlock(x){
     ${x.last_feedback ? `<div class="hint">Előző kérésed: „${esc(x.last_feedback)}”</div>` : ""}
     ${x.note ? `<div class="note">${esc(x.note)}</div>` : ""}${errs}${stabBlock(x)}`;
 }
+function huText(h){ const tags=(h.hashtags||[]).map(t=>"#"+String(t).replace(/^#/,"")).join(" "); let t=[h.title,h.description,h.question].filter(Boolean).join("\n\n")+"\n\n"+tags; if(!/#fyp\b/i.test(t)) t=t.trimEnd()+" #fyp"; return t; }
+function huBlock(x){            /* owner 2026-12-28: the Hungarian version (NagyFater Tudja) in the same card */
+  const h = x.hu; if (!h || !h.video_url) return "";
+  const yt = (h.published||{}).youtube;
+  return `<details class="stab" open><summary>🇭🇺 Magyar változat</summary>
+    <div class="player"><video src="${esc(safeUrl(h.video_url))}" controls playsinline preload="metadata"></video></div>
+    ${h.title ? `<p class="cap"><b>${esc(h.title)}</b></p>` : ""}
+    <div class="note">${yt ? `Kint: <a href="${esc(safeUrl(yt))}" target="_blank" rel="noopener">YouTube</a>` : h.when ? `Kikerül (magyar csúcsidő): <b>${esc(fmtWhen(h.when))}</b>` : "A jóváhagyás után magyar csúcsidőben kerül ki (12:15 vagy 19:30)."}</div>
+    <div class="actions"><a href="${esc(safeUrl(h.video_url))}" download target="_blank" rel="noopener"><button class="tinted small">${I.down} Magyar videó</button></a>
+    <button class="tinted small" data-act="copyhu" data-key="${esc(x.key)}">${I.copy} Magyar TikTok-szöveg</button></div></details>`;
+}
 function shareRow(x){
   if (!["posted","approved"].includes(x.status)) return "";
   const links = x.status==="posted" ? Object.entries(x.published||{}).map(([p,u]) => /^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(PLAT_HU[p]||p)}</a>` : `<span>${esc(PLAT_HU[p]||p)}: ${esc(u)}</span>`).join("") : "";
@@ -589,7 +600,7 @@ function rowItem(x, lead){
       ${x.status==="approved" && b[0]==="Most kerül ki" ? `<span class="pill p-edit">most</span>` : ""}${Object.keys(x.errors||{}).length ? `<span class="pill p-no">hiba</span>` : ""}
       ${I.chev}
     </button>
-    <div class="detail" ${open ? "" : "hidden"}>${player(x)}${infoBlock(x)}${extra}${shareRow(x)}</div>
+    <div class="detail" ${open ? "" : "hidden"}>${player(x)}${infoBlock(x)}${extra}${shareRow(x)}${huBlock(x)}</div>
   </div>`;
 }
 document.addEventListener("click", e => { const h = e.target.closest("[data-open]"); if (!h) return; const k = h.dataset.open, d = h.nextElementSibling;
@@ -715,17 +726,25 @@ async function renderAnalysis(force){
     if (!ANA) $("#main").innerHTML = `<div class="skel"></div><div class="skel"></div><div class="skel"></div>`;
     // the four files load side by side (they used to load one after the other)
     const rd = p => readFile(p).then(f=>f.data).catch(()=>null);
-    const [a, rep, fej, trd, ytc, d3] = await Promise.all([ rd("elemzes/adatok.json"), Promise.resolve(""), rd("elemzes/fejlodes.json"), rd("elemzes/trendek.json"), rd("elemzes/ytcsapat.json"), rd("elemzes/meres3d.json") ]);
-    ANA = { a, fej, trd, ytc, d3 }; ANA_AT = Date.now();
+    const [a, rep, fej, trd, ytc, d3, iro] = await Promise.all([ rd("elemzes/adatok.json"), Promise.resolve(""), rd("elemzes/fejlodes.json"), rd("elemzes/trendek.json"), rd("elemzes/ytcsapat.json"), rd("elemzes/meres3d.json"), rd("elemzes/iroterv.json") ]);
+    ANA = { a, fej, trd, ytc, d3, iro }; ANA_AT = Date.now();
     if (TAB !== "elemzes") return;
   }
-  const { a: A, fej: FEJ, trd: TRD, ytc: YTC, d3: D3 } = ANA;
+  const { a: A, fej: FEJ, trd: TRD, ytc: YTC, d3: D3, iro: IRO } = ANA;
   const n0 = (x,s="") => x==null ? "még nincs" : Math.round(x).toLocaleString("hu-HU")+s;
   const d3Card = D3 ? `<div class="card"><div class="body"><h3>3D filmek mérése</h3>
       ${[["v48","Nézés 48 óra alatt",""],["stayed","8 mp-nél még nézi","%"],["avg_pct","Átlagosan végignézve","%"]].map(([k,t,s])=>`<div class="kv"><span>${t} <small class="hint">· régi kinézet: ${n0((D3.compare||{})[k]?.regi,s)}</small></span><b style="white-space:nowrap">${n0((D3.compare||{})[k]?.uj,s)}</b></div>`).join("")}
       ${(D3.films||[]).map((m,i)=>`<div class="kv"><span>${i+1}. ${esc(m.title||"")}</span><b style="white-space:nowrap">${n0(m.v48)}</b></div>`).join("")}
       ${(D3.next_hu||[]).length ? `<ul class="ul">${D3.next_hu.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
       <div class="hint">Frissítve: ${esc(D3.updated||"")}</div></div></div>` : "";
+  const iroCard = IRO ? `<div class="card"><div class="body"><h3>Miből írunk többet</h3>
+      <div class="hint">${esc(IRO.mert)} mért videó alapján, ebből 3D: ${esc(IRO.mert_3d)}. 1,00 = az átlagos videónk.</div>
+      ${(IRO.temak||[]).map(t=>`<div class="kv"><span>${esc(t.nev)} <small class="hint">· ${esc(t.videok)} videó</small></span><b>${Number(t.index).toFixed(2).replace(".",",")}</b></div>`).join("")}
+      <h3 style="margin-top:16px">A következő történetek</h3>
+      <ul class="ul">${(IRO.rendelesek||[]).slice(0,4).map(o=>`<li>${esc(o.miert)}</li>`).join("")}</ul>
+      <h3 style="margin-top:16px">Kész történetek, filmre várnak: ${esc(IRO.keszlet)}</h3>
+      ${(IRO.var||[]).map(x=>`<div class="kv"><span>${esc(x.cim||"")}</span></div>`).join("")}
+      <div class="hint">Frissítve: ${esc(IRO.updated||"")}</div></div></div>` : "";
   const ytcCard = YTC ? `<div class="card"><div class="body"><h3>A hét egy javítása</h3>
       <div>${esc(YTC.fix||"")}</div>
       ${(YTC.by_length||[]).map(g=>`<div class="kv"><span>${esc(g.len)} <small class="hint">· ${esc(g.n)} videó</small></span><b>${Math.round(g.avg_pct||0)}% végignézve</b></div>`).join("")}
@@ -742,7 +761,7 @@ async function renderAnalysis(force){
       ${(TRD.top||[]).slice(0,5).map(v=>`<div class="kv"><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc((v.title||"").slice(0,60))}</a><b>${Number(v.views_per_day||0).toLocaleString("hu-HU")}/nap</b></div>`).join("")}
       ${(TRD.channels||[]).filter(c=>(c.outliers||[]).length).slice(0,4).map(c=>`<div class="hint">${esc(c.name)}: ${c.outliers.map(v=>`<a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc((v.title||"").slice(0,40))}</a> (${esc(v.x_median)}x)`).join(", ")}</div>`).join("")}
       <div class="hint">Frissítve: ${esc(TRD.updated||"")}</div></div></div>` : "";
-  if (!A){ $("#main").innerHTML = d3Card + ytcCard + fejCard + trdCard + `<div class="empty"><div class="ic">${MAIN.elemzes.icon}</div><b>Még nincs elemzés</b>Az első kikerült videók után itt jelenik meg.</div>`; return }
+  if (!A){ $("#main").innerHTML = d3Card + iroCard + ytcCard + fejCard + trdCard + `<div class="empty"><div class="ic">${MAIN.elemzes.icon}</div><b>Még nincs elemzés</b>Az első kikerült videók után itt jelenik meg.</div>`; return }
   const R = A.rules || {};
   const vids = (A.videos||[]).slice().sort((a,b)=>(b.views||0)-(a.views||0));
   const groups = (obj, names) => Object.entries(obj||{}).sort((a,b)=>b[1].score-a[1].score).map(([k,v])=>`<div class="kv"><span>${esc(names[k]||k)} <small class="hint">· ${esc(v.n)} videó · ${esc(v.views)} megtekintés</small></span><b>${Math.round(v.score*100)}</b></div>`).join("") || "<div class='hint'>még nincs adat</div>";
@@ -760,7 +779,7 @@ async function renderAnalysis(force){
       : `<div class="hint">${esc((R.notes||[])[0]||"Gyűjtöm az adatot.")} A forgatókönyvíró addig az alap arányokkal dolgozik.</div>`}
       <div class="hint">Frissítve: ${esc(A.updated||"")}</div>
     </div></div>
-    ${d3Card}${ytcCard}${fejCard}${trdCard}
+    ${d3Card}${iroCard}${ytcCard}${fejCard}${trdCard}
     ${platformCards(R.platforms)}
     <div class="card"><div class="body"><h3>Formátumok</h3>${groups(A.by_kind, KIND_HU)}<h3 style="margin-top:16px">Hossz</h3>${groups(A.by_len, {})}<h3 style="margin-top:16px">Témák</h3>${groups(A.by_topic, TOPIC_HU)}</div></div>
     <div class="group-h"><span>Videók nézettség szerint</span><span style="white-space:nowrap">${vids.length} videó</span></div>
@@ -854,6 +873,7 @@ async function act(a, key, btn){
     } catch(e){ toast("Hiba: " + e.message) } finally { btn.disabled = false }
     return }
   if (a==="showedit"){ const e=document.getElementById("ed-"+key); e.hidden=!e.hidden; if(!e.hidden) document.getElementById("fb-"+key).focus(); return }
+  if (a==="copyhu"){ try { await navigator.clipboard.writeText(huText(x.hu||{})); toast("Magyar szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!") } catch(e){ toast("Nem sikerült másolni") } return }
   if (a==="copy"){ const tags=(x.hashtags||[]).map(h=>String(h).replace(/^#/,"").replace(/[^\w]/g,"")).filter(h=>h&&!/^(fyp|fy|foryou|foryoupage|viral|ai|shorts|trending|reels)$/i.test(h)).slice(0,4).map(h=>"#"+h).join(" ");
     let txt = (x.platform_text && x.platform_text.tiktok) || `${x.caption}\n\n${tags}`; if (!/#fyp\b/i.test(txt)) txt = txt.trimEnd() + " #fyp"; try { await navigator.clipboard.writeText(txt); toast("Szöveg kimásolva. TikTokon kapcsold be az AI-jelölést!" + (x.drop_at!=null ? ` Zene: a drop ${Number(x.drop_at).toFixed(1)} mp-nél jöjjön (fordulat).` : "")) } catch(e){ toast("Nem sikerült másolni") } return }
   const change = {
@@ -945,7 +965,7 @@ function demo(){
   IDX = { stock: 19, checked: nowIso(), platforms:["youtube","facebook","tiktok"], videos:[
     mk("d-1","pending","5,126 failures. Then one vacuum.",{format:"legend",updated:day(-4)+"T08:00:00"}), mk("d-2","pending","Same pay. One new phone.",{format:"house",updated:day(-1)+"T07:00:00"}),
     mk("d-3","revise","Paid in time",{feedback:"legyen boldogabb a vége",format:"drama"}),
-    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend"}),
+    mk("d-4","approved","He threw his first novel in the trash",{when:day(0)+"T19:30:00",format:"legend",hu:{status:"kesz",video_url:"demo.mp4",title:"Az enyém a szomszéd háza",hashtags:["nagyfater"],when:day(1)+"T13:30:00"}}),
     mk("d-5","approved","A coffee a day or 89,000",{when:day(1)+"T12:30:00",format:"mono"}),
     mk("d-6","approved","40 visits left",{when:day(1)+"T19:30:00",format:"pulse"}),
     mk("d-7","posted","Same evenings, two dads",{when:day(-1)+"T19:30:00",format:"house",published:{youtube:"https://youtube.com/shorts/demo",facebook:"https://www.facebook.com/reel/demo",tiktok:"vázlat"},errors:{facebook:{tries:3,final:true,last:'Facebook start error 400: {"error":{"message":"Cannot call API for app 1 on behalf of user 2","type":"OAuthException","code":200}}'}}}) ]};

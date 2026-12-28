@@ -192,12 +192,53 @@
  "drop_at": 17.22,
  "key": "2026-12-28-4",
  "version": 1,
- "status": "erkezik",
+ "status": "posted",
  "created": "2026-12-28T01:37:03",
- "updated": "2026-12-28T01:37:03",
+ "updated": "2026-12-28T12:57:15",
  "forras": {
   "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
   "path": "kesz/2026-12-28-4-v1.mp4",
   "sha256": "44be0dc0c81b3fe502a5512fe8c22fe143bcca0bc46da1d64548b1f72ee9f56b"
+ },
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-v1.mp4",
+ "platform_text": {
+  "youtube": "Same pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa. Would you have told him?\n\n#grandpaknows #3danimation #money #neighbors #oldmoney",
+  "tiktok": "I own my neighbor's house. He has no idea. Would you have told him?\n\n#money #neighbors #oldmoney #grandpaknows #fyp",
+  "facebook": "I own my neighbor's house. He has no idea.\n\nSame pay. Same street. He bought a new car every year. I bought something nobody noticed. Wait for the three words. An invented story, told by Grandpa.\n\nWould you have told him?\n\n#money #neighbors #oldmoney",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:17.2-nél szóljon (itt jön a fordulat)."
+ },
+ "when": "2026-12-28T12:41:00",
+ "question": "Would you have told him?",
+ "video_sha": "3af0552e8927196279aacb4dbd56b96f523666ec",
+ "save_sha": "99c175f813e25b5d69792a41e47cc531bba7d0af",
+ "published": {
+  "youtube": "https://youtube.com/shorts/Lcy4EfOG19c",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724415254427633686]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ApBNnby6bJGd-ODK8WcBpYp\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-28T12:51:12",
+ "hu": {
+  "status": "erkezik",
+  "forras": {
+   "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
+   "path": "kesz/2026-12-28-4-hu-v1.mp4",
+   "sha256": "3f235fc7df861ccecdf3d3f5fe1079b86358f033c78b4eedf8827a6276041264"
+  },
+  "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
+  "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
+  "question": "Te elmondtad volna neki?",
+  "hashtags": [
+   "penz",
+   "szomszed",
+   "oldmoney",
+   "nagyfatertudja",
+   "3d"
+  ]
  }
 }
