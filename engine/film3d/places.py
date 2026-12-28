@@ -14,6 +14,7 @@ import diner
 import furn
 import home
 import lake
+import penz
 import props
 import town
 import yard
@@ -25,7 +26,7 @@ from helyek import PLACES
 
 class Place:
     def __init__(self, name, o=(0, 0, 0), cam=(-2.1, 2.1, -4.6, -1.2, .35, 2.5), ground=None, rig=None, lens=32):
-        self.name, self.o, self.cam, self.ground, self.rig, self.lens, self.live = name, Vector(o), cam, ground, rig, lens, {}
+        self.name, self.o, self.cam, self.ground, self.rig, self.lens, self.live = name, Vector(o), cam, ground, rig, lens, {}; self.view = []
 
     def at(self, p):
         """a point of the place (its own numbers) in the world"""
@@ -319,11 +320,11 @@ def mozi(n, szamok=(12, 13, 14, 15, 16), sotet=False):
                 base = o
             put(o, (x, .05 + j * 1.05, .13 * j))
     g = Mesh(); [g.lathe([(.05, 0), (.10, .10), (.05, .26)], glow("sconce", (1.0, .52, .22), 3.0), 18, Matrix.Translation((s * (W / 2 + .30), y, 2.05))) for s in (-1, 1) for y in (.4, 3.0, 5.6)]; o = g.obj("sconces"); o.visible_shadow = False; [light("POINT", (s * (W / 2 + .15), y, 2.25), 14, (1, .50, .22), .10, name="lantern") for s in (-1, 1) for y in (.4, 3.0)]
-    p = Mesh(); p.box((0, 6.9, 2.85), (.42, .10, .30), glow("booth", (.92, .95, 1.0), 24)); o = p.obj("projector"); o.visible_shadow = False; b = light("SPOT", (0, 6.75, 2.85), 5200, (.84, .90, 1.0), .02, look=(0, -6, 2.2), spot=20, blend=.35, name="beam"); b.data.volume_factor = 2.6; fl_ = [1 + .16 * math.sin(i / 60 * 21) * math.sin(i / 60 * 7.3) + .12 * math.sin(i / 60 * 13 + 1) for i in range(n)]; curve(b.data, "energy", 0, [5200 * v for v in fl_])
-    P.air(.020, (.90, .88, .94), ((-3.5, -4.5, 0), (3.5, 6.8, 4.2))); dust(n, ((-1.5, -1.5, .8), (1.5, 4, 2.6)), 70, .0014, (.80, .88, 1.0))
+    p = Mesh(); p.box((0, 6.9, 2.85), (.42, .10, .30), glow("booth", (.92, .95, 1.0), 24)); o = p.obj("projector"); o.visible_shadow = False; b = light("SPOT", (0, 6.75, 2.85), 5200, (.84, .90, 1.0), .02, look=(0, -6, 2.2), spot=20, blend=.35, name="beam"); b.data.volume_factor = 2.2; fl_ = [1 + .16 * math.sin(i / 60 * 21) * math.sin(i / 60 * 7.3) + .12 * math.sin(i / 60 * 13 + 1) for i in range(n)]; curve(b.data, "energy", 0, [5200 * v for v in fl_])
+    P.air(.012, (1.0, .90, .84), ((-3.5, -4.5, 0), (3.5, 6.8, 4.2))); dust(n, ((-1.5, -1.5, .8), (1.5, 4, 2.6)), 70, .0014, (.80, .88, 1.0))
 
     def rig(p):                                                                 # what falls back from the screen
-        t = small(); p = Vector(p); s = light("AREA", (p.x * .5, p.y - 3.6, 2.0), 46 if not sotet else 26, (.80, .87, 1.0), 1.8 * t, look=p, name="key"); curve(s.data, "energy", 0, [(46 if not sotet else 26) * (1 + (v - 1) * .8) for v in fl_]); light("AREA", (p.x + 1.8, p.y + 1.5, 2.6), 60, (1.0, .50, .26), .8 * t, look=p, name="rim"); light("AREA", (p.x - 1.8, p.y + 1.5, 2.6), 40, (1.0, .50, .26), .8 * t, look=p, name="rim2"); light("AREA", (p.x - 1.7, p.y - 2.0, 1.9), 13, (1.0, .70, .44), .9 * t, look=p, name="fill")
+        t = small(); p = Vector(p); s = light("AREA", (p.x * .5, p.y - 3.6, 2.0), 46 if not sotet else 26, (.94, .92, 1.0), 1.8 * t, look=p, name="key"); curve(s.data, "energy", 0, [(46 if not sotet else 26) * (1 + (v - 1) * .8) for v in fl_]); light("AREA", (p.x + 1.8, p.y + 1.5, 2.6), 60, (1.0, .50, .26), .8 * t, look=p, name="rim"); light("AREA", (p.x - 1.8, p.y + 1.5, 2.6), 40, (1.0, .50, .26), .8 * t, look=p, name="rim2"); light("AREA", (p.x - 1.7, p.y - 2.0, 1.9), 24, (1.0, .66, .38), .9 * t, look=p, name="fill"); light("AREA", (0, -1.2, 3.4), 60 if not sotet else 20, (1.0, .58, .30), 2.4 * t, look=(0, .3, .6), name="skyfill")
     return Place("mozi", (0, 0, 0), (-2.4, 2.4, -4.4, -1.4, .55, 2.4), None, rig, 34)
 
 
@@ -415,6 +416,31 @@ def asztal(n, ido="lamp"):
     """only a table top, for things that are read from above; z = 0 is the wood"""
     P = F(); q = Mesh(); q.box((0, .1, -.03), (3.2, 2.2, .06), furn.wood("walnut", 1.0, .22, 0)); q.obj("tabletop", None, .01); c = Mesh(); c.lathe([(.001, .001), (.36, .001), (.37, .003), (.36, .005), (.001, .005)], city.stone("doily", (.60, .52, .38), 22, .5, rough=(.9, 1.0)), 60, Matrix.Translation((.72, .62, 0))); c.obj("doily"); city.sky((.010, .008, .010), (.030, .018, .014), (.06, .03, .02), 1.0, .2); K = dict(lamp=((1, .72, .42), (1, .84, .64), 15), cold=((.55, .70, 1.0), (.70, .80, 1.0), 17), morning=((1.0, .82, .58), (.84, .90, 1.0), 20))[ido]; t = small()
     light("AREA", (-.85, .80, 1.05), K[2], K[0], .40 * t, look=(0, 0, .05), name="key"); light("AREA", (.15, -.85, 1.20), K[2] * .62, K[1], .60 * t, look=(0, 0, .05), name="fill"); light("SPOT", (-1.3, 1.5, 1.6), K[2] * 5, K[0], .04 * t, look=(.05, .05, 0), spot=34, blend=.5, name="lampcone"); dust(n, ((-.5, -.3, .05), (.5, .6, .6)), 40, .0006); return Place("asztal", (0, 0, 0), (-.5, .5, -1.0, -.02, .30, 1.5), None, None, 40)
+
+
+# ------------------------------------------------------------------ money and time, larger than life (built in penz.py)
+def _large(name, d):
+    p = Place(name, d["o"], d["cam"], d.get("ground"), d["rig"], d["lens"]); p.view = [Vector(v) for v in d["view"]]; return p
+
+
+def homokora(n, tol=1.0, ig=0.0, anyag="homok"):
+    return _large("homokora", penz.homokora(n, tol, ig, anyag))
+
+
+def penzhegy(n, tol=0.0, ig=1.0, anyag="arany"):
+    return _large("penzhegy", penz.penzhegy(n, tol, ig, anyag))
+
+
+def telek(n, szintek=((0, 0), (.8, 1), (1.6, 2), (2.4, 3), (3.2, 4)), ido="morning"):
+    return _large("telek", penz.telek(n, szintek, ido))
+
+
+def ket_halom(n, bal=((0, 1000), (3, 4000)), jobb=((0, 1000), (3, 90000)), anyag="bankjegy"):
+    return _large("ket_halom", penz.ket_halom(n, bal, jobb, anyag))
+
+
+def orlap(n, ora=12.0, korok=3.0):
+    return _large("orlap", penz.orlap(n, ora, korok))
 
 
 def make(name, n, **o):

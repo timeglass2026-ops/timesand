@@ -118,8 +118,8 @@ def heard(f, s):
                 continue
             d = q[3].get("d", .4) if len(q) > 3 and isinstance(q[3], dict) else .4; out.append((snd, q[0] + (d - .04 if q[1] in ("on", "drop") else 0), 1.0 if q[1] in ("on", "drop") else .7, 0))
         for q in h.get("do", []):
-            if q[1] in ("open", "out"):
-                out.append(("lid" if q[1] == "open" else "breath", q[0], 1, 0))
+            if q[1] in ("open", "out", "grow"):
+                out.append((dict(open="metal" if h["kind"] == "safe" else "lid", out="breath", grow="magic")[q[1]], q[0], 1, 0))
     for o in s.get("over", []):
         if o[0] == "say":
             out.append(("pop", o[1], .6, 0))
@@ -140,7 +140,7 @@ def heard(f, s):
 
 
 SOUND = dict(jar="glass", gift="wood", cardboard="wood", shoebox="wood", ball="thud", baseball="thud", glove="cloth", cup="clink", phone="click", dialphone="ring", handset="click", key="keys", watch="tick", flowers="leaves", suitcase="wood", hat="cloth", cake="clink", bear="cloth", radio="click", recorder="click", umbrella="cloth",
-             medal="coin", wrench="metal", hammer="metal", brush="scribble", whisky="clink", plane="metal", lantern="clink", baby="cloth", lion="metal", can="coin", lunchbox="metal", plate="clink", popcorn="leaves", ring="coin", bat="wood", cane="wood", guitar="wood", blanket="cloth", tv="click")
+             coins="coin", bag="coin", safe="metal", tree="leaves", medal="coin", wrench="metal", hammer="metal", brush="scribble", whisky="clink", plane="metal", lantern="clink", baby="cloth", lion="metal", can="coin", lunchbox="metal", plate="clink", popcorn="leaves", ring="coin", bat="wood", cane="wood", guitar="wood", blanket="cloth", tv="click")
 SOUNDS = ("paper", "glass", "wood", "thud", "cloth", "clink", "click", "ring", "keys", "tick", "leaves", "coin", "metal", "scribble", "step_wood", "step_stone", "step_grass", "step_sand", "step_tile", "step_carpet", "crunch", "breath", "claps", "cheer", "write", "lid", "pop", "boom", "whoosh", "chime", "flutter", "thunder", "camera",
           "bell", "doorbell", "knock", "door", "creak", "snore", "smash", "splash", "blub", "engine", "horn", "train", "projector", "heart", "bat", "applause", "magic", "laugh", "drum", "phone_ring", "monitor", "siren", "wind", "shutter", "cash")
 

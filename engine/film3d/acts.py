@@ -78,7 +78,7 @@ class Role:
         elif pose == "crouch":
             self.base("hip", (0, .10, -.33)); self.base("footL", (.13, -.10, 0)); self.base("footR", (-.13, .06, 0)); self.base("kneeL", (.35, -1, .1)); self.base("kneeR", (-.35, -1, .1)); self.base("lean0", .42)
         elif pose == "bed":                                                      # half sitting, the legs lie in front of it under a blanket
-            z = (h + .11) / K - HIP; self.base("hip", (0, .0, z)); self.base("footL", (.09, -.70, (h - .14) / K)); self.base("footR", (-.09, -.70, (h - .14) / K)); self.base("kneeL", (.03, -1, .25)); self.base("kneeR", (-.03, -1, .25)); self.base("lean0", -.42)
+            z = (h + .11) / K - HIP; self.base("hip", (0, .0, z)); self.base("footL", (.09, -.70, (h - .14) / K)); self.base("footR", (-.09, -.70, (h - .14) / K)); self.base("kneeL", (.03, -1, .05)); self.base("kneeR", (-.03, -1, .05)); self.base("lean0", -.42)
         elif pose == "floor":                                                    # on a blanket or a rug, knees up, arms around them
             self.base("hip", (0, .10, (h + .10) / K - HIP)); self.base("footL", (.12, -.50, 0)); self.base("footR", (-.12, -.44, 0)); self.base("kneeL", (.14, -.55, 1)); self.base("kneeR", (-.14, -.55, 1)); self.base("lean0", .16)
         elif pose == "boss":                                                     # deep in the red armchair, one leg over the other

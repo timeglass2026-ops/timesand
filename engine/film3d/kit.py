@@ -111,7 +111,7 @@ class Piece:
                 if not same:
                     r.tasks[s].append((a, .32, f))
                 if nx is not None and not (nx[2] == who and nx[1] not in ("on", "drop")):
-                    dn = nx[3].get("d", .40); e = nx[0] + (0.0 if nx[3].get("throw") or nx[1] == "drop" else dn * (1.0 if nx[1] == "on" else .8)); r.tasks[s].append((e, .34, None))
+                    dn = nx[3].get("d", .40); e = nx[0] + (0.0 if nx[3].get("throw") or nx[1] == "drop" or (two and nx[3].get("one") and s != self.side(nx)) else dn * (1.0 if nx[1] == "on" else .8)); r.tasks[s].append((e, .34, None))
 
     def show(self):
         n = self.S.n; k = self.spec.get("show"); animate(self.t.o, self.O, self.Q, None if k is None else [1.0 if k[0] <= i / 60 <= k[1] else .0001 for i in range(n)]); X = self.t.extra
@@ -119,6 +119,12 @@ class Piece:
             t0 = x[0]
             if x[1] == "open" and X.get("lid"):
                 l = X["lid"]; p = Vector(l.location); u = [smooth(t0, t0 + .55, i / 60) for i in range(n)]; animate(l, [p + Vector((.17 * v, .02 * v, .11 * math.sin(math.pi * min(1, v * .75)))) for v in u], [Quaternion((0, 1, 0), 1.0 * v) for v in u])
+            elif x[1] == "open" and X.get("door"):
+                animate(X["door"], None, [Quaternion((0, 0, 1), -1.95 * smooth(t0 + .25, t0 + .95, i / 60)) for i in range(n)]); animate(X["wheel"], None, [Quaternion((0, 1, 0), 3.4 * smooth(t0, t0 + .35, i / 60)) for i in range(n)])
+            elif x[1] == "grow" and X.get("grow"):                              # its parts come one after the other
+                T = x[2] if len(x) > 2 else 2.0
+                for o, a in X["grow"]:
+                    u = [clamp((i / 60 - t0 - a * T) / .45) for i in range(n)]; animate(o, None, None, [max(.0001, 1 - math.exp(-6 * v) * math.cos(8 * v) if 0 < v < 1 else v) * X.get("k", 1.0) for v in u])
             elif x[1] == "out":
                 for f in X.get("flames", []):
                     if f.type == "LIGHT":
@@ -217,7 +223,7 @@ class Scene:
                 t = self.things[w]; a, b, h = t.t.size; c = t.centre(i); a = max(a, b); hh = h if t.t.flat or t.t.extra.get("centre") else h / 2; out += [c + right * a, c - right * a, c + Vector((0, 0, hh)), c - Vector((0, 0, hh))]
             else:
                 p = self.pt(w); out += [p + right * .25, p - right * .25, p + Vector((0, 0, .25)), p]
-        return out
+        return out + ([self.P.o + v for v in self.P.view] if size == "wide" else [])
 
     def fit(self, get, az, el, lens, room, tight=1.0, fixed=None, floor=.0):
         """distance and aim for which all points are inside "room"; with a fixed place of the camera: the lens instead"""
@@ -235,13 +241,13 @@ class Scene:
         return aim, D, d, lens
 
     def eye(self):
-        c = dict(self.s.get("camera", {})); n = self.n; size = c.get("size", "medium"); on = c.get("on") or list(self.roles) or list(self.things); move = c.get("move", "push"); o = [x[0] for x in self.s.get("over", [])]; top = .245 if {"plate", "count", "title", "end", "big", "strike"} & set(o) else .195 if "say" in o else SAFE["y0"]
+        c = dict(self.s.get("camera", {})); n = self.n; size = c.get("size", "medium"); on = c.get("on") or list(self.roles) or list(self.things); move = c.get("move", "push"); o = [x[0] for x in self.s.get("over", [])]; top = .245 if {"plate", "count", "title", "end", "big", "strike", "duel"} & set(o) else .195 if "say" in o else SAFE["y0"]
         base = c.get("lens", dict(close=50, medium=38, full=32, wide=28, thing=50)[size]); room = (2 * SAFE["x0"] - 1, 2 * SAFE["x1"] - 1, 1 - 2 * (SAFE["y1"] if size not in ("full", "wide") else SAFE["feet"]), 1 - 2 * top); el = {"low": -.10, "eye": .04, "high": .34, "top": 1.02}.get(c.get("height", "eye"), c.get("height") if isinstance(c.get("height"), (int, float)) else .04)
         if c.get("height") is None and any(self.roles[w].spec.get("seat") in ("bed", "bed_left", "bed_right") for w in on if w in self.roles):
             el = .24
         if self.s["place"] == "asztal":
             el = 1.0 if c.get("height") is None else el
-        tight = c.get("loose", dict(close=1.06, medium=1.04, full=1.03, wide=1.45, thing=1.12)[size]); floor = dict(close=1.05, medium=1.35, full=1.7, wide=2.6, thing=.34)[size]; T = [0, n // 4, n // 2, 3 * n // 4, n - 1]; b = self.P.cam; lo, hi = self.P.o + Vector((b[0], b[2], b[4])), self.P.o + Vector((b[1], b[3], b[5])); box = lambda p: Vector(tuple(clamp(p[j], lo[j], hi[j]) for j in range(3)))
+        tight = c.get("loose", dict(close=1.06, medium=1.04, full=1.03, wide=1.03 if self.P.view else 1.45, thing=1.12)[size]); floor = dict(close=1.05, medium=1.35, full=1.7, wide=2.6, thing=.34)[size]; T = [0, n // 4, n // 2, 3 * n // 4, n - 1]; b = self.P.cam; lo, hi = self.P.o + Vector((b[0], b[2], b[4])), self.P.o + Vector((b[1], b[3], b[5])); box = lambda p: Vector(tuple(clamp(p[j], lo[j], hi[j]) for j in range(3)))
         get = lambda t: (lambda right: [p for i in {max(0, t - 12), t, min(n - 1, t + 12)} for p in self.points(i, on, size, right)])
         if c.get("shoulder"):                                                    # over somebody's shoulder
             r = self.roles[c["shoulder"]]; sg = 1 if c.get("from", 1) >= 0 else -1; P_, L_ = [], []
