@@ -1,0 +1,177 @@
+{
+ "title": "My brother quit saving at 30. He still beat me.",
+ "caption": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "hashtags": [
+  "brothers",
+  "investing",
+  "compoundinterest",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "money",
+ "format": "film3d",
+ "tema": "penz",
+ "tema3d": "befektetes",
+ "nyitas": "allitas",
+ "helyszin": "két ember",
+ "question": "Who believed in you before you did?",
+ "note": "A testvér halmán a 3. mondattól csak a kalapja fekszik: ez az elrejtett jel, amit másodszorra vesz észre a néző. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "My brother quit saving at 30. He still beat me.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "My brother quit saving at thirty and still beat me."
+   },
+   {
+    "t": 3.46,
+    "say": "Ten years, a hundred a month. Then he just stopped."
+   },
+   {
+    "t": 7.03,
+    "say": "I started the day he quit. I never stopped."
+   },
+   {
+    "t": 9.99,
+    "say": "Thirty years. I paid in three times as much."
+   },
+   {
+    "t": 13.19,
+    "say": "His still stood taller. It had ten more years."
+   },
+   {
+    "t": 16.61,
+    "say": "He'd been dying. The account was in my son's name."
+   },
+   {
+    "t": 20.21,
+    "say": "He ran out of time. He left my boy plenty."
+   }
+  ],
+  "duration": 24.0,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "his pile is higher",
+    "label": "his pile is higher",
+    "set": "ket_halom",
+    "dur": 3.4,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 3.4
+   },
+   {
+    "type": "film3d",
+    "name": "a hundred a month",
+    "label": "a hundred a month",
+    "set": "konyha",
+    "dur": 2.033333333333333,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 3.4,
+    "end": 5.43
+   },
+   {
+    "type": "film3d",
+    "name": "his chair is empty",
+    "label": "his chair is empty",
+    "set": "konyha",
+    "dur": 1.5333333333333334,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 5.43,
+    "end": 6.97
+   },
+   {
+    "type": "film3d",
+    "name": "I start",
+    "label": "I start",
+    "set": "ket_halom",
+    "dur": 2.966666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 6.97,
+    "end": 9.93
+   },
+   {
+    "type": "film3d",
+    "name": "thirty years",
+    "label": "thirty years",
+    "set": "ket_halom",
+    "dur": 3.2,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 9.93,
+    "end": 13.13
+   },
+   {
+    "type": "film3d",
+    "name": "ten more years",
+    "label": "ten more years",
+    "set": "ket_halom",
+    "dur": 3.4166666666666665,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 13.13,
+    "end": 16.55
+   },
+   {
+    "type": "film3d",
+    "name": "he was dying",
+    "label": "he was dying",
+    "set": "korhaz",
+    "dur": 1.6,
+    "hook": false,
+    "turn": true,
+    "i": 6,
+    "start": 16.55,
+    "end": 18.15
+   },
+   {
+    "type": "film3d",
+    "name": "the account",
+    "label": "the account",
+    "set": "asztal",
+    "dur": 2.0,
+    "hook": false,
+    "turn": false,
+    "i": 7,
+    "start": 18.15,
+    "end": 20.15
+   },
+   {
+    "type": "film3d",
+    "name": "he left him plenty",
+    "label": "he left him plenty",
+    "set": "dolgozo",
+    "dur": 3.8,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 20.15,
+    "end": 23.95
+   }
+  ],
+  "turn_time": 16.61,
+  "drop_at": 16.61,
+  "film": "quit"
+ },
+ "key": "2026-12-28-10",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-28T13:21:28",
+ "updated": "2026-12-28T13:21:28",
+ "forras": {
+  "commit": "6133309e80bc2d2770991a0c82e6d1ae7bc29c57",
+  "path": "kesz/2026-12-28-10-v1.mp4",
+  "sha256": "622100317b25375d34a34447628fea484095284cfa2d97c8d66db71094c74161"
+ }
+}
