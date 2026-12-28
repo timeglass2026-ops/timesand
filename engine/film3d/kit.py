@@ -21,7 +21,7 @@ from city import light
 REPORT = {}                                                                   # what the checks need to know about the shot
 SAFE = dict(x0=.075, x1=.925, y0=.125, y1=.715, feet=.83)                               # the free part of a phone's picture
 SEE_THROUGH = ("haze", "air", "dust", "snow", "glass", "smoke", "puff", "leaf", "leaves", "fog", "flake", "glow", "window", "beam", "rain", "drop", "steam", "firefl", "veil", "lens", "bulb", "grass", "blade", "lawn", "wire", "string", "conf", "bill", "spark")
-HOLD = dict(low=(0, -.27, .06), show=(0, -.36, .37), read=(0, -.30, .31), up=(0, -.13, .98), ear=(-.215, -.115, .60))
+HOLD = dict(low=(0, -.27, .06), show=(0, -.36, .27), read=(0, -.30, .31), up=(0, -.13, .98), ear=(-.215, -.115, .60))
 
 
 def lerpq(a, b, u):
@@ -226,7 +226,7 @@ class Scene:
             p = self.P.at(seat[:3]); h, face = seat[2], seat[3] if face is None else face; nm = c["seat"]; pose = pose or ("boss" if self.s["place"] == "dolgozo" else "edge" if nm.startswith("edge_") else "floor" if nm.startswith("blanket") else "bed" if nm in ("bed", "bed_left", "bed_right") else "sit")
         else:
             p = self.pt(c["at"]); h, pose = c.get("height", .46), pose or "stand"
-        grip = c.get("grip") or ("hold" if held or any(o[1] in ("touch", "hug", "hold_hands", "reach", "write") for o in c.get("do", [])) else "relaxed"); grip = (grip, grip) if isinstance(grip, str) else tuple(grip)
+        grip = c.get("grip") or ("hold" if held or any(o[1] in ("touch", "hug", "hold_hands", "reach", "write", "tie") for o in c.get("do", [])) else "relaxed"); grip = (grip, grip) if isinstance(grip, str) else tuple(grip)
         r = Role(n, c["who"], q["look"], at=(p.x, p.y), face=face or 0.0, pose=pose, seat=h, scale=c.get("scale") or q.get("scale"), grip=grip, ground=self.zero, legs=c.get("legs", 0.0)); r.spec = c; r.camera = None if c.get("profile") else math.radians(self.s.get("camera", {}).get("from", 0)); self.roles[c["who"]] = r; do = []
         for o in c.get("do", []):
             o = list(o)
@@ -249,6 +249,8 @@ class Scene:
         r = self.roles[c["who"]]; n = self.n
         if c.get("cigar"):
             s = c["cigar"] if c["cigar"] in ("L", "R") else "R"; g = -1 if s == "R" else 1; tips = F.hold_cigar(n, r.a, s, lambda i: r.yawq(i) @ Vector((g * .55, -.60, .55))); F.cigar_smoke(n, r.a, s, lambda i: tips[i], .0, 9, .55); e = light("POINT", tips[0], 1.2, (1, .3, .06), .02, name="ember"); animate(e, tips)
+        if c.get("laces"):                                                     # true: a bow on both shoes, "open": loose ends
+            r.a.laces(c["laces"] != "open")
         if self.s["place"] == "dolgozo" and c.get("seat") == "armchair":
             den.cane((.60, -.50, .0), (.10, -.10, .3))
             if not any(h["kind"] == "whisky" for h in self.s.get("things", [])):
@@ -456,6 +458,7 @@ class Scene:
     def reach(self):
         """does a hand really get to what it should hold?"""
         for w, r in self.roles.items():
+            far = 1.42 if any(o[1] == "tie" for o in r.spec.get("do", [])) else 1.18     # bent over a shoe the longer arm does not show
             for s, g in (("L", 1), ("R", -1)):
                 W = r.a.raw.get("world" + s)
                 if W is None:
@@ -463,7 +466,7 @@ class Scene:
                 for i in range(0, self.n, 10):
                     if W[i] > .95:
                         d = (Vector(r.a.raw["w" + s][i]) - r.chest(i, (g * .168, .01, .40))).length / (.505 * r.k)
-                        if d > 1.18:
+                        if d > far:
                             REPORT["hands"].append([w, s, round(i / 60, 2), round(d, 2)])
 
     def anchors(self):

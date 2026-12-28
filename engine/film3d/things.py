@@ -82,8 +82,9 @@ def _glove(col=(.26, .11, .045), **o):
     r = empty("glove"); q = Mesh(); m = den.leather("gloveleather", col); q.ball((0, 0, .02), (.115, .055, .120), m, 26, 16); [q.ball((x, -.004, .13 + .012 * (1 - abs(i - 1.5))), (.030, .036, .070), m, 14, 10) for i, x in enumerate((-.072, -.024, .024, .072))]; q.ball((.115, -.02, .04), (.034, .036, .072), m, 14, 10); q.obj("glove", r, ink=.006); return Thing(r, .12, (0, 0, .0), False, (.12, .06, .15), "thud", extra=dict(centre=True))
 
 
-def _cup(col=(.80, .76, .68), steam=True, **o):
-    r = empty("cup"); q = Mesh(); m = flat("mug%.2f%.2f" % col[:2], col, .22, 0, Coat_Weight=.7); q.lathe([(.001, .004), (.040, .004), (.046, .012), (.048, .100), (.044, .100), (.042, .016), (.001, .014)], m, 32); q.pipe([Vector((.046 + .034 * math.sin(math.pi * i / 8), 0, .082 - .060 * i / 8)) for i in range(9)], .007, m, 8); q.obj("mug", r, ink=.004); q = Mesh(); q.lathe([(.001, .086), (.0435, .086)], flat("coffee", (.030, .012, .005), .08), 24); q.obj("coffee", r); return Thing(r, .055, (0, -.02, -.055), False, (.05, .05, .10), "clink")
+def _cup(col=(.80, .76, .68), steam=True, k=1.15, **o):
+    """a mug held by its handle: the fist is behind it, the mug can be seen"""
+    r = empty("cup"); q = Mesh(); m = flat("mug%.2f%.2f" % col[:2], col, .22, 0, Coat_Weight=.7); q.lathe([(.001, .004), (.040, .004), (.046, .012), (.048, .100), (.044, .100), (.042, .016), (.001, .014)], m, 32); q.pipe([Vector((0, .046 + .034 * math.sin(math.pi * i / 8), .082 - .060 * i / 8)) for i in range(9)], .007, m, 8); g = empty("mugsize", r); g.scale = (k, k, k); q.obj("mug", g, ink=.004); q = Mesh(); q.lathe([(.001, .086), (.0435, .086)], flat("coffee", (.030, .012, .005), .08), 24); q.obj("coffee", g); return Thing(r, .055, (0, -.045 - .05 * k, -.055 * k), False, (.05 * k, .05 * k, .10 * k), "clink")
 
 
 def _phone(on=True, **o):

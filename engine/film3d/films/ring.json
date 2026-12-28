@@ -59,10 +59,10 @@
    "sec": 2.883, "place": "haloszoba",
    "name": "it is back", "opts": {"ido": "morning"},
    "cast": [
-     {"who": "MOTHER", "do": [[0, "look", "GIFT"], [0, "feel", "scared"], [0.7, "feel", "shock"], [1.3, "feel", "joy"], [1.9, "look", "up"]], "seat": "edge"}],
+     {"who": "MOTHER", "do": [[0, "look", "GIFT"], [0, "feel", "scared"], [0.7, "feel", "shock"], [1.1, "look", "RING"], [1.3, "feel", "joy"], [2.2, "look", "up"]], "seat": "edge"}],
    "things": [
-     {"id": "GIFT", "kind": "gift", "path": [[0, "on", [-0.97, -0.34, 0.6]]], "do": [[0.15, "open"]], "scale": 0.9},
-     {"id": "RING", "kind": "ring", "path": [[0, "on", [-0.97, -0.34, 0.63]], [0.7, "in", "MOTHER", {"side": "R", "d": 0.45, "own": [-0.05, -0.36, 0.36]}]], "scale": 2.0}],
+     {"id": "GIFT", "kind": "gift", "path": [[0, "on", [-1.0, -0.4, 0.6], {"deg": 180}]], "do": [[-1, "open"]], "scale": 0.9},
+     {"id": "RING", "kind": "ring", "path": [[0, "on", [-1.0, -0.4, 0.63]], [0.45, "show", "MOTHER", {"d": 0.45}]], "scale": 2.4}],
    "camera": {"size": "medium", "move": "push", "amount": 1.3, "on": ["MOTHER"]},
    "fx": [["glow", "RING", "gold", 1.4], ["dust"]],
    "over": [["plate", 0.1, 1.6, ["CHRISTMAS", "MORNING"]]]},
@@ -79,13 +79,13 @@
    "sec": 1.933, "place": "iroda",
    "name": "he scrubs floors at night", "opts": {"ido": "night"},
    "cast": [
-     {"who": "FATHER", "do": [[0, "look", "BRUSH"], [0, "feel", "tired"], [0, "reach", [0.05, -1.72, 0.1], "L"], [0.05, "reach", [0.23, -1.65, 0.1], "L"], [0.35, "reach", [0.05, -1.72, 0.1], "L"], [0.65, "reach", [0.23, -1.65, 0.1], "L"], [0.95, "reach", [0.05, -1.72, 0.1], "L"], [1.2, "wipe"]], "at": [0.05, -1.45, 0], "face": 24, "pose": "kneel"}],
+     {"who": "FATHER", "do": [[0, "feel", "tired"], [0, "look", [0.2, -3.2, 0.75]], [0, "reach", [0.05, -1.72, 0.1], "L"], [0.05, "reach", [0.23, -1.65, 0.1], "L"], [0.35, "reach", [0.05, -1.72, 0.1], "L"], [0.65, "reach", [0.23, -1.65, 0.1], "L"], [0.95, "reach", [0.05, -1.72, 0.1], "L"], [1.2, "wipe"]], "at": [0.05, -1.45, 0], "face": 24, "pose": "kneel"}],
    "things": [
      {"id": "BRUSH", "kind": "scrub", "path": [[0, "on", [0.05, -1.72, 0.037]], [0.05, "on", [0.23, -1.65, 0.037], {"d": 0.3}], [0.35, "on", [0.05, -1.72, 0.037], {"d": 0.3}], [0.65, "on", [0.23, -1.65, 0.037], {"d": 0.3}], [0.95, "on", [0.05, -1.72, 0.037], {"d": 0.3}]]},
-     {"id": "LANTERN", "kind": "lantern", "path": [[0, "on", [0.62, -1.35, 0]]]}],
+     {"id": "LANTERN", "kind": "lantern", "path": [[0, "on", [0.55, -1.75, 0]]]}],
    "camera": {"size": "full", "move": "push", "height": 0.1, "on": ["FATHER"]},
    "over": [["plate", 0.05, 1.7, ["3:10 AM"]]],
-   "fx": [["glow", "FATHER", "warm", 1.2]]},
+   "fx": [["glow", "FATHER", "warm", 2.2]]},
   {
    "sec": 2.617, "place": "bolt",
    "name": "he buys it back", "opts": {"ido": "night", "felirat": ["PAWN SHOP"], "aru": "tins"},

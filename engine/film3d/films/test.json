@@ -23,9 +23,9 @@
    "sec": 3.333, "place": "osztaly",
    "name": "she is proud of an F", "opts": {"ido": "morning", "tabla": ["MATH TEST"]},
    "cast": [
-     {"who": "GIRL", "do": [[0, "look", "camera"], [0, "feel", "joy"], [1.5, "look", "EXAM"], [1.6, "feel", "proud"], [2.3, "look", "camera"], [2.5, "laugh"]], "at": [0, -0.75, 0], "face": 0}],
+     {"who": "GIRL", "do": [[0, "look", "camera"], [0, "feel", "joy"], [1.5, "look", "EXAM"], [1.6, "feel", "proud"], [2.0, "look", "camera"], [2.4, "laugh"]], "at": [0, -0.75, 0], "face": 0}],
    "things": [
-     {"id": "EXAM", "kind": "exam", "path": [[0, "show", "GIRL"]], "text": ["F", "7 x 8 =|54|56", "6 x 9 =|51|54", "12 x 4 =|44|48", "9 x 9 =|80|81"], "style": "exam"}],
+     {"id": "EXAM", "kind": "exam", "path": [[0, "show", "GIRL", {"own": [0, -0.36, 0.26]}]], "text": ["F", "7 x 8 =|54|56", "6 x 9 =|51|54", "12 x 4 =|44|48", "9 x 9 =|80|81"], "style": "exam"}],
    "camera": {"size": "medium", "move": "push", "amount": 1.2, "on": ["GIRL"]},
    "over": [["plate", 0.9, 3.4, ["SMARTEST KID", "GRADE: F"]]]},
   {

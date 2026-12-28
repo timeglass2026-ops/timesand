@@ -78,9 +78,9 @@
    "sec": 1.933, "place": "penzhegy",
    "name": "the hill is made of dinners", "opts": {"tol": 1.0, "ig": 1.0, "anyag": "tanyer"},
    "cast": [
-     {"who": "GRANDPA_OLD", "at": "ground", "face": 0, "do": [[0, "look", [0.2, -0.8, -0.1]], [0, "feel", "cry"], [0.6, "look", [-0.4, -1.0, -0.2]], [1.2, "sob"]]}],
+     {"who": "GRANDPA_OLD", "at": "ground", "face": 0, "do": [[0, "look", "down"], [0, "feel", "sad"], [0.55, "look", "camera"], [0.7, "feel", "cry"], [1.1, "sob"]]}],
    "things": [],
-   "camera": {"size": "full", "move": "pull", "height": 0.42, "amount": 1.6},
+   "camera": {"size": "full", "move": "pull", "height": 0.1, "amount": 1.6},
    "over": [["plate", 0.15, 2.1, ["3,600", "MISSED DINNERS"], {"size": 80}]]},
   {
    "sec": 3.133, "place": "iroda",
