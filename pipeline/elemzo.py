@@ -445,6 +445,11 @@ def main(offline=False):
         ytcsapat.main(stats)
     except Exception as e:
         print("YouTube-csapat hiba:", e)
+    try:                      # owner 2026-12-28: the story engine reads all of the above and orders the next stories
+        import iromotor
+        iromotor.terv()
+    except Exception as e:
+        print("történetíró motor hiba:", e)
 
 
 if __name__ == "__main__":

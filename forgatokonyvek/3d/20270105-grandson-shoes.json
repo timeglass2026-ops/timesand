@@ -1,0 +1,147 @@
+{
+ "title": "My grandson is 30. I still tie his shoes.",
+ "titles": [
+  "My grandson is 30. I still tie his shoes.",
+  "He runs a company. He can't tie his shoes?",
+  "He unties them at my door."
+ ],
+ "first_lines": [
+  "My grandson is thirty. Every morning, I tie his shoes.",
+  "A grown man kneels to nobody. I kneel for his shoes.",
+  "My grandson runs a company. He can't tie his shoes."
+ ],
+ "strongest": "The first: something nobody has ever seen. The viewer thinks there is something wrong with the young man, and that is the trap.",
+ "tema": "nagyszulo",
+ "motivum": "alarc",
+ "nyitas": "ellentet",
+ "motor": "role_reversal",
+ "targy": "the shoelace",
+ "trend": "'Drop the fake smile' and the kind-deed Shorts work with someone who hides something for the sake of another person. Here a grown man pretends to be helpless.",
+ "mag": "The greatest respect is to let someone who is fading go on being needed.",
+ "gondolat": "Who do I let help me, only so that they still feel needed?",
+ "csavar": "The young man can tie them perfectly well: he pulls them open himself before he knocks, because tying is the last thing the old man remembers.",
+ "tippek": [
+  "The grandson lost the use of his hands",
+  "The grandson is spoiled and lazy",
+  "It is a bet or a lucky ritual before work"
+ ],
+ "vissza": "The same picture as at the start, the old hands and the lace, but now we know which of the two is being helped.",
+ "helyszin": "bejárat",
+ "description": "He taught him when he was four. Now look at who is helping whom. This is an invented story.",
+ "question": "Who still needs you to need them?",
+ "hashtags": [
+  "grandson",
+  "grandparents",
+  "memory",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "uj_kellek": [
+  "cipő közelről, mozgó cipőfűzővel"
+ ],
+ "notes_hu": "A néző azt hiszi, a fiatallal van baj. A fordulatnál a cipő a kocsiból kiszállva még be van kötve. Kitalált történet.",
+ "tema3d": "nagyszulo",
+ "lines": [
+  {
+   "say": "My grandson is thirty. Every morning, I tie his shoes.",
+   "see": "Close: old hands with a gold watch tie the lace of a very expensive shoe. The camera rises: a grown man in a suit stands there like a little boy.",
+   "opens": "What is wrong with him?",
+   "hely": "bejarat",
+   "ido": "dusk",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "grandson": "groom"
+   },
+   "targyak": [
+    "watch"
+   ],
+   "erzelem": "puzzled"
+  },
+  {
+   "say": "He runs a company. He can't manage two laces.",
+   "see": "An office high over the city: he signs papers, everybody jumps when he speaks. Under the desk both of his laces hang open.",
+   "opens": "How can that be?",
+   "hely": "iroda",
+   "ido": "morning",
+   "kik": {
+    "grandson": "groom",
+    "boss": "boss"
+   },
+   "targyak": [
+    "list"
+   ],
+   "erzelem": "wonder",
+   "esemeny": "The camera dives under the desk of the most powerful man in the room: open shoelaces."
+  },
+  {
+   "say": "I taught him when he was four. Took all summer.",
+   "see": "Porch, long ago, gold light. A tiny boy, tongue out, Grandpa's big hands around the small ones. The loop holds, the boy throws up his arms.",
+   "opens": "So did he forget it?",
+   "hely": "veranda",
+   "ido": "morning",
+   "kik": {
+    "grandpa": "midgrandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [],
+   "erzelem": "joy"
+  },
+  {
+   "say": "Lately, I'm the one who forgets. Names. Streets. This kitchen.",
+   "see": "Kitchen, cold blue. The old man stands with a cup in his hand and does not know where it goes. Little notes hang on every cupboard.",
+   "opens": "What does he still remember?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "cup",
+    "note"
+   ],
+   "erzelem": "scared"
+  },
+  {
+   "say": "But my hands still know that knot.",
+   "see": "His study, by the fire. He ties an old lace on his knee without looking, again and again, and grows calm.",
+   "opens": "What does the grandson know about it?",
+   "hely": "dolgozo",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "whisky"
+   ],
+   "erzelem": "calm"
+  },
+  {
+   "say": "He can tie them. He unties them at my door.",
+   "see": "Outside, dawn, snow. The grandson gets out of his car, his shoes are tied perfectly. He looks at the door, kneels, pulls both laces open, and rings.",
+   "opens": "Will he ever tell the old man?",
+   "hely": "bejarat",
+   "ido": "snow",
+   "kik": {
+    "grandson": "groom"
+   },
+   "targyak": [
+    "key"
+   ],
+   "erzelem": "moved"
+  },
+  {
+   "say": "For one minute, he's four. And I'm still his grandpa.",
+   "see": "The same picture as at the start. The old man pulls the loop tight and pats the shoe. The young man looks away and swallows.",
+   "opens": "closed: the first picture, now the other way round",
+   "hely": "bejarat",
+   "ido": "dusk",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "grandson": "groom"
+   },
+   "targyak": [
+    "watch"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

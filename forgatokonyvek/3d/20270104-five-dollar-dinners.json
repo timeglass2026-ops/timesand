@@ -1,0 +1,202 @@
+{
+ "title": "I paid my daughter $5 for every dinner I missed.",
+ "titles": [
+  "I paid my daughter $5 for every dinner I missed.",
+  "$18,000 of missed dinners. Look what it became.",
+  "The proudest number of my life was a bill."
+ ],
+ "first_lines": [
+  "Every dinner I missed, I paid my daughter five dollars.",
+  "My daughter got rich because I was never home.",
+  "I had a price for missing dinner. Five dollars."
+ ],
+ "strongest": "The first: a father who pays a fine to his own child. It is wrong and fair at the same time, and the sum begins to grow in the head at once.",
+ "tema": "penz",
+ "motivum": "penzno",
+ "nyitas": "szam",
+ "motor": "the_math",
+ "targy": "the empty plate",
+ "trend": "'$1,000 invested then is worth ... today' runs through the money news every week. Here every dollar on the mountain is an evening, so the bigger the number, the more it hurts.",
+ "mag": "The mountain of gold was exactly as high as the time I had not been there.",
+ "gondolat": "What would my missed evenings be worth if somebody had counted them?",
+ "csavar": "She did not buy a house or a car with it: she bought back her own evenings, so that her children never eat without her.",
+ "tippek": [
+  "She gave the money back to her father",
+  "She bought a big house or a car",
+  "She never touched it and was angry with him"
+ ],
+ "vissza": "Again a dinner table and a plate, but now it is his plate that waits, and he is on time.",
+ "helyszin": "aranyhegy",
+ "description": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "question": "How many dinners did you miss last month?",
+ "hashtags": [
+  "investing",
+  "daughter",
+  "worklife",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "novekedes": {
+  "hozam": 0.07,
+  "ev_tol": 1980,
+  "ev_ig": 2020,
+  "lepes": 8,
+  "havi": 100,
+  "befizet_ev": 15,
+  "egyeb": {
+   "3600": "20 dinners x 12 months x 15 years"
+  },
+  "pontok": [
+   [
+    1980,
+    0,
+    0
+   ],
+   [
+    1986,
+    7200,
+    8856
+   ],
+   [
+    1991,
+    13200,
+    19541
+   ],
+   [
+    1997,
+    18000,
+    35618
+   ],
+   [
+    2003,
+    18000,
+    53454
+   ],
+   [
+    2009,
+    18000,
+    80219
+   ],
+   [
+    2014,
+    18000,
+    112512
+   ],
+   [
+    2020,
+    18000,
+    168850
+   ]
+  ]
+ },
+ "notes_hu": "A látványos rész: az aranyhegy a felhők fölé nő, aztán kiderül, hogy kihagyott vacsorákból van. Havi 100 dollár, évi 7%, 15 év befizetés, 40 év. Kitalált történet.",
+ "tema3d": "befektetes",
+ "lines": [
+  {
+   "say": "Every dinner I missed, I paid my daughter five dollars.",
+   "see": "Kitchen at night, a cold plate under the lamp. Young Grandpa comes in late in his coat and puts five dollars on the empty plate. A small girl watches from the door.",
+   "opens": "What does she do with the money?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa",
+    "girl": "girl"
+   },
+   "targyak": [
+    "plate",
+    "money"
+   ],
+   "erzelem": "sad"
+  },
+  {
+   "say": "Twenty a month. My wife put every dollar in stocks.",
+   "see": "The plate tips over, and the bills fall out of the kitchen into the dark, onto black ground, and turn to gold under his feet. The ground begins to rise.",
+   "opens": "What does it grow into?",
+   "hely": "penzhegy",
+   "kik": {
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "plate",
+    "money"
+   ],
+   "erzelem": "wonder",
+   "szamlalo": "ev+penz",
+   "esemeny": "The kitchen floor falls away and the gold lifts him off the ground."
+  },
+  {
+   "say": "After fifteen years, I stopped paying. The money didn't stop.",
+   "see": "He throws the last five dollars and folds his arms. The mountain goes on without him: roofs, church tower, birds sink away below.",
+   "opens": "How high can it go by itself?",
+   "hely": "penzhegy",
+   "kik": {
+    "grandpa": "midgrandpa"
+   },
+   "targyak": [
+    "coins"
+   ],
+   "erzelem": "shock",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "Eighteen thousand became one hundred sixty-eight thousand.",
+   "see": "Through the clouds, the sun breaks out, gold as far as we can see. He stands on the top with open arms, his beard is white.",
+   "opens": "So why is he not happy?",
+   "hely": "penzhegy",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "cane"
+   ],
+   "erzelem": "proud",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "Then I saw what I stood on. Thirty-six hundred plates.",
+   "see": "He looks down: under the gold the mountain is made of plates, each one full and cold, with a small chair beside it. The wind is the only sound.",
+   "opens": "What did she do with a fortune like that?",
+   "hely": "penzhegy",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "plate"
+   ],
+   "erzelem": "cry",
+   "szamlalo": "penz"
+  },
+  {
+   "say": "She bought one thing with it. All her evenings.",
+   "see": "An office at sunset: the grown daughter puts on her coat, switches off the lamp, the clock says five. She walks out past the rows of people who stay.",
+   "opens": "And her father?",
+   "hely": "iroda",
+   "ido": "gold",
+   "kik": {
+    "daughter": "daughter",
+    "boss": "boss"
+   },
+   "targyak": [
+    "suitcase"
+   ],
+   "erzelem": "hope"
+  },
+  {
+   "say": "Dinner's at six. She keeps a plate warm for me.",
+   "see": "The same kitchen, warm now: she, her little boy and one more plate that steams. Old Grandpa stands in the door, hat in hand, one minute early.",
+   "opens": "closed: the plate from the first picture is full",
+   "hely": "konyha",
+   "ido": "gold",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "daughter": "daughter",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "plate",
+    "hat"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

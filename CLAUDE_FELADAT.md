@@ -6,9 +6,20 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
 ## !! 0s. ONLY 3D FILMS NOW - THIS SECTION BEATS EVERYTHING BELOW (owner 2026-12-28: "Nagyon szuper, ezek menjenek, cseréld le az összes videót a stúdióban, ezeket kezdjük el gyártani, figyeljük meg melyik megy jobban, és az alapján gyártsd le") !!
 - The studio makes ONLY real 3D films (`"format": "film3d"`, engine/film3d, Blender). The pictures are computed on the
   owner's own computer and built by the 3D thread, NOT by this task and NOT on GitHub Actions. config.json "only_3d": true.
-- YOUR JOB IN A RUN: 1. read elemzes/3D-MERES.md (which 3D film goes better) and elemzes/FEJLODESI-NAPLO.md; 2. if
-  fewer than 6 stories wait in `forgatokonyvek/3d/`, write 1-2 new ones there; 3. `python3 pipeline/film3d.py ellenoriz
-  forgatokonyvek/3d/*.json` must print 0 errors; 4. commit. Enough stories waiting? Then change nothing and stop.
+- YOUR JOB IN A RUN (the story engine, owner 2026-12-28: "always stories that are hot right now, very emotional, deep,
+  strong, thought-provoking; the attention prompt in EVERY short film; the investing ones very spectacular, literally what
+  money and time can do; an engine that sees our analytics and knows what to write more of"):
+  1. `python3 pipeline/iromotor.py terv`, then read `elemzes/IRO-MOTOR.md`: how many stories to write ("Most írni kell",
+     at most 3 a run; 0 = change nothing and stop) and the ORDERS: theme, motif, opening, engine, and why. They come from
+     our own numbers and this week's trends. Take the orders from the top. Leave one only when the story you have is
+     clearly stronger, and never leave out "befektetes".
+  2. For each order think of THREE different stories in one sentence each. Keep the one whose turn you did not see coming
+     yourself and that shows the viewer something about their OWN life. Write the turn first, then line 1, then the rest.
+  3. Read it line by line as a stranger who scrolls: cover the next line and say what you would guess. If you guess the
+     turn, or no question is open, rewrite. Then read it backwards: does line 1 mean something else now? It must.
+  4. `python3 pipeline/film3d.py ellenoriz forgatokonyvek/3d/*.json` must print 0. It checks the owner's list, not quality:
+     0 faults is the entry ticket, steps 2 and 3 are the work.
+  5. `git checkout -- elemzes` (the automation writes those files itself), then commit. Never delete a story file, also not when its film is done: the engine compares new stories with all old ones.
 - Do NOT write film / rope / any other old format, do not dress old scripts, do not start the crew, do not touch
   varolista items with format film3d (a change request on one is done by the 3D thread).
 - The old stock in `forgatokonyvek/*.json` is a store of good ideas: a story may be retold for 3D (new words, new turn).
@@ -21,12 +32,29 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
   Grandpa (or a child, or whoever he tells about); TODAY plays in his dark old-money house (whisky, cigar, fireplace,
   golden lions, cane, sea, elegant black car, never flashy); hard times and phones are cold blue. 8-11 shots, every shot
   another place or camera angle, one big readable prop per shot, something new at seconds 4-6 (most people leave there).
-- FILE `forgatokonyvek/3d/YYYYMMDD-short-name.json`: {"title", "titles": [3], "first_lines": [3], "strongest": "which and
-  why", "tema3d": "penz_csalad | ido_gyerek | szulok | testverek | hazassag | munka", "nyitas": "titok | szam | targy |
-  tett | ellentet", "helyszin": "main place", "description": "... This is an invented story.", "question": "one short question for
-  the comments that fits THIS story", "hashtags": [..],
-  "lines": [{"say": "Grandpa's line", "see": "what the viewer sees", "opens": "which question opens"}], "notes_hu"}.
-  Never the same tema3d + nyitas pair as the last 3 films; follow "Mit csinál a következő film" in 3D-MERES.md.
+- SECOND LINE: never ask the viewer ("Want to guess ..."). In our videos that lost the most people (30% in 2 seconds, the
+  others 21-24%; few videos, so the engine keeps measuring it). Something must HAPPEN there: `"esemeny"`.
+- HIDE A SIGN: something in the picture before the turn gives it away to those who watch again (the hat on the pile, the
+  father asleep in church with cracked hands). Write it into "see" and into "notes_hu".
+- DEEP: `"mag"` = the one truth only this story can tell; `"gondolat"` = the question the viewer takes home about their own
+  life. Neither is ever spoken in the film. The feeling must change at the turn.
+- INVESTING (order "befektetes"; `"tema": "penz"` + `"novekedes"`): the growth is an EVENT the viewer stands inside. It stays in one
+  growing place for 2-4 lines (penzhegy = a gold mountain lifts him above the clouds, ket_halom = two people's money side by side,
+  telek = an empty lot becomes a villa, homokora, orlap) with running counters (`"szamlalo": "ev" | "penz" | "ev+penz"` in 3+ lines). Then
+  the turn shows what the number really was: a brother's years, the missed dinners. Money without a person is not a story.
+  You give only {"hozam": 0.07, "ev_tol", "ev_ig", "lepes": 5-8, "havi", "kezdo", "befizet_ev": stops after n years, "kesobb":
+  starts n years later} or two sides "bal" / "jobb" with "nev" ("elkolti": true = spends it all); `python3
+  pipeline/iromotor.py szamol FILE` computes the points. Never write a number the engine did not compute. Other sums go into
+  "egyeb": {"3600": "20 dinners x 12 months x 15 years"}. Description: "Example with 7% a year, not a promise and not advice."
+- FILE `forgatokonyvek/3d/YYYYMMDD-short-name.json` (the date after the last file; good models: 20270105-grandson-shoes, 20270103-ring-eleven-times,
+  20270104-five-dollar-dinners): "title" (max 55 letters), "titles" [3], "first_lines" [3], "strongest" (which and why),
+  "tema" (temak of engine/film3d/keszlet.json), "motivum", "nyitas", "motor" (from the order), "targy" (the one object), "trend"
+  (what people watch now and how this story uses the PATTERN, never its words or pictures), "mag", "gondolat", "csavar" (the
+  turn in 8-35 words), "tippek" [the 3 endings a viewer would guess], "vissza" (how the end leads back to line 1), "helyszin",
+  "description" ("... This is an invented story."), "question" (short, for the comments, fits THIS story), "hashtags", "lines", "notes_hu".
+  Each of "lines": {"say", "see", "opens" (the question in the viewer's words, with ?; the last one: "closed: ..."), "hely", "ido", "kik"
+  {name: figure}, max 3, "targyak" max 2, "erzelem"}, all from keszlet.json, because the 3D films are built from it. 4+ different places
+  (investing: 3+). Something important missing from the kit? Write it into "uj_kellek" [..] and go on.
 
 > THE CREW (owner 2026-12-21 23:31 Budapest: "build a whole agency that works on my videos all the time, on the lights,
 > the stories, the ideas, the sounds, the cuts ... a professional team, everyone has a job, and make the videos like

@@ -88,7 +88,9 @@ def build(measured, items, at=None):
             old.append(m)
             continue
         it = by.get(m["key"], {})
-        new.append(dict(m, **{k: it.get(k) for k, _ in FIELDS if it.get(k)}))
+        import iromotor
+        row = dict(m, **{k: it.get(k) for k, _ in FIELDS if it.get(k)})
+        new.append(dict(row, tema3d=iromotor.theme(it) or row.get("tema3d")))      # one name per theme, old and new ones
     old = [m for m in old if m.get("v48") is not None][-OLD_WINDOW:]
     cmp_ = {k: dict(uj=_med([m.get(k) for m in new]), regi=_med([m.get(k) for m in old])) for k in ("v48", "stayed", "avg_pct")}
     ready = [m for m in new if m.get("v48") is not None]
@@ -167,7 +169,9 @@ def script_problems(v):
         e.append(f"{words} words are about {words / PACE:.0f} s, at most {MAX_S:.0f} s")
     if lines and (GREETING.search(lines[0]["say"]) or lines[0]["say"].rstrip().endswith("?")):
         e.append("line 1 must be one concrete, strange fact (no greeting, no question)")
-    for k in ("title", "tema3d", "nyitas", "helyszin", "titles", "first_lines", "strongest", "description"):
+    if not (v.get("tema3d") or v.get("tema")):
+        e.append("\"tema\" missing")
+    for k in ("title", "nyitas", "helyszin", "titles", "first_lines", "strongest", "description"):
         if not v.get(k):
             e.append(f"\"{k}\" missing")
     if re.search(r"\b(fuck|shit|damn|bitch|ass)\b", " ".join(x["say"] for x in lines[:2]), re.I):
@@ -175,14 +179,21 @@ def script_problems(v):
     return e
 
 
+def ellenoriz(paths):
+    """the length rules here + the story engine's checks (attention, depth, trend, kit, money, stock); 0 = all good"""
+    import iromotor
+    bad = [(os.path.basename(p), x) for p in paths for x in script_problems(json.loads(pathlib.Path(p).read_text(encoding="utf-8")))]
+    bad += iromotor.check(paths)
+    for n, x in sorted(bad):
+        print(n + ":", x)
+    print("hibák:", len(bad))
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
     sys.path.insert(0, str(ROOT / "pipeline"))
     if sys.argv[1:2] == ["ellenoriz"]:
-        bad = 0
-        for p in sys.argv[2:]:
-            for x in script_problems(json.loads(pathlib.Path(p).read_text(encoding="utf-8"))):
-                bad += 1; print(os.path.basename(p) + ":", x)
-        print("hibák:", bad); sys.exit(1 if bad else 0)
+        sys.exit(ellenoriz(sys.argv[2:]))
     elif sys.argv[1:2] == ["meres"]:
         meres()
     else:

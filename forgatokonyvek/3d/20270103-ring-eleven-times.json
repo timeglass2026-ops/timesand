@@ -1,0 +1,153 @@
+{
+ "title": "My mother sold her wedding ring 11 times.",
+ "titles": [
+  "My mother sold her wedding ring 11 times.",
+  "Same ring. Same shop. Every September.",
+  "Who kept bringing the ring back?"
+ ],
+ "first_lines": [
+  "My mother sold her wedding ring eleven times.",
+  "My mother's wedding ring had a price tag every fall.",
+  "The pawnbroker knew my mother's ring by heart."
+ ],
+ "strongest": "The first: you can sell a ring once. Eleven makes no sense, so the viewer has to stay for how it came back.",
+ "tema": "penz",
+ "motivum": "anya",
+ "nyitas": "titok",
+ "motor": "secret_sacrifice",
+ "targy": "the wedding ring",
+ "trend": "Mom Shorts ('Moms who always pick the little one', 5.6 million views) live from a small thing a mother did that we understand too late. Here two parents hide the same thing from each other.",
+ "mag": "They were too poor for a secret, and each of them kept one, so the other would not be ashamed.",
+ "gondolat": "What did my parents give up that they never told me about?",
+ "csavar": "Nobody was kind to her at the shop: her husband worked nights to buy it back every Christmas and never said he knew.",
+ "tippek": [
+  "The pawnbroker was in love with her",
+  "The ring was a fake all along",
+  "The son bought it back when he got rich"
+ ],
+ "vissza": "He owns that shop now and the ring lies in the window with a sign: it was sold eleven times, never again.",
+ "helyszin": "zálogház",
+ "description": "Every September it went over the counter. Every Christmas it was back on her finger. She thought the pawnbroker had a good heart. This is an invented story.",
+ "question": "What did your parents give up for you?",
+ "hashtags": [
+  "mom",
+  "marriage",
+  "family",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "notes_hu": "Az apa az 5. mondatnál alszik a templomban, a keze repedezett: ez a jel. Kitalált történet.",
+ "tema3d": "penz",
+ "lines": [
+  {
+   "say": "My mother sold her wedding ring eleven times.",
+   "see": "Pawn shop, gold dust in the light. A woman's hand pulls off a wedding ring and puts it on the counter. A counter jumps from 1 to 11.",
+   "opens": "How can you sell a ring eleven times?",
+   "hely": "bolt",
+   "ido": "gold",
+   "kik": {
+    "mother": "lady",
+    "broker": "oldman"
+   },
+   "targyak": [
+    "ring",
+    "money"
+   ],
+   "erzelem": "sad"
+  },
+  {
+   "say": "Same ring. Same counter. Every September.",
+   "see": "The pawnbroker lays the money down before she has even opened the door. Behind her the years change: the coat, the snow, the car.",
+   "opens": "Why always September?",
+   "hely": "bolt",
+   "ido": "morning",
+   "kik": {
+    "mother": "ladyteal",
+    "broker": "oldman"
+   },
+   "targyak": [
+    "ring",
+    "money"
+   ],
+   "erzelem": "puzzled",
+   "esemeny": "The money already lies on the counter when she walks in: he knew she was coming."
+  },
+  {
+   "say": "It paid for our school shoes. Dad never knew.",
+   "see": "Morning on the main street: two boys jump in shiny new shoes, she hides her bare hand in her pocket when Dad comes.",
+   "opens": "Will he notice the missing ring?",
+   "hely": "foutca",
+   "ido": "morning",
+   "kik": {
+    "mother": "lady",
+    "boy": "kid",
+    "boy2": "boyone"
+   },
+   "targyak": [
+    "shoebox"
+   ],
+   "erzelem": "proud"
+  },
+  {
+   "say": "But every Christmas, it was back in her drawer.",
+   "see": "Bedroom, a snowy morning. She opens the drawer and holds her breath: the ring lies there in a gift ribbon.",
+   "opens": "Who brings it back?",
+   "hely": "haloszoba",
+   "ido": "morning",
+   "kik": {
+    "mother": "lady"
+   },
+   "targyak": [
+    "ring",
+    "gift"
+   ],
+   "erzelem": "wonder"
+  },
+  {
+   "say": "She thought the pawnbroker had a good heart.",
+   "see": "Church, candlelight. She lights a candle for the pawnbroker, happy. Beside her Dad has fallen asleep sitting up, his hands are cracked.",
+   "opens": "Was it really the pawnbroker?",
+   "hely": "templom",
+   "ido": "night",
+   "kik": {
+    "mother": "lady",
+    "father": "worker"
+   },
+   "targyak": [
+    "ring"
+   ],
+   "erzelem": "happy"
+  },
+  {
+   "say": "Dad scrubbed floors nights. Eleven times, he bought it back.",
+   "see": "The pawn shop at night, a bucket and a brush beside the counter. Dad counts out small bills and coins, puts a finger to his lips. The pawnbroker nods.",
+   "opens": "Did she ever find out?",
+   "hely": "bolt",
+   "ido": "night",
+   "kik": {
+    "father": "worker",
+    "broker": "oldman"
+   },
+   "targyak": [
+    "brush",
+    "coins"
+   ],
+   "erzelem": "moved"
+  },
+  {
+   "say": "I own that shop now. That ring isn't for sale.",
+   "see": "Today: old Grandpa behind the same counter. The ring under glass, beside it the book with eleven lines and two names. He turns the sign.",
+   "opens": "closed: sold eleven times, never again",
+   "hely": "bolt",
+   "ido": "gold",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "ring",
+    "sign"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}
