@@ -135,8 +135,8 @@ def install(comp, hu):
 
     def rows_tr(fn):                               # plates that lay out word by word get the rows already translated
         def w(*a, **k):
-            a = [[tr(r) for r in x] if isinstance(x, (list, tuple)) and x and all(isinstance(r, str) for r in x) else x
-                 for x in a]
+            a = [[tr(r) for r in x] if isinstance(x, (list, tuple)) and x and all(isinstance(r, str) for r in x)
+                 else tr(x) if isinstance(x, str) else x for x in a]       # also small_plate's red word
             return fn(*a, **k)
         return w
     for name in ("title", "tag", "bubble", "small_plate"):
