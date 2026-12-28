@@ -101,10 +101,10 @@
    "name": "he left him plenty",
    "cast": [
      {"who": "GRANDPA_OLD", "seat": "armchair", "do": [[0, "look", "SON"], [0, "feel", "tender"], [1.3, "nod"], [2.2, "look", "camera"], [2.3, "feel", "moved"]]},
-     {"who": "SON", "at": [0.74, -0.8, 0], "face": -48, "do": [[0, "look", "HAT"], [0, "feel", "moved"], [1.6, "look", "GRANDPA_OLD"], [2.4, "feel", "joy"]]}],
+     {"who": "SON", "at": [0.42, -0.52, 0], "face": -60, "do": [[0, "look", "HAT"], [0, "feel", "moved"], [1.6, "look", "GRANDPA_OLD"], [2.4, "feel", "joy"]]}],
    "things": [
-     {"id": "HAT", "kind": "hat", "path": [[0, "in", "GRANDPA_OLD"], [0.35, "in", "SON", {"d": 0.5}]]}],
-   "camera": {"size": "full", "on": ["GRANDPA_OLD", "SON"], "move": "pull"},
+     {"id": "HAT", "kind": "hat", "path": [[0, "in", "GRANDPA_OLD"], [0.35, "in", "SON", {"d": 0.9, "one": true, "side": "L"}]]}],
+   "camera": {"size": "full", "on": ["GRANDPA_OLD", "SON"], "move": "pull", "from": -14},
    "over": [["end", 1.9, ["HE GAVE HIM", "TIME"], "7% a year. An example, not a promise."]]}
  ]
 }

@@ -30,8 +30,8 @@
    "sec": 1.7, "place": "bejarat",
    "name": "he is thirty", "opts": {"ido": "dusk"},
    "cast": [
-     {"who": "GRANDSON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [1.0, "look", "camera"], [1.1, "shrug"]], "at": [0.22, -0.3, 0], "face": -24},
-     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "calm"], [0, "reach", [0.06, -0.46, 0.16], "R"], [0, "reach", [0.12, -0.4, 0.18], "L"], [1.1, "look", "GRANDSON"], [1.2, "feel", "happy"]], "at": [-0.42, -0.4, 0], "face": 58, "pose": "kneel"}],
+     {"who": "GRANDSON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [1.0, "look", "camera"], [1.1, "shrug"]], "at": [0.26, -0.27, 0], "face": -24},
+     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "calm"], [0, "reach", [-0.05, -0.47, 0.24], "R"], [0, "reach", [0.03, -0.39, 0.24], "L"], [1.1, "look", "GRANDSON"], [1.2, "feel", "happy"]], "at": [-0.38, -0.42, 0], "face": 58, "pose": "kneel"}],
    "things": [],
    "camera": {"size": "full", "move": "rise", "on": ["GRANDSON", "GRANDPA_OLD"]},
    "over": [["tag", 0.1, 1.9, "GRANDSON", "AGE 30"]]},
@@ -39,9 +39,9 @@
    "sec": 1.85, "place": "iroda",
    "name": "he runs a company", "opts": {"ido": "morning"},
    "cast": [
-     {"who": "GRANDSON", "do": [[0, "look", "PAPER"], [0, "feel", "firm"], [0.1, "write", "desk"], [0.8, "look", "LEFT"], [0.9, "say", 0.6]], "seat": "chair"},
-     {"who": "LEFT", "do": [[0, "look", "GRANDSON"], [0, "feel", "scared"], [0.95, "hands", "salute"], [1.1, "nod"]], "at": [-1.05, -0.62, 0], "face": 50},
-     {"who": "RIGHT", "do": [[0, "look", "GRANDSON"], [0, "feel", "scared"], [0.95, "nod"], [1.2, "nod"]], "at": [1.05, -0.62, 0], "face": -50}],
+     {"who": "GRANDSON", "do": [[0, "look", "PAPER"], [0, "feel", "firm"], [0.1, "write", [0.05, -0.22, 0.78]], [0.8, "look", "LEFT"], [0.9, "say", 0.6]], "seat": "chair"},
+     {"who": "LEFT", "do": [[0, "look", "GRANDSON"], [0, "feel", "scared"], [0.95, "hands", "salute"], [1.1, "nod"]], "at": [-0.98, 0.2, 0], "face": 48},
+     {"who": "RIGHT", "do": [[0, "look", "GRANDSON"], [0, "feel", "scared"], [0.95, "nod"], [1.2, "nod"]], "at": [0.98, 0.2, 0], "face": -48}],
    "things": [
      {"id": "PAPER", "kind": "letter", "path": [[0, "on", "desk"]], "text": ["THE COMPANY", "SIGN HERE"]}],
    "camera": {"size": "full", "move": "push", "on": ["GRANDSON", "LEFT", "RIGHT"]},
@@ -58,10 +58,10 @@
    "sec": 3.25, "place": "veranda",
    "name": "he was four", "opts": {"ido": "dusk"},
    "cast": [
-     {"who": "BOY", "do": [[0, "look", [0.05, -0.62, 0.15]], [0, "feel", "puzzled"], [0, "reach", [0.1, -0.6, 0.24], "R"], [1.55, "feel", "joy"], [1.6, "hands", "up"], [1.7, "jump"]], "at": [0.26, -0.42, 0], "face": -22},
-     {"who": "GRANDPA_MID", "do": [[0, "look", [0.05, -0.62, 0.15]], [0, "feel", "tender"], [0, "reach", [0.04, -0.56, 0.2], "R"], [0, "reach", [0.1, -0.5, 0.2], "L"], [1.6, "look", "BOY"], [1.7, "feel", "joy"], [1.8, "clap"]], "at": [-0.42, -0.52, 0], "face": 58, "pose": "kneel"}],
+     {"who": "BOY", "do": [[0, "look", [0.14, -0.6, 0.15]], [0, "feel", "puzzled"], [0, "reach", [0.24, -0.56, 0.27], "R"], [1.55, "feel", "joy"], [1.6, "hands", "up"], [1.7, "jump"]], "at": [0.36, -0.4, 0], "face": -22},
+     {"who": "GRANDPA_MID", "do": [[0, "look", [0.14, -0.6, 0.15]], [0, "feel", "tender"], [0, "reach", [0.02, -0.57, 0.27], "R"], [0, "reach", [0.12, -0.5, 0.25], "L"], [1.6, "look", "BOY"], [1.7, "feel", "joy"], [1.8, "clap"]], "at": [-0.39, -0.51, 0], "face": 58, "pose": "kneel"}],
    "things": [],
-   "camera": {"size": "medium", "move": "push", "on": ["BOY", "GRANDPA_MID"]},
+   "camera": {"size": "medium", "move": "push", "on": ["BOY", "GRANDPA_MID"], "from": 24},
    "fx": [["fireflies"]],
    "over": [["plate", 0.1, 1.5, ["AGE 4", "LESSON NO. 61"]]],
    "sound": [["cheer", 1.7]]},
@@ -88,7 +88,7 @@
    "sec": 1.583, "place": "foutca",
    "name": "he can tie them", "opts": {"ido": "snow", "bolt": "hotel", "auto": "sedan"},
    "cast": [
-     {"who": "GRANDSON", "do": [[0, "look", [-0.05, -0.62, 0.1]], [0, "feel", "firm"], [0, "reach", [-0.05, -0.6, 0.16], "R"], [0, "reach", [0.03, -0.56, 0.16], "L"], [1.0, "look", "camera"], [1.1, "feel", "sly"]], "at": [0.1, -0.18, 0], "face": -12, "pose": "kneel"}],
+     {"who": "GRANDSON", "do": [[0, "look", [0.17, -0.45, 0.1]], [0, "feel", "firm"], [0, "reach", [0.15, -0.42, 0.17], "R"], [0, "reach", [0.22, -0.4, 0.17], "L"], [1.0, "look", "camera"], [1.1, "feel", "sly"]], "at": [0.1, -0.18, 0], "face": -12, "pose": "crouch"}],
    "things": [],
    "camera": {"size": "medium", "move": "push", "on": ["GRANDSON"]},
    "fx": [["snow"]],
@@ -108,19 +108,19 @@
    "sec": 1.467, "place": "bejarat",
    "name": "for one minute he is four", "opts": {"ido": "dusk"},
    "cast": [
-     {"who": "BOY", "do": [[0, "look", "GRANDPA_MID"], [0, "feel", "joy"], [0.4, "laugh"]], "at": [0.22, -0.3, 0], "face": -24},
-     {"who": "GRANDPA_MID", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [0.06, -0.46, 0.16], "R"], [0, "reach", [0.12, -0.4, 0.18], "L"], [0.7, "look", "BOY"]], "at": [-0.42, -0.4, 0], "face": 58, "pose": "kneel"}],
+     {"who": "BOY", "do": [[0, "look", "GRANDPA_MID"], [0, "feel", "joy"], [0.4, "laugh"]], "at": [0.42, -0.24, 0], "face": -24},
+     {"who": "GRANDPA_MID", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [-0.05, -0.47, 0.24], "R"], [0, "reach", [0.06, -0.39, 0.22], "L"], [0.7, "look", "BOY"]], "at": [-0.38, -0.42, 0], "face": 58, "pose": "kneel"}],
    "things": [],
-   "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA_MID"]},
+   "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA_MID"], "from": 24},
    "fx": [["fireflies"]]},
   {
    "sec": 2.75, "place": "bejarat",
    "name": "still his grandpa", "opts": {"ido": "dusk"},
    "cast": [
      {"who": "GRANDSON", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [0.9, "look", "right"], [1.0, "feel", "moved"], [1.5, "wipe"]], "at": [0.22, -0.3, 0], "face": -24},
-     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [0.06, -0.46, 0.16], "R"], [0, "reach", [0.12, -0.4, 0.18], "L"], [0.7, "look", "GRANDSON"], [0.9, "feel", "joy"]], "at": [-0.42, -0.4, 0], "face": 58, "pose": "kneel"}],
+     {"who": "GRANDPA_OLD", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [-0.05, -0.47, 0.24], "R"], [0, "reach", [0.06, -0.39, 0.22], "L"], [0.7, "look", "GRANDSON"], [0.9, "feel", "joy"]], "at": [-0.38, -0.42, 0], "face": 58, "pose": "kneel"}],
    "things": [],
-   "camera": {"size": "full", "move": "push", "on": ["GRANDSON", "GRANDPA_OLD"]},
+   "camera": {"size": "full", "move": "push", "on": ["GRANDSON", "GRANDPA_OLD"], "from": 24},
    "over": [["end", 1.1, ["LET THEM", "NEED YOU"]]]}
  ]
 }

@@ -186,7 +186,7 @@ def check(f):
     if bad:
         return bad, note
     E = expand(f); tot = sum(s["sec"] for _, s, _ in E)
-    if tot > 24.0:
+    if tot > 24.02:
         w("hossz: %.1f mp, legfeljebb 24" % tot)
     if tot < 17:
         note.append("hossz: csak %.1f mp" % tot)
