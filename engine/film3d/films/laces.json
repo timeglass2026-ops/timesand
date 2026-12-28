@@ -83,15 +83,16 @@
      {"who": "GRANDPA_OLD", "do": [[0, "look", "camera"], [0, "feel", "calm"], [0.0, "reach", "SHOE", "R"], [0.9, "look", "SHOE"], [1.2, "feel", "tender"]], "seat": "armchair"}],
    "things": [
      {"id": "SHOE", "kind": "shoe", "path": [[0, "on", [0.1, -0.66, 0.6], {"deg": 20}]], "do": [[0.5, "tie"]], "leg": false}],
-   "camera": {"size": "medium", "move": "push", "height": 0.12, "on": ["GRANDPA_OLD", "SHOE"]}},
+   "camera": {"size": "medium", "move": "push", "height": 0.12, "on": ["GRANDPA_OLD", "SHOE"]},
+   "fx": [["glow", "GRANDPA_OLD", "warm", 1.6]]},
   {
    "sec": 1.583, "place": "foutca",
-   "name": "he can tie them", "opts": {"ido": "snow", "bolt": "hotel", "auto": "sedan"},
+   "name": "he can tie them", "opts": {"ido": "snow", "bolt": "books"},
    "cast": [
      {"who": "GRANDSON", "do": [[0, "look", [0.17, -0.45, 0.1]], [0, "feel", "firm"], [0, "reach", [0.15, -0.42, 0.17], "R"], [0, "reach", [0.22, -0.4, 0.17], "L"], [1.0, "look", "camera"], [1.1, "feel", "sly"]], "at": [0.1, -0.18, 0], "face": -12, "pose": "crouch"}],
    "things": [],
-   "camera": {"size": "medium", "move": "push", "on": ["GRANDSON"]},
-   "fx": [["snow"]],
+   "camera": {"size": "medium", "move": "push", "on": ["GRANDSON"], "from": -16},
+   "fx": [["snow"], ["glow", "GRANDSON", "warm", 1.0]],
    "over": [["plate", 0.05, 1.6, ["7:40 AM"]]]},
   {
    "sec": 1.533, "place": "bejarat",
@@ -112,7 +113,7 @@
      {"who": "GRANDPA_MID", "do": [[0, "look", [0.1, -0.45, 0.1]], [0, "feel", "tender"], [0, "reach", [-0.05, -0.47, 0.24], "R"], [0, "reach", [0.06, -0.39, 0.22], "L"], [0.7, "look", "BOY"]], "at": [-0.38, -0.42, 0], "face": 58, "pose": "kneel"}],
    "things": [],
    "camera": {"size": "full", "move": "push", "on": ["BOY", "GRANDPA_MID"], "from": 24},
-   "fx": [["fireflies"]]},
+   "fx": [["fireflies"], ["glow", "GRANDPA_MID", "warm", 0.8]]},
   {
    "sec": 2.75, "place": "bejarat",
    "name": "still his grandpa", "opts": {"ido": "dusk"},

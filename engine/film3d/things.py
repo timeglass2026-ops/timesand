@@ -175,6 +175,12 @@ def _tool(kind="wrench", **o):
     q.obj(kind, r, .003, 2, ink=.003); return Thing(r, .03, (0, 0, -.06), False, (.05, .02, .28), "metal")
 
 
+def _scrub(**o):
+    """a scrubbing brush for floors: a block of wood with bristles, under the hand"""
+    r = empty("scrub"); q = Mesh(); q.box((0, 0, .012), (.080, .175, .030), city.wood("scrubwood", (.40, .22, .09), 2.4, .4, 2)); q.obj("block", r, .012, 3, ink=.003); q = Mesh(); m = flat("scrubhair", (.62, .50, .30), .9)
+    [q.box((-.030 + .015 * i, -.075 + .0166 * j, -.019), (.0105, .0115, .036), m) for i in range(5) for j in range(10)]; q.obj("hair", r); return Thing(r, .03, (0, -.012, -.052), False, (.09, .18, .06), "scribble")
+
+
 def _money(n=6, **o):
     import film as F
     return Thing(F.fan(n), .06, (0, -.02, .02), False, (.12, .02, .12), "paper", True)
@@ -333,7 +339,7 @@ def _shoe(k=1.0, leg=True, col=(.045, .018, .010), tied=True, **o):
     return Thing(r, .10 * k, (0, 0, -.06 * k), True, (.075 * k, .15 * k, .15 * k), "cloth", extra=dict(bow=bow, ends=ends, tied=tied))
 
 
-KINDS = dict(fuse=_fuse, shoe=_shoe, coins=_coins, bag=_bag, safe=_safe, tree=_tree, jar=_jar, gift=lambda **o: _box("gift", **o), cardboard=lambda **o: _box("cardboard", **o), shoebox=lambda **o: _box("shoebox", **{"col": (.30, .16, .09), **o}), book=_book, frame=_frame, ball=_ball, baseball=_baseball, glove=_glove, cup=_cup, phone=_phone, dialphone=_dial, handset=_handset, key=_key, watch=_watch, flowers=_flowers, suitcase=_suitcase, hat=_hat, cake=_cake, bear=_bear, radio=_radio, recorder=_recorder, umbrella=_umbrella, medal=_medal, plate=_plate, popcorn=_popcorn, ring=_ring, bat=_bat, cane=_cane, guitar=_guitar, blanket=_blanket, tv=_tv, wrench=lambda **o: _tool("wrench"), hammer=lambda **o: _tool("hammer"), brush=lambda **o: _tool("brush"), money=_money, twenty=_twenty, whisky=_whisky, plane=_plane, lantern=_lantern, baby=_baby, lion=lambda k=.5, **o: Thing(den.lion(k), .10, (0, 0, -.05), True, (.12, .2, .4 * k), "metal"), can=lambda **o: Thing(props.coffee_can(), .075, (0, 0, -.09), True, (.07, .07, .17), "coin"), lunchbox=lambda **o: _suitcase((.035, .070, .095), .55), **{k: (lambda k: lambda **o: _paper(k, **o))(k) for k in ("note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log")})
+KINDS = dict(scrub=_scrub, fuse=_fuse, shoe=_shoe, coins=_coins, bag=_bag, safe=_safe, tree=_tree, jar=_jar, gift=lambda **o: _box("gift", **o), cardboard=lambda **o: _box("cardboard", **o), shoebox=lambda **o: _box("shoebox", **{"col": (.30, .16, .09), **o}), book=_book, frame=_frame, ball=_ball, baseball=_baseball, glove=_glove, cup=_cup, phone=_phone, dialphone=_dial, handset=_handset, key=_key, watch=_watch, flowers=_flowers, suitcase=_suitcase, hat=_hat, cake=_cake, bear=_bear, radio=_radio, recorder=_recorder, umbrella=_umbrella, medal=_medal, plate=_plate, popcorn=_popcorn, ring=_ring, bat=_bat, cane=_cane, guitar=_guitar, blanket=_blanket, tv=_tv, wrench=lambda **o: _tool("wrench"), hammer=lambda **o: _tool("hammer"), brush=lambda **o: _tool("brush"), money=_money, twenty=_twenty, whisky=_whisky, plane=_plane, lantern=_lantern, baby=_baby, lion=lambda k=.5, **o: Thing(den.lion(k), .10, (0, 0, -.05), True, (.12, .2, .4 * k), "metal"), can=lambda **o: Thing(props.coffee_can(), .075, (0, 0, -.09), True, (.07, .07, .17), "coin"), lunchbox=lambda **o: _suitcase((.035, .070, .095), .55), **{k: (lambda k: lambda **o: _paper(k, **o))(k) for k in ("note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log")})
 
 
 def make(kind, **o):

@@ -16,7 +16,7 @@ FEEL = ("calm", "happy", "joy", "proud", "tender", "sad", "cry", "shock", "wonde
 HANDS = ("rest", "hips", "crossed", "chin", "mouth", "heart", "up", "open", "behind", "phone", "salute", "read", "lap", "fist", "hat", "table", "pockets", "head", "pray", "arms", "belly")
 POSES = ("stand", "sit", "kneel", "crouch", "bed", "edge", "floor", "boss")
 KINDS = ("jar", "gift", "cardboard", "shoebox", "book", "frame", "ball", "baseball", "glove", "cup", "phone", "dialphone", "handset", "key", "watch", "flowers", "suitcase", "hat", "cake", "bear", "radio", "recorder", "umbrella", "medal", "wrench", "hammer", "brush", "money", "twenty", "whisky", "plane", "lantern", "baby", "lion", "can",
-         "lunchbox", "note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log", "plate", "popcorn", "ring", "bat", "cane", "guitar", "blanket", "tv", "coins", "bag", "safe", "tree", "fuse", "shoe")
+         "lunchbox", "note", "letter", "card", "ticket", "bill", "list", "photo", "calendar", "sign", "badge", "exam", "log", "plate", "popcorn", "ring", "bat", "cane", "guitar", "blanket", "tv", "coins", "bag", "safe", "tree", "fuse", "shoe", "scrub")
 ORDERS = dict(feel=1, look=1, hands=1, walk=2, turn=1, nod=0, shake=0, sigh=0, shrug=0, wave=0, clap=0, laugh=0, sob=0, gasp=0, wipe=0, jump=0, say=0, rise=0, sit=0, down=0, step=2, lean=1, touch=1, hug=1, hold_hands=1, reach=1, write=1, free=0)
 STATES = ("in", "read", "show", "up", "low", "ear", "on", "throw", "drop", "pin")
 SIZES = ("close", "medium", "full", "wide", "thing"); MOVES = ("hold", "push", "pull", "rise", "sink", "orbit", "side", "follow")
@@ -140,7 +140,7 @@ def heard(f, s):
 
 
 SOUND = dict(jar="glass", gift="wood", cardboard="wood", shoebox="wood", ball="thud", baseball="thud", glove="cloth", cup="clink", phone="click", dialphone="ring", handset="click", key="keys", watch="tick", flowers="leaves", suitcase="wood", hat="cloth", cake="clink", bear="cloth", radio="click", recorder="click", umbrella="cloth",
-             fuse="metal", shoe="cloth", coins="coin", bag="coin", safe="metal", tree="leaves", medal="coin", wrench="metal", hammer="metal", brush="scribble", whisky="clink", plane="metal", lantern="clink", baby="cloth", lion="metal", can="coin", lunchbox="metal", plate="clink", popcorn="leaves", ring="coin", bat="wood", cane="wood", guitar="wood", blanket="cloth", tv="click")
+             fuse="metal", shoe="cloth", scrub="scribble", coins="coin", bag="coin", safe="metal", tree="leaves", medal="coin", wrench="metal", hammer="metal", brush="scribble", whisky="clink", plane="metal", lantern="clink", baby="cloth", lion="metal", can="coin", lunchbox="metal", plate="clink", popcorn="leaves", ring="coin", bat="wood", cane="wood", guitar="wood", blanket="cloth", tv="click")
 SOUNDS = ("paper", "glass", "wood", "thud", "cloth", "clink", "click", "ring", "keys", "tick", "leaves", "coin", "metal", "scribble", "step_wood", "step_stone", "step_grass", "step_sand", "step_tile", "step_carpet", "crunch", "breath", "claps", "cheer", "write", "lid", "pop", "boom", "whoosh", "chime", "flutter", "thunder", "camera",
           "bell", "doorbell", "knock", "door", "creak", "snore", "smash", "splash", "blub", "engine", "horn", "train", "projector", "heart", "bat", "applause", "magic", "laugh", "drum", "phone_ring", "monitor", "siren", "wind", "shutter", "cash")
 

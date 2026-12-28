@@ -463,7 +463,7 @@ def light(kind, loc, energy, col, size=.5, look=None, spot=None, blend=.6, name=
         d.spot_size, d.spot_blend = math.radians(spot or 60), blend
     d.use_shadow = shadow
     if name in ("key", "rim", "rim2", "fill", "skyfill", "moon", "shoplight", "glowlight"):          # helpers must not show in the air or as spots on paint
-        d.volume_factor = 0.0; d.specular_factor = .12 if name in ("key", "shoplight") else .5
+        d.volume_factor = 0.0; d.specular_factor = .12 if name in ("key", "shoplight") else 0.0 if name == "glowlight" else .5     # a glow beside a face would be a white disc in the window
     if name in ("post", "lantern", "lamp", "candle", "chandelier", "fire", "picturelight"):                      # a bare bulb this near would burn a patch into the air
         d.volume_factor = .25
     o = link(bpy.data.objects.new(name, d)); o.location = loc

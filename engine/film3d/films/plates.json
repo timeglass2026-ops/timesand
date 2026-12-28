@@ -55,7 +55,8 @@
    "things": [
      {"id": "COINS", "kind": "coins", "path": [[0, "in", "GRANDPA_MID", {"side": "L"}], [0.45, "throw", [1.1, -1.1, -0.2], {"d": 0.5}]]}],
    "camera": {"size": "wide", "move": "pull", "height": 0.14},
-   "over": [["plate", 0.05, 1.1, ["1995", "LAST PAYMENT"]], ["count", 1.15, 3.3, "WORTH", 30259, 85000, {"fmt": "$%d", "keys": [[1.15, 30259], [2.1, 53454], [3.0, 85000]], "round": -1, "ev": [1995, 2010], "until": 3.0}]]},
+   "over": [["plate", 0.05, 1.1, ["1995", "LAST PAYMENT"]], ["count", 1.15, 3.3, "WORTH", 30259, 85000, {"fmt": "$%d", "keys": [[1.15, 30259], [2.1, 53454], [3.0, 85000]], "round": -1, "ev": [1995, 2010], "until": 3.0}]],
+   "fx": [["glow", "GRANDPA_MID", "warm", 0.9]]},
   {
    "sec": 3.167, "place": "penzhegy",
    "name": "on the top", "opts": {"tol": 0.503, "ig": 1.0},
@@ -71,7 +72,8 @@
    "cast": [
      {"who": "GRANDPA_OLD", "at": "ground", "face": 0, "do": [[0, "look", "camera"], [0, "feel", "proud"], [0.35, "look", [0.15, -0.75, -0.1]], [0.7, "feel", "shock"], [1.0, "hands", "mouth"]]}],
    "things": [],
-   "camera": {"size": "medium", "move": "push", "height": 0.12, "amount": 1.5}},
+   "camera": {"size": "medium", "move": "push", "height": 0.12, "amount": 1.5},
+   "fx": [["glow", "GRANDPA_OLD", "warm", 0.9]]},
   {
    "sec": 1.933, "place": "penzhegy",
    "name": "the hill is made of dinners", "opts": {"tol": 1.0, "ig": 1.0, "anyag": "tanyer"},
