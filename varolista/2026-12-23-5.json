@@ -16,7 +16,7 @@
  "script": {
   "seed": 91,
   "palette": "amber",
-  "turn": 5,
+  "turn": 4,
   "notes": "1955 his mother cleans offices at night, he does homework under the desk (her thread holds him); he climbs; weekly calls shrink 52 -> 6 a year; 1980 he buys her a house; 3 years there, he visits 4 times (36 months, 4 visits). Not advice.",
   "shots": [
    {
@@ -248,7 +248,7 @@
      "rain": 0.6,
      "screen": "green"
     },
-    "narration": "Nineteen fifty-five. She cleaned. I did homework under her desk.",
+    "narration": "Nineteen fifty-five. I did homework under her desk.",
     "actors": [
      {
       "id": "mom",
@@ -358,7 +358,7 @@
       ]
      ]
     },
-    "narration": "She held the rope. I climbed. Night school. Sales.",
+    "narration": "She held the rope. I climbed.",
     "actors": [
      {
       "id": "young",
@@ -458,157 +458,6 @@
     }
    },
    {
-    "name": "storm",
-    "set": {
-     "name": "stairs",
-     "storm": 1.0,
-     "sky": 0.25,
-     "grow": 14,
-     "strikes": [
-      0.8
-     ],
-     "break": [
-      0.85,
-      11,
-      3
-     ]
-    },
-    "narration": "I got busy. The calls got shorter.",
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 320,
-      "look": "young_grandpa",
-      "x": 1440,
-      "f": 1,
-      "z": 1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        0.9,
-        "scared"
-       ],
-       [
-        2.4,
-        "sad"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "trudge",
-        "to": 1540,
-        "speed": 200
-       },
-       {
-        "t": 0.85,
-        "do": "drop",
-        "to": 1380,
-        "dx": -0.5,
-        "lie": 0.6
-       },
-       {
-        "t": 2.2,
-        "do": "getup",
-        "dur": 1.2
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1440,
-        700
-       ],
-       1.3
-      ],
-      [
-       0.85,
-       [
-        1460,
-        680
-       ],
-       1.38
-      ],
-      [
-       2.2,
-       [
-        1400,
-        720
-       ],
-       1.25,
-       "expo_out"
-      ],
-      [
-       "d",
-       [
-        1400,
-        720
-       ],
-       1.3
-      ]
-     ],
-     "shake": [
-      [
-       0.82,
-       0.9,
-       36
-      ]
-     ],
-     "punch": [
-      [
-       0.82,
-       0.14
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": 1.2,
-      "dur": "d-0.2",
-      "box": "52 CALLS. THEN 6.",
-      "gold": [
-       "6."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "shorter."
-    ],
-    "threads": [
-     {
-      "from": "young:r_hand",
-      "to": [
-       200,
-       1532
-      ],
-      "t": [
-       0,
-       99
-      ],
-      "sag": 15,
-      "tension": 1.0
-     }
-    ],
-    "dur": 3.6,
-    "keep": true,
-    "mood": "sad",
-    "sfx": [
-     [
-      0.8,
-      "thunder",
-      0.5
-     ]
-    ]
-   },
-   {
     "name": "summit",
     "set": {
      "name": "stairs",
@@ -648,7 +497,7 @@
       700
      ]
     },
-    "narration": "Nineteen eighty. I bought her a house with a garden.",
+    "narration": "Nineteen eighty. I bought her a house.",
     "actors": [
      {
       "id": "young",
@@ -772,7 +621,7 @@
      "bulb_out": "v1-0.3",
      "clock": true
     },
-    "narration": "Three years in that house. I visited four times. Then, gone.",
+    "narration": "Three years. I visited four times. Then, gone.",
     "actors": [
      {
       "id": "mom",
@@ -868,7 +717,7 @@
      "era": "now",
      "neon": "gold"
     },
-    "narration": "She didn't want the house. She wanted me.",
+    "narration": "She wanted me. Not a house.",
     "actors": [
      {
       "id": "gp",
@@ -974,7 +823,7 @@
      "era": "now",
      "neon": "gold"
     },
-    "narration": "Skip the gift. Visit your mother.",
+    "narration": "Visit your mother.",
     "actors": [
      {
       "id": "gp",
@@ -1079,7 +928,7 @@
     "sub_gold": [
      "Visit"
     ],
-    "tail": 1,
+    "tail": 0.6,
     "mood": "cold",
     "threads": [
      {
@@ -1098,209 +947,184 @@
   "format": "rope",
   "title": "Mom scrubbed floors. I bought her a house."
  },
- "duration": 43.6,
+ "duration": 33.9,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "bar",
-   "dur": 4.13,
+   "dur": 4.0,
    "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.13
+   "end": 4.0
   },
   {
    "type": "film",
    "name": "question",
    "set": "bar",
-   "dur": 2.78,
+   "dur": 2.89,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.13,
-   "end": 6.91
+   "start": 4.0,
+   "end": 6.89
   },
   {
    "type": "film",
    "name": "1955",
    "set": "office",
-   "dur": 7.14,
-   "words": 10,
+   "dur": 5.28,
+   "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 6.91,
-   "end": 14.05
+   "start": 6.89,
+   "end": 12.17
   },
   {
    "type": "film",
    "name": "climb",
    "set": "stairs",
-   "dur": 5.44,
-   "words": 9,
+   "dur": 3.9,
+   "words": 6,
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 14.05,
-   "end": 19.49
-  },
-  {
-   "type": "film",
-   "name": "storm",
-   "set": "stairs",
-   "dur": 3.6,
-   "words": 7,
-   "hook": false,
-   "turn": false,
-   "i": 4,
-   "start": 19.49,
-   "end": 23.09
+   "start": 12.17,
+   "end": 16.07
   },
   {
    "type": "film",
    "name": "summit",
    "set": "stairs",
    "dur": 4.6,
-   "words": 10,
+   "words": 7,
    "hook": false,
    "turn": true,
-   "i": 5,
-   "start": 23.09,
-   "end": 27.69
+   "i": 4,
+   "start": 16.07,
+   "end": 20.67
   },
   {
    "type": "film",
    "name": "four visits",
    "set": "apartment",
-   "dur": 6.15,
-   "words": 11,
+   "dur": 5.11,
+   "words": 8,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 27.69,
-   "end": 33.84
+   "i": 5,
+   "start": 20.67,
+   "end": 25.78
   },
   {
    "type": "film",
    "name": "wanted me",
    "set": "bar",
-   "dur": 6.52,
-   "words": 8,
+   "dur": 6.21,
+   "words": 6,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 33.84,
-   "end": 40.36
+   "i": 6,
+   "start": 25.78,
+   "end": 31.99
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "bar",
-   "dur": 3.22,
-   "words": 6,
+   "dur": 1.89,
+   "words": 3,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 40.36,
-   "end": 43.58
+   "i": 7,
+   "start": 31.99,
+   "end": 33.88
   }
  ],
- "turn_time": 23.19,
- "drop_at": 23.19,
+ "turn_time": 16.17,
+ "drop_at": 16.17,
  "muszter": {
-  "ok": false,
-  "jelentes": {
-   "vago": [
-    "1955: 7.1 s long, cut into it",
-    "wanted me: 6.5 s long, cut into it",
-    "44 s long (target 25-35 s)"
-   ]
-  },
+  "ok": true,
+  "jelentes": {},
   "meres": {
    "feny": [
     {
      "shot": "punch",
-     "atlag": 44.5,
-     "kontraszt": 178.5
+     "atlag": 44.4,
+     "kontraszt": 177.5
     },
     {
      "shot": "question",
-     "atlag": 40.3,
-     "kontraszt": 155.0
+     "atlag": 45.4,
+     "kontraszt": 175.0
     },
     {
      "shot": "1955",
-     "atlag": 57.0,
-     "kontraszt": 134.0
+     "atlag": 61.1,
+     "kontraszt": 135.5
     },
     {
      "shot": "climb",
-     "atlag": 46.5,
-     "kontraszt": 220.0
-    },
-    {
-     "shot": "storm",
-     "atlag": 47.3,
-     "kontraszt": 192.5
+     "atlag": 50.7,
+     "kontraszt": 221.0
     },
     {
      "shot": "summit",
-     "atlag": 125.9,
-     "kontraszt": 212.5
+     "atlag": 125.3,
+     "kontraszt": 213.0
     },
     {
      "shot": "four visits",
      "atlag": 39.0,
-     "kontraszt": 106.0
+     "kontraszt": 111.0
     },
     {
      "shot": "wanted me",
-     "atlag": 35.9,
-     "kontraszt": 152.0
+     "atlag": 34.1,
+     "kontraszt": 138.0
     },
     {
      "shot": "kicker",
-     "atlag": 48.5,
-     "kontraszt": 205.0
+     "atlag": 45.8,
+     "kontraszt": 178.0
     }
    ],
    "mozgas": {
-    "mean_diff": 5.008,
-    "moving_frames": 0.996,
-    "longest_still_s": 0.03,
-    "hard_cuts": 113
+    "mean_diff": 5.114,
+    "moving_frames": 0.983,
+    "longest_still_s": 0.0,
+    "hard_cuts": 91
    },
    "hang": {
-    "lufs": -14.4,
-    "lra": 3.6,
+    "lufs": -14.9,
+    "lra": 4.3,
     "peak": -1.3,
-    "silences": [
-     [
-      42.6,
-      1.0
-     ]
-    ]
+    "silences": []
    },
-   "hossz": 43.6
+   "hossz": 33.87
   }
  },
  "key": "2026-12-23-5",
- "version": 1,
- "status": "approved",
+ "version": 2,
+ "status": "archived",
  "created": "2026-12-24T00:27:32",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v1.mp4",
- "video_sha": "8753e2267db36c92b6e21da7d6dd710ac9a7d2fc",
- "save_sha": "da1b93f363936b8ccf97203560d5045586e4d61d",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-5-v2.mp4",
+ "video_sha": "64bf3d56f8a4c5a9c29f87b7219c66d53f29dd96",
+ "save_sha": "16e9d6580e69b9adce2003f2d26ab8be291bfcfe",
  "platform_text": {
   "youtube": "Grandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it. What would you plan for this weekend?\n\n#visitmom #success #mom #mothersacrifice #grandpaknows",
   "tiktok": "Mom scrubbed floors. I bought her a house. What would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows #visitmom #fyp",
   "facebook": "Mom scrubbed floors. I bought her a house.\n\nGrandpa's mother cleaned offices at night so he could climb. He bought her a house and then forgot to visit it.\n\nWhat would you do with that hour?\n\n#mom #mothersacrifice #grandpaknows",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:23.2-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.2-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-24T00:29:15",
- "when": "2026-12-29T19:41:00"
+ "updated": "2026-12-28T01:37:03",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "archived_from": "approved",
+ "archived_when": "2026-12-29T19:41:00",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28)."
 }

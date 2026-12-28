@@ -18,7 +18,7 @@
  "csavar": "She did not miss him by accident: she rang when he was out, to hear his recorded greeting and hold the phone up to his dead father's photo.",
  "csavar_shot": 7,
  "fejlesztes": "2026-12-25 rewrite: no 'I let it ring' excuse any more; it opens on an odd fact (she only rang an empty house), the greeting is planted in shot 4 and flips in shot 8; wordless Friday when he finally waits by the phone; new places (car lot at night, Mom's living room); the order is a greeting to record, not 'call her'",
- "note": "Kitalált történet, nincs pénzszámítás. 11 üzenet: a számláló a mai péntek esti visszahallgatást mutatja (1-től 11-ig). 1989, péntek este 7: a fiú 9-ig dolgozik, anyja tudja, hogy üres a ház.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet, nincs pénzszámítás. 11 üzenet: a számláló a mai péntek esti visszahallgatást mutatja (1-től 11-ig). 1989, péntek este 7: a fiú 9-ig dolgozik, anyja tudja, hogy üres a ház.",
  "stab": {
   "iro": {
    "note": "Az anya kérdése végig ott van az első mondatban: azért hívta az üres házat, hogy a fia hangját hallja a rögzítőn, és ezt a papa csak az utolsó szalagról tudja meg.",
@@ -2148,5 +2148,238 @@
     ]
    }
   ]
- }
+ },
+ "duration": 41.6,
+ "timeline": [
+  {
+   "type": "film",
+   "name": "punch",
+   "set": "den",
+   "dur": 3.09,
+   "words": 7,
+   "hook": true,
+   "turn": false,
+   "i": 0,
+   "start": 0.0,
+   "end": 3.09
+  },
+  {
+   "type": "film",
+   "name": "question",
+   "set": "den",
+   "dur": 3.03,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 1,
+   "start": 3.09,
+   "end": 6.12
+  },
+  {
+   "type": "film",
+   "name": "sold_cars",
+   "set": "lot",
+   "dur": 4.6,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 2,
+   "start": 6.12,
+   "end": 10.72
+  },
+  {
+   "type": "film",
+   "name": "seven_sharp",
+   "set": "home",
+   "dur": 3.2,
+   "words": 6,
+   "hook": false,
+   "turn": false,
+   "i": 3,
+   "start": 10.72,
+   "end": 13.92
+  },
+  {
+   "type": "film",
+   "name": "try_sundays",
+   "set": "lot",
+   "dur": 4.7,
+   "words": 8,
+   "hook": false,
+   "turn": false,
+   "i": 4,
+   "start": 13.92,
+   "end": 18.62
+  },
+  {
+   "type": "film",
+   "name": "no_message",
+   "set": "apartment",
+   "dur": 3.81,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 5,
+   "start": 18.62,
+   "end": 22.43
+  },
+  {
+   "type": "film",
+   "name": "he_stayed_home",
+   "set": "apartment",
+   "dur": 2.4,
+   "words": 0,
+   "hook": false,
+   "turn": false,
+   "i": 6,
+   "start": 22.43,
+   "end": 24.83
+  },
+  {
+   "type": "film",
+   "name": "hear_that_joe",
+   "set": "home",
+   "dur": 6.05,
+   "words": 11,
+   "hook": false,
+   "turn": true,
+   "i": 7,
+   "start": 24.83,
+   "end": 30.88
+  },
+  {
+   "type": "film",
+   "name": "greeting",
+   "set": "den",
+   "dur": 5.94,
+   "words": 9,
+   "hook": false,
+   "turn": false,
+   "i": 8,
+   "start": 30.88,
+   "end": 36.82
+  },
+  {
+   "type": "film",
+   "name": "i_play_hers",
+   "set": "den",
+   "dur": 1.98,
+   "words": 4,
+   "hook": false,
+   "turn": false,
+   "i": 9,
+   "start": 36.82,
+   "end": 38.8
+  },
+  {
+   "type": "film",
+   "name": "kicker",
+   "set": "den",
+   "dur": 2.8,
+   "words": 5,
+   "hook": false,
+   "turn": false,
+   "i": 10,
+   "start": 38.8,
+   "end": 41.6
+  }
+ ],
+ "turn_time": 26.34,
+ "drop_at": 26.34,
+ "muszter": {
+  "ok": false,
+  "jelentes": {
+   "vago": [
+    "42 s long (target 25-35 s)"
+   ]
+  },
+  "meres": {
+   "feny": [
+    {
+     "shot": "punch",
+     "atlag": 39.7,
+     "kontraszt": 136.0
+    },
+    {
+     "shot": "question",
+     "atlag": 34.2,
+     "kontraszt": 113.0
+    },
+    {
+     "shot": "sold_cars",
+     "atlag": 89.2,
+     "kontraszt": 206.5
+    },
+    {
+     "shot": "seven_sharp",
+     "atlag": 106.9,
+     "kontraszt": 131.0
+    },
+    {
+     "shot": "try_sundays",
+     "atlag": 112.9,
+     "kontraszt": 155.0
+    },
+    {
+     "shot": "no_message",
+     "atlag": 44.9,
+     "kontraszt": 164.0
+    },
+    {
+     "shot": "he_stayed_home",
+     "atlag": 33.7,
+     "kontraszt": 143.0
+    },
+    {
+     "shot": "hear_that_joe",
+     "atlag": 85.5,
+     "kontraszt": 173.0
+    },
+    {
+     "shot": "greeting",
+     "atlag": 33.6,
+     "kontraszt": 138.0
+    },
+    {
+     "shot": "i_play_hers",
+     "atlag": 34.6,
+     "kontraszt": 107.0
+    },
+    {
+     "shot": "kicker",
+     "atlag": 36.1,
+     "kontraszt": 114.0
+    }
+   ],
+   "mozgas": {
+    "mean_diff": 2.921,
+    "moving_frames": 0.986,
+    "longest_still_s": 0.03,
+    "hard_cuts": 40
+   },
+   "hang": {
+    "lufs": -14.9,
+    "lra": 4.1,
+    "peak": -0.5,
+    "silences": []
+   },
+   "hossz": 41.6
+  }
+ },
+ "key": "2026-12-28-3",
+ "version": 1,
+ "status": "archived",
+ "created": "2026-12-28T01:00:04",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-3-v1.mp4",
+ "video_sha": "6b003accec483c09c954be0e7d2b15ad4ca87bd9",
+ "save_sha": "dfd580940733802daa86c3d863dcaff8084f4cbd",
+ "platform_text": {
+  "youtube": "Every Friday his mother rang the house when nobody was in. Grandpa thought it was bad timing, until the last tape kept rolling. What's one hour you'd take back?\n\n#grandpaknows #familystories #mom #voicemail #answeringmachine",
+  "tiktok": "11 voicemails from Mom. I kept every one. Who would you call tonight?\n\n#mom #voicemail #answeringmachine #grandpaknows #fyp",
+  "facebook": "11 voicemails from Mom. I kept every one.\n\nEvery Friday his mother rang the house when nobody was in. Grandpa thought it was bad timing, until the last tape kept rolling.\n\nWho would you call tonight?\n\n#mom #voicemail #answeringmachine",
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:26.3-nél szóljon (itt jön a fordulat)."
+ },
+ "updated": "2026-12-28T01:37:03",
+ "archived_from": "approved",
+ "archived_when": "2027-01-03T12:34:00"
 }

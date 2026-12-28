@@ -13,7 +13,7 @@
  "tema": "penz",
  "otlet": "sajat",
  "fejlesztes": "inspiracio 2026-12-13 #2 'Two couples. Same Friday night.' + #1 'Who's ahead in year N?' open loop; rope with Grandma; money with a family angle (they still dance), 520 FRIDAYS counter, $43,000 summit, 3 money storms",
- "note": "Példa: heti $60 = évi $3,120, 10 év, évi 7% (példa, nem ígéret): 3120 x 13.8 = kb. $43,100.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Példa: heti $60 = évi $3,120, 10 év, évi 7% (példa, nem ígéret): 3120 x 13.8 = kb. $43,100.",
  "script": {
   "format": "film",
   "title": "Two couples. Same Friday night. Who's ahead in year 10?",
@@ -229,7 +229,7 @@
      "car_col": "gold",
      "rain": 0.2
     },
-    "narration": "Nineteen eighty-one. Vic and Donna ate out. Eighty bucks.",
+    "narration": "Eighty-one. Vic and Donna ate out. Eighty bucks.",
     "actors": [
      {
       "id": "vic",
@@ -807,105 +807,6 @@
     ]
    },
    {
-    "name": "still",
-    "set": {
-     "name": "bar",
-     "era": "now",
-     "neon": "teal"
-    },
-    "narration": "And we danced every Friday. Forty more years.",
-    "actors": [
-     {
-      "id": "gp",
-      "kind": "old",
-      "h": 540,
-      "look": "grandpa",
-      "props": {
-       "r": "cigar"
-      },
-      "do": [
-       {
-        "t": -4,
-        "do": "sit",
-        "style": "boss",
-        "seat": "booth"
-       },
-       {
-        "t": "v1-0.6",
-        "dur": 2,
-        "do": "puff"
-       }
-      ],
-      "face": [
-       [
-        0,
-        "cool"
-       ],
-       [
-        "v1-0.5",
-        "smile"
-       ]
-      ]
-     },
-     {
-      "id": "kid",
-      "kind": "kid",
-      "h": 330,
-      "look": "kid",
-      "x": 2090,
-      "f": -1,
-      "props": {
-       "r": "phone"
-      },
-      "face": "smile",
-      "do": [
-       {
-        "t": 0,
-        "do": "idle"
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        1760,
-        1100
-       ],
-       1.9
-      ],
-      [
-       "d",
-       [
-        1745,
-        1090
-       ],
-       2.1
-      ]
-     ]
-    },
-    "text": [
-     {
-      "t": "v0+0.2",
-      "dur": "d-0.2",
-      "box": "STILL DANCING.",
-      "gold": [
-       "DANCING."
-      ]
-     }
-    ],
-    "sub_gold": [
-     "danced"
-    ],
-    "trans": {
-     "type": "unbubble",
-     "dur": 0.85
-    },
-    "mood": "tender"
-   },
-   {
     "name": "kicker",
     "set": {
      "name": "bar",
@@ -1026,11 +927,15 @@
       "tension": 0.8,
       "grow": 0.6
      }
-    ]
+    ],
+    "trans": {
+     "type": "unbubble",
+     "dur": 0.85
+    }
    }
   ]
  },
- "duration": 38.7,
+ "duration": 34.1,
  "timeline": [
   {
    "type": "film",
@@ -1060,13 +965,13 @@
    "type": "film",
    "name": "vic",
    "set": "street",
-   "dur": 6.41,
-   "words": 9,
+   "dur": 6.07,
+   "words": 8,
    "hook": false,
    "turn": false,
    "i": 2,
    "start": 7.84,
-   "end": 14.25
+   "end": 13.91
   },
   {
    "type": "film",
@@ -1077,8 +982,8 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 14.25,
-   "end": 17.64
+   "start": 13.91,
+   "end": 17.3
   },
   {
    "type": "film",
@@ -1089,8 +994,8 @@
    "hook": false,
    "turn": false,
    "i": 4,
-   "start": 17.64,
-   "end": 21.0
+   "start": 17.3,
+   "end": 20.66
   },
   {
    "type": "film",
@@ -1101,8 +1006,8 @@
    "hook": false,
    "turn": false,
    "i": 5,
-   "start": 21.0,
-   "end": 25.2
+   "start": 20.66,
+   "end": 24.86
   },
   {
    "type": "film",
@@ -1113,36 +1018,24 @@
    "hook": false,
    "turn": true,
    "i": 6,
-   "start": 25.2,
-   "end": 29.6
-  },
-  {
-   "type": "film",
-   "name": "still",
-   "set": "bar",
-   "dur": 5.17,
-   "words": 8,
-   "hook": false,
-   "turn": false,
-   "i": 7,
-   "start": 29.6,
-   "end": 34.77
+   "start": 24.86,
+   "end": 29.26
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "bar",
-   "dur": 3.96,
+   "dur": 4.8,
    "words": 6,
    "hook": false,
    "turn": false,
-   "i": 8,
-   "start": 34.77,
-   "end": 38.73
+   "i": 7,
+   "start": 29.26,
+   "end": 34.06
   }
  ],
- "turn_time": 25.8,
- "drop_at": 25.8,
+ "turn_time": 25.46,
+ "drop_at": 25.46,
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -1160,7 +1053,7 @@
     },
     {
      "shot": "vic",
-     "atlag": 58.8,
+     "atlag": 59.5,
      "kontraszt": 163.5
     },
     {
@@ -1170,58 +1063,55 @@
     },
     {
      "shot": "60",
-     "atlag": 59.5,
-     "kontraszt": 190.0
+     "atlag": 58.8,
+     "kontraszt": 188.5
     },
     {
      "shot": "520",
-     "atlag": 48.0,
-     "kontraszt": 233.0
+     "atlag": 48.6,
+     "kontraszt": 231.5
     },
     {
      "shot": "summit",
-     "atlag": 135.2,
-     "kontraszt": 219.0
-    },
-    {
-     "shot": "still",
-     "atlag": 37.6,
-     "kontraszt": 154.0
+     "atlag": 133.3,
+     "kontraszt": 219.5
     },
     {
      "shot": "kicker",
-     "atlag": 50.1,
-     "kontraszt": 217.0
+     "atlag": 52.7,
+     "kontraszt": 218.0
     }
    ],
    "mozgas": {
-    "mean_diff": 5.219,
-    "moving_frames": 0.998,
-    "longest_still_s": 0.03,
-    "hard_cuts": 93
+    "mean_diff": 5.476,
+    "moving_frames": 0.997,
+    "longest_still_s": 0.0,
+    "hard_cuts": 95
    },
    "hang": {
-    "lufs": -14.1,
-    "lra": 4.3,
+    "lufs": -14.0,
+    "lra": 5.2,
     "peak": -1.4,
     "silences": []
    },
-   "hossz": 38.73
+   "hossz": 34.07
   }
  },
  "key": "2026-12-26-2",
- "version": 1,
- "status": "approved",
+ "version": 2,
+ "status": "archived",
  "created": "2026-12-27T00:15:54",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-26-2-v1.mp4",
- "video_sha": "871155330e9301f792dc958c8e6b536bbe8aa7db",
- "save_sha": "74e7eb38dc12b0541c821e143aaa57c4966a9cf3",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-26-2-v2.mp4",
+ "video_sha": "e8c2b83c67a7b8948b9396e98fc755de22ab739c",
+ "save_sha": "87f8f7144404d99881399d943ce6c31b8f7027fd",
  "platform_text": {
   "youtube": "Vic and Donna ate out every Friday. Grandpa and Grandma cooked at home and danced in the kitchen.\n\n#couples #budgeting #datenight #grandpaknows #investing",
   "tiktok": "Two couples. Same Friday night. Who's ahead in year 10? Who is waiting for you to look up?\n\n#couples #budgeting #datenight #grandpaknows #fyp",
   "facebook": "Two couples. Same Friday night. Who's ahead in year 10?\n\nVic and Donna ate out every Friday. Grandpa and Grandma cooked at home and danced in the kitchen.\n\nWho is waiting for you to look up?\n\n#couples #budgeting #datenight",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.8-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:25.5-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-27T00:17:28",
- "when": "2027-01-01T19:40:00"
+ "updated": "2026-12-28T01:37:03",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "archived_from": "approved",
+ "archived_when": "2027-01-01T19:40:00"
 }

@@ -16,9 +16,9 @@
  "targy": "red ball",
  "mondanivalo": "Everybody watched the man throwing the ball. Not one of them turned around to see who was catching it.",
  "csavar": "The daughter everyone believes is dead was in the hospital across the park, catching every throw from her window; she came home, and she is the grandchild's mother.",
- "csavar_shot": 6,
+ "csavar_shot": 4,
  "fejlesztes": "No 'I was too late' ending: the viewer's own certainty that the child is dead is the trap, the ball is in the grandchild's hands from frame 0, dread turns to joy in one catch at night 32; number in the title and on frame 0.",
- "note": "Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. 31 éjszaka dobás, a 32. éjszakán elkapja.",
  "script": {
   "format": "film",
   "title": "31 nights. He threw her ball into the dark.",
@@ -26,7 +26,7 @@
   "opener": false,
   "cough": false,
   "palette": "cold",
-  "turn": 8,
+  "turn": 6,
   "notes": "December 1984: daughter (5) in hospital, no visitors; young Grandpa throws her ball in the park under her window 31 nights, she mimes the catch. Night 32 she is out and really catches it. The grandchild on the rug holds that ball from shot 1; the girl is his mother. No line may say or deny that she died. In empty_bed the camera must not show the window side: she is standing there.",
   "shots": [
    {
@@ -651,410 +651,6 @@
       0.65
      ]
     ],
-    "sub_y": 1470
-   },
-   {
-    "name": "neighbors",
-    "set": {
-     "name": "street",
-     "season": "winter",
-     "rain": 0,
-     "lights": true,
-     "snow": 0.6
-    },
-    "vfx": [
-     {
-      "name": "snow",
-      "t": 0,
-      "amt": 0.9
-     }
-    ],
-    "narration": "People stared. Nobody asked.",
-    "mood": "cold",
-    "sub_gold": [
-     "Nobody"
-    ],
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 470,
-      "look": "young_grandpa",
-      "x": 2620,
-      "f": 1,
-      "props": {
-       "r": "ball"
-      },
-      "face": "tired",
-      "feel": "sad",
-      "do": [
-       {
-        "t": -0.5,
-        "do": "trudge",
-        "to": 2860,
-        "speed": 110
-       }
-      ]
-     },
-     {
-      "id": "man",
-      "kind": "adult",
-      "h": 465,
-      "look": "extra",
-      "x": 3060,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "focused"
-       ],
-       [
-        0.7,
-        "worried"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle",
-        "pose": {
-         "lean": 10,
-         "neck": -2
-        }
-       },
-       {
-        "t": 0.75,
-        "do": "idle",
-        "pose": {
-         "lean": -7,
-         "neck": 2,
-         "l_sh": 14,
-         "l_el": 50
-        },
-        "blend": 0.3
-       },
-       {
-        "t": 1.35,
-        "do": "turn"
-       },
-       {
-        "t": 1.7,
-        "do": "brisk",
-        "to": 3650,
-        "speed": 260
-       }
-      ]
-     },
-     {
-      "id": "wife",
-      "kind": "woman",
-      "h": 440,
-      "look": "extra",
-      "x": 3170,
-      "f": -1,
-      "face": [
-       [
-        0,
-        "surprised"
-       ],
-       [
-        0.5,
-        "scared"
-       ]
-      ],
-      "do": [
-       {
-        "t": 0,
-        "do": "idle",
-        "pose": {
-         "lean": 8,
-         "neck": 0
-        }
-       },
-       {
-        "t": 0.45,
-        "do": "idle",
-        "pose": {
-         "lean": -6,
-         "neck": 6,
-         "r_sh": 52,
-         "r_el": 122
-        },
-        "blend": 0.3
-       },
-       {
-        "t": 1.05,
-        "do": "turn"
-       },
-       {
-        "t": 1.4,
-        "do": "brisk",
-        "to": 3750,
-        "speed": 260
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        2880,
-        1150
-       ],
-       1.7
-      ],
-      [
-       1.1,
-       [
-        2880,
-        1150
-       ],
-       1.7
-      ],
-      [
-       "d",
-       [
-        2850,
-        1130
-       ],
-       1.3,
-       "sine_inout"
-      ]
-     ]
-    },
-    "move": "static",
-    "lux": {
-     "dir": [
-      0.6,
-      -0.8
-     ],
-     "rim": [
-      0.6,
-      0.72,
-      1.0
-     ],
-     "rim_a": 0.7,
-     "shadow_a": 0.5,
-     "shadow_off": 70,
-     "air": 0.03,
-     "air_col": [
-      0.6,
-      0.7,
-      0.95
-     ],
-     "dof": 8
-    },
-    "exposure": 0.62,
-    "bloom": 0.45,
-    "flare": 0.3,
-    "rays": 0.15,
-    "vignette": 0.95,
-    "auto_vfx": false,
-    "beds": [
-     [
-      "wind",
-      0.12
-     ]
-    ],
-    "pause": 0.25,
-    "sub_y": 1470
-   },
-   {
-    "name": "one_light",
-    "set": {
-     "name": "park",
-     "time": "night",
-     "season": "winter",
-     "swing": 0.0,
-     "hospital": {
-      "window": [
-       [
-        0,
-        0.7
-       ],
-       [
-        1.0,
-        1.0
-       ]
-      ],
-      "kid": [
-       [
-        0,
-        0
-       ],
-       [
-        1.4,
-        0
-       ],
-       [
-        1.8,
-        1
-       ]
-      ],
-      "arms": [
-       [
-        0,
-        0
-       ],
-       [
-        2.1,
-        0
-       ],
-       [
-        2.4,
-        1
-       ]
-      ],
-      "sign": [
-       [
-        0,
-        0
-       ],
-       [
-        1.7,
-        0
-       ],
-       [
-        2.2,
-        1
-       ]
-      ],
-      "door": 0
-     }
-    },
-    "trans": {
-     "type": "fade",
-     "dur": 0.5
-    },
-    "keep": true,
-    "dur": 3.0,
-    "actors": [
-     {
-      "id": "young",
-      "kind": "adult",
-      "h": 470,
-      "look": "young_grandpa",
-      "x": 2100,
-      "f": 1,
-      "props": {
-       "r": "ball"
-      },
-      "face": [
-       [
-        0,
-        "tired"
-       ],
-       [
-        0.7,
-        "hopeful"
-       ]
-      ],
-      "feel": "none",
-      "do": [
-       {
-        "t": 0,
-        "do": "idle",
-        "pose": {
-         "lean": 6,
-         "neck": 26,
-         "r_sh": 30,
-         "r_el": 80,
-         "l_sh": 24,
-         "l_el": 84
-        }
-       },
-       {
-        "t": 0.55,
-        "do": "idle",
-        "pose": {
-         "lean": -6,
-         "neck": -26,
-         "r_sh": 34,
-         "r_el": 70,
-         "l_sh": 28,
-         "l_el": 76
-        },
-        "blend": 0.6
-       }
-      ]
-     }
-    ],
-    "camera": {
-     "keys": [
-      [
-       0,
-       [
-        2335,
-        1135
-       ],
-       1.52
-      ],
-      [
-       0.7,
-       [
-        2335,
-        1135
-       ],
-       1.52
-      ],
-      [
-       1.95,
-       [
-        2560,
-        884
-       ],
-       5.9,
-       "sine_inout"
-      ],
-      [
-       "d",
-       [
-        2560,
-        884
-       ],
-       6.2
-      ]
-     ]
-    },
-    "move": "static",
-    "lux": {
-     "dir": [
-      0.8,
-      -0.6
-     ],
-     "rim": [
-      0.7,
-      0.8,
-      1.0
-     ],
-     "rim_a": 0.8,
-     "shadow_a": 0.5,
-     "shadow_off": 60,
-     "air": 0.02,
-     "dof": 7
-    },
-    "exposure": [
-     [
-      0,
-      0.72
-     ],
-     [
-      0.8,
-      0.72
-     ],
-     [
-      2.0,
-      0.95
-     ]
-    ],
-    "bloom": 0.7,
-    "flare": 0.3,
-    "rays": 0.5,
-    "vignette": 0.85,
-    "vfx": [],
-    "auto_vfx": false,
     "sub_y": 1470
    },
    {
@@ -2018,8 +1614,8 @@
      "name": "den",
      "fire": true
     },
-    "tail": 1.3,
-    "narration": "Go throw it to your mother. She won't drop it.",
+    "tail": 0.8,
+    "narration": "Throw it to your mother. She won't drop it.",
     "mood": "wry",
     "sub_gold": [
      "mother."
@@ -2255,7 +1851,6 @@
    "shots": [
     "punch",
     "empty_bed",
-    "one_light",
     "window",
     "kicker"
    ]
@@ -2264,7 +1859,6 @@
    "note": "A kórházban egyetlen ablak világít, kintről és bentről ugyanaz a meleg fény; ami fontos, az piros: a labda és a kislány sapkája.",
    "shots": [
     "empty_bed",
-    "one_light",
     "window",
     "night_32"
    ]
@@ -2274,7 +1868,6 @@
    "shots": [
     "question",
     "empty_bed",
-    "one_light",
     "night_32"
    ]
   },
@@ -2290,7 +1883,6 @@
    "note": "Minden dobás puffan a hóban, a 32. nem: fél másodperc csend, aztán csak két kis kéz hangja.",
    "shots": [
     "throw",
-    "one_light",
     "night_32",
     "kicker"
    ]
@@ -2299,7 +1891,6 @@
    "note": "A számláló 31-nél elhallgat és a végén 32-re fordul; a leghosszabb kép az egyetlen, amelyikben senki sem beszél.",
    "shots": [
     "throw",
-    "one_light",
     "night_32",
     "her_ball"
    ]
@@ -2312,31 +1903,31 @@
   }
  },
  "elsobbseg": true,
- "duration": 39.5,
+ "duration": 32.9,
  "timeline": [
   {
    "type": "film",
    "name": "punch",
    "set": "den",
-   "dur": 4.27,
+   "dur": 4.62,
    "words": 7,
    "hook": true,
    "turn": false,
    "i": 0,
    "start": 0.0,
-   "end": 4.27
+   "end": 4.62
   },
   {
    "type": "film",
    "name": "question",
    "set": "den",
-   "dur": 3.32,
+   "dur": 3.07,
    "words": 7,
    "hook": false,
    "turn": false,
    "i": 1,
-   "start": 4.27,
-   "end": 7.59
+   "start": 4.62,
+   "end": 7.69
   },
   {
    "type": "film",
@@ -2347,8 +1938,8 @@
    "hook": false,
    "turn": false,
    "i": 2,
-   "start": 7.59,
-   "end": 11.19
+   "start": 7.69,
+   "end": 11.29
   },
   {
    "type": "film",
@@ -2359,44 +1950,20 @@
    "hook": false,
    "turn": false,
    "i": 3,
-   "start": 11.19,
-   "end": 14.09
-  },
-  {
-   "type": "film",
-   "name": "neighbors",
-   "set": "street",
-   "dur": 3.21,
-   "words": 4,
-   "hook": false,
-   "turn": false,
-   "i": 4,
-   "start": 14.09,
-   "end": 17.3
-  },
-  {
-   "type": "film",
-   "name": "one_light",
-   "set": "park",
-   "dur": 3.0,
-   "words": 0,
-   "hook": false,
-   "turn": false,
-   "i": 5,
-   "start": 17.3,
-   "end": 20.3
+   "start": 11.29,
+   "end": 14.19
   },
   {
    "type": "film",
    "name": "window",
    "set": "hospital",
-   "dur": 3.26,
+   "dur": 3.61,
    "words": 8,
    "hook": false,
    "turn": false,
-   "i": 6,
-   "start": 20.3,
-   "end": 23.56
+   "i": 4,
+   "start": 14.19,
+   "end": 17.8
   },
   {
    "type": "film",
@@ -2406,21 +1973,21 @@
    "words": 4,
    "hook": false,
    "turn": false,
-   "i": 7,
-   "start": 23.56,
-   "end": 25.36
+   "i": 5,
+   "start": 17.8,
+   "end": 19.6
   },
   {
    "type": "film",
    "name": "night_32",
    "set": "park",
-   "dur": 6.13,
+   "dur": 6.06,
    "words": 6,
    "hook": false,
    "turn": true,
-   "i": 8,
-   "start": 25.36,
-   "end": 31.49
+   "i": 6,
+   "start": 19.6,
+   "end": 25.66
   },
   {
    "type": "film",
@@ -2430,25 +1997,25 @@
    "words": 5,
    "hook": false,
    "turn": false,
-   "i": 9,
-   "start": 31.49,
-   "end": 34.01
+   "i": 7,
+   "start": 25.66,
+   "end": 28.18
   },
   {
    "type": "film",
    "name": "kicker",
    "set": "den",
-   "dur": 5.44,
-   "words": 10,
+   "dur": 4.73,
+   "words": 9,
    "hook": false,
    "turn": false,
-   "i": 10,
-   "start": 34.01,
-   "end": 39.45
+   "i": 8,
+   "start": 28.18,
+   "end": 32.91
   }
  ],
- "turn_time": 27.4,
- "drop_at": 27.4,
+ "turn_time": 21.64,
+ "drop_at": 21.64,
  "muszter": {
   "ok": true,
   "jelentes": {},
@@ -2461,43 +2028,33 @@
     },
     {
      "shot": "question",
-     "atlag": 24.0,
-     "kontraszt": 105.0
+     "atlag": 24.1,
+     "kontraszt": 104.0
     },
     {
      "shot": "empty_bed",
-     "atlag": 67.6,
+     "atlag": 69.0,
      "kontraszt": 140.0
     },
     {
      "shot": "throw",
      "atlag": 27.5,
-     "kontraszt": 96.0
-    },
-    {
-     "shot": "neighbors",
-     "atlag": 39.2,
-     "kontraszt": 100.0
-    },
-    {
-     "shot": "one_light",
-     "atlag": 46.9,
-     "kontraszt": 157.5
+     "kontraszt": 95.0
     },
     {
      "shot": "window",
-     "atlag": 100.6,
+     "atlag": 103.3,
      "kontraszt": 131.0
     },
     {
      "shot": "never_dropped",
-     "atlag": 114.0,
-     "kontraszt": 155.0
+     "atlag": 113.8,
+     "kontraszt": 154.0
     },
     {
      "shot": "night_32",
-     "atlag": 74.2,
-     "kontraszt": 186.5
+     "atlag": 74.3,
+     "kontraszt": 183.0
     },
     {
      "shot": "her_ball",
@@ -2506,39 +2063,40 @@
     },
     {
      "shot": "kicker",
-     "atlag": 42.3,
-     "kontraszt": 119.5
+     "atlag": 42.5,
+     "kontraszt": 122.5
     }
    ],
    "mozgas": {
-    "mean_diff": 4.054,
-    "moving_frames": 0.983,
+    "mean_diff": 4.149,
+    "moving_frames": 0.98,
     "longest_still_s": 0.03,
-    "hard_cuts": 58
+    "hard_cuts": 57
    },
    "hang": {
-    "lufs": -14.7,
-    "lra": 4.3,
+    "lufs": -15.0,
+    "lra": 3.9,
     "peak": -1.5,
     "silences": []
    },
-   "hossz": 39.47
+   "hossz": 32.93
   }
  },
  "key": "2026-12-23-1",
- "version": 3,
- "status": "approved",
+ "version": 4,
+ "status": "archived",
  "created": "2026-12-23T14:24:53",
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v3.mp4",
- "video_sha": "ce8f412899ff02141820e2a732b847343acc47aa",
- "save_sha": "29d25953f950613e3285e706298917dda78ce391",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-23-1-v4.mp4",
+ "video_sha": "8c2fd8d5ec75f1b2e08ae5a768e0d4e6727b2828",
+ "save_sha": "cb2e9c8ad6f81c2a3fceaf37ddb6766d29edb40c",
  "platform_text": {
   "youtube": "People crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhen did you last do this?\n\n#fatherhood #winter #grandpaknows #familystory #dadanddaughter",
   "tiktok": "31 nights. He threw her ball into the dark. What would you do with that hour?\n\n#dadanddaughter #fatherhood #winter #grandpaknows #fyp",
   "facebook": "31 nights. He threw her ball into the dark.\n\nPeople crossed the street when they saw him. Nobody asked who the ball was for. Wait for night 32.\n\nWhat would you do with that hour?\n\n#dadanddaughter #fatherhood #winter",
-  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:27.4-nél szóljon (itt jön a fordulat)."
+  "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:21.6-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-23T21:40:19",
- "last_feedback": "Tulaj 2026-12-23 (\"2es\"): az új élethű Grandpa-hang, a 2-es \"Old money úr\" minden filmben.",
- "when": "2026-12-28T15:55:00"
+ "updated": "2026-12-28T01:37:03",
+ "last_feedback": "Rövidebb változat, kb. 32 mp (a tulaj 2026-12-27-i döntése).",
+ "archived_from": "approved",
+ "archived_when": "2026-12-28T15:55:00"
 }

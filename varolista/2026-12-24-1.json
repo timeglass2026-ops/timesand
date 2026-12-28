@@ -19,7 +19,7 @@
  "csavar": "The empty seat was Dad 2's because he was on the stage beside her all along; the dad in the front row is the one who missed every play.",
  "csavar_shot": 7,
  "fejlesztes": "Builds on the two-lives question title (\"Same job. Two Fridays\" ran 1.38x) and the wordless split film; new here: the split itself tricks the viewer, who blames the empty seat until the camera pulls right.",
- "note": "Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja (így méri a tortenetiro.py): a valódi snitt a 4-es index, \"on the stage\". A lány minden alsó képen jobbra, az apja felé néz, ezért az eleje a csavar után is igaz.",
+ "note": "Lecserélve a 3D filmekre (a tulaj kérése 2026-12-28). Eredeti megjegyzés: Kitalált történet. A csavar_shot a felezett snitteket kettőnek számolja (így méri a tortenetiro.py): a valódi snitt a 4-es index, \"on the stage\". A lány minden alsó képen jobbra, az apja felé néz, ezért az eleje a csavar után is igaz.",
  "stab": {
   "otletes": {
    "note": "A néző saját előítéletére építettünk: az üres szék láttán a hiányzó apát ítéli el, pedig ő végig a színpadon állt.",
@@ -3885,7 +3885,7 @@
  },
  "key": "2026-12-24-1",
  "version": 1,
- "status": "approved",
+ "status": "archived",
  "created": "2026-12-25T00:01:30",
  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-24-1-v1.mp4",
  "video_sha": "80838e37894a5dab5c088e013c39e57b025ea53c",
@@ -3896,6 +3896,7 @@
   "facebook": "Same school play. Two dads. Who missed it?\n\nOne dad had the best seat in the house. The other one's seat stayed empty. Watch her eyes, then tell me who missed the play.\n\nWho is waiting for you to look up?\n\n#schoolplay #girldad #fatherdaughter",
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:13.1-nél szóljon (itt jön a fordulat)."
  },
- "updated": "2026-12-25T00:02:51",
- "when": "2026-12-30T15:49:00"
+ "updated": "2026-12-28T01:37:03",
+ "archived_from": "approved",
+ "archived_when": "2026-12-30T15:49:00"
 }

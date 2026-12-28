@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 20:20 UTC",
+ "updated": "2026-12-28 04:18 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -9,7 +9,7 @@
    "views": 1257,
    "avg_pct": 45.72,
    "avg_s": 21,
-   "held_8s": 0.677,
+   "held_8s": 0.678,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -474,7 +474,7 @@
    "title": "What if your price is 8 hours a day?",
    "posted": "2026-12-17",
    "seconds": 32.2,
-   "views": 997,
+   "views": 998,
    "avg_pct": 54.29999999999999,
    "avg_s": 17,
    "held_8s": 0.511,
@@ -603,7 +603,7 @@
    "views": 1048,
    "avg_pct": 35.21,
    "avg_s": 13,
-   "held_8s": 0.521,
+   "held_8s": 0.52,
    "leak": {
     "at": 6.0,
     "to": 8.0,
@@ -654,14 +654,14 @@
    "title": "Two dads. Same evenings. Different visitors.",
    "posted": "2026-12-23",
    "seconds": 24.0,
-   "views": 849,
-   "avg_pct": 73.82,
+   "views": 1059,
+   "avg_pct": 72.59,
    "avg_s": 18,
-   "held_8s": 0.579,
+   "held_8s": 0.573,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.175,
+    "loss": 0.19,
     "shot": 1,
     "set": "home",
     "line": ""
@@ -672,14 +672,14 @@
    "title": "Why was one seat empty at her school play?",
    "posted": "2026-12-23",
    "seconds": 36.1,
-   "views": 933,
-   "avg_pct": 40.37,
+   "views": 966,
+   "avg_pct": 40.32,
    "avg_s": 14,
-   "held_8s": 0.569,
+   "held_8s": 0.571,
    "leak": {
     "at": 5.0,
     "to": 7.0,
-    "loss": 0.238,
+    "loss": 0.234,
     "shot": 1,
     "set": "den",
     "line": "Want to know what I was doing instead?"
@@ -690,14 +690,14 @@
    "title": "He heard \"later\" every day. Then he had a son.",
    "posted": "2026-12-24",
    "seconds": 23.6,
-   "views": 699,
-   "avg_pct": 66.83,
-   "avg_s": 16,
-   "held_8s": 0.564,
+   "views": 993,
+   "avg_pct": 66.49,
+   "avg_s": 15,
+   "held_8s": 0.546,
    "leak": {
-    "at": 5.0,
-    "to": 7.0,
-    "loss": 0.193,
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.214,
     "shot": 1,
     "set": "home",
     "line": ""
@@ -708,14 +708,14 @@
    "title": "The bank said no. Grandma said hold on.",
    "posted": "2026-12-24",
    "seconds": 39.4,
-   "views": 129,
-   "avg_pct": 45.9,
+   "views": 157,
+   "avg_pct": 46.53,
    "avg_s": 18,
-   "held_8s": 0.605,
+   "held_8s": 0.612,
    "leak": {
     "at": 7.5,
     "to": 9.5,
-    "loss": 0.215,
+    "loss": 0.209,
     "shot": 2,
     "set": "street",
     "line": "Nineteen seventy-one. No loan. No shop. Just rain."
@@ -726,17 +726,53 @@
    "title": "Night school. 1,460 mornings at 5 a.m. Then?",
    "posted": "2026-12-24",
    "seconds": 35.6,
-   "views": 165,
-   "avg_pct": 34.38,
+   "views": 285,
+   "avg_pct": 35.89,
    "avg_s": 12,
-   "held_8s": 0.436,
+   "held_8s": 0.484,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.375,
+    "loss": 0.33,
     "shot": 1,
     "set": "bar",
     "line": "Want to know how I bought it, Jack?"
+   }
+  },
+  {
+   "key": "2026-12-21-16",
+   "title": "Two brothers. One grave. Six hours apart.",
+   "posted": "2026-12-25",
+   "seconds": 45.8,
+   "views": 159,
+   "avg_pct": 44.01,
+   "avg_s": 20,
+   "held_8s": 0.607,
+   "leak": {
+    "at": 6.5,
+    "to": 8.5,
+    "loss": 0.237,
+    "shot": 1,
+    "set": "den",
+    "line": "Fresh flowers. No name. Who would you guess?"
+   }
+  },
+  {
+   "key": "2026-12-21-17",
+   "title": "What if Grandma had let go in 1974?",
+   "posted": "2026-12-25",
+   "seconds": 37.1,
+   "views": 327,
+   "avg_pct": 39.05,
+   "avg_s": 14,
+   "held_8s": 0.576,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.247,
+    "shot": 1,
+    "set": "den",
+    "line": "What if she'd let go too, Ella?"
    }
   }
  ],
@@ -746,7 +782,7 @@
    "n": 9,
    "avg_pct": 55.7,
    "avg_s": 13,
-   "views": 900
+   "views": 993
   },
   {
    "len": "26-31 mp",
@@ -760,94 +796,74 @@
    "n": 9,
    "avg_pct": 53.1,
    "avg_s": 17,
-   "views": 997
+   "views": 998
   },
   {
    "len": "36 mp felett",
-   "n": 16,
-   "avg_pct": 45.7,
+   "n": 18,
+   "avg_pct": 45.1,
    "avg_s": 17.5,
-   "views": 957.5
+   "views": 854.5
   }
  ],
- "pace": 0.59,
- "word_budget": 54,
+ "pace": 0.613,
+ "word_budget": 52,
  "max_seconds": 32.0,
- "waiting": 18,
+ "waiting": 16,
  "too_long": [
-  {
-   "key": "2026-12-22-1",
-   "title": "Same pay. Two dads. Whose son still visits?",
-   "seconds": 38.4
-  },
-  {
-   "key": "2026-12-22-2",
-   "title": "Dad got lost every night. The same ten-minute road.",
-   "seconds": 43.0
-  },
   {
    "key": "2026-12-22-3",
    "title": "Another man walked my daughter down the aisle",
-   "seconds": 39.1
+   "seconds": 35.4
   },
   {
    "key": "2026-12-23-1",
    "title": "31 nights. He threw her ball into the dark.",
-   "seconds": 39.5
+   "seconds": 32.9
   },
   {
    "key": "2026-12-23-2",
    "title": "How long since you looked up, kid?",
-   "seconds": 40.0
+   "seconds": 32.2
   },
   {
    "key": "2026-12-23-4",
    "title": "Night school at 35. Who needed the light?",
-   "seconds": 42.9
+   "seconds": 34.5
   },
   {
    "key": "2026-12-23-5",
    "title": "Mom scrubbed floors. I bought her a house.",
-   "seconds": 43.6
+   "seconds": 33.9
   },
   {
    "key": "2026-12-23-6",
    "title": "Two dads. One book. Who was she reading to?",
-   "seconds": 46.5
+   "seconds": 33.7
   },
   {
    "key": "2026-12-24-2",
    "title": "Same table. One chair empty now.",
-   "seconds": 33.7
-  },
-  {
-   "key": "2026-12-24-3",
-   "title": "Swept floors at 19. Owned the bar at 38.",
-   "seconds": 39.6
+   "seconds": 33.2
   },
   {
    "key": "2026-12-25-1",
    "title": "What was in Dad's coat for 10 years?",
-   "seconds": 39.8
-  },
-  {
-   "key": "2026-12-25-2",
-   "title": "POV: your daughter stops showing you her drawings",
-   "seconds": 41.0
+   "seconds": 33.6
   },
   {
    "key": "2026-12-25-3",
    "title": "She forgot my name. Then she hummed.",
-   "seconds": 41.1
+   "seconds": 32.3
   },
   {
    "key": "2026-12-26-2",
    "title": "Two couples. Same Friday night. Who's ahead in year 10?",
-   "seconds": 38.7
+   "seconds": 34.1
   }
  ],
  "titles": [],
  "leak_at": 4.5,
- "held_8s": 0.564,
- "fix": "Túl hosszúak a filmek: a várakozó 18 videóból 14 hosszabb 32 mp-nél. Az új filmek legfeljebb 54 szóból álljanak."
+ "held_8s": 0.565,
+ "fix": "Túl hosszúak a filmek: a várakozó 16 videóból 10 hosszabb 32 mp-nél. Az új filmek legfeljebb 52 szóból álljanak."
 }
