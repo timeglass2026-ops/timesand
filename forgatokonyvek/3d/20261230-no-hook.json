@@ -1,0 +1,63 @@
+{
+ "title": "My dad fished 9 years without a hook.",
+ "titles": [
+  "My dad fished 9 years without a hook.",
+  "468 Sundays on the lake. Zero fish. Why?",
+  "I opened my dad's tackle box. No hooks."
+ ],
+ "first_lines": [
+  "My dad fished nine years without a hook.",
+  "My dad went fishing every Sunday and hoped nothing would bite.",
+  "There was not one hook in my dad's tackle box."
+ ],
+ "strongest": "The first: one short fact that makes no sense, and the picture shows it at once (three fish stare at a bare line).",
+ "tema3d": "szulok",
+ "nyitas": "szam",
+ "helyszin": "tó",
+ "description": "Nine years of Sundays, not one fish. After he was gone I opened his tackle box and found out what he was really doing out there. This is an invented story.",
+ "question": "What did you never get to ask your dad?",
+ "hashtags": [
+  "dad",
+  "fatherandson",
+  "fishing",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "lines": [
+  {
+   "say": "My dad fished nine years without a hook.",
+   "see": "Under water: three fish stare at the end of a line. A lead ball, a knot, nothing else. The boat hangs above them in the light.",
+   "opens": "Why would anyone fish without a hook?"
+  },
+  {
+   "say": "Every Sunday, same boat. He never brought home one fish.",
+   "see": "Dawn mist, dad lifts the bare line and is content. Then the same boat in the rain. A counter: Sundays go up to 468, fish stay 0.",
+   "opens": "Then what was he doing out there?"
+  },
+  {
+   "say": "We barely talked, so I never asked why.",
+   "see": "Evening on the dock. Dad stops behind his boy. Both open their mouths, both say nothing.",
+   "opens": "Will he ever find out?"
+  },
+  {
+   "say": "When he was gone, I opened his tackle box.",
+   "see": "The boat house, dad's hat on a nail. The grown son wipes off the dust and lifts the lid, his face lights up.",
+   "opens": "What is in it?"
+  },
+  {
+   "say": "No hooks. Just hundreds of cards. They all said: Son.",
+   "see": "The trays climb out full of cards: SON, HOW WAS SCHOOL? SON, ARE YOU MAD AT ME? SON, I AM PROUD OF YOU.",
+   "opens": "Why cards, why out there?"
+  },
+  {
+   "say": "He sat out there, practicing how to talk to me.",
+   "see": "Dad in the boat reads a card aloud to a bucket that wears the boy's cap, gets shy, tries again and pats the cap. (turn)",
+   "opens": "And the son?"
+  },
+  {
+   "say": "I still fish his lake. No hook. I just answer.",
+   "see": "The same picture decades later: old Grandpa, dad's hat on the bucket. 'School was good, Dad.' He lifts the line: bare. Under water the fish are waiting: the film starts again.",
+   "opens": "closed; the last picture is the first one"
+  }
+ ]
+}
