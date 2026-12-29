@@ -96,7 +96,7 @@ def foutca(n, ido="dusk", bolt="diner", auto=None, halad=False):
     {"dusk": town.sky_dusk, "morning": town.sky_morning, "night": lambda: (city.sky((.004, .008, .026), (.012, .026, .070), (.07, .07, .13), 1.0, .5), light("AREA", (-9, -14, 12), 900, (.36, .52, 1.0), 5 * small(), look=(1, -2, 1), name="moon")), "snow": town.sky_winter}[ido]()
     P.lit_windows(S, P.evening([25, 27, 29, 23, 21]) if not day else {}); town.snow_all(.97) if snow else None
     if auto:
-        c = cars.pickup() if auto == "pickup" else cars.flash_car(auto, (.05, .05, .055) if auto == "sedan" else (.36, .30, .20) if auto == "coupe" else (.85, .42, .05)); c.drive([o.x + 2.7] * n if not halad else [o.x - 5.2 + 10.4 * i / max(1, n - 1) for i in range(n)], y=-6.0 if not halad else -5.0)
+        c = cars.pickup() if auto == "pickup" else cars.flash_car(auto, (.05, .05, .055) if auto == "sedan" else (.36, .30, .20) if auto == "coupe" else (.85, .42, .05)); c.drive([o.x + 2.7] * n if not halad else [o.x - 5.2 + 10.4 * i / max(1, n - 1) for i in range(n)], y=-6.0 if not halad else -4.9)
     P.main_air(.0042 if not snow else .0035, (1.0, .80, .60) if not snow else (.80, .88, 1.0)); dust(n, ((o.x - 3, -8, .3), (o.x + 3, -1, 4)), 45, .0014) if not snow else None
     return Place("foutca", o, (-4.0, 4.0, -9.5, -1.6, .35, 3.2), town.ground_z(), outrig(*{"dusk": (62, 150, (1.0, .72, .44), (.46, .52, 1.0)), "morning": (40, 120, (1.0, .84, .64), (1.0, .70, .42)), "night": (58, 130, (1.0, .70, .42), (.42, .55, 1.0)), "snow": (62, 150, (1.0, .74, .48), (.46, .62, 1.0))}[ido]), 36)
 
@@ -409,7 +409,7 @@ def auto(n, ido="night", megy=True):
     P.air(.010, (.92, .92, 1.0), ((-3, -4.0, 0), (3, 3, 3)))
 
     def rig(p):
-        t = small(); p = Vector(p); light("AREA", (p.x * .3 - .9, -2.2, 1.5), 17, (1.0, .72, .46) if ido != "snow" else (.86, .92, 1.0), .7 * t, look=(p.x, .05, 1.15), name="key"); light("AREA", (0, -.50, .95), 3.0, (.40, .85, .72), .4 * t, look=(p.x, .1, 1.1), name="fill"); light("AREA", (.9, 1.6, 1.6), 26, (.50, .64, 1.0), .6 * t, look=(p.x, .1, 1.15), name="rim"); s = light("AREA", (0, -1.6, 2.6), 1, (1.0, .70, .38), .5 * t, look=(p.x, .1, 1.0), name="key"); curve(s.data, "energy", 0, [22 * (max(0, math.sin(i / 60 * 9.5 / 2.6 * math.pi)) ** 6 if megy else 0) + .1 for i in range(n)])
+        t = small(); p = Vector(p); light("AREA", (p.x * .3 - .9, -2.2, 1.5), 25, (1.0, .72, .46) if ido != "snow" else (.86, .92, 1.0), .7 * t, look=(p.x, .05, 1.15), name="key"); light("AREA", (0, -.50, .95), 3.0, (.52, .72, 1.0), .4 * t, look=(p.x, .1, 1.1), name="fill"); light("AREA", (.9, 1.6, 1.6), 26, (.50, .64, 1.0), .6 * t, look=(p.x, .1, 1.15), name="rim"); s = light("AREA", (0, -1.6, 2.6), 1, (1.0, .70, .38), .5 * t, look=(p.x, .1, 1.0), name="key"); curve(s.data, "energy", 0, [22 * (max(0, math.sin(i / 60 * 9.5 / 2.6 * math.pi)) ** 6 if megy else 0) + .1 for i in range(n)])
     return Place("auto", (0, 0, 0), (-1.3, 1.3, -4.4, -2.45, .85, 1.75), lambda x, y: -.02, rig, 34)
 
 

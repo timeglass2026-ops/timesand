@@ -223,7 +223,7 @@ class Scene:
     def person(self, c):
         q = adat.look_of(self.f, self.s, c); n = self.n; seat = self.info["seats"].get(c.get("seat")); face = c.get("face"); pose = c.get("pose"); held = any(p[1] not in ("on", "drop", "pin") and len(p) > 2 and p[2] == c["who"] for h in self.s.get("things", []) for p in h.get("path", []))
         if seat:
-            p = self.P.at(seat[:3]); h, face = seat[2], seat[3] if face is None else face; nm = c["seat"]; pose = pose or ("boss" if self.s["place"] == "dolgozo" else "edge" if nm.startswith("edge_") else "floor" if nm.startswith("blanket") else "bed" if nm in ("bed", "bed_left", "bed_right") else "sit")
+            p = self.P.at(seat[:3]); h, face = seat[2] + c.get("up", 0), seat[3] if face is None else face; nm = c["seat"]; pose = pose or ("boss" if self.s["place"] == "dolgozo" else "edge" if nm.startswith("edge_") else "floor" if nm.startswith("blanket") else "bed" if nm in ("bed", "bed_left", "bed_right") else "sit")
         else:
             p = self.pt(c["at"]); h, pose = c.get("height", .46), pose or "stand"
         grip = c.get("grip") or ("hold" if held or any(o[1] in ("touch", "hug", "hold_hands", "reach", "write", "tie") for o in c.get("do", [])) else "relaxed"); grip = (grip, grip) if isinstance(grip, str) else tuple(grip)
