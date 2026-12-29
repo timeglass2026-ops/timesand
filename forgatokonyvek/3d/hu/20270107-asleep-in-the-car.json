@@ -3,7 +3,13 @@
  "title": "Minden vasárnap alvást színlelek a fiam autójában.",
  "description": "Hat perc ajtótól ajtóig. Nekik egy óra, és egyikük se mondja meg, miért. Kitalált történet.",
  "question": "Te színlelted már, hogy alszol az autóban?",
- "hashtags": ["apa", "fiam", "csalad", "nagyfatertudja", "3d"],
+ "hashtags": [
+  "apa",
+  "fiam",
+  "csalad",
+  "nagyfatertudja",
+  "3d"
+ ],
  "lines": [
   "Minden vasárnap alvást színlelek a fiam autójában.",
   "Hat percre lakom. Ő egy órát vezet.",
@@ -13,5 +19,30 @@
   "Vasárnaponként vissza kellett adnom az anyjának.",
   "Most ő nem ad vissza engem. Mindketten ébren vagyunk."
  ],
- "plates": {}
+ "plates": {
+  "SUNDAY NIGHT": "VASÁRNAP ESTE",
+  "SOUND ASLEEP": "MÉLYEN ALSZIK",
+  "HOME": "OTTHON",
+  "6 MINUTES": "6 PERC",
+  "STILL DRIVING": "MÉG MINDIG VEZET",
+  "7:10 PM": "19:10",
+  "7:31 PM": "19:31",
+  "7:52 PM": "19:52",
+  "LAP 1": "1. KÖR",
+  "LAP 2": "2. KÖR",
+  "LAP 3": "3. KÖR",
+  "1979": "1979",
+  "AGE 6": "6 ÉVES",
+  "SUNDAY, 8 PM": "VASÁRNAP, 20:00",
+  "GIVE HIM BACK": "VISSZA KELL ADNI",
+  "TAKE THE": "MENJ A",
+  "LONG WAY": "HOSSZABB ÚTON",
+  "%d MIN": "%d PERC"
+ },
+ "patterns": [
+  [
+   "^(\\d+) MIN$",
+   "\\1 PERC"
+  ]
+ ]
 }
