@@ -1,0 +1,116 @@
+{
+ "no": 14,
+ "title": "Every Sunday, I fake being asleep in his car.",
+ "caption": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.",
+ "hashtags": ["dad", "son", "family", "grandpaknows", "3danimation"],
+ "question": "Did you ever pretend to be asleep in the car?",
+ "theme": "gyerek",
+ "topic": "time",
+ "note": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
+ "story": "20270107-asleep-in-the-car.json",
+ "cast": {"GRANDPA_OLD": "oldgrandpa", "SON": "groom", "COOK": "cook", "GRANDPA": "grandpa", "BOY": "smallboy", "MOTHER": "lady"},
+ "lines": [
+  {"say": "Every Sunday, I fake falling asleep in my son's car.", "shot": 1, "opens": "Why would an old man do that?", "at": 0.03},
+  {"say": "My house is six minutes away. He drives an hour.", "shot": 3, "opens": "Why doesn't the son stop?", "at": 0.06},
+  {"say": "Same diner. Three times. He thinks I don't know.", "shot": 4, "opens": "How long has this been going on?", "at": 0.06},
+  {"say": "At six, he faked it too. Same road.", "shot": 5, "opens": "Did his father see through it?", "at": 0.06},
+  {"say": "I saw him peeking. I kept driving.", "shot": 6, "opens": "Why not just take him home?", "at": 0.06},
+  {"say": "Sundays, I had to give him back to his mother.", "shot": 8, "opens": "And who has to be given back today?", "at": 0.06},
+  {"say": "Now he won't give me back. We're both wide awake.", "shot": 9, "at": 0.06}
+ ],
+ "shots": [
+  {
+   "sec": 2.233, "place": "auto",
+   "name": "asleep, but not really", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "SON", "seat": "driver", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "tender"], [0.7, "look", "front"]]},
+     {"who": "GRANDPA_OLD", "seat": "passenger", "do": [[0, "feel", "asleep"], [0, "look", "down"], [0, "lean", -0.1]]}],
+   "things": [],
+   "camera": {"size": "medium", "move": "push", "on": ["GRANDPA_OLD", "SON"]},
+   "over": [["zzz", 0.0, 1.9, "GRANDPA_OLD"], ["plate", 0.05, 1.9, ["SUNDAY NIGHT", "SOUND ASLEEP"], {"size": 80}]]},
+  {
+   "sec": 1.567, "place": "auto",
+   "name": "he is faking", "opts": {"ido": "night"},
+   "cast": [
+     {"who": "GRANDPA_OLD", "seat": "passenger", "do": [[0, "feel", "asleep"], [0, "look", "down"], [0.3, "look", "camera"], [0.4, "feel", "sly"]]}],
+   "things": [],
+   "camera": {"size": "close", "move": "push", "on": ["GRANDPA_OLD"]}},
+  {
+   "sec": 3.517, "place": "veranda",
+   "name": "home is six minutes away", "opts": {"ido": "dusk"},
+   "cast": [],
+   "things": [],
+   "camera": {"size": "wide", "move": "pull"},
+   "over": [["plate", 0.1, 1.5, ["HOME", "6 MINUTES"]], ["count", 1.55, 3.2, "STILL DRIVING", 6, 60, {"fmt": "%d MIN", "until": 3.0}]]},
+  {
+   "sec": 3.1, "place": "foutca",
+   "name": "the same diner, three times", "opts": {"ido": "night", "bolt": "diner", "auto": "sedan", "halad": true},
+   "cast": [
+     {"who": "COOK", "at": [0, -0.3, 0], "face": 0, "do": [[0, "look", "left"], [0, "feel", "puzzled"], [0.3, "look", "front"], [0.6, "look", "right"]]}],
+   "things": [],
+   "camera": {"size": "full", "move": "hold", "on": ["COOK"]},
+   "sound": [["engine", 0.1]],
+   "beats": [
+     {"sec": 1.1, "over": [["plate", 0, 0.95, ["7:10 PM", "LAP 1"]]]},
+     {"sec": 1.1, "over": [["plate", 0, 0.95, ["7:31 PM", "LAP 2"]]]},
+     {"sec": 1.217, "over": [["plate", 0, 1.05, ["7:52 PM", "LAP 3"]]]}]},
+  {
+   "sec": 3.0, "place": "auto",
+   "name": "long ago the boy faked it", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "GRANDPA", "seat": "driver", "do": [[0, "look", "front"], [0, "feel", "tired"], [1.0, "look", "BOY"], [1.2, "feel", "tender"], [2.2, "look", "front"]]},
+     {"who": "BOY", "seat": "passenger", "do": [[0, "feel", "asleep"], [0, "look", "down"]]}],
+   "things": [
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "on", "dash"]]}],
+   "camera": {"size": "medium", "move": "push", "on": ["GRANDPA", "BOY"]},
+   "over": [["zzz", 0.0, 2.7, "BOY"], ["plate", 0.05, 2.7, ["1979", "AGE 6"]]]},
+  {
+   "sec": 1.45, "place": "auto",
+   "name": "one eye open", "opts": {"ido": "dusk"},
+   "cast": [
+     {"who": "BOY", "seat": "passenger", "do": [[0, "feel", "asleep"], [0, "look", "down"], [0.25, "feel", "sly"], [0.3, "look", "GRANDPA"], [1.0, "feel", "asleep"]]},
+     {"who": "GRANDPA", "seat": "driver", "do": [[0, "look", "front"], [0, "feel", "calm"]]}],
+   "things": [],
+   "camera": {"size": "close", "move": "push", "on": ["BOY"]}},
+  {
+   "sec": 1.6, "place": "auto",
+   "name": "he saw it, and drove on", "opts": {"ido": "rain"},
+   "cast": [
+     {"who": "GRANDPA", "seat": "driver", "do": [[0, "look", "BOY"], [0, "feel", "happy"], [0.7, "look", "front"], [0.9, "feel", "sad"]]},
+     {"who": "BOY", "seat": "passenger", "do": [[0, "feel", "asleep"], [0, "look", "down"]]}],
+   "things": [],
+   "camera": {"size": "close", "move": "push", "on": ["GRANDPA"]},
+   "fx": [["rain"]]},
+  {
+   "sec": 2.9, "place": "bejarat",
+   "name": "sunday, eight o'clock: he goes back", "opts": {"ido": "night", "nyit": null},
+   "cast": [
+     {"who": "MOTHER", "at": [0.75, -0.1, 0], "face": -40, "do": [[0, "look", "BOY"], [0, "feel", "tender"], [0.2, "hands", "open"], [2.0, "hands", "rest"]]},
+     {"who": "BOY", "at": [-0.2, -0.75, 0], "face": 30, "do": [[0, "look", "GRANDPA"], [0, "feel", "sad"], [0.7, "walk", [[0.28, -0.5]], 1.8], [2.0, "look", "GRANDPA"], [2.1, "feel", "cry"]]},
+     {"who": "GRANDPA", "at": [-0.85, -0.55, 0], "face": 45, "do": [[0, "look", "BOY"], [0, "feel", "tender"], [0.3, "hands", "open"], [1.9, "hands", "rest"], [2.0, "feel", "sad"]]}],
+   "things": [
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "in", "BOY", {"side": "L"}]]}],
+   "camera": {"size": "full", "move": "push", "on": ["GRANDPA", "BOY", "MOTHER"]},
+   "over": [["plate", 0.1, 2.6, ["SUNDAY, 8 PM", "GIVE HIM BACK"], {"size": 80}]]},
+  {
+   "sec": 1.35, "place": "auto",
+   "name": "now the son will not stop", "opts": {"ido": "snow"},
+   "cast": [
+     {"who": "SON", "seat": "driver", "do": [[0, "look", "front"], [0, "feel", "calm"], [0.6, "look", "GRANDPA_OLD"], [0.8, "feel", "sly"]]},
+     {"who": "GRANDPA_OLD", "seat": "passenger", "do": [[0, "feel", "asleep"], [0, "look", "down"]]}],
+   "things": [],
+   "camera": {"size": "close", "move": "push", "on": ["SON"]},
+   "fx": [["snow"]]},
+  {
+   "sec": 2.7, "place": "auto",
+   "name": "both wide awake", "opts": {"ido": "snow"},
+   "cast": [
+     {"who": "SON", "seat": "driver", "do": [[0, "look", "GRANDPA_OLD"], [0, "feel", "shock"], [0.7, "look", "front"], [0.9, "feel", "joy"]]},
+     {"who": "GRANDPA_OLD", "seat": "passenger", "do": [[0, "look", "SON"], [0, "feel", "shock"], [0.7, "look", "front"], [0.95, "feel", "happy"], [2.0, "feel", "sly"]]}],
+   "things": [
+     {"id": "CASE", "kind": "suitcase", "path": [[0, "on", "dash"]]}],
+   "camera": {"size": "medium", "move": "pull", "on": ["SON", "GRANDPA_OLD"]},
+   "fx": [["snow"]],
+   "over": [["end", 1.5, ["TAKE THE", "LONG WAY"]]]}
+ ]
+}

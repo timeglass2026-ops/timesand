@@ -91,12 +91,12 @@ def shop_x(key):
         x += s["w"]
 
 
-def foutca(n, ido="dusk", bolt="diner", auto=None):
+def foutca(n, ido="dusk", bolt="diner", auto=None, halad=False):
     P = F(); snow = ido == "snow"; day = ido == "morning"; X = shop_x(SHOPS[bolt]); town.CLEAR = (X - 2.9, X + 2.9); M, S = town.street(lit=.35 if day else 1.0, lamps=0.0 if day else 1.0, trees=not snow, skip=tuple(i for i, x in enumerate((-15.5, 23.5, 30.5, 14.0, 26.0, 40.0)) if i in (0, 1, 3) or abs(x - X) < 4.6), leaves=None if snow else (.42, .085, .012)); s = S[SHOPS[bolt]]; o = Vector((s.x, -2.55, 0))
     {"dusk": town.sky_dusk, "morning": town.sky_morning, "night": lambda: (city.sky((.004, .008, .026), (.012, .026, .070), (.07, .07, .13), 1.0, .5), light("AREA", (-9, -14, 12), 900, (.36, .52, 1.0), 5 * small(), look=(1, -2, 1), name="moon")), "snow": town.sky_winter}[ido]()
     P.lit_windows(S, P.evening([25, 27, 29, 23, 21]) if not day else {}); town.snow_all(.97) if snow else None
     if auto:
-        c = cars.pickup() if auto == "pickup" else cars.flash_car(auto, (.05, .05, .055) if auto == "sedan" else (.36, .30, .20) if auto == "coupe" else (.85, .42, .05)); c.drive([o.x + 2.7] * n, y=-6.0)
+        c = cars.pickup() if auto == "pickup" else cars.flash_car(auto, (.05, .05, .055) if auto == "sedan" else (.36, .30, .20) if auto == "coupe" else (.85, .42, .05)); c.drive([o.x + 2.7] * n if not halad else [o.x - 5.2 + 10.4 * i / max(1, n - 1) for i in range(n)], y=-6.0 if not halad else -5.0)
     P.main_air(.0042 if not snow else .0035, (1.0, .80, .60) if not snow else (.80, .88, 1.0)); dust(n, ((o.x - 3, -8, .3), (o.x + 3, -1, 4)), 45, .0014) if not snow else None
     return Place("foutca", o, (-4.0, 4.0, -9.5, -1.6, .35, 3.2), town.ground_z(), outrig(*{"dusk": (62, 150, (1.0, .72, .44), (.46, .52, 1.0)), "morning": (40, 120, (1.0, .84, .64), (1.0, .70, .42)), "night": (58, 130, (1.0, .70, .42), (.42, .55, 1.0)), "snow": (62, 150, (1.0, .74, .48), (.46, .62, 1.0))}[ido]), 36)
 
