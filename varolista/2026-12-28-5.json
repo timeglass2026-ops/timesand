@@ -196,11 +196,11 @@
  "video_sha": "b805e12d6d67fd3787a4619b7b469a20e4efc65a",
  "save_sha": "182a710c62099e6d0b4f67ecac0e1a56bdf5ce2b",
  "hu": {
-  "status": "kesz",
+  "status": "erkezik",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-5-hu-v2.mp4",
-   "sha256": "bd18aeccf38aa798bd2dbdb3b6581f1a40fba74f2f9d3f6b32c34a2bb996262b"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-5-hu-v3.mp4",
+   "sha256": "80b1b97711445d7aba8f4f9e1d525963f40a19178fa3702d17967847b12d5e06"
   },
   "title": "A lányom elásott egy üveget a nevemmel.",
   "description": "Hatéves volt. Én elfoglalt. Háromszázszor írta le a válaszomat, és elásta a tölgyfa alá. Negyvenhárom év múlva megfordítottam egy cetlit. Kitalált történet, Nagypapa meséli.",
@@ -212,11 +212,8 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v2.mp4",
-  "video_sha": "947df4d4af5fa2b9af5fff76daae65884f2673b3",
-  "save_sha": "54efcd94fdd3776ebc5e5bb8517b101b8672f833"
+  "version": 3,
+  "varj": true
  },
  "published": {
   "youtube": "https://youtube.com/shorts/gWaAPC7iX_E",

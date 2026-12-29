@@ -170,11 +170,11 @@
  },
  "when": "2026-12-29T12:24:00",
  "hu": {
-  "status": "kesz",
+  "status": "erkezik",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-7-hu-v2.mp4",
-   "sha256": "a3b17d8acc14bacb049a1db7e804494f21f90f9fa6c47e834bdd7abdf63219a1"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-7-hu-v3.mp4",
+   "sha256": "ae34ce6bda43ae47ca25a181ee91fd000a7b68521537e59982a3fb2673d526ae"
   },
   "title": "Minden pénteken meglopott a feleségem.",
   "description": "Minden pénteken eltűnt egy húszas a tárcámból. Aztán a bank mindent elvitt, ő pedig a kezembe adott egy kalapácsot. Kitalált történet.",
@@ -186,11 +186,8 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v2.mp4",
-  "video_sha": "cdd6d3635ff6d13c040023cf414250c091d0a6d7",
-  "save_sha": "c39c328bcaa1ef6f86e43b99197b2493ba732562"
+  "version": 3,
+  "varj": true
  },
  "video_sha": "bb4e498b8e600331396ba8e239306672fbe8ee01",
  "save_sha": "5aeeef3096050d961f44aca12141edb50127b660"

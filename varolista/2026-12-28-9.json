@@ -218,11 +218,11 @@
  },
  "when": "2026-12-29T19:41:00",
  "hu": {
-  "status": "kesz",
+  "status": "erkezik",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-9-hu-v2.mp4",
-   "sha256": "76ea9786ecd8a0375c3c3772c5feccd399769f58b0bfd974888b96db85275614"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-9-hu-v3.mp4",
+   "sha256": "005078d2fe4a74733c4be713f497390131188c6606d34d42725ae0a01b536d7c"
   },
   "title": "A 14-es széket minden pénteken eladták. Senki se ült rajta.",
   "description": "Egy öregúr vette meg minden héten, és mindig mellette ült. Megkérdeztem, kire vár. Kitalált történet, Nagypapa meséli.",
@@ -234,11 +234,8 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v2.mp4",
-  "video_sha": "5bdb7f4f543fb459b4eda76ca72f80c46cdf6140",
-  "save_sha": "abce4fab439113ec2dd84e89d07f43f8d9f57cfd"
+  "version": 3,
+  "varj": true
  },
  "video_sha": "5f9ad74e35341b179695d1a5e9421deffbc196ca",
  "save_sha": "b501c7b3fcccb2e9126ffe63d0e84480411ed535"

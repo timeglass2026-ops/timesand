@@ -218,5 +218,25 @@
  },
  "when": "2027-01-01T16:05:00",
  "video_sha": "cab31d7dc13cb39a37a7f8b1514b4e559792248d",
- "save_sha": "b91f456bd0f1f2939f0e40ea8febe8d90f66109f"
+ "save_sha": "b91f456bd0f1f2939f0e40ea8febe8d90f66109f",
+ "hu": {
+  "title": "Minden vasárnap alvást színlelek a fiam autójában.",
+  "description": "Hat perc ajtótól ajtóig. Nekik egy óra, és egyikük se mondja meg, miért. Kitalált történet.",
+  "question": "Te színlelted már, hogy alszol az autóban?",
+  "hashtags": [
+   "apa",
+   "fiam",
+   "csalad",
+   "nagyfatertudja",
+   "3d"
+  ],
+  "status": "erkezik",
+  "version": 2,
+  "varj": true,
+  "forras": {
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-29-1-hu-v2.mp4",
+   "sha256": "2623bdfa2eca32a13a965188c0c20335776422a1f5701944898c9473418a3309"
+  }
+ }
 }
