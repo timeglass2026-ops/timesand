@@ -160,6 +160,8 @@ def publish_hu(items, save, notify, now_s, tz, out):
         h = it.get("hu") or {}
         if h.get("status") != "kesz" or it.get("status") not in ("approved", "posted") or not it.get("when"):
             continue
+        if h.get("varj"):                 # owner looks at the Hungarian version first (12-29), Claude clears it on his OK
+            continue
         if not h.get("when"):
             h["when"] = hu_when(used, now_s, tz, it.get("key", ""))
             it["hu"] = h; save(it)
