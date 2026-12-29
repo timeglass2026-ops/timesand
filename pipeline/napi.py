@@ -892,6 +892,7 @@ def feldolgoz():
     fix_double_bookings()
     import film3d
     film3d.fogad(items(), save_item, approve if AUTO else (lambda it: "jóváhagyásra vár"), notify, OUT)
+    film3d.csere(items(), save_item, notify, OUT)         # a new file for a film that waits for its slot
     film3d.fogad_hu(items(), save_item, OUT, TZ)          # the Hungarian copy of a 3D film (engine/film3d/hu.py)
     for it in items():
         if it.get("status") == "ok_req":

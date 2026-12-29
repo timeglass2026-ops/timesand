@@ -32,6 +32,16 @@ assert b["status"] == "hibas" and "video_url" not in b and len(notes) == 1
 c = new(forras=dict(src, path="../x.mp4")); film3d.fogad([c], saved.append, approve, notes.append, tmp)
 assert c["status"] == "erkezik" and c["erkezes_hiba"] == 1
 
+# a waiting film gets a new file: same slot, new version, phone copies made again; a damaged file changes nothing; what is out is not touched
+w = lambda **k: new(status="approved", when="2027-01-01T12:30:00", video_url="old", video_sha="1", save_sha="2", csere=dict(src, version=2), **k)
+d, e, g = w(), w(), w(published={"youtube": "x"}); e["csere"]["sha256"] = "0" * 64; m = len(notes)
+assert film3d.csere([d, e, g], saved.append, notes.append, tmp) == 1
+assert (d["version"], d["status"], d["when"], d["video_url"]) == (2, "approved", "2027-01-01T12:30:00", "https://x/k-1-v2.mp4") and not {"csere", "video_sha", "save_sha"} & set(d)
+for i in range(film3d.MAX_TRIES + 2):
+    film3d.csere([e], saved.append, notes.append, tmp)
+assert (e["version"], e["video_url"], e["status"]) == (1, "old", "approved") and len(notes) == m + 1
+assert g["video_url"] == "old" and "csere" not in g
+
 # measurement: few films -> explore, enough films -> leans to the best theme, ratio to the old look
 old = [dict(key=f"o{i}", format="film", title="o", v48=500, stayed=50, avg_pct=45) for i in range(8)]
 def films(n): return [dict(key=f"n{i}", format="film3d", title=f"n{i}", v48=2000 if i % 2 else 600, stayed=70, avg_pct=60, title_shape="statement") for i in range(n)]

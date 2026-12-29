@@ -13,7 +13,7 @@ Minden parancs az `engine/film3d` mappából indul. Előtte egyszer: `sh gep/tel
 | 2 | kézzel: **rendezés** (3. fejezet) | jelenetenként eldöntöd, ki mit csinál | nincs benne `???` |
 | 3 | `python3 gyart.py NEV ellenor` | szöveg és adatok | `0 hiba`, a jegyzeteket olvasd el |
 | 4 | `python3 gyart.py NEV rajz` | cetlik, levelek, jegyek, kitűzők képe | `rajzolt lapok` |
-| 5 | `python3 gyart.py NEV hang` | Nagypapa felmondja, a jelenetek a szavak hosszát kapják | a film legfeljebb 24,0 mp |
+| 5 | felvétel (lásd lent), majd `python3 gyart.py NEV hang` | Nagypapa felmondja, a jelenetek a szavak hosszát kapják | a film legfeljebb 24,0 mp |
 | 6 | `python3 gyart.py NEV terv` | felépít minden jelenetet rajzolás nélkül: arcok, kezek, takarás | `0 hiba` |
 | 7 | `python3 gyart.py NEV kep`, majd `kep nez` | egy-egy kis állókép minden jelenetből + összesítő lap | **meg is nézed a képet** (4. fejezet) |
 | 8 | `python3 gyart.py NEV csomag` | megmondja, mi kell a rajzoló gépnek | feltöltés után `csomag kint` |
@@ -23,6 +23,13 @@ Minden parancs az `engine/film3d` mappából indul. Előtte egyszer: `sh gep/tel
 | 12 | `python3 gyart.py NEV kesz` | várólista, pull request, feldolgozó | a stúdióban `approved` lesz |
 
 `python3 gyart.py NEV allapot` bármikor megmondja, mi a következő lépés.
+
+**A hang (Erik választása, 2026-12-29):** ElevenLabs „Grandpa Spuds Oxley”, `voice_id` NOpBlnGInO9m6vDvFkFC, modell `eleven_v4`, egy változat (`generations_count` 1).
+1. Az ElevenLabs összekötővel az egész filmet **egy** felvételben mondatod fel: a mondatok szóközzel összefűzve. Kb. fél kredit egy betű, egy film kb. 160 kredit.
+2. Felvétel csak akkor készüljön, amikor a szöveg már végleges (3. lépés után). Újat csak hibás felvétel helyett kérj: a havi keret közös a magyar csatornával, és nem fogyhat el.
+3. Az mp3-ból: `python3 beszed_el.py raw NEV FELVETEL.mp3 /tmp/film3d/NEV`, utána `python3 gyart.py NEV hang` állítja be a jelenetek hosszát.
+4. Már kirajzolt filmhez új hang: `python3 beszed_el.py fit NEV FELVETEL.mp3 KI.pkl [VAROLISTA-KULCS]`, aztán csak a `hang.py` és a `comp.py` fut újra. A stúdióban a várólista-elem `csere` mezője cseréli ki a fájlt, az időpont marad.
+5. Ha elfogyott a keret: `REGIHANG=1` a régi, ingyenes hanggal készíti el.
 
 Szabályok, amik mindig igazak:
 - Legfeljebb két állókép rajzolódhat egyszerre, és a hang készítése alatt egy sem (a hang 9 GB memóriát kér).

@@ -2,7 +2,7 @@
 
   python3 gyart.py NAME hang         calls this one with the right Python;  by hand:  VOICEPY beszed.py NAME WORK
 
-Lines are spoken by the channel voice (engine/anim/voice.py, preset "oldmoney"), then the dead air is cut: silence before and after a line goes, a pause
+The channel voice since 2026-12-29 is the ElevenLabs take cut by beszed_el.py (WORK/voice.pkl); REGIHANG=1 = the old free voice (engine/anim/voice.py, preset "oldmoney"). Then the dead air is cut: silence before and after a line goes, a pause
 inside it is shortened to .34 s after a sentence, .20 after a comma, .12 elsewhere, and the whole is played a little faster (1.00-1.10) only when needed."""
 import glob
 import json
@@ -67,6 +67,8 @@ def speak(T, cache):
 
 def make(film, work, target=None):
     T = [l["say"] for l in film["lines"]]; raw = os.path.join(work, "voice.pkl"); v = pickle.load(open(raw, "rb")) if os.path.exists(raw) else None
+    if (not v or v["T"] != T) and os.environ.get("REGIHANG") != "1":
+        raise SystemExit("nincs felvetel ehhez a szoveghez: python3 beszed_el.py raw %s FELVETEL.mp3 %s   (a regi, ingyenes hang: REGIHANG=1)" % (film["name"], work))
     if not v or v["T"] != T:
         os.makedirs(os.path.join(work, "v"), exist_ok=True); v = speak(T, os.path.join(work, "v")); pickle.dump(v, open(raw, "wb"))
     L = [tidy(a, w, t) for a, w, t in zip(v["a"], v["words"], T)]; total = sum(len(a) for a, _ in L) / SR; room = target or film.get("voice_max", 21.0); f = min(MAXV, max(1.0, film.get("tempo", total / room)))
