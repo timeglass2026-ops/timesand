@@ -1,0 +1,213 @@
+{
+ "title": "Every Sunday, I fake being asleep in his car.",
+ "caption": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.",
+ "hashtags": [
+  "dad",
+  "son",
+  "family",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "topic": "time",
+ "format": "film3d",
+ "tema": "csalad",
+ "tema3d": "gyerek",
+ "nyitas": "allitas",
+ "helyszin": "autó belseje szemből",
+ "question": "Did you ever pretend to be asleep in the car?",
+ "note": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
+ "script": {
+  "format": "film3d",
+  "title": "Every Sunday, I fake being asleep in his car.",
+  "lines": [
+   {
+    "t": 0.03,
+    "say": "Every Sunday, I fake falling asleep in my son's car."
+   },
+   {
+    "t": 3.86,
+    "say": "My house is six minutes away. He drives an hour."
+   },
+   {
+    "t": 7.38,
+    "say": "Same diner. Three times. He thinks I don't know."
+   },
+   {
+    "t": 10.79,
+    "say": "At six, he faked it too. Same road."
+   },
+   {
+    "t": 13.79,
+    "say": "I saw him peeking. I kept driving."
+   },
+   {
+    "t": 16.84,
+    "say": "Sundays, I had to give him back to his mother."
+   },
+   {
+    "t": 19.74,
+    "say": "Now he won't give me back. We're both wide awake."
+   }
+  ],
+  "duration": 23.7,
+  "timeline": [
+   {
+    "type": "film3d",
+    "name": "asleep, but not really",
+    "label": "asleep, but not really",
+    "set": "auto",
+    "dur": 2.2333333333333334,
+    "hook": true,
+    "turn": false,
+    "i": 0,
+    "start": 0.0,
+    "end": 2.23
+   },
+   {
+    "type": "film3d",
+    "name": "he is faking",
+    "label": "he is faking",
+    "set": "auto",
+    "dur": 1.5666666666666667,
+    "hook": false,
+    "turn": false,
+    "i": 1,
+    "start": 2.23,
+    "end": 3.8
+   },
+   {
+    "type": "film3d",
+    "name": "home is six minutes away",
+    "label": "home is six minutes away",
+    "set": "veranda",
+    "dur": 3.5166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 2,
+    "start": 3.8,
+    "end": 7.32
+   },
+   {
+    "type": "film3d",
+    "name": "the same diner, three times",
+    "label": "the same diner, three times",
+    "set": "foutca",
+    "dur": 1.1,
+    "hook": false,
+    "turn": false,
+    "i": 3,
+    "start": 7.32,
+    "end": 8.42
+   },
+   {
+    "type": "film3d",
+    "name": "the same diner, three times",
+    "label": "the same diner, three times",
+    "set": "foutca",
+    "dur": 1.1,
+    "hook": false,
+    "turn": false,
+    "i": 4,
+    "start": 8.42,
+    "end": 9.52
+   },
+   {
+    "type": "film3d",
+    "name": "the same diner, three times",
+    "label": "the same diner, three times",
+    "set": "foutca",
+    "dur": 1.2166666666666666,
+    "hook": false,
+    "turn": false,
+    "i": 5,
+    "start": 9.52,
+    "end": 10.73
+   },
+   {
+    "type": "film3d",
+    "name": "long ago the boy faked it",
+    "label": "long ago the boy faked it",
+    "set": "auto",
+    "dur": 3.0,
+    "hook": false,
+    "turn": false,
+    "i": 6,
+    "start": 10.73,
+    "end": 13.73
+   },
+   {
+    "type": "film3d",
+    "name": "one eye open",
+    "label": "one eye open",
+    "set": "auto",
+    "dur": 1.45,
+    "hook": false,
+    "turn": false,
+    "i": 7,
+    "start": 13.73,
+    "end": 15.18
+   },
+   {
+    "type": "film3d",
+    "name": "he saw it, and drove on",
+    "label": "he saw it, and drove on",
+    "set": "auto",
+    "dur": 1.6,
+    "hook": false,
+    "turn": false,
+    "i": 8,
+    "start": 15.18,
+    "end": 16.78
+   },
+   {
+    "type": "film3d",
+    "name": "sunday, eight o'clock: he goes back",
+    "label": "sunday, eight o'clock: he goes back",
+    "set": "bejarat",
+    "dur": 2.9,
+    "hook": false,
+    "turn": true,
+    "i": 9,
+    "start": 16.78,
+    "end": 19.68
+   },
+   {
+    "type": "film3d",
+    "name": "now the son will not stop",
+    "label": "now the son will not stop",
+    "set": "auto",
+    "dur": 1.35,
+    "hook": false,
+    "turn": false,
+    "i": 10,
+    "start": 19.68,
+    "end": 21.03
+   },
+   {
+    "type": "film3d",
+    "name": "both wide awake",
+    "label": "both wide awake",
+    "set": "auto",
+    "dur": 2.7,
+    "hook": false,
+    "turn": false,
+    "i": 11,
+    "start": 21.03,
+    "end": 23.73
+   }
+  ],
+  "turn_time": 16.843,
+  "drop_at": 16.843,
+  "film": "carsleep"
+ },
+ "key": "2026-12-29-1",
+ "version": 1,
+ "status": "erkezik",
+ "created": "2026-12-29T10:32:13",
+ "updated": "2026-12-29T10:32:13",
+ "forras": {
+  "commit": "2192eec6d2010bb2dd04632ee1e72810927d690e",
+  "path": "kesz/2026-12-29-1-v1.mp4",
+  "sha256": "127ff497486e8824ff2cd6a534de9bc66ab3a2e014d5cf3acc4ce24164979875"
+ }
+}
