@@ -241,5 +241,11 @@
   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v2.mp4",
   "video_sha": "5bdb7f4f543fb459b4eda76ca72f80c46cdf6140",
   "save_sha": "abce4fab439113ec2dd84e89d07f43f8d9f57cfd"
+ },
+ "csere": {
+  "version": 2,
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-9-v2.mp4",
+  "sha256": "c81fa6b819820c887ba2ec334cf82577161e232febaab3fcba76565009fc9215"
  }
 }

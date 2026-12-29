@@ -182,5 +182,11 @@
  },
  "when": "2026-12-31T16:09:00",
  "video_sha": "69954c266b8a5b55b705e9e3ef02d61768ce33d6",
- "save_sha": "ceacf0be37d253566e06e42cba6e53845b13234d"
+ "save_sha": "ceacf0be37d253566e06e42cba6e53845b13234d",
+ "csere": {
+  "version": 2,
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-14-v2.mp4",
+  "sha256": "f1f954dd05cc6e9faa88d303df652df28a1af7e58dc5359e939e0b1d28466b23"
+ }
 }
