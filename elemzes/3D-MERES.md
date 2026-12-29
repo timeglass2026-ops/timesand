@@ -1,17 +1,17 @@
 # 3D filmek mérése
 
-Frissítve: 2026-12-29 08:49 UTC. Minden videót 48 órásan mérünk, így egyforma az összehasonlítás.
+Frissítve: 2026-12-29 15:33 UTC. Minden videót 48 órásan mérünk, így egyforma az összehasonlítás.
 
 | | 3D filmek | régi kinézet (utolsó 20) |
 |---|---|---|
-| nézés 48 óra alatt | még nincs | 841 |
+| nézés 48 óra alatt | 61 | 841 |
 | 8 mp-nél még nézi | még nincs | 56% |
 | átlagosan végignézve | még nincs | 48% |
 
 ## Mit csinál a következő film
 
-- Eddig 0 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál.
+- Eddig 1 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál.
 
 ## 3D filmek sorrendben
 
-Még nincs 24 óránál idősebb 3D film.
+1. **I own my neighbor's house. He has no idea.**: 61 nézés 48 óra alatt, 8 mp-nél még nézi még nincs, végignézve még nincs

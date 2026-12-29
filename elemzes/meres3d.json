@@ -1,11 +1,50 @@
 {
- "updated": "2026-12-29 08:49 UTC",
+ "updated": "2026-12-29 15:33 UTC",
  "min_films": 5,
- "films": [],
- "waiting": [],
+ "films": [
+  {
+   "key": "2026-12-28-4",
+   "title": "I own my neighbor's house. He has no idea.",
+   "posted_at": "2026-12-28T12:51:12",
+   "age_h": 27,
+   "format": "film3d",
+   "kind": "film3d",
+   "seconds": 24,
+   "title_shape": "two_beat",
+   "topic": "money",
+   "views": 34,
+   "v48": 61,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "Lcy4EfOG19c",
+   "lesson": {
+    "verdict": "rosszabb",
+    "ratio": 0.1,
+    "good": [],
+    "bad": [
+     "reach"
+    ],
+    "reasons": [
+     "61 nézés 48 óra alatt (becslés), az előző 5 medián 603: 0.1x",
+     "ami más volt: más formátum (3D film), rövidebb (24 mp vs 33 mp)"
+    ],
+    "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
+   },
+   "tema3d": "penz",
+   "nyitas": "titok",
+   "helyszin": "amerikai főutca"
+  }
+ ],
+ "waiting": [
+  {
+   "title": "She buried a jar with my name on it",
+   "age_h": 24
+  }
+ ],
  "compare": {
   "v48": {
-   "uj": null,
+   "uj": 61,
    "regi": 841.0
   },
   "stayed": {
@@ -19,15 +58,39 @@
  },
  "old_n": 20,
  "groups": {
-  "tema3d": [],
-  "nyitas": [],
-  "helyszin": [],
-  "title_shape": []
+  "tema3d": [
+   [
+    "penz",
+    61,
+    1
+   ]
+  ],
+  "nyitas": [
+   [
+    "titok",
+    61,
+    1
+   ]
+  ],
+  "helyszin": [
+   [
+    "amerikai főutca",
+    61,
+    1
+   ]
+  ],
+  "title_shape": [
+   [
+    "two_beat",
+    61,
+    1
+   ]
+  ]
  },
  "next_hu": [
-  "Eddig 0 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál."
+  "Eddig 1 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál."
  ],
  "next_rules": [
-  "Only 0 measured 3D films: every next film tries ANOTHER theme and ANOTHER kind of opening (explore)."
+  "Only 1 measured 3D films: every next film tries ANOTHER theme and ANOTHER kind of opening (explore)."
  ]
 }

@@ -1,6 +1,6 @@
 # Történetíró motor
 
-Frissítve: 2026-12-29 08:49 UTC. 59 mért rövid videóból, ebből 3D: 0.
+Frissítve: 2026-12-29 15:33 UTC. 59 mért rövid videóból, ebből 3D: 0.
 
 **Figyelem:** a téma-számok a régi kinézetű videókból jönnek, ezért csak harmad súllyal számítanak. Az 5. mért 3D filmtől a 3D döntenek.
 
@@ -8,20 +8,20 @@ A középső videónk 742 nézést kap, a legjobb 2113-at. A videók 49%-a ér e
 
 ## A következő történetek (ebben a sorrendben)
 
-Vár: 4, cél: 8. Most írni kell: 4.
+Vár: 6, cél: 8. Most írni kell: 2.
 
-1. **penz** · motivum `ket_fele` · nyitas `ellentet` · motor `secret_sacrifice`. Pénz a családban: a mért 12 videó 1.08x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👶💔”.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-2. **gyerek** · motivum `anya` · nyitas `szam` · motor `other_side`. Gyerek és szülő ideje: a mért 16 videó 1.17x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
-   - pattern: A small thing mom did that the child only understands as a grown-up.
-3. **befektetes** · motivum `ket_fele` · nyitas `titok` · motor `role_reversal`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-4. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.08x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
+1. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.07x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-5. **hazassag** · motivum `felnez` · nyitas `tett` · motor `wrong_winner`. Házasság: a mért 6 videó 1.01x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
+2. **hazassag** · motivum `felnez` · nyitas `tett` · motor `wrong_winner`. Házasság: a mért 6 videó 1.01x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
    - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
-6. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 16 videó 1.17x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
+3. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 16 videó 1.18x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
    - pattern: A small thing mom did that the child only understands as a grown-up.
+4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `other_side`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
+   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
+5. **penz** · motivum `ket_fele` · nyitas `titok` · motor `role_reversal`. Pénz a családban: a mért 12 videó 1.07x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
+   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
+6. **barat** · motivum `te` · nyitas `targy` · motor `reveal_object`. Barátság: a mért 1 videó 1.03x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+   - pattern: The viewer finds themselves in it: a thing everybody has done.
 
 ## Témák a saját számaink szerint
 
@@ -29,12 +29,12 @@ Vár: 4, cél: 8. Most írni kell: 4.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.17 | 16 | 0 |
-| idősödő szülők | 1.08 | 12 | 0 |
-| pénz a családban | 1.08 | 12 | 0 |
+| gyerek és szülő ideje | 1.18 | 16 | 0 |
+| pénz a családban | 1.07 | 12 | 0 |
+| idősödő szülők | 1.07 | 12 | 0 |
 | barátság | 1.03 | 1 | 0 |
+| munka vagy család | 1.02 | 12 | 0 |
 | házasság | 1.01 | 6 | 0 |
-| munka vagy család | 1.01 | 12 | 0 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
@@ -45,16 +45,17 @@ Vár: 4, cél: 8. Most írni kell: 4.
 
 ## Mi megy most a világban
 
-- `te` (10,167,510 nézés/nap): What If You Were the Only One Who Looked Up?; What If You Were the Only One Who Looked Up
-- `felnez` (9,692,230 nézés/nap): What If You Were the Only One Who Looked Up?; What If You Were the Only One Who Looked Up
-- `anya` (3,354,674 nézés/nap): Moms Who Always Pick The Little One 💔; Which Mom Did You Have? 👶💔
-- `hos` (1,249,824 nézés/nap): He Looked Up… And Saved Everyone 📵; He Saved Everyone. Then He Fell.
-- `ket_fele` (613,596 nézés/nap): Which Mom Did You Have? 👶💔; Which Mom Did You Have? 📸💔
-- `alarc` (235,823 nézés/nap): Drop The Fake Smile 😔💔
+- `felnez` (4,342,740 nézés/nap): What If You Were the Only One Who Looked Up; The more we scroll, the less we grow.
+- `te` (3,522,114 nézés/nap): What If You Were the Only One Who Looked Up; Which Mom Did You Have? 👭💔
+- `anya` (2,510,286 nézés/nap): Moms Who Always Pick The Little One 💔; Which Mom Did You Have? 👭💔
+- `hos` (1,622,899 nézés/nap): They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡; He Looked Up… And Saved Everyone 📵
+- `ket_fele` (562,159 nézés/nap): Which Mom Did You Have? 👭💔; Which Mom Did You Have? 📸💔
+- `alarc` (210,868 nézés/nap): Stop Wearing A Fake Smile 😔
 
 ## Ötletmagok (csak a helyzet, soha nem a valódi ember)
 
 - `662f4fff14` Ronald Read worked as a janitor and held his coat together with safety pins, then left behind an $8 million fortune.
-- `82ae673cd7` I tried to be an A+ mom and regret it. If I'd been a B+ mom, my relationship and mental health wouldn't have suffered.
-- `757230ee4b` A Woman Says Her Grandmother Left Her the House, With a Letter Saying Her Parents Had Taken Grandma’s Money for Years. Then Her Mother and F
+- `b0c0f19eb8` I tried to be an A+ mom and regret it. If I'd been a B+ mom, my relationship and mental health wouldn't have suffered.
+- `eb3115b933` A Woman Says Her Grandmother Left Her the House, With a Letter Saying Her Parents Had Taken Grandma’s Money for Years. Then Her Mother and F
+- `1e86e2fab4` I’m my father’s estate executor. When can I grieve?
 - `cc8978078b` A Mom Who Flies From Arizona to Nebraska Every Christmas Tells Harriette Cole the Trip Is Out of Budget This Year; Harriette Suggests a Road

@@ -1,6 +1,6 @@
 {
- "stock": 12,
- "checked": "2026-12-29T07:37:21",
+ "stock": 15,
+ "checked": "2026-12-29T10:32:52",
  "platforms": [
   "youtube",
   "facebook",
@@ -5171,6 +5171,31 @@
     "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v2.mp4",
     "video_sha": "5bdb7f4f543fb459b4eda76ca72f80c46cdf6140",
     "save_sha": "abce4fab439113ec2dd84e89d07f43f8d9f57cfd"
+   }
+  },
+  {
+   "key": "2026-12-29-1",
+   "status": "approved",
+   "title": "Every Sunday, I fake being asleep in his car.",
+   "caption": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.",
+   "hashtags": [
+    "dad",
+    "son",
+    "family",
+    "grandpaknows",
+    "3danimation"
+   ],
+   "version": 1,
+   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-v1.mp4",
+   "when": "2027-01-01T16:05:00",
+   "note": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
+   "format": "film3d",
+   "created": "2026-12-29T10:32:13",
+   "updated": "2026-12-29T10:32:52",
+   "platform_text": {
+    "youtube": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\n— Grandpa\n\n#3danimation #dad #son #family #grandpaknows",
+    "tiktok": "Every Sunday, I fake being asleep in his car. Did you ever pretend to be asleep in the car?\n\n#dad #son #family #grandpaknows #fyp",
+    "facebook": "Every Sunday, I fake being asleep in his car.\n\nSix minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\nDid you ever pretend to be asleep in the car?\n\n#dad #son #family"
    }
   }
  ]

@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-29 08:49 UTC
+Frissítve: 2026-12-29 15:33 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 63 videó, 42111 megtekintés)
+### YouTube Shorts (adat, 63 videó, 42139 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -226,9 +226,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **She buried a jar with my name on it** (film3d, 24 s): 1098 megtekintés (YouTube Shorts 1098), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Two brothers. Same $200 a month. Who owns the building?** (film, 32 s): 658 megtekintés (YouTube Shorts 658), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Dad got lost every night. The same ten-minute road.** (film, 33 s): 547 megtekintés (YouTube Shorts 547), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **She buried a jar with my name on it** (film3d, 24 s): 1115 megtekintés (YouTube Shorts 1115), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Two brothers. Same $200 a month. Who owns the building?** (film, 32 s): 657 megtekintés (YouTube Shorts 657), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Dad got lost every night. The same ten-minute road.** (film, 33 s): 549 megtekintés (YouTube Shorts 549), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **Same pay. One went home at six. Who won?** (film, 43 s): 53 megtekintés (YouTube Shorts 53), átlag 70% végignézve, 8 mp-nél még nézi: 76%; itt mennek el a legtöbben: 3. jelenet (film, 8-13 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -280,13 +280,13 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 5 megtekintés (YouTube Shorts 5), átlag 1% végignézve, 8 mp-nél még nézi: 0%
   - [adat + becslés] aki elkezdte, átlag 1 mp-ig nézte, a 1. jelenetnél (, 0-3 s) lapoz tovább
 - **Same pay. Two dads. Whose son still visits?** (film, 38 s): 217 megtekintés (YouTube Shorts 217), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **I own my neighbor's house. He has no idea.** (film3d, 24 s): 32 megtekintés (YouTube Shorts 32), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **I bought dinner for an empty chair. 9 years.** (film3d, 24 s): 29 megtekintés (YouTube Shorts 29), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **I bought dinner for an empty chair. 9 years.** (film3d, 24 s): 37 megtekintés (YouTube Shorts 37), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **I own my neighbor's house. He has no idea.** (film3d, 24 s): 34 megtekintés (YouTube Shorts 34), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 6%, short 6%, compare 15%, ages 2%, legend 6%, drama 6%, film 23%, rope 6%, film3d 30%
+- Formátum-arányok a következő videóknál: long 6%, short 6%, compare 15%, ages 2%, legend 6%, drama 6%, film 23%, rope 6%, film3d 31%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 20 s, rope 20 s
 - Ezeknél a jelenettípusoknál lépnek le a legtöbben, rövidíteni / izgalmasabbá tenni: számláló
 - A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.
