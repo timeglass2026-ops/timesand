@@ -224,7 +224,7 @@
  },
  "posted_at": "2026-12-28T12:51:12",
  "hu": {
-  "status": "kesz",
+  "status": "szunet_hang",
   "forras": {
    "commit": "1b60e59b8512aa3861f47f3bb4bd24ed5dab1fb9",
    "path": "kesz/2026-12-28-4-hu-v1.mp4",
@@ -241,7 +241,6 @@
    "3d"
   ],
   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v1.mp4",
-  "when": "2026-12-29T06:14:00",
   "video_sha": "34618490418c56adf61bb90d63bdccf610e83057",
   "save_sha": "551ef8ef98d737337544a809eed70dd2b782cba6"
  }
