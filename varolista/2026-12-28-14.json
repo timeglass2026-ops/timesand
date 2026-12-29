@@ -165,28 +165,22 @@
   "film": "plates"
  },
  "key": "2026-12-28-14",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T15:50:26",
- "updated": "2026-12-28T16:28:38",
+ "updated": "2026-12-29T11:27:11",
  "forras": {
-  "commit": "5a7ed28528a1072d914cf8b97fc262e57e987615",
-  "path": "kesz/2026-12-28-14-v1.mp4",
-  "sha256": "00ed1faf766516fe16be11eeb3c0311b6dc73ac47dfd12a99577c77d0f9360e2"
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-14-v2.mp4",
+  "sha256": "f1f954dd05cc6e9faa88d303df652df28a1af7e58dc5359e939e0b1d28466b23"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-14-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-14-v2.mp4",
  "platform_text": {
   "youtube": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n— Grandpa\n\n#3danimation #investing #daughter #worklife #grandpaknows",
   "tiktok": "I paid my daughter $5 for every dinner I missed. How many dinners did you miss last month?\n\n#investing #daughter #worklife #grandpaknows #fyp",
   "facebook": "I paid my daughter $5 for every dinner I missed.\n\nFive dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\nHow many dinners did you miss last month?\n\n#investing #daughter #worklife"
  },
  "when": "2026-12-31T16:09:00",
- "video_sha": "69954c266b8a5b55b705e9e3ef02d61768ce33d6",
- "save_sha": "ceacf0be37d253566e06e42cba6e53845b13234d",
- "csere": {
-  "version": 2,
-  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
-  "path": "kesz/2026-12-28-14-v2.mp4",
-  "sha256": "f1f954dd05cc6e9faa88d303df652df28a1af7e58dc5359e939e0b1d28466b23"
- }
+ "video_sha": "531e045fc298d2132c8872b712de003e06be4379",
+ "save_sha": "aee10a30100b9abaa21f647de9ff92075b25ba67"
 }

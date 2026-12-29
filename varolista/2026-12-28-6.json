@@ -167,7 +167,7 @@
  "version": 1,
  "status": "posted",
  "created": "2026-12-28T05:28:39",
- "updated": "2026-12-29T07:33:27",
+ "updated": "2026-12-29T12:46:44",
  "forras": {
   "commit": "f36f0dbfe493f3106e5c769a323fe9007d1b20d2",
   "path": "kesz/2026-12-28-6-v1.mp4",
@@ -186,9 +186,9 @@
  "hu": {
   "status": "kesz",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-6-hu-v2.mp4",
-   "sha256": "b4382393db19bde0c00d587892331128b84fb59c343778e8fd763eb0e3d07cfa"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-6-hu-v3.mp4",
+   "sha256": "2b0ab6f7d139f37eb7897983aff27487e406d8783291fb7733e14169eb298aaa"
   },
   "title": "Kilenc évig vettem vacsorát egy üres széknek.",
   "description": "Minden vasárnap két tányér. A szék a bátyámé volt, egy négydolláros fogadás óta nem beszéltünk. Aztán leesett a hó. Kitalált történet, Nagypapa meséli.",
@@ -200,11 +200,11 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v2.mp4",
-  "video_sha": "9d438162c48002625d4b4c01236883f7b420d117",
-  "save_sha": "65c1f7242d43712df9674001cf3e3d2f7393df09"
+  "version": 3,
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v3.mp4",
+  "video_sha": "4e8603ddbc76ab0d19c763b5f3974b6d18a0d289",
+  "save_sha": "ba5f5bd53a9d194c89e90f1b37b9a178b3df69e2",
+  "when": "2026-12-30T13:35:00"
  },
  "published": {
   "youtube": "https://youtube.com/shorts/V82Oi65BejY",

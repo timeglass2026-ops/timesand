@@ -194,7 +194,7 @@
  "version": 1,
  "status": "posted",
  "created": "2026-12-28T01:37:03",
- "updated": "2026-12-29T07:30:50",
+ "updated": "2026-12-29T12:46:44",
  "forras": {
   "commit": "98a6a69ec6391f43fabfd5498bad5fbfb4f5b6de",
   "path": "kesz/2026-12-28-4-v1.mp4",
@@ -226,9 +226,9 @@
  "hu": {
   "status": "kesz",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-4-hu-v2.mp4",
-   "sha256": "517579dabe880de86338af6454ad89d96bba9a95c4b3f451a6b0dbab53791e41"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-4-hu-v3.mp4",
+   "sha256": "5c39e0839395b9095db1829167031a873427fb808c332011d0aa3015fcf06161"
   },
   "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
   "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
@@ -240,10 +240,10 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v2.mp4",
-  "video_sha": "4932ae9733d127b0db3d77667f28aa3ba16de371",
-  "save_sha": "3e179be9e53f7da2be6a38033658b63c8692444e"
+  "version": 3,
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v3.mp4",
+  "video_sha": "996f9e1c098660bbf18ec3fce66e109a2238ffee",
+  "save_sha": "b8dd5432a2fa57d6aaed28813168e37c0b1bff8a",
+  "when": "2026-12-29T13:29:00"
  }
 }

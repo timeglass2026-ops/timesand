@@ -153,9 +153,9 @@
  "drop_at": 14.42,
  "key": "2026-12-28-7",
  "version": 2,
- "status": "approved",
+ "status": "posted",
  "created": "2026-12-28T10:21:52",
- "updated": "2026-12-29T10:58:36",
+ "updated": "2026-12-29T12:46:44",
  "forras": {
   "commit": "80c38e4f282ffa78de7cc7859fc93c45ac406857",
   "path": "kesz/2026-12-28-7-v2.mp4",
@@ -172,9 +172,9 @@
  "hu": {
   "status": "kesz",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-7-hu-v2.mp4",
-   "sha256": "a3b17d8acc14bacb049a1db7e804494f21f90f9fa6c47e834bdd7abdf63219a1"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-7-hu-v3.mp4",
+   "sha256": "ae34ce6bda43ae47ca25a181ee91fd000a7b68521537e59982a3fb2673d526ae"
   },
   "title": "Minden pénteken meglopott a feleségem.",
   "description": "Minden pénteken eltűnt egy húszas a tárcámból. Aztán a bank mindent elvitt, ő pedig a kezembe adott egy kalapácsot. Kitalált történet.",
@@ -186,10 +186,24 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v2.mp4",
-  "video_sha": "cdd6d3635ff6d13c040023cf414250c091d0a6d7",
-  "save_sha": "c39c328bcaa1ef6f86e43b99197b2493ba732562"
- }
+  "version": 3,
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v3.mp4",
+  "video_sha": "359603ae7b35eaade7dd3b5c8869917e8ea6c352",
+  "save_sha": "10e20add5c15e8c3f4f108bc5db4145792d0957d",
+  "when": "2026-12-31T06:19:00"
+ },
+ "video_sha": "bb4e498b8e600331396ba8e239306672fbe8ee01",
+ "save_sha": "5aeeef3096050d961f44aca12141edb50127b660",
+ "published": {
+  "youtube": "https://youtube.com/shorts/-ZVEhqoLuHQ",
+  "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724780924856207382]"
+ },
+ "errors": {
+  "facebook": {
+   "tries": 3,
+   "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ARPeUM5qtyXnPjiRaTn2Dun\"}}",
+   "final": true
+  }
+ },
+ "posted_at": "2026-12-29T12:36:27"
 }

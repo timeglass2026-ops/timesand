@@ -165,28 +165,22 @@
   "film": "test"
  },
  "key": "2026-12-28-11",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T13:22:04",
- "updated": "2026-12-28T14:15:19",
+ "updated": "2026-12-29T11:22:15",
  "forras": {
-  "commit": "6e1636ea3e2628d7a63129cbed729fd305e60948",
-  "path": "kesz/2026-12-28-11-v1.mp4",
-  "sha256": "e5298e2d28f790823c79efbd39c2f84ed5ded1beea2a6dc3abca95957bedc2c4"
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-11-v2.mp4",
+  "sha256": "1aa580ca1c40d962f7ab20c86118dfbbce4631731b42e078c6f42339716acd12"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-11-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-11-v2.mp4",
  "platform_text": {
   "youtube": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story. What did you do as a kid to get your parents' attention?\n\n#grandpaknows #3danimation #daughter #fatherhood #school",
   "tiktok": "The smartest kid failed every test. On purpose. What did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school #grandpaknows #fyp",
   "facebook": "The smartest kid failed every test. On purpose.\n\nShe knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.\n\nWhat did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school"
  },
  "when": "2026-12-30T15:49:00",
- "video_sha": "f1e1eff03b76ab37db3ac5df82bb5f6ac095a9fb",
- "save_sha": "1785741d82e37bf320b6510a5e182650ac7e7b86",
- "csere": {
-  "version": 2,
-  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
-  "path": "kesz/2026-12-28-11-v2.mp4",
-  "sha256": "1aa580ca1c40d962f7ab20c86118dfbbce4631731b42e078c6f42339716acd12"
- }
+ "video_sha": "d70f9be61115e0922201d7d35eec6cbb0f1fc6d3",
+ "save_sha": "a3a6961ca827db4c2614c89271628e3489597b18"
 }

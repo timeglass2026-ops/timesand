@@ -152,16 +152,16 @@
  "turn_time": 16.58,
  "drop_at": 16.58,
  "key": "2026-12-28-8",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T10:23:52",
- "updated": "2026-12-29T07:36:01",
+ "updated": "2026-12-29T12:46:44",
  "forras": {
-  "commit": "d759331761ab48ec3fbbbfde3e111de6386a963d",
-  "path": "kesz/2026-12-28-8-v1.mp4",
-  "sha256": "533199ee400f33e9972dcf16cd40b3645d90e09688aab41ef2476dccd940addc"
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-8-v2.mp4",
+  "sha256": "a45e0e7caa803698932eb08f37c1249a75b6ca42311306ea8253835c0df03bc7"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-v2.mp4",
  "platform_text": {
   "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
   "tiktok": "My dad fished 9 years without a hook. What did you never get to ask your dad?\n\n#dad #fatherandson #fishing #grandpaknows #fyp",
@@ -169,14 +169,12 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:16.6-nél szóljon (itt jön a fordulat)."
  },
  "when": "2026-12-29T16:09:00",
- "video_sha": "f1e56954d0d67aa96c5e26a337e02e47af96a267",
- "save_sha": "93908853c788356296a402007aee79bf83a2c561",
  "hu": {
   "status": "kesz",
   "forras": {
-   "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-   "path": "kesz/2026-12-28-8-hu-v2.mp4",
-   "sha256": "a09632d3ed8507c04ad373d1d4d047c2e88751c9e702711ddc08bc1bafb645f1"
+   "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+   "path": "kesz/2026-12-28-8-hu-v3.mp4",
+   "sha256": "87bf38839fce14dc79850b0f57ed8b876fca1f6ecfa3afa474cdadf2e5652a0b"
   },
   "title": "Apám kilenc évig horog nélkül horgászott.",
   "description": "Minden vasárnap kiült a tóra, és egyetlen halat se hozott haza. Amikor elment, kinyitottam a horgászdobozát. Kitalált történet, Nagypapa meséli.",
@@ -188,16 +186,12 @@
    "nagyfatertudja",
    "3d"
   ],
-  "version": 2,
-  "varj": true,
-  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v2.mp4",
-  "video_sha": "7b3eb0fc3631c1f476bc6b56e51a0acaadc38a6d",
-  "save_sha": "536608c1df0b10b3ad4fd55d834059d792511ae3"
+  "version": 3,
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v3.mp4",
+  "video_sha": "2d0f94ffa50e138356a9d24327a5753061be0557",
+  "save_sha": "3bf7e2a0183c58e13a212a1b76c1a7c671f12e4d",
+  "when": "2026-12-31T13:21:00"
  },
- "csere": {
-  "version": 2,
-  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
-  "path": "kesz/2026-12-28-8-v2.mp4",
-  "sha256": "a45e0e7caa803698932eb08f37c1249a75b6ca42311306ea8253835c0df03bc7"
- }
+ "video_sha": "584bd79b44ada58728fc39210d4a7efd7138e214",
+ "save_sha": "14d1fe648fcb4762fa3f8a2136edce14cba2e632"
 }
