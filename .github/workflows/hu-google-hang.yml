@@ -1,0 +1,22 @@
+name: Magyar Google hang a filmekhez
+on:
+  push:
+    branches: [claude/project-thread-7lxte9]
+    paths: [tools/hu_google_inditas.txt]
+permissions:
+  contents: write
+jobs:
+  hang:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/hu_google_lines.py hu_lines $(cat tools/hu_google_inditas.txt)
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      - run: |
+          gh release delete hu-google-hang -y --cleanup-tag || true
+          gh release create hu-google-hang hu_lines/*.mp3 --prerelease --target "$GITHUB_SHA" -t "Magyar Google hang" -n "sorok"
+          git config user.name nagypapa-bot; git config user.email nagypapa-bot@users.noreply.github.com
+          git add tools/google_tts_szamlalo.json && git commit -m "Google TTS számláló" && git push || true
+        env:
+          GH_TOKEN: ${{ github.token }}
