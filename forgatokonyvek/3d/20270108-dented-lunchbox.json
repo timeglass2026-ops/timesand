@@ -1,0 +1,257 @@
+{
+ "title": "This dented lunchbox made me $170,000.",
+ "titles": [
+  "This dented lunchbox made me $170,000.",
+  "$5 a day. He ate it. I didn't.",
+  "I hated that lunch for 35 years."
+ ],
+ "first_lines": [
+  "This dented lunchbox made me one hundred seventy thousand dollars.",
+  "I ate the worst sandwich in America for thirty-five years.",
+  "Frank ate steak. I ate pickles. I got rich."
+ ],
+ "strongest": "The first: a worthless thing and a huge sum in one sentence. The viewer expects a lesson about saving, and that is the trap.",
+ "tema": "penz",
+ "tema3d": "befektetes",
+ "motivum": "ket_fele",
+ "nyitas": "targy",
+ "motor": "reveal_object",
+ "targy": "the lunchbox",
+ "trend": "The 'Which mom did you have?' Shorts put two lives side by side with one small difference. Here it is two men at one desk, and the difference is five dollars at noon.",
+ "mag": "What everybody took for discipline was only a father who could not tell his little girl that her sandwiches were awful.",
+ "gondolat": "Which small thing do I keep doing only because somebody I love once made it for me?",
+ "csavar": "He never wanted to save: his six-year-old daughter began to pack the box the week her mother died, and he could not refuse it.",
+ "tippek": [
+  "He was careful with money and wanted to retire early",
+  "He was too poor to eat out",
+  "Something valuable was hidden inside the box"
+ ],
+ "vissza": "The dented box from line 1 is packed again, the same awful sandwich inside: the money was never what it was about.",
+ "helyszin": "két pénzhalom",
+ "description": "Two men, one desk, one lunch break. A hundred dollars a month for thirty-five years. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "question": "What did somebody make for you that you never dared to refuse?",
+ "hashtags": [
+  "dad",
+  "daughter",
+  "investing",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "novekedes": {
+  "hozam": 0.07,
+  "ev_tol": 1985,
+  "ev_ig": 2020,
+  "lepes": 8,
+  "bal": {
+   "nev": "FRANK",
+   "havi": 100,
+   "elkolti": true,
+   "pontok": [
+    [
+     1985,
+     0,
+     0
+    ],
+    [
+     1990,
+     6000,
+     0
+    ],
+    [
+     1995,
+     12000,
+     0
+    ],
+    [
+     2000,
+     18000,
+     0
+    ],
+    [
+     2005,
+     24000,
+     0
+    ],
+    [
+     2010,
+     30000,
+     0
+    ],
+    [
+     2015,
+     36000,
+     0
+    ],
+    [
+     2020,
+     42000,
+     0
+    ]
+   ]
+  },
+  "jobb": {
+   "nev": "ME",
+   "havi": 100,
+   "pontok": [
+    [
+     1985,
+     0,
+     0
+    ],
+    [
+     1990,
+     6000,
+     7120
+    ],
+    [
+     1995,
+     12000,
+     17105
+    ],
+    [
+     2000,
+     18000,
+     31110
+    ],
+    [
+     2005,
+     24000,
+     50754
+    ],
+    [
+     2010,
+     30000,
+     78304
+    ],
+    [
+     2015,
+     36000,
+     116945
+    ],
+    [
+     2020,
+     42000,
+     171141
+    ]
+   ]
+  },
+  "egyeb": {
+   "100": "5 dollars x 20 working days a month"
+  }
+ },
+ "uj_kellek": [
+  "matrica (ferde gyerekrajz-szív) az ételdobozon"
+ ],
+ "notes_hu": "Elrejtett jel: a dobozon az első képtől ferde, zsírkrétás szív van, a konyhapult előtt pedig kisszék áll. Másodszorra látszik, hogy gyerek csomagolta. A vicces rész (uborkás szendvics, fintor) tartja könnyűnek a fordulatig. Havi 100 dollár, évi 7%, 35 év. Kitalált történet.",
+ "lines": [
+  {
+   "say": "This dented lunchbox made me one hundred seventy thousand dollars.",
+   "see": "Close: a dented tin lunchbox with a crooked crayon heart stands on black ground. The camera pulls back: behind it a wall of gold, old Grandpa rests one hand on the box.",
+   "opens": "How can a lunchbox make money?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "lunchbox"
+   ],
+   "erzelem": "proud",
+   "szamlalo": "penz"
+  },
+  {
+   "say": "Same desk, same pay. But Frank ate out.",
+   "see": "1985, noon in the office. Young Grandpa opens his box and makes a face. Beside him Frank grabs his coat, money flies out of his pocket.",
+   "opens": "What does Frank's lunch cost him?",
+   "hely": "iroda",
+   "ido": "morning",
+   "kik": {
+    "grandpa": "grandpa",
+    "frank": "flash"
+   },
+   "targyak": [
+    "lunchbox",
+    "money"
+   ],
+   "erzelem": "sly",
+   "esemeny": "Frank jumps up and a five-dollar bill shoots out of his pocket through the picture, day after day, faster and faster."
+  },
+  {
+   "say": "Five dollars a day. Mine went into stocks.",
+   "see": "Black stage, the two men side by side. A bill falls on each side every day. Frank's bills turn into empty plates, Grandpa's turn to gold.",
+   "opens": "What does five dollars a day become?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "grandpa",
+    "frank": "flash"
+   },
+   "targyak": [
+    "money",
+    "plate"
+   ],
+   "erzelem": "wonder",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "Thirty-five years. He had receipts. I had a mountain.",
+   "see": "The years race. Both beards turn white. Grandpa is lifted past Frank's head into golden light, Frank stands far below in a drift of paper bills, still chewing.",
+   "opens": "So was he simply smarter than Frank?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "frank": "oldflash"
+   },
+   "targyak": [
+    "bill",
+    "lunchbox"
+   ],
+   "erzelem": "shock",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "Frank called me a genius. I hated every bite.",
+   "see": "The office, last day at work, a cake on the desk. Frank claps. Grandpa smiles, bites into his sandwich, and his eyes water: a whole pickle sticks out.",
+   "opens": "Why eat it for thirty-five years, then?",
+   "hely": "iroda",
+   "ido": "gold",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "frank": "oldflash"
+   },
+   "targyak": [
+    "lunchbox",
+    "cake"
+   ],
+   "erzelem": "puzzled"
+  },
+  {
+   "say": "My six-year-old packed it, the week we lost her mother.",
+   "see": "Kitchen, cold early light, 1985. A black coat hangs over the empty chair. A tiny girl stands on a stool at the counter, presses a pickle into the bread and draws a heart on the box. Young Grandpa watches from the door, unable to speak.",
+   "opens": "Did he ever tell her?",
+   "hely": "konyha",
+   "ido": "morning",
+   "kik": {
+    "girl": "girl",
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "lunchbox"
+   ],
+   "erzelem": "cry"
+  },
+  {
+   "say": "She's forty-one. Still packs it. Still peanut butter and pickles.",
+   "see": "Today, the same kitchen, warm. The grown daughter hands him the dented box. Old Grandpa takes a big bite and lifts his thumb, bravely. She beams.",
+   "opens": "closed: the box from line 1, and now we know what it is worth",
+   "hely": "konyha",
+   "ido": "gold",
+   "kik": {
+    "daughter": "daughter",
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "lunchbox"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

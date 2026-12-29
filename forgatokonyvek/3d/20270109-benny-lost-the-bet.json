@@ -1,0 +1,152 @@
+{
+ "title": "Benny lost the same bet 52 Fridays straight.",
+ "titles": [
+  "Benny lost the same bet 52 Fridays straight.",
+  "First one to touch his phone buys dinner.",
+  "He stared at a dead phone. For a year."
+ ],
+ "first_lines": [
+  "My friend Benny lost the same bet fifty-two Fridays straight.",
+  "Benny paid for four dinners a week. We laughed at him.",
+  "For a year, my friend stared at a dead phone."
+ ],
+ "strongest": "The first: nobody loses fifty-two times in a row. Either he is a fool or something is wrong, and both keep the viewer here.",
+ "tema": "barat",
+ "tema3d": "barat",
+ "motivum": "felnez",
+ "nyitas": "tett",
+ "motor": "wrong_winner",
+ "targy": "the dead phone",
+ "trend": "In the 'only one who looked up' Shorts everybody stares at a screen and one person sees. Here the pattern is turned round: the man we take for the phone addict is the only one who looked up.",
+ "mag": "The kindest help is the one that lets the other man go on laughing at you.",
+ "gondolat": "Which of my friends has stopped coming, and did I ask myself what it costs him to come?",
+ "csavar": "The narrator was out of work and hid it: his friend lost on purpose, so that he could keep coming to dinner without paying.",
+ "tippek": [
+  "Benny was hooked on his phone",
+  "Benny was rich and liked to show off",
+  "Benny was waiting for a call from the hospital"
+ ],
+ "vissza": "The same table, the same pile of phones, but now it is Grandpa's hand that shoots out first and loses gladly.",
+ "helyszin": "étterem",
+ "description": "Four phones in the middle of the table. The first one to look pays for everybody. One man never lasted ten minutes. This is an invented story.",
+ "question": "Which friend quietly helped you when you were down?",
+ "hashtags": [
+  "friendship",
+  "friends",
+  "lookup",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "notes_hu": "Elrejtett jel: Benny telefonjának kijelzője az első képtől fekete, és a nagypapa az elején megfordítja az étlapot, hogy ne lássa az árakat. Az 'idegen, aki felnéz' minta megfordítva. Kitalált történet.",
+ "lines": [
+  {
+   "say": "My friend Benny lost the same bet fifty-two Fridays straight.",
+   "see": "A diner booth at night. Benny throws his hands up, the bill lands in front of him, the others roar with laughter. A tally on the wall runs up to 52.",
+   "opens": "What bet does a man lose fifty-two times?",
+   "hely": "etterem",
+   "ido": "night",
+   "kik": {
+    "benny": "brother",
+    "grandpa": "midgrandpa",
+    "friend": "worker"
+   },
+   "targyak": [
+    "bill"
+   ],
+   "erzelem": "joy"
+  },
+  {
+   "say": "Four phones, one pile. First to look buys dinner.",
+   "see": "From above: four hands slam four phones on a pile in the lamp light. Silence. A phone buzzes, nobody breathes. Then one hand shoots out.",
+   "opens": "Who cannot hold out?",
+   "hely": "asztal",
+   "ido": "lamp",
+   "kik": {},
+   "targyak": [
+    "phone",
+    "bill"
+   ],
+   "erzelem": "wonder",
+   "esemeny": "Four phones crash down on the table one after another, and a hand shoots across the picture."
+  },
+  {
+   "say": "He never lasted ten minutes. We laughed at him.",
+   "see": "Benny bends over his phone, its light is not on his face. The others slap the table. Grandpa laughs too, and quickly turns his menu over so nobody sees him read the prices.",
+   "opens": "What is so important on that phone?",
+   "hely": "etterem",
+   "ido": "night",
+   "kik": {
+    "benny": "brother",
+    "grandpa": "midgrandpa",
+    "friend": "worker"
+   },
+   "targyak": [
+    "phone",
+    "list"
+   ],
+   "erzelem": "happy"
+  },
+  {
+   "say": "One night I picked up his phone. Black.",
+   "see": "The empty street in front of the diner, cold blue. Grandpa runs after Benny's car with the forgotten phone, stops, and presses the button. Nothing. His own face looks back from the glass.",
+   "opens": "Is the phone broken?",
+   "hely": "foutca",
+   "ido": "night",
+   "kik": {
+    "grandpa": "midgrandpa"
+   },
+   "targyak": [
+    "phone"
+   ],
+   "erzelem": "puzzled"
+  },
+  {
+   "say": "No battery. He'd been staring at nothing.",
+   "see": "Kitchen at night. He opens the back of the phone: an empty hole. Beside it on the table a stack of unpaid bills. He looks from one to the other and sits down slowly.",
+   "opens": "Why would Benny lose on purpose?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "grandpa": "midgrandpa"
+   },
+   "targyak": [
+    "phone",
+    "bill"
+   ],
+   "erzelem": "shock"
+  },
+  {
+   "say": "I'd lost my job. Only Benny saw. So he lost.",
+   "see": "A year earlier, morning on the main street. Grandpa comes out of a door with a cardboard box and hides his face. Everybody walks by, eyes on their phones. Across the street one man looks up: Benny.",
+   "opens": "Did he ever pay him back?",
+   "hely": "foutca",
+   "ido": "morning",
+   "kik": {
+    "grandpa": "midgrandpa",
+    "benny": "brother",
+    "passer": "boss"
+   },
+   "targyak": [
+    "cardboard",
+    "phone"
+   ],
+   "erzelem": "moved"
+  },
+  {
+   "say": "I'm doing fine now. Tonight, I grabbed mine first.",
+   "see": "The same booth, snow at the window, four grey heads, four phones. Benny's coat is worn thin. Old Grandpa's hand shoots out first. Benny looks at him for a long time, and then he laughs.",
+   "opens": "closed: the bet of line 1, and now the other one loses it",
+   "hely": "etterem",
+   "ido": "snow",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "benny": "oldman"
+   },
+   "targyak": [
+    "phone",
+    "bill"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

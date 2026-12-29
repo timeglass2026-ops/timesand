@@ -1,0 +1,144 @@
+{
+ "title": "Every Sunday, I fake being asleep in his car.",
+ "titles": [
+  "Every Sunday, I fake being asleep in his car.",
+  "A 6 minute drive. My son takes an hour.",
+  "He drives past my house. I say nothing."
+ ],
+ "first_lines": [
+  "Every Sunday, I fake falling asleep in my son's car.",
+  "My son drives past my house every Sunday. On purpose.",
+  "I haven't slept in my son's car once. He thinks so."
+ ],
+ "strongest": "The first: a child's trick, played by an old man. Everybody has done it, nobody has seen it this way round.",
+ "tema": "gyerek",
+ "tema3d": "gyerek",
+ "motivum": "te",
+ "nyitas": "titok",
+ "motor": "role_reversal",
+ "targy": "the little suitcase",
+ "trend": "'What if you were the only one who looked up?' (30 million views) puts the viewer into the story. Here it is the trick everybody has played in the back of a car, eyes shut, hoping the drive goes on.",
+ "mag": "Two people who cannot say 'don't go' have found a road on which neither of them has to say it.",
+ "gondolat": "Who takes the long way home because of me, and have I ever let them know that I notice?",
+ "csavar": "The boy was a child of divorce: on Sunday nights the drive ended at his mother's door, so both of them made it longer.",
+ "tippek": [
+  "The son has lost his way or is forgetting things",
+  "The old man is ill and it is their last ride",
+  "The boy only wanted to be carried up to bed"
+ ],
+ "vissza": "The same car, the same closed eyes as in line 1, but now we know that both of them are awake and why it is always Sunday.",
+ "helyszin": "autó",
+ "description": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.",
+ "question": "Did you ever pretend to be asleep in the car?",
+ "hashtags": [
+  "dad",
+  "son",
+  "family",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "notes_hu": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
+ "lines": [
+  {
+   "say": "Every Sunday, I fake falling asleep in my son's car.",
+   "see": "Inside the car, evening lights slide over two faces. Old Grandpa's head rests at the window, eyes shut. One eye opens a crack and closes at once.",
+   "opens": "Why would an old man do that?",
+   "hely": "auto",
+   "ido": "dusk",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "son": "groom"
+   },
+   "targyak": [],
+   "erzelem": "sly"
+  },
+  {
+   "say": "My house is six minutes away. He drives an hour.",
+   "see": "A dark house, an empty rocking chair on the porch. Headlights sweep over it, slow down, and drive on past. The chair rocks in the wind.",
+   "opens": "Why doesn't the son stop?",
+   "hely": "veranda",
+   "ido": "dusk",
+   "kik": {},
+   "targyak": [
+    "hat"
+   ],
+   "erzelem": "puzzled",
+   "esemeny": "The headlights reach the porch, the car almost stops, then it suddenly rolls on past the house."
+  },
+  {
+   "say": "Same diner. Three times. He thinks I don't know.",
+   "see": "Main street at night. The car passes the lit diner once, twice, a third time. The cook in the door looks after it and scratches his head.",
+   "opens": "How long has this been going on?",
+   "hely": "foutca",
+   "ido": "night",
+   "kik": {
+    "cook": "cook"
+   },
+   "targyak": [
+    "watch"
+   ],
+   "erzelem": "wonder"
+  },
+  {
+   "say": "At six, he faked it too. Same road.",
+   "see": "The same view into the car, long ago, warm gold light. Young Grandpa at the wheel. Beside him a small boy with his eyes squeezed shut, a little suitcase in his arms.",
+   "opens": "Did his father see through it?",
+   "hely": "auto",
+   "ido": "dusk",
+   "kik": {
+    "grandpa": "grandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "suitcase"
+   ],
+   "erzelem": "happy"
+  },
+  {
+   "say": "I saw him peeking. I kept driving.",
+   "see": "Close: one eye of the boy blinks. Young Grandpa sees it in the mirror and smiles, then the smile goes. At the crossing he turns the wheel the other way. Rain begins.",
+   "opens": "Why not just take him home?",
+   "hely": "auto",
+   "ido": "rain",
+   "kik": {
+    "grandpa": "grandpa",
+    "boy": "smallboy"
+   },
+   "targyak": [
+    "suitcase"
+   ],
+   "erzelem": "tender"
+  },
+  {
+   "say": "Sundays, I had to give him back to his mother.",
+   "see": "A lit front door at night. The mother holds out her hand. The boy walks across with his little suitcase and looks round. Young Grandpa stays on the mat, his arms still open.",
+   "opens": "And who has to be given back today?",
+   "hely": "bejarat",
+   "ido": "night",
+   "kik": {
+    "mother": "lady",
+    "boy": "smallboy",
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "suitcase"
+   ],
+   "erzelem": "cry"
+  },
+  {
+   "say": "Now he can't give me back. We're both wide awake.",
+   "see": "The car today. The grown son looks over: his father has one eye open. Both look ahead again at once and say nothing. The old little suitcase lies between them. The house slides past the window once more.",
+   "opens": "closed: the closed eyes of line 1, and neither of them is asleep",
+   "hely": "auto",
+   "ido": "night",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "son": "groom"
+   },
+   "targyak": [
+    "suitcase"
+   ],
+   "erzelem": "moved"
+  }
+ ]
+}
