@@ -355,6 +355,8 @@ def lejatszo():
         add_player_copy(it, mp4)
         if it.get("video_sha"):
             fresh = latest_item(it["key"]) or it  # a dashboard click may have landed during the encode: keep it
+            if (fresh.get("version") or 1) < (it.get("version") or 1):
+                fresh = it                        # this run made the new version, main does not have it yet
             if fresh.get("video_url") == it["video_url"]:
                 fresh["video_sha"] = it["video_sha"]
                 if it.get("save_sha"):
