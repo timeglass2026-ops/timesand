@@ -177,28 +177,22 @@
   "film": "badge"
  },
  "key": "2026-12-28-16",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T15:51:08",
- "updated": "2026-12-28T16:31:59",
+ "updated": "2026-12-29T12:58:43",
  "forras": {
-  "commit": "4e75687d5b97a8c083f70aae135b148ee1c35c6f",
-  "path": "kesz/2026-12-28-16-v1.mp4",
-  "sha256": "f5b980a906f6e201da4ee9894d12ad87281f6f35e758b89dd51d88d4c36b0faa"
+  "commit": "bd09b23eca9d5cbac75b60f489cb2f082d8f5bca",
+  "path": "kesz/2026-12-28-16-v2.mp4",
+  "sha256": "fe174f9903e3cc4b0c0a52d0e92a02dbaf3e18c331b21235bcfc0482c3792652"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-16-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-16-v2.mp4",
  "platform_text": {
   "youtube": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.\n\n— Grandpa\n\n#3danimation #son #fatherhood #worklife #grandpaknows",
   "tiktok": "My son made me a visitor badge. For our house. What would your badge say at home?\n\n#son #fatherhood #worklife #grandpaknows #fyp",
   "facebook": "My son made me a visitor badge. For our house.\n\nTime in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.\n\nWhat would your badge say at home?\n\n#son #fatherhood #worklife"
  },
  "when": "2027-01-01T12:21:00",
- "video_sha": "560f1a15f87d7369a84d966d2144d5af6feb7570",
- "save_sha": "0ca336b96fac2fe2b59d418d8906b669ed4e71d4",
- "csere": {
-  "version": 2,
-  "commit": "bd09b23eca9d5cbac75b60f489cb2f082d8f5bca",
-  "path": "kesz/2026-12-28-16-v2.mp4",
-  "sha256": "fe174f9903e3cc4b0c0a52d0e92a02dbaf3e18c331b21235bcfc0482c3792652"
- }
+ "video_sha": "b96d45b413a7410c9ab0bca3672af2c136422a9d",
+ "save_sha": "c811516b4c0fcca68680f8e1b888b4a971675a08"
 }

@@ -201,24 +201,22 @@
   "film": "carsleep"
  },
  "key": "2026-12-29-1",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-29T10:32:13",
- "updated": "2026-12-29T12:46:44",
+ "updated": "2026-12-29T13:00:53",
  "forras": {
-  "commit": "2192eec6d2010bb2dd04632ee1e72810927d690e",
-  "path": "kesz/2026-12-29-1-v1.mp4",
-  "sha256": "127ff497486e8824ff2cd6a534de9bc66ab3a2e014d5cf3acc4ce24164979875"
+  "commit": "bd09b23eca9d5cbac75b60f489cb2f082d8f5bca",
+  "path": "kesz/2026-12-29-1-v2.mp4",
+  "sha256": "f25efed3a0080ac9a2bd3dc9fd67610b93a77930dbd230ddd0af0673cbe9bd0b"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-v2.mp4",
  "platform_text": {
   "youtube": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\n— Grandpa\n\n#3danimation #dad #son #family #grandpaknows",
   "tiktok": "Every Sunday, I fake being asleep in his car. Did you ever pretend to be asleep in the car?\n\n#dad #son #family #grandpaknows #fyp",
   "facebook": "Every Sunday, I fake being asleep in his car.\n\nSix minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\nDid you ever pretend to be asleep in the car?\n\n#dad #son #family"
  },
  "when": "2027-01-01T16:05:00",
- "video_sha": "cab31d7dc13cb39a37a7f8b1514b4e559792248d",
- "save_sha": "b91f456bd0f1f2939f0e40ea8febe8d90f66109f",
  "hu": {
   "title": "Minden vasárnap alvást színlelek a fiam autójában.",
   "description": "Hat perc ajtótól ajtóig. Nekik egy óra, és egyikük se mondja meg, miért. Kitalált történet.",
@@ -242,10 +240,6 @@
   "save_sha": "e87ecd0481c0e79f875aa2b84d1f1eddc7339c4a",
   "when": "2027-01-01T13:33:00"
  },
- "csere": {
-  "version": 2,
-  "commit": "bd09b23eca9d5cbac75b60f489cb2f082d8f5bca",
-  "path": "kesz/2026-12-29-1-v2.mp4",
-  "sha256": "f25efed3a0080ac9a2bd3dc9fd67610b93a77930dbd230ddd0af0673cbe9bd0b"
- }
+ "video_sha": "3a9fa8341bea49d9612c847ba8f222b66d5dbea2",
+ "save_sha": "63936735e2a3117f977434a898d5ed028d374b21"
 }
