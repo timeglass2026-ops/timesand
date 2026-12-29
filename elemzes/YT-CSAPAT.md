@@ -1,6 +1,6 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2026-12-28 23:25 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2026-12-29 08:49 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
@@ -10,7 +10,7 @@ A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mond
 
 | hossz | videó | végignézve | nézett mp | nézés (medián) |
 |---|---|---|---|---|
-| 26 mp alatt | 9 | 56% | 13 | 994 |
+| 26 mp alatt | 9 | 56% | 13 | 990 |
 | 26-31 mp | 7 | 55% | 17 | 1047 |
 | 31-36 mp | 11 | 53% | 17 | 990 |
 | 36 mp felett | 18 | 45% | 18 | 855 |

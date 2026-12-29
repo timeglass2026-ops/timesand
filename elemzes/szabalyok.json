@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28 23:25 UTC",
+ "updated": "2026-12-29 08:49 UTC",
  "based_on": 41,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.059,
-  "short": 0.059,
-  "compare": 0.146,
+  "long": 0.06,
+  "short": 0.06,
+  "compare": 0.147,
   "ages": 0.015,
-  "legend": 0.059,
-  "drama": 0.059,
-  "film": 0.236,
-  "rope": 0.062,
-  "film3d": 0.304
+  "legend": 0.06,
+  "drama": 0.06,
+  "film": 0.231,
+  "rope": 0.063,
+  "film3d": 0.305
  },
  "max_seconds": {
   "long": 47,
@@ -38,8 +38,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 62,
-   "views": 41328,
+   "videos": 63,
+   "views": 42111,
    "times_et": [
     "12:30",
     "16:00",
@@ -239,7 +239,7 @@
     },
     {
      "kind": "adat",
-     "text": "'He heard \"later\" every day. Then he had a son.': átlag 66% végignézve, vagyis kb. 16 mp után mennek el."
+     "text": "'He heard \"later\" every day. Then he had a son.': átlag 67% végignézve, vagyis kb. 16 mp után mennek el."
     },
     {
      "kind": "adat",

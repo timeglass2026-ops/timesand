@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-28 23:25 UTC",
- "mert": 56,
+ "updated": "2026-12-29 08:49 UTC",
+ "mert": 59,
  "mert_3d": 0,
  "plafon": {
-  "kozep": 928,
+  "kozep": 742,
   "legjobb": 2113,
-  "atment": 52
+  "atment": 49
  },
  "temak": [
   {
    "tema": "gyerek",
    "nev": "gyerek és szülő ideje",
-   "index": 1.202,
-   "videok": 15,
+   "index": 1.171,
+   "videok": 16,
    "uj": 0
   },
   {
    "tema": "szulok",
    "nev": "idősödő szülők",
-   "index": 1.059,
-   "videok": 11,
+   "index": 1.081,
+   "videok": 12,
    "uj": 0
   },
   {
    "tema": "penz",
    "nev": "pénz a családban",
-   "index": 1.052,
-   "videok": 11,
+   "index": 1.076,
+   "videok": 12,
    "uj": 0
   },
   {
    "tema": "barat",
    "nev": "barátság",
-   "index": 1.023,
+   "index": 1.033,
    "videok": 1,
    "uj": 0
   },
   {
    "tema": "hazassag",
    "nev": "házasság",
-   "index": 0.995,
+   "index": 1.009,
    "videok": 6,
    "uj": 0
   },
   {
    "tema": "munka",
    "nev": "munka vagy család",
-   "index": 0.988,
+   "index": 1.008,
    "videok": 12,
    "uj": 0
   }
@@ -100,7 +100,7 @@
    "peldak": []
   },
   "hos": {
-   "ho": 0.871,
+   "ho": 0.87,
    "nezes": 1249824,
    "peldak": [
     {
@@ -121,7 +121,7 @@
    ]
   },
   "ket_fele": {
-   "ho": 0.824,
+   "ho": 0.825,
    "nezes": 613596,
    "peldak": [
     {
@@ -194,79 +194,46 @@
  },
  "rendelesek": [
   {
-   "tema": "befektetes",
-   "tema_hu": "befektetés: mire képes a pénz és az idő",
-   "motivum": "ket_fele",
-   "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
-   "nyitas": "targy",
-   "motor": "reveal_object",
-   "index": 1.052,
-   "videok": 0,
-   "uj_videok": 0,
-   "peldak": [
-    "Which Mom Did You Have? 👶💔",
-    "Which Mom Did You Have? 📸💔"
-   ],
-   "miert": "Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik."
-  },
-  {
-   "tema": "gyerek",
-   "tema_hu": "gyerek és szülő ideje",
-   "motivum": "te",
-   "minta": "The viewer finds themselves in it: a thing everybody has done.",
-   "nyitas": "titok",
-   "motor": "role_reversal",
-   "index": 1.202,
-   "videok": 15,
-   "uj_videok": 0,
-   "peldak": [
-    "What If You Were the Only One Who Looked Up?",
-    "What If You Were the Only One Who Looked Up",
-    "When did you last look up?"
-   ],
-   "miert": "Gyerek és szülő ideje: a mért 15 videó 1.20x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
-  },
-  {
-   "tema": "barat",
-   "tema_hu": "barátság",
-   "motivum": "felnez",
-   "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
-   "nyitas": "tett",
-   "motor": "wrong_winner",
-   "index": 1.023,
-   "videok": 1,
-   "uj_videok": 0,
-   "peldak": [
-    "What If You Were the Only One Who Looked Up?",
-    "What If You Were the Only One Who Looked Up",
-    "When did you last look up?"
-   ],
-   "miert": "Barátság: a mért 1 videó 1.02x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
-  },
-  {
    "tema": "penz",
    "tema_hu": "pénz a családban",
    "motivum": "ket_fele",
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "ellentet",
    "motor": "secret_sacrifice",
-   "index": 1.052,
-   "videok": 11,
+   "index": 1.076,
+   "videok": 12,
    "uj_videok": 0,
    "peldak": [
     "Which Mom Did You Have? 👶💔",
     "Which Mom Did You Have? 📸💔"
    ],
-   "miert": "Pénz a családban: a mért 11 videó 1.05x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👶💔”."
+   "miert": "Pénz a családban: a mért 12 videó 1.08x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👶💔”."
+  },
+  {
+   "tema": "gyerek",
+   "tema_hu": "gyerek és szülő ideje",
+   "motivum": "anya",
+   "minta": "A small thing mom did that the child only understands as a grown-up.",
+   "nyitas": "szam",
+   "motor": "other_side",
+   "index": 1.171,
+   "videok": 16,
+   "uj_videok": 0,
+   "peldak": [
+    "Moms Who Always Pick The Little One 💔",
+    "Which Mom Did You Have? 👶💔",
+    "How did your mom wake you up for school?"
+   ],
+   "miert": "Gyerek és szülő ideje: a mért 16 videó 1.17x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”."
   },
   {
    "tema": "befektetes",
    "tema_hu": "befektetés: mire képes a pénz és az idő",
    "motivum": "ket_fele",
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
-   "nyitas": "szam",
-   "motor": "other_side",
-   "index": 1.052,
+   "nyitas": "titok",
+   "motor": "role_reversal",
+   "index": 1.076,
    "videok": 0,
    "uj_videok": 0,
    "peldak": [
@@ -276,21 +243,55 @@
    "miert": "Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik."
   },
   {
+   "tema": "szulok",
+   "tema_hu": "idősödő szülők",
+   "motivum": "te",
+   "minta": "The viewer finds themselves in it: a thing everybody has done.",
+   "nyitas": "targy",
+   "motor": "reveal_object",
+   "index": 1.081,
+   "videok": 12,
+   "uj_videok": 0,
+   "peldak": [
+    "What If You Were the Only One Who Looked Up?",
+    "What If You Were the Only One Who Looked Up",
+    "When did you last look up?"
+   ],
+   "miert": "Idősödő szülők: a mért 12 videó 1.08x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
+  },
+  {
+   "tema": "hazassag",
+   "tema_hu": "házasság",
+   "motivum": "felnez",
+   "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
+   "nyitas": "tett",
+   "motor": "wrong_winner",
+   "index": 1.009,
+   "videok": 6,
+   "uj_videok": 0,
+   "peldak": [
+    "What If You Were the Only One Who Looked Up?",
+    "What If You Were the Only One Who Looked Up",
+    "When did you last look up?"
+   ],
+   "miert": "Házasság: a mért 6 videó 1.01x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
+  },
+  {
    "tema": "gyerek",
    "tema_hu": "gyerek és szülő ideje",
    "motivum": "anya",
    "minta": "A small thing mom did that the child only understands as a grown-up.",
-   "nyitas": "targy",
-   "motor": "reveal_object",
-   "index": 1.202,
-   "videok": 15,
+   "nyitas": "ellentet",
+   "motor": "secret_sacrifice",
+   "index": 1.171,
+   "videok": 16,
    "uj_videok": 0,
    "peldak": [
     "Moms Who Always Pick The Little One 💔",
     "Which Mom Did You Have? 👶💔",
     "How did your mom wake you up for school?"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 15 videó 1.20x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”."
+   "miert": "Gyerek és szülő ideje: a mért 16 videó 1.17x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”."
   }
  ],
  "magok": [
@@ -315,14 +316,29 @@
    "pont": 8.2
   }
  ],
- "keszlet": 1,
- "irj": 7,
+ "keszlet": 4,
+ "irj": 4,
  "cel": 8,
  "var": [
   {
    "file": "20261230-no-hook.json",
    "cim": "My dad fished 9 years without a hook.",
    "tema": "szulok"
+  },
+  {
+   "file": "20270107-asleep-in-the-car.json",
+   "cim": "Every Sunday, I fake being asleep in his car.",
+   "tema": "gyerek"
+  },
+  {
+   "file": "20270108-dented-lunchbox.json",
+   "cim": "This dented lunchbox made me $170,000.",
+   "tema": "befektetes"
+  },
+  {
+   "file": "20270109-benny-lost-the-bet.json",
+   "cim": "Benny lost the same bet 52 Fridays straight.",
+   "tema": "barat"
   }
  ],
  "visszameres": []
