@@ -1,6 +1,6 @@
 {
  "stock": 12,
- "checked": "2026-12-29T07:13:01",
+ "checked": "2026-12-29T07:37:21",
  "platforms": [
   "youtube",
   "facebook",
@@ -4853,7 +4853,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-29T07:12:13",
+   "updated": "2026-12-29T07:30:50",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4882,7 +4882,9 @@
     ],
     "version": 2,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v2.mp4",
+    "video_sha": "4932ae9733d127b0db3d77667f28aa3ba16de371",
+    "save_sha": "3e179be9e53f7da2be6a38033658b63c8692444e"
    }
   },
   {
@@ -4916,7 +4918,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-29T07:12:20",
+   "updated": "2026-12-29T07:32:09",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -4945,7 +4947,9 @@
     ],
     "version": 2,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v2.mp4",
+    "video_sha": "947df4d4af5fa2b9af5fff76daae65884f2673b3",
+    "save_sha": "54efcd94fdd3776ebc5e5bb8517b101b8672f833"
    }
   },
   {
@@ -4979,7 +4983,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-29T07:12:25",
+   "updated": "2026-12-29T07:33:27",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5008,7 +5012,9 @@
     ],
     "version": 2,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v2.mp4",
+    "video_sha": "9d438162c48002625d4b4c01236883f7b420d117",
+    "save_sha": "65c1f7242d43712df9674001cf3e3d2f7393df09"
    }
   },
   {
@@ -5031,7 +5037,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-29T07:12:43",
+   "updated": "2026-12-29T07:34:44",
    "duration": 23.9,
    "platform_text": {
     "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
@@ -5059,7 +5065,9 @@
     ],
     "version": 2,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v2.mp4",
+    "video_sha": "cdd6d3635ff6d13c040023cf414250c091d0a6d7",
+    "save_sha": "c39c328bcaa1ef6f86e43b99197b2493ba732562"
    }
   },
   {
@@ -5082,7 +5090,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-29T07:12:58",
+   "updated": "2026-12-29T07:36:01",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
@@ -5110,7 +5118,9 @@
     ],
     "version": 2,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v2.mp4",
+    "video_sha": "7b3eb0fc3631c1f476bc6b56e51a0acaadc38a6d",
+    "save_sha": "536608c1df0b10b3ad4fd55d834059d792511ae3"
    }
   },
   {
@@ -5133,7 +5143,7 @@
    "note": "Kitalált történet. Az első film a kelléktárból.",
    "format": "film3d",
    "created": "2026-12-28T10:33:27",
-   "updated": "2026-12-29T07:13:01",
+   "updated": "2026-12-29T07:37:21",
    "platform_text": {
     "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
     "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
@@ -5158,7 +5168,9 @@
     ],
     "version": 2,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v2.mp4",
+    "video_sha": "5bdb7f4f543fb459b4eda76ca72f80c46cdf6140",
+    "save_sha": "abce4fab439113ec2dd84e89d07f43f8d9f57cfd"
    }
   }
  ]
