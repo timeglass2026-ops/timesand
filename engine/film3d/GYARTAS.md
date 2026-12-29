@@ -145,6 +145,17 @@ A `kep nez` minden hibát kiír, amit mérni lehet. A többit szemmel kell:
 - A múlt meleg arany, a telefonos vagy nehéz jelen hideg kék.
 - A lap első képe megállítana görgetés közben? Ha nem, az első jelenetet írd át.
 
+**Képkritikus (2026-12-29).** A `kep nez` lapját úgy bíráld, mintha más készítette volna. Jelenetenként öt pont, 1-5 között:
+1. Mit látok először? Ez a jelenet egy fontos dolga?
+2. Bélyegnagyságban felismerhető a tárgy és az arc érzelme?
+3. Van mélység: előtér, középtér, háttér?
+4. A kéz, a láb és a tárgy tényleg összeér, semmi nem lebeg?
+5. Van oka és iránya a fénynek, és nyugodt a háttér a fej mögött?
+
+Ami 4 alatt van, ahhoz írj egy konkrét, számszerű javítást (mit, mennyivel), és csak azt a jelenetet rajzold újra. Legfeljebb 3 kör,
+utána a képek inkább romlanak, mint javulnak. Ha minden pont legalább 4, kész. Ha a 3. kör után is marad gyenge pont, a legjobb
+változat megy tovább, és a hibát írd bele a pull requestbe.
+
 Gyakori hibák és a javításuk:
 
 | Üzenet vagy látvány | Javítás |
