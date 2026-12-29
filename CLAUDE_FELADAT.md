@@ -13,7 +13,9 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
      at most 3 a run; 0 = change nothing and stop) and the ORDERS: theme, motif, opening, engine, and why. They come from
      our own numbers and this week's trends. Take the orders from the top. Leave one only when the story you have is
      clearly stronger, and never leave out "befektetes".
-  2. For each order think of THREE different stories in one sentence each. Keep the one whose turn you did not see coming
+  2. Read `engine/film3d/PROMPTOK.md` once and work through F7, F4, F2, F3, F1, F5 in that order (money: F8 too; F6 only when a
+     3D film has 48 h numbers). The owner asked for all of them in every film (2026-12-29).
+     For each order think of THREE different stories in one sentence each. Keep the one whose turn you did not see coming
      yourself and that shows the viewer something about their OWN life. Write the turn first, then line 1, then the rest.
      BUT / THEREFORE (2026-12-29): before the narration put the story down as 6-8 events, one a line. Only BUT or THEREFORE may
      stand between two of them. Where only "and then" fits, cut or change the event. At least 3 BUTs; the last one is the turn.

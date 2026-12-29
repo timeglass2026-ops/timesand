@@ -118,6 +118,8 @@ A magasság mindig arányos a dollárral, így a kép nem hazudik. Egyszerre csa
 
 ## 3. Rendezés: ettől lesz jó
 
+Előtte a `PROMPTOK.md` képes része: G1 képterv és G5 képleírás minden filmnél, G2 a fényhez, G4 és G6 új helynél. A `kep nez` után G3 és G7.
+
 Jelenetenként ezt a hét kérdést válaszold meg, mielőtt beírod:
 1. **Mi az egy dolog, amit a néző lát?** Egy jelenet = egy ötlet. Ha hang nélkül nézed, értened kell.
 2. **Mi történik elöl?** Az első képkockán már álljon a furcsa dolog (F-es dolgozat egy boldog kézben, húzott biztosíték). Ne kelljen várni rá.
