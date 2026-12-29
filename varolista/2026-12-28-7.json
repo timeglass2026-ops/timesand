@@ -152,16 +152,16 @@
  "turn_time": 14.42,
  "drop_at": 14.42,
  "key": "2026-12-28-7",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T10:21:52",
- "updated": "2026-12-29T07:34:44",
+ "updated": "2026-12-29T10:58:36",
  "forras": {
-  "commit": "03d8947ca6782a72295dee4a1760ab76b3e0413a",
-  "path": "kesz/2026-12-28-7-v1.mp4",
-  "sha256": "7bd7422383d061bedea48c234b0d74bd577e110810cab1cc2f81d6f1988f582d"
+  "commit": "80c38e4f282ffa78de7cc7859fc93c45ac406857",
+  "path": "kesz/2026-12-28-7-v2.mp4",
+  "sha256": "161270efc8be0d3668a9d7c83edcb681be2a821a030bf6c9d825947007ba85ba"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-v2.mp4",
  "platform_text": {
   "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
   "tiktok": "My wife stole $20 from me every Friday. Where did your grandma hide her money?\n\n#marriage #savings #grandma #grandpaknows #fyp",
@@ -169,8 +169,6 @@
   "tiktok_zene": "ZENE (TikTok): válassz egy felkapott hangot, aminek van dropja, és a TikTok hangvágójában úgy állítsd a kezdést, hogy a drop 0:14.4-nél szóljon (itt jön a fordulat)."
  },
  "when": "2026-12-29T12:24:00",
- "video_sha": "16a1a8b4ac2f155617052e46ef5eb94d01d985a1",
- "save_sha": "36c4dd0bec4aede3410a797ed5119a1458d7f5e2",
  "hu": {
   "status": "kesz",
   "forras": {
@@ -193,11 +191,5 @@
   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v2.mp4",
   "video_sha": "cdd6d3635ff6d13c040023cf414250c091d0a6d7",
   "save_sha": "c39c328bcaa1ef6f86e43b99197b2493ba732562"
- },
- "csere": {
-  "version": 2,
-  "commit": "80c38e4f282ffa78de7cc7859fc93c45ac406857",
-  "path": "kesz/2026-12-28-7-v2.mp4",
-  "sha256": "161270efc8be0d3668a9d7c83edcb681be2a821a030bf6c9d825947007ba85ba"
  }
 }
