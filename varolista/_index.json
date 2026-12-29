@@ -1,6 +1,6 @@
 {
  "stock": 9,
- "checked": "2026-12-28T16:31:59",
+ "checked": "2026-12-28T20:43:01",
  "platforms": [
   "youtube",
   "facebook",
@@ -4952,7 +4952,7 @@
   },
   {
    "key": "2026-12-28-6",
-   "status": "approved",
+   "status": "posted",
    "title": "I bought dinner for an empty chair. 9 years.",
    "caption": "Every Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.",
    "hashtags": [
@@ -4967,10 +4967,22 @@
    "video_sha": "9f3f6b33e133859a9acf17a6e7a489f77f094e19",
    "save_sha": "d24644e3499dbd595c0430598e697f5fa2605755",
    "when": "2026-12-28T19:23:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/V82Oi65BejY",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724534628551477270]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AShQreexJcznAT0gM3e8kFw\"}}",
+     "final": true
+    }
+   },
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-28T15:50:11",
+   "updated": "2026-12-28T20:43:01",
+   "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
     "youtube": "I bought dinner for an empty chair. 9 years.\n\nEvery Sunday I ordered two plates and waited for my brother. Four dollars had come between us. Then snow closed my diner, and I looked through the window across the street. An invented story, told by Grandpa.\n\n#forgiveness #grandpaknows #3danimation #brothers #family",
