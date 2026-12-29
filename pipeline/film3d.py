@@ -70,6 +70,39 @@ def _store(it, out):
     it["video_url"] = github.upload_video(mp4, os.path.basename(mp4))
 
 
+def csere(items, save, notify, out):
+    """a waiting film gets a new file (owner 2026-12-29: new voice in every film that is not out yet):
+    "csere": {"version", "commit", "path", "sha256"}. The old file stays in its slot until the new one is stored, so the slot
+    is never empty; status and time do not change. Returns how many files were changed."""
+    n = 0
+    for it in items:
+        c = it.get("csere")
+        if not c or c.get("hibas"):
+            continue
+        if it.get("status") not in ("approved", "pending", "ok_req") or it.get("published"):
+            it.pop("csere")                                # it is out already: what is out is not touched
+            save(it)
+            continue
+        new = dict(it, version=int(c["version"]), forras={k: c[k] for k in ("commit", "path", "sha256")})
+        try:
+            _store(new, out)
+        except Exception as e:
+            c["hiba"] = int(c.get("hiba") or 0) + 1
+            print("a csere nem érkezett meg:", it.get("key"), e)
+            if c["hiba"] >= MAX_TRIES:
+                c["hibas"] = True
+                notify(f"⚠️ **{it.get('title')}**: az új változat nem érkezett meg, a régi megy ki.\n\n`{str(e)[:300]}`")
+            save(it)
+            continue
+        it.update(version=new["version"], forras=new["forras"], video_url=new["video_url"])
+        for k in ("csere", "video_sha", "save_sha"):       # the phone copies are made again by the "lejatszo" step
+            it.pop(k, None)
+        save(it)
+        print("új változat:", it["key"], "v%d" % it["version"], it.get("when"))
+        n += 1
+    return n
+
+
 # ---------------------------------------------------------------- the Hungarian channel (owner 2026-12-28)
 # "Na csináljuk meg a magyar oldalakat yt Facebook TikTok, először csak a yt és a TikTok": the SAME 3D film with the
 # Hungarian voice and captions (engine/film3d/hu.py, made on the owner's computer next to the English film) goes to the
