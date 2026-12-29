@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-29T11:41:01",
+ "checked": "2026-12-29T12:09:45",
  "platforms": [
   "youtube",
   "facebook",
@@ -4853,7 +4853,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-29T11:40:28",
+   "updated": "2026-12-29T11:59:53",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4882,7 +4882,9 @@
     ],
     "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v3.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v3.mp4",
+    "video_sha": "996f9e1c098660bbf18ec3fce66e109a2238ffee",
+    "save_sha": "b8dd5432a2fa57d6aaed28813168e37c0b1bff8a"
    }
   },
   {
@@ -4916,7 +4918,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-29T11:40:33",
+   "updated": "2026-12-29T12:01:31",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -4945,7 +4947,9 @@
     ],
     "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v3.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v3.mp4",
+    "video_sha": "cf047953b38450a1dd589d2000ef075af2326fc3",
+    "save_sha": "7ca0810bba110bf740f235ae99c1fe21cb579a7d"
    }
   },
   {
@@ -4979,7 +4983,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-29T11:40:38",
+   "updated": "2026-12-29T12:03:11",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5008,7 +5012,9 @@
     ],
     "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v3.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v3.mp4",
+    "video_sha": "4e8603ddbc76ab0d19c763b5f3974b6d18a0d289",
+    "save_sha": "ba5f5bd53a9d194c89e90f1b37b9a178b3df69e2"
    }
   },
   {
@@ -5031,7 +5037,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-29T11:40:42",
+   "updated": "2026-12-29T12:04:51",
    "duration": 23.9,
    "platform_text": {
     "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
@@ -5059,7 +5065,9 @@
     ],
     "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v3.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v3.mp4",
+    "video_sha": "359603ae7b35eaade7dd3b5c8869917e8ea6c352",
+    "save_sha": "10e20add5c15e8c3f4f108bc5db4145792d0957d"
    }
   },
   {
@@ -5082,7 +5090,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-29T11:40:47",
+   "updated": "2026-12-29T12:06:29",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
@@ -5110,7 +5118,9 @@
     ],
     "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v3.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v3.mp4",
+    "video_sha": "2d0f94ffa50e138356a9d24327a5753061be0557",
+    "save_sha": "3bf7e2a0183c58e13a212a1b76c1a7c671f12e4d"
    }
   },
   {
@@ -5133,7 +5143,7 @@
    "note": "Kitalált történet. Az első film a kelléktárból.",
    "format": "film3d",
    "created": "2026-12-28T10:33:27",
-   "updated": "2026-12-29T11:40:51",
+   "updated": "2026-12-29T12:08:08",
    "platform_text": {
     "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
     "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
@@ -5158,7 +5168,9 @@
     ],
     "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v3.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v3.mp4",
+    "video_sha": "b3718a1ec494a1de3906c6b6de349548a1a6f764",
+    "save_sha": "e9c28cff7655ddd67e73abb2bc1b06934c0f6b6b"
    }
   },
   {
@@ -5181,7 +5193,7 @@
    "note": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-29T10:32:13",
-   "updated": "2026-12-29T11:41:01",
+   "updated": "2026-12-29T12:09:45",
    "platform_text": {
     "youtube": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\n— Grandpa\n\n#3danimation #dad #son #family #grandpaknows",
     "tiktok": "Every Sunday, I fake being asleep in his car. Did you ever pretend to be asleep in the car?\n\n#dad #son #family #grandpaknows #fyp",
@@ -5206,7 +5218,9 @@
      "path": "kesz/2026-12-29-1-hu-v2.mp4",
      "sha256": "2623bdfa2eca32a13a965188c0c20335776422a1f5701944898c9473418a3309"
     },
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-hu-v2.mp4"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-hu-v2.mp4",
+    "video_sha": "3c8a33f9442cc42fa3590dd4884111cb6b2f7cd0",
+    "save_sha": "e87ecd0481c0e79f875aa2b84d1f1eddc7339c4a"
    }
   }
  ]
