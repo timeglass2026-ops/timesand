@@ -179,7 +179,7 @@
  "version": 1,
  "status": "posted",
  "created": "2026-12-28T05:22:00",
- "updated": "2026-12-28T16:04:51",
+ "updated": "2026-12-29T07:12:20",
  "forras": {
   "commit": "7e8527e72512ad79d7503c956ff2ba695cde5f9e",
   "path": "kesz/2026-12-28-5-v1.mp4",
@@ -196,7 +196,7 @@
  "video_sha": "b805e12d6d67fd3787a4619b7b469a20e4efc65a",
  "save_sha": "182a710c62099e6d0b4f67ecac0e1a56bdf5ce2b",
  "hu": {
-  "status": "erkezik",
+  "status": "kesz",
   "forras": {
    "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
    "path": "kesz/2026-12-28-5-hu-v2.mp4",
@@ -213,7 +213,8 @@
    "3d"
   ],
   "version": 2,
-  "varj": true
+  "varj": true,
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v2.mp4"
  },
  "published": {
   "youtube": "https://youtube.com/shorts/gWaAPC7iX_E",
