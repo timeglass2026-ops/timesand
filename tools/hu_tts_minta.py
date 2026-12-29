@@ -2,7 +2,7 @@
 import base64, json, os, sys, urllib.request
 
 TEXT = "Az enyém a szomszédom háza. Fogalma sincs róla. Mindenki azt hitte, ő a gazdag."
-VOICES = sys.argv[1:] or ["Charon", "Algenib", "Rasalgethi", "Iapetus", "Orus", "Alnilam"]
+VOICES = sys.argv[1:] or ["Charon", "Algenib", "Rasalgethi", "Iapetus", "Orus", "Alnilam", "Enceladus", "Fenrir", "Sadaltager", "Schedar"]
 key = os.environ["GOOGLE_TTS_KEY"]
 os.makedirs("hu_tts", exist_ok=True)
 for i, v in enumerate(VOICES, 1):
