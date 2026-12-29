@@ -35,7 +35,7 @@ for i, t in enumerate(texts):
     import soundfile as sf; sf.write(tmp, y, SR)
     p, a, b = tmp, 0, len(y)
     L = (b - a) / SR
-    f = min(1.25, L / wins[i] * 1.01) if L > wins[i] else 1.0
+    f = min(float(os.environ.get("MAXF", "1.25")), L / wins[i] * 1.01) if L > wins[i] else 1.0
     af = f"atrim=start={a / SR:.3f}:end={b / SR:.3f},asetpts=N/SR/TB,atempo={f:.3f},highpass=f=60,equalizer=f=140:t=q:w=1:g=2,equalizer=f=6500:t=q:w=1:g=-2"
     x = dec(p, af)
     n = int(.012 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
@@ -45,5 +45,5 @@ for i, t in enumerate(texts):
         dd = span * len(w) / tot; wl.append((w, round(pos, 3), round(pos + dd, 3))); pos += dd
     clips.append(x); words.append(wl)
     rep.append("%d. %.2f s / %.2f s x%.2f%s  %s" % (i + 1, L, wins[i], f, "  TÚL HOSSZÚ" if L / f > wins[i] + .05 else "", t))
-pickle.dump({"a": clips, "words": words, "lang": "hu", "texts": texts, "voice": "google chirp3-hd Enceladus"}, open(out, "wb"))
+pickle.dump({"a": clips, "words": words, "lang": "hu", "texts": texts, "voice": os.environ.get("VOICE", "google chirp3-hd Enceladus")}, open(out, "wb"))
 print("\n".join(rep))
