@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 15:33 UTC",
+ "updated": "2026-12-29 22:39 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -150,10 +150,10 @@
    "title": "Same evenings. 3 hours. Two different dads.",
    "posted": "2026-12-04",
    "seconds": 41.4,
-   "views": 1298,
-   "avg_pct": 46.49,
+   "views": 1299,
+   "avg_pct": 46.45,
    "avg_s": 19,
-   "held_8s": 0.691,
+   "held_8s": 0.69,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -582,10 +582,10 @@
    "title": "What if you opened a car dealership?",
    "posted": "2026-12-21",
    "seconds": 33.4,
-   "views": 1024,
-   "avg_pct": 57.84,
+   "views": 1028,
+   "avg_pct": 57.769999999999996,
    "avg_s": 19,
-   "held_8s": 0.59,
+   "held_8s": 0.589,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -654,14 +654,14 @@
    "title": "Two dads. Same evenings. Different visitors.",
    "posted": "2026-12-23",
    "seconds": 24.0,
-   "views": 1061,
-   "avg_pct": 72.59,
+   "views": 1062,
+   "avg_pct": 72.42,
    "avg_s": 18,
-   "held_8s": 0.572,
+   "held_8s": 0.57,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.19,
+    "loss": 0.189,
     "shot": 1,
     "set": "home",
     "line": ""
@@ -744,14 +744,14 @@
    "title": "Two brothers. One grave. Six hours apart.",
    "posted": "2026-12-25",
    "seconds": 45.8,
-   "views": 174,
-   "avg_pct": 43.47,
+   "views": 178,
+   "avg_pct": 42.06,
    "avg_s": 19,
-   "held_8s": 0.597,
+   "held_8s": 0.574,
    "leak": {
     "at": 6.0,
     "to": 8.0,
-    "loss": 0.248,
+    "loss": 0.251,
     "shot": 1,
     "set": "den",
     "line": "Fresh flowers. No name. Who would you guess?"
@@ -762,14 +762,14 @@
    "title": "What if Grandma had let go in 1974?",
    "posted": "2026-12-25",
    "seconds": 37.1,
-   "views": 493,
-   "avg_pct": 39.08,
-   "avg_s": 14,
-   "held_8s": 0.563,
+   "views": 572,
+   "avg_pct": 101.46,
+   "avg_s": 38,
+   "held_8s": 0.722,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.254,
+    "loss": 0.155,
     "shot": 1,
     "set": "den",
     "line": "What if she'd let go too, Ella?"
@@ -780,14 +780,14 @@
    "title": "Ten minutes a night. Two dads. Whose son came back?",
    "posted": "2026-12-26",
    "seconds": 32.9,
-   "views": 742,
-   "avg_pct": 55.55,
+   "views": 748,
+   "avg_pct": 55.44,
    "avg_s": 18,
-   "held_8s": 0.561,
+   "held_8s": 0.565,
    "leak": {
     "at": 5.0,
     "to": 7.0,
-    "loss": 0.224,
+    "loss": 0.223,
     "shot": 1,
     "set": "den",
     "line": "Two dads. Same hours. Whose son came back?"
@@ -798,17 +798,71 @@
    "title": "How many Sunday calls does your mom have left?",
    "posted": "2026-12-26",
    "seconds": 31.9,
-   "views": 710,
-   "avg_pct": 48.46,
+   "views": 728,
+   "avg_pct": 49.26,
    "avg_s": 15,
-   "held_8s": 0.623,
+   "held_8s": 0.63,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.179,
+    "loss": 0.174,
     "shot": 1,
     "set": "den",
     "line": "How many calls does yours have left?"
+   }
+  },
+  {
+   "key": "2026-12-21-8",
+   "title": "Two brothers. Same $200 a month. Who owns the building?",
+   "posted": "2026-12-27",
+   "seconds": 31.7,
+   "views": 537,
+   "avg_pct": 53.77000000000001,
+   "avg_s": 17,
+   "held_8s": 0.563,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.264,
+    "shot": 1,
+    "set": "den",
+    "line": "Same two hundred a month. Guess who won?"
+   }
+  },
+  {
+   "key": "2026-12-22-1",
+   "title": "Same pay. Two dads. Whose son still visits?",
+   "posted": "2026-12-27",
+   "seconds": 38.4,
+   "views": 201,
+   "avg_pct": 52.39,
+   "avg_s": 20,
+   "held_8s": 0.653,
+   "leak": {
+    "at": 10.0,
+    "to": 12.0,
+    "loss": 0.157,
+    "shot": 2,
+    "set": "lot",
+    "line": "Nineteen eighty. Tony bought a red Cadillac."
+   }
+  },
+  {
+   "key": "2026-12-22-2",
+   "title": "Dad got lost every night. The same ten-minute road.",
+   "posted": "2026-12-27",
+   "seconds": 33.4,
+   "views": 314,
+   "avg_pct": 50.45,
+   "avg_s": 17,
+   "held_8s": 0.502,
+   "leak": {
+    "at": 4.5,
+    "to": 6.5,
+    "loss": 0.252,
+    "shot": 1,
+    "set": "den",
+    "line": "One road. How do you get lost?"
    }
   }
  ],
@@ -829,26 +883,26 @@
   },
   {
    "len": "31-36 mp",
-   "n": 11,
+   "n": 13,
    "avg_pct": 53.1,
    "avg_s": 17,
-   "views": 990
+   "views": 748
   },
   {
    "len": "36 mp felett",
-   "n": 18,
-   "avg_pct": 45.1,
-   "avg_s": 17.5,
-   "views": 855.0
+   "n": 19,
+   "avg_pct": 45.8,
+   "avg_s": 19,
+   "views": 743
   }
  ],
  "pace": 0.616,
  "word_budget": 51,
  "max_seconds": 32.0,
- "waiting": 11,
+ "waiting": 9,
  "too_long": [],
  "titles": [],
  "leak_at": 4.5,
- "held_8s": 0.563,
+ "held_8s": 0.565,
  "fix": "A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen."
 }

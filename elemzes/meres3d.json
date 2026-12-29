@@ -1,32 +1,98 @@
 {
- "updated": "2026-12-29 15:33 UTC",
+ "updated": "2026-12-29 22:39 UTC",
  "min_films": 5,
  "films": [
   {
-   "key": "2026-12-28-4",
-   "title": "I own my neighbor's house. He has no idea.",
-   "posted_at": "2026-12-28T12:51:12",
-   "age_h": 27,
+   "key": "2026-12-28-5",
+   "title": "She buried a jar with my name on it",
+   "posted_at": "2026-12-28T15:58:17",
+   "age_h": 31,
+   "format": "film3d",
+   "kind": "film3d",
+   "seconds": 24,
+   "title_shape": "statement",
+   "topic": "parents_grandparents",
+   "views": 1123,
+   "v48": 1756,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "gWaAPC7iX_E",
+   "lesson": {
+    "verdict": "jobb",
+    "ratio": 5.93,
+    "good": [
+     "reach"
+    ],
+    "bad": [],
+    "reasons": [
+     "1,756 nézés 48 óra alatt (becslés), az előző 5 medián 296: 5.93x",
+     "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp), új címforma (statement)"
+    ],
+    "writer": "BETTER than the 5 before (reach): film3d 24 s, title shape statement, topic parents_grandparents - keep what made it work."
+   },
+   "tema3d": "gyerek",
+   "nyitas": "targy",
+   "helyszin": "hátsó kert"
+  },
+  {
+   "key": "2026-12-28-6",
+   "title": "I bought dinner for an empty chair. 9 years.",
+   "posted_at": "2026-12-28T20:36:10",
+   "age_h": 26,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "two_beat",
    "topic": "money",
-   "views": 34,
-   "v48": 61,
+   "views": 44,
+   "v48": 81,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "V82Oi65BejY",
+   "lesson": {
+    "verdict": "rosszabb",
+    "ratio": 0.27,
+    "good": [],
+    "bad": [
+     "reach"
+    ],
+    "reasons": [
+     "81 nézés 48 óra alatt (becslés), az előző 5 medián 296: 0.27x",
+     "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp)"
+    ],
+    "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
+   },
+   "tema3d": "testverek",
+   "nyitas": "tett",
+   "helyszin": "étterem"
+  },
+  {
+   "key": "2026-12-28-4",
+   "title": "I own my neighbor's house. He has no idea.",
+   "posted_at": "2026-12-28T12:51:12",
+   "age_h": 34,
+   "format": "film3d",
+   "kind": "film3d",
+   "seconds": 24,
+   "title_shape": "two_beat",
+   "topic": "money",
+   "views": 30,
+   "v48": 43,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "Lcy4EfOG19c",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.1,
+    "ratio": 0.15,
     "good": [],
     "bad": [
      "reach"
     ],
     "reasons": [
-     "61 nézés 48 óra alatt (becslés), az előző 5 medián 603: 0.1x",
+     "43 nézés 48 óra alatt (becslés), az előző 5 medián 296: 0.15x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 33 mp)"
     ],
     "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
@@ -36,61 +102,91 @@
    "helyszin": "amerikai főutca"
   }
  ],
- "waiting": [
-  {
-   "title": "She buried a jar with my name on it",
-   "age_h": 24
-  }
- ],
+ "waiting": [],
  "compare": {
   "v48": {
-   "uj": 61,
+   "uj": 81,
    "regi": 841.0
   },
   "stayed": {
    "uj": null,
-   "regi": 56
+   "regi": 56.5
   },
   "avg_pct": {
    "uj": null,
-   "regi": 48
+   "regi": 50.5
   }
  },
  "old_n": 20,
  "groups": {
   "tema3d": [
    [
+    "gyerek",
+    1756,
+    1
+   ],
+   [
+    "testverek",
+    81,
+    1
+   ],
+   [
     "penz",
-    61,
+    43,
     1
    ]
   ],
   "nyitas": [
    [
+    "targy",
+    1756,
+    1
+   ],
+   [
+    "tett",
+    81,
+    1
+   ],
+   [
     "titok",
-    61,
+    43,
     1
    ]
   ],
   "helyszin": [
    [
+    "hátsó kert",
+    1756,
+    1
+   ],
+   [
+    "étterem",
+    81,
+    1
+   ],
+   [
     "amerikai főutca",
-    61,
+    43,
     1
    ]
   ],
   "title_shape": [
    [
-    "two_beat",
-    61,
+    "statement",
+    1756,
     1
+   ],
+   [
+    "two_beat",
+    62.0,
+    2
    ]
   ]
  },
  "next_hu": [
-  "Eddig 1 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál."
+  "Eddig 3 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál."
  ],
  "next_rules": [
-  "Only 1 measured 3D films: every next film tries ANOTHER theme and ANOTHER kind of opening (explore)."
+  "Only 3 measured 3D films: every next film tries ANOTHER theme and ANOTHER kind of opening (explore)."
  ]
 }

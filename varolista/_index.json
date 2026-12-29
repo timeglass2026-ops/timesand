@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-29T13:00:53",
+ "checked": "2026-12-29T17:39:03",
  "platforms": [
   "youtube",
   "facebook",
@@ -4853,7 +4853,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-29T12:46:44",
+   "updated": "2026-12-29T17:39:03",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4884,7 +4884,11 @@
     "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v3.mp4",
     "video_sha": "996f9e1c098660bbf18ec3fce66e109a2238ffee",
     "save_sha": "b8dd5432a2fa57d6aaed28813168e37c0b1bff8a",
-    "when": "2026-12-29T13:29:00"
+    "when": "2026-12-29T13:29:00",
+    "published": {
+     "youtube": "https://youtube.com/shorts/dnmohpuPSeo"
+    },
+    "errors": {}
    }
   },
   {
@@ -5084,7 +5088,7 @@
   },
   {
    "key": "2026-12-28-8",
-   "status": "approved",
+   "status": "posted",
    "title": "My dad fished 9 years without a hook.",
    "caption": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa.",
    "hashtags": [
@@ -5099,10 +5103,22 @@
    "video_sha": "584bd79b44ada58728fc39210d4a7efd7138e214",
    "save_sha": "14d1fe648fcb4762fa3f8a2136edce14cba2e632",
    "when": "2026-12-29T16:09:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/yyUVBqmZSGk",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7724858201656936470]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AN7IzU1b3gkU3vHpI8iS_cw\"}}",
+     "final": true
+    }
+   },
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-29T12:46:44",
+   "updated": "2026-12-29T17:36:10",
+   "posted_at": "2026-12-29T17:29:23",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",

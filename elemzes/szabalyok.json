@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29 15:33 UTC",
- "based_on": 41,
+ "updated": "2026-12-29 22:39 UTC",
+ "based_on": 43,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.06,
-  "short": 0.06,
-  "compare": 0.148,
+  "long": 0.058,
+  "short": 0.058,
+  "compare": 0.136,
   "ages": 0.015,
-  "legend": 0.06,
-  "drama": 0.06,
-  "film": 0.228,
-  "rope": 0.063,
-  "film3d": 0.307
+  "legend": 0.058,
+  "drama": 0.058,
+  "film": 0.265,
+  "rope": 0.058,
+  "film3d": 0.296
  },
  "max_seconds": {
   "long": 47,
@@ -19,7 +19,7 @@
   "compare": 24,
   "legend": 30,
   "drama": 30,
-  "film": 20,
+  "film": 22,
   "rope": 20
  },
  "cut_scene_types": [
@@ -27,8 +27,8 @@
  ],
  "hook_rule": "A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.",
  "favour_topics": [
-  "parents_grandparents",
-  "money"
+  "partner",
+  "parents_grandparents"
  ],
  "avoid_topics": [
   "work_life"
@@ -38,8 +38,8 @@
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 63,
-   "views": 42139,
+   "videos": 65,
+   "views": 41904,
    "times_et": [
     "12:30",
     "16:00",
@@ -235,7 +235,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Two dads. Same evenings. Different visitors.': átlag 73% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'Two dads. Same evenings. Different visitors.': átlag 72% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -251,11 +251,11 @@
     },
     {
      "kind": "adat",
-     "text": "'Two brothers. One grave. Six hours apart.': átlag 43% végignézve, vagyis kb. 20 mp után mennek el."
+     "text": "'Two brothers. One grave. Six hours apart.': átlag 42% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'What if Grandma had let go in 1974?': átlag 39% végignézve, vagyis kb. 14 mp után mennek el."
+     "text": "'What if Grandma had let go in 1974?': átlag 101% végignézve, vagyis kb. 38 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -271,15 +271,27 @@
     },
     {
      "kind": "adat",
-     "text": "'Ten minutes a night. Two dads. Whose son came back?': átlag 56% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'Ten minutes a night. Two dads. Whose son came back?': átlag 55% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'How many Sunday calls does your mom have left?': átlag 48% végignézve, vagyis kb. 15 mp után mennek el."
+     "text": "'How many Sunday calls does your mom have left?': átlag 49% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Two brothers. Same $200 a month. Who owns the building?': átlag 54% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
      "text": "'What if you opened a car dealership?': átlag 58% végignézve, vagyis kb. 19 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Same pay. Two dads. Whose son still visits?': átlag 52% végignézve, vagyis kb. 20 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Dad got lost every night. The same ten-minute road.': átlag 50% végignézve, vagyis kb. 17 mp után mennek el."
     },
     {
      "kind": "adat",
