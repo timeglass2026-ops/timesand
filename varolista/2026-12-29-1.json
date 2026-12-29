@@ -241,5 +241,11 @@
   "video_sha": "3c8a33f9442cc42fa3590dd4884111cb6b2f7cd0",
   "save_sha": "e87ecd0481c0e79f875aa2b84d1f1eddc7339c4a",
   "when": "2027-01-01T13:33:00"
+ },
+ "csere": {
+  "version": 2,
+  "commit": "bd09b23eca9d5cbac75b60f489cb2f082d8f5bca",
+  "path": "kesz/2026-12-29-1-v2.mp4",
+  "sha256": "f25efed3a0080ac9a2bd3dc9fd67610b93a77930dbd230ddd0af0673cbe9bd0b"
  }
 }
