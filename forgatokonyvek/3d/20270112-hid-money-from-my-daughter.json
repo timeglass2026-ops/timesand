@@ -1,0 +1,249 @@
+{
+ "title": "I hid $247,000 from my daughter.",
+ "titles": [
+  "I hid $247,000 from my daughter.",
+  "I told my daughter we were broke. We weren't.",
+  "My daughter had a secret account too."
+ ],
+ "first_lines": [
+  "I hid money from my daughter for forty years.",
+  "I told my daughter we were broke. I lied.",
+  "My daughter and I hid money from each other."
+ ],
+ "strongest": "The first: a father who hides money from his own child sounds mean. The viewer stays to judge him.",
+ "tema": "penz",
+ "tema3d": "befektetes",
+ "motivum": "ket_fele",
+ "nyitas": "titok",
+ "motor": "role_reversal",
+ "targy": "the bank envelope",
+ "trend": "Two people side by side with one difference is the comparison pattern that holds people now. Here the second pile grows in plain sight and nobody says whose it is.",
+ "mag": "His little lie to surprise her made her spend her whole working life quietly worrying about him.",
+ "gondolat": "What am I hiding from my family to protect them, and what are they quietly doing because of it?",
+ "csavar": "The daughter had believed that he was poor, so from her first paycheck on she had secretly been saving for his old age.",
+ "tippek": [
+  "She is furious that he lied to her",
+  "She had known about the account all along",
+  "He gives it to her and she buys a house"
+ ],
+ "vissza": "Line 1: he hid money from her. The end: she hid money from him, and only because she believed his lie.",
+ "helyszin": "két pénzhalom",
+ "description": "A hundred dollars a month from the day she was born, and one lie. Example with 7% a year, not a promise and not advice. This is an invented story.",
+ "question": "What did your parents hide from you to protect you?",
+ "hashtags": [
+  "dad",
+  "daughter",
+  "investing",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "novekedes": {
+  "hozam": 0.07,
+  "ev_tol": 1980,
+  "ev_ig": 2020,
+  "lepes": 8,
+  "bal": {
+   "nev": "MY SECRET",
+   "havi": 100,
+   "pontok": [
+    [
+     1980,
+     0,
+     0
+    ],
+    [
+     1986,
+     7200,
+     8856
+    ],
+    [
+     1991,
+     13200,
+     19541
+    ],
+    [
+     1997,
+     20400,
+     38181
+    ],
+    [
+     2003,
+     27600,
+     66156
+    ],
+    [
+     2009,
+     34800,
+     108138
+    ],
+    [
+     2014,
+     40800,
+     158788
+    ],
+    [
+     2020,
+     48000,
+     247154
+    ]
+   ]
+  },
+  "jobb": {
+   "nev": "???",
+   "havi": 100,
+   "kesobb": 18,
+   "pontok": [
+    [
+     1980,
+     0,
+     0
+    ],
+    [
+     1986,
+     0,
+     0
+    ],
+    [
+     1991,
+     0,
+     0
+    ],
+    [
+     1997,
+     0,
+     0
+    ],
+    [
+     2003,
+     6000,
+     7120
+    ],
+    [
+     2009,
+     13200,
+     19541
+    ],
+    [
+     2014,
+     19200,
+     34526
+    ],
+    [
+     2020,
+     26400,
+     60671
+    ]
+   ]
+  }
+ },
+ "notes_hu": "Elrejtett jel: a nagypapa háta mögött a 3. mondattól egy második halom is nő, felirata ???, ő sosem fordul meg. Másodszorra látszik, hogy a lánya gyűjt neki. Mindkét oldal havi 100 dollár, évi 7%; a lány 18 évvel később kezdi, az első fizetésével. Kitalált történet.",
+ "lines": [
+  {
+   "say": "I hid money from my daughter for forty years.",
+   "see": "1980, a hospital window, morning. Young Grandpa holds a newborn in one arm. With the other hand he pushes a bank envelope deep into his jacket and looks over his shoulder.",
+   "opens": "Why hide it from his own child?",
+   "hely": "korhaz",
+   "ido": "morning",
+   "kik": {
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "baby",
+    "letter"
+   ],
+   "erzelem": "sly",
+   "szamlalo": "ev"
+  },
+  {
+   "say": "A hundred a month in stocks, since she was born.",
+   "see": "The hospital floor falls away. Black stage, gold rises under his feet, a sign lights up: MY SECRET. He throws in the first hundred, then the next, birthday candles flare and go out beside him, one more every year.",
+   "opens": "What does it grow into, and does she know?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "grandpa"
+   },
+   "targyak": [
+    "money"
+   ],
+   "erzelem": "wonder",
+   "szamlalo": "ev+penz",
+   "esemeny": "The floor drops away under him and a wall of gold shoots up beside him."
+  },
+  {
+   "say": "I drove junk. I told her we were broke.",
+   "see": "The same stage. His daughter in her first work clothes looks at him with worry. He pulls out his empty pockets and shrugs, his back pressed against a mountain of gold. When she has gone, far behind him a second, small pile begins to glow: ???. He does not turn round.",
+   "opens": "Will the lie blow up?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "midgrandpa",
+    "daughter": "daughter"
+   },
+   "targyak": [
+    "bill"
+   ],
+   "erzelem": "sad",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "Forty years. Two hundred forty-seven thousand dollars.",
+   "see": "The camera shoots up his mountain, the years race, his beard turns white, light breaks over the top. From up there we see the second pile too, it has grown, and somebody small stands beside it with her back to us.",
+   "opens": "How will she take it?",
+   "hely": "ket_halom",
+   "kik": {
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "money"
+   ],
+   "erzelem": "proud",
+   "szamlalo": "ev+penz"
+  },
+  {
+   "say": "On her fortieth birthday, I slid it across the table.",
+   "see": "Kitchen at night, a cake with forty candles. Old Grandpa, bursting with pride, pushes the worn envelope past the cake. She reads. She does not smile. She stands up and walks out of the light.",
+   "opens": "Why is she not happy?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "daughter": "daughter"
+   },
+   "targyak": [
+    "letter",
+    "cake"
+   ],
+   "erzelem": "hope"
+  },
+  {
+   "say": "She slid one back. Sixty thousand. In my name.",
+   "see": "The same table. Her hand comes back into the light with an envelope of her own, just as worn. He opens it. On the paper: FOR DAD, WHEN HE CAN'T WORK. The first date is the week of her first paycheck.",
+   "opens": "Why would she save for him?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "daughter": "daughter",
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "letter"
+   ],
+   "erzelem": "cry"
+  },
+  {
+   "say": "I'd told her we were broke. She believed me.",
+   "see": "From above: two worn envelopes cross each other between the cake crumbs. Wide: both laugh and wipe their eyes, her old patched coat hangs next to his on the door. She had been saving on herself, too.",
+   "opens": "closed: he hid money from her, and that is why she hid money from him",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "daughter": "daughter",
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "letter",
+    "cake"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

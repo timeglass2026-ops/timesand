@@ -1,0 +1,152 @@
+{
+ "title": "Mom picked me up 11 minutes late. Every day.",
+ "titles": [
+  "Mom picked me up 11 minutes late. Every day.",
+  "I followed my mom's tire tracks. I wish I hadn't.",
+  "The last kid on the steps. Every single day."
+ ],
+ "first_lines": [
+  "My mother picked me up eleven minutes late. Every day.",
+  "Every day, I was the last kid on the steps.",
+  "I followed my mother's tire tracks through the snow."
+ ],
+ "strongest": "The first: late is normal, exactly eleven minutes every day is not. Many were the last child waiting, so they are on the boy's side, and that makes the turn hurt.",
+ "tema": "gyerek",
+ "tema3d": "gyerek",
+ "motivum": "anya",
+ "nyitas": "szam",
+ "motor": "other_side",
+ "targy": "the tire tracks",
+ "trend": "Shorts about moms who hurt one child without a word are everywhere now. This one starts in the same place, a mother who lets her child down, and then turns the camera on the child.",
+ "mag": "She had heard one careless sentence, and instead of being hurt out loud she organised her whole day around it.",
+ "gondolat": "Which sentence of mine did my mother hear, and never mention again?",
+ "csavar": "She was always early: the boy had been ashamed of her cleaning clothes and asked to not be seen with her, so she hid until his classmates were gone.",
+ "tippek": [
+  "She worked a second job and could not get away sooner",
+  "She forgot him because of the younger child",
+  "She was secretly meeting somebody"
+ ],
+ "vissza": "Line 1 said she was late. In the last line she is never late again, because he fetched her out of her hiding place by the hand.",
+ "helyszin": "főutca",
+ "description": "Every day the last kid on the steps. Then it snowed, and her car left tracks. This is an invented story.",
+ "question": "What did your mom do for you that you only understood years later?",
+ "hashtags": [
+  "mom",
+  "motherhood",
+  "childhood",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "uj_kellek": [
+  "iskola bejárata lépcsővel (addig: főutca, a táblán SCHOOL)"
+ ],
+ "notes_hu": "Elrejtett jel: az első képen a sarok mögül már kilátszik anya autójának az orra, és a visszapillantóban a szeme. Anyán végig takarítókötény van, a hátsó ülésen felmosó. Az utolsó képen a mai nagypapa tizenegy perccel korábban áll ugyanott. Kitalált történet.",
+ "lines": [
+  {
+   "say": "My mother picked me up eleven minutes late. Every day.",
+   "see": "Winter afternoon in front of the school on the main street. Children run into open arms. One small boy in a cap sits alone on the step, a big clock above him. At the far corner the nose of an old car sticks out, nobody notices it.",
+   "opens": "Why is she always late, and always eleven minutes?",
+   "hely": "foutca",
+   "ido": "snow",
+   "kik": {
+    "boy": "kid",
+    "mother": "ladygold"
+   },
+   "targyak": [
+    "watch",
+    "bag"
+   ],
+   "erzelem": "sad"
+  },
+  {
+   "say": "The whole school left. I sat there, counting.",
+   "see": "The classroom, last light. Row after row the lamps slam off behind the boy until he sits in the only bright spot. He draws the eleventh stroke on the board. The teacher puts on her coat and looks at him with pity.",
+   "opens": "Does she not care about him?",
+   "hely": "osztaly",
+   "ido": "snow",
+   "kik": {
+    "boy": "kid",
+    "teacher": "teacher"
+   },
+   "targyak": [
+    "bag"
+   ],
+   "erzelem": "tired",
+   "esemeny": "The lights of the school slam off one row after another until only the boy is lit."
+  },
+  {
+   "say": "One day I followed her tire tracks in the snow.",
+   "see": "The empty street from above: two dark lines in fresh snow, and small footprints beside them. The boy walks with his fists closed, the tracks do not come from the edge of town, they bend at the next corner.",
+   "opens": "Where was she all that time?",
+   "hely": "foutca",
+   "ido": "snow",
+   "kik": {
+    "boy": "kid"
+   },
+   "targyak": [
+    "bag"
+   ],
+   "erzelem": "angry"
+  },
+  {
+   "say": "They stopped around the corner. She'd been there an hour.",
+   "see": "Round the corner: the old car, a hand of snow on its roof, no warm breath from the engine. The boy wipes a hole into the frosted window. Inside sits his mother, in her coat, looking at the clock.",
+   "opens": "Why does she sit there and not come?",
+   "hely": "auto",
+   "ido": "snow",
+   "kik": {
+    "mother": "ladygold"
+   },
+   "targyak": [
+    "watch"
+   ],
+   "erzelem": "shock"
+  },
+  {
+   "say": "Freezing, until the last kid was gone.",
+   "see": "From inside the car, through her eyes: over the wheel she sees the school steps. Children pass, she slides down in the seat and pulls her coat over a cleaning apron. The last one leaves. She sits up and quickly pinches some colour into her cheeks.",
+   "opens": "What is she hiding from the children?",
+   "hely": "auto",
+   "ido": "snow",
+   "kik": {
+    "mother": "ladygold"
+   },
+   "targyak": [
+    "scrub"
+   ],
+   "erzelem": "puzzled"
+  },
+  {
+   "say": "I'd told her once: Mom, don't let them see you.",
+   "see": "Kitchen, a morning in autumn. She stands there in her cleaning apron, his lunch in her hand, ready to walk him in. The boy pushes the apron away without looking up. She keeps smiling. Only her hand with the lunch sinks.",
+   "opens": "Can he ever make that good?",
+   "hely": "konyha",
+   "ido": "morning",
+   "kik": {
+    "boy": "kid",
+    "mother": "lady"
+   },
+   "targyak": [
+    "lunchbox",
+    "scrub"
+   ],
+   "erzelem": "cry"
+  },
+  {
+   "say": "I took her hand. She was never late again.",
+   "see": "The school steps at noon, full of children. The boy pulls his mother, apron and all, right through the middle, his chin up. Match cut, today: old Grandpa on the same step, his watch says eleven minutes early, a grandson runs into his arms.",
+   "opens": "closed: late in line 1, and now we know who had made her late",
+   "hely": "foutca",
+   "ido": "morning",
+   "kik": {
+    "boy": "kid",
+    "mother": "ladygold",
+    "grandpa": "oldgrandpa"
+   },
+   "targyak": [
+    "watch"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}

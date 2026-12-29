@@ -1,0 +1,151 @@
+{
+ "title": "Mom charged me rent. My brother lived there free.",
+ "titles": [
+  "Mom charged me rent. My brother lived there free.",
+  "Same bunk bed. Only one of us paid rent.",
+  "I found Mom's rent book. Wrong handwriting."
+ ],
+ "first_lines": [
+  "My mother charged me rent. My brother lived there free.",
+  "Two brothers, one bunk bed. Only I paid rent.",
+  "At eighteen, my bed cost fifty dollars a month."
+ ],
+ "strongest": "The first: an open injustice inside one family. Everybody with a brother or sister takes a side at once, and it is the wrong side.",
+ "tema": "penz",
+ "tema3d": "penz",
+ "motivum": "ket_fele",
+ "nyitas": "ellentet",
+ "motor": "secret_sacrifice",
+ "targy": "the rent book",
+ "trend": "The 'Which mom did you have?' Shorts show two children treated differently and make people angry for one of them. Here the anger is the trap: the child who was treated worse is the one who was set free.",
+ "mag": "The one who looked spoiled had quietly picked the harder life, and let himself be despised for it so the other could go.",
+ "gondolat": "Who stayed behind so that I could leave, and what have I been calling them?",
+ "csavar": "The brother invented the rent himself: their mother was losing her sight, one son had to stay with her, and he made the other one angry enough to go.",
+ "tippek": [
+  "Mom saved all the rent and gave it back to him later",
+  "The brother was simply her favorite",
+  "Mom wanted to teach him how to handle money"
+ ],
+ "vissza": "Line 1 again, but in Grandpa's rich house: now it is a thank you. The brother lives there free, because he already paid with forty years.",
+ "helyszin": "konyha",
+ "description": "Two brothers, one bunk bed, one of them pays fifty dollars a month. He was angry about it for forty years, until he opened the rent book. This is an invented story.",
+ "question": "Who in your family stayed so that somebody else could go?",
+ "hashtags": [
+  "brothers",
+  "family",
+  "mom",
+  "grandpaknows",
+  "3danimation"
+ ],
+ "notes_hu": "Elrejtett jel: anya az első képtől sosem néz senkire, az ujjaival tapogatja ki a bankjegyet, és a testvér mindig fogja a könyökét vagy elé tolja a poharat. Másodszorra látszik, hogy vakul. A szürke füzetbe az első képen is a testvér ír. Kitalált történet.",
+ "lines": [
+  {
+   "say": "My mother charged me rent. My brother lived there free.",
+   "see": "Kitchen, morning. Mom holds out her open palm, young Grandpa slaps a bill into it. Beside her his brother leans back with his feet up, a grey notebook and a pencil in his lap. She feels the bill with her fingertips and does not look at it.",
+   "opens": "Why does only one son pay?",
+   "hely": "konyha",
+   "ido": "morning",
+   "kik": {
+    "mother": "ladyteal",
+    "grandpa": "grandpa",
+    "brother": "brother"
+   },
+   "targyak": [
+    "money",
+    "book"
+   ],
+   "erzelem": "angry"
+  },
+  {
+   "say": "Fifty a month. Same house. Same bunk bed.",
+   "see": "The brothers' room at night, two beds one above the other. A price sign drops from the ceiling and swings over young Grandpa's bunk: 50 DOLLARS. Over the brother's: FREE. The brother shrugs and grins.",
+   "opens": "How long will he put up with that?",
+   "hely": "gyerekszoba",
+   "ido": "night",
+   "kik": {
+    "grandpa": "grandpa",
+    "brother": "brother"
+   },
+   "targyak": [
+    "sign"
+   ],
+   "erzelem": "puzzled",
+   "esemeny": "A price sign crashes down from the ceiling and swings over his bed, a second one over his brother's says FREE."
+  },
+  {
+   "say": "So I got mad, I left, I got rich.",
+   "see": "Railway platform, steam, one suitcase. He does not turn round. Far behind him the brother stands with Mom on his arm and lifts her hand so that she waves. The wrong way.",
+   "opens": "What became of the brother at home?",
+   "hely": "allomas",
+   "ido": "morning",
+   "kik": {
+    "grandpa": "grandpa",
+    "brother": "brother",
+    "mother": "ladyteal"
+   },
+   "targyak": [
+    "suitcase"
+   ],
+   "erzelem": "firm"
+  },
+  {
+   "say": "He stayed. No wife. No car. I called him lazy.",
+   "see": "Main street in the snow, years later. Grandpa steps out of an elegant black car. His brother comes along on foot, a grocery bag in one hand, the other arm held out stiffly to somebody hidden behind him. Grandpa shakes his head.",
+   "opens": "Was he really just lazy?",
+   "hely": "foutca",
+   "ido": "snow",
+   "kik": {
+    "grandpa": "midgrandpa",
+    "brother": "brother"
+   },
+   "targyak": [
+    "bag"
+   ],
+   "erzelem": "proud"
+  },
+  {
+   "say": "Years later, I found her rent book. His handwriting.",
+   "see": "From above, under a lamp: the grey notebook. Line after line: FIFTY, PAID. Next to it lies a shopping list by the brother. The same crooked letters. A finger moves from one to the other and stops.",
+   "opens": "Why would his brother write down the rent?",
+   "hely": "asztal",
+   "ido": "lamp",
+   "kik": {},
+   "targyak": [
+    "book",
+    "list"
+   ],
+   "erzelem": "wonder"
+  },
+  {
+   "say": "Mom was going blind. He made sure I'd leave.",
+   "see": "The kitchen again, the night before line 1. Mom reaches for a cup and grips the air. The brother pushes it into her hand, looks at the suitcase catalogue on Grandpa's empty chair, opens a grey notebook and writes: RENT. His hand shakes.",
+   "opens": "What does he owe his brother now?",
+   "hely": "konyha",
+   "ido": "night",
+   "kik": {
+    "mother": "ladyteal",
+    "brother": "brother"
+   },
+   "targyak": [
+    "cup",
+    "book"
+   ],
+   "erzelem": "cry"
+  },
+  {
+   "say": "He stayed forty years. Now my brother lives here free.",
+   "see": "Today, the old money study. Old Grandpa hangs a sign on the armchair by the fire: FREE. His old brother sits in it, feet up as on the first morning, and holds out an open palm. Grandpa puts the grey notebook into it, and his own hand on top.",
+   "opens": "closed: the sentence of line 1, and now it is a thank you",
+   "hely": "dolgozo",
+   "kik": {
+    "grandpa": "oldgrandpa",
+    "brother": "oldman"
+   },
+   "targyak": [
+    "sign",
+    "book"
+   ],
+   "erzelem": "tender"
+  }
+ ]
+}
