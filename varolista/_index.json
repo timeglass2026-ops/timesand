@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-29T11:33:54",
+ "checked": "2026-12-29T11:41:01",
  "platforms": [
   "youtube",
   "facebook",
@@ -4853,7 +4853,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-29T07:30:50",
+   "updated": "2026-12-29T11:40:28",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4866,9 +4866,9 @@
    "hu": {
     "status": "kesz",
     "forras": {
-     "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-     "path": "kesz/2026-12-28-4-hu-v2.mp4",
-     "sha256": "517579dabe880de86338af6454ad89d96bba9a95c4b3f451a6b0dbab53791e41"
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-28-4-hu-v3.mp4",
+     "sha256": "5c39e0839395b9095db1829167031a873427fb808c332011d0aa3015fcf06161"
     },
     "title": "Az enyém a szomszédom háza. Fogalma sincs róla.",
     "description": "Ugyanannyi fizetés, ugyanaz az utca. Ő minden évben új autót vett. Én valamit, amit senki sem vett észre. Várd meg a három szót. Kitalált történet, Nagypapa meséli.",
@@ -4880,11 +4880,9 @@
      "nagyfatertudja",
      "3d"
     ],
-    "version": 2,
+    "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v2.mp4",
-    "video_sha": "4932ae9733d127b0db3d77667f28aa3ba16de371",
-    "save_sha": "3e179be9e53f7da2be6a38033658b63c8692444e"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-4-hu-v3.mp4"
    }
   },
   {
@@ -4918,7 +4916,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-29T07:32:09",
+   "updated": "2026-12-29T11:40:33",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -4931,9 +4929,9 @@
    "hu": {
     "status": "kesz",
     "forras": {
-     "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-     "path": "kesz/2026-12-28-5-hu-v2.mp4",
-     "sha256": "bd18aeccf38aa798bd2dbdb3b6581f1a40fba74f2f9d3f6b32c34a2bb996262b"
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-28-5-hu-v3.mp4",
+     "sha256": "80b1b97711445d7aba8f4f9e1d525963f40a19178fa3702d17967847b12d5e06"
     },
     "title": "A lányom elásott egy üveget a nevemmel.",
     "description": "Hatéves volt. Én elfoglalt. Háromszázszor írta le a válaszomat, és elásta a tölgyfa alá. Negyvenhárom év múlva megfordítottam egy cetlit. Kitalált történet, Nagypapa meséli.",
@@ -4945,11 +4943,9 @@
      "nagyfatertudja",
      "3d"
     ],
-    "version": 2,
+    "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v2.mp4",
-    "video_sha": "947df4d4af5fa2b9af5fff76daae65884f2673b3",
-    "save_sha": "54efcd94fdd3776ebc5e5bb8517b101b8672f833"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v3.mp4"
    }
   },
   {
@@ -4983,7 +4979,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-29T07:33:27",
+   "updated": "2026-12-29T11:40:38",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -4996,9 +4992,9 @@
    "hu": {
     "status": "kesz",
     "forras": {
-     "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-     "path": "kesz/2026-12-28-6-hu-v2.mp4",
-     "sha256": "b4382393db19bde0c00d587892331128b84fb59c343778e8fd763eb0e3d07cfa"
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-28-6-hu-v3.mp4",
+     "sha256": "2b0ab6f7d139f37eb7897983aff27487e406d8783291fb7733e14169eb298aaa"
     },
     "title": "Kilenc évig vettem vacsorát egy üres széknek.",
     "description": "Minden vasárnap két tányér. A szék a bátyámé volt, egy négydolláros fogadás óta nem beszéltünk. Aztán leesett a hó. Kitalált történet, Nagypapa meséli.",
@@ -5010,11 +5006,9 @@
      "nagyfatertudja",
      "3d"
     ],
-    "version": 2,
+    "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v2.mp4",
-    "video_sha": "9d438162c48002625d4b4c01236883f7b420d117",
-    "save_sha": "65c1f7242d43712df9674001cf3e3d2f7393df09"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v3.mp4"
    }
   },
   {
@@ -5037,7 +5031,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-29T11:30:31",
+   "updated": "2026-12-29T11:40:42",
    "duration": 23.9,
    "platform_text": {
     "youtube": "My wife stole $20 from me every Friday.\n\nThirty years of missing twenties, and I never said a word. Then the bank took everything, and she handed me a hammer. An invented story, told by Grandpa.\n\n#grandma #grandpaknows #3danimation #marriage #savings",
@@ -5049,9 +5043,9 @@
    "hu": {
     "status": "kesz",
     "forras": {
-     "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-     "path": "kesz/2026-12-28-7-hu-v2.mp4",
-     "sha256": "a3b17d8acc14bacb049a1db7e804494f21f90f9fa6c47e834bdd7abdf63219a1"
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-28-7-hu-v3.mp4",
+     "sha256": "ae34ce6bda43ae47ca25a181ee91fd000a7b68521537e59982a3fb2673d526ae"
     },
     "title": "Minden pénteken meglopott a feleségem.",
     "description": "Minden pénteken eltűnt egy húszas a tárcámból. Aztán a bank mindent elvitt, ő pedig a kezembe adott egy kalapácsot. Kitalált történet.",
@@ -5063,11 +5057,9 @@
      "nagyfatertudja",
      "3d"
     ],
-    "version": 2,
+    "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v2.mp4",
-    "video_sha": "cdd6d3635ff6d13c040023cf414250c091d0a6d7",
-    "save_sha": "c39c328bcaa1ef6f86e43b99197b2493ba732562"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-7-hu-v3.mp4"
    }
   },
   {
@@ -5090,7 +5082,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-29T11:32:08",
+   "updated": "2026-12-29T11:40:47",
    "duration": 23.6,
    "platform_text": {
     "youtube": "Nine years of Sundays and not one fish. After he was gone I opened his tackle box and saw what he was really doing out there. An invented story, told by Grandpa. What did you never get to ask your dad?\n\n#grandpaknows #3danimation #dad #fatherandson #fishing",
@@ -5102,9 +5094,9 @@
    "hu": {
     "status": "kesz",
     "forras": {
-     "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-     "path": "kesz/2026-12-28-8-hu-v2.mp4",
-     "sha256": "a09632d3ed8507c04ad373d1d4d047c2e88751c9e702711ddc08bc1bafb645f1"
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-28-8-hu-v3.mp4",
+     "sha256": "87bf38839fce14dc79850b0f57ed8b876fca1f6ecfa3afa474cdadf2e5652a0b"
     },
     "title": "Apám kilenc évig horog nélkül horgászott.",
     "description": "Minden vasárnap kiült a tóra, és egyetlen halat se hozott haza. Amikor elment, kinyitottam a horgászdobozát. Kitalált történet, Nagypapa meséli.",
@@ -5116,11 +5108,9 @@
      "nagyfatertudja",
      "3d"
     ],
-    "version": 2,
+    "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v2.mp4",
-    "video_sha": "7b3eb0fc3631c1f476bc6b56e51a0acaadc38a6d",
-    "save_sha": "536608c1df0b10b3ad4fd55d834059d792511ae3"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-8-hu-v3.mp4"
    }
   },
   {
@@ -5143,7 +5133,7 @@
    "note": "Kitalált történet. Az első film a kelléktárból.",
    "format": "film3d",
    "created": "2026-12-28T10:33:27",
-   "updated": "2026-12-29T11:33:54",
+   "updated": "2026-12-29T11:40:51",
    "platform_text": {
     "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
     "tiktok": "Seat 14 was sold every Friday. Nobody sat there. Who is still waiting for you to say yes?\n\n#marriage #love #movienight #grandpaknows #fyp",
@@ -5152,9 +5142,9 @@
    "hu": {
     "status": "kesz",
     "forras": {
-     "commit": "aaf584d6be09c24f29f46899aaf61ab570fa8493",
-     "path": "kesz/2026-12-28-9-hu-v2.mp4",
-     "sha256": "76ea9786ecd8a0375c3c3772c5feccd399769f58b0bfd974888b96db85275614"
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-28-9-hu-v3.mp4",
+     "sha256": "005078d2fe4a74733c4be713f497390131188c6606d34d42725ae0a01b536d7c"
     },
     "title": "A 14-es széket minden pénteken eladták. Senki se ült rajta.",
     "description": "Egy öregúr vette meg minden héten, és mindig mellette ült. Megkérdeztem, kire vár. Kitalált történet, Nagypapa meséli.",
@@ -5166,11 +5156,9 @@
      "nagyfatertudja",
      "3d"
     ],
-    "version": 2,
+    "version": 3,
     "varj": true,
-    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v2.mp4",
-    "video_sha": "5bdb7f4f543fb459b4eda76ca72f80c46cdf6140",
-    "save_sha": "abce4fab439113ec2dd84e89d07f43f8d9f57cfd"
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v3.mp4"
    }
   },
   {
@@ -5193,11 +5181,32 @@
    "note": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-29T10:32:13",
-   "updated": "2026-12-29T10:40:30",
+   "updated": "2026-12-29T11:41:01",
    "platform_text": {
     "youtube": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\n— Grandpa\n\n#3danimation #dad #son #family #grandpaknows",
     "tiktok": "Every Sunday, I fake being asleep in his car. Did you ever pretend to be asleep in the car?\n\n#dad #son #family #grandpaknows #fyp",
     "facebook": "Every Sunday, I fake being asleep in his car.\n\nSix minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\nDid you ever pretend to be asleep in the car?\n\n#dad #son #family"
+   },
+   "hu": {
+    "title": "Minden vasárnap alvást színlelek a fiam autójában.",
+    "description": "Hat perc ajtótól ajtóig. Nekik egy óra, és egyikük se mondja meg, miért. Kitalált történet.",
+    "question": "Te színlelted már, hogy alszol az autóban?",
+    "hashtags": [
+     "apa",
+     "fiam",
+     "csalad",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "status": "kesz",
+    "version": 2,
+    "varj": true,
+    "forras": {
+     "commit": "0d9130bcae24d9e2863d46bc80a5fe34cc127235",
+     "path": "kesz/2026-12-29-1-hu-v2.mp4",
+     "sha256": "2623bdfa2eca32a13a965188c0c20335776422a1f5701944898c9473418a3309"
+    },
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-hu-v2.mp4"
    }
   }
  ]
