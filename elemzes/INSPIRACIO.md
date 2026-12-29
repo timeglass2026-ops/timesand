@@ -6,6 +6,27 @@ Naponta bővül (Claude, a Mac Chrome-jában csak olvasva; a YouTube-számok aut
 A legújabb nap felül. Csak MINTÁT veszünk át (szerkezet, nyitás, látvány), címet, karaktert, képet soha.
 Instagram: bejelentkezés nélkül nem kereshető (fiók nincs) -> a Facebook Reels lefedi a Meta-oldalt.
 
+## 2026-12-29
+
+(A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
+
+### Saját számaink (a végignézés helyreállt, az elérés még nem)
+- Átlagos végignézés újra rendben: 48% ("Sunday calls"), 56% ("Ten minutes a night"), 70% ("Same pay… home at six").
+  A 12-27-i gyanú (új hang / tempó) így nem igazolódott: aki elkezdi, végignézi. A hangot nem kell visszacserélni.
+- A nézésszám viszont még ~500-720/48 óra (korábban ~1000). A 43 mp-es film 70%-os végignézés mellett is csak 69 nézést
+  kapott: a hossz miatt a YouTube kevésbé tolja. 30 mp alatt 1008 vs 421 felett.
+- Működik: two_beat cím ("Dad got lost every night. The same ten-minute road." 1,35x), pénz + két testvér (1,37x).
+
+### YouTube Shorts – a hét nyertesei
+- "The more we scroll, the less we grow." 5,3M, 43 s (új): kétütemű, "we" – közös bűntudat, nem kioktatás.
+- "His Battery Died. Facebook Kept Watching." 4M; "What If You Were the Only One Who Looked Up" még 11,8M.
+
+### Mit csinálunk ebből (FILM / ROPE)
+1. "We"-cím teszt: "We scrolled. Our kids grew." – Grandpa magát is beleérti, 25 mp.
+2. Lemerült telefon-fordulat saját verzióban: Grandpa telefonja lemerül a kórházi váróban, és 40 év után először
+   beszélget a fiával – a merülő akku % a számláló (100 → 0), 28 mp.
+3. Pénz + két testvér folytatás: "Same $5 a day. Two sisters. Who retired at 50?" (1,37x forma, 30 mp alatt).
+
 ## 2026-12-28
 
 (A Mac Chrome-ja ma sem érhető el: csak YouTube-adatokból.)
