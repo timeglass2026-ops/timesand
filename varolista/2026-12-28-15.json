@@ -189,28 +189,22 @@
   "film": "laces"
  },
  "key": "2026-12-28-15",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T15:50:46",
- "updated": "2026-12-28T16:30:18",
+ "updated": "2026-12-29T11:28:50",
  "forras": {
-  "commit": "9315700fd4c87c2b92ea12729df5234aed107a1b",
-  "path": "kesz/2026-12-28-15-v1.mp4",
-  "sha256": "ea04c261a4c5e173b7aa4d389a92a0d0612284667fb683a7de465b4043e918b5"
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-15-v2.mp4",
+  "sha256": "12f2d137d619921db030976a2bd4ecf8d063709ec2efcbf9992923d1e4631c07"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-15-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-15-v2.mp4",
  "platform_text": {
   "youtube": "He taught him when he was four. Now look at who is helping whom. This is an invented story.\n\n#grandson #grandparents #memory #grandpaknows #3danimation",
   "tiktok": "My grandson is 30. I still tie his shoes. Who still needs you to need them?\n\n#grandson #grandparents #memory #grandpaknows #fyp",
   "facebook": "My grandson is 30. I still tie his shoes.\n\nHe taught him when he was four. Now look at who is helping whom. This is an invented story.\n\nWho still needs you to need them?\n\n#grandson #grandparents #memory"
  },
  "when": "2026-12-31T19:32:00",
- "video_sha": "934b7712f7b20d9d955eb8bb6c450830ec5e5ef5",
- "save_sha": "cf074c8d844218dab06627eaf43bd86228a555d9",
- "csere": {
-  "version": 2,
-  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
-  "path": "kesz/2026-12-28-15-v2.mp4",
-  "sha256": "12f2d137d619921db030976a2bd4ecf8d063709ec2efcbf9992923d1e4631c07"
- }
+ "video_sha": "e57233767debe1a04ddba9f7dcee16ee50df7b8e",
+ "save_sha": "98fb9328700f70fcc9c51d67f4837ca0bb7c1533"
 }

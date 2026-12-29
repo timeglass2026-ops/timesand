@@ -213,28 +213,22 @@
   "film": "fuse"
  },
  "key": "2026-12-28-12",
- "version": 1,
+ "version": 2,
  "status": "approved",
  "created": "2026-12-28T15:49:43",
- "updated": "2026-12-28T16:25:25",
+ "updated": "2026-12-29T11:23:55",
  "forras": {
-  "commit": "51049ad8f8ebc44387c223b25a1b3ff4d93e0d1f",
-  "path": "kesz/2026-12-28-12-v1.mp4",
-  "sha256": "d4d9f6a28a3779bd01f68e021e1d0f23077a9d88e0a1a9d69c21426d84055d5c"
+  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
+  "path": "kesz/2026-12-28-12-v2.mp4",
+  "sha256": "875a022c86b95a6bf73c7fb9d1a4262ea64da778635e1c6ecf41679a5598095e"
  },
- "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-12-v1.mp4",
+ "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-12-v2.mp4",
  "platform_text": {
   "youtube": "Forty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.\n\nWho would you call if your phone worked for one more hour?\n\n#phones #lookup #grandpaknows #3danimation #friendship",
   "tiktok": "Every Friday I cut the power in my own restaurant. Who would you call if your phone worked for one more hour?\n\n#friendship #phones #lookup #grandpaknows #fyp",
   "facebook": "Every Friday I cut the power in my own restaurant.\n\nForty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.\n\nWho would you call if your phone worked for one more hour?\n\n#friendship #phones #lookup"
  },
  "when": "2026-12-30T19:29:00",
- "video_sha": "0cf16a12316ce8cd9ec2cf95d0323661c72903dc",
- "save_sha": "b108f786c9014dd705630ee245bc96bd98332d00",
- "csere": {
-  "version": 2,
-  "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
-  "path": "kesz/2026-12-28-12-v2.mp4",
-  "sha256": "875a022c86b95a6bf73c7fb9d1a4262ea64da778635e1c6ecf41679a5598095e"
- }
+ "video_sha": "54f69c6626b5eddcc9639b9a4ae8a8af562decf3",
+ "save_sha": "0d8d37dcd43c0195be3477e2cebd488eccd9b63d"
 }
