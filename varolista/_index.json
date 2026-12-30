@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-30T12:49:53",
+ "checked": "2026-12-30T18:08:40",
  "platforms": [
   "youtube",
   "facebook",
@@ -4639,7 +4639,7 @@
   },
   {
    "key": "2026-12-28-11",
-   "status": "approved",
+   "status": "posted",
    "title": "The smartest kid failed every test. On purpose.",
    "caption": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.",
    "hashtags": [
@@ -4654,10 +4654,22 @@
    "video_sha": "d70f9be61115e0922201d7d35eec6cbb0f1fc6d3",
    "save_sha": "a3a6961ca827db4c2614c89271628e3489597b18",
    "when": "2026-12-30T15:49:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/5z1qouUFkJE",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7725237104648718358]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AN44v76QaQVKEbp1T1_RVg8\"}}",
+     "final": true
+    }
+   },
    "note": "Az első jelenetben a lány az egyesnek ÖRÜL: másodszorra nézve ez már érthető. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T13:22:04",
-   "updated": "2026-12-30T07:51:37",
+   "updated": "2026-12-30T18:05:58",
+   "posted_at": "2026-12-30T17:59:07",
    "platform_text": {
     "youtube": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story. What did you do as a kid to get your parents' attention?\n\n#grandpaknows #3danimation #daughter #fatherhood #school",
     "tiktok": "The smartest kid failed every test. On purpose. What did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school #grandpaknows #fyp",
@@ -5026,7 +5038,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-30T12:49:53",
+   "updated": "2026-12-30T18:05:59",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -5095,7 +5107,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-30T12:49:53",
+   "updated": "2026-12-30T18:05:59",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -5164,7 +5176,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-29T12:46:44",
+   "updated": "2026-12-30T18:08:40",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5195,7 +5207,11 @@
     "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-6-hu-v3.mp4",
     "video_sha": "4e8603ddbc76ab0d19c763b5f3974b6d18a0d289",
     "save_sha": "ba5f5bd53a9d194c89e90f1b37b9a178b3df69e2",
-    "when": "2026-12-30T13:35:00"
+    "when": "2026-12-30T13:35:00",
+    "published": {
+     "youtube": "https://youtube.com/shorts/MLu8JqyKx2s"
+    },
+    "errors": {}
    }
   },
   {
