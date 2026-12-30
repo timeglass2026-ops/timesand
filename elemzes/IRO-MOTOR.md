@@ -1,6 +1,6 @@
 # Történetíró motor
 
-Frissítve: 2026-12-30 10:12 UTC. 62 mért rövid videóból, ebből 3D: 3.
+Frissítve: 2026-12-30 17:50 UTC. 62 mért rövid videóból, ebből 3D: 3.
 
 **Figyelem:** a téma-számok a régi kinézetű videókból jönnek, ezért csak harmad súllyal számítanak. Az 5. mért 3D filmtől a 3D döntenek.
 
@@ -10,17 +10,17 @@ A középső videónk 744 nézést kap, a legjobb 2113-at. A videók 48%-a ér e
 
 Vár: 6, cél: 8. Most írni kell: 2.
 
-1. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.15x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+1. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.16x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-2. **gyerek** · motivum `felnez` · nyitas `ellentet` · motor `wrong_winner`. Gyerek és szülő ideje: a mért 17 videó 1.50x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+2. **hazassag** · motivum `felnez` · nyitas `ellentet` · motor `wrong_winner`. Házasság: a mért 6 videó 1.14x a szokásosat hozta; a világban most ez megy: „The more we scroll, the less we grow.”.
    - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
-3. **hazassag** · motivum `alarc` · nyitas `targy` · motor `secret_sacrifice`. Házasság: a mért 6 videó 1.14x a szokásosat hozta; a világban most ez megy: „Stop Wearing A Fake Smile 😔”.
-   - pattern: Someone smiles and hides something heavy; we see it before the others do.
+3. **gyerek** · motivum `anya` · nyitas `targy` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 17 videó 1.46x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
+   - pattern: A small thing mom did that the child only understands as a grown-up.
 4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `other_side`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
    - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-5. **gyerek** · motivum `anya` · nyitas `targy` · motor `role_reversal`. Gyerek és szülő ideje: a mért 17 videó 1.50x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
-   - pattern: A small thing mom did that the child only understands as a grown-up.
-6. **szulok** · motivum `te` · nyitas `ellentet` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.15x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+5. **munka** · motivum `hos` · nyitas `targy` · motor `role_reversal`. Munka vagy család: a mért 12 videó 1.10x a szokásosat hozta; a világban most ez megy: „They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡”.
+   - pattern: Someone gives away what they needed themselves; the bill comes back years later.
+6. **gyerek** · motivum `te` · nyitas `ellentet` · motor `reveal_object`. Gyerek és szülő ideje: a mért 17 videó 1.46x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
 
 ## Témák a saját számaink szerint
@@ -29,8 +29,8 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.50 | 17 | 1 |
-| idősödő szülők | 1.15 | 12 | 0 |
+| gyerek és szülő ideje | 1.46 | 17 | 1 |
+| idősödő szülők | 1.16 | 12 | 0 |
 | házasság | 1.14 | 6 | 0 |
 | munka vagy család | 1.10 | 12 | 0 |
 | barátság | 1.06 | 1 | 0 |
@@ -46,12 +46,12 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 ## Mi megy most a világban
 
-- `felnez` (4,342,740 nézés/nap): What If You Were the Only One Who Looked Up; The more we scroll, the less we grow.
-- `te` (3,522,114 nézés/nap): What If You Were the Only One Who Looked Up; Which Mom Did You Have? 👭💔
-- `anya` (2,510,286 nézés/nap): Moms Who Always Pick The Little One 💔; Which Mom Did You Have? 👭💔
-- `hos` (1,622,899 nézés/nap): They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡; He Looked Up… And Saved Everyone 📵
-- `ket_fele` (562,159 nézés/nap): Which Mom Did You Have? 👭💔; Which Mom Did You Have? 📸💔
-- `alarc` (210,868 nézés/nap): Stop Wearing A Fake Smile 😔
+- `felnez` (2,407,515 nézés/nap): The more we scroll, the less we grow.; His Battery Died. Facebook Kept Watching.
+- `te` (1,743,809 nézés/nap): Which Mom Did You Have? 👭💔; How did your mom wake you up for school?
+- `hos` (1,744,446 nézés/nap): They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡; He Looked Up… And Saved Everyone 📵
+- `anya` (1,329,941 nézés/nap): Which Mom Did You Have? 👭💔; How did your mom wake you up for school?
+- `ket_fele` (363,344 nézés/nap): Which Mom Did You Have? 👭💔
+- `alarc` (190,271 nézés/nap): Stop Wearing A Fake Smile 😔
 
 ## Ötletmagok (csak a helyzet, soha nem a valódi ember)
 
@@ -63,6 +63,6 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 ## Kiment 3D filmek
 
-- I own my neighbor's house. He has no idea.: 33 nézés, index 0.27 (penz)
-- She buried a jar with my name on it: 1282 nézés, index 2.34 (gyerek)
-- I bought dinner for an empty chair. 9 years.: 60 nézés, index 0.27 (testverek)
+- I own my neighbor's house. He has no idea.: 34 nézés, index 0.28 (penz)
+- She buried a jar with my name on it: 1128 nézés, index 2.08 (gyerek)
+- I bought dinner for an empty chair. 9 years.: 54 nézés, index 0.28 (testverek)

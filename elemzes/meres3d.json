@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-30 10:12 UTC",
+ "updated": "2026-12-30 17:50 UTC",
  "min_films": 5,
  "films": [
   {
    "key": "2026-12-28-5",
    "title": "She buried a jar with my name on it",
    "posted_at": "2026-12-28T15:58:17",
-   "age_h": 42,
+   "age_h": 50,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "statement",
    "topic": "parents_grandparents",
    "views": 1128,
-   "v48": 1282,
+   "v48": 1086,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "gWaAPC7iX_E",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 5.3,
+    "ratio": 5.03,
     "good": [
      "reach"
     ],
     "bad": [],
     "reasons": [
-     "1,282 nézés 48 óra alatt (becslés), az előző 5 medián 242: 5.3x",
+     "1,086 nézés 48 óra alatt (becslés), az előző 5 medián 216: 5.03x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp), új címforma (statement)"
     ],
     "writer": "BETTER than the 5 before (reach): film3d 24 s, title shape statement, topic parents_grandparents - keep what made it work."
@@ -36,17 +36,49 @@
    "helyszin": "hátsó kert"
   },
   {
+   "key": "2026-12-28-8",
+   "title": "My dad fished 9 years without a hook.",
+   "posted_at": "2026-12-29T17:29:23",
+   "age_h": 24,
+   "format": "film3d",
+   "kind": "film3d",
+   "seconds": 24,
+   "title_shape": "statement",
+   "topic": "parents_grandparents",
+   "views": 128,
+   "v48": 252,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "yyUVBqmZSGk",
+   "lesson": {
+    "verdict": "jobb",
+    "ratio": 4.67,
+    "good": [
+     "reach"
+    ],
+    "bad": [],
+    "reasons": [
+     "252 nézés 48 óra alatt (becslés), az előző 5 medián 54: 4.67x"
+    ],
+    "writer": "BETTER than the 5 before (reach): film3d 24 s, title shape statement, topic parents_grandparents - keep what made it work."
+   },
+   "tema3d": "szulok",
+   "nyitas": "szam",
+   "helyszin": "tó"
+  },
+  {
    "key": "2026-12-28-6",
    "title": "I bought dinner for an empty chair. 9 years.",
    "posted_at": "2026-12-28T20:36:10",
-   "age_h": 38,
+   "age_h": 45,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "two_beat",
    "topic": "money",
-   "views": 47,
-   "v48": 60,
+   "views": 51,
+   "v48": 54,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
@@ -59,7 +91,7 @@
      "reach"
     ],
     "reasons": [
-     "60 nézés 48 óra alatt (becslés), az előző 5 medián 242: 0.25x",
+     "54 nézés 48 óra alatt (becslés), az előző 5 medián 216: 0.25x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp)"
     ],
     "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
@@ -72,27 +104,27 @@
    "key": "2026-12-28-4",
    "title": "I own my neighbor's house. He has no idea.",
    "posted_at": "2026-12-28T12:51:12",
-   "age_h": 45,
+   "age_h": 53,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "two_beat",
    "topic": "money",
-   "views": 31,
-   "v48": 33,
-   "estimate": true,
+   "views": 40,
+   "v48": 34,
+   "estimate": false,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "Lcy4EfOG19c",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.14,
+    "ratio": 0.16,
     "good": [],
     "bad": [
      "reach"
     ],
     "reasons": [
-     "33 nézés 48 óra alatt (becslés), az előző 5 medián 242: 0.14x",
+     "34 nézés 48 óra alatt, az előző 5 medián 216: 0.16x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 33 mp)"
     ],
     "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
@@ -100,12 +132,44 @@
    "tema3d": "penz",
    "nyitas": "titok",
    "helyszin": "amerikai főutca"
+  },
+  {
+   "key": "2026-12-28-7",
+   "title": "My wife stole $20 from me every Friday.",
+   "posted_at": "2026-12-29T12:36:27",
+   "age_h": 29,
+   "format": "film3d",
+   "kind": "film3d",
+   "seconds": 24,
+   "title_shape": "statement",
+   "topic": "money",
+   "views": 4,
+   "v48": 7,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "-ZVEhqoLuHQ",
+   "lesson": {
+    "verdict": "rosszabb",
+    "ratio": 0.03,
+    "good": [],
+    "bad": [
+     "reach"
+    ],
+    "reasons": [
+     "7 nézés 48 óra alatt (becslés), az előző 5 medián 215: 0.03x"
+    ],
+    "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape statement, topic money - do not repeat this combination; fix the weak part."
+   },
+   "tema3d": "hazassag",
+   "nyitas": "titok",
+   "helyszin": "nappali"
   }
  ],
  "waiting": [],
  "compare": {
   "v48": {
-   "uj": 60,
+   "uj": 54,
    "regi": 841.0
   },
   "stayed": {
@@ -122,71 +186,101 @@
   "tema3d": [
    [
     "gyerek",
-    1282,
+    1086,
+    1
+   ],
+   [
+    "szulok",
+    252,
     1
    ],
    [
     "testverek",
-    60,
+    54,
     1
    ],
    [
     "penz",
-    33,
+    34,
+    1
+   ],
+   [
+    "hazassag",
+    7,
     1
    ]
   ],
   "nyitas": [
    [
     "targy",
-    1282,
+    1086,
+    1
+   ],
+   [
+    "szam",
+    252,
     1
    ],
    [
     "tett",
-    60,
+    54,
     1
    ],
    [
     "titok",
-    33,
-    1
+    20.5,
+    2
    ]
   ],
   "helyszin": [
    [
     "hátsó kert",
-    1282,
+    1086,
+    1
+   ],
+   [
+    "tó",
+    252,
     1
    ],
    [
     "étterem",
-    60,
+    54,
     1
    ],
    [
     "amerikai főutca",
-    33,
+    34,
+    1
+   ],
+   [
+    "nappali",
+    7,
     1
    ]
   ],
   "title_shape": [
    [
     "statement",
-    1282,
-    1
+    252,
+    3
    ],
    [
     "two_beat",
-    46.5,
+    44.0,
     2
    ]
   ]
  },
  "next_hu": [
-  "Eddig 3 mért 3D film van. 5 film után mondok ítéletet, addig minden film más témát és más nyitást próbál."
+  "Téma: legjobb a(z) gyerek (1086 nézés 48 óra alatt), leggyengébb a(z) hazassag (7).",
+  "Fő helyszín: legjobb a(z) hátsó kert (1086 nézés 48 óra alatt), leggyengébb a(z) nappali (7).",
+  "Címforma: legjobb a(z) statement (252 nézés 48 óra alatt), leggyengébb a(z) two_beat (44).",
+  "A 3D filmek 0.1x annyi nézést hoznak 48 óra alatt, mint a régi kinézet (54 a 841 helyett)."
  ],
  "next_rules": [
-  "Only 3 measured 3D films: every next film tries ANOTHER theme and ANOTHER kind of opening (explore)."
+  "tema3d: make 2 of the next 3 films 'gyerek' (median 1086 views at 48 h), rest 'hazassag' (7).",
+  "helyszin: make 2 of the next 3 films 'hátsó kert' (median 1086 views at 48 h), rest 'nappali' (7).",
+  "title_shape: make 2 of the next 3 films 'statement' (median 252 views at 48 h), rest 'two_beat' (44)."
  ]
 }

@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-30T07:57:59",
+ "checked": "2026-12-30T12:49:53",
  "platforms": [
   "youtube",
   "facebook",
@@ -4577,7 +4577,7 @@
   },
   {
    "key": "2026-12-28-10",
-   "status": "approved",
+   "status": "posted",
    "title": "My brother quit saving at 30. He still beat me.",
    "caption": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.",
    "hashtags": [
@@ -4592,10 +4592,22 @@
    "video_sha": "3731da52f99d7b0f69143cd6fabd4ee404653581",
    "save_sha": "312c675c50252ca744cb521e8a33f9cf94645860",
    "when": "2026-12-30T12:38:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/ZCUJ2jDVFJw",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7725155569870571522]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ALqLY_u2v0cLayj6IvB8Q0D\"}}",
+     "final": true
+    }
+   },
    "note": "A testvér halmán a 3. mondattól csak a kalapja fekszik: ez az elrejtett jel, amit másodszorra vesz észre a néző. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T13:21:28",
-   "updated": "2026-12-30T07:50:20",
+   "updated": "2026-12-30T12:49:52",
+   "posted_at": "2026-12-30T12:42:32",
    "platform_text": {
     "youtube": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n#brothers #investing #compoundinterest #grandpaknows #3danimation",
     "tiktok": "My brother quit saving at 30. He still beat me. Who believed in you before you did?\n\n#brothers #investing #compoundinterest #grandpaknows #fyp",
@@ -5014,7 +5026,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-30T07:48:43",
+   "updated": "2026-12-30T12:49:53",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -5083,7 +5095,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-30T07:48:43",
+   "updated": "2026-12-30T12:49:53",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:12 UTC",
+ "updated": "2026-12-30 17:50 UTC",
  "error": "",
  "videos": [
   {
@@ -33688,6 +33688,31 @@
    ]
   },
   {
+   "key": "2026-12-28-10",
+   "title": "My brother quit saving at 30. He still beat me.",
+   "kind": "film3d",
+   "topic": "money",
+   "title_shape": "two_beat",
+   "duration": 0.0,
+   "posted_at": "2026-12-30T12:42:32",
+   "youtube_id": "ZCUJ2jDVFJw",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 0,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
    "key": "2026-12-28-4",
    "title": "I own my neighbor's house. He has no idea.",
    "kind": "film3d",
@@ -33696,17 +33721,17 @@
    "duration": 24.0,
    "posted_at": "2026-12-28T12:51:12",
    "youtube_id": "Lcy4EfOG19c",
-   "views": 31,
+   "views": 40,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 31,
+     "views": 40,
      "source": "api"
     }
    },
@@ -33746,7 +33771,7 @@
    "duration": 23.9,
    "posted_at": "2026-12-28T20:36:10",
    "youtube_id": "V82Oi65BejY",
-   "views": 47,
+   "views": 51,
    "avg_pct": null,
    "avg_s": null,
    "likes": 0,
@@ -33756,7 +33781,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 47,
+     "views": 51,
      "source": "api"
     }
    },
@@ -33771,17 +33796,17 @@
    "duration": 23.9,
    "posted_at": "2026-12-29T12:36:27",
    "youtube_id": "-ZVEhqoLuHQ",
-   "views": 0,
+   "views": 4,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 0,
+     "views": 4,
      "source": "api"
     }
    },
@@ -33796,17 +33821,17 @@
    "duration": 23.6,
    "posted_at": "2026-12-29T17:29:23",
    "youtube_id": "yyUVBqmZSGk",
-   "views": 60,
+   "views": 128,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 2,
+   "likes": 5,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 60,
+     "views": 128,
      "source": "api"
     }
    },
@@ -33821,7 +33846,7 @@
    "duration": 0.0,
    "posted_at": "2026-12-29T21:55:49",
    "youtube_id": "7PkORUhYNp0",
-   "views": 906,
+   "views": 933,
    "avg_pct": null,
    "avg_s": null,
    "likes": 18,
@@ -33831,7 +33856,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 906,
+     "views": 933,
      "source": "api"
     }
    },
@@ -33875,15 +33900,15 @@
    "score": 0.417
   },
   "film3d": {
-   "n": 6,
-   "views": 2172,
+   "n": 7,
+   "views": 2284,
    "score": 0.0
   }
  },
  "by_topic": {
   "parents_grandparents": {
    "n": 15,
-   "views": 8383,
+   "views": 8451,
    "score": 0.353
   },
   "kids": {
@@ -33892,9 +33917,9 @@
    "score": 0.402
   },
   "money": {
-   "n": 15,
-   "views": 8050,
-   "score": 0.35
+   "n": 16,
+   "views": 8067,
+   "score": 0.328
   },
   "work_life": {
    "n": 12,
@@ -33908,7 +33933,7 @@
   },
   "partner": {
    "n": 7,
-   "views": 4816,
+   "views": 4843,
    "score": 0.399
   },
   "friends": {
@@ -33930,12 +33955,12 @@
   },
   "15-30 s": {
    "n": 22,
-   "views": 15589,
+   "views": 15674,
    "score": 0.355
   },
   "<15 s": {
-   "n": 1,
-   "views": 906,
+   "n": 2,
+   "views": 933,
    "score": 0.0
   }
  },
@@ -33951,9 +33976,9 @@
    "score": 0.437
   },
   "two_beat": {
-   "n": 21,
-   "views": 15329,
-   "score": 0.354
+   "n": 22,
+   "views": 15369,
+   "score": 0.338
   },
   "what_if": {
    "n": 9,
@@ -33962,7 +33987,7 @@
   },
   "statement": {
    "n": 8,
-   "views": 3751,
+   "views": 3823,
    "score": 0.235
   },
   "dash": {
@@ -33977,19 +34002,19 @@
   }
  },
  "rules": {
-  "updated": "2026-12-30 10:12 UTC",
+  "updated": "2026-12-30 17:50 UTC",
   "based_on": 43,
   "min_views": 300,
   "kind_weights": {
-   "long": 0.07,
-   "short": 0.07,
-   "compare": 0.164,
+   "long": 0.069,
+   "short": 0.069,
+   "compare": 0.163,
    "ages": 0.018,
-   "legend": 0.07,
-   "drama": 0.07,
-   "film": 0.286,
-   "rope": 0.07,
-   "film3d": 0.183
+   "legend": 0.069,
+   "drama": 0.069,
+   "film": 0.297,
+   "rope": 0.069,
+   "film3d": 0.177
   },
   "max_seconds": {
    "long": 47,
@@ -34012,14 +34037,14 @@
    "work_life"
   ],
   "notes": [
-   "film3d: elérés 81 nézés/48 óra (medián 306) -> arány x0.51"
+   "film3d: elérés 60 nézés/48 óra (medián 280) -> arány x0.50"
   ],
   "platforms": {
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 66,
-    "views": 42874,
+    "videos": 67,
+    "views": 42986,
     "times_et": [
      "12:30",
      "16:00",
