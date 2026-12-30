@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-30T05:12:30",
+ "checked": "2026-12-30T07:27:14",
  "platforms": [
   "youtube",
   "facebook",
@@ -4853,7 +4853,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-30T05:12:30",
+   "updated": "2026-12-30T07:24:43",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4922,7 +4922,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-29T12:46:44",
+   "updated": "2026-12-30T07:27:14",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -4953,7 +4953,11 @@
     "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-5-hu-v3.mp4",
     "video_sha": "cf047953b38450a1dd589d2000ef075af2326fc3",
     "save_sha": "7ca0810bba110bf740f235ae99c1fe21cb579a7d",
-    "when": "2026-12-30T06:09:00"
+    "when": "2026-12-30T06:09:00",
+    "published": {
+     "youtube": "https://youtube.com/shorts/OYP5PDVlFCw"
+    },
+    "errors": {}
    }
   },
   {
