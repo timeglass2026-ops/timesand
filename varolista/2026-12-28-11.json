@@ -168,7 +168,7 @@
  "version": 2,
  "status": "approved",
  "created": "2026-12-28T13:22:04",
- "updated": "2026-12-29T11:22:15",
+ "updated": "2026-12-30T07:32:42",
  "forras": {
   "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
   "path": "kesz/2026-12-28-11-v2.mp4",
@@ -184,7 +184,7 @@
  "video_sha": "d70f9be61115e0922201d7d35eec6cbb0f1fc6d3",
  "save_sha": "a3a6961ca827db4c2614c89271628e3489597b18",
  "hu": {
-  "status": "erkezik",
+  "status": "kesz",
   "version": 1,
   "forras": {
    "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
@@ -200,6 +200,8 @@
    "iskola",
    "nagyfatertudja",
    "3d"
-  ]
+  ],
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-11-hu-v1.mp4",
+  "when": "2027-01-02T13:25:00"
  }
 }

@@ -192,7 +192,7 @@
  "version": 2,
  "status": "approved",
  "created": "2026-12-28T15:50:46",
- "updated": "2026-12-29T11:28:50",
+ "updated": "2026-12-30T07:32:42",
  "forras": {
   "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
   "path": "kesz/2026-12-28-15-v2.mp4",
@@ -208,7 +208,7 @@
  "video_sha": "e57233767debe1a04ddba9f7dcee16ee50df7b8e",
  "save_sha": "98fb9328700f70fcc9c51d67f4837ca0bb7c1533",
  "hu": {
-  "status": "erkezik",
+  "status": "kesz",
   "version": 1,
   "forras": {
    "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
@@ -224,6 +224,8 @@
    "emlekek",
    "nagyfatertudja",
    "3d"
-  ]
+  ],
+  "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-15-hu-v1.mp4",
+  "when": "2027-01-04T13:26:00"
  }
 }

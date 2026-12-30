@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-30T07:27:14",
+ "checked": "2026-12-30T07:32:42",
  "platforms": [
   "youtube",
   "facebook",
@@ -4595,11 +4595,32 @@
    "note": "A testvér halmán a 3. mondattól csak a kalapja fekszik: ez az elrejtett jel, amit másodszorra vesz észre a néző. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T13:21:28",
-   "updated": "2026-12-29T11:20:30",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "He paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n#brothers #investing #compoundinterest #grandpaknows #3danimation",
     "tiktok": "My brother quit saving at 30. He still beat me. Who believed in you before you did?\n\n#brothers #investing #compoundinterest #grandpaknows #fyp",
     "facebook": "My brother quit saving at 30. He still beat me.\n\nHe paid in for ten years. I paid in for thirty. Look at what sits on his pile. A hundred dollars a month each, the same market. Example with 7% a year, not a promise and not advice. This is an invented story.\n\nWho believed in you before you did?\n\n#brothers #investing #compoundinterest"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-10-hu-v1.mp4",
+     "sha256": "0267d441a656253925f56dac60e5b5d5ef03e0c231c5c8eaebee6984c1876a08"
+    },
+    "title": "A bátyám 30 évesen abbahagyta a spórolást. Mégis megvert.",
+    "description": "Ő tíz évig fizetett be, én harmincig. Nézd meg, mi van az ő kupacán. Havi száz dollár mindkettőnknek, ugyanaz a piac. Példa évi 7%-kal, nem ígéret és nem tanács. Kitalált történet.",
+    "question": "Ki hitt benned előbb, mint te magad?",
+    "hashtags": [
+     "testverek",
+     "befektetes",
+     "kamatoskamat",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-10-hu-v1.mp4",
+    "when": "2027-01-02T06:13:00"
    }
   },
   {
@@ -4622,11 +4643,32 @@
    "note": "Az első jelenetben a lány az egyesnek ÖRÜL: másodszorra nézve ez már érthető. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T13:22:04",
-   "updated": "2026-12-29T11:22:15",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "She knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story. What did you do as a kid to get your parents' attention?\n\n#grandpaknows #3danimation #daughter #fatherhood #school",
     "tiktok": "The smartest kid failed every test. On purpose. What did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school #grandpaknows #fyp",
     "facebook": "The smartest kid failed every test. On purpose.\n\nShe knew every answer. I found out what she did with them, and why it was always a Thursday. This is an invented story.\n\nWhat did you do as a kid to get your parents' attention?\n\n#daughter #fatherhood #school"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-11-hu-v1.mp4",
+     "sha256": "ac9e09e039105e0e43f87824031bceee7e4d4456e44d4155bff85dfb0255a28b"
+    },
+    "title": "A legokosabb gyerek minden dolgozatot elrontott. Szándékosan.",
+    "description": "Minden választ tudott. Kiderítettem, mit csinált velük, és miért mindig csütörtökön. Kitalált történet.",
+    "question": "Te mit csináltál gyerekként, hogy a szüleid figyeljenek rád?",
+    "hashtags": [
+     "lanyom",
+     "apasag",
+     "iskola",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-11-hu-v1.mp4",
+    "when": "2027-01-02T13:25:00"
    }
   },
   {
@@ -4649,11 +4691,32 @@
    "note": "Az első kép és a fordulat ugyanaz a mozdulat, két ember kezével. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:49:43",
-   "updated": "2026-12-29T11:23:55",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "Forty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.\n\nWho would you call if your phone worked for one more hour?\n\n#phones #lookup #grandpaknows #3danimation #friendship",
     "tiktok": "Every Friday I cut the power in my own restaurant. Who would you call if your phone worked for one more hour?\n\n#friendship #phones #lookup #grandpaknows #fyp",
     "facebook": "Every Friday I cut the power in my own restaurant.\n\nForty guests, forty phones, not one word. So I do what my friend Sal once did to me. This is an invented story.\n\nWho would you call if your phone worked for one more hour?\n\n#friendship #phones #lookup"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-12-hu-v1.mp4",
+     "sha256": "5c124ccfb1d729fe57727f12c7302fb3471063a6223c864831c8874a23b5f65e"
+    },
+    "title": "Minden pénteken lekapcsolom az áramot a saját éttermemben.",
+    "description": "Negyven vendég, negyven telefon, egy szó se. Úgyhogy azt teszem, amit egyszer Sal barátom tett velem. Kitalált történet.",
+    "question": "Kit hívnál fel, ha a telefonod még egy óráig működne?",
+    "hashtags": [
+     "baratsag",
+     "telefon",
+     "nezzfel",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-12-hu-v1.mp4",
+    "when": "2027-01-03T06:24:00"
    }
   },
   {
@@ -4676,11 +4739,32 @@
    "note": "Az apa az 5. mondatnál alszik a templomban, a keze repedezett: ez a jel. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:50:05",
-   "updated": "2026-12-29T11:25:35",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "My mother sold her wedding ring 11 times.\n\nEvery September it went over the counter. Every Christmas it was back on her finger. She thought the pawnbroker had a good heart. This is an invented story.\n\n#family #grandpaknows #3danimation #mom #marriage",
     "tiktok": "My mother sold her wedding ring 11 times. What did your parents give up for you?\n\n#mom #marriage #family #grandpaknows #fyp",
     "facebook": "My mother sold her wedding ring 11 times.\n\nEvery September it went over the counter. Every Christmas it was back on her finger. She thought the pawnbroker had a good heart. This is an invented story.\n\nWhat did your parents give up for you?\n\n#mom #marriage #family"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-13-hu-v1.mp4",
+     "sha256": "3c9f435593170d8862307bad83ae8cd157578f73ac67816841d9abc5ba59ee88"
+    },
+    "title": "Anyám tizenegyszer adta el a jegygyűrűjét.",
+    "description": "Minden szeptemberben átadta a pulton. Minden karácsonyra újra nála volt. Azt hitte, a zálogosnak jó szíve van. Kitalált történet.",
+    "question": "Mit adtak fel érted a szüleid?",
+    "hashtags": [
+     "anya",
+     "hazassag",
+     "csalad",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-13-hu-v1.mp4",
+    "when": "2027-01-03T13:39:00"
    }
   },
   {
@@ -4703,11 +4787,32 @@
    "note": "A látványos rész: az aranyhegy a felhők fölé nő, aztán kiderül, hogy kihagyott vacsorákból van. Havi 100 dollár, évi 7%, 15 év befizetés, 40 év. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:50:26",
-   "updated": "2026-12-29T11:27:11",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n— Grandpa\n\n#3danimation #investing #daughter #worklife #grandpaknows",
     "tiktok": "I paid my daughter $5 for every dinner I missed. How many dinners did you miss last month?\n\n#investing #daughter #worklife #grandpaknows #fyp",
     "facebook": "I paid my daughter $5 for every dinner I missed.\n\nFive dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\nHow many dinners did you miss last month?\n\n#investing #daughter #worklife"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-14-hu-v1.mp4",
+     "sha256": "0b17aecf7e111172bb2ccc0b3c5cdd6e5509dc7ec66091557a007dfe27f34265"
+    },
+    "title": "Minden kihagyott vacsoráért 5 dollárt fizettem a lányomnak.",
+    "description": "Öt dollár vacsoránként, húsz vacsora havonta, tizenöt évig. Aztán abbahagytam a fizetést, az idő pedig ment tovább. Példa évi 7%-kal, nem ígéret és nem tanács. Kitalált történet.",
+    "question": "Hány vacsorát hagytál ki a múlt hónapban?",
+    "hashtags": [
+     "befektetes",
+     "lanyom",
+     "munka",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-14-hu-v1.mp4",
+    "when": "2027-01-04T06:16:00"
    }
   },
   {
@@ -4730,11 +4835,32 @@
    "note": "A néző azt hiszi, a fiatallal van baj. A fordulatnál a cipő a kocsiból kiszállva még be van kötve. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:50:46",
-   "updated": "2026-12-29T11:28:50",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "He taught him when he was four. Now look at who is helping whom. This is an invented story.\n\n#grandson #grandparents #memory #grandpaknows #3danimation",
     "tiktok": "My grandson is 30. I still tie his shoes. Who still needs you to need them?\n\n#grandson #grandparents #memory #grandpaknows #fyp",
     "facebook": "My grandson is 30. I still tie his shoes.\n\nHe taught him when he was four. Now look at who is helping whom. This is an invented story.\n\nWho still needs you to need them?\n\n#grandson #grandparents #memory"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-15-hu-v1.mp4",
+     "sha256": "ce8d80ae32ee9f3e030f49e9dfbdd73a0f7a201cd3869dfb58edccebb0361779"
+    },
+    "title": "Az unokám 30 éves. Még mindig én kötöm be a cipőjét.",
+    "description": "Négyévesen tanítottam meg rá. Most nézd meg, ki segít kinek. Kitalált történet.",
+    "question": "Kinek kell még, hogy szükséged legyen rá?",
+    "hashtags": [
+     "unoka",
+     "nagyszulok",
+     "emlekek",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-15-hu-v1.mp4",
+    "when": "2027-01-04T13:26:00"
    }
   },
   {
@@ -4757,11 +4883,32 @@
    "note": "Az üres mező a lista végén a zárás. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:51:08",
-   "updated": "2026-12-29T12:58:43",
+   "updated": "2026-12-30T07:32:42",
    "platform_text": {
     "youtube": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.\n\n— Grandpa\n\n#3danimation #son #fatherhood #worklife #grandpaknows",
     "tiktok": "My son made me a visitor badge. For our house. What would your badge say at home?\n\n#son #fatherhood #worklife #grandpaknows #fyp",
     "facebook": "My son made me a visitor badge. For our house.\n\nTime in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.\n\nWhat would your badge say at home?\n\n#son #fatherhood #worklife"
+   },
+   "hu": {
+    "status": "kesz",
+    "version": 1,
+    "forras": {
+     "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+     "path": "kesz/2026-12-28-16-hu-v1.mp4",
+     "sha256": "c51aee16672752b4c1cb57b5474675050894e1dcc938c4b60b0907b7e98bd93b"
+    },
+    "title": "A fiam látogatókártyát csinált nekem. A saját házunkba.",
+    "description": "Érkezés. Távozás. Hatéves volt, és mindent felírt. Aztán egy télen én kopogtam be hozzá. Kitalált történet.",
+    "question": "Mi állna otthon a te kártyádon?",
+    "hashtags": [
+     "fiam",
+     "apasag",
+     "munka",
+     "nagyfatertudja",
+     "3d"
+    ],
+    "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-16-hu-v1.mp4",
+    "when": "2027-01-05T06:15:00"
    }
   },
   {
@@ -4853,7 +5000,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-30T07:24:43",
+   "updated": "2026-12-30T07:32:42",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -4922,7 +5069,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-30T07:27:14",
+   "updated": "2026-12-30T07:32:42",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
