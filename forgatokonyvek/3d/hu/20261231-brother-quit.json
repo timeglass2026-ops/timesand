@@ -21,11 +21,18 @@
  ],
  "plates": {
   "10 MORE YEARS": "10 ÉVVEL TÖBB",
-  "HE GAVE HIM": "NEKI ADTA",
+  "HE GAVE HIM": "IDŐT ADOTT",
   "HE STOPPED": "ABBAHAGYTA",
   "HIS MONEY HAD": "A PÉNZÉNEK VOLT",
-  "TIME": "IDŐ",
-  "YEAR": "ÉV"
+  "TIME": "NEKI",
+  "YEAR": "ÉV",
+  "MY BROTHER": "A BÁTYÁM",
+  "ME": "ÉN",
+  "HIS": "AZ ÖVÉ",
+  "MINE": "AZ ENYÉM",
+  "HE PAID $12,000": "Ő FIZETETT $12,000",
+  "I PAID $36,000": "ÉN FIZETTEM $36,000",
+  "7% a year. An example, not a promise.": "Évi 7%. Példa, nem ígéret."
  },
  "patterns": [
   [
