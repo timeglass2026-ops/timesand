@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-29 22:39 UTC
+Frissítve: 2026-12-30 10:12 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 65 videó, 41904 megtekintés)
+### YouTube Shorts (adat, 66 videó, 42874 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -103,17 +103,17 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 
 ## Videók (legjobbtól)
 
-- **What if Grandma had let go in 1974?** (film, 37 s): 572 megtekintés (YouTube Shorts 572), átlag 101% végignézve, 8 mp-nél még nézi: 72%; itt mennek el a legtöbben: 2. jelenet (film, 4-6 s)
+- **What if Grandma had let go in 1974?** (film, 37 s): 570 megtekintés (YouTube Shorts 570), átlag 101% végignézve, 8 mp-nél még nézi: 72%; itt mennek el a legtöbben: 2. jelenet (film, 4-6 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **He asked to play. I said later.** (film, 28 s): 1259 megtekintés (YouTube Shorts 1259), átlag 69% végignézve, 8 mp-nél még nézi: 58%; itt mennek el a legtöbben: 3. jelenet (film, 6-10 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Two dads. Same evenings. Different visitors.** (film, 24 s): 1062 megtekintés (YouTube Shorts 1062), átlag 72% végignézve, 8 mp-nél még nézi: 57%; itt mennek el a legtöbben: 2. jelenet (film, 3-7 s)
+- **Two dads. Same evenings. Different visitors.** (film, 24 s): 1064 megtekintés (YouTube Shorts 1064), átlag 72% végignézve, 8 mp-nél még nézi: 57%; itt mennek el a legtöbben: 2. jelenet (film, 3-7 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 7. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **He heard "later" every day. Then he had a son.** (film, 24 s): 990 megtekintés (YouTube Shorts 990), átlag 67% végignézve, 8 mp-nél még nézi: 55%; itt mennek el a legtöbben: 2. jelenet (film, 3-6 s)
+- **He heard "later" every day. Then he had a son.** (film, 24 s): 988 megtekintés (YouTube Shorts 988), átlag 67% végignézve, 8 mp-nél még nézi: 55%; itt mennek el a legtöbben: 2. jelenet (film, 3-6 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **40 visits left. Count again.** (short, 18 s): 900 megtekintés (YouTube Shorts 900), átlag 66% végignézve, 8 mp-nél még nézi: 54%; itt mennek el a legtöbben: 4. jelenet (jelenet, 5-6 s)
@@ -141,7 +141,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Ten minutes a night. Two dads. Whose son came back?** (film, 33 s): 748 megtekintés (YouTube Shorts 748), átlag 55% végignézve, 8 mp-nél még nézi: 56%; itt mennek el a legtöbben: 2. jelenet (film, 4-8 s)
+- **Ten minutes a night. Two dads. Whose son came back?** (film, 33 s): 748 megtekintés (YouTube Shorts 748), átlag 55% végignézve, 8 mp-nél még nézi: 57%; itt mennek el a legtöbben: 2. jelenet (film, 4-8 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **$12,000 beat $38,400. Watch how.** (compare, 27 s): 716 megtekintés (YouTube Shorts 716), átlag 61% végignézve, 8 mp-nél még nézi: 67%; itt mennek el a legtöbben: 2. jelenet (naptárrács, 3-6 s)
   - jobb jelenet kell: 2. (naptárrács): a naptárrács 1,5 mp alatt teljen meg
@@ -220,7 +220,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Night school. 1,460 mornings at 5 a.m. Then?** (film, 36 s): 338 megtekintés (YouTube Shorts 338), átlag 38% végignézve, 8 mp-nél még nézi: 48%; itt mennek el a legtöbben: 2. jelenet (film, 3-6 s)
+- **Night school. 1,460 mornings at 5 a.m. Then?** (film, 36 s): 337 megtekintés (YouTube Shorts 337), átlag 38% végignézve, 8 mp-nél még nézi: 48%; itt mennek el a legtöbben: 2. jelenet (film, 3-6 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Nobody bet on us. So we bet on each other.** (rope, 31 s): 1047 megtekintés (YouTube Shorts 1047), átlag 41% végignézve, 8 mp-nél még nézi: 44%; itt mennek el a legtöbben: 2. jelenet (film, 3-6 s)
@@ -233,7 +233,8 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **She buried a jar with my name on it** (film3d, 24 s): 1123 megtekintés (YouTube Shorts 1123), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **She buried a jar with my name on it** (film3d, 24 s): 1128 megtekintés (YouTube Shorts 1128), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Seat 14 was sold every Friday. Nobody sat there.** (film3d, 0 s): 906 megtekintés (YouTube Shorts 906), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **Same pay. One went home at six. Who won?** (film, 43 s): 65 megtekintés (YouTube Shorts 65), átlag 66% végignézve, 8 mp-nél még nézi: 70%; itt mennek el a legtöbben: 3. jelenet (film, 8-13 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -255,7 +256,7 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **Same paycheck in 1978. Who's the boss now?** (film, 26 s): 92 megtekintés (YouTube Shorts 92), átlag 51% végignézve, 8 mp-nél még nézi: 40%; itt mennek el a legtöbben: 3. jelenet (film, 6-10 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **Two brothers. One grave. Six hours apart.** (film, 46 s): 178 megtekintés (YouTube Shorts 178), átlag 42% végignézve, 8 mp-nél még nézi: 57%; itt mennek el a legtöbben: 2. jelenet (film, 5-10 s)
+- **Two brothers. One grave. Six hours apart.** (film, 46 s): 176 megtekintés (YouTube Shorts 176), átlag 42% végignézve, 8 mp-nél még nézi: 57%; itt mennek el a legtöbben: 2. jelenet (film, 5-10 s)
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **Four people, four screens** (long, 48 s): 193 megtekintés (YouTube Shorts 193), átlag 37% végignézve, 8 mp-nél még nézi: 74%; itt mennek el a legtöbben: 3. jelenet ('What if' kép, 7-11 s)
@@ -286,15 +287,16 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 100%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 5 megtekintés (YouTube Shorts 5), átlag 1% végignézve, 8 mp-nél még nézi: 0%
   - [adat + becslés] aki elkezdte, átlag 1 mp-ig nézte, a 1. jelenetnél (, 0-3 s) lapoz tovább
-- **I bought dinner for an empty chair. 9 years.** (film3d, 24 s): 44 megtekintés (YouTube Shorts 44), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **I own my neighbor's house. He has no idea.** (film3d, 24 s): 30 megtekintés (YouTube Shorts 30), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My dad fished 9 years without a hook.** (film3d, 24 s): 60 megtekintés (YouTube Shorts 60), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **I bought dinner for an empty chair. 9 years.** (film3d, 24 s): 47 megtekintés (YouTube Shorts 47), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **I own my neighbor's house. He has no idea.** (film3d, 24 s): 31 megtekintés (YouTube Shorts 31), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **My wife stole $20 from me every Friday.** (film3d, 24 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My dad fished 9 years without a hook.** (film3d, 24 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 
 ## Mit tanultunk
 
-- Formátum-arányok a következő videóknál: long 6%, short 6%, compare 14%, ages 2%, legend 6%, drama 6%, film 26%, rope 6%, film3d 30%
+- film3d: elérés 81 nézés/48 óra (medián 306) -> arány x0.51
+- Formátum-arányok a következő videóknál: long 7%, short 7%, compare 16%, ages 2%, legend 7%, drama 7%, film 29%, rope 7%, film3d 18%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 22 s, rope 20 s
 - Ezeknél a jelenettípusoknál lépnek le a legtöbben, rövidíteni / izgalmasabbá tenni: számláló
 - A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.

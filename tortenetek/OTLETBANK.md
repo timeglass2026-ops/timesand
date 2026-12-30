@@ -1,6 +1,6 @@
 # ÖTLETBANK - a profi történetíró nyersanyaga
 
-Frissítve: 2026-12-29 08:49 UTC · 218 ötlet · felhasználatlan: 208
+Frissítve: 2026-12-30 10:13 UTC · 226 ötlet · felhasználatlan: 216
 
 Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-filmmé alakítja (soha nem a valódi embert, a szavait vagy a nevét), és a mag `id`-ját beírja a forgatókönyv `"otlet"` mezőjébe.
 
@@ -22,13 +22,13 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `31648e7a0c` **17.6** (szomorú 7.0, látványos 0.0, hír): Pete Edochie’s son Uche shares last photo and a regret - NewsGhana. Pete Edochie’s son Uche shares last photo and a regret NewsGhana
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `a9041c9e0b` **19.4** (szomorú 7.0, látványos 0.0, hír): Nick Cannon shares his biggest regret about his son Zen's death - HELLO!. Nick Cannon shares his biggest regret about his son Zen's death HELLO!
+- `a9041c9e0b` **19.2** (szomorú 7.0, látványos 0.0, hír): Nick Cannon shares his biggest regret about his son Zen's death - HELLO!. Nick Cannon shares his biggest regret about his son Zen's death HELLO!
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `33143044c0` **15.2** (szomorú 5.0, látványos 0.0, hír): People Revealed Their Biggest Regrets And The Lessons Hit Hard - Yahoo. People Revealed Their Biggest Regrets And The Lessons Hit Hard Yahoo
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `426b9a0324` **19.0** (szomorú 7.0, látványos 0.0, hír): Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death - Page Six. Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death Page Six
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `cbb34bce01` **18.8** (szomorú 7.0, látványos 0.0, hír): Padmini Kolhapure regrets not learning music from father, says she missed out on playback singing as career option | Bollywood - Hindustan Times. Padmini Kolhapure regrets not learning music from father, says she missed 
+- `cbb34bce01` **18.7** (szomorú 7.0, látványos 0.0, hír): Padmini Kolhapure regrets not learning music from father, says she missed out on playback singing as career option | Bollywood - Hindustan Times. Padmini Kolhapure regrets not learning music from father, says she missed 
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 
 ## PÉNZ - nagyon látványos
@@ -37,7 +37,7 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: a csendes ember, akiről senki nem hitte - a végén kiderül a szám
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `d9ebcca942` **34.2** (szomorú 0.0, látványos 15.0, hír): Shaq O'Neal once blew $1 million in a day but now expects that much every month thanks to unlikely retirement strategy - TheStreet. Shaq O'Neal once blew $1 million in a day but now expects that much every month thanks t
+- `d9ebcca942` **33.6** (szomorú 0.0, látványos 15.0, hír): Shaq O'Neal once blew $1 million in a day but now expects that much every month thanks to unlikely retirement strategy - TheStreet. Shaq O'Neal once blew $1 million in a day but now expects that much every month thanks t
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `ace9cef1a5` **34.8** (szomorú 0.0, látványos 15.0, hír): $1,000 Invested in Berkshire Hathaway When Warren Buffett Took Control Is Worth About $70 Million Today - Nasdaq. $1,000 Invested in Berkshire Hathaway When Warren Buffett Took Control Is Worth About $70 Million Today Na
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám

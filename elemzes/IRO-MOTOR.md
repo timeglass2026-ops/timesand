@@ -1,26 +1,26 @@
 # Történetíró motor
 
-Frissítve: 2026-12-29 22:39 UTC. 59 mért rövid videóból, ebből 3D: 0.
+Frissítve: 2026-12-30 10:12 UTC. 62 mért rövid videóból, ebből 3D: 3.
 
 **Figyelem:** a téma-számok a régi kinézetű videókból jönnek, ezért csak harmad súllyal számítanak. Az 5. mért 3D filmtől a 3D döntenek.
 
-A középső videónk 748 nézést kap, a legjobb 2113-at. A videók 49%-a ér el 900-at.
+A középső videónk 744 nézést kap, a legjobb 2113-at. A videók 48%-a ér el 900-at.
 
 ## A következő történetek (ebben a sorrendben)
 
 Vár: 6, cél: 8. Most írni kell: 2.
 
-1. **hazassag** · motivum `te` · nyitas `targy` · motor `reveal_object`. Házasság: a mért 6 videó 1.05x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+1. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.15x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-2. **szulok** · motivum `anya` · nyitas `tett` · motor `wrong_winner`. Idősödő szülők: a mért 12 videó 1.04x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
-   - pattern: A small thing mom did that the child only understands as a grown-up.
-3. **gyerek** · motivum `felnez` · nyitas `ellentet` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 16 videó 1.18x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+2. **gyerek** · motivum `felnez` · nyitas `ellentet` · motor `wrong_winner`. Gyerek és szülő ideje: a mért 17 videó 1.50x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
    - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
+3. **hazassag** · motivum `alarc` · nyitas `targy` · motor `secret_sacrifice`. Házasság: a mért 6 videó 1.14x a szokásosat hozta; a világban most ez megy: „Stop Wearing A Fake Smile 😔”.
+   - pattern: Someone smiles and hides something heavy; we see it before the others do.
 4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `other_side`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
    - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-5. **penz** · motivum `ket_fele` · nyitas `titok` · motor `role_reversal`. Pénz a családban: a mért 12 videó 1.07x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-6. **barat** · motivum `te` · nyitas `targy` · motor `reveal_object`. Barátság: a mért 1 videó 1.03x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
+5. **gyerek** · motivum `anya` · nyitas `targy` · motor `role_reversal`. Gyerek és szülő ideje: a mért 17 videó 1.50x a szokásosat hozta; a világban most ez megy: „Moms Who Always Pick The Little One 💔”.
+   - pattern: A small thing mom did that the child only understands as a grown-up.
+6. **szulok** · motivum `te` · nyitas `ellentet` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.15x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
 
 ## Témák a saját számaink szerint
@@ -29,18 +29,19 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.18 | 16 | 0 |
-| pénz a családban | 1.07 | 12 | 0 |
-| házasság | 1.05 | 6 | 0 |
-| idősödő szülők | 1.04 | 12 | 0 |
-| barátság | 1.03 | 1 | 0 |
-| munka vagy család | 1.00 | 12 | 0 |
+| gyerek és szülő ideje | 1.50 | 17 | 1 |
+| idősödő szülők | 1.15 | 12 | 0 |
+| házasság | 1.14 | 6 | 0 |
+| munka vagy család | 1.10 | 12 | 0 |
+| barátság | 1.06 | 1 | 0 |
+| pénz a családban | 0.99 | 13 | 1 |
+| testvérek | 0.66 | 1 | 1 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
 - kérdezte a nézőt (Want to guess...?): 28% ment el 2 mp alatt (8 videó)
 - évszámmal indult (Nineteen seventy-six...): 23% ment el 2 mp alatt (6 videó)
-- a történetet vitte tovább: 22% ment el 2 mp alatt (14 videó)
+- a történetet vitte tovább: 23% ment el 2 mp alatt (14 videó)
 - nem volt beszéd: 21% ment el 2 mp alatt (18 videó)
 
 ## Mi megy most a világban
@@ -59,3 +60,9 @@ Vár: 6, cél: 8. Most írni kell: 2.
 - `eb3115b933` A Woman Says Her Grandmother Left Her the House, With a Letter Saying Her Parents Had Taken Grandma’s Money for Years. Then Her Mother and F
 - `1e86e2fab4` I’m my father’s estate executor. When can I grieve?
 - `cc8978078b` A Mom Who Flies From Arizona to Nebraska Every Christmas Tells Harriette Cole the Trip Is Out of Budget This Year; Harriette Suggests a Road
+
+## Kiment 3D filmek
+
+- I own my neighbor's house. He has no idea.: 33 nézés, index 0.27 (penz)
+- She buried a jar with my name on it: 1282 nézés, index 2.34 (gyerek)
+- I bought dinner for an empty chair. 9 years.: 60 nézés, index 0.27 (testverek)

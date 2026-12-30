@@ -1,6 +1,6 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2026-12-29 22:39 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2026-12-30 10:12 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
@@ -10,7 +10,7 @@ A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mond
 
 | hossz | videó | végignézve | nézett mp | nézés (medián) |
 |---|---|---|---|---|
-| 26 mp alatt | 9 | 56% | 13 | 990 |
+| 26 mp alatt | 9 | 56% | 13 | 988 |
 | 26-31 mp | 7 | 55% | 17 | 1047 |
 | 31-36 mp | 13 | 53% | 17 | 748 |
 | 36 mp felett | 19 | 46% | 19 | 743 |
@@ -25,8 +25,8 @@ A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb fe
 - **Same pay. Two dads. Whose son still visits?** (38 mp): 10.0-12.0 mp, -16%, „Nineteen eighty. Tony bought a red Cadillac.”; 8 mp-nél még nézi: 65%
 - **Two brothers. Same $200 a month. Who owns the building?** (32 mp): 4.5-6.5 mp, -26%, „Same two hundred a month. Guess who won?”; 8 mp-nél még nézi: 56%
 - **How many Sunday calls does your mom have left?** (32 mp): 4.5-6.5 mp, -17%, „How many calls does yours have left?”; 8 mp-nél még nézi: 63%
-- **Ten minutes a night. Two dads. Whose son came back?** (33 mp): 5.0-7.0 mp, -22%, „Two dads. Same hours. Whose son came back?”; 8 mp-nél még nézi: 56%
-- **What if Grandma had let go in 1974?** (37 mp): 4.5-6.5 mp, -16%, „What if she'd let go too, Ella?”; 8 mp-nél még nézi: 72%
+- **Ten minutes a night. Two dads. Whose son came back?** (33 mp): 5.0-7.0 mp, -22%, „Two dads. Same hours. Whose son came back?”; 8 mp-nél még nézi: 57%
+- **What if Grandma had let go in 1974?** (37 mp): 4.5-6.5 mp, -15%, „What if she'd let go too, Ella?”; 8 mp-nél még nézi: 72%
 - **Two brothers. One grave. Six hours apart.** (46 mp): 6.0-8.0 mp, -25%, „Fresh flowers. No name. Who would you guess?”; 8 mp-nél még nézi: 57%
 - **Night school. 1,460 mornings at 5 a.m. Then?** (36 mp): 4.5-6.5 mp, -32%, „Want to know how I bought it, Jack?”; 8 mp-nél még nézi: 48%
 - **The bank said no. Grandma said hold on.** (39 mp): 7.5-9.5 mp, -22%, „Nineteen seventy-one. No loan. No shop. Just rain.”; 8 mp-nél még nézi: 62%

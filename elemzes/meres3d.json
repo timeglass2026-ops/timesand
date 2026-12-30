@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-29 22:39 UTC",
+ "updated": "2026-12-30 10:12 UTC",
  "min_films": 5,
  "films": [
   {
    "key": "2026-12-28-5",
    "title": "She buried a jar with my name on it",
    "posted_at": "2026-12-28T15:58:17",
-   "age_h": 31,
+   "age_h": 42,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "statement",
    "topic": "parents_grandparents",
-   "views": 1123,
-   "v48": 1756,
+   "views": 1128,
+   "v48": 1282,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "gWaAPC7iX_E",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 5.93,
+    "ratio": 5.3,
     "good": [
      "reach"
     ],
     "bad": [],
     "reasons": [
-     "1,756 nézés 48 óra alatt (becslés), az előző 5 medián 296: 5.93x",
+     "1,282 nézés 48 óra alatt (becslés), az előző 5 medián 242: 5.3x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp), új címforma (statement)"
     ],
     "writer": "BETTER than the 5 before (reach): film3d 24 s, title shape statement, topic parents_grandparents - keep what made it work."
@@ -39,27 +39,27 @@
    "key": "2026-12-28-6",
    "title": "I bought dinner for an empty chair. 9 years.",
    "posted_at": "2026-12-28T20:36:10",
-   "age_h": 26,
+   "age_h": 38,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "two_beat",
    "topic": "money",
-   "views": 44,
-   "v48": 81,
+   "views": 47,
+   "v48": 60,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "V82Oi65BejY",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.27,
+    "ratio": 0.25,
     "good": [],
     "bad": [
      "reach"
     ],
     "reasons": [
-     "81 nézés 48 óra alatt (becslés), az előző 5 medián 296: 0.27x",
+     "60 nézés 48 óra alatt (becslés), az előző 5 medián 242: 0.25x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp)"
     ],
     "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
@@ -72,27 +72,27 @@
    "key": "2026-12-28-4",
    "title": "I own my neighbor's house. He has no idea.",
    "posted_at": "2026-12-28T12:51:12",
-   "age_h": 34,
+   "age_h": 45,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "two_beat",
    "topic": "money",
-   "views": 30,
-   "v48": 43,
+   "views": 31,
+   "v48": 33,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "Lcy4EfOG19c",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.15,
+    "ratio": 0.14,
     "good": [],
     "bad": [
      "reach"
     ],
     "reasons": [
-     "43 nézés 48 óra alatt (becslés), az előző 5 medián 296: 0.15x",
+     "33 nézés 48 óra alatt (becslés), az előző 5 medián 242: 0.14x",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 33 mp)"
     ],
     "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape two_beat, topic money - do not repeat this combination; fix the weak part."
@@ -105,12 +105,12 @@
  "waiting": [],
  "compare": {
   "v48": {
-   "uj": 81,
+   "uj": 60,
    "regi": 841.0
   },
   "stayed": {
    "uj": null,
-   "regi": 56.5
+   "regi": 57.0
   },
   "avg_pct": {
    "uj": null,
@@ -122,63 +122,63 @@
   "tema3d": [
    [
     "gyerek",
-    1756,
+    1282,
     1
    ],
    [
     "testverek",
-    81,
+    60,
     1
    ],
    [
     "penz",
-    43,
+    33,
     1
    ]
   ],
   "nyitas": [
    [
     "targy",
-    1756,
+    1282,
     1
    ],
    [
     "tett",
-    81,
+    60,
     1
    ],
    [
     "titok",
-    43,
+    33,
     1
    ]
   ],
   "helyszin": [
    [
     "hátsó kert",
-    1756,
+    1282,
     1
    ],
    [
     "étterem",
-    81,
+    60,
     1
    ],
    [
     "amerikai főutca",
-    43,
+    33,
     1
    ]
   ],
   "title_shape": [
    [
     "statement",
-    1756,
+    1282,
     1
    ],
    [
     "two_beat",
-    62.0,
+    46.5,
     2
    ]
   ]
