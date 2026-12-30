@@ -182,5 +182,24 @@
  },
  "when": "2026-12-30T15:49:00",
  "video_sha": "d70f9be61115e0922201d7d35eec6cbb0f1fc6d3",
- "save_sha": "a3a6961ca827db4c2614c89271628e3489597b18"
+ "save_sha": "a3a6961ca827db4c2614c89271628e3489597b18",
+ "hu": {
+  "status": "erkezik",
+  "version": 1,
+  "forras": {
+   "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+   "path": "kesz/2026-12-28-11-hu-v1.mp4",
+   "sha256": "ac9e09e039105e0e43f87824031bceee7e4d4456e44d4155bff85dfb0255a28b"
+  },
+  "title": "A legokosabb gyerek minden dolgozatot elrontott. Szándékosan.",
+  "description": "Minden választ tudott. Kiderítettem, mit csinált velük, és miért mindig csütörtökön. Kitalált történet.",
+  "question": "Te mit csináltál gyerekként, hogy a szüleid figyeljenek rád?",
+  "hashtags": [
+   "lanyom",
+   "apasag",
+   "iskola",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

@@ -182,5 +182,24 @@
  },
  "when": "2026-12-31T16:09:00",
  "video_sha": "531e045fc298d2132c8872b712de003e06be4379",
- "save_sha": "aee10a30100b9abaa21f647de9ff92075b25ba67"
+ "save_sha": "aee10a30100b9abaa21f647de9ff92075b25ba67",
+ "hu": {
+  "status": "erkezik",
+  "version": 1,
+  "forras": {
+   "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+   "path": "kesz/2026-12-28-14-hu-v1.mp4",
+   "sha256": "0b17aecf7e111172bb2ccc0b3c5cdd6e5509dc7ec66091557a007dfe27f34265"
+  },
+  "title": "Minden kihagyott vacsoráért 5 dollárt fizettem a lányomnak.",
+  "description": "Öt dollár vacsoránként, húsz vacsora havonta, tizenöt évig. Aztán abbahagytam a fizetést, az idő pedig ment tovább. Példa évi 7%-kal, nem ígéret és nem tanács. Kitalált történet.",
+  "question": "Hány vacsorát hagytál ki a múlt hónapban?",
+  "hashtags": [
+   "befektetes",
+   "lanyom",
+   "munka",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

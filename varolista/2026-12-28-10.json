@@ -182,5 +182,24 @@
  },
  "when": "2026-12-30T12:38:00",
  "video_sha": "3731da52f99d7b0f69143cd6fabd4ee404653581",
- "save_sha": "312c675c50252ca744cb521e8a33f9cf94645860"
+ "save_sha": "312c675c50252ca744cb521e8a33f9cf94645860",
+ "hu": {
+  "status": "erkezik",
+  "version": 1,
+  "forras": {
+   "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+   "path": "kesz/2026-12-28-10-hu-v1.mp4",
+   "sha256": "0267d441a656253925f56dac60e5b5d5ef03e0c231c5c8eaebee6984c1876a08"
+  },
+  "title": "A bátyám 30 évesen abbahagyta a spórolást. Mégis megvert.",
+  "description": "Ő tíz évig fizetett be, én harmincig. Nézd meg, mi van az ő kupacán. Havi száz dollár mindkettőnknek, ugyanaz a piac. Példa évi 7%-kal, nem ígéret és nem tanács. Kitalált történet.",
+  "question": "Ki hitt benned előbb, mint te magad?",
+  "hashtags": [
+   "testverek",
+   "befektetes",
+   "kamatoskamat",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

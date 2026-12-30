@@ -206,5 +206,24 @@
  },
  "when": "2026-12-31T19:32:00",
  "video_sha": "e57233767debe1a04ddba9f7dcee16ee50df7b8e",
- "save_sha": "98fb9328700f70fcc9c51d67f4837ca0bb7c1533"
+ "save_sha": "98fb9328700f70fcc9c51d67f4837ca0bb7c1533",
+ "hu": {
+  "status": "erkezik",
+  "version": 1,
+  "forras": {
+   "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+   "path": "kesz/2026-12-28-15-hu-v1.mp4",
+   "sha256": "ce8d80ae32ee9f3e030f49e9dfbdd73a0f7a201cd3869dfb58edccebb0361779"
+  },
+  "title": "Az unokám 30 éves. Még mindig én kötöm be a cipőjét.",
+  "description": "Négyévesen tanítottam meg rá. Most nézd meg, ki segít kinek. Kitalált történet.",
+  "question": "Kinek kell még, hogy szükséged legyen rá?",
+  "hashtags": [
+   "unoka",
+   "nagyszulok",
+   "emlekek",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

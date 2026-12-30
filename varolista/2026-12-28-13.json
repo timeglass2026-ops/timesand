@@ -206,5 +206,24 @@
  },
  "when": "2026-12-31T12:42:00",
  "video_sha": "776f122cac199bfb8b68b839f45e37201411fde6",
- "save_sha": "5078115280c3f28e8e1cad281792f28028c85c9d"
+ "save_sha": "5078115280c3f28e8e1cad281792f28028c85c9d",
+ "hu": {
+  "status": "erkezik",
+  "version": 1,
+  "forras": {
+   "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+   "path": "kesz/2026-12-28-13-hu-v1.mp4",
+   "sha256": "3c9f435593170d8862307bad83ae8cd157578f73ac67816841d9abc5ba59ee88"
+  },
+  "title": "Anyám tizenegyszer adta el a jegygyűrűjét.",
+  "description": "Minden szeptemberben átadta a pulton. Minden karácsonyra újra nála volt. Azt hitte, a zálogosnak jó szíve van. Kitalált történet.",
+  "question": "Mit adtak fel érted a szüleid?",
+  "hashtags": [
+   "anya",
+   "hazassag",
+   "csalad",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }

@@ -194,5 +194,24 @@
  },
  "when": "2027-01-01T12:21:00",
  "video_sha": "b96d45b413a7410c9ab0bca3672af2c136422a9d",
- "save_sha": "c811516b4c0fcca68680f8e1b888b4a971675a08"
+ "save_sha": "c811516b4c0fcca68680f8e1b888b4a971675a08",
+ "hu": {
+  "status": "erkezik",
+  "version": 1,
+  "forras": {
+   "commit": "f6d19bda475de2a1a6ddc19bf9bde7a97775de15",
+   "path": "kesz/2026-12-28-16-hu-v1.mp4",
+   "sha256": "c51aee16672752b4c1cb57b5474675050894e1dcc938c4b60b0907b7e98bd93b"
+  },
+  "title": "A fiam látogatókártyát csinált nekem. A saját házunkba.",
+  "description": "Érkezés. Távozás. Hatéves volt, és mindent felírt. Aztán egy télen én kopogtam be hozzá. Kitalált történet.",
+  "question": "Mi állna otthon a te kártyádon?",
+  "hashtags": [
+   "fiam",
+   "apasag",
+   "munka",
+   "nagyfatertudja",
+   "3d"
+  ]
+ }
 }
