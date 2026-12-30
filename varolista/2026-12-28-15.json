@@ -192,7 +192,7 @@
  "version": 2,
  "status": "approved",
  "created": "2026-12-28T15:50:46",
- "updated": "2026-12-30T07:32:42",
+ "updated": "2026-12-30T07:56:43",
  "forras": {
   "commit": "d9f1cc70a3d0b6f99263e74c19823876ed705c98",
   "path": "kesz/2026-12-28-15-v2.mp4",
@@ -226,6 +226,8 @@
    "3d"
   ],
   "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-15-hu-v1.mp4",
-  "when": "2027-01-04T13:26:00"
+  "when": "2027-01-04T13:26:00",
+  "video_sha": "55205aa6d497d4382a0167b529984be744b0b123",
+  "save_sha": "3953bb50a8f02ce35a4e959aae842b4f33073a57"
  }
 }
