@@ -1,0 +1,49 @@
+{
+ "film": "fuse",
+ "title": "Minden pénteken lekapcsolom az áramot a saját éttermemben.",
+ "description": "Negyven vendég, negyven telefon, egy szó se. Úgyhogy azt teszem, amit egyszer Sal barátom tett velem. Kitalált történet.",
+ "question": "Kit hívnál fel, ha a telefonod még egy óráig működne?",
+ "hashtags": [
+  "baratsag",
+  "telefon",
+  "nezzfel",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "Minden pénteken lekapcsolom az áramot a saját éttermemben.",
+  "Negyven vendég. Negyven telefon. Aztán negyven arc.",
+  "Sal barátom csinálta először. Lámpaoltás.",
+  "Évekig dolgoztunk egymás mellett. Sosem beszélgettünk.",
+  "Aznap éjjel napfelkeltéig beszélgettünk.",
+  "Sal maga húzta ki a biztosítékot. Hetei voltak hátra.",
+  "Így minden pénteken valakinek jut egy este Sallal."
+ ],
+ "plates": {
+  "0 QUESTIONS": "0 KÉRDÉS",
+  "1:20 AM": "1:20",
+  "5:41 AM": "5:41",
+  "7:59 PM": "19:59",
+  "8:00 PM": "20:00",
+  "AUGUST": "AUGUSZTUS",
+  "FRIDAY": "PÉNTEK",
+  "LOOK UP.": "NÉZZ FEL.",
+  "MY FRIEND": "A BARÁTOM",
+  "PHONES ON": "TELEFONOK BE",
+  "PUT IT DOWN.": "TEDD LE.",
+  "THAT NIGHT": "AZNAP ÉJJEL",
+  "YEAR 1": "1. ÉV",
+  "YEAR 4": "4. ÉV",
+  "YEAR 9": "9. ÉV"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}

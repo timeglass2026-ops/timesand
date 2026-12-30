@@ -1,0 +1,40 @@
+{
+ "film": "quit",
+ "title": "A bátyám 30 évesen abbahagyta a spórolást. Mégis megvert.",
+ "description": "Ő tíz évig fizetett be, én harmincig. Nézd meg, mi van az ő kupacán. Havi száz dollár mindkettőnknek, ugyanaz a piac. Példa évi 7%-kal, nem ígéret és nem tanács. Kitalált történet.",
+ "question": "Ki hitt benned előbb, mint te magad?",
+ "hashtags": [
+  "testverek",
+  "befektetes",
+  "kamatoskamat",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "A bátyám harmincévesen abbahagyta a spórolást, és mégis megvert.",
+  "Tíz évig havi száz. Aztán egyszerűen abbahagyta.",
+  "Azon a napon kezdtem, amikor ő leállt. Én sosem.",
+  "Harminc év. Háromszor annyit fizettem be.",
+  "Az övé mégis magasabb volt. Tíz évvel több ideje volt.",
+  "Haldoklott. A számla a fiam nevén volt.",
+  "Neki elfogyott az ideje. A fiamnak bőven hagyott."
+ ],
+ "plates": {
+  "10 MORE YEARS": "10 ÉVVEL TÖBB",
+  "HE GAVE HIM": "NEKI ADTA",
+  "HE STOPPED": "ABBAHAGYTA",
+  "HIS MONEY HAD": "A PÉNZÉNEK VOLT",
+  "TIME": "IDŐ",
+  "YEAR": "ÉV"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}

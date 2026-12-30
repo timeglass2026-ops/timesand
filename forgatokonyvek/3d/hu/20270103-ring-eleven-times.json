@@ -1,0 +1,44 @@
+{
+ "film": "ring",
+ "title": "Anyám tizenegyszer adta el a jegygyűrűjét.",
+ "description": "Minden szeptemberben átadta a pulton. Minden karácsonyra újra nála volt. Azt hitte, a zálogosnak jó szíve van. Kitalált történet.",
+ "question": "Mit adtak fel érted a szüleid?",
+ "hashtags": [
+  "anya",
+  "hazassag",
+  "csalad",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "Anyám tizenegyszer adta el a jegygyűrűjét.",
+  "Ugyanaz a pult. Minden szeptemberben.",
+  "Abból lett az iskolacipőnk. Apa sosem tudta meg.",
+  "De minden karácsonyra újra ott volt a fiókjában.",
+  "Azt hitte, a zálogosnak jó szíve van.",
+  "Apa éjjelente padlót súrolt. Tizenegyszer vette vissza.",
+  "Ma az enyém az a bolt. Az a gyűrű nem eladó."
+ ],
+ "plates": {
+  "11 PAIRS": "11 PÁR",
+  "3:10 AM": "3:10",
+  "ASK WHAT THEY": "KÉRDEZD MEG, MIT",
+  "CHRISTMAS": "KARÁCSONY",
+  "GAVE UP": "ADTAK FEL",
+  "MORNING": "REGGEL",
+  "OF NEW SHOES": "ÚJ CIPŐ",
+  "SEPTEMBER": "SZEPTEMBER",
+  "TIMES BOUGHT BACK": "VISSZAVÉVE",
+  "TIMES SOLD": "ELADVA"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}

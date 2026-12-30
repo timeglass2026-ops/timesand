@@ -1,0 +1,44 @@
+{
+ "film": "test",
+ "title": "A legokosabb gyerek minden dolgozatot elrontott. Szándékosan.",
+ "description": "Minden választ tudott. Kiderítettem, mit csinált velük, és miért mindig csütörtökön. Kitalált történet.",
+ "question": "Te mit csináltál gyerekként, hogy a szüleid figyeljenek rád?",
+ "hashtags": [
+  "lanyom",
+  "apasag",
+  "iskola",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "A lányom volt a legokosabb gyerek. Minden dolgozata egyes lett.",
+  "Behívtak az iskolába. Minden egyes csütörtökön.",
+  "Fogadtam korrepetitort. A jegyei csak romlottak.",
+  "Aztán az egyik dolgozatát a fény felé tartottam.",
+  "Minden válasz jó volt. Mindet kiradírozta.",
+  "Csütörtökön volt az egyetlen óra, amikor mellette ültem.",
+  "Ma is járok csütörtökönként. Most ő tanítja azt az osztályt."
+ ],
+ "plates": {
+  "3 TO 4 PM": "15–16 ÓRA",
+  "A WEEK": "EGY HÉTEN",
+  "BESIDE THEM": "MELLETTÜK",
+  "GRADE: F": "JEGY: 1",
+  "ONE HOUR": "EGY ÓRA",
+  "SIT DOWN": "ÜLJ LE",
+  "SMARTEST KID": "A LEGOKOSABB",
+  "STILL AN F": "MÉG MINDIG 1",
+  "THURSDAY": "CSÜTÖRTÖK",
+  "TUTOR NO. 3": "3. KORREPETITOR"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}

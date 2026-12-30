@@ -1,0 +1,43 @@
+{
+ "film": "laces",
+ "title": "Az unokám 30 éves. Még mindig én kötöm be a cipőjét.",
+ "description": "Négyévesen tanítottam meg rá. Most nézd meg, ki segít kinek. Kitalált történet.",
+ "question": "Kinek kell még, hogy szükséged legyen rá?",
+ "hashtags": [
+  "unoka",
+  "nagyszulok",
+  "emlekek",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "Az unokám harmincéves. Még mindig én kötöm be a cipőjét.",
+  "Céget vezet. Két cipőfűzővel nem boldogul.",
+  "Négyévesen tanítottam meg. Egész nyáron tartott.",
+  "Mostanában én felejtek. Neveket. Utcákat. Ezt a konyhát.",
+  "De a kezem még tudja azt a csomót.",
+  "Be tudja kötni. Az ajtómnál kioldja.",
+  "Egy percre négyéves. Én meg még mindig a nagyapja vagyok."
+ ],
+ "plates": {
+  "7:40 AM": "7:40",
+  "7:59 AM": "7:59",
+  "AGE 30": "30 ÉVES",
+  "AGE 4": "4 ÉVES",
+  "GRANDSON": "UNOKA",
+  "LESSON NO. 61": "61. LECKE",
+  "LET THEM": "HAGYD, HOGY",
+  "NEED YOU": "SZÜKSÉGÜK LEGYEN RÁD",
+  "THE BOSS": "A FŐNÖK"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}

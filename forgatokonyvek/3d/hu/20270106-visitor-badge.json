@@ -1,0 +1,43 @@
+{
+ "film": "badge",
+ "title": "A fiam látogatókártyát csinált nekem. A saját házunkba.",
+ "description": "Érkezés. Távozás. Hatéves volt, és mindent felírt. Aztán egy télen én kopogtam be hozzá. Kitalált történet.",
+ "question": "Mi állna otthon a te kártyádon?",
+ "hashtags": [
+  "fiam",
+  "apasag",
+  "munka",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "A fiam látogatókártyát csinált nekem. A saját házunkba.",
+  "Hatéves volt. Minden este alá kellett írnom.",
+  "Érkezés. Távozás. A legtöbb este tizenegy perc.",
+  "Így otthagytam az éjszakai műszakot. Ő összetépte.",
+  "Tavaly télen túl csendes lett a házam. Bekopogtam.",
+  "Kezembe adott egy kártyát. Az állt rajta: itt lakik.",
+  "Érkezés: ma este. Távozás: üres."
+ ],
+ "plates": {
+  "11 MINUTES": "11 PERC",
+  "A NIGHT": "EGY ESTE",
+  "AGE 6": "6 ÉVES",
+  "BOY": "FIÚ",
+  "LAST WINTER": "TAVALY TÉLEN",
+  "LEAVE THE LAST": "AZ UTOLSÓ",
+  "NIGHT SHIFT:": "ÉJSZAKAI MŰSZAK:",
+  "ONE BLANK": "MARADJON ÜRES",
+  "QUIT": "KILÉPTEM"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}

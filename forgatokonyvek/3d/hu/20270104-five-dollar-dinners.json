@@ -1,0 +1,42 @@
+{
+ "film": "plates",
+ "title": "Minden kihagyott vacsoráért 5 dollárt fizettem a lányomnak.",
+ "description": "Öt dollár vacsoránként, húsz vacsora havonta, tizenöt évig. Aztán abbahagytam a fizetést, az idő pedig ment tovább. Példa évi 7%-kal, nem ígéret és nem tanács. Kitalált történet.",
+ "question": "Hány vacsorát hagytál ki a múlt hónapban?",
+ "hashtags": [
+  "befektetes",
+  "lanyom",
+  "munka",
+  "nagyfatertudja",
+  "3d"
+ ],
+ "lines": [
+  "Minden kihagyott vacsoráért öt dollárt fizettem a lányomnak.",
+  "Havonta húszat. A feleségem minden dollárt részvénybe tett.",
+  "Tizenöt év után abbahagytam. A pénz nem.",
+  "Tizennyolcezerből százhatvannyolcezer lett.",
+  "Aztán lenéztem. Háromezer-hatszáz üres tányér.",
+  "Egyetlen dolgot vett belőle. Az összes estéjét.",
+  "Hatkor van vacsora. Nekem is melegen tart egy tányért."
+ ],
+ "plates": {
+  "5:00 PM": "17:00",
+  "BE HOME": "LEGYÉL OTTHON",
+  "FOR DINNER": "VACSORÁRA",
+  "GOING HOME": "HAZAMEGYEK",
+  "LAST PAYMENT": "UTOLSÓ BEFIZETÉS",
+  "MISSED DINNER": "KIHAGYOTT VACSORA",
+  "MISSED DINNERS": "KIHAGYOTT VACSORA",
+  "WORTH": "ÉRTÉKE"
+ },
+ "patterns": [
+  [
+   "^YEAR (\\d+)$",
+   "\\1. ÉV"
+  ],
+  [
+   "^(\\d+) TIMES SOLD$",
+   "\\1× ELADVA"
+  ]
+ ]
+}
