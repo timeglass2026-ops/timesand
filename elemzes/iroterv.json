@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:32 UTC",
+ "updated": "2026-12-31 19:06 UTC",
  "mert": 65,
  "mert_3d": 6,
  "plafon": {
@@ -11,93 +11,88 @@
   {
    "tema": "gyerek",
    "nev": "gyerek és szülő ideje",
-   "index": 1.425,
+   "index": 1.433,
    "videok": 17,
    "uj": 1
   },
   {
    "tema": "hazassag",
    "nev": "házasság",
-   "index": 1.173,
+   "index": 1.13,
    "videok": 8,
    "uj": 2
   },
   {
    "tema": "munka",
    "nev": "munka vagy család",
-   "index": 1.087,
+   "index": 1.092,
    "videok": 12,
    "uj": 0
   },
   {
    "tema": "barat",
    "nev": "barátság",
-   "index": 1.056,
+   "index": 1.057,
    "videok": 1,
    "uj": 0
   },
   {
    "tema": "szulok",
    "nev": "idősödő szülők",
-   "index": 1.047,
+   "index": 1.05,
    "videok": 13,
    "uj": 1
   },
   {
    "tema": "penz",
    "nev": "pénz a családban",
-   "index": 1.033,
+   "index": 1.038,
    "videok": 13,
    "uj": 1
   },
   {
    "tema": "testverek",
    "nev": "testvérek",
-   "index": 0.775,
+   "index": 0.778,
    "videok": 1,
    "uj": 1
   }
  ],
  "motivumok": {
   "felnez": {
-   "ho": 1.0,
-   "nezes": 2407515,
+   "ho": 0.891,
+   "nezes": 496609,
    "peldak": [
-    {
-     "cim": "The more we scroll, the less we grow.",
-     "url": "https://youtube.com/shorts/Sh-m5_ZnZS4",
-     "nezes": 5709481
-    },
-    {
-     "cim": "His Battery Died. Facebook Kept Watching.",
-     "url": "https://youtube.com/shorts/O9n_poFixtA",
-     "nezes": 4312533
-    },
     {
      "cim": "He Looked Up… And Saved Everyone 📵",
      "url": "https://youtube.com/shorts/ao3I6vopGJY",
-     "nezes": 2203264
+     "nezes": 2257822
+    },
+    {
+     "cim": "What If You Were the Only One Who Looked Up?",
+     "url": "https://youtube.com/shorts/SuwvHpsDJbA",
+     "nezes": 539073
     }
    ]
   },
   "anya": {
-   "ho": 0.96,
-   "nezes": 1329941,
+   "ho": 0.959,
+   "nezes": 2940596,
    "peldak": [
+    {
+     "cim": "Which Mom Did You Have? ⭐💔",
+     "url": "https://youtube.com/shorts/awkNnu54mf4",
+     "nezes": 8186650
+    },
+    {
+     "cim": "What Does Mom Even Eat?",
+     "url": "https://youtube.com/shorts/njIplmvffi4",
+     "nezes": 2141231
+    },
     {
      "cim": "Which Mom Did You Have? 👭💔",
      "url": "https://youtube.com/shorts/k_ALFyXriik",
-     "nezes": 1851324
-    },
-    {
-     "cim": "How did your mom wake you up for school?",
-     "url": "https://youtube.com/shorts/0-B6iuqEOzw",
-     "nezes": 1854850
-    },
-    {
-     "cim": "Not Your Mom 😨",
-     "url": "https://youtube.com/shorts/f7BVpu2lePk",
-     "nezes": 1126828
+     "nezes": 1957156
     }
    ]
   },
@@ -107,68 +102,72 @@
    "peldak": []
   },
   "hos": {
-   "ho": 0.977,
-   "nezes": 1744446,
+   "ho": 0.993,
+   "nezes": 5619361,
    "peldak": [
+    {
+     "cim": "He Gave Everyone A Piece Of His Heart ❤️",
+     "url": "https://youtube.com/shorts/TyJWQcyDQWU",
+     "nezes": 24157216
+    },
     {
      "cim": "They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡",
      "url": "https://youtube.com/shorts/PYkRe7z3Aq0",
-     "nezes": 2744022
+     "nezes": 2998667
     },
     {
      "cim": "He Looked Up… And Saved Everyone 📵",
      "url": "https://youtube.com/shorts/ao3I6vopGJY",
-     "nezes": 2203264
-    },
-    {
-     "cim": "He Saved Everyone. Then He Fell.",
-     "url": "https://youtube.com/shorts/d4r5fVY9G-A",
-     "nezes": 1408115
+     "nezes": 2257822
     }
    ]
   },
   "ket_fele": {
-   "ho": 0.871,
-   "nezes": 363344,
+   "ho": 0.905,
+   "nezes": 1598245,
    "peldak": [
+    {
+     "cim": "Which Mom Did You Have? ⭐💔",
+     "url": "https://youtube.com/shorts/awkNnu54mf4",
+     "nezes": 8186650
+    },
     {
      "cim": "Which Mom Did You Have? 👭💔",
      "url": "https://youtube.com/shorts/k_ALFyXriik",
-     "nezes": 1851324
+     "nezes": 1957156
+    },
+    {
+     "cim": "Il sort EN CACHETTE… parents stricts vs cool 😱 (la fin…)",
+     "url": "https://youtube.com/shorts/yuHF4IYCtHE",
+     "nezes": 457002
     }
    ]
   },
   "te": {
-   "ho": 0.978,
-   "nezes": 1743809,
+   "ho": 0.958,
+   "nezes": 2586727,
    "peldak": [
+    {
+     "cim": "Which Mom Did You Have? ⭐💔",
+     "url": "https://youtube.com/shorts/awkNnu54mf4",
+     "nezes": 8186650
+    },
     {
      "cim": "Which Mom Did You Have? 👭💔",
      "url": "https://youtube.com/shorts/k_ALFyXriik",
-     "nezes": 1851324
+     "nezes": 1957156
     },
     {
      "cim": "How did your mom wake you up for school?",
      "url": "https://youtube.com/shorts/0-B6iuqEOzw",
-     "nezes": 1854850
-    },
-    {
-     "cim": "Your Phone Has Trapped You 😱 Wake Up!",
-     "url": "https://youtube.com/shorts/PBP5EilxWfY",
-     "nezes": 1773420
+     "nezes": 1930908
     }
    ]
   },
   "alarc": {
-   "ho": 0.827,
-   "nezes": 190271,
-   "peldak": [
-    {
-     "cim": "Stop Wearing A Fake Smile 😔",
-     "url": "https://youtube.com/shorts/jAgysps6Md0",
-     "nezes": 1280278
-    }
-   ]
+   "ho": 0.248,
+   "nezes": 0,
+   "peldak": []
   },
   "penzno": {
    "ho": 0.0,
@@ -202,49 +201,48 @@
    "minta": "Someone gives away what they needed themselves; the bill comes back years later.",
    "nyitas": "targy",
    "motor": "reveal_object",
-   "index": 1.087,
+   "index": 1.092,
    "videok": 12,
    "uj_videok": 0,
    "peldak": [
+    "He Gave Everyone A Piece Of His Heart ❤️",
     "They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡",
-    "He Looked Up… And Saved Everyone 📵",
-    "He Saved Everyone. Then He Fell."
+    "He Looked Up… And Saved Everyone 📵"
    ],
-   "miert": "Munka vagy család: a mért 12 videó 1.09x a szokásosat hozta; a világban most ez megy: „They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡”."
+   "miert": "Munka vagy család: a mért 12 videó 1.09x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
   },
   {
    "tema": "gyerek",
    "tema_hu": "gyerek és szülő ideje",
-   "motivum": "felnez",
-   "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
+   "motivum": "te",
+   "minta": "The viewer finds themselves in it: a thing everybody has done.",
    "nyitas": "ellentet",
    "motor": "wrong_winner",
-   "index": 1.425,
+   "index": 1.433,
    "videok": 17,
    "uj_videok": 1,
    "peldak": [
-    "The more we scroll, the less we grow.",
-    "His Battery Died. Facebook Kept Watching.",
-    "He Looked Up… And Saved Everyone 📵"
+    "Which Mom Did You Have? ⭐💔",
+    "Which Mom Did You Have? 👭💔",
+    "How did your mom wake you up for school?"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 17 videó 1.43x a szokásosat hozta; a világban most ez megy: „The more we scroll, the less we grow.”."
+   "miert": "Gyerek és szülő ideje: a mért 17 videó 1.43x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
   },
   {
-   "tema": "hazassag",
-   "tema_hu": "házasság",
-   "motivum": "te",
-   "minta": "The viewer finds themselves in it: a thing everybody has done.",
+   "tema": "barat",
+   "tema_hu": "barátság",
+   "motivum": "felnez",
+   "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
    "nyitas": "targy",
    "motor": "secret_sacrifice",
-   "index": 1.173,
-   "videok": 8,
-   "uj_videok": 2,
+   "index": 1.057,
+   "videok": 1,
+   "uj_videok": 0,
    "peldak": [
-    "Which Mom Did You Have? 👭💔",
-    "How did your mom wake you up for school?",
-    "Your Phone Has Trapped You 😱 Wake Up!"
+    "He Looked Up… And Saved Everyone 📵",
+    "What If You Were the Only One Who Looked Up?"
    ],
-   "miert": "Házasság: a mért 8 videó 1.17x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”."
+   "miert": "Barátság: a mért 1 videó 1.06x a szokásosat hozta; a világban most ez megy: „He Looked Up… And Saved Everyone 📵”."
   },
   {
    "tema": "befektetes",
@@ -253,11 +251,13 @@
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "szam",
    "motor": "other_side",
-   "index": 1.033,
+   "index": 1.038,
    "videok": 0,
    "uj_videok": 0,
    "peldak": [
-    "Which Mom Did You Have? 👭💔"
+    "Which Mom Did You Have? ⭐💔",
+    "Which Mom Did You Have? 👭💔",
+    "Il sort EN CACHETTE… parents stricts vs cool 😱 (la fin…)"
    ],
    "miert": "Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik."
   },
@@ -268,39 +268,39 @@
    "minta": "A small thing mom did that the child only understands as a grown-up.",
    "nyitas": "ellentet",
    "motor": "role_reversal",
-   "index": 1.425,
+   "index": 1.433,
    "videok": 17,
    "uj_videok": 1,
    "peldak": [
-    "Which Mom Did You Have? 👭💔",
-    "How did your mom wake you up for school?",
-    "Not Your Mom 😨"
+    "Which Mom Did You Have? ⭐💔",
+    "What Does Mom Even Eat?",
+    "Which Mom Did You Have? 👭💔"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 17 videó 1.43x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”."
+   "miert": "Gyerek és szülő ideje: a mért 17 videó 1.43x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
   },
   {
-   "tema": "barat",
-   "tema_hu": "barátság",
+   "tema": "munka",
+   "tema_hu": "munka vagy család",
    "motivum": "hos",
    "minta": "Someone gives away what they needed themselves; the bill comes back years later.",
    "nyitas": "targy",
    "motor": "reveal_object",
-   "index": 1.056,
-   "videok": 1,
+   "index": 1.092,
+   "videok": 12,
    "uj_videok": 0,
    "peldak": [
+    "He Gave Everyone A Piece Of His Heart ❤️",
     "They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡",
-    "He Looked Up… And Saved Everyone 📵",
-    "He Saved Everyone. Then He Fell."
+    "He Looked Up… And Saved Everyone 📵"
    ],
-   "miert": "Barátság: a mért 1 videó 1.06x a szokásosat hozta; a világban most ez megy: „They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡”."
+   "miert": "Munka vagy család: a mért 12 videó 1.09x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
   }
  ],
  "magok": [
   {
-   "id": "662f4fff14",
-   "cim": "Ronald Read worked as a janitor and held his coat together with safety pins, then left behind an $8 million fortune.",
-   "pont": 31.4
+   "id": "b1af6d8a74",
+   "cim": "He Held His Coat Together With Safety Pins and Worked as a Janitor. His Investing Habit Left a Vermont Hospital and Library $6 Million",
+   "pont": 37.4
   },
   {
    "id": "b0c0f19eb8",
@@ -308,14 +308,34 @@
    "pont": 21.2
   },
   {
+   "id": "723a87e6aa",
+   "cim": "My dad died 10 days after Christmas. I nearly missed the chance to spend that last holiday with him.",
+   "pont": 17.4
+  },
+  {
+   "id": "032eee0b9f",
+   "cim": "‘You’re putting a price on my mother’: I’m 63 with $900,000 saved and my husband wants to pay $4,000 a month for my mother-in-law’s assisted",
+   "pont": 16.7
+  },
+  {
    "id": "eb3115b933",
    "cim": "A Woman Says Her Grandmother Left Her the House, With a Letter Saying Her Parents Had Taken Grandma’s Money for Years. Then Her Mother and F",
    "pont": 10.5
   },
   {
+   "id": "55653f486a",
+   "cim": "Hong Jin-kyung, working mother shares struggles: \"No bedtime stories with my daughter… I missed her baby days\"",
+   "pont": 10.0
+  },
+  {
    "id": "1e86e2fab4",
    "cim": "I’m my father’s estate executor. When can I grieve?",
    "pont": 9.4
+  },
+  {
+   "id": "296742a58e",
+   "cim": "The Heroism of My Dad, Ben Sasse",
+   "pont": 8.8
   },
   {
    "id": "cc8978078b",
@@ -362,38 +382,38 @@
   {
    "cim": "I own my neighbor's house. He has no idea.",
    "tema": "penz",
-   "index": 0.524,
+   "index": 0.528,
    "nezes": 34
   },
   {
    "cim": "She buried a jar with my name on it",
    "tema": "gyerek",
-   "index": 2.029,
+   "index": 2.043,
    "nezes": 1131
   },
   {
    "cim": "I bought dinner for an empty chair. 9 years.",
    "tema": "testverek",
-   "index": 0.518,
+   "index": 0.521,
    "nezes": 52
   },
   {
    "cim": "My wife stole $20 from me every Friday.",
    "tema": "hazassag",
-   "index": 0.27,
+   "index": 0.272,
    "nezes": 4
   },
   {
    "cim": "My dad fished 9 years without a hook.",
    "tema": "szulok",
-   "index": 0.605,
-   "nezes": 334
+   "index": 0.595,
+   "nezes": 326
   },
   {
    "cim": "Seat 14 was sold every Friday. Nobody sat there.",
    "tema": "hazassag",
-   "index": 2.195,
-   "nezes": 1211
+   "index": 1.982,
+   "nezes": 1086
   }
  ]
 }

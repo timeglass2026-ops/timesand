@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31 11:32 UTC",
+ "updated": "2026-12-31 19:06 UTC",
  "based_on": 44,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.081,
-  "short": 0.081,
-  "compare": 0.177,
+  "long": 0.082,
+  "short": 0.082,
+  "compare": 0.179,
   "ages": 0.014,
-  "legend": 0.081,
-  "drama": 0.081,
-  "film": 0.321,
-  "rope": 0.081,
-  "film3d": 0.081
+  "legend": 0.082,
+  "drama": 0.082,
+  "film": 0.313,
+  "rope": 0.082,
+  "film3d": 0.082
  },
  "max_seconds": {
   "long": 47,
@@ -32,15 +32,13 @@
  "avoid_topics": [
   "work_life"
  ],
- "notes": [
-  "film3d: elérés 167 nézés/48 óra (medián 303) -> arány x0.74"
- ],
+ "notes": [],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 69,
-   "views": 44638,
+   "videos": 70,
+   "views": 44883,
    "times_et": [
     "12:30",
     "16:00",

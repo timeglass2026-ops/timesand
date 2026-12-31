@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 11:32 UTC",
- "error": "",
+ "updated": "2026-12-31 19:06 UTC",
+ "error": "500 backendError: Internal error encountered.",
  "videos": [
   {
    "key": "2026-11-29-11",
@@ -33709,7 +33709,7 @@
    "duration": 0.0,
    "posted_at": "2026-12-30T12:42:32",
    "youtube_id": "ZCUJ2jDVFJw",
-   "views": 75,
+   "views": 111,
    "avg_pct": null,
    "avg_s": null,
    "likes": 2,
@@ -33719,7 +33719,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 75,
+     "views": 111,
      "source": "api"
     }
    },
@@ -33734,7 +33734,7 @@
    "duration": 0.0,
    "posted_at": "2026-12-30T17:59:07",
    "youtube_id": "5z1qouUFkJE",
-   "views": 997,
+   "views": 999,
    "avg_pct": null,
    "avg_s": null,
    "likes": 8,
@@ -33744,7 +33744,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 997,
+     "views": 999,
      "source": "api"
     }
    },
@@ -33759,17 +33759,42 @@
    "duration": 0.0,
    "posted_at": "2026-12-30T22:30:36",
    "youtube_id": "o1E_9Lg4Qbc",
-   "views": 58,
+   "views": 149,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 2,
+   "likes": 8,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 58,
+     "views": 149,
+     "source": "api"
+    }
+   },
+   "stayer_s": null
+  },
+  {
+   "key": "2026-12-28-13",
+   "title": "My mother sold her wedding ring 11 times.",
+   "kind": "film3d",
+   "topic": "money",
+   "title_shape": "statement",
+   "duration": 0.0,
+   "posted_at": "2026-12-31T13:56:18",
+   "youtube_id": "UrMSV-KlR4E",
+   "views": 0,
+   "avg_pct": null,
+   "avg_s": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": null,
+   "subs": null,
+   "manual": {},
+   "platforms": {
+    "youtube": {
+     "views": 0,
      "source": "api"
     }
    },
@@ -35588,17 +35613,17 @@
    "duration": 23.6,
    "posted_at": "2026-12-29T17:29:23",
    "youtube_id": "yyUVBqmZSGk",
-   "views": 293,
+   "views": 335,
    "avg_pct": null,
    "avg_s": null,
-   "likes": 9,
+   "likes": 10,
    "comments": 0,
    "shares": null,
    "subs": null,
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 293,
+     "views": 335,
      "source": "api"
     }
    },
@@ -35613,7 +35638,7 @@
    "duration": 0.0,
    "posted_at": "2026-12-29T21:55:49",
    "youtube_id": "7PkORUhYNp0",
-   "views": 949,
+   "views": 1023,
    "avg_pct": null,
    "avg_s": null,
    "likes": 19,
@@ -35623,7 +35648,7 @@
    "manual": {},
    "platforms": {
     "youtube": {
-     "views": 949,
+     "views": 1023,
      "source": "api"
     }
    },
@@ -35667,15 +35692,15 @@
    "score": 0.417
   },
   "film3d": {
-   "n": 9,
-   "views": 3545,
-   "score": 0.188
+   "n": 10,
+   "views": 3790,
+   "score": 0.169
   }
  },
  "by_topic": {
   "parents_grandparents": {
    "n": 17,
-   "views": 9895,
+   "views": 10030,
    "score": 0.355
   },
   "kids": {
@@ -35684,9 +35709,9 @@
    "score": 0.401
   },
   "money": {
-   "n": 16,
-   "views": 8239,
-   "score": 0.388
+   "n": 17,
+   "views": 8275,
+   "score": 0.365
   },
   "work_life": {
    "n": 12,
@@ -35700,7 +35725,7 @@
   },
   "partner": {
    "n": 7,
-   "views": 4859,
+   "views": 4933,
    "score": 0.399
   },
   "friends": {
@@ -35722,12 +35747,12 @@
   },
   "15-30 s": {
    "n": 22,
-   "views": 15789,
+   "views": 15831,
    "score": 0.432
   },
   "<15 s": {
-   "n": 4,
-   "views": 2079,
+   "n": 5,
+   "views": 2282,
    "score": 0.0
   }
  },
@@ -35744,7 +35769,7 @@
   },
   "two_beat": {
    "n": 23,
-   "views": 16661,
+   "views": 16773,
    "score": 0.364
   },
   "what_if": {
@@ -35753,9 +35778,9 @@
    "score": 0.406
   },
   "statement": {
-   "n": 9,
-   "views": 4028,
-   "score": 0.292
+   "n": 10,
+   "views": 4161,
+   "score": 0.263
   },
   "dash": {
    "n": 2,
@@ -35769,19 +35794,19 @@
   }
  },
  "rules": {
-  "updated": "2026-12-31 11:32 UTC",
+  "updated": "2026-12-31 19:06 UTC",
   "based_on": 44,
   "min_views": 300,
   "kind_weights": {
-   "long": 0.081,
-   "short": 0.081,
-   "compare": 0.177,
+   "long": 0.082,
+   "short": 0.082,
+   "compare": 0.179,
    "ages": 0.014,
-   "legend": 0.081,
-   "drama": 0.081,
-   "film": 0.321,
-   "rope": 0.081,
-   "film3d": 0.081
+   "legend": 0.082,
+   "drama": 0.082,
+   "film": 0.313,
+   "rope": 0.082,
+   "film3d": 0.082
   },
   "max_seconds": {
    "long": 47,
@@ -35802,15 +35827,13 @@
   "avoid_topics": [
    "work_life"
   ],
-  "notes": [
-   "film3d: elérés 167 nézés/48 óra (medián 303) -> arány x0.74"
-  ],
+  "notes": [],
   "platforms": {
    "youtube": {
     "name": "YouTube Shorts",
     "status": "adat",
-    "videos": 69,
-    "views": 44638,
+    "videos": 70,
+    "views": 44883,
     "times_et": [
      "12:30",
      "16:00",
