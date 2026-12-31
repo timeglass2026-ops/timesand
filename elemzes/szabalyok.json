@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-30 17:50 UTC",
- "based_on": 43,
+ "updated": "2026-12-31 03:40 UTC",
+ "based_on": 44,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.069,
-  "short": 0.069,
-  "compare": 0.163,
-  "ages": 0.018,
-  "legend": 0.069,
-  "drama": 0.069,
-  "film": 0.297,
-  "rope": 0.069,
-  "film3d": 0.177
+  "long": 0.077,
+  "short": 0.077,
+  "compare": 0.167,
+  "ages": 0.013,
+  "legend": 0.077,
+  "drama": 0.077,
+  "film": 0.36,
+  "rope": 0.077,
+  "film3d": 0.077
  },
  "max_seconds": {
   "long": 47,
@@ -20,11 +20,10 @@
   "legend": 30,
   "drama": 30,
   "film": 22,
-  "rope": 20
+  "rope": 20,
+  "film3d": 26
  },
- "cut_scene_types": [
-  "counters"
- ],
+ "cut_scene_types": [],
  "hook_rule": "A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.",
  "favour_topics": [
   "partner",
@@ -34,14 +33,15 @@
   "work_life"
  ],
  "notes": [
-  "film3d: elérés 60 nézés/48 óra (medián 280) -> arány x0.50"
+  "film: elérés 356 nézés/48 óra (medián 234) -> arány x1.23",
+  "film3d: elérés 54 nézés/48 óra (medián 234) -> arány x0.50"
  ],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 67,
-   "views": 42986,
+   "videos": 69,
+   "views": 44416,
    "times_et": [
     "12:30",
     "16:00",
@@ -281,7 +281,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Two brothers. Same $200 a month. Who owns the building?': átlag 54% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'Two brothers. Same $200 a month. Who owns the building?': átlag 56% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -289,11 +289,15 @@
     },
     {
      "kind": "adat",
-     "text": "'Same pay. Two dads. Whose son still visits?': átlag 52% végignézve, vagyis kb. 20 mp után mennek el."
+     "text": "'Same pay. Two dads. Whose son still visits?': átlag 50% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",
-     "text": "'Dad got lost every night. The same ten-minute road.': átlag 50% végignézve, vagyis kb. 17 mp után mennek el."
+     "text": "'Dad got lost every night. The same ten-minute road.': átlag 49% végignézve, vagyis kb. 16 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'She buried a jar with my name on it': átlag 89% végignézve, vagyis kb. 21 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -513,7 +517,5 @@
    ]
   }
  },
- "scene_advice": {
-  "counters": "Counter scene: one number only, counting fast; a second number makes people leave."
- }
+ "scene_advice": {}
 }

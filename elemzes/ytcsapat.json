@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 17:50 UTC",
+ "updated": "2026-12-31 03:40 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -456,7 +456,7 @@
    "title": "Same $50 a week. Two brothers. 40 years.",
    "posted": "2026-12-17",
    "seconds": 35.5,
-   "views": 375,
+   "views": 377,
    "avg_pct": 50.18,
    "avg_s": 18,
    "held_8s": 0.543,
@@ -582,10 +582,10 @@
    "title": "What if you opened a car dealership?",
    "posted": "2026-12-21",
    "seconds": 33.4,
-   "views": 1028,
-   "avg_pct": 57.769999999999996,
+   "views": 1032,
+   "avg_pct": 57.57,
    "avg_s": 19,
-   "held_8s": 0.589,
+   "held_8s": 0.588,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -744,14 +744,14 @@
    "title": "Two brothers. One grave. Six hours apart.",
    "posted": "2026-12-25",
    "seconds": 45.8,
-   "views": 176,
-   "avg_pct": 42.06,
+   "views": 177,
+   "avg_pct": 41.77,
    "avg_s": 19,
-   "held_8s": 0.574,
+   "held_8s": 0.568,
    "leak": {
     "at": 6.0,
     "to": 8.0,
-    "loss": 0.251,
+    "loss": 0.261,
     "shot": 1,
     "set": "den",
     "line": "Fresh flowers. No name. Who would you guess?"
@@ -763,9 +763,9 @@
    "posted": "2026-12-25",
    "seconds": 37.1,
    "views": 570,
-   "avg_pct": 101.46,
+   "avg_pct": 101.29000000000002,
    "avg_s": 38,
-   "held_8s": 0.723,
+   "held_8s": 0.724,
    "leak": {
     "at": 4.5,
     "to": 6.5,
@@ -781,7 +781,7 @@
    "posted": "2026-12-26",
    "seconds": 32.9,
    "views": 748,
-   "avg_pct": 55.44,
+   "avg_pct": 55.37,
    "avg_s": 18,
    "held_8s": 0.566,
    "leak": {
@@ -798,14 +798,14 @@
    "title": "How many Sunday calls does your mom have left?",
    "posted": "2026-12-26",
    "seconds": 31.9,
-   "views": 728,
-   "avg_pct": 49.26,
+   "views": 731,
+   "avg_pct": 49.07,
    "avg_s": 15,
    "held_8s": 0.63,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.173,
+    "loss": 0.172,
     "shot": 1,
     "set": "den",
     "line": "How many calls does yours have left?"
@@ -816,14 +816,14 @@
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "posted": "2026-12-27",
    "seconds": 31.7,
-   "views": 537,
-   "avg_pct": 53.77000000000001,
+   "views": 660,
+   "avg_pct": 55.8,
    "avg_s": 17,
-   "held_8s": 0.563,
+   "held_8s": 0.581,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.264,
+    "loss": 0.251,
     "shot": 1,
     "set": "den",
     "line": "Same two hundred a month. Guess who won?"
@@ -834,17 +834,17 @@
    "title": "Same pay. Two dads. Whose son still visits?",
    "posted": "2026-12-27",
    "seconds": 38.4,
-   "views": 201,
-   "avg_pct": 52.39,
-   "avg_s": 20,
-   "held_8s": 0.653,
+   "views": 221,
+   "avg_pct": 50.5,
+   "avg_s": 19,
+   "held_8s": 0.645,
    "leak": {
-    "at": 10.0,
-    "to": 12.0,
-    "loss": 0.157,
-    "shot": 2,
-    "set": "lot",
-    "line": "Nineteen eighty. Tony bought a red Cadillac."
+    "at": 6.0,
+    "to": 8.0,
+    "loss": 0.158,
+    "shot": 1,
+    "set": "bar",
+    "line": "Guess whose son still visits every Sunday?"
    }
   },
   {
@@ -852,27 +852,45 @@
    "title": "Dad got lost every night. The same ten-minute road.",
    "posted": "2026-12-27",
    "seconds": 33.4,
-   "views": 314,
-   "avg_pct": 50.45,
-   "avg_s": 17,
-   "held_8s": 0.502,
+   "views": 548,
+   "avg_pct": 49.25,
+   "avg_s": 16,
+   "held_8s": 0.547,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.252,
+    "loss": 0.201,
     "shot": 1,
     "set": "den",
     "line": "One road. How do you get lost?"
+   }
+  },
+  {
+   "key": "2026-12-28-5",
+   "title": "She buried a jar with my name on it",
+   "posted": "2026-12-28",
+   "seconds": 23.6,
+   "views": 1110,
+   "avg_pct": 89.1,
+   "avg_s": 21,
+   "held_8s": 0.667,
+   "leak": {
+    "at": 1.0,
+    "to": 3.0,
+    "loss": 0.092,
+    "shot": 0,
+    "set": "back yard summer night",
+    "line": ""
    }
   }
  ],
  "by_length": [
   {
    "len": "26 mp alatt",
-   "n": 9,
-   "avg_pct": 55.7,
-   "avg_s": 13,
-   "views": 988
+   "n": 10,
+   "avg_pct": 60.4,
+   "avg_s": 13.0,
+   "views": 1026.0
   },
   {
    "len": "26-31 mp",
@@ -899,10 +917,10 @@
  "pace": 0.616,
  "word_budget": 51,
  "max_seconds": 32.0,
- "waiting": 7,
+ "waiting": 5,
  "too_long": [],
  "titles": [],
  "leak_at": 4.5,
- "held_8s": 0.565,
- "fix": "A 8. mp-ig a nézők 44%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen."
+ "held_8s": 0.568,
+ "fix": "A 8. mp-ig a nézők 43%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen."
 }

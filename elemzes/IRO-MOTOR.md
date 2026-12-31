@@ -1,26 +1,26 @@
 # Történetíró motor
 
-Frissítve: 2026-12-30 17:50 UTC. 62 mért rövid videóból, ebből 3D: 3.
+Frissítve: 2026-12-31 03:40 UTC. 63 mért rövid videóból, ebből 3D: 4.
 
 **Figyelem:** a téma-számok a régi kinézetű videókból jönnek, ezért csak harmad súllyal számítanak. Az 5. mért 3D filmtől a 3D döntenek.
 
-A középső videónk 744 nézést kap, a legjobb 2113-at. A videók 48%-a ér el 900-at.
+A középső videónk 740 nézést kap, a legjobb 2113-at. A videók 48%-a ér el 900-at.
 
 ## A következő történetek (ebben a sorrendben)
 
 Vár: 6, cél: 8. Most írni kell: 2.
 
-1. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.16x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
+1. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.18x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-2. **hazassag** · motivum `felnez` · nyitas `ellentet` · motor `wrong_winner`. Házasság: a mért 6 videó 1.14x a szokásosat hozta; a világban most ez megy: „The more we scroll, the less we grow.”.
+2. **gyerek** · motivum `felnez` · nyitas `ellentet` · motor `wrong_winner`. Gyerek és szülő ideje: a mért 17 videó 1.45x a szokásosat hozta; a világban most ez megy: „The more we scroll, the less we grow.”.
    - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
-3. **gyerek** · motivum `anya` · nyitas `targy` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 17 videó 1.46x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
-   - pattern: A small thing mom did that the child only understands as a grown-up.
-4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `other_side`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
-   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-5. **munka** · motivum `hos` · nyitas `targy` · motor `role_reversal`. Munka vagy család: a mért 12 videó 1.10x a szokásosat hozta; a világban most ez megy: „They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡”.
+3. **munka** · motivum `hos` · nyitas `szam` · motor `secret_sacrifice`. Munka vagy család: a mért 12 videó 1.10x a szokásosat hozta; a világban most ez megy: „They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡”.
    - pattern: Someone gives away what they needed themselves; the bill comes back years later.
-6. **gyerek** · motivum `te` · nyitas `ellentet` · motor `reveal_object`. Gyerek és szülő ideje: a mért 17 videó 1.46x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
+4. **befektetes** · motivum `ket_fele` · nyitas `targy` · motor `other_side`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
+   - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
+5. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `role_reversal`. Gyerek és szülő ideje: a mért 17 videó 1.45x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
+   - pattern: A small thing mom did that the child only understands as a grown-up.
+6. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 12 videó 1.18x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? 👭💔”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
 
 ## Témák a saját számaink szerint
@@ -29,19 +29,19 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.46 | 17 | 1 |
-| idősödő szülők | 1.16 | 12 | 0 |
-| házasság | 1.14 | 6 | 0 |
+| gyerek és szülő ideje | 1.45 | 17 | 1 |
+| idősödő szülők | 1.18 | 12 | 0 |
 | munka vagy család | 1.10 | 12 | 0 |
 | barátság | 1.06 | 1 | 0 |
-| pénz a családban | 0.99 | 13 | 1 |
-| testvérek | 0.66 | 1 | 1 |
+| pénz a családban | 1.05 | 13 | 1 |
+| házasság | 0.90 | 7 | 1 |
+| testvérek | 0.78 | 1 | 1 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
-- kérdezte a nézőt (Want to guess...?): 28% ment el 2 mp alatt (8 videó)
+- kérdezte a nézőt (Want to guess...?): 26% ment el 2 mp alatt (9 videó)
 - évszámmal indult (Nineteen seventy-six...): 23% ment el 2 mp alatt (6 videó)
-- a történetet vitte tovább: 23% ment el 2 mp alatt (14 videó)
+- a történetet vitte tovább: 22% ment el 2 mp alatt (14 videó)
 - nem volt beszéd: 21% ment el 2 mp alatt (18 videó)
 
 ## Mi megy most a világban
@@ -63,6 +63,7 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 ## Kiment 3D filmek
 
-- I own my neighbor's house. He has no idea.: 34 nézés, index 0.28 (penz)
-- She buried a jar with my name on it: 1128 nézés, index 2.08 (gyerek)
-- I bought dinner for an empty chair. 9 years.: 54 nézés, index 0.28 (testverek)
+- I own my neighbor's house. He has no idea.: 34 nézés, index 0.53 (penz)
+- She buried a jar with my name on it: 1131 nézés, index 2.06 (gyerek)
+- I bought dinner for an empty chair. 9 years.: 52 nézés, index 0.53 (testverek)
+- My wife stole $20 from me every Friday.: 5 nézés, index 0.27 (hazassag)
