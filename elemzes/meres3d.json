@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-31 03:40 UTC",
+ "updated": "2026-12-31 11:32 UTC",
  "min_films": 5,
  "films": [
   {
    "key": "2026-12-28-9",
    "title": "Seat 14 was sold every Friday. Nobody sat there.",
    "posted_at": "2026-12-29T21:55:49",
-   "age_h": 30,
+   "age_h": 38,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
    "title_shape": "two_beat",
    "topic": "partner",
-   "views": 929,
-   "v48": 1498,
+   "views": 949,
+   "v48": 1211,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "7PkORUhYNp0",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 28.81,
+    "ratio": 23.29,
     "good": [
      "reach"
     ],
     "bad": [],
     "reasons": [
-     "1,498 nézés 48 óra alatt (becslés), az előző 5 medián 52: 28.81x",
+     "1,211 nézés 48 óra alatt (becslés), az előző 5 medián 52: 23.29x",
      "ami más volt: rövidebb (0 mp vs 24 mp)"
     ],
     "writer": "BETTER than the 5 before (reach): film3d 0 s, title shape two_beat, topic partner - keep what made it work."
@@ -39,7 +39,7 @@
    "key": "2026-12-28-5",
    "title": "She buried a jar with my name on it",
    "posted_at": "2026-12-28T15:58:17",
-   "age_h": 60,
+   "age_h": 68,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -53,7 +53,7 @@
    "youtube_id": "gWaAPC7iX_E",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 3.44,
+    "ratio": 3.77,
     "good": [
      "reach",
      "hook",
@@ -61,7 +61,7 @@
     ],
     "bad": [],
     "reasons": [
-     "1,131 nézés 48 óra alatt, az előző 5 medián 329: 3.44x",
+     "1,131 nézés 48 óra alatt, az előző 5 medián 300: 3.77x",
      "8 mp-nél még nézte: 67% (előtte medián 58%, +9)",
      "átlag végignézés: 89% (előtte 50%, +39)",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp), új címforma (statement)"
@@ -76,27 +76,27 @@
    "key": "2026-12-28-8",
    "title": "My dad fished 9 years without a hook.",
    "posted_at": "2026-12-29T17:29:23",
-   "age_h": 34,
+   "age_h": 42,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "statement",
    "topic": "parents_grandparents",
-   "views": 201,
-   "v48": 282,
+   "views": 293,
+   "v48": 334,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "yyUVBqmZSGk",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 5.42,
+    "ratio": 6.42,
     "good": [
      "reach"
     ],
     "bad": [],
     "reasons": [
-     "282 nézés 48 óra alatt (becslés), az előző 5 medián 52: 5.42x"
+     "334 nézés 48 óra alatt (becslés), az előző 5 medián 52: 6.42x"
     ],
     "writer": "BETTER than the 5 before (reach): film3d 24 s, title shape statement, topic parents_grandparents - keep what made it work."
    },
@@ -108,7 +108,7 @@
    "key": "2026-12-28-6",
    "title": "I bought dinner for an empty chair. 9 years.",
    "posted_at": "2026-12-28T20:36:10",
-   "age_h": 55,
+   "age_h": 63,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -122,14 +122,14 @@
    "youtube_id": "V82Oi65BejY",
    "lesson": {
     "verdict": "rosszabb",
-    "ratio": 0.16,
+    "ratio": 0.17,
     "good": [],
     "bad": [
      "reach",
      "hook"
     ],
     "reasons": [
-     "52 nézés 48 óra alatt, az előző 5 medián 329: 0.16x",
+     "52 nézés 48 óra alatt, az előző 5 medián 300: 0.17x",
      "8 mp-nél még nézte: 53% (előtte medián 58%, -5)",
      "átlag végignézés: 58% (előtte 56%, +2)",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 32 mp)"
@@ -144,7 +144,7 @@
    "key": "2026-12-28-4",
    "title": "I own my neighbor's house. He has no idea.",
    "posted_at": "2026-12-28T12:51:12",
-   "age_h": 63,
+   "age_h": 71,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -158,7 +158,7 @@
    "youtube_id": "Lcy4EfOG19c",
    "lesson": {
     "verdict": "vegyes",
-    "ratio": 0.1,
+    "ratio": 0.11,
     "good": [
      "retention"
     ],
@@ -167,7 +167,7 @@
      "hook"
     ],
     "reasons": [
-     "34 nézés 48 óra alatt, az előző 5 medián 329: 0.1x",
+     "34 nézés 48 óra alatt, az előző 5 medián 300: 0.11x",
      "8 mp-nél még nézte: 39% (előtte medián 63%, -24)",
      "átlag végignézés: 60% (előtte 50%, +10)",
      "ami más volt: más formátum (3D film), rövidebb (24 mp vs 33 mp)"
@@ -182,14 +182,14 @@
    "key": "2026-12-28-7",
    "title": "My wife stole $20 from me every Friday.",
    "posted_at": "2026-12-29T12:36:27",
-   "age_h": 39,
+   "age_h": 47,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
    "title_shape": "statement",
    "topic": "money",
    "views": 4,
-   "v48": 5,
+   "v48": 4,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
@@ -202,7 +202,7 @@
      "reach"
     ],
     "reasons": [
-     "5 nézés 48 óra alatt (becslés), az előző 5 medián 216: 0.02x"
+     "4 nézés 48 óra alatt (becslés), az előző 5 medián 216: 0.02x"
     ],
     "writer": "WORSE than the 5 before (reach): film3d 24 s, title shape statement, topic money - do not repeat this combination; fix the weak part."
    },
@@ -214,7 +214,7 @@
  "waiting": [],
  "compare": {
   "v48": {
-   "uj": 167.0,
+   "uj": 193.0,
    "regi": 841.0
   },
   "stayed": {
@@ -236,12 +236,12 @@
    ],
    [
     "hazassag",
-    751.5,
+    607.5,
     2
    ],
    [
     "szulok",
-    282,
+    334,
     1
    ],
    [
@@ -258,7 +258,7 @@
   "nyitas": [
    [
     "allitas",
-    1498,
+    1211,
     1
    ],
    [
@@ -268,7 +268,7 @@
    ],
    [
     "szam",
-    282,
+    334,
     1
    ],
    [
@@ -278,14 +278,14 @@
    ],
    [
     "titok",
-    19.5,
+    19.0,
     2
    ]
   ],
   "helyszin": [
    [
     "régi mozi",
-    1498,
+    1211,
     1
    ],
    [
@@ -295,7 +295,7 @@
    ],
    [
     "tó",
-    282,
+    334,
     1
    ],
    [
@@ -310,14 +310,14 @@
    ],
    [
     "nappali",
-    5,
+    4,
     1
    ]
   ],
   "title_shape": [
    [
     "statement",
-    282,
+    334,
     3
    ],
    [
@@ -328,12 +328,12 @@
   ]
  },
  "next_hu": [
-  "Fő helyszín: legjobb a(z) régi mozi (1498 nézés 48 óra alatt), leggyengébb a(z) nappali (5).",
-  "Címforma: legjobb a(z) statement (282 nézés 48 óra alatt), leggyengébb a(z) two_beat (52).",
-  "A 3D filmek 0.2x annyi nézést hoznak 48 óra alatt, mint a régi kinézet (167 a 841 helyett)."
+  "Fő helyszín: legjobb a(z) régi mozi (1211 nézés 48 óra alatt), leggyengébb a(z) nappali (4).",
+  "Címforma: legjobb a(z) statement (334 nézés 48 óra alatt), leggyengébb a(z) two_beat (52).",
+  "A 3D filmek 0.2x annyi nézést hoznak 48 óra alatt, mint a régi kinézet (193 a 841 helyett)."
  ],
  "next_rules": [
-  "helyszin: make 2 of the next 3 films 'régi mozi' (median 1498 views at 48 h), rest 'nappali' (5).",
-  "title_shape: make 2 of the next 3 films 'statement' (median 282 views at 48 h), rest 'two_beat' (52)."
+  "helyszin: make 2 of the next 3 films 'régi mozi' (median 1211 views at 48 h), rest 'nappali' (4).",
+  "title_shape: make 2 of the next 3 films 'statement' (median 334 views at 48 h), rest 'two_beat' (52)."
  ]
 }

@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2026-12-31 03:40 UTC
+Frissítve: 2026-12-31 11:32 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 69 videó, 44416 megtekintés)
+### YouTube Shorts (adat, 69 videó, 44638 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -237,9 +237,9 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **The smartest kid failed every test. On purpose.** (film3d, 0 s): 972 megtekintés (YouTube Shorts 972), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Seat 14 was sold every Friday. Nobody sat there.** (film3d, 0 s): 929 megtekintés (YouTube Shorts 929), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Same pay. One went home at six. Who won?** (film, 43 s): 69 megtekintés (YouTube Shorts 69), átlag 67% végignézve, 8 mp-nél még nézi: 71%; itt mennek el a legtöbben: 3. jelenet (film, 8-13 s)
+- **The smartest kid failed every test. On purpose.** (film3d, 0 s): 997 megtekintés (YouTube Shorts 997), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Seat 14 was sold every Friday. Nobody sat there.** (film3d, 0 s): 949 megtekintés (YouTube Shorts 949), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Same pay. One went home at six. Who won?** (film, 43 s): 69 megtekintés (YouTube Shorts 69), átlag 67% végignézve, 8 mp-nél még nézi: 70%; itt mennek el a legtöbben: 3. jelenet (film, 8-13 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
 - **One big reunion or 52 short calls?** (compare, 20 s): 93 megtekintés (YouTube Shorts 93), átlag 70% végignézve, 8 mp-nél még nézi: 48%; itt mennek el a legtöbben: 2. jelenet (figurák, 3-7 s)
@@ -298,17 +298,16 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 100%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 5 megtekintés (YouTube Shorts 5), átlag 1% végignézve, 8 mp-nél még nézi: 0%
   - [adat + becslés] aki elkezdte, átlag 1 mp-ig nézte, a 1. jelenetnél (, 0-3 s) lapoz tovább
-- **My dad fished 9 years without a hook.** (film3d, 24 s): 201 megtekintés (YouTube Shorts 201), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My brother quit saving at 30. He still beat me.** (film3d, 0 s): 48 megtekintés (YouTube Shorts 48), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My dad fished 9 years without a hook.** (film3d, 24 s): 293 megtekintés (YouTube Shorts 293), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My brother quit saving at 30. He still beat me.** (film3d, 0 s): 75 megtekintés (YouTube Shorts 75), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Every Friday I cut the power in my own restaurant.** (film3d, 0 s): 58 megtekintés (YouTube Shorts 58), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **My wife stole $20 from me every Friday.** (film3d, 24 s): 4 megtekintés (YouTube Shorts 4), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Every Friday I cut the power in my own restaurant.** (film3d, 0 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 
 ## Mit tanultunk
 
-- film: elérés 356 nézés/48 óra (medián 234) -> arány x1.23
-- film3d: elérés 54 nézés/48 óra (medián 234) -> arány x0.50
-- Formátum-arányok a következő videóknál: long 8%, short 8%, compare 17%, ages 1%, legend 8%, drama 8%, film 36%, rope 8%, film3d 8%
+- film3d: elérés 167 nézés/48 óra (medián 303) -> arány x0.74
+- Formátum-arányok a következő videóknál: long 8%, short 8%, compare 18%, ages 1%, legend 8%, drama 8%, film 32%, rope 8%, film3d 8%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 22 s, rope 20 s, film3d 26 s
 - A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.
 - Ezek a témák mennek a legjobban, ezekből több lesz: partner, parents_grandparents
