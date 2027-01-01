@@ -1,6 +1,6 @@
 # ÖTLETBANK - a profi történetíró nyersanyaga
 
-Frissítve: 2026-12-31 11:32 UTC · 239 ötlet · felhasználatlan: 229
+Frissítve: 2027-01-01 14:25 UTC · 251 ötlet · felhasználatlan: 241
 
 Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-filmmé alakítja (soha nem a valódi embert, a szavait vagy a nevét), és a mag `id`-ját beírja a forgatókönyv `"otlet"` mezőjébe.
 
@@ -13,23 +13,23 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `82ae673cd7` **21.1** (szomorú 8.0, látványos 0.0, hír): I tried to be an A+ mom and regret it. If I'd been a B+ mom, my relationship and mental health wouldn't have suffered. - Bundle. I tried to be an A+ mom and regret it. If I'd been a B+ mom, my relationship and mental hea
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `723a87e6aa` **17.4** (szomorú 6.0, látványos 0.0, hír): My dad died 10 days after Christmas. I nearly missed the chance to spend that last holiday with him. - Business Insider. My dad died 10 days after Christmas. I nearly missed the chance to spend that last holiday with him
+- `734215e862` **17.6** (szomorú 7.0, látványos 0.0, hír): Broadcaster Hong Jin-kyung Regrets Missing Daughter's Upbringing - 조선일보. Broadcaster Hong Jin-kyung Regrets Missing Daughter's Upbringing 조선일보
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `ae7200a748` **20.2** (szomorú 8.0, látványos 0.0, hír): Polio’s silent tragedy: A father’s regret, a daughter’s lost childhood and a fight to save millions of children - | Associated Press Of Pakistan. Polio’s silent tragedy: A father’s regret, a daughter’s lost childhood and
+- `723a87e6aa` **17.4** (szomorú 6.0, látványos 0.0, hír): My dad died 10 days after Christmas. I nearly missed the chance to spend that last holiday with him. - Business Insider. My dad died 10 days after Christmas. I nearly missed the chance to spend that last holiday with him
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `79adf128a3` **26.0** (szomorú 11.0, látványos 0.0, hír): Prince William Thinks Prince Harry’s Regret Is ‘Too Little, Too Late’ — Source - AOL.ca. Prince William Thinks Prince Harry’s Regret Is ‘Too Little, Too Late’ — Source AOL.ca
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `ae7200a748` **19.1** (szomorú 8.0, látványos 0.0, hír): Polio’s silent tragedy: A father’s regret, a daughter’s lost childhood and a fight to save millions of children - | Associated Press Of Pakistan. Polio’s silent tragedy: A father’s regret, a daughter’s lost childhood and
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
+- `4cc94b52b2` **15.6** (szomorú 6.0, látványos 10.0, hír): Charlie Munger Died Worth Around $2.6 Billion. So Why Did He Once Drive a Car His Daughter Called 'Just Awful'? - 24/7 Wall St.. Charlie Munger Died Worth Around $2.6 Billion. So Why Did He Once Drive a Car His Daughter 
+  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `ce2a152604` **17.1** (szomorú 7.0, látványos 0.0, hír): Lamorne Morris Says He Still Feels 'a Lot of Regret' Over His Estranged Father's Death - AOL.co.uk. Lamorne Morris Says He Still Feels 'a Lot of Regret' Over His Estranged Father's Death AOL.co.uk
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `ced332202c` **15.0** (szomorú 5.0, látványos 0.0, hír): If You Have These Regrets at 70, Your Life Didn’t Go as Planned - NewsBreak: Local News & Alerts. If You Have These Regrets at 70, Your Life Didn’t Go as Planned NewsBreak: Local News & Alerts
+- `ced332202c` **14.8** (szomorú 5.0, látványos 0.0, hír): If You Have These Regrets at 70, Your Life Didn’t Go as Planned - NewsBreak: Local News & Alerts. If You Have These Regrets at 70, Your Life Didn’t Go as Planned NewsBreak: Local News & Alerts
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `3847e1de0c` **14.5** (szomorú 5.0, látványos 0.0, hír): Here's What People in Their 60s Regret Not Doing Financially at 50 - AOL.ca. Here's What People in Their 60s Regret Not Doing Financially at 50 AOL.ca
+- `3847e1de0c` **14.2** (szomorú 5.0, látványos 0.0, hír): Here's What People in Their 60s Regret Not Doing Financially at 50 - AOL.ca. Here's What People in Their 60s Regret Not Doing Financially at 50 AOL.ca
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 - `fa13a34212` **19.1** (szomorú 7.0, látványos 0.0, hír): Nick Cannon Shares Regret Over Leaving Son Zen Before His Death at 5 Months Old - People.com. Nick Cannon Shares Regret Over Leaving Son Zen Before His Death at 5 Months Old People.com
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `b7637cc3f3` **15.6** (szomorú 6.0, látványos 0.0, hír): Naseeruddin Shah Opens Up About Troubled Relationship With Father, Missing His Funeral - Dynamite News. Naseeruddin Shah Opens Up About Troubled Relationship With Father, Missing His Funeral Dynamite News
-  - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
-- `31648e7a0c` **17.6** (szomorú 7.0, látványos 0.0, hír): Pete Edochie’s son Uche shares last photo and a regret - NewsGhana. Pete Edochie’s son Uche shares last photo and a regret NewsGhana
   - szög: Grandpa saját emléke: ő volt az, aki elkésett - a fordulat: a gyerek most még nem késik el
 
 ## PÉNZ - nagyon látványos
@@ -38,9 +38,12 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: a csendes ember, akiről senki nem hitte - a végén kiderül a szám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `49878f356d` **39.4** (szomorú 0.0, látványos 17.0, hír): A Waffle House Customer Gave a Waitress a Lottery Ticket That Won $10 Million — Then He Sued Her for All the Money and Lost - 24/7 Wall St.. A Waffle House Customer Gave a Waitress a Lottery Ticket That Won $10 Million —
+- `49878f356d` **39.1** (szomorú 0.0, látványos 17.0, hír): A Waffle House Customer Gave a Waitress a Lottery Ticket That Won $10 Million — Then He Sued Her for All the Money and Lost - 24/7 Wall St.. A Waffle House Customer Gave a Waitress a Lottery Ticket That Won $10 Million —
   - szög: a csendes ember, akiről senki nem hitte - a végén kiderül a szám
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `ba53467d0b` **33.1** (szomorú 3.0, látványos 15.0, hír): Anyone Born in 1960 or Later Doesn't Owe an RMD Until 75. Two Extra Years at 6% Makes a $1 Million IRA About $124,000 Bigger Before the IRS Starts Counting - 24/7 Wall St.. Anyone Born in 1960 or Later Doesn't Owe an RMD
+  - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `d9ebcca942` **33.1** (szomorú 0.0, látványos 15.0, hír): Shaq O'Neal once blew $1 million in a day but now expects that much every month thanks to unlikely retirement strategy - TheStreet. Shaq O'Neal once blew $1 million in a day but now expects that much every month thanks t
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
@@ -58,16 +61,12 @@ Az író (CLAUDE_FELADAT 0o) innen választ: EGY magot vesz, kitalált Grandpa-f
 - `782f48b0e3` **26.3** (szomorú 3.0, látványos 12.0, hír): He Won a $314.9 Million Jackpot on Christmas Night. Less Than 5 Years Later, He Said, “I Wish I’d Torn That Ticket Up” - AOL.com. He Won a $314.9 Million Jackpot on Christmas Night. Less Than 5 Years Later, He Said, “I W
   - szög: évszámláló + pénzeső: kicsi összeg, évtizedek, hatalmas végszám
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
+- `a9a978dc3e` **25.2** (szomorú 10.0, látványos 10.0, hír): She Never Got to Go to College. When She Died at 105, She Left Nearly $10 Million to Help Students at 17 of Them - AOL.ca. She Never Got to Go to College. When She Died at 105, She Left Nearly $10 Million to Help Student
+  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 - `501e782f7b` **32.2** (szomorú 0.0, látványos 14.0, hír): A man in Boston won $1 million in the lottery. Then ICE arrested him - CNN. A man in Boston won $1 million in the lottery. Then ICE arrested him CNN
   - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `b208178434` **29.1** (szomorú 0.0, látványos 13.0, hír): Is $2 Million Enough to Retire at 65? - SmartAsset. Is $2 Million Enough to Retire at 65? SmartAsset
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `58b2b199e7` **39.1** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - NPR Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost NPR Illinois
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
-  - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
-- `6e543c2fad` **39.0** (szomorú 0.0, látványos 17.0, hír): One Chicago gas station, 3 million lottery tickets, $3 million lost - Capitol News Illinois. One Chicago gas station, 3 million lottery tickets, $3 million lost Capitol News Illinois
-  - szög: a hirtelen pénz elfolyik - két élet ugyanonnan, az egyik eltűnik
+- `510dfdd0b5` **24.7** (szomorú 0.0, látványos 10.0, hír): He Skips the Roth Conversion at 60 Because He's in the Top Tax Bracket, Planning to Do It When His Income Drops. With $3 Million in His 401(k), the Drop Ends at 75 - 24/7 Wall St.. He Skips the Roth Conversion at 60 Beca
   - szög: két ember ugyanazzal a fizetéssel, EGY szokás különbség, a szakadék láthatóan nő
 
 ## IDŐ + PÉNZ

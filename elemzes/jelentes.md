@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2027-01-01 06:00 UTC
+Frissítve: 2027-01-01 14:25 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 72 videó, 46592 megtekintés)
+### YouTube Shorts (adat, 72 videó, 47078 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -240,9 +240,10 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
+- **My mother sold her wedding ring 11 times.** (film3d, 0 s): 1089 megtekintés (YouTube Shorts 1089), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **The smartest kid failed every test. On purpose.** (film3d, 0 s): 1001 megtekintés (YouTube Shorts 1001), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My mother sold her wedding ring 11 times.** (film3d, 0 s): 992 megtekintés (YouTube Shorts 992), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **I paid my daughter $5 for every dinner I missed.** (film3d, 0 s): 924 megtekintés (YouTube Shorts 924), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **I paid my daughter $5 for every dinner I missed.** (film3d, 0 s): 945 megtekintés (YouTube Shorts 945), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My grandson is 30. I still tie his shoes.** (film3d, 0 s): 345 megtekintés (YouTube Shorts 345), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **Same pay. One went home at six. Who won?** (film, 43 s): 67 megtekintés (YouTube Shorts 67), átlag 69% végignézve, 8 mp-nél még nézi: 70%; itt mennek el a legtöbben: 3. jelenet (film, 8-13 s)
   - jobb jelenet kell: 1. (nyitókép): erősebb nyitókép: konkrét szám vagy ellentét az első képkockán, mozgás fél másodpercen belül
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
@@ -305,16 +306,15 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
 - **A coffee a day. Or $89,000.** (long, 47 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 100%
 - **What If You Woke Up at 80 With All Your Memories?** (film, 263 s): 5 megtekintés (YouTube Shorts 5), átlag 1% végignézve, 8 mp-nél még nézi: 0%
   - [adat + becslés] aki elkezdte, átlag 1 mp-ig nézte, a 1. jelenetnél (, 0-3 s) lapoz tovább
-- **Every Friday I cut the power in my own restaurant.** (film3d, 0 s): 221 megtekintés (YouTube Shorts 221), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My brother quit saving at 30. He still beat me.** (film3d, 0 s): 156 megtekintés (YouTube Shorts 156), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Every Friday I cut the power in my own restaurant.** (film3d, 0 s): 238 megtekintés (YouTube Shorts 238), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My brother quit saving at 30. He still beat me.** (film3d, 0 s): 162 megtekintés (YouTube Shorts 162), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **What if your kid stops asking?** (film, 38 s): 0 megtekintés (nincs adat), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My grandson is 30. I still tie his shoes.** (film3d, 0 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **My wife stole $20 from me every Friday.** (film3d, 24 s): 0 megtekintés (YouTube Shorts 0), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 
 ## Mit tanultunk
 
-- film3d: elérés 250 nézés/48 óra (medián 438) -> arány x0.76
-- Formátum-arányok a következő videóknál: long 8%, short 8%, compare 17%, ages 1%, legend 8%, drama 8%, film 35%, rope 8%, film3d 8%
+- film: elérés 549 nézés/48 óra (medián 332) -> arány x1.29
+- Formátum-arányok a következő videóknál: long 8%, short 8%, compare 16%, ages 1%, legend 8%, drama 8%, film 37%, rope 8%, film3d 8%
 - Ajánlott maximális hossz: long 47 s, short 14 s, compare 24 s, legend 30 s, drama 30 s, film 22 s, rope 20 s, film3d 27 s
 - A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.
 - Ezek a témák mennek a legjobban, ezekből több lesz: partner, parents_grandparents

@@ -1,6 +1,6 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2027-01-01 06:00 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2027-01-01 14:25 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 

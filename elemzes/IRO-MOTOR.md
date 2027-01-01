@@ -1,24 +1,24 @@
 # Történetíró motor
 
-Frissítve: 2027-01-01 06:00 UTC. 67 mért rövid videóból, ebből 3D: 8.
+Frissítve: 2027-01-01 14:25 UTC. 68 mért rövid videóból, ebből 3D: 9.
 
-A középső videónk 740 nézést kap, a legjobb 2113-at. A videók 48%-a ér el 900-at.
+A középső videónk 733 nézést kap, a legjobb 2113-at. A videók 47%-a ér el 900-at.
 
 ## A következő történetek (ebben a sorrendben)
 
 Vár: 6, cél: 8. Most írni kell: 2.
 
-1. **munka** · motivum `hos` · nyitas `targy` · motor `reveal_object`. Munka vagy család: a mért 12 videó 1.08x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”.
+1. **munka** · motivum `hos` · nyitas `targy` · motor `reveal_object`. Munka vagy család: a mért 12 videó 1.12x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”.
    - pattern: Someone gives away what they needed themselves; the bill comes back years later.
-2. **gyerek** · motivum `te` · nyitas `ellentet` · motor `other_side`. Gyerek és szülő ideje: a mért 18 videó 1.57x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”.
+2. **gyerek** · motivum `te` · nyitas `ellentet` · motor `other_side`. Gyerek és szülő ideje: a mért 18 videó 1.56x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-3. **barat** · motivum `felnez` · nyitas `targy` · motor `wrong_winner`. Barátság: a mért 1 videó 1.05x a szokásosat hozta; a világban most ez megy: „He Looked Up… And Saved Everyone 📵”.
-   - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
+3. **szulok** · motivum `anya` · nyitas `targy` · motor `wrong_winner`. Idősödő szülők: a mért 13 videó 1.15x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”.
+   - pattern: A small thing mom did that the child only understands as a grown-up.
 4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `secret_sacrifice`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
    - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-5. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `other_side`. Gyerek és szülő ideje: a mért 18 videó 1.57x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”.
-   - pattern: A small thing mom did that the child only understands as a grown-up.
-6. **szulok** · motivum `te` · nyitas `targy` · motor `reveal_object`. Idősödő szülők: a mért 13 videó 1.11x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”.
+5. **gyerek** · motivum `felnez` · nyitas `targy` · motor `other_side`. Gyerek és szülő ideje: a mért 18 videó 1.56x a szokásosat hozta; a világban most ez megy: „He Looked Up… And Saved Everyone 📵”.
+   - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
+6. **hazassag** · motivum `te` · nyitas `ellentet` · motor `reveal_object`. Házasság: a mért 8 videó 1.18x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
 
 ## Témák a saját számaink szerint
@@ -27,14 +27,14 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.57 | 18 | 2 |
-| házasság | 1.14 | 8 | 2 |
-| idősödő szülők | 1.11 | 13 | 1 |
-| munka vagy család | 1.08 | 12 | 0 |
-| barátság | 1.05 | 1 | 0 |
-| pénz a családban | 1.03 | 13 | 1 |
-| testvérek | 0.77 | 1 | 1 |
-| befektetés: mire képes a pénz és az idő | 0.68 | 1 | 1 |
+| gyerek és szülő ideje | 1.56 | 18 | 2 |
+| házasság | 1.18 | 8 | 2 |
+| idősödő szülők | 1.15 | 13 | 1 |
+| munka vagy család | 1.12 | 12 | 0 |
+| pénz a családban | 1.06 | 13 | 1 |
+| barátság | 0.84 | 2 | 1 |
+| testvérek | 0.78 | 1 | 1 |
+| befektetés: mire képes a pénz és az idő | 0.67 | 1 | 1 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
@@ -65,11 +65,12 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 ## Kiment 3D filmek
 
-- I own my neighbor's house. He has no idea.: 34 nézés, index 0.52 (penz)
-- She buried a jar with my name on it: 1131 nézés, index 2.02 (gyerek)
-- I bought dinner for an empty chair. 9 years.: 52 nézés, index 0.50 (testverek)
-- My wife stole $20 from me every Friday.: 0 nézés, index 0.27 (hazassag)
-- My dad fished 9 years without a hook.: 326 nézés, index 0.92 (szulok)
-- Seat 14 was sold every Friday. Nobody sat there.: 1024 nézés, index 2.04 (hazassag)
-- My brother quit saving at 30. He still beat me.: 181 nézés, index 0.33 (befektetes)
-- The smartest kid failed every test. On purpose.: 1334 nézés, index 2.40 (gyerek)
+- I own my neighbor's house. He has no idea.: 34 nézés, index 0.54 (penz)
+- She buried a jar with my name on it: 1131 nézés, index 2.11 (gyerek)
+- I bought dinner for an empty chair. 9 years.: 52 nézés, index 0.53 (testverek)
+- My wife stole $20 from me every Friday.: 0 nézés, index 0.28 (hazassag)
+- My dad fished 9 years without a hook.: 326 nézés, index 0.97 (szulok)
+- Seat 14 was sold every Friday. Nobody sat there.: 1024 nézés, index 2.14 (hazassag)
+- My brother quit saving at 30. He still beat me.: 161 nézés, index 0.30 (befektetes)
+- The smartest kid failed every test. On purpose.: 1081 nézés, index 2.04 (gyerek)
+- Every Friday I cut the power in my own restaurant.: 286 nézés, index 0.54 (barat)

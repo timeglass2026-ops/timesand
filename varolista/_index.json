@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2027-01-01T07:27:32",
+ "checked": "2027-01-01T09:25:01",
  "platforms": [
   "youtube",
   "facebook",
@@ -5086,7 +5086,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2027-01-01T01:00:22",
+   "updated": "2027-01-01T09:21:06",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -5155,7 +5155,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2027-01-01T01:00:22",
+   "updated": "2027-01-01T09:21:06",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -5224,7 +5224,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2027-01-01T01:00:22",
+   "updated": "2027-01-01T09:21:06",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5293,7 +5293,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2027-01-01T01:00:22",
+   "updated": "2027-01-01T09:21:06",
    "posted_at": "2026-12-29T12:36:27",
    "duration": 23.9,
    "platform_text": {
@@ -5362,7 +5362,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2027-01-01T01:00:22",
+   "updated": "2027-01-01T09:21:06",
    "posted_at": "2026-12-29T17:29:23",
    "duration": 23.6,
    "platform_text": {
@@ -5431,7 +5431,7 @@
    "note": "Kitalált történet. Az első film a kelléktárból.",
    "format": "film3d",
    "created": "2026-12-28T10:33:27",
-   "updated": "2026-12-29T22:04:50",
+   "updated": "2027-01-01T09:25:01",
    "posted_at": "2026-12-29T21:55:49",
    "platform_text": {
     "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
@@ -5459,7 +5459,11 @@
     "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-28-9-hu-v3.mp4",
     "video_sha": "b3718a1ec494a1de3906c6b6de349548a1a6f764",
     "save_sha": "e9c28cff7655ddd67e73abb2bc1b06934c0f6b6b",
-    "when": "2027-01-01T06:06:00"
+    "when": "2027-01-01T06:06:00",
+    "published": {
+     "youtube": "https://youtube.com/shorts/ziiEOXq834U"
+    },
+    "errors": {}
    }
   },
   {
