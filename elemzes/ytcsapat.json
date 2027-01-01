@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 14:25 UTC",
+ "updated": "2027-01-01 21:42 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -582,7 +582,7 @@
    "title": "What if you opened a car dealership?",
    "posted": "2026-12-21",
    "seconds": 33.4,
-   "views": 1033,
+   "views": 1035,
    "avg_pct": 57.57,
    "avg_s": 19,
    "held_8s": 0.588,
@@ -816,7 +816,7 @@
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "posted": "2026-12-27",
    "seconds": 31.7,
-   "views": 658,
+   "views": 660,
    "avg_pct": 55.7,
    "avg_s": 17,
    "held_8s": 0.58,
@@ -870,16 +870,34 @@
    "title": "She buried a jar with my name on it",
    "posted": "2026-12-28",
    "seconds": 23.6,
-   "views": 1141,
-   "avg_pct": 88.82,
+   "views": 1161,
+   "avg_pct": 89.03,
    "avg_s": 21,
    "held_8s": 0.666,
    "leak": {
     "at": 1.0,
     "to": 3.0,
-    "loss": 0.092,
+    "loss": 0.095,
     "shot": 0,
     "set": "back yard summer night",
+    "line": ""
+   }
+  },
+  {
+   "key": "2026-12-28-8",
+   "title": "My dad fished 9 years without a hook.",
+   "posted": "2026-12-29",
+   "seconds": 23.6,
+   "views": 284,
+   "avg_pct": 78.72,
+   "avg_s": 18,
+   "held_8s": 0.539,
+   "leak": {
+    "at": 4.0,
+    "to": 6.0,
+    "loss": 0.19,
+    "shot": 2,
+    "set": "lake in autumn rain",
     "line": ""
    }
   }
@@ -887,10 +905,10 @@
  "by_length": [
   {
    "len": "26 mp alatt",
-   "n": 10,
-   "avg_pct": 60.4,
-   "avg_s": 13.0,
-   "views": 1026.0
+   "n": 11,
+   "avg_pct": 65.2,
+   "avg_s": 13,
+   "views": 988
   },
   {
    "len": "26-31 mp",
@@ -917,10 +935,10 @@
  "pace": 0.616,
  "word_budget": 51,
  "max_seconds": 32.0,
- "waiting": 2,
+ "waiting": 0,
  "too_long": [],
  "titles": [],
  "leak_at": 4.5,
- "held_8s": 0.57,
+ "held_8s": 0.568,
  "fix": "A 8. mp-ig a nézők 43%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen."
 }

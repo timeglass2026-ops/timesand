@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01 14:25 UTC",
- "based_on": 45,
+ "updated": "2027-01-01 21:42 UTC",
+ "based_on": 46,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.076,
-  "short": 0.076,
-  "compare": 0.163,
-  "ages": 0.013,
-  "legend": 0.076,
-  "drama": 0.076,
-  "film": 0.368,
-  "rope": 0.076,
-  "film3d": 0.076
+  "long": 0.08,
+  "short": 0.08,
+  "compare": 0.17,
+  "ages": 0.014,
+  "legend": 0.08,
+  "drama": 0.08,
+  "film": 0.333,
+  "rope": 0.08,
+  "film3d": 0.08
  },
  "max_seconds": {
   "long": 47,
@@ -21,7 +21,7 @@
   "drama": 30,
   "film": 22,
   "rope": 20,
-  "film3d": 27
+  "film3d": 26
  },
  "cut_scene_types": [],
  "hook_rule": "A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.",
@@ -32,15 +32,13 @@
  "avoid_topics": [
   "work_life"
  ],
- "notes": [
-  "film: elérés 549 nézés/48 óra (medián 332) -> arány x1.29"
- ],
+ "notes": [],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 72,
-   "views": 47078,
+   "videos": 74,
+   "views": 47229,
    "times_et": [
     "12:30",
     "16:00",
@@ -296,7 +294,15 @@
     },
     {
      "kind": "adat",
+     "text": "'The smartest kid failed every test. On purpose.': átlag 85% végignézve, vagyis kb. 0 mp után mennek el."
+    },
+    {
+     "kind": "adat",
      "text": "'She buried a jar with my name on it': átlag 89% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'My dad fished 9 years without a hook.': átlag 79% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",

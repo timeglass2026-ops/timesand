@@ -1,6 +1,6 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2027-01-01 14:25 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2027-01-01 21:42 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
@@ -10,7 +10,7 @@ A 8. mp-ig a nézők 43%-a elmegy, a legtöbben a 4. mp körül: a második mond
 
 | hossz | videó | végignézve | nézett mp | nézés (medián) |
 |---|---|---|---|---|
-| 26 mp alatt | 10 | 60% | 13 | 1026 |
+| 26 mp alatt | 11 | 65% | 13 | 988 |
 | 26-31 mp | 7 | 55% | 17 | 1047 |
 | 31-36 mp | 13 | 53% | 17 | 747 |
 | 36 mp felett | 19 | 46% | 19 | 743 |
@@ -21,7 +21,8 @@ Egy kimondott szó most 0.62 mp film, ezért 32 mp-be 51 szó fér.
 
 A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb felül.
 
-- **She buried a jar with my name on it** (24 mp): 1.0-3.0 mp, -9%, beszéd nélkül; 8 mp-nél még nézi: 67%
+- **My dad fished 9 years without a hook.** (24 mp): 4.0-6.0 mp, -19%, beszéd nélkül; 8 mp-nél még nézi: 54%
+- **She buried a jar with my name on it** (24 mp): 1.0-3.0 mp, -10%, beszéd nélkül; 8 mp-nél még nézi: 67%
 - **Dad got lost every night. The same ten-minute road.** (33 mp): 4.5-6.5 mp, -20%, „One road. How do you get lost?”; 8 mp-nél még nézi: 54%
 - **Same pay. Two dads. Whose son still visits?** (38 mp): 6.0-8.0 mp, -16%, „Guess whose son still visits every Sunday?”; 8 mp-nél még nézi: 65%
 - **Two brothers. Same $200 a month. Who owns the building?** (32 mp): 4.5-6.5 mp, -25%, „Same two hundred a month. Guess who won?”; 8 mp-nél még nézi: 58%
@@ -40,4 +41,3 @@ A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb fe
 - **What if you opened a car dealership?** (33 mp): 4.5-6.5 mp, -19%, „What if you opened a car dealership?”; 8 mp-nél még nézi: 59%
 - **What if you opened a coffee shop?** (33 mp): 4.5-6.5 mp, -20%, „What if you opened a coffee shop?”; 8 mp-nél még nézi: 56%
 - **Fired at 30. Watch what he built.** (36 mp): 4.0-6.0 mp, -30%, „What would you grab? A job, or a dream?”; 8 mp-nél még nézi: 52%
-- **Phone, Later, Excuses - watch who falls first** (30 mp): 4.0-6.0 mp, -32%, „Want to guess who fell first?”; 8 mp-nél még nézi: 44%

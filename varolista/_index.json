@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2027-01-01T09:25:01",
+ "checked": "2027-01-01T16:41:47",
  "platforms": [
   "youtube",
   "facebook",
@@ -4949,7 +4949,7 @@
   },
   {
    "key": "2026-12-28-16",
-   "status": "approved",
+   "status": "posted",
    "title": "My son made me a visitor badge. For our house.",
    "caption": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.",
    "hashtags": [
@@ -4964,10 +4964,22 @@
    "video_sha": "b96d45b413a7410c9ab0bca3672af2c136422a9d",
    "save_sha": "c811516b4c0fcca68680f8e1b888b4a971675a08",
    "when": "2027-01-01T12:21:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/FLvyB7Gspww",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7725955258198853654]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AaDIOOT3k-kIKwQZKnScb1K\"}}",
+     "final": true
+    }
+   },
    "note": "Az üres mező a lista végén a zárás. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:51:08",
-   "updated": "2026-12-30T07:57:59",
+   "updated": "2027-01-01T16:32:40",
+   "posted_at": "2027-01-01T16:25:48",
    "platform_text": {
     "youtube": "Time in. Time out. He was six, and he wrote it all down. Then, one winter, I knocked on his door. This is an invented story.\n\n— Grandpa\n\n#3danimation #son #fatherhood #worklife #grandpaknows",
     "tiktok": "My son made me a visitor badge. For our house. What would your badge say at home?\n\n#son #fatherhood #worklife #grandpaknows #fyp",
@@ -5086,7 +5098,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2027-01-01T09:21:06",
+   "updated": "2027-01-01T16:39:09",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -5155,7 +5167,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2027-01-01T09:21:06",
+   "updated": "2027-01-01T16:39:09",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -5224,7 +5236,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2027-01-01T09:21:06",
+   "updated": "2027-01-01T16:39:09",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5293,7 +5305,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2027-01-01T09:21:06",
+   "updated": "2027-01-01T16:39:09",
    "posted_at": "2026-12-29T12:36:27",
    "duration": 23.9,
    "platform_text": {
@@ -5362,7 +5374,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2027-01-01T09:21:06",
+   "updated": "2027-01-01T16:39:09",
    "posted_at": "2026-12-29T17:29:23",
    "duration": 23.6,
    "platform_text": {
@@ -5431,7 +5443,7 @@
    "note": "Kitalált történet. Az első film a kelléktárból.",
    "format": "film3d",
    "created": "2026-12-28T10:33:27",
-   "updated": "2027-01-01T09:25:01",
+   "updated": "2027-01-01T16:39:09",
    "posted_at": "2026-12-29T21:55:49",
    "platform_text": {
     "youtube": "An old man paid for an empty seat every Friday. I found out why from two tickets and a note. An invented story, told by Grandpa. Who is still waiting for you to say yes?\n\n#grandpaknows #3danimation #marriage #love #movienight",
@@ -5468,7 +5480,7 @@
   },
   {
    "key": "2026-12-29-1",
-   "status": "approved",
+   "status": "posted",
    "title": "Every Sunday, I fake being asleep in his car.",
    "caption": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.",
    "hashtags": [
@@ -5483,10 +5495,22 @@
    "video_sha": "3a9fa8341bea49d9612c847ba8f222b66d5dbea2",
    "save_sha": "63936735e2a3117f977434a898d5ed028d374b21",
    "when": "2027-01-01T16:05:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/Uw4z77rjYLk",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7725956625496049686]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AnaOb6HLCsh8C7_mRX1fpx9\"}}",
+     "final": true
+    }
+   },
    "note": "Elrejtett jel: a kisfiú ölében a 4. mondattól kis bőrönd van (ma ugyanaz a bőrönd a hátsó ülésen), és mindig vasárnap van. Másodszorra érthető: a fiút vasárnap este vissza kellett vinni az anyjához. Ma az öreget kellene hazavinni az üres házba. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-29T10:32:13",
-   "updated": "2026-12-29T13:00:53",
+   "updated": "2027-01-01T16:41:46",
+   "posted_at": "2027-01-01T16:25:48",
    "platform_text": {
     "youtube": "Six minutes from door to door. It takes them an hour, and neither of them says why. This is an invented story.\n\n— Grandpa\n\n#3danimation #dad #son #family #grandpaknows",
     "tiktok": "Every Sunday, I fake being asleep in his car. Did you ever pretend to be asleep in the car?\n\n#dad #son #family #grandpaknows #fyp",
@@ -5513,7 +5537,11 @@
     "video_url": "https://github.com/timeglass2026-ops/timesand/releases/download/videok/2026-12-29-1-hu-v2.mp4",
     "video_sha": "3c8a33f9442cc42fa3590dd4884111cb6b2f7cd0",
     "save_sha": "e87ecd0481c0e79f875aa2b84d1f1eddc7339c4a",
-    "when": "2027-01-01T13:33:00"
+    "when": "2027-01-01T13:33:00",
+    "published": {
+     "youtube": "https://youtube.com/shorts/pZEuMakWT3E"
+    },
+    "errors": {}
    }
   }
  ]
