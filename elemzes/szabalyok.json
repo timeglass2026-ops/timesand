@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31 19:06 UTC",
- "based_on": 44,
+ "updated": "2027-01-01 06:00 UTC",
+ "based_on": 45,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.082,
-  "short": 0.082,
-  "compare": 0.179,
-  "ages": 0.014,
-  "legend": 0.082,
-  "drama": 0.082,
-  "film": 0.313,
-  "rope": 0.082,
-  "film3d": 0.082
+  "long": 0.079,
+  "short": 0.079,
+  "compare": 0.169,
+  "ages": 0.013,
+  "legend": 0.079,
+  "drama": 0.079,
+  "film": 0.347,
+  "rope": 0.079,
+  "film3d": 0.079
  },
  "max_seconds": {
   "long": 47,
@@ -21,7 +21,7 @@
   "drama": 30,
   "film": 22,
   "rope": 20,
-  "film3d": 26
+  "film3d": 27
  },
  "cut_scene_types": [],
  "hook_rule": "A nézők nagy része 8 mp-ig elmegy, a legtöbben a 4-6. mp-nél: a nyitókép utáni második mondat alatt is új dolog történjen a képen.",
@@ -32,13 +32,15 @@
  "avoid_topics": [
   "work_life"
  ],
- "notes": [],
+ "notes": [
+  "film3d: elérés 250 nézés/48 óra (medián 438) -> arány x0.76"
+ ],
  "platforms": {
   "youtube": {
    "name": "YouTube Shorts",
    "status": "adat",
-   "videos": 70,
-   "views": 44883,
+   "videos": 72,
+   "views": 46592,
    "times_et": [
     "12:30",
     "16:00",
@@ -270,7 +272,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Ten minutes a night. Two dads. Whose son came back?': átlag 55% végignézve, vagyis kb. 18 mp után mennek el."
+     "text": "'Ten minutes a night. Two dads. Whose son came back?': átlag 56% végignézve, vagyis kb. 18 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -286,7 +288,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Same pay. Two dads. Whose son still visits?': átlag 50% végignézve, vagyis kb. 19 mp után mennek el."
+     "text": "'Same pay. Two dads. Whose son still visits?': átlag 51% végignézve, vagyis kb. 19 mp után mennek el."
     },
     {
      "kind": "adat",
@@ -295,6 +297,10 @@
     {
      "kind": "adat",
      "text": "'She buried a jar with my name on it': átlag 89% végignézve, vagyis kb. 21 mp után mennek el."
+    },
+    {
+     "kind": "adat",
+     "text": "'Seat 14 was sold every Friday. Nobody sat there.': átlag 92% végignézve, vagyis kb. 0 mp után mennek el."
     },
     {
      "kind": "adat",

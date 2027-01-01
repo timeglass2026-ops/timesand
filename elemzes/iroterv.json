@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 19:06 UTC",
- "mert": 65,
- "mert_3d": 6,
+ "updated": "2027-01-01 06:00 UTC",
+ "mert": 67,
+ "mert_3d": 8,
  "plafon": {
   "kozep": 740,
   "legjobb": 2113,
@@ -11,56 +11,63 @@
   {
    "tema": "gyerek",
    "nev": "gyerek és szülő ideje",
-   "index": 1.433,
-   "videok": 17,
-   "uj": 1
+   "index": 1.574,
+   "videok": 18,
+   "uj": 2
   },
   {
    "tema": "hazassag",
    "nev": "házasság",
-   "index": 1.13,
+   "index": 1.137,
    "videok": 8,
    "uj": 2
   },
   {
+   "tema": "szulok",
+   "nev": "idősödő szülők",
+   "index": 1.108,
+   "videok": 13,
+   "uj": 1
+  },
+  {
    "tema": "munka",
    "nev": "munka vagy család",
-   "index": 1.092,
+   "index": 1.082,
    "videok": 12,
    "uj": 0
   },
   {
    "tema": "barat",
    "nev": "barátság",
-   "index": 1.057,
+   "index": 1.054,
    "videok": 1,
    "uj": 0
   },
   {
-   "tema": "szulok",
-   "nev": "idősödő szülők",
-   "index": 1.05,
-   "videok": 13,
-   "uj": 1
-  },
-  {
    "tema": "penz",
    "nev": "pénz a családban",
-   "index": 1.038,
+   "index": 1.028,
    "videok": 13,
    "uj": 1
   },
   {
    "tema": "testverek",
    "nev": "testvérek",
-   "index": 0.778,
+   "index": 0.771,
+   "videok": 1,
+   "uj": 1
+  },
+  {
+   "tema": "befektetes",
+   "nev": "befektetés: mire képes a pénz és az idő",
+   "index": 0.681,
    "videok": 1,
    "uj": 1
   }
  ],
  "motivumok": {
   "felnez": {
-   "ho": 0.891,
+   "ho": 0.858,
    "nezes": 496609,
    "peldak": [
     {
@@ -102,7 +109,7 @@
    "peldak": []
   },
   "hos": {
-   "ho": 0.993,
+   "ho": 0.998,
    "nezes": 5619361,
    "peldak": [
     {
@@ -123,7 +130,7 @@
    ]
   },
   "ket_fele": {
-   "ho": 0.905,
+   "ho": 0.915,
    "nezes": 1598245,
    "peldak": [
     {
@@ -144,7 +151,7 @@
    ]
   },
   "te": {
-   "ho": 0.958,
+   "ho": 0.952,
    "nezes": 2586727,
    "peldak": [
     {
@@ -165,7 +172,7 @@
    ]
   },
   "alarc": {
-   "ho": 0.248,
+   "ho": 0.074,
    "nezes": 0,
    "peldak": []
   },
@@ -190,7 +197,7 @@
   },
   "kerdes": {
    "n": 9,
-   "loss": 0.261
+   "loss": 0.251
   }
  },
  "rendelesek": [
@@ -201,7 +208,7 @@
    "minta": "Someone gives away what they needed themselves; the bill comes back years later.",
    "nyitas": "targy",
    "motor": "reveal_object",
-   "index": 1.092,
+   "index": 1.082,
    "videok": 12,
    "uj_videok": 0,
    "peldak": [
@@ -209,7 +216,7 @@
     "They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡",
     "He Looked Up… And Saved Everyone 📵"
    ],
-   "miert": "Munka vagy család: a mért 12 videó 1.09x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
+   "miert": "Munka vagy család: a mért 12 videó 1.08x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
   },
   {
    "tema": "gyerek",
@@ -217,16 +224,16 @@
    "motivum": "te",
    "minta": "The viewer finds themselves in it: a thing everybody has done.",
    "nyitas": "ellentet",
-   "motor": "wrong_winner",
-   "index": 1.433,
-   "videok": 17,
-   "uj_videok": 1,
+   "motor": "other_side",
+   "index": 1.574,
+   "videok": 18,
+   "uj_videok": 2,
    "peldak": [
     "Which Mom Did You Have? ⭐💔",
     "Which Mom Did You Have? 👭💔",
     "How did your mom wake you up for school?"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 17 videó 1.43x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
+   "miert": "Gyerek és szülő ideje: a mért 18 videó 1.57x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
   },
   {
    "tema": "barat",
@@ -234,15 +241,15 @@
    "motivum": "felnez",
    "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
    "nyitas": "targy",
-   "motor": "secret_sacrifice",
-   "index": 1.057,
+   "motor": "wrong_winner",
+   "index": 1.054,
    "videok": 1,
    "uj_videok": 0,
    "peldak": [
     "He Looked Up… And Saved Everyone 📵",
     "What If You Were the Only One Who Looked Up?"
    ],
-   "miert": "Barátság: a mért 1 videó 1.06x a szokásosat hozta; a világban most ez megy: „He Looked Up… And Saved Everyone 📵”."
+   "miert": "Barátság: a mért 1 videó 1.05x a szokásosat hozta; a világban most ez megy: „He Looked Up… And Saved Everyone 📵”."
   },
   {
    "tema": "befektetes",
@@ -250,10 +257,10 @@
    "motivum": "ket_fele",
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "szam",
-   "motor": "other_side",
-   "index": 1.038,
-   "videok": 0,
-   "uj_videok": 0,
+   "motor": "secret_sacrifice",
+   "index": 0.681,
+   "videok": 1,
+   "uj_videok": 1,
    "peldak": [
     "Which Mom Did You Have? ⭐💔",
     "Which Mom Did You Have? 👭💔",
@@ -267,33 +274,33 @@
    "motivum": "anya",
    "minta": "A small thing mom did that the child only understands as a grown-up.",
    "nyitas": "ellentet",
-   "motor": "role_reversal",
-   "index": 1.433,
-   "videok": 17,
-   "uj_videok": 1,
+   "motor": "other_side",
+   "index": 1.574,
+   "videok": 18,
+   "uj_videok": 2,
    "peldak": [
     "Which Mom Did You Have? ⭐💔",
     "What Does Mom Even Eat?",
     "Which Mom Did You Have? 👭💔"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 17 videó 1.43x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
+   "miert": "Gyerek és szülő ideje: a mért 18 videó 1.57x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
   },
   {
-   "tema": "munka",
-   "tema_hu": "munka vagy család",
-   "motivum": "hos",
-   "minta": "Someone gives away what they needed themselves; the bill comes back years later.",
+   "tema": "szulok",
+   "tema_hu": "idősödő szülők",
+   "motivum": "te",
+   "minta": "The viewer finds themselves in it: a thing everybody has done.",
    "nyitas": "targy",
    "motor": "reveal_object",
-   "index": 1.092,
-   "videok": 12,
-   "uj_videok": 0,
+   "index": 1.108,
+   "videok": 13,
+   "uj_videok": 1,
    "peldak": [
-    "He Gave Everyone A Piece Of His Heart ❤️",
-    "They Buried Him Alive for Trying to Save Them… Then He Awakened 💀⚡",
-    "He Looked Up… And Saved Everyone 📵"
+    "Which Mom Did You Have? ⭐💔",
+    "Which Mom Did You Have? 👭💔",
+    "How did your mom wake you up for school?"
    ],
-   "miert": "Munka vagy család: a mért 12 videó 1.09x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
+   "miert": "Idősödő szülők: a mért 13 videó 1.11x a szokásosat hozta; a világban most ez megy: „Which Mom Did You Have? ⭐💔”."
   }
  ],
  "magok": [
@@ -382,38 +389,50 @@
   {
    "cim": "I own my neighbor's house. He has no idea.",
    "tema": "penz",
-   "index": 0.528,
+   "index": 0.52,
    "nezes": 34
   },
   {
    "cim": "She buried a jar with my name on it",
    "tema": "gyerek",
-   "index": 2.043,
+   "index": 2.018,
    "nezes": 1131
   },
   {
    "cim": "I bought dinner for an empty chair. 9 years.",
    "tema": "testverek",
-   "index": 0.521,
+   "index": 0.503,
    "nezes": 52
   },
   {
    "cim": "My wife stole $20 from me every Friday.",
    "tema": "hazassag",
-   "index": 0.272,
-   "nezes": 4
+   "index": 0.269,
+   "nezes": 0
   },
   {
    "cim": "My dad fished 9 years without a hook.",
    "tema": "szulok",
-   "index": 0.595,
+   "index": 0.921,
    "nezes": 326
   },
   {
    "cim": "Seat 14 was sold every Friday. Nobody sat there.",
    "tema": "hazassag",
-   "index": 1.982,
-   "nezes": 1086
+   "index": 2.044,
+   "nezes": 1024
+  },
+  {
+   "cim": "My brother quit saving at 30. He still beat me.",
+   "tema": "befektetes",
+   "index": 0.326,
+   "nezes": 181
+  },
+  {
+   "cim": "The smartest kid failed every test. On purpose.",
+   "tema": "gyerek",
+   "index": 2.402,
+   "nezes": 1334
   }
  ]
 }

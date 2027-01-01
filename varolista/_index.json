@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-31T19:06:10",
+ "checked": "2027-01-01T01:00:22",
  "platforms": [
   "youtube",
   "facebook",
@@ -4887,7 +4887,7 @@
   },
   {
    "key": "2026-12-28-15",
-   "status": "approved",
+   "status": "posted",
    "title": "My grandson is 30. I still tie his shoes.",
    "caption": "He taught him when he was four. Now look at who is helping whom. This is an invented story.",
    "hashtags": [
@@ -4902,10 +4902,22 @@
    "video_sha": "e57233767debe1a04ddba9f7dcee16ee50df7b8e",
    "save_sha": "98fb9328700f70fcc9c51d67f4837ca0bb7c1533",
    "when": "2026-12-31T19:32:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/ScXmv-fBcDQ",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7725715048156530710]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AxmrvL8Ne9pk4op-SMitLEi\"}}",
+     "final": true
+    }
+   },
    "note": "A néző azt hiszi, a fiatallal van baj. A fordulatnál a cipő a kocsiból kiszállva még be van kötve. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:50:46",
-   "updated": "2026-12-30T07:56:43",
+   "updated": "2027-01-01T01:00:21",
+   "posted_at": "2027-01-01T00:51:13",
    "platform_text": {
     "youtube": "He taught him when he was four. Now look at who is helping whom. This is an invented story.\n\n#grandson #grandparents #memory #grandpaknows #3danimation",
     "tiktok": "My grandson is 30. I still tie his shoes. Who still needs you to need them?\n\n#grandson #grandparents #memory #grandpaknows #fyp",
@@ -5074,7 +5086,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-31T19:06:10",
+   "updated": "2027-01-01T01:00:22",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -5143,7 +5155,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-31T19:06:10",
+   "updated": "2027-01-01T01:00:22",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -5212,7 +5224,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-31T19:06:10",
+   "updated": "2027-01-01T01:00:22",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5281,7 +5293,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-31T19:06:10",
+   "updated": "2027-01-01T01:00:22",
    "posted_at": "2026-12-29T12:36:27",
    "duration": 23.9,
    "platform_text": {
@@ -5350,7 +5362,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-31T19:06:10",
+   "updated": "2027-01-01T01:00:22",
    "posted_at": "2026-12-29T17:29:23",
    "duration": 23.6,
    "platform_text": {

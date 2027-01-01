@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 19:06 UTC",
+ "updated": "2027-01-01 06:00 UTC",
  "videos": [
   {
    "key": "2026-11-29-7",
@@ -582,7 +582,7 @@
    "title": "What if you opened a car dealership?",
    "posted": "2026-12-21",
    "seconds": 33.4,
-   "views": 1032,
+   "views": 1033,
    "avg_pct": 57.57,
    "avg_s": 19,
    "held_8s": 0.588,
@@ -727,7 +727,7 @@
    "posted": "2026-12-24",
    "seconds": 35.6,
    "views": 337,
-   "avg_pct": 37.9,
+   "avg_pct": 37.55,
    "avg_s": 13,
    "held_8s": 0.476,
    "leak": {
@@ -747,11 +747,11 @@
    "views": 177,
    "avg_pct": 41.77,
    "avg_s": 19,
-   "held_8s": 0.568,
+   "held_8s": 0.574,
    "leak": {
     "at": 6.0,
     "to": 8.0,
-    "loss": 0.261,
+    "loss": 0.251,
     "shot": 1,
     "set": "den",
     "line": "Fresh flowers. No name. Who would you guess?"
@@ -763,7 +763,7 @@
    "posted": "2026-12-25",
    "seconds": 37.1,
    "views": 570,
-   "avg_pct": 101.29000000000002,
+   "avg_pct": 101.25999999999999,
    "avg_s": 38,
    "held_8s": 0.724,
    "leak": {
@@ -780,8 +780,8 @@
    "title": "Ten minutes a night. Two dads. Whose son came back?",
    "posted": "2026-12-26",
    "seconds": 32.9,
-   "views": 748,
-   "avg_pct": 55.37,
+   "views": 747,
+   "avg_pct": 55.65,
    "avg_s": 18,
    "held_8s": 0.566,
    "leak": {
@@ -798,8 +798,8 @@
    "title": "How many Sunday calls does your mom have left?",
    "posted": "2026-12-26",
    "seconds": 31.9,
-   "views": 731,
-   "avg_pct": 49.07,
+   "views": 730,
+   "avg_pct": 49.14,
    "avg_s": 15,
    "held_8s": 0.63,
    "leak": {
@@ -816,14 +816,14 @@
    "title": "Two brothers. Same $200 a month. Who owns the building?",
    "posted": "2026-12-27",
    "seconds": 31.7,
-   "views": 660,
-   "avg_pct": 55.8,
+   "views": 658,
+   "avg_pct": 55.7,
    "avg_s": 17,
-   "held_8s": 0.581,
+   "held_8s": 0.58,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.251,
+    "loss": 0.25,
     "shot": 1,
     "set": "den",
     "line": "Same two hundred a month. Guess who won?"
@@ -834,14 +834,14 @@
    "title": "Same pay. Two dads. Whose son still visits?",
    "posted": "2026-12-27",
    "seconds": 38.4,
-   "views": 221,
-   "avg_pct": 50.5,
+   "views": 217,
+   "avg_pct": 50.64999999999999,
    "avg_s": 19,
-   "held_8s": 0.642,
+   "held_8s": 0.648,
    "leak": {
     "at": 6.0,
     "to": 8.0,
-    "loss": 0.159,
+    "loss": 0.157,
     "shot": 1,
     "set": "bar",
     "line": "Guess whose son still visits every Sunday?"
@@ -852,14 +852,14 @@
    "title": "Dad got lost every night. The same ten-minute road.",
    "posted": "2026-12-27",
    "seconds": 33.4,
-   "views": 548,
-   "avg_pct": 49.25,
+   "views": 551,
+   "avg_pct": 49.14,
    "avg_s": 16,
-   "held_8s": 0.547,
+   "held_8s": 0.544,
    "leak": {
     "at": 4.5,
     "to": 6.5,
-    "loss": 0.201,
+    "loss": 0.203,
     "shot": 1,
     "set": "den",
     "line": "One road. How do you get lost?"
@@ -870,10 +870,10 @@
    "title": "She buried a jar with my name on it",
    "posted": "2026-12-28",
    "seconds": 23.6,
-   "views": 1110,
-   "avg_pct": 89.1,
+   "views": 1141,
+   "avg_pct": 88.82,
    "avg_s": 21,
-   "held_8s": 0.667,
+   "held_8s": 0.666,
    "leak": {
     "at": 1.0,
     "to": 3.0,
@@ -904,7 +904,7 @@
    "n": 13,
    "avg_pct": 53.1,
    "avg_s": 17,
-   "views": 748
+   "views": 747
   },
   {
    "len": "36 mp felett",
@@ -917,10 +917,10 @@
  "pace": 0.616,
  "word_budget": 51,
  "max_seconds": 32.0,
- "waiting": 4,
+ "waiting": 2,
  "too_long": [],
  "titles": [],
  "leak_at": 4.5,
- "held_8s": 0.568,
+ "held_8s": 0.57,
  "fix": "A 8. mp-ig a nézők 43%-a elmegy, a legtöbben a 4. mp körül: a második mondat alatt is történjen valami a képen, ne csak beszéljen."
 }
