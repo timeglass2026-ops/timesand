@@ -1,6 +1,6 @@
 {
  "stock": 15,
- "checked": "2026-12-31T14:06:10",
+ "checked": "2026-12-31T19:06:10",
  "platforms": [
   "youtube",
   "facebook",
@@ -4825,7 +4825,7 @@
   },
   {
    "key": "2026-12-28-14",
-   "status": "approved",
+   "status": "posted",
    "title": "I paid my daughter $5 for every dinner I missed.",
    "caption": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.",
    "hashtags": [
@@ -4840,10 +4840,22 @@
    "video_sha": "531e045fc298d2132c8872b712de003e06be4379",
    "save_sha": "aee10a30100b9abaa21f647de9ff92075b25ba67",
    "when": "2026-12-31T16:09:00",
+   "published": {
+    "youtube": "https://youtube.com/shorts/A59dWQ19giQ",
+    "tiktok": "piszkozat a TikTok appban (értesítés jön, felirat + Közzététel) [v_inbox_file~v2.7725623599415003158]"
+   },
+   "errors": {
+    "facebook": {
+     "tries": 3,
+     "last": "Facebook start error 400: {\"error\":{\"message\":\"Cannot call API for app 1159733776419874 on behalf of user 122113870023557218\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ANyXI7TqAPfQVjfFQlIfHro\"}}",
+     "final": true
+    }
+   },
    "note": "A látványos rész: az aranyhegy a felhők fölé nő, aztán kiderül, hogy kihagyott vacsorákból van. Havi 100 dollár, évi 7%, 15 év befizetés, 40 év. Kitalált történet.",
    "format": "film3d",
    "created": "2026-12-28T15:50:26",
-   "updated": "2026-12-30T07:55:25",
+   "updated": "2026-12-31T19:06:09",
+   "posted_at": "2026-12-31T18:59:23",
    "platform_text": {
     "youtube": "Five dollars a dinner, twenty dinners a month, fifteen years. Then I stopped paying and time went on. Example with 7% a year, not a promise and not advice. This is an invented story.\n\n— Grandpa\n\n#3danimation #investing #daughter #worklife #grandpaknows",
     "tiktok": "I paid my daughter $5 for every dinner I missed. How many dinners did you miss last month?\n\n#investing #daughter #worklife #grandpaknows #fyp",
@@ -5062,7 +5074,7 @@
    "note": "Kitalált történet. Az első 3D film (a tulaj 2026-12-28: \"Nagyon szuper ezek menjenek\").",
    "format": "film3d",
    "created": "2026-12-28T01:37:03",
-   "updated": "2026-12-31T14:03:23",
+   "updated": "2026-12-31T19:06:10",
    "posted_at": "2026-12-28T12:51:12",
    "duration": 24.0,
    "platform_text": {
@@ -5131,7 +5143,7 @@
    "note": "Kitalált történet. A második 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:22:00",
-   "updated": "2026-12-31T14:03:23",
+   "updated": "2026-12-31T19:06:10",
    "posted_at": "2026-12-28T15:58:17",
    "duration": 23.6,
    "platform_text": {
@@ -5200,7 +5212,7 @@
    "note": "Kitalált történet. A harmadik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T05:28:39",
-   "updated": "2026-12-31T14:03:23",
+   "updated": "2026-12-31T19:06:10",
    "posted_at": "2026-12-28T20:36:10",
    "duration": 23.9,
    "platform_text": {
@@ -5269,7 +5281,7 @@
    "note": "Kitalált történet. A negyedik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:21:52",
-   "updated": "2026-12-31T14:03:23",
+   "updated": "2026-12-31T19:06:10",
    "posted_at": "2026-12-29T12:36:27",
    "duration": 23.9,
    "platform_text": {
@@ -5338,7 +5350,7 @@
    "note": "Kitalált történet. Az ötödik 3D film.",
    "format": "film3d",
    "created": "2026-12-28T10:23:52",
-   "updated": "2026-12-31T14:06:10",
+   "updated": "2026-12-31T19:06:10",
    "posted_at": "2026-12-29T17:29:23",
    "duration": 23.6,
    "platform_text": {
