@@ -13,10 +13,18 @@ You are run on a schedule (twice a day) in this repository. You are the writer o
      at most 3 a run; 0 = change nothing and stop) and the ORDERS: theme, motif, opening, engine, and why. They come from
      our own numbers and this week's trends. Take the orders from the top. Leave one only when the story you have is
      clearly stronger, and never leave out "befektetes".
-  2. For each order think of THREE different stories in one sentence each. Keep the one whose turn you did not see coming
+  2. Read `engine/film3d/PROMPTOK.md` once and work through F7, F4, F2, F3, F1, F5 in that order (money: F8 too; F6 only when a
+     3D film has 48 h numbers). The owner asked for all of them in every film (2026-12-29).
+     For each order think of THREE different stories in one sentence each. Keep the one whose turn you did not see coming
      yourself and that shows the viewer something about their OWN life. Write the turn first, then line 1, then the rest.
+     BUT / THEREFORE (2026-12-29): before the narration put the story down as 6-8 events, one a line. Only BUT or THEREFORE may
+     stand between two of them. Where only "and then" fits, cut or change the event. At least 3 BUTs; the last one is the turn.
   3. Read it line by line as a stranger who scrolls: cover the next line and say what you would guess. If you guess the
      turn, or no question is open, rewrite. Then read it backwards: does line 1 mean something else now? It must.
+     MERCILESS VIEWER (2026-12-29): judge only the "say" lines, as if somebody else wrote them; your plan does not count as an
+     excuse. After every line write down what you expect next and a scroll-away score of 1-10. Above 5: name the word or the
+     missing thing that loses the viewer and rewrite that line. At the end: did the film keep the promise of line 1, yes or no?
+     No = rewrite. Put the last scores into "notes_hu" ("Néző: 2-3-2-4-3-2-1, ígéret: igen"). Do it in this run, no helper agent.
   4. `python3 pipeline/film3d.py ellenoriz forgatokonyvek/3d/*.json` must print 0. It checks the owner's list, not quality:
      0 faults is the entry ticket, steps 2 and 3 are the work.
   5. `git checkout -- elemzes` (the automation writes those files itself), then commit. Never delete a story file, also not when its film is done: the engine compares new stories with all old ones.

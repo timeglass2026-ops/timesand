@@ -4,7 +4,7 @@ description: Új 3D Nagypapa-film készítése történetből kész videóig (Gr
 ---
 # 3D film készítése
 
-1. Olvasd el végig: `engine/film3d/GYARTAS.md`. Ez a teljes leírás: lépések, adatformátum, rendezés, mit kell nézni a képeken, gyakori hibák.
+1. Olvasd el végig: `engine/film3d/GYARTAS.md`. Ez a teljes leírás: lépések, adatformátum, rendezés, mit kell nézni a képeken, gyakori hibák. Utána `engine/film3d/PROMPTOK.md`: a 15 prompt, a táblázata megmondja, melyik lépésnél melyik kell.
 2. Nézd meg, melyik történetből nincs még film: `forgatokonyvek/3d/*.json`, és a kész filmek: `engine/film3d/films/*.json`. A sorrendet az `elemzes/IRO-MOTOR.md` adja (friss terv: `python3 pipeline/iromotor.py terv`).
 3. Nyiss meg egy jól sikerült filmet mintának: `engine/film3d/films/seat14.json` (érzelmes), `films/plates.json` (befektetős, látványos), `films/laces.json` (két kor egymás mellett).
 4. Menj végig a `gyart.py` lépésein sorban: vazlat, rendezés kézzel, ellenor, rajz, hang, terv, kep, csomag, rajzolás a gépen, fogad, vag, kesz.
