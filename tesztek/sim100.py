@@ -13,6 +13,21 @@ TZS = ["Europe/Budapest", "Europe/Budapest", "Europe/Budapest", "Europe/London",
 BASE = [json.load(open(p)) for p in sorted((SRC / "forgatokonyvek").glob("*.json"))] or \
        [v if "script" in v else {"title": v["title"], "caption": "c", "hashtags": ["time"], "format": v.get("format"), "script": v}
         for v in (json.load(open(p)) for p in sorted((SRC / "forgatokonyvek" / "minta").glob("*.json")))]
+# 2026-12-20: since 12-14 only film/rope (engine/anim) stories are produced (napi.NEW_FORMATS); the minta/ samples
+# are all old-look formats and were moved to regi-grafika/ at once, so the sim never made a single video.
+# Use the newest real film/rope stories of the queue as stock too (only the story fields, no status).
+_KEEP = ("title", "caption", "hashtags", "format", "script", "long_script", "topic", "drop_at", "platform_text", "engine")
+_NEW = []
+for _p in sorted((SRC / "varolista").glob("20*.json"))[::-1]:
+    try:
+        _v = json.load(open(_p))
+    except Exception:
+        continue
+    if (_v.get("format") in ("film", "rope")) and isinstance(_v.get("script"), dict) and not _v.get("long"):
+        _NEW.append({k: _v[k] for k in _KEEP if k in _v})
+    if len(_NEW) >= 8:
+        break
+BASE = BASE + _NEW
 
 import requests  # patched below
 
