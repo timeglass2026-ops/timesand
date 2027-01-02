@@ -81,7 +81,8 @@ def notify(text):
 
 
 INDEX_FIELDS = ("key", "status", "title", "caption", "hashtags", "version", "video_url", "video_sha", "save_sha", "when", "published", "errors",
-                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at", "long", "thumb_url", "hu")
+                "feedback", "last_feedback", "note", "format", "created", "updated", "posted_at", "duration", "platform_text", "drop_at", "long", "thumb_url", "hu",
+                "keep_slot")   # the studio shows a re-made video at the posting time it keeps
 
 
 def write_status():
@@ -94,8 +95,8 @@ def write_status():
            "platforms": enabled(), "videos": vids}
     old = load_json(QUEUE / "_index.json", {})
     same = {k: v for k, v in old.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}
-    if same and old.get("checked", "") > (now() - dt.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%S"):
-        return  # nothing changed: no commit every 10 minutes
+    if same and old.get("checked", "") > (now() - dt.timedelta(minutes=30)).strftime("%Y-%m-%dT%H:%M:%S"):
+        return  # nothing changed and fresh enough (the studio shows this time as "Háttérfutás: … perce", 6 hours looked like a stall)
     save_json(QUEUE / "_index.json", new)
 
 
@@ -443,8 +444,9 @@ def held_slot(it):
 
 
 def booked_whens():
-    out = [i["when"] for i in items() if i.get("status") in ("approved", "posted") and i.get("when")]
-    return out + [w for w in (held_slot(i) for i in items()) if w]
+    its = items()
+    out = [i["when"] for i in its if i.get("status") in ("approved", "posted") and i.get("when")]
+    return out + [w for w in (held_slot(i) for i in its) if w]
 
 
 def next_slot():
@@ -849,6 +851,12 @@ def sync_latest():
     import subprocess
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
     try:
+        # The "Állapot mentése" step after us runs a plain `git pull`. In the shallow checkout that downloaded every
+        # branch with its whole history (1,6 GB, ~50 s in EVERY run), and on 2026-12-25 14:40 it stalled for 62 minutes
+        # while every other run waited behind it. Only main is needed, and a stalled connection must fail (the step retries).
+        run("config", "remote.origin.fetch", "+refs/heads/main:refs/remotes/origin/main")
+        run("config", "http.lowSpeedLimit", "1000")   # bytes/s
+        run("config", "http.lowSpeedTime", "60")      # s
         # untracked files (e.g. the kokoro/ voice model cache the workflow downloads) are not a local change:
         # reset --hard leaves them alone, and counting them made every production run skip this sync
         dirty = [l[3:].strip('"') for l in run("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
@@ -896,9 +904,14 @@ def feldolgoz():
     film3d.fogad(items(), save_item, approve if AUTO else (lambda it: "jóváhagyásra vár"), notify, OUT)
     film3d.csere(items(), save_item, notify, OUT)         # a new file for a film that waits for its slot
     film3d.fogad_hu(items(), save_item, OUT, TZ)          # the Hungarian copy of a 3D film (engine/film3d/hu.py)
+    full = False   # calendar full for this run: the ones that already wait need no new search (and no re-save) each
     for it in items():
         if it.get("status") == "ok_req":
-            print("beütemezve:", it["key"], approve(it) or "nincs szabad időpont")
+            if full and it.get("note") == FULL_NOTE and not it.get("long"):
+                continue
+            when = approve(it)
+            full = full or (when is None and not it.get("long"))
+            print("beütemezve:", it["key"], when or "nincs szabad időpont")
     try:
         publish_due()
     except Exception as e:
@@ -950,15 +963,32 @@ def mark_refresh():
 
 
 MODOSIT_BUDGET = 60 * 60     # seconds; the job has 90 min, the rest waits for the next run (status stays rerender)
+RENDER_MIN = 25              # minutes one narrated film takes on the runner (11-23 measured 2026-12-23)
+
+
+def slot_soon(before=15):
+    """A video's posting time that would pass while the next film renders (None = free to render).
+    Posting waits for the whole run (one concurrency group), so a long re-make made posts up to an hour late.
+    Slots older than `before` minutes don't count: a post stuck on an error must not stop the re-makes."""
+    n = now().replace(tzinfo=None)
+    lo, hi = ((n + dt.timedelta(minutes=m)).strftime("%Y-%m-%dT%H:%M:%S") for m in (-before, RENDER_MIN))
+    return min((i["when"] for i in items() if i.get("status") == "approved" and lo <= (i.get("when") or "") <= hi), default=None)
 
 
 def modosit():
     t_start = time.time()
-    for it in items():
+    # the owner's own change requests (no slot) first, then the video whose posting time comes first
+    for it in sorted(items(), key=lambda i: (held_slot(i) or "", i["key"])):
+        st = it.get("status")
+        if st != "rerender" and not (st == "revise" and API):
+            continue
         if time.time() - t_start > MODOSIT_BUDGET:
             print("időkeret elfogyott, a többi a következő futásban")
             break
-        st = it.get("status")
+        soon = slot_soon()
+        if soon:
+            print("közzététel jön:", soon, "- az újragyártás a következő futásban folytatódik")
+            break
         if st == "revise" and API:
             from forgatokonyv import revise_story
             base = {k: it[k] for k in ("title", "caption", "hashtags", "script")}

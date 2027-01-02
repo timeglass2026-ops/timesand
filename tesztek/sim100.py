@@ -1,7 +1,7 @@
 """100 simulated producers use TimeGlass for 7-10 days each (fake clock, fake GitHub/YouTube/Meta with failures).
 Each persona has its own settings and habits. After every run the invariants are checked.
 usage: python sim100.py AUTOMATA_DIR [n_personas] [seed]"""
-import contextlib, io, copy, datetime as dt, glob, importlib, json, os, pathlib, random, shutil, sys, traceback, types
+import contextlib, functools, io, copy, datetime as dt, glob, importlib, json, marshal, os, pathlib, random, shutil, sys, traceback, types
 from zoneinfo import ZoneInfo
 
 SRC = pathlib.Path(sys.argv[1]).resolve()
@@ -15,6 +15,12 @@ BASE = [json.load(open(p)) for p in sorted((SRC / "forgatokonyvek").glob("*.json
         for v in (json.load(open(p)) for p in sorted((SRC / "forgatokonyvek" / "minta").glob("*.json")))]
 
 import requests  # patched below
+
+# The same queue files are parsed thousands of times (over half of the run time): remember them by content.
+# marshal gives a fresh copy on every call, so nobody can change another run's data.
+_loads = json.loads
+_parsed = functools.lru_cache(maxsize=2000)(lambda text: marshal.dumps(_loads(text)))
+json.loads = lambda s, **kw: marshal.loads(_parsed(s)) if type(s) is str and not kw else _loads(s, **kw)
 
 
 class Resp:
